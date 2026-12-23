@@ -9962,7 +9962,7 @@ id = "braga"
 title = "Braga"
 called = "the Mass of Braga"
 group = "Other Latin rites"
-about = "The Mass of the Church of Braga in Portugal."
+about = "The Mass of the Church of Braga in Portugal, from the sixth century to our own day."
 open = "1924.holyweek"
 traditions = ["braga"]
 
@@ -9972,9 +9972,24 @@ name = "Opening prayers"
 group = "Opening"
 
 [[uses.parts]]
+id = "greeting"
+name = "Greeting"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
 id = "offertory"
 name = "Offertory prayers"
 group = "Offering"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion of the people"
+group = "Communion"
 
 [[uses.parts]]
 id = "closing"
@@ -9989,6 +10004,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "holyweek"
 name = "Palm Sunday"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
 group = "The whole book"
 
 # ---- Braga, 1558
@@ -10091,6 +10111,128 @@ says = "A leaf of 1927 adds the Mass of Christ the King for the last Sunday of O
 pin = "831fa99880a7"
 transition = "latin-uses:braga-1924-supplement-propers"
 change = 2
+
+# ---- Braga, 561
+
+[[events]]
+use = "braga"
+id = "561"
+title = "A council at Braga follows Rome"
+stages = ["england-north:council-561"]
+
+# ---- Braga, 633
+
+[[events]]
+use = "braga"
+id = "633"
+title = "One rite for all Spain"
+stages = ["england-north:toledo-633"]
+
+# ---- Braga, 1080
+
+[[events]]
+use = "braga"
+id = "1080"
+title = "The Roman rite comes to Braga"
+stages = ["england-north:roman-rite-1080"]
+
+# ---- Braga, 1971
+
+[[events]]
+use = "braga"
+id = "1971"
+title = "Two rites side by side"
+stages = ["latin-uses:braga-1971-facultative"]
+
+[[changes]]
+use = "braga"
+part = "book"
+state = "rubric"
+says = "All priests must celebrate Mass in the way that Bishop Profuturus of Braga had received in writing from Rome."
+pin = "3d3e447e9f9b"
+transition = "england-north:vigilius-to-561"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "readings"
+state = "rubric"
+says = "All churches must have the same readings at Mass on great feasts."
+pin = "2617bac62336"
+transition = "england-north:vigilius-to-561"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "greeting"
+state = "rubric"
+says = "Bishops and priests greet the people with the same words: “The Lord be with you.”"
+pin = "5dd5ccd85576"
+transition = "england-north:vigilius-to-561"
+change = 2
+
+[[changes]]
+use = "braga"
+part = "book"
+state = "replaced"
+says = "A council at Toledo orders one way of Mass for all Spain. Braga’s own way, close to Rome, has to give way."
+pin = "66818feaf17f"
+transition = "england-north:561-to-toledo"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "book"
+state = "replaced"
+says = "The Roman rite takes the place of the old Spanish one. Bishop Gerald, who came from a French abbey, gives the cathedral new books."
+pin = "e99b6ca6a47d"
+transition = "england-north:toledo-to-roman"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "rubric"
+says = "The priest may prepare the chalice at the start of Mass, or before or after the Gospel."
+pin = "6fe64d44f5c9"
+transition = "england-north:1538-to-1558-more"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "communion"
+state = "added"
+says = "Before the people receive communion they may say the confession of sins in Portuguese."
+pin = "25f6ae710e18"
+transition = "england-north:1538-to-1558-more"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "book"
+state = "rubric"
+says = "The archbishop makes the rite of Braga binding in the whole diocese. Before this, the Roman rite had been used beside it."
+pin = "804ae8908268"
+transition = "england-north:1558-to-1924-binding"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "book"
+state = "rubric"
+says = "Rome keeps the rite of Braga as it is. Every priest of the diocese may from now on use the new Roman books instead."
+pin = "46ce19162fdc"
+transition = "england-north:1924-to-1971-choice"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "readings"
+state = "replaced"
+says = "In Masses of the rite of Braga the readings come from the new Roman book of readings and are read in Portuguese."
+pin = "fa97859f4600"
+transition = "england-north:1924-to-1971-choice"
+change = 1
 
 # ============================================================================
 # Lyon
@@ -10466,9 +10608,9 @@ id = "england"
 title = "Sarum, York and Hereford"
 called = "the Mass in medieval England"
 group = "Other Latin rites"
-about = "Three uses of medieval England. Each had its own books."
+about = "The Mass in England before the break with Rome, and how it ended: the uses of Salisbury (Sarum), York and Hereford, and what Scotland and Ireland took from them."
 open = "1502.feasts"
-traditions = ["sarum", "york", "hereford"]
+traditions = ["sarum", "york", "hereford", "england-north:england-general", "england-north:scotland", "england-north:rouen-palm-sunday"]
 
 [[uses.parts]]
 id = "opening"
@@ -10476,8 +10618,38 @@ name = "Preparation"
 group = "Opening"
 
 [[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Canon and consecration"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "names"
+name = "Names in the Canon"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
 id = "feasts"
 name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Palm Sunday"
 group = "The whole book"
 
 [[uses.parts]]
@@ -10488,6 +10660,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "rubrics"
 name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language of the people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book or custom is followed"
 group = "The whole book"
 
 # ---- Sarum, York and Hereford, 1320
@@ -10561,6 +10743,530 @@ pin = "8491d93e6a86"
 transition = "latin-uses:york-1509-to-1516"
 change = 1
 
+# ---- Sarum, York and Hereford, 747
+
+[[events]]
+use = "england"
+id = "747"
+title = "A council of bishops at Clofesho"
+stages = ["england-north:clofesho-747"]
+
+# ---- Sarum, York and Hereford, concordia
+
+[[events]]
+use = "england"
+id = "concordia"
+title = "One rule for the English monasteries"
+stages = ["england-north:concordia"]
+
+# ---- Sarum, York and Hereford, lanfranc
+
+[[events]]
+use = "england"
+id = "lanfranc"
+title = "Archbishop Lanfranc at Canterbury"
+stages = ["england-north:lanfranc-canterbury"]
+
+# ---- Sarum, York and Hereford, hereford-rouen
+
+[[events]]
+use = "england"
+id = "hereford-rouen"
+title = "Hereford takes Holy Week from Rouen"
+stages = ["england-north:hereford-holy-week"]
+
+# ---- Sarum, York and Hereford, 1172
+
+[[events]]
+use = "england"
+id = "1172"
+title = "Ireland: the council of Cashel"
+stages = ["england-north:cashel-1172"]
+
+# ---- Sarum, York and Hereford, 1210
+
+[[events]]
+use = "england"
+id = "1210"
+title = "Salisbury writes down its customs"
+stages = ["england-north:consuetudinary"]
+
+# ---- Sarum, York and Hereford, 1220
+
+[[events]]
+use = "england"
+id = "1220"
+title = "Dublin follows Salisbury"
+stages = ["england-north:dublin-1220"]
+
+# ---- Sarum, York and Hereford, 1242
+
+[[events]]
+use = "england"
+id = "1242"
+title = "Elgin follows Salisbury"
+stages = ["england-north:elgin-1242"]
+
+# ---- Sarum, York and Hereford, 1258
+
+[[events]]
+use = "england"
+id = "1258"
+title = "Glasgow follows Salisbury"
+stages = ["england-north:glasgow-1258"]
+
+# ---- Sarum, York and Hereford, 1319
+
+[[events]]
+use = "england"
+id = "1319"
+title = "New feasts at Salisbury"
+stages = ["england-north:mortival-1319"]
+
+# ---- Sarum, York and Hereford, customary
+
+[[events]]
+use = "england"
+id = "customary"
+title = "The Customary of Salisbury"
+stages = ["england-north:customary"]
+
+# ---- Sarum, York and Hereford, new-ordinal
+
+[[events]]
+use = "england"
+id = "new-ordinal"
+title = "The New Ordinal of Salisbury"
+stages = ["england-north:new-ordinal"]
+
+# ---- Sarum, York and Hereford, 1398
+
+[[events]]
+use = "england"
+id = "1398"
+title = "Three saints for the province of Canterbury"
+stages = ["england-north:feasts-1398"]
+
+# ---- Sarum, York and Hereford, 1416
+
+[[events]]
+use = "england"
+id = "1416"
+title = "After the battle of Agincourt"
+stages = ["england-north:feasts-1416"]
+
+# ---- Sarum, York and Hereford, 1487
+
+[[events]]
+use = "england"
+id = "1487"
+title = "The Transfiguration in the south"
+stages = ["england-north:transfiguration-1487"]
+
+# ---- Sarum, York and Hereford, 1489
+
+[[events]]
+use = "england"
+id = "1489"
+title = "Two new feasts at York"
+stages = ["england-north:york-feasts-1489"]
+
+# ---- Sarum, York and Hereford, 1507
+
+[[events]]
+use = "england"
+id = "1507"
+title = "A king wants Scottish Mass books"
+stages = ["england-north:scottish-books-1507"]
+
+# ---- Sarum, York and Hereford, 1535
+
+[[events]]
+use = "england"
+id = "1535"
+title = "King Henry VIII breaks with Rome"
+stages = ["england-north:pope-erased-1535"]
+
+# ---- Sarum, York and Hereford, 1538
+
+[[events]]
+use = "england"
+id = "1538"
+title = "Thomas Becket is struck out"
+stages = ["england-north:becket-1538"]
+
+# ---- Sarum, York and Hereford, 1547
+
+[[events]]
+use = "england"
+id = "1547"
+title = "English readings at the Latin Mass"
+stages = ["england-north:injunctions-1547"]
+
+# ---- Sarum, York and Hereford, 1548
+
+[[events]]
+use = "england"
+id = "1548"
+title = "The people receive the cup"
+stages = ["england-north:communion-order-1548"]
+
+# ---- Sarum, York and Hereford, 1549
+
+[[events]]
+use = "england"
+id = "1549"
+title = "The English Prayer Book"
+stages = ["latin-uses:sarum-1549-suppression"]
+
+# ---- Sarum, York and Hereford, 1553
+
+[[events]]
+use = "england"
+id = "1553"
+title = "Queen Mary restores the Latin Mass"
+stages = ["latin-uses:sarum-1553-1557-marian"]
+
+# ---- Sarum, York and Hereford, 1559
+
+[[events]]
+use = "england"
+id = "1559"
+title = "The Latin Mass is forbidden again"
+stages = ["latin-uses:sarum-1559-suppression"]
+
+# ---- Sarum, York and Hereford, 1577
+
+[[events]]
+use = "england"
+id = "1577"
+title = "English priests learn the Roman Mass"
+stages = ["england-north:douai-1577"]
+
+[[changes]]
+use = "england"
+part = "book"
+state = "replaced"
+says = "The bishops order one written model from the Roman Church for Baptism, Mass and chant. A letter of Pope Gregory to the first missionary had allowed good customs from any Church."
+pin = "57381d798eff"
+transition = "england-north:gregory-to-clofesho"
+change = 0
+
+[[changes]]
+use = "england"
+part = "language"
+state = "added"
+says = "Priests must learn to translate the words of the Mass into their own tongue and to explain them."
+pin = "07416425ee21"
+transition = "england-north:gregory-to-clofesho"
+change = 1
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "rubric"
+says = "Clergy and monks must always be ready for communion. Lay people, young and married too, are urged to receive more often."
+pin = "9dc8ccda1775"
+transition = "england-north:theodore-to-clofesho"
+change = 0
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "rubric"
+says = "Monks receive communion every day after the kiss of peace, unless they know themselves to be in sin."
+pin = "2955858197c0"
+transition = "england-north:clofesho-to-concordia"
+change = 0
+
+[[changes]]
+use = "england"
+part = "holyweek"
+state = "first"
+says = "On Palm Sunday the monks walk in silence to another church, where the palms lie ready. The palms are blessed after a Gospel, and children sing “Gloria, laus” before the church doors."
+pin = "b60c29aeff32"
+transition = "england-north:clofesho-to-concordia"
+change = 1
+
+[[changes]]
+use = "england"
+part = "holyweek"
+state = "added"
+says = "Two priests carry the Body of Christ on a bier in the Palm Sunday procession. All kneel as it goes by."
+pin = "6874984531bb"
+transition = "england-north:concordia-to-lanfranc"
+change = 0
+
+[[changes]]
+use = "england"
+part = "calendar"
+state = "replaced"
+says = "At Canterbury the calendar of Winchester takes the place of the old local one. The feast of the Conception of Mary is dropped."
+pin = "554fd04f5da2"
+transition = "england-north:canterbury-calendar-replaced"
+change = 0
+
+[[changes]]
+use = "england"
+part = "holyweek"
+state = "added"
+says = "At Hereford the Blessed Sacrament is carried in the Palm Sunday procession. The rites were copied from Rouen in Normandy."
+pin = "6eb8b4171bba"
+transition = "england-north:rouen-to-hereford"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "added"
+says = "A council at Cashel orders all church services in Ireland to follow the custom of the English Church."
+pin = "421b1663e69e"
+transition = "england-north:england-to-cashel"
+change = 0
+
+[[changes]]
+use = "england"
+part = "rubrics"
+state = "first"
+says = "The oldest written customs of Salisbury tell where priest and ministers stand and what they do at Mass. Later writers gave the book to the founder, Saint Osmund; that is now doubted."
+pin = "86989fe6fb97"
+transition = "england-north:charter-to-consuetudinary"
+change = 0
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "The subdeacon sets out the bread and wine after the Epistle, before the Gospel is read."
+pin = "ab94a06829b1"
+transition = "england-north:charter-to-consuetudinary"
+change = 1
+
+[[changes]]
+use = "england"
+part = "book"
+state = "added"
+says = "Saint Patrick’s in Dublin takes the cathedral of Salisbury as its model. A copy of the customs was adapted for it."
+pin = "d53fe7d889bb"
+transition = "england-north:salisbury-to-dublin"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "added"
+says = "The cathedral at Elgin in Scotland decides to read and sing its services as at Salisbury."
+pin = "aeb4204f78b4"
+transition = "england-north:salisbury-to-elgin"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "added"
+says = "Glasgow cathedral receives the liberties and customs of Salisbury."
+pin = "c980fe4a640e"
+transition = "england-north:salisbury-to-glasgow"
+change = 0
+
+[[changes]]
+use = "england"
+part = "calendar"
+state = "moved"
+says = "The feast of the relics moves from the week after Mary’s birthday to the Sunday after the feast of Saint Thomas in summer."
+pin = "5dcd7f08469e"
+transition = "england-north:consuetudinary-to-1319"
+change = 0
+
+[[changes]]
+use = "england"
+part = "feasts"
+state = "added"
+says = "Corpus Christi is kept at Salisbury by about this time. The pope had founded the feast in 1264."
+pin = "9c02bad6713d"
+transition = "england-north:consuetudinary-to-1319"
+change = 1
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "first"
+says = "The priest lifts the host above his forehead so that the people can see it. Then he lifts the chalice."
+pin = "5e692d4b2d8d"
+transition = "england-north:consuetudinary-to-customary"
+change = 0
+
+[[changes]]
+use = "england"
+part = "names"
+state = "first"
+says = "In the Canon the priest names the pope, his own bishop and the king."
+pin = "17e09f86bf4b"
+transition = "england-north:consuetudinary-to-customary"
+change = 1
+
+[[changes]]
+use = "england"
+part = "offertory"
+state = "first"
+says = "The priest turns to the people and says softly: “Pray, brothers and sisters.” The clergy answer with a prayer that the Holy Spirit may light up his heart and lips."
+pin = "2a0bcf0cf9e9"
+transition = "england-north:consuetudinary-to-customary"
+change = 2
+
+[[changes]]
+use = "england"
+part = "rubrics"
+state = "first"
+says = "No more than seven opening prayers may be said at one Mass."
+pin = "6bc3c9ff5e13"
+transition = "england-north:consuetudinary-to-customary"
+change = 3
+
+[[changes]]
+use = "england"
+part = "holyweek"
+state = "added"
+says = "A second group joins the Palm Sunday procession. It carries relics and the Blessed Sacrament."
+pin = "894541ffa223"
+transition = "england-north:old-to-new-ordinal"
+change = 0
+
+[[changes]]
+use = "england"
+part = "feasts"
+state = "added"
+says = "Saints David, Chad and Winifred receive feasts in the whole province of Canterbury."
+pin = "24b3cd5af612"
+transition = "england-north:customary-to-1398"
+change = 0
+
+[[changes]]
+use = "england"
+part = "feasts"
+state = "rubric"
+says = "Saint George’s Day becomes a great feast. People rest from work as at Christmas."
+pin = "7df30fdaea3a"
+transition = "england-north:1398-to-1416"
+change = 0
+
+[[changes]]
+use = "england"
+part = "calendar"
+state = "added"
+says = "Saint John of Beverley receives a feast on 7 May, after the English victory at Agincourt."
+pin = "28b4de206b7b"
+transition = "england-north:1398-to-1416"
+change = 1
+
+[[changes]]
+use = "england"
+part = "feasts"
+state = "added"
+says = "The Transfiguration of Christ is to be kept every year on 7 August."
+pin = "e3e7179b4a23"
+transition = "england-north:1416-to-1487"
+change = 0
+
+[[changes]]
+use = "england"
+part = "feasts"
+state = "added"
+says = "York keeps the Transfiguration on 6 August and the Holy Name of Jesus on 7 August."
+pin = "9304ef392463"
+transition = "england-north:york-1489-feasts"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "replaced"
+says = "King James IV wants Mass books “after our own Scottish use”, with Scottish saints. Books of Salisbury may no longer be brought in for sale."
+pin = "6fabd2c6dd93"
+transition = "england-north:glasgow-to-1507"
+change = 0
+
+[[changes]]
+use = "england"
+part = "names"
+state = "removed"
+says = "The king orders the pope’s name to be scraped out of all Mass books."
+pin = "47e8667e13a3"
+transition = "england-north:customary-to-1535"
+change = 0
+
+[[changes]]
+use = "england"
+part = "calendar"
+state = "removed"
+says = "The feast of Thomas Becket is ended. His name is to be rubbed out of the books."
+pin = "40bfc841005c"
+transition = "england-north:sarum-to-becket-1538"
+change = 0
+
+[[changes]]
+use = "england"
+part = "readings"
+state = "replaced"
+says = "At High Mass the Epistle and the Gospel are read in English from the pulpit, and no longer in Latin."
+pin = "a08ab5412d66"
+transition = "england-north:sarum-to-1547-readings"
+change = 0
+
+[[changes]]
+use = "england"
+part = "communion"
+state = "added"
+says = "After the priest’s communion an English service follows, and the people receive the cup as well as the host."
+pin = "cfcc632d08ef"
+transition = "england-north:1547-to-1548-communion"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "replaced"
+says = "By law the English Prayer Book takes the place of the Latin Mass in every church from Whitsunday."
+pin = "9274ffe22053"
+transition = "england-north:1548-to-prayer-book"
+change = 0
+
+[[changes]]
+use = "england"
+part = "canon"
+state = "removed"
+says = "The priest may no longer lift up the host or show it to the people."
+pin = "e6682d4bcbce"
+transition = "england-north:1548-to-prayer-book"
+change = 1
+
+[[changes]]
+use = "england"
+part = "book"
+state = "added"
+says = "Queen Mary’s law brings the Latin Mass back from 20 December, as it was in the last year of Henry VIII."
+pin = "19fc813074d8"
+transition = "england-north:prayer-book-to-mary"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "removed"
+says = "Queen Elizabeth’s law puts the English Prayer Book back in every church from 24 June. The Latin Mass is no longer lawful."
+pin = "c5d783700660"
+transition = "england-north:mary-to-1559"
+change = 0
+
+[[changes]]
+use = "england"
+part = "book"
+state = "replaced"
+says = "At the English college of Douai the new priests learn the Roman Mass of Pius V and say it every day."
+pin = "00e059615a71"
+transition = "england-north:1559-to-douai"
+change = 0
+
 # ============================================================================
 # Esztergom
 # ============================================================================
@@ -10570,14 +11276,34 @@ id = "esztergom"
 title = "Esztergom"
 called = "the Mass of Esztergom"
 group = "Other Latin rites"
-about = "The Mass of the first see of Hungary."
+about = "The Mass of the first see of Hungary, of the diocese of Zagreb and of the hermits of Saint Paul."
 open = "1484.chant"
-traditions = ["esztergom"]
+traditions = ["esztergom", "zagreb-diocesan-missal", "pauline"]
 
 [[uses.parts]]
 id = "preparation"
 name = "Preparation of the priest"
 group = "Opening"
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "preface"
+name = "Prefaces"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "Canon and consecration"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion of the priest"
+group = "Communion"
 
 [[uses.parts]]
 id = "chant"
@@ -10587,6 +11313,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "feasts"
 name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "easter"
+name = "Easter blessings"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
 group = "The whole book"
 
 # ---- Esztergom, 1484
@@ -10622,6 +11358,170 @@ state = "removed"
 says = "About a third of the saints’ own Masses are gone. So are a Mass in the week of Pentecost and the blessing of grapes."
 pin = "347afc9c8cfa"
 transition = "latin-uses:esztergom-medieval-repertory-change"
+change = 0
+
+# ---- Esztergom, coloman
+
+[[events]]
+use = "esztergom"
+id = "coloman"
+title = "One small book for all"
+stages = ["england-north:coloman-synod"]
+
+# ---- Esztergom, pray-codex
+
+[[events]]
+use = "esztergom"
+id = "pray-codex"
+title = "The oldest Mass book for Hungary"
+stages = ["england-north:pray-codex"]
+
+# ---- Esztergom, pauline
+
+[[events]]
+use = "esztergom"
+id = "pauline"
+title = "The hermits of Saint Paul"
+stages = ["canonical-orders:pauline-ca1490"]
+
+# ---- Esztergom, 1560
+
+[[events]]
+use = "esztergom"
+id = "1560"
+title = "A synod keeps the books of Esztergom"
+stages = ["england-north:olah-synod-1560"]
+
+# ---- Esztergom, 1630
+
+[[events]]
+use = "esztergom"
+id = "1630"
+title = "The bishops choose the Roman Missal"
+stages = ["latin-uses:esztergom-1629-1630-nagyszombat"]
+
+# ---- Esztergom, 1689
+
+[[events]]
+use = "esztergom"
+id = "1689"
+title = "Zagreb makes an agreement"
+stages = ["england-north:zagreb-1689"]
+
+# ---- Esztergom, 1788
+
+[[events]]
+use = "esztergom"
+id = "1788"
+title = "Zagreb cathedral gives up its rite"
+stages = ["northern-central-regional:zagreb-1788-vrhovac"]
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "added"
+says = "A synod orders all to follow one small book for services and fasts. It was probably the Micrologus, a German guide to the Mass."
+pin = "b49970d44846"
+transition = "england-north:micrologus-to-coloman"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "canon"
+state = "first"
+says = "At the prayer “Supplices” in the Canon the priest bows down to his knees. The book says that this shows Christ bowing his head on the cross."
+pin = "b4cfa6a2c3c0"
+transition = "england-north:micrologus-to-pray"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "easter"
+state = "first"
+says = "The Easter lamb is blessed at the common table, not at the altar."
+pin = "8ad891c4f169"
+transition = "england-north:micrologus-to-pray"
+change = 1
+
+[[changes]]
+use = "esztergom"
+part = "offertory"
+state = "first"
+says = "Water and wine are mixed before the bread is offered. The prayer recalls the blood and water from the side of Christ."
+pin = "429f841fb01e"
+transition = "england-north:pray-to-1484"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "canon"
+state = "first"
+says = "The priest lifts the host and then the chalice. Then he stretches out his arms like a cross."
+pin = "78e202265a08"
+transition = "england-north:pray-to-1484"
+change = 1
+
+[[changes]]
+use = "esztergom"
+part = "communion"
+state = "first"
+says = "Holding the host, the priest greets it: “Hail for ever, most holy flesh.” He greets the chalice in the same way."
+pin = "9507d855516e"
+transition = "england-north:pray-to-1484"
+change = 2
+
+[[changes]]
+use = "esztergom"
+part = "preface"
+state = "added"
+says = "The hermits of Saint Paul print the same eleven prefaces as Esztergom, but at fifteen places in the book and not at twelve."
+pin = "20bbb0bc04ac"
+transition = "england-north:esztergom-to-pauline"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "rubric"
+says = "A synod under Archbishop Oláh orders the clergy to use the Missal of Esztergom."
+pin = "62ec85a84aa8"
+transition = "england-north:1484-to-olah"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "replaced"
+says = "The bishops of Hungary choose the Roman Missal, if Rome approves Masses for the country’s own patron saints. Few old books were left, and those were worn."
+pin = "c619d42766bc"
+transition = "england-north:olah-to-1630"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "communion"
+state = "removed"
+says = "The priest’s greeting to the host and the chalice, “Hail for ever”, is not in the Roman Missal."
+pin = "b44bc1dd69dd"
+transition = "england-north:1484-to-1630-communion"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "replaced"
+says = "The diocese of Zagreb takes the Roman rite. Its cathedral may keep the old one."
+pin = "9708a3b92f57"
+transition = "england-north:zagreb-1511-to-1689"
+change = 0
+
+[[changes]]
+use = "esztergom"
+part = "book"
+state = "removed"
+says = "Bishop Vrhovac forbids the old rite in the cathedral of Zagreb."
+pin = "361adad5cc86"
+transition = "england-north:zagreb-1689-to-1788"
 change = 0
 
 # ============================================================================
@@ -11933,6 +12833,555 @@ state = "added"
 says = "The supplement follows the pope’s book, without the note “Hucusque” (“up to this point”) that introduces it in other copies."
 pin = "2a40648b30ca"
 transition = "early-western-round2-hadrianum-to-reg337"
+change = 0
+
+# ============================================================================
+# Nidaros, Lund and Uppsala
+# ============================================================================
+
+[[uses]]
+id = "north"
+title = "Nidaros, Lund and Uppsala"
+called = "the Mass in the medieval North"
+group = "Other Latin rites"
+about = "The Mass in Norway, Denmark and Sweden: the last Latin Missals, printed between 1484 and 1519, and the Lutheran orders that replaced them."
+open = "1519.offertory"
+traditions = ["nidaros-provincial-missal", "lund-print", "uppsala-1513-print", "turku-aboense-missal"]
+
+[[uses.parts]]
+id = "opening"
+name = "Prayers at the start"
+group = "Opening"
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Canon and consecration"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "closing"
+name = "Last Gospel"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "calendar"
+name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Palm Sunday"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language"
+group = "The whole book"
+
+# ---- Nidaros, Lund and Uppsala, 1513
+
+[[events]]
+use = "north"
+id = "1513"
+title = "Uppsala: a new printed Missal"
+stages = ["northwest-round2:uppsala1513"]
+
+# ---- Nidaros, Lund and Uppsala, 1519
+
+[[events]]
+use = "north"
+id = "1519"
+title = "Nidaros: the printed Missal"
+stages = ["northern-central-regional:nidaros1519"]
+
+# ---- Nidaros, Lund and Uppsala, 1531
+
+[[events]]
+use = "north"
+id = "1531"
+title = "Sweden: the first Mass in Swedish"
+stages = ["northwest-round2:uppsala-1531-olaus-petri"]
+
+# ---- Nidaros, Lund and Uppsala, 1537
+
+[[events]]
+use = "north"
+id = "1537"
+title = "Denmark and Norway: the Church Ordinance"
+stages = ["northern-central-regional:nidaros-1537-kirkeordinansen", "northwest-round2:lund-1537-kirkeordinansen"]
+
+# ---- Nidaros, Lund and Uppsala, 1576
+
+[[events]]
+use = "north"
+id = "1576"
+title = "Sweden: King John’s Red Book"
+stages = ["england-north:red-book-1576"]
+
+# ---- Nidaros, Lund and Uppsala, 1593
+
+[[events]]
+use = "north"
+id = "1593"
+title = "Sweden: the meeting at Uppsala"
+stages = ["england-north:uppsala-meeting-1593"]
+
+[[changes]]
+use = "north"
+part = "calendar"
+state = "added"
+says = "Four feasts enter the calendar: Ansgar, Thomas Aquinas, the Compassion of Mary and the Division of the Apostles."
+pin = "42616adea6d5"
+transition = "northwest-round2:uppsala-1484-to-1513"
+change = 0
+
+[[changes]]
+use = "north"
+part = "feasts"
+state = "added"
+says = "The new book has a Mass of Saint Helena, more Masses for groups of saints, many Masses for special needs, and more sequences."
+pin = "0071869d4a2f"
+transition = "northwest-round2:uppsala-1484-to-1513"
+change = 1
+
+[[changes]]
+use = "north"
+part = "rubrics"
+state = "rubric"
+says = "Some directions are exchanged for others, and the priest’s prayers of preparation seem to be left out."
+pin = "1bcf16a014f4"
+transition = "northwest-round2:uppsala-1484-to-1513"
+change = 2
+
+[[changes]]
+use = "north"
+part = "chant"
+state = "removed"
+says = "The printed Missal has 42 sequences, long hymns before the Gospel. The older order of services, with its additions, named 118."
+pin = "86093edf3fc2"
+transition = "england-north:nidaros-ordo-to-1519"
+change = 0
+
+[[changes]]
+use = "north"
+part = "holyweek"
+state = "removed"
+says = "The Missal does not print the blessing of palms and the procession, which the older order of services describes."
+pin = "b00a6aed0d15"
+transition = "england-north:nidaros-ordo-to-1519"
+change = 1
+
+[[changes]]
+use = "north"
+part = "feasts"
+state = "added"
+says = "A Mass for the Visitation of Mary stands near the end of the book, because the feast was still new."
+pin = "8cb386ef2f07"
+transition = "england-north:nidaros-ordo-to-1519"
+change = 2
+
+[[changes]]
+use = "north"
+part = "opening"
+state = "first"
+says = "The priest begins with Psalm 42, “Judge me, O God”, the confession of sins and a prayer to be cleansed."
+pin = "3b2519e70cc1"
+transition = "england-north:nidaros-order-1519"
+change = 0
+
+[[changes]]
+use = "north"
+part = "gloria"
+state = "first"
+says = "On feasts of Mary the Gloria has added words about her."
+pin = "a982b2a5fd43"
+transition = "england-north:nidaros-order-1519"
+change = 1
+
+[[changes]]
+use = "north"
+part = "offertory"
+state = "first"
+says = "Bread and chalice are offered together with a single prayer. Then the priest asks the “brothers and sisters” to pray for him."
+pin = "099e495bd943"
+transition = "england-north:nidaros-order-1519"
+change = 2
+
+[[changes]]
+use = "north"
+part = "canon"
+state = "first"
+says = "The priest lifts the host after the words of Christ, and then the chalice."
+pin = "b1a67c6590c4"
+transition = "england-north:nidaros-order-1519"
+change = 3
+
+[[changes]]
+use = "north"
+part = "closing"
+state = "first"
+says = "After the blessing the priest reads the beginning of the Gospel of John at the altar."
+pin = "c4dcb83e6bff"
+transition = "england-north:nidaros-order-1519"
+change = 4
+
+[[changes]]
+use = "north"
+part = "opening"
+state = "replaced"
+says = "Priest and people confess their sins together. The priest’s own prayers of preparation are gone."
+pin = "e681b36ce728"
+transition = "england-north:uppsala-to-1531"
+change = 0
+
+[[changes]]
+use = "north"
+part = "offertory"
+state = "removed"
+says = "The prayers over the bread and wine are left out entirely."
+pin = "17c35bb7a753"
+transition = "england-north:uppsala-to-1531"
+change = 1
+
+[[changes]]
+use = "north"
+part = "canon"
+state = "removed"
+says = "Of the Canon only Christ’s words over bread and wine remain. They follow the preface, and the “Holy, holy, holy” comes after them."
+pin = "e8332205d859"
+transition = "england-north:uppsala-to-1531"
+change = 2
+
+[[changes]]
+use = "north"
+part = "language"
+state = "replaced"
+says = "The Mass is said in Swedish."
+pin = "30bdf2be1012"
+transition = "england-north:uppsala-to-1531"
+change = 3
+
+[[changes]]
+use = "north"
+part = "canon"
+state = "removed"
+says = "The king’s ordinance strikes out the whole Canon."
+pin = "26b8f5b8b6bf"
+transition = "england-north:nidaros-to-1537"
+change = 0
+
+[[changes]]
+use = "north"
+part = "rubrics"
+state = "removed"
+says = "Masses said by a priest alone are ended. A Latin Sunday Mass is allowed to some canons, if people are there to receive communion."
+pin = "57e7a11e3f46"
+transition = "england-north:nidaros-to-1537"
+change = 1
+
+[[changes]]
+use = "north"
+part = "canon"
+state = "added"
+says = "King John III’s Mass book again has prayers of petition around the words of Christ, as in the medieval Canon."
+pin = "efa121d9d31a"
+transition = "england-north:1531-to-red-book"
+change = 0
+
+[[changes]]
+use = "north"
+part = "canon"
+state = "removed"
+says = "The Swedish clergy forbid King John’s Mass book."
+pin = "57f4a19c5276"
+transition = "england-north:red-book-to-1593"
+change = 0
+
+[[changes]]
+use = "north"
+part = "rubrics"
+state = "removed"
+says = "Two years after the meeting, the lifting of the host is ended."
+pin = "3b3f2e930303"
+transition = "england-north:red-book-to-1593"
+change = 1
+
+# ============================================================================
+# Aquileia, Venice and Benevento
+# ============================================================================
+
+[[uses]]
+id = "aquileia"
+title = "Aquileia, Venice and Benevento"
+called = "the Mass in the old local uses of Italy"
+group = "Other Latin rites"
+about = "Three old uses of Italy that gave way to Rome: the patriarchs of Aquileia, Saint Mark’s in Venice, and the chant of the south."
+open = "1596.gloria"
+traditions = ["italian-local-round2:aquileia", "england-north:venice-st-mark", "italian-local-round2:benevento"]
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "communion"
+name = "Before communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "chant"
+name = "Chant and sequences"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Palm Sunday"
+group = "The whole book"
+
+[[uses.parts]]
+id = "goodfriday"
+name = "Good Friday"
+group = "The whole book"
+
+[[uses.parts]]
+id = "easter"
+name = "Easter morning"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
+group = "The whole book"
+
+# ---- Aquileia, Venice and Benevento, 1058
+
+[[events]]
+use = "aquileia"
+id = "1058"
+title = "The pope forbids the old chant of the south"
+stages = ["england-north:benevento-1058"]
+
+# ---- Aquileia, Venice and Benevento, processional
+
+[[events]]
+use = "aquileia"
+id = "processional"
+title = "Holy Week at Aquileia"
+stages = ["england-north:aquileia-processional"]
+
+# ---- Aquileia, Venice and Benevento, 1494
+
+[[events]]
+use = "aquileia"
+id = "1494"
+title = "The Missal of Aquileia is printed"
+stages = ["england-north:aquileia-order-1494"]
+
+# ---- Aquileia, Venice and Benevento, 1456
+
+[[events]]
+use = "aquileia"
+id = "1456"
+title = "Venice takes the Roman rite"
+stages = ["england-north:venice-1456"]
+
+# ---- Aquileia, Venice and Benevento, st-mark
+
+[[events]]
+use = "aquileia"
+id = "st-mark"
+title = "Venice: Holy Week at St Mark’s"
+stages = ["england-north:st-mark-holy-week"]
+
+# ---- Aquileia, Venice and Benevento, 1596
+
+[[events]]
+use = "aquileia"
+id = "1596"
+title = "The council of Udine"
+stages = ["italian-local-round2:italian-aquileia-1596-suppression"]
+
+# ---- Aquileia, Venice and Benevento, 1807
+
+[[events]]
+use = "aquileia"
+id = "1807"
+title = "St Mark’s becomes a cathedral"
+stages = ["england-north:st-mark-1807"]
+
+[[changes]]
+use = "aquileia"
+part = "chant"
+state = "removed"
+says = "Pope Stephen IX forbids the old southern chant in the abbey of Monte Cassino."
+pin = "dfd721f2dc61"
+transition = "england-north:benevento-chant-forbidden"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "holyweek"
+state = "first"
+says = "On Palm Sunday children throw flowers and bow to the ground before the bishop."
+pin = "a0cb10e82f70"
+transition = "england-north:paulinus-to-processional"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "goodfriday"
+state = "first"
+says = "The Sacrament and a crucifix are laid in a stone tomb, and a stone is put in front."
+pin = "f6a9ce2b74e7"
+transition = "england-north:paulinus-to-processional"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "easter"
+state = "first"
+says = "Before the Easter Mass, singers play the women at the tomb. A boy asks them: “Whom do you seek?”"
+pin = "48364ec6f270"
+transition = "england-north:paulinus-to-processional"
+change = 2
+
+[[changes]]
+use = "aquileia"
+part = "offertory"
+state = "first"
+says = "The priest offers bread and wine with fixed prayers. They are nearly the same as those of the Roman Missal of 1570."
+pin = "3bd88c0940aa"
+transition = "england-north:paulinus-to-1494"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "gloria"
+state = "first"
+says = "On feasts of Mary the Gloria has added words about her: Christ is called “first-born of Mary, the virgin mother”."
+pin = "2aec9ffdefb2"
+transition = "england-north:processional-to-1494"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "communion"
+state = "first"
+says = "Before communion the priest says three times: “Lord, I am not worthy”, and ends: “save me and I shall be saved, for you are my praise.”"
+pin = "cdf5fd3304b9"
+transition = "england-north:processional-to-1494"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "book"
+state = "replaced"
+says = "The churches of Venice take the Roman rite. Only Saint Mark’s keeps the old one."
+pin = "d4fa7f31dfeb"
+transition = "england-north:venice-leaves-1456"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "holyweek"
+state = "first"
+says = "At Saint Mark’s singers in the gallery under the bronze horses sing “Gloria, laus” on Palm Sunday."
+pin = "1de92acb126a"
+transition = "england-north:aquileia-to-st-mark"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "goodfriday"
+state = "first"
+says = "Four canons in black carry the Sacrament on a bier to the tomb in the evening. The tomb is sealed with the ring of the doge."
+pin = "27760cc74a4c"
+transition = "england-north:aquileia-to-st-mark"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "gloria"
+state = "removed"
+says = "The added words about Mary are gone from the Gloria. The Roman Missal uses the plain Gloria also in Masses of Mary."
+pin = "2b6c1d843b5f"
+transition = "england-north:aquileia-1494-to-roman"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "communion"
+state = "reworded"
+says = "“Lord, I am not worthy” now ends: “but only say the word and my soul shall be healed.”"
+pin = "955665a794e2"
+transition = "england-north:aquileia-1494-to-roman"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "book"
+state = "replaced"
+says = "A council at Udine takes over the Roman Missal of Pius V. It says that the old usages have already fallen away."
+pin = "6ba1c140ea06"
+transition = "england-north:aquileia-1494-to-roman"
+change = 2
+
+[[changes]]
+use = "aquileia"
+part = "chant"
+state = "replaced"
+says = "On Easter Day the sequence “Victimae paschali” takes the place of “Laudes salvatori”."
+pin = "c8aedce5ac83"
+transition = "england-north:aquileia-propers-to-roman"
+change = 0
+
+[[changes]]
+use = "aquileia"
+part = "holyweek"
+state = "replaced"
+says = "Palm Sunday has another prayer over the gifts and another prayer after communion."
+pin = "ff9657c55eca"
+transition = "england-north:aquileia-propers-to-roman"
+change = 1
+
+[[changes]]
+use = "aquileia"
+part = "book"
+state = "replaced"
+says = "Saint Mark’s becomes the cathedral of Venice on 19 October, and its own rite ends."
+pin = "59f8f8fc3390"
+transition = "england-north:st-mark-ends"
 change = 0
 
 # ============================================================================
@@ -15364,4 +16813,46 @@ steps = [
   { at = "local-forms/1969.gestures" },
   { at = "zaire/1988.movement" },
   { at = "local-forms/2024-chiapas.music" },
+]
+
+[[stories]]
+id = "own-missal-ends"
+title = "How dioceses gave up their own Missal"
+one_sentence = "Between 1456 and 1807 Venice, Aquileia, Hungary and Zagreb each took the Roman Missal, at different times and for different reasons."
+certainty = "Each step has a source. For Venice in 1456 and Zagreb in 1689 only later accounts were read. In 1630 the Hungarian bishops said that nobody had forced them."
+steps = [
+  { at = "aquileia/1456.book" },
+  { at = "aquileia/1596.book" },
+  { at = "esztergom/1630.book" },
+  { at = "esztergom/1689.book" },
+  { at = "esztergom/1788.book" },
+  { at = "aquileia/1807.book" },
+]
+
+[[stories]]
+id = "english-mass-ends"
+title = "How the Latin Mass ended in England"
+one_sentence = "In twenty-five years the pope’s name, a saint, the Latin readings and at last the whole Latin Mass were removed; it came back for six years and was forbidden again in 1559."
+certainty = "Each step rests on a royal order, a law or the book itself. How quickly each parish obeyed is not shown here."
+steps = [
+  { at = "england/1535.names" },
+  { at = "england/1538.calendar" },
+  { at = "england/1547.readings" },
+  { at = "england/1548.communion" },
+  { at = "england/1549.book" },
+  { at = "england/1553.book" },
+  { at = "england/1559.book" },
+  { at = "england/1577.book" },
+]
+
+[[stories]]
+id = "palm-sunday-sacrament"
+title = "The Blessed Sacrament in the Palm Sunday procession"
+one_sentence = "In England the Body of Christ was carried in the Palm Sunday procession at Canterbury under Lanfranc, at Hereford after the custom of Rouen, and later at Salisbury too."
+certainty = "The three customs are certain. That Hereford copied Rouen is the conclusion of one scholar. How Salisbury came to it is not known."
+steps = [
+  { at = "england/concordia.holyweek" },
+  { at = "england/lanfranc.holyweek" },
+  { at = "england/hereford-rouen.holyweek" },
+  { at = "england/new-ordinal.holyweek" },
 ]

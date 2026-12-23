@@ -447,6 +447,30 @@
       ],
       "certainty": "Certain for the order of 1565. Which printing was used is not known.",
       "what_would_change_our_mind": "A church list or a surviving book from Mexico that shows another use."
+    },
+    {
+      "id": "england-north-chain-salisbury-model",
+      "title": "One English cathedral as a model for three others",
+      "one_sentence": "The customs that Salisbury wrote down about 1210 were taken over at Dublin about 1220, at Elgin in 1242 and at Glasgow in 1258.",
+      "links": [
+        "england-north-salisbury-dublin",
+        "england-north-salisbury-elgin",
+        "england-north-salisbury-glasgow"
+      ],
+      "certainty": "Each step is named in a source. For Elgin and Glasgow the source is an act, not a service book.",
+      "what_would_change_our_mind": "A service book of Elgin or Glasgow from the thirteenth century that does not follow Salisbury."
+    },
+    {
+      "id": "england-north-chain-roman-missal-1577-1630",
+      "title": "The Roman Missal reaches Douai, Udine and Hungary",
+      "one_sentence": "The Missal of 1570 was used by English priests at Douai in 1577, taken over for the province of Aquileia in 1596 and chosen by the Hungarian bishops in 1630.",
+      "links": [
+        "england-north-rome-douai",
+        "england-north-rome-udine",
+        "england-north-rome-hungary"
+      ],
+      "certainty": "Certain: each source names the Roman Missal.",
+      "what_would_change_our_mind": "An older order for one of the three churches."
     }
   ],
   "parallels": [
@@ -1930,6 +1954,58 @@
         }
       ],
       "note": "An empty place means that the prayer was not found at the offertory of that book. Three dots mark words left out here. The first three books form one group, the last three another. None of these prayers is in the Roman Missal of 1570. Whether one church took them from another is not known."
+    },
+    {
+      "id": "england-north-par-not-worthy",
+      "title": "“Lord, I am not worthy” in four Missals",
+      "relationship_ids": [
+        "england-north-rome-udine"
+      ],
+      "witnesses": [
+        {
+          "key": "esztergom",
+          "label": "Esztergom, 1484",
+          "language": "la",
+          "locus": "Déri, p. 225",
+          "source_id": "england-north-deri-1484",
+          "read_from": "edition"
+        },
+        {
+          "key": "aquileia",
+          "label": "Aquileia, 1494",
+          "language": "la",
+          "locus": "f. XXVv",
+          "source_id": "england-north-aquileia-1494",
+          "read_from": "page image"
+        },
+        {
+          "key": "nidaros",
+          "label": "Nidaros, 1519",
+          "language": "la",
+          "locus": "pp. 378–381",
+          "source_id": "england-north-nidaros-1519",
+          "read_from": "edition"
+        },
+        {
+          "key": "roman",
+          "label": "Rome, 1570",
+          "language": "la",
+          "locus": "scan leaf 336",
+          "source_id": "england-north-roman-1570",
+          "read_from": "page text of the scan"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "esztergom": "sed tantum dic verbo, et sanabitur anima mea",
+            "aquileia": "sed salvum me fac et salvus ero: quoniam laus mea tu es",
+            "nidaros": "sed tantum dic verbo et sanabitur anima mea",
+            "roman": "sed tantum dic verbo et sanabitur anima mea"
+          },
+          "english": "Three books go on: “but only say the word and my soul shall be healed.” Aquileia takes its ending from the prophet Jeremiah: “save me and I shall be saved, for you are my praise.”"
+        }
+      ]
     }
   ],
   "families": [

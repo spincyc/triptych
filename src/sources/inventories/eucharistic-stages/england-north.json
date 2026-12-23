@@ -1,0 +1,5094 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-stages",
+  "dossier_id": "england-north",
+  "title": "England, the North, Aquileia, Hungary and Braga: how local uses came in and went out",
+  "traditions": [
+    {
+      "id": "england-north:england-general",
+      "label": "England: rules for more than one use",
+      "family": "latin",
+      "scope": "Councils, monastic rules, royal orders and the Douai college, where they speak about the Mass in England as a whole.",
+      "coverage_note": "Acts and rules, not Mass books. The uses of Salisbury, York and Hereford have their own records."
+    },
+    {
+      "id": "england-north:scotland",
+      "label": "Scotland: use of Salisbury and own books",
+      "family": "latin",
+      "scope": "Three acts: Elgin 1242, Glasgow 1258 and the royal patent of 1507.",
+      "coverage_note": "No complete Missal of a Scottish church was read."
+    },
+    {
+      "id": "england-north:rouen-palm-sunday",
+      "label": "Rouen: Palm Sunday, as the model of Hereford",
+      "family": "latin",
+      "scope": "Only the procession of Palm Sunday, as Edmund Bishop describes it.",
+      "coverage_note": "A single point of comparison. It is not a history of the use of Rouen."
+    },
+    {
+      "id": "england-north:venice-st-mark",
+      "label": "Venice: the patriarchate and St Mark’s",
+      "family": "latin",
+      "scope": "The end of the old rite in the patriarchate in 1456 and at St Mark’s in 1807, with some of its Holy Week.",
+      "coverage_note": "No Mass book of St Mark’s was read. The rites are taken from a study of 1907."
+    }
+  ],
+  "sources": [
+    {
+      "id": "england-north:haddan-stubbs-3",
+      "title": "A. W. Haddan and W. Stubbs, Councils and Ecclesiastical Documents relating to Great Britain and Ireland, vol. III (Oxford)",
+      "url": "https://archive.org/details/councilsecclesia03hadd",
+      "kind": "critical-edition",
+      "inspection": "Pages 18–19, 32, 60, 186, 366–367, 370 and 411–412 were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The editors discuss on p. 32 whether the answers of Gregory are genuine."
+    },
+    {
+      "id": "england-north:concordia-pl137",
+      "title": "Regularis Concordia, printed among the works of Dunstan, Patrologia Latina 137",
+      "url": "https://archive.org/details/patrologiaecur137mign",
+      "kind": "critical-edition",
+      "inspection": "Cols. 483–484 and 488 were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Migne’s reprint, not a modern critical edition. The year of the rule was not found in it."
+    },
+    {
+      "id": "england-north:lanfranc-pl150",
+      "title": "Lanfranc, Decreta for the monks of Canterbury, in Opera omnia, Patrologia Latina 150 (printing of 1880)",
+      "url": "https://archive.org/details/blanfrancicantua00lanf",
+      "kind": "critical-edition",
+      "inspection": "Cols. 455–456 (Palm Sunday) were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Migne’s reprint, not the modern edition."
+    },
+    {
+      "id": "england-north:bosworth-1908",
+      "title": "F. A. Gasquet and E. Bishop, The Bosworth Psalter (London, 1908)",
+      "url": "https://archive.org/details/bosworthpsaltera00gasq",
+      "kind": "scholarship",
+      "inspection": "Pages 27–32, 43 and 63 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Older scholarship. Later writers judge Lanfranc’s treatment of the English saints less harshly."
+    },
+    {
+      "id": "england-north:frere-sarum-1",
+      "title": "W. H. Frere, The Use of Sarum, vol. I: The Sarum Customs (Cambridge, 1898)",
+      "url": "https://archive.org/details/useofsar01cath",
+      "kind": "critical-edition",
+      "inspection": "Introduction pp. xiii–xxxvii and the texts on pp. 66–81 were read, pp. 80–81 on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The Consuetudinary and the Customary are printed side by side. Frere corrects some dates in his second volume."
+    },
+    {
+      "id": "england-north:frere-sarum-2",
+      "title": "W. H. Frere, The Use of Sarum, vol. II: The Ordinal and Tonal (Cambridge, 1901)",
+      "url": "https://archive.org/details/useofsaru02cath",
+      "kind": "critical-edition",
+      "inspection": "Introduction pp. xvi–xxiv was read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "His date for Corpus Christi at Salisbury is, in his own word, a conjecture."
+    },
+    {
+      "id": "england-north:osmund-register-1",
+      "title": "Vetus registrum Sarisberiense, the Register of S. Osmund, ed. W. H. R. Jones, vol. I (London, 1883)",
+      "url": "https://archive.org/details/vetusregistrumsa01cath",
+      "kind": "critical-edition",
+      "inspection": "Page xiv of the introduction was read. It quotes the chroniclers on Osmund.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The chroniclers wrote more than two centuries after Osmund."
+    },
+    {
+      "id": "england-north:salisbury-antiphons",
+      "title": "Matthew Cheung Salisbury, “Stability and variation in Office chants of the Sarum Sanctorale”",
+      "url": "https://ora.ox.ac.uk/objects/uuid:17d59aaf-47fb-4234-99b7-2c19b53a9f02",
+      "kind": "scholarship",
+      "inspection": "Pages 3–4 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It studies the Divine Office, not the Mass."
+    },
+    {
+      "id": "england-north:salisbury-thesis",
+      "title": "Matthew Cheung Salisbury, The Secular Liturgical Office in Late Medieval England (Oxford thesis)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:c634eb66-b4f2-4ab7-bc45-25561662a115",
+      "kind": "scholarship",
+      "inspection": "Page 93 with its notes was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It studies the Divine Office. The studies of Pfaff and Heslop that it cites were not opened."
+    },
+    {
+      "id": "england-north:gerald-expugnatio",
+      "title": "Gerald of Wales, Expugnatio Hibernica, in Opera, vol. V, ed. J. F. Dimock (London, 1867)",
+      "url": "https://archive.org/details/giraldicambrensi05gira",
+      "kind": "critical-edition",
+      "inspection": "Book I, chapter 35 (p. 283), was read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Gerald favoured the English conquest. He gives the decrees of Cashel in his own book."
+    },
+    {
+      "id": "england-north:moray-register",
+      "title": "Registrum episcopatus Moraviensis (Edinburgh, 1837)",
+      "url": "https://archive.org/details/registrumepiscop00bann",
+      "kind": "critical-edition",
+      "inspection": "No. 93 (p. 109) was read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It speaks of all divine services and does not name the Mass."
+    },
+    {
+      "id": "england-north:wilkins-3",
+      "title": "D. Wilkins, Concilia Magnae Britanniae et Hiberniae, vol. III (London, 1737)",
+      "url": "https://archive.org/details/bim_eighteenth-century_concilia-magnae-britanni_wilkins-david_1737_3",
+      "kind": "critical-edition",
+      "inspection": "Pages 234–236, 376–381, 528, 618–619, 633, 772–773, 817, 847 and 861–863 of the scan’s count were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "An old edition. The printed page numbers and those of the scan differ in places."
+    },
+    {
+      "id": "england-north:dickson-edmond-1890",
+      "title": "R. Dickson and J. P. Edmond, Annals of Scottish Printing (Cambridge, 1890)",
+      "url": "https://archive.org/details/annalsofscottish00dick",
+      "kind": "scholarship",
+      "inspection": "Pages 8–9 and 83 were read. They print the king’s patent of 1507 and an order of 1510.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The patent is read in their copy."
+    },
+    {
+      "id": "england-north:cardwell-1",
+      "title": "E. Cardwell, Documentary Annals of the Reformed Church of England, vol. I (Oxford, 1839)",
+      "url": "https://archive.org/details/documentaryanna00cardgoog",
+      "kind": "critical-edition",
+      "inspection": "The royal injunctions of 1547, p. 13, were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "How far the order was obeyed is not told there."
+    },
+    {
+      "id": "england-north:communion-1548",
+      "title": "The Order of the Communion, 1548, ed. H. A. Wilson, Henry Bradshaw Society 34 (London, 1908)",
+      "url": "https://archive.org/details/orderofcommunion00chur",
+      "kind": "critical-edition",
+      "inspection": "The introduction, pp. xvi–xxiv, and the text were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A reprint with an introduction."
+    },
+    {
+      "id": "england-north:prayer-book-1549",
+      "title": "The Book of Common Prayer, 1549: the Communion",
+      "url": "http://justus.anglican.org/resources/bcp/1549/Communion_1549.htm",
+      "kind": "primary-book",
+      "inspection": "The order of Communion was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A modern transcription, not a scan of the book."
+    },
+    {
+      "id": "england-north:douai-diaries",
+      "title": "The First and Second Diaries of the English College, Douay, ed. T. F. Knox (London, 1878)",
+      "url": "https://archive.org/details/firstseconddiari00engl",
+      "kind": "critical-edition",
+      "inspection": "Page 118 (April 1577) was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It tells what one college did. It is not a law for all English priests."
+    },
+    {
+      "id": "england-north:bishop-1918",
+      "title": "Edmund Bishop, Liturgica Historica (Oxford, 1918): “Holy Week Rites of Sarum, Hereford and Rouen Compared”",
+      "url": "https://archive.org/details/liturgicahistori00bish_0",
+      "kind": "scholarship",
+      "inspection": "Pages 276–300 were read. Read in the scan’s text layer, which has reading errors.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Older scholarship. The books of Rouen and Hereford were not compared again."
+    },
+    {
+      "id": "england-north:bracara-561",
+      "title": "First Council of Braga, 561, Patrologia Latina 84",
+      "url": "https://archive.org/details/patrologiaecursu84mign",
+      "kind": "primary-act",
+      "inspection": "Canons 2, 3 and 4 (cols. 565–566) were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Printed from the Spanish collection of canons."
+    },
+    {
+      "id": "england-north:czagany-2023",
+      "title": "Zsuzsa Czagány, “The Pray Codex as a Source of Music History”, Musicologica Slovaca 14 (2023), no. 1",
+      "url": "https://www.sav.sk/journals/uploads/06221356Musicologica1_2023_02_Czagany_fin_komprim.pdf",
+      "kind": "scholarship",
+      "inspection": "Pages 9–15 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It reports in part the studies of Miklós Földváry, which were not opened."
+    },
+    {
+      "id": "england-north:foldvary-esztergom",
+      "title": "Miklós István Földváry, “The Use of Esztergom”",
+      "url": "https://class-phil.elte.hu/sites/default/files/profilok/foeldvarymiklosistvan/The%20use%20of%20Esztergom.pdf",
+      "kind": "scholarship",
+      "inspection": "Pages 5–9 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A survey."
+    },
+    {
+      "id": "england-north:peterffy-2",
+      "title": "C. Péterffy, Sacra concilia Ecclesiae Romano-Catholicae in regno Hungariae celebrata, part II (1742)",
+      "url": "https://archive.org/details/bub_gb_DBIVAAAAQAAJ",
+      "kind": "critical-edition",
+      "inspection": "Pages 109, 217, 299–301, 308 and 312–313 were read, pp. 300, 301 and 308 on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "An old edition of the acts. The manuscripts were not seen."
+    },
+    {
+      "id": "england-north:csomo-2004",
+      "title": "Orsolya Csomó, article on the processions of Zagreb, Studia Musicologica 45 (2004)",
+      "url": "https://real.mtak.hu/65296/1/smus.45.2004.1-2.4.pdf",
+      "kind": "scholarship",
+      "inspection": "Pages 56–57 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It takes the agreement of 1689 from Kniewald and Dankó, which were not opened."
+    },
+    {
+      "id": "england-north:walafrid-26",
+      "title": "Walafrid Strabo, De exordiis et incrementis, ed. A. Knöpfler (Munich, 1899)",
+      "url": "https://archive.org/details/walafridistrabon00wala",
+      "kind": "critical-edition",
+      "inspection": "Chapter 26 (p. 78) was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Walafrid gives it as something that is told: “Traditur”."
+    },
+    {
+      "id": "england-north:vale-1907",
+      "title": "G. Vale, Gli antichi usi liturgici nella Chiesa d’Aquileia dalla Domenica delle Palme (1907)",
+      "url": "https://archive.org/details/antichi-usi-liturgici-nella-chiesa-d-aquileia-dalla-domenica-delle-palme",
+      "kind": "scholarship",
+      "inspection": "The preface and pp. 7–10, 36–38, 48 and 52 were read. It prints the rites from a processional of the fifteenth century and compares the printed missals.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The author chose and joined texts from several books. For St Mark’s no date is given."
+    },
+    {
+      "id": "england-north:debiasio-2010",
+      "title": "L. De Biasio, L’antico rito aquileiese nel Friuli dei Patriarchi (2010)",
+      "url": "https://archive.org/details/lantico-rito-aquileiese",
+      "kind": "scholarship",
+      "inspection": "Pages 30 and 36 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A short account for general readers."
+    },
+    {
+      "id": "england-north:paulovich-2002",
+      "title": "David di Paoli Paulovich, “Un tesoro perduto del Patriarcato di Venezia ora ritrovato”, Atti 32 (2002)",
+      "url": "https://hrcak.srce.hr/file/352329",
+      "kind": "scholarship",
+      "inspection": "Page 133 with its note was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "For 1456 it follows Righetti’s handbook. The pope’s act was not seen."
+    },
+    {
+      "id": "england-north:paulovich-2020",
+      "title": "David di Paoli Paulovich, “A seicento anni dalla fine del Patriarcato di Aquileia (1420–2020)”",
+      "url": "https://hrcak.srce.hr/file/378214",
+      "kind": "scholarship",
+      "inspection": "Pages 177–179 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The acts that it names were not seen."
+    },
+    {
+      "id": "england-north:kelly-beneventan",
+      "title": "Thomas Forrest Kelly, “Beneventan and Milanese Chant”, Journal of the Royal Musical Association",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-musical-association/article/beneventan-and-milanese-chant/15C10155202575D8EC368A35C782707E",
+      "kind": "scholarship",
+      "inspection": "The open first page was read. It quotes the chronicle of Monte Cassino, II.94.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The rest of the article was not open."
+    }
+  ],
+  "stages": [
+    {
+      "id": "england-north:gregory-answers",
+      "tradition_id": "england-north:england-general",
+      "label": "Gregory the Great answers Augustine about the Mass",
+      "date_label": "601 (date given by the editors)",
+      "start_year": 595,
+      "end_year": 604,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "One answer: which custom of the Mass the English should follow.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bede, Ecclesiastical History I.27, in Haddan and Stubbs",
+      "summary": "Augustine asks why Rome and Gaul celebrate Mass differently. Gregory tells him to choose what pleases God most, whether from Rome, Gaul or any other Church.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "pp. 18–19",
+          "claim": "The second question and answer, on the different customs of the Mass."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "p. 32",
+          "claim": "The editors discuss whether the answers are genuine."
+        }
+      ],
+      "limitations": "Scholars have doubted that Gregory wrote all of the answers.",
+      "reception": "Bede copied the answers into his history."
+    },
+    {
+      "id": "england-north:theodore-penitential",
+      "tradition_id": "england-north:england-general",
+      "label": "Theodore’s rules on how often people receive",
+      "date_label": "668–690 (years of Archbishop Theodore)",
+      "start_year": 668,
+      "end_year": 740,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Communion of clergy and people.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Penitential under Theodore’s name, in Haddan and Stubbs",
+      "summary": "Greek clergy and lay people receive every Sunday. At Rome those who wish receive, and no one is shut out for not doing so.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "p. 186",
+          "claim": "The section on communion compares Greeks and Romans."
+        }
+      ],
+      "limitations": "The book was put together from Theodore’s teaching by others, so it may be later than his lifetime. That is why the range runs on to 740.",
+      "reception": "A guide for confessors. It reports customs."
+    },
+    {
+      "id": "england-north:clofesho-747",
+      "tradition_id": "england-north:england-general",
+      "label": "The Council of Clofesho",
+      "date_label": "747",
+      "start_year": 747,
+      "end_year": 747,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Canons on Mass, Baptism, chant, feasts and communion.",
+      "components": [
+        "rubrics",
+        "calendar",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Haddan and Stubbs, vol. III, pp. 366–370",
+      "summary": "The archbishop of Canterbury and his bishops order one written model from the Roman Church. Priests must be able to explain the words of the Mass in their own tongue.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 10, p. 366",
+          "claim": "Priests must learn to translate and explain the Creed, the Lord’s Prayer and the words said at Mass and Baptism."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 13, p. 367",
+          "claim": "Baptism, Masses and chant follow the copy “quod scriptum de Romana habemus Ecclesia”; saints’ days follow the Roman martyrology."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canons 22–23, p. 370",
+          "claim": "Clergy and monks must be ready for communion; lay people are urged to receive more often."
+        }
+      ],
+      "limitations": "It orders. It does not show how far the order was obeyed. The Roman book itself is not known.",
+      "reception": "The bishops were told to make the canons known in their dioceses (canon 25, p. 371)."
+    },
+    {
+      "id": "england-north:concordia",
+      "tradition_id": "england-north:england-general",
+      "label": "The Regularis Concordia",
+      "date_label": "between about 960 and 988",
+      "start_year": 960,
+      "end_year": 988,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Daily communion and Palm Sunday in the monasteries.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Regularis Concordia, Patrologia Latina 137",
+      "summary": "The rule for the reformed English monasteries has the monks receive communion daily. It describes a Palm Sunday procession between two churches.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:concordia-pl137",
+          "locus": "cols. 483–484",
+          "claim": "After the kiss of peace the brethren should not refuse to receive the Eucharist daily, unless aware of a sin."
+        },
+        {
+          "source_id": "england-north:concordia-pl137",
+          "locus": "col. 488",
+          "claim": "The Palm Sunday procession, the Gospel “Turba multa”, the blessing of the palms and “Gloria, laus”."
+        },
+        {
+          "source_id": "england-north:bosworth-1908",
+          "locus": "p. 27",
+          "claim": "Dunstan died in 988."
+        }
+      ],
+      "limitations": "The range is that of Archbishop Dunstan, among whose works the rule is printed. The exact year was not established.",
+      "reception": "Written for monks. It says nothing about parishes."
+    },
+    {
+      "id": "england-north:canterbury-calendar-bosworth",
+      "tradition_id": "england-north:england-general",
+      "label": "The calendar of Canterbury before Lanfranc",
+      "date_label": "988–1023",
+      "start_year": 988,
+      "end_year": 1023,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The old calendar of Canterbury.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The calendar of the Bosworth Psalter",
+      "summary": "An English calendar with the old feasts of Canterbury. It was written after Dunstan died and before the relics of Alphege were moved.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:bosworth-1908",
+          "locus": "p. 27",
+          "claim": "Dates the calendar between 988 and 1023."
+        }
+      ],
+      "limitations": "It is a calendar in a psalter, not in a Mass book.",
+      "reception": "The two authors take it as the calendar that Lanfranc later put aside."
+    },
+    {
+      "id": "england-north:lanfranc-canterbury",
+      "tradition_id": "england-north:england-general",
+      "label": "Lanfranc’s rules and calendar for Canterbury",
+      "date_label": "about 1070–1089",
+      "start_year": 1070,
+      "end_year": 1089,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Palm Sunday and the calendar at the cathedral of Canterbury.",
+      "components": [
+        "rubrics",
+        "calendar",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Lanfranc, Decreta; the calendar studied in The Bosworth Psalter",
+      "summary": "The first archbishop after the Norman Conquest gives the monks of his cathedral new customs. The Body of Christ is carried in the Palm Sunday procession.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:lanfranc-pl150",
+          "locus": "cols. 455–456",
+          "claim": "Two priests carry a bier “in quo et corpus Christi esse debet reconditum”."
+        },
+        {
+          "source_id": "england-north:bosworth-1908",
+          "locus": "pp. 27–32",
+          "claim": "Lanfranc replaced the calendar of Canterbury with that of Winchester and dropped the feast of the Conception of Mary."
+        },
+        {
+          "source_id": "england-north:salisbury-thesis",
+          "locus": "p. 93, notes 122–123",
+          "claim": "Cites newer studies that doubt a general purge of English saints."
+        }
+      ],
+      "limitations": "The calendar change is worked out by scholars from later books. The range is that of his years as archbishop.",
+      "reception": "The rules were written for the monks of the cathedral."
+    },
+    {
+      "id": "england-north:rouen-corps-saint",
+      "tradition_id": "england-north:rouen-palm-sunday",
+      "label": "Palm Sunday at Rouen",
+      "date_label": "before 1204",
+      "start_year": 1100,
+      "end_year": 1204,
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "scope": "The Palm Sunday procession with the Blessed Sacrament.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Edmund Bishop’s comparison",
+      "summary": "At Rouen the Blessed Sacrament was carried in the Palm Sunday procession. The custom lasted there to the end of the eighteenth century.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:bishop-1918",
+          "locus": "pp. 276–277 and 298–300",
+          "claim": "Describes the procession and compares it with Hereford."
+        }
+      ],
+      "limitations": "The state before 1204 is inferred from later books of Rouen.",
+      "reception": "Bishop compares it with Salisbury and Hereford."
+    },
+    {
+      "id": "england-north:hereford-holy-week",
+      "tradition_id": "hereford",
+      "label": "The Holy Week of Hereford comes from Rouen",
+      "date_label": "before 1204, perhaps 1131–1148",
+      "start_year": 1131,
+      "end_year": 1204,
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "scope": "Holy Week.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Edmund Bishop’s comparison of the books",
+      "summary": "The rites of Holy Week at Hereford follow those of Rouen so closely that they must have been copied. This happened before England lost Normandy in 1204.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:bishop-1918",
+          "locus": "pp. 298–300",
+          "claim": "Dates the borrowing before 1204 and thinks of Bishop Robert de Béthune, 1131–1148."
+        }
+      ],
+      "limitations": "The date and the bishop are the opinion of one scholar. No act survives.",
+      "reception": "The Hereford Missal of 1502 is a later witness."
+    },
+    {
+      "id": "england-north:cashel-1172",
+      "tradition_id": "england-north:england-general",
+      "label": "The council of Cashel orders the English custom for Ireland",
+      "date_label": "1172",
+      "start_year": 1171,
+      "end_year": 1172,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "All church services in Ireland.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Gerald of Wales, Expugnatio Hibernica I.35",
+      "summary": "After the coming of King Henry II the Irish bishops order all divine services to be held after the custom of the English Church.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:gerald-expugnatio",
+          "locus": "I.35, p. 283",
+          "claim": "“Itaque omnia divina … juxta quod Anglicana observat ecclesia.”"
+        }
+      ],
+      "limitations": "It does not name Salisbury or any one use. Gerald is the witness, and he took the English side.",
+      "reception": "How far it was obeyed is not shown."
+    },
+    {
+      "id": "england-north:osmund-charter",
+      "tradition_id": "sarum",
+      "label": "Osmund’s foundation charter",
+      "date_label": "1091",
+      "start_year": 1091,
+      "end_year": 1091,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The cathedral body of Salisbury.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "The charter, as described by Frere",
+      "summary": "Bishop Osmund sets up the canons of Salisbury and their offices. The charter gives no rules for services.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xiii–xviii",
+          "claim": "Describes the charter of 1091 and finds “no sign that S. Osmund left behind him any written liturgical prescriptions at all”."
+        }
+      ],
+      "limitations": "Known here through Frere’s account.",
+      "reception": "Later copied by other cathedrals."
+    },
+    {
+      "id": "england-north:consuetudinary",
+      "tradition_id": "sarum",
+      "label": "The Consuetudinary of Salisbury",
+      "date_label": "about 1210",
+      "start_year": 1205,
+      "end_year": 1217,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Offices, services and Mass at Salisbury cathedral.",
+      "components": [
+        "rubrics",
+        "ordinary",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Consuetudinary, in Frere’s edition",
+      "summary": "The oldest written customs of Salisbury. They tell what priest, deacon and subdeacon do at Mass. Frere gives them to Richard Poore, then dean.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xviii–xx",
+          "claim": "Dates the book about 1210 and rejects Osmund as its author."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. 66–79",
+          "claim": "The directions for Mass on the first Sunday of Advent."
+        },
+        {
+          "source_id": "england-north:osmund-register-1",
+          "locus": "p. xiv",
+          "claim": "Quotes later chroniclers, who say that Osmund composed the ordinal used by nearly all England, Wales and Ireland."
+        },
+        {
+          "source_id": "england-north:salisbury-antiphons",
+          "locus": "pp. 3–4",
+          "claim": "Finds the story of one uniform use made under Poore and copied everywhere too simple."
+        }
+      ],
+      "limitations": "Frere thinks that part of it is older than Poore. The opinion that Poore wrote it is Frere’s, and newer work is more careful.",
+      "reception": "It was copied for other churches; one of the best copies comes from St Patrick’s, Dublin."
+    },
+    {
+      "id": "england-north:dublin-1220",
+      "tradition_id": "sarum",
+      "label": "St Patrick’s, Dublin, follows Salisbury",
+      "date_label": "about 1220",
+      "start_year": 1213,
+      "end_year": 1228,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The new cathedral chapter of St Patrick’s.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Frere’s account and the Dublin copy of the Consuetudinary",
+      "summary": "Archbishop Henry of London gives St Patrick’s church a chapter after the model of Salisbury. A copy of the customs of Salisbury was adapted for Dublin.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. xxxvi",
+          "claim": "Archbishop Henry (1213–1228) took the Sarum model about 1220; one of the best manuscripts of the Consuetudinary comes from this church."
+        }
+      ],
+      "limitations": "The act is about the chapter. That the services followed is shown by the copy of the book.",
+      "reception": "The only change for Dublin that Frere names is a few added words."
+    },
+    {
+      "id": "england-north:elgin-1242",
+      "tradition_id": "england-north:scotland",
+      "label": "The cathedral of Moray at Elgin follows Salisbury",
+      "date_label": "July 1242",
+      "start_year": 1242,
+      "end_year": 1242,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "All services in the cathedral.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Register of Moray, no. 93",
+      "summary": "Bishop and chapter order that the services be recited, read and sung as they are at Salisbury.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:moray-register",
+          "locus": "no. 93, p. 109",
+          "claim": "“in psallendo, legendo et cantando ac aliis ad divina spectantibus servetur ordo qui in ecclesia Salisbyryensi esse noscitur institutus”."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. xxviii",
+          "claim": "Dates the statute July 1242."
+        }
+      ],
+      "limitations": "The Mass is not named.",
+      "reception": "A rule for one cathedral."
+    },
+    {
+      "id": "england-north:glasgow-1258",
+      "tradition_id": "england-north:scotland",
+      "label": "Glasgow cathedral receives the customs of Salisbury",
+      "date_label": "1258",
+      "start_year": 1258,
+      "end_year": 1258,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The cathedral chapter.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Frere’s account of the Glasgow register",
+      "summary": "Bishop William de Bondington grants his chapter the liberties and customs of Salisbury. The canons confirm this after his death.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xxviii–xxix",
+          "claim": "The grant of 1258, its confirmation by the chapter, and by Pope Gregory X in 1274."
+        }
+      ],
+      "limitations": "It speaks of liberties and customs. It does not describe the Mass.",
+      "reception": "Confirmed by the pope in 1274."
+    },
+    {
+      "id": "england-north:old-ordinal",
+      "tradition_id": "sarum",
+      "label": "The Old Ordinal of Salisbury",
+      "date_label": "early 14th century (the surviving copy)",
+      "start_year": 1298,
+      "end_year": 1320,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The order of services before the revision.",
+      "components": [
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Old Ordinal, in Frere’s edition",
+      "summary": "The older book that told the clergy of Salisbury which texts and rites belong to each day.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "p. xvii",
+          "claim": "The surviving copy, with its additions, was written in the early years of the fourteenth century."
+        }
+      ],
+      "limitations": "The text is older than the copy.",
+      "reception": "Replaced by the New Ordinal."
+    },
+    {
+      "id": "england-north:mortival-1319",
+      "tradition_id": "sarum",
+      "label": "Bishop Mortival’s statute on the feast of relics",
+      "date_label": "1319",
+      "start_year": 1312,
+      "end_year": 1319,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Two feasts of the calendar.",
+      "components": [
+        "calendar",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Statute 39 of 1319, in Frere’s account",
+      "summary": "Bishop Roger de Mortival moves the feast of the relics to the summer. By this time Corpus Christi too seems to be kept at Salisbury.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "pp. xviii and xx",
+          "claim": "The statute of 1319, and the conjecture that Corpus Christi came in between 1312 and 1319."
+        }
+      ],
+      "limitations": "The date of Corpus Christi is Frere’s conjecture.",
+      "reception": "The statute is for Salisbury."
+    },
+    {
+      "id": "england-north:customary",
+      "tradition_id": "sarum",
+      "label": "The Customary of Salisbury",
+      "date_label": "first half of the 14th century",
+      "start_year": 1300,
+      "end_year": 1350,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Services and Mass, with fuller directions.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Customary, in Frere’s edition",
+      "summary": "A longer book built on the older customs. It leads the priest through the Canon and tells him to lift the host so that the people can see it.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. xx",
+          "claim": "Dates the Customary to the first half of the fourteenth century; the manuscripts differ widely."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. 78–81",
+          "claim": "“Pray, brothers and sisters”, the names in the Canon and the lifting of host and chalice."
+        }
+      ],
+      "limitations": "The manuscripts differ in date and in detail.",
+      "reception": "It gives the priest directions that the older book does not have in this place."
+    },
+    {
+      "id": "england-north:new-ordinal",
+      "tradition_id": "sarum",
+      "label": "The New Ordinal of Salisbury",
+      "date_label": "about 1350; named in 1389–90",
+      "start_year": 1340,
+      "end_year": 1390,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The order of services after the revision.",
+      "components": [
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The New Ordinal, as described by Frere",
+      "summary": "A revised book of services for Salisbury. A will of 1389–90 mentions a Missal of “the New Use of Sarum”.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "p. xxii",
+          "claim": "Puts the change in the middle of the century at the latest; first certain mention in a will of 1389–90; prints John Wyclif’s complaint."
+        },
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "p. xxiv",
+          "claim": "The second group in the Palm Sunday procession is an innovation."
+        }
+      ],
+      "limitations": "No act is known that made the change. Frere says that it came in quietly.",
+      "reception": "Wyclif attacked its many ceremonies."
+    },
+    {
+      "id": "england-north:feasts-1398",
+      "tradition_id": "sarum",
+      "label": "David, Chad and Winifred enter the calendar",
+      "date_label": "March 1398",
+      "start_year": 1398,
+      "end_year": 1398,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Feasts in the province of Canterbury.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter of Archbishop Roger Walden, in Wilkins",
+      "summary": "The archbishop orders the feasts of David on 1 March, Chad on 2 March and Winifred on 3 November, and a weekly remembrance of Thomas of Canterbury.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 234–236",
+          "claim": "The letter, dated 8 March 1397 in the old count of years."
+        }
+      ],
+      "limitations": "It orders feasts. Whether every book was changed is not shown.",
+      "reception": "For the province of Canterbury."
+    },
+    {
+      "id": "england-north:feasts-1416",
+      "tradition_id": "sarum",
+      "label": "Saint George and John of Beverley",
+      "date_label": "1415–1416",
+      "start_year": 1415,
+      "end_year": 1416,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Feasts in the province of Canterbury.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Acts of Archbishop Henry Chichele, in Wilkins",
+      "summary": "Saint George’s Day becomes a great feast with rest from work. John of Beverley receives a feast on 7 May after the English victory at Agincourt.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 376–377",
+          "claim": "George is to be kept as a greater double, with rest from work as at Christmas."
+        },
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 379–381",
+          "claim": "John of Beverley on 7 May, and Crispin and Crispinian on 25 October, “secundum usum Sarum”."
+        }
+      ],
+      "limitations": "The thesis of Matthew Salisbury finds that such orders had little effect in the northern province (p. 93).",
+      "reception": "For the province of Canterbury."
+    },
+    {
+      "id": "england-north:transfiguration-1487",
+      "tradition_id": "sarum",
+      "label": "The Transfiguration in the province of Canterbury",
+      "date_label": "February 1487",
+      "start_year": 1487,
+      "end_year": 1487,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "One feast.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Convocation of Canterbury, in Wilkins",
+      "summary": "The archbishop, with his bishops and clergy, orders that the Transfiguration be kept every year on 7 August.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 618–619 (pp. 621–622 of the scan)",
+          "claim": "The meeting opened on 13 February 1486 in the old count of years; the feast falls “septimo die mensis Augusti”."
+        }
+      ],
+      "limitations": "The record counts nine lessons, which belong to the Office. The Mass is not described.",
+      "reception": "For the province of Canterbury."
+    },
+    {
+      "id": "england-north:york-feasts-1489",
+      "tradition_id": "york",
+      "label": "York adopts the Transfiguration and the Name of Jesus",
+      "date_label": "1489",
+      "start_year": 1489,
+      "end_year": 1489,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Feasts in the province of York.",
+      "components": [
+        "calendar",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Wilkins, vol. III, p. 633",
+      "summary": "The province of York keeps the Transfiguration on 6 August, the Name of Jesus on 7 August and Saint Chad on 2 March.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "p. 633",
+          "claim": "The three feasts and their days."
+        }
+      ],
+      "limitations": "The Masses are not described.",
+      "reception": "For the province of York."
+    },
+    {
+      "id": "england-north:scottish-books-1507",
+      "tradition_id": "england-north:scotland",
+      "label": "King James IV orders books of Scottish use",
+      "date_label": "15 September 1507",
+      "start_year": 1507,
+      "end_year": 1510,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Mass books and other service books in Scotland.",
+      "components": [
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "The patent for the printers Chepman and Myllar",
+      "summary": "King James IV wants Mass books “efter our awin scottis use” with the stories of Scottish saints. Books of Salisbury use may no longer be brought in to be sold.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:dickson-edmond-1890",
+          "locus": "p. 8",
+          "claim": "The patent of 15 September 1507."
+        },
+        {
+          "source_id": "england-north:dickson-edmond-1890",
+          "locus": "p. 83",
+          "claim": "An order of the king’s council of 14 January 1509/10 in the same matter."
+        }
+      ],
+      "limitations": "The breviary of Aberdeen was printed. No source opened here shows that a Missal of Scottish use was printed.",
+      "reception": "A civil order that names Bishop William of Aberdeen as the one who gathered the texts."
+    },
+    {
+      "id": "england-north:pope-erased-1535",
+      "tradition_id": "england-north:england-general",
+      "label": "The pope’s name is taken out of the books",
+      "date_label": "1535",
+      "start_year": 1535,
+      "end_year": 1535,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "All Mass books in England.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Royal order, in Wilkins",
+      "summary": "The king orders the name of the “bishop of Rome” to be removed from the prayers, the directions and the Canon of the Mass books.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 772–773",
+          "claim": "“prayers, orasions, rubricks, canons of mass-books … utterly to be abolished, eradicate, and rased out”."
+        }
+      ],
+      "limitations": "An act of the king, not of the Church in communion with Rome.",
+      "reception": "Repeated in 1542, because the work had not been done carefully everywhere (Wilkins, p. 861)."
+    },
+    {
+      "id": "england-north:becket-1538",
+      "tradition_id": "england-north:england-general",
+      "label": "The feast of Thomas Becket is ended",
+      "date_label": "1538",
+      "start_year": 1538,
+      "end_year": 1538,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "One feast and the name of one saint.",
+      "components": [
+        "calendar",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Royal order, in Wilkins",
+      "summary": "King Henry VIII ends the feast of Thomas Becket, archbishop of Canterbury.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "p. 847",
+          "claim": "Becket’s day is put down."
+        },
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "p. 861",
+          "claim": "In 1542 the names of the popes and of Becket are to be rubbed out more carefully."
+        }
+      ],
+      "limitations": "An act of the king, not of the Church in communion with Rome.",
+      "reception": "The order of 1542 shows that some books had kept the name."
+    },
+    {
+      "id": "england-north:injunctions-1547",
+      "tradition_id": "england-north:england-general",
+      "label": "The injunctions of Edward VI",
+      "date_label": "1547",
+      "start_year": 1547,
+      "end_year": 1547,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Readings at High Mass.",
+      "components": [
+        "rubrics",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Royal injunctions, in Cardwell",
+      "summary": "At High Mass the Epistle and the Gospel are to be read in English. The rest of the Mass stays as it was.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:cardwell-1",
+          "locus": "p. 13",
+          "claim": "“the Epistle and Gospel of that mass in English and not in Latin, in the pulpit”."
+        }
+      ],
+      "limitations": "An act of the king, not of the Church in communion with Rome.",
+      "reception": "A later visitation asks whether this has been done."
+    },
+    {
+      "id": "england-north:communion-order-1548",
+      "tradition_id": "england-north:england-general",
+      "label": "The Order of the Communion",
+      "date_label": "1548",
+      "start_year": 1548,
+      "end_year": 1548,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Communion of the people.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Order of the Communion, 1548",
+      "summary": "A short English service is put into the Latin Mass after the priest’s communion. The people receive from the cup too.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:communion-1548",
+          "locus": "introduction, pp. xvi–xxiv, and the text",
+          "claim": "It is added “without the varying of any other rite or ceremony in the Mass”."
+        }
+      ],
+      "limitations": "An act of the king, not of the Church in communion with Rome.",
+      "reception": "In use until the Prayer Book of 1549."
+    },
+    {
+      "id": "england-north:douai-1577",
+      "tradition_id": "england-north:england-general",
+      "label": "The English College at Douai uses the Roman Missal",
+      "date_label": "April 1577",
+      "start_year": 1577,
+      "end_year": 1577,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass of the new priests at the college.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Second Douai Diary, p. 118",
+      "summary": "Twenty new priests of the college say Mass every day by the Missal of Pius V. A priest who had lived in Rome teaches them its ceremonies.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:douai-diaries",
+          "locus": "p. 118",
+          "claim": "“sacrum quotidie secundum ordinem Romani missalis a Pio V. editi celebrant”."
+        }
+      ],
+      "limitations": "It shows the practice of one college. When older priests in England changed is not told.",
+      "reception": "The college trained priests who were sent to England."
+    },
+    {
+      "id": "england-north:nidaros-ordo",
+      "tradition_id": "nidaros-provincial-missal",
+      "label": "The ordinal of Nidaros",
+      "date_label": "early 13th century",
+      "start_year": 1200,
+      "end_year": 1250,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The order of services at Nidaros (Trondheim).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Nidaros ordinal, as described in the introduction to the Missal",
+      "summary": "The oldest book that sets out the services of Nidaros. It contains the blessing and procession of palms and names many sequences.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "sections on content and on sequences",
+          "claim": "Dates the ordinal to the early thirteenth century, names the palm rite in it and counts 118 sequences with additions."
+        }
+      ],
+      "limitations": "Gjerløw’s edition of 1968 was not opened.",
+      "reception": "The Missal of 1519 develops its tradition."
+    },
+    {
+      "id": "england-north:red-book-1576",
+      "tradition_id": "uppsala-1513-print",
+      "label": "The Mass book of King John III",
+      "date_label": "1576",
+      "start_year": 1576,
+      "end_year": 1576,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The Order of Mass.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Liturgia Suecanae Ecclesiae, in Yelverton’s edition",
+      "summary": "King John III gives the Lutheran Church of Sweden a fuller Mass, close to the medieval one. Prayers of petition return around the words of institution.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "pp. 67–74",
+          "claim": "Describes the book and its likeness to the medieval Mass."
+        }
+      ],
+      "limitations": "It is a book of the Lutheran Church of Sweden, not of a Church in communion with Rome.",
+      "reception": "Priests of six dioceses signed it. In 1593 it was forbidden."
+    },
+    {
+      "id": "england-north:uppsala-meeting-1593",
+      "tradition_id": "uppsala-1513-print",
+      "label": "The Church meeting at Uppsala",
+      "date_label": "1593–1595",
+      "start_year": 1593,
+      "end_year": 1595,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The king’s Mass book and the lifting of the host.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Yelverton’s account",
+      "summary": "The Swedish clergy forbid the Red Book. Two years later the lifting of the host is ended.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "p. 69",
+          "claim": "The meeting of 1593 forbade further use of the book."
+        },
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "p. 150",
+          "claim": "The elevation was allowed on conditions in 1593 and abolished in 1595."
+        }
+      ],
+      "limitations": "The acts of the meeting were not opened.",
+      "reception": "For the Church of Sweden."
+    },
+    {
+      "id": "england-north:paulinus-hymns",
+      "tradition_id": "italian-local-round2:aquileia",
+      "label": "Patriarch Paulinus sings hymns at the offering",
+      "date_label": "before 804; written down about 840",
+      "start_year": 804,
+      "end_year": 840,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Private Masses of one patriarch.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Walafrid Strabo, chapter 26",
+      "summary": "It is told that Patriarch Paulinus, mostly in private Masses, sang hymns by others or by himself around the offering of the gifts.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:walafrid-26",
+          "locus": "chapter 26, p. 78",
+          "claim": "“Traditur” introduces the report about Paulinus."
+        }
+      ],
+      "limitations": "A report written down a generation after his death in 804. The range runs from his death to the report.",
+      "reception": "The report does not say that others did the same."
+    },
+    {
+      "id": "england-north:benevento-1058",
+      "tradition_id": "italian-local-round2:benevento",
+      "label": "Stephen IX forbids the old chant at Monte Cassino",
+      "date_label": "1058",
+      "start_year": 1058,
+      "end_year": 1058,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Chant at Monte Cassino.",
+      "components": [
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Chronicle of Monte Cassino II.94, quoted by Kelly",
+      "summary": "Pope Stephen IX, who was also abbot of Monte Cassino, forbids the “Ambrosian” chant there. The word here means the old local chant of southern Italy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:kelly-beneventan",
+          "locus": "first page, with the quotation of the chronicle",
+          "claim": "“Tunc etiam et Ambrosianum cantum in ecclesia ista cantari penitus interdixit.”"
+        }
+      ],
+      "limitations": "The order is for the church of Monte Cassino. The chant did not have to end everywhere at once.",
+      "reception": "Known through the chronicle of the abbey."
+    },
+    {
+      "id": "england-north:aquileia-processional",
+      "tradition_id": "italian-local-round2:aquileia",
+      "label": "Holy Week in the processional of Aquileia",
+      "date_label": "15th century",
+      "start_year": 1400,
+      "end_year": 1499,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Palm Sunday, Good Friday and Easter morning.",
+      "components": [
+        "rubrics",
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "A processional of the fifteenth century, printed by Vale",
+      "summary": "The processional gives the public rites of Holy Week. Some of them are played out like a drama, with a stone tomb and singers at the grave.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "preface and pp. 7–8",
+          "claim": "Uses mainly a processional of the fifteenth century; Palm Sunday with children throwing flowers."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "pp. 36–37",
+          "claim": "The Sacrament and the crucifix are laid in the tomb on Good Friday."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "pp. 48 and 52",
+          "claim": "The singers at the tomb and the procession on Easter morning; “Surrexit dominus vere”."
+        }
+      ],
+      "limitations": "Vale joins texts from several books. Many of these rites were also known elsewhere, as he says himself.",
+      "reception": "He finds the printed Missals close to the manuscripts."
+    },
+    {
+      "id": "england-north:aquileia-order-1494",
+      "tradition_id": "italian-local-round2:aquileia",
+      "label": "The Order of Mass in the Missal of 1494",
+      "date_label": "1494",
+      "start_year": 1494,
+      "end_year": 1494,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Gloria, offering and communion.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Aquileiense, Augsburg 1494, ff. CIIIv–CIIII and XXVv–XXVI",
+      "summary": "The Order of Mass has many of the prayers of the later Roman Missal. Its Gloria for feasts of Mary and its words before communion are different.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "ff. CIIIv–CIIII",
+          "claim": "The Gloria with words about Mary, and the prayers over bread and wine."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "ff. XXVv–XXVI",
+          "claim": "The prayers at communion."
+        },
+        {
+          "source_id": "england-north:debiasio-2010",
+          "locus": "p. 36",
+          "claim": "Patriarch Donato had the Missal printed and imposed it; in 1497 a valley of the diocese already used only the Roman one."
+        }
+      ],
+      "limitations": "Three openings of the book were read on images, not the whole book.",
+      "reception": "Ordered for all priests of the patriarchate, but not used by all."
+    },
+    {
+      "id": "england-north:venice-1456",
+      "tradition_id": "england-north:venice-st-mark",
+      "label": "The patriarchate of Venice leaves the old rite",
+      "date_label": "1456",
+      "start_year": 1456,
+      "end_year": 1456,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The churches of the patriarchate of Venice, without St Mark’s.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "A newer study that follows Righetti’s handbook",
+      "summary": "Patriarch Matteo Contarini asks Pope Callixtus III to be allowed the Roman rite. Only St Mark’s, the chapel of the doge, keeps the old one.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:paulovich-2002",
+          "locus": "p. 133, note",
+          "claim": "The request of 1456 and the survival at St Mark’s."
+        },
+        {
+          "source_id": "england-north:paulovich-2020",
+          "locus": "p. 179",
+          "claim": "The rite ended at Venice in 1456, except at St Mark’s."
+        }
+      ],
+      "limitations": "The act of the pope was not seen.",
+      "reception": "St Mark’s had its own head and did not belong to the diocese."
+    },
+    {
+      "id": "england-north:st-mark-holy-week",
+      "tradition_id": "england-north:venice-st-mark",
+      "label": "Holy Week at St Mark’s",
+      "date_label": "before 1807 (no exact date given)",
+      "start_year": 1500,
+      "end_year": 1807,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Palm Sunday and Good Friday at St Mark’s.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vale’s appendix on St Mark’s",
+      "summary": "St Mark’s keeps rites close to those of Aquileia, with the splendour of the doge’s court.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 10",
+          "claim": "“Gloria, laus” is sung from the gallery under the bronze horses."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 38",
+          "claim": "The evening procession to the tomb on Good Friday and the seal of the doge."
+        }
+      ],
+      "limitations": "Vale gives no year for these rites. A similar form stands in handbooks printed at Venice in the sixteenth century.",
+      "reception": "Only for St Mark’s."
+    },
+    {
+      "id": "england-north:st-mark-1807",
+      "tradition_id": "england-north:venice-st-mark",
+      "label": "The rite of St Mark’s ends",
+      "date_label": "19 October 1807",
+      "start_year": 1807,
+      "end_year": 1807,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "St Mark’s basilica.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "A newer study",
+      "summary": "When St Mark’s becomes the cathedral of Venice, its own rite ends.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:paulovich-2020",
+          "locus": "p. 179",
+          "claim": "The rite was used until the basilica became the cathedral on 19 October 1807."
+        },
+        {
+          "source_id": "england-north:paulovich-2002",
+          "locus": "p. 133, note",
+          "claim": "Gives the year 1807."
+        }
+      ],
+      "limitations": "The act of 1807 was not seen.",
+      "reception": "For St Mark’s."
+    },
+    {
+      "id": "england-north:coloman-synod",
+      "tradition_id": "esztergom",
+      "label": "A synod under King Coloman orders one book",
+      "date_label": "about 1100 (1095–1116)",
+      "start_year": 1095,
+      "end_year": 1116,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Services and fasts in Hungary.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decrees in the Pray Codex, f. Iv",
+      "summary": "A synod at Esztergom orders everyone to keep the order of services and fasts in “the little book that we have praised”.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "pp. 13–14",
+          "claim": "Article 26 of the decrees; the book is cautiously identified with the Micrologus."
+        }
+      ],
+      "limitations": "The year of the synod is disputed, and the decrees may have been gathered later. The name of the book is a scholar’s conclusion.",
+      "reception": "The decree speaks to all."
+    },
+    {
+      "id": "england-north:pray-codex",
+      "tradition_id": "esztergom",
+      "label": "The Mass in the Pray Codex",
+      "date_label": "1192–1200",
+      "start_year": 1192,
+      "end_year": 1200,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Order of Mass, Canon and Easter.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pray Codex, Budapest, ff. 17r–144r",
+      "summary": "The Mass prayers stand in one volume with the Micrologus, a German guide to the Mass. The Order of Mass is taken from it, with additions.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "p. 9",
+          "claim": "Dates the main part to 1192–1195 or 1192–1200."
+        },
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "pp. 11–13",
+          "claim": "Compares the two texts at the Canon and at the Easter lamb, and equates the Order of Mass with chapter 23 of the Micrologus."
+        }
+      ],
+      "limitations": "The manuscript was not read here. For which church it was written is not settled in the pages that were read.",
+      "reception": "It was at Pressburg (Bratislava) by 1425 at the latest."
+    },
+    {
+      "id": "england-north:olah-synod-1560",
+      "tradition_id": "esztergom",
+      "label": "Archbishop Oláh’s synod",
+      "date_label": "1560",
+      "start_year": 1560,
+      "end_year": 1560,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Service books of the archdiocese.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Péterffy, vol. II, p. 109",
+      "summary": "The synod under Archbishop Nicholas Oláh orders the breviary, the Missal and the book of Baptism of Esztergom.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:peterffy-2",
+          "locus": "p. 109",
+          "claim": "Orders the books of Esztergom."
+        }
+      ],
+      "limitations": "The text of the Missal is not described.",
+      "reception": "For the diocese and province of Esztergom."
+    },
+    {
+      "id": "england-north:zagreb-1689",
+      "tradition_id": "zagreb-diocesan-missal",
+      "label": "The diocese of Zagreb takes the Roman rite",
+      "date_label": "1689",
+      "start_year": 1689,
+      "end_year": 1689,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The diocese without its cathedral.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Csomó’s account",
+      "summary": "After a long quarrel with the archbishops of Esztergom the diocese of Zagreb accepts the Roman rite. The cathedral may keep its own.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:csomo-2004",
+          "locus": "pp. 56–57",
+          "claim": "The agreement of 1689."
+        }
+      ],
+      "limitations": "The text of the agreement was not seen.",
+      "reception": "The cathedral kept its rite until 1788."
+    },
+    {
+      "id": "england-north:vigilius-538",
+      "tradition_id": "braga",
+      "label": "Pope Vigilius sends the Canon to Braga",
+      "date_label": "538",
+      "start_year": 538,
+      "end_year": 538,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Canon and the additions for great feasts.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter of Vigilius to Profuturus, as printed by Carvalho",
+      "summary": "The pope explains to Bishop Profuturus of Braga that the Canon at Rome does not change from day to day, and sends him its text.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 142–144",
+          "claim": "Quotes the letter of 19 June 538."
+        }
+      ],
+      "limitations": "The text of the Canon that was sent is missing.",
+      "reception": "A council at Braga in 561 refers to it."
+    },
+    {
+      "id": "england-north:council-561",
+      "tradition_id": "braga",
+      "label": "The First Council of Braga",
+      "date_label": "561",
+      "start_year": 561,
+      "end_year": 561,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Mass in the province of Braga.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Canons 2, 3 and 4, Patrologia Latina 84",
+      "summary": "The bishops order one way of celebrating Mass: the one that Profuturus had received in writing from Rome.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:bracara-561",
+          "locus": "canons 2–4, cols. 565–566",
+          "claim": "The same readings, the same greeting and the same order of Mass for all."
+        }
+      ],
+      "limitations": "It is a rule. No Mass book of that age survives from Braga.",
+      "reception": "For the province of Braga, then in the kingdom of the Sueves."
+    },
+    {
+      "id": "england-north:toledo-633",
+      "tradition_id": "braga",
+      "label": "Braga comes under the order of Toledo",
+      "date_label": "633",
+      "start_year": 633,
+      "end_year": 1080,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Mass in all Spain and in the Narbonne region.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Canon 2 of the Fourth Council of Toledo, as printed by Carvalho",
+      "summary": "A council at Toledo orders one way of celebrating Mass for the whole kingdom. The archbishop of Braga signs.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 147–148",
+          "claim": "Quotes canon 2 and names Julian of Braga among those who signed."
+        }
+      ],
+      "limitations": "How quickly Braga obeyed is not known. Scholars disagree on what became of the older custom of Braga.",
+      "reception": "The Hispanic books stayed in use in the region into the eleventh century."
+    },
+    {
+      "id": "england-north:roman-rite-1080",
+      "tradition_id": "braga",
+      "label": "The Roman rite and the books of Bishop Gerald",
+      "date_label": "1080–1108",
+      "start_year": 1080,
+      "end_year": 1108,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The change from the Hispanic to the Roman rite.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Carvalho’s study",
+      "summary": "The Roman rite reaches Braga between 1080 and 1085. Bishop Gerald, a former monk of Moissac in France, then gives the cathedral new books.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 150–151",
+          "claim": "Dates the change to 1080–1085 and reports the books that Gerald gave the cathedral."
+        }
+      ],
+      "limitations": "What the books contained is inferred from manuscripts a little later.",
+      "reception": "The Missal of Mateus, copied in France, shows this kind of book."
+    }
+  ],
+  "transitions": [
+    {
+      "id": "england-north:gregory-to-clofesho",
+      "from_stage": "england-north:gregory-answers",
+      "to_stage": "england-north:clofesho-747",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "From a free choice among customs to one written model from Rome.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Gregory: choose what pleases God most, from Rome, Gaul or any other Church.",
+          "after": "Baptism, the celebration of Masses and the manner of chant follow the written copy “quod scriptum de Romana habemus Ecclesia”.",
+          "locus_before": "Haddan and Stubbs III, p. 19",
+          "locus_after": "canon 13, p. 367",
+          "evidence": [
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "p. 19",
+              "claim": "Gregory’s answer."
+            },
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "canon 13, p. 367",
+              "claim": "The Roman written model."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Gregory’s answer about the Mass does not speak of the language of the people.",
+          "after": "Priests must be able to translate and explain in their own tongue the Creed, the Lord’s Prayer and the words said at Mass and Baptism.",
+          "locus_before": "Haddan and Stubbs III, p. 19",
+          "locus_after": "canon 10, p. 366",
+          "evidence": [
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "canon 10, p. 366",
+              "claim": "The duty to translate and explain."
+            },
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "p. 19",
+              "claim": "Gregory’s answer has nothing on this point."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "p. 19",
+          "claim": "Gregory’s answer."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 13, p. 367",
+          "claim": "The Roman written model."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 10, p. 366",
+          "claim": "The duty to translate and explain."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "p. 19",
+          "claim": "Gregory’s answer has nothing on this point."
+        }
+      ],
+      "limitations": "It is debated whether Gregory wrote the answers. The Roman model of 747 is not known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:theodore-to-clofesho",
+      "from_stage": "england-north:theodore-penitential",
+      "to_stage": "england-north:clofesho-747",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Two rules on how often people receive communion.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "In the East all receive every Sunday; at Rome those who wish.",
+          "after": "Clergy and monks are to prepare themselves always for communion; lay people, from boys to the married, are to be urged to receive more often.",
+          "locus_before": "p. 186",
+          "locus_after": "canons 22–23, p. 370",
+          "evidence": [
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "p. 186",
+              "claim": "Theodore on Greeks and Romans."
+            },
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "canons 22–23, p. 370",
+              "claim": "The two canons on communion."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "p. 186",
+          "claim": "Theodore on Greeks and Romans."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canons 22–23, p. 370",
+          "claim": "The two canons on communion."
+        }
+      ],
+      "limitations": "The second record is later in time. That alone does not show that it was made from the first.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:clofesho-to-concordia",
+      "from_stage": "england-north:clofesho-747",
+      "to_stage": "england-north:concordia",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "What the monastic rule adds to what the council had said.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Clergy and monks are to be always ready for communion; no number of times is given.",
+          "after": "After the peace the brethren should not refuse to receive the Eucharist daily, unless aware of a sin.",
+          "locus_before": "canon 22, p. 370",
+          "locus_after": "cols. 483–484",
+          "evidence": [
+            {
+              "source_id": "england-north:concordia-pl137",
+              "locus": "cols. 483–484",
+              "claim": "Daily communion."
+            },
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "canon 22, p. 370",
+              "claim": "The older canon."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The canons of 747 do not describe Palm Sunday.",
+          "after": "Procession in silence to the church with the palms; Gospel “Turba multa”; blessing; children sing “Gloria, laus” before the doors.",
+          "locus_before": "canon 13, p. 367",
+          "locus_after": "col. 488",
+          "evidence": [
+            {
+              "source_id": "england-north:concordia-pl137",
+              "locus": "col. 488",
+              "claim": "The whole procession."
+            },
+            {
+              "source_id": "england-north:haddan-stubbs-3",
+              "locus": "canon 13, p. 367",
+              "claim": "Speaks of feasts in general only."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:concordia-pl137",
+          "locus": "cols. 483–484",
+          "claim": "Daily communion."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 22, p. 370",
+          "claim": "The older canon."
+        },
+        {
+          "source_id": "england-north:concordia-pl137",
+          "locus": "col. 488",
+          "claim": "The whole procession."
+        },
+        {
+          "source_id": "england-north:haddan-stubbs-3",
+          "locus": "canon 13, p. 367",
+          "claim": "Speaks of feasts in general only."
+        }
+      ],
+      "limitations": "The rule is for monks. The council spoke to all clergy.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:concordia-to-lanfranc",
+      "from_stage": "england-north:concordia",
+      "to_stage": "england-north:lanfranc-canterbury",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Palm Sunday procession in two rules for English monks.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The procession has palms, a Gospel and singing; the Sacrament is not mentioned.",
+          "after": "Two priests in albs carry a bier “in quo et corpus Christi esse debet reconditum”; all kneel.",
+          "locus_before": "col. 488",
+          "locus_after": "cols. 455–456",
+          "evidence": [
+            {
+              "source_id": "england-north:concordia-pl137",
+              "locus": "col. 488",
+              "claim": "The older procession."
+            },
+            {
+              "source_id": "england-north:lanfranc-pl150",
+              "locus": "cols. 455–456",
+              "claim": "The bier with the Sacrament."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:concordia-pl137",
+          "locus": "col. 488",
+          "claim": "The older procession."
+        },
+        {
+          "source_id": "england-north:lanfranc-pl150",
+          "locus": "cols. 455–456",
+          "claim": "The bier with the Sacrament."
+        }
+      ],
+      "limitations": "Two rules are compared. It is not shown that the first was in use at Canterbury up to Lanfranc’s day.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:canterbury-calendar-replaced",
+      "from_stage": "england-north:canterbury-calendar-bosworth",
+      "to_stage": "england-north:lanfranc-canterbury",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Lanfranc changes the calendar of his cathedral.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The older calendar of Canterbury with its local feasts.",
+          "after": "The later calendar of the cathedral is built on that of Winchester; the feast of the Conception of Mary is gone.",
+          "locus_before": "The Bosworth Psalter, p. 27",
+          "locus_after": "The Bosworth Psalter, pp. 30–32 and 43",
+          "evidence": [
+            {
+              "source_id": "england-north:bosworth-1908",
+              "locus": "pp. 27–32 and 43",
+              "claim": "The comparison of the calendars."
+            },
+            {
+              "source_id": "england-north:salisbury-thesis",
+              "locus": "p. 93, notes 122–123",
+              "claim": "Newer studies question a general purge."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:bosworth-1908",
+          "locus": "pp. 27–32 and 43",
+          "claim": "The comparison of the calendars."
+        },
+        {
+          "source_id": "england-north:salisbury-thesis",
+          "locus": "p. 93, notes 122–123",
+          "claim": "Newer studies question a general purge."
+        }
+      ],
+      "limitations": "Worked out in 1908 from later books. Newer studies see less hostility to English saints.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:rouen-to-hereford",
+      "from_stage": "england-north:rouen-corps-saint",
+      "to_stage": "england-north:hereford-holy-week",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Hereford takes over the Holy Week of Rouen.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Rouen carries the Blessed Sacrament on Palm Sunday.",
+          "after": "Hereford has the rites of Rouen for Holy Week, the procession with the Sacrament included.",
+          "locus_before": "Bishop, p. 277",
+          "locus_after": "Bishop, pp. 298–300",
+          "evidence": [
+            {
+              "source_id": "england-north:bishop-1918",
+              "locus": "pp. 276–277 and 298–300",
+              "claim": "Compares the two uses and concludes that Hereford copied."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:bishop-1918",
+          "locus": "pp. 276–277 and 298–300",
+          "claim": "Compares the two uses and concludes that Hereford copied."
+        }
+      ],
+      "limitations": "The conclusion of one scholar, from later books of both churches.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:england-to-cashel",
+      "from_stage": "england-north:lanfranc-canterbury",
+      "to_stage": "england-north:cashel-1172",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The English custom is ordered for Ireland.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Lanfranc’s rules are for Canterbury only.",
+          "after": "“Itaque omnia divina … juxta quod Anglicana observat ecclesia”.",
+          "locus_before": "cols. 455–456",
+          "locus_after": "I.35, p. 283",
+          "evidence": [
+            {
+              "source_id": "england-north:gerald-expugnatio",
+              "locus": "I.35, p. 283",
+              "claim": "The last decree of the council."
+            },
+            {
+              "source_id": "england-north:lanfranc-pl150",
+              "locus": "cols. 455–456",
+              "claim": "A rule for one cathedral."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:gerald-expugnatio",
+          "locus": "I.35, p. 283",
+          "claim": "The last decree of the council."
+        },
+        {
+          "source_id": "england-north:lanfranc-pl150",
+          "locus": "cols. 455–456",
+          "claim": "A rule for one cathedral."
+        }
+      ],
+      "limitations": "The council names no single use. That Canterbury was the model is not said.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:charter-to-consuetudinary",
+      "from_stage": "england-north:osmund-charter",
+      "to_stage": "england-north:consuetudinary",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Salisbury’s customs of worship are found in writing.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The charter of 1091 founds the chapter and says nothing on services.",
+          "after": "Directions for the priest, deacon and subdeacon at Mass, from the entry on.",
+          "locus_before": "Frere I, pp. xiii–xviii",
+          "locus_after": "Frere I, pp. 66–79",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. xviii–xx",
+              "claim": "Rejects Osmund and proposes Richard Poore, about 1210."
+            },
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. 66–79",
+              "claim": "The directions."
+            },
+            {
+              "source_id": "england-north:osmund-register-1",
+              "locus": "p. xiv",
+              "claim": "The later chroniclers on Osmund."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The charter does not speak of the Mass.",
+          "after": "“Lecta epistola, subdiaconus panem et vinum … ad eucharistie ministracionem … preparet.”",
+          "locus_before": "Frere I, pp. xiii–xviii",
+          "locus_after": "Frere I, p. 71",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. 71",
+              "claim": "The preparation of bread and wine."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xviii–xx",
+          "claim": "Rejects Osmund and proposes Richard Poore, about 1210."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. 66–79",
+          "claim": "The directions."
+        },
+        {
+          "source_id": "england-north:osmund-register-1",
+          "locus": "p. xiv",
+          "claim": "The later chroniclers on Osmund."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. 71",
+          "claim": "The preparation of bread and wine."
+        }
+      ],
+      "limitations": "Frere thinks that parts of the book are older than 1210.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:salisbury-to-dublin",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "england-north:dublin-1220",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Salisbury’s customs reach Dublin.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The book speaks of Salisbury.",
+          "after": "The Dublin copy adds the words “et eadem in ecclesia Dublin.”",
+          "locus_before": "Frere I, pp. xviii–xx",
+          "locus_after": "Frere I, pp. xxxvi and 29",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. xxxvi",
+              "claim": "The new chapter of about 1220 and the Dublin manuscript."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. xxxvi",
+          "claim": "The new chapter of about 1220 and the Dublin manuscript."
+        }
+      ],
+      "limitations": "The act is about the chapter. The copy shows interest in the services.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:salisbury-to-elgin",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "england-north:elgin-1242",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Salisbury’s customs reach the north of Scotland.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "A book of one English cathedral.",
+          "after": "“servetur ordo qui in ecclesia Salisbyryensi esse noscitur institutus”.",
+          "locus_before": "Frere I, pp. xviii–xx",
+          "locus_after": "no. 93, p. 109",
+          "evidence": [
+            {
+              "source_id": "england-north:moray-register",
+              "locus": "no. 93, p. 109",
+              "claim": "The statute."
+            },
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. xviii–xx and xxviii",
+              "claim": "The older book and the date of the statute."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:moray-register",
+          "locus": "no. 93, p. 109",
+          "claim": "The statute."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xviii–xx and xxviii",
+          "claim": "The older book and the date of the statute."
+        }
+      ],
+      "limitations": "The statute does not name the Mass.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:salisbury-to-glasgow",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "england-north:glasgow-1258",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Salisbury’s customs reach Glasgow.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "A book of one English cathedral.",
+          "after": "The bishop grants the liberties and customs of Salisbury; the chapter confirms them.",
+          "locus_before": "Frere I, pp. xviii–xx",
+          "locus_after": "Frere I, pp. xxviii–xxix",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. xxviii–xxix",
+              "claim": "The grant of 1258 and the confirmation of 1274."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xxviii–xxix",
+          "claim": "The grant of 1258 and the confirmation of 1274."
+        }
+      ],
+      "limitations": "The grant is about the chapter’s rights and customs. The Mass is not named.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:consuetudinary-to-1319",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "england-north:mortival-1319",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Two feasts change at Salisbury.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The feast of relics falls in the octave of the Nativity of Mary.",
+          "after": "It falls on the Sunday after the Translation of Saint Thomas.",
+          "locus_before": "Frere II, p. xviii",
+          "locus_after": "Frere II, p. xviii, statute 39",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-2",
+              "locus": "pp. xviii and xx",
+              "claim": "The statute of 1319."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The older book has no Corpus Christi.",
+          "after": "Frere places its entry between 1312 and 1319.",
+          "locus_before": "Frere I, p. xx; Frere II, p. xvii",
+          "locus_after": "Frere II, pp. xvii–xviii",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-2",
+              "locus": "pp. xvii–xviii",
+              "claim": "The feast is missing from the older book; its entry is dated by conjecture."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "pp. xviii and xx",
+          "claim": "The statute of 1319."
+        },
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "pp. xvii–xviii",
+          "claim": "The feast is missing from the older book; its entry is dated by conjecture."
+        }
+      ],
+      "limitations": "The date of Corpus Christi is a conjecture of the editor.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:consuetudinary-to-customary",
+      "from_stage": "england-north:consuetudinary",
+      "to_stage": "england-north:customary",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The later book guides the priest through the Canon.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The older book has no directions here.",
+          "after": "The host is lifted “supra frontem, ut possit a populo uideri”; the chalice to the breast or above the head.",
+          "locus_before": "Frere I, pp. 80–81, left column",
+          "locus_after": "Frere I, pp. 80–81, right column",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. 80–81",
+              "claim": "Both columns, read on the page images."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The older book has no directions here.",
+          "after": "Pope, own bishop and king are named; the archbishop is not.",
+          "locus_before": "Frere I, p. 80, left column",
+          "locus_after": "Frere I, p. 80, right column",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. 80",
+              "claim": "The names in the Canon."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The older book passes over these words here.",
+          "after": "“Orate fratres et sorores”; answer: “Sancti spiritus gratia illuminet cor tuum et labia tua”.",
+          "locus_before": "Frere I, p. 78, left column",
+          "locus_after": "Frere I, p. 78, right column",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. 78",
+              "claim": "The call and the answer."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The older book gives no number at this point.",
+          "after": "Not more than seven collects.",
+          "locus_before": "Frere I, p. 67, left column",
+          "locus_after": "Frere I, p. 67, right column",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. 67",
+              "claim": "The rule on the number of collects."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. 80–81",
+          "claim": "Both columns, read on the page images."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. 80",
+          "claim": "The names in the Canon."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. 78",
+          "claim": "The call and the answer."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. 67",
+          "claim": "The rule on the number of collects."
+        }
+      ],
+      "limitations": "The older book may be silent about things that were already done. The lifting of the host is known elsewhere before this book.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:old-to-new-ordinal",
+      "from_stage": "england-north:old-ordinal",
+      "to_stage": "england-north:new-ordinal",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The revised book changes Palm Sunday.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The Old Ordinal has no second group.",
+          "after": "A second group with relics and the Blessed Sacrament appears; Frere calls it an innovation.",
+          "locus_before": "Frere II, p. xxiv",
+          "locus_after": "Frere II, p. xxiv",
+          "evidence": [
+            {
+              "source_id": "england-north:frere-sarum-2",
+              "locus": "p. xxiv",
+              "claim": "The comparison of the two books."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:frere-sarum-2",
+          "locus": "p. xxiv",
+          "claim": "The comparison of the two books."
+        }
+      ],
+      "limitations": "New for Salisbury. Canterbury and Hereford are reported to have carried the Sacrament earlier.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:customary-to-1398",
+      "from_stage": "england-north:customary",
+      "to_stage": "england-north:feasts-1398",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The calendar of the province grows.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The older calendar does not make these feasts binding on the province.",
+          "after": "David on 1 March, Chad on 2 March, Winifred on 3 November.",
+          "locus_before": "Wilkins III, pp. 234–236",
+          "locus_after": "Wilkins III, pp. 234–236",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 234–236",
+              "claim": "The archbishop’s letter."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 234–236",
+          "claim": "The archbishop’s letter."
+        }
+      ],
+      "limitations": "An order for feasts. The manuscripts show that books were changed slowly and unevenly.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1398-to-1416",
+      "from_stage": "england-north:feasts-1398",
+      "to_stage": "england-north:feasts-1416",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Feasts for the kingdom at war.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The letter of 1398 does not name George.",
+          "after": "George is a greater double with rest from work, as at Christmas.",
+          "locus_before": "Wilkins III, pp. 234–236",
+          "locus_after": "Wilkins III, pp. 376–377",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 376–377",
+              "claim": "The decree on Saint George."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The letter of 1398 does not name John.",
+          "after": "John of Beverley is to be kept on 7 May.",
+          "locus_before": "Wilkins III, pp. 234–236",
+          "locus_after": "Wilkins III, pp. 379–381",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 379–381",
+              "claim": "The decree after the battle."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 376–377",
+          "claim": "The decree on Saint George."
+        },
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 379–381",
+          "claim": "The decree after the battle."
+        }
+      ],
+      "limitations": "For the province of Canterbury. A recent thesis finds little effect in the north.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1416-to-1487",
+      "from_stage": "england-north:feasts-1416",
+      "to_stage": "england-north:transfiguration-1487",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "One more feast for the province.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The orders of 1415 and 1416 do not name the feast.",
+          "after": "The Transfiguration on 7 August with nine lessons.",
+          "locus_before": "Wilkins III, pp. 376–381",
+          "locus_after": "Wilkins III, p. 619",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 618–619 (pp. 621–622 of the scan)",
+              "claim": "The act of the meeting."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 618–619 (pp. 621–622 of the scan)",
+          "claim": "The act of the meeting."
+        }
+      ],
+      "limitations": "The act does not describe the Mass.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:york-1489-feasts",
+      "from_stage": "latin-uses:york-medieval-mss",
+      "to_stage": "england-north:york-feasts-1489",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The north adopts two new feasts.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The order itself treats the feasts as new for the province.",
+          "after": "Transfiguration on 6 August, Name of Jesus on 7 August, Chad on 2 March.",
+          "locus_before": "Wilkins III, p. 633",
+          "locus_after": "Wilkins III, p. 633",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "p. 633",
+              "claim": "The order for the province of York."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "p. 633",
+          "claim": "The order for the province of York."
+        }
+      ],
+      "limitations": "Older manuscripts of York were not checked for these feasts.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:glasgow-to-1507",
+      "from_stage": "england-north:glasgow-1258",
+      "to_stage": "england-north:scottish-books-1507",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "A king wants Scotland to have its own books.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Scottish cathedrals follow the customs of Salisbury.",
+          "after": "“mess bukis, efter our awin scottis use, and with legendis of Scottis Sanctis”; no books of Salisbury use are to be brought in and sold.",
+          "locus_before": "Frere I, pp. xxviii–xxix",
+          "locus_after": "Dickson and Edmond, p. 8",
+          "evidence": [
+            {
+              "source_id": "england-north:dickson-edmond-1890",
+              "locus": "p. 8",
+              "claim": "The king’s patent."
+            },
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "pp. xxviii–xxix",
+              "claim": "The older bond with Salisbury."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:dickson-edmond-1890",
+          "locus": "p. 8",
+          "claim": "The king’s patent."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "pp. xxviii–xxix",
+          "claim": "The older bond with Salisbury."
+        }
+      ],
+      "limitations": "It is a plan. No source opened here shows a printed Scottish Missal.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:customary-to-1535",
+      "from_stage": "england-north:customary",
+      "to_stage": "england-north:pope-erased-1535",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The king orders the pope’s name out of the books.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The Canon names the pope, the bishop and the king.",
+          "after": "The name of the “bishop of Rome” is to be “utterly abolished, eradicate, and rased out”, also in the “canons of mass-books”.",
+          "locus_before": "Frere I, p. 80",
+          "locus_after": "Wilkins III, p. 773",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 772–773",
+              "claim": "The royal order."
+            },
+            {
+              "source_id": "england-north:frere-sarum-1",
+              "locus": "p. 80",
+              "claim": "The names in the Canon."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 772–773",
+          "claim": "The royal order."
+        },
+        {
+          "source_id": "england-north:frere-sarum-1",
+          "locus": "p. 80",
+          "claim": "The names in the Canon."
+        }
+      ],
+      "limitations": "An act of the king. In 1542 he had to repeat it.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:sarum-to-becket-1538",
+      "from_stage": "latin-uses:sarum-1526",
+      "to_stage": "england-north:becket-1538",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A saint is taken out of the calendar.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The calendar has the feasts of Thomas of Canterbury.",
+          "after": "Becket’s day is put down; in 1542 the names of popes and of Becket are to be rubbed out more carefully.",
+          "locus_before": "Wilkins III, p. 817, which ends his weekly remembrance",
+          "locus_after": "Wilkins III, pp. 847 and 861",
+          "evidence": [
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "p. 817",
+              "claim": "The weekly remembrance of Thomas is dropped."
+            },
+            {
+              "source_id": "england-north:wilkins-3",
+              "locus": "pp. 847 and 861",
+              "claim": "The feast is ended and the name is removed."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "p. 817",
+          "claim": "The weekly remembrance of Thomas is dropped."
+        },
+        {
+          "source_id": "england-north:wilkins-3",
+          "locus": "pp. 847 and 861",
+          "claim": "The feast is ended and the name is removed."
+        }
+      ],
+      "limitations": "An act of the king.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:sarum-to-1547-readings",
+      "from_stage": "latin-uses:sarum-1526",
+      "to_stage": "england-north:injunctions-1547",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The readings change their language.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "lectionary",
+          "before": "The Missal gives the readings in Latin.",
+          "after": "“the Epistle and Gospel of that mass in English and not in Latin, in the pulpit”.",
+          "locus_before": "Sarum Missal, printing of 1526, in Dickinson’s edition",
+          "locus_after": "Cardwell I, p. 13",
+          "evidence": [
+            {
+              "source_id": "england-north:cardwell-1",
+              "locus": "p. 13",
+              "claim": "The royal injunction."
+            },
+            {
+              "source_id": "latin-uses:dickinson-sarum-1861",
+              "locus": "text of the Masses",
+              "claim": "The readings in Latin."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:cardwell-1",
+          "locus": "p. 13",
+          "claim": "The royal injunction."
+        },
+        {
+          "source_id": "latin-uses:dickinson-sarum-1861",
+          "locus": "text of the Masses",
+          "claim": "The readings in Latin."
+        }
+      ],
+      "limitations": "An act of the king.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1547-to-1548-communion",
+      "from_stage": "england-north:injunctions-1547",
+      "to_stage": "england-north:communion-order-1548",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Communion of the people changes.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The injunction of 1547 changes only the readings at High Mass.",
+          "after": "The people receive in both kinds, “without the varying of any other rite or ceremony in the Mass”.",
+          "locus_before": "Cardwell I, p. 13",
+          "locus_after": "The Order of the Communion",
+          "evidence": [
+            {
+              "source_id": "england-north:communion-1548",
+              "locus": "introduction, pp. xvi–xxiv, and the text",
+              "claim": "The new service."
+            },
+            {
+              "source_id": "england-north:cardwell-1",
+              "locus": "p. 13",
+              "claim": "The older order."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:communion-1548",
+          "locus": "introduction, pp. xvi–xxiv, and the text",
+          "claim": "The new service."
+        },
+        {
+          "source_id": "england-north:cardwell-1",
+          "locus": "p. 13",
+          "claim": "The older order."
+        }
+      ],
+      "limitations": "An act of the king.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1548-to-prayer-book",
+      "from_stage": "england-north:communion-order-1548",
+      "to_stage": "latin-uses:sarum-1549-suppression",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The English Prayer Book takes the place of the Latin Mass.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A short English service stands inside the Latin Mass.",
+          "after": "Only the Book of Common Prayer may be used from Whitsunday 1549.",
+          "locus_before": "The Order of the Communion",
+          "locus_after": "Act of Uniformity of 1549, as cited in that of 1559",
+          "evidence": [
+            {
+              "source_id": "latin-uses:act-uniformity-1559",
+              "locus": "opening of the Act, on the law of Edward VI",
+              "claim": "Recalls the older law."
+            },
+            {
+              "source_id": "england-north:communion-1548",
+              "locus": "the text",
+              "claim": "The state in 1548."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Order of 1548 leaves the Latin Mass as it is; only wine consecrated in addition is not lifted.",
+          "after": "“without any elevacion, or shewing the Sacrament to the people”.",
+          "locus_before": "The Order of the Communion, final note",
+          "locus_after": "Prayer Book of 1549, Communion",
+          "evidence": [
+            {
+              "source_id": "england-north:prayer-book-1549",
+              "locus": "note after the words of institution",
+              "claim": "Forbids the lifting."
+            },
+            {
+              "source_id": "england-north:communion-1548",
+              "locus": "the text",
+              "claim": "The Mass is not otherwise changed."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:act-uniformity-1559",
+          "locus": "opening of the Act, on the law of Edward VI",
+          "claim": "Recalls the older law."
+        },
+        {
+          "source_id": "england-north:communion-1548",
+          "locus": "the text",
+          "claim": "The state in 1548."
+        },
+        {
+          "source_id": "england-north:prayer-book-1549",
+          "locus": "note after the words of institution",
+          "claim": "Forbids the lifting."
+        },
+        {
+          "source_id": "england-north:communion-1548",
+          "locus": "the text",
+          "claim": "The Mass is not otherwise changed."
+        }
+      ],
+      "limitations": "The Prayer Book is not a book of a Church in communion with Rome.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:prayer-book-to-mary",
+      "from_stage": "latin-uses:sarum-1549-suppression",
+      "to_stage": "latin-uses:sarum-1553-1557-marian",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Latin Mass comes back.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Only the English Prayer Book is lawful.",
+          "after": "The services of the last year of Henry VIII return on 20 December 1553.",
+          "locus_before": "Act of 1549",
+          "locus_after": "Gee and Hardy, pp. 379–380",
+          "evidence": [
+            {
+              "source_id": "latin-uses:gee-hardy-1896-repeal",
+              "locus": "pp. 379–380",
+              "claim": "The Act of Repeal."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:gee-hardy-1896-repeal",
+          "locus": "pp. 379–380",
+          "claim": "The Act of Repeal."
+        }
+      ],
+      "limitations": "The Act does not name the use of Salisbury. New Missals of Salisbury were then printed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:mary-to-1559",
+      "from_stage": "latin-uses:sarum-1553-1557-marian",
+      "to_stage": "latin-uses:sarum-1559-suppression",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Latin Mass is forbidden for good.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Latin Mass is in use.",
+          "after": "The Prayer Book returns on 24 June 1559.",
+          "locus_before": "Gee and Hardy, pp. 379–380",
+          "locus_after": "Act of Uniformity of 1559",
+          "evidence": [
+            {
+              "source_id": "latin-uses:act-uniformity-1559",
+              "locus": "text of the Act",
+              "claim": "The new law."
+            },
+            {
+              "source_id": "latin-uses:gee-hardy-1896-repeal",
+              "locus": "pp. 379–380",
+              "claim": "The law that it replaces."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:act-uniformity-1559",
+          "locus": "text of the Act",
+          "claim": "The new law."
+        },
+        {
+          "source_id": "latin-uses:gee-hardy-1896-repeal",
+          "locus": "pp. 379–380",
+          "claim": "The law that it replaces."
+        }
+      ],
+      "limitations": "A law about public worship. It does not show what was done in private.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1559-to-douai",
+      "from_stage": "latin-uses:sarum-1559-suppression",
+      "to_stage": "england-north:douai-1577",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "English Catholics abroad turn to the Roman Missal.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The old English uses are no longer lawful in England.",
+          "after": "The new priests say Mass daily “secundum ordinem Romani missalis a Pio V. editi”.",
+          "locus_before": "Act of Uniformity of 1559",
+          "locus_after": "Second Douai Diary, p. 118",
+          "evidence": [
+            {
+              "source_id": "england-north:douai-diaries",
+              "locus": "p. 118",
+              "claim": "The report of April 1577."
+            },
+            {
+              "source_id": "latin-uses:act-uniformity-1559",
+              "locus": "text of the Act",
+              "claim": "The state in England."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:douai-diaries",
+          "locus": "p. 118",
+          "claim": "The report of April 1577."
+        },
+        {
+          "source_id": "latin-uses:act-uniformity-1559",
+          "locus": "text of the Act",
+          "claim": "The state in England."
+        }
+      ],
+      "limitations": "One college. It does not date the end of the old uses among older priests.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:nidaros-ordo-to-1519",
+      "from_stage": "england-north:nidaros-ordo",
+      "to_stage": "northern-central-regional:nidaros1519",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "What the first printed Missal keeps of the older order.",
+      "components": [
+        "chant",
+        "rubrics",
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "The ordinal, with additions, has 118 sequences.",
+          "after": "The Missal has 42 sequences.",
+          "locus_before": "Introduction, on sequences, citing Kruckenberg 2006",
+          "locus_after": "Introduction, on sequences",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-introduction",
+              "locus": "section on sequences",
+              "claim": "Gives both numbers."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The ordinal has the blessing of palms and the procession.",
+          "after": "The Missal does not give them.",
+          "locus_before": "Introduction, citing the ordinal pp. 219–221",
+          "locus_after": "Introduction, on the content of the Missal",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-introduction",
+              "locus": "section on the content of a missal",
+              "claim": "Names the palm rite as an example of what the Missal leaves out."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The feast is later than the ordinal.",
+          "after": "The Mass stands on pp. 569–570, away from the other feasts of Mary.",
+          "locus_before": "Introduction, on the Visitation",
+          "locus_after": "Missal of 1519, pp. 569–570",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-introduction",
+              "locus": "section on pp. 569–570",
+              "claim": "Explains the place by the newness of the feast."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "section on sequences",
+          "claim": "Gives both numbers."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "section on the content of a missal",
+          "claim": "Names the palm rite as an example of what the Missal leaves out."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "section on pp. 569–570",
+          "claim": "Explains the place by the newness of the feast."
+        }
+      ],
+      "limitations": "A Missal did not have to contain every rite. The palms could be blessed from another book.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:nidaros-order-1519",
+      "from_stage": "england-north:nidaros-ordo",
+      "to_stage": "northern-central-regional:nidaros1519",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Order of Mass of Nidaros can be read in full in the printed Missal.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Not described in the account of the ordinal that was read.",
+          "after": "Psalm “Iudica”, “Confiteor” and “Aufer a nobis”.",
+          "locus_before": "Introduction to the edition",
+          "locus_after": "Missal of 1519, from p. 353",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 353–355",
+              "claim": "The opening of the Order of Mass."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Not described in the account of the ordinal that was read.",
+          "after": "The Gloria with words about Mary; on weekdays of Mary only “fili Marie unigenite”.",
+          "locus_before": "Introduction to the edition",
+          "locus_after": "Missal of 1519, pp. 355–356",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 355–356",
+              "claim": "The two forms of the Gloria."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Not described in the account of the ordinal that was read.",
+          "after": "One prayer, “Suscipe, sancta trinitas”, for both gifts; “Orate pro me, fratres et sorores”.",
+          "locus_before": "Introduction to the edition",
+          "locus_after": "Missal of 1519, pp. 357–358",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 357–358",
+              "claim": "The prayers at the offering."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Not described in the account of the ordinal that was read.",
+          "after": "The host and the chalice are lifted.",
+          "locus_before": "Introduction to the edition",
+          "locus_after": "Missal of 1519, pp. 370–371",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 370–371",
+              "claim": "The directions in the Canon."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Not described in the account of the ordinal that was read.",
+          "after": "Blessing, the Gospel of John and “Per evangelica dicta”.",
+          "locus_before": "Introduction to the edition",
+          "locus_after": "Missal of 1519, pp. 382–383",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 382–383",
+              "claim": "The end of Mass."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 353–355",
+          "claim": "The opening of the Order of Mass."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 355–356",
+          "claim": "The two forms of the Gloria."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 357–358",
+          "claim": "The prayers at the offering."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 370–371",
+          "claim": "The directions in the Canon."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 382–383",
+          "claim": "The end of Mass."
+        }
+      ],
+      "limitations": "These are first records. They may be much older than 1519.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:uppsala-to-1531",
+      "from_stage": "northwest-round2:uppsala1513",
+      "to_stage": "northwest-round2:uppsala-1531-olaus-petri",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Swedish Mass of Olaus Petri changes the medieval one.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The medieval preparation of the priest in three parts.",
+          "after": "An invitation, a confession and an absolution for priest and people together.",
+          "locus_before": "Yelverton, p. 28",
+          "locus_after": "Yelverton, p. 28",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "p. 28",
+              "claim": "Compares the two beginnings."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The medieval Mass has the offertory.",
+          "after": "The offertory is “entirely omitted”.",
+          "locus_before": "Yelverton, p. 27",
+          "locus_after": "Yelverton, pp. 27 and 29",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "pp. 27 and 29",
+              "claim": "The omission."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The Canon of the medieval Mass.",
+          "after": "Only the account of the Last Supper, joined to the preface; the Sanctus follows.",
+          "locus_before": "Yelverton, p. 27",
+          "locus_after": "Yelverton, pp. 27–29",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "pp. 27–29",
+              "claim": "The new form of the prayer."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Missal of 1513 is in Latin.",
+          "after": "The Swedish Mass of 1531.",
+          "locus_before": "Yelverton, p. 27",
+          "locus_after": "Yelverton, pp. 26–32",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "pp. 26–32",
+              "claim": "The text in Swedish."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "p. 28",
+          "claim": "Compares the two beginnings."
+        },
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "pp. 27 and 29",
+          "claim": "The omission."
+        },
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "pp. 27–29",
+          "claim": "The new form of the prayer."
+        },
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "pp. 26–32",
+          "claim": "The text in Swedish."
+        }
+      ],
+      "limitations": "A Lutheran order. Latin parts were kept in places for a long time after.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:nidaros-to-1537",
+      "from_stage": "northern-central-regional:nidaros1519",
+      "to_stage": "northern-central-regional:nidaros-1537-kirkeordinansen",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The king’s Church Ordinance ends the medieval Mass.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Missal of 1519 has the Canon.",
+          "after": "The Canon is to be left out entirely.",
+          "locus_before": "Missal of 1519, pp. 367–374",
+          "locus_after": "Church Ordinance, ff. 6v–7r",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:danish-ordinance-1537",
+              "locus": "ff. 6v–7r",
+              "claim": "The order on the Canon."
+            },
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 367–374",
+              "claim": "The Canon in 1519."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Missal of 1519 serves every kind of Mass.",
+          "after": "Private Masses are abolished; canons without a parish may hold one Latin Mass on Sunday, if there are communicants.",
+          "locus_before": "Missal of 1519",
+          "locus_after": "Church Ordinance, ff. 6v–7r",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:danish-ordinance-1537",
+              "locus": "ff. 6v–7r",
+              "claim": "The order on private Masses."
+            },
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "the Order of Mass",
+              "claim": "The older book."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:danish-ordinance-1537",
+          "locus": "ff. 6v–7r",
+          "claim": "The order on the Canon."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 367–374",
+          "claim": "The Canon in 1519."
+        },
+        {
+          "source_id": "western-collations-2026-12:danish-ordinance-1537",
+          "locus": "ff. 6v–7r",
+          "claim": "The order on private Masses."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "the Order of Mass",
+          "claim": "The older book."
+        }
+      ],
+      "limitations": "A royal law. When each church obeyed was not checked.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1531-to-red-book",
+      "from_stage": "northwest-round2:uppsala-1531-olaus-petri",
+      "to_stage": "england-north:red-book-1576",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "A Swedish king tries to bring the old form back.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Only the account of the Last Supper remains.",
+          "after": "Petitions are restored.",
+          "locus_before": "Yelverton, pp. 27–29",
+          "locus_after": "Yelverton, pp. 67–74",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "pp. 27–29 and 67–74",
+              "claim": "The two books."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "pp. 27–29 and 67–74",
+          "claim": "The two books."
+        }
+      ],
+      "limitations": "A Lutheran book. It did not bring Sweden back into communion with Rome.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:red-book-to-1593",
+      "from_stage": "england-north:red-book-1576",
+      "to_stage": "england-north:uppsala-meeting-1593",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The king’s book is rejected.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Red Book is in use.",
+          "after": "The meeting of 1593 forbids its further use.",
+          "locus_before": "Yelverton, pp. 67–69",
+          "locus_after": "Yelverton, p. 69",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "p. 69",
+              "claim": "The decision of 1593."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "In 1593 the elevation was allowed on conditions.",
+          "after": "It is abolished in 1595.",
+          "locus_before": "Yelverton, p. 150",
+          "locus_after": "Yelverton, p. 150",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:yelverton-1920",
+              "locus": "p. 150",
+              "claim": "The two decisions."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "p. 69",
+          "claim": "The decision of 1593."
+        },
+        {
+          "source_id": "western-collations-2026-12:yelverton-1920",
+          "locus": "p. 150",
+          "claim": "The two decisions."
+        }
+      ],
+      "limitations": "The acts were not opened.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:benevento-chant-forbidden",
+      "from_stage": "italian-local-round2:italian-benevento-vi33",
+      "to_stage": "england-north:benevento-1058",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "An old local chant is forbidden at a great abbey.",
+      "components": [
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "The region of Benevento had its own chant.",
+          "after": "“Ambrosianum cantum in ecclesia ista cantari penitus interdixit.”",
+          "locus_before": "Kelly, first page",
+          "locus_after": "Chronicle of Monte Cassino II.94, in Kelly",
+          "evidence": [
+            {
+              "source_id": "england-north:kelly-beneventan",
+              "locus": "first page",
+              "claim": "Quotes the chronicle and explains that the word means the local chant."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:kelly-beneventan",
+          "locus": "first page",
+          "claim": "Quotes the chronicle and explains that the word means the local chant."
+        }
+      ],
+      "limitations": "An order for one abbey church.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:paulinus-to-processional",
+      "from_stage": "england-north:paulinus-hymns",
+      "to_stage": "england-north:aquileia-processional",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Holy Week at Aquileia can be read in a book of the fifteenth century.",
+      "components": [
+        "rubrics",
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The report about Paulinus speaks only of hymns at the offering.",
+          "after": "Children throw flowers and prostrate themselves before the bishop.",
+          "locus_before": "Walafrid, chapter 26",
+          "locus_after": "Vale, p. 7",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "p. 7",
+              "claim": "The procession of palms."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The report about Paulinus speaks only of hymns at the offering.",
+          "after": "The Sacrament and the image of the Crucified are laid in the tomb, covered with cloths and closed with a stone.",
+          "locus_before": "Walafrid, chapter 26",
+          "locus_after": "Vale, pp. 36–37",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "pp. 36–37",
+              "claim": "The burial of the Sacrament and of the cross."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The report about Paulinus speaks only of hymns at the offering.",
+          "after": "Two singers go to the tomb; a boy asks “Quem queritis”.",
+          "locus_before": "Walafrid, chapter 26",
+          "locus_after": "Vale, p. 48",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "p. 48",
+              "claim": "The play after the night office."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 7",
+          "claim": "The procession of palms."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "pp. 36–37",
+          "claim": "The burial of the Sacrament and of the cross."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 48",
+          "claim": "The play after the night office."
+        }
+      ],
+      "limitations": "Vale says himself that many of these rites were known in other churches too.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:paulinus-to-1494",
+      "from_stage": "england-north:paulinus-hymns",
+      "to_stage": "england-north:aquileia-order-1494",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Order of Mass of Aquileia can be read in print.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Paulinus is said to have sung hymns at the offering in private Masses.",
+          "after": "“Suscipe sancte pater”, “Deus qui humane”, “Offerimus”, “In spiritu”, “Veni sanctificator”, “Lavabo”, “Suscipe sancta trinitas”, “Orate fratres”.",
+          "locus_before": "Walafrid, chapter 26, p. 78",
+          "locus_after": "Missal of 1494, ff. CIIIv–CIIII",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia1494",
+              "locus": "ff. CIIIv–CIIII",
+              "claim": "The prayers, read on images."
+            },
+            {
+              "source_id": "england-north:walafrid-26",
+              "locus": "p. 78",
+              "claim": "The hymns of Paulinus."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "ff. CIIIv–CIIII",
+          "claim": "The prayers, read on images."
+        },
+        {
+          "source_id": "england-north:walafrid-26",
+          "locus": "p. 78",
+          "claim": "The hymns of Paulinus."
+        }
+      ],
+      "limitations": "Seven hundred years lie between the two. Nothing is known here of the time between.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:processional-to-1494",
+      "from_stage": "england-north:aquileia-processional",
+      "to_stage": "england-north:aquileia-order-1494",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "What the printed Missal shows beyond Holy Week.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The processional has no Gloria for feasts of Mary.",
+          "after": "“Primogenitus Marie virginis matris”, “Ad Marie gloriam”, “Mariam sanctificans … gubernans … coronans”.",
+          "locus_before": "Vale, pp. 7–52",
+          "locus_after": "Missal of 1494, f. CIIIv",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia1494",
+              "locus": "f. CIIIv",
+              "claim": "The Gloria for feasts of Mary."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The processional does not give the priest’s communion.",
+          "after": "“Domine non sum dignus … sed salvum me fac et salvus ero: quoniam laus mea tu es.”",
+          "locus_before": "Vale, pp. 7–52",
+          "locus_after": "Missal of 1494, f. XXVv",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia1494",
+              "locus": "f. XXVv",
+              "claim": "The prayer before communion."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "f. CIIIv",
+          "claim": "The Gloria for feasts of Mary."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "f. XXVv",
+          "claim": "The prayer before communion."
+        }
+      ],
+      "limitations": "First records from a printed book. The words may be older.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:venice-leaves-1456",
+      "from_stage": "england-north:aquileia-processional",
+      "to_stage": "england-north:venice-1456",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The patriarchate of Venice asks for the Roman rite.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The old rite of the patriarchs.",
+          "after": "Patriarch Matteo Contarini asks Pope Callixtus III for the Roman rite.",
+          "locus_before": "Paulovich 2002, p. 133",
+          "locus_after": "Paulovich 2002, p. 133, note",
+          "evidence": [
+            {
+              "source_id": "england-north:paulovich-2002",
+              "locus": "p. 133, note",
+              "claim": "The request of 1456."
+            },
+            {
+              "source_id": "england-north:paulovich-2020",
+              "locus": "p. 179",
+              "claim": "The rite was dropped in 1456, except at St Mark’s."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:paulovich-2002",
+          "locus": "p. 133, note",
+          "claim": "The request of 1456."
+        },
+        {
+          "source_id": "england-north:paulovich-2020",
+          "locus": "p. 179",
+          "claim": "The rite was dropped in 1456, except at St Mark’s."
+        }
+      ],
+      "limitations": "The pope’s act was not seen.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:aquileia-to-st-mark",
+      "from_stage": "england-north:aquileia-processional",
+      "to_stage": "england-north:st-mark-holy-week",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Saint Mark’s has similar rites with a splendour of its own.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "At Aquileia the procession sings on the way to the church.",
+          "after": "The hymn is sung from the gallery under the bronze horses.",
+          "locus_before": "Vale, pp. 7–8",
+          "locus_after": "Vale, p. 10",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "pp. 7–10",
+              "claim": "The two processions."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "At Aquileia the burial follows the service of the day.",
+          "after": "The procession is held in the evening after the sermon; the tomb is sealed with the doge’s ring.",
+          "locus_before": "Vale, pp. 36–37",
+          "locus_after": "Vale, p. 38",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "pp. 36–38",
+              "claim": "The two forms."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "pp. 7–10",
+          "claim": "The two processions."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "pp. 36–38",
+          "claim": "The two forms."
+        }
+      ],
+      "limitations": "Vale gives no year for the rites of St Mark’s. He calls the two forms very similar.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:aquileia-1494-to-roman",
+      "from_stage": "england-north:aquileia-order-1494",
+      "to_stage": "italian-local-round2:italian-aquileia-1596-suppression",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "What changed at Mass when the Roman Missal came.",
+      "components": [
+        "propers",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The Gloria for feasts of Mary has added words about her.",
+          "after": "“Sic dicitur Gloria in excelsis Deo, etiam in missis beatae Mariae.”",
+          "locus_before": "Missal of 1494, f. CIIIv",
+          "locus_after": "Roman Missal of 1570, f. 109",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia1494",
+              "locus": "f. CIIIv",
+              "claim": "The older Gloria."
+            },
+            {
+              "source_id": "roman-stages-source-1570-venice",
+              "locus": "f. 109, read on the page image",
+              "claim": "The rule after the Gloria."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "“… sed salvum me fac et salvus ero: quoniam laus mea tu es.”",
+          "after": "“… sed tantum dic verbo et sanabitur anima mea.”",
+          "locus_before": "Missal of 1494, f. XXVv",
+          "locus_after": "Roman Missal of 1570, Canon (scan leaf 336)",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia1494",
+              "locus": "f. XXVv",
+              "claim": "The older words."
+            },
+            {
+              "source_id": "roman-stages-source-1570-venice",
+              "locus": "Canon, communion of the priest (scan leaf 336)",
+              "claim": "The Roman words."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The Missal of Aquileia of 1494, imposed by the patriarch.",
+          "after": "The council decrees the Roman books; the old usages are already gone.",
+          "locus_before": "De Biasio, p. 36",
+          "locus_after": "Council of 1596, f. 13r–v",
+          "evidence": [
+            {
+              "source_id": "italian-local-round2:aquileia-concilium-1596",
+              "locus": "f. 13r–v",
+              "claim": "The decree."
+            },
+            {
+              "source_id": "england-north:debiasio-2010",
+              "locus": "p. 36",
+              "claim": "The Missal of 1494 and its limits."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "f. CIIIv",
+          "claim": "The older Gloria."
+        },
+        {
+          "source_id": "roman-stages-source-1570-venice",
+          "locus": "f. 109, read on the page image",
+          "claim": "The rule after the Gloria."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "f. XXVv",
+          "claim": "The older words."
+        },
+        {
+          "source_id": "roman-stages-source-1570-venice",
+          "locus": "Canon, communion of the priest (scan leaf 336)",
+          "claim": "The Roman words."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia-concilium-1596",
+          "locus": "f. 13r–v",
+          "claim": "The decree."
+        },
+        {
+          "source_id": "england-north:debiasio-2010",
+          "locus": "p. 36",
+          "claim": "The Missal of 1494 and its limits."
+        }
+      ],
+      "limitations": "The Roman book is that of 1570. The changes follow from a comparison of the two books; the council does not list them.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:aquileia-propers-to-roman",
+      "from_stage": "england-north:aquileia-processional",
+      "to_stage": "italian-local-round2:italian-aquileia-1596-suppression",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Texts of two great days change with the Roman Missal.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The Missal of Aquileia has “Laudes salvatori”.",
+          "after": "The Roman Missal has “Victimae paschali”.",
+          "locus_before": "Vale, p. 52",
+          "locus_after": "Vale, p. 52",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "p. 52",
+              "claim": "Compares the Easter Mass with the Roman one."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "“Ipsa maiestatis tuae” and “Praesta nobis omnipotens Deus”.",
+          "after": "The two prayers of the Roman Missal.",
+          "locus_before": "Vale, p. 8",
+          "locus_after": "Vale, p. 8",
+          "evidence": [
+            {
+              "source_id": "england-north:vale-1907",
+              "locus": "p. 8",
+              "claim": "The Mass is as in the Roman rite, except for these two prayers."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 52",
+          "claim": "Compares the Easter Mass with the Roman one."
+        },
+        {
+          "source_id": "england-north:vale-1907",
+          "locus": "p. 8",
+          "claim": "The Mass is as in the Roman rite, except for these two prayers."
+        }
+      ],
+      "limitations": "Vale compares with the Roman book of his own day.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:st-mark-ends",
+      "from_stage": "england-north:st-mark-holy-week",
+      "to_stage": "england-north:st-mark-1807",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The last church with the old rite gives it up.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Saint Mark’s, chapel of the doge, keeps its own rite.",
+          "after": "The rite ends when the basilica becomes the cathedral.",
+          "locus_before": "Paulovich 2020, p. 179",
+          "locus_after": "Paulovich 2020, p. 179",
+          "evidence": [
+            {
+              "source_id": "england-north:paulovich-2020",
+              "locus": "p. 179",
+              "claim": "The end of the rite."
+            },
+            {
+              "source_id": "england-north:paulovich-2002",
+              "locus": "p. 133, note",
+              "claim": "The year 1807."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:paulovich-2020",
+          "locus": "p. 179",
+          "claim": "The end of the rite."
+        },
+        {
+          "source_id": "england-north:paulovich-2002",
+          "locus": "p. 133, note",
+          "claim": "The year 1807."
+        }
+      ],
+      "limitations": "The act was not seen.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:micrologus-to-coloman",
+      "from_stage": "western-collations-2026-12:micrologus-ordo",
+      "to_stage": "england-north:coloman-synod",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "A German guide to the Mass becomes the rule in Hungary.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The Micrologus calls itself a little book on the Roman order.",
+          "after": "“secundum libellum quem conlaudavimus ab omnibus teneatur”.",
+          "locus_before": "Pray Codex, title of the Micrologus",
+          "locus_after": "Decrees, article 26, Pray Codex f. Iv",
+          "evidence": [
+            {
+              "source_id": "england-north:czagany-2023",
+              "locus": "p. 14",
+              "claim": "Quotes the decree and cautiously identifies the book."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "p. 14",
+          "claim": "Quotes the decree and cautiously identifies the book."
+        }
+      ],
+      "limitations": "The decree does not name the book. The year is disputed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:micrologus-to-pray",
+      "from_stage": "western-collations-2026-12:micrologus-ordo",
+      "to_stage": "england-north:pray-codex",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The words of the Micrologus stand in a Mass book for Hungary.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The Micrologus has the priest bow beside the altar.",
+          "after": "“Hic sacerdos inclinat se ante altare usque ad genua, Christum in cruce inclinato capite spiritum tradidisse significat.”",
+          "locus_before": "Micrologus, in Czagány, Table 2",
+          "locus_after": "Pray Codex, f. 28v",
+          "evidence": [
+            {
+              "source_id": "england-north:czagany-2023",
+              "locus": "p. 11, Table 2",
+              "claim": "Prints both texts side by side."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Micrologus gives the same rule.",
+          "after": "“agnus in pasca domini benedicitur non ad altare, sed ad communem mensam”.",
+          "locus_before": "Micrologus, in Czagány, Table 3",
+          "locus_after": "Pray Codex, f. 56v",
+          "evidence": [
+            {
+              "source_id": "england-north:czagany-2023",
+              "locus": "p. 13, Table 3",
+              "claim": "Prints both texts side by side."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "p. 11, Table 2",
+          "claim": "Prints both texts side by side."
+        },
+        {
+          "source_id": "england-north:czagany-2023",
+          "locus": "p. 13, Table 3",
+          "claim": "Prints both texts side by side."
+        }
+      ],
+      "limitations": "The wording is so close that borrowing is accepted by the scholars cited. The manuscript was not read here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:pray-to-1484",
+      "from_stage": "england-north:pray-codex",
+      "to_stage": "latin-uses:esztergom-1484",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Order of Mass of Esztergom can be read in full in print.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The study of the Pray Codex that was read does not print its prayers at the offering.",
+          "after": "“Deus, qui humanae substantiae”, “Ex latere Domini nostri”, “Fiat haec commixtio”; the offering of the host follows.",
+          "locus_before": "Czagány, pp. 11–13",
+          "locus_after": "Déri, p. 215 (f. 71v)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:deri2009",
+              "locus": "p. 215",
+              "claim": "The prayers over water and wine."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The study of the Pray Codex that was read does not print this part of the Canon.",
+          "after": "“Hic elevet corpus dominicum”; “Hic elevet calicem … manus extendat in modum crucis”.",
+          "locus_before": "Czagány, pp. 11–13",
+          "locus_after": "Déri, p. 222 (f. 77v)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:deri2009",
+              "locus": "p. 222",
+              "claim": "The directions in the Canon."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The study of the Pray Codex that was read does not print the priest’s communion.",
+          "after": "“Ave in aeternum, sanctissima caro”; for the chalice “Ave in aeternum, caelestis potus”.",
+          "locus_before": "Czagány, pp. 11–13",
+          "locus_after": "Déri, p. 225",
+          "evidence": [
+            {
+              "source_id": "latin-uses:deri2009",
+              "locus": "p. 225",
+              "claim": "The prayers at communion."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:deri2009",
+          "locus": "p. 215",
+          "claim": "The prayers over water and wine."
+        },
+        {
+          "source_id": "latin-uses:deri2009",
+          "locus": "p. 222",
+          "claim": "The directions in the Canon."
+        },
+        {
+          "source_id": "latin-uses:deri2009",
+          "locus": "p. 225",
+          "claim": "The prayers at communion."
+        }
+      ],
+      "limitations": "First records from a printed book. They may be older.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:esztergom-to-pauline",
+      "from_stage": "latin-uses:esztergom-1484",
+      "to_stage": "canonical-orders:pauline-ca1490",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "An order with the use of Esztergom prints its own book.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Twelve placements for eleven texts.",
+          "after": "Fifteen placements for eleven texts; words for feasts of Mary differ.",
+          "locus_before": "Rozen 2023, pp. 94–95",
+          "locus_after": "Rozen 2023, pp. 94–95",
+          "evidence": [
+            {
+              "source_id": "canonical-orders:pauline-rozen2023",
+              "locus": "pp. 94–95",
+              "claim": "Counts the prefaces in both books."
+            },
+            {
+              "source_id": "england-north:foldvary-esztergom",
+              "locus": "p. 5",
+              "claim": "Explains why the order had the use of Esztergom: its founder was a canon there."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "canonical-orders:pauline-rozen2023",
+          "locus": "pp. 94–95",
+          "claim": "Counts the prefaces in both books."
+        },
+        {
+          "source_id": "england-north:foldvary-esztergom",
+          "locus": "p. 5",
+          "claim": "Explains why the order had the use of Esztergom: its founder was a canon there."
+        }
+      ],
+      "limitations": "It is not said that one printing was made from the other.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1484-to-olah",
+      "from_stage": "latin-uses:esztergom-1484",
+      "to_stage": "england-north:olah-synod-1560",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The own books are confirmed in the time of the Reformation.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Missal of Esztergom is in print.",
+          "after": "The breviary, Missal and book of Baptism of Esztergom are ordered.",
+          "locus_before": "Déri, p. XXXIX",
+          "locus_after": "Péterffy II, p. 109",
+          "evidence": [
+            {
+              "source_id": "england-north:peterffy-2",
+              "locus": "p. 109",
+              "claim": "The order of the synod."
+            },
+            {
+              "source_id": "latin-uses:deri2009",
+              "locus": "p. XXXIX",
+              "claim": "The printing of 1484."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:peterffy-2",
+          "locus": "p. 109",
+          "claim": "The order of the synod."
+        },
+        {
+          "source_id": "latin-uses:deri2009",
+          "locus": "p. XXXIX",
+          "claim": "The printing of 1484."
+        }
+      ],
+      "limitations": "The text of the Mass is not described.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:olah-to-1630",
+      "from_stage": "england-north:olah-synod-1560",
+      "to_stage": "latin-uses:esztergom-1629-1630-nagyszombat",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The bishops of Hungary give up their own Missal.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Missal of Esztergom is ordered.",
+          "after": "The synod adopts the Roman Missal on condition that the Masses of the patrons of the kingdom are approved.",
+          "locus_before": "Péterffy II, p. 109",
+          "locus_after": "Péterffy II, pp. 300–301 and 308",
+          "evidence": [
+            {
+              "source_id": "england-north:peterffy-2",
+              "locus": "pp. 300–301",
+              "claim": "Pázmány’s reasons, read on page images."
+            },
+            {
+              "source_id": "england-north:peterffy-2",
+              "locus": "p. 308",
+              "claim": "The decree, read on the page image."
+            },
+            {
+              "source_id": "england-north:peterffy-2",
+              "locus": "p. 109",
+              "claim": "The order of 1560."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:peterffy-2",
+          "locus": "pp. 300–301",
+          "claim": "Pázmány’s reasons, read on page images."
+        },
+        {
+          "source_id": "england-north:peterffy-2",
+          "locus": "p. 308",
+          "claim": "The decree, read on the page image."
+        },
+        {
+          "source_id": "england-north:peterffy-2",
+          "locus": "p. 109",
+          "claim": "The order of 1560."
+        }
+      ],
+      "limitations": "The decree stresses that neither the Council of Trent nor Rome had ended the old Missal.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1484-to-1630-communion",
+      "from_stage": "latin-uses:esztergom-1484",
+      "to_stage": "latin-uses:esztergom-1629-1630-nagyszombat",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A prayer that goes with the change of book.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "“Ave in aeternum, sanctissima caro”.",
+          "after": "After “Domine non sum dignus” follows “Corpus Domini nostri Iesu Christi custodiat”.",
+          "locus_before": "Déri, p. 225",
+          "locus_after": "Roman Missal of 1570, Canon (scan leaf 336)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:deri2009",
+              "locus": "p. 225",
+              "claim": "The greeting in 1484."
+            },
+            {
+              "source_id": "roman-stages-source-1570-venice",
+              "locus": "Canon, communion of the priest (scan leaf 336)",
+              "claim": "The Roman text without it."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:deri2009",
+          "locus": "p. 225",
+          "claim": "The greeting in 1484."
+        },
+        {
+          "source_id": "roman-stages-source-1570-venice",
+          "locus": "Canon, communion of the priest (scan leaf 336)",
+          "claim": "The Roman text without it."
+        }
+      ],
+      "limitations": "It follows from a comparison of the two books. The synod does not speak of it.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:zagreb-1511-to-1689",
+      "from_stage": "northern-central-regional:zagreb1511",
+      "to_stage": "england-north:zagreb-1689",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The diocese of Zagreb changes, its cathedral does not.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Missal of Zagreb of 1511.",
+          "after": "An agreement: the diocese adopts the Roman rite, the cathedral keeps its own.",
+          "locus_before": "Usuarium, book 92",
+          "locus_after": "Csomó, p. 57",
+          "evidence": [
+            {
+              "source_id": "england-north:csomo-2004",
+              "locus": "pp. 56–57",
+              "claim": "The agreement."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:csomo-2004",
+          "locus": "pp. 56–57",
+          "claim": "The agreement."
+        }
+      ],
+      "limitations": "The text of the agreement was not seen.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:zagreb-1689-to-1788",
+      "from_stage": "england-north:zagreb-1689",
+      "to_stage": "northern-central-regional:zagreb-1788-vrhovac",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The last cathedral gives up the old rite.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The cathedral keeps its own rite.",
+          "after": "The bishop forbids the “ritus et consuetudo almae ecclesiae zagrabiensis”.",
+          "locus_before": "Csomó, pp. 56–57",
+          "locus_after": "Breko Kustura, p. 84",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:zagreb-breko",
+              "locus": "p. 84",
+              "claim": "The ban of 1788."
+            },
+            {
+              "source_id": "england-north:csomo-2004",
+              "locus": "pp. 56–57",
+              "claim": "The state before it."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:zagreb-breko",
+          "locus": "p. 84",
+          "claim": "The ban of 1788."
+        },
+        {
+          "source_id": "england-north:csomo-2004",
+          "locus": "pp. 56–57",
+          "claim": "The state before it."
+        }
+      ],
+      "limitations": "The text of the ban was not found.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:vigilius-to-561",
+      "from_stage": "england-north:vigilius-538",
+      "to_stage": "england-north:council-561",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "What the pope sent to one bishop becomes the rule of a province.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Pope Vigilius sends Profuturus the text of the Roman Canon.",
+          "after": "Mass is to follow the order that Profuturus received “ab ipsa apostolicae sedis auctoritate … scriptum”.",
+          "locus_before": "Carvalho, pp. 143–144",
+          "locus_after": "canon 4, col. 566",
+          "evidence": [
+            {
+              "source_id": "england-north:bracara-561",
+              "locus": "canon 4, col. 566",
+              "claim": "The rule."
+            },
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "pp. 143–144",
+              "claim": "The letter of 538."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The letter of 538 does not speak of the readings.",
+          "after": "The same readings for all.",
+          "locus_before": "Carvalho, pp. 142–144",
+          "locus_after": "canon 2, col. 565",
+          "evidence": [
+            {
+              "source_id": "england-north:bracara-561",
+              "locus": "canon 2, col. 565",
+              "claim": "The rule on readings."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The letter of 538 does not speak of the greeting.",
+          "after": "“Dominus sit vobiscum” for bishops and priests alike.",
+          "locus_before": "Carvalho, pp. 142–144",
+          "locus_after": "canon 3, cols. 565–566",
+          "evidence": [
+            {
+              "source_id": "england-north:bracara-561",
+              "locus": "canon 3, cols. 565–566",
+              "claim": "The rule on the greeting."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "england-north:bracara-561",
+          "locus": "canon 4, col. 566",
+          "claim": "The rule."
+        },
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 143–144",
+          "claim": "The letter of 538."
+        },
+        {
+          "source_id": "england-north:bracara-561",
+          "locus": "canon 2, col. 565",
+          "claim": "The rule on readings."
+        },
+        {
+          "source_id": "england-north:bracara-561",
+          "locus": "canon 3, cols. 565–566",
+          "claim": "The rule on the greeting."
+        }
+      ],
+      "limitations": "No Mass book of Braga survives from that age.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:561-to-toledo",
+      "from_stage": "england-north:council-561",
+      "to_stage": "england-north:toledo-633",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Braga joins the Hispanic order.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The province of Braga follows the order received from Rome.",
+          "after": "One order of prayer and of Mass for all Spain and the Narbonne region.",
+          "locus_before": "canon 4 of 561",
+          "locus_after": "Canon 2 of 633, in Carvalho, p. 147",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "pp. 147–148",
+              "claim": "Quotes the canon and explains that it was aimed at the Roman customs of Braga."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 147–148",
+          "claim": "Quotes the canon and explains that it was aimed at the Roman customs of Braga."
+        }
+      ],
+      "limitations": "How fast Braga obeyed is not known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:toledo-to-roman",
+      "from_stage": "england-north:toledo-633",
+      "to_stage": "england-north:roman-rite-1080",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Hispanic rite ends at Braga.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Hispanic order of Mass.",
+          "after": "The Roman rite, brought between 1080 and 1085; Gerald (1096–1108), once a monk of Moissac, gives books.",
+          "locus_before": "Carvalho, pp. 147–149",
+          "locus_after": "Carvalho, pp. 150–151",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "pp. 150–151",
+              "claim": "The change and the books of Gerald."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 150–151",
+          "claim": "The change and the books of Gerald."
+        }
+      ],
+      "limitations": "Scholars dispute whether local customs older than 1080 lived on.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1538-to-1558-more",
+      "from_stage": "latin-uses:braga-1538",
+      "to_stage": "latin-uses:braga-1558",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Two more changes in Archbishop Limpo’s Missal.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The three older printings do not have these new rules.",
+          "after": "The chalice may be prepared at the beginning, before the Gospel or after it.",
+          "locus_before": "Carvalho, p. 164",
+          "locus_after": "Carvalho, p. 164",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "p. 164",
+              "claim": "Lists what was new in 1558."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The three older printings do not have this.",
+          "after": "A dialogue before the communion of the people, in which they may confess “patria tamen lingua”.",
+          "locus_before": "Carvalho, p. 164",
+          "locus_after": "Carvalho, p. 164, with note 140 on f. XIIv",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "p. 164, note 140",
+              "claim": "Quotes the Missal of 1558."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "p. 164",
+          "claim": "Lists what was new in 1558."
+        },
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "p. 164, note 140",
+          "claim": "Quotes the Missal of 1558."
+        }
+      ],
+      "limitations": "The book of 1558 was not opened here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1558-to-1924-binding",
+      "from_stage": "latin-uses:braga-1558",
+      "to_stage": "latin-uses:braga-1924",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The rite of Braga becomes binding again.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Two rites were in use side by side.",
+          "after": "A decree of 5 November 1923 makes the rite binding from 1 January 1924.",
+          "locus_before": "Carvalho, p. 176",
+          "locus_after": "Carvalho, p. 176",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "p. 176",
+              "claim": "The decree and the reasons for it."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "p. 176",
+          "claim": "The decree and the reasons for it."
+        }
+      ],
+      "limitations": "The decree came before the new Missal, which was approved in December 1924.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "england-north:1924-to-1971-choice",
+      "from_stage": "latin-uses:braga-1924",
+      "to_stage": "latin-uses:braga-1971-facultative",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "After the Council the priests of Braga may choose.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The rite is binding in the whole diocese.",
+          "after": "The rite is kept in its old form; the priests may use the Roman books.",
+          "locus_before": "Carvalho, p. 176",
+          "locus_after": "Decree of 18 November 1971; Carvalho, pp. 180–181",
+          "evidence": [
+            {
+              "source_id": "latin-uses:braga-notitiae-1972",
+              "locus": "pp. 149–150",
+              "claim": "The decree."
+            },
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "pp. 176 and 180–181",
+              "claim": "The older duty and the new choice."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Missal of 1924 has its own readings in Latin.",
+          "after": "Readings from the new order of readings, in the language of the people.",
+          "locus_before": "Missal of 1924",
+          "locus_after": "Decree of 18 November 1971; Carvalho, p. 181",
+          "evidence": [
+            {
+              "source_id": "latin-uses:braga-notitiae-1972",
+              "locus": "pp. 149–150",
+              "claim": "The rule on readings."
+            },
+            {
+              "source_id": "latin-uses:carvalho",
+              "locus": "p. 181",
+              "claim": "Prints the decree."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:braga-notitiae-1972",
+          "locus": "pp. 149–150",
+          "claim": "The decree."
+        },
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "pp. 176 and 180–181",
+          "claim": "The older duty and the new choice."
+        },
+        {
+          "source_id": "latin-uses:braga-notitiae-1972",
+          "locus": "pp. 149–150",
+          "claim": "The rule on readings."
+        },
+        {
+          "source_id": "latin-uses:carvalho",
+          "locus": "p. 181",
+          "claim": "Prints the decree."
+        }
+      ],
+      "limitations": "In Masses without a congregation the new readings are allowed, not ordered.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "england-north:lisbon-sarum-gap",
+      "tradition_id": "england-north:england-general",
+      "period": "1147–1536",
+      "missing": "A Mass book of Lisbon from the time when the city is said to have followed Salisbury.",
+      "next_source": "Portuguese libraries; studies of the medieval books of Lisbon.",
+      "consequence": "The story rests on a book of 1642. It must be told as a later report."
+    },
+    {
+      "id": "england-north:nidaros-ordo-edition-gap",
+      "tradition_id": "nidaros-provincial-missal",
+      "period": "early 13th century",
+      "missing": "The text of the ordinal of Nidaros.",
+      "next_source": "Lilli Gjerløw, Ordo Nidrosiensis Ecclesiae (Oslo, 1968).",
+      "consequence": "It cannot be said here how the Mass of Nidaros began, nor what came from England or Normandy."
+    },
+    {
+      "id": "england-north:iceland-end-gap",
+      "tradition_id": "nidaros-provincial-missal",
+      "period": "1541–1551",
+      "missing": "An act that ended the Latin Mass in the two dioceses of Iceland.",
+      "next_source": "Diplomatarium Islandicum; histories of the Icelandic Reformation.",
+      "consequence": "The page for the North can give no date for Iceland."
+    },
+    {
+      "id": "england-north:venice-1456-act-gap",
+      "tradition_id": "england-north:venice-st-mark",
+      "period": "1456",
+      "missing": "The act of Pope Callixtus III for the patriarch of Venice.",
+      "next_source": "Vatican registers; Flaminio Corner’s collection on the churches of Venice.",
+      "consequence": "The date rests on handbooks."
+    },
+    {
+      "id": "england-north:zagreb-1689-act-gap",
+      "tradition_id": "zagreb-diocesan-missal",
+      "period": "1689",
+      "missing": "The text of the agreement between Zagreb and Esztergom.",
+      "next_source": "The works of Kniewald and Dankó cited by Csomó.",
+      "consequence": "It cannot be said what the cathedral was allowed to keep at Mass."
+    }
+  ]
+}
