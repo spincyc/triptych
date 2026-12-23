@@ -144,9 +144,45 @@ class SourceLibraryTests(unittest.TestCase):
             self.assertEqual(SOURCE_LIBRARY.source_fingerprint(library, source_id),
                              SOURCE_LIBRARY.source_fingerprint(whole, source_id))
         self.assertNotIn("work.nobody.nothing", library.records)
+        self.assertNotIn("artifact.augustine.de-civitate-dei.npnf-dods", library.records)
         for enumerate_it in (list, len, lambda r: list(r.values()), lambda r: list(r.items())):
             with self.assertRaises(SOURCE_LIBRARY.WholeLibraryRequired):
                 enumerate_it(library.records)
+
+    def test_a_passage_filed_under_a_padded_name_is_found_without_a_library_walk(self) -> None:
+        from unittest.mock import patch
+
+        import _document_schema
+
+        self.add_valid_vertical_fixture()
+        passages = (self.root / "src/sources/works/augustine/de-civitate-dei/editions/npnf-dods/passages")
+        (passages / "10-6.toml").rename(passages / "010-006.toml")
+        with patch.object(_document_schema, "_scan_source_index", side_effect=AssertionError("walked")):
+            library = SOURCE_LIBRARY.named_library(self.root)
+            self.assertEqual(library.records[PASSAGE_ID].path.name, "010-006.toml")
+
+    def test_ids_that_omit_their_directory_are_found_without_a_library_walk(self) -> None:
+        from unittest.mock import patch
+
+        import _document_schema
+
+        works = "src/sources/works"
+        acta = f"{works}/holy-see/acta-apostolicae-sedis/editions/1958-acta-aas-050"
+        kept = {
+            "edition.book-of-jubilees.charles-1913":
+                f"{works}/anonymous/book-of-jubilees/editions/charles-1913/edition.toml",
+            "edition.acta-papal-archives.aas.050.1958-acta-aas-050": f"{acta}/edition.toml",
+            "artifact.acta-papal-archives.aas.050.historical-text-1a": f"{acta}/artifacts/acta-historical-text-1a/artifact.toml",
+            "artifact.acta-papal-archives.ass.025.vatican-pdf-2b":
+                f"{works}/holy-see/acta-sanctae-sedis/editions/1892-acta-ass-025/artifacts/vatican-pdf-2b/artifact.toml",
+        }
+        for source_id, path in kept.items():
+            self.write(path, f'id = "{source_id}"\n')
+        with patch.object(_document_schema, "_scan_source_index", side_effect=AssertionError("walked")):
+            index = _document_schema._LazySourceIndex(self.root)
+            for source_id, path in kept.items():
+                with self.subTest(source_id):
+                    self.assertEqual(index[source_id], self.root / path)
 
     def test_remembered_parses_answer_as_a_fresh_parse_does(self) -> None:
         """A whole load may skip parsing what it has parsed; it may not answer differently."""

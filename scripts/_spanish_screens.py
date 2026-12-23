@@ -940,9 +940,9 @@ def _read_source_fields(path: Path) -> dict | None:
 class SourceIndex:
     """The source library's records, read for the ids a leaf names.
 
-    The same records `tools/source-library` registers and `registered_ids` in
-    the preflight reads: every `*.toml` under `src/sources/works` and
-    `src/sources/corpora`, keyed by its recorded `id`, inventories excluded.
+    The same records `tools/source-library` registers: every `*.toml` under
+    `src/sources/works` and `src/sources/corpora`, keyed by its recorded `id`,
+    inventories excluded.
     A record is looked for first under the directory its id's second segment
     names, which is where the library keeps it, and the whole library is read
     only when it is not there: ids and paths disagree for some records.
