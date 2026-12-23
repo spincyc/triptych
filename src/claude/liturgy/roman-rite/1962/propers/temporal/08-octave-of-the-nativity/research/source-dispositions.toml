@@ -1,0 +1,954 @@
+# What became of each bound source: admitted to the commentary library, deferred, rejected,
+# a lead, or not commentary. Written on 2026-12-16 by the source-registration stage (iteration 0)
+# of proper-study run 1a232bf78b476838, a Claude Code harness subagent (model claude-opus-5-5).
+# binding_sha256 is from scripts/_proper_study.py binding-digests; source_fingerprint from
+# tools/source-library fingerprint, both computed on 2026-12-16.
+#
+# Amended on 2026-12-16 by the source-registration stage (iteration 1) of the same run, a fresh
+# Claude Code harness subagent (model claude-opus-5-5), after research iteration 1: the pins of the
+# amended bindings 1, 60 and 64 are renewed after rereading their changed loci, and bindings 69-77
+# have rows. Bellarmine on Ps 88:12, 88:15 and 97:4 was cut and admitted in this stage.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+numbering = "vulgate"
+
+[[sources]]
+id = "missal-1962"
+binding_index = 1
+binding_sha256 = "d4e065b7ea569f441992dbc0d7209cb8e2b028f7c34545218fba6c19f33e9fd2"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+locus = "In octava Nativitatis Domini, printed pp. 33-34; Praefatio de Nativitate; Communicantes; Ad primam and Ad tertiam Missam; Calendarium, 1 January (PDF p. 47); Rubricae generales, printed pp. XV-XIX and XXXI-XXXV (PDF pp. 13, 15-17, 29-33)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+reason = "The liturgical text itself, read on page images, with the Christmas Masses that supply the shared chants and Epistle, and the Calendarium and general rubrics that govern the occurrence."
+
+[[sources]]
+id = "missal-1962-orations"
+binding_index = 2
+binding_sha256 = "fc43a1bdde02f95d77a4e7fc0b9a11870fca782875030822830dc4cb24ac3e6d"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations"
+locus = "In octava Nativitatis Domini, the orations"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:ad151fd6834a6e8a4da1086807816a26804287a55ed8bb9fd7e2c59adb05d972"
+reason = "The registered orations of this Mass. It is liturgical text."
+
+[[sources]]
+id = "missal-1962-postcommunion"
+binding_index = 3
+binding_sha256 = "6cc5686ae0ffb15bd90b1c727afcc4ab4a5516a949a529076684b74f351aeac1"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
+locus = "In octava Nativitatis Domini, Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:54872444a61424acc627a10a62dd4829d14eb713628bdbc06f4b13923315b4d3"
+reason = "The registered Postcommunion of this Mass. It is liturgical text."
+
+[[sources]]
+id = "christmas-handbook-octave-titles"
+binding_index = 4
+binding_sha256 = "7407af895c5a07fc20341c59cce8aba5f99a8610b529c3862ac989eb583727ea"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-hist-octave-titles-ranks-stations"
+locus = "Octave titles, ranks and stations"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:6789af53e82728675b498e8235415c24005ed46e2958b22ded5ab6b73ce63ff8"
+reason = "A repository handbook passage on titles, ranks and stations, used as context. It is not commentary on Scripture."
+
+[[sources]]
+id = "christmas-handbook-propers-collation"
+binding_index = 5
+binding_sha256 = "dddf55ec7a4d8429e81ad1eb15383e3fc4b9a6db9e83995e3a3cf4aae412d13f"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-propers-collation"
+locus = "Propers collation"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:135fc67f27da511274dc82ae4d1bf7e07b64d21894a721e6d9cf37a5d4894cfd"
+reason = "A repository collation of the Christmas-season propers, used as context. It is not commentary on Scripture."
+
+[[sources]]
+id = "missal-1962-communicantes"
+binding_index = 6
+binding_sha256 = "0ce392cf534c843d90ca6a7446476c0c477c2818ebf68d16399e6e46f6914c67"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+locus = "Communicantes In Nativitate Domini et per octavam"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+reason = "The registered Communicantes of the Canon. It is liturgical text."
+
+[[sources]]
+id = "missal-1922-mame"
+binding_index = 7
+binding_sha256 = "f255f287f9f59c4d8dc2bd311c5c69425f1bfcef6792cbc92f4914c8e318e352"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+locus = "Die 1 Januarii, printed pp. 40-41; Praefatio de Nativitate and Infra Actionem, p. 329"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+reason = "An antecedent Missal read on page images as a rights and wording control. It is liturgical text."
+
+[[sources]]
+id = "missal-1862-facsimile"
+binding_index = 8
+binding_sha256 = "a6f63debcb62278c9849ab96aa40ffbf99580de1fb542fb2eb7a69e4426a3ef6"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+locus = "In Circumcisione Domini et Octava Nativitatis, printed pp. 30-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+reason = "An antecedent Missal read on page images as a rights and wording control. It is liturgical text."
+
+[[sources]]
+id = "missal-1862-text"
+binding_index = 9
+binding_sha256 = "248167609dc38f244ccb69dfc48b79879753148516c9cec63de555079837dd81"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+locus = "In Circumcisione Domini et Octava Nativitatis"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+reason = "The tracked text of the 1862 Missal. It is liturgical text."
+
+[[sources]]
+id = "missal-1862-orations"
+binding_index = 10
+binding_sha256 = "66e137f40f796dfa915bc2106326b4ebd1e63f9dbcd9ffb155d287138721dab9"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.octava-nativitatis-domini-orations"
+locus = "In Circumcisione Domini, the orations"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:66393da14746d8edb3b2bedbdd6c24d09853c88eefcae77299806bfc092ce111"
+reason = "The registered 1862 orations. They are liturgical text."
+
+[[sources]]
+id = "missal-1862-postcommunion"
+binding_index = 11
+binding_sha256 = "3d3216fd922a1adf7cf3a309169c452bd6003d0b07be82c54043c7b777d18b71"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
+locus = "In Circumcisione Domini, Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:db561695b473fadcb072f58b8ecf623e763a3d35d134ee61ccabfc7f732f1df5"
+reason = "The registered 1862 Postcommunion. It is liturgical text."
+
+[[sources]]
+id = "projection-collect"
+binding_index = 12
+binding_sha256 = "8436b324b748b9781235f859c3ccc29f145ef4749f70ae85e598344a6addabac"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-collect"
+locus = "Octava Nativitatis Domini, Collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:9c4b45c488011abc428f7f6dd0915f79268f01e7922a3672ab33f8d45b1e65b3"
+reason = "The repository's editorial Latin projection of the Collect. It is liturgical text."
+
+[[sources]]
+id = "projection-secret"
+binding_index = 13
+binding_sha256 = "3b4d8e972f77e25470ead65ee00c3d0058caed86cfbb4e82c0f2fc6c2369c88e"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-secret"
+locus = "Octava Nativitatis Domini, Secret"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:8fac9e21f77f1c21c66cca66b25a907e10db378197aafecbad5e5eb6a8054bb8"
+reason = "The repository's editorial Latin projection of the Secret. It is liturgical text."
+
+[[sources]]
+id = "projection-postcommunion"
+binding_index = 14
+binding_sha256 = "67f6ac58ecaa99a4a82ed43ff829bc4a9290fa6b0f9fd6ce9b0f191b2a2ee6e3"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-23-next-leads-3.target-damage-octava-nativitatis-domini-postcommunion"
+locus = "Octava Nativitatis Domini, Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:086f53f92d7f25e9f70e097c2b54e370bb96a5920ae44901aa8ad613309d5736"
+reason = "The repository's editorial Latin projection of the Postcommunion. It is liturgical text."
+
+[[sources]]
+id = "ordinary-projection-communicantes"
+binding_index = 15
+binding_sha256 = "47f4fcae1321ce487a5c4d5af4c34513b79dbb6fb09120a7ea7e3d3f611c85a1"
+source_id = "artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b"
+locus = "Communicantes, In Nativitate Domini et per octavam"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:d13911bd8aa56c42134f789524cdde893e32967f72790e705a55c069b7198498"
+reason = "The repository's editorial projection of the proper Communicantes. It is liturgical text."
+
+[[sources]]
+id = "lasance-1945"
+binding_index = 16
+binding_sha256 = "a1680730851b2c7cca1f7e56abe75a8389172f6aa7f5ed3f342692b0063b4fe7"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+locus = "The Circumcision, printed pp. 167-169, with pp. 1403 and 205"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+reason = "A hand missal's English, read on page images as a translation control. It is a translation of liturgical text, not commentary."
+
+[[sources]]
+id = "lasance-collect"
+binding_index = 17
+binding_sha256 = "bc1d039ce6ebe5489b77074d56506f14bfcb7ddcc3dc4c3c7ccfcb1851bcf486"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.receiving-jan1-pointing-reuse-20261026-publication"
+locus = "1 January, Collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:9eac30d4e71d100b6b0f590ba2c29f7aeb36d9ab1202b677a8f8518ef586de04"
+reason = "Lasance's English of the Collect. A translation of liturgical text."
+
+[[sources]]
+id = "lasance-secret"
+binding_index = 18
+binding_sha256 = "d1cf1b939256eef3e0e5c51ed3955ece4475b9834e877782036d116833ce9618"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-octava-nativitatis-domini--main--secret--all--1"
+locus = "Octava Nativitatis Domini, Secret"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:22436442fe699a773356ae36bae24a13905ab767421afd55f6b160d577eac3f8"
+reason = "Lasance's English of the Secret as the ledger carries it. A translation of liturgical text."
+
+[[sources]]
+id = "lasance-postcommunion"
+binding_index = 19
+binding_sha256 = "c9b93a01493d990ed9e09baac158348dd727e111a0396e21caa786c17b9bf6ba"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-lexical-resume-20261025-jan1-final-publish-octava-nativitatis-domini--main--postcommunion--all--1"
+locus = "Octava Nativitatis Domini, Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:955fac47f1948cd3b93fc7fded42269c567bec1e383b43895dc1126555f96f9e"
+reason = "Lasance's English of the Postcommunion. A translation of liturgical text."
+
+[[sources]]
+id = "cummiskey-1861"
+binding_index = 20
+binding_sha256 = "0824ed923fbaa6559134f72b8e528050eb928ea29335336dfe5894a2bdb53002"
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.temporal-orations-en"
+locus = "In octava Nativitatis, the three orations"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:200494ff703c571c74a56a4a6c9a0c32279d2a9136280490748327dd9e1c538c"
+reason = "An 1861 English missal transcription used as a translation control. A translation of liturgical text."
+
+[[sources]]
+id = "cummiskey-1861-octave"
+binding_index = 21
+binding_sha256 = "ce63a8a34833aab48eba5eeeb1232f96ee561736c173901883a2a4103370d551"
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.in-octava-nativitatis"
+locus = "In octava Nativitatis"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:673e20483570be2bfa11c596ba0e3b307912e9d2bd63071aec7973d9ad32bae9"
+reason = "The registered Cummiskey passage for this Mass. A translation of liturgical text."
+
+[[sources]]
+id = "vulgate-isaias"
+binding_index = 22
+binding_sha256 = "48fff0911816a4a59b8b8dff67be07b751c822ade77adc75eb7e2e5f59c48c55"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+locus = "Isa 9:6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+reason = "The Clementine Vulgate text of the Introit's verse. Scripture, not commentary."
+
+[[sources]]
+id = "vulgate-psalms"
+binding_index = 23
+binding_sha256 = "7905b110e4fddc5cc84e791c3c614c9e9872c72e6d67b3629f94efa9a6cde4eb"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+locus = "Ps 97:1-4; Ps 88:12-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+reason = "The Clementine Vulgate text of the psalm verses. Scripture, not commentary."
+
+[[sources]]
+id = "vulgate-titus"
+binding_index = 24
+binding_sha256 = "fb93ee0ceedb85ac612ce3db1815af5d31e6e11138869fa98cc5169cf2d9bde9"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+locus = "Tit 2:11-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+reason = "The Clementine Vulgate text of the Epistle. Scripture, not commentary."
+
+[[sources]]
+id = "vulgate-hebrews"
+binding_index = 25
+binding_sha256 = "360134b47d65c29537d07f447963f2197d15ffd417cfacd30d11959604141cd9"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+locus = "Heb 1:1-2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+reason = "The Clementine Vulgate text of the Alleluia verse. Scripture, not commentary."
+
+[[sources]]
+id = "vulgate-luke"
+binding_index = 26
+binding_sha256 = "3dfddf2789e1518e8e9b49a63ef56bc3eeef83fd206177ce14f59f8dc58eb7aa"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+locus = "Luke 2:21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+reason = "The Clementine Vulgate text of the Gospel. Scripture, not commentary."
+
+[[sources]]
+id = "douay-isaias"
+binding_index = 27
+binding_sha256 = "ddf440c277b7606ba2aa0afaab82292b08887acdd71e2ae8366d10063c86102c"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+locus = "Isa 9:1-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+reason = "Challoner's Douay English. Scripture, not commentary."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 28
+binding_sha256 = "a3b69f5c757764ec4486ee98204af5b1cc57f81e1a8cf72a434be8534a0f08b4"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+locus = "Ps 97:1-9; Ps 88:1-5, 12-21, 27-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+reason = "Challoner's Douay English. Scripture, not commentary."
+
+[[sources]]
+id = "douay-titus"
+binding_index = 29
+binding_sha256 = "7940e3296c79a6c1600fdeb8065567c09f2e0007b060e1c1235cd0278d84880d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-63-titus-cc381a3c"
+locus = "Tit 2:1-15; 3:4-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1330502f1896cc0458d28128af9456d217f8846e1f00063d1737b59362987818"
+reason = "Challoner's Douay English. Scripture, not commentary."
+
+[[sources]]
+id = "douay-hebrews"
+binding_index = 30
+binding_sha256 = "587d2ac9ca2ba541423c6bbfec30c196187c091549498c39998ce5716b066d64"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+locus = "Heb 1:1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+reason = "Challoner's Douay English, read for context. Scripture, not commentary."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 31
+binding_sha256 = "7a80cbd07c7520a08b784be020877363737d9fd091415c1d3bcd34a918e34b9d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+locus = "Luke 1:31-35; 2:1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+reason = "Challoner's Douay English. Scripture, not commentary."
+
+[[sources]]
+id = "douay-genesis"
+binding_index = 32
+binding_sha256 = "984de6ace2e3733b42cad4584cd0b2cd1b0c87c1658499a8e7144a4870aaf78d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+locus = "Gen 17:9-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+reason = "Challoner's Douay English, read for context. Scripture, not commentary."
+
+[[sources]]
+id = "douay-leviticus"
+binding_index = 33
+binding_sha256 = "3b2e7af25202c8f7ad8c8b113bacda33722a6b7684f85b7f4a2735e837d28ef1"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-03-leviticus-f67329d6"
+locus = "Lev 12:2-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:dcafc2f88f10c828f9924a9189af9d13d4df2b3fa0979ac6bcded58f49292a42"
+reason = "Challoner's Douay English, read for context. Scripture, not commentary."
+
+[[sources]]
+id = "douay-colossians"
+binding_index = 34
+binding_sha256 = "0aafc5aedf65710c15fa5311129da2d2f87d96865aef6f13ac7401461c53a9a5"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+locus = "Col 2:11-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+reason = "Challoner's Douay English, read for context. Scripture, not commentary."
+
+[[sources]]
+id = "douay-psalm-numbering"
+binding_index = 35
+binding_sha256 = "e68d945b2a25dca1c7b49896c2f6211620621e6ac18114f87c2a4d611408b4ad"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+locus = "Psalm numbering"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+reason = "The Douay psalm-numbering table. A reference aid, not commentary."
+
+[[sources]]
+id = "brenton-isaiah"
+binding_index = 36
+binding_sha256 = "caa7567ffb0ccad052d6e95f55de897d882a97f1d30ac365e291f7935ce9283a"
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-44-isaiah-35d29327"
+locus = "Isa 9:5 (Septuagint numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4454c977ac81a44e8c8904b8ce162678614c3671eb88258435dc3f3b5249628c"
+reason = "Brenton's English of the Septuagint, read for the Greek form of the verse. Scripture, not commentary."
+
+[[sources]]
+id = "bede-hom-1-11-ocr"
+binding_index = 37
+binding_sha256 = "159a98d78fe2650a8a23a369b10d8da4e272c3aee13f7b845ab7a9248008a73a"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+locus = "Hom. I.11 = PL 94 Hom. X, In die festo Circumcisionis Domini, cols. 53-58"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["clean-text: a transcription of PL 94 Hom. X (cols. 53-58) collated against the registered page images n32-n34, the tracked OCR being damaged and lacking the first printed line of col. 58", "passage-record"]
+reason = "Read whole in the tracked OCR; the homily's lemma gives its reach, Luke 2:21. The OCR is damaged and lacks the first printed line of col. 58, so its wording is not established and no passage was cut from it. The registered page images (rows bede-pl94-leaf-n32 to -n34) control the sentences the study quotes."
+
+[[sources]]
+id = "ambrose-luke-2-55-57"
+binding_index = 38
+binding_sha256 = "dc80211c2b4dadcb25955229829c51719f6ae76b464b3cff064f9fc7eb373513"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+locus = "Exp. in Lc. II.55-57"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-55", "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-56", "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-57"]
+reason = "Ambrose's three sections on Luke 2:21-23, already cut from this exact artifact and joined to their canonical edges."
+
+[[sources]]
+id = "cyril-luke-sermon-3"
+binding_index = 39
+binding_sha256 = "c36dae04c4477eaa8efa2ef513c2579337f783aae7139332cff93251d4d5d861"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+locus = "Sermon III on Luke 2:21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21"]
+reason = "Cyril's exposition of Luke 2:21 in Payne Smith's English, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "cyril-isaiah-greek"
+binding_index = 40
+binding_sha256 = "ee8a36a5c084fb35de29ca7d3ff9b31420b0a978c0272e3526a6c42be12eb81f"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+locus = "In Is. 1.5.21-22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21", "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"]
+reason = "Cyril's Greek on Isa 9:5-7, already cut from the segment of this exact artifact and joined to canonical edges; the OCR damage the research noted lies within those records' own verified text."
+
+[[sources]]
+id = "cyril-isaiah-english"
+binding_index = 41
+binding_sha256 = "3e1480e2bc1cf2363518560a752ff4dc6b4a4ae56825cf0f1b9293a93607dcd2"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.complete-normalized-556d7d42"
+locus = "In Is. 1.5.21-22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9dc754910e0c4f6acf10e49c9cc4fe05f533ec1b3ad65ddee98e98445190e7da"
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-21", "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-22"]
+reason = "The registered English reading of the same two sections, already cut from this exact artifact and joined to canonical edges."
+
+[[sources]]
+id = "jerome-isaiah-9-6"
+binding_index = 42
+binding_sha256 = "cc0e89dcf090d523e29ac10493737b8ab06981432de8757f5c1655fbe1fab179"
+source_id = "artifact.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.book-3-rev-229788-b125e7be"
+locus = "In Is. III on 9:6-7 (line 87)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:c6b375f16ca064e95d2b2f9780b8f9a12d2d32e24d1207d619380b7616290e36"
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-9-6-7"]
+reason = "Jerome's complete unit under the lemma Isa 9:6-7, cut in this stage through a derived artifact of this exact raw revision that removes only the pagination markers 133 and 134, and joined to its canonical edge."
+
+[[sources]]
+id = "augustine-ps-97-1-4"
+binding_index = 43
+binding_sha256 = "72b56fb0ec1044ac0fa3fd20ce12062d57406d012ecb13ca2183e73560d8fc37"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+locus = "En. in Ps. 97.1-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97-1", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97-2", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97-3", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97-4"]
+reason = "Augustine's sections 1-4 on Ps 97, each under its own verse lemma, cut in this stage from this exact artifact and joined to canonical edges."
+
+[[sources]]
+id = "augustine-ps-88-12-15"
+binding_index = 44
+binding_sha256 = "ad9f13a4f16a3d91dadd4dcdaa95684a3788f7b5f9a71bebb43d60e45858ad82"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+locus = "En. in Ps. 88, s. 1, 12 and 15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-12", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-15"]
+reason = "Augustine's sections on Ps 88:12-13 and 88:15, cut in this stage from this exact artifact and joined to canonical edges. Sections 13-14, on 88:13b-14, are not appointed verses and were not cut."
+
+[[sources]]
+id = "cassiodorus-ps-97-1-3"
+binding_index = 45
+binding_sha256 = "bb75a9f6d64659627261a3d5c54269a88bfba33b62dd6327fea88b677272fdbe"
+source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.monumenta-ps97-apparatus-latin-text"
+locus = "Exp. Ps. 97, sectiones 6-9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:c0fd120279c1507cf6a44882875d71cddc4e2a2f76f55f339f39646e096b694d"
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-6", "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-7", "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-8", "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"]
+reason = "Cassiodorus's units on Ps 97:1-3 (Migne's Vers. 1-4), cut in this stage from this exact artifact and joined to canonical edges. The rest of the psalm, read, is beyond the appointed verses and was not cut."
+
+[[sources]]
+id = "cassiodorus-ps-88-12-15"
+binding_index = 46
+binding_sha256 = "8d5337df456a545158f66e52dc6a98fb937e1dc6850c8f5452f29871aa8f551a"
+source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.monumenta-ps88-apparatus-latin-text"
+locus = "Exp. Ps. 88, sectiones 16 and 19"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:32e5e4876942cd7f169a46be0f9e40b1dbaa8c9ff23cf9a57fb745401500fed3"
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-16", "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-19"]
+reason = "Cassiodorus's units on Ps 88:12 and 88:15 (Migne's Vers. 11 and 14), cut in this stage from this exact artifact and joined to canonical edges."
+
+[[sources]]
+id = "chrysostom-titus-5-greek"
+binding_index = 47
+binding_sha256 = "47e3bb76faae3d95e5447bb6d4ef9fba920a659778566b0937831d2502a9fe79"
+source_id = "artifact.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.complete-greek-homilies-3d29f0d8"
+locus = "Hom. in Tit. 5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:b580f71121913ae131549beb0f007e8614ba4a4c59c3d0d25fb7d115ea87172e"
+passage_ids = ["passage.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.5"]
+reason = "Chrysostom's fifth homily on Titus, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "chrysostom-titus-5-english"
+binding_index = 48
+binding_sha256 = "f11d9668edca6cb8a3206a21d583d4e6de46d7896d47a04f3768857d48eb3e42"
+source_id = "artifact.john-chrysostom.homilies-on-titus.sophia-scriptura-claude-opus-5-5.english-reading-289b1fa0"
+locus = "Hom. 5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9edba46f013e67187458f4cd6dc84c84c713663b1a8f67ab84462d179705efda"
+passage_ids = ["passage.john-chrysostom.homilies-on-titus.sophia-scriptura-claude-opus-5-5.5"]
+reason = "The registered English reading of the same homily, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "jerome-titus-2-12"
+binding_index = 49
+binding_sha256 = "fa4021fdee1ecf1e861004e1884f904c24be431e66bd693ee24c83f5800f7dd5"
+source_id = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.complete-latin-e027ff1b"
+locus = "In Tit. 2.12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:8a60090e31c2590fcd2ef4a3d9bef6b6c4a06bf80a8b5e51f55160b2a73dc396"
+passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.12"]
+reason = "Jerome's unit on Tit 2:11-14, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "ambrosiaster-titus-2-11"
+binding_index = 50
+binding_sha256 = "3032d787231d507094da619b76ad747939cd201af2a00aafe0395d7feb442172"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.complete-normalized-046221d6"
+locus = "In Tit. on 2:11-15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:c56303aa1d0f0d7d256b5c82355063ce48112d3d50e40063f993f360c085e032"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.2-11"]
+reason = "Ambrosiaster's unit on Tit 2:11-15, already cut from the segment of this exact artifact and joined to its canonical edge; the OCR damage the research noted lies within that record's verified text."
+
+[[sources]]
+id = "chrysostom-hebrews-1-greek"
+binding_index = 51
+binding_sha256 = "228cc9fcc12439c65990f9e4666268e3e16f26f40fde72d6f17f998c3fa47d07"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+locus = "Hom. in Hebr. 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"]
+reason = "Chrysostom's first homily on Hebrews, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "chrysostom-hebrews-1-english"
+binding_index = 52
+binding_sha256 = "6513d55b66090d9aadf265c1c00d93f77edbe1b6c6fbcf2b4f40cf1965dadd1f"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.complete-published-english-7304c1d9"
+locus = "Hom. 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:dc98c6bd8ec193f4dcdba2d9a14c1d8ca3ecbe68c492ef9ac8badf4776ceb263"
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-1"]
+reason = "The registered English reading of the same homily, already cut from this exact artifact and joined to its canonical edge."
+
+[[sources]]
+id = "aquinas-st-iii-37-corpora"
+binding_index = 53
+binding_sha256 = "104288d01d5f3627d7deec7032489797547f71aaa1f4fe9fa0173d5b5de14d7b"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+locus = "ST III q. 37 aa. 1-2, the bodies of the articles"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-corpus"]
+reason = "The bodies of the two articles on Christ's circumcision and name, each grounded by its sed contra on Luke 2:21, cut in this stage from this exact artifact and joined to canonical edges."
+
+[[sources]]
+id = "aquinas-st-iii-37-replies"
+binding_index = 53
+binding_sha256 = "104288d01d5f3627d7deec7032489797547f71aaa1f4fe9fa0173d5b5de14d7b"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+locus = "ST III q. 37 aa. 1-2, replies to the objections"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["passage-record"]
+reason = "The six replies were read with the bodies; they answer objections drawn from other texts and were not cut in this stage."
+
+[[sources]]
+id = "aquinas-st-iii-70-4"
+binding_index = 54
+binding_sha256 = "317039fe9f386af33f49d95edb8ba7d3decdfc73fdcbc825f889fcea5555e0a6"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+locus = "ST III q. 70 a. 4, body (English)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "passage-record"]
+reason = "Read in the registered Dominican English for the question whether circumcision conferred grace; the article expounds the rite of Gen 17 generally and no single appointed verse bounds it."
+
+[[sources]]
+id = "catena-aurea-luke-2-21"
+binding_index = 55
+binding_sha256 = "f4fa4b01b780343465d1633aa89c9d58bfa958cd584b93d9e2f2075b9cfe93bd"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+locus = "Catena aurea in Lc. 2:21, OCR lines 4085-4210"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["page-image-collation", "passage-record", "constituent-attribution: the Father and source of each extract fixed against a held witness"]
+reason = "Read in the uncorrected OCR of the Oxford English to compare its extracts with the Fathers read directly. A compilation: each extract's author and source would need its own record, and one (under Athanasius's name) the translator says is not among his works."
+
+[[sources]]
+id = "bernard-circumcision-1921"
+binding_index = 56
+binding_sha256 = "f2628291bd7b6521e99042baff5d56051632082196502f272e17231801139342"
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+locus = "First and second sermons for the Circumcision, printed pp. 423-433"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["page-image-collation", "passage-record"]
+reason = "Read in the OCR text of the 1921 Dublin English; no page image was collated and no passage cut, so nothing of it is admitted."
+
+[[sources]]
+id = "bernard-1921-translator-note"
+binding_index = 56
+binding_sha256 = "f2628291bd7b6521e99042baff5d56051632082196502f272e17231801139342"
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+locus = "Translator's note, p. 419"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+reason = "A note by the 1921 translator on the scholastic dispute over the efficacy of circumcision; it is a lead to theologians, not exegesis of an appointed verse, and is not in Bernard's voice."
+
+[[sources]]
+id = "origen-homily-14"
+binding_index = 57
+binding_sha256 = "4143d655ced9d91c8749fe2018b44935c25219a90d7d373bf70df7d85cf5b91d"
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+locus = "Hom. in Lc. XIV"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 24 }]
+missing_criteria = ["passage-record"]
+reason = "Read in the tracked Latin. No passage was cut from these bytes; the homily is admitted from another Latin witness (passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.14), which this binding does not control. Origen is a censured ecclesiastical writer (research/scope.md 5): context only, and no reading rests on him."
+
+[[sources]]
+id = "gueranger-1-january"
+binding_index = 58
+binding_sha256 = "27db294598a96896e9cb573865fd2f44df9f2e7eab4c04325916da0e927e750c"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.ia-djvu-text-975e7e8e"
+locus = "The Liturgical Year II, pp. 409, 420-425"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:eed76ce990ab1985338b0a046c3ea080e69689837acf766ba2f78c3431862694"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+reason = "Read in the OCR of the 1868 English; its comments on the Mass are not bounded by Scripture, and nothing was collated with page images."
+
+[[sources]]
+id = "schuster-octave-of-our-lord"
+binding_index = 59
+binding_sha256 = "56761bd7aae28ca6eb167f42580b4c07d24c1cbd39006242dd5fe8961bfcfe2c"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+locus = "The Sacramentary I, pp. 395-398"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+reason = "Read in the machine text of the 1924 English; its comments on the Mass are not bounded by Scripture, and nothing was collated with page images."
+
+[[sources]]
+id = "durandus-rationale-6-15"
+binding_index = 60
+binding_sha256 = "f23af6ed315227bb7006d9021d695e3a8fb5d185767ada4af032bc97a4d000b3"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+locus = "Rationale VI.15, with the day's two Masses (OCR lines 3032-3046) and the title (lines 2977-2989)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+reason = "Read in the OCR of the 1612 Lyon printing; the lines on the day's two Masses and on the title were reread in this stage. The chapter treats the feast and its Masses and is not bounded by Scripture, and nothing was collated with page images."
+
+[[sources]]
+id = "rupert-pl170-search"
+binding_index = 61
+binding_sha256 = "06926e2a5beb3f065c881256798acc1f3439dbf0bfe34635606babf1727bef4d"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+locus = "PL 170, hits for circumcis-"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+reason = "Search hits, none treating this Mass among those sampled (research/scope.md 10); nothing of the text is used as evidence of what Rupert says."
+
+[[sources]]
+id = "lead-bernard-1909"
+binding_index = 62
+binding_sha256 = "dd8365e949b23d822144f28b38e9bd334ba8d793aa491af4ad27a509763b06bd"
+source_id = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.ia-djvu-text-15cf4394"
+locus = "Sermon on the Circumcision, p. 135ff."
+relationship = "lead"
+disposition = "lead"
+reason = "The 1909 English of Bernard's sermon on the Circumcision, located and not read; the 1921 English was read instead."
+
+[[sources]]
+id = "lead-bede-in-lucam"
+binding_index = 63
+binding_sha256 = "01093e54cb0a0e0ffad9e2760580a5099de0846e7738e0df980c8cafbfc08097"
+source_id = "work.bede.in-lucae-evangelium-expositio"
+locus = "In Lucam I, on Luke 2:21"
+relationship = "lead"
+disposition = "lead"
+reason = "Bede's In Lucam on 2:21: held, not read."
+
+[[sources]]
+id = "lead-cornelius-pauline-epistles"
+binding_index = 64
+binding_sha256 = "ce4bea065df786282eea45c453a62a5bea3292a4d999d7a4d8a90673ca2e30fd"
+source_id = "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas"
+locus = "On Hebrews 1:1-2"
+relationship = "lead"
+disposition = "lead"
+reason = "Cornelius on Hebrews 1:1-2: held, not read. His comment on Tit 2:11-13 was read and is admitted from its own binding (row cornelius-titus-2-11-13)."
+
+[[sources]]
+id = "lead-leo-sermones"
+binding_index = 65
+binding_sha256 = "a6d923c3f7b423e1ba8c991d3e9ff009a52efcd0ad37cd2d5225dca3d2d2e7f3"
+source_id = "work.leo-the-great.sermones"
+locus = "The Christmas sermons"
+relationship = "lead"
+disposition = "lead"
+reason = "Leo's Christmas sermons: registered, no tracked text found; not read."
+
+[[sources]]
+id = "bede-pl94-leaf-n32"
+binding_index = 66
+binding_sha256 = "f48df4b63f31dc133128ad34488edad332d27f4bf82d2c78984fc98e8b6f0c4d"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n32-915528d0"
+locus = "PL 94 cols. 53-54: opening of Hom. X, In die festo Circumcisionis Domini"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:a5290d6bcd57be6a6da5c222dcb4ac1315282895c602f5dd680d5300998cfffd"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["clean-text: a transcription of PL 94 Hom. X (cols. 53-58) collated against the registered page images n32-n34, the tracked OCR being damaged and lacking the first printed line of col. 58", "passage-record"]
+reason = "The page image registered in this stage, read and compared with the OCR of binding 37. A single leaf is not the homily's natural extent, which runs over three; the homily's lemma gives its reach, Luke 2:21. No checked transcription has been made from the images, so nothing is admitted."
+
+[[sources]]
+id = "bede-pl94-leaf-n33"
+binding_index = 67
+binding_sha256 = "45b23cac83310eaee13e76eb76f76a6fbd4a4866138fc24ead66c4ac5c25bbd8"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n33-0b81f822"
+locus = "PL 94 cols. 55-56: Hom. X continued"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:dcb8f464d03f7768baa8cb646cbbbef301a163f45dd85293b926a267bb7c823f"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["clean-text: a transcription of PL 94 Hom. X (cols. 53-58) collated against the registered page images n32-n34, the tracked OCR being damaged and lacking the first printed line of col. 58", "passage-record"]
+reason = "The page image registered in this stage, read and compared with the OCR of binding 37. A single leaf is not the homily's natural extent, which runs over three; the homily's lemma gives its reach, Luke 2:21. No checked transcription has been made from the images, so nothing is admitted."
+
+[[sources]]
+id = "bede-pl94-leaf-n34"
+binding_index = 68
+binding_sha256 = "3e4d3b35fec82279fea7d8862c8fe63dd365521fbe5f1637dc082beaf94add66"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n34-f99659a9"
+locus = "PL 94 cols. 57-58: close of Hom. X"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:1b6935d515a15e5df9f53936e75192f381da592ea01d95c4819dc546facdb3e4"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["clean-text: a transcription of PL 94 Hom. X (cols. 53-58) collated against the registered page images n32-n34, the tracked OCR being damaged and lacking the first printed line of col. 58", "passage-record"]
+reason = "The page image registered in this stage, read and compared with the OCR of binding 37. A single leaf is not the homily's natural extent, which runs over three; the homily's lemma gives its reach, Luke 2:21. No checked transcription has been made from the images, so nothing is admitted."
+
+[[sources]]
+id = "aas-52-1960-variationes"
+binding_index = 69
+binding_sha256 = "db6ac662b661b05c7217a57c1033f5b8a840149b4f64af0a5e75cbb1c99d1f4b"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-variationes-christmas-checked-text-0144082f"
+locus = "AAS 52 (1960) p. 686, Calendarium, 1 ian.; p. 706, n. 6 a; p. 707, n. 12 a; p. 709, n. 22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4475c63ab28b669308d82ae8099e6e68f9930fd0c16b4badacc97f9ce2291e48"
+reason = "The 1960 Calendarium and Variationes in the registered checked transcription: the rank of 1 January, the eighth day made a first-class day, the name festum Circumcisionis Domini changed to Octava Nativitatis Domini, and the rubric for 2-5 January. Law and calendar, not exegesis."
+
+[[sources]]
+id = "bellarmine-ps-97-1-4"
+binding_index = 70
+binding_sha256 = "84d2f657813f77ce14492a5f3d0da3ac5062ef8688082a8623df7489107aab88"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+locus = "Explanatio in Ps. 97, explanations 1-4 (lines 3481-3487)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-4"]
+reason = "Bellarmine's explanations 1-4 on Ps 97 in O'Sullivan's English, read in this digital text and on the 1866 printed pages. Explanation 1 is cut from these bytes; explanations 2 and 3 (registered earlier) and 4 (cut in this stage) are cut from checked derivatives of them, each corrected against the printed page; for explanation 4 the print reads glorified joy where the web text reads glorious joy. Each is joined to its canonical edge, Ps 97:1, 2, 3 and 4."
+
+[[sources]]
+id = "bellarmine-ps-88-12-15"
+binding_index = 70
+binding_sha256 = "84d2f657813f77ce14492a5f3d0da3ac5062ef8688082a8623df7489107aab88"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+locus = "Explanatio in Ps. 88, explanations 11 and 14 (lines 3145 and 3151)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-11", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-14"]
+reason = "The edition numbers its explanations from the first verse after the title, so explanations 11 and 14 expound Vulgate Ps 88:12 and 88:15. Cut in this stage from these bytes after collation with the 1866 printed page (p. 272), from which they differ only in spelling and in Arabic chapter numbers, and joined to canonical edges."
+
+[[sources]]
+id = "bellarmine-ps-97-2-3-checked"
+binding_index = 71
+binding_sha256 = "aec1607ee8031cdbc00037a46d000d3c3e6b1d15cf5231f2b8f8bc6af6ac1a10"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-7a905d70"
+locus = "Explanatio in Ps. 97, explanations 2 and 3 (lines 5-6)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:cfd5d73bcd770cbeabda1f3928377e68f6c03d7b0189c1520334875c5ebf9ca2"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-3"]
+reason = "The corrected selection that controls the registered passages on Ps 97:2 and 97:3, already joined to canonical edges."
+
+[[sources]]
+id = "bellarmine-1866-printing"
+binding_index = 72
+binding_sha256 = "56de84dcf5af7e1206833a0a209e8c891e6c494af5faf4c436ecc066726b4420"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4"
+locus = "Printed pp. 272 and 306-307 (PDF pp. 282, 316-317)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
+reason = "The 1866 printing on page images, used to collate the English wording. The registered digital text and its checked derivatives control the admitted fragments (rows bellarmine-ps-97-1-4, bellarmine-ps-88-12-15 and bellarmine-ps-97-2-3-checked)."
+
+[[sources]]
+id = "athanasius-ps-97-88-greek"
+binding_index = 73
+binding_sha256 = "d7c95fc092a96f0820eab09bfd788621e7fa243021aa702bc25069f00ab54fb2"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+locus = "Expositiones in Psalmos 97 and 88 (PG 27:419-420, 383-396)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.97", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.88"]
+reason = "The Expositiones printed under Athanasius's name on Ps 97 and Ps 88, already cut from the segment of this exact artifact and joined to canonical edges (Ps 97:1-9 and 88:1-53). The research found no comment on 88:15 within the unit. The attribution is the printing's and is disputed, as the edges record."
+
+[[sources]]
+id = "athanasius-ps-97-88-english"
+binding_index = 74
+binding_sha256 = "42ee6263edfff92adf54126689f3d2d3f1703fd30cd3d3b5666aba62f092f17d"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.complete-normalized-1aa6d664"
+locus = "Expositiones in Psalmos 97 and 88"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:61ecc40fec02b507f758dc88ceb63206e4a0020117922d078d3c5d4fd3f4cc09"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.97", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.88"]
+reason = "The registered English reading of the same two units, read beside the Greek as an aid, already cut from the segment of this exact artifact and joined to canonical edges."
+
+[[sources]]
+id = "aquinas-super-tit-2-lect-3"
+binding_index = 75
+binding_sha256 = "27e3cfe911219d35db40ba26d97445134eb41dffc4b7f528a7115ddb0e6c7081"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807"
+locus = "Super Tit. c. 2 lect. 3, printed pp. 272-274"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d795d36957d011232524577d719301eb649c1376ce4529255025f8346a46b729"
+scripture_extents = [{ token = "Tit", first_chapter = 2, first_verse = 11, last_chapter = 2, last_verse = 15 }]
+missing_criteria = ["clean-text: a checked transcription of Super Tit. c. 2 lect. 3 from the Marietti 1929 page images, printed pp. 272-274 (PDF pp. 280-282); the facsimile's own text layer is uncorrected OCR", "passage-record"]
+reason = "Read on the public-domain page images; the lecture's lemma gives its reach, Tit 2:11-15. The registered artifact is a remote PDF facsimile and the library holds no checked text of this lecture, so no passage was cut and nothing is admitted."
+
+[[sources]]
+id = "aquinas-super-hebr-1-lect-1-marietti"
+binding_index = 75
+binding_sha256 = "27e3cfe911219d35db40ba26d97445134eb41dffc4b7f528a7115ddb0e6c7081"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807"
+locus = "Super Hebr. c. 1 lect. 1, printed pp. 288-290"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d795d36957d011232524577d719301eb649c1376ce4529255025f8346a46b729"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 }]
+missing_criteria = ["clean-text: a checked transcription of Super Hebr. c. 1 lect. 1 from the Marietti 1929 page images, printed pp. 288-290 (PDF pp. 296-298), of which only p. 290 was read on the image", "passage-record"]
+reason = "The lecture's lemma on printed p. 288 gives its reach, Heb 1:1-2. It was read in the Corpus Thomisticum and, for p. 290, on the page image. The library holds no checked text of the Marietti lecture, so nothing is admitted."
+
+[[sources]]
+id = "aquinas-super-hebr-1-lect-1-corpus-thomisticum"
+binding_index = 76
+binding_sha256 = "fc170abe11709799960e6c82bbc8055f086d424b6ff1342d6776190a0040977e"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+locus = "Super Hebr. c. 1 l. 1 ([87928])"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 }]
+missing_criteria = ["retained-text"]
+reason = "The Corpus Thomisticum text is restricted, so it is not retained and cannot control a fragment. The public-domain Marietti printing (row aquinas-super-hebr-1-lect-1-marietti) is the route to admission."
+
+[[sources]]
+id = "cornelius-titus-2-11-13"
+binding_index = 77
+binding_sha256 = "7187fb4f6dca8ed65cd5f45a9caf0f2512be7b831e4f78fbade130cab0020519"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-11"
+locus = "In Tit. 2:11-13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:02bbe8b9776b2a77f5126c3cf0e9955a3d2f610848aff2d9844af30ec76edf24"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-11"]
+reason = "Cornelius a Lapide on Tit 2:11-13 in the registered Latin, already a verified passage joined to its canonical edge, with its English counterpart linked there. Read for the paragraph on 2:13; support only."
