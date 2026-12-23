@@ -1121,6 +1121,36 @@ def _parse_toml_batch_forked(
     return stream()
 
 
+def _parse_toml_from_cache(library: Library, manifest_paths: list[Path]):
+    """The same records out of the cache the Catena keeps, or None while it holds few of them.
+
+    The cache answers for the exact bytes just read. It costs a fraction of the
+    parsing and needs no worker processes, each of which held its share of the library.
+    """
+    import _parsed_cache
+
+    kept = _parsed_cache.Records(library.root)
+    if kept.holds() < len(manifest_paths) * 0.75:
+        kept.close()
+        return None
+
+    def stream():
+        try:
+            for _, body in _parsed_cache.read_ahead(map(str, manifest_paths)):
+                try:
+                    if isinstance(body, OSError):
+                        raise body
+                    data = kept.parse(body)[0]
+                except (OSError, UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+                    yield None, f"cannot parse TOML: {error}"
+                else:
+                    yield _intern_data(data), None
+        finally:
+            kept.close()
+
+    return stream()
+
+
 def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = None) -> None:
     if not library.source_root.exists():
         library.errors.append(f"{library.relative(library.source_root)}: source root does not exist")
@@ -1135,7 +1165,8 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
     if workers > 1 and len(manifest_paths) >= 512:
-        parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
+        parsed_stream = _parse_toml_from_cache(library, manifest_paths) or _parse_toml_batch_forked(
+            manifest_paths, workers)
 
     try:
         for path in manifest_paths:

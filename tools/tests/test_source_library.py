@@ -425,6 +425,30 @@ class SourceLibraryTests(unittest.TestCase):
             "passage_fingerprint": passage_fingerprint,
         }
 
+    def test_the_record_cache_gives_what_parsing_gives(self) -> None:
+        paths = [
+            self.write(f"src/sources/{n}.toml", f'id = "work.{n}"\nstates = ["held"]\nwhen = 2026-12-23\n[notes]\nn = {n}\n')
+            for n in range(40)
+        ]
+        paths.append(self.write("src/sources/unclosed.toml", 'id = "unclosed\n'))
+        paths.append(self.write("src/sources/not-text.toml", b'id = "\xff"\n'))
+        paths.append(self.root / "src/sources/missing.toml")
+        library = SOURCE_LIBRARY.Library(self.root, self.root / "src/sources", [])
+        with patch.dict(os.environ, {"TRIPTYCH_PARSED_CACHE": "", "TRIPTYCH_YAML_CACHE": ""}):
+            self.assertIsNone(SOURCE_LIBRARY._parse_toml_from_cache(library, paths), "an empty cache is no help")
+            import _parsed_cache
+
+            kept = _parsed_cache.Records(self.root)
+            for path in paths[:36]:
+                kept.load(str(path))
+            kept.close()
+            paths[0].write_text('id = "work.changed"\n')
+            parsed = list(SOURCE_LIBRARY._parse_toml_batch_forked(paths, 2))
+            cached = list(SOURCE_LIBRARY._parse_toml_from_cache(library, paths))
+        self.assertEqual(cached, parsed)
+        self.assertEqual(cached[0], ({"id": "work.changed"}, None))
+        self.assertEqual([error is None for _, error in cached], [True] * 40 + [False] * 3)
+
     def test_cache_directory_override_round_trips_and_serves_identical_library(self) -> None:
         self.add_valid_vertical_fixture()
         directory = self.root / ".scratch/custom-source-cache"
