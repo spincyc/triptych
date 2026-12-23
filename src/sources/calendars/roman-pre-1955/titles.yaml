@@ -6,6 +6,7 @@
 # ligatures dropped (ae, oe), and capital headings set in the calendar's case.
 # English comes from roman-1962 (`en_from`) unless stated here; notes do not.
 # Headings "Pro S. ..." stand where the calendar omits the commemoration.
+# "Infra Octavam" titles leave out the day number: one Mass serves several days.
 schema: triptych-calendar-titles/v1
 calendar: roman-pre-1955
 en_from: roman-1962
@@ -13,14 +14,11 @@ sources:
   missal:
     artifact: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c
     at: PDF page of the calendar or of the Mass
-  missal-1962:
-    artifact: artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
-    at: PDF page
   lasance:
     artifact: artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759
     at: printed page, counted between running heads where its own is misread
   project:
-    written: a plain English title, where Lasance has none for this day
+    written: a plain English title, where Lasance has none for this day or one Mass serves several days
 titles:
   octava-nativitatis-domini:
     la: {text: In Circumcisione Domini et Octava Nativitatis, from: missal, at: 147}
@@ -648,8 +646,6 @@ titles:
     note: {la: Commemoratio, en: Commemoration}
   s-stephani-regis-confessoris:
     la: {text: "S. Stephani Hungariae Regis, Confessoris", from: missal, at: 33}
-  s-pii-x-papae-confessoris:
-    la: {text: S. Pii X Papae et Confessoris, from: missal-1962, at: 729}
   s-laurentii-iustiniani-episcopi-confessoris:
     la: {text: S. Laurentii Justiniani Episcopi et Confessoris, from: missal, at: 872}
   comm-s-hadriani-martyris:
@@ -1141,6 +1137,120 @@ titles:
   vigil-epiphany:
     la: {text: In Vigilia Epiphaniae, from: missal, at: 150}
     en: {text: Vigil of the Epiphany, from: lasance, at: 1639}
+  within-octave-immaculate-conception:
+    la: {text: Infra Octavam Conceptionis immaculatae Beatae Mariae Virginis, from: missal, at: 36}
+    en: {text: Within the Octave of the Immaculate Conception, from: project}
+  vigil-saint-andrew:
+    la: {text: In Vigilia S. Andreae Apostoli, from: missal, at: 583}
+    en: {text: "Vigil of Saint Andrew, Apostle", from: lasance, at: 830}
+  vigil-immaculate-conception:
+    la: {text: In Vigilia Conceptionis immaculatae Beatae Mariae Virginis, from: missal, at: 596}
+    en: {text: The Vigil of the Immaculate Conception of the Blessed Virgin Mary, from: lasance, at: 847}
+  octave-day-immaculate-conception:
+    la: {text: In Octava Conceptionis immaculatae Beatae Mariae Virginis, from: missal, at: 605}
+    en: {text: Octave Day of the Immaculate Conception, from: lasance, at: 859}
+  vigil-saint-thomas:
+    la: {text: In Vigilia S. Thomae Apostoli, from: missal, at: 605}
+    en: {text: "Vigil of Saint Thomas, Apostle", from: lasance, at: 859}
+  within-octave-nativity:
+    la: {text: Infra Octavam Nativitatis, from: missal, at: 142}
+    en: {text: Within the Octave of Christmas, from: project}
+  within-octave-epiphany:
+    la: {text: Infra Octavam Epiphaniae, from: missal, at: 26}
+    en: {text: Within the Octave of the Epiphany, from: project}
+  cathedrae-s-petri-apostoli-romae:
+    la: {text: In Cathedra S. Petri Apostoli Romae, from: missal, at: 611}
+    en: {text: The Chair of Saint Peter at Rome, from: lasance, at: 868}
+  comm-s-pauli-apostoli-romae:
+    la: {text: S. Pauli Apostoli, from: missal, at: 26}
+    en: {text: Saint Paul the Apostle, from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-vitalis-martyris:
+    la: {text: S. Vitalis Martyris, from: missal, at: 29}
+    en: {text: "Saint Vitalis, Martyr", from: lasance, at: 991}
+    note: {la: Commemoratio, en: Commemoration}
+  solemnity-saint-joseph:
+    la: {text: "In Sollemnitate S. Joseph, Sponsi Beatae Mariae Virginis, Confessoris et Ecclesiae universalis Patroni", from: missal, at: 700}
+    en: {text: "The Solemnity of Saint Joseph, Spouse of the Blessed Virgin Mary, Patron of the Universal Church", from: lasance, at: 997}
+  within-octave-solemnity-saint-joseph:
+    en: {text: Within the Octave of the Solemnity of Saint Joseph, from: project}
+  octave-day-solemnity-saint-joseph:
+    la: {text: Octava S. Joseph, from: missal, at: 29}
+    en: {text: Octave Day of the Solemnity of Saint Joseph, from: project}
+  s-ioannis-apostoli-ante-portam-latinam:
+    la: {text: S. Joannis Apostoli et Evangelistae ante Portam Latinam, from: missal, at: 710}
+    en: {text: Saint John before the Latin Gate, from: lasance, at: 1014}
+  within-octave-ascension:
+    en: {text: Within the Octave of the Ascension, from: project}
+  octave-day-ascension:
+    la: {text: In Octava Ascensionis, from: missal, at: 486}
+    en: {text: Octave Day of the Ascension, from: project}
+  friday-after-octave-ascension:
+    la: {text: Feria VI post Octavam, from: missal, at: 486}
+    en: {text: Friday after the Octave of the Ascension, from: project}
+  within-octave-corpus-christi:
+    en: {text: Within the Octave of Corpus Christi, from: project}
+  octave-day-corpus-christi:
+    en: {text: Octave Day of Corpus Christi, from: project}
+  within-octave-sacred-heart:
+    en: {text: Within the Octave of the Sacred Heart, from: project}
+  octave-day-sacred-heart:
+    la: {text: In Octava Sacratissimi Cordis Jesu, from: missal, at: 531}
+    en: {text: Octave Day of the Sacred Heart, from: project}
+  within-octave-saint-john-baptist:
+    la: {text: Infra Octavam S. Joannis Baptistae, from: missal, at: 31}
+    en: {text: Within the Octave of Saint John the Baptist, from: project}
+  octave-day-saint-john-baptist:
+    en: {text: Octave Day of Saint John the Baptist, from: project}
+  within-octave-saints-peter-paul:
+    la: {text: Infra Octavam Ss. Petri et Pauli Apostolorum, from: missal, at: 782}
+    en: {text: Within the Octave of Saints Peter and Paul, from: project}
+  s-leonis-ii-papae-confessoris:
+    la: {text: S. Leonis II Papae et Confessoris, from: missal, at: 782}
+    en: {text: "Saint Leo II, Pope, Confessor", from: lasance, at: 1091}
+  octave-day-saints-peter-paul:
+    la: {text: In Octava Ss. Petri et Pauli Apostolorum, from: missal, at: 785}
+    en: {text: "The Octave-Day of the Holy Apostles, Saints Peter and Paul", from: lasance, at: 1097}
+  s-anacleti-papae-martyris:
+    la: {text: S. Anacleti Papae et Martyris, from: missal, at: 793}
+    en: {text: "Saint Anacletus, Pope, Martyr", from: lasance, at: 1105}
+  vigil-saint-james:
+    la: {text: In Vigilia S. Jacobi Apostoli, from: missal, at: 810}
+    en: {text: "The Vigil of Saint James, Apostle", from: lasance, at: 1123}
+  s-petri-apostoli-ad-vincula:
+    la: {text: S. Petri Apostoli ad Vincula, from: missal, at: 822}
+    en: {text: "Saint Peter's Chains", from: lasance, at: 1133}
+  comm-s-pauli-apostoli-ad-vincula:
+    la: {text: S. Pauli Apostoli, from: missal, at: 32}
+    en: {text: Saint Paul the Apostle, from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  inventio-s-stephani-protomartyris:
+    la: {text: In Inventione S. Stephani Protomartyris, from: missal, at: 826}
+    en: {text: "The Finding of the Body of Saint Stephen, the First Martyr", from: lasance, at: 1139}
+  within-octave-assumption:
+    la: {text: Infra Octavam Beatae Mariae Virginis, from: missal, at: 32}
+    en: {text: Within the Octave of the Assumption, from: project}
+  octave-day-saint-lawrence:
+    la: {text: Pro die Octava S. Laurentii Martyris, from: missal, at: 850}
+    en: {text: The Octave-Day of Saint Lawrence, from: lasance, at: 1164}
+  vigil-saint-bartholomew:
+    la: {text: In Vigilia S. Bartholomaei Apostoli, from: missal, at: 859}
+    en: {text: "The Vigil of Saint Bartholomew, Apostle", from: lasance, at: 1169}
+  vigil-saint-matthew:
+    la: {text: In Vigilia S. Matthaei Apostoli et Evangelistae, from: missal, at: 888}
+    en: {text: "The Vigil of Saint Matthew, Apostle", from: lasance, at: 1205}
+  vigil-saints-simon-jude:
+    la: {text: In Vigilia Ss. Simonis et Judae Apostolorum, from: missal, at: 928}
+    en: {text: "Vigil of Saints Simon and Jude, Apostles", from: lasance, at: 1251}
+  vigil-all-saints:
+    la: {text: In Vigilia Omnium Sanctorum, from: missal, at: 932}
+    en: {text: The Vigil of All Saints, from: lasance, at: 1261}
+  within-octave-all-saints:
+    la: {text: Infra Octavam Omnium Sanctorum, from: missal, at: 35}
+    en: {text: Within the Octave of All Saints, from: project}
+  octave-day-all-saints:
+    la: {text: In Octava Omnium Sanctorum, from: missal, at: 948}
+    en: {text: The Octave-Day of All Saints, from: lasance, at: 1281}
 gaps:
   - language: la
     reason: the book prints no heading of its own for the blessing
@@ -1151,3 +1261,15 @@ gaps:
     keys:
       - fifth-day-within-octave
       - seventh-day-within-octave
+  - language: la
+    reason: "the book gives only a rubric for these days, with no title that names the feast"
+    keys:
+      - within-octave-ascension
+      - within-octave-corpus-christi
+      - octave-day-corpus-christi
+      - within-octave-sacred-heart
+      - within-octave-solemnity-saint-joseph
+  - language: la
+    reason: "1 July is the feast of the Precious Blood, and the book only directs a commemoration of the octave day"
+    keys:
+      - octave-day-saint-john-baptist
