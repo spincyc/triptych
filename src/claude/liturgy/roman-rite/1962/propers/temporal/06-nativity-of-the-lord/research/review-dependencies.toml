@@ -1,0 +1,30 @@
+# Records outside this leaf that the research relies on and that
+# research/source-bindings.toml does not already seal. Declared on 2026-12-16 in the
+# research stage (iteration 0) of run 75d50e27fccfbbb3. All are in the roman-1962 family
+# or the provider-neutral source library.
+#
+# - The rights records behind the publication basis of the Latin and the English
+#   (propers/verified.md; research/scope.md 2). The Holy See term record was read and
+#   is not needed for this formulary, whose Latin rests on Mame 1922 and Pustet 1862.
+# - The Latin provenance and translation ledgers, whose rows for this formulary
+#   research/scope.md 11 reports.
+# - The 1962 Ordinary inventory, for the Preface and Communicantes appointments.
+# - Author standing (research/scope.md 5).
+# - The calendar wiring and the precedence row inspected for the chronology and the
+#   occurrence (research/scope.md 1, 9, 11).
+# - The commentary finding aids behind `commentary-work-index` (research/scope.md 3).
+#
+# The chronology engine seals the corpus files it reads, so they are not listed.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml",
+  "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/roman-1962-proper-translations-v1.toml",
+  "src/sources/inventories/roman-1962-ordo-missae-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+]

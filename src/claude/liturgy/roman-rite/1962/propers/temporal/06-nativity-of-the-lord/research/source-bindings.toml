@@ -1,0 +1,623 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+
+# How this leaf's research used the source library. Written on 2026-12-16 by the research stage
+# (iteration 0) of proper-study run 75d50e27fccfbbb3, a Claude Code harness subagent (model
+# claude-opus-5-5). 'inspected' means that the bound locus was read in the bytes named; 'verified'
+# means that it was read on a page image. Fingerprints are from tools/source-library fingerprint.
+# 'reception' is the role of a commentator on these Masses or of a feast sermon; 'direct-witness'
+# is exegesis of an appointed passage. Every source read in this stage was already registered;
+# nothing was fetched that is not bound here (research/scope.md, section 13). Leads are held works
+# found by the discover sweep and not read; they are catalog-only.
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["In Nativitate Domini, printed pp. 17-22 = artifact PDF pp. 98-103, marginal nos. 108-140", "Praefatio de Nativitate Domini, printed p. 284, no. 1073 = artifact PDF p. 365", "Communicantes (In Nativitate Domini et per octavam), printed p. 304, no. 1093 = artifact PDF p. 385"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "The 1962 formulary, all thirty-three proper elements of the three Masses, with the Preface and the proper Communicantes, read on 200-dpi page images and 400-dpi crops of every column section (propers/verified.md)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-nine-principal-orations-word-collation-2026-10-20"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:e005c14e9394f85b8b5897acc80ed6cf967baae7fb6758150b5d8fbe8d0865d3"
+context = "Locator record (no text) for the nine principal orations; its pages, PDF pages and marginal numbers agree with the page images read here."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:28da9c693e323d06cd0d997a8fd201f5546dcf4d2cdbeb01a11a729a3484652e"
+context = "Locator record (no text) for no. 120, p. 19, PDF p. 100; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:f47f44d48ef05afa31e4f69be5d695cf1fa31706b03fc7fe0ebd55be864b1f4b"
+context = "Locator record (no text) for no. 127, p. 20, PDF p. 101; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:53000042152424cb8002e5308f2c5c11141d878f122eb113aa2459ffaef17c5d"
+context = "Locator record (no text) for no. 130, p. 20, PDF p. 101; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase5-latin22-nativitate-domini-octave-alleluia"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:fe3e289796e4c917fdb65c38a750a2834dfcf9debbf236115d6277ea40f99fe5"
+context = "Locator record (no text) for no. 135, the day Alleluia, p. 21, PDF p. 102; agrees with the page image."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["In Nativitate Domini, printed pp. 16-20 = artifact PDF pp. 102-106"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+context = "Public-domain antecedent of all thirty-three proper elements, word for word, with the three stations and the commemoration of St Anastasia; read at 150 dpi in column halves. It gives only the incipit of the Preface. See propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["In Nativitate Domini, physical lines 14901-15448"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "Text layer of the 1862 Pustet (physical lines 14901-15448), pulled into propers/retrieved.txt; the page images control."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["In Nativitate Domini, printed pp. 19-25 = artifact PDF pp. 133-139", "Praefatio de Nativitate Domini and Communicantes, printed p. 329 = artifact PDF p. 443"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "Public-domain antecedent of all thirty-five elements in the 1962 words (the three Masses at 300 dpi in halves; the Preface and Communicantes at 200 dpi); it carries the rights of the Latin. It misprints the dawn Introit verse's citation as Ps. 9, 1."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-nativitate"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:842583adc816d6058b4e80e27f3d8269e49a3c71961aa22f292d171de50f3f2f"
+context = "Library passage for the Mame Preface of the Nativity; its locus agrees with the page image read here."
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b"
+loci = ["communicantes-nativitate, physical line 2"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d13911bd8aa56c42134f789524cdde893e32967f72790e705a55c069b7198498"
+context = "Row communicantes-nativitate (physical line 2): the Mame form of the Christmas head, which agrees with the Mame and 1962 page images read here."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["Christmas Day, the three Masses, printed pp. 137-146 = artifact PDF pp. 138-147", "The Last Gospel, printed p. 795 = artifact PDF p. 794", "1. Preface and Proper Communicantes of the Nativity, printed pp. 798-800 = artifact PDF pp. 797-799"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+context = "Historical English of all thirty-three proper elements, the Preface and the Communicantes, read on page images; the dawn Secret's English is Lasance's own (printed pp. 142-143)."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+context = "The registered text layer of the Lasance missal, used to find the pages; the page images control."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.2.1-12", "Ps.88.1-19", "Ps.92.1-5", "Ps.95.1-13", "Ps.97.1-9", "Ps.109.1-7", "Ps.117.1-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.9.1-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-43-zacharias-3d50ff55"
+loci = ["Zach.9.9-10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:317eacc0a3a14629a4c9306dd37708c6765d5679cae5cb1fd2769e0d867c30cc"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.26-38", "Luke.2.1-20"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.1.1-18", "John.12.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+loci = ["Tit.2.1-15", "Tit.3.1-11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.1.1-14", "Heb.5.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+context = "Clementine Vulgate text of the appointed passages and their contexts, compared word by word with the Missal's chants and lessons (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md). The Ps 92:2 row reads 'My throne' (research/scope.md, section 11)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.9.2", "Isa.9.6-7"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-43-zacharias-68a50fd4"
+loci = ["Zach.9.9"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b057dbc772474388387abc8d05e125bd3fcbdec67802c91aba2a131131d2103"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.2.1-20"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.1.1-14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-63-titus-cc381a3c"
+loci = ["Tit.2.11-15", "Tit.3.4-7"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1330502f1896cc0458d28128af9456d217f8846e1f00063d1737b59362987818"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+loci = ["Heb.1.1-12"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+context = "Douay-Rheims (Challoner) English of the appointed verses (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+context = "Vulgate-Hebrew psalm concordance, read for Ps 2, 88, 92, 95, 97, 109 and 117."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["2.1-6", "117.17-21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+context = "Augustine, En. in Ps. 2.1 and 2.6 (the raging nations are the Lord's persecutors; 'To-day' may be heard of the birth in the flesh, but because it means presentness, the faith confesses the eternal generation) and En. in Ps. 117.17-21 (Benedictus qui venit; Deus Dominus et illuxit nobis: the Mediator). NPNF 1/8 English (Hebrew numbering: Psalm II, Psalm CXVIII); physical lines 583-700 and about 56600-56660."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = ["88.12-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+context = "Augustine, En. in Ps. 88 s. 1.12 and 15 (Tui sunt caeli ... per quos praedicata est veritas; Justitia et judicium praeparatio sedis tuae, the judgment that mercy and truth precede). Latin (PL 37), sermo 1, physical lines 160-163."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+loci = ["92.2-3", "95.14", "97.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+context = "Augustine, En. in Ps. 92.2-3 (the Lord come in the flesh put on beauty for those he pleased and strength against those he displeased; praecinctus, strength in humility), 95.14 (quoniam venit: primo venit, et postea venturus est; first in his preachers, then to judge) and 97.1-4 (canticum novum: novus homo novit; the salutare is Jesus Christ, made known to all). Latin (PL 37); physical lines 50ff., 124 and 152-156."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+loci = ["109.16-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+context = "Augustine, En. in Ps. 109.16-17 on Ex utero ante luciferum genui te: two readings, of the Father (ex substantia mea, ante tempora) and of the virgin's womb at night (noctu enim natus est Dominus ... indicant testimonia pastorum); 109.17 the priest propter carnem assumptam. Latin (PL 37); physical lines 286-287."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2cf6dac09037eee0b7536d8f6456c36fb762b1ca196f3c687ec85af1e204bf1f"
+context = "Hilary, Tract. super Ps. 2.23-30 (CSEL 22): hodie is a difficulty because the Only-begotten is before time; he reviews the baptism (2.29) and holds (2.30) that by apostolic authority (Acts 13:33) the verse belongs not to the virgin birth nor to the font but to the firstborn from the dead."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+loci = ["Hom. 1 in Heb., from physical line 35047", "Hom. 2 in Heb., from physical line 35426 (the cited sentence at line 35715)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+context = "Chrysostom, Hom. 1 in Heb. (Heb 1:1-3: to the fathers God spoke by prophets, fellow-servants, to us by the Only-begotten; the brightness of his glory leads to unapproachable light, then down again to the Incarnation) and Hom. 2 in Heb. (Heb 1:5: 'To-day seems to me to be spoken here with reference to the flesh'). NPNF 1/14 English."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.83.2.reply-2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+context = "Aquinas, ST III q. 83 a. 2 ad 2: the three Masses for Christ's threefold birth (eternal, night, Dominus dixit; spiritual in hearts as the day-star, dawn, Lux fulgebit; bodily, day, Puer natus), and the converse fittingness of the Gospels (the bodily birth at night, the eternal in full light). English Dominican translation, physical lines 46322-46340."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:92667e9e00be1a97da9c79e81de3052e683919c2ef4e5580a01375f697a2905e"
+context = "Augustine, Tract. in Io. 2.15-16 (Jn 1:12-14): ut homines nascerentur ex Deo, primo ex ipsis natus est Deus; the nativity made an eye-salve so that through his humility we might see his majesty."
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+loci = ["2.15", "2.16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+context = "The whole PL 35 text from which tractate 2.15-16 was read (keys augustine-tractatus-ioannem/2.15 and 2.16)."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.1-checked-text-5097e399"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e323b5a06d02c8f47e442ee45ed50f8a747b37bdadd9458a536f65b65bcef123"
+context = "Leo, Sermo 21.1 (Christmas I): 'Our Saviour, dearly-beloved, was born to-day: let us be glad'; the Son of God took on him the nature of man to reconcile it to its Author. Checked NPNF 2/12 English."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.2-checked-text-d9bfbd1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:78434b8a35f3b460555739545f039c464e8723234eb8ee2f746a76cfa63bc9e0"
+context = "Leo, Sermo 21.2: the Word, himself God, became man, remaining what he was and assuming what he was not, so that majesty took on humility and eternity mortality."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.3-checked-text-1385e173"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4539f588c231958c8603fcfd03ba19b3374d72b855218517e371af5ad66801bb"
+context = "Leo, Sermo 21.3: 'Christian, acknowledge thy dignity, and becoming a partner in the Divine nature ...' (the Breviary's Christmas Matins lesson)."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-22.2-checked-text-08be5d23"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d676a5f9931cf9bd74b5a7b4ac27b7c9517ce3c27e35b0d73e9ef6a6c06e30ab"
+context = "Leo, Sermo 22.2: 'begotten in a new order, by a new nativity. In a new order, because being invisible in His own nature He became visible in ours'."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.2-checked-text-3b3b4867"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e7966db2181cf7d8128341f38bd01ee8657f5f4906024ecee6cf173d7ded6f89"
+context = "Leo, Sermo 26.2: the birthday of the Head is the birthday of the body; he became the Son of man that we might have power to be sons of God."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-masses-and-census-checked-text-8312ebef"
+loci = ["8.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f9a342f6f6d5fd8a3b75cde9dcebdc20cf8bee0b6cc1b7eb1674f3f55c52ed2c"
+context = "Gregory, Hom. in Ev. 8.1: 'missarum solemnia ter hodie celebraturi sumus'; the census of the world as the enrolment of the elect."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem-checked-text-3f9b22a4"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7c1df577bd538c2962971ce23d75526a9512ca0be7ba9f65fff054f14f643aff"
+context = "Gregory, Hom. in Ev. 8.1 on Lk 2:4-7: Bethlehem, domus panis (Ego sum panis vivus); born on the way, as in what is another's by nature: in natura etenim sua ante tempora natus est, in nostra venit ex tempore."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger-checked-text-2849e39d"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6373d8d7811f5d202ef21727c7ff98c160bb076f026f4a24e9420943237d2bee"
+context = "Gregory, Hom. in Ev. 8.1 on Lk 2:7: made man, he turned our hay into wheat; laid in the manger to feed the faithful with the wheat of his flesh."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["8.1", "8.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+context = "Gregory, Hom. in Ev. 8.1-2 in the whole Latin text (physical lines 84-89): the close of 8.1 (line 87) reads the angel's appearing to the watching shepherds as the pastors' watch over the flock (Lk 2:8-9); 8.2 (line 88), on Lk 2:13-14, has the angels, once at odds with men, now sing peace. Research placed the shepherds in 8.2; source registration corrected the locus."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c0d36fd707ff5cf74d95774a074edf55f6599f2ee0dbcc2f775cbe46105ec972"
+context = "Jerome, In Is. III on Isa 9:6-7 (PL 24): the six names one by one; the Seventy, awed by the names, put magni consilii angelum for them; principatus super humerum (the cross); pacis non erit finis."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0180345424a0e901c0469e3ec529f46c2afa52e34735c6a1d006f429aa05bc"
+context = "Jerome, In Is. III on Isa 9:1-2 (PL 24:125d-127c): Matthew cites the verse after the Hebrew; the light is not small, as of the other prophets, but great, as of him who says Ego sum lux mundi; fulfilled when the Gospel shone first in Galilee."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bcca5397dc3dbc11658d09abac27884c69af2ff8370fc0d25e4794cf34d7d109"
+context = "Jerome, In Tit. on 2:11-15 (text Illuxit enim gratia Dei): the grace is Christ himself, the living grace of the Father, or the grace that is Christ's; magnus Deus Jesus Christus against Arius."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.3.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:385f8581bd6f0aa8bcad4c07e4c44962765f979ad4259e182ea862e333d0ceac"
+context = "Jerome, In Tit. on 3:4-7: bonitas et humanitas illuxit; in this chapter the Trinity most plainly; salus credentium, mysterium Trinitatis est."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+loci = ["Hom. 5 in Tit., physical lines about 47000-47240"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+context = "Chrysostom, Hom. 5 in Tit. on 2:11-14 (two appearings, of grace and of retribution) and on 3:4-7 ('God has not repaired us, but has made us anew'). NPNF 1/13 English."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-50"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a429cebcb32ec4abf48de0f00aa9a36c5e14941aec095ba6e39017a7c387d10"
+context = "Ambrose, Exp. Lc. II.50-54 (CSEL 32.4) on Lk 2:15-20: the beginning of the rising Church; the shepherds as priests; they hasten to see the Word, for when the Lord's flesh is seen the Word is seen; Mary conferebat in corde."
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+loci = ["Hom. I.6 (PL 94), physical lines 2049ff."]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+context = "Bede, Hom. I.6, In aurora Nativitatis Domini, on Lk 2:15-20: the light with the angels reserved for this day; the Word born of the Father not made, who could not be seen in that birth, was made flesh to be seen; Bethlehem, house of bread (PL 94 OCR)."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-zachariam.2026-sophia-scriptura-pl25-latin.2-9-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fa14740b1ab72ae78ca0a1441393b14571b45168848a40eaca42c14a0fb1ea70"
+context = "Jerome, In Zach. II on 9:9-10 (PL 25): fulfilled at the entry into Jerusalem; pauper, qui cum dives esset pro nobis pauper factus est; peace at Christ's advent and nativity."
+
+[[bindings]]
+source_id = "artifact.gregory-of-nazianzus.oration-38.1894-browne-swallow-english-web-2026-09-29.complete-oration-text-635aae9d"
+loci = ["13"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b57dbda0410367e4e62f72274c8dfe3ee207fa91c4b94f30a9bf6bde00b8ebfc"
+context = "Gregory Nazianzen, Or. 38.13: 'O new commingling ... He assumes the poverty of my flesh, that I may assume the richness of His Godhead.' NPNF 2/7 English."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = ["VI.13 (printed pp. 173-177; physical lines about 2340-2790)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "Durandus, Rationale VI.13 on the three Masses: Telesphorus instituted them for the fathers of the three times; the night Introit is de utraque generatione and hodie is expounded aeternaliter after Augustine; prima missa pertinet ad generationem aeternam, secunda ad temporalem, tertia composita; he reports that quidam refer the whole first office to the temporal birth (hodie, hac die; ante luciferum, the morning star); the night Gospel is of the humanity and the day Gospel of the divinity because since the union neither is without the other. Commentator on these Masses, identified by their chants."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = ["III.104", "III.105", "III.106"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Honorius, Gemma animae III.104-106: the three Masses as the three times; the night Collect in the person of the shepherds; the day Gradual ex persona prophetarum. Commentator, identified by the chants and prayers (physical lines 57563-57660)."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["III.20-22, physical lines about 5380-5560"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Rupert, De div. off. III.20-22: Augustine's hodie; how the night chants of the eternal birth agree with a Gospel of the human birth; the dawn Mass of pastors; decorem as the humanity; the Anastasia station. Commentator."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["V (In Nativitate Domini), physical lines about 16440-16560"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Sicard, Mitrale V (the Nativity): the same scheme as Rupert's, which Durandus follows. Commentator; dependent witness."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-christmas-vol-1-checked-318dc354"
+loci = ["vol-ii-p-184", "vol-ii-p-185", "vol-ii-p-186", "vol-ii-p-208", "vol-ii-p-209", "vol-ii-p-225", "vol-ii-p-226"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba11a28b30610f1f86d1e34a8cf078e0a045bf076061168fdf0a1978b932fa04"
+context = "Gueranger, The Liturgical Year, Christmas I: the night Mass of the birth in the flesh, the dawn of the birth in the shepherds' hearts, the day of the eternal generation; on 'Angel of the great Counsel'. Commentator."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["printed pp. 362-377, physical lines about 19980-21100"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Schuster, The Sacramentary I: the stational origin of the three Masses (ad praesepe; St Anastasia); the Introit Ps 2 applied to the eternal, the Marian and the resurrection generations; the dawn Communion Zach 9:9 of Palm Sunday; the threefold parousia. Commentator."
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03724b-0b10cf9e-article-text"
+loci = ["physical lines 97-99"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:464bbd24839edfc9ed200e9d9421ce52bd5e6d797d6e713426237bff67f2462a"
+context = "Catholic Encyclopedia, 'Christmas': the three Masses, with references to Aquinas III q. 83 a. 2 and Durandus VI.13."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-checked-6b9fc0b3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04de590bbc607a19f945d89d66c4bcb59f37f014cb47c152ea3ff1400f66ef56"
+context = "The Breviary's Christmas Matins: Leo Sermo 21 (lessons iv-vi), Gregory Hom. 8 (vii), Ambrose in Lc II (viii), Augustine Tract. 1 (ix); the Church's own choice of readers for the feast."
+
+[[bindings]]
+source_id = "work.cassiodorus.expositio-psalmorum"
+role = "lead"
+states = ["cataloged"]
+context = "Held for Ps 88, 95, 97 (tracked apparatus texts); not read in this stage. A lead for every psalm chant."
+
+[[bindings]]
+source_id = "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read. A lead for Ps 2, 109 and the other psalm chants."
+
+[[bindings]]
+source_id = "work.athanasius-of-alexandria.expositiones-in-psalmos"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read."
+
+[[bindings]]
+source_id = "work.prosper-of-aquitaine.expositio-psalmorum-c-cl"
+role = "lead"
+states = ["cataloged"]
+context = "Held for Ps 109 and 117; not read."
+
+[[bindings]]
+source_id = "work.cyril-of-alexandria.commentary-on-luke"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read. A lead for Lk 2:1-20."
+
+[[bindings]]
+source_id = "work.cyril-of-alexandria.commentary-on-john"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read. A lead for Jn 1:1-14."
+
+[[bindings]]
+source_id = "work.cyril-of-alexandria.commentarius-in-isaiam"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read. A lead for Isa 9:6."
+
+[[bindings]]
+source_id = "work.cyril-of-alexandria.commentarius-in-xii-prophetas-minores"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read. A lead for Zach 9:9."
+
+[[bindings]]
+source_id = "work.thomas-aquinas.catena-aurea-in-lucam"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read in this stage."
+
+[[bindings]]
+source_id = "work.thomas-aquinas.catena-aurea-in-ioannem"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read in this stage."
+
+[[bindings]]
+source_id = "work.thomas-aquinas.super-titum"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read."
+
+[[bindings]]
+source_id = "work.thomas-aquinas.super-evangelium-ioannis-lectura"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read."
+
+[[bindings]]
+source_id = "work.john-chrysostom.homilies-on-john"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read."
+
+[[bindings]]
+source_id = "work.bede.in-lucae-evangelium-expositio"
+role = "lead"
+states = ["cataloged"]
+context = "Held; not read (Bede's homily I.6 was read instead)."
+
+[[bindings]]
+source_id = "work.bernard-of-clairvaux.homiliae-super-missus-est"
+role = "lead"
+states = ["cataloged"]
+context = "Held; a lead for Lk 1:33, the source of the dawn Introit's last clause; not read."
+
+[[bindings]]
+source_id = "work.origen.homiliae-in-lucam"
+role = "lead"
+states = ["cataloged"]
+context = "Held; Origen is a censured writer (author-standing-v1), usable only as structural or contextual evidence; not read."
+
+[[bindings]]
+source_id = "work.amalarius-of-metz.liber-de-ordine-antiphonarii"
+role = "lead"
+states = ["cataloged"]
+context = "Held; Amalarius is censured (author-standing-v1); located on the three Masses but not used."
+
+# Added by the source-registration stage: the Clementine verses research/scope.md reports reading
+# for the borrowed wording of the dawn Communion and the night Introit, which were not bound.
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.21.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+context = "Clementine Vulgate Matt 21:5, the evangelist's quotation of Zach 9:9 (dawn Communion), read beside John 12:15 for the join Jerome and Schuster report."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.13.33"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+context = "Clementine Vulgate Acts 13:33, Paul's application of Ps 2:7 (night Introit) to the resurrection, on which Hilary's reading rests."
