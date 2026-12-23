@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-hebraeos-35c3de46"
+edition_id = "edition.catholic-church.nova-vulgata.vatican-official-web"
+artifact_type = "web-page"
+media_type = "text/html"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "Official Vatican text, publicly accessible for comparison. No redistribution grant is asserted."
+rights_jurisdiction = "United States"
+source_url = "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-hebraeos_lt.html"
+retrieved = "2026-12-16"
+sha256 = "35c3de463524bb90d16c7d6df1ec0fea49199cea6e83cf247ced20edfb5201d9"
+byte_size = 42204
+indexable = false
+provenance = "Complete HTTPS response for the Vatican Ad Hebraeos page, fetched whole on 2026-12-16 by the resolve-context stage of the Claude proper-study run for the Solemnity of Mary, the Holy Mother of God (run 0e0ad05fb611bf9b), which recorded its byte size and SHA-256 in that leaf's research/context.md. The source-registration stage of the same run fetched the URL again on 2026-12-16: HTTP 200, Content-Length 42204, byte-identical (SHA-256 and size matching). No model mediated the bytes."
+notes = "Extent as measured on the exact bytes: the whole letter, chapters 1-13, ending at 13:25 (Gratia cum omnibus vobis.). The page states no limitation of its own. Read by the resolve-context stage, and again by the source-registration stage on the re-fetched bytes, at Hebrews 1:1-4 (Multifariam et multis modis olim Deus locutus patribus in prophetis, in novissimis his diebus locutus est nobis in Filio) and 13:7-9 (v. 8 Iesus Christus heri et hodie idem, et in saecula!). Restricted: the exact bytes are identified, not retained."

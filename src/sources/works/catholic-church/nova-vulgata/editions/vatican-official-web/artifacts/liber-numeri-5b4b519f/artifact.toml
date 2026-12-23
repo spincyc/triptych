@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-numeri-5b4b519f"
+edition_id = "edition.catholic-church.nova-vulgata.vatican-official-web"
+artifact_type = "web-page"
+media_type = "text/html"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "Official Vatican text, publicly accessible for comparison. No redistribution grant is asserted."
+rights_jurisdiction = "United States"
+source_url = "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_numeri_lt.html"
+retrieved = "2026-12-16"
+sha256 = "5b4b519f908262f4cda0ff8d682b612768b0d9e476028b04c12307aa1cc819eb"
+byte_size = 158866
+indexable = false
+provenance = "Complete HTTPS response for the Vatican Liber Numeri page, fetched whole on 2026-12-16 by the resolve-context stage of the Claude proper-study run for the Solemnity of Mary, the Holy Mother of God (run 0e0ad05fb611bf9b), which recorded its byte size and SHA-256 in that leaf's research/context.md. The source-registration stage of the same run fetched the URL again on 2026-12-16: HTTP 200, Content-Length 158866, byte-identical (SHA-256 and size matching). No model mediated the bytes."
+notes = "Extent as measured on the exact bytes: the whole book, chapters 1-36, ending at 36:13 (Haec sunt mandata atque iudicia ... contra Iericho). The page states no limitation of its own. Read by the resolve-context stage, and again by the source-registration stage on the re-fetched bytes, at Numbers 6:21-27, the priestly blessing: v. 25 Illuminet Dominus faciem suam super te et misereatur tui; v. 27 Invocabuntque nomen meum super filios Israel, et ego benedicam eis. Restricted: the exact bytes are identified, not retained."
