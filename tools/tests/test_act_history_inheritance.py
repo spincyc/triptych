@@ -62,9 +62,9 @@ class InheritanceTests(unittest.TestCase):
 
     def test_effect_flag_alone_does_not_remove_a_promulgated_chain(self):
         _, states, _ = self.tool.build(self.data)
-        self.assertEqual(38, len(states["editio-typica-1920"].units))
-        self.assertEqual(20, len(states["reimpressio-emendata-2008"].units))
-        self.assertEqual(31, len(states["rescriptum-traditionis-custodes-2023"].units))
+        self.assertEqual(122, len(states["editio-typica-1920"].units))
+        self.assertEqual(81, len(states["reimpressio-emendata-2008"].units))
+        self.assertEqual(97, len(states["rescriptum-traditionis-custodes-2023"].units))
 
     def test_reception_cannot_be_selected_for_text_carry(self):
         act = {"id": "receiving", "parents": ["own", "foreign"], "receptions": [{"from": "foreign"}],

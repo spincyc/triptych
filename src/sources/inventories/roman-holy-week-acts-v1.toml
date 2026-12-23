@@ -56,10 +56,9 @@ called the 1920 printing is a later composite: its body is 1951-1954 and its
 appendix is post-1970, its exact bytes are remote, and their rights are
 unresolved. That body retains pre-1955 Holy Week and can locate structural
 features; it cannot identify an exact 1920 printing or establish target-edition
-wording. Each unit and each act therefore carries `read_from`, whose only values
-for the original tracer are `ocr-only` and `not-read`; the 23 March 1955 act
-now records `page-image`. That complete-act reading does not verify the
-remaining OCR readings or reconstruct an operational Missal.
+wording. Each unit and each act therefore carries `read_from`. The units, the
+23 March 1955 act and the 1962 decree record `page-image`; most acts still
+record `ocr-only`. The whole of each book was not read.
 
 That matters more here than usual. On 2026-07-31 this repository collated 99
 orations that had been taken from an OCR text layer of a single 1861 printing
@@ -70,10 +69,13 @@ as evidence about the books. It is worth something only where an act stands
 behind it, which is why the act rule above is the whole design and not a
 convention.
 
-OCR damage is reproduced exactly in every quotation, including obvious errors
-(`coDsnetudine`, `(fucentos`, `Gabbato`). Correcting a quotation to make a
-difference look cleaner would destroy the only signal that tells a reading from
-a reading of a scan.
+No quotation keeps scan errors. On 2026-12-23 the quotations, the prayers and
+the first words of the readings were corrected from the page images of the
+Regensburg Missal of 1862 and, for the later acts, of the books of 1962 and the
+Acta Apostolicae Sedis. [sic] marks an error of the book itself. Where no page
+image could be reached, the text layer's wording stands. The transcriptions were
+made by AI agents and compared with a second printing; no check by a person is
+recorded.
 """
 
 extent = """
@@ -83,6 +85,10 @@ Ordinary, the Canon, the chants' notation, the ceremonies not reduced to a text
 unit here, the Office, or Monday, Tuesday and Wednesday of Holy Week. Silence in
 this file is silence because nothing was established, never because the state
 was checked and found unchanged: guidance/recensions.md Rule 4.
+Of the readings from Scripture only the first words and the reference are given.
+This file withholds no words. One prayer of Palm Sunday, `Benedic, quaesumus`,
+gained some words in 1955; that change is recorded in the slice `latin-missal`,
+where the new words are withheld.
 """
 
 open_items = """
@@ -190,24 +196,15 @@ act_citation = "cited-in-corpus"
 citation = "Pius V, Quo primum tempore, 14 July 1570, exempting clause."
 attested_in = ["pustet-1862"]
 read_from = "ocr-only"
-locus = "pustet-1862 OCR lines 189-198, 231"
-quotation = """
-nisi  ab  ipsa  prima  institutione  a  Sede  Aoostolica  apj)robata,  vel
-coDsnetudine,  q^uae,  vel  ipsa  institutio  super  (fucentos  annos  Missarura
-celebrandarum  ra  eisdem  Ecclesiis  assidue  observata  sit:  a  quibus,  ut
-[...]
-praefatam  celebrandi  constitutionem,  vel  consuetudinem  nequacpiam  aufe-
-rimus
-"""
-quotation_note = """
-Reproduced with its OCR damage. The elision spans a page break in the scan, at
-which the running signature and a Google digitisation stamp intervene.
-"""
+locus = "pustet-1862, pp. [3]-4 of the front matter (PDF 9-10)"
+quotation = "nisi ab ipsa prima institutione a Sede Apostolica approbata, vel consuetudine, quae, vel ipsa institutio super ducentos annos Missarum celebrandarum in eisdem Ecclesiis assidue observata sit: a quibus, ut […] praefatam celebrandi constitutionem, vel consuetudinem nequaquam auferimus"
+quotation_note = "Read on the page. The mark […] stands for words left out at the turn of the page."
 effect = """
 Creates the parallel lines. Nothing in this tracer attaches to it, because no
 witness to any exempted use is in this corpus.
 """
 effect_established = true
+text_inheritance = {parents = [], scope = "recorded-units", basis = "The clause leaves these churches the Missals they already had. The Roman Order of Mass is therefore not theirs."}
 
 [[acts]]
 id = "cum-sanctissimum-1604"
@@ -227,17 +224,12 @@ by decree of the Council of Trent and printed at Rome, that printers' and others
 rashness had since let errors into the books, and that it therefore emends what
 Pius V issued. The edge is the act's own account of what it is revising.
 """
-parent_quotation = """
-tum  in  primis  fel.  rec.
-Pius  Paia  Quintus  Missale  Roraanum  ex  Decreto  Sac.  Concilii  Triden-
-tini  ad  veterem,  et  emendatiorem  normam  restitui,  Romaeque  imprimi
-curavit.
-"""
+parent_quotation = "tum in primis fel. rec. Pius Papa Quintus Missale Romanum ex Decreto Sac. Concilii Tridentini ad veterem, et emendatiorem normam restitui, Romaeque imprimi curavit."
 act_citation = "cited-in-corpus"
 citation = "Clement VIII, Cum sanctissimum Eucharistiae sacramentum, 7 July 1604."
 attested_in = ["pustet-1862"]
 read_from = "ocr-only"
-locus = "pustet-1862 OCR lines 286-406"
+locus = "pustet-1862, front matter; the quotation at p. 5 (PDF 11)"
 dateline = "Datum Romae apud S. Marcum sub Annulo Piscatoris die vii. Julii M.DC.IV. Pontificatus nostri Anno xiii."
 effect = "No departure in this slice has been established for it."
 effect_established = false
@@ -266,19 +258,13 @@ revised and restored, it ordered examined again and anything corrupted by the
 course of time restored. The edge to Clement VIII is the nearer of the two it
 names; Pius V is reached through him.
 """
-parent_quotation = """
-Summi  Pontifices  praedecessores  no-
-stri  Pius  V.  et  Clemens  VIII.  diiigentissime  recognosci  atque  instaurari
-curaverunt;  Nos  quoque  eorum  vestigiis  inhaerentes,  iterum  examinari,
-et  si  quid  forte  in  iis  assiduus  (quod  plerumque  contin^it)  temporis  cur-
-sus  corruperit,  restitui  jusserimus.
-"""
+parent_quotation = "Summi Pontifices praedecessores nostri Pius V. et Clemens VIII. diligentissime recognosci atque instaurari curaverunt; Nos quoque eorum vestigiis inhaerentes, iterum examinari, et si quid forte in iis assiduus (quod plerumque contingit) temporis cursus corruperit, restitui jusserimus."
 act_citation = "cited-in-corpus"
 citation = "Urban VIII, Si quid est in rebus humanis, 2 September 1634."
 attested_in = ["pustet-1862"]
 read_from = "ocr-only"
-locus = "pustet-1862 OCR lines 409-447"
-dateline = "die Secunda Septembris M.DC.XXXIV. Pontificatus nostri anno duodecimo."
+locus = "pustet-1862, front matter; the quotation at p. 7 (PDF 13), the date at p. 8 (PDF 14)"
+dateline = "Datum Romae apud Sanctam Mariam Majorem sub Annulo Piscatoris, die Secunda Septembris M.DC.XXXIV. Pontificatus nostri anno duodecimo."
 effect = "No departure in this slice has been established for it."
 effect_established = false
 effect_note = "The witnesses this tracer read for units are the 1862 printing, the later composite's pre-reform body, and the 1962 printing; none of them separates the 1604 state from the 1634 state."
@@ -428,7 +414,7 @@ citation = "Sacred Congregation of Rites, Maxima redemptionis nostrae mysteria, 
 attested_in = ["aas-47-1955"]
 read_from = "ocr-only"
 locus = "aas-47-1955 OCR lines 51723-51945 (decree) and 51946-52847 (instruction)"
-effect = "The largest set of departures in this slice: see the departures keyed to this act."
+effect = "Moves Holy Thursday's Mass to the evening, Good Friday's service to the afternoon and the Easter Vigil to the night. The blessing of palms keeps one of its prayers, the twelve readings of the Vigil become four, and the short Lauds take the place of Vespers at the end of the Vigil."
 effect_established = true
 effect_note = """
 The individual departures below are separately marked. That the decree restored
@@ -478,16 +464,12 @@ ad simpliciorem formam redigendis ceases to be in force, having been taken up
 into this new redaction of the rubrics. An act that says what it supersedes has
 drawn its own edge.
 """
-parent_quotation = """
-Pariter vigere cessat Decretum
-generale S. R. C. diei 23 Martii anni 1955 l)e rubricU atl $impliciorem formam re-
-difxeutlis, in hac nova rubricarum redactione assumptum.
-"""
+parent_quotation = "Pariter vigere cessat Decretum generale S. R. C. diei 23 Martii anni 1955 De rubricis ad simpliciorem formam redigendis, in hac nova rubricarum redactione assumptum."
 citation = "John XXIII, Rubricarum instructum, 25 July 1960, printed in the front matter of the 1962 witness."
 act_citation = "cited-in-corpus"
 attested_in = ["benziger-iuxta-typicam-1962"]
 read_from = "ocr-only"
-locus = "benziger-iuxta-typicam-1962 1116-1231"
+locus = "benziger-iuxta-typicam-1962, front matter; the quotation at p. viii (PDF 17)"
 dateline = "Datum Romae, apud S. Petrum, die 25 mensis Iulii, anno 1960, Pontificatus Nostri secundo."
 effect = "No departure in this slice; it approves the code, which the next act promulgates."
 effect_established = true
@@ -570,15 +552,16 @@ day it was drawn until the missal acquisition audit read the decree. The
 correction, and why the error was made, are both worth keeping.
 
 THE DECREE EXISTS AND HAS NOW BEEN READ, at page 2 of the Vatican typical
-edition, in the exact facsimile this repository already had registered. Opening,
-with the OCR damage of that text layer reproduced (`rubricanim`, `i960`):
+edition, in the exact facsimile this repository already had registered. Opening:
 
   DECRETUM
-  Novo rubricanim corpore, a Summo Pontifice Ioanne XXIII, Motu proprio
-  << Rubricarum instructum >> diei 23 iulii anno i960 approbato posteroque die
-  a Sacra Rituum Congregatione promulgato, vix fieri non potuit quin eadem
+  Novo rubricarum corpore, a Summo Pontifice Ioanne XXIII, Motu proprio
+  « Rubricarum instructum » diei 23 iulii [sic] anno 1960 approbato posteroque
+  die a Sacra Rituum Congregatione promulgato, vix fieri non potuit quin eadem
   Sacra Rituum Congregatio novam Missalis romani editionem, ad dictum
   rubricarum codicem plane accommodatam, pararet.
+
+The motu proprio is dated 25 July; `23 iulii` is the book's own slip.
 
 Operative clause: `hinc est quod praesens Vaticana Missalis romani editio uti
 << typica >> declaratur`. Dateline: `Romae, ex aedibus Sacrae Rituum
@@ -606,7 +589,7 @@ of this file's corpus; the corpus is unchanged and its own negative result
 stands as reported.
 """
 attested_in = ["benziger-iuxta-typicam-1962"]
-read_from = "ocr-only"
+read_from = "page-image"
 locus = "benziger-iuxta-typicam-1962 OCR, Holy Week at lines 34462-43654"
 date_note = """
 CORRECTED 2026-08-01. The day IS established, and was already right: 23 June
@@ -615,7 +598,7 @@ previously said the day was not established and that the date was a conventional
 one chosen for ordering -- which was true of what this file's corpus could show
 and false of the book. The value did not move; only the claim about it did.
 """
-effect = "Carries the 1955 reform into the typical edition."
+effect = "Puts the Holy Week of 1955 and the Code of Rubrics of 1960 into the Missal."
 effect_established = true
 
 # --- Witnesses --------------------------------------------------------------
@@ -652,14 +635,17 @@ label = "Missale Romanum, 1604"
 language = "la"
 printed = "1604"
 attests = "cum-sanctissimum-1604"
-attests_kind = "item-identification"
-attests_basis = "The Internet Archive item identifies itself as the Missal as revised under Clement VIII. Not checked against the title page."
+attests_kind = "title-page-statement"
+attests_basis = "The title page and the colophon read Romae, Ex Typographia Vaticana, 1604, with the authority of Clement VIII; the book prints his bull Cum sanctissimum (edition record edition.catholic-church.missale-romanum.vatican-typica-1604). It is the typical edition itself."
 read_from = "ocr-only"
 ocr_artifact = "MissaleRomanum1604_djvu.txt, 63204 lines, 2025007 bytes"
 rights = "public-domain"
 rights_basis = "Pre-1900 printing marked public domain at the Internet Archive."
 units_read = 0
 units_read_note = "Two-column scan whose OCR interleaves the columns; Holy Week at roughly lines 23300-30100 is not in liturgical order in the text layer."
+read_from_note = "Read on the page images: the Order of Mass, pp. 215-221 and 254-259, the Canon, pp. 251-254, and the Ritus celebrandi Missam IX-X. Holy Week was not read."
+digitisation = "https://archive.org/details/bub_gb_aaPpAuHRY9IC"
+source_library_edition_id = "edition.catholic-church.missale-romanum.vatican-typica-1604"
 
 [[witnesses]]
 id = "pustet-1862"
@@ -689,6 +675,7 @@ read_from = "ocr-only"
 ocr_artifact = "MissaleRomanum1862_djvu.txt, 108905 lines, 2503914 bytes"
 rights = "public-domain"
 rights_basis = "1862 printing; the Internet Archive item is a Google digitisation of a public-domain book. No bytes of the digitisation are retained here."
+read_from_note = "The pages cited by the units were read on the page images (PDF page = printed page + 86); the rest of the book was used only through its text layer."
 
 [[witnesses]]
 id = "roman-missal-laity-1806"
@@ -860,6 +847,7 @@ the scanned copy ahead of the title page at line 816. Any generator that slices
 this file by line window and calls the result the book would publish that
 material as the Missale Romanum.
 """
+read_from_note = "The Order of Mass, pp. 219-225 and 319-320, was read on the page images; the rest was used only through its text layer."
 
 [[witnesses]]
 id = "aas-47-1955"
@@ -946,11 +934,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "antiphona-hosanna"
 name = "Antiphona"
-incipit = "Hosanna filio David"
+incipit = "Hosánna fílio David"
 order = 10
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 31891-31895; pustet-1862 28109-28111"
+locus = "pustet-1862, p. 130 (PDF 216), read on the page image; missale-romanum-later-composite-pre-1955-body 31891-31895 (text layer, for the place only)"
+text = "Hosánna fílio David: benedíctus, qui venit in nómine Dómini. O Rex Israel: Hosánna in excélsis."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-deus-quem-diligere"
@@ -958,11 +948,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-deus-quem-diligere"
 name = "Oratio"
-incipit = "Deus, quem diligere et amare justitia est"
+incipit = "Deus, quem dilígere et amáre, justítia est"
 order = 20
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 31907-31909; pustet-1862 28123-28124"
+locus = "pustet-1862, p. 130 (PDF 216), read on the page image; missale-romanum-later-composite-pre-1955-body 31907-31909 (text layer, for the place only)"
+text = "Deus, quem dilígere et amáre, justítia est: ineffábilis grátiæ tuæ in nobis dona multíplica: et qui fecísti nos in morte Fílii tui speráre, quæ crédimus; fac nos, eódem resurgénte, perveníre, quo téndimus. Qui tecum vivit."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.lectio-exodi"
@@ -970,11 +962,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "lectio-exodi"
 name = "Lectio libri Exodi"
-incipit = "In diebus illis: Venerunt filii Israel in Elim"
+incipit = "In diébus illis: Venérunt fílii Israel in Elim"
 order = 30
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 31922-31926 (Exodi 15, 27; 16, 1-7); pustet-1862 28141-28142"
+locus = "pustet-1862, p. 130-131 (PDF 216-217), read on the page image; missale-romanum-later-composite-pre-1955-body 31922-31926 (Exodi 15, 27 (text layer, for the place only)"
+collated = "2026-12-23"
+text_note = "A reading from Scripture: only its first words and its reference are given, here and for the Gospel of the palms and the twelve prophecies."
 
 [[units]]
 id = "palmis.benedictio.graduale-collegerunt"
@@ -982,11 +976,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "graduale-collegerunt"
 name = "Graduale"
-incipit = "Collegerunt pontifices et pharisaei consilium"
+incipit = "Collegérunt Pontífices et Pharisæi consílium"
 order = 40
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 31966-31968 (Joann. 11, 47-49, 50 et 53); pustet-1862 28189-28191"
+locus = "pustet-1862, p. 131 (PDF 217), read on the page image; missale-romanum-later-composite-pre-1955-body 31966-31968 (Joann. 11, 47-49, 50 et 53) (text layer, for the place only)"
+text = "Collegérunt Pontífices et Pharisæi consílium, et dixérunt: Quid fácimus, quia hic homo multa signa facit? Si dimíttimus eum sic, omnes credent in eum: Et vénient Románi, et tollent nostrum locum et gentem. ℣ Unus autem ex illis, Cáiphas nómine, cum esset Póntifex anni illíus, prophetávit, dicens: Expedit vobis, ut unus moriátur homo pro pópulo, et non tota gens péreat. Ab illo ergo die cogitavérunt interfícere eum, dicéntes. Et vénient."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.evangelium"
@@ -994,11 +990,12 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "evangelium-ante-benedictionem"
 name = "Sequentia sancti Evangelii secundum Matthaeum"
-incipit = "In illo tempore: Cum appropinquasset Jesus Jerosolymis"
+incipit = "In illo témpore: Cum appropinquásset Jesus Jerosólymis"
 order = 50
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32017-32022 (Matth. 21, 1-9); pustet-1862 28242-28247"
+locus = "pustet-1862, p. 131-132 (PDF 217-218), read on the page image; missale-romanum-later-composite-pre-1955-body 32017-32022 (Matth. 21, 1-9) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-auge-fidem"
@@ -1006,11 +1003,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-auge-fidem"
 name = "Oratio"
-incipit = "Auge fidem in te sperantium, Deus"
+incipit = "Auge fidem in te sperántium, Deus"
 order = 60
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32066-32068; pustet-1862 28304-28306"
+locus = "pustet-1862, p. 132 (PDF 218), read on the page image; missale-romanum-later-composite-pre-1955-body 32066-32068 (text layer, for the place only)"
+text = "Auge fidem in te sperántium, Deus, et súpplicum preces cleménter exaúdi: véniat super nos múltiplex misericórdia tua: bene✠dicántur et hi pálmites palmárum, seu olivárum: et sicut in figúra Ecclésiæ multiplicásti Noe egrediéntem de arca, et Móysen exeúntem de Ægypto cum fíliis Israel; ita nos portántes palmas, et ramos olivárum, bonis áctibus occurrámus óbviam Christo: et per ipsum in gaúdium introeámus ætérnum. Qui tecum vivit et regnat in unitáte Spíritus sancti Deus."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.praefatio"
@@ -1020,9 +1019,11 @@ slot = "praefatio"
 name = "Praefatio"
 incipit = "Vere dignum et justum est"
 order = 70
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32106-32196; pustet-1862 28353"
+locus = "pustet-1862, p. 132-133 (PDF 218-219), read on the page image; missale-romanum-later-composite-pre-1955-body 32106-32196 (text layer, for the place only)"
+text = "Vere dignum et justum est, aequum et salutáre, nos tibi semper, et ubíque grátias ágere, Dómine sancte, Pater omnípotens, aetérne Deus. Qui gloriáris in consílio sanctórum tuórum. Tibi enim sérviunt creatúrae tuae: quia te solum auctórem et Deum cognóscunt, et omnis factúra tua te collaúdat, et benedícunt te sancti tui. Quia illud magnum Unigéniti tui nomen coram régibus et potestátibus hujus saeculi, líbera voce confiténtur. Cui assístunt Angeli et Archángeli, Throni et Dominatiónes: cumque omni milítia coeléstis exércitus, hymnum glóriae tuae cóncinunt, sine fine dicéntes."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.sanctus"
@@ -1030,11 +1031,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "sanctus"
 name = "Sanctus"
-incipit = "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth"
+incipit = "Sanctus, Sanctus, Sanctus, Dóminus Deus Sábaoth"
 order = 80
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32305-32307; pustet-1862 28440-28441"
+locus = "pustet-1862, p. 133 (PDF 219), read on the page image; missale-romanum-later-composite-pre-1955-body 32305-32307 (text layer, for the place only)"
+text = "Sanctus, Sanctus, Sanctus, Dóminus Deus Sábaoth. Pleni sunt cœli et terra glória tua, Hosánna in excélsis. Benedíctus, qui venit in nómine Dómini, Hosánna in excélsis."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-petimus"
@@ -1042,11 +1045,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-petimus"
 name = "Oratio"
-incipit = "Petimus, Domine sancte, Pater omnipotens, aeterne Deus"
+incipit = "Pétimus, Dómine sancte, Pater omnípotens, ætérne Deus"
 order = 90
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32318-32320; pustet-1862 28451-28457"
+locus = "pustet-1862, p. 133 (PDF 219), read on the page image; missale-romanum-later-composite-pre-1955-body 32318-32320 (text layer, for the place only)"
+text = "Pétimus, Dómine sancte, Pater omnípotens, ætérne Deus: ut hanc creatúram olívæ, quam ex ligni matéria prodíre jussísti, quamque colúmba rédiens ad arcam próprio pértulit ore, bene✠dícere, et sancti✠ficáre dignéris: ut, quicúmque ex ea recéperint, accípiant sibi protectiónem ánimæ et córporis: fiátque, Dómine, nostræ salútis remédium, tuæ grátiæ sacraméntum. Per Dóminum. ℟ Amen."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-deus-qui-dispersa"
@@ -1054,11 +1059,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-deus-qui-dispersa"
 name = "Oratio"
-incipit = "Deus, qui dispersa congregas, et congregata conservas"
+incipit = "Deus, qui dispérsa cóngregas, et congregáta consérvas"
 order = 100
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32340-32342; pustet-1862 28477-28479"
+locus = "pustet-1862, p. 133-134 (PDF 219-220), read on the page image; missale-romanum-later-composite-pre-1955-body 32340-32342 (text layer, for the place only)"
+text = "Deus, qui dispérsa cóngregas, et congregáta consérvas: qui pópulis óbviam Jesu ramos portántibus benedixísti: béne✠dic étiam hos ramos palmæ et olívæ, quos tui fámuli ad honórem nóminis tui fidéliter suscípiunt: ut, in quemcúmque locum introdúcti fúerint, tuam benedictiónem habitatóres loci illíus consequántur: et omni adversitáte effugáta, déxtera tua prótegat, quos redémit Jesus Christus Fílius tuus Dóminus noster. Qui tecum vivit."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-deus-qui-miro"
@@ -1066,11 +1073,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-deus-qui-miro"
 name = "Oratio"
-incipit = "Deus, qui miro dispositionis ordine, ex rebus etiam insensibilibus"
+incipit = "Deus, qui miro dispositiónis órdine, ex rebus étiam insensibílibus"
 order = 110
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32358-32360; pustet-1862 28502-28504"
+locus = "pustet-1862, p. 134 (PDF 220), read on the page image; missale-romanum-later-composite-pre-1955-body 32358-32360 (text layer, for the place only)"
+text = "Deus, qui miro dispositiónis órdine, ex rebus étiam insensibílibus, dispensatiónem nostræ salútis osténdere voluísti: da, quæsumus; ut devóta tuórum corda fidélium salúbriter intélligant, quid mystice desígnet in facto, quod hódie cœlésti lúmine affláta, Redemptóri óbviam procédens, palmárum atque olivárum ramos vestígiis ejus turba substrávit. Palmárum ígitur rami de mortis príncipe triúmphos expéctant: súrculi vero olivárum, spirituálem unctiónem advenísse quodámmodo clamant. Intelléxit enim jam tunc illa hóminum beáta multitúdo præfigurári: quia Redémptor noster humánis cóndolens misériis, pro totíus mundi vita cum mortis príncipe esset pugnatúrus, ac moriéndo triumphatúrus. Et ídeo tália óbsequens administrávit, quæ in illo et triúmphos victóriæ, et misericórdiæ pinguédinem declarárent. Quod nos quoque plena fide, et factum, et significátum retinéntes, te, Dómine sancte, Pater omnípotens, ætérne Deus, per eúmdem Dóminum nostrum Jesum Christum supplíciter exorámus: ut in ipso, atque per ipsum, cujus nos membra fíeri voluísti, de mortis império victóriam reportántes, ipsíus gloriósæ resurrectiónis partícipes esse mereámur. Qui tecum vivit."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-deus-qui-per-olivae-ramum"
@@ -1078,11 +1087,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-deus-qui-per-olivae-ramum"
 name = "Oratio"
-incipit = "Deus, qui, per olivae ramum, pacem terris columbam nuntiare jussisti"
+incipit = "Deus, qui per olívæ ramum, pacem terris colúmbam nuntiáre jussísti"
 order = 120
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32404-32406; pustet-1862 28545-28547"
+locus = "pustet-1862, p. 134 (PDF 220), read on the page image; missale-romanum-later-composite-pre-1955-body 32404-32406 (text layer, for the place only)"
+text = "Deus, qui per olívæ ramum, pacem terris colúmbam nuntiáre jussísti: præsta, quæsumus; ut hos olívæ, ceterarúmque árborum ramos, cœlésti bene✠dictióne sanctífices: ut cuncto pópulo tuo profíciant ad salútem. Per Christum Dóminum nostrum. ℟ Amen."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-benedic-quaesumus"
@@ -1090,11 +1101,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-benedic-quaesumus"
 name = "Oratio"
-incipit = "Benedic, quaesumus, Domine, hos palmarum seu olivarum ramos"
+incipit = "Bene✠dic, quæsumus Dómine, hos palmárum seu olivárum ramos"
 order = 130
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32416-32418; pustet-1862 28562-28564"
+locus = "pustet-1862, p. 134 (PDF 220), read on the page image; missale-romanum-later-composite-pre-1955-body 32416-32418 (text layer, for the place only)"
+text = "Bene✠dic, quæsumus Dómine, hos palmárum seu olivárum ramos: et præsta; ut, quod pópulus tuus in tui veneratiónem hodiérna die corporáliter agit, hoc spirituáliter summa devotióne perfíciat, de hoste victóriam reportándo, et opus misericórdiæ summópere diligéndo. Per Dóminum."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.benedictio.oratio-deus-qui-filium-tuum"
@@ -1102,11 +1115,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-deus-qui-filium-tuum"
 name = "Oratio"
-incipit = "Deus, qui Filium tuum Jesum Christum, Dominum nostrum, pro salute nostra"
+incipit = "Deus, qui Fílium tuum Jesum Christum Dóminum nostrum, pro salúte nostra"
 order = 140
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32444-32446; pustet-1862 28588-28590"
+locus = "pustet-1862, p. 134-135 (PDF 220-221), read on the page image; missale-romanum-later-composite-pre-1955-body 32444-32446 (text layer, for the place only)"
+text = "Deus, qui Fílium tuum Jesum Christum Dóminum nostrum, pro salúte nostra in hunc mundum misísti, ut se humiliáret ad nos, et nos revocáret ad te: cui étiam, dum Jerúsalem veníret, ut adimpléret Scriptúras, credéntium populórum turba, fidelíssima devotióne vestiménta sua cum ramis palmárum in via sternébant: præsta quæsumus; ut illi fídei viam præparémus, de qua, remóto lápide offensiónis, et petra scándali, fróndeant apud te ópera nostra justítiæ ramis; ut ejus vestígia sequi mereámur. Qui tecum vivit."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.distributio.antiphona-pueri-1"
@@ -1114,11 +1129,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "antiphona-pueri-1"
 name = "Antiphona"
-incipit = "Pueri Hebraeorum"
+incipit = "Púeri Hebræórum, portántes ramos olivárum"
 order = 150
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32481 (Joann. 12, 13); pustet-1862 28643"
+locus = "pustet-1862, p. 135 (PDF 221), read on the page image; missale-romanum-later-composite-pre-1955-body 32481 (Joann. 12, 13) (text layer, for the place only)"
+text = "Púeri Hebræórum, portántes ramos olivárum, obviavérunt Dómino, clamántes, et dicéntes: Hosánna in excélsis."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.distributio.antiphona-pueri-2"
@@ -1126,12 +1143,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "antiphona-pueri-2"
 name = "Alia Antiphona"
-incipit = "Pueri Hebraeorum"
+incipit = "Púeri Hebræórum vestiménta prosternébant in via"
 order = 160
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32487 (Matth. 21, 8 et 9); pustet-1862 28649"
-incipit_note = "The two antiphons share an incipit in what the OCR carries; the words that tell them apart were not read."
+locus = "pustet-1862, p. 135 (PDF 221), read on the page image; missale-romanum-later-composite-pre-1955-body 32487 (Matth. 21, 8 et 9) (text layer, for the place only)"
+text = "Púeri Hebræórum vestiménta prosternébant in via, et clamábant dicéntes: Hosánna fílio David: benedíctus, qui venit in nómine Dómini."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.distributio.oratio-omnipotens-super-pullum"
@@ -1139,11 +1157,13 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "oratio-omnipotens-super-pullum"
 name = "Oratio"
-incipit = "Omnipotens sempiterne Deus, qui Dominum nostrum Jesum Christum super pullum asinae sedere fecisti"
+incipit = "Omnípotens sempitérne Deus, qui Dóminum nostrum Jesum Christum super pullum ásinæ sedére fecísti"
 order = 170
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32502-32504; pustet-1862 28663-28665"
+locus = "pustet-1862, p. 135 (PDF 221), read on the page image; missale-romanum-later-composite-pre-1955-body 32502-32504 (text layer, for the place only)"
+text = "Omnípotens sempitérne Deus, qui Dóminum nostrum Jesum Christum super pullum ásinæ sedére fecísti, et turbas populórum vestiménta, vel ramos árborum in via stérnere, et Hosánna decantáre in laudem ipsíus docuísti: da, quæsumus; ut illórum innocéntiam imitári possímus, et eórum méritum cónsequi mereámur. Per eúmdem Christum Dóminum nostrum. ℟ Amen."
+collated = "2026-12-23"
 
 [[units]]
 id = "palmis.missa.introitus"
@@ -1151,19 +1171,14 @@ at = "si-quid-est-1634"
 mass = "dominica-in-palmis"
 slot = "introitus"
 name = "Introitus"
-incipit = ""
+incipit = "Dómine, ne longe fácias auxílium tuum a me"
 order = 200
-read_from = "ocr-only"
-attested_by = ["missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 32689 (Introitus. Ps. 21, 20 et 22.)"
-incipit_note = """
-The label and the psalm citation were read; the words were not. This book sets
-its Introits with chant notation and the text layer does not carry them: a
-search of the later composite and 1862 scans for the Palm Sunday Introit's own
-words, `Domine, ne longe facias`, returns nothing, while the 1962 scan returns
-it at 35161. That is a fact about three scanners, not about three books, and
-does not identify the composite as an exact 1920 printing.
-"""
+read_from = "page-image"
+attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
+locus = "pustet-1862, p. 137 (PDF 223), read on the page image; missale-romanum-later-composite-pre-1955-body 32689 (Introitus. Ps. 21, 20 et 22.) (text layer, for the place only)"
+text = "Dómine, ne longe fácias auxílium tuum a me, ad defensiónem meam áspice: líbera me de ore leónis, et a córnibus unicórnium humilitátem meam. ℣ Deus Deus meus, réspice in me, quare me dereliquísti? longe a salúte mea verba delictórum meórum."
+collated = "2026-12-23"
+text_note = "℣ marks the verse of the psalm (Ps. 21, 2). The antiphon is then said again."
 
 [[units]]
 id = "coena.missa.introitus"
@@ -1171,11 +1186,14 @@ at = "si-quid-est-1634"
 mass = "feria-v-in-coena-domini"
 slot = "introitus"
 name = "Introitus"
-incipit = ""
+incipit = "Nos autem gloriári opórtet in cruce Dómini nostri Jesu Christi"
 order = 200
-read_from = "ocr-only"
-attested_by = ["missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 34818 (Introitus. Gal. 6, 14.)"
+read_from = "page-image"
+attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
+locus = "pustet-1862, p. 159 (PDF 245), read on the page image; missale-romanum-later-composite-pre-1955-body 34818 (Introitus. Gal. 6, 14.) (text layer, for the place only)"
+text = "Nos autem gloriári opórtet in cruce Dómini nostri Jesu Christi: in quo est salus, vita, et resurréctio nostra: per quem salváti, et liberáti sumus. ℣ Deus misereátur nostri, et benedícat nobis: illúminet vultum suum super nos, et misereátur nostri."
+collated = "2026-12-23"
+text_note = "℣ marks the verse of the psalm (Ps. 66, 2). The antiphon is then said again."
 
 [[units]]
 id = "parasceve.orationes.pro-iudaeis-invitatorium"
@@ -1183,11 +1201,13 @@ at = "si-quid-est-1634"
 mass = "feria-vi-in-parasceve"
 slot = "pro-iudaeis-invitatorium"
 name = "Oremus"
-incipit = "Oremus et pro perfidis Judaeis"
+incipit = "Orémus et pro pérfidis Judæis"
 order = 300
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 36442-36458; pustet-1862 32769-32774"
+locus = "pustet-1862, p. 172 (PDF 258), read on the page image; missale-romanum-later-composite-pre-1955-body 36442-36458 (text layer, for the place only)"
+text = "Orémus et pro pérfidis Judæis: ut Deus, et Dóminus noster aúferat velámen de córdibus eórum; ut et ipsi agnóscant Jesum Christum Dóminum nostrum."
+collated = "2026-12-23"
 
 [[units]]
 id = "parasceve.orationes.pro-iudaeis-rubrica"
@@ -1195,21 +1215,14 @@ at = "si-quid-est-1634"
 mass = "feria-vi-in-parasceve"
 slot = "pro-iudaeis-rubrica"
 name = "Rubrica"
-incipit = "Non respondetur Amen, nec dicitur Oremus, aut Flectamus genua, aut Levate"
+incipit = "Non respondetur Amen"
 order = 310
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 36461-36462; pustet-1862 32776-32777"
-incipit_note = """
-The two witnesses print different rubrics here and no act stands between them in
-this record. The later composite's pre-reform body has the full form quoted;
-the 1862 printing has only `Non respondetur Amen, sed statim dicitur:`. Whether
-that is two printings, two states, or one scanner is not established, and the
-incipit above is the composite OCR's. This is exactly the case the act rule
-keeps out of the history: it is recorded as a disagreement between witnesses
-and generates no station. It does not establish the composite as an exact 1920
-printing.
-"""
+locus = "pustet-1862, p. 172 (PDF 258), read on the page image; missale-romanum-later-composite-pre-1955-body 36461-36462 (text layer, for the place only)"
+incipit_note = "The Regensburg printing of 1862 has this short rubric. The later composite and the Tours printing of 1922 have a longer one, which names what is left out: Oremus, Flectamus genua, Levate. No act is known for the longer wording, so it has no station here."
+text = "Non respondetur Amen, sed statim dicitur:"
+collated = "2026-12-23"
 
 [[units]]
 id = "parasceve.orationes.pro-iudaeis-oratio"
@@ -1217,18 +1230,13 @@ at = "si-quid-est-1634"
 mass = "feria-vi-in-parasceve"
 slot = "pro-iudaeis-oratio"
 name = "Oratio"
-incipit = "Omnipotens sempiterne Deus, qui etiam judaicam perfidiam a tua misericordia non repellis"
-text = """
-Omnipotens sempiterne Deus, qui etiam judaicam perfidiam a tua misericordia non
-repellis: exaudi preces nostras, quas pro illius populi obcaecatione deferimus;
-ut, agnita veritatis tuae luce, quae Christus est, a suis tenebris eruantur. Per
-eundem Dominum.
-"""
+incipit = "Omnípotens sempitérne Deus, qui étiam Judáicam perfídiam a tua misericórdia non repéllis"
+text = "Omnípotens sempitérne Deus, qui étiam Judáicam perfídiam a tua misericórdia non repéllis: exaúdi preces nostras, quas pro illíus pópuli obcæcatióne deférimus; ut, ágnita veritátis tuæ luce, quæ Christus est, a suis ténebris eruántur. Per eúmdem Dóminum. ℟ Amen."
 order = 320
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 36471-36482; pustet-1862 32779-32798"
-text_note = "Transcribed from the later composite's OCR text layer, with its line breaks joined and nothing else altered. Not collated against any page and not attributed to an exact 1920 printing."
+locus = "pustet-1862, p. 172-173 (PDF 258-259), read on the page image; missale-romanum-later-composite-pre-1955-body 36471-36482 (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.01"
@@ -1236,11 +1244,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-01"
 name = "Prophetia Prima"
-incipit = "In principio creavit Deus coelum et terram"
+incipit = "In princípio creávit Deus cœlum, et terram"
 order = 400
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 38611-38615 (Gen. 1, 1-31; 2, 1-2); pustet-1862 34319-34322"
+locus = "pustet-1862, p. 188-189 (PDF 274-275), read on the page image; missale-romanum-later-composite-pre-1955-body 38611-38615 (Gen. 1, 1-31 (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.02"
@@ -1248,11 +1257,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-02"
 name = "Prophetia Secunda"
-incipit = "Noe vero cum quingentorum esset annorum"
+incipit = "Noe vero cum quingentórum esset annórum"
 order = 410
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 38770-38774 (Gen. 5; 6; 7 et 8); pustet-1862 34479-34483"
+locus = "pustet-1862, p. 189-191 (PDF 275-277), read on the page image; missale-romanum-later-composite-pre-1955-body 38770-38774 (Gen. 5 (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.03"
@@ -1260,11 +1270,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-03"
 name = "Prophetia Tertia"
-incipit = "In diebus illis: Tentavit Deus Abraham"
+incipit = "In diébus illis: Tentávit Deus Abraham"
 order = 420
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 38993-38997 (Gen. 22, 1-19); pustet-1862 34713-34715"
+locus = "pustet-1862, p. 191-192 (PDF 277-278), read on the page image; missale-romanum-later-composite-pre-1955-body 38993-38997 (Gen. 22, 1-19) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.04"
@@ -1272,11 +1283,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-04"
 name = "Prophetia Quarta"
-incipit = "In diebus illis: Factum est in vigilia matutina"
+incipit = "In diébus illis: Factum est in vigília matutína"
 order = 430
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39099-39103 (Exodi 14, 24-31; 15, 1); pustet-1862 34826-34830"
+locus = "pustet-1862, p. 192-193 (PDF 278-279), read on the page image; missale-romanum-later-composite-pre-1955-body 39099-39103 (Exodi 14, 24-31 (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.05"
@@ -1284,11 +1296,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-05"
 name = "Prophetia Quinta"
-incipit = "Haec est hereditas servorum Domini"
+incipit = "Hæc est hæréditas servórum Dómini"
 order = 440
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39184-39188 (Isaiae 54, 17; 55, 1-11); pustet-1862 34923-34927"
+locus = "pustet-1862, p. 193-194 (PDF 279-280), read on the page image; missale-romanum-later-composite-pre-1955-body 39184-39188 (Isaiae 54, 17 (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.06"
@@ -1296,11 +1309,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-06"
 name = "Prophetia Sexta"
-incipit = "Audi, Israel, mandata vitae"
+incipit = "Audi Israel mandáta vitæ"
 order = 450
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39267-39271 (Baruch 3, 9-38); pustet-1862 35009-35011"
+locus = "pustet-1862, p. 194-195 (PDF 280-281), read on the page image; missale-romanum-later-composite-pre-1955-body 39267-39271 (Baruch 3, 9-38) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.07"
@@ -1308,11 +1322,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-07"
 name = "Prophetia Septima"
-incipit = "In diebus illis: Facta est super me manus Domini"
+incipit = "In diébus illis: Facta est super me manus Dómini"
 order = 460
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39381-39385 (Ezech. 37, 1-14); pustet-1862 35129-35131"
+locus = "pustet-1862, p. 195-196 (PDF 281-282), read on the page image; missale-romanum-later-composite-pre-1955-body 39381-39385 (Ezech. 37, 1-14) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.08"
@@ -1320,11 +1335,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-08"
 name = "Prophetia Octava"
-incipit = "Apprehendent septem mulieres virum unum in die illa"
+incipit = "Apprehéndent septem mulíeres virum unum in die illa"
 order = 470
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39468-39472 (Is. 4, 1-6); pustet-1862 35225-35226"
+locus = "pustet-1862, p. 196 (PDF 282), read on the page image; missale-romanum-later-composite-pre-1955-body 39468-39472 (Is. 4, 1-6) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.09"
@@ -1332,11 +1348,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-09"
 name = "Prophetia Nona"
-incipit = "In diebus illis: Dixit Dominus ad Moysen et Aaron"
+incipit = "In diébus illis: Dixit Dóminus ad Moysen, et Aaron"
 order = 480
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39537-39541 (Exodi 12, 1-11); pustet-1862 35292-35293"
+locus = "pustet-1862, p. 196-197 (PDF 282-283), read on the page image; missale-romanum-later-composite-pre-1955-body 39537-39541 (Exodi 12, 1-11) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.10"
@@ -1344,11 +1361,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-10"
 name = "Prophetia Decima"
-incipit = "In diebus illis: Factum est verbum Domini ad Jonam"
+incipit = "In diébus illis: Factum est verbum Dómini ad Jonam"
 order = 490
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39605-39609 (Jonae 3, 1-10); pustet-1862 35364-35366"
+locus = "pustet-1862, p. 197 (PDF 283), read on the page image; missale-romanum-later-composite-pre-1955-body 39605-39609 (Jonae 3, 1-10) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.11"
@@ -1356,11 +1374,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-11"
 name = "Prophetia Undecima"
-incipit = "In diebus illis: Scripsit Moyses canticum"
+incipit = "In diébus illis: Scripsit Móyses cánticum"
 order = 500
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39672-39676 (Deut. 31, 22-30); pustet-1862 35430-35432"
+locus = "pustet-1862, p. 198 (PDF 284), read on the page image; missale-romanum-later-composite-pre-1955-body 39672-39676 (Deut. 31, 22-30) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.prophetiae.12"
@@ -1368,11 +1387,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "prophetia-12"
 name = "Prophetia Duodecima"
-incipit = "In diebus illis: Nabuchodonosor rex fecit statuam auream"
+incipit = "In diébus illis: Nabuchodónosor rex fecit státuam aúream"
 order = 510
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 39756-39760 (Dan. 3, 1-24); pustet-1862 35517-35519"
+locus = "pustet-1862, p. 198-200 (PDF 284-286), read on the page image; missale-romanum-later-composite-pre-1955-body 39756-39760 (Dan. 3, 1-24) (text layer, for the place only)"
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.missa.rubrica-nec-postcommunio"
@@ -1380,11 +1400,13 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "rubrica-nec-postcommunio"
 name = "Rubrica"
-incipit = "Agnus Dei non dicitur nec Postcommunio"
+incipit = "Agnus Dei non dicitur, nec Postcommunio"
 order = 600
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 41411-41413; pustet-1862 36945-36948"
+locus = "pustet-1862, p. 212 (PDF 298), read on the page image; missale-romanum-later-composite-pre-1955-body 41411-41413 (text layer, for the place only)"
+text = "Agnus Dei non dicitur, nec Postcommunio: dicuntur tamen tres consuetæ Orationes ante Communionem."
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.vesperae.antiphona"
@@ -1392,11 +1414,13 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "vesperae-antiphona"
 name = "Antiphona ad Vesperas"
-incipit = "Alleluja, alleluja, alleluja"
+incipit = "Allelúja"
 order = 610
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 41415-41446 (with Ps. 116); pustet-1862 36950-36953"
+locus = "pustet-1862, p. 212 (PDF 298), read on the page image; missale-romanum-later-composite-pre-1955-body 41415-41446 (with Ps. 116) (text layer, for the place only)"
+text = "Allelúja, allelúja, allelúja."
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.vesperae.antiphona-magnificat"
@@ -1404,11 +1428,13 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "vesperae-antiphona-magnificat"
 name = "Antiphona ad Magnificat"
-incipit = "Vespere autem sabbati"
+incipit = "Véspere autem sábbati"
 order = 620
-read_from = "ocr-only"
-attested_by = ["missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 41449-41460"
+read_from = "page-image"
+attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
+locus = "pustet-1862, p. 212 (PDF 298), read on the page image; missale-romanum-later-composite-pre-1955-body 41449-41460 (text layer, for the place only)"
+text = "Véspere autem sábbati, quæ lucéscit in prima sábbati: venit María Magdaléne, et áltera María, vidére sepúlchrum, allelúja."
+collated = "2026-12-23"
 
 [[units]]
 id = "sabbato.vesperae.oratio"
@@ -1416,15 +1442,12 @@ at = "si-quid-est-1634"
 mass = "sabbato-sancto"
 slot = "vesperae-oratio"
 name = "Oratio"
-incipit = "Spiritum nobis, Domine, tuae caritatis infunde"
-text = """
-Spiritum nobis, Domine, tuae caritatis infunde: ut, quos sacramentis paschalibus
-satiasti, tua facias pietate concordes. Per Dominum ... in unitate ejusdem.
-"""
+incipit = "Spíritum nobis, Domine, tuæ caritátis infúnde"
+text = "Spíritum nobis, Domine, tuæ caritátis infúnde: ut, quos sacraméntis Paschálibus satiásti, tua fácias pietáte concórdes. Per Dóminum nostrum Jesum Christum Fílium tuum: Qui tecum vivit et regnat in unitáte ejúsdem Spíritus sancti Deus: per ómnia sæcula sæculórum. ℟ Amen."
 order = 630
-read_from = "ocr-only"
+read_from = "page-image"
 attested_by = ["pustet-1862", "missale-romanum-later-composite-pre-1955-body"]
-locus = "missale-romanum-later-composite-pre-1955-body 41564-41580; pustet-1862 36993-37004"
+locus = "pustet-1862, p. 212 (PDF 298), read on the page image; missale-romanum-later-composite-pre-1955-body 41564-41580 (text layer, for the place only)"
 corroboration = """
 This is the one unit in the file whose slot has independent support from a page
 image, though in another book and another language. The repository's own record
@@ -1435,6 +1458,23 @@ pre-1955 Mass on Holy Saturday has no postcommunion at all. Two witnesses in two
 languages, one of them read against the page, put the words in the same slot.
 """
 
+collated = "2026-12-23"
+
+[[units]]
+id = "sabbato.missa.rubrica-iudica-et-confessio"
+at = "si-quid-est-1634"
+mass = "sabbato-sancto"
+slot = "rubrica-iudica-et-confessio"
+name = "Rubrica"
+incipit = "Dicto Psalmo Júdica me"
+text = "Dicto Psalmo Júdica me cum Glória Patri, facit Confessionem, ut moris est, in loco consueto."
+order = 590
+read_from = "page-image"
+collated = "2026-12-23"
+attested_by = ["pustet-1862"]
+locus = "pustet-1862, p. 210 (PDF 296), read on the page image"
+text_note = "The words of the rubric that concern the prayers at the foot of the altar."
+
 # --- Departures -------------------------------------------------------------
 #
 # What each act did, and nothing else. An act that changed nothing writes no row.
@@ -1443,7 +1483,7 @@ languages, one of them read against the page, put the words in the same slot.
 act = "maxima-redemptionis-1955"
 kind = "renamed"
 mass = "dominica-in-palmis"
-title = "Dominica II Passionis seu in Palmis"
+title = "Dominica II Passionis seu in palmis"
 basis = """
 The decree names the day by its new title in the sentence that fixes when the
 restored Order begins: `Novus hic Ordo servari debet a die 25 Martii, dominica
@@ -1498,8 +1538,8 @@ basis = "Section 8 of the decree, aas-47-1955 51910-51913; the witness at benzig
 act = "maxima-redemptionis-1955"
 kind = "moved"
 mass = "feria-v-in-coena-domini"
-hour = "vespere, non ante horam quintam post meridiem nec post horam octavam"
-basis = "Section 7 of the decree, aas-47-1955 51905-51908."
+hour = "vespere, hora magis opportuna, non autem ante horam quintam post meridiem, nec post horam octavam"
+basis = "Section 7 of the decree, AAS 47 (1955), p. 841 (aas-47-1955 51905-51908). The Missal of 1962 sets other limits: not before four in the afternoon and not after nine (benziger-iuxta-typicam-1962, p. 157)."
 
 [[departures]]
 act = "maxima-redemptionis-1955"
@@ -1660,14 +1700,14 @@ basis = "Same reading, Isaiah 4, now third of four: benziger-iuxta-typicam-1962 
 act = "maxima-redemptionis-1955"
 kind = "replaced"
 unit = "sabbato.prophetiae.08"
-incipit = "In die illa erit germen Domini in magnificentia"
+incipit = "In die illa erit germen Dómini in magnificéntia"
 basis = """
 The same chapter, shortened at the front. The pre-1955 books print Is. 4, 1-6
-beginning `Apprehendent septem mulieres` (missale-romanum-later-composite-pre-1955-body 39468-39472); the
-witness prints `I s . 4, 2-6` beginning `Tn die illa erit germen D6mini in
-magnific6ntia` (benziger-iuxta-typicam-1962 41583-41585). Verse 1 is gone. This
-is the one departure in the file where a unit both moves and changes, and it is
-recorded as two rows because they are two different claims.
+beginning `Apprehéndent septem mulíeres` (pustet-1862, p. 196); the 1962 book
+prints Is. 4, 2-6 beginning `In die illa erit germen Dómini in magnificéntia`
+(Vatican facsimile, p. 197). Verse 1 is gone. This is a departure where a unit
+both moves and changes, and it is recorded as two rows because they are two
+different claims.
 """
 
 [[departures]]
@@ -1695,7 +1735,7 @@ act = "maxima-redemptionis-1955"
 kind = "reslotted"
 unit = "sabbato.vesperae.oratio"
 to_slot = "postcommunio-seu-oratio"
-name = "Postcommunio seu Oratio"
+name = "Postcommunio seu oratio"
 order = 630
 basis = """
 The case this tracer was built to carry. The words do not change. In the
@@ -1722,9 +1762,8 @@ basis = """
 The office that follows the Mass changes from Vespers to Lauds. The pre-1955
 witnesses sing it `pro Vesperis in Choro` with Ps. 116 (missale-romanum-later-composite-pre-1955-body
 41415-41446); the 1962 witness sings it `pro LAUDIBUS dominicae Resurrectionis`
-with Ps. 150 (benziger-iuxta-typicam-1962 43393-43396, 43420). The antiphon's own
-words were not read in the 1962 witness and are carried forward unchanged, which
-is a weaker claim than the slot change and is why the two are separate rows.
+with Ps. 150 (benziger-iuxta-typicam-1962 43393-43396, 43420). The antiphon is the same
+threefold Alleluia in both.
 """
 
 [[departures]]
@@ -1740,8 +1779,9 @@ basis = "The canticle changes with the hour: Magnificat in the pre-1955 witnesse
 act = "maxima-redemptionis-1955"
 kind = "replaced"
 unit = "sabbato.vesperae.antiphona-magnificat"
-incipit = "Et valde mane una sabbatorum"
-basis = "The witness prints `T VALDE ma-ne` at benziger-iuxta-typicam-1962 43482, the Benedictus antiphon of Easter morning, where the pre-1955 books print `Vespere autem sabbati`."
+incipit = "Et valde mane una sabbatórum"
+basis = "The 1962 book has the Benedictus antiphon of Easter morning, `Et valde mane` (benziger-iuxta-typicam-1962, p. 217), where the pre-1955 books print `Véspere autem sábbati`."
+text = ""
 
 [[departures]]
 act = "codex-rubricarum-1960"
@@ -1805,9 +1845,8 @@ note = """
 Same case again, and the third face of it. The pre-1955 rubric forbids the
 kneeling that every other solemn prayer has; the 1962 witness prints `Oremus.
 Flectamus genua. Levate.` at benziger-iuxta-typicam-1962 39279 and carries no
-such rubric. The two pre-1955 witnesses also disagree with each other about the
-rubric's wording, with no act between them, which is why this unit could not be
-established even before the 1962 witness was read.
+such rubric. The pre-1955 books also
+differ among themselves in the length of the rubric, with no act between them.
 """
 basis = "The readings quoted on the unit and above; no instrument was found for the change."
 
@@ -1818,7 +1857,7 @@ unit = "parasceve.orationes.titulus-pro-conversione"
 to_mass = "feria-vi-in-parasceve"
 to_slot = "titulus-pro-conversione-iudaeorum"
 name = "Titulus"
-incipit = "8. PRO CONVERSIONE IUDAEORUM"
+incipit = "8. PRO CONVERSIONE IUDÆORUM"
 order = 290
 basis = """
 The witness gives each of the nine solemn prayers a numbered title, which the
@@ -1827,3 +1866,15 @@ pre-1955 witnesses do not print at all: benziger-iuxta-typicam-1962 38786, 38865
 station because that is where it becomes visible, and it is deliberately not
 attributed to the 1955 decree, whose text says nothing about titling the prayers.
 """
+
+[[departures]]
+act = "maxima-redemptionis-1955"
+kind = "absent"
+unit = "sabbato.missa.rubrica-iudica-et-confessio"
+basis = "Not in the witness: at the Mass of the Vigil it orders “omissis psalmo Iudica me, Deus, et confessione” (benziger-iuxta-typicam-1962, text layer). The experimental rite of 1951 already left both out (AAS 43, p. 137, n. 1)."
+
+[[departures]]
+act = "maxima-redemptionis-1955"
+kind = "absent"
+unit = "palmis.benedictio.oratio-auge-fidem"
+basis = "Not in the witness. A whole-file search of benziger-iuxta-typicam-1962 for `auge fidem` finds only a prayer for catechumens (line 39114). The blessing of palms there has one prayer, Benedic, quaesumus (pp. 133-134)."

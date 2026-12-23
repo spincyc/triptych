@@ -784,19 +784,20 @@ match what follows, because a report that quietly grows to fit a later finding
 stops being evidence of what was known when.
 
 The wider slice is `src/sources/inventories/latin-missal-acts-v1.toml`. It
-**extends** the Holy Week file rather than copying it, and adds fifty-nine
-stations on seventeen lines: the Tridentine acts that stand before Quo primum,
+**extends** the Holy Week file rather than copying it, and brings the two to 217
+stations on twenty lines: the Tridentine acts that stand before Quo primum,
 the Roman line down to the emended reprint of 2008, the acts governing which
-missal may be used, the Ordinary of the Mass as base units, and fifteen lines
-for the uses and the order rites.
+missal may be used, the whole Order of Mass and Roman Canon as base units with
+what each act changed in them, and the lines for the uses and the order rites.
 
 | | |
 | --- | --- |
-| stations | 59 — 33 promulgated, 26 printed |
-| lines | 17, of which 15 begin at a root |
-| edges | act-states-it 23, use-continuity 12, line-order 8, book-states-it 2 |
-| witnesses | 41 |
-| base units | 53 — the 38 of Holy Week and 16 of the Ordo Missae, less one |
+| stations | 217 — 150 promulgated, 67 printed |
+| lines | 20, with 25 roots |
+| edges | 193 — line-order 91, act-states-it 43, use-continuity 35, attributed 16, book-states-it 8 |
+| witnesses | 133 |
+| base units | 123 — 39 of Holy Week and 84 of the Order of Mass and Canon |
+| departures | 165 — 44 of Holy Week and 121 of the Order of Mass and Canon |
 | repositories searched | Internet Archive, Bavarian State Library; Gallica unreachable |
 
 ## 11. The rule is amended, and the amendment is narrow
@@ -864,7 +865,7 @@ strength:
 | `line-order` | two **acts** stand on one line in this order and nothing in either names the other |
 
 **Where descent is unknown the station is a root, and many roots is the honest
-shape.** Fifteen of the seventeen lines begin at one. A single trunk joining the
+shape.** The twenty lines have twenty-five of them. A single trunk joining the
 pre-Tridentine printings would read better and would be a fabrication.
 
 Two edges are worth reading as specimens. `quo-primum-1570` **is no longer a
@@ -1090,9 +1091,9 @@ Rule 2 grammar fall out rather than be drawn: a fork is the one place a line
 touches another line's station, an interchange is a station two edges of one
 line arrive at — a documented reception, and `check` refuses one that cites
 nothing — and every other crossing on the plate is two lines that meet nowhere.
-`latin-missal` has 59 stations on 17 lines, 45 edges, 15 roots, 17 termini, two
-forks, one interchange and five lines that are a single station and nothing
-more. [verified]
+`latin-missal` has 217 stations on 20 lines, 193 edges, 25 roots, 37 termini, two
+forks, one interchange and one line that is a single station and nothing
+more. [verified 2026-12-23]
 
 ### The one choice §9 said must be made explicitly
 
@@ -1529,6 +1530,13 @@ reported separately. The validator requires a checked native-book binding for
 `complete`, as specified below; an unbound claim is refused. The binding must
 coordinate the literal text, identified witness and independently reviewed
 complete extent. A complete constituent retains partial whole-book coverage.
+
+A state names the parts of the Mass it bears on: `ordinary`, `anaphoras`,
+`propers`, `rubrics`, `calendar`, `lectionary`, `chant`. An act of Church
+government that changes none of them, such as a union, a new eparchy or a
+bishop's appointment, has the single component `governance` instead. It stands
+alone, and no before/after claim may carry it, so the founding of a Church is
+never counted as a change to its Mass.
 
 Revision, recension branch, reception and witness succession are distinct
 transition kinds. Documented revisions and recension branches require concrete
