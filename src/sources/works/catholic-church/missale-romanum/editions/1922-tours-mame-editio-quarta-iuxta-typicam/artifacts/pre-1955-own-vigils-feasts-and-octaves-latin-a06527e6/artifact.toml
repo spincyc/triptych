@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-vigils-feasts-and-octaves-latin-a06527e6"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps and division hyphens. Remove stress accents and expand ligatures and the short form Dñum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics. V. stands for the versicle sign."
+retrieved = "2026-12-23"
+notes = "The collating agent and an independent agent each read every prayer in full on the page image. The independent agent did not see the first transcription. Vigil of St Andrew, Collect: The inner edge of the scan hides the l of «auxílium». Vigil of St Andrew, Postcommunion: The inner edge of the scan hides the last letters of «intercedénte» and «veneránda». Octave day of St Lawrence, Alleluia: The second c of «crucis» is filled on the scan and looks like an e. Receipt workflows/reviews/pre-1955-own-vigils-feasts-and-octaves-2026-12-23/admission.json."
+sha256 = "a06527e6ecb555ee3a9884d85640a8251998bf2efa3be34abcf84effe0b1b4ce"
+byte_size = 9083
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/pre-1955-own-vigils-feasts-and-octaves-latin-a06527e6/text.tsv"
+encoding = "utf-8"
+indexable = true

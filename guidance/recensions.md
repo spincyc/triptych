@@ -909,6 +909,11 @@ Five rules came from errors the page readings caught:
 If an inherited body is corrected, its row goes stale and the batch refuses.
 Collate that prayer again; do not re-pin the hash alone.
 
+A prayer that `roman-pre-1955` states itself, because no inherited body answers
+its place, is not an override. Its text stands in `propers.yaml`, and its row in
+`roman-pre-1955-proper-latin-provenance-v1.toml` names the Bonn page and a
+tracked transcription of the 1922 page. It is read in full on both page images.
+
 ## 11. The book a recension names, and the key it keeps
 
 Added 2026-11-14. Rule 5 asks that a recension be named for the book it

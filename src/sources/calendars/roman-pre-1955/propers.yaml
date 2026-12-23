@@ -551,6 +551,9 @@ recension_coverage:
         civil-date authority, an authenticated Vatican 1920 claim or generic
         exact-target identity. All other resident inherited Latin bodies
         remain withheld; English dictionaries and inheritance are unchanged.
+        Forty-three prayers and chants of thirteen Masses, and of the Common
+        for the Vigil of an Apostle, are stated here because no inherited
+        body answers them. They were read on the page images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
         Five Holy Week rites carry the Scripture readings appointed in the Bonn
         printing. Their remaining Missal text and ceremonial keep a partial status.
@@ -2441,11 +2444,10 @@ sections:
         source: composed
         consultation_page: 596
         notes: 'The Collect of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui Unigeniti tui Matrem ab originali culpa in sua Conceptione mirabiliter
+          praeservasti: da, quaesumus; ut sua nos intercessione munitos, corde mundos facias
+          suae interesse festivitati. Per eundem Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -2487,11 +2489,10 @@ sections:
         source: composed
         consultation_page: 597
         notes: 'The Secret of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Munera nostra, Domine, apud tuam clementiam immaculatae Dei Genetricis commendet
+          oratio: quam ab omni originali labe praeservasti; ut dignum Filii tui habitaculum
+          effici mereretur: Qui tecum vivit.
       - name: Communion
         source: scripture
         verses:
@@ -2504,11 +2505,10 @@ sections:
         source: composed
         consultation_page: 597
         notes: 'The Postcommunion of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Concede, misericors Deus, fragilitati nostrae praesidium: ut, qui immaculatae
+          Conceptionis Genetricis unigeniti Filii tui festivitatem praevenimus; intercessionis
+          ejus auxilio a nostris iniquitatibus resurgamus. Per eundem Dominum.
 
     - key: within-octave-immaculate-conception
       name: Infra Octavam Conceptionis Immaculatae Beatae Mariae Virginis
@@ -2866,11 +2866,9 @@ sections:
         source: composed
         consultation_page: 967
         notes: If this prayer was already said in the Mass or commemoration of a Confessor Bishop, the Common substitutes the second Collect printed on Bonn PDF 967 and Lefebvre PDF 237. The applicable second and third prayers follow according to the rubrics.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Da, quaesumus, omnipotens Deus: ut beati N. Apostoli tui, quam praevenimus,
+          veneranda sollemnitas, et devotionem nobis augeat et salutem. Per Dominum.
       - name: Lesson
         source: scripture
         consultation_page: 967
@@ -2924,11 +2922,10 @@ sections:
         source: composed
         consultation_page: 968
         notes: Vigil of an Apostle. The applicable second and third Secrets follow according to the rubrics.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Apostolici reverentia culminis offerentes tibi sacra mysteria, Domine, quaesumus: ut
+          beati N. Apostoli tui suffragiis, cujus natalicia praevenimus; plebs tua semper et
+          sua vota depromat, et desiderata percipiat. Per Dominum nostrum.
       - name: Communion
         source: scripture
         verses:
@@ -2941,11 +2938,9 @@ sections:
         source: composed
         consultation_page: 968
         notes: Vigil of an Apostle. The applicable second and third Postcommunions follow according to the rubrics.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sancti Apostoli tui N., quaesumus, Domine, supplicatione placatus: et veniam nobis
+          tribue, et remedia sempiterna concede. Per Dominum.
 
     - key: s-angelae-mericiae-virginis
       departure: moved
@@ -3332,29 +3327,23 @@ sections:
         source: composed
         consultation_page: 695
         notes: 'The Collect for Vitalis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Praesta, quaesumus, omnipotens Deus: ut, qui beati Vitalis Martyris tui natalitia
+          colimus, intercessione ejus, in tui nominis amore roboremur. Per Dominum.
       - name: Secret
         source: composed
         consultation_page: 697
         notes: 'The Secret for Vitalis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Muneribus nostris, quaesumus, Domine, precibusque susceptis: et caelestibus nos
+          munda mysteriis, et clementer exaudi. Per Dominum nostrum.
       - name: Postcommunion
         source: composed
         consultation_page: 697
         notes: 'The Postcommunion for Vitalis in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Da, quaesumus, Domine, Deus noster: ut, sicut tuorum commemoratione Sanctorum
+          temporali gratulamur officio; ita perpetuo laetemur aspectu. Per Dominum nostrum.
 
     - key: solemnity-saint-joseph
       name: Sollemnitas S. Ioseph, Sponsi Beatae Mariae Virginis, Confessoris et Ecclesiae universalis Patroni
@@ -3385,11 +3374,10 @@ sections:
         source: composed
         consultation_page: 700
         notes: 'The Collect of the Solemnity of Joseph in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui ineffabili providentia beatum Joseph sanctissimae Genetricis tuae sponsum
+          eligere dignatus es: praesta, quaesumus; ut, quem protectorem veneramur in terris,
+          intercessorem habere mereamur in caelis: Qui vivis.
       - name: Lesson
         source: scripture
         verses:
@@ -3402,11 +3390,10 @@ sections:
         source: composed
         consultation_page: 701
         notes: 'De quacumque tribulatione and Fac nos innocuam, Ioseph: two versicles that are not Scripture passages.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Alleluia, alleluia. V. De quacumque tribulatione clamaverint ad me, exaudiam eos, et
+          ero protector eorum semper. Alleluia. V. Fac nos innocuam, Joseph, decurrere vitam:
+          sitque tuo semper tuta patrocinio. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -3427,11 +3414,10 @@ sections:
         source: composed
         consultation_page: 701
         notes: 'The Secret of the Solemnity of Joseph in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sanctissimae Genetricis tuae sponsi patrocinio suffulti, rogamus, Domine, clementiam
+          tuam: ut corda nostra facias terrena cuncta despicere, ac te verum Deum perfecta
+          caritate diligere: Qui vivis.
       - name: Communion
         source: scripture
         verses:
@@ -3444,11 +3430,10 @@ sections:
         source: composed
         consultation_page: 701
         notes: 'The Postcommunion of the Solemnity of Joseph in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Divini muneris fonte refecti, quaesumus, Domine, Deus noster: ut, sicut nos facis
+          beati Joseph protectione gaudere; ita, ejus meritis et intercessione, caelestis
+          gloriae facias esse participes. Per Dominum.
 
     - key: within-octave-solemnity-saint-joseph
       name: Infra Octavam Sollemnitatis S. Ioseph
@@ -3508,11 +3493,10 @@ sections:
         source: composed
         consultation_page: 710
         notes: 'The Collect of John before the Latin Gate in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui conspicis, quia nos undique mala nostra perturbant: praesta, quaesumus; ut
+          beati Joannis Apostoli tui et Evangelistae intercessio gloriosa nos protegat. Per
+          Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -3554,11 +3538,9 @@ sections:
         source: composed
         consultation_page: 711
         notes: 'The Secret of John before the Latin Gate in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Muneribus nostris, quaesumus, Domine, precibusque susceptis: et caelestibus nos
+          munda mysteriis, et clementer exaudi. Per Dominum nostrum.
       - name: Communion
         source: scripture
         verses:
@@ -3571,11 +3553,9 @@ sections:
         source: composed
         consultation_page: 711
         notes: 'The Postcommunion of John before the Latin Gate in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Refecti, Domine, pane caelesti: ad vitam, quaesumus, nutriamur aeternam. Per
+          Dominum.
 
     - key: comm-s-bonifatii-martyris
       departure: renamed
@@ -3714,11 +3694,10 @@ sections:
         source: composed
         consultation_page: 782
         notes: 'The Collect of the days within the octave of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui hodiernam diem Apostolorum tuorum Petri et Pauli martyrio consecrasti: da
+          Ecclesiae tuae, eorum in omnibus sequi praeceptum; per quos religionis sumpsit
+          exordium. Per Dominum nostrum.
       - name: Lesson
         source: scripture
         verses:
@@ -3763,11 +3742,9 @@ sections:
         source: composed
         consultation_page: 783
         notes: 'The Secret of the days within the octave of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Hostias, Domine, quas nomini tuo sacrandas offerimus, apostolica prosequatur oratio:
+          per quam nos expiari tribuas et defendi. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -3780,11 +3757,9 @@ sections:
         source: composed
         consultation_page: 783
         notes: 'The Postcommunion of the days within the octave of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Quos caelesti, Domine, alimento satiasti: apostolicis intercessionibus ab omni
+          adversitate custodi. Per Dominum nostrum.
 
     - key: octave-day-saints-peter-paul
       name: In Octava Ss. Petri et Pauli Apostolorum
@@ -3815,11 +3790,11 @@ sections:
         source: composed
         consultation_page: 785
         notes: 'The Collect of the octave day of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, cujus dextera beatum Petrum, ambulantem in fluctibus, ne mergeretur, erexit,
+          et coapostolum ejus Paulum, tertio naufragantem, de profundo pelagi liberavit:
+          exaudi nos propitius, et concede; ut, amborum meritis, aeternitatis gloriam
+          consequamur: Qui vivis.
       - name: Lesson
         source: scripture
         verses:
@@ -3864,11 +3839,9 @@ sections:
         source: composed
         consultation_page: 787
         notes: 'The Secret of the octave day of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Offerimus tibi, Domine, preces et munera: quae ut tuo sint digna conspectu,
+          Apostolorum tuorum Petri et Pauli precibus adjuvemur. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -3881,11 +3854,9 @@ sections:
         source: composed
         consultation_page: 787
         notes: 'The Postcommunion of the octave day of the Apostles in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Protege, Domine, populum tuum: et Apostolorum tuorum Petri et Pauli patrocinio
+          confidentem, perpetua defensione conserva. Per Dominum nostrum.
 
     - key: s-anacleti-papae-martyris
       name: S. Anacleti Papae et Martyris
@@ -3981,11 +3952,10 @@ sections:
         source: composed
         consultation_page: 822
         notes: 'The Collect of Peter''s Chains in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui beatum Petrum Apostolum, a vinculis absolutum, illaesum abire fecisti:
+          nostrorum, quaesumus, absolve vincula peccatorum; et omnia mala a nobis propitiatus
+          exclude. Per Dominum nostrum.
       - name: Lesson
         source: scripture
         verses:
@@ -4006,11 +3976,9 @@ sections:
         source: composed
         consultation_page: 823
         notes: 'Solve, iubente Deo, terrarum, Petre, catenas: a versicle that is not a Scripture passage.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Alleluia, alleluia. V. Solve, jubente Deo, terrarum, Petre, catenas: qui facis, ut
+          pateant caelestia regna beatis. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -4031,11 +3999,9 @@ sections:
         source: composed
         consultation_page: 823
         notes: 'The Secret of Peter''s Chains in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Oblatum tibi, Domine, sacrificium, intercedente beato Petro Apostolo tuo, vivificet
+          nos semper et muniat. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -4048,11 +4014,10 @@ sections:
         source: composed
         consultation_page: 823
         notes: 'The Postcommunion of Peter''s Chains in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Corporis sacri et pretiosi sanguinis repleti libamine, quaesumus, Domine, Deus
+          noster: ut, quod pia devotione gerimus, certa redemptione capiamus. Per eundem
+          Dominum.
 
     - key: comm-s-pauli-apostoli-ad-vincula
       name: Pro S. Paulo Apostolo
@@ -4087,11 +4052,10 @@ sections:
         source: composed
         consultation_page: 826
         notes: 'The Collect names the Finding of Stephen.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Da nobis, quaesumus, Domine, imitari quod colimus: ut discamus et inimicos diligere;
+          quia ejus inventionem celebramus, qui novit etiam pro persecutoribus exorare Dominum
+          nostrum Jesum Christum, Filium tuum: Qui tecum vivit.
       - name: Lesson
         takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
       - name: Gradual
@@ -4155,11 +4119,10 @@ sections:
         source: composed
         consultation_page: 850
         notes: 'The Collect of the octave day of Lawrence in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Excita, Domine, in Ecclesia tua Spiritum, cui beatus Laurentius Levita servivit: ut,
+          eodem nos repleti, studeamus amare quod amavit, et opere exercere quod docuit. Per
+          Dominum... in unitate ejusdem Spiritus.
       - name: Epistle
         source: scripture
         verses:
@@ -4180,11 +4143,9 @@ sections:
         source: composed
         consultation_page: 851
         notes: 'Levita Laurentius bonum opus operatus est: a versicle that is not a Scripture passage.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Alleluia, alleluia. V. Levita Laurentius bonum opus operatus est: qui per signum
+          crucis caecos illuminavit. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -4205,11 +4166,10 @@ sections:
         source: composed
         consultation_page: 851
         notes: 'The Secret of the octave day of Lawrence in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sacrificium nostrum tibi, Domine, quaesumus, beati Laurentii precatio sancta
+          conciliet: ut, cujus honore sollemniter exhibetur, ejus meritis efficiatur acceptum.
+          Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -4222,11 +4182,10 @@ sections:
         source: composed
         consultation_page: 851
         notes: 'The Postcommunion of the octave day of Lawrence in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Supplices te rogamus, omnipotens Deus: ut, quos donis caelestibus satiasti,
+          intercedente beato Laurentio Martyre tuo, perpetua protectione custodias. Per
+          Dominum nostrum.
 
     - key: vigil-saint-bartholomew
       name: In Vigilia S. Bartholomaei Apostoli
@@ -4339,11 +4298,10 @@ sections:
         source: composed
         consultation_page: 889
         notes: 'The Collect of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Da, quaesumus, omnipotens Deus: ut beati Matthaei Apostoli tui et Evangelistae, quam
+          praevenimus, veneranda sollemnitas, et devotionem nobis augeat et salutem. Per
+          Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -4391,11 +4349,10 @@ sections:
         source: composed
         consultation_page: 889
         notes: 'The Secret of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Apostolici reverentia culminis offerentes tibi sacra mysteria, Domine, quaesumus: ut
+          beati Matthaei Apostoli tui et Evangelistae suffragiis, cujus natalitia praevenimus;
+          plebs tua semper et sua vota depromat, et desiderata percipiat. Per Dominum nostrum.
       - name: Communion
         source: scripture
         verses:
@@ -4408,11 +4365,9 @@ sections:
         source: composed
         consultation_page: 890
         notes: 'The Postcommunion of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sancti Apostoli tui et Evangelistae Matthaei, quaesumus, Domine, supplicatione
+          placatus: et veniam nobis tribue, et remedia sempiterna concede. Per Dominum.
 
     - key: comm-beatae-mariae-virginis-a-mercede
       departure: renamed
@@ -4510,11 +4465,10 @@ sections:
         source: composed
         consultation_page: 929
         notes: 'The Collect of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Concede, quaesumus, omnipotens Deus: ut, sicut Apostolorum tuorum Simonis et Judae
+          gloriosa natalitia praevenimus; sic ad tua beneficia promerenda, majestatem tuam pro
+          nobis ipsi praeveniant. Per Dominum.
       - name: Epistle
         source: scripture
         verses:
@@ -4556,11 +4510,10 @@ sections:
         source: composed
         consultation_page: 930
         notes: 'The Secret of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Muneribus nostris, Domine, sanctorum Apostolorum tuorum Simonis et Judae festa
+          praecedimus: te suppliciter deprecantes; ut, quae conscientiae nostrae praepediuntur
+          obstaculis, illorum meritis grata reddantur. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -4578,11 +4531,10 @@ sections:
         source: composed
         consultation_page: 930
         notes: 'The Postcommunion of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sumpto, Domine, sacramento, suppliciter deprecamur: ut, intercedentibus beatis
+          Apostolis tuis Simone et Juda, quod temporaliter gerimus, ad vitam capiamus
+          aeternam. Per Dominum.
 
     - key: vigil-all-saints
       name: In Vigilia Omnium Sanctorum
@@ -4612,11 +4564,9 @@ sections:
         source: composed
         consultation_page: 932
         notes: 'The Collect of Vigilia Omnium Sanctorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Domine, Deus noster, multiplica super nos gratiam tuam: et, quorum praevenimus
+          gloriosa sollemnia, tribue subsequi in sancta professione laetitiam. Per Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -4658,11 +4608,10 @@ sections:
         source: composed
         consultation_page: 933
         notes: 'The Secret of Vigilia Omnium Sanctorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Altare tuum, Domine, muneribus cumulamus oblatis: da, quaesumus; ut ad salutem
+          nostram, omnium Sanctorum tuorum precatione, proficiant, quorum sollemnia ventura
+          praecurrimus. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -4675,11 +4624,9 @@ sections:
         source: composed
         consultation_page: 933
         notes: 'The Postcommunion of Vigilia Omnium Sanctorum in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sacramentis, Domine, et gaudiis optatae celebritatis expletis: quaesumus; ut eorum
+          precibus adjuvemur, quorum recordationibus exhibentur. Per Dominum.
 
     - key: within-octave-all-saints
       name: Infra Octavam Omnium Sanctorum
@@ -4738,11 +4685,10 @@ sections:
         source: composed
         consultation_page: 584
         notes: 'The Collect of Vigilia S. Andreae Apostoli in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Quaesumus, omnipotens Deus: ut beatus Andreas Apostolus, cujus praevenimus
+          festivitatem, tuum pro nobis imploret auxilium; ut, a nostris reatibus absoluti, a
+          cunctis etiam periculis eruamur. Per Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -4789,11 +4735,9 @@ sections:
         source: composed
         consultation_page: 585
         notes: 'The Secret of Vigilia S. Andreae Apostoli in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sacrandum tibi, Domine, munus offerimus: quo beati Andreae Apostoli sollemnia
+          recolentes, purificationem quoque nostris mentibus imploramus. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -4806,11 +4750,10 @@ sections:
         source: composed
         consultation_page: 585
         notes: 'The Postcommunion of Vigilia S. Andreae Apostoli in Bonn.'
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Perceptis, Domine, sacramentis suppliciter exoramus: ut, intercedente beato Andrea
+          Apostolo tuo, quae pro illius veneranda gerimus passione, nobis proficiant ad
+          medelam. Per Dominum.
 
     - key: vigil-saint-thomas
       name: In Vigilia S. Thomae Apostoli
