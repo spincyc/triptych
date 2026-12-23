@@ -32,16 +32,21 @@
   function reasonFor(row) { return NOT_OFFERED[row.not_offered] || UNKNOWN; }
   function leadReason(row) { return LEADS[row.status] || UNKNOWN; }
 
-  /** Where one edition can be read. `offered` holds the ids the Propers index lists. */
+  /**
+   * Where one edition can be read. `offered` holds the ids the Propers index
+   * lists; a file named here can be read as an Order of Mass by itself.
+   */
   function waysToRead(row, offered) {
     const missal = '#missal=' + encodeURIComponent(row.id);
-    if (row.capability === 'ordinary-only') {
-      return row.file ? [{ label: row.title || 'Order of Mass', href: 'order-of-mass.html' + missal }] : [];
+    const ways = [];
+    if (['dated', 'formulary'].indexOf(row.capability) >= 0 && offered.indexOf(row.id) >= 0) {
+      if (row.capability === 'dated') ways.push({ label: 'Mass by date', href: 'day.html' + missal });
+      ways.push({ label: 'Propers of the Mass', href: 'index.html' + missal });
     }
-    if (!row.capability || offered.indexOf(row.id) < 0) return [];
-    const propers = { label: 'Propers of the Mass', href: 'index.html' + missal };
-    return row.capability === 'dated'
-      ? [{ label: 'Mass by date', href: 'day.html' + missal }, propers] : [propers];
+    if (row.file) {
+      ways.push({ label: ways.length ? 'Order of Mass' : row.title || 'Order of Mass', href: 'order-of-mass.html' + missal });
+    }
+    return ways;
   }
 
   function start(window) {

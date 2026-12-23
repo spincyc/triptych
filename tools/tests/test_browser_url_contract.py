@@ -69,7 +69,7 @@ RECOGNISED_HASH_KEYS = {
   "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
   "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
-  "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics"],
+  "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics", "source-notes"],
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
   "sources/sources.js": [

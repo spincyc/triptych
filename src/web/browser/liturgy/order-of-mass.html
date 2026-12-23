@@ -38,6 +38,7 @@
     <h1 id="order-title" class="celebration-title">Loading…</h1>
     <p id="order-edition" class="entry-title"></p>
     <p id="order-extent" class="entry-meta"></p>
+    <p id="order-day" class="order-day" hidden>The Introit, the Collect and the other texts of the day are marked at their places. <a id="order-day-link" href="day.html">Read them in Mass by date</a>.</p>
     <section id="order-missing" class="order-missing" aria-labelledby="order-missing-title" hidden>
       <h2 id="order-missing-title">Not included here</h2>
       <div id="order-missing-body"></div>
@@ -84,7 +85,7 @@
         <label for="order-select">Missal edition</label>
         <select id="order-select"></select>
       </div>
-      <p class="surface-note">These editions have an Order of Mass here, but no calendar and no Masses for each day.</p>
+      <p class="surface-note">Some editions have only a part of the Order here, and not all have Mass by date.</p>
       <nav class="order-links" aria-label="Other ways to read">
         <a href="day.html">Mass by date</a>
         <a href="index.html">Propers of the Mass</a>
@@ -123,6 +124,9 @@
       <p id="order-language-note" class="surface-note" hidden></p>
       <div class="settings-row settings-check">
         <label><input type="checkbox" id="order-rubrics" checked><span>Show rubrics</span></label>
+      </div>
+      <div class="settings-row settings-check reader-inline-sources">
+        <label><input type="checkbox" id="order-sources"><span>Show source notes beside the prayers</span></label>
       </div>
       </section>
       <section class="settings-section" aria-labelledby="order-settings-page">

@@ -272,8 +272,11 @@ The v1 inventory is:
 | Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The Order of Mass page (`order-of-mass.html`) names no date and no Mass, so it is
-outside this contract. Its whole address is `missal`, `lang` (`la`, `en`, `es`
-or `both`), `rubrics=0` and `location`; an edition it does not offer refuses.
+outside this contract. Its whole address is `missal`, `lang` (`la`, `en`, `es`,
+`both` for Latin with English, or `both-es` for Latin with Spanish), `rubrics=0`,
+`source-notes=1` and `location`; an edition it does not offer refuses. Without
+`missal` it opens the readers' default edition, and without `lang` it follows the
+saved Ordinary language. It reads those preferences and writes none.
 
 The contract preserves current spelling and canonical route order. Unknown
 legacy pairs remain in a compatibility envelope and round-trip with both key

@@ -1042,10 +1042,22 @@ Proper. The builder refuses the reverse too: an edition with a calendar cannot
 carry those fields. `structure/ordinary/index.json` keeps listing only editions
 with a calendar, since the Day and Propers entrances open everything it names.
 `structure/ordinary/editions.json` lists every registry book by rite with its
-capability or its reason; `liturgy/order-of-mass.html` reads the ordinary-only
-ones and `liturgy/editions.html` shows the whole list. Reasons travel as codes,
-and `editions.js` holds their plain words. To add such an edition, add its
-artifact, its inventory and the one registry line; no script changes.
+capability or its reason; `liturgy/order-of-mass.html` reads every row that
+names a `file` and `liturgy/editions.html` shows the whole list. Reasons travel
+as codes, and `editions.js` holds their plain words. To add such an edition, add
+its artifact, its inventory and the one registry line; no script changes.
+
+**An edition with a calendar can also be read without a date.** Its inventory
+then carries an `[undated]` table, and only then does its row name a `file`.
+With no date nothing may be decided, so the page shows every part a date would
+choose or drop under a plain statement of when it stands. `rules` and `choices`
+write those statements from the recorded `basis` of each condition; a rule over
+a part with no recorded condition brings its own `basis`. `places` labels the
+seat of each text of the day. `mass-ordinary` refuses a conditional part, an
+option or a seat left unsaid. A stand-in for a day whose appointment is unknown
+is not shown, because no day is asked about. The Day reader ignores the table.
+A page seats the places first and leaves parts out afterwards: a seat is found
+from the part beside it.
 
 **Languages are declared, and one of them holds nothing.** Each file carries a
 `languages` block naming every language the layer speaks of, the side of

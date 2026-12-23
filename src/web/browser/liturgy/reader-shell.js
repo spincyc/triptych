@@ -50,6 +50,9 @@
     const locusUnit = locusOut && locusOut.querySelector('[data-reader-locus-unit]');
     const locusSep = locusOut && locusOut.querySelector('.reader-locus-separator');
 
+    // A page may hide or fold parts; a part nobody sees is not where the reader is.
+    function isHidden(node) { return typeof held.isHidden === 'function' && held.isHidden(node); }
+
     function readingLine() { return Math.max(80, Math.min(window.innerHeight * 0.38, 280)); }
 
     function currentSection() {
@@ -57,6 +60,7 @@
       const line = readingLine();
       let winner = sections[0];
       for (const section of sections) {
+        if (isHidden(section.element)) continue;
         if (section.element.getBoundingClientRect().top <= line) winner = section;
         else break;
       }
@@ -68,6 +72,7 @@
       const line = readingLine();
       let winner = null, nearestTop = -Infinity;
       for (const item of loci) {
+        if (isHidden(item.element)) continue;
         const top = item.element.getBoundingClientRect().top;
         if (top > line) break;
         if (top > nearestTop) { winner = item; nearestTop = top; }
@@ -125,6 +130,7 @@
       const line = readingLine();
       let winner = candidates[0];
       for (const candidate of candidates) {
+        if (isHidden(candidate)) continue;
         if (candidate.getBoundingClientRect().top <= line) winner = candidate;
         else break;
       }

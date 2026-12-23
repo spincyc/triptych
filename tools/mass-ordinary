@@ -447,7 +447,7 @@ ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
 ORDINARY_ONLY_REQUIRED = ("extent", "not_included")
 CALENDAR_ONLY_FIELDS = (
     "slots", "slots_derived_from", "appointments", "proper_rites", "lesson_frames",
-    "special_mass_frames",
+    "special_mass_frames", "undated",
 )
 NOT_INCLUDED_KINDS = ("changes-by-day", "not-prepared")
 SLOT_SIDES = ("before", "after")
@@ -4048,6 +4048,130 @@ def ordinary_only_table(source: dict, name: str) -> dict:
     }
 
 
+def undated_table(source: dict, sections: list[dict], slots: list[dict],
+                  appointments: dict, name: str) -> dict:
+    """What a page with no date says at each part and place that a date decides.
+
+    The inventory's `[undated]` table puts each recorded condition into words.
+    Nothing conditional may be left unsaid: a part with no statement, a seat
+    with no label, and a statement for a part whose use nothing records are
+    all refused. An inventory without the table is not offered undated.
+    """
+    table = source.get("undated")
+    if table is None:
+        return {}
+    where = f"{name}: undated"
+
+    def words(value: object, what: str) -> str:
+        if not isinstance(value, str) or not value.strip():
+            raise SourceError(f"{where} {what} needs its words")
+        return value
+
+    if not isinstance(table, dict) or not {"extent", "places"} <= set(table) <= {
+            "extent", "limits", "rules", "choices", "places"}:
+        raise SourceError(f"{where} has missing or unknown fields")
+    elements = [element for section in sections for element in section["elements"]]
+    conditions = {element["key"]: element["conditions"] or [] for element in elements}
+    order = {key: at for at, key in enumerate(conditions)}
+    # A stand-in marks a day whose appointment is unknown. Here no day is.
+    not_shown = [key for key, rows in conditions.items()
+                 if any(row["kind"] == "unappointed" for row in rows)]
+    groups: list[dict] = []
+    unfolded: set[str] = set()
+
+    def group(text: str, keys: list[str], **more: object) -> None:
+        keys = sorted(set(keys), key=order.__getitem__)
+        if not keys:
+            raise SourceError(f"{where} says {text!r} of no part")
+        groups.append({"text": text, "elements": keys, **more})
+
+    listed = [key for rule in table.get("rules") or [] for key in rule.get("elements") or []]
+    named = set(listed)
+    if len(named) != len(listed) or named - set(conditions):
+        raise SourceError(f"{where} rules name an unknown or repeated element")
+    for rule in table.get("rules") or []:
+        selector = {"predicate", "rite", "elements"} & set(rule)
+        if len(selector) != 1 or set(rule) - selector - {"text", "encloses", "basis", "unfolded"}:
+            raise SourceError(f"{where} rule must name one predicate, rite or list of elements")
+        text = words(rule.get("text"), "rule")
+        if "elements" in rule:
+            keys = rule["elements"]
+            recorded = [key for key in keys if conditions[key]]
+            if ("basis" in rule) == (len(recorded) == len(keys)):
+                raise SourceError(f"{where} rule for {keys[0]} needs a basis exactly when no condition records one")
+            if "basis" in rule:
+                words(rule["basis"], f"basis for {keys[0]}")
+            if rule.get("unfolded"):
+                unfolded.update(keys)
+            group(text, keys)
+            continue
+        wanted = {rule.get("predicate"), rule.get("rite"), rule.get("encloses")} - {None}
+        group(text, [key for key, rows in conditions.items() if key not in named and any(
+            wanted & {row.get("rite"), *(row.get("predicates") or [])} for row in rows)])
+
+    chosen = table.get("choices") or {}
+    if set(chosen) != set(appointments):
+        raise SourceError(f"{where} choices must put every appointment variable into words")
+    for variable, choice in chosen.items():
+        options = [one["id"] for one in appointments[variable]["options"]]
+        if set(choice) - {"open", "folded", "when"} or choice.get("open") not in options or \
+                sorted(choice.get("when") or {}) != sorted(options):
+            raise SourceError(f"{where} choice {variable} must say when each option stands")
+        owner: dict[str, str] = {}
+        several = []
+        for key, rows in conditions.items():
+            for row in rows:
+                if row["kind"] != "appointed" or row["variable"] != variable or key in named:
+                    continue
+                if len(row["options"]) == 1 and not row.get("or_unappointed"):
+                    owner[key] = row["options"][0]
+                elif not row.get("or_unappointed") and set(row["options"]) != set(options):
+                    several.append(key)
+        keys = list(order)
+        for key in several:
+            around = {owner.get(keys[order[key] + step]) for step in (-1, 1)}
+            if len(around) != 1 or None in around:
+                raise SourceError(f"{where} leaves {key} without a statement")
+            owner[key] = around.pop()
+        for option, text in choice["when"].items():
+            group(words(text, f"option {option}"), [key for key, held in owner.items() if held == option])
+        if "folded" in choice:
+            group(words(choice["folded"], variable), [
+                key for key, rows in conditions.items() if key not in unfolded and any(
+                    row["kind"] == "appointed" and row["variable"] == variable
+                    and choice["open"] not in row["options"] for row in rows)], folded=True)
+
+    # Said by a statement, or standing whichever option the day appoints.
+    said = {key for one in groups for key in one["elements"]} | set(not_shown)
+    for key, rows in conditions.items():
+        always = all(row["kind"] == "appointed" and (row.get("or_unappointed") or set(row["options"]) == {
+            one["id"] for one in appointments[row["variable"]]["options"]}) for row in rows)
+        if key not in said and not always:
+            raise SourceError(f"{where} leaves {key} without a statement")
+    groups.sort(key=lambda one: (-len(one["elements"]), not one.get("folded")))
+    for at, outer in enumerate(groups):
+        for inner in groups[at + 1:]:
+            shared = set(outer["elements"]) & set(inner["elements"])
+            if shared and shared != set(inner["elements"]):
+                raise SourceError(f"{where} statements overlap at {sorted(shared)[0]}")
+
+    places = []
+    for row in table["places"]:
+        fields = set(row) - {"note"}
+        if fields == {"slot", "said_at"} and row["said_at"] in said:
+            continue
+        if fields != {"slot", "label"}:
+            raise SourceError(f"{where} place needs a slot with a label, or the part whose statement covers it")
+        places.append({"slot": row["slot"], "label": words(row["label"], "place"),
+                       **({"note": words(row["note"], "place note")} if "note" in row else {})})
+    if [row["slot"] for row in table["places"]] != [slot["key"] for slot in slots]:
+        raise SourceError(f"{where} places must name every slot once, in the book's order")
+    extent = words(table["extent"], "extent")
+    limits = [words(one, "limit") for one in table.get("limits") or []]
+    return {"undated": {"extent": extent, "limits": limits, "groups": groups,
+                        "places": places, "not_shown": not_shown}}
+
+
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
     name = path.name
     source = read_toml(path)
@@ -4341,6 +4465,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **hymn_rule_table(source, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
         **formulary_ordinary(source, appointments, name),
+        **undated_table(source, sections, slots, appointments, name),
         "translations": manifest,
         "sections": sections,
         "coverage": _missal_coverage.summarize(coverage_units, "ordinary"),
@@ -4436,10 +4561,10 @@ def editions_file(built: list[dict]) -> dict:
         if ordinary is not None:
             out["languages"] = [one["lang"] for one in ordinary["languages"] if one["held"]]
             if "extent" in ordinary:
-                out |= {
-                    "extent": ordinary["extent"], "title": ordinary["title"],
-                    "file": f"structure/ordinary/{key}.json",
-                }
+                out["extent"] = ordinary["extent"]
+            # Only a book that can be read without a date names its file here.
+            if "extent" in ordinary or "undated" in ordinary:
+                out |= {"title": ordinary["title"], "file": f"structure/ordinary/{key}.json"}
         return out
 
     rows = [edition(row) for row in document.get("missals") or []]

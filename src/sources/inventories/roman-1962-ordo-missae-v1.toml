@@ -7263,3 +7263,171 @@ artifacts = ["artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta
 "praefatio/praefatio-de-quadragesima" = { element = "praefatio-lent-iv", basis_sha256 = "ff7337129e2b829aa71516cbd4f047f63fe0c4f8c11fbaa4f8d3ac268e798d72", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), p. 194." }
 "praefatio/praefatio-de-sancta-cruce" = { element = "praefatio-exaltation-cross", basis_sha256 = "db6ba5fad53f173f44cfd5611a3053fa34d7053ac5aefeba562b95748720f986", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), pp. 204–205." }
 "praefatio/praefatio-defunctis" = { element = "praefatio-dead-i", basis_sha256 = "b32911858a6d869a395d3b4c681a8017f4ae283b4726113bf657dab8e5f09717", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), p. 313." }
+
+# ------------------------------------------------------- read without a date
+#
+# The Order of Mass page has no date, so it decides none of this book's
+# conditions. It shows each conditional part under a plain statement of when
+# the part stands. The statements are written here. A `predicate`, a `rite` or
+# a choice puts into words the `basis` its elements already record; a part
+# with no recorded condition is named in `elements` and brings its own `basis`.
+# mass-ordinary refuses a conditional part, or a place for a Proper, that this
+# table leaves unsaid.
+[undated]
+extent = "The whole Order of Mass"
+limits = ["The Mass of the Lord’s Supper and the Easter Vigil, which have their own order."]
+
+[[undated.rules]]
+predicate = "1962-prayers-at-foot"
+encloses = "1962-psalm-42"
+text = "The prayers at the foot of the altar are left out at the Easter Vigil, and when Mass follows the blessing or procession of Candlemas, Ash Wednesday, Palm Sunday or the Rogation days."
+
+[[undated.rules]]
+predicate = "1962-psalm-42"
+text = "The psalm is also left out in Masses of the Dead, and in Masses of the season from Passion Sunday to Holy Thursday. The verse before it is then said once."
+
+[[undated.rules]]
+elements = ["praeparatio/gloria-in-excelsis-heading", "praeparatio/gloria-in-excelsis"]
+text = "Said on feasts, at the Chrism Mass, on Sundays outside Advent and the weeks from Septuagesima to Easter, and in the Christmas and Easter seasons. Left out in Masses of the Dead and the Rogation Mass."
+basis = "[hymn_rules] and its locus: the Gloria state of each principal Mass and ferial_gloria_spans."
+
+[[undated.rules]]
+predicate = "1962-ordinary-outside-requiem"
+text = "Left out in Masses of the Dead."
+
+[[undated.rules]]
+elements = ["oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
+text = "Said on Sundays, in the octaves of Christmas, Easter and Pentecost, and on the feasts the Missal names."
+basis = "[hymn_rules] and its locus: the Creed state of each principal Mass, creed_octave_spans, and RGMR 475 for every Sunday."
+
+[[undated.rules]]
+predicate = "1962-lavabo-doxology"
+text = "Left out in Masses of the Dead, and in Masses of the season from Passion Sunday to Holy Thursday."
+
+[[undated.rules]]
+elements = ["praefatio/rubrica-nota-asterisci"]
+unfolded = true
+text = "This note belongs to the Prefaces for certain days."
+
+[[undated.rules]]
+elements = ["praefatio/sanctus-post-praefationem"]
+text = "After each of these Prefaces."
+
+[[undated.rules]]
+elements = ["communio/rubrica-agnus-dei", "communio/agnus-dei"]
+text = "In Masses of the Dead the words below are said instead. At the Chrism Mass and the Mass of the Lord’s Supper, “have mercy on us” is said all three times."
+
+[[undated.rules]]
+elements = ["communio/domine-jesu-christe-qui-dixisti"]
+text = "Left out in Masses of the Dead, at the Chrism Mass and at the Mass of the Lord’s Supper."
+
+[[undated.rules]]
+predicate = "1962-requiem"
+text = "Only in Masses of the Dead."
+
+[[undated.rules]]
+rite = "oratio-super-populum"
+text = "Only on weekdays from Ash Wednesday to the Wednesday of Holy Week. The day’s Prayer over the People follows."
+
+[[undated.rules]]
+elements = ["conclusio/dominus-vobiscum-ite-missa-est"]
+text = "Masses of the Dead end with the words below instead."
+
+[[undated.rules]]
+predicate = "1962-final-blessing"
+text = "Left out in Masses of the Dead, and at the solemn Mass of the Lord’s Supper."
+
+[[undated.rules]]
+predicate = "1962-last-gospel-of-john"
+text = "This Gospel is not read at the third Mass of Christmas, on Palm Sunday, at the Chrism Mass, at the solemn Mass of the Lord’s Supper or at the Easter Vigil. In Masses of the Dead it depends on whether the absolution follows."
+
+# Each option in the words of the Missal's own heading over that Preface, or of
+# its dated span; an option with neither says only that the Mass appoints it.
+[undated.choices.preface]
+open = "communis"
+folded = "Prefaces for certain days"
+
+[undated.choices.preface.when]
+communis = "On days with no Preface of their own or of the season."
+trinitate = "On Trinity Sunday, the Sundays of Advent, and second-class Sundays outside the Christmas and Easter seasons; also in votive Masses of the Trinity."
+nativitate = "From Christmas to 5 January, and on Candlemas."
+epiphania = "From the Epiphany to 13 January."
+quadragesima = "From Ash Wednesday to the Saturday before Passion Sunday."
+sancta-cruce = "From Passion Sunday to Holy Thursday, and in Masses of the Cross, the Passion, the Precious Blood and the Redeemer."
+paschalis = "From the Easter Vigil to the eve of the Ascension."
+ascensione = "From the Ascension to the Friday before Pentecost."
+spiritu-sancto = "From the vigil of Pentecost to the Saturday after it, and in Masses of the Holy Spirit."
+beata-maria-virgine = "In Masses of the Blessed Virgin Mary, except on Candlemas."
+apostolis = "In Masses of the Apostles and Evangelists."
+missa-chrismatis = "At the Chrism Mass on Holy Thursday."
+sacro-corde = "In Masses that appoint the Preface of the Sacred Heart."
+christo-rege = "In Masses that appoint the Preface of Christ the King."
+sancto-ioseph = "In Masses that appoint the Preface of St Joseph. Its wording depends on the feast, so the words appear only in Mass by date."
+defunctis = "In Masses that appoint the Preface of the Dead."
+
+[undated.choices.communicantes]
+open = "common"
+folded = "Communicantes for certain days"
+
+[undated.choices.communicantes.when]
+nativitate = "From Christmas to 1 January."
+epiphania = "On the Epiphany only."
+pascha = "From the Easter Vigil to the Saturday after Easter. The English held here is for the days after the Vigil, so it appears only in Mass by date."
+ascensione = "On the Ascension only."
+pentecoste = "From the vigil of Pentecost to the Saturday after it."
+common = "On all other days."
+
+[undated.choices.hanc_igitur]
+open = "common"
+
+[undated.choices.hanc_igitur.when]
+pascha-pentecoste = "From the Easter Vigil to the Saturday after Easter, and from the vigil of Pentecost to the Saturday after it."
+common = "On all other days."
+
+# What stands at each seat. The notes put [[lesson_frames]] and its Passion
+# into words.
+[[undated.places]]
+slot = "introitus"
+label = "Introit"
+
+[[undated.places]]
+slot = "collecta"
+label = "Collect"
+note = "On the Ember Wednesdays and Saturdays, and on the Wednesdays of the fourth week of Lent and of Holy Week, other prayers and readings come first."
+
+[[undated.places]]
+slot = "epistola"
+label = "Epistle"
+
+[[undated.places]]
+slot = "graduale"
+label = "Gradual, Alleluia or Tract"
+
+[[undated.places]]
+slot = "evangelium"
+label = "Gospel"
+note = "On Palm Sunday, and on Tuesday and Wednesday of Holy Week, the Passion is read here without the greeting before it or the answer after it."
+
+[[undated.places]]
+slot = "offertorium"
+label = "Offertory"
+
+[[undated.places]]
+slot = "secreta"
+label = "Secret"
+
+[[undated.places]]
+slot = "agnus-dei-chrismatis"
+said_at = "communio/agnus-dei"
+
+[[undated.places]]
+slot = "communio"
+label = "Communion"
+
+[[undated.places]]
+slot = "postcommunio"
+label = "Postcommunion"
+
+[[undated.places]]
+slot = "oratio-super-populum"
+said_at = "conclusio/oratio-super-populum-cues"

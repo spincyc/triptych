@@ -1668,3 +1668,144 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "conclusio/dominus-vobiscum-ante-postcommunionem" = { element = "pre-1955-conclusio-dominus-vobiscum-ante-postcommunionem", basis_sha256 = "9d58d7d613a0b1cf49dfc5f898a3f7bd46812eae7e97903b88241b7dc7acddfe", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/requiescant-in-pace" = { element = "pre-1955-conclusio-requiescant-in-pace", basis_sha256 = "e35dd06a5862a52bf588fc3470d615ad562f55453a55275643ea7a418810ee96", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/initium-sancti-evangelii" = { element = "pre-1955-conclusio-initium-sancti-evangelii", basis_sha256 = "758ba2bfa0bdeba4cd4247ecbb7b09b3ad8a0311efdb05ffb1368dc0532bb763", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+
+# ------------------------------------------------------- read without a date
+#
+# The Order of Mass page has no date, so it decides none of this book's
+# conditions. It shows each conditional part under a plain statement of when
+# the part stands. The statements are written here. A `predicate`, a `rite` or
+# a choice puts into words the `basis` its elements already record; a part
+# with no recorded condition is named in `elements` and brings its own `basis`.
+# mass-ordinary refuses a conditional part, or a place for a Proper, that this
+# table leaves unsaid.
+[undated]
+extent = "The whole Order of Mass"
+limits = [
+  "Holy Thursday’s own Communicantes and Hanc igitur.",
+  "When other parts are changed or left out, as in Masses of the Dead. The records of this edition do not say yet, except where a part is marked.",
+]
+
+[[undated.rules]]
+elements = ["praeparatio/gloria-in-excelsis-heading", "praeparatio/gloria-in-excelsis"]
+text = "Not said in every Mass. The records of this edition do not give a general rule yet."
+basis = "[formulary_ordinary]: the Mass of Holy Innocents’ octave appoints the Gloria; the Rogation Mass and the Vigil of Saint Matthias omit it."
+
+[[undated.rules]]
+predicate = "a-cunctis-season"
+text = "Only in lesser Masses (semidouble and simple), from Candlemas to Passion Sunday and between Pentecost and Advent. The books differ on the exact days."
+
+[[undated.rules]]
+predicate = "concede-season"
+text = "Between Low Sunday and the Ascension, when the rank of the day allows it."
+
+[[undated.rules]]
+elements = ["oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/nota-incarnationis", "oblatio/et-in-spiritum-sanctum"]
+text = "Not said in every Mass. The records of this edition do not give a general rule yet."
+basis = "[formulary_ordinary] and [nativity_vigil_ordinary]: some Masses appoint the Creed and others omit it."
+
+[[undated.rules]]
+elements = ["praefatio/rubrica-nota-asterisci"]
+unfolded = true
+text = "This note belongs to the Prefaces for certain days."
+
+[[undated.rules]]
+elements = ["praefatio/sanctus-post-praefationem"]
+text = "After each of these Prefaces."
+
+[[undated.rules]]
+elements = ["communio/rubrica-agnus-dei-in-missis-defunctorum", "communio/rubrica-oratio-omittenda"]
+text = "Only in Masses of the Dead."
+basis = "The 1861 book's own rubric: \"In Masses for the DEAD he says twice, Give them rest; and lastly, Give them eternal rest. The following Prayer is then also omitted.\""
+
+[[undated.rules]]
+elements = ["communio/domine-jesu-christe-qui-dixisti"]
+text = "Left out in Masses of the Dead."
+basis = "The 1861 book's own rubric before it, for Masses of the Dead: \"The following Prayer is then also omitted.\""
+
+[[undated.rules]]
+elements = ["conclusio/dominus-vobiscum-ite-missa-est"]
+text = "One of the two endings is said: “Go, you are dismissed” when the Gloria is said, otherwise “let us bless the Lord”, with some exceptions. Masses of the Dead end with the words below instead."
+basis = "General Rubrics XIII (Bonn PDF 43), as recorded above [formulary_ordinary]; and the 1861 book's rubric \"In Masses for the Dead\" over Requiescant in pace."
+
+[[undated.rules]]
+elements = ["conclusio/rubrica-in-missis-defunctorum", "conclusio/requiescant-in-pace"]
+text = "Only in Masses of the Dead."
+basis = "The 1861 book's own rubric over these words: \"In Masses for the Dead.\""
+
+# Each option in the words of the 1861 book's heading over that Preface, or of
+# its dated span; an option with neither says only that the Mass appoints it.
+[undated.choices.preface]
+open = "communis"
+folded = "Prefaces for certain days"
+
+[undated.choices.preface.when]
+communis = "On days with no Preface of their own."
+trinitate = "On Trinity Sunday, and on other Sundays with no Preface of their own."
+nativitate = "From Christmas to the Epiphany, on Corpus Christi, and on the Transfiguration."
+epiphania = "On the Epiphany and through its octave."
+quadragesima = "In Lent, until Passion Sunday."
+sancta-cruce = "On Passion Sunday, Palm Sunday and Holy Thursday, and on feasts of the Holy Cross."
+paschalis = "From Holy Saturday to the Ascension."
+ascensione = "From the Ascension to the eve of Pentecost."
+spiritu-sancto = "From the eve of Pentecost to Trinity Sunday, and in votive Masses of the Holy Ghost."
+beata-maria-virgine = "On feasts of the Blessed Virgin Mary, except Candlemas."
+apostolis = "On feasts of the Apostles."
+sacro-corde = "In Masses that appoint the Preface of the Sacred Heart."
+christo-rege = "In Masses that appoint the Preface of Christ the King."
+sancto-ioseph = "In Masses that appoint the Preface of St Joseph. The English held here is for his feast on 19 March, so it appears only in Mass by date."
+defunctis = "In Masses that appoint the Preface of the Dead."
+
+[undated.choices.communicantes]
+open = "common"
+folded = "Communicantes for certain days"
+
+[undated.choices.communicantes.when]
+nativitate = "From Christmas to 1 January."
+epiphania = "On the Epiphany and through its octave."
+pascha = "From Holy Saturday to the Saturday after Easter. The English held here is for the days from Easter Sunday, so it appears only in Mass by date."
+ascensione = "On the Ascension and through its octave."
+pentecoste = "From the vigil of Pentecost to the Saturday after it."
+common = "On all other days."
+
+[undated.choices.hanc_igitur]
+open = "common"
+
+[undated.choices.hanc_igitur.when]
+pascha-pentecoste = "From Holy Saturday to the Saturday after Easter, and from the vigil of Pentecost to the Saturday after it."
+common = "On all other days."
+
+[[undated.places]]
+slot = "introitus"
+label = "Introit"
+
+[[undated.places]]
+slot = "collecta"
+label = "Collect"
+
+[[undated.places]]
+slot = "epistola"
+label = "Epistle"
+
+[[undated.places]]
+slot = "graduale"
+label = "Gradual, Alleluia or Tract"
+
+[[undated.places]]
+slot = "evangelium"
+label = "Gospel"
+
+[[undated.places]]
+slot = "offertorium"
+label = "Offertory"
+
+[[undated.places]]
+slot = "secreta"
+label = "Secret"
+
+[[undated.places]]
+slot = "communio"
+label = "Communion"
+
+[[undated.places]]
+slot = "postcommunio"
+label = "Postcommunion"

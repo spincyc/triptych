@@ -26,6 +26,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import _missal_designators  # noqa: E402
 
 DATED = {"postconciliar", "roman-1962", "roman-pre-1955"}
+# The dated books whose whole Order can also be read with no date.
+UNDATED = {"roman-1962", "roman-pre-1955"}
 ORDER_1712 = WORKS / "archdiocese-of-milan/missale-ambrosianum/editions/milan-de-sirturis-1712/artifacts"
 
 
@@ -129,6 +131,90 @@ class GeneratedDataTests(unittest.TestCase):
                         self.assertTrue(any(one["lang"] == "la" and one["text"]
                                             for one in element["translations"]), element["key"])
                         self.assertTrue(element["absent"]["english"], element["key"])
+
+
+    def test_a_dated_book_names_a_file_only_when_it_can_be_read_without_a_date(self) -> None:
+        for calendar in DATED:
+            with self.subTest(calendar=calendar):
+                file = json.loads((self.data / f"{calendar}.json").read_text(encoding="utf-8"))
+                shown = self.listed[calendar]
+                self.assertEqual("undated" in file, calendar in UNDATED)
+                self.assertEqual(shown.get("file"), f"structure/ordinary/{calendar}.json" if calendar in UNDATED else None)
+
+    def undated(self, tool, calendar: str, **change: object) -> dict:
+        """The compiled table, or the refusal, for one inventory's table with a change."""
+        file = json.loads((self.data / f"{calendar}.json").read_text(encoding="utf-8"))
+        source = inventory(calendar)
+        source["undated"] = source["undated"] | change
+        return tool.undated_table(source, file["sections"], file["slots"],
+                                  {one["variable"]: one for one in file["appointments"]}, "demo")
+
+    def test_the_undated_table_leaves_nothing_unsaid(self) -> None:
+        tool = load_tool()
+        self.assertEqual(tool.undated_table({}, [], [], {}, "demo"), {})
+        table = inventory("roman-1962")["undated"]
+        rules, places, choices = table["rules"], table["places"], table["choices"]
+        recorded = next(one for one in rules if "elements" in one and "basis" not in one)
+        inferred = next(one for one in rules if "basis" in one)
+        note = next(one for one in rules if one.get("unfolded"))
+        preface = choices["preface"]
+        without = lambda rule: [one for one in rules if one is not rule]  # noqa: E731
+        for change, words in (
+            ({"rules": [one for one in rules if one.get("predicate") != "1962-requiem"]}, "without a statement"),
+            ({"rules": [*rules, {"predicate": "no-such-day", "text": "x"}]}, "of no part"),
+            ({"rules": [*rules, recorded]}, "unknown or repeated"),
+            ({"rules": [*without(recorded), recorded | {"basis": "x"}]}, "needs a basis exactly when"),
+            ({"rules": [*without(inferred), {k: v for k, v in inferred.items() if k != "basis"}]},
+             "needs a basis exactly when"),
+            ({"rules": [*without(recorded), recorded | {"text": " "}]}, "needs its words"),
+            ({"rules": [*without(note), {"elements": [*note["elements"], "praefatio/sanctus"], "text": "x"}]},
+             "statements overlap"),
+            ({"places": places[1:]}, "every slot once"),
+            ({"places": [{"slot": places[0]["slot"]}, *places[1:]]}, "needs a slot with a label"),
+            ({"choices": {k: v for k, v in choices.items() if k != "preface"}}, "every appointment variable"),
+            ({"choices": choices | {"preface": preface | {"when": {"communis": "x"}}}}, "when each option stands"),
+            ({"later": 1}, "missing or unknown fields"),
+        ):
+            with self.subTest(words=words, change=str(change)[:60]), \
+                    self.assertRaisesRegex(tool.SourceError, words):
+                self.undated(tool, "roman-1962", **change)
+
+    @unittest.skipUnless(NODE, "node is not installed")
+    def test_every_part_a_date_decides_carries_its_statement(self) -> None:
+        for calendar in sorted(UNDATED):
+            with self.subTest(calendar=calendar):
+                ran = subprocess.run([NODE, "-e", """
+const page = require(process.argv[1] + '/order-of-mass.js'), seating = require(process.argv[1] + '/ordinary-seating.js');
+const file = require(process.argv[2]);
+const flat = (tree, over) => tree.flatMap((one) => one.group ? flat(one.items, over.concat(one.group.text))
+  : [{key: (one.element || one.section || one.proper).key || one.proper.slot, kind: one.kind, over}]);
+const all = flat(page.eventsOf(file, seating, () => false), []);
+const bare = flat(page.eventsOf(file, seating, (element) => element.kind !== 'prayer'), []);
+process.stdout.write(JSON.stringify({all, bare,
+  settled: seating.resolveElements(file, {}, {}).shown.map((one) => one.element.key)}));""",
+                                      str(LITURGY), str(self.data / f"{calendar}.json")],
+                                     capture_output=True, text=True, check=False)
+                self.assertEqual(ran.returncode, 0, ran.stderr)
+                shown = json.loads(ran.stdout)
+                file = json.loads((self.data / f"{calendar}.json").read_text(encoding="utf-8"))
+                table = file["undated"]
+                # Each part once and in the book's order; only the stand-ins are left out.
+                keys = [one["key"] for one in shown["all"] if one["kind"] == "ordinary_element"]
+                order = [element["key"] for section in file["sections"] for element in section["elements"]]
+                self.assertEqual(keys, [key for key in order if key not in table["not_shown"]])
+                self.assertTrue(all("diei" in key for key in table["not_shown"]))
+                over = {one["key"]: one["over"] for one in shown["all"]}
+                # The close of the Canon's list of saints follows every form of it.
+                self.assertEqual([key for key in keys if key not in shown["settled"] and not over[key]],
+                                 ["canon/communicantes-continuatio"] if calendar == "roman-1962" else [])
+                for group in table["groups"]:
+                    self.assertTrue(all(group["text"] in over[key] for key in group["elements"]), group["text"])
+                # A part left out moves no place for a text of the day.
+                kept = {one["key"] for one in shown["bare"]}
+                self.assertEqual([one["key"] for one in shown["bare"]],
+                                 [one["key"] for one in shown["all"] if one["key"] in kept])
+                self.assertEqual([one["key"] for one in shown["bare"] if one["kind"] == "proper"],
+                                 [one["slot"] for one in table["places"]])
 
 
 class CanonTests(unittest.TestCase):
@@ -310,18 +396,33 @@ class PageModuleTests(unittest.TestCase):
     def test_the_address_opens_one_edition_language_and_place(self) -> None:
         shown = self.run_node("order-of-mass.js", """
 const orders = M.ordersIn(JSON.parse(process.argv[2]));
-const read = (hash) => { const s = M.readState(hash, orders);
+const read = (hash) => { const s = M.readState(hash, orders, {missal: 'three', saved: {}});
   return [s.row && s.row.id, s.lang, s.rubrics, s.location, s.row ? M.hashOf(s) : null]; };
 process.stdout.write(JSON.stringify(['', '#missal=three', '#missal=three&lang=both&rubrics=0&location=ordinary-section/x',
   '#missal=two&lang=en', '#missal=one'].map(read)));""", self.LIST)
         self.assertEqual(shown, [
-            ["two", "la", True, None, "#missal=two&lang=la"],
-            ["three", "la", True, None, "#missal=three&lang=la"],
+            ["three", "en", True, None, "#missal=three&lang=en"],
+            ["three", "en", True, None, "#missal=three&lang=en"],
             ["three", "both", False, "ordinary-section/x",
              "#missal=three&lang=both&rubrics=0&location=ordinary-section%2Fx"],
             ["two", "la", True, None, "#missal=two&lang=la"],
             [None, None, True, None, None],
         ])
+
+    def test_the_first_edition_and_language_follow_the_readers_own(self) -> None:
+        shown = self.run_node("order-of-mass.js", """
+const orders = M.ordersIn(JSON.parse(process.argv[2]));
+const all = ['la', 'en', 'es', 'both', 'both-es'];
+process.stdout.write(JSON.stringify([
+  [undefined, {}, {missal: 'gone'}].map((first) => M.readState('', orders, first).row.id),
+  [{}, {orations: 'es'}, {orations: 'la'}, {'ordinary-lang': 'la'}, {'ordinary-lang': 'es', 'text-display': 'latin-and-selected'},
+   {'text-display': 'latin-and-selected'}, {'ordinary-lang': 'la', 'text-display': 'latin-and-selected'}]
+    .map((saved) => M.preferredLanguage(saved, all)),
+  M.preferredLanguage({'ordinary-lang': 'es'}, ['la', 'en', 'both']), M.preferredLanguage({}, ['la']),
+  M.hashOf(M.readState('#missal=three&source-notes=1', orders))]));""", self.LIST)
+        self.assertEqual(shown, [
+            ["two", "two", "two"], ["en", "es", "en", "la", "both-es", "both", "la"], "en", "la",
+            "#missal=three&lang=en&source-notes=1"])
 
     def test_the_chooser_groups_the_books_by_rite(self) -> None:
         shown = self.run_node("order-of-mass.js", """
@@ -332,11 +433,14 @@ process.stdout.write(JSON.stringify(M.editionChoices(M.ordersIn(JSON.parse(proce
     def test_both_needs_latin_and_another_language(self) -> None:
         shown = self.run_node("order-of-mass.js", """
 process.stdout.write(JSON.stringify([[['la'], ['la','en'], ['en'], ['en','es'], []].map(M.languageChoices),
-  M.rendererLanguage('both', ['la','en','both']), M.rendererLanguage('la', ['la'])]));""")
+  M.rendererLanguage('both', ['la','en','both']), M.rendererLanguage('la', ['la']),
+  M.languageChoices(['es','en','la']), M.rendererLanguage('both-es', ['la','en','es','both','both-es'])]));""")
         self.assertEqual(shown, [
             [["la"], ["la", "en", "both"], ["en"], ["en", "es"], []],
             {"ordinaryLang": "en", "textDisplay": "latin-and-selected"},
             {"ordinaryLang": "la", "textDisplay": None},
+            ["la", "en", "es", "both", "both-es"],
+            {"ordinaryLang": "es", "textDisplay": "latin-and-selected"},
         ])
 
     def test_a_part_without_a_name_takes_only_a_printed_heading(self) -> None:
@@ -356,13 +460,14 @@ process.stdout.write(JSON.stringify([M.partName({kind: 'heading', translations: 
     def test_a_link_stands_only_where_the_entrance_offers_the_edition(self) -> None:
         shown = self.run_node("editions.js", """
 const rows = JSON.parse(process.argv[2]).rites.flatMap((rite) => rite.editions);
-rows.push({id: 'five', capability: 'formulary'});
-process.stdout.write(JSON.stringify([['one', 'five'], []].map((offered) =>
+rows.push({id: 'five', capability: 'formulary'}, {id: 'six', capability: 'dated', file: 'six.json'});
+process.stdout.write(JSON.stringify([['one', 'five', 'six'], []].map((offered) =>
   rows.map((row) => M.waysToRead(row, offered).map((way) => way.href)))));""", self.LIST)
         orders = [["order-of-mass.html#missal=two"], ["order-of-mass.html#missal=three"], []]
         self.assertEqual(shown, [
-            [["day.html#missal=one", "index.html#missal=one"], *orders, ["index.html#missal=five"]],
-            [[], *orders, []],
+            [["day.html#missal=one", "index.html#missal=one"], *orders, ["index.html#missal=five"],
+             ["day.html#missal=six", "index.html#missal=six", "order-of-mass.html#missal=six"]],
+            [[], *orders, [], ["order-of-mass.html#missal=six"]],
         ])
 
 
@@ -388,6 +493,8 @@ class PageTests(unittest.TestCase):
         self.assertIn("window.TriptychOrdinaryRenderer", source)
         self.assertIn("loadOrdinary()", source)
         self.assertNotRegex(source, r"\broman-|\bambrosianum")
+        # Which edition opens first is the readers' own default, not this page's.
+        self.assertIn("structure/propers/index.json", source)
 
 
 if __name__ == "__main__":
