@@ -18,10 +18,10 @@ from unittest import mock
 
 try:
     from .test_public_alpha_quarantine import install_test_quarantine
-    from ._product_data import browser_data_root as prepared_browser_data_root, data_path as product_data_path
+    from ._product_data import browser_data_root as prepared_browser_data_root, read_json as read_product_json
 except ImportError:
     from test_public_alpha_quarantine import install_test_quarantine
-    from _product_data import browser_data_root as prepared_browser_data_root, data_path as product_data_path
+    from _product_data import browser_data_root as prepared_browser_data_root, read_json as read_product_json
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
@@ -178,9 +178,7 @@ class PublicAlphaTest(unittest.TestCase):
         if current_appointments:
             # Reuse generated source-owned facts and an anchored choice rather
             # than creating a second opinion about their semantic contract.
-            generated = json.loads((
-                product_data_path("structure/propers/roman-1962.json")
-            ).read_bytes())
+            generated = read_product_json("structure/propers/roman-1962.json")
             masses[:] = [next(
                 mass for mass in generated["masses"]
                 if any(isinstance(proper.get("ordinary_disposition"), dict)
@@ -2460,15 +2458,17 @@ class PublicAlphaTest(unittest.TestCase):
             self.tool.validate_propers_read_payload_sources(data_root)
 
     def test_1962_read_split_accepts_current_generated_source(self) -> None:
-        self.tool.validate_propers_read_payload_sources(
-            prepared_browser_data_root()
-        )
+        # Real data is held against the real source calendars.
+        with mock.patch.object(self.tool, "ROOT", REPOSITORY_ROOT):
+            self.tool.validate_propers_read_payload_sources(
+                prepared_browser_data_root()
+            )
 
     def test_pre1955_read_split_binds_the_attested_alleluia_appointments(self) -> None:
         import yaml
         calendar = "roman-pre-1955"
         relative = f"structure/propers/{calendar}.json"
-        product = json.loads(product_data_path(relative).read_bytes())
+        product = read_product_json(relative)
         source = yaml.safe_load((REPOSITORY_ROOT / "src/sources/calendars" / calendar / "propers.yaml").read_bytes())
         facts = source["proper_appointment_facts"]
         self.assertEqual(product["proper_appointment_facts"], facts)
@@ -2501,7 +2501,7 @@ class PublicAlphaTest(unittest.TestCase):
         calendar = "roman-pre-1955"
         source = f"src/sources/calendars/{calendar}/propers.yaml"
         self.write(source, (REPOSITORY_ROOT / source).read_bytes())
-        product = json.loads(product_data_path(f"structure/propers/{calendar}.json").read_bytes())
+        product = read_product_json(f"structure/propers/{calendar}.json")
         pair = {m["key"]: m for m in product["masses"] if m["key"] in {"palm-sunday", "blessing-of-palms"}}
         palm, blessing = pair["palm-sunday"], pair["blessing-of-palms"]
         self.assertEqual(palm["preceding_service"]["mass"], blessing["key"])
@@ -2522,7 +2522,7 @@ class PublicAlphaTest(unittest.TestCase):
         # per-file public gate validates its semantic and privacy contract.
         prefix = "src/web/data/structure/propers/"
         fixture = self.make_propers_read_fixture()
-        generated = json.loads(product_data_path("structure/propers/roman-1962.json").read_bytes())
+        generated = read_product_json("structure/propers/roman-1962.json")
         coverage = generated["execution_source_coverage"]
         fixture["structure"]["execution_source_coverage"] = coverage
         fixture["catalog"]["structure"]["execution_source_coverage"] = json.loads(json.dumps(coverage))

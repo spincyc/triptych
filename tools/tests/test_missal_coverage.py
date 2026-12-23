@@ -823,7 +823,7 @@ class RealCorpusCoverageTests(unittest.TestCase):
 
 class ExpectedInventoryTests(unittest.TestCase):
     def test_supreme_pontiff_alternatives_have_source_bound_public_study_translations(self):
-        from _product_data import read_json
+        from tools.tests._product_data import read_json
 
         mass = "commune-summorum-pontificum"
         edition = "triptych.roman-1962-latin-proper-editorial-projection.common-pontiff-five-2026-11-12."

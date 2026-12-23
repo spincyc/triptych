@@ -114,7 +114,9 @@ class CommonOrdinaryGate(unittest.TestCase):
             MP, 'masses_of', return_value=[('common', mass) for mass in cls.source['sections']['common']['masses']]
         ), patch.object(MP._oration_execution, 'load_sources', return_value={}), patch.object(
             MP._name_execution, 'load_name_sources', return_value={}
-        ), patch.object(MP._oration_endings, 'load_sources', return_value={}):
+        ), patch.object(MP._oration_endings, 'load_sources', return_value={}), patch.object(
+            # The registered page links name Masses outside this projection.
+            MP, 'missal_witness_links', return_value={}):
             cls.structure = MP.calendar_structure(ROOT / 'src/sources/calendars', 'roman-1962', MP.book_tokens())
 
     def check(self, rows, *, full=True, facts=None, ordinary=None):
@@ -204,10 +206,13 @@ class CommonOrdinaryGate(unittest.TestCase):
         target = C.read_yaml(ROOT / 'src/sources/calendars/roman-pre-1955/propers.yaml')
         target['sections'] = {}
         target.pop('citation_divergences', None)
+        target.pop('attested_common_chants', None)  # names dated Masses dropped with the sections
         base = C._apply_departures(target, source, 'roman-1962')
         with patch.object(MP, 'load_calendar', return_value=base), patch.object(
             MP, 'masses_of', return_value=[('common', mass) for mass in base['sections']['common']['masses']]
-        ):
+        ), patch.object(MP, 'missal_witness_links', return_value={}), patch.object(
+            # Both also cover Masses outside this projection.
+            MP, 'spanish_orations', return_value=[]), patch.object(MP, 'mame_comparison_targets', return_value={}):
             structure = MP.calendar_structure(ROOT / 'src/sources/calendars', 'roman-pre-1955', MP.book_tokens())
         ordinary = without_proper_rites(self.ordinary, 'roman-pre-1955')
         result = O.check_calendar_seating(ordinary, structure)

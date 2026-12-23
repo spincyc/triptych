@@ -127,7 +127,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         cls.library=cls.reader.source_library().load_library(ROOT, check_binding_fingerprints=False)
         if cls.library.errors:
             raise AssertionError(cls.library.errors)
-        cls.sources={key:record.data for key,record in cls.library.records.items()}
+        cls.sources=cls.reader.source_library().plain_records(cls.library)
         cls.calendar_root=ROOT/"src/sources/calendars"
 
     def test_three_calendars_and_exact_Bonn_owners_are_conserved(self):
@@ -229,8 +229,19 @@ class QualifiedIntegrationTests(unittest.TestCase):
             # permission files. Concurrent work in the checkout is outside this fixture.
             library.source_root = root / "src/sources"
             library.publication_roots = []
+            # These passages and what they rest on. The cache round trip over the
+            # whole library held three corpora at once, more than 6 GB.
+            needed, pending = {}, [scope[field] for scope in Q.SCOPES for field in ("source_id", "artifact_id")]
+            while pending:
+                key = pending.pop()
+                if key in needed:
+                    continue
+                record = needed[key] = self.library.records[key]
+                pending.extend(record.data[field] for field in ("work_id", "edition_id", "artifact_id", "segment_id")
+                               if record.data.get(field))
+                pending.extend(record.data.get("projected_from", ()))
             library.records = {key: dataclasses.replace(record, path=root / record.path.relative_to(ROOT))
-                               for key, record in self.library.records.items()}
+                               for key, record in needed.items()}
             def qualified_readings(corpus):
                 return [passage["reading"] for work in corpus for edition in work["editions"]
                         for passage in edition["passages"] if passage["id"] in {s["source_id"] for s in Q.SCOPES}]
@@ -238,6 +249,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
                  patch.dict(__import__("os").environ,{"TRIPTYCH_CORPUS_CACHE":"1"}), \
                  patch.object(self.reader,"_corpus",wraps=self.reader._corpus) as derive:
                 first=self.reader.corpus(library)
+                self.assertEqual(len(qualified_readings(first)),len({s["source_id"] for s in Q.SCOPES}))
                 self.assertTrue(all(r["readable"] for r in qualified_readings(first)))
                 second=self.reader.corpus(library)
                 self.assertEqual(first,second)
