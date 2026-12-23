@@ -1108,8 +1108,9 @@ Two facts about the postconciliar readings are kept beside the calendar, in
   `memorial_readings`.
 - `postconciliar-psalm-responses-v1.toml` gives the verse each responsorial
   psalm's response is taken from, as a citation and never as wording. Every
-  appointed psalm needs a row or a reason. The structure carries it on the
-  psalm's citation as `response`.
+  appointed psalm needs a row or a reason. A row read outside the 1981 book
+  names its `source`, listed at the end of the file. The structure carries it on
+  the psalm's citation as `response`.
 
 ## Validating
 

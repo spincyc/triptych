@@ -11,7 +11,7 @@ from pathlib import Path
 
 import _calendars
 
-FIELDS = {"mass", "psalm", "response", "cycle", "adapted", "number", "counted", "targets"}
+FIELDS = {"mass", "psalm", "response", "cycle", "adapted", "number", "counted", "targets", "source"}
 REQUIRED = {"mass", "psalm", "response"}
 TARGETS = ("vulgate", "hebrew")
 
@@ -33,6 +33,26 @@ def psalm_slots(document: dict) -> dict[tuple[str, str, str], None]:
     return found
 
 
+def other_sources(source: dict, where: str, records: dict | None) -> set[str]:
+    """The ids of the sources outside the book, each registered or given by its page."""
+    names: set[str] = set()
+    for entry in source.get("source") or []:
+        name = entry.get("id")
+        kind = {"artifact"} if "artifact" in entry else {"url", "retrieved"}
+        if set(entry) != {"id", "locus"} | kind or not all(str(value).strip() for value in entry.values()):
+            raise ValueError(f"{where}: source {name} needs an artifact, or a url and its date, and a locus")
+        if name in names:
+            raise ValueError(f"{where}: source {name} is given twice")
+        if records is not None and "artifact" in entry and (
+                records.get(entry["artifact"]) or {}).get("record_type") != "artifact":
+            raise ValueError(f"{where}: {entry['artifact']} is not a registered artifact")
+        names.add(name)
+    used = {row["source"] for row in source["response"] if "source" in row}
+    if used != names:
+        raise ValueError(f"{where}: sources named and not given, or given and not named: {sorted(used ^ names)}")
+    return names
+
+
 def load(path: Path, document: dict, canon, records: dict | None = None) -> dict[tuple[str, str, str], dict]:
     """Return the rows by appointment, or refuse the file.
 
@@ -47,6 +67,7 @@ def load(path: Path, document: dict, canon, records: dict | None = None) -> dict
         raise ValueError(f"{where}: needs schema 1 and the book it was read from")
     if records is not None and (records.get(source["source_id"]) or {}).get("record_type") != "artifact":
         raise ValueError(f"{where}: {source['source_id']} is not a registered artifact")
+    other_sources(source, where, records)
     appointed = psalm_slots(document)
     rows: dict[tuple[str, str, str], dict] = {}
     for row in source["response"]:

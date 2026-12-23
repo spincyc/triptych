@@ -1,7 +1,7 @@
 # The verse each responsorial psalm's response is taken from.
 #
 # The Ordo lectionum prints a number beside a psalm's response: "R. (cf. 7)". The
-# number is recorded here and the wording is not. Every row was read from the scan
+# number is recorded here and the wording is not. Every row without a `source` was read from the scan
 # of the 1981 book and then tested: the words printed after the number were matched
 # with that verse in the Nova Vulgata and the Clementine Vulgate. Where the scan's
 # text layer had misread a number, the matching words settled it, and the page image
@@ -13,6 +13,7 @@
 # same words' place where a numbering differs: `counted` for a psalm, in the
 # concordance's count, and `targets` for another book, by the Bibles' numbering.
 # Only the first response printed is given; "vel: Alleluia" is not recorded.
+# `source` names one of the entries at the end, for a number read outside the book.
 schema = 1
 source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
 response = [
@@ -219,6 +220,7 @@ response = [
   { mass = "easter-7-thursday", psalm = "Psalm 16:1-2a, 5, 7-8, 9-10, 11", response = "Psalm 16:1" },
   { mass = "easter-7-friday", psalm = "Psalm 103:1-2, 11-12, 19-20ab", response = "Psalm 103:19a" },
   { mass = "easter-7-saturday", psalm = "Psalm 11:4, 5, 7", response = "Psalm 11:7b", adapted = true, counted = "Psalm 11:8" },
+  { mass = "blessed-virgin-mary-mother-church", psalm = "Psalm 87:1-2, 3, 5, 6-7", response = "Psalm 87:3", source = "mother-of-the-church" },
   { mass = "ot-2", cycle = "A", psalm = "Psalm 40:2, 4ab, 7-8a, 8b-9, 10", response = "Psalm 40:8a, 9a" },
   { mass = "ot-2", cycle = "B", psalm = "Psalm 40:2, 4ab, 7-8a, 8b-9, 10", response = "Psalm 40:8a, 9a" },
   { mass = "ot-2", cycle = "C", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 9-10a, 10c", response = "Psalm 96:3" },
@@ -503,6 +505,7 @@ response = [
   { mass = "ot-15-thursday", cycle = "II", psalm = "Psalm 102:13-14ab, 15, 16-18, 19-21", response = "Psalm 102:20b" },
   { mass = "ot-15-friday", cycle = "I", psalm = "Psalm 116:12-13, 15-16bc, 17-18", response = "Psalm 116:13" },
   { mass = "ot-15-friday", cycle = "II", psalm = "Isaiah 38:10, 11, 12abcd, 16", response = "Isaiah 38:17b", adapted = true },
+  { mass = "ot-15-saturday", cycle = "I", psalm = "Psalm 136:1, 23-24, 10-12, 13-15", response = "Psalm 136:1", source = "aelf-psalm-136" },
   { mass = "ot-15-saturday", cycle = "II", psalm = "Psalm 10:1-2, 3-4, 7-8, 14", response = "Psalm 10:12b" },
   { mass = "ot-16-monday", cycle = "I", psalm = "Exodus 15:1-2, 3-4, 5-6", response = "Exodus 15:1b" },
   { mass = "ot-16-monday", cycle = "II", psalm = "Psalm 50:5-6, 8-9, 16bc-17, 21, 23", response = "Psalm 50:23b" },
@@ -547,6 +550,7 @@ response = [
   { mass = "ot-19-wednesday", cycle = "I", psalm = "Psalm 66:1-3a, 5, 16-17", response = "Psalm 66:20a, 9a", adapted = true },
   { mass = "ot-19-wednesday", cycle = "II", psalm = "Psalm 113:1-2, 3-4, 5-6", response = "Psalm 113:4b" },
   { mass = "ot-19-thursday", cycle = "II", psalm = "Psalm 78:56-57, 58-59, 61-62", response = "Psalm 78:7c", adapted = true },
+  { mass = "ot-19-friday", cycle = "I", psalm = "Psalm 136:1-3, 16-18, 21-22, 24", response = "Psalm 136:1", source = "aelf-psalm-136" },
   { mass = "ot-19-friday", cycle = "II", psalm = "Isaiah 12:2-3, 4bcd, 5-6", response = "Isaiah 12:1c" },
   { mass = "ot-19-saturday", cycle = "I", psalm = "Psalm 16:1-2a, 5, 7-8, 11", response = "Psalm 16:5a", adapted = true },
   { mass = "ot-19-saturday", cycle = "II", psalm = "Psalm 51:12-13, 14-15, 18-19", response = "Psalm 51:12a" },
@@ -744,6 +748,7 @@ response = [
   { mass = "annunciation-lord", psalm = "Psalm 40:7-8a, 8b-9, 10, 11", response = "Psalm 40:8a, 9a" },
   { mass = "transfiguration-lord", psalm = "Psalm 97:1-2, 5-6, 9", response = "Psalm 97:1a, 9a" },
   { mass = "exaltation-holy-cross", psalm = "Psalm 78:1-2, 34-35, 36-37, 38", response = "Psalm 78:7c", adapted = true },
+  { mass = "saints-basil-great-gregory-nazianzen-bishops", psalm = "Psalm 23:1-3, 4, 5, 6", response = "Psalm 23:1" },
   { mass = "saint-fabian-pope-martyr", psalm = "Psalm 40:2, 4ab, 7-8a, 8b-9, 10", response = "Psalm 40:8a, 9a", adapted = true },
   { mass = "saint-sebastian-martyr", psalm = "Psalm 34:2-3, 4-5, 6-7, 8-9", response = "Psalm 34:5b" },
   { mass = "saint-agnes-virgin-martyr", psalm = "Psalm 23:1-3, 4, 5, 6", response = "Psalm 23:1" },
@@ -765,6 +770,7 @@ response = [
   { mass = "saint-peter-damian-bishop-doctor-church", psalm = "Psalm 16:1-2a, 5, 7-8, 11", response = "Psalm 16:5a", adapted = true },
   { mass = "chair-saint-peter-apostle", psalm = "Psalm 23:1-3a, 3b-4, 5, 6", response = "Psalm 23:1" },
   { mass = "saint-polycarp-bishop-martyr", psalm = "Psalm 31:3cd-4, 6, 8ab, 16bc, 17", response = "Psalm 31:6a" },
+  { mass = "saint-gregory-narek-abbot-doctor-church", psalm = "Psalm 37:3-4, 5-6, 30-31", response = "Psalm 37:30a", source = "three-doctors" },
   { mass = "saint-casimir", psalm = "Psalm 15:2-3ab, 3cd-4ab, 5", response = "Psalm 15:1b" },
   { mass = "saints-perpetua-felicity-martyrs", psalm = "Psalm 124:2-3, 4-5, 7b-8", response = "Psalm 124:7a" },
   { mass = "saint-john-god-religious", psalm = "Psalm 112:1-2, 3-4, 5-7a, 7b-8, 9", response = "Psalm 112:1a" },
@@ -789,6 +795,7 @@ response = [
   { mass = "saint-joseph-worker", psalm = "Psalm 90:2, 3-4, 12-13, 14, 16", response = "Psalm 90:17c" },
   { mass = "saint-athanasius-bishop-doctor-church", psalm = "Psalm 37:3-4, 5-6, 30-31", response = "Psalm 37:30a" },
   { mass = "saints-philip-james-apostles", psalm = "Psalm 19:2-3, 4-5", response = "Psalm 19:5a" },
+  { mass = "saint-john-avila-priest-doctor-church", psalm = "Psalm 23:1b-3, 4, 5, 6", response = "Psalm 23:1", source = "three-doctors" },
   { mass = "saints-nereus-achilleus-martyrs", psalm = "Psalm 124:2-3, 4-5, 7b-8", response = "Psalm 124:7a" },
   { mass = "saint-pancras-martyr", psalm = "Psalm 103:1-2, 3-4, 8-9, 13-14, 17-18a", response = "Psalm 103:1a" },
   { mass = "saint-matthias-apostle", psalm = "Psalm 113:1-2, 3-4, 5-6, 7-8", response = "Psalm 113:8", adapted = true },
@@ -799,6 +806,7 @@ response = [
   { mass = "saint-mary-magdalene-pazzi-virgin", psalm = "Psalm 148:1-2, 11-13a, 13c-14", response = "Psalm 148:12a, 13a", adapted = true },
   { mass = "saint-philip-neri-priest", psalm = "Psalm 34:2-3, 4-5, 6-7, 8-9, 10-11", response = "Psalm 34:2a" },
   { mass = "saint-augustine-canterbury-bishop", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3" },
+  { mass = "saint-paul-vi-pope", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3", source = "paul-vi" },
   { mass = "saint-justin-martyr", psalm = "Psalm 34:2-3, 4-5, 6-7, 8-9", response = "Psalm 34:5b" },
   { mass = "saints-marcellinus-peter-martyrs", psalm = "Psalm 124:2-3, 4-5, 7b-8", response = "Psalm 124:7a" },
   { mass = "saints-charles-lwanga-companions-martyrs", psalm = "Psalm 124:2-3, 4-5, 7b-8", response = "Psalm 124:7a" },
@@ -849,6 +857,7 @@ response = [
   { mass = "saint-augustine-bishop-doctor-church", psalm = "Psalm 119:9, 10, 11, 12, 13, 14", response = "Psalm 119:12b" },
   { mass = "passion-saint-john-baptist", psalm = "Psalm 71:1-2, 3-4a, 5-6ab, 15ab, 17", response = "Psalm 71:15a" },
   { mass = "saint-gregory-great-pope-doctor-church", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3" },
+  { mass = "saint-teresa-calcutta-virgin", psalm = "Psalm 34:2-3, 4-5, 6-7, 8-9, 10-11", response = "Psalm 34:2a", source = "teresa-of-calcutta" },
   { mass = "saint-john-chrysostom-bishop-doctor-church", psalm = "Psalm 40:2, 4ab, 7-8a, 8b-9, 10", response = "Psalm 40:8a, 9a", adapted = true },
   { mass = "saints-cornelius-pope-cyprian-bishop-martyrs", psalm = "Psalm 126:1-2ab, 2cd-3, 4-5, 6", response = "Psalm 126:5" },
   { mass = "saint-robert-bellarmine-bishop-doctor-church", psalm = "Psalm 19:8, 9, 10, 11", response = "Psalm 19:10b" },
@@ -861,9 +870,11 @@ response = [
   { mass = "saint-jerome-priest-doctor-church", psalm = "Psalm 119:9, 10, 11, 12, 13, 14", response = "Psalm 119:12b" },
   { mass = "holy-guardian-angels", psalm = "Psalm 91:1-2, 3-4, 5-6, 10-11", response = "Psalm 91:11" },
   { mass = "saint-francis-assisi", psalm = "Psalm 16:1-2a, 5, 7-8, 11", response = "Psalm 16:5a", adapted = true },
+  { mass = "saint-faustina-kowalska-virgin", psalm = "Psalm 103:1-2, 3-4, 8-9, 13-14, 17-18a", response = "Psalm 103:1a", source = "faustina-kowalska" },
   { mass = "saint-bruno-priest", psalm = "Psalm 1:1-2, 3, 4, 6", response = "Psalm 1:2a" },
   { mass = "saints-denis-bishop-companions-martyrs", psalm = "Psalm 126:1-2ab, 2cd-3, 4-5, 6", response = "Psalm 126:5" },
   { mass = "saint-john-leonardi-priest", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3" },
+  { mass = "saint-john-xxiii-pope", psalm = "Psalm 23:1-3, 4, 5, 6", response = "Psalm 23:1", source = "john-xxiii" },
   { mass = "saint-callistus-i-pope-martyr", psalm = "Psalm 40:2, 4ab, 7-8a, 8b-9, 10", response = "Psalm 40:8a, 9a", adapted = true },
   { mass = "saint-teresa-jesus-virgin-doctor-church", psalm = "Psalm 19:8, 9, 10, 11", response = "Psalm 19:10b" },
   { mass = "saint-hedwig-religious", psalm = "Psalm 128:1-2, 3, 4-5", response = "Psalm 128:1a" },
@@ -872,6 +883,7 @@ response = [
   { mass = "saint-luke-evangelist", psalm = "Psalm 145:10-11, 12-13ab, 17-18", response = "Psalm 145:12a" },
   { mass = "saints-john-brebeuf-isaac-jogues-priests", psalm = "Psalm 126:1-2ab, 2cd-3, 4-5, 6", response = "Psalm 126:5" },
   { mass = "saint-paul-cross-priest", psalm = "Psalm 117:1, 2", response = "Mark 16:15" },
+  { mass = "saint-john-paul-ii-pope", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3", source = "john-paul-ii" },
   { mass = "saint-john-capistrano-priest", psalm = "Psalm 16:1-2a, 5, 7-8, 11", response = "Psalm 16:5a", adapted = true },
   { mass = "saint-anthony-mary-claret-bishop", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10", response = "Psalm 96:3" },
   { mass = "saints-simon-jude-apostles", psalm = "Psalm 19:2-3, 4-5", response = "Psalm 19:5a" },
@@ -907,13 +919,9 @@ response = [
 ]
 
 [[absent]]
-reason = "The book prints this response without a verse number."
+reason = "The book prints this response without a verse number. The French and Italian bishops' lists, read for the 31st Sunday, give none either."
 psalms = [
-  { mass = "easter-6-wednesday", psalm = "Psalm 148:1-2, 11-12ab, 12c-14a, 14bcd" },
   { mass = "ot-31", cycle = "A", psalm = "Psalm 131:1, 2, 3" },
-  { mass = "ot-15-saturday", cycle = "I", psalm = "Psalm 136:1, 23-24, 10-12, 13-15" },
-  { mass = "ot-19-thursday", cycle = "I", psalm = "Psalm 114:1-2, 3-4, 5-6" },
-  { mass = "ot-19-friday", cycle = "I", psalm = "Psalm 136:1-3, 16-18, 21-22, 24" },
   { mass = "ot-31-monday", cycle = "II", psalm = "Psalm 131:1, 2, 3" },
   { mass = "ot-31-tuesday", cycle = "I", psalm = "Psalm 131:1, 2, 3" },
   { mass = "saint-romuald-abbot", psalm = "Psalm 131:1, 2, 3" },
@@ -925,15 +933,56 @@ psalms = [
 ]
 
 [[absent]]
-reason = "The Mass is not in the scan's 1981 book with its psalm, or its source has not been read for the response."
+reason = "The response is Alleluia, which is taken from no verse."
 psalms = [
-  { mass = "blessed-virgin-mary-mother-church", psalm = "Psalm 87:1-2, 3, 5, 6-7" },
-  { mass = "saints-basil-great-gregory-nazianzen-bishops", psalm = "Psalm 23:1-3, 4, 5, 6" },
-  { mass = "saint-gregory-narek-abbot-doctor-church", psalm = "Psalm 37:3-4, 5-6, 30-31" },
-  { mass = "saint-john-avila-priest-doctor-church", psalm = "Psalm 23:1b-3, 4, 5, 6" },
-  { mass = "saint-paul-vi-pope", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10" },
-  { mass = "saint-teresa-calcutta-virgin", psalm = "Psalm 34:2-3, 4-5, 6-7, 8-9, 10-11" },
-  { mass = "saint-faustina-kowalska-virgin", psalm = "Psalm 103:1-2, 3-4, 8-9, 13-14, 17-18a" },
-  { mass = "saint-john-xxiii-pope", psalm = "Psalm 23:1-3, 4, 5, 6" },
-  { mass = "saint-john-paul-ii-pope", psalm = "Psalm 96:1-2a, 2b-3, 7-8a, 10" },
+  { mass = "ot-19-thursday", cycle = "I", psalm = "Psalm 114:1-2, 3-4, 5-6" },
 ]
+
+[[absent]]
+reason = "The book gives no verse number. The French bishops' list gives cf. Psalm 148:13c, whose words are verse 14 in Bibles numbered like the Vulgate, and a row for a psalm cannot say that."
+psalms = [
+  { mass = "easter-6-wednesday", psalm = "Psalm 148:1-2, 11-12ab, 12c-14a, 14bcd" },
+]
+
+# Where a row names a `source`, its number was read there and not at the Mass in
+# the 1981 book. `artifact` is a registered source. `url` is a page that is not.
+[[source]]
+id = "mother-of-the-church"
+artifact = "artifact.catholic-church.roman-calendar-mother-of-the-church-additions-2018.2018-official-latin-annex.official-pdf-4745be39"
+locus = "Page 2, n. 572 bis: the annex numbers the response 3."
+
+[[source]]
+id = "three-doctors"
+artifact = "artifact.catholic-church.roman-calendar-three-doctors-additions-2021.2021-official-latin-annex.official-pdf-7b776f5c"
+locus = "Page 1, n. 536bis, sends Gregory of Narek to n. 727, 2. Page 4, n. 561bis, sends John of Avila to n. 721, 2. The 1981 book numbers those responses 30a (printed page 335) and 1 (printed page 331)."
+
+[[source]]
+id = "paul-vi"
+artifact = "artifact.catholic-church.roman-calendar-paul-vi-additions-2019.2019-official-latin-annex.official-pdf-e1996a53"
+locus = "Page 1, n. 571a, sends the psalm to n. 721, 5. The 1981 book numbers that response 3 (printed page 332)."
+
+[[source]]
+id = "teresa-of-calcutta"
+artifact = "artifact.catholic-church.roman-calendar-teresa-of-calcutta-additions-2025.2025-official-latin-annex.official-html-5a59d9c5"
+locus = "In Ordinem lectionum Missae: the psalm is sent to n. 739, 5. The 1981 book numbers its first response 2a (printed page 340)."
+
+[[source]]
+id = "faustina-kowalska"
+artifact = "artifact.catholic-church.roman-calendar-faustina-kowalska-additions-2020.2020-official-latin-annex.official-html-99752930"
+locus = "N. 651a sends the psalm to n. 739, 6. The 1981 book numbers that response 1a (printed page 340)."
+
+[[source]]
+id = "john-xxiii"
+artifact = "artifact.catholic-church.roman-calendar-john-xxiii-additions-2014.2014-official-latin-annex.official-html-0f4c38e4"
+locus = "The annex numbers the response 1. The bishops of England and Wales publish the same number."
+
+[[source]]
+id = "john-paul-ii"
+artifact = "artifact.catholic-church.roman-calendar-john-paul-ii-additions-2011.2011-official-latin-annex.official-html-55c01b1f"
+locus = "The annex numbers the response 3. The bishops of England and Wales publish the same number."
+
+[[source]]
+id = "aelf-psalm-136"
+url = "https://api.aelf.org/v1/messes/2025-07-19/romain"
+retrieved = "2026-12-23"
+locus = "The French-speaking bishops' list for Saturday of week 15 gives Ps 135 (136), 1a. Its page for Friday of week 19 (2023-08-18) prints the same response to the same psalm and gives no number. The words stand in the second half of the verse, so the letter is left out."

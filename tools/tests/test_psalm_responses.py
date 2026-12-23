@@ -47,8 +47,8 @@ class PsalmResponses(unittest.TestCase):
 
     def test_nearly_every_appointed_psalm_has_one(self) -> None:
         appointed = responses.psalm_slots(self.document)
-        self.assertGreaterEqual(len(self.rows), 888)
-        self.assertLessEqual(len(appointed) - len(self.rows), 22)
+        self.assertGreaterEqual(len(self.rows), 899)
+        self.assertLessEqual(len(appointed) - len(self.rows), 11)
 
     def test_every_response_reaches_a_verse_in_the_latin_numbering(self) -> None:
         for key, row in self.rows.items():
@@ -61,6 +61,27 @@ class PsalmResponses(unittest.TestCase):
         for row in self.rows.values():
             self.assertEqual(set(row), {"entry", "adapted", "counted", "targets", "number"})
         self.assertNotIn("text", FILE.read_text(encoding="utf-8").split("response = [", 1)[1])
+
+    def test_later_memorials_have_the_response_their_decree_gives(self) -> None:
+        for mass, psalm, ref in (
+                ("saint-john-xxiii-pope", "Psalm 23:1-3, 4, 5, 6", "Psalm 23:1"),
+                ("saint-john-paul-ii-pope", "Psalm 96:1-2a, 2b-3, 7-8a, 10", "Psalm 96:3"),
+                ("blessed-virgin-mary-mother-church", "Psalm 87:1-2, 3, 5, 6-7", "Psalm 87:3")):
+            with self.subTest(mass=mass):
+                built = self.served(mass, psalm)
+                self.assertEqual((built["ref"], built["adapted"]), (ref, False))
+
+    def test_a_source_outside_the_book_is_named_and_used(self) -> None:
+        text = FILE.read_text(encoding="utf-8")
+        for broken in (text.replace('source = "paul-vi"', 'source = "nowhere"'),
+                       text.replace(', source = "paul-vi"', ""),
+                       text.replace('retrieved = "2026-12-23"\n', "")):
+            self.assertNotEqual(broken, text)
+            with self.subTest(size=len(broken)), tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / FILE.name
+                path.write_text(broken, encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    responses.load(path, self.document, self.canon)
 
     def test_a_response_may_come_from_another_psalm_or_book(self) -> None:
         advent = self.served("advent-3", "Psalm 146:7, 8-9a, 9bc-10", "A")
