@@ -1391,7 +1391,12 @@ static-hosting limits:
     `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and
     `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
     records above and `mass-parts-v1.toml`, which only classifies those records;
-    `index.json` names each as `mass_*_path`.
+    `index.json` names each as `mass_*_path`. A story (`[[stories]]`) is a list of
+    rows and is told in their own sentences, so a claim is written once. A
+    family (`families` in `eucharistic-connections-v1.json`) says for each book and
+    each place whether it has the wording of the base, another one, or cannot be
+    read. The kind `first` marks the oldest record of a practice, `added` a
+    change that a source or two compared books show.
   - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.
