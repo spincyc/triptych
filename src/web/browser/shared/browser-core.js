@@ -1146,7 +1146,9 @@ window.Triptych = (function () {
    */
   function chaptersNeeded(citations, numbering, edition) {
     const wanted = new Map();
-    for (const citation of citations) {
+    // A psalm's response can come from another psalm or another book.
+    const asked = citations.concat(citations.map((one) => one && one.response).filter(Boolean));
+    for (const citation of asked) {
       if (!citation || citation.unresolved) continue;
       const picked = lociFor(citation, numbering, edition);
       if (!picked.loci) continue;
@@ -1290,38 +1292,20 @@ window.Triptych = (function () {
       }
     }
 
-    const PSALM_SUPERSCRIPTION_CLAUSE =
-      '(?:' +
-      'Unto the end[^.]*(?:\\.|,$)' +
-      '|The inscription of a title[^.]*\\.' +
-      '|Tituli inscriptio[^.]*\\.' +
-      '|A (?:[Pp]salm|[Cc]anticle|gradual canticle)[^.]*(?:\\.|,$)' +
-      '|The (?:[Pp]salm|[Cc]anticle|[Pp]raise of a [Cc]anticle|understanding|prayer)[^.]*\\.' +
-      '|Understanding [^.]*\\.' +
-      '|Of (?:David|understanding)[^.]*\\.' +
-      '|(?:For|To) (?:David|the (?:oil|presses|sons|morning|tasks|octave|hidden|end|lily|lilies|people))[^.]*\\.' +
-      '|A prayer (?:of|for)[^.]*\\.' +
-      '|Allelu[ij]a\\.' +
-      '|In finem[^.]*(?:\\.|,$)' +
-      '|Psalmus[^.]*(?:\\.|,$)' +
-      '|Canticum[^.]*\\.' +
-      '|Laus cantici[^.]*\\.' +
-      '|Oratio [^.]*\\.' +
-      '|Ipsi David\\.' +
-      '|Intellectus[^.]*\\.' +
-      // A numbered Torres Amat psalm title can share verse 1 with the
-      // start of the prayer. Both remain part of that verse.
-      (language === 'es'
-        ? '|(?:Salmo |Cántico |(?:Para el|Al) fin|Para el primer dia|Oracion |Inscripcion de título|' +
-          'Del mismo David|Inteligencia, |Á los hijos de Coré|Instruccion de |Alabanza |Aleluya)[^.]*(?:\\.|[,:;]$)'
-        : '') +
-      ')';
-    const PSALM_SUPERSCRIPTION_RE = new RegExp(
-      '^(' + PSALM_SUPERSCRIPTION_CLAUSE + '(?:\\s+' + PSALM_SUPERSCRIPTION_CLAUSE + ')*)(?:\\s+(.+))?$'
-    );
+    // Which words of a verse are a title is a fact about the edition, and
+    // `bibles.json` states it: `true` where the verse is nothing but title,
+    // else the position at which the verse itself begins.
+    const titled = ((options && options.verseTitles && options.verseTitles[locus.book]) || {})[
+      String(locus.chapter)] || {};
+    const titleOf = function (number) {
+      return Object.prototype.hasOwnProperty.call(titled, String(number)) ? titled[String(number)] : null;
+    };
+    const omitTitles = Boolean(options && options.omitTitles) &&
+      numbers.some(function (number) { return titleOf(number) !== true; });
 
     let firstInLocus = true;
     for (const number of numbers) {
+      if (omitTitles && titleOf(number) === true) continue;
       if (breaks) {
         const breakKind = Object.prototype.hasOwnProperty.call(breaks, String(number))
           ? breaks[String(number)]
@@ -1348,12 +1332,16 @@ window.Triptych = (function () {
       label.lang = spanishLabel ? 'es' : 'en';
       verse.appendChild(label);
       const rawText = String(fragment.verses[number] || '');
-      const psalmTitle = locus && (locus.book === 'Ps' || locus.book === 'Psalm' || locus.book === 'Psalms') && number === 1
-        ? PSALM_SUPERSCRIPTION_RE.exec(rawText)
-        : null;
-      if (psalmTitle) {
-        verse.appendChild(el('span', 'psalm-superscription', psalmTitle[1]));
-        verse.appendChild(document.createTextNode(psalmTitle[2] ? ' ' + psalmTitle[2] + ' ' : ' '));
+      const title = titleOf(number);
+      if (title === true) {
+        verse.appendChild(el('span', 'psalm-superscription', rawText));
+        verse.appendChild(document.createTextNode(' '));
+      } else if (title !== null) {
+        if (!omitTitles) {
+          verse.appendChild(el('span', 'psalm-superscription', rawText.slice(0, title).trim()));
+          verse.appendChild(document.createTextNode(' '));
+        }
+        verse.appendChild(document.createTextNode(rawText.slice(title) + ' '));
       } else {
         verse.appendChild(document.createTextNode(rawText + ' '));
       }
@@ -1521,6 +1509,11 @@ window.Triptych = (function () {
       block.appendChild(el('p', 'citation-ref citation-ref-recast-only', recast));
     }
 
+    const recension = citation.recension && citation.recension[lociKey(bible)];
+    if (recension) block.appendChild(el('p', 'citation-recension', recension));
+    const response = citation.response && renderResponse(citation.response, bible, fragments);
+    if (response) block.appendChild(response);
+
     if (!picked.loci) {
       citationProblem(block, picked.problem, citation.refused && (
         citation.refused[bible.id] || citation.refused[lociKey(bible)]));
@@ -1567,7 +1560,9 @@ window.Triptych = (function () {
         chapterLabel: multiBook ? bookDisplayName(locus.book, ownerBookLabel, ownerToken) : null,
         into: sameChapter ? open : null,
         elide: sameChapter && !abuts,
-        paragraphs: paraMap ? (paraMap.get(key) || null) : null
+        paragraphs: paraMap ? (paraMap.get(key) || null) : null,
+        verseTitles: bible.verse_titles || null,
+        omitTitles: Boolean(options && options.omitTitles)
       });
       block.appendChild(rendered);
       if (rendered.passage) open = rendered.passage;
@@ -1575,6 +1570,20 @@ window.Triptych = (function () {
     }
 
     return block;
+  }
+
+  /**
+   * The verse a psalm's response is taken from, in the reader's own Bible. The
+   * approved wording is not held, so the label says whose words these are.
+   */
+  function renderResponse(response, bible, fragments) {
+    if (!editionLoci(response, bible).loci) return null;
+    const box = el('div', 'psalm-response');
+    box.appendChild(el('p', 'psalm-response-label',
+      (response.adapted ? 'Response based on ' : 'Response from ') + response.ref +
+      ', in your Bible’s words'));
+    box.appendChild(renderCitation(response, bible, fragments, null, { showRef: false, omitTitles: true }));
+    return box;
   }
 
   /* ------------------------------------------------------------------------
@@ -4263,7 +4272,8 @@ window.Triptych = (function () {
 
   function appendProperCitation(container, citation, source, bodyShown, bible, fragments, numbering, companion, showRef) {
     const role = citationReadingRole(citation, source);
-    const rendered = renderScriptureCitation(citation, bible, fragments, numbering, {showRef: showRef === true}, companion);
+    const rendered = renderScriptureCitation(citation, bible, fragments, numbering,
+      {showRef: showRef === true, omitTitles: true}, companion);
     if (role && role.kind === 'embedded-quotation' && bodyShown) {
       const apparatus = el('details', 'source-citation-apparatus');
       apparatus.setAttribute('data-copy', 'skip');

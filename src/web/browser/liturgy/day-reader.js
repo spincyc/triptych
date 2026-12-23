@@ -510,6 +510,13 @@
         territory: dedication.territory, attestation: dedication
       }).derived;
     }
+    // A memorial takes the weekday's readings unless it has proper ones.
+    const memorials = window.LiturgyMemorialReadings;
+    if (memorials) structure = await memorials.prepare({
+      structure: structure, derived: derived, load: load,
+      hydrate: window.LiturgyReaderProperPayload && window.LiturgyReaderProperPayload.hydrate,
+      choice: runtime.memorialReadings && runtime.memorialReadings[preliminary.date]
+    });
     const structures = {};
     structures[missal] = structure;
     if (peer) structures[peer] = selectedStructures[1];
@@ -1551,6 +1558,11 @@
       });
     }
 
+    if (window.LiturgyMemorialReadings) window.LiturgyMemorialReadings.attach({ T: T, root: documentFragment,
+      mass: mass, onChoose: function (choice) {
+        runtime.memorialReadings = { [state.civilDate]: choice };
+        renderCandidate();
+      } });
     window.TriptychSourceChoiceControls.attachMemorialPrayers({T: T, root: documentFragment,
       mass: mass, structure: structure, state: state, branch: branch, rubrics: runtime.rubrics, derived: runtime.derived, season: branch.season,
       bible: bible, fragments: fragments, load: load, bibles: runtime.bibles});

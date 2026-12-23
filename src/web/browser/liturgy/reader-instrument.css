@@ -677,6 +677,10 @@ body:has(.reader-instrument) > .site-footer,
   letter-spacing: 0;
 }
 
+.reader-instrument .reader-document .psalm-response { margin: 0 0 0.7em; }
+.reader-instrument .reader-document .psalm-response-label,
+.reader-instrument .reader-document .citation-recension { margin: 0 0 0.15em; color: var(--instrument-faint); font: 500 0.78rem/1.4 var(--instrument-sans); text-align: left; }
+
 .reader-instrument .reader-document .psalm-superscription {
   display: inline;
   margin-right: 0.35em;

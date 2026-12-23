@@ -30,6 +30,7 @@ NODE = shutil.which("node")
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import _canon  # noqa: E402
+import _verse_titles  # noqa: E402
 
 
 NODE_RUNNER = r"""
@@ -233,7 +234,8 @@ function findByClass(root, cls, out) {
       const frag = T.renderLocus(
         { book: 'Ps', chapter: job.chapter, first: 1, last: 1 },
         { ok: true, verses: { 1: job.text } },
-        job.lang
+        job.lang,
+        { verseTitles: job.titles }
       );
       output[name] = {
         superscriptions: findByClass(frag, 'psalm-superscription').map((n) => n.textContent),
@@ -502,6 +504,14 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
                 "op": "chapter_eviction",
                 "fetchScript": [
                     {"throw": "connection reset"},
+                    {"throw": "connection reset"},
+                    {"status": 200, "body": ok_body},
+                ],
+            },
+            "one_dropped_request": {
+                "op": "chapter_eviction",
+                "fetchScript": [
+                    {"throw": "connection reset"},
                     {"status": 200, "body": ok_body},
                 ],
             },
@@ -521,7 +531,11 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
         self.assertFalse(res["network_err"]["first"]["ok"])
         self.assertTrue(res["network_err"]["first"]["transient"])
         self.assertTrue(res["network_err"]["second"]["ok"])
-        self.assertEqual(res["network_err"]["calls"], 2)
+        self.assertEqual(res["network_err"]["calls"], 3)
+
+        # One dropped request is asked for again before anything is reported.
+        self.assertTrue(res["one_dropped_request"]["first"]["ok"])
+        self.assertEqual(res["one_dropped_request"]["calls"], 2)
 
         self.assertFalse(res["not_found_404"]["first"]["ok"])
         self.assertFalse(res["not_found_404"]["second"]["ok"])
@@ -574,7 +588,8 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
         ]
         for key, edition, ch, lang, _expected in cases:
             v1 = json.loads((BIBLES / edition / f"chapters/Ps/{ch}.json").read_text(encoding="utf-8"))["verses"]["1"]
-            jobs[key] = {"op": "psalm_superscription", "chapter": ch, "text": v1, "lang": lang}
+            jobs[key] = {"op": "psalm_superscription", "chapter": ch, "text": v1, "lang": lang,
+                         "titles": _verse_titles.titles(edition)}
         res = run_node(jobs)
         for key, _edition, _ch, _lang, expected in cases:
             with self.subTest(case=key):

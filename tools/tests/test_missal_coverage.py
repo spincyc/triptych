@@ -431,6 +431,8 @@ class GeneratorCoverageTests(unittest.TestCase):
                      mock.patch.object(propers, "load_calendar", return_value=document), \
                      mock.patch.object(propers, "missal_witness_links", return_value={}), \
                      mock.patch.object(propers, "memorial_prayer_sources", return_value={}), \
+                     mock.patch.object(propers, "memorial_readings", return_value={}), \
+                     mock.patch.object(propers, "psalm_responses", return_value={}), \
                      mock.patch.object(propers, "january_prayer_sources", return_value={}), \
                      mock.patch.object(propers, "translation_overlay", return_value=({}, {}, [], {})), \
                      mock.patch.object(propers, "publication_records", return_value=({}, [])), \
@@ -461,6 +463,8 @@ class GeneratorCoverageTests(unittest.TestCase):
         with mock.patch.object(propers, "load_calendar", return_value=document), \
              mock.patch.object(propers, "missal_witness_links", return_value={}), \
              mock.patch.object(propers, "memorial_prayer_sources", return_value={}), \
+             mock.patch.object(propers, "memorial_readings", return_value={}), \
+             mock.patch.object(propers, "psalm_responses", return_value={}), \
              mock.patch.object(propers, "january_prayer_sources", return_value={}), \
              mock.patch.object(propers, "translation_overlay", return_value=({}, {}, [], {})), \
              mock.patch.object(propers, "publication_records", return_value=({}, [])), \
@@ -510,6 +514,8 @@ class GeneratorCoverageTests(unittest.TestCase):
         with mock.patch.object(propers, "load_calendar", return_value=document), \
              mock.patch.object(propers, "missal_witness_links", return_value={}), \
              mock.patch.object(propers, "memorial_prayer_sources", return_value={}), \
+             mock.patch.object(propers, "memorial_readings", return_value={}), \
+             mock.patch.object(propers, "psalm_responses", return_value={}), \
              mock.patch.object(propers, "january_prayer_sources", return_value={}), \
              mock.patch.object(propers, "translation_overlay", return_value=({}, {}, [], {})), \
              mock.patch.object(propers, "publication_records", return_value=({}, [])), \
