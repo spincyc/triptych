@@ -51,11 +51,20 @@ def slug(text: str) -> str:
 
 
 def current_latin() -> dict:
+    """The calendar's Latin by ledger slot.  A slot's occurrence counts every appointment
+    of that name in the form, with or without a body, as the translation ledger does."""
     document = yaml.load(CALENDAR.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
-    ids = {(m["key"], f["name"]): f.get("id") or "main" for s in document["sections"].values()
-           for m in s["masses"] for f in m.get("forms") or []}
-    return {(k.mass, ids.get((k.mass, k.form), "main"), k.proper, k.occurrence): body
-            for k, body, _ in _proper_latin.body_owners(document) if body}
+    found = {}
+    for section in document["sections"].values():
+        for mass in section["masses"]:
+            for form in [{"id": "main", "propers": mass.get("propers")}, *(mass.get("forms") or [])]:
+                seen: dict[str, int] = {}
+                for proper in form.get("propers") or []:
+                    name = proper["name"]
+                    seen[name] = seen.get(name, 0) + 1
+                    if isinstance(proper.get("text"), str):
+                        found[mass["key"], form.get("id") or "main", name, seen[name]] = proper["text"]
+    return found
 
 
 def gaps(text: str) -> dict:
