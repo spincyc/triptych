@@ -1512,6 +1512,12 @@ accepted. A usage limit had stopped the first seven English runs in research on
 16 December. Their records were carried onto current `main` on 23 December and
 version 23 runs, which a version 22 run cannot become, verify them afresh.
 
+**Stopped on 23 December at the maintainer's request, for another agent to
+continue.** No guide has a study yet and none is accepted. The
+[handoff](workflows/handoffs/claude-christmas-propers-2026-12-23/README.md)
+records where each run stands, what the merged branch still needs, and the
+shared-record errors that await a decision.
+
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
