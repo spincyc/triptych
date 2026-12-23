@@ -8,7 +8,10 @@ three declared outputs of one `publication.toml` owner:
 
 Check actual source entrypoints, ordered components, dependencies, chronology,
 metadata, and the upstream research, study, synthesis, and homily review closure.
-Do not change accepted prose or evidence here. Report a source, schema, or
+The content is accepted, so the first
+whole-library check of the run follows: `artifact-gates` builds the strict source
+projection once. Do not build it here as well. Do not change accepted prose or
+evidence here. Report a source, schema, or
 evidence defect to its earliest affected owner for fresh dependent review;
 never refresh a seal to conceal changed inputs. Record concrete validation
 results and source identities. The normal source/HTML run requires no TeX,

@@ -9,6 +9,7 @@ import copy
 import hashlib
 import io
 import json
+import re
 import os
 import sys
 import tempfile
@@ -518,17 +519,40 @@ class WorkflowHandoffTests(unittest.TestCase):
     def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v6_seal(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         stages = {stage["id"]: stage for stage in pipeline["stages"]}
-        self.assertGreaterEqual(pipeline["version"], 23)
+        self.assertGreaterEqual(pipeline["version"], 24)
         self.assertEqual(stages["research"]["next"], "source-registration")
         self.assertEqual(stages["source-registration"]["next"], "research-preflight")
         checks = stages["research-preflight"]["checks"]
         self.assertIn("--require-source-dispositions", checks[0]["command"])
-        self.assertTrue(any("source-reader structure --strict --check" in check["command"] for check in checks))
         self.assertIn("--review-contract proper-study-v6", stages["research-review"]["review_input_command"])
         self.assertIn("--review-contract proper-study-v6", stages["web-review"]["review_input_command"])
         pub_checks = {c["id"]: c["command"] for c in stages["publication-gates"]["checks"]}
         self.assertNotIn("release-bindings", pub_checks)
         self.assertNotIn("document-library structure --check", pub_checks["document-catalogue"])
+
+    def test_nothing_covers_the_repository_until_the_homily_is_accepted(self):
+        pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
+        order = [stage["id"] for stage in pipeline["stages"]]
+        stages = {stage["id"]: stage for stage in pipeline["stages"]}
+        accepted = order.index("homily-review")
+        wide = re.compile(r"\bmake \w|source-reader|browser-(?:products|data)|public-(?:alpha|site)|"
+                          r"document-library|release-check|corpus-index|unittest|native-print")
+        for name in order[:accepted + 1]:
+            for check in stages[name].get("checks", []):
+                with self.subTest(stage=name, check=check["id"]):
+                    self.assertIsNone(wide.search(check["command"]))
+                    self.assertRegex(check["command"], r"\{proper\}|\{provider\}")
+            fragments = list(stages[name].get("fragments", []))
+            for extra in stages[name].get("fragments_when", []):
+                fragments += extra["fragments"]
+            for fragment in fragments:
+                text = (ROOT / "workflows/fragments" / fragment).read_text()
+                commands = "\n".join(re.findall(r"^```sh\n(.*?)^```", text, re.M | re.S))
+                with self.subTest(stage=name, fragment=fragment):
+                    self.assertIsNone(wide.search(commands))
+        strict = [name for name in order for check in stages[name].get("checks", [])
+                  if "source-reader structure --strict" in check["command"]]
+        self.assertEqual(["artifact-gates"], strict)
 
     def test_research_check_enforces_dispositions_when_the_pipeline_requests_it(self):
         with patch.object(study, "scope"), patch.object(study, "reference_only_contract"), \

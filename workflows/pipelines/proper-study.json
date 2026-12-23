@@ -1,6 +1,6 @@
 {
   "id": "proper-study",
-  "version": 23,
+  "version": 24,
   "description": "Source-first proper study, concise study and standalone homily, with independent reviews",
   "default_effort": "high",
   "document_argument": "proper",
@@ -162,11 +162,6 @@
           "id": "research-records",
           "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase research --require-source-dispositions --mode source",
           "required_result": "Research must bind exact used witnesses and reconcile every binding with a validated fragment admission or an explicit durable disposition before cold evidence review."
-        },
-        {
-          "id": "source-projection-current",
-          "command": "tools/tpt source-reader structure --strict --check",
-          "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist."
         }
       ],
       "pass_transition": "research-review",
@@ -830,6 +825,12 @@
           "command": "tools/tpt document-types refresh --check --leaf {provider}/{proper}",
           "required_result": "Every entrypoint and the Scriptural Date and Location page must be exactly what the proper-study-v1 document type generates from publication.toml [document] and the leaf's chronology record, and no authored file may be or import a date page. Run tools/tpt document-types refresh; never edit a generated file.",
           "repair_target": "study"
+        },
+        {
+          "id": "source-projection-strict",
+          "command": "tools/tpt source-reader structure --strict",
+          "required_result": "Every registered record must build into the strict working source projection. It runs once, after the homily is accepted: it reads the whole library and judges its records, not this guide's writing.",
+          "repair_target": "research"
         }
       ],
       "pass_transition": "generate-web",

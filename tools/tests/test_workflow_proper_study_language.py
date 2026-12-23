@@ -168,7 +168,7 @@ class DefinitionTests(unittest.TestCase):
         self.stages = {stage["id"]: stage for stage in self.workflow["stages"]}
 
     def test_version_23_derives_language_and_never_takes_it(self):
-        self.assertEqual(self.workflow["version"], 23)
+        self.assertEqual(self.workflow["version"], 24)
         language = self.workflow["argument_schema"]["language"]
         self.assertEqual(language["derived"],
                          "python3 scripts/_proper_study.py language --document {proper}")
