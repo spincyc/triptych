@@ -66,6 +66,24 @@ What the collation step may not decide:
 The slots left open, each with its reason, and the citations corrected on the
 way are in `src/sources/inventories/roman-1962-chant-text-collation-v1.toml`.
 
+## The English of the sung propers
+
+    python3 scripts/latin_backfill/chant_english.py READINGS BATCH
+
+The English is that of the Lasance/Walsh hand missal, from the 1946 printing of
+the 1945 revision: a book printed in 1946 cannot hold later matter, and its
+lettered inserts are left out. A script finds each chant by its Latin and drafts
+the English from the text layer. **A person or agent then reads every text in
+full on the page image**; about one draft in three needed a correction. One
+reading serves every appointment whose 1962 Latin is the same text.
+
+`chant_english` writes a batch as one transcription artifact, one passage for
+each place read and one for each slot, and turns the slot's typed gap into an
+entry. It stops if the calendar's Latin is no longer the Latin that was compared.
+A chant whose facing Latin has another word, or whose English leaves out a
+clause, is not bound: the gap stays and says why. Differences that do not change
+the chant (an alleluia more or less, a printer's slip) are named in the entry.
+
 ## What each guard is for, and what it cost to learn
 
 `apply_lane` refuses to land a body that fails
