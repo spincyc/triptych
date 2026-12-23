@@ -1,0 +1,153 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+provider = "claude"
+run_id = "1a232bf78b476838"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
+accepted_count = 0
+advisory_count = 4
+observation_count = 3
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "1a232bf78b476838"
+workflow = "proper-study"
+workflow_version = 22
+standing = 4
+accepted_count = 0
+advisory_count = 4
+observation_count = 3
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml (no binding) and research/review-dependencies.toml (no path); adopted at research/context.md lines 60-65 and 492-499"
+problem = "context.md adopts the 1960 Variationes in the registered checked text artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-variationes-christmas-checked-text-0144082f for two claims: the octave day becomes a first-class day (p. 706, n. 6 a), and the name festi Circumcisionis Domini changes to Octava Nativitatis Domini (p. 707, n. 12 a). Its closing list names 'the AAS 52 (1960) checked text' among the authorities research is to bind. No binding names that artifact and review-dependencies.toml does not list it. REVIEW_INPUTS holds only AAS vol. 4 (1912). I read the artifact, and both loci say what context.md reports. The claim is right, but its controlling evidence is outside the research seal."
+required_result = "Bind the AAS 52 checked-text artifact with loci p. 686 (1 ian.), p. 706 n. 6 a and p. 707 n. 12 a, plus p. 709 n. 22 if the 2-5 January rubric is relied on. Mark it inspected and give it a not-commentary disposition row with its binding digest and fingerprint, so that the next research seal contains it."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 3.1 rows Ps 97:1-4, Ps 88:12,15, Tit 2:11-15 and Heb 1:1-2; the section 4 matrix rows for the Introit verse, Gradual, Offertory, Communion, Epistle and Alleluia; section 8.4; interpretations.md reading 3, Difficulty"
+problem = "Two parts. (a) Four chants (the Introit verse, Gradual, Offertory and Communion) come from Ps 97 and Ps 88, and the matrix carries only Augustine and Cassiodorus, both Latin. The 1962 profile's reception-matrix paragraph (guidance/liturgy/roman-1962-propers.md) requires sampling Greek and Latin traditions where available, then medieval Doctors and later canonized or beatified exegetes. Two such witnesses are held and were left 'located, not read within the bound'. Bellarmine (standing doctor) is held in checked English (artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-7a905d70). His Ps 97:3 says 'all the ends of the earth' is 'not to be read literally', meaning 'a great many from every nation and people', which is directly comparable with the matrix's Augustine row on fines terrae. Athanasius's Expositiones in Psalmos has registered PG 27 Greek and English passage records for Ps 97 (works/athanasius-of-alexandria/expositiones-in-psalmos, passages/97.toml in the pg27-greek and claude editions). (b) For Tit 2:11-15 and Heb 1:1-2, scope says 'Aquinas, Super Tit.: not held as text' and 'Super Hebr.: not held as text'. Both are held. The first is the registered public-domain 1929 Marietti vol. II (artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807). I fetched it (sha256 cf159807... matched), and its text layer has Super Tit. c. 2 on 'adventum gloriae magni Dei et Salvatoris' and Super Hebr. c. 1 on 'Multifarie'. The second is the registered Corpus Thomisticum Super Hebr. cc. 1-6 (artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3), which can be read by the same re-fetch-and-match route research used for ST III qq. 27-39. So the Epistle and the Alleluia have no medieval or Doctoral reception although a Doctor's commentary is held, and Aquinas on Tit 2:13 bears directly on difficulty 8.4."
+required_result = "Read these at their loci: Bellarmine on Ps 97:1-4 and Ps 88:12-15; the Athanasian Expositiones on Ps 97, and on Ps 88 if held; Aquinas Super Tit. c. 2 on 2:11-15; Aquinas Super Hebr. c. 1 on 1:1-2. Bind each witness read and give it a disposition row. Enter each in section 3.1 and the section 4 matrix with what it says, and add Aquinas's reading of Tit 2:13 to 8.4 and to reading 3's Difficulty. Replace the 'not held as text' entries. Where a witness cannot be used, record the concrete reason in place of 'not read within the bound'."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md reading 2: Carrying authors (Bede, lines 190-194), Difficulty (line 243), Four senses, Moral (line 258); research/scope.md section 4 row 'Introit with Lk 2:21 | Bede col. 56' (line 103) and section 8.2 (lines 252-253)"
+problem = "Two parts. (a) Reading 2 quotes 'Quare autem puer ... Jesu, id est, Salvatoris nomen acceperit ... ut etiam nos possimus ejusdem nominis participatione salvari', and the ellipsis removes Bede's main clause. PL 94 col. 56 (tracked OCR, artifact ia-djvu-ocr-518df376, about line 3603) reads: '...nomen acceperit, non expositione ut a nobis possit intelligi, sed sollicita ac vigili eget intentione, ut etiam nos possimus ejusdem nominis participatione salvari.' The purpose clause depends on 'eget intentione': the question needs vigilant attention, so that we too may be saved by sharing the name. The ellipsis turns it into the reason the child received the name, and scope row 103 says exactly that ('that we may be saved by sharing his name'). The Moral sense then states 'those who bear his name are saved by sharing it', which drops both the condition and Bede's 'possimus'. Bede's own answer follows at once: Matt 1:21, he saves from sins, then from corruption and from death. (b) In reading 2's Difficulty and in scope 8.2, Bede's 'Deus Pater non angelum, non archangelum, sed Filium' (col. 53) is offered as an answer to 'In what sense is the Son an \"angel\"?'. At col. 53 Bede is glossing Gal 4:4 ('misit Deus Filium suum factum ex muliere') on the redemption. He is not discussing Isa 9:6 or the title magni consilii Angelus, and no Editorial label marks the application."
+required_result = "Quote Bede's col. 56 sentence with its governing clause, or paraphrase it faithfully: why he was named Jesus needs our vigilant attention, that we too may be saved by sharing the name, and he saves from sins, corruption and death (Matt 1:21). Restate reading 2's Moral sense and scope row 103 to match. In reading 2's Difficulty and scope 8.2, either drop Bede from the 'Angel' question or mark the application Editorial and say that Bede says this of Gal 4:4."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 6, Durandus row (line 179), and the section 10 bullet 'Commentators on this Mass'"
+problem = "The row says Durandus shares only the Gospel, 'Names no other Mass element', and that his chapter turns to the Office. The cited range of the Lyon 1612 OCR (lines 2875-3075) names the Mass at lines 3032-3046. Two Masses are said that day. The first is of the Virgin (Introit Vultum tuum, Communion Simile est regnum caelorum). The second is of the Son (Introit Puer natus est nobis, or in other churches Dum medium silentium). The same lines give 'Epistola est: Apparuit benignitas, quae est ad Tit. 3', 'Euangelium est: Postquam consummati sunt, Luc. 2' and 'Alleluia. Multifarie, Heb. 1', and place the station at St Mary's beyond the Tiber or at the Lateran. His Mass therefore shares the Introit, Alleluia and Gospel with this formulary. It differs in the Epistle (Tit 3:4ff., not Tit 2:11-15) and in the added Marian Mass. The row also reports 'the feast is properly de octava natalis Domini'. Durandus gives that as a reply ('dicitur') and continues 'Sed non aliquid impedit nos dicere quod fiat festum de circumcisione'. The fragment requires each used commentator's element comparison to be confirmed, and this one is wrong."
+required_result = "Correct the Durandus row from OCR lines 3032-3046. It should say that he shares the Introit Puer natus, the Alleluia Multifarie and the Gospel, and differs in the Epistle (Tit 3, Apparuit benignitas) and in the second, Marian Mass (Vultum tuum). Keep his use to elements his Mass shares, and state his position on the feast's title as he gives it."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-005"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 4, row 'Gospel: Lk 2:21 (circumcision) | Ambrose, Exp. in Lc. II.55-57 | D' (line 119)"
+problem = "The row's last two sentences, 'immaculati partus novitate' and 'sanctae Ecclesiae virginis ... immaculatae fecunditatis genitale secretum', come from II.56-57. There Ambrose expounds Lk 2:22-23 (Exod 13:2, 'omne masculinum adaperiens vulvam'), not Lk 2:21. The disposition row and the canonical edges correctly give 2:21-23 and 2:23, and interpretations.md labels the use Editorial. The matrix still files these sentences as direct exegesis of Lk 2:21."
+required_result = "In the Lk 2:21 row, keep II.55 and the first part of II.56 as direct exegesis. Mark the virginal-birth sentences as Ambrose on Lk 2:23, with the role C or illumination, as reading 1 already treats them."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-006"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 7.1, first paragraph"
+problem = "The paragraph says Puer, cuius imperium super humerum eius and magni consilii Angelus 'agree with the Septuagint as Jerome gives it'. The Latin it then quotes reads parvulus, principatus and nuntius. The agreement is in structure and title, one title standing for the six names, not in wording. The paragraph notes vocatur against vocabitur but not these three differences."
+required_result = "Say that the antiphon agrees with the Septuagint as Jerome renders it in giving one title for the six names. Note that Jerome's Latin of the Septuagint reads parvulus, principatus and nuntius where the antiphon has Puer, imperium and Angelus."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-007"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml binding 1 (artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf), loci"
+problem = "The binding's loci name the formulary, the Preface, the Communicantes and the first and third Christmas Masses. They omit the Calendarium and Rubricae generales pages that context.md read or located for the occurrence, season and rank: RG 67 and 72 a at PDF 13, and PDF 15-17, 29-33 and 47. Those pages control the occurrence. The artifact is sealed, but the bound loci do not say which pages."
+required_result = "Add the Calendarium and Rubricae generales pages relied on for the occurrence to binding 1's loci, or add a separate binding for them with its disposition row."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-008"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 9, closing paragraph (around line 293), and section 11"
+problem = "Section 9 says Ps 88 has no traditional-attribution claim and that this is 'an observation ... (section 11)', but section 11 has no such item. The generated Offertory row (chronology-annotations.tex line 60, from src/sources/chronology/orientation.yaml israel.exile.third-captivity) prints 'a captive may lament the fall, or David may speak as Ethan the Ezrahite'. The title the row cites (Ps 88:1, Intellectus Ethan Ezrahitae) ascribes the psalm to Ethan directly, and the bound Haydock passage leaves three options open: Ethan's authorship, David in Ethan's person, and a captive. The printed label omits the first."
+required_result = "Add the item to section 11 for the orientation owner: quote the label, the Haydock passage's three options and the title's direct ascription, so that the page-2 row can be corrected by whoever holds that record."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md lines 187-223 (Dated official witnesses)"
+note = "Context still says 'the three witnesses agree' on the strength of Ordo responses that are held only in an earlier stage's scratch area and are unregistered. Scope 10 and 13.2 correctly rest the occurrence on the Missal and rubrics alone and cite no Ordo, so nothing controlling depends on them."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex, Introit row (Isa 9:6)"
+note = "Isa 9:6 carries only the traditional attribution to Isaiah's ministry. It has no prophetic-referent or occasion row, though the corpus gives Isa 7:14 both. This is a shared-corpus gap outside research's ownership, and the row as printed claims nothing false."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-dispositions.toml rows bede-hom-1-11-ocr and bede-pl94-leaf-n32 to -n34"
+note = "Bede carries all three readings but stays deferred: his sentences are controlled by the registered PL 94 page images, and no passage record exists yet. The source-registration rules permit this. A passage record for Hom. I.11 would let the binding name the verified locus."
