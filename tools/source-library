@@ -1121,6 +1121,197 @@ def _parse_toml_batch_forked(
     return stream()
 
 
+def _read_manifest(path: str) -> tuple[bytes, str | None]:
+    try:
+        with open(path, "rb") as handle:
+            return handle.read(), None
+    except OSError as error:
+        return b"", f"cannot parse TOML: {error}"
+
+
+def _parse_manifest(body: bytes) -> tuple[dict[str, Any] | None, str | None]:
+    try:
+        return tomllib.loads(body.decode("utf-8")), None
+    except (UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+        return None, f"cannot parse TOML: {error}"
+
+
+class _ParsedRecords:
+    """TOML parses remembered by content, one file per author directory.
+
+    Parsing is two thirds of a whole load, and one edited record used to repeat
+    it for all 170,000. A parse is named by the digest of the texts it was made
+    from, so checkouts may share a directory. Texts are read again only where a
+    file's size, inode, modification or change time moved; the last of these an
+    edit cannot leave alone. Validation always runs over the result.
+    `TRIPTYCH_LIBRARY_PARSED_DIR` moves the store from
+    `build/source-library/parsed`; `TRIPTYCH_LIBRARY_CACHE=0` turns it off.
+    """
+
+    VERSION = b"1"
+    KEEP_DAYS = 14
+    # A file changed this recently may change again within one clock tick.
+    SETTLED_SECONDS = 1.0
+
+    def __init__(self, directory: Path | None) -> None:
+        self.directory = directory
+
+    @classmethod
+    def beneath(cls, root: Path) -> "_ParsedRecords":
+        if os.environ.get("TRIPTYCH_LIBRARY_CACHE") == "0":
+            return cls(None)
+        override = os.environ.get("TRIPTYCH_LIBRARY_PARSED_DIR") or "build/source-library/parsed"
+        return cls(root / override)
+
+    @classmethod
+    def key(cls, bodies: Sequence[tuple[bytes, str | None]]) -> str:
+        digest = hashlib.sha256(cls.VERSION)
+        for body, error in bodies:
+            digest.update(b"!" if error else b"=")
+            digest.update(hashlib.sha256(error.encode("utf-8") if error else body).digest())
+        return digest.hexdigest()
+
+    def name(self, paths: Sequence[str]) -> str:
+        """The key of these manifests' texts, read only if a stamp has moved."""
+        import time
+
+        digest, newest = hashlib.sha256(self.VERSION), 0.0
+        try:
+            for path in paths:
+                stamp = os.stat(path)
+                newest = max(newest, stamp.st_ctime)
+                digest.update(f"{path}\0{stamp.st_size}\0{stamp.st_ino}\0"
+                              f"{stamp.st_mtime_ns}\0{stamp.st_ctime_ns}\0".encode("utf-8", "surrogateescape"))
+        except OSError:
+            return self.key([_read_manifest(path) for path in paths])
+        note = self.directory / f"{digest.hexdigest()}.key"
+        try:
+            key = note.read_text(encoding="ascii")
+            if re.fullmatch(r"[0-9a-f]{64}", key):
+                os.utime(note)
+                return key
+        except (OSError, UnicodeError):
+            pass
+        settled = newest < time.time() - self.SETTLED_SECONDS
+        key = self.key([_read_manifest(path) for path in paths])
+        if settled:
+            aside = note.with_suffix(f".{os.getpid()}.tmp")
+            try:
+                self.directory.mkdir(parents=True, exist_ok=True)
+                aside.write_text(key, encoding="ascii")
+                os.replace(aside, note)
+            except OSError:
+                pass
+        return key
+
+    def holds(self, key: str) -> bool:
+        return self.directory is not None and (self.directory / f"{key}.pickle").is_file()
+
+    def read(self, key: str, count: int) -> list[tuple[dict[str, Any] | None, str | None]] | None:
+        import pickle
+
+        class Plain(pickle.Unpickler):
+            """TOML yields plain values and four date types; nothing else loads."""
+
+            def find_class(self, module, name):
+                if module == "datetime" and name in {"date", "datetime", "time", "timedelta", "timezone"}:
+                    return getattr(dt, name)
+                raise pickle.UnpicklingError(f"unexpected {module}.{name}")
+
+        if self.directory is None:
+            return None
+        path = self.directory / f"{key}.pickle"
+        try:
+            with path.open("rb") as handle:
+                rows = Plain(handle).load()
+            if not isinstance(rows, list) or len(rows) != count:
+                return None
+            os.utime(path)
+            return rows
+        except (OSError, EOFError, ValueError, TypeError, LookupError, AttributeError, ImportError, pickle.UnpicklingError):
+            return None
+
+    def write(self, key: str, rows: list[tuple[dict[str, Any] | None, str | None]]) -> None:
+        import pickle
+
+        if self.directory is None:
+            return
+        aside = self.directory / f"{key}.{os.getpid()}.tmp"
+        try:
+            self.directory.mkdir(parents=True, exist_ok=True)
+            with aside.open("wb") as handle:
+                pickle.dump(rows, handle, protocol=pickle.HIGHEST_PROTOCOL)
+            os.replace(aside, self.directory / f"{key}.pickle")
+        except (OSError, pickle.PicklingError, RecursionError):
+            try:
+                aside.unlink(missing_ok=True)
+            except OSError:
+                pass
+
+    def prune(self) -> None:
+        """Drop parses no load has used for a fortnight."""
+        if self.directory is None:
+            return
+        import time
+
+        oldest = time.time() - self.KEEP_DAYS * 86400
+        try:
+            with os.scandir(self.directory) as listing:
+                stale = [entry.path for entry in listing if entry.stat().st_mtime < oldest]
+            for path in stale:
+                os.unlink(path)
+        except OSError:
+            pass
+
+
+def _parsed_manifests(
+    store: _ParsedRecords, source_root: Path, manifest_paths: Sequence[Path], workers: int
+) -> Iterable[tuple[dict[str, Any] | None, str | None]]:
+    """Each manifest's data or error, in order, holding one author at a time."""
+    import itertools
+    import threading
+
+    prefix = len(str(source_root)) + 1
+
+    def author(path: str) -> str:
+        parts = path[prefix:].split(os.sep, 2)
+        return parts[1] if parts[0] == "works" and len(parts) > 2 else ""
+
+    def fill(paths: list[str]) -> list[tuple[dict[str, Any] | None, str | None]]:
+        # Keyed by the bytes parsed here, which may be newer than those looked up.
+        bodies = [_read_manifest(path) for path in paths]
+        rows = [(None, error) if error else _parse_manifest(body) for body, error in bodies]
+        store.write(store.key(bodies), rows)
+        return rows
+
+    groups = [list(paths) for _, paths in itertools.groupby(map(str, manifest_paths), key=author)]
+    keys = [store.name(paths) for paths in groups]
+    missing = [paths for key, paths in zip(keys, groups) if not store.holds(key)]
+    # A first load has everything to parse. Forked workers fill the store and
+    # hand nothing back, so no two processes hold the library at once.
+    if (workers > 1 and sum(map(len, missing)) >= 512
+            and hasattr(os, "fork") and threading.active_count() == 1):
+        missing.sort(key=len, reverse=True)
+        count = min(workers, 4, len(missing))
+        pids = []
+        for worker in range(count):
+            pid = os.fork()
+            if pid == 0:
+                try:
+                    for paths in missing[worker::count]:
+                        fill(paths)
+                finally:
+                    os._exit(0)
+            pids.append(pid)
+        for pid in pids:
+            os.waitpid(pid, 0)
+    for key, paths in zip(keys, groups):
+        rows = store.read(key, len(paths))
+        for data, error in fill(paths) if rows is None else rows:
+            yield (None if data is None else _intern_data(data)), error
+    store.prune()
+
+
 def _admit_record(library: Library, path: Path, data: dict[str, Any]) -> Record | None:
     """Hold one parsed manifest to its own schema, strings and canonical path."""
     common = _validate_common_record(library, path, data)
@@ -1218,8 +1409,13 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
-    if workers > 1 and len(manifest_paths) >= 512:
-        parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
+    # A sandbox library is a handful of manifests; see `LIBRARY_CACHE_FLOOR`.
+    if len(manifest_paths) >= 512:
+        store = _ParsedRecords.beneath(library.root)
+        if store.directory is not None:
+            parsed_stream = _parsed_manifests(store, library.source_root, manifest_paths, workers)
+        elif workers > 1:
+            parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
         for path in manifest_paths:
