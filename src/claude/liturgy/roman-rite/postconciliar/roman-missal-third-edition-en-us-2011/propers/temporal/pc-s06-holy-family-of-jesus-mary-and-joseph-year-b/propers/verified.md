@@ -3,12 +3,12 @@
 **Formula:** `PC-S06-B`, The Holy Family of Jesus, Mary and Joseph, Year B
 **Canonical Missal owner:** [The Holy Family of Jesus, Mary and Joseph](../../shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md)
 **Identity record:** [`instance/manifest.md`](../instance/manifest.md)
-**Collated:** 2026-12-16, research stage (iteration 0) of the `proper-study` v22 production, run `d970b2ffa223b599`
+**Collated:** 2026-12-23, research stage (iteration 0) of the `proper-study` v23 production, run `58f4a59d93749888`, correcting the collation of 2026-12-16 made in the unfinished v22 run `d970b2ffa223b599`
 **Provider:** Anthropic Claude
 
 This record verifies the composition of the target: which units make up this
 Mass, in what order, with what boundaries, branches and rights dispositions.
-The Missal formulary's witnesses belong to the owner, which this stage read and
+The Missal formulary's witnesses belong to the owner, which research read and
 did not change. The Lectionary witnesses, with hashes and page locators, are in
 [`research/context.md`](../research/context.md).
 
@@ -16,9 +16,10 @@ did not change. The Lectionary witnesses, with hashes and page locators, are in
 
 | Matter | Basis |
 | --- | --- |
-| Feast, cycle, occurrence, Lectionary no. 17, the two reading sets and every reading boundary | `research/context.md`, resolved earlier on 16 December 2026 in this run. Its boundary statements were checked again against the tracked Clementine Vulgate and Douay–Rheims at every appointed verse and found exact. The dated official witnesses were not fetched again |
+| Feast, cycle, occurrence, Lectionary no. 17, the two reading sets and every reading boundary | `research/context.md`, resolved on 16 December 2026 and again, with corrections, on 23 December. Research checked the boundary statements against the tracked Clementine Vulgate and Douay–Rheims at every appointed verse on 16 December. The proclaimed form of Psalm 105 and the differences at Genesis 21:2, Psalm 105:4, Luke 2:38 and Hebrews 11:19 are the context's of 23 December. Research did not fetch the dated official witnesses |
 | Missal elements | The owner. Its analytical summaries are used as the description of each oration, Preface and the *Communicantes*; no claim in `research/interpretations.md` goes beyond them |
-| Lectionary Latin | The *Nova Vulgata* states read by context resolution. Luke (`e87c89af…`), the Psalms (`e508ed1c…`) and Baruch (`b09e9ca6…`) are registered. Sirach (`8b4dc581…`), Colossians (`377d2812…`) and Hebrews (`35c3de46…`) await registration; this stage fetched Sirach again on 16 December 2026 and obtained the same 171,549 bytes and hash |
+| Lectionary Latin | The *Nova Vulgata* states read by context resolution. All are registered: Genesis, the Psalms (`e508ed1c…`), Sirach (`8b4dc581…`), Baruch (`b09e9ca6…`), Luke (`e87c89af…`), Colossians (`377d2812…`) and Hebrews (`35c3de46…`) |
+| Greek of Sirach, Psalm 104 and Baruch | Swete's *Old Testament in Greek*, in the library's tracked verse text, read on 23 December 2026 at Sirach 3:1–21, Psalm 104:1–9 and Baruch 3:35–38. It is one edition's running text; the apparatus was not read |
 | Study text | The tracked Douay–Rheims (Challoner) and Clementine Vulgate, read for the complete contexts listed in `research/scope.md` §2 |
 | Branch rubrics | `research/context.md`; not read again |
 
@@ -29,15 +30,15 @@ did not change. The Lectionary witnesses, with hashes and page locators, are in
 | 1 | `entrance-antiphon` | *Venerunt pastores festinantes*. Luke 2:16 without *Et*, with *pastores* supplied from v. 15 (owner finding 1) | required | Latin incipit and original description. Douay–Rheims Luke 2:16 may stand beside it as the identified source, with v. 15 named for the subject; no English is composed for the antiphon |
 | 2 | `collect` | *Deus, qui praeclara nobis sanctae Familiae*; long conclusion | required | Latin incipit and original description; the provenance inventory records the body as removed |
 | 3a | `first-reading-sirach` | Sirach 3:2–6, 12–14 (Vulgate 3:3–7, 14–17a); two segments (finding 1) | appointed alternative | Douay–Rheims (Challoner), labelled as study text, in its Vulgate numbering, with the Lectionary's numbers given beside it; vv. 4 and 16 (Vulgate) noted against the proclaimed sense |
-| 3b | `first-reading-genesis` | Genesis 15:1–6; 21:1–3; two segments (finding 2) | appointed alternative | Douay–Rheims |
+| 3b | `first-reading-genesis` | Genesis 15:1–6; 21:1–3; two segments (finding 2) | appointed alternative | Douay–Rheims; 21:2 noted at the verse |
 | 4a | `responsorial-psalm-128` | Psalm 128 (127):1–2, 3, 4–5; response cf. v. 1 (finding 3) | appointed alternative | Douay–Rheims; v. 6 marked as not sung; no English is composed for the response |
-| 4b | `responsorial-psalm-105` | Psalm 105 (104):1–2, 3–4, 5–6, 8–9; response vv. 7a, 8a (finding 3) | appointed alternative | Douay–Rheims; the Vulgate title, v. 7b and vv. 10 onward marked as not sung; no English is composed for the response |
+| 4b | `responsorial-psalm-105` | Psalm 105 (104), cited as vv. 1–2, 3–4, 5–6, 8–9; sung in the United States as vv. 1–2, 3–4, 6–7, 8–9; response vv. 7a, 8a (finding 3) | appointed alternative | Douay–Rheims of vv. 1–9, with v. 5 marked as cited but not sung and v. 7 given whole; the Vulgate title and vv. 10 onward marked as not sung; v. 4 noted at the verse; no English is composed for the response |
 | 5a | `second-reading-colossians` | Colossians 3:12–21 (finding 4) | appointed alternative | Douay–Rheims; v. 15 "rejoice" noted against the proclaimed sense |
 | 5b | `second-reading-colossians-short` | Colossians 3:12–17 (finding 4) | appointed alternative | Douay–Rheims, as 5a |
-| 5c | `second-reading-hebrews` | Hebrews 11:8, 11–12, 17–19; three segments (finding 5) | appointed alternative | Douay–Rheims; the subject of v. 11 noted at the verse |
+| 5c | `second-reading-hebrews` | Hebrews 11:8, 11–12, 17–19; three segments (finding 5) | appointed alternative | Douay–Rheims; the subject of v. 11 and v. 19's "parable" noted at the verse |
 | 6a | `acclamation-colossians` | Alleluia verse, Colossians 3:15a joined to 16a | appointed alternative | Douay–Rheims of the two half-verses, with the words not sung marked; no English is composed for the verse |
 | 6b | `acclamation-hebrews` | Alleluia verse, Hebrews 1:1–2, abridged, ending at *in Filio* (finding 5) | appointed alternative | Douay–Rheims of the two verses, with the words not sung marked; no English is composed for the verse |
-| 7a | `gospel-long` | Luke 2:22–40 (finding 6) | appointed alternative | Douay–Rheims; vv. 22 and 40 noted at the verse |
+| 7a | `gospel-long` | Luke 2:22–40 (finding 6) | appointed alternative | Douay–Rheims; vv. 22, 38 and 40 noted at the verse |
 | 7b | `gospel-short` | Luke 2:22, 39–40 (finding 6) | appointed alternative | Douay–Rheims, as 7a |
 | 8 | `prayer-over-offerings` | *Hostiam tibi placationis offerimus*; short conclusion | required | Latin incipit and original description; the provenance inventory records the body as removed |
 | 9a | `preface-nativity-i` | Preface I of the Nativity, *De Christo luce* | appointed alternative | Latin incipit and original description |
@@ -64,9 +65,16 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
      against one's sins. Both Latins read at 3:7 *qui oboedit patri, refrigerabit
      matrem*. The proclaimed sense at these verses, as context resolution
      summarized it from the United States text, is the *Nova Vulgata*'s: honour
-     of the father atones for sins, and kindness to him stands against them. The
-     Greek was not read here. A study that sets the Douay–Rheims beside the
-     Lectionary must say so at Vulgate 3:4 and 3:16.
+     of the father atones for sins, and kindness to him stands against them. A
+     study that sets the Douay–Rheims beside the Lectionary must say so at
+     Vulgate 3:4 and 3:16.
+   - *The Greek* (Swete's text) stands with the *Nova Vulgata* at both places.
+     3:3 is ὁ τιμῶν πατέρα ἐξιλάσεται ἁμαρτίας, "He that honoureth his father shall
+     make atonement for sins" (Revised Version, 1895). 3:14 has ἀντὶ ἁμαρτιῶν
+     προσανοικοδομηθήσεταί σοι, "instead of sins it shall be added to build thee
+     up", and names no sin of a mother. The clause that the *Ordo* takes for its
+     titulus, *Qui timet Dominum honorat parentes* (Vulgate 3:8), is not in
+     Swete's text: its 3:7 has only the serving of parents as masters.
    - *How the one commentator read here handles it.* Cornelius a Lapide, on
      Vulgate 3:4–5, keeps *Qui diligit Deum* but explains it as loving God *by
      honouring parents*, and reports the Syriac, "He who honours his father, his
@@ -85,7 +93,10 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
    history of Hagar and Ishmael, and Isaac's circumcision on the eighth day and
    Sarah's laughter (21:4–7). Ambrose (*De Abraham* I.20–21) reads the heir of
    15:4 through Isaac to Christ, and has Abraham believe "that Christ would be
-   his heir by taking a body". The *Ordo*'s titulus is 15:4. The verse after
+   his heir by taking a body". The *Ordo*'s titulus is 15:4,
+   with *egreditur* where the verse has *egredietur*. At 21:2 the Clementine and
+   Douay–Rheims speak of Sarah's old age (*in senectute sua*), the *Nova Vulgata*
+   and the proclaimed text of Abraham's (`research/context.md`). The verse after
    the reading (21:8, *Crevit igitur puer*) has the same verb as the Gospel's
    last verse, *Puer autem crescebat*; that is a textual observation, made by no
    witness read.
@@ -102,13 +113,27 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
      God itself; Hilary (*Tractatus* on Ps 127) argues from Abraham, whose wife
      was long barren and whose one son of promise he was ordered to offer, that
      these goods cannot be the whole blessedness of those who fear God.
-   - *Psalm 105 (104).* The Vulgate's *Alleluja* title (excluded by the
-     *Ordo*'s 1b) and v. 7 except in the response are not sung, nor is the
-     history from v. 10 (Joseph, Egypt, the Exodus). V. 9 *ad Abraham*
-     (Clementine) against *cum Abraham* (*Nova Vulgata*). Augustine (*En. in
-     Ps.* 104, 5–6) applies "the Lord our God, his judgments are in all the
-     earth" to the Church throughout the world and asks how a covenant over a
-     land can be "everlasting".
+     Bellarmine (explanation 3, in O'Sullivan's abridged English) keeps wife and
+     children literal and calls them a blessing "to a certain extent": God
+     withheld it from friends of his such as Abraham and Sarah, and gave the
+     Blessed Virgin and Saint Joseph, with others, the greater gift of virginity.
+   - *Psalm 105 (104).* The United States text sings vv. 6–7 where its own
+     citation, like the *Ordo*'s, has 5–6 (`research/context.md`). V. 7 is
+     therefore heard whole, and v. 5, the call to remember God's wonders, is not
+     heard. Where the *Ordo*'s verses are sung, v. 7 is heard only in the
+     response. The Vulgate's *Alleluja* title (excluded by the *Ordo*'s 1b) and
+     the history from v. 10 (Joseph, Egypt, the Exodus) are not sung in either.
+     At v. 4 the Clementine's *confirmamini* ("be strengthened") agrees with the
+     Greek κραταιώθητε; the *Nova Vulgata*'s *potentiam eius* and the proclaimed
+     text make the Lord's strength what is sought. V. 9 *ad Abraham* (Clementine)
+     against *cum Abraham* (*Nova Vulgata*).
+     First Paralipomenon 16:8–22 gives the matter of vv. 1–15 as sung by Asaph and
+     his brethren when David had set the Ark in its tent; `research/scope.md`
+     section 8 says why no single occasion is given to the psalm. Augustine
+     (*En. in Ps.* 104, 5–6) applies "the Lord our God, his judgments are in all
+     the earth" (v. 7) to the Church throughout the world and asks how a covenant
+     over a land can be "everlasting"; Bellarmine (explanation 7–8) says that the
+     promise was fulfilled in Christ.
 4. **Colossians 3:12–21 and 3:12–17.**
    - *V. 15.* The Clementine *pax Christi exsultet* ("rejoice") against
      *dominetur* in the *Nova Vulgata*, the Alleluia verse and the United States
@@ -119,10 +144,12 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
      two forms. Chrysostom (Hom. 10) and Aquinas (*Super Col.* 3, l. 4) expound
      each command as reciprocal. The shorter form ends on doing all in the name
      of the Lord Jesus, giving thanks.
-   - *Source of the shorter form.* The 1981 *Ordo* prints only 3:12–21; the
-     shorter form stands in both national calendars and on the readings page.
-     The printed United States Lectionary, which would say whether it is printed
-     there or only cited, was not inspected.
+   - *Source of the shorter form.* The 1981 *Ordo* prints only 3:12–21. The
+     shorter form stands in both national calendars, which state that their
+     citations are those of the 1998/2001 United States Lectionary, and on the
+     readings page; Felix Just's comparison of the editions records it as new in
+     that Lectionary (`research/context.md`). The printed volume was not
+     inspected.
 5. **Hebrews.**
    - *11:11.* The Clementine and Douay–Rheims make Sarah the subject; the *Nova
      Vulgata* and the United States text make Abraham the subject, with Sarah's
@@ -136,7 +163,9 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
      his cross, and the ram caught in the thicket is Christ. Aquinas (*Super
      Heb.* 11, l. 4): the ram is the humanity fixed to the cross, Isaac the
      divinity that escaped. Three agreeing figural readings with different
-     correspondences.
+     correspondences. The Clementine has *in parabolam accepit*, the *Nova
+     Vulgata* *in parabola reportavit*, and the proclaimed text speaks of a
+     symbol (`research/context.md`).
    - *1:1–2*, the Alleluia: abridged as `research/context.md` records. The
      Clementine reads *multifariam, multisque modis … novissime, diebus istis*.
      The words that follow in v. 2, the heir of all things, are not sung.
@@ -152,6 +181,9 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
      Joseph his father: as Mary's husband by the bond of marriage without
      carnal union, he is father more closely than one who adopted a son born
      elsewhere.
+   - *V. 38.* The Clementine and Douay–Rheims have "the redemption of Israel";
+     the *Nova Vulgata* and the proclaimed text name Jerusalem
+     (`research/context.md`).
    - *V. 40.* *In illo* (Clementine, Douay–Rheims) against *super illum* (*Nova
      Vulgata*) and "upon him" (United States). Bede: the child grew and was
      strengthened in that he had put on human frailty; as the eternal Word he
@@ -166,7 +198,10 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
    Augustine (*Civ. Dei* XVIII.33) cites it, as Jeremiah's or Baruch's, among
    the prophecies of Christ; Lapide lists Fathers who read it of the incarnation
    against the Arians and reports the reading of Sinai, which he rejects; the
-   *Nova Vulgata*'s feminine (owner finding 2) is wisdom.
+   *Nova Vulgata*'s feminine (owner finding 2) is wisdom. The Greek verbs, ὤφθη
+   and συνανεστράφη, show no gender; Swete's v. 37 ends on the knowledge given to
+   Jacob and v. 36 begins "This is our God", so the Greek alone does not settle
+   the subject.
 8. **The orations' older seats: a lead, not a finding.** The Holy Family entered
    the universal calendar in 1921, and the library's 1922 Mame *Missale Romanum*
    has a verified passage record for the feast's orations (printed p. 500). This
@@ -218,7 +253,7 @@ The branch IDs and resolutions of `research/context.md` stand unchanged:
 ## Outstanding
 
 The printed United States Lectionary volume and a named altar-book printing were
-not collated, so the source of the shorter Colossians form in the printed
-Lectionary is unconfirmed. The Greek of Sirach was not read. The *Nova Vulgata*
-states of Sirach, Colossians and Hebrews await registration. The 1922 Mame page
-of the Holy Family orations was not read (finding 8).
+not collated, so the shorter Colossians and the Psalm 105 strophe rest on the
+calendars, the readings page and Just's comparison, not on the printed page. No
+apparatus to the Greek Sirach was read. The 1922 Mame page of the Holy Family
+orations was not read (finding 8).

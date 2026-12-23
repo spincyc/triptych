@@ -2,12 +2,12 @@
 
 **Full publication slug:** `pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`
 **Provider:** Anthropic Claude
-**As of:** 2026-12-16 (research stage of the `proper-study` v22 production, run `d970b2ffa223b599`)
+**As of:** 2026-12-23 (research stage of the `proper-study` v23 production, run `58f4a59d93749888`); first written on 2026-12-16 in the unfinished v22 run `d970b2ffa223b599`
 
 This is the authoritative identity and resolution record of the leaf. The
 witnesses behind each resolution, with their hashes and page locators, are in
-[`research/context.md`](../research/context.md), which research read and
-confirmed; it corrected only the two Alleluia keys (see its correction note). The composition audit is
+[`research/context.md`](../research/context.md), as resolved again on 23
+December 2026; its corrections are followed here. The composition audit is
 [`propers/verified.md`](../propers/verified.md). The Missal formulary's evidence
 is in the canonical owner and is not restated here.
 
@@ -44,8 +44,8 @@ is in the canonical owner and is not restated here.
 
 ## Ordered inventory of appointed elements
 
-The four lettered places carry closed alternatives; every alternative text has
-its own key, and none is chosen here.
+Six places (3, 4, 5, 6, 7 and 9) carry closed alternatives; every alternative
+text has its own key, and none is chosen here.
 
 | Order | Key | Element | Locus | Status |
 | ---: | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ its own key, and none is chosen here.
 | 3a | `first-reading-sirach` | First Reading, principal set | Sirach 3:2–6, 12–14 (Greek numbering); Vulgate and *Ordo* 3:3–7, 14–17a | appointed alternative |
 | 3b | `first-reading-genesis` | First Reading, Year B set | Genesis 15:1–6; 21:1–3 | appointed alternative |
 | 4a | `responsorial-psalm-128` | Responsorial Psalm, principal set | Psalm 128 (127):1–2, 3, 4–5; response cf. v. 1 | appointed alternative |
-| 4b | `responsorial-psalm-105` | Responsorial Psalm, Year B set | Psalm 105 (104):1–2 (*Ordo* 1b–2), 3–4, 5–6, 8–9; response vv. 7a, 8a | appointed alternative |
+| 4b | `responsorial-psalm-105` | Responsorial Psalm, Year B set | Psalm 105 (104), cited as vv. 1–2 (*Ordo* 1b–2), 3–4, 5–6, 8–9; response vv. 7a, 8a. The United States text under that citation is vv. 1–2, 3–4, 6–7, 8–9: v. 7 is sung whole and v. 5 is not sung | appointed alternative |
 | 5a | `second-reading-colossians` | Second Reading, principal set, longer form | Colossians 3:12–21 | appointed alternative |
 | 5b | `second-reading-colossians-short` | Second Reading, principal set, shorter form | Colossians 3:12–17; United States witnesses only | appointed alternative |
 | 5c | `second-reading-hebrews` | Second Reading, Year B set | Hebrews 11:8, 11–12, 17–19 | appointed alternative |

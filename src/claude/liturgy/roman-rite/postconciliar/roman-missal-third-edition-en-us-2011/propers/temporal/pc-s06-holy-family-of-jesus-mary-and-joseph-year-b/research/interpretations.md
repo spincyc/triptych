@@ -1,7 +1,10 @@
 # Proposed interpretations — `PC-S06-B`
 
-Research stage of `proper-study` v22, run `d970b2ffa223b599`, 16 December 2026,
-iteration 0. Sources, loci and roles are in [`scope.md`](scope.md); the text
+Research stage of `proper-study` v23, run `58f4a59d93749888`, 23 December 2026,
+iteration 0. The three readings were first proposed on 16 December in the
+unfinished v22 run `d970b2ffa223b599`; this stage checked them against the
+corrected context, amended them and added the witnesses named in `scope.md`
+section 1. Sources, loci and roles are in [`scope.md`](scope.md); the text
 control in [`../propers/verified.md`](../propers/verified.md); the identity in
 [`../instance/manifest.md`](../instance/manifest.md).
 
@@ -36,10 +39,19 @@ Eucharistic Prayer I.
 
 Standing (`src/sources/inventories/author-standing-v1.toml`): Ambrose,
 Augustine, Basil, Bede, Cyril of Alexandria, Hilary and John Chrysostom are
-Fathers; Thomas Aquinas is a Doctor. Lapide, Challoner and Titus of Bostra are
+Fathers, as is Athanasius; Thomas Aquinas and Robert Bellarmine are Doctors.
+Lapide, Challoner, Titus of Bostra, Eusebius and Ambrosiaster are
 ecclesiastical writers, Guéranger a Servant of God; they support and carry
-nothing. Origen and Theodoret, who are censured, were listed by the sweep and
-not read; no reading uses them or is set against them.
+nothing. Origen and Theodoret are censured. Origen's own homilies were not
+opened; his extracts in the *Catena aurea*, and Theodoret on Psalm 104, were
+read for context only. No reading uses either writer or is set against him.
+
+The study text (Douay–Rheims) and the proclaimed text part at Sirach 3:4 and
+3:16 (Vulgate), Genesis 21:2, Psalm 105:4, Colossians 3:15, Hebrews 11:11 and
+11:19, and Luke 2:22, 2:38 and 2:40 (`propers/verified.md`, findings 1–6). No
+reading rests on the study text's wording at any of these places. In Psalm 105
+the United States text sings v. 7 whole and leaves out v. 5: a claim may rest on
+v. 7, and none rests on v. 5.
 
 ## Reading 1 — `under-the-law-in-the-house`: the household that keeps the law it does not owe
 
@@ -96,8 +108,13 @@ read the psalm's domestic blessing as pointing past prosperity.
   nature but perfects it; *ut non pusillo animo fiant*, because men keep what was
   impressed on them in childhood. Chrysostom (Hom. 9) wants the household to
   sing psalms and do everything in the Lord's name, giving thanks.
-- **Augustine** (*En. in Ps.* 127), **John Chrysostom** (*Expositio in Ps.* 127)
-  and **Hilary** (*Tract. in Ps.* 127) on Psalm 128. See *Limits*.
+- **Augustine** (*En. in Ps.* 127), **John Chrysostom** (*Expositio in Ps.* 127),
+  **Hilary** (*Tract. in Ps.* 127) and **Robert Bellarmine** (on Ps 127,
+  explanation 3) on Psalm 128. See *Limits*. Bellarmine is the one author read
+  who names Mary and Joseph beside this psalm: its fruitful wife is a real
+  blessing, but "not so very great", since God withheld it from Abraham and
+  Sarah, and gave the Blessed Virgin and Saint Joseph the greater gift of
+  virginity.
 - **Ambrose** (*In Luc.* II.53) and **Bede** (*In Luc.* I on 2:16; Hom. I.6) on
   the Entrance antiphon: *nemo enim cum desidia Christum requirit*; the shepherds
   found him because they ran with faith unfeigned.
@@ -122,7 +139,7 @@ Aquinas say of Colossians.
 | `collect` | The prayer asks to follow the Holy Family's examples in the virtues of the home and the bonds of charity: the reading's household virtues named by the Church | The prayer's own words (owner); join [synthesis] |
 | `first-reading-sirach` | Honour of father and mother, patience with an aged father; God has set the father's honour over his children | The text; Lapide (support). Bede joins Sirach 3:20, outside the reading, to Mary's humility. Do not build on the Clementine's v. 4 or v. 16 (`propers/verified.md` finding 1) |
 | `first-reading-genesis` | Abraham's house waits for a son whom only God's promise can give; the household's beginning is a gift, not an achievement | [synthesis]; Reading 2 carries this set |
-| `responsorial-psalm-128` | The one who fears the Lord and walks in his ways: the household's blessing rests on the fear of God, which the Fathers will not reduce to prosperity | Augustine, Chrysostom, Hilary |
+| `responsorial-psalm-128` | The one who fears the Lord and walks in his ways: the household's blessing rests on the fear of God, which the Fathers will not reduce to prosperity | Augustine, Chrysostom, Hilary; Bellarmine, who joins the psalm to Mary and Joseph |
 | `responsorial-psalm-105` | The covenant remembered for a thousand generations: a household inside a promise | [synthesis]; Reading 2 |
 | `second-reading-colossians` | Compassion, forbearance, forgiveness, love, the peace of Christ, psalms and thanksgiving; then wives and husbands, children and fathers, each "in the Lord" | Chrysostom Hom. 8–10; Aquinas l. 4 |
 | `second-reading-colossians-short` | The same without the household commands: the virtues of 3:12–17 are those of any community, and the household is the place they are practised | Chrysostom Hom. 8–9; the application to the home [synthesis] |
@@ -153,19 +170,24 @@ psalm's blessing as the future good of those who are one in Christ.
 
 **Limits.**
 
-- *Psalm 128 is read three ways.* Augustine: the wife and the children are the
-  Church, and Mary belongs to Christ's house because she heard and kept the
+- *Psalm 128 is read in more than one way.* Augustine: the wife and the children
+  are the Church, and Mary belongs to Christ's house because she heard and kept the
   word, not by kinship of flesh. Chrysostom: the domestic goods are real, but
   given over and above to the less perfect; the reward of fear is the fear
   itself. Hilary: if these goods were the blessedness of the God-fearing,
   Abraham would have had them; the wife is wisdom, and *sicut ex coniuge liberi,
-  ita ex sapientia bonae uoluntatis opera procreantur*. The reading may use the
-  psalm of the home only with Chrysostom's qualification, and must not present
-  household prosperity as the promised reward of piety.
+  ita ex sapientia bonae uoluntatis opera procreantur*. Bellarmine: the wife and
+  children are literal and a lesser blessing; they also figure spiritual
+  children. Athanasius and Eusebius (support) keep a good wife and children as
+  gifts to the one who fears God, Eusebius adding that they are given "as to one
+  imperfect". The reading may use the psalm of the home only with Chrysostom's
+  and Bellarmine's qualification, and must not present household prosperity as
+  the promised reward of piety, nor childlessness as a sign of its lack.
 - *Sirach 3's Latin.* The Douay–Rheims' "He that loveth God" (v. 4) and "the
   sin of thy mother" (v. 16) are not the proclaimed text; the reading rests on
-  what both texts share: honour, patience and kindness to the father stand for
-  one before God (`propers/verified.md` finding 1).
+  what both texts share: honour, patience and kindness to the father count for
+  one before God (`propers/verified.md` finding 1). The Greek agrees with the
+  proclaimed sense at both verses.
 - *Uncleanness.* Bede's reasoning turns on the law's distinction of a woman who
   conceives by seed; a homily should state it plainly and not imply that
   childbirth is sinful. The proclaimed text has "their purification".
@@ -215,7 +237,14 @@ the son of the promise to the Father in the Temple.
   slain.
 - **Augustine** (*En. in Ps.* 104, §§3–6). Seek his face evermore: faith has found
   him, hope still seeks him; the God of Abraham, Isaac and Jacob; his judgments
-  in all the earth, because the Church is in all the world.
+  in all the earth (v. 7, sung in the United States text), because the Church is
+  in all the world. **Robert Bellarmine** (on Ps 104, explanation 7–8): the
+  everlasting compact made with Abraham and his seed "was fulfilled in Christ,
+  whose kingdom will have no end".
+- **John Chrysostom** (*Hom. in Heb.* 1) on Hebrews 1:1–2: to the fathers God
+  sent prophets, "to us the Son"; the gift came "when there was no expectation of
+  deliverance". The words he goes on to expound, "heir of all things", follow in
+  v. 2 but are not in the Alleluia.
 - **Ambrose** (*In Luc.* II.58–59) and **Bede** (*In Luc.* I on 2:25–32). Every
   age and both sexes bear witness; Simeon wished to be released but awaited the
   promise. *Accipiat in manibus Verbum Dei … Tunc dimittetur, ut non videat
@@ -226,7 +255,9 @@ the son of the promise to the Father in the Temple.
   offer, is his proof that the fear of the Lord does not have its reward in the
   household's goods.
 - *Supporting.* Augustine, *Civ. Dei* XVIII.33, on Baruch 3:38 among the
-  prophecies of Christ; Lapide and Challoner on the same verse.
+  prophecies of Christ; Lapide and Challoner on the same verse. Eusebius (on Ps
+  104) reads the covenant word as the promise that all nations would be blessed
+  in Abraham's seed.
 
 **The inference.** Ambrose and Augustine read Isaac as the figure through which
 the promise reaches Christ; Chrysostom, Augustine and Aquinas read the offering
@@ -244,12 +275,12 @@ promise is Christ (Ambrose), and the promise was awaited by the righteous
 | `first-reading-sirach` | The father's honour and the son's patience with his old age: the honour owed to the old, like Abraham and Simeon | [synthesis]; Reading 1 carries this set |
 | `first-reading-genesis` | The promise of an heir from Abram's own body, faith reckoned as righteousness, and the son born at the appointed time | Ambrose, *De Abraham* I.20–21; Augustine XVI.23, 31; Chrysostom Hom. 36, 45 |
 | `responsorial-psalm-128` | The fear of the Lord and children around the table; Hilary tests it against Abraham | Hilary (analogue); [synthesis] |
-| `responsorial-psalm-105` | He remembers his covenant for ever, made with Abraham, his oath to Isaac | Augustine, *En. in Ps.* 104 |
+| `responsorial-psalm-105` | The offspring of Abraham are addressed; the Lord's judgments are in all the earth; he remembers his covenant for ever, made with Abraham, his oath to Isaac | Augustine, *En. in Ps.* 104; Bellarmine on vv. 7–8 |
 | `second-reading-colossians` | The word of Christ dwelling richly: the promise now present | [synthesis] |
 | `second-reading-colossians-short` | As the longer form | [synthesis] |
 | `second-reading-hebrews` | Abraham's obedience; the power to conceive given beyond age; the offering of the son of the promise, received back "in a figure" | Chrysostom Hom. 23, 25; Augustine XVI.32; Aquinas l. 4 |
 | `acclamation-colossians` | The word dwelling richly: what Simeon held in his arms | [synthesis]; Ambrose II.59 calls the child *Verbum Dei* |
-| `acclamation-hebrews` | God spoke of old in the prophets and in these days in a Son: the promise's word becomes a person | [synthesis] |
+| `acclamation-hebrews` | God spoke of old in the prophets and in these days in a Son: the promise's word becomes a person | Chrysostom, Hom. Heb. 1, on the prophets and the Son; join to the promise [synthesis] |
 | `gospel-long` | The firstborn presented; Simeon, awaiting Israel's consolation, takes him and is released; Anna speaks of him to all who await redemption | Ambrose II.58–62; Bede |
 | `gospel-short` | The firstborn presented and returning home to grow: the heir in his father's house | [synthesis]; Bede on 2:40 |
 | `prayer-over-offerings` | A sacrifice offered to God; beside Abraham's offering received back and the Temple offering | [synthesis] |
@@ -275,14 +306,15 @@ seen life (Ambrose II.59).
 
 - *The Year B set's design.* The 1981 decree gives the reason for the set,
   completeness, and not a design. The *Ordo*'s tituli (no. 17, in
-  `research/context.md`) head Genesis with its own v. 4, *Qui egredietur de
-  visceribus tuis, ipsum habebis heredem*, Hebrews with *Fides Abrahae, Sarrae
+  `research/context.md`) head Genesis with its own v. 4, *Qui egreditur de
+  visceribus tuis, ipsum habebis heredem* (present tense, where the verse has
+  *egredietur*), Hebrews with *Fides Abrahae, Sarrae
   et Isaac*, and the Year B Gospel with *Puer crescebat, plenus sapientia*.
   They name the heir and the faith; none names the Presentation. That the set
   was chosen to point to it is not documented.
 - *Hebrews 11:11.* The Clementine and Chrysostom make Sarah the subject, the
   *Nova Vulgata* and the United States text Abraham; the reading needs neither.
-- *Hebrews 11:19.* Three Fathers and a Doctor read the figure with different
+- *Hebrews 11:19.* Two Fathers and a Doctor read the figure with different
   correspondences (section *Consequential-difficulty test*). The reading states
   the agreement (a figure of Christ's death) and does not choose a mapping.
 - *Isaac and Jesus.* Genesis 21:8 (*Crevit igitur puer*, not read) and Luke 2:40
@@ -341,7 +373,13 @@ the peace and the trials of such a household.
 - *The peace.* **John Chrysostom** (*Hom. in Col.* 8) on Colossians 3:15: the
   peace of God stands as umpire in the contest of the thoughts between anger and
   forbearance and gives the prize to forbearance; forgive as Christ forgave.
-- *Supporting.* Challoner on 2:34.
+- *Supporting.* Challoner on 2:34. Ambrosiaster (*Quaestio* 77): those who seemed
+  to stand by observance of the law fall through distrust of Christ, and those of
+  no standing in it rise by believing; Mary too would doubt at the Lord's death,
+  *ita tamen, ut resurrectione firmaretur*, as did all the disciples, and the
+  doubt passed through and did not settle. That is close to Basil. The *Catena
+  aurea* prints part of this text under Augustine's name; it is not to be cited
+  as Augustine's.
 
 **The inference.** On the sign, the Fathers agree: it is the cross. On the fall
 and rising they differ in whom the words describe (two groups or the same
@@ -355,10 +393,10 @@ to Colossians 3:12–15 and to the Prayer after Communion are [synthesis].
 | --- | --- | --- |
 | `entrance-antiphon` | The shepherds find the child in the manger: the first to come are the poor | [synthesis] |
 | `collect` | The bonds of charity in the home: what the sword tests | [synthesis] |
-| `first-reading-sirach` | Patience with a father whose mind fails; kindness that stands for us in the day of tribulation (*in die tribulationis*, Vulgate 3:17) | The text; join [synthesis] |
+| `first-reading-sirach` | Patience with a father whose mind fails, and kindness to him that is not forgotten: love in the home when it has become costly | The text (Vulgate 3:14–17a; the day of tribulation that follows in 17b is not read); join [synthesis] |
 | `first-reading-genesis` | Abram's fear and complaint before the promise ("Fear not"): faith tested before it is given its son | [synthesis]; Chrysostom Hom. 36 on Abram's fear |
 | `responsorial-psalm-128` | The fear of the Lord, which Chrysostom calls its own reward even without prosperity | Chrysostom; join [synthesis] |
-| `responsorial-psalm-105` | Seek his face evermore: hope still seeks what faith has found | Augustine §3; join [synthesis] |
+| `responsorial-psalm-105` | Seek his face evermore: hope still seeks what faith has found | Augustine §3, whom Bellarmine follows (explanation 3–4); join [synthesis] |
 | `second-reading-colossians` | Compassion, forbearance and forgiveness; the peace of Christ ruling the heart; then the household's reciprocal duties | Chrysostom Hom. 8 (the umpire), Hom. 10 |
 | `second-reading-colossians-short` | The same virtues and peace without the household commands | Chrysostom Hom. 8 |
 | `second-reading-hebrews` | Abraham tested, offering the son of the promise: a parent's soul pierced | Augustine XVI.32 (temptation as probation); Chrysostom Hom. 25; join to Mary [synthesis] |
@@ -390,8 +428,9 @@ Communion).
   Cyril says she did not yet know it; Basil speaks of a doubt that was healed;
   Ambrose speaks of her prudence not ignorant of the heavenly mystery. A study
   or homily that follows one must name it as that Father's reading and say that
-  others read otherwise. None of these readings is opposed to a censured writer;
-  Origen was not read.
+  others read otherwise. Basil's doubt is not his alone: Ambrosiaster has it
+  too. None of these readings is opposed to a censured writer; Origen's homilies
+  were not opened.
 - *Not a bodily martyrdom.* Ambrose and Bede both exclude it explicitly.
 - *The shorter Gospel* omits vv. 23–38. Where it is read, this reading has no
   Gospel basis and should not be used.
@@ -418,7 +457,7 @@ Communion).
   child who grows in a home and obeys. Reading 3 could make Mary's sorrow the
   whole of the feast; Reading 2 sets it inside a promise that is kept.
 - **Real disagreements kept** (`scope.md` section 7): Psalm 128's household
-  (Augustine, Chrysostom, Hilary); Luke 2:34 (Ambrose; Cyril and Bede; Basil);
+  (Augustine, Chrysostom, Hilary, Bellarmine); Luke 2:34 (Ambrose; Cyril and Bede; Basil);
   Luke 2:35 (Ambrose; Bede; Cyril; Basil); Hebrews 11:19's correspondences
   (Chrysostom; Augustine; Aquinas).
 
@@ -429,7 +468,7 @@ Communion).
 | Who is the heir? | Not needed | Christ, through Isaac (Ambrose; Augustine) | Not needed |
 | What is the figure of Hebrews 11:19? | Not needed | A figure of Christ's death, mapped three ways | Abraham's testing as a parent's (synthesis) |
 | What is the sword? | Not needed | Not needed | The word (Ambrose); grief at the passion, with faith (Bede) or before knowing (Cyril); a healed doubt (Basil) |
-| What does Psalm 128 promise? | Not prosperity as the reward of fear (Augustine; Chrysostom; Hilary) | Hilary's Abraham | Chrysostom: the fear is its own reward |
+| What does Psalm 128 promise? | Not prosperity as the reward of fear (Augustine; Chrysostom; Hilary; Bellarmine) | Hilary's Abraham | Chrysostom: the fear is its own reward |
 
 ## The consequential-difficulty test
 
@@ -452,7 +491,8 @@ Communion).
 - **Luke 2:35.** Words: *tuam ipsius animam pertransibit gladius*. Ambrose: the
   word of God; Mary not ignorant of the mystery. Bede: grief at the passion,
   without doubting the resurrection. Cyril: grief at the passion, not yet
-  knowing he would be mightier than death. Basil: a testing doubt, then healing.
+  knowing he would be mightier than death. Basil, and Ambrosiaster in support: a
+  testing doubt, then healing.
   Outcome: what a homily says of Mary at the cross changes with the Father
   followed; Reading 3 names each and prefers none.
 - **Luke 2:40.** Words: *Puer autem crescebat, et confortabatur plenus
@@ -478,9 +518,16 @@ Communion).
   built on the proclaimed sense, of honouring the father as atoning. Reading 1
   uses only what both share.
 - **Psalm 128 (127):3.** Words: *Uxor tua sicut vitis abundans*. Augustine: the
-  Church; Chrysostom: the literal household, as addition; Hilary: wisdom.
-  Outcome: the psalm can be sung of the home only as Chrysostom allows it;
-  Reading 1 says so.
+  Church; Chrysostom: the literal household, as addition; Hilary: wisdom;
+  Bellarmine: the literal wife and children, a lesser blessing than the
+  virginity of Mary and Joseph. Outcome: the psalm can be sung of the home, and
+  of this home, only as Chrysostom and Bellarmine allow it; Reading 1 says so.
+- **Psalm 105 (104):7–8.** Words: *in universa terra judicia ejus. Memor fuit in
+  saeculum testamenti sui*. Augustine: he is not the God of the Jews only,
+  because the Church, where his judgments are preached, is in all the world;
+  Bellarmine: the compact with Abraham fulfilled in Christ. Outcome: the authors
+  agree in carrying the psalm beyond the land and one people; Reading 2 may do
+  so from verses the assembly hears, and may not use v. 5.
 - **Baruch 3:38.** Words: *Post haec in terris visus est* (Clementine, masculine)
   / *visa est* (*Nova Vulgata*, wisdom); the antiphon's *Deus noster*. Augustine
   reads the verse of Christ; Lapide rejects the Sinai reading. Outcome: the
@@ -491,7 +538,8 @@ Communion).
 
 **Author interpretation** is what each author says at the cited place. **Editor
 synthesis** is the three controlling claims and every join marked above. The
-joins an author makes: Bede joins Sirach 3:20 (not read at Mass) to Mary's
+joins an author makes: Bellarmine joins Psalm 127 to Abraham and Sarah and to
+Mary and Joseph (explanation 3). Bede joins Sirach 3:20 (not read at Mass) to Mary's
 submission to the law (Hom. I.15). Ambrose joins Isaiah 9:6 and Galatians 4:4–5
 to Luke 2:21–22 and Hebrews 4:12 to Luke 2:35. Augustine joins Hebrews 11:17–19
 to Genesis 22 and to Christ (XVI.32) and Baruch 3:38 to Christ (XVIII.33).

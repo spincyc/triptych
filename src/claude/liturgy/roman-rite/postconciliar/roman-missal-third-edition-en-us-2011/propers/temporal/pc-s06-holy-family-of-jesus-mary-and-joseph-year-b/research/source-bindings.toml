@@ -3,8 +3,9 @@ record_type = "bindings"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
 
 # Publication-local record of how this leaf's research used the reusable source
-# library. Written on 2026-12-16 by the research stage (iteration 0) of
-# proper-study run d970b2ffa223b599. It supplements propers/verified.md, the
+# library. Written on 2026-12-16 by the research stage of proper-study run
+# d970b2ffa223b599 and revised on 2026-12-23 by the research stage (iteration 0)
+# of run 58f4a59d93749888. It supplements propers/verified.md, the
 # shared owner's verified.md and research/scope.md.
 #
 # `inspected` means this run's research or context-resolution stage read the
@@ -12,14 +13,26 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 # reception witness was collated with a modern critical edition. A
 # `["cataloged"]` binding records a source that was located and not read.
 #
-# Four sources this research read that the library did not hold as states were
-# registered by the source-registration stage (iteration 0) of the same run on
+# Four sources the first research read that the library did not hold as states were
+# registered by the source-registration stage of run d970b2ffa223b599 on
 # 2026-12-16 and are bound at the end of this file: the readings page for
 # 27 December 2026 as fetched on 16 December by context resolution, and the
 # Nova Vulgata states of Sirach (fetched again by research on 16 December 2026,
 # the same bytes), Colossians and Hebrews (research/scope.md sections 11-12).
 # That stage also re-pinned the binding of the 14 December readings state, whose
 # normalized text it reproduced from the 16 December bytes.
+#
+# On 2026-12-23 binding 28 (Ambrose, In Luc. II.55) was read again and re-pinned:
+# its record had changed only in the Luke verses it names. Bindings 92 and 94,
+# leads until then, were read; bindings 103 onward were added. No other bound
+# record had changed.
+#
+# The source-registration stage of run 58f4a59d93749888 added bindings 128-131
+# the same day: Just's comparison of the 1970 and 1998 Lectionaries, the page of
+# Haydock that research read, Bede on Luke 2:16-17 in the 1862 printing, and the
+# later state of General Instruction chapter II. It corrected the reading numbers
+# in the contexts of bindings 36, 41, 46 and 59, which named a fourth reading that
+# research/interpretations.md does not have, and the section number in binding 89.
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
@@ -232,7 +245,7 @@ context = "Ambrose, In Luc. II.53 (Migne Latin, verified passage), on Luke 2:15-
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-source_fingerprint = "sha256:181e31a9ba7873dd519d014b2df2952e4229f67c6238beb7c3021c0553e15808"
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
 context = "Ambrose, In Luc. II.55-57 (Schenkl, CSEL 32, Latin; verified passage). The child circumcised is the puer natus of Isaiah 9:6, factus sub lege, ut eos qui sub lege essent lucrifaceret; the whole series of the old law a type; omne masculum adaperiens uuluam fulfilled only in the one whose birth no union opened. Carrier, Reading 1."
 
 [[bindings]]
@@ -289,7 +302,7 @@ source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corp
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:e025da90207cab6cf4ff4396410e6191795ce1ebc6322742c342c4d315a26b4b"
-context = "Ambrose, In Luc. II.63 (Migne), on Luke 2:42-46, outside the Gospel: the twelve-year-old, who according to the flesh was filled with the wisdom of God and grace, is found after three days in the temple. Support only, Reading 4."
+context = "Ambrose, In Luc. II.63 (Migne), on Luke 2:42-46, outside the Gospel: the twelve-year-old, who according to the flesh was filled with the wisdom of God and grace, is found after three days in the temple. Support only, Reading 1."
 
 [[bindings]]
 source_id = "passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.16"
@@ -325,7 +338,7 @@ loci = ["Lc.2.16", "Lc.2.22", "Lc.2.23", "Lc.2.24", "Lc.2.25", "Lc.2.26", "Lc.2.
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
-context = "Bede, In Lucae evangelium expositio, Book I, on Luke 2:16 and 2:22-40 (Migne PL 92, cols. 334-348 by its embedded markers), read in research scratch from a fresh copy that matched the registered 973,336 bytes and SHA-256 116db0ca... on 2026-12-16 (wikitext lines 185, 197-229). On 2:22 neither the Son nor the mother needed the victims; Mary legi est sponte subjecta; on 2:33 why Joseph is called father; on 2:34 fall and rising, the sign the cross; on 2:35 Nulla docet historia, the sword the grief of the passion, Mary not doubting he would overcome death; on 2:40 Notanda distinctio verborum. Carrier, Readings 1, 3 and 4."
+context = "Bede, In Lucae evangelium expositio, Book I, on Luke 2:16 and 2:22-40 (Migne PL 92, cols. 334-348 by its embedded markers), read in research scratch from a fresh copy that matched the registered 973,336 bytes and SHA-256 116db0ca... on 2026-12-16 (wikitext lines 185, 197-229). On 2:22 neither the Son nor the mother needed the victims; Mary legi est sponte subjecta; on 2:33 why Joseph is called father; on 2:34 fall and rising, the sign the cross; on 2:35 Nulla docet historia, the sword the grief of the passion, Mary not doubting he would overcome death; on 2:40 Notanda distinctio verborum. Carrier, Readings 1 and 3. The comment on 2:16-17 is bound in its Paris 1862 printing at the end of this file."
 
 [[bindings]]
 source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
@@ -362,7 +375,7 @@ source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:9fe767626e4375c6aa570532910c4851b02bef7532912e6e0df80ed1c734aa54"
-context = "Cyril, Sermon V, opening on Luke 2:40 and 2:52: growth belongs to the human nature; the Word manifested his wisdom by degrees in measure with the body's growth; the divine nature increases in nothing. Carrier, Reading 4."
+context = "Cyril, Sermon V, opening on Luke 2:40 and 2:52: growth belongs to the human nature; the Word manifested his wisdom by degrees in measure with the body's growth; the divine nature increases in nothing. Carrier, Reading 1."
 
 [[bindings]]
 source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-083-1"
@@ -453,7 +466,7 @@ source_id = "passage.augustine.de-civitate-dei.dods-1871.18.33-baruch"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:5851db53c73fc833660bc927e97346de915bd1c4d7c31ef78d964af760d661de"
-context = "City of God XVIII.33: Baruch 3:35-38 cited among the prophecies of Christ, ascribed more commonly to Jeremiah. Carrier for the Communion antiphon's verse, Reading 4."
+context = "City of God XVIII.33: Baruch 3:35-38 cited among the prophecies of Christ, ascribed more commonly to Jeremiah. Carrier for the Communion antiphon's verse, Readings 1 and 2."
 
 [[bindings]]
 source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.1"
@@ -665,7 +678,7 @@ loci = ["vol-iii-p-546", "vol-iii-p-547"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
-context = "Gueranger (servant of God; liturgical commentator), The Liturgical Year, vol. 3, the Purification Mass (printed pp. 543-548; OCR lines 38583-38963): its Gospel is Luke 2:22-32; after it he writes of admiration at the fidelity of the Child and his Mother to the Law. Cited only for the shared Gospel verses (research/scope.md 3.8)."
+context = "Gueranger (servant of God; liturgical commentator), The Liturgical Year, vol. 3, the Purification Mass (printed pp. 543-548; OCR lines 38583-38963): its Gospel is Luke 2:22-32; after it he writes of admiration at the fidelity of the Child and his Mother to the Law. Cited only for the shared Gospel verses (research/scope.md 3.11)."
 
 [[bindings]]
 source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations"
@@ -681,9 +694,10 @@ context = "Origen (ecclesiastical writer with recorded censures), Hom. in Luc. 1
 
 [[bindings]]
 source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-077"
-role = "lead"
-states = ["cataloged"]
-context = "Ambrosiaster (ecclesiastical writer), Quaestio 77 on Luke 2:34-35, listed by discover. Not read."
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ec8da4b88df7611042f2c273a3f67ff4f24f42128132a29f54355930f0a00f04"
+context = "Ambrosiaster (ecclesiastical writer), Quaestio 77 on Luke 2:34-35 (Souter, CSEL 50, Latin), read by research on 23 December 2026: those who seemed to stand by the law fall, those of no standing in it rise by believing; Mary too would doubt at the Lord's death, ita tamen, ut resurrectione firmaretur, and the doubt passed through. Support, Reading 3. The Catena aurea prints part of it as Augustine's."
 
 [[bindings]]
 source_id = "passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.103-36"
@@ -693,9 +707,10 @@ context = "Theodoret (ecclesiastical writer) on Baruch 3:36-38, listed by discov
 
 [[bindings]]
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-7-8"
-role = "lead"
-states = ["cataloged"]
-context = "Bellarmine on Psalm 104:7-8, the response's verses, listed by fragment loci; his explanations of Psalm 127 are also held. Not read."
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a5cd33d84b42d5fd8571eb9a1ceeb5cb0b93010ee658506f7f75741e6a48f412"
+context = "Bellarmine on Psalm 104:7-8 (O'Sullivan's abridged English), read by research on 23 December 2026: the Lord judges all the earth; the everlasting compact with Abraham was fulfilled in Christ, whose kingdom will have no end. Carrier, Reading 2."
 
 [[bindings]]
 source_id = "passage.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.5.62"
@@ -751,3 +766,218 @@ role = "currentness-control"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:b66eb6516cf4c5550a1d6bbe252d7456e2a7c3e33095c6cc3e8db62052e8dd63"
 context = "The readings page for 27 December 2026 as acquired on 16 December 2026, read by context resolution (62,806 bytes, SHA-256 e1be67ee...) and fetched again with the same bytes and registered at source registration: The Holy Family of Jesus, Mary and Joseph; Lectionary 17; Sirach 3:2-6, 12-14 or Genesis 15:1-6; 21:1-3; Psalm 128:1-2, 3, 4-5 or Psalm 105:1-2, 3-4, 5-6, 8-9; Colossians 3:12-21 or 3:12-17 or Hebrews 11:8, 11-12, 17-19; Alleluia Colossians 3:15a, 16a or Hebrews 1:1-2; Luke 2:22-40 or 2:22, 39-40. Restricted; no wording retained."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["physical PDF p. 52 (journal p. 370)", "physical PDF p. 54 (journal p. 372)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+context = "Variationes et additiones in Missali Romano, 2008, subsections Tempus Nativitatis and Ordo Missae, read in the text layer by context resolution on 23 December 2026 from a copy matching the registered hash. It names no page of this formulary, of the Nativity Prefaces or of the Communicantes: the basis of the shared owner's statement that no change is listed. Not read by research."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+loci = ["physical PDF p. 21 (printed p. 13)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+context = "The approved English antiphons of the feast, read by context resolution on 23 December 2026 from a copy matching the registered hash: Entrance antiphon Lk 2:16 and Communion antiphon Bar 3:38, both without Cf., as in the Latin (owner findings 1 and 2). No English is retained. Not read by research."
+
+[[bindings]]
+source_id = "artifact.felix-just.lectionary-for-mass-christmas.2026-12-16-web.catholic-resources-html-505ff05a"
+loci = ["The Holy Family, no. 17"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f80785b55f5a8954540837b715572a7013ed69e2303ff99ac03ae551fccf4dd"
+context = "Felix Just's table of the Christmas readings in the 1998 United States Lectionary, read by context resolution on 23 December 2026. A compiler's comparison, used only beside the calendars and the readings page for the shorter Colossians and the Psalm 105 verses. Not read by research."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
+loci = ["1Par.16.1-43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
+context = "Clementine 1 Paralipomenon 16, read whole by research on 23 December 2026 for the occasion of Psalm 104 (research/scope.md section 8): v. 7 In illo die fecit David principem ad confitendum Domino Asaph et fratres ejus; vv. 8-22 the matter of Psalm 104:1-15."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-13-1-paralipomenon-5919e86c"
+loci = ["1Par.16.1-43"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c6cbea59541d6788362c21a0e619f9773182a20979dbd4b60532d7605c6bf5dd"
+context = "Douay-Rheims 1 Paralipomenon 16, read whole by research on 23 December 2026 beside the Clementine: seed of Israel (v. 13) for the psalm's seed of Abraham; Remember for ever his covenant (v. 15) for He hath remembered."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg034.1st1k-grc2-53f53aaa"
+loci = ["Ecclus.3.1-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:61b01d650fd466996b3e17d6d49d73fb9f6c526d77b781bdd889429ee493973a"
+context = "Swete's Greek Sirach 3:1-21, read by research on 23 December 2026 in the edition's own numbering: 3:3 and 3:14 agree with the Nova Vulgata and the proclaimed sense against the Clementine; nothing answers to the titulus clause of Vulgate 3:8 (propers/verified.md finding 1). The apparatus was not read."
+
+[[bindings]]
+source_id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-46-ecclesiasticus-51687050"
+loci = ["Ecclus.3.1-21"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:97e26d9cdfe15581d3edfb165e316aa67f402d1fac5cd67ba1364406c24f7c16"
+context = "Revised Version (1895) Ecclesiasticus 3:1-21, in its own Greek numbering, read by research on 23 December 2026: a public-domain English of the Greek, quoted at 3:3 and 3:14 in propers/verified.md finding 1. It is neither the study text nor the proclaimed text."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+loci = ["Ps.104.1-9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+context = "Swete's Greek Psalm 104:1-9, read by research on 23 December 2026: v. 4 with the Clementine's be strengthened against the Nova Vulgata's his strength; vv. 5-7 in the Clementine's order (propers/verified.md finding 3)."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg050.1st1k-grc1-cf451463"
+loci = ["Bar.3.35-38"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf1c68d6eefa2a6a453a89d89ab2915072ef319fb0d7545afd0090b9d074dea6"
+context = "Swete's Greek Baruch 3:35-38, read by research on 23 December 2026: the verbs of v. 38 show no gender, so the Greek alone does not settle whether God or wisdom is the subject (propers/verified.md finding 7)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+loci = ["Luke 2:22-40, printed pp. 79-95 (lines 4222-5045)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+context = "Thomas Aquinas, Catena aurea on Luke 2:22-40, Oxford English, read by research on 23 December 2026 in the OCR text: extracts of Athanasius, Gregory of Nyssa, Ambrose, Cyril, Bede, Augustine, Basil, Photius, Origen and others. Used to check the range of readings of 2:34-35; no reading is credited to an author from it. On 2:35 it prints part of Ambrosiaster's Quaestio 77 as Augustine's."
+
+[[bindings]]
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.ia-scan-undated.ia-djvu-ocr-7c3d4a79"
+loci = ["Ps.104.1-15"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3736e84327ee8cbede252cd238c94f3ed6822dbf98c4a1a30d3df0ecaa20f713"
+context = "Haydock's introductory note and notes on Psalm 104, read by research on 23 December 2026 in the page image of printed p. 769, artifact page 805 (research/scope.md section 5) and in this text layer: the first fifteen verses nearly agree with David's canticle at the Ark (1 Par. 16); Berthier, a later addition; Calmet, perhaps adapted to the dedication of the second temple. Historical note only (research/scope.md section 8)."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:437c98aefef684b0273ccd1d11bff66a1c3bd2c54889dd27ae738a0b585930d8"
+context = "Chrysostom, Homily 1 on Hebrews, on 1:1-2, read by research on 23 December 2026: to the fathers prophets were sent, to us the Son; the last days, when there was no expectation of deliverance; heir of all, from the words after the Alleluia's end. Carrier, Reading 2, for the Alleluia of the Year B set."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:518f2c8a117e12e7a2bec2a1e780450a10e43ad9c2f4c5a982bb0bceb46c5b0d"
+context = "Bellarmine on Psalm 104:1 (O'Sullivan's abridged English), read by research on 23 December 2026: the lover of God wishes all nations to know him. No occasion is named."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-3-4"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f6cd7d950802e5848a19778f9f9dde79b4193566d86160c879bb44defc6d94bb"
+context = "Bellarmine on Psalm 104:3-4 (O'Sullivan's abridged English), read by research on 23 December 2026: with Augustine, they who seek his face have found him by faith and seek him still by hope and desire. Readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-9-12"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d46fda0736e110a71ddfd7c29315ae31b7971560ee31e6bf69980c4ddb5b4ca4"
+context = "Bellarmine on Psalm 104:9-12 (O'Sullivan's abridged English), read by research on 23 December 2026: the promises to Abraham, Isaac and Jacob, referred to Genesis 26 and 28; the land a figure of the kingdom of heaven. Read for v. 9."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9200e7595c49e4b350c271192b454fe7260dc9d126ae5422acaa69bdbaa2dfcb"
+context = "Bellarmine on Psalm 127:1 (O'Sullivan's abridged English), read by research on 23 December 2026: all are truly happy when they fear God so as never to fall from his grace, and walk in his ways."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd232d63008486b324f709f4f4e0aa31aa1f5d5b1eab3f70e3072dd80463f6ab"
+context = "Bellarmine on Psalm 127:2 (O'Sullivan's abridged English), read by research on 23 December 2026: happiness is not in great riches; God may give the just joy in tribulation instead of the fruit of their labour."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:839b476a54a6cf6c38cf225980862529e2bb339feb9b260162a7057f32684cc0"
+context = "Bellarmine on Psalm 127:3 (O'Sullivan's abridged English), read by research on 23 December 2026: a fruitful wife is a blessing to a certain extent, withheld from Abraham and Sarah and others; to the Blessed Virgin, John the Baptist and Joseph God gave the greater gift of virginity; children taught to fear God; also of spiritual children. Carrier, Reading 1."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-4-6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3553723112893f856fcaf298d1dc45ab1a260e7838a1ee9e4bb41a1d041032ce"
+context = "Bellarmine on Psalm 127:4-6 (O'Sullivan's abridged English), read by research on 23 December 2026: the good things of Jerusalem are, in the sense more intended, the vision of God in the heavenly city."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.127"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da713b4669c0abf5bcd0ba74b66c806b4e82c10a3967c4d0d26c198e23e1a49e"
+context = "Expositiones in Psalmos 127, under Athanasius's name (English of PG 27), read by research on 23 December 2026: a good wife is given to the one who fears the Lord; the good things of Jerusalem are spiritual. Support, Reading 1."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.104"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5f6cfd6340dc1e14cbf069ecaa150ffb23afe5ccb70deb634384cce0479ca769"
+context = "Expositiones in Psalmos 104, under Athanasius's name (English of PG 27), read by research on 23 December 2026: the Spirit bids the apostles make God's works known. No occasion is named (research/scope.md section 8)."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-127"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aee1ac16b0f20ff44b22a2caead6f1747aac3a1bfc305b0086eba136fe9ef87f"
+context = "Eusebius on Psalm 127:1-3 (English of PG 24), read by research on 23 December 2026: by the letter, wife and children are given as to one imperfect who fears the Lord; not wife and children simply, but a wife like a vine. Support, Reading 1."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79eeee22696ed1fc3a3cd0bff430a42fa521c2c785d6165f412d417725f9a399"
+context = "Eusebius on Psalm 104:1-6 (English of PG 23), read by research on 23 December 2026: addressed to the heralds of the Gospel among the nations. No occasion is named (research/scope.md section 8)."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e17a11b71031704e3e530a8cb3122a84901bffdaf5f85481040d4d7ab1bed602"
+context = "Eusebius on Psalm 104 from v. 6 (English of PG 23), read by research on 23 December 2026 as far as the covenant verses: the covenant word is that all nations be blessed in Abraham's seed, fulfilled through Christ. Support, Reading 2."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-104-vv-1-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79b60abfad23b77736084e28532a7d2a9b6a23880040405a69dc41044350c11d"
+context = "Theodoret on Psalm 104:1-15 (English of PG 80), read by research on 23 December 2026 for context only: refers the oath to Genesis 22 and names no occasion for the psalm. Theodoret is censured; no reading uses him or is set against him (research/scope.md sections 3 and 8)."
+
+[[bindings]]
+source_id = "artifact.felix-just.main-differences-1970-1998-usa-lectionary.2026-12-23-web.catholic-resources-html-53ec590d"
+loci = ["New optional readings, no. 17", "New shorter forms, no. 17A", "Table row, no. 17B, responsorial psalm"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0e3eb97d1f7bb924620cde8dbd119eee6daf69ce1403e8a1d1fdc1d8e992b900"
+context = "Felix Just's comparison of the 1970 and 1998 United States Lectionaries, read by context resolution on 23 December 2026 and fetched again with the same bytes, registered and read at these places by source registration the same day: Colossians 3:12-17 is a new optional shorter form; at Psalm 105 the 1998 reference names vv. 5-6, but the text prints vv. 6-7 in the third strophe. A compiler's statement about a printed book that was not seen. Not read by research."
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-104-proposed-occasions"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2f0f80f4357fb70e34f7ef353cd8df50bb8045e3b7d3b2e250d9a3ceece62217"
+context = "Haydock's verse-1 note on Psalm 104 in the page image of printed p. 769, read by research and again by source registration on 23 December 2026: H., the first fifteen verses nearly agree with David's canticle at the removal of the Ark (1 Par. 16); Berthier, the last part a later addition; Calmet, perhaps adapted to the dedication of the second temple. Controls the wording of the note bound at the text layer in binding 113. Historical note only (research/scope.md section 8)."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.16-17"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2a21b6a58f692769e6fe8a65e86f36ef6c24df6905a20725b4e5a7c1450d304e"
+context = "Bede, In Lucae evangelium expositio I on Luke 2:16-17, PL 92, cols. 334C-335A (Paris, 1862; verified passage, collated with the page images on 16 December 2026), read by source registration on 23 December 2026: Neque enim cum desidia Christi est quaerenda praesentia (the print has the ligature); the shepherds found him without delay because they ran with faith unfeigned; to hasten is not to quicken the feet but to advance in faith and virtue. The same comment that research read in the wikitext of binding 41; quote it from here. Carrier for the Entrance antiphon, Reading 1."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-03-5636017b"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"
+context = "GIRM chapter II, nos. 48, 51, 53, 61, 62, 63, 66, 68, 74, 87, the later state that context resolution read on 23 December 2026 as a check on the capture of binding 24. It was delivered by the Internet Archive as a capture of 4 December 2026; source registration fetched that capture again, and its 110,622 bytes and SHA-256 are those of this record, which was registered on 3 December from the bishops' own page. No conclusion rests on it alone. Restricted; no wording retained. Not read by research."

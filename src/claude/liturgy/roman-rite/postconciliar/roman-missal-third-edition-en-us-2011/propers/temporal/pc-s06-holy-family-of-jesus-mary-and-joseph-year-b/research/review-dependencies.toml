@@ -1,12 +1,16 @@
 # Controlling evidence this leaf's research reads outside the leaf and outside
 # the ancestry of its registered source bindings. Written on 2026-12-16 by the
-# research stage (iteration 0) of proper-study run d970b2ffa223b599. The engine
+# research stage of proper-study run d970b2ffa223b599 and confirmed on
+# 2026-12-23 by the research stage (iteration 0) of run 58f4a59d93749888. The
+# witnesses behind the owner's conclusions, among them Notitiae 44 and the ICEL
+# Antiphonary, are bound in source-bindings.toml. The engine
 # separately seals the leaf's own research/, propers/ and instance/ records,
 # every bound source record with its ancestry and available payloads, and every
 # file and source the chronology record opens or cites.
 #
 # - The Holy Family directory is this edition's canonical shared Missal owner.
-#   Research read its findings and changed nothing in it.
+#   Research read its findings and changed nothing in it; context resolution
+#   checked it again on 2026-12-23.
 # - The edition registry directory holds the index, the formula dispositions and
 #   the 2026 occurrence record (row PC-S06-B) that research/context.md resolves.
 # - The two postconciliar calendar files are the finding aids for the day,

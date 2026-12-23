@@ -4,6 +4,16 @@
 # digest and, except for catalog-only leads, to its source's reviewed
 # fingerprint. Written on 2026-12-16 by the source-registration stage
 # (iteration 0) of proper-study run d970b2ffa223b599.
+# On 2026-12-23 the research stage (iteration 0) of run 58f4a59d93749888
+# re-pinned the row for binding 28, replaced the two lead rows for bindings 92
+# and 94, and wrote the rows for bindings 103 onward, for source registration
+# to review.
+# On the same date the source-registration stage (iteration 0) of that run
+# reviewed those rows against the bound passages and their canonical edges,
+# added the rows for bindings 128-131, and re-pinned the rows whose binding
+# contexts it corrected. Bede on Luke 2:16-17 is admitted from its 1862
+# printing; the rows for the wikitext and for Haydock's optical layer are
+# rejected in favour of the better witness of the same words.
 #
 # Admitted rows name verified passages that already carry a canonical
 # Scripture edge in src/sources/commentary/fragment-loci/, except the Cyril
@@ -317,13 +327,13 @@ passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-c
 [[sources]]
 id = "ambrose-in-luc-2-55-csel"
 binding_index = 28
-binding_sha256 = "1b4e40453858d51578de8b816509e1ef8f61b4c2bc57ea8a6fd68abc9974b85a"
+binding_sha256 = "c3b9864a1e595d4e8f78a064b15b74485e069c603c9a5925283c2f54ea647470"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
-source_fingerprint = "sha256:181e31a9ba7873dd519d014b2df2952e4229f67c6238beb7c3021c0553e15808"
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
 locus = "Expositio evangelii secundum Lucam II.55 (CSEL 32)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "On Luke 2:21-24: made under the law to gain those under the law; the law a type; every male opening the womb fulfilled in him alone."
+reason = "On Luke 2:21-23: made under the law to gain those under the law; the law a type; every male opening the womb fulfilled in him alone."
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"]
 
 [[sources]]
@@ -413,7 +423,7 @@ passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-c
 [[sources]]
 id = "ambrose-in-luc-2-63"
 binding_index = 36
-binding_sha256 = "f3f057b3c0ec03ea392b9e941c1a5781f32a0173eee93944dd7ce16ca2b8efb6"
+binding_sha256 = "5766a3b75d3899d209f659b461364c38684cbf7bf348f99e218f7ebb518d840a"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-63"
 source_fingerprint = "sha256:e025da90207cab6cf4ff4396410e6191795ce1ebc6322742c342c4d315a26b4b"
 locus = "Expositio evangelii secundum Lucam II.63"
@@ -473,26 +483,26 @@ passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.2.48"]
 [[sources]]
 id = "bede-in-luc-1-luke-2-16-17"
 binding_index = 41
-binding_sha256 = "3153c733ace93c57e5c5dac4ab7922b81ecf920147a8d0262e3af427be47f3b9"
+binding_sha256 = "59a410ac76757cc000894f2318e2d3f8456b75cfb3d7c75c57a3d298bbffdaf0"
 source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
 source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
 locus = "In Lucae evangelium expositio I, on Luke 2:16-17 (wikitext line 185)"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Read by research in scratch from bytes that matched the registered remote wikitext: the shepherds hasten, for Christ's presence is not to be sought sluggishly. Not admitted: the registered witness is remote and not indexable, and no passage record holds the comment. A fragment needs a passage on the library's tracked PL 92 text layer, collated with its page images."
-missing_criteria = ["tracked-text-controller", "page-image-collation", "verified-transcription", "passage-record"]
+disposition = "rejected"
+reason = "Read by research in scratch from bytes that matched the registered remote wikitext: the shepherds hasten, for Christ's presence is not to be sought sluggishly. The comment is now admitted from the Paris 1862 printing (row bede-in-luc-1-luke-2-16-17-pl92), collated with its page images. This remote wikitext cannot control a second fragment of the same words; it remains the text research read."
+missing_criteria = ["tracked-text-controller", "distinct-fragment"]
 scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 16, last_chapter = 2, last_verse = 17 }]
 
 [[sources]]
 id = "bede-in-luc-1-luke-2-22-40"
 binding_index = 41
-binding_sha256 = "3153c733ace93c57e5c5dac4ab7922b81ecf920147a8d0262e3af427be47f3b9"
+binding_sha256 = "59a410ac76757cc000894f2318e2d3f8456b75cfb3d7c75c57a3d298bbffdaf0"
 source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
 source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
 locus = "In Lucae evangelium expositio I, on Luke 2:22-40 (wikitext lines 197-229; PL 92, cols. 341-348)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read by research in scratch: neither Son nor mother needed the victims; the sign is faith in the cross; no history teaches that Mary died by the sword, which is grief at the passion; the distinction of words at 2:40. Not admitted for the same reasons; the comment runs lemma by lemma, so each block needs its own natural boundary."
+reason = "Read by research in scratch: neither Son nor mother needed the victims; the sign is faith in the cross; no history teaches that Mary died by the sword, which is grief at the passion; the distinction of words at 2:40. Not admitted: this witness is remote and not indexable. The library's checked transcription of the 1862 printing (PL 92) stops at Luke 2:21, so these columns have not been collated with the registered facsimile. The comment runs lemma by lemma, and each block needs its own natural boundary."
 missing_criteria = ["tracked-text-controller", "page-image-collation", "verified-transcription", "natural-excerpt-boundary", "passage-record"]
 scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 40 }]
 
@@ -574,7 +584,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smi
 [[sources]]
 id = "cyril-in-luc-sermon-5-opening"
 binding_index = 46
-binding_sha256 = "6ee733f1951ea3d1971685457778335b112d713e510ed1451d6e6fc69cbe5600"
+binding_sha256 = "fcd4b27914e448c02e3455407a74c5d7f45e21c536a2ff2524e2868529bd6699"
 source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-5-opening"
 source_fingerprint = "sha256:9fe767626e4375c6aa570532910c4851b02bef7532912e6e0df80ed1c734aa54"
 locus = "Commentary on Luke, Sermon V, opening"
@@ -730,7 +740,7 @@ passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.16.32"]
 [[sources]]
 id = "augustine-civ-18-33-baruch"
 binding_index = 59
-binding_sha256 = "5677d3af97eb5b19b3802f3e4825c0e8e42ff870b8644a39f83a9ce90e999aff"
+binding_sha256 = "793d37361c698de756df0621273166c80071497bd1184e2dbe5e8a2007e86dc9"
 source_id = "passage.augustine.de-civitate-dei.dods-1871.18.33-baruch"
 source_fingerprint = "sha256:5851db53c73fc833660bc927e97346de915bd1c4d7c31ef78d964af760d661de"
 locus = "De civitate Dei XVIII.33"
@@ -1091,7 +1101,7 @@ passage_ids = ["passage.richard-challoner.new-testament-annotations.gutenberg-15
 [[sources]]
 id = "gueranger-ly-purification-gospel"
 binding_index = 89
-binding_sha256 = "550c1e59c18637c30650cc9af0a5bb15385c56de9f1146fcce3e85c37f2b4531"
+binding_sha256 = "857187333dd3cb51c5b5b46e41945146fb70dbf80d2df5af6e477264789e9f37"
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
 source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
 locus = "The Liturgical Year, vol. 3 (Duffy, 1868), 2 February, The Purification, Mass, after the Gospel, printed p. 547 (OCR lines 38936-38957)"
@@ -1124,12 +1134,14 @@ reason = "Listed by discover for Luke 2:16 and not read; Origen carries recorded
 [[sources]]
 id = "ambrosiaster-quaestio-77"
 binding_index = 92
-binding_sha256 = "dad6737132545d082eb1aaff79688fd1145cfa6b37ceee15cdb3606bf3b3561c"
+binding_sha256 = "d6729981353fb415ba0d69f2db9e342d2409bbf4091be438c316cfdd011bda88"
 source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-077"
+source_fingerprint = "sha256:ec8da4b88df7611042f2c273a3f67ff4f24f42128132a29f54355930f0a00f04"
 locus = "Quaestiones Veteris et Novi Testamenti 77"
-relationship = "lead"
-disposition = "lead"
-reason = "Listed by discover for Luke 2:34-35 and not read; what it says of the sword is unknown here."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:34-35: the fall of the confident and the rising of the lowly; the sword as a passing doubt, healed by the resurrection."
+passage_ids = ["passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-077"]
 
 [[sources]]
 id = "theodoret-in-baruch-3-36-38"
@@ -1144,12 +1156,14 @@ reason = "Listed by discover for the Communion antiphon's verse and not read; Th
 [[sources]]
 id = "bellarmine-ps-104-7-8"
 binding_index = 94
-binding_sha256 = "23ace0c5a71cfd5810534fa8c3a70fda541dd6a57357d7105b4a8379af2805f9"
+binding_sha256 = "ecfc26f729fef7ba6a08154dc42a11ab9c6b007dc188323d5c94f32138795023"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-7-8"
+source_fingerprint = "sha256:a5cd33d84b42d5fd8571eb9a1ceeb5cb0b93010ee658506f7f75741e6a48f412"
 locus = "Explanatio in Psalmos, Psalm 104, explanation 7-8"
-relationship = "lead"
-disposition = "lead"
-reason = "Listed by the fragment loci for the response's verses and not read; no reading depends on it."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:7-8: the everlasting covenant with Abraham fulfilled in Christ."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-7-8"]
 
 [[sources]]
 id = "ambrose-hexameron-5-62"
@@ -1234,3 +1248,343 @@ locus = "Daily Readings, 27 December 2026, state of 16 December 2026"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "The raw page registered at this stage and read for the celebration, Lectionary number and every citation and alternative; a currentness control, not commentary."
+
+[[sources]]
+id = "notitiae-44-2008"
+binding_index = 103
+binding_sha256 = "7fb90c208b677e3771296b2bae766d110edd46b40ac002618df7f44298b2fb3a"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), journal pp. 370 and 372 (PDF pp. 52 and 54)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The official list of 2008 changes to the Missal, read for the owner's bounded negative; a liturgical record, not commentary."
+
+[[sources]]
+id = "icel-antiphonary-2010"
+binding_index = 104
+binding_sha256 = "97d012ad6e7c82847291e6d3f080a8341f06dc1e2f86ef40fa989846938e078a"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "Antiphonary (ICEL, 2010), printed p. 13 (PDF p. 21)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The approved English antiphons, read for their Scripture locators; an official liturgical book, not commentary."
+
+[[sources]]
+id = "just-christmas-table"
+binding_index = 105
+binding_sha256 = "731b5bae191580b00a0649091928ed2e542b2a868fdfdafcf284e78a375e0f8d"
+source_id = "artifact.felix-just.lectionary-for-mass-christmas.2026-12-16-web.catholic-resources-html-505ff05a"
+source_fingerprint = "sha256:8f80785b55f5a8954540837b715572a7013ed69e2303ff99ac03ae551fccf4dd"
+locus = "Lectionary for Mass, Christmas table, no. 17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A compiler's table of Lectionary citations; it does not comment on Scripture."
+
+[[sources]]
+id = "clementine-1par-16"
+binding_index = 106
+binding_sha256 = "8b83f9a95a88c555190d98e71214df3fd250eb4039b5b5295e192ed828cf545b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
+source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
+locus = "1 Paralipomenon 16:1-43"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text that parallels Psalm 104:1-15; Scripture, not commentary."
+
+[[sources]]
+id = "douay-1par-16"
+binding_index = 107
+binding_sha256 = "bc74eef62024a629530fbc78facb7fe9b8433f2918b69a12da7d24f4c105bcda"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-13-1-paralipomenon-5919e86c"
+source_fingerprint = "sha256:c6cbea59541d6788362c21a0e619f9773182a20979dbd4b60532d7605c6bf5dd"
+locus = "1 Paralipomenon 16:1-43"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The study translation of the parallel to Psalm 104:1-15; Scripture, not commentary."
+
+[[sources]]
+id = "swete-sirach-3"
+binding_index = 108
+binding_sha256 = "4aa17afc6257aab1069c572aaf6a24f41cc6ce196bf86419ff31a21d7290a813"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg034.1st1k-grc2-53f53aaa"
+source_fingerprint = "sha256:61b01d650fd466996b3e17d6d49d73fb9f6c526d77b781bdd889429ee493973a"
+locus = "Sirach 3:1-21, in Swete's numbering"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Greek text of the first reading, principal set; Scripture, not commentary."
+
+[[sources]]
+id = "rv-sirach-3"
+binding_index = 109
+binding_sha256 = "fe757afd2fecc0fb2b1bad2b44d94c798acae35c3877c162365ff12d93736de4"
+source_id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-46-ecclesiasticus-51687050"
+source_fingerprint = "sha256:97e26d9cdfe15581d3edfb165e316aa67f402d1fac5cd67ba1364406c24f7c16"
+locus = "Ecclesiasticus 3:1-21, in the Greek numbering"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A public-domain translation of the Greek, quoted beside it; Scripture, not commentary."
+
+[[sources]]
+id = "swete-ps-104"
+binding_index = 110
+binding_sha256 = "ffd03c59921de0124cd2baa850ea44dd86925c8a546cc3bcd72a6e5da1327ca3"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+locus = "Psalm 104:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Greek text of the Year B psalm; Scripture, not commentary."
+
+[[sources]]
+id = "swete-bar-3"
+binding_index = 111
+binding_sha256 = "5d3a007a0a887f76cdacc0dca20d81890e2862306d8af3576eb117f035cc064a"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg050.1st1k-grc1-cf451463"
+source_fingerprint = "sha256:bf1c68d6eefa2a6a453a89d89ab2915072ef319fb0d7545afd0090b9d074dea6"
+locus = "Baruch 3:35-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Greek text behind the Communion antiphon's verse; Scripture, not commentary."
+
+[[sources]]
+id = "catena-aurea-luke-2-22-40"
+binding_index = 112
+binding_sha256 = "b5c38ccea775d349307169720f51945435a19a4cc3895777afc92486360aeebc"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+locus = "Catena aurea in Lucam 2:22-40, printed pp. 79-95"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read for the range of the Fathers on Luke 2:22-40. Not admitted: the held text is uncorrected OCR, and each extract would need its own passage record and a check of its attribution."
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 40 }]
+
+[[sources]]
+id = "haydock-ps-104-occasion"
+binding_index = 113
+binding_sha256 = "761d9171bb01d6c28e33bef85423a3f77ee18a7c5998da9fc9da77b7d033552a"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.ia-scan-undated.ia-djvu-ocr-7c3d4a79"
+source_fingerprint = "sha256:3736e84327ee8cbede252cd238c94f3ed6822dbf98c4a1a30d3df0ecaa20f713"
+locus = "Haydock, notes on Psalm 104, printed p. 769"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Read for the proposed occasions of the psalm. An uncorrected optical layer cannot control the wording. The note is now recorded from its page image, and its admission is queued there (row haydock-ps-104-proposed-occasions)."
+missing_criteria = ["verified-transcription", "distinct-fragment"]
+scripture_extents = [{ token = "Ps", first_chapter = 104, first_verse = 1, last_chapter = 104, last_verse = 15 }]
+
+[[sources]]
+id = "chrysostom-heb-1"
+binding_index = 114
+binding_sha256 = "1e84fbc793b79f97fe3d510d43b8e7cd8aaf2542aba43a18aee5fa905fe0119a"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-1"
+source_fingerprint = "sha256:437c98aefef684b0273ccd1d11bff66a1c3bd2c54889dd27ae738a0b585930d8"
+locus = "Homilies on Hebrews 1, on Hebrews 1:1-2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Hebrews 1:1-2: God sent prophets to the fathers and the Son to us."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-1"]
+
+[[sources]]
+id = "bellarmine-ps-104-1"
+binding_index = 115
+binding_sha256 = "0340b4b8ea8f536f7f219a1b6b2703019edc6c17aecf2f6f9725920e93af4c18"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-1"
+source_fingerprint = "sha256:518f2c8a117e12e7a2bec2a1e780450a10e43ad9c2f4c5a982bb0bceb46c5b0d"
+locus = "Explanatio in Psalmos, Psalm 104, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:1: praise is to be spread among the nations."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-1"]
+
+[[sources]]
+id = "bellarmine-ps-104-3-4"
+binding_index = 116
+binding_sha256 = "409218f7ce4113a677ea4a743ae6372aa04deaedabb669c55376719e91cf9b86"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-3-4"
+source_fingerprint = "sha256:f6cd7d950802e5848a19778f9f9dde79b4193566d86160c879bb44defc6d94bb"
+locus = "Explanatio in Psalmos, Psalm 104, explanations 3-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:3-4: seeking the face of God whom faith has found."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-3-4"]
+
+[[sources]]
+id = "bellarmine-ps-104-9-12"
+binding_index = 117
+binding_sha256 = "d590195f6cae6bb0640c0e74262a14d82a0ced12316cfe1c44b44ae52ec21b04"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-9-12"
+source_fingerprint = "sha256:d46fda0736e110a71ddfd7c29315ae31b7971560ee31e6bf69980c4ddb5b4ca4"
+locus = "Explanatio in Psalmos, Psalm 104, explanation 9-12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:9: the promise to Abraham confirmed by oath to Isaac."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-9-12"]
+
+[[sources]]
+id = "bellarmine-ps-127-1"
+binding_index = 118
+binding_sha256 = "ab840677b353ef91849215618ad14c9f496de4452e0a1409403193d9dd3b8e04"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-1"
+source_fingerprint = "sha256:9200e7595c49e4b350c271192b454fe7260dc9d126ae5422acaa69bdbaa2dfcb"
+locus = "Explanatio in Psalmos, Psalm 127, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127:1: the holy fear that springs from love and keeps the commandments."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-1"]
+
+[[sources]]
+id = "bellarmine-ps-127-2"
+binding_index = 119
+binding_sha256 = "5841e464b454dc55b43f0a54bf8c96c506056746425e70d6a7a787fc614aeb2a"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-2"
+source_fingerprint = "sha256:cd232d63008486b324f709f4f4e0aa31aa1f5d5b1eab3f70e3072dd80463f6ab"
+locus = "Explanatio in Psalmos, Psalm 127, explanation 2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127:2: happiness in a sufficiency won by just labour, not in riches."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-2"]
+
+[[sources]]
+id = "bellarmine-ps-127-3"
+binding_index = 120
+binding_sha256 = "c1670ee05e7c7ad05ac6b2d96b4f2754a0714db3b9cecafdc9cd376af1a274b9"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-3"
+source_fingerprint = "sha256:839b476a54a6cf6c38cf225980862529e2bb339feb9b260162a7057f32684cc0"
+locus = "Explanatio in Psalmos, Psalm 127, explanation 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127:3: the wife and children literally, a lesser blessing than the virginity of Mary and Joseph."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-3"]
+
+[[sources]]
+id = "bellarmine-ps-127-4-6"
+binding_index = 121
+binding_sha256 = "08f35a151764a423e7639ad78e39a98e9dc8a692eb06c744966ff43b6378f9a2"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-4-6"
+source_fingerprint = "sha256:3553723112893f856fcaf298d1dc45ab1a260e7838a1ee9e4bb41a1d041032ce"
+locus = "Explanatio in Psalmos, Psalm 127, explanation 4-6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127:4-5: the blessing out of Sion as the vision of God."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-4-6"]
+
+[[sources]]
+id = "athanasius-ps-127"
+binding_index = 122
+binding_sha256 = "965377a39dac9ab872f08ea3bb9387789e92bbf548f3ce2add77c115841ce51f"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.127"
+source_fingerprint = "sha256:da713b4669c0abf5bcd0ba74b66c806b4e82c10a3967c4d0d26c198e23e1a49e"
+locus = "Expositiones in Psalmos, Psalm 127"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127: a good wife as a gift; spiritual goods and the promises."
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.127"]
+
+[[sources]]
+id = "athanasius-ps-104"
+binding_index = 123
+binding_sha256 = "542f403d278fe5c1e2a3e1d595835cb18205c79a60dfc6b81e46a6811d43787d"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.104"
+source_fingerprint = "sha256:5f6cfd6340dc1e14cbf069ecaa150ffb23afe5ccb70deb634384cce0479ca769"
+locus = "Expositiones in Psalmos, Psalm 104"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104: the psalm as a command to the apostles to preach among the nations."
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.104"]
+
+[[sources]]
+id = "eusebius-ps-127"
+binding_index = 124
+binding_sha256 = "4e58ce5eee8603a36d522ae1eba9393ab3de6936922185e8bd0d7d70ff5080d7"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-127"
+source_fingerprint = "sha256:aee1ac16b0f20ff44b22a2caead6f1747aac3a1bfc305b0086eba136fe9ef87f"
+locus = "Commentaria in Psalmos, Psalm 127:1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127:1-3: the household blessing given to one who fears God and is not yet perfect in love."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-127"]
+
+[[sources]]
+id = "eusebius-ps-104-a"
+binding_index = 125
+binding_sha256 = "6c8dc7c7f254a725dab7f4068a044fe52a47b2c8ee59e0d8ac1945dc5919f975"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-a"
+source_fingerprint = "sha256:79eeee22696ed1fc3a3cd0bff430a42fa521c2c785d6165f412d417725f9a399"
+locus = "Commentaria in Psalmos, Psalm 104:1-6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:1-6: the works of God announced among the nations."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-a"]
+
+[[sources]]
+id = "eusebius-ps-104-b"
+binding_index = 126
+binding_sha256 = "87544ba905dfc88fab3ce6bb67bf128bd5dbe4f825e4f22bc5da0b5d31cd008f"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-b"
+source_fingerprint = "sha256:e17a11b71031704e3e530a8cb3122a84901bffdaf5f85481040d4d7ab1bed602"
+locus = "Commentaria in Psalmos, Psalm 104:6-15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:6-9: the promise to Abraham as the blessing of all nations through Christ."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-104-b"]
+
+[[sources]]
+id = "theodoret-ps-104"
+binding_index = 127
+binding_sha256 = "a8973b00a26f06dc01efbc4d6d7297716c1c33d59dec674680380984ec82a27a"
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-104-vv-1-15"
+source_fingerprint = "sha256:79b60abfad23b77736084e28532a7d2a9b6a23880040405a69dc41044350c11d"
+locus = "Interpretatio in Psalmos, Psalm 104:1-15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 104:1-15, read for the occasion of the psalm. The writer carries a recorded censure; the leaf uses him as context only."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-104-vv-1-15"]
+
+[[sources]]
+id = "just-differences-1970-1998"
+binding_index = 128
+binding_sha256 = "7bf1e190fb33d34e385e4416082ad626fe40ff7cf49c9f4d171d13a203792bd0"
+source_id = "artifact.felix-just.main-differences-1970-1998-usa-lectionary.2026-12-23-web.catholic-resources-html-53ec590d"
+source_fingerprint = "sha256:0e3eb97d1f7bb924620cde8dbd119eee6daf69ce1403e8a1d1fdc1d8e992b900"
+locus = "Main Differences, nos. 17, 17A and 17B"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A compiler's comparison of two editions of the Lectionary; it does not comment on Scripture."
+
+[[sources]]
+id = "haydock-ps-104-proposed-occasions"
+binding_index = 129
+binding_sha256 = "e02828f5835bf074f230e7b6d92db47c71460fb343a8b7f1fb8e557bb201a392"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-104-proposed-occasions"
+source_fingerprint = "sha256:2f0f80f4357fb70e34f7ef353cd8df50bb8045e3b7d3b2e250d9a3ceece62217"
+locus = "Haydock, note to Psalm 104, verse 1, printed p. 769"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Three proposed settings of the psalm: David's canticle at the removal of the Ark (H.), a later addition (Berthier), the dedication of the second temple (Calmet). The page was read and is registered. Not admitted: the image cannot carry a transcription, the 2014 delivery has no established basis for redistribution, and Haydock has no row in the author-standing registry, so the Catena cannot treat him as eligible."
+missing_criteria = ["author-standing", "publishable-controller", "verified-transcription"]
+scripture_extents = [{ token = "Ps", first_chapter = 104, first_verse = 1, last_chapter = 104, last_verse = 45 }]
+
+[[sources]]
+id = "bede-in-luc-1-luke-2-16-17-pl92"
+binding_index = 130
+binding_sha256 = "ed22eb71ef4ceeafc62a76ab02b1c22d16a64bda4ac4d2db0e2057bbbec46f6b"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.16-17"
+source_fingerprint = "sha256:2a21b6a58f692769e6fe8a65e86f36ef6c24df6905a20725b4e5a7c1450d304e"
+locus = "In Lucae evangelium expositio I, on Luke 2:16-17 (PL 92, cols. 334C-335A)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:16-17, the Entrance antiphon's verse: Christ's presence is not to be sought sluggishly, and the shepherds found him because they ran with faith unfeigned."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.16-17"]
+
+[[sources]]
+id = "girm-us-chapter-ii-december-2026-state"
+binding_index = 131
+binding_sha256 = "0f88bee8c9ff839528a39d8fbec13f08f9eb19e5bb32c32de169e67b990cfcad"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-03-5636017b"
+source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"
+locus = "General Instruction of the Roman Missal, United States edition, chapter II, state of December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A later state of the same chapter, read to check the registered capture; an official liturgical text, not commentary."

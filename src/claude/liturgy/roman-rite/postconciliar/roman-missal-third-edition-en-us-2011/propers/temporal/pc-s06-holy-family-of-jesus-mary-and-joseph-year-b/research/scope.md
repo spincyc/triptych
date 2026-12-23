@@ -1,8 +1,12 @@
 # Research scope — `PC-S06-B`, The Holy Family of Jesus, Mary and Joseph, Year B
 
-Research stage of `proper-study` v22, run `d970b2ffa223b599`, 16 December 2026,
-iteration 0, seeded at commit `833c623ec62c468d3a28093e13252e653609cd28`. Done by
-a Claude Code harness subagent (model `claude-opus-5-5`, provider `claude`).
+Research stage of `proper-study` v23, run `58f4a59d93749888`, 23 December 2026,
+iteration 0, seeded at commit `81414be0951a4ed6344517e23035ef869cfa700e`. Done by
+a Claude Code harness subagent (model `claude-opus-5-6`, provider `claude`). It
+continues the research of 16 December 2026 in the unfinished v22 run
+`d970b2ffa223b599` (model `claude-opus-5-5`), whose readings of the sources are
+kept where they are still dated 16 December below. What 23 December added or
+corrected is listed at the end of section 1.
 This record states what was read, where, in what form, and what was not read.
 Text control is in [`../propers/verified.md`](../propers/verified.md) and the
 [owner](../../shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md),
@@ -11,24 +15,27 @@ which this stage read and did not change; the identity in
 [`interpretations.md`](interpretations.md); source use in
 [`source-bindings.toml`](source-bindings.toml).
 
-`research/context.md` was read whole and its boundary statements checked
-against the tracked Clementine and Douay–Rheims; they are exact. The one change
-made to it is the renaming of the two Alleluia keys, which the chronology tool
-required (its correction note). No other provider's leaf, owner, production or
-release record was opened, and none of Claude's other Christmas identities.
+`research/context.md`, as corrected on 23 December, was read whole and is
+followed here; research changed nothing in it on that date. On 16 December its
+boundary statements were checked against the tracked Clementine and
+Douay–Rheims. No other provider's leaf, owner, production or release record of
+this identity was opened, and none of Claude's other Christmas identities. One
+search for Psalm 104 across the tree on 23 December listed file names in other
+providers' leaves; none was opened.
 Nothing here comes from the 1962 Missal or its propers.
 
 ## 1. How far the sweep goes
 
 `tools/tpt commentary-work-index discover --max-results 0` was run on
 16 December 2026 for every appointed passage, in the Vulgate numbering the index
-uses: Sirach 3:3–7 and 3:14–17; Genesis 15:1–6 and 21:1–3; Psalm 127:1–5 and
-104:1–9 (`--numbering vulgate`; together they cover both responses and the
-psalm titles); Colossians 3:12–21 and 3:15–16; Hebrews 11:8–19 and 1:1–2;
-Luke 2:22–40 and 2:16; Baruch 3:38. `tools/tpt commentary-work-index formulary`
-was run for the postconciliar `holy-family` Mass (registry pc-s06). The outputs
-and their hashes are kept in the stage's scratch space and named in its result
-notes. Uncapped, the index listed:
+uses, and again on 23 December, because the library had grown: Sirach 3:3–7 and
+3:14–17; Genesis 15:1–6 and 21:1–3; Psalm 127:1–5 and 104:1–9 (`--numbering
+vulgate`; together they cover both responses, the unsung v. 5 and the psalm
+titles); Colossians 3:12–21, which contains the Alleluia's 3:15–16; Hebrews
+11:8–19 and 1:1–2; Luke 2:22–40 and 2:15–16; Baruch 3:36–38. `tools/tpt
+commentary-work-index formulary` was run on both dates for the postconciliar
+`holy-family` Mass (registry pc-s06). The hashes of the outputs are in the
+stage's result notes. Uncapped, the index listed the same works on both dates:
 
 | Passage | Leads with held text | Leads with nothing registered |
 | --- | --- | --- |
@@ -52,6 +59,12 @@ Rufinus on the blessing of Asher, Chrysostom on Matthew 9.5 and on 2 Corinthians
 Eusebius's *Eclogae* and Challoner; for Psalm 127:3, Ambrose's *De Nabuthae* 24
 and *Hexameron* 3.52; and for Psalm 127, Athanasius's *Ad Marcellinum* 15.
 
+On 23 December the fragment list also gave, under no lead, Eusebius on Psalms
+127 and 104, Hesychius, Didymus and Hilary at Psalm 104, Bernard and Clement of
+Alexandria at Hebrews 1:1–2, Eusebius's *Quaestiones ad Stephanum* 16 for Luke 2,
+and Chrysostom and Aquinas at Baruch 3:36–38. Of these only Eusebius on the two
+psalms was read.
+
 The `formulary` command compared 40 Mass-keyed commentary loci with this
 formulary's elements and found none sharing an element. Its element list shows
 the Missal antiphons and orations, Sirach, Psalm 128 and Colossians 3:12–21;
@@ -64,23 +77,38 @@ What was read is listed in section 3 and bound in `source-bindings.toml`. Of
 the held leads, these were not opened: Hugh (restricted), Rabanus and Alcuin on
 Genesis, Jerome's *Hebrew Questions*, Bede *In princ. Gen.*, Augustine's
 *Quaestiones in Heptateuchum* and *Quaestiones evangeliorum*, Gregory's
-homilies, Cassiodorus, Peter Lombard, Bellarmine, Prosper, Athanasius,
-Theophylact, Ambrosiaster, Origen and Theodoret, Lapide on Luke 2, Colossians 3,
-Hebrews 11 and Genesis, and the *Catena aurea* (section 4). The readings each
+homilies, Cassiodorus, Peter Lombard, Prosper, Theophylact, Ambrosiaster on
+Colossians, Origen's homilies, Theodoret except on Psalm 104, and Lapide on
+Luke 2, Colossians 3, Hebrews 11 and Genesis (section 4). The readings each
 rest on Fathers and Doctors who were read; the unopened leads are named so that
 a reviewer can see what a negative statement here does not cover.
+
+**What 23 December added or corrected.**
+
+- *Read for the first time:* the *Catena aurea* on Luke 2:22–40; Ambrosiaster,
+  *Quaestio* 77; Bellarmine on Psalms 104 and 127; Athanasius and Eusebius on
+  both psalms; Theodoret on Psalm 104 (context only); Chrysostom's Homily 1 on
+  Hebrews; Haydock on Psalm 104; First Paralipomenon 16; the Greek of Sirach 3,
+  Psalm 104 and Baruch 3.
+- *Corrected from the context:* the sung verses of Psalm 105, the Genesis
+  titulus, the source of the shorter Colossians, and further places where the
+  study text and the proclaimed text part.
+- *The first review's findings.* RES-001: *Notitiae* 44 and the ICEL Antiphonary,
+  on which the owner's conclusions rest, are now bound. RES-002: the occasion of
+  Psalm 104 is discussed in section 8. RES-003: Reading 3 no longer credits the
+  first reading with the day of tribulation, which is Vulgate 3:17b and unread.
 
 ## 2. Biblical contexts read
 
 In the tracked Clementine Vulgate and Douay–Rheims (Challoner), by research,
-on 16 December 2026:
+on 16 December 2026, and First Paralipomenon on 23 December:
 
 | Element | Appointed | Context read |
 | --- | --- | --- |
 | First reading, principal | Ecclus 3:3–7, 14–17a (Vulgate) | 3:1–34 |
 | First reading, Year B | Genesis 15:1–6; 21:1–3 | 15:1–21; 21:1–8 |
 | Psalm, principal | Ps 127:1–5 | Ps 127:1–6; Ps 126 (Douay–Rheims) |
-| Psalm, Year B | Ps 104:1–6, 8–9, response 7a, 8a | Ps 104:1–15 |
+| Psalm, Year B | Ps 104, cited 1–2, 3–4, 5–6, 8–9; sung in the United States 1–2, 3–4, 6–7, 8–9; response 7a, 8a | Ps 104:1–15; 1 Paralipomenon 16:1–43 |
 | Second reading, principal | Colossians 3:12–21 or 3:12–17 | 3:1–4:1 |
 | Second reading, Year B | Hebrews 11:8, 11–12, 17–19 | 11:8–22 |
 | Alleluia verses | Colossians 3:15a, 16a; Hebrews 1:1–2 | Colossians 3; Hebrews 1:1–4 |
@@ -88,8 +116,10 @@ on 16 December 2026:
 | Entrance antiphon | Luke 2:16 (with v. 15's *pastores*) | 2:8–20 |
 | Communion antiphon | Baruch 3:38 (with v. 36's *Deus noster*) | 3:9–38 |
 
-The *Nova Vulgata* Sirach was fetched again and chapter 3 read (section 5); the
-other *Nova Vulgata* readings are context resolution's.
+The *Nova Vulgata* Sirach was fetched again and chapter 3 read on 16 December
+(section 5); the other *Nova Vulgata* readings are context resolution's. The
+Greek was read on 23 December in Swete's edition, in the library's tracked verse
+text: Sirach 3:1–21, Psalm 104:1–9 and Baruch 3:35–38.
 
 ## 3. Reception matrix
 
@@ -102,14 +132,17 @@ commentator on another Mass that shares an element), **structural** or
 
 Standing is from `src/sources/inventories/author-standing-v1.toml`. Fathers:
 Ambrose, Augustine, Basil, Bede, Cyril of Alexandria, Hilary, John Chrysostom.
-Doctor: Thomas Aquinas. Ecclesiastical writers: Cornelius a Lapide, Richard
-Challoner, Titus of Bostra (none censured). Servant of God: Prosper Guéranger.
-Two writers whom the sweep listed are censured, and neither was read:
+Athanasius is a Father too, and support here. Doctors: Thomas Aquinas, Robert
+Bellarmine. Ecclesiastical writers: Cornelius a Lapide, Richard Challoner, Titus
+of Bostra, Eusebius of Caesarea, Ambrosiaster (none recorded as censured).
+Servant of God: Prosper Guéranger. George Leo Haydock is cited for the history
+of Psalm 104 only. Two writers whom the sweep listed are censured:
 **Origen** (the Alexandrian synods under Demetrius, 231–232; the Council of
 Alexandria under Theophilus, 400; the synod of Constantinople under Mennas, 543)
 and **Theodoret of Cyrus** (the Second Council of Constantinople, 553). Both
-would supply structural or contextual evidence only, and no reading here is set
-against either of them.
+supply structural or contextual evidence only, and no reading here is set
+against either of them. Of Origen only the extracts in the *Catena aurea* were
+read; of Theodoret only Psalm 104:1–15.
 
 ### 3.1 First reading, principal set — Sirach 3:2–6, 12–14 (Vulgate 3:3–7, 14–17a)
 
@@ -120,6 +153,10 @@ against either of them.
 | Hilary | *Tract. in Ps.* 127 | Not on Sirach; analogue for the fear of the Lord and the household (3.3) | analogue |
 | Rabanus Maurus, Lyra, Denis | — | Not registered | lead |
 | Hugh of Saint-Cher | — | Restricted, not read | lead |
+
+The Greek (Swete) stands with the *Nova Vulgata* and the proclaimed sense at
+3:3 and 3:14 and has no equivalent, in that text, of the clause the *Ordo* takes
+for its titulus (`propers/verified.md` finding 1).
 
 No Father's comment on Sirach 3:2–6, 12–14 is held. Every reading treats the
 first reading's own sense from its words and Lapide's support, and says so.
@@ -141,17 +178,24 @@ first reading's own sense from its words and Lapide's support, and says so.
 | Augustine | *En. in Ps.* 127, §§1–5, Coxe (passages) | The many who fear the Lord are one in Christ; "thy wife" is the Church, the sides of the house those who cling to Christ; the wife and the children are the same; Mary was among the sides of his House not by kinship of flesh but because she heard the word of God and kept it | carrier, Reading 1, for the ecclesial sense |
 | John Chrysostom | *Expositio in Ps.* 127, section 3, the library's English of PG 55 | The household's goods are given over and above to those still led by sense; the chief reward of those who fear God is the fear itself and the unseen goods | carrier, Reading 1, for the literal sense received as addition |
 | Hilary | *Tract. in Ps.* 127, CSEL 22 (passage), whole | The fear of the Lord is never left alone in Scripture; if domestic blessings were the whole blessedness, Abraham, whose wife was barren and whose son he was told to offer, and Jacob, mourning Joseph, would have lacked it; the wife is wisdom | carrier, Readings 1 and 2 |
+| Robert Bellarmine | Ps 127, explanations 1–3 and 4–6, O'Sullivan's abridged English (passages) | The fear that never falls from grace; happiness not in great riches; a fruitful wife a blessing "to a certain extent", which God withheld from Abraham and Sarah, Isaac and Rebecca, Zachary and Elizabeth, as he gave the greater gift of virginity to the Blessed Virgin, John the Baptist and Joseph; children taught from infancy to fear God; also of spiritual children | carrier, Reading 1, for the literal sense received as a lesser blessing |
+| Athanasius | *Expositiones in Psalmos* 127, English (passage; under his name) | To the one who fears the Lord a good wife is given; the good things of Jerusalem are spiritual | support |
+| Eusebius | *Comm. in Ps.* 127:1–3, English (passage) | Even by the letter these things are given "as to one imperfect"; not wife and children simply, but a wife like a vine and children like olive plants | support |
 | Ambrose | *De Nabuthae* 24; *Hexameron* 3.52 | Held fragments on v. 3; not opened | lead |
-| Bellarmine, Cassiodorus, Prosper, Athanasius, Lombard | held | Not opened | lead |
+| Cassiodorus, Prosper, Lombard | held | Not opened | lead |
 | Theodoret | held | Censured; not opened | lead |
 
-### 3.4 Responsorial psalm, Year B — Psalm 105 (104):1–2, 3–4, 5–6, 8–9; response 7a, 8a
+### 3.4 Responsorial psalm, Year B — Psalm 105 (104), cited 1–2, 3–4, 5–6, 8–9, sung 1–2, 3–4, 6–7, 8–9; response 7a, 8a
 
 | Witness | Locus and form | What it says there | Role |
 | --- | --- | --- | --- |
-| Augustine | *En. in Ps.* 104, §§1–6, Coxe (passages) | The psalm opens with praise; "seek his face evermore": faith has found him, hope seeks him, love seeks him the more; the God of Abraham, Isaac and Jacob; the Church in all the world; how a covenant over a land can be everlasting | carrier, Reading 2 |
-| Bellarmine | Ps 104, explanations 7–8, 9–12 | Held; not opened | lead |
-| Cassiodorus, Prosper, Athanasius, Lombard | held | Not opened | lead |
+| Augustine | *En. in Ps.* 104, §§1–6, Coxe (passages) | The psalm opens with praise; "seek his face evermore": faith has found him, hope seeks him, love seeks him the more; the God of Abraham, Isaac and Jacob; v. 7, sung whole in the United States: not the God of the Jews only, because the Church, where his judgments are preached, is in all the world; how a covenant over a land can be everlasting | carrier, Reading 2 |
+| Robert Bellarmine | Ps 104, explanations 1, 3–4, 7–8, 9–12, O'Sullivan's abridged English (passages) | V. 4, citing Augustine: they who seek his face have found him by faith and seek him still by hope and desire. Vv. 7–8: the everlasting compact with Abraham fulfilled in Christ. Vv. 9–12: the promises to the patriarchs, a figure of the kingdom of heaven | carrier, Reading 2, for vv. 7–8 |
+| Eusebius | *Comm. in Ps.* 104, English (passages) | The covenant word is that all nations be blessed in Abraham's seed, fulfilled through Christ | support, Reading 2 |
+| Athanasius | *Expositiones in Psalmos* 104, English (passage; under his name) | The Spirit bids the apostles make God's works known among the nations | support |
+| Haydock | Note on Ps 104, with Berthier and Calmet (passage; page image of the Loreto facsimile, printed p. 769) | The occasion: section 8 | historical note only |
+| Theodoret | *Interp. in Ps.* 104:1–15 (passage) | Refers the oath to Genesis 22 | context only (censured) |
+| Cassiodorus, Prosper, Lombard | held | Not opened | lead |
 
 ### 3.5 Second reading, principal set — Colossians 3:12–21 or 3:12–17
 
@@ -175,9 +219,11 @@ first reading's own sense from its words and Lapide's support, and says so.
 ### 3.7 Alleluia verses — Colossians 3:15a, 16a; Hebrews 1:1–2
 
 Colossians 3:15–16: Chrysostom, Hom. 8 and 9 (3.5). Hebrews 1:1–2: Chrysostom's
-Homily 1 on Hebrews and Lapide on 1:1–2 are held and were not opened; no reading
-rests on an author's comment on Hebrews 1:1–2, and each reading's use of the
-verse is marked as synthesis.
+Homily 1 on Hebrews (Gardiner; passage) was read. To the fathers God sent
+prophets, "to us the Son"; the last days are the time "when there was no
+expectation of deliverance". It carries Reading 2's use of the verse; the join to
+Abraham's promise is synthesis, as is every use of the verse in the other two
+readings. Lapide on 1:1–2 is held and was not opened.
 
 ### 3.8 Gospel — Luke 2:22–40 or 2:22, 39–40
 
@@ -195,15 +241,17 @@ verse is marked as synthesis.
 | Titus of Bostra | Scholium 083-1 | He was clean not by cleansing; the offering for one who needed none | support, Reading 1 |
 | Challoner | Note on 2:34 | Ruin to the wilfully blind, resurrection to those who believe | support, Reading 3 |
 | Guéranger | Purification Mass (section 3.11) | Admiration at the fidelity of the Child and his Mother to the Law | liturgical, Reading 1 |
-| Origen | *Hom. in Luc.* 14–20 | Censured; not opened | lead |
-| Lapide; *Catena aurea*; Gregory; Augustine, *Quaest. ev.*; Ambrosiaster, *Quaestio* 77; Ambrose, *Hexameron* 5.62 | held | Not opened | lead |
+| Ambrosiaster | *Quaestio* 77, CSEL 50, Latin (passage) | Those who seemed to stand by observance of the law fall, those of no standing in it rise by believing; Mary too would doubt at the Lord's death, *ita tamen, ut resurrectione firmaretur*; the doubt passed through and did not settle | support, Reading 3 |
+| *Catena aurea* | On Luke 2:22–40, Oxford English (OCR of the printed volume, pp. 79–95) | Extracts of Athanasius, Gregory of Nyssa, Ambrose, Cyril, Bede, Augustine, Basil, Photius and others. No sense of 2:34 or 2:35 beyond those listed in section 7. It prints part of Ambrosiaster's *Quaestio* 77 as Augustine's, *De Nov. et Vet. Test.* 73 | finding aid; checks the range of readings, carries nothing |
+| Origen | *Hom. in Luc.* 14–20 | Censured; not opened, except as extracts in the *Catena* | lead |
+| Lapide; Gregory; Augustine, *Quaest. ev.*; Ambrose, *Hexameron* 5.62 | held | Not opened | lead |
 
 ### 3.9 Entrance antiphon — Luke 2:16, with *pastores* from v. 15
 
 | Witness | Locus and form | What it says there | Role |
 | --- | --- | --- | --- |
 | Ambrose | *In Luc.* II.53 (Migne) | *Vides festinare pastores; nemo enim cum desidia Christum requirit*; the shepherds believed the angel; from the shepherds Mary gathers faith | carrier, Reading 1 |
-| Bede | *In Luc.* I on 2:16; Hom. I.6, *In aurora Nativitatis* (PL 94, lines 2049–2175) | *Neque enim cum desidia Christi est quaerenda praesentia*; they found him because they ran with unfeigned faith; let us hasten, not with our feet but by progress in good works | carrier, Reading 1 |
+| Bede | *In Luc.* I on 2:16–17 (passage, Paris 1862 printing); Hom. I.6, *In aurora Nativitatis* (PL 94, lines 2049–2175) | *Neque enim cum desidia Christi est quaerenda praesentia*; they found him because they ran with unfeigned faith; let us hasten, not with our feet but by progress in good works | carrier, Reading 1 |
 | Origen | *Hom. in Luc.* 13 | Censured; not opened | lead |
 
 ### 3.10 Communion antiphon — Baruch 3:38, with *Deus noster* from v. 36
@@ -252,10 +300,11 @@ a reading is marked [synthesis] in `interpretations.md`.
   on Ecclesiasticus, Cyril's *Glaphyra*, Ephrem, Isidore, Didymus, Origen on
   Genesis, Jerome's psalm works, Alcuin's gradual psalms, Lombard on Paul: not
   registered.
-- Held and not opened: the leads in section 3; Bellarmine on Psalms 127 and 104;
-  Cassiodorus on both psalms; the *Catena aurea* on Luke 2; Lapide on Genesis,
-  Colossians, Hebrews and Luke 2; Chrysostom's Homily 1 on Hebrews.
-- The Greek of Sirach: no Septuagint Sirach is held; it was not sought.
+- Held and not opened: the leads in section 3; Cassiodorus on both psalms; Lapide
+  on Genesis, Colossians, Hebrews and Luke 2.
+- The Hebrew of Sirach, and any apparatus to its Greek.
+- Bellarmine's Latin on Psalms 104 and 127: only O'Sullivan's abridged English
+  was read, except that the library's Latin excerpt on 104:4 is registered.
 - The printed United States Lectionary and a named altar-book printing.
 
 ## 5. Retrievals
@@ -265,6 +314,7 @@ a reading is marked [synthesis] in `interpretations.md`.
 | Bede, *In Lucam*, wikitext of all six books | `https://la.wikisource.org/w/index.php?title=In_Evangelium_S._Lucae_(Beda)&action=raw` | 2026-12-16T17:25:35Z, HTTP 200 | 973,336 bytes, `116db0ca16f41a0388e3dd3ba08624dc14da88cdb079d3d2efaa73b604247d8a` | Registered remote artifact; bytes match; read in scratch, not retained in the checkout |
 | *Nova Vulgata*, Sirach | `https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiasticus_lt.html` | 2026-12-16T17:32:03Z, HTTP 200 | 171,549 bytes, `8b4dc5819d84e510a7153d386c43724498f0dd0e6e2e760722e6a20de2e8543b` | The same bytes context resolution read; chapter 3 read. Registered at source registration (section 12) |
 | Aquinas, *Super Heb.* 11 | `https://www.corpusthomisticum.org/che11.html` | 2026-12-16T17:35:09Z, HTTP 200 | 205,071 bytes, `66e8bbc40821cc53fd10f9f0b76ef762a6853038982ff5ad47c58b872e5302f8` | Registered restricted artifact; bytes match; lecture 4 read; not retained |
+| Haydock, *Douay-Rheims with Haydock Commentary* (Loreto facsimile), page image of printed p. 769 | `https://archive.org/download/haydock-douay-rheims-catholic-bible/page/n804_w2400.jpg` | 2026-12-23T14:41Z, HTTP 200 | 1,483,063 bytes, `99f825dc052203400110a285665112d81ee25a5a5052fae2b75615dc2db0c871` | Registered at source registration (section 13) as a page image, with a passage for the note. It was also read against the registered text layer, whose bytes were fetched again and match `7c3d4a79…` |
 
 Every other source was read in the tracked library. The discover and formulary
 outputs are receipts kept in scratch, listed with their hashes in the stage's
@@ -272,8 +322,8 @@ result notes.
 
 ## 6. Negative results and their limits
 
-- *No Father on Sirach 3 is held.* Bounded by the discover sweep of 16 December
-  2026 (section 1). Rabanus Maurus's commentary on Ecclesiasticus, the one
+- *No Father on Sirach 3 is held.* Bounded by the discover sweeps of 16 and 23
+  December 2026 (section 1). Rabanus Maurus's commentary on Ecclesiasticus, the one
   patristic-era work the index names, is not registered.
 - *No held liturgical commentator locus shares an element with this Mass.*
   Bounded by `formulary-loci.yaml` (40 loci compared) and by the finding aid's
@@ -287,6 +337,9 @@ result notes.
   Sirach 3:20 (outside the reading). Bounded by the witnesses read.
 - *No witness read joins Genesis 21:8, Crevit puer, to Luke 2:40.* Bounded by
   the witnesses read on Genesis 21 (Augustine XVI.31; Chrysostom Hom. 45).
+- *No commentator read, except Haydock and those he reports, names an occasion for
+  Psalm 104.* Bounded by Augustine (§§1–6), Bellarmine (explanations 1–12, in
+  abridgment), Athanasius, Eusebius and Theodoret at vv. 1–15.
 
 ## 7. Material disagreement and complementary difference
 
@@ -297,13 +350,14 @@ result notes.
    pro peccatis ipsa plantabitur*, and the proclaimed sense is the *Nova
    Vulgata*'s. Lapide keeps the Clementine and reconciles it with the Syriac.
    A study must not build on the Clementine's "loveth God" or "sin of thy
-   mother".
+   mother". Swete's Greek agrees with the *Nova Vulgata* at both.
 2. **Psalm 128's household: literal or ecclesial.** Augustine reads the wife and
    children as the Church; Chrysostom keeps them literal, as additions to the
    fear of God; Hilary argues from Abraham that they cannot be the blessedness
-   itself and reads the wife as wisdom. Complementary in what they deny (none
+   itself and reads the wife as wisdom; Bellarmine keeps them literal, a lesser
+   blessing than the virginity of Mary and Joseph. Complementary in what they deny (none
    makes domestic prosperity the reward of fearing God), different in what they
-   affirm. Reading 1 keeps all three.
+   affirm. Reading 1 keeps all four.
 3. **Luke 2:34, the fall and the rising.** Ambrose: the Lord judges the merits
    of the just and the unjust. Cyril and Bede: unbelievers fall on the stone,
    believers rise. Basil (Epistle 260): the same persons fall and rise, the
@@ -316,8 +370,9 @@ result notes.
    that he would be mightier than death. Basil: the sword is a testing word; at
    the passion a doubt would pass through her soul, then be healed. On whether
    Mary knew of the resurrection beforehand Bede and Cyril disagree, and Basil
-   speaks of doubt. All four are Fathers; Origen, who is censured, is not read
-   and no reading is set against him. Reading 3 represents the alternatives and
+   speaks of doubt, as Ambrosiaster does. The four are Fathers. Origen, who is censured,
+   was read only in the *Catena*'s extracts, which have nothing of his on the
+   sword, and no reading is set against him. Reading 3 represents the alternatives and
    prefers none.
 5. **Hebrews 11:19, *in parabolam*.** Chrysostom: by the ram, a figure; Augustine:
    in the similitude of Christ, Isaac carrying the wood, the ram Christ;
@@ -333,22 +388,56 @@ result notes.
 ## 8. Chronology
 
 `research/chronology-inputs.toml` was written from the manifest and verified
-record, and `tools/tpt proper-chronology record --write` and `annotations
---presentation orientation-v4 --write` were run on 16 December 2026. Every
+record. On 23 December 2026 the Psalm 105 entry was corrected, and `tools/tpt
+proper-chronology record --write` and `annotations --presentation orientation-v4
+--write` were run again against the current corpus. Every
 appointed locus has a row: Luke 2:16 and the antiphon's basis 2:15; Ecclus
 3:3–7, 14–17 (the Vulgate numbering of the Lectionary's Sirach); Genesis
 15:1–6 and 21:1–3; Psalm 127:1–5 (Vulgate; its title, which the Clementine
-prints inside v. 1, is inside the query for v. 1) and 104:1–9 (with v. 7, sung
-only in the response, and v. 1's *Alleluja* title, inside the query for v. 1);
+prints inside v. 1, is inside the query for v. 1) and 104:1–9 (vv. 1–6 and 8–9
+as cited, v. 7 as sung and in the response, v. 5 cited though not sung in the
+United States, and v. 1's *Alleluja* title, inside the query for v. 1);
 Colossians 3:12–21 (and 3:12–17, and 3:15–16 for the Alleluia); Hebrews 11:8,
 11–12, 17–19 and 1:1–2; Luke 2:22–40 and 2:22, 39–40; Baruch 3:38 and the
 antiphon's basis 3:36. Inspected outcomes: the Gospel and the Entrance antiphon
 are dated (Luke's composition; the Presentation and the Nativity as narrated
 events); Genesis is nonuniform (21:1–3 carries the birth of Isaac, 15:1–6 only
 textual attestation), so no element-wide date is printed for it; the Sirach,
-the psalms, the epistles and Baruch carry composition or final-formation only.
-The seven composed elements carry their non-scriptural reasons. The chronology
-key change of the Alleluia verses is recorded in `research/context.md`.
+the psalms, the epistles and Baruch carry composition or final-formation only,
+and both psalms print "Occasion date unresolved". Luke 2:39–40, the return to
+Nazareth, is a narrated event without a date. The seven composed elements carry
+their non-scriptural reasons. The Sirach row prints the Vulgate verse numbers
+only.
+
+**The occasion of Psalm 104 (105).** The generated page gives none, and that is
+right on the evidence read.
+
+- *First Paralipomenon 16* (Clementine and Douay–Rheims, whole chapter). When
+  the Ark had been set in David's tent (v. 1), "in that day David made Asaph the
+  chief to give praise to the Lord with his brethren" (v. 7). Verses 8–22 give
+  the matter of Psalm 104:1–15, with "seed of Israel" (v. 13) for the psalm's
+  "seed of Abraham" and "Remember for ever his covenant" (v. 15) for "He hath
+  remembered his covenant for ever". Verses 23–33 are matter of Psalm 95, and
+  verses 34–36 of Psalm 105 (Vulgate). The canticle there is a composite, and the
+  chapter does not say that the psalm was composed for that day.
+- *Haydock* on the psalm (printed p. 769) reports three views: the first fifteen
+  verses nearly agree with what David composed when the Ark was moved from the
+  house of Obededom; the last part seems added by him or by another afterwards
+  (Berthier); the whole was perhaps adapted to the dedication of the second
+  temple (Calmet).
+- *Augustine* (§§1–6), *Bellarmine*, *Athanasius*, *Eusebius* and *Theodoret* on
+  the verses name no occasion.
+- *The covenant recalled in vv. 8–9* is not tied to one event either: Haydock's
+  margin and Theodoret point to Genesis 22:16, Eusebius to the blessing of the
+  nations, Bellarmine to Genesis 26 and 28.
+
+A study may therefore say that First Paralipomenon puts these verses on the lips
+of Asaph and his brethren before the Ark, and that commentators have proposed
+other settings for the whole psalm. It should not print a date or one occasion.
+The corpus treats Psalm 118 in the same way, where proposed occasions differ.
+The shared corpus was not changed: a setting for Psalm 104:1–15 at the Ark,
+marked as one proposal, could be considered by its owner, but it would alter the
+records of every published leaf that uses these verses.
 
 ## 9. Rights
 
@@ -371,12 +460,26 @@ two short phrases are quoted. Guéranger's English is public domain.
 | --- | --- |
 | The 1922 Mame passage record of the 1921 Holy Family orations (printed p. 500) | Located, not read. Whether the present Prayer over the Offerings and Prayer after Communion revise the 1921 Secret and Postcommunion is for the owner's next audit, from the page image |
 | Literal-search hits in Schuster vol. 3, Durandus, Rupert, Sicard, Beleth, Honorius and Amalarius (section 3.11) | Not read; each may comment on the Purification Gospel or the Christmas-octave Sunday, which share verses with this Gospel. Amalarius is censured (Quierzy, 838) and could supply context only |
-| The shorter Colossians form in the printed United States Lectionary | Unconfirmed; the calendars and readings page attest it (`propers/verified.md` finding 4) |
-| The Greek of Sirach 3 | Not read; the proclaimed sense is taken from context resolution's summary of the United States text |
-| Origen, *Hom. in Luc.* 13–20; Theodoret on Baruch, Colossians, Hebrews, Psalms | Censured; not opened |
-| Bellarmine, Cassiodorus, Athanasius, Prosper on the psalms; Lapide on Luke 2, Colossians, Hebrews, Genesis; Chrysostom, *Hom. in Heb.* 1 | Held, not opened; no reading needs them |
+| The shorter Colossians and the Psalm 105 strophe in the printed United States Lectionary | The calendars' own note and Just's comparison place the shorter Colossians in the 1998 edition; for the Psalm 105 strophe there is Just's comparison and the readings page (`research/context.md`). The printed page was not seen |
+| The Greek of Sirach 3 | Read on 23 December in Swete's text; it stands with the proclaimed sense (`propers/verified.md` finding 1) |
+| Origen, *Hom. in Luc.* 13–20; Theodoret on Baruch, Colossians, Hebrews, Psalm 127 | Censured; not opened |
+| Cassiodorus, Prosper, Lombard on the psalms; Lapide on Luke 2, Colossians, Hebrews, Genesis | Held, not opened; no reading needs them |
+| Bellarmine's Latin on Psalm 127:3, where he names Mary and Joseph | Not read; the claim rests on O'Sullivan's abridged English. The Vivès facsimile (vol. II) is registered as remote and would settle the wording |
 
 ## 11. What source registration has to do
+
+From the research of 23 December 2026, all done (section 13):
+
+1. Register, as metadata only, two web states read by context resolution: Felix
+   Just's *Main Differences between the 1970 USA Edition and the 1998 USA
+   Edition of the Lectionary for Mass* (45,516 bytes, `53ec590d…`) and the
+   capture of General Instruction chapter II of 4 December 2026 (110,622 bytes,
+   `5636017b…`). The second proved to be held already.
+2. Register the Haydock page image of section 5.
+3. Review the disposition rows for bindings 103 onward and for the former leads
+   92 and 94, which research wrote.
+
+From the research of 16 December, all done (section 12):
 
 1. Register the states read and not held: the *Nova Vulgata* Sirach state
    (171,549 bytes, `8b4dc581…`), Colossians (16,000 bytes, `377d2812…`) and
@@ -391,10 +494,11 @@ two short phrases are quoted. Guéranger's English is public domain.
    Lucam* on Luke 2:22–40 are bound at the artifact with line or verse loci, and
    passage records for them would make later review easier.
 
-## 12. Source registration
+## 12. Source registration of 16 December 2026
 
-Done on 16 December 2026 by the source-registration stage (iteration 0) of the
-same run, in the same checkout. Its own retrievals were made with curl over
+Done by the source-registration stage (iteration 0) of the v22 run
+`d970b2ffa223b599`. It is kept as the record of that work; bindings 103 onward
+are later. Its own retrievals were made with curl over
 verified TLS; no source text passed through a model.
 
 **States registered.** Each was re-hashed against the bytes before it was
@@ -463,3 +567,59 @@ every `make check-sources` member passed except
 formulary owner and the three edited registry files as missing from or stale
 in the Claude publication inventory. The leaf is still being written, so the
 inventory and its classification review are refreshed when it is installed.
+
+## 13. Source registration of 23 December 2026
+
+Done by the source-registration stage (iteration 0) of the v23 run
+`58f4a59d93749888`. Its retrievals were made with curl over verified TLS; no
+source text passed through a model.
+
+**States registered.**
+
+| Record | Bytes and SHA-256 | How the bytes were checked |
+| --- | --- | --- |
+| `artifact.felix-just.main-differences-1970-1998-usa-lectionary.2026-12-23-web.catholic-resources-html-53ec590d`, in a new work and edition | 45,516, `53ec590d…` | Fetched again, HTTP 200, with the size and hash context resolution recorded; nos. 17, 17A and 17B read. Restricted: the page claims copyright |
+| `artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.page-n804-99f825dc` | 1,483,063, `99f825dc…` | Research's file re-hashed; the notes on Psalm 104 read in the image. Remote: the modern printing's rights are unresolved |
+
+The Haydock note has a passage record,
+`passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-104-proposed-occasions`,
+which keeps the initials of the three views (section 8).
+
+**A state already held.** The General Instruction capture of 4 December has the
+same 110,622 bytes and the same SHA-256 as
+`…usccb-chapter-ii-html-2026-12-03-5636017b`, registered on 3 December from the
+bishops' own page. The capture was fetched again and matched. No second record
+was made; the existing one is bound. `context.md` lists this state as not in the
+library, which was mistaken.
+
+**A better witness of Bede.** The library now holds a passage of Bede on Luke
+2:16–17 collated with the page images of the Paris 1862 printing. It was read
+and bound, and quotations of that comment should be taken from it. The checked
+transcription of that printing stops at Luke 2:21, so Bede on 2:22–40 still
+rests on the remote wikitext.
+
+**Bindings.** Bindings 128–131 are Just's comparison, the Haydock passage, Bede
+on 2:16–17 and the later General Instruction state. The contexts of bindings 36,
+41, 46 and 59 named a fourth reading, which `interpretations.md` does not have;
+they now name the readings that use them. The passages behind bindings 28, 92, 94
+and 114–127 were read against what their contexts say of them, and none needed
+correction.
+
+**Dispositions.** `source-dispositions.toml` has 134 rows for the 131 bindings:
+76 admitted, 8 deferred, 2 rejected, 41 not commentary and 7 leads. The rejected
+rows are the wikitext of Bede on 2:16–17 and Haydock's optical text layer; each
+gives way to the better witness of the same words, and both stay as evidence of
+what was read. No canonical Scripture edge was added or changed. The deferred rows are
+those of section 12, less Bede on 2:16–17, with two more:
+
+| Key | Witness | Candidate extent | Missing |
+| --- | --- | --- | --- |
+| `catena-aurea-luke-2-22-40` | *Catena aurea* on Luke, Oxford English (OCR) | Luke 2:22–40 | page-image collation, verified transcription, passage record |
+| `haydock-ps-104-proposed-occasions` | Haydock, note to Psalm 104:1 | Psalm 104:1–45 | author standing, publishable controller, verified transcription |
+
+**Checks.** On 2026-12-23, on the final source records, `tools/source-library
+validate` passed for the whole library (26244 bindings) and for this leaf's 131
+bindings; the source-dispositions handoff check and the research-phase check
+passed in source mode. The strict source projection was not generated by this
+stage, and `make check-sources` was not run; the derived registers it compares
+were not refreshed.

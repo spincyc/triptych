@@ -2,8 +2,9 @@
 # and ownership only. It authors no date and is not a chronology source.
 # Citations are those of instance/manifest.md and propers/verified.md; Missal
 # elements are owned by the Holy Family shared owner, Lectionary elements by
-# this leaf. Written on 2026-12-16 by the research stage (iteration 0) of
-# proper-study run d970b2ffa223b599.
+# this leaf. Written on 2026-12-16 by the research stage of proper-study run
+# d970b2ffa223b599 and corrected at Psalm 105 on 2026-12-23 by the research
+# stage (iteration 0) of run 58f4a59d93749888.
 #
 # - Entrance antiphon: the Missal prints Lc 2, 16 without Cf. The antiphon is
 #   that verse without its opening Et, and it supplies the subject pastores,
@@ -19,8 +20,13 @@
 # - Psalms: the United States witnesses print Psalms 128 and 105 (Hebrew
 #   numbering); the Ordo prints Ps 127 and 104. Psalm 128's response is cf. v. 1
 #   in every witness (the Lectionary's plural against the Nova Vulgata's
-#   singular), so it is an adaptation. Psalm 105's response joins v. 7a to
-#   v. 8a; v. 7 is sung only in the response, so both loci stand. The Vulgate
+#   singular), so it is an adaptation. Psalm 105 is cited in the Ordo and
+#   in the United States heading as vv. 1-2, 3-4, 5-6, 8-9, but the United
+#   States text under that heading sings vv. 6-7 in the third strophe
+#   (research/context.md). The published citation is kept as the appointment,
+#   v. 7 is added because it is sung whole, and v. 5 keeps its row as cited
+#   though it is not sung in the United States. The response joins v. 7a to
+#   v. 8a, so both loci stand. The Vulgate
 #   title Alleluja of Ps 104:1, which the Ordo's 1b excludes, lies inside the
 #   whole-verse query for 105:1.
 # - Second reading, shorter form: Colossians 3:12-17, printed in the United
@@ -86,6 +92,7 @@ name = "Responsorial Psalm (Year B set)"
 owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
 citations = [
   { ref = "Psalm 105:1-2, 3-4, 5-6, 8-9", citation = "Psalm 105:1-2, 3-4, 5-6, 8-9", system = "hebrew", kind = "appointed" },
+  { ref = "Psalm 105:7", citation = "Psalm 105:7", system = "hebrew", kind = "appointed" },
   { ref = "Psalm 105:7a, 8a", citation = "Psalm 105:7a, 8a", system = "hebrew", kind = "response" },
 ]
 
