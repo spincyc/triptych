@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-galatas-dac3e5dd"
+edition_id = "edition.catholic-church.nova-vulgata.vatican-official-web"
+artifact_type = "web-page"
+media_type = "text/html"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "Official Vatican text, publicly accessible for comparison. No redistribution grant is asserted."
+rights_jurisdiction = "United States"
+source_url = "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-galatas_lt.html"
+retrieved = "2026-12-16"
+sha256 = "dac3e5ddb13fa4876d9bd280d6224d714eebc9be59de4fc4e32951339f5f48b1"
+byte_size = 21142
+indexable = false
+provenance = "Complete HTTPS response for the Vatican Ad Galatas page, fetched whole on 2026-12-16 by the resolve-context stage of the Claude proper-study run for the Solemnity of Mary, the Holy Mother of God (run 0e0ad05fb611bf9b), which recorded its byte size and SHA-256 in that leaf's research/context.md. The source-registration stage of the same run fetched the URL again on 2026-12-16: HTTP 200, Content-Length 21142, byte-identical (SHA-256 and size matching). No model mediated the bytes."
+notes = "Extent as measured on the exact bytes: the whole letter, chapters 1-6, ending at 6:18 (Gratia Domini nostri Iesu Christi cum spiritu vestro, fratres. Amen.). The page states no limitation of its own. Read by the resolve-context stage, and again by the source-registration stage on the re-fetched bytes, at Galatians 4:1-9: v. 4 at ubi venit plenitudo temporis, misit Deus Filium suum, factum ex muliere, factum sub lege; v. 6 in corda nostra clamantem: Abba, Pater!. Restricted: the exact bytes are identified, not retained."

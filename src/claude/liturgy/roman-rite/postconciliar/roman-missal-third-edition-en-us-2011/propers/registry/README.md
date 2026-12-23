@@ -2,7 +2,7 @@
 
 **Registry scope:** postconciliar Roman Rite; dioceses of the United States of America
 **Registry checked through:** 2026-07-25
-**Specific additions:** `PC-S51-A`, disposed and dated 2026-09-19; `PC-S52-A`, disposed and dated 2026-09-24; `PC-S54-A`, disposed and dated 2026-10-08; `PC-S55-A`, disposed and dated 2026-10-16; `PC-S01-B`, disposed and dated 2026-11-26; `PC-S02-B`, disposed and dated 2026-11-30; `PC-S03-B`, disposed and dated 2026-12-03; `PC-S04-B`, disposed and dated 2026-12-07; `PC-G03-ABC`, the edition's first General Calendar solemnity target, disposed and dated 2026-12-09; `PC-S05-ABC-VIGIL`, the first target of the Nativity of the Lord and the first to open its shared owner, disposed and dated 2026-12-16; `PC-S06-B`, disposed and dated 2026-12-16. No addition re-reviewed the records that preceded it.
+**Specific additions:** `PC-S51-A`, disposed and dated 2026-09-19; `PC-S52-A`, disposed and dated 2026-09-24; `PC-S54-A`, disposed and dated 2026-10-08; `PC-S55-A`, disposed and dated 2026-10-16; `PC-S01-B`, disposed and dated 2026-11-26; `PC-S02-B`, disposed and dated 2026-11-30; `PC-S03-B`, disposed and dated 2026-12-03; `PC-S04-B`, disposed and dated 2026-12-07; `PC-G03-ABC`, the edition's first General Calendar solemnity target, disposed and dated 2026-12-09; `PC-S05-ABC-VIGIL`, the first target of the Nativity of the Lord and the first to open its shared owner, disposed and dated 2026-12-16; `PC-S06-B`, disposed and dated 2026-12-16; `PC-S07-ABC`, disposed on 2026-12-16 and dated in a new 2027 occurrence record. No addition re-reviewed the records that preceded it.
 **Provider:** Anthropic Claude
 
 This non-publishable directory records how this edition-locale adopts and resolves [the stable postconciliar proper registry](../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md). Guide architecture remains in [the postconciliar proper profile](../../../../../../../../guidance/liturgy/postconciliar-propers.md). This edition record adopts the stable registry's keys, slugs, canonical order and counts without alteration; it adds no key and infers none.
@@ -19,6 +19,7 @@ This non-publishable directory records how this edition-locale adopts and resolv
 
 - [Formula dispositions](formula-dispositions.md) records which stable-registry targets this edition has evaluated and which remain unassessed.
 - [2026 occurrences](occurrences-2026.md) records dated national-calendar results for the targets that have publication leaves.
+- [2027 occurrences](occurrences-2027.md) records the same for civil year 2027, opened on 2026-12-16 for `PC-S07-ABC`.
 
 A target absent from these records is **unassessed**, which is not the same as `not-present-in-edition`. No collection-completeness claim follows from the leaves that exist. These records do not replace a leaf manifest, a leaf composition audit, a shared formulary audit, or a research scope.
 

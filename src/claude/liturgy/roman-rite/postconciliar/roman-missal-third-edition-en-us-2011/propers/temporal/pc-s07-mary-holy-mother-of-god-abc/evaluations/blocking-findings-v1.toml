@@ -1,0 +1,111 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+provider = "claude"
+run_id = "0e0ad05fb611bf9b"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "0e0ad05fb611bf9b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md §3 (Gospel row: authors and 'Held, not read'); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md Reading 1 ('Consequential difficulty', 'Limits') and the comparison table's 'Weakest link' row; source-bindings.toml and source-dispositions.toml (no Cyril entry except Sermon III)"
+problem = "The Gospel sweep reads Cyril of Alexandria, Commentary on Luke, Sermon III only. It neither reads nor lists the two preceding sermons in the same held artifact (src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-01-sermons-01-11-text-3081e336/cyril-on-luke-01-sermons-01-11.txt). Sermon II (line 117; lemma Lk 2:8-18, which includes the appointed vv. 16-18) answers the objection that 'He Who was now born was still a child, and wrapped in swaddling-clothes, and laid in a manger'. It replies that 'the Only-begotten was made flesh; that He endured to be born of a woman for our sakes … because a woman has brought forth in the flesh the Immanuel, Who is Life' (line 127). It then asks 'Wouldst thou see that He is by nature God, Who in the flesh was of woman?' (line 135). Sermon I (line 95; Lk 2:1-7, the same Nativity narrative) states: 'we proclaim the holy Virgin to be the mother of God, because God the Word was made flesh and became man'. The held Greek PG 72 fragment on Lk 2:10-14 and 2:21-24 (passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24, verified) also cites Gal 4:4 at the circumcision and names τῆς ἁγίας Θεοτόκου. It is likewise neither read nor dispositioned. Reading 1 nonetheless asks how the Gospel's Mary with the child in the manger warrants the claim that she is Dei Genetrix. It then concludes that 'Aquinas alone draws Nestorius's error and mater filii Dei in so many words' and that 'The step from the readings to the title Dei Genetrix is Aquinas's, not a Father's'. That conclusion rests on a missed held patristic witness, the Father most associated with the title, writing directly on the appointed Gospel. This bears on the solemnity's most consequential feature, its title. It misdirects drafting by presenting the divine motherhood as a scholastic inference rather than a patristic reading of the Gospel."
+required_result = "Read Cyril's Sermons I and II and bind them with exact loci. Bind Sermon II as direct exposition of Lk 2:8-18, noting which of its claims touch vv. 16-18. Bind Sermon I as illumination from the adjacent Nativity verses, not as exegesis of the appointed text. Read and bind or disposition the PG 72 fragment's 2:21 section. Add these to the Gospel row of the reception matrix and correct its 'Held, not read' list. Revise Reading 1's controlling claim, consequential difficulty, limits, weakest link and comparison table to state what Cyril actually supplies. Keep it apart from Aquinas's Gal 4:4 argument against Nestorius and from editorial synthesis. Record, with method, scope and result, a bounded search of the held witnesses to the appointed passages for the title Mother of God (Theotokos, Dei Genetrix, mater Dei). Any claim that survives about which author alone draws the title must be bounded by that search."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md §7 (Psalm 67 (66)) and the generated chronology.toml, chronology-table.tex and chronology-annotations.tex responsorial-psalm rows; src/sources/chronology/bindings.yaml (no traditional-attribution scope for Ps 66)"
+problem = "The research inspected the tracked Clementine title of Ps.66.1, 'In finem, in hymnis. Psalmus cantici David', and the Douay title, 'a psalm of a canticle for David'. It then deliberately left the chronology with only the collection-wide 'before c. 165 B.C.' bound and 'no attribution row', because the Hebrew title does not name David. guidance/scripture-chronology.md requires the opposite. It says 'An attribution's era must not disappear with the unproved occasion. Use traditional-attribution when an inspected title or received witness names the figure and an inspected chronological source dates that figure's era', and that edition-specific titles identify their witness. The shared corpus already does this for Latin-titled psalms whose Hebrew heading lacks David: Ps 32, 70, 92 and 94 (Vulgate numbering), and Ps 140 from the Clementine heading alone. The reusable subject israel.monarchy.david-traditional-era exists. The 2026-09-09 attribution review names a Davidic-titled psalm shown only with the Psalter bound as an 'omission of context'."
+required_result = "Add a traditional-attribution binding for Ps 66 (Vulgate numbering) to the shared chronology bindings. It should cite the tracked Clementine and Douay titles at Ps.66.1, note that the Hebrew heading names no one, and assert no occasion or composition date. Regenerate the chronology record and the orientation-v4 annotations with the chronology tool. Revise scope.md §7 so the psalm carries both the received Davidic attribution and the separate composition bound."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-003"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml binding 55 (Theodoret, Quaestiones in Octateuchum, role analogue)"
+problem = "This inspected analogue binding has no loci field. Its context gives only 'payload line 234', while source-dispositions.toml places it at Q. 11, PG 80 col. 361. The 48 other inspected bindings carry loci. The use is structural, and no reader is misled."
+required_result = "Give binding 55 the exact locus already recorded in its disposition (Quaest. in Num., Q. 11; PG 80 col. 361) when the research is next revised."
+
+[[observations]]
+stage = "research-review"
+location = "Makefile (working tree)"
+note = "The checkout carries an uncommitted Makefile edge for the pc-s07 PDF owner. context.md records it as a request to the driver. Makefile edits are reserved to the driver, so the driver should confirm that it owns this change before sealing."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex"
+note = "The generated rows show the Isaiah antiphon's reference without the Missal's 'Cf.'. They do not distinguish the psalm response from the verses. Both are tool-owned presentation; the research disclosed the Vulgate-numbering constraint, and the study prose should keep the Missal's 'Cf.'."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md (Ordo tituli)"
+note = "Checked against the OLM 1981 text layer at no. 18. The Gospel titulus reads 'Invenerunt Mariam et Ioseph et infantem. Et post dies octo, vocatum est nomen eius Iesus' as recorded. Praenotanda 95 a reads 'lectiones agunt et de Virgine Dei Genetrice et de impositione Sanctissimi Nominis Iesu'."
