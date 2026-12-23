@@ -18,6 +18,8 @@ const daySource = source('day-reader.js');
 const propersSource = source('propers-reader.js');
 const results = [];
 function test(name, run) { run(); results.push(name); }
+// Nothing is remembered for the address: the asked-for location decides.
+const unremembered = {place: {settle: () => false}, openExplanation: () => {}};
 const clone = (value) => JSON.parse(JSON.stringify(value));
 function exactFunction(sourceText, name) {
   const match = new RegExp('^  (?:async )?function ' + name + '\\(', 'm').exec(sourceText);
@@ -267,7 +269,8 @@ test('Day choice preserves prefixed group location and the existing result-focus
   const restored = [];
   Object.assign(view.context, {reading: view.node.parentElement || {
     querySelectorAll: () => [view.node], querySelector: () => view.node
-  }, readerShell: {restoreSemanticLocation: (value) => { restored.push(value); return true; }}});
+  }, readerShell: {restoreSemanticLocation: (value) => { restored.push(value); return true; }},
+    ...unremembered});
   vm.runInContext(exactFunction(daySource, 'restorePendingNavigation'), view.context);
   view.context.restorePendingNavigation(view.navigation[0][2]);
   assert.equal(restored[0].id, target);
@@ -283,7 +286,7 @@ function navContext(entrance, state, initialHash) {
     pushState(value, _, url) { this.state = value; pushes.push(url); }};
   Object.assign(env.context, {Shell: env.Shell, Contract: C, runtime: {normalized: {state}, mode: 'read'},
     history, location, readerShell: {captureSemanticLocation: () => ({kind: 'event', id: gospel})},
-    renderCandidate: () => {}, dayReaderDebug: {}});
+    renderCandidate: () => {}, dayReaderDebug: {}, place: {unseen: () => false}});
   const text = entrance === 'day' ? daySource : propersSource;
   (entrance === 'day' ? ['hashWith', 'navigate'] : ['eventLocation', 'internalHash', 'navigate'])
     .forEach((name) => vm.runInContext(exactFunction(text, name), env.context));
@@ -419,9 +422,17 @@ test('changing the appointed prayer retires a witness only when its last text is
 
 test('dedicated CommonJS controls retain browser DOM, legacy migration, and disabled Day negatives', () => {
   const commonJS = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
-  assert.deepEqual(Object.keys(commonJS).sort(), ['adaptProperChoiceRequest', 'attachMemorialPrayers',
-    'attachSourcePathChoices', 'createDayDateControls', 'januaryPrayerChooser',
-    'properChoiceRemovals', 'renderProperChoice', 'votiveChantChooser']);
+  assert.deepEqual(Object.keys(commonJS).sort(), [
+    'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachPartialReading', 'attachSourcePathChoices',
+    'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
+    'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayFormLabel', 'dayFormTitle',
+    'dayReadingSelector', 'dayWitnessLinks', 'dedicationLocationControl', 'definitionList',
+    'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
+    'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHash', 'projectSemanticResult',
+    'properChoiceRemovals', 'readableLabel', 'renderProperChoice', 'renderTranslationWitnessChoice',
+    'replaceReading', 'shortWitnessTitle', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
+    'withheldPositions'
+  ]);
   function snapshot(node) {
     return {tag: node.tagName, className: node.className, dataset: {...node.dataset},
       attributes: {...node.attributes}, text: node.textContent, id: node.id || null,
@@ -572,7 +583,8 @@ test('source path selection replaces the whole tuple atomically, migrates scalar
   assert.deepEqual(view.navigation[0][2], {location: {kind: 'event', id}, focus: {kind: 'proper-choice-result', event: id}});
   assert.equal(JSON.stringify(view.state), before);
   assert(view.probes.every((candidate) => candidate.properChoices[owned[0]] === candidate.properChoices[owned[1]]));
-  Object.assign(view.context, {reading: view.node, readerShell: {restoreSemanticLocation: () => true}});
+  Object.assign(view.context, {reading: view.node, readerShell: {restoreSemanticLocation: () => true},
+    ...unremembered});
   if (entrance === 'day') {
     vm.runInContext(exactFunction(daySource, 'restorePendingNavigation'), view.context);
     view.context.restorePendingNavigation(view.navigation[0][2]);
@@ -605,7 +617,8 @@ test('null placement starts the container and null event focus restores the chec
     const intent = view.navigation[0][2];
     assert.equal(view.node.children[0], view.wrapper); assert.equal(intent.location, null);
     assert.equal(intent.focus.kind, 'source-path-option');
-    Object.assign(view.context, {reading: view.node, readerShell: {restoreSemanticLocation: () => true}});
+    Object.assign(view.context, {reading: view.node, readerShell: {restoreSemanticLocation: () => true},
+    ...unremembered});
     if (entrance === 'day') {
       vm.runInContext(exactFunction(daySource, 'restorePendingNavigation'), view.context);
       view.context.restorePendingNavigation(intent);

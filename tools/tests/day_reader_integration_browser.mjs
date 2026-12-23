@@ -2473,11 +2473,13 @@ async function runAssertions(cdp, base) {
     const invalidDate = await evaluate(cdp, `({
       text: document.querySelector('#date-surface').innerText,
       values: [...document.querySelectorAll('#date-form input, #date-form select')].map(row => row.value),
-      disabled: [...document.querySelectorAll('#reader-bible, #reader-orations, #reader-formulary, #reader-ordinary-lang, #reader-ordinary-option, #previous-date, #next-date')].every(row => row.disabled),
-      escapable: [...document.querySelectorAll('#reader-date, #reader-missal, #date-form .surface-apply, #today-date')].every(row => !row.disabled)
+      disabled: [...document.querySelectorAll('#reader-bible, #reader-orations, #reader-formulary, #reader-ordinary-lang, #reader-ordinary-option')].every(row => row.disabled),
+      escapable: [...document.querySelectorAll('#reader-date, #reader-missal, #date-form .surface-apply, #today-date, #previous-date, #next-date')].every(row => !row.disabled)
     })`);
     assert.doesNotMatch(invalidDate.text, stalePattern);
-    assert.ok(invalidDate.values.every(value => value === ''), JSON.stringify(invalidDate));
+    // The date is the address's own, so the reader can step on from it; every
+    // other control is empty.
+    assert.deepEqual(invalidDate.values.filter(value => value !== ''), ['2026-08-02'], JSON.stringify(invalidDate));
     assert.equal(invalidDate.disabled, true);
     // ...and the way out of the failure is still live. A cleared control shows
     // no prior selection; a disabled one shows no way back.
@@ -2494,7 +2496,28 @@ async function runAssertions(cdp, base) {
     assert.equal(await evaluate(cdp, `document.querySelector('#celebration-title').textContent`),
       'Tenth Sunday after Pentecost');
 
+    // A Mass being read outlasts a date that cannot be loaded: it stays whole
+    // under its own name, and the notice says which date did not open.
+    const kept = await evaluate(cdp, `document.querySelector('#reader-document').innerText`);
     await transitionHash(cdp, STATES.loadFailure);
+    const failure = await evaluate(cdp, `({
+      reading: document.querySelector('#reader-document').innerText,
+      title: document.querySelector('#celebration-title').textContent,
+      date: document.querySelector('#celebration-date').textContent,
+      shown: dayReaderDebug.state.civilDate, asked: document.querySelector('#reader-date').value,
+      busy: document.querySelector('#reader-document').getAttribute('aria-busy'),
+      notice: document.querySelector('.reader-notice:not([hidden])')?.innerText || ''
+    })`);
+    assert.equal(failure.reading, kept);
+    assert.equal(failure.title, 'Tenth Sunday after Pentecost');
+    assert.match(failure.date, /2 August 2026/);
+    assert.equal(failure.shown, '2026-08-02');
+    assert.equal(failure.asked, '2121-08-02');
+    assert.equal(failure.busy, 'false');
+    assert.match(failure.notice, /2 August 2121 could not be opened/);
+
+    // Opened on its own, the same address has no Mass to keep and shows none.
+    await navigateCandidate(cdp, base, STATES.loadFailure);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'unrenderable');
     assert.equal(await evaluate(cdp, 'dayReaderDebug.state'), null);
     await openSurface(cdp, 'details');
@@ -3769,7 +3792,7 @@ async function captureCandidate(cdp, base, state, kind) {
   if (kind === 'deep') {
     await evaluate(cdp, 'window.scrollTo(0, document.documentElement.scrollHeight - innerHeight - 8)');
   } else if (kind === 'why') {
-    await click(cdp, 'details.day-reasoning summary');
+    await evaluate(cdp, `document.querySelector('details.day-reasoning').open = true`);
   } else if (['date', 'contents', 'mode', 'details'].includes(kind)) {
     await openSurface(cdp, kind);
   }

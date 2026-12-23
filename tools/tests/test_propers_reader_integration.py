@@ -86,27 +86,20 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(text(HTML).count('data-reader-shell'), 1)
         self.assertNotIn("TriptychReaderShell =", text(JS))
         self.assertNotIn("showModal()", text(JS))
-        # The adapter may identify the Browse trigger when it must foreground
-        # an unresolved entry, but lifecycle ownership remains in the shell.
-        self.assertEqual(text(JS).count('data-reader-action="browse"'), 1)
+        # Lifecycle ownership of every surface remains in the shell.
+        self.assertNotIn('data-reader-action="browse"', text(JS))
 
-    def test_route_foregrounded_browse_does_not_take_the_page(self) -> None:
-        """A new visit still opens Browse, but non-modally and without focus.
+    def test_a_new_visit_opens_no_sheet_over_the_page(self) -> None:
+        """The page is the index of Masses, so no route opens Browse unasked.
 
-        `readerShell.open('browse', ...)` on load used `showModal()`, which made
-        the document inert: Tab never reached the site's skip link (27
-        `skip-link-targets-existing-element` failures in the artifact gate).
-        The route now asks the shell for its non-modal presentation, which the
-        shell dismisses on focus leaving it or on Escape; the reader's own
-        Browse action stays modal. Driven for real in the Propers harness.
+        Opened modally on load it made the document inert and Tab never reached
+        the site's skip link (27 `skip-link-targets-existing-element` failures
+        in the artifact gate). The shell keeps its non-modal presentation; the
+        reader's own Browse action stays modal.
         """
         source = text(JS)
-        self.assertEqual(source.count("{ modal: false }"), 1)
-        self.assertIn(
-            "readerShell.open('browse', shellRoot.querySelector('[data-reader-action=\"browse\"]'),\n"
-            "          { modal: false });",
-            source,
-        )
+        self.assertNotIn("readerShell.open(", source)
+        self.assertNotIn("{ modal: false }", source)
         shell = text(SHELL_JS)
         self.assertEqual(shell.count("showModal()"), 1)
         for token in (
@@ -166,7 +159,8 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         ):
             self.assertIn(token, projection)
         self.assertIn("!hasMass || !hasType", source)
-        self.assertIn("No liturgical text is selected by list order", source)
+        # The landing is an index of links; no Mass is chosen for the reader.
+        self.assertIn("properSearch.landing(runtime.normalized.state.edition.id)", source)
         self.assertNotIn("state.masses[0].key", source)
 
     def test_form_and_location_require_exact_identity_and_never_canonicalize_away(self) -> None:

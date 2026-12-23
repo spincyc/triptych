@@ -140,6 +140,7 @@ function selectStub() {
       if (options.indexOf(held) < 0) held = '';
     },
     replaceChildren() { options = []; held = ''; },
+    addEventListener() {},
     get options() { return options.slice(); },
     get value() { return held; },
     set value(next) { held = options.indexOf(next) >= 0 ? next : ''; }
@@ -192,9 +193,10 @@ function replayReset(scenario) {
   const window = {location: {hash: scenario.hash}};
   const runtime = {missals: missalRows(scenario.missals)};
   const T = {
-    fillSelect(select, rows) { select.setOptions(rows.map((row) => row.value)); }
+    fillSelect(select, rows) { select.setOptions(rows.map((row) => row.value)); },
+    missalLabel(row) { return row.id; }
   };
-  const dateInput = {value: 'stale'};
+  const dateInput = {value: 'stale', addEventListener() {}};
   const missalSelect = selectStub();
   const bibleSelect = selectStub();
   const orationsSelect = selectStub();
@@ -218,7 +220,8 @@ function replayReset(scenario) {
     'reader-formulary-field': formularyField, 'reader-formulary': formularySelect,
     'reader-mass-form-field': massFormField, 'reader-mass-form': massFormSelect,
     'reader-ordinary-lang-field': ordinaryLangField, 'reader-ordinary-lang': ordinaryLangSelect,
-    'reader-ordinary-option-field': ordinaryOptionField, 'reader-ordinary-option': ordinaryOptionSelect};
+    'reader-ordinary-option-field': ordinaryOptionField, 'reader-ordinary-option': ordinaryOptionSelect,
+    'reader-witness-field': {hidden: false}, 'reader-witness': selectStub()};
   globalThis.document = {getElementById(id) {
     if (!Object.hasOwn(nodes, id)) throw new Error('missing Date fixture node: ' + id);
     return nodes[id];
@@ -537,9 +540,10 @@ class DayMissalSwitchTests(unittest.TestCase):
         self.assertEqual(rows[1]["missal"], "roman-1962")
         for row in rows:
             self.assertEqual(row["missalOptions"], ["roman-1962", "postconciliar"])
-            # The rest of the surface is still emptied: only the missal in
-            # effect survives a failure, and no prior day does.
-            self.assertEqual(row["date"], "")
+            # The rest of the surface is still emptied: only the missal and
+            # the date the address asks for survive a failure, so a reader can
+            # step on or try again, and no prior day does.
+            self.assertEqual(row["date"], REPORTED_DATE)
             self.assertFalse(row["enabled"])
 
     def test_a_missal_no_manifest_offers_is_not_invented_into_the_select(self) -> None:

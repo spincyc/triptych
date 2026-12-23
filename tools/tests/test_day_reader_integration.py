@@ -102,14 +102,12 @@ const structure = {masses: [{key: 'authored-mass', forms: [
 ]}]};
 const proper = unresolvedChoiceDocument(properResult(['night', 'day']), {}, structure);
 const properNodes = all(proper.node);
-const radios = properNodes.filter((node) => node.tagName === 'INPUT');
-const submit = properNodes.find((node) => node.tagName === 'BUTTON');
-const form = properNodes.find((node) => node.tagName === 'FORM');
-const initiallyDisabled = submit.disabled;
-radios[1].checked = true;
-form.listeners.change();
-const enabledAfterChoice = !submit.disabled;
-form.listeners.submit({preventDefault() {}});
+const choicesIn = (nodes) => nodes.filter((node) => node.tagName === 'BUTTON' && node.dataset.choiceOption);
+const buttons = choicesIn(properNodes);
+const navigatedBeforeChoice = navigations.length;
+const preselected = properNodes.filter((node) => node.checked || node.tagName === 'INPUT').length;
+buttons[1].listeners.click();
+const navigatedByOnePress = navigations.length - navigatedBeforeChoice;
 
 const calendar = unresolvedChoiceDocument({
   resolved: null,
@@ -120,11 +118,8 @@ const calendar = unresolvedChoiceDocument({
   {key: 'saint', label: 'Saint'}, {key: 'feria', label: 'Weekday'}
 ]}, {masses: []});
 const calendarNodes = all(calendar.node);
-const calendarRadios = calendarNodes.filter((node) => node.tagName === 'INPUT');
-const calendarForm = calendarNodes.find((node) => node.tagName === 'FORM');
-calendarRadios[0].checked = true;
-calendarForm.listeners.change();
-calendarForm.listeners.submit({preventDefault() {}});
+const calendarButtons = choicesIn(calendarNodes);
+calendarButtons[0].listeners.click();
 
 function rejection(ids, forms) {
   try {
@@ -138,13 +133,14 @@ process.stdout.write(JSON.stringify({
   proper: {
     className: proper.node.className, tabIndex: proper.node.tabIndex,
     headingId: proper.id, text: proper.node.textContent,
-    radioIds: radios.map((node) => node.value),
-    initiallyDisabled, enabledAfterChoice,
+    optionIds: buttons.map((node) => node.dataset.choiceOption),
+    types: buttons.map((node) => node.type),
+    navigatedBeforeChoice, preselected, navigatedByOnePress,
     navigation: navigations[0]
   },
   calendar: {
     headingId: calendar.id,
-    radioIds: calendarRadios.map((node) => node.value),
+    optionIds: calendarButtons.map((node) => node.dataset.choiceOption),
     navigation: navigations[1]
   },
   mainError: rejection(['main', 'day'], [
@@ -305,7 +301,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "branch.dataset.territorialBranch = row.branch.option",
             "runtime.branches = rendered.map(function (row)",
             "runtime.branch = multiple ? null : rendered[0].branch",
-            "title.textContent = multiple\n      ? formattedDate + ' — Regional Observances'",
+            "title.textContent = multiple\n      ? 'Regional Observances'",
             "territory: row.branch.option",
         ):
             self.assertIn(token, source)
@@ -379,12 +375,10 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "section.dataset.unresolvedChoice = choice.id",
             "section.tabIndex = -1",
             "const fieldset = T.el('fieldset')",
-            "input.type = 'radio'",
-            "input.dataset.choiceOption = option.id",
-            "submit.disabled = true",
+            "window.TriptychSourceChoiceControls.dayChoiceOptions(T,",
             "optionIds.indexOf('main') >= 0",
             "source choice options do not match the readable identities",
-            "readDaySelection(branch, properForm ? result.resolved.formulary : selected.value",
+            "readDaySelection(branch, properForm ? result.resolved.formulary : id, properForm ? id : null)",
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
@@ -395,6 +389,9 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "if (readable.length > 1 && runtime.result && runtime.result.resolved &&",
             text(DATE_CONTROLS_JS),
         )
+        for token in ("button.type = 'button'", "button.dataset.choiceOption = one.id",
+                      "button.addEventListener('click', function () { choose(one.id); });"):
+            self.assertIn(token, text(DATE_CONTROLS_JS))
         self.assertIn("'No default selected'", source)
         choice_gate = source.index("if (primaryDayChoice(result, branch))")
         render_gate = source.index("if (!result.resolved)", choice_gate)
@@ -410,17 +407,19 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn("proper-form-choice", value["proper"]["className"])
         self.assertEqual(value["proper"]["tabIndex"], -1)
         self.assertEqual(value["proper"]["headingId"], "proper-form-choice")
-        self.assertEqual(value["proper"]["radioIds"], ["night", "day"])
+        self.assertEqual(value["proper"]["optionIds"], ["night", "day"])
+        self.assertEqual(value["proper"]["types"], ["button", "button"])
         self.assertIn("At Night", value["proper"]["text"])
         self.assertIn("During the Day", value["proper"]["text"])
-        self.assertTrue(value["proper"]["initiallyDisabled"])
-        self.assertTrue(value["proper"]["enabledAfterChoice"])
+        self.assertEqual(value["proper"]["navigatedBeforeChoice"], 0)
+        self.assertEqual(value["proper"]["preselected"], 0)
+        self.assertEqual(value["proper"]["navigatedByOnePress"], 1)
         self.assertEqual(value["proper"]["navigation"]["updates"], {
             "mass": "authored-mass", "form": "day", "location": None,
         })
         self.assertCountEqual(value["proper"]["navigation"]["removals"], ["translation-witness", "location"])
         self.assertEqual(value["calendar"]["headingId"], "calendar-formulary-choice")
-        self.assertEqual(value["calendar"]["radioIds"], ["saint", "feria"])
+        self.assertEqual(value["calendar"]["optionIds"], ["saint", "feria"])
         self.assertEqual(value["calendar"]["navigation"]["updates"], {
             "mass": "saint", "form": None, "location": None,
         })

@@ -12,8 +12,20 @@
   const Study = window.TriptychPropersStudy;
   let ReadPayload = window.TriptychPropersReadPayload;
 
-  if (!T || !Contract || !Adapters || !Shell) {
-    throw new Error('Propers reader requires production browser, state, adapter, and shell modules');
+  // A formulary assembled without one of these would silently lose words.
+  const missingModules = ['Triptych', 'LiturgyReaderState', 'LiturgyReaderStateAdapters', 'TriptychReaderShell',
+    'TriptychSourceChoiceControls', 'TriptychPropersEvents', 'OrdinarySeating', 'TriptychOrationConclusions',
+    'TriptychSourceLocalActorSequences'].filter(name => !window[name]);
+  if (missingModules.length) {
+    moduleFailure();
+    throw new Error('Propers reader requires production browser, state, adapter, and shell modules: ' +
+      missingModules.join(', '));
+  }
+
+  function moduleFailure() {
+    document.getElementById('reader-document').textContent =
+      'Part of this reader did not load. Check the connection, then reload the page.';
+    import('./reader-place.js').then(() => window.TriptychReaderPlace.moduleFailure());
   }
 
   const PROPERS_INDEX = 'structure/propers/index.json';
@@ -68,6 +80,7 @@
     bibleSelect, orationsSelect, witnessSelect].filter(Boolean);
   const ordinaryControls = window.TriptychSourceChoiceControls.createPropersOrdinaryControls({ T: T });
 
+  let place = null;
   const cache = new Map();
   let properSearch = null;
   const runtime = {
@@ -419,6 +432,13 @@
       errors
     );
     const groups = groupByKind(structure.masses || []);
+    // A Mass key names one Mass in its missal; the type only files it.
+    const filed = parsed.present.includes('mass') && !parsed.present.includes('type') &&
+      groups.find(group => group.masses.some(row => row.key === parsed.recognized.mass));
+    if (filed) {
+      parsed.recognized.type = filed.kind;
+      parsed.present.push('type');
+    }
     const hasType = parsed.present.indexOf('type') >= 0;
     const hasMass = parsed.present.indexOf('mass') >= 0;
     const hasForm = parsed.present.indexOf('form') >= 0;
@@ -444,7 +464,7 @@
     }
     if (hasMass && !hasType) {
       errors.push({
-        code: 'incomplete-explicit-identity', path: 'type',
+        code: 'incomplete-explicit-identity', path: 'mass',
         message: 'the current Propers identity requires both type and mass'
       });
     }
@@ -556,30 +576,21 @@
   }
 
   function replaceReading(node) {
+    place.beforeSwap();
     window.TriptychSourceChoiceControls.replaceReading(reading, node, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents([]);
   }
 
-  function failureNode(errors, heading) {
-    const section = T.el('section', 'candidate-failure');
-    section.appendChild(T.el('h2', null, heading || 'This explicit selection is invalid'));
-    section.appendChild(T.el('p', null,
-      'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.'));
-    const list = T.el('ul');
-    (errors || []).forEach(function (error) {
-      list.appendChild(T.el('li', null, (error.path ? error.path + ': ' : '') +
-        (error.message || String(error))));
-    });
-    section.appendChild(list);
-    return section;
-  }
-
   function renderFailure(errors, heading) {
-    clearSelectionState(heading ? 'failed' : 'invalid');
+    const load = (errors || []).find(row => row.code === 'candidate-load');
+    // The Mass on screen outlasts a request that could not be loaded.
+    if (load && place.keepAfterFailure(load)) return;
+    clearSelectionState(load || heading ? 'failed' : 'invalid');
     resetBrowseSurface();
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
-    replaceReading(failureNode(errors, heading));
+    replaceReading(place.refusal({ errors, load, heading,
+      explanation: 'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.' }));
     title.textContent = 'Selection unavailable';
     typeLine.textContent = '';
     metaLine.textContent = 'Propers · explicit state rejected';
@@ -589,16 +600,16 @@
       return { code: row.code || null, path: row.path || '', message: row.message || String(row) };
     });
     refreshDetailsAfterOutcome();
+    // Browse stays a way out: it lists what the missal holds.
+    if (!load && runtime.manifests && missalSelect.value) draftMissal(missalSelect.value);
   }
 
   function renderBrowseEntry() {
     const section = T.el('section', 'candidate-entry');
-    section.appendChild(T.el('h2', null, 'Select a formulary'));
-    section.appendChild(T.el('p', null,
-      'Browse by missal and formulary type, then choose the particular Mass or formulary to read. No liturgical text is selected by list order.'));
+    if (properSearch) section.appendChild(properSearch.landing(runtime.normalized.state.edition.id));
     replaceReading(section);
-    title.textContent = 'Choose a formulary';
-    typeLine.textContent = 'Propers are read independently of a civil date';
+    title.textContent = 'Choose a Mass';
+    typeLine.textContent = 'Read any Mass of this missal by its name or season';
     const state = runtime.normalized.state;
     const missal = missalRow(state.edition.id);
     const bible = bibleRow(state.bible.id);
@@ -613,7 +624,7 @@
     ] : []);
     coverageNotice.textContent = recension && recension.notice || '';
     coverageNotice.hidden = !(recension && recension.notice);
-    document.title = 'Choose a formulary — Propers — Triptych';
+    document.title = 'Choose a Mass — Propers — Triptych';
   }
 
   function sourceIndex(event) {
@@ -698,19 +709,22 @@
     runtime.pendingPreferences = navigation.rememberPreferences === true;
     const currentLocation = readerShell.captureSemanticLocation();
     const currentState = history.state && typeof history.state === 'object' ? history.state : {};
-    history.replaceState(
+    // An address whose Mass never appeared is not a place to come back to.
+    const unseen = place.unseen() === true;
+    if (!unseen) history.replaceState(
       Object.assign({}, currentState, { propersReaderLocation: currentLocation }),
       '', window.location.href
     );
     runtime.pendingLocation = Object.prototype.hasOwnProperty.call(navigation, 'location')
       ? navigation.location : currentLocation;
     runtime.pendingLocationSet = true;
+    runtime.pendingAsked = Object.prototype.hasOwnProperty.call(navigation, 'location');
     runtime.pendingFocus = navigation.focus || null;
     const canonicalUpdates = Object.assign({}, updates || {}, {
       location: eventLocation(runtime.pendingLocation)
     });
     const canonicalHash = internalHash(canonicalUpdates, removals);
-    history.pushState({ propersReaderLocation: runtime.pendingLocation }, '',
+    history[unseen ? 'replaceState' : 'pushState']({ propersReaderLocation: runtime.pendingLocation }, '',
       Contract.canonicalRoute('propers', window.location.pathname) +
       window.location.search + canonicalHash);
     renderCandidate();
@@ -776,7 +790,7 @@
     const section = ProperEvents.renderFormChoice(result, mass);
     if (!section) return false;
     replaceReading(section);
-    title.textContent = mass.name || mass.key;
+    title.textContent = window.TriptychReaderPlace.displayName(mass.name || mass.key);
     typeLine.textContent = 'Source-appointed form required';
     metaLine.textContent = 'Propers · ' +
       (runtime.normalized.state.requestedMode === 'missal' ? 'Missal' : 'Read') +
@@ -818,7 +832,7 @@
     const held = await T.fetchFragments(bible, T.citationsOf(mass), runtime.normalized.state, runtime.bibles);
     if (serial !== runtime.serial) return false;
     const fragment = document.createDocumentFragment();
-    const contents = [];
+    let contents = [];
     const uncompiled = T.massIsUncompiled(mass) ? T.uncompiledNote(mass) : null;
     const state = runtime.normalized.state;
     const missalMode = state.requestedMode === 'missal';
@@ -899,6 +913,10 @@
     if (eventLocation(location) && semanticIds.indexOf(eventLocation(location)) < 0) {
       return { invalidLocation: true, semanticIds: semanticIds };
     }
+    if (missalMode) {
+      contents = window.TriptychReaderPlace.withLandmarks(contents, fragment, state.edition.id, state.languages.ordinary);
+    }
+    place.beforeSwap();
     window.TriptychSourceChoiceControls.replaceReading(reading, fragment, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
@@ -915,7 +933,7 @@
     const witnessId = state.languages.translationWitness || null;
     const witness = translationWitnessRow(runtime.structure, witnessId);
     const recension = recensionContext(runtime.structure, mass);
-    title.textContent = mass.name || mass.key;
+    title.textContent = window.TriptychReaderPlace.displayName(mass.name || mass.key);
     typeLine.textContent = group && group.label || T.titleCase(state.formulary.type);
     const cycle = Object.prototype.hasOwnProperty.call(state, 'cycle') ? T.cycleLabel(state.cycle) : null;
     metaLine.textContent = [
@@ -1098,7 +1116,8 @@
     browseStatus.textContent = 'Choose an edition to begin a new formulary selection.';
     setBrowseEnabled(false);
     if (runtime.manifests) {
-      fillMissals(runtime.manifests.properIndex.default);
+      const asked = new URLSearchParams(window.location.hash.replace(/^#/, '')).get('missal');
+      fillMissals(missalRow(asked) ? asked : runtime.manifests.properIndex.default);
       fillBibles(Contract.defaultBibleId(runtime.bibles));
       missalSelect.disabled = false;
       bibleSelect.disabled = false;
@@ -1164,19 +1183,7 @@
   }
 
   function definitionList(rows) {
-    const list = T.el('dl', 'details-list');
-    rows.forEach(([label, val]) => {
-      if (val === null || val === undefined || val === '') return;
-      const dt = T.el('dt', null, label), dd = T.el('dd', null);
-      if (val?.nodeType) dd.appendChild(val);
-      else {
-        const text = String(val);
-        dd.textContent = text;
-        if (text.length > 72) { dt.classList.add('is-wide'); dd.classList.add('is-wide'); }
-      }
-      list.append(dt, dd);
-    });
-    return list;
+    return window.TriptychSourceChoiceControls.definitionList(T, rows);
   }
 
   function actStationLink(actId) {
@@ -1311,8 +1318,10 @@
     T.displayMissalWitnessLinks(shellRoot, links);
     window.TriptychSourceChoiceControls.syncPropers?.(T, runtime);
     runtime.detailsLoaded = false;
-    detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
-    if (readerShell.openSurface() === 'details') populateDetails();
+    place.refill(detailsBody, function () {
+      detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
+      if (readerShell.openSurface() === 'details') populateDetails();
+    });
   }
 
   const readerShell = Shell.create({
@@ -1363,24 +1372,39 @@
     runtime.pendingLocation = null;
     runtime.pendingLocationSet = false;
     runtime.pendingFocus = null;
+    // Only a place chosen on purpose may refuse the reading or move the reader.
+    const chosen = runtime.pendingAsked === true;
+    const recalled = runtime.pendingRecalled === true;
+    runtime.pendingAsked = false;
+    runtime.pendingRecalled = false;
     runtime.browseSerial += 1;
-    if (readerShell.openSurface()) readerShell.close({ restoreFocus: false });
-    clearSelectionState('loading');
     window.propersReaderReady = false;
     window.propersReaderDebug.ready = false;
     window.propersReaderDebug.error = null;
-    reading.setAttribute('aria-busy', 'true');
-    reading.replaceChildren(T.el('p', 'placeholder', 'Loading Propers selection…'));
-    readerShell.setContents([]);
-    title.textContent = 'Loading Propers selection';
-    typeLine.textContent = '';
-    metaLine.textContent = 'Propers · selection loading';
-    document.title = 'Propers — Triptych';
-    coverageNotice.textContent = '';
-    coverageNotice.hidden = true;
-    resetBrowseSurface();
+    // The Mass on screen stays there until its replacement is ready.
+    if (!place.begin()) {
+      if (readerShell.openSurface()) readerShell.close({ restoreFocus: false });
+      clearSelectionState('loading');
+      reading.setAttribute('aria-busy', 'true');
+      reading.replaceChildren(T.el('p', 'placeholder', 'Loading the Mass…'));
+      readerShell.setContents([]);
+      title.textContent = 'Loading the Mass…';
+      typeLine.textContent = '';
+      metaLine.textContent = 'Propers · selection loading';
+      document.title = 'Propers — Triptych';
+      coverageNotice.textContent = '';
+      coverageNotice.hidden = true;
+      resetBrowseSurface();
+      detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
+    }
     if (properSearch) properSearch.clear();
-    detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
+    window.propersReaderDebug.state = null;
+    window.propersReaderDebug.semantic = null;
+    window.propersReaderDebug.outcome = 'loading';
+    function settle(location, linked) {
+      return place.settle({ asked: chosen || recalled ? location : null, back: recalled,
+        linked: linked || !chosen && eventLocation(location) ? location : null });
+    }
 
     try {
       window.LiturgyReaderProperPayload?.warmPropers(load, window.location.hash);
@@ -1390,8 +1414,8 @@
         ((manifests.ordinaryIndex && manifests.ordinaryIndex.calendars) || [])
           .flatMap(function (row) { return row.variants || []; })
       ));
-      const parsed = Contract.parseLegacy('propers', window.location.hash,
-        { variantKeys: variantKeys });
+      const parsed = place.withoutFragments(Contract.parseLegacy('propers', window.location.hash,
+        { variantKeys: variantKeys }));
       const prepared = await prepare(parsed, manifests, serial);
       if (prepared.superseded || serial !== runtime.serial) return;
       if (!prepared.ok) {
@@ -1434,13 +1458,15 @@
         const errors = Compare.preflight(parsed);
         if (errors.length) { renderFailure(errors); return; }
       }
-      const location = pendingLocationSet ? pendingLocation : (normalized.state.semanticLocation && {
+      let location = pendingLocationSet ? pendingLocation : (normalized.state.semanticLocation && {
         kind: 'event', id: normalized.state.semanticLocation.eventId
       }) || null;
       await window.TriptychReaderOptionalRuntime?.forState(normalized.state);
       if (serial !== runtime.serial) return;
+      runtime.result = null;
+      runtime.mass = null;
+      runtime.compareView = null;
       runtime.normalized = normalized;
-      setModePresentation(normalized.state.requestedMode);
       window.propersReaderDebug.state = normalized.state;
       window.propersReaderDebug.legacy = normalized.legacy;
       if ((Compare && Study ? ['read', 'missal', 'compare', 'study'] :
@@ -1463,19 +1489,19 @@
         canonicalize(normalized, location, pendingLocationSet);
         runtime.outcome = 'browse';
         window.propersReaderDebug.outcome = 'browse';
+        setModePresentation(normalized.state.requestedMode);
         renderBrowseEntry();
         populateBrowseSurface();
         refreshDetailsAfterOutcome();
+        settle(null);
         if (serial !== runtime.serial) return;
-        // Foregrounded by the route, not asked for: shown without taking the
-        // page, so the document stays live and its skip link reachable.
-        readerShell.open('browse', shellRoot.querySelector('[data-reader-action="browse"]'),
-          { modal: false });
         return;
       }
 
       if (normalized.state.requestedMode === 'compare' && Compare) {
         let compared;
+        setModePresentation('compare');
+        place.beforeSwap();
         try {
           compared = await Compare.present({
             state: normalized.state, structure: prepared.structure, runtime: runtime,
@@ -1514,12 +1540,12 @@
         runtime.outcome = 'ready';
         window.propersReaderDebug.outcome = 'ready';
         window.propersReaderDebug.semantic = compared.semantic;
-        if (location && !readerShell.restoreSemanticLocation(location)) {
+        canonicalize(normalized, location, pendingLocationSet);
+        if (!settle(location) && location && !readerShell.restoreSemanticLocation(location)) {
           renderFailure([{ code: 'semantic-location-render', path: 'location',
             message: 'the Compare location could not be restored' }]);
           return;
         }
-        canonicalize(normalized, location, pendingLocationSet);
         focusCommittedResult(pendingFocus, location);
         refreshDetailsAfterOutcome();
         return;
@@ -1557,6 +1583,7 @@
           return;
         }
         canonicalize(normalized, location, pendingLocationSet);
+        setModePresentation(normalized.state.requestedMode);
         if (result.formularyGap) {
           const section = window.TriptychSourceChoiceControls.formularyGapSection(T, result, mass, 'formulary-gap');
           replaceReading(section);
@@ -1569,15 +1596,18 @@
         window.propersReaderDebug.semantic = semanticProjection(result);
         populateBrowseSurface();
         refreshDetailsAfterOutcome();
+        settle(location);
         if (pendingPreferences) savePreferences(normalized.state);
         return;
       }
       runtime.outcome = 'ready';
       window.propersReaderDebug.outcome = 'ready';
       const rendered = await renderResult(
-        result, mass, bibleRow(normalized.state.bible.id), serial, location
+        result, mass, bibleRow(normalized.state.bible.id), serial,
+        pendingLocationSet && !chosen ? null : location
       );
       if (!rendered || serial !== runtime.serial) return;
+      setModePresentation(normalized.state.requestedMode);
       window.propersReaderDebug.semantic = semanticProjection(result);
       if (rendered.invalidLocation) {
         renderFailure([{
@@ -1586,16 +1616,17 @@
         }]);
         return;
       }
-      if (location && !readerShell.restoreSemanticLocation(location)) {
+      if (eventLocation(location) && rendered.semanticIds.indexOf(eventLocation(location)) < 0) location = null;
+      canonicalize(normalized, location, pendingLocationSet);
+      refreshDetailsAfterOutcome();
+      if (!settle(location) && location && !readerShell.restoreSemanticLocation(location)) {
         renderFailure([{
           code: 'semantic-location-render', path: 'location',
           message: 'the validated semantic location could not be restored in the rendered document'
         }], 'The Propers reader could not restore this semantic location');
         return;
       }
-      canonicalize(normalized, location, pendingLocationSet);
       focusCommittedResult(pendingFocus, location);
-      refreshDetailsAfterOutcome();
       if (pendingPreferences) savePreferences(normalized.state);
     } catch (error) {
       if (serial !== runtime.serial) return;
@@ -1698,7 +1729,7 @@
 
   contentsList.addEventListener('click', event => {
     const button = event.target.closest('[data-reader-location]');
-    if (!button || !contentsList.contains(button) || !runtime.normalized || runtime.outcome !== 'ready') return;
+    if (!button || !contentsList.contains(button) || !runtime.normalized || runtime.outcome !== 'ready' || place.isBusy()) return;
     canonicalize(runtime.normalized, { kind: 'event', id: button.dataset.readerLocation }, true);
   });
 
@@ -1724,11 +1755,17 @@
   });
 
   let historyQueued = false;
+  let poppedURL = null;
   function historyRender(event) {
+    if (!place || place.ignoresAddress()) return;
+    // One address change fires both events; popstate, which carries the place, has it.
+    if (event.type === 'popstate') poppedURL = window.location.href;
+    else if (event.newURL === poppedURL) { poppedURL = null; return; }
     const explicitLocation = new URLSearchParams(window.location.hash.replace(/^#/, '')).has('location');
     if (event?.type === 'popstate' && !explicitLocation && event.state && Object.hasOwn(event.state, 'propersReaderLocation')) {
       runtime.pendingLocation = event.state.propersReaderLocation || null;
       runtime.pendingLocationSet = true;
+      runtime.pendingRecalled = true;
     } else if (!historyQueued) {
       runtime.pendingLocation = null;
       runtime.pendingLocationSet = false;
@@ -1743,5 +1780,26 @@
   T.setInlineNotice(
     'No data root could be reached at "' + T.dataRoot + '", so the Propers reader has nothing to render.'
   );
-  renderCandidate();
+  function start() {
+    if (!window.TriptychReaderPlace) { moduleFailure(); return; }
+    place = window.TriptychReaderPlace.create({
+      T, Contract, entrance: 'propers', shell: readerShell, shellRoot, reading, runtime,
+      debug: window.propersReaderDebug, render: renderCandidate, homeLabel: 'Choose a Mass with my settings',
+      extraKeys: Object.values(LEGACY_KEYS),
+      variantKeys: () => Array.from(new Set((runtime.manifests?.ordinaryIndex?.calendars || [])
+        .flatMap(row => row.variants || []))),
+      title: () => title.textContent,
+      announcement: () => [title.textContent, typeLine.textContent,
+        shellRoot.querySelector('.reader-context')?.textContent].filter(Boolean).join('. ') + '.',
+      describe: hash => {
+        const key = new URLSearchParams(hash.replace(/^#/, '')).get('mass');
+        return key && (runtime.structure?.masses || []).find(row => row.key === key)?.name || '';
+      },
+      sync: populateBrowseSurface
+    });
+    renderCandidate();
+  }
+  // Retained pages predate this module's script line.
+  if (window.TriptychReaderPlace) start();
+  else import('./reader-place.js').then(start, start);
 }());

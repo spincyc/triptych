@@ -58,9 +58,11 @@
     const locusUnit = locusOut && locusOut.querySelector('[data-reader-locus-unit]');
     const locusSep = locusOut && locusOut.querySelector('.reader-locus-separator');
 
+    function readingLine() { return Math.max(80, Math.min(window.innerHeight * 0.38, 280)); }
+
     function currentSection() {
       if (!sections.length) return null;
-      const line = Math.max(80, Math.min(window.innerHeight * 0.38, 280));
+      const line = readingLine();
       let winner = sections[0];
       for (const section of sections) {
         if (section.element.getBoundingClientRect().top <= line) winner = section;
@@ -71,7 +73,7 @@
 
     function currentLocus() {
       if (!loci.length) return null;
-      const line = Math.max(80, Math.min(window.innerHeight * 0.38, 280));
+      const line = readingLine();
       let winner = null, nearestTop = -Infinity;
       for (const item of loci) {
         const top = item.element.getBoundingClientRect().top;
@@ -128,7 +130,7 @@
       }
       const candidates = Array.from(reading.querySelectorAll('[data-semantic-location]'));
       if (!candidates.length) return { kind: 'top', id: null };
-      const line = Math.max(80, Math.min(window.innerHeight * 0.38, 280));
+      const line = readingLine();
       let winner = candidates[0];
       for (const candidate of candidates) {
         if (candidate.getBoundingClientRect().top <= line) winner = candidate;
@@ -332,6 +334,7 @@
         button.dataset.readerLocation = item.id;
         button.dataset.ordinal = String(index + 1).padStart(2, '0');
         button.textContent = item.label;
+        if (item.landmark) button.dataset.landmark = 'true';
         button.addEventListener('click', function () {
           close({ restoreScroll: false, restoreFocus: false });
           item.element.scrollIntoView({ block: 'start', behavior: 'auto' });
@@ -392,6 +395,13 @@
       event.preventDefault();
       close({ restoreFocus: Boolean(surface && surface.contains(document.activeElement)) });
     });
+    // The skip link names no reader address.
+    document.addEventListener('click', function (event) {
+      if (!event.target.closest?.('.skip-link')) return;
+      event.preventDefault();
+      reading.focus({ preventScroll: true });
+      reading.scrollIntoView();
+    });
     window.addEventListener('scroll', scheduleMark, { passive: true });
     window.addEventListener('resize', scheduleMark);
 
@@ -402,8 +412,13 @@
       currentLocation: function () { return currentLocation; },
       captureSemanticLocation: captureSemanticLocation,
       restoreSemanticLocation: restoreSemanticLocation,
+      readingLine: readingLine,
       openSurface: function () { return openName; },
-      refreshLocation: markCurrent
+      refreshLocation: function () {
+        markCurrent();
+        preservedY = window.scrollY;
+        preservedLocation = currentLocation;
+      }
     });
   }
 

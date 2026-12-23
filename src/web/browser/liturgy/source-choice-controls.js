@@ -595,6 +595,24 @@
     return (row.label || row.name || row.key) + (row.state ? ' · ' + (dayStanding[row.state] || row.state) : '');
   }
 
+  /** One press opens each Mass a day offers; none is preselected. */
+  function dayChoiceOptions(T, rows, isForm, choose) {
+    const options = T.el('div', 'candidate-choice-options');
+    rows.forEach(function (one) {
+      const button = T.el('button', 'candidate-choice-option');
+      button.type = 'button';
+      button.dataset.choiceOption = one.id;
+      button.appendChild(isForm ? dayFormTitle(T, one.row)
+        : T.el('span', null, one.row.label || one.row.name || one.id));
+      if (!isForm && one.row.state) {
+        button.appendChild(T.el('small', null, dayStanding[one.row.state] || one.row.state));
+      }
+      button.addEventListener('click', function () { choose(one.id); });
+      options.appendChild(button);
+    });
+    return options;
+  }
+
   /** Keep each territorial branch’s readable Masses and the current Mass’s forms together. */
   function dayReadingSelector(T, branch, mass, resolved, choose) {
     const readable = branch.readable || [];
@@ -751,6 +769,104 @@
       });
     }
 
+    /** The date the address asks for, which is what this field and the steps work from. */
+    function requestedDate() {
+      const asked = new URLSearchParams(root.location.hash.replace(/^#/, '')).get('date');
+      const parsed = asked && /^\d{4}-\d{2}-\d{2}$/.test(asked) && new Date(asked + 'T00:00:00Z');
+      return parsed && !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === asked
+        ? asked : '';
+    }
+
+    /** Offer only the years the data says it covers, once it says so. */
+    function limitYears() {
+      const years = root.TriptychReaderPlace && root.TriptychReaderPlace.publishedYears(
+        runtime.manifests && runtime.manifests.rubricsIndex, missalSelect.value);
+      dateInput.min = years ? years.first + '-01-01' : '';
+      dateInput.max = years ? years.last + '-12-31' : '';
+    }
+
+    function fillLanguages(select, holder, wanted) {
+      const languages = T.orationLanguagesOf(holder);
+      T.fillSelect(select, languages.map(function (entry) {
+        return {
+          value: entry.lang,
+          label: T.orationOptionLabel ? T.orationOptionLabel(entry) : T.orationLanguageLabel(entry),
+          title: T.orationLanguageLabel(entry)
+        };
+      }));
+      const held = languages.some(function (entry) { return entry.lang === wanted; });
+      select.value = held ? wanted : T.SOURCE_LANGUAGE;
+      return held;
+    }
+
+    // Another date or missal has its own Masses, languages and translations:
+    // never leave the outgoing one's in the other fields.
+    let draftSerial = 0;
+    async function redraft() {
+      const state = runtime.normalized && runtime.normalized.state;
+      const chosen = { date: dateInput.value, missal: missalSelect.value, bible: bibleSelect.value,
+        orations: orationsSelect.value };
+      if (state && runtime.structure && chosen.missal === state.edition.id) {
+        const wasDrafted = orationsSelect.dataset.draft;
+        populateDateSurface();
+        dateInput.value = chosen.date;
+        bibleSelect.value = chosen.bible;
+        if (!wasDrafted) orationsSelect.value = chosen.orations;
+        if (chosen.date !== state.civilDate) hideDayChoices();
+        return;
+      }
+      hideDayChoices();
+      limitYears();
+      ordinaryOptionField.hidden = true;
+      if (!chosen.missal || typeof input.load !== 'function') return;
+      const serial = ++draftSerial;
+      const apply = dateForm.querySelector('.surface-apply');
+      const wantsOrdinary = Boolean(state && state.options.ordinary);
+      apply.disabled = true;
+      dateStatus.textContent = 'Loading the languages of this missal…';
+      try {
+        const loaded = await Promise.all([input.load(input.structurePath(chosen.missal)),
+          wantsOrdinary ? input.load('structure/ordinary/' + chosen.missal + '.json') : null]);
+        if (serial !== draftSerial) return;
+        const missing = [];
+        if (!fillLanguages(orationsSelect, loaded[0], chosen.orations || T.SOURCE_LANGUAGE)) {
+          missing.push(T.languageName(chosen.orations) + ' prayers');
+        }
+        orationsSelect.dataset.draft = 'true';
+        if (loaded[1]) {
+          const ordinaryWanted = ordinaryLangSelect.value;
+          if (!fillLanguages(ordinaryLangSelect, loaded[1], ordinaryWanted)) {
+            missing.push('a ' + T.languageName(ordinaryWanted) + ' Order of Mass');
+          }
+          ordinaryLangField.hidden = ordinaryLangSelect.options.length < 2;
+        }
+        dateStatus.textContent = missing.length
+          ? 'This missal has no ' + missing.join(' or ') + ' here, so Latin is chosen.'
+          : 'The choices above are those of this missal.';
+      } catch (_error) {
+        if (serial !== draftSerial) return;
+        T.fillSelect(orationsSelect, [{ value: T.SOURCE_LANGUAGE, label: T.languageName(T.SOURCE_LANGUAGE) }]);
+        orationsSelect.dataset.draft = 'true';
+        ordinaryLangField.hidden = true;
+        dateStatus.textContent = 'The languages of this missal could not be loaded, so Latin is chosen.';
+      }
+      orationsSelect.disabled = false;
+      apply.disabled = false;
+    }
+
+    function hideDayChoices() {
+      formularyField.hidden = true;
+      if (massFormField) massFormField.hidden = true;
+      if (witnessField && witnessSelect) {
+        witnessField.hidden = true;
+        witnessSelect.value = '';
+      }
+    }
+    if (typeof missalSelect.addEventListener === 'function') {
+      missalSelect.addEventListener('change', redraft);
+      dateInput.addEventListener('change', redraft);
+    }
+
     // Keep Date, missal, Apply, and Today live after an invalid day.
     function setDateSurfaceEnabled(enabled) {
       [bibleSelect, orationsSelect, formularySelect,
@@ -764,12 +880,14 @@
       missalSelect.disabled = false;
       dateForm.querySelector('.surface-apply').disabled = false;
       dateStepButtons.forEach(function (button) {
-        button.disabled = button.id === 'today-date' ? false : !enabled;
+        button.disabled = button.id === 'today-date' ? false : !enabled && !requestedDate();
       });
     }
 
     function resetDateSurface() {
-      dateInput.value = '';
+      draftSerial += 1;
+      // A day that did not open is still the day that was asked for.
+      dateInput.value = requestedDate();
       [bibleSelect, orationsSelect, formularySelect,
         ordinaryLangSelect, ordinaryOptionSelect].forEach(function (select) {
         select.replaceChildren();
@@ -782,6 +900,7 @@
       missalSelect.value = (runtime.missals || []).some(function (row) {
         return row.id === asked;
       }) ? asked : '';
+      limitYears();
       formularyField.hidden = true;
       if (massFormField) {
         massFormField.hidden = true;
@@ -807,18 +926,13 @@
         return { value: row.id, label: row.label, title: T.missalLabel(row) };
       }));
       T.fillBibleSelect(bibleSelect, runtime.bibles);
-      dateInput.value = state.civilDate;
+      draftSerial += 1;
+      dateInput.value = requestedDate() || state.civilDate;
       missalSelect.value = state.edition.id;
+      limitYears();
       bibleSelect.value = state.bible.id;
-      const languages = T.orationLanguagesOf(runtime.structure);
-      T.fillSelect(orationsSelect, languages.map(function (entry) {
-        return {
-          value: entry.lang,
-          label: T.orationOptionLabel ? T.orationOptionLabel(entry) : T.orationLanguageLabel(entry),
-          title: T.orationLanguageLabel(entry)
-        };
-      }));
-      orationsSelect.value = state.languages.orations;
+      fillLanguages(orationsSelect, runtime.structure, state.languages.orations);
+      delete orationsSelect.dataset.draft;
       const readable = (runtime.branch && runtime.branch.readable) || [];
       // Do not let a native select preselect a coequal formulary.
       if (readable.length > 1 && runtime.result && runtime.result.resolved &&
@@ -973,16 +1087,8 @@
         coverageNotice: (root.document.getElementById('coverage-notice') || {}).textContent || ''
       });
       if (state.options.ordinary && runtime.ordinary) {
-        const languages = T.orationLanguagesOf(runtime.ordinary);
-        T.fillSelect(ordinaryLangSelect, languages.map(function (row) {
-          return {
-            value: row.lang,
-            label: T.orationOptionLabel ? T.orationOptionLabel(row) : T.orationLanguageLabel(row),
-            title: T.orationLanguageLabel(row)
-          };
-        }));
-        ordinaryLangSelect.value = state.languages.ordinary || 'en';
-        ordinaryLangField.hidden = languages.length < 2;
+        fillLanguages(ordinaryLangSelect, runtime.ordinary, state.languages.ordinary || 'en');
+        ordinaryLangField.hidden = T.orationLanguagesOf(runtime.ordinary).length < 2;
         const groups = ordinaryVariantGroups(runtime.ordinary);
         if (groups.length === 1) {
           const group = groups[0];
@@ -1468,6 +1574,55 @@
     return base + ' (' + coverage.available_targets + '/' + coverage.targets + ')';
   }
 
+  /** The printed witnesses behind every text the rendered Day shows. */
+  function dayWitnessLinks(T, runtime, sourceProper, resultMass) {
+    const links = [];
+    for (const row of runtime.branches) {
+      const result = row.result;
+      if (!result || !result.resolved) continue;
+      links.push(...T.missalWitnessLinks(resultMass(result), result.resolved.form));
+      links.push(...T.ordinaryWitnessLinks(runtime.ordinary, result.events));
+      for (const event of result.events || []) {
+        for (const group of event.orationGroups || []) {
+          for (const member of group.members) {
+            const proper = sourceProper(member, runtime.structure);
+            if (proper?.witness_readings) links.push(...proper.witness_readings);
+          }
+        }
+      }
+      if (result.januaryPrayers) {
+        const source = result.januaryPrayers;
+        links.push({language: 'la', edition_label: 'Missale Romanum (2002)', url: source.latin_url, locus: source.label},
+          {language: 'en', edition_label: 'ICEL English Antiphonary (2010)', url: source.english_url, locus: source.english_locus});
+      }
+      if (result.orationSelection) {
+        const owner = (runtime.structure.masses || []).find(mass => mass.key === result.orationSelection.owner);
+        links.push(...T.missalWitnessLinks(owner, 'main'));
+      }
+    }
+    return links;
+  }
+
+  /** A definition list for Details; long values take a full row. */
+  function definitionList(T, rows) {
+    const list = T.el('dl', 'details-list');
+    rows.forEach(function (row) {
+      if (row[1] === null || row[1] === undefined || row[1] === '') return;
+      const node = row[1].nodeType ? row[1] : null;
+      const value = node ? '' : String(row[1]);
+      const dt = T.el('dt', null, row[0]);
+      const dd = T.el('dd', row[2] || null, value);
+      if (node) dd.appendChild(node);
+      if (value.length > 72) {
+        dt.classList.add('is-wide');
+        dd.classList.add('is-wide');
+      }
+      list.appendChild(dt);
+      list.appendChild(dd);
+    });
+    return list;
+  }
+
   /** Shared debug/semantic projection over a resolved adapter result. */
   function projectSemanticResult(result) {
     if (!result) return null;
@@ -1854,5 +2009,6 @@
     parseWitnessOptionLabel: parseWitnessOptionLabel, syncPropers: syncPropers,
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
-    formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult });
+    formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
+    dayChoiceOptions: dayChoiceOptions, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList });
 }));

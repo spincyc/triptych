@@ -284,7 +284,7 @@ async function snapshot(cdp) {
     resolved: dayReaderDebug.semantic && dayReaderDebug.semantic.resolved,
     error: dayReaderDebug.error,
     choice: document.querySelector('[data-unresolved-choice]')?.dataset.unresolvedChoice || null,
-    options: [...document.querySelectorAll('[data-choice-option]')].map((row) => row.value),
+    options: [...document.querySelectorAll('[data-choice-option]')].map((row) => row.dataset.choiceOption),
     contents: [...document.querySelectorAll('[data-reader-contents] button')]
       .map((row) => row.textContent.trim()),
     fallbackUnits: document.querySelectorAll('.proper, [data-semantic-event-id]').length,
@@ -447,7 +447,6 @@ async function testCalendarChoices(cdp, base) {
   assert.equal(await evaluate(cdp,
     `document.activeElement.dataset.unresolvedChoice`), 'calendar-formulary');
   await click(cdp, '[data-choice-option="ot-9-saturday"]');
-  await click(cdp, '.candidate-choice-apply');
   await waitFor(cdp,
     `dayReaderReady && dayReaderDebug.outcome === 'ready' && ` +
       `dayReaderDebug.semantic.resolved.formulary === 'ot-9-saturday'`,
@@ -545,13 +544,12 @@ async function testProperForms(cdp, base) {
   assert.deepEqual(held.contents, ['Choose a Mass form']);
 
   const ax = await cdp.send('Accessibility.getFullAXTree');
-  const radioNames = ax.nodes.filter((node) => node.role?.value === 'radio')
-    .map((node) => node.name?.value).filter(Boolean);
-  assert.deepEqual(radioNames, ['At Night', 'During the Day']);
-  assert.equal(await evaluate(cdp, 'document.querySelector(".candidate-choice-apply").disabled'), true);
+  const formNames = ax.nodes.filter((node) => node.role?.value === 'button')
+    .map((node) => node.name?.value).filter((name) => ['At Night', 'During the Day'].includes(name));
+  assert.deepEqual(formNames, ['At Night', 'During the Day']);
+  // Nothing is chosen until the reader presses one, and one press is enough.
+  assert.equal(new URLSearchParams(held.hash.slice(1)).has('form'), false);
   await click(cdp, '[data-choice-option="day"]');
-  assert.equal(await evaluate(cdp, 'document.querySelector(".candidate-choice-apply").disabled'), false);
-  await click(cdp, '.candidate-choice-apply');
   await waitFor(cdp,
     `dayReaderReady && dayReaderDebug.outcome === 'ready' && ` +
       `dayReaderDebug.semantic.resolved.form === 'day'`, 'explicit Proper form');
@@ -592,11 +590,11 @@ async function testRealFormReselection(cdp, base) {
           ['Third Mass in the day', 'Ad tertiam Missam in die']]);
     }
     assert.equal(await evaluate(cdp,
-      `document.querySelectorAll('[data-choice-option]:checked').length`), 0);
+      `document.querySelectorAll('[data-choice-option]:checked, [data-choice-option][aria-pressed="true"]').length`), 0);
+    assert.equal(new URLSearchParams(initial.hash.slice(1)).has('form'), false);
     assert.equal(await evaluate(cdp,
       `document.querySelector('#reader-mass-form-field')?.hidden ?? true`), true);
     await click(cdp, `[data-choice-option="${row.forms[0]}"]`);
-    await click(cdp, '.candidate-choice-apply');
     await waitFor(cdp, `dayReaderReady && dayReaderDebug.outcome === 'ready' &&
       dayReaderDebug.semantic.resolved.form === ${JSON.stringify(row.forms[0])}`,
     row.name + ' first form');
