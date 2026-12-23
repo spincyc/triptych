@@ -316,7 +316,7 @@ class InstalledOrdinary(unittest.TestCase):
         ending = held.pop("canon-communicantes-continuatio")
         for key in ("canon-communicantes-ascensione", "canon-communicantes-pentecoste"):
             held[key] = held[key] + ending
-        # Rubrics the lay book lacks are parts of their own, beside no English.
+        # Rubrics the lay book lacks are parts of their own, with study English.
         own = {"oblatio-rubrica-" + one for one in (
             "credo", "oblatio-hostiae", "oblatio-calicis", "praefatio", "orationes-secretae")}
         self.assertLessEqual(own, set(held))
@@ -328,7 +328,7 @@ class InstalledOrdinary(unittest.TestCase):
                 self.assertEqual("counterpart" in latin, element["kind"] in ("rubric", "heading") and key not in own)
                 if key in own:
                     self.assertEqual((element["kind"], element["name"], element["conditions"]), ("rubric", None, []))
-                    self.assertEqual(element["absent"]["english"], "missal-rubric-not-in-the-1861-book")
+                    self.assertEqual(self.side(element, "en")["rights"], "project-created")
         without = {element["key"]: element["absent"]["latin"]
                    for section in self.older["sections"] for element in section["elements"]
                    if (element["absent"] or {}).get("latin")}
@@ -354,13 +354,16 @@ class InstalledOrdinary(unittest.TestCase):
             before = order.index(secret["anchor"]) - (secret["where"] == "before")
             self.assertEqual(order[before], "oblatio/rubrica-orationes-secretae")
             for key, neighbour in beside.items():
-                if structure is self.roman and key == "rubrica-oblatio-hostiae":
-                    # The 1962 book words this rubric differently from 1922.
-                    self.assertNotIn("oblatio/" + key, order)
-                    continue
                 with self.subTest(calendar=structure["calendar"], key=key):
                     self.assertEqual(order.index("oblatio/" + key), order.index("oblatio/" + neighbour) + 1)
-                    latin = self.side(self.element(structure, "oblatio/" + key), "la")
+                    element = self.element(structure, "oblatio/" + key)
+                    self.assertTrue(self.side(element, "en")["reading_note"].startswith("Triptych study translation"))
+                    latin = self.side(element, "la")
+                    if structure is self.roman and key == "rubrica-oblatio-hostiae":
+                        # The 1962 book words this rubric differently from 1922.
+                        self.assertEqual((latin["relation"], latin["rights"]), ("own", "qualified-public-domain"))
+                        self.assertTrue(latin["text"].startswith("Qua dicta, si est Missa solemnis"))
+                        continue
                     self.assertEqual(latin.get("target_wording"), "word-exact" if structure is self.roman else None)
 
     def test_1920_preface_titles_do_not_claim_the_later_bonn_rubrics(self):

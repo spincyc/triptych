@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.host-rubric-study-en"
+edition_id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact_type = "project-study-translation"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "New Triptych-authored study English under CC BY 4.0, translated from the 1962 Latin held in artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.host-rubric-latin-20261223, itself published on the qualified basis of src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml. The translation is a derivative of that Latin and stays project-created. Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+rights_jurisdiction = "United States"
+provenance = "Translated on 2026-12-23 from that Latin row, printed p. 220 of the 1962 Missal. The 1945 Lasance missal (printed p. 767) and the 1925 Lefebvre missal (printed pp. 44-45) print directions of their own there, not this rubric. No other English was used. No human review or liturgical approval is claimed."
+retrieved = "2026-12-23"
+sha256 = "0d53b00de7f760b3f8d10ce9235b78b87c30b8fccc43a66a876c0fc03f4d6a1d"
+byte_size = 239
+path = "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223/editions/2026-12-23-study-english-qualified/artifacts/host-rubric-study-en/text.tsv"
+indexable = true
+encoding = "utf-8"
+projected_from = ["artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.host-rubric-latin-20261223"]
+transformation = "Translate each Latin rubric whole for study; add no word, date or discipline that the Latin does not state; give the words the Latin quotes from the Mass in English."
+notes = "One row. Readers must label it as project study English and not offer it for recitation."
