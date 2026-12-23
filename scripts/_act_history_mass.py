@@ -24,7 +24,10 @@ WHAT IT REFUSES
     `eucharistic-text-parentage` record; an act that amends a text by its own
     terms needs its place downstream of the parent's act in the act graph;
   * a unit that would look removed only because nobody has read that part of the
-    later book: a section enters a chain only if every state in it was read;
+    later book: a section enters a chain only if every state in it was read,
+    and a prayer printed as a cue is written out, from a state that is named;
+  * a second account of a change. The act graph says what each act did, prayer
+    by prayer; a state that gives a change to another act is refused;
   * a subject line whose stated words are not in the computed diff (`shows`);
   * words after 1930 without a rights basis. The unchanged ancient words around
     a withheld change are carried from the public-domain witness, and only the
@@ -63,10 +66,12 @@ ORDO = "ORDO-MISSAE.txt"
 # United States term: a work first published before this year is out of
 # copyright. A later first publication needs the qualified basis or is withheld.
 PUBLIC_DOMAIN_BEFORE = 1931
-WITHHELD = re.compile(r"\[withheld:[ _][^\]\n]*\]")
+# A notice is one word to Git: its spaces are no-break spaces, so no word of it can match a word of the prayer.
+WITHHELD = re.compile(r"\[withheld:\u00a0[^\]\n]*\]")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 CROSS, VERSICLE, RESPONSE = "✠", "℣", "℟"
 SIGNS = {CROSS, VERSICLE, RESPONSE}
+BRACKETS = {"(", ")"}
 # The algorithm is pinned because the counts are printed in committed files.
 GIT_DIFF = ("git", "-c", "core.quotePath=false", "diff", "--no-index", "--no-color",
             "--no-ext-diff", "--no-renames", "--diff-algorithm=minimal", "--indent-heuristic")
@@ -93,6 +98,8 @@ def _latin_uv(word: str) -> str:
     """
     if re.fullmatch(r"[xlc]*i?v", word) and len(word) > 1:  # a numeral: IV, XV
         return word
+    if word in ("u", "v"):  # standing alone it is the numeral five, or `versus`
+        return "v"
     word = word.replace("v", "u")
     if word.startswith(_VOWEL_U):
         return word
@@ -114,6 +121,26 @@ _VOWEL_U = ("uolui", "uolue", "nolui", "nolue", "malui", "ualui", "ualue", "colu
             "apparui", "parui", "erua", "erue", "erui", "allelui")
 
 
+# Church Slavonic printers write one sound with several letters. Each row is about letters, never about one
+# word. What tells words apart is not here: ѣ and е (тебѣ, тебе), й and и (свой, свои), and і and и in міръ,
+# the world, and миръ, peace. A double н is one letter to a printer, except in странны, strange: страны are lands.
+_SLAVONIC = tuple((re.compile(found), written) for found, written in (
+    ("ѿ", "от"), ("[ѡѻѽ]", "о"), ("оу|ѹ|[ꙋѫ]", "у"), ("ѥ", "е"), ("ѕ", "з"), ("[ꙗѩ]", "ѧ"),
+    ("(?<=[аеиіоуыюѧѣ])а", "ѧ"), ("(?<=[жчшщ])ѧ", "а"), ("(?<=[гкх])ы", "и"), ("(?<!стра)нн", "н"),
+    ("[ъь]$", ""), ("^([вкс])о$", r"\1"), ("^въс(?=[еѣѧ])", "вс"), ("^([вс])ъ(?=..)", r"\1о"), ("[ъь]", ""),
+))
+
+
+def _slavonic(word: str) -> str:
+    if "\u0483" in word:  # letters under a titlo that are left are a number, and і is 10 but и is 8
+        return word
+    if not word.startswith("мір"):
+        word = word.replace("і", "и").replace("ї", "и")
+    for found, written in _SLAVONIC:
+        word = found.sub(written, word)
+    return word
+
+
 @dataclass(frozen=True)
 class Form:
     """The declared folding. `spellings` and the rest come from the inventory."""
@@ -129,21 +156,23 @@ class Form:
         if record.get("id") != FORM_ID:
             raise MassHistoryError(f"comparison_form.id must be {FORM_ID!r}")
         spellings: dict[str, str] = {}
+        by_book: dict[str, dict[str, str]] = {}
         bare = cls({}, {}, {}, frozenset())
         for row in record.get("spellings", []):
             chosen = bare._letters(row["form"])
-            for variant in row["variants"]:
+            # A spelling that is another word elsewhere (`іереи`, priests) is folded only in the books named.
+            places = [by_book.setdefault(book, {}) for book in row["books"]] if row.get("books") else [spellings]
+            for held, variant in product(places, row["variants"]):
                 key = bare._letters(variant)
-                if key == chosen or key in spellings:
+                if key == chosen or key in held or key in spellings:
                     raise MassHistoryError(f"comparison_form: {variant!r} is folded already")
-                spellings[key] = chosen
+                held[key] = chosen
         for chosen in spellings.values():
             if chosen in spellings:
                 raise MassHistoryError(f"comparison_form: {chosen!r} is both a form and a variant")
         spelled = cls(spellings, {}, {}, frozenset())
         # `eterne` is `aeterne` in one book and `aeternae` in the next, so a book
         # that writes e for ae is named, and so is every word it may stand for.
-        by_book: dict[str, dict[str, str]] = {}
         for row in record.get("e_for_ae", []):
             for word in row["words"]:
                 chosen = spelled._word(word)
@@ -190,6 +219,8 @@ class Form:
                 marks.append(c)
             word = unicodedata.normalize("NFC", "".join(marks)).replace("ς", "σ").replace("ῤῥ", "ρρ")
             return re.sub("σ$", "ς", word)
+        if script == "CYRILLIC":
+            return _slavonic(unicodedata.normalize("NFC", word.lower()))
         if script == "ARMENIAN":
             word = re.sub("[\u055a-\u055f]", "", word.replace("և", "եւ").lower().replace("և", "եւ"))
             # The medieval letter օ replaced աւ before a consonant, and ը inside
@@ -203,19 +234,21 @@ class Form:
         folded = self._letters(word)
         return self.spellings.get(folded, folded)
 
-    def tokens(self, text: str) -> list[Token]:
+    def tokens(self, text: str, *, brackets: bool = False) -> list[Token]:
+        """The words and signs of a text. `brackets` keeps ( and ), which in 1970 mark what may be left out."""
         text = unicodedata.normalize("NFC", text)
         text = re.sub(r"&\s*c(?![\w])", " et cetera", text).replace("&", " et ")
         text = re.sub(r"(?<!\w)(?:℟m?|℞|Rm?(?=\.))\.?(?!\w)", f" {RESPONSE} ", text)
         text = re.sub(r"(?<!\w)(?:℣|V(?=\.))\.?(?!\w)", f" {VERSICLE} ", text)
         out: list[Token] = []
-        pieces = re.findall(rf"[{CROSS}{VERSICLE}{RESPONSE}]|(?:\w|[\u0300-\u036f\u055a-\u055f\u0700-\u074f])+|[^\w\s]", text)
+        pieces = re.findall(rf"[{CROSS}{VERSICLE}{RESPONSE}]|(?:\w|[\u0300-\u036f\u0483-\u0487\u055a-\u055f\u0700-\u074f\u2de0-\u2dff\ua674-\ua67f])+|[^\w\s]", text)
         index = 0
         while index < len(pieces):
             piece = pieces[index]
-            if piece in SIGNS:
+            first = piece.lstrip("\u055a\u055b\u055c\u055d\u055e\u055f")[:1] or piece[0]  # ՚ի is a word
+            if piece in SIGNS or (brackets and piece in BRACKETS):
                 out.append(Token(piece))
-            elif piece[0].isalnum() or unicodedata.category(piece[0]).startswith("L"):
+            elif first.isalnum() or unicodedata.category(first).startswith("L"):
                 # A cross printed inside a word marks the word: `San✠ctificas`
                 # and `sancti ✠ ficas` are one reading.
                 joined = ""
@@ -341,12 +374,26 @@ class State:
     parent_basis: list[str] = field(default_factory=list)
     spans: list[dict] = field(default_factory=list)
     lost: list[tuple[str, list[str], str]] = field(default_factory=list)  # unit, words, state they come from
+    cues: list[tuple[str, list[str], str]] = field(default_factory=list)  # the same, for words the book leaves to memory
+    account: list[str] = field(default_factory=list)  # what the act graph says this act did
     mark: int | None = None
     timestamp: int = 0
 
     @property
     def id(self) -> str:
         return self.row["id"]
+
+    @property
+    def bounded(self) -> bool:
+        """Some sections of the book were read and no more, so it stands beside the line and not on it."""
+        return bool(self.row.get("bounded"))
+
+    @property
+    def sections(self) -> set[str]:
+        return {path.split("/")[0] for path in self.units}
+
+    def only(self, sections: set[str]) -> "State":
+        return replace(self, units={path: unit for path, unit in self.units.items() if path.split("/")[0] in sections})
 
     @property
     def station(self) -> str | None:
@@ -429,6 +476,21 @@ class Acts:
 
     def __init__(self, slices: Mapping[str, Mapping[str, object]]):
         self.rows = {f"{name}/{act['id']}": act for name, data in slices.items() for act in data.get("acts", [])}
+        # What the graph itself says each act did to a Mass, prayer by prayer.
+        self.departures: dict[tuple[str, str], list[dict]] = {}
+        self.places: dict[tuple[str, str], str] = {}
+        for name, data in slices.items():
+            mass_of = {unit["id"]: unit["mass"] for unit in data.get("units", [])}
+            slot_of = {unit["id"]: unit["slot"] for unit in data.get("units", [])}
+            changes = [row for row in data.get("departures", []) if "unit" in row]
+            for row in changes:
+                if row["kind"] == "added":
+                    mass_of.setdefault(row["unit"], row.get("to_mass"))
+                    slot_of.setdefault(row["unit"], row.get("to_slot"))
+            for row in changes:
+                self.departures.setdefault((name, str(mass_of.get(row["unit"]))), []).append(row)
+            for unit, slot in slot_of.items():  # `ordo.canon.te-igitur` is the unit te-igitur of the section canon
+                self.places[name, unit] = f"{unit.split('.')[1]}/{slot}" if unit.count(".") == 2 else str(slot)
 
     @classmethod
     def load(cls, root: Path) -> "Acts":
@@ -449,17 +511,19 @@ class Acts:
             raise MassHistoryError(f"{where}: no act station {key!r}")
         return self.rows[key]
 
-    def descends(self, child: str, parent: str) -> bool:
-        prefix = child.split("/", 1)[0]
-        pending, seen = [child], set()
+    def line(self, act: str) -> set[str]:
+        """The act and everything it descends from."""
+        prefix = act.split("/", 1)[0]
+        pending, seen = [act], set()
         while pending:
             here = pending.pop()
-            if here == parent:
-                return True
             if here not in seen and here in self.rows:
                 seen.add(here)
                 pending += [f"{prefix}/{one}" for one in self.rows[here].get("parents", [])]
-        return False
+        return seen
+
+    def descends(self, child: str, parent: str) -> bool:
+        return parent in self.line(child)
 
 
 def _book_witness(root: Path, text_id: str, payload: Mapping[str, object]) -> dict:
@@ -522,8 +586,93 @@ def _words_lost(form: Form, torn: str, elder: list[str]) -> list[str] | None:
     return [words for words in match.groups() if words] if match else None
 
 
+def _once(words: list[str], phrase: list[str]) -> int | None:
+    hits = [i for i in range(len(words) - len(phrase) + 1) if words[i:i + len(phrase)] == phrase]
+    return hits[0] if len(hits) == 1 else None
+
+
+def _written_out(form: Form, printed: list[Token], full: list[Token], cue: Mapping[str, object], where: str) -> tuple[list[Token], list[str]] | None:
+    """The printed words with the rest of the prayer from `full`, and the words so supplied. None if `full`
+    does not have the cue's words. A book that prints a cue has the whole prayer said; it is no shorter Mass.
+
+    The gap follows `after`, or stands before `before`, or lies between the two. What the book prints for the
+    rest (`etc.`, or the `prints` of the cue, such as `Per eundem.`) is dropped. In the other state the words
+    run from the same place to the same place, or to `ends_with`, less the directions in `without`."""
+    after, before, last = (form.words(str(cue.get(key, ""))) for key in ("after", "before", "ends_with"))
+    words, whole = [one.word for one in printed], [one.word for one in full]
+    start = _once(words, after) if after else 0
+    if not (after or before) or start is None:
+        raise MassHistoryError(f"{where}: a cue needs `after` or `before`, words the book prints once, at the gap")
+    start += len(after)
+    short = [form.words(str(cue["prints"]))] if cue.get("prints") else [["etc"], ["et", "cetera"], []]
+    end = next((start + len(one) for one in short if words[start:start + len(one)] == one), -1)
+    if end != (len(words) if not before and not last else end if not before else _once(words, before)):
+        raise MassHistoryError(f"{where}: the book prints {' '.join(words[end:end + 6])!r} where the cue says it stops")
+    a = _once(whole, after) if after else 0
+    b = _once(whole, last or before) if last or before else len(whole)
+    if a is None or b is None or a + len(after) >= b + len(last):
+        return None
+    run = full[a + len(after):b + len(last)]
+    for direction in cue.get("without", []):
+        gone = form.words(direction)
+        at = _once([one.word for one in run], gone)
+        if at is None:
+            return None
+        run = run[:at] + run[at + len(gone):]
+    return printed[:start] + run + printed[end:], [one.word for one in run]
+
+
+def _fill_cues(form: Form, uses: Iterable[Mapping[str, object]], read: Mapping[str, "_Read"]) -> dict[str, list[tuple[str, str]]]:
+    """Write out what a book prints as a cue, from the state before it that has the words, or else the next.
+    Returns, for each use, the units that no state can write out."""
+    whole = {key: {unit.path: unit for unit in held.units if not unit.torn} for key, held in read.items()}
+    for use in uses:
+        for row in use["states"]:
+            for cue in row.get("cues", []):
+                whole[f"{use['id']}/{row['id']}"].pop(str(cue.get("unit")), None)
+    unread: dict[str, list[tuple[str, str]]] = {}
+    for use in uses:
+        keys = [f"{use['id']}/{row['id']}" for row in use["states"]]
+        for number, row in enumerate(use["states"]):
+            for cue in row.get("cues", []):
+                where, path = f"{keys[number]}: cue", _need(cue, "unit", f"{keys[number]}: cue")
+                held = read[keys[number]]
+                at = next((i for i, unit in enumerate(held.units) if unit.path == path), None)
+                nearest = keys[:number][::-1] + keys[number + 1:]
+                if cue.get("words_of"):
+                    nearest = [str(cue["words_of"])]
+                    if nearest[0] not in whole or nearest == [keys[number]]:
+                        raise MassHistoryError(f"{where}: {path}: words_of names no other state")
+                sources = [(key, whole[key][path]) for key in nearest if path in whole[key]]
+                if cue.get("directed"):  # the book orders the prayer in a rubric and prints no word of it
+                    said = " ".join(form.words(str(cue["directed"])))
+                    beside = cue.get("stands_after") or cue.get("stands_before")
+                    place = next((i for i, unit in enumerate(held.units) if unit.path == beside), None)
+                    if at is not None or place is None or not said or not any(
+                            f" {said} " in f" {' '.join(t.word for t in unit.tokens)} " for unit in held.units):
+                        raise MassHistoryError(f"{where}: {path}: `directed` needs the book's own words, a unit it does not print, and a place beside one it does")
+                    found = [(key, (list(unit.tokens), [t.word for t in unit.tokens])) for key, unit in sources]
+                    if found:
+                        held.units.insert(place + ("stands_after" in cue), Unit(path, [], sources[0][1].rubric))
+                        at = place + ("stands_after" in cue)
+                elif at is None or held.units[at].torn:
+                    raise MassHistoryError(f"{where}: this book has no whole unit {path!r}")
+                else:
+                    found = [(key, made) for key, unit in sources
+                             if (made := _written_out(form, held.units[at].tokens, unit.tokens, cue, f"{where}: {path}"))]
+                if not found:
+                    if cue.get("words_of"):
+                        raise MassHistoryError(f"{where}: {path}: {cue['words_of']} does not have its words")
+                    unread.setdefault(use["id"], []).append((path, f"{row['id']} prints a cue, and no state here has its words"))
+                    continue
+                source, (held.units[at].tokens, words) = found[0]
+                held.cues.append((path, words, f"mass/{source}"))
+    return unread
+
+
 def _ordo_units(form: Form, held: Mapping[str, object], where: str) -> list[Unit]:
     """Units of the `ordo-units` interchange file: read on the page, and dated."""
+    form = form.for_book(str(held.get("id", "")))  # a printer who writes quesumus means quaesumus here too
     out = []
     for unit in sorted(held["units"], key=lambda one: one["order"]):
         name = f"{where}: ordo unit {unit.get('unit_id')!r}"
@@ -550,6 +699,43 @@ def _ordo_units(form: Form, held: Mapping[str, object], where: str) -> list[Unit
     return out
 
 
+@dataclass
+class _Read:
+    """One book as it was read, before any other state is looked at."""
+    units: list[Unit] = field(default_factory=list)
+    native: list[str] = field(default_factory=list)
+    witnesses: list[dict] = field(default_factory=list)
+    left_out: list[str] = field(default_factory=list)
+    cues: list[tuple[str, list[str], str]] = field(default_factory=list)
+
+
+def _read_state(form: Form, root: Path, use: Mapping[str, object], row: Mapping[str, object], payloads, held, edition_rights) -> _Read:
+    where, out = f"{use['id']}/{row['id']}", _Read()
+    for text in row.get("texts", []):
+        chosen = _text_row(use, text)
+        out.native.append(chosen["id"])
+        made, rest = _native_units(form, chosen, payloads[chosen["id"]], where)
+        out.units += made
+        out.left_out += rest
+        out.witnesses.append(_book_witness(root, chosen["id"], payloads[chosen["id"]]))
+    editions = {one["edition"] for one in out.witnesses}
+    extra = held.get(row.get("ordo_state", where.replace("/", "-"))) or next(
+        (one for one in held.values() if one.get("witness_edition_id") in editions), None)
+    if extra is not None:
+        edition = _need(extra, "witness_edition_id", where)
+        if edition_rights is None:
+            raise MassHistoryError(f"{where}: ordo units need a rights lookup for {edition}")
+        rights = edition_rights(edition)
+        covered = {unit.path.split("/")[0] for unit in out.units}
+        added = [unit for unit in _ordo_units(form, extra, where) if unit.path.split("/")[0] not in covered]
+        out.units += added
+        if added:
+            out.witnesses.append({"text": None, "edition": edition, "title": rights["title"],
+                                  "printed": str(extra["date"]), "collation": "ordo-units",
+                                  "collated_on": max(str(u["collated_on"]) for u in extra["units"])})
+    return out
+
+
 def _span_problems(span: Mapping[str, object]) -> list[str]:
     """The rights gate of one changed span. It decides nothing about any text:
     it refuses words without a recorded basis."""
@@ -562,12 +748,12 @@ def _span_problems(span: Mapping[str, object]) -> list[str]:
         if any(key in span for key in ("text", "words", "incipit")):
             problems.append("a withheld span must not hold the words it withholds")
         return problems
-    if status in ("omitted", "moved", "kept"):  # changes that need no new word, and so no right to one
-        if status != "kept" and any(key in span for key in ("text", "after", "replaces")):
+    if status in ("omitted", "moved", "kept", "bracketed"):  # changes that need no new word, and so no right to one
+        if status != "kept" and any(key in span for key in ("text", "replaces")):
             return [f"a span {status} brings no words"]
         return []
     if status != "published":
-        return ["status must be withheld, published, omitted, moved or kept"]
+        return ["status must be withheld, published, omitted, moved, kept or bracketed"]
     if not str(span.get("text", "")).strip():
         return ["a published span needs its text"]
     if type(year) is not int:
@@ -582,12 +768,17 @@ def _span_problems(span: Mapping[str, object]) -> list[str]:
 
 def _find_span(form: Form, words: list[str], span: Mapping[str, object], where: str) -> tuple[int, int]:
     """Where a span falls in the carried words. `a … b` runs from `a` to the next `b`."""
-    after = form.words(span.get("after", ""))
-    goes = str(span.get("omits" if span["status"] == "omitted" else "replaces") or "")
+    def read(text: object) -> list[str]:
+        # `[withheld]` is a notice that an earlier act left here.
+        return [word for part in re.split(r"(\[withheld\])", str(text)) for word in ([part] if part == "[withheld]" else form.words(part))]
+
+    words = ["[withheld]" if WITHHELD.fullmatch(word) else word for word in words]
+    after = read(span.get("after", ""))
+    goes = str(span.get({"omitted": "omits", "bracketed": "words"}.get(span["status"], "replaces")) or "")
     if not after and (goes == "" and span["status"] == "omitted" or goes == "*"):
         return 0, len(words)
     first, _, last = goes.partition("…")
-    head, tail = after + form.words(first), form.words(last)
+    head, tail = after + read(first), read(last)
     hits = [i for i in range(len(words)) if head and words[i:i + len(head)] == head]
     if len(hits) != 1:
         raise MassHistoryError(f"{where}: the anchor words occur {len(hits)} times in the carried text")
@@ -616,16 +807,21 @@ def _amended(form: Form, parent: State, row: Mapping[str, object], where: str) -
         new = []
         if status == "withheld":
             notice = " ".join(f"{span['citation']}: {span['reason']}".split())
-            new = [Token(f"[withheld: {notice.replace('[', '(').replace(']', ')')}]", 3)]
+            new = [Token(f"[withheld: {notice.replace('[', '(').replace(']', ')')}]".replace(" ", "\u00a0"), 3)]
         elif status in ("published", "kept"):
             new = form.tokens(span["text"])
-            said = _shown(new)
-            if status == "kept" and not any(f" {said} " in f" {' '.join(t.word for t in one.tokens)} " for one in parent.units.values()):
-                raise MassHistoryError(f"{where}: {path}: {said!r} is not in the text before")
+            older = [" ".join(t.word for t in one.tokens if t.word not in SIGNS) for state in _line(parent) for one in state.units.values()]
+            for said in re.split(rf" ?[{CROSS}{VERSICLE}{RESPONSE}] ?", " ".join(t.word for t in new)) if status == "kept" else ():
+                if not any(f" {said} " in f" {text} " for text in older):  # a sign between them is not a word
+                    raise MassHistoryError(f"{where}: {path}: {said!r} is not in the text before")
         if path in units and status != "moved":
             unit = units[path]
             words = [token.word for token in unit.tokens]
             start, end = _find_span(form, words, span, f"{where}: {path}")
+            if status == "bracketed":
+                if start == end:
+                    raise MassHistoryError(f"{where}: {path}: brackets need `words`")
+                new = [Token("("), *unit.tokens[start:end], Token(")")]
             unit.tokens = unit.tokens[:start] + new + unit.tokens[end:]
             unit.carried_from = None
             if not unit.tokens:
@@ -651,6 +847,9 @@ def resolve(data: Mapping[str, object], root: Path, payloads: Mapping[str, Mappi
     held = {row["id"]: row for row in (ordo or {}).get("states", [])}
     uses: dict[str, list[State]] = {}
     awaited: list[str] = []
+    read = {f"{use['id']}/{row['id']}": _read_state(form, root, use, row, payloads, held, edition_rights)
+            for use in data["uses"] for row in use["states"]}
+    unread = _fill_cues(form, data["uses"], read)
     for use in data["uses"]:
         states: list[State] = []
         torn: list[tuple[str, str]] = []
@@ -666,29 +865,10 @@ def resolve(data: Mapping[str, object], root: Path, payloads: Mapping[str, Mappi
             parent = next((one for one in states if one.id == row.get("parent")), None)
             if row.get("parent") and parent is None:
                 raise MassHistoryError(f"{where}: parent {row['parent']!r} is not an earlier state")
-            native, witnesses, left_out, units = [], [], [], []
-            for text in row.get("texts", []):
-                chosen = _text_row(use, text)
-                native.append(chosen["id"])
-                made, rest = _native_units(form, chosen, payloads[chosen["id"]], where)
-                units += made
-                left_out += rest
-                witnesses.append(_book_witness(root, chosen["id"], payloads[chosen["id"]]))
-            editions = {one["edition"] for one in witnesses}
-            extra = held.get(row.get("ordo_state", f"{use['id']}-{row['id']}")) or next(
-                (one for one in held.values() if one.get("witness_edition_id") in editions), None)
-            if extra is not None:
-                edition = _need(extra, "witness_edition_id", where)
-                if edition_rights is None:
-                    raise MassHistoryError(f"{where}: ordo units need a rights lookup for {edition}")
-                rights = edition_rights(edition)
-                covered = {unit.path.split("/")[0] for unit in units}
-                added = [unit for unit in _ordo_units(form, extra, where) if unit.path.split("/")[0] not in covered]
-                units += added
-                if added:
-                    witnesses.append({"text": None, "edition": edition, "title": rights["title"],
-                                      "printed": str(extra["date"]), "collation": "ordo-units",
-                                      "collated_on": max(str(u["collated_on"]) for u in extra["units"])})
+            seen = read[where]
+            native, witnesses, left_out, units = seen.native, seen.witnesses, seen.left_out, seen.units
+            if row.get("bounded") and (parent is not None or row.get("carries")) or parent is not None and parent.bounded:
+                raise MassHistoryError(f"{where}: a bounded state has no parent and no child: it was read in part")
             spans: list[dict] = []
             if row.get("spans"):
                 if parent is None or units:
@@ -711,7 +891,7 @@ def resolve(data: Mapping[str, object], root: Path, payloads: Mapping[str, Mappi
             paths = [unit.path for unit in units]
             if len(set(paths)) != len(paths):
                 raise MassHistoryError(f"{where}: repeated unit paths {sorted(p for p, n in Counter(paths).items() if n > 1)}")
-            elder, lost = parent or (states[-1] if states else None), []
+            elder, lost = parent or next((one for one in reversed(states) if not one.bounded), None), []
             for unit in units:
                 if unit.torn:
                     old = elder.units.get(unit.path) if elder else None
@@ -721,10 +901,11 @@ def resolve(data: Mapping[str, object], root: Path, payloads: Mapping[str, Mappi
                     else:
                         unit.tokens = list(old.tokens)
                         lost.append((unit.path, words, elder.tag))
-            state = State(use["id"], row, {unit.path: unit for unit in units}, witnesses, left_out, parent, spans=spans, lost=lost)
+            state = State(use["id"], row, {unit.path: unit for unit in units}, witnesses, left_out, parent, spans=spans, lost=lost,
+                          cues=seen.cues)
             state.parent_basis = _edge_basis(state, native, receipts, acts, where)
             states.append(state)
-        aside = {path: f"the leaf is torn in {where}" for path, where in torn}
+        aside = {path: f"the leaf is torn in {where}" for path, where in torn} | dict(unread.get(use["id"], []))
         for one in use.get("not_followed", []):
             path = _need(one, "unit", use["id"])
             aside[path] = _need(one, "reason", f"{use['id']}: {path}")
@@ -734,10 +915,7 @@ def resolve(data: Mapping[str, object], root: Path, payloads: Mapping[str, Mappi
             for state in states:
                 if state.units.pop(path, None):
                     state.left_out.append(f"{path.split('/')[0]}: {path.split('/')[1]} ({why})")
-        for one in use.get("no_commit", []):
-            acts.get(_need(one, "act", use["id"]), f"{use['id']}: no_commit")
-            _need(one, "reason", f"{use['id']}: {one['act']}")
-            _need(one, "date", f"{use['id']}: {one['act']}")
+        _no_commit(use, acts)
         _keep_common_sections(states)
         for state in states:  # one book may join a rubric to its prayer
             for path, unit in state.units.items():
@@ -776,8 +954,8 @@ def _keep_common_sections(states: list[State]) -> None:
     """An unread section is not a removed one: compare what every state holds."""
     if not states:
         return
-    common = set.intersection(*({p.split("/")[0] for p in state.units} for state in states))
-    if not common:
+    common = set.intersection(*(state.sections for state in [one for one in states if not one.bounded] or states))
+    if not common or any(not state.sections & common for state in states):
         raise MassHistoryError(f"{states[0].use}: its states share no section")
     for state in states:
         for path in [p for p in state.units if p.split("/")[0] not in common]:
@@ -828,10 +1006,11 @@ class Step:
     withheld: int
     runs: tuple[list[str], list[str]]  # added, removed
     patch: str
+    shared: tuple[str, ...] = ()  # the sections compared, where one side has more
 
     @property
     def command(self) -> str:
-        return f"git diff --word-diff {self.left.tag} {self.right.tag} -- {ORDO}"
+        return f"git diff --word-diff {self.left.tag} {self.right.tag} -- {' '.join(self.shared) or ORDO}"
 
 
 def _git_diff(folder: Path, *options: str) -> str:
@@ -844,7 +1023,14 @@ def _git_diff(folder: Path, *options: str) -> str:
 
 
 def compare(left: State, right: State) -> Step:
-    """What a reader's own `git diff` shows, read back from Git and counted."""
+    """What a reader's own `git diff` shows, read back from Git and counted.
+    A section that only one side has was not read in the other; it is no part of the comparison."""
+    old, new, shared = left, right, ()
+    if left.sections != right.sections:
+        shared = tuple(dict.fromkeys(path.split("/")[0] for path in right.units if path.split("/")[0] in left.sections))
+        if not shared:
+            raise MassHistoryError(f"{left.tag}..{right.tag}: no shared section")
+        left, right = left.only(set(shared)), right.only(set(shared))
     a, b = left.files(), right.files()
     with tempfile.TemporaryDirectory(prefix="mass-diff-") as held:
         folder = Path(held)
@@ -853,8 +1039,7 @@ def compare(left: State, right: State) -> Step:
                 if path != ORDO:
                     target = folder / side / path
                     target.parent.mkdir(parents=True, exist_ok=True)
-                    # A notice is one token here, so its own words cannot match the prayer's.
-                    target.write_text(WITHHELD.sub(lambda one: "_".join(one[0].split()), body.decode()), encoding="utf-8")
+                    target.write_bytes(body)
         words = _git_diff(folder, "--word-diff=porcelain", "-U0")
         for side, files in (("a", a), ("b", b)):
             (folder / f"ordo-{side}").mkdir()
@@ -879,13 +1064,27 @@ def compare(left: State, right: State) -> Step:
     still = {both[block.a + step] for block in order.get_matching_blocks() for step in range(block.size)}
     start = patch.find("@@")
     return Step(
-        left, right, right.parent is left,
+        old, new, new.parent is old,
         [p for p in both if left.units[p].text() != right.units[p].text()],
         [p for p in right.units if p not in left.units], [p for p in left.units if p not in right.units],
         [p for p in both if p not in still],
         sum(len(run.split()) for run in runs[0]), sum(len(run.split()) for run in runs[1]),
-        withheld, runs, patch[start:] if start >= 0 else "",
+        withheld, runs, patch[start:] if start >= 0 else "", shared,
     )
+
+
+def _steps(states: list[State]) -> list[Step]:
+    """Each state against its parent, or the whole state before it. A bounded state is set beside its
+    two neighbours, and they are compared as if it were not there."""
+    out = []
+    for number, state in enumerate(states[1:], 1):
+        before = states[number - 1]
+        whole = state.parent or next((one for one in reversed(states[:number]) if not one.bounded), None)
+        if whole is not None and not state.bounded:
+            out.append(compare(whole, state))
+        if state.bounded or before.bounded:
+            out.append(compare(before, state))
+    return out
 
 
 def _check_claims(form: Form, state: State, step: Step | None) -> None:
@@ -901,6 +1100,101 @@ def _check_claims(form: Form, state: State, step: Step | None) -> None:
             raise MassHistoryError(f"{state.tag}: {claim!r} needs a sign, words and an earlier state")
         if not any(f" {phrase} " in f" {run} " for run in step.runs[sign == "-"]):
             raise MassHistoryError(f"{state.tag}: the computed diff does not show {claim!r}")
+
+
+# ------------------------------------------------------- the act graph's account
+
+def _no_commit(use: Mapping[str, object], acts: Acts) -> list[dict]:
+    """The acts named for having no text here. What the act graph says of one is the reason, and is not said twice."""
+    out = []
+    for row in use.get("no_commit", []):
+        act = acts.get(_need(row, "act", use["id"]), f"{use['id']}: no_commit")
+        said = [_said(one) for one in _departures(use, acts) if _act_of(use, one) == row["act"]]
+        if said and row.get("reason"):
+            raise MassHistoryError(f"{use['id']}: {row['act']}: the act graph gives the reason; do not give another")
+        row = {**row, "date": row.get("date") or str(act.get("date") or ""), "reason": " ".join(said) or row.get("reason")}
+        _need(row, "reason", f"{use['id']}: {row['act']}")
+        _need(row, "date", f"{use['id']}: {row['act']}")
+        out.append(row)
+    return out
+
+
+def _departures(use: Mapping[str, object], acts: Acts) -> list[dict]:
+    """What the act graph says each act did to this Mass. `agrees_with` names the slice and the Mass in it."""
+    name, _, mass = str(use.get("agrees_with", "")).partition("/")
+    if name and (name, mass) not in acts.departures:
+        raise MassHistoryError(f"{use['id']}: agrees_with: {name}/{mass} has no departures")
+    return acts.departures.get((name, mass), [])
+
+
+def _act_of(use: Mapping[str, object], row: Mapping[str, object]) -> str:
+    return f"{str(use['agrees_with']).split('/')[0]}/{row['act']}"
+
+
+def _said(row: Mapping[str, object]) -> str:
+    return _sentence(str(row.get("note") or row["basis"]))
+
+
+def _account(form: Form, use: Mapping[str, object], state: State, step: Step, acts: Acts) -> list[str]:
+    """One change, one account: hold this state's diff against what the act graph says of its act, both ways,
+    and return the graph's words for the message. A disagreement stops the build."""
+    parent, own = state.parent, state.row.get("act")
+    joined = {unit: [paths] if isinstance(paths, str) else list(paths) for unit, paths in use.get("slice_units", {}).items()}
+    slice_id = str(use["agrees_with"]).split("/")[0]
+    rows = _departures(use, acts)
+
+    def places(row: Mapping[str, object]) -> list[str]:
+        return joined.get(row["unit"]) or [acts.places[slice_id, row["unit"]]]
+
+    def refuse(row: Mapping[str, object], why: str) -> MassHistoryError:
+        return MassHistoryError(f"{state.tag}: the act graph has act {row['act']} make {row['unit']} {row['kind']}, {why}")
+
+    between = acts.line(state.station) - acts.line(parent.station) - {own}
+    silent = {row["act"] for row in use.get("no_commit", [])}
+    touched = {*step.changed, *step.added, *step.removed, *step.moved}
+    drawn: dict[str, list[str]] = {}
+    notes: list[str] = []
+    for row in rows:
+        act, kind, at = _act_of(use, row), row["kind"], places(row)
+        held = [path for path in at if path in parent.units or path in state.units]
+        if act in between and kind == "unrecorded":  # the books show it, and no act is known for it
+            if held and not touched & set(held):
+                raise refuse(row, "and this diff does not show it")
+            notes += [f"{row['unit']}, no act known: {_said(row)}"] if held else []
+        elif act in between and held:
+            raise refuse(row, "so that change needs a state of its own")
+        elif act in between and act not in silent:
+            raise refuse(row, "and neither a state nor `no_commit` names it")
+        elif act == own and not held:
+            if kind == "added" and (row.get("text") or row.get("withheld")):
+                raise refuse(row, "and this state does not have it")
+            notes.append(f"{row['unit']}, {kind}, not drawn: {_said(row)}")
+        elif act == own:
+            shown = {"absent": not any(path in state.units for path in at), "added": any(path in step.added for path in at),
+                     "replaced": any(path in step.changed for path in at), "reslotted": any(path in step.moved for path in at)}
+            if not (touched & set(at) if row["unit"] in joined else shown.get(kind)):
+                raise refuse(row, "and this diff does not show it")
+            if row.get("text") and not row.get("withheld") and ".rubrica-" not in row["unit"]:
+                mine = iter([token.word for path, unit in state.units.items() if path in at for token in unit.tokens])
+                for token in form.tokens(row["text"], brackets=bool(state.spans)):
+                    if token.word not in SIGNS and token.word not in mine:  # `in` moves on, so the order counts too
+                        raise refuse(row, f"with words that this state does not have in their place ({token.word!r})")
+            drawn.setdefault(kind, []).append(row["unit"])
+            notes += [f"{row['unit']}: {_said(row)}"] if row.get("note") else []
+    for path in sorted(touched if state.spans else {*step.added, *step.removed, *step.moved} if own else ()):
+        credited = {row["act"] for row in rows if path in places(row) and row["kind"] != "unrecorded"}
+        if credited and own.split("/", 1)[1] not in credited:
+            raise MassHistoryError(f"{state.tag}: this state changes {path}, and the act graph gives that to {', '.join(sorted(credited))}")
+    return [f"{kind}: {', '.join(units)}" for kind, units in drawn.items()] + notes
+
+
+def _all_told(use: Mapping[str, object], states: list[State], acts: Acts) -> None:
+    """No act that the graph says changed this Mass may be passed over in silence."""
+    named = {state.row.get("act") for state in states} | {row["act"] for row in use.get("no_commit", [])}
+    for row in _departures(use, acts):
+        if row["kind"] != "unrecorded" and _act_of(use, row) not in named:
+            raise MassHistoryError(f"{use['id']}: the act graph has act {row['act']} make {row['unit']} {row['kind']}, "
+                                   "and neither a state nor `no_commit` names it")
 
 
 # ------------------------------------------------------------------- documents
@@ -969,18 +1263,24 @@ def _form_document(form: Form) -> bytes:
         "- Greek grave and acute, and the second accent an enclitic causes. Breathings and the",
         "  circumflex are kept, because they tell words apart.",
         "- Armenian `և`/`եւ` and `աւ`/`օ` before a consonant. Syriac vowel points.",
+        "- Church Slavonic `ѡ`/`о`, `ꙋ`/`оу`/`ѫ`, `ꙗ`/`ѩ`/`ѧ`, `ѥ`/`е`, `ѕ`/`з`, `і`/`и` (but not in `міръ`,",
+        "  the world), `нн`/`н` (but not in `странны`, strange), `ы`/`и` after `г`, `к`, `х`, `ѧ`/`а` after `ж`, `ч`, `ш`, `щ`, `а`/`ѧ` after a",
+        "  vowel, and `ъ` and `ь`. The last hides the ending `-мъ` (to them) against `-мь` (by him).",
         "- A cross printed inside a word stands after that word. No cross is dropped or added.",
         "- `R.` and `V.` become `℟` and `℣`.",
         "- The spellings, divisions and abbreviations listed below, and no others.", "",
         "## Never folded", "",
         "- A different word (`extensas` / `expansas`), a different form of a word, or a different order.",
         "- A word added or left out, however small (`Amen`, `et`).",
-        "- `dextra` / `dextera`: one syllable more is a different thing to say.", "",
+        "- `dextra` / `dextera`: one syllable more is a different thing to say.",
+        "- `міръ` (the world) / `миръ` (peace), `тебе` / `тебѣ`, `преложи` (change) / `преложивъ` (having changed).", "",
         "## Lines", "",
         "The earliest state of a use sets the lines. A word that survives keeps its line in every later",
         "state, so an untouched line stays byte-identical.", "",
         "## Declared spellings", "", "| Written here | Folded from | Why |", "| --- | --- | --- |",
-        *(f"| {row['form']} | {', '.join(row['variants'])} | {row.get('why', 'spelling')} |" for row in declared.get("spellings", [])),
+        *(f"| {row['form']} | {', '.join(row['variants'])} | {row.get('why', 'spelling')}"
+          + (f"; only in {', '.join(row['books'])}" if row.get("books") else "") + " |"
+          for row in declared.get("spellings", [])),
         "", "## Books that write `e` for `ae`", "",
         "In these books, and only for these words, `e` is read as `ae`. Elsewhere the two are kept apart,",
         "because `aeterne` and `aeternae` are different words.", "",
@@ -1044,14 +1344,33 @@ def _readme(use: Mapping[str, object], states: list[State], branches: Mapping[st
                   "same as in the state before, so the lost words are carried from it and no change is shown.", ""]
         lines += [f"- `{state.tag}`, `{unit}`: not readable, carried from `{source}`: {'; '.join(f'*{one}*' for one in words)}"
                   for state, unit, words, source in lost]
+    cues = [(state, *one) for state in states for one in state.cues]
+    if cues:
+        lines += ["", "## Where the book prints a cue", "",
+                  "These books print a few words of a prayer that the priest had by heart, or only order it said. The",
+                  "rest is written out here from another state, so that a later book, which prints it, does not seem",
+                  "to add it. Nothing below was read in the book named first.", ""]
+        lines += [f"- `{state.tag}`, `{unit}`: from `{source}`: *{_short(words)}*" for state, unit, words, source in cues]
+    beside = [state for state in states if state.bounded]
+    if beside:
+        lines += ["", "## Books read in part", "",
+                  "Each stands beside the line. It is compared only in the sections named; the rest was not read.", ""]
+        lines += [f"- `{state.tag}`: {', '.join(sorted(state.sections))}" for state in beside]
     spans = [(state, span) for state in states for span in state.spans]
     if spans:
         lines += ["", "## Spans changed by a later act", "",
                   "These states read no new book. Each takes the text before it and applies one act's own change:",
-                  "words *omitted* or *moved*, a phrase *kept* in another place, new words *published* on a recorded",
-                  "right, or new words *withheld*. Everything else is carried and was not read again.", ""]
-        lines += [f"- `{state.tag}`, `{span['unit']}`: {span['status']}. {span['citation']}. "
-                  + (span.get("reason") or span.get("notice") or "") for state, span in spans]
+                  "words *omitted* or *moved*, old words *kept* in another place, words *bracketed* because they may now",
+                  "be left out, new words *published* on a recorded right, or new words *withheld*.",
+                  "Everything else is carried and was not read again.", ""]
+        for state in states:
+            done: dict[str, dict[str, None]] = {}
+            for span in state.spans:
+                done.setdefault(str(span["status"]), {})[f"`{span['unit']}`"] = None
+            lines += [f"- `{state.tag}`: " + "; ".join(f"{status} {', '.join(units)}" for status, units in done.items()) + "."] if done else []
+        why = dict.fromkeys(str(span["reason"]) for _, span in spans if span["status"] == "withheld")
+        lines += ["", "The message of each commit cites the page for every span."]
+        lines += ["Words are withheld for these reasons:", "", *(f"- {_sentence(one)}" for one in why)] if why else []
     return ("\n".join(lines) + "\n").encode()
 
 
@@ -1099,6 +1418,9 @@ class Plan:
         out: dict[str, tuple[dict[str, bytes], list[str]]] = {}
         for act, above in parents.items():
             given = {held[one].tag: held[one] for one in above if one in held}
+            # As in any merge: a side that changed nothing yields to the side that did.
+            given = {tag: one for tag, one in given.items()
+                     if not any(one in _line(other)[:-1] for other in given.values())}
             if len(given) > 1:
                 raise MassHistoryError(f"act {act}: its parents carry different texts ({', '.join(sorted(given))}); "
                                        "it needs a state of its own")
@@ -1197,6 +1519,10 @@ def _line(state: State) -> list[State]:
     return line
 
 
+def _short(words: list[str]) -> str:
+    return " ".join(words) if len(words) <= 12 else f"{' '.join(words[:5])} … {' '.join(words[-3:])} ({len(words)} words)"
+
+
 def _message(state: State, step: Step | None, acts: Acts, shift: int, policy: str) -> bytes:
     row = state.row
     lines = [f"{state.when}: {row['change']}", ""]
@@ -1208,7 +1534,13 @@ def _message(state: State, step: Step | None, acts: Acts, shift: int, policy: st
                   (("changed", step.changed), ("added", step.added), ("removed", step.removed), ("moved", step.moved))
                   for path in paths]
         lines.append("")
+    if state.account:
+        lines += ["What the act graph says of it:", *(f"  {one}" for one in state.account), ""]
     act = acts.rows.get(row.get("act", ""))
+    if not act and not row.get("printed_under") and state.witnesses:
+        lines.append("Act: none recorded. This state is a book, and no act is said to stand behind it.")
+    if state.bounded:
+        lines.append(f"Bounded: only {', '.join(sorted(state.sections))} was read in this book. The rest of it is not said to be missing.")
     if act:
         lines.append(f"Act: {' '.join(str(act.get('citation') or act['title']).split())}")
     if row.get("printed_under"):
@@ -1221,8 +1553,12 @@ def _message(state: State, step: Step | None, acts: Acts, shift: int, policy: st
         lines.append(f"Carried: {section}, not read in this book; the text is that of {state.parent.tag}")
     for unit, words, source in state.lost:
         lines.append(f"Lost: {unit}, the leaf is torn; not readable and carried from {source}: {'; '.join(words)}")
+    for unit, words, source in state.cues:
+        lines.append(f"Cue: {unit}, the book prints only a part and leaves the rest to memory; the rest is written out from {source}: {_short(words)}")
+    cited: dict[str, dict[str, None]] = {}
     for span in state.spans:
-        lines.append(f"Span: {span['unit']}, {span['status']}; {span['citation']}")
+        cited.setdefault(f"{span['status']}; {span['citation']}", {})[span["unit"]] = None
+    lines += [f"Span: {', '.join(units)}, {how}" for how, units in cited.items()]
     lines += ["", f"Record-kind: {RECORD_KIND}", f"Use: {state.use}", f"State: {state.id}"]
     if row.get("act"):
         lines += [f"Act-station: act/{row['act']}", f"Act-date: {act['date']}"]
@@ -1239,8 +1575,7 @@ def plan(data: Mapping[str, object], uses: Mapping[str, list[State]], awaited: l
          license_bytes: bytes, third_party: bytes, shift: int, policy: str) -> Plan:
     form = Form.from_record(data["comparison_form"])
     titles = {use["id"]: use["title"] for use in data["uses"]}
-    steps = {use: [compare(right.parent or left, right) for left, right in zip(states, states[1:])]
-             for use, states in uses.items()}
+    steps = {use: _steps(states) for use, states in uses.items()}
     by_tag = {f"{state.use}/{state.id}": state for states in uses.values() for state in states}
     comparisons = []
     for row in data.get("comparisons", []):
@@ -1250,9 +1585,6 @@ def plan(data: Mapping[str, object], uses: Mapping[str, list[State]], awaited: l
         left, right = by_tag[row["left"]], by_tag[row["right"]]
         if any(step.left is left and step.right is right for step in steps[left.use]):
             raise MassHistoryError(f"{row['left']}..{row['right']}: states of one use are compared already")
-        shared = {p.split("/")[0] for p in left.units} & {p.split("/")[0] for p in right.units}
-        if not shared:
-            raise MassHistoryError(f"{row['left']}..{row['right']}: no shared section")
         comparisons.append(compare(left, right))
     made = Plan([], [], {}, [], [], awaited, set())
     form_document = _form_document(form)
@@ -1277,18 +1609,22 @@ def plan(data: Mapping[str, object], uses: Mapping[str, list[State]], awaited: l
                 raise MassHistoryError(f"{use}: two lines would both be {name}")
             branches[name] = line[-1]
         own = steps[use]
-        readme = _readme(use_row, states, branches, own)
+        readme = _readme({**use_row, "no_commit": _no_commit(use_row, acts)}, states, branches, own)
         fixed = {"README.md": readme, "EVOLUTION.md": _evolution(use, steps, comparisons, titles),
                  "COMPARISON-FORM.md": form_document, "LICENSE": license_bytes, "THIRD_PARTY.md": third_party}
         for name, tip in branches.items():
             made.resets.append((f"refs/heads/{name}", tip))
             made.branches[name] = tip.tag
+        if use_row.get("agrees_with"):
+            _all_told(use_row, states, acts)
         for previous, state in zip([None, *states], states):
             step = next((one for one in own if one.right is state), None)
             _check_claims(form, state, step)
             inherited = step if step is not None and state.parent is step.left else None
             if state.parent is not None and inherited is None:
                 inherited = compare(state.parent, state)
+            if use_row.get("agrees_with") and state.parent is not None:
+                state.account = _account(form, use_row, state, inherited, acts)
             files = state.files()
             made.hashes |= {hashlib.sha256(body).hexdigest() for body in files.values()}
             made.tags.append(state.tag)
@@ -1305,7 +1641,7 @@ def plan(data: Mapping[str, object], uses: Mapping[str, list[State]], awaited: l
             made.home_tip, made.home_title = longest[-1], titles[use]
             if use_row.get("on_act_commits"):
                 made.home, made.notices = states, _span_notices({use: states})
-                made.unread = {one["act"]: " ".join(one["reason"].split()) for one in use_row.get("no_commit", [])}
+                made.unread = {one["act"]: " ".join(one["reason"].split()) for one in _no_commit(use_row, acts)}
     made.steps = [step for rows in steps.values() for step in rows] + comparisons
     return made
 

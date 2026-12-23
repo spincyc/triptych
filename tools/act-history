@@ -657,11 +657,11 @@ EXAMPLES = {
         Example(
             "tools/act-history mass --out .scratch/history-engine-expansion/example-mass",
             (
-                "wrote 35 commits on 29 branches and 35 tags to <repo>/.scratch/history-engine-expansion/example-mass",
-                "  mass/roman/1570 -> mass/roman/1604 (descent): 12 units changed, 1 added, 58 words added and 18 removed",
-                "  mass/roman/1604 -> mass/roman/1634 (descent): 1 unit changed, 3 words added and 0 removed",
-                "  mass/roman/1634 -> mass/roman/1962-joseph (descent): 1 unit changed, 0 words added and 0 removed, 1 withheld span",
-                "... 26 more lines",
+                "wrote 43 commits on 29 branches and 43 tags to <repo>/.scratch/history-engine-expansion/example-mass",
+                "  mass/roman/1570 -> mass/roman/1604 (descent): 70 units changed, 4 added, 2 moved, 594 words added and 188 removed",
+                "  mass/roman/1604 -> mass/roman/1634 (descent): 6 units changed, 10 words added and 3 removed",
+                "  mass/roman/1634 -> mass/roman/1922 (descent): 27 units changed, 1 removed, 248 words added and 87 removed",
+                "... 34 more lines",
             ),
             note="builds only the refs that show the words, rubrics and order of the Mass changing; needs the source library",
         ),

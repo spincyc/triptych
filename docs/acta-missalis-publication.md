@@ -209,10 +209,12 @@ and never change after it.
 - a commit where no word, rubric or place changed. The state's tag then points at the
   commit before it;
 - a prayer shown as removed because nobody has read that part of the later book. A section
-  is compared only when every state of the use was read there;
+  is compared only when every state of the use was read there, except for a `bounded` book;
 - a subject line that its own diff does not bear out. `shows` in the inventory lists the
   words it stands on;
-- words first published after 1930 with no recorded rights basis.
+- words first published after 1930 with no recorded rights basis;
+- a state that gives a change to another act than the act graph does, or a change in the act
+  graph that no state shows. See "One account of each change" below.
 
 **The comparison form.** Capitals, points, letter-forms, abbreviations and listed spellings
 are folded, so two printers' settings of one prayer are the same bytes. A different word, a
@@ -226,7 +228,8 @@ unchanged words are carried from the public-domain witness. Each span has one `s
 | --- | --- | --- |
 | `omitted` | takes out the words in `omits`, or the whole unit | a citation |
 | `moved` | puts a unit elsewhere, words unchanged | a citation and `stands_before` or `stands_after` |
-| `kept` | puts words in another place | words that the text before already has |
+| `kept` | puts words in another place, or brings old words back | words that an earlier state of the line has |
+| `bracketed` | puts brackets round words that may now be left out | a citation and the words |
 | `withheld` | shows a notice where new words stand | a citation and a reason; it may not hold the words |
 | `published` | prints new words | a rights basis that the build checks |
 
@@ -236,6 +239,20 @@ act without crediting that act with the changes. `not_followed` leaves a unit ou
 state where its move cannot be traced, so that it never looks deleted. `not_drawn` lists what
 an act changed that this form cannot show, such as a prayer now said aloud.
 
+**A book read in some sections only.** `bounded = true` compares it in those sections and nowhere
+else. It takes no section away from its neighbours, and has no parent and no child.
+
+**A book that prints a cue.** Early books print the first words of a prayer and leave the rest to
+memory. A row in `cues` says where the print stops (`after`, `before`), and the rest is written out
+from the nearest state that has it. Otherwise the fuller book would seem to add a prayer. The commit
+and the README name every such place. A prayer that a book orders and does not print has the rubric
+in `directed`.
+
+**One account of each change.** `agrees_with = "latin-missal/ordo-missae"` ties the use to the act
+graph, which already lists what each act changed. The commit prints the act graph's own account. An
+act in that list needs a state or a `no_commit` row, and a row takes its reason from the list.
+`slice_units` names units of the act graph that the books print inside another unit.
+
 **A torn leaf.** `⟨…⟩` in a checked text marks lost words. Where the surviving words fit the
 state before, the lost ones are carried from it and declared. Otherwise the unit is left out
 of every state, with the reason.
@@ -244,7 +261,8 @@ of every state, with the reason.
 `mass/<use>` ends at; the other line is `mass/<use>-<last state>`.
 
 **To add a state:** check the book as a native book, add the state with its act, write
-`change` and `shows`, then build these refs alone:
+`change` and `shows`, then build these refs alone. Work on a copy of the inventory and pass it
+with `--source`: each edit under `src/sources` makes the next run verify the whole library again.
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 python3 tools/act-history mass --out .scratch/mass.git

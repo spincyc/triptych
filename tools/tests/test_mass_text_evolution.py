@@ -65,6 +65,8 @@ RECEIPTS = {("book-1604", "book-1570"): "one-parentage.json", ("book-1635", "boo
 
 
 class Fixture(unittest.TestCase):
+    acts = ACTS
+
     def setUp(self):
         held = tempfile.TemporaryDirectory()
         self.addCleanup(held.cleanup)
@@ -80,12 +82,12 @@ class Fixture(unittest.TestCase):
     def resolve(self, *uses: dict, receipts=RECEIPTS, **more):
         data = {"comparison_form": INVENTORY["comparison_form"], "default_use": "roman", "uses": list(uses)}
         payloads = {name: payload(texts) for name, texts in TEXTS.items()}
-        found, awaited = mass.resolve(data, self.root, payloads, receipts, ACTS, **more)
+        found, awaited = mass.resolve(data, self.root, payloads, receipts, self.acts, **more)
         return data, found, awaited
 
     def plan(self, *uses: dict, **more) -> mass.Plan:
         data, found, awaited = self.resolve(*uses, **more)
-        return mass.plan(data, found, awaited, ACTS, license_bytes=b"licence\n", third_party=b"notices\n",
+        return mass.plan(data, found, awaited, self.acts, license_bytes=b"licence\n", third_party=b"notices\n",
                          shift=emitter.YEAR_SHIFT, policy=emitter.TIMESTAMP_POLICY)
 
     def publish(self, made: mass.Plan, name: str = "out.git") -> tuple[Path, dict]:
@@ -128,7 +130,7 @@ class ComparisonFormTests(unittest.TestCase):
         for printed, shown in (("vt", "ut"), ("viuorum", "vivorum"), ("seruitutis", "servitutis"), ("sanguis", "sanguis"),
                                ("incruenti", "incruenti"), ("aduentus", "adventus"), ("tuum", "tuum"), ("iuuenis", "iuvenis"),
                                ("apparuit", "apparuit"), ("suauitatis", "suavitatis"), ("nouum", "novum"), ("manuum", "manuum"),
-                               ("alleluia", "alleluia"), ("IV.", "iv"), ("erue", "erue"), ("saluum", "salvum")):
+                               ("alleluia", "alleluia"), ("IV.", "iv"), ("V", "v"), ("erue", "erue"), ("saluum", "salvum")):
             self.assertEqual([shown], FORM.words(printed))
 
     def test_a_lone_letter_is_read_out_only_where_the_phrase_settles_it(self):
@@ -145,6 +147,41 @@ class ComparisonFormTests(unittest.TestCase):
         old = FORM.for_book("paris-1481-canon-missae")
         self.assertEqual(["quae", "aeternae", "praeclarae"], old.words("que eterne preclarae"))
         self.assertEqual(["que", "eterne"], FORM.words("que eterne"))
+
+    def test_slavonic_letters_are_folded(self):
+        for one, other in (
+            ("Ѡт Отца", "ѿ ѡтца"), ("рꙋкъ", "роукъ"), ("рѫцѣ", "рꙋцѣ"), ("ѥси", "еси"), ("всꙗ", "всѧ"), ("ѕвѣздою", "звѣздою"),
+            ("Твоа", "твоѧ"), ("чѧсти", "части"), ("пакы", "паки"), ("пріемъ", "приѥмъ"), ("во", "въ"), ("со", "съ"), ("ко", "къ"),
+            ("въсѣхъ", "всѣхъ"), ("възглашаетъ", "возглашаетъ"), ("съвершити", "совершити"), ("свѧщеннаго", "свѧщенаго"),
+        ):
+            with self.subTest(one=one):
+                self.assertEqual(FORM.words(one), FORM.words(other))
+        self.assertEqual(1, len(FORM.words("ап\u2dedлъ")))  # a letter above the line does not end the word
+        words = FORM.words("Въ мірѣ и съ миромъ, твоа въсѧ чѧсть")
+        self.assertEqual(words, FORM.words(" ".join(words)))
+
+    def test_slavonic_words_that_look_alike_stay_apart(self):
+        for one, other in (
+            ("міръ", "миръ"), ("міромъ", "миромъ"), ("тебе", "тебѣ"), ("себе", "себѣ"), ("свой", "свои"), ("іерей", "іереи"),
+            ("преложи", "преложивъ"), ("приносѧще", "приносимъ"), ("се", "сіе"), ("сіе", "сіѧ"), ("ѧ", "ю"),
+            ("единочадый", "единородный"), ("приношеніе", "возношеніе"), ("нашъ", "вашъ"), ("и\u0483", "і\u0483"),
+            ("страны", "странны"),
+        ):
+            with self.subTest(one=one):
+                self.assertNotEqual(FORM.words(one), FORM.words(other))
+
+    def test_a_spelling_may_be_folded_in_one_book_only(self):
+        form = mass.Form.from_record({"id": mass.FORM_ID, "spellings": [
+            {"form": "іерей", "variants": ["іереи"], "books": ["old"], "why": "one priest, printed without the mark on й"}]})
+        old = form.for_book("old")
+        self.assertEqual(old.words("іерей"), old.words("іереи"))
+        for other in (form, form.for_book("new")):
+            self.assertNotEqual(other.words("іерей"), other.words("іереи"))
+        self.assertIn("only in old", mass._form_document(form).decode())
+
+    def test_an_armenian_word_may_begin_with_an_apostrophe(self):
+        self.assertEqual(["ի", "քեզ"], FORM.words("՚ի քեզ"))
+        self.assertNotEqual(FORM.words("՚ի քեզ"), FORM.words("քեզ"))
 
     def test_an_ambiguous_or_chained_declaration_is_refused(self):
         def record(**more):
@@ -275,7 +312,8 @@ class SpanTests(Fixture):
         repo, result = self.publish(self.plan(self.amended()))
         diff = self.git(repo, "diff", "-U0", "mass/roman/1604", "mass/roman/1962", "--", mass.ORDO)
         changed = [line for line in diff.splitlines() if line[:1] in "+-" and line[:3] not in ("+++", "---")]
-        self.assertEqual(["+    [withheld: A decree, 1962: no rights basis is recorded]"], changed)
+        notice = "[withheld: A decree, 1962: no rights basis is recorded]".replace(" ", "\u00a0")  # one word to Git
+        self.assertEqual(["+    " + notice], changed)
         step = result["steps"][1]
         self.assertEqual((0, 0, 1), (step["words_added"], step["words_removed"], step["withheld_spans"]))
         self.assertIn("Everything else is carried and was not read again.", self.git(repo, "show", "mass/roman:README.md"))
@@ -314,6 +352,19 @@ class SpanTests(Fixture):
         step = self.plan(self.later(*spans)).steps[1]
         return step.runs, step
 
+    def test_a_change_of_one_notice_for_another_leaves_the_words_alone(self):
+        row = self.amended()
+        row["states"].append(state("1964", "1965-03-07", act="latin-missal/john", date_role="in-force", parent="1962", spans=[
+            {**WITHHELD, "after": "", "replaces": "[withheld]", "citation": "An instruction, 1964"}]))
+        step = self.plan(row).steps[-1]
+        self.assertEqual((([], []), 1, ["canon/hanc-igitur"]), (step.runs, step.withheld, step.changed))
+
+    def test_words_that_may_be_left_out_stand_in_brackets(self):
+        runs, step = self.changed({"unit": "canon/hanc-igitur", "status": "bracketed", "words": "per christum … amen"})
+        self.assertEqual((["(", ")"], []), runs)
+        with self.assertRaisesRegex(mass.MassHistoryError, "brackets need"):
+            self.changed({"unit": "canon/hanc-igitur", "status": "bracketed", "after": "accipias"})
+
     def test_an_omission_needs_no_new_word(self):
         self.assertEqual((([], ["iungit manus"]), 0), (lambda runs, step: (runs, step.withheld))(*self.changed(
             {"unit": "canon/hanc-igitur", "status": "omitted", "omits": "iungit manus"})))
@@ -333,6 +384,12 @@ class SpanTests(Fixture):
         self.assertEqual(["per christum dominum nostrum"], self.changed({**put, "text": "Per Christum Dominum nostrum"})[0][0])
         with self.assertRaisesRegex(mass.MassHistoryError, "not in the text before"):
             self.changed({**put, "text": "verba nova"})
+
+    def test_words_of_an_older_state_may_come_back(self):
+        kept = {"unit": "canon/hanc-igitur", "status": "kept", "replaces": "tenens manus expansas", "text": "tenens ✠ manus extensas"}
+        self.assertEqual((["✠", "extensas"], ["expansas"]), self.changed(kept)[0])  # 1570 has it; 1604 does not
+        with self.assertRaisesRegex(mass.MassHistoryError, "is not in the text before"):
+            self.changed({**kept, "text": "tenens manus apertas"})
 
     def test_a_new_prayer_may_stand_withheld_in_its_place(self):
         step = self.changed({"unit": "canon/nova", "status": "withheld", "reason": "no right", "stands_after": "canon/hanc-igitur"})[1]
@@ -401,8 +458,14 @@ class ActCommitTests(Fixture):
     def test_a_text_is_never_carried_over_an_edge_that_is_not_there(self):
         with self.assertRaisesRegex(mass.MassHistoryError, "the act graph brings mass/roman/1570"):
             self.on_acts({**self.GRAPH, "john": ["pius"]})
+
+    def test_a_merge_takes_the_side_that_changed_and_refuses_two_that_did(self):
+        made, text = self.on_acts({**self.GRAPH, "synod": ["pius", "clement"]})
+        self.assertEqual(text["clement"][0], text["synod"][0])
+        rows = [*CHAIN[:2], state("1922", "1922", ["book-1635"], parent="1570", printed_under="latin-missal/john")]
+        made = self.plan(use(*rows, on_act_commits=True), receipts={**RECEIPTS, ("book-1635", "book-1570"): "three.json"})
         with self.assertRaisesRegex(mass.MassHistoryError, "its parents carry different texts"):
-            self.on_acts({**self.GRAPH, "synod": ["pius", "clement"]})
+            made.on_acts("latin-missal", {"pius": [], "clement": ["pius"], "john": ["pius"], "synod": ["clement", "john"]})
 
     def test_without_the_key_the_act_commits_are_untouched(self):
         self.assertEqual({}, self.plan(use(*CHAIN[:2])).on_acts("latin-missal", self.GRAPH))
@@ -526,6 +589,202 @@ class OrdoUnitTests(Fixture):
                 self.plan(use(*CHAIN[:2]), ordo=self.units(**more), edition_rights=rights)
 
 
+    def test_a_book_is_folded_by_its_own_rules(self):
+        held = self.units(text="Quesumus Domine.")
+        held["states"][1]["units"] = [{**held["states"][1]["units"][0], "text": "quaesumus domine"}, *held["states"][1]["units"][1:]]
+        form = {"id": mass.FORM_ID, "e_for_ae": [{"books": ["roman-1570"], "words": ["quaesumus"]}]}
+        rows = use(*CHAIN[:2], sections=["preparation", "canon"])
+        for e_for_ae, changed in ((form["e_for_ae"], False), ([], True)):
+            data = {"comparison_form": {**form, "e_for_ae": e_for_ae}, "default_use": "roman", "uses": [rows]}
+            states = mass.resolve(data, self.root, {name: payload(texts) for name, texts in TEXTS.items()}, RECEIPTS, ACTS,
+                                  ordo=held, edition_rights=lambda one: {"title": one})[0]["roman"]
+            self.assertEqual(changed, "preparation/introibo" in mass.compare(*states).changed)
+
+
+class CueTests(Fixture):
+    """A book that prints the first words of a prayer has the whole prayer said."""
+
+    FULL = "Dicit. Iudica me Deus, et discerne causam meam: ab homine iniquo erue me. Gloria Patri."
+
+    def books(self, *texts, **more):
+        """One state for each text, in books that print nothing else but one shared prayer."""
+        held = {f"cue-{number}": {"iudica": text, "oremus": "Oremus. Dicit psalmum."} for number, text in enumerate(texts)}
+        for name in held:
+            (self.root / mass.BOOKS / f"{name}.json").write_text((self.root / mass.BOOKS / "book-1570.json").read_text())
+        rows = [state(str(number), str(1500 + number), [f"cue-{number}"], **more.get(f"s{number}", {})) for number in range(len(texts))]
+        with mock.patch.dict(TEXTS, held):
+            return self.plan(use(*rows))
+
+    def cue(self, **more):
+        return {"cues": [{"unit": "canon/iudica", **more}]}
+
+    def test_the_fuller_later_book_adds_nothing(self):
+        made = self.books("Dicit. Iudica me deus. etc.", self.FULL, s0=self.cue(after="iudica me deus"))
+        self.assertEqual([], made.steps[0].changed)
+        self.assertIn(b"Cue: canon/iudica, the book prints only a part and leaves the rest to memory; the rest is written out "
+                      b"from mass/roman/1: et discerne causam", made.commits[0]["message"])
+        self.assertIn(b"## Where the book prints a cue", made.commits[0]["files"]["README.md"])
+
+    def test_without_the_mark_the_same_book_reads_as_an_addition(self):
+        self.assertEqual(["canon/iudica"], self.books("Dicit. Iudica me deus.", self.FULL).steps[0].changed)
+
+    def test_a_short_form_may_stand_for_the_rest(self):
+        cue = self.cue(after="erue me", prints="Gl. P.")
+        self.assertEqual([], self.books(self.FULL.replace("Gloria Patri", "Gl. P"), self.FULL, s0=cue).steps[0].changed)
+        with self.assertRaisesRegex(mass.MassHistoryError, "where the cue says it stops"):
+            self.books(self.FULL, self.FULL, s0=cue)
+
+    def test_a_difference_beside_the_gap_is_still_a_change(self):
+        made = self.books("Sacerdos dicit. Iudica me deus, gloria patri.", self.FULL,
+                          s0=self.cue(after="iudica me deus", before="gloria patri"))
+        self.assertEqual(([], ["sacerdos"]), made.steps[0].runs)
+
+    def test_the_book_s_own_end_and_a_later_direction_are_kept_apart(self):
+        made = self.books("Dicit. Iudica me deus et osculatur altare.", self.FULL,
+                          s0=self.cue(after="iudica me deus", ends_with="erue me", without=["ab homine iniquo"]))
+        self.assertEqual("dicit iudica me deus et discerne causam meam erue me et osculatur altare",
+                         " ".join(made.commits[0]["files"]["canon/iudica.txt"].decode().split()))
+
+    def test_the_state_before_is_asked_first_and_another_use_may_be_named(self):
+        first, last = self.FULL, self.FULL.replace("iniquo", "doloso")
+        made = self.books(first, "Dicit. Iudica me deus.", last, s1=self.cue(after="iudica me deus"))
+        self.assertEqual([[], ["canon/iudica"]], [step.changed for step in made.steps])
+        made = self.books(first, "Dicit. Iudica me deus.", last, s1=self.cue(after="iudica me deus", words_of="roman/2"))
+        self.assertEqual([["canon/iudica"], []], [step.changed for step in made.steps])
+        with self.assertRaisesRegex(mass.MassHistoryError, "names no other state"):
+            self.books(first, "Dicit. Iudica me deus.", s1=self.cue(after="iudica me deus", words_of="gallican/1"))
+
+    def test_a_cue_that_nobody_can_write_out_is_compared_nowhere(self):
+        made = self.books("Dicit. Iudica me deus.", "Aliud.", s0=self.cue(after="iudica me deus"))
+        self.assertEqual([], made.steps[0].changed + made.steps[0].added + made.steps[0].removed)
+        self.assertIn(b"iudica (0 prints a cue, and no state here has its words)", made.commits[0]["files"]["README.md"])
+
+    def test_a_prayer_ordered_and_not_printed_is_not_missing(self):
+        held = {"cue-0": {"oremus": "Oremus. Dicit psalmum."}, "cue-1": {"oremus": "Oremus. Dicit psalmum.", "iudica": self.FULL}}
+        for name in held:
+            (self.root / mass.BOOKS / f"{name}.json").write_text((self.root / mass.BOOKS / "book-1570.json").read_text())
+        ordered = {"directed": "dicit psalmum", "stands_after": "canon/oremus"}
+        for cue, added in ((self.cue(**ordered), []), ({}, ["canon/iudica"])):
+            with mock.patch.dict(TEXTS, held):
+                made = self.plan(use(state("0", "1500", ["cue-0"], **cue), state("1", "1501", ["cue-1"])))
+            self.assertEqual(added, made.steps[0].added)
+        with mock.patch.dict(TEXTS, held), self.assertRaisesRegex(mass.MassHistoryError, "the book's own words"):
+            self.plan(use(state("0", "1500", ["cue-0"], **self.cue(**{**ordered, "directed": "dicit hymnum"})), state("1", "1501", ["cue-1"])))
+
+    def test_a_cue_must_say_where_the_book_stops(self):
+        for cue, reason in (({}, "needs `after` or `before`"), ({"after": "iudica nos"}, "needs `after` or `before`"),
+                            ({"after": "iudica me"}, "where the cue says it stops")):
+            with self.subTest(cue), self.assertRaisesRegex(mass.MassHistoryError, reason):
+                self.books("Dicit. Iudica me deus.", self.FULL, s0=self.cue(**cue))
+
+
+class BoundedBookTests(Fixture):
+    """A book read in some sections takes nothing from its neighbours and is not said to lack anything."""
+
+    def plan_with(self, **more):
+        both = lambda name: [{"id": name, "slots": {"canon/hanc-igitur": ["hanc-igitur"], "communion/supplices": ["supplices"]}}]
+        part = [{"id": "book-1604", "slots": {"canon/hanc-igitur": ["hanc-igitur"]}}]
+        return self.plan(use(state("1484", "1484", both("book-1570")), state("1550", "1550", part, bounded=True, **more),
+                             state("1553", "1553", both("book-1635"), shows=["+expansas"]), sections=["canon", "communion"]))
+
+    def test_it_is_compared_only_in_what_was_read(self):
+        made = self.plan_with()
+        self.assertEqual([("1484", "1550"), ("1484", "1553"), ("1550", "1553")], [(s.left.id, s.right.id) for s in made.steps])
+        self.assertEqual([[], [], []], [step.removed + step.added for step in made.steps])
+        self.assertEqual(["-- canon", "-- ORDO-MISSAE.txt", "-- canon"],
+                         [step.command[step.command.index("-- "):] for step in made.steps])
+        self.assertIn("communion/supplices.txt", made.commits[0]["files"])
+        self.assertNotIn("communion/supplices.txt", made.commits[1]["files"])
+        self.assertIn(b"Bounded: only canon was read in this book. The rest of it is not said to be missing.", made.commits[1]["message"])
+
+    def test_the_reader_s_own_command_shows_the_same(self):
+        repo, _ = self.publish(self.plan_with())
+        shown = self.git(repo, *self.plan_with().steps[0].command.split()[1:])
+        self.assertIn("expansas", shown)
+        self.assertNotIn("supplices", shown)
+
+    def test_it_stands_beside_the_line(self):
+        with self.assertRaisesRegex(mass.MassHistoryError, "no parent and no child"):
+            self.plan_with(parent="1484")
+
+    def test_uses_are_compared_in_the_sections_both_have(self):
+        states = self.plan_with().commits
+        whole, part = states[0]["state"], states[1]["state"]
+        self.assertEqual((("canon",), []), (mass.compare(part, whole).shared, mass.compare(part, whole).added))
+
+
+class BookWithoutActTests(Fixture):
+    def test_a_book_may_stand_where_no_act_is_known(self):
+        made = self.plan(use(state("1484", "1484", ["book-1570"]), state("1532", "1532", ["book-1604"], shows=["+expansas"])))
+        message = made.commits[1]["message"].decode()
+        self.assertIn("Act: none recorded. This state is a book, and no act is said to stand behind it.", message)
+        self.assertNotIn("Act-station", message)
+        self.assertFalse(made.steps[0].ancestry)
+        self.assertEqual({}, made.on_acts("latin-missal", {"pius": []}))
+
+
+class OneAccountTests(Fixture):
+    """The act graph says which act changed what. The Mass text may not say otherwise."""
+
+    def slice(self, *departures, **more):
+        units = [{"id": f"ordo.canon.{slot}", "slot": slot, "mass": "ordo-missae"} for slot in ("hanc-igitur", "supplices", "populi")]
+        rows = [{"basis": "The two books.", **one, "unit": f"ordo.canon.{one['unit']}"} for one in departures]
+        acts = [{"id": "pius", "date": "1570-07-14", "title": "Pius"},
+                {"id": "clement", "date": "1604-07-07", "title": "Clement", "parents": ["pius"]},
+                {"id": "code", "date": "1960-07-26", "title": "Code", "parents": ["clement"]},
+                {"id": "john", "date": "1962-11-13", "title": "John", "parents": ["code"]},
+                {"id": "later", "date": "1964-09-26", "title": "Later", "parents": ["john"]}]
+        self.acts = mass.Acts({"latin-missal": {"acts": acts, "units": units, "departures": rows}})
+        last = state("1962", "1962-11-13", act="latin-missal/john", parent="1604", spans=more.pop("spans", [
+            {"unit": "canon/supplices", "status": "omitted", "citation": "A decree"}]))
+        return self.plan(use(*CHAIN[:2], last, agrees_with="latin-missal/ordo-missae", **more))
+
+    CLEMENT = {"act": "clement", "kind": "replaced", "unit": "hanc-igitur", "text": "Hanc igitur oblationem. Amen."}
+    JOHN = {"act": "john", "kind": "absent", "unit": "supplices"}
+
+    def test_the_message_gives_the_graph_s_account(self):
+        made = self.slice(self.CLEMENT, {**self.JOHN, "note": "It is no longer said."},
+                          {"act": "john", "kind": "replaced", "unit": "populi", "note": "The people answer Amen."})
+        message = made.commits[-1]["message"].decode()
+        self.assertIn("What the act graph says of it:\n  absent: ordo.canon.supplices\n"
+                      "  ordo.canon.supplices: It is no longer said.\n"
+                      "  ordo.canon.populi, replaced, not drawn: The people answer Amen.\n", message)
+
+    def test_a_change_given_to_another_act_is_refused(self):
+        with self.assertRaisesRegex(mass.MassHistoryError, "changes canon/supplices, and the act graph gives that to later"):
+            self.slice({**self.JOHN, "act": "later"}, no_commit=[{"act": "latin-missal/later"}])
+
+    def test_a_change_the_graph_has_must_be_drawn(self):
+        for row, reason in (({**self.JOHN, "unit": "hanc-igitur"}, "john make ordo.canon.hanc-igitur absent, and this diff does not show it"),
+                            ({**self.CLEMENT, "kind": "absent"}, "clement make ordo.canon.hanc-igitur absent"),
+                            ({**self.CLEMENT, "text": "Hanc oblationem mundam"}, "words that this state does not have"),
+                            ({"act": "john", "kind": "added", "unit": "populi", "text": "Amen."}, "does not have it")):
+            with self.subTest(row=row), self.assertRaisesRegex(mass.MassHistoryError, reason):
+                self.slice(row, self.JOHN)
+
+    def test_an_act_passed_over_is_refused_or_named(self):
+        code = {"act": "code", "kind": "replaced", "unit": "populi", "note": "A shorter form."}
+        with self.assertRaisesRegex(mass.MassHistoryError, "neither a state nor `no_commit` names it"):
+            self.slice(self.JOHN, code)
+        made = self.slice(self.JOHN, code, no_commit=[{"act": "latin-missal/code"}])
+        self.assertIn(b"- 1960-07-26, `act/latin-missal/code`: A shorter form.", made.commits[0]["files"]["README.md"])
+        with self.assertRaisesRegex(mass.MassHistoryError, "do not give another"):
+            self.slice(self.JOHN, code, no_commit=[{"act": "latin-missal/code", "reason": "Something else."}])
+        with self.assertRaisesRegex(mass.MassHistoryError, "needs a state of its own"):
+            self.slice(self.JOHN, {**code, "unit": "hanc-igitur"}, no_commit=[{"act": "latin-missal/code"}])
+
+    def test_a_change_without_a_known_act_is_shown_and_credited_to_none(self):
+        row = {"act": "code", "kind": "unrecorded", "unit": "supplices", "note": "No act is known for it."}
+        self.assertIn(b"ordo.canon.supplices, no act known: No act is known for it.", self.slice(row).commits[-1]["message"])
+        with self.assertRaisesRegex(mass.MassHistoryError, "this diff does not show it"):
+            self.slice({**row, "unit": "hanc-igitur"})
+
+    def test_a_unit_printed_inside_another_is_found_there(self):
+        row = {"act": "clement", "kind": "added", "unit": "populi", "text": "iungit manus"}
+        made = self.slice(row, self.JOHN, slice_units={"ordo.canon.populi": "canon/hanc-igitur"})
+        self.assertIn(b"added: ordo.canon.populi", made.commits[1]["message"])
+
+
 class TrackedInventoryTests(unittest.TestCase):
     """The real inventory, against the records it cites. No text is loaded."""
 
@@ -542,16 +801,27 @@ class TrackedInventoryTests(unittest.TestCase):
                 with self.subTest(state=f"{row['id']}/{key}"):
                     if one.get("act"):
                         act = acts.get(one["act"], key)
-                        if one.get("date_role") != "printed":
+                        if one.get("date_role", "act") == "act":
                             self.assertEqual(str(act["date"]), one["date"])
                     if one.get("parent"):
+                        elder = states[one["parent"]]
+                        by_graph = acts.descends(one.get("act") or one["printed_under"], elder.get("act") or elder["printed_under"])
                         for text in names[key]:
-                            self.assertTrue(any((text, elder) in parents for elder in names[one["parent"]]), text)
-                        if one.get("spans"):
-                            self.assertTrue(acts.descends(one["act"], states[one["parent"]]["act"]))
+                            self.assertTrue(by_graph or any((text, older) in parents for older in names[one["parent"]]), text)
+                        self.assertTrue(by_graph or not one.get("spans"))
                     for span in one.get("spans", []):
                         self.assertEqual([], mass._span_problems(span))
                     self.assertNotIn("TODO", one["change"])
+
+    def test_the_roman_line_is_one_line_of_acts(self):
+        row = next(one for one in INVENTORY["uses"] if one["id"] == INVENTORY["default_use"])
+        acts = mass.Acts.load(ROOT)
+        self.assertEqual([None, *(one["id"] for one in row["states"][:-1])], [one.get("parent") for one in row["states"]])
+        named = {one["act"] for key in ("states", "no_commit") for one in row.get(key, []) if one.get("act")}
+        told = {mass._act_of(row, one) for one in mass._departures(row, acts) if one["kind"] != "unrecorded"}
+        self.assertLessEqual(told, named)
+        known = {unit for (name, unit) in acts.places if name == "latin-missal"}
+        self.assertLessEqual(set(row.get("slice_units", {})), known)
 
     def test_comparisons_name_states_of_two_uses(self):
         known = {f"{row['id']}/{one['id']}" for row in INVENTORY["uses"] for one in row["states"]}
