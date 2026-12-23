@@ -37,6 +37,27 @@ SERVED = (
     ("Luke 4:18", (DR,), [(4, 18, 19)]),
     ("Luke 4:18", (WEB,), [(4, 18, 18)]),
 )
+# The older missals cite by the Vulgate's number throughout. (citation, what the
+# Douay serves, what the Bibles in the other numbering serve).
+VULGATE_CITED = (
+    ("Job 16:20", [(16, 20, 20)], [(16, 19, 19)]),
+    ("John 6:1-15", [(6, 1, 15)], [(6, 1, 15)]),
+    ("John 6:37-40", [(6, 37, 40)], [(6, 37, 40)]),
+    ("John 6:44-52", [(6, 44, 52)], [(6, 44, 51)]),
+    ("John 6:51-55", [(6, 51, 55)], [(6, 51, 54)]),
+    ("John 6:52", [(6, 52, 52)], [(6, 51, 51)]),
+    ("John 6:56-57", [(6, 56, 57)], [(6, 55, 56)]),
+    ("John 6:56-59", [(6, 56, 59)], [(6, 55, 58)]),
+    ("John 6:57", [(6, 57, 57)], [(6, 56, 56)]),
+    ("John 6:64", [(6, 64, 64)], [(6, 63, 63)]),
+    ("Mark 9:16-28", [(9, 16, 28)], [(9, 17, 29)]),
+    ("Song of Songs 6:2", [(6, 2, 2)], [(6, 3, 3)]),
+    ("Wisdom 5:1-5", [(5, 1, 5)], [(5, 1, 5)]),
+    ("Wisdom 5:16-20", [(5, 16, 20)], [(5, 15, 19)]),
+    ("Wisdom 11:24-25, 27", [(11, 24, 25), (11, 27, 27)], [(11, 23, 24), (11, 26, 26)]),
+)
+# The Vigil of the Immaculate Conception, which only the older missal has.
+VIGIL_CITED = (("Song of Songs 6:9", [(6, 9, 9)], [(6, 10, 10)]),)
 # Bibles and the words a passage must end or begin with.
 WORDS = (
     ("2 Corinthians 13:11-13", WEB, "grace of the Lord Jesus Christ"),
@@ -68,6 +89,22 @@ class AppointedWordsTests(unittest.TestCase):
                         self.assertEqual((loci[1]["chapter"], loci[1]["first"]), (13, 26))
                         continue
                     self.assertEqual([(row["chapter"], row["first"], row["last"]) for row in loci], expected)
+
+    def test_the_older_missals_reach_the_same_words_in_every_bible(self):
+        for calendar, cited in (
+            ("roman-1962", VULGATE_CITED),
+            ("roman-pre-1955", VULGATE_CITED + VIGIL_CITED),
+        ):
+            by_ref = {ref: found for (ref, _), found in self.resolved[calendar].items()}
+            for ref, douay, others in cited:
+                self.assertIn(ref, by_ref, "the calendar no longer makes this citation")
+                for edition in (DR, *ENGLISH):
+                    with self.subTest(calendar=calendar, ref=ref, edition=edition):
+                        loci = numbering.edition_loci(by_ref[ref], self.readers[edition]) or []
+                        self.assertEqual(
+                            [(row["chapter"], row["first"], row["last"]) for row in loci],
+                            douay if edition == DR else others,
+                        )
 
     def test_the_words_themselves(self):
         for ref, edition, words in WORDS:

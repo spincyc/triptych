@@ -576,8 +576,17 @@ class NumberingSurveyTests(unittest.TestCase):
         self.assertNotIn("Isaiah 9:1-6", moved)
         self.assertIn("Joel 3:1-5", moved)
 
-    def test_the_roman_missal_declares_no_divergences_and_produces_none(self) -> None:
+    def test_the_roman_missal_moves_no_citation_to_another_chapter(self) -> None:
         self.assertEqual(moved_citations(self.documents["roman-1962"]), {})
+
+    def test_a_target_map_is_read_by_its_vulgate_reference(self) -> None:
+        def moved(target):
+            return moved_citations({"citation_divergences": [{"citations": {"Jonah 2:11": target}}]})
+
+        self.assertEqual(moved({"vulgate": "Jonah 2:11", "hebrew": "Jonah 1:17"}), {})
+        self.assertEqual(
+            moved({"vulgate": "Jonah 3:1", "hebrew": "Jonah 2:11"}), {"Jonah 2:11": "Jonah 3:1"}
+        )
 
 
 class PromotionTests(unittest.TestCase):

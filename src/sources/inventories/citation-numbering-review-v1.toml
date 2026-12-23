@@ -112,90 +112,6 @@ verdict = "recension"
 reason = "The Vulgate of Tobit renders another ancient text than the Greek these Bibles translate. Its verses are fewer in some places, more in others, and differently told, so the Douay's verse of the same number can be another moment of the story."
 
 [[findings]]
-calendars = ["roman-1962"]
-refs = ["Job 16:20"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 16:19."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:44-52"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:44-51."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:51-55"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:51-54."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:52"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:51."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:56-57"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:55-56."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:56-59"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:55-58."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:57"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:56."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["John 6:64"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:63."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["Mark 9:16-28"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 9:17-29."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["Song of Songs 6:2"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:3."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["Wisdom 11:24-25, 27"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 11:23-24, 26."
-
-[[findings]]
-calendars = ["roman-1962"]
-refs = ["Wisdom 5:16-20"]
-editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
-verdict = "open"
-reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 5:15-19."
-
-[[findings]]
 calendars = ["postconciliar"]
 refs = ["Romans 5:1-2, 5-8"]
 editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
@@ -203,8 +119,8 @@ verdict = "same-words"
 reason = "The Nova Vulgata's 5:8 ends inside the Vulgate's 5:9, which is served whole so that no appointed word is lost. Its second half has its counterpart outside the passage."
 
 [[findings]]
-calendars = ["postconciliar"]
-refs = ["John 6:44-51"]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["John 6:44-51", "John 6:44-52"]
 editions = ["king-james-version"]
 verdict = "same-words"
 reason = "Verse 41 already says that Jesus is the bread come down from heaven, so 6:51 resembles it. The passage is served whole."
