@@ -3258,6 +3258,17 @@ def translation_overlay(
         effective_identities = (
             effective_translation_identities(owner, root) if exclusions else set()
         )
+        # A place the child still appoints may lose the parent's words only to
+        # the child's own answer: its own entry, or its own stated gap.
+        answered: set[tuple[str, str, str, str, int]] = set()
+        if exclusions:
+            for row in ledger_rows(document, "entries", path):
+                if isinstance(row, dict) and (mass_keys is None or row.get("mass") in mass_keys):
+                    answered.add(translation_record_identity(
+                        row, owner_document, owner_masses=raw_owner_mass_index))
+            for row in ledger_rows(document, "untranslated", path):
+                if isinstance(row, dict) and (mass_keys is None or row.get("mass") in mass_keys):
+                    answered.add(untranslated_record_identity(dict(row), path))
         seen_exclusions: set[tuple[str, tuple[str, str, str, str, int]]] = set()
         for row in exclusions:
             record, identity = inherited_inapplicable_identity(row, path)
@@ -3280,10 +3291,11 @@ def translation_overlay(
                     f"owned by a calendar departure {expected_departure!r} as "
                     f"required by reason {row['reason']!r}"
                 )
-            if identity in effective_identities:
+            if identity in effective_identities and identity not in answered:
                 raise ValueError(
                     f"{path}: inherited_inapplicable target {identity!r} remains "
-                    "appointed by the effective child calendar"
+                    "appointed by the effective child calendar, which gives no "
+                    "entry or stated gap of its own for it"
                 )
             if record == "entry":
                 inherited = entry_owners.get(identity)

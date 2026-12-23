@@ -768,6 +768,44 @@ class EnglishCoverageTests(unittest.TestCase):
             ):
                 propers.translation_overlay("child", calendars)
 
+    def test_a_child_replaces_the_parents_english_only_with_its_own_answer(self) -> None:
+        target = 'mass = "replaced"\nform_id = "main"\nproper = "Collect"\ncycle = "all"\noccurrence = 1\n'
+        suppressed = ('calendar = "child"\n[[inherited_inapplicable]]\nrecord = "entry"\n' + target
+                      + 'reason = "recension-replaced"\nbasis = "calendar-departure"\n')
+        own = ('[[entries]]\n' + target
+               + '[[entries.translations]]\nlang = "en"\nrights = "project-created"\ntext = "New"\n')
+        gap = ('[[untranslated]]\n' + target + 'extent = "body"\nlang = "en"\navailability = "unavailable"\n'
+               'note = "No exemplar"\nreason = {kind = "no-exemplar"}\n')
+        with TemporaryDirectory() as temporary:
+            sources = Path(temporary) / "src/sources"
+            calendars, inventories = sources / "calendars", sources / "inventories"
+            inventories.mkdir(parents=True)
+            for name, extra, text in (("base", "", "Old Latin."), ("child", "text_from: base\n", "New Latin.")):
+                (calendars / name).mkdir(parents=True)
+                departure = "      departure: replaced\n      basis: exact source collation\n" if extra else ""
+                (calendars / name / "propers.yaml").write_text(
+                    f"schema: triptych-calendar-masses/v1\ncalendar: {name}\n{extra}"
+                    "sections:\n  seasonal:\n    kind: seasonal\n    masses:\n"
+                    f"    - key: replaced\n      name: Replaced\n      season: test\n{departure}"
+                    f"      propers:\n      - {{name: Collect, source: composed, text: {text}}}\n", encoding="utf-8")
+            (inventories / "base-proper-translations-v1.toml").write_text(
+                'calendar = "base"\n' + own.replace("New", "Old"), encoding="utf-8")
+            child = inventories / "child-proper-translations-v1.toml"
+            identity = ("replaced", "main", "Collect", "all", 1)
+
+            child.write_text(suppressed + own, encoding="utf-8")
+            overlay, unavailable, _, _ = propers.translation_overlay("child", calendars)
+            self.assertEqual(overlay[identity]["translations"][0]["text"], "New")
+            self.assertEqual(unavailable, {})
+
+            child.write_text(suppressed + gap, encoding="utf-8")
+            overlay, unavailable, _, _ = propers.translation_overlay("child", calendars)
+            self.assertEqual((overlay, set(unavailable)), ({}, {identity[:3]}))
+
+            child.write_text(suppressed, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "remains appointed.*no entry or stated gap"):
+                propers.translation_overlay("child", calendars)
+
     def test_every_tracked_multiform_translation_authors_its_stable_identity(self) -> None:
         inventories = ROOT / "src" / "sources" / "inventories"
         for path in sorted(inventories.glob("*-proper-translations-v1.toml")):
