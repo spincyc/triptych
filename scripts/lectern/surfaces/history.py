@@ -42,12 +42,12 @@ VIEW_ACTIONS = {
 # The page's legend for the timeline (history/index.html, "Books through time"),
 # in the terminal's glyphs: each mark is also said in words.
 TIMELINE_LEGEND = (
-    ("●", "Documented state"), ("◇", "Provisional lead"), ("├──┤", "Date uncertainty, not how long the book was in use"),
+    ("●", "Shown by a source"), ("◇", "Not yet confirmed"), ("├──┤", "Date uncertainty, not how long the book was in use"),
     ("◁ ▷", "a bracket running past the edge of the window"),
     ("○", "a hollow endpoint: a continuation outside this view"),
-    ("━", "text collation"), ("─", "primary description"), ("╌", "scholarly description"),
-    ("┄", "bibliographic succession or provisional lead"),
-    ("▶ ▼ ▲", "the arrow points to the receiving state"),
+    ("━", "words compared"), ("─", "described in a source of the time"), ("╌", "described by a scholar"),
+    ("┄", "known from book lists only, or not yet confirmed"),
+    ("▶ ▼ ▲", "the arrow points to the later book"),
 )
 MAP_MARKS = {"promulgated": "●", "printed": "○", "unstated": "◌", "reception": "◉",
              "stated": "┃", "attributed": "│", "sequence": "┆", "broken": "⋮", "": "·"}
@@ -126,13 +126,13 @@ def stage_text(view: dict, *, full: bool = True) -> Doc:
                 ink("  · recorded act and text state", "$text-muted")
             ink.line()
     ink.line()
-    ink.line("What changed into this state", "bold underline")
+    ink.line("What changed before it", "bold underline")
     if not view["incoming"]:
         ink.line(view["incoming_none"], "italic $text-muted")
     for transition in view["incoming"]:
         _transition(ink, transition, full=full)
         ink.line()
-    ink.line("What follows from this state", "bold underline")
+    ink.line("What came after it", "bold underline")
     if not view["outgoing"]:
         ink.line(view["outgoing_none"], "italic $text-muted")
     for transition in view["outgoing"]:

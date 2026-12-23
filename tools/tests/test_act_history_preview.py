@@ -91,11 +91,11 @@ class ActHistoryPreviewTests(unittest.TestCase):
         self.assertEqual({(p.get("data-from"), p.get("data-to")) for p in paths}, expected_edges)
         self.assertEqual(len(paths), len(expected_edges))
         isolated = expected_ids - {s for pair in expected_edges for s in pair}
-        # The inspected 1622 Carthusian ordinance names no predecessor;
-        # withdrawing its old use-continuity edge leaves Speyer 1496 isolated.
+        # Each stands alone at the start of its use: no source opened gives it a
+        # parent, and no later book is recorded as made from it.
         self.assertEqual(isolated, {
-            "cartusiense-spirae-1496", "lugdunense-1503", "eboracensis-1517",
-            "monasticum-casinense-1580", "slavonico-1893",
+            "carmelitarum-brixiae-1490", "carmelitarum-sibert-1312", "cartusiense-guigo-1133",
+            "monasticum-bamberg-1481", "praedicatorum-venetiis-1482",
         }, "each named isolated witness must survive the observed LOOM loss")
         self.assertEqual(self.audit["isolated_count"], len(isolated))
         self.assertNotIn("unaccepted-candidate", ET.tostring(self.svg, encoding="unicode"))
@@ -167,7 +167,7 @@ class ActHistoryPreviewTests(unittest.TestCase):
         self.assertNotIn("undated-donor", marks)
         self.assertNotIn("candidate-book", marks)
         words = " ".join(svg.itertext())
-        self.assertIn("Context entity; no dated witness plotted", words)
+        self.assertIn("No dated book shown", words)
         self.assertIn("A candidate book", words)
         self.assertIn("Source record; text not assessed", words)
         self.assertIn("not the lifespan", words.lower())
@@ -460,8 +460,8 @@ class ActHistoryPreviewTests(unittest.TestCase):
         self.assertEqual([edge.get("data-transition") for edge in transitions], ["change-ab"])
         self.assertEqual(len(svg.findall('.//s:path[@data-date-bounds="uncertainty-not-duration"]', NS)), 1)
         words = " ".join(svg.itertext())
-        for phrase in ("years increase left to right", "The rubric adds a second bow after", "Provisional lead",
-                       "not duration of use", "not-transcribed", "primary description", "dot = interval midpoint"):
+        for phrase in ("years increase left to right", "The rubric adds a second bow after", "Not yet confirmed",
+                       "not duration of use", "text not read here", "primary description", "dot = interval midpoint"):
             self.assertIn(phrase, words)
         details = svg.findall('.//s:g[@data-change-detail="change-ab"]', NS)
         self.assertEqual(len(details), 1)

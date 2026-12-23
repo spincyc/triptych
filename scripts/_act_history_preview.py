@@ -20,6 +20,10 @@ import xml.etree.ElementTree as ET
 from urllib.parse import quote, urlsplit, urlunsplit
 
 
+# The page's words (`M.partsLine` in history.js) for an act of Church government.
+CHURCH_EVENT = "Church government: no change to the Mass recorded"
+
+
 class PreviewError(ValueError):
     """The preview cannot preserve or render the canonical inputs."""
 
@@ -986,7 +990,8 @@ def _stage_detail_blocks(history, members, edges, stage_sheets=None):
 
     for node in sorted(members, key=lambda node: (node["stage"]["start_year"], node["stage"]["end_year"], node["key"])):
         row = node["stage"]
-        block(row["id"], node["key"] + " · " + ", ".join(row.get("components", [])),
+        block(row["id"], node["key"] + " · " + (CHURCH_EVENT if row.get("components") == ["governance"]
+                                               else ", ".join(row.get("components", []))),
               ["Scope: " + row["scope"], "State evidence: " + refs(row.get("evidence", []))]
               + _stage_outgoing_references(history, row["id"], member_ids, stage_sheets or {}), "stage-scope")
     for edge in edges:
@@ -1439,6 +1444,8 @@ def _stage_evidence(history, parts, slice_id, stage_sheets, catalogue_url):
         value = row.get(name)
         if value is None or value == [] or value == "":
             return []
+        if name == "components" and value == ["governance"]:
+            return [CHURCH_EVENT + "."]
         return [(label or name.replace("_", " ").capitalize()) + ": "
                 + (", ".join(str(item) for item in value) if isinstance(value, list) else str(value))]
 

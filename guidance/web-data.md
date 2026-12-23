@@ -1386,6 +1386,12 @@ static-hosting limits:
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
     `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
     `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
+    The pages about the parts of the Mass read `mass-parts.json.gz` with
+    `mass-parts/*.json.gz` (one per use), `mass-churches.json.gz`,
+    `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and
+    `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
+    records above and `mass-parts-v1.toml`, which only classifies those records;
+    `index.json` names each as `mass_*_path`.
   - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.

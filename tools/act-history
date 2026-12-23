@@ -102,6 +102,7 @@ from _tooling import (
 )
 import _eucharistic_history as eucharistic_history
 import _act_history_mass as mass_history
+import _mass_parts as mass_parts
 import _parallel_mass_repo as parallel_mass_repo
 from _browser_data import (
     ProductError, assert_working_output, verified_products, working_data_root,
@@ -4552,6 +4553,10 @@ def write_manifest(root: Path) -> tuple[Path, list[dict]]:
         manifest["catalogue_path"] = "catalogue.json.gz"
     if (root / "stage-history.json.gz").is_file():
         manifest["stage_history_path"] = "stage-history.json.gz"
+    # The pages about the parts of the Mass: a build without them opens the year line.
+    for key, name in mass_parts.PRODUCTS.items():
+        if (root / name).is_file():
+            manifest[key] = name
     target.write_text(
         json.dumps(
             manifest,
@@ -4865,6 +4870,10 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
             eucharistic_history.write_edition_cross_references(
                 catalogue, root / "edition-cross-references.json", ROOT
             )
+            # Last, because it joins the catalogue, the native texts and the comparisons
+            # just written, and adds to each comparison the words that differ.
+            if (ROOT / mass_parts.INVENTORY).is_file():
+                mass_parts.write_products(root, ROOT)
             write_manifest(root)
     with _open_directory_path(root, create=False) as (root_fd, safe_root):
         files = structure_files(root_fd, safe_root)
@@ -6301,6 +6310,7 @@ def main(argv: list[str] | None = None) -> int:
             eucharistic_history.HistoryError: ("invalid-history", 1),
             parallel_mass_repo.PublishRepoError: ("invalid-history", 1),
             mass_history.MassHistoryError: ("invalid-history", 1),
+            mass_parts.MassPartsError: ("invalid-history", 1),
             AdapterError: ("invalid-history", 1),
             PreviewError: ("preview-unavailable", 1),
             ProductError: ("invalid-products", 1),

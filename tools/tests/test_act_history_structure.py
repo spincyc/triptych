@@ -56,7 +56,15 @@ def expected_file_count() -> int:
     # coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
     # plain edition-cross-references.json, one gzipped file per comparison, and
     # one gzipped file per bound native constituent.
-    return 992 + len(comparison_paths()) + len(native_text_paths())
+    return 992 + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
+
+
+def mass_paths() -> set[str]:
+    """The pages about the parts of the Mass: four files, one for each use, one for each shelf of books."""
+    held = tomllib.loads((ROOT / "src/sources/inventories/mass-parts-v1.toml").read_text(encoding="utf-8"))
+    return {f"mass-{name}.json.gz" for name in ("parts", "churches", "texts", "links")} | {
+        f"mass-parts/{row['id']}.json.gz" for row in held["uses"]} | {
+        f"mass-texts/{row['id']}.json.gz" for row in held["shelves"]}
 
 
 def native_text_paths() -> set[str]:
@@ -153,6 +161,10 @@ class ActHistoryStructureTests(unittest.TestCase):
         manifest = json.loads((projected / "index.json").read_text())
         self.assertEqual(manifest.get("catalogue_path"), "catalogue.json.gz")
         self.assertEqual(manifest.get("stage_history_path"), "stage-history.json.gz")
+        self.assertEqual({f"mass_{name}_path": f"mass-{name}.json.gz" for name in ("parts", "churches", "texts", "links")},
+                         {key: value for key, value in manifest.items() if key.startswith("mass_")})
+        self.assertEqual(mass_paths(), {path.relative_to(projected).as_posix() for path in projected.rglob("mass-*/*")}
+                         | {path.name for path in projected.glob("mass-*.json.gz")})
         self.assertTrue((projected / "catalogue.json.gz").is_file())
         self.assertTrue((projected / "stage-history.json.gz").is_file())
         self.assertTrue(is_gzip((projected / "catalogue.json.gz").read_bytes()))

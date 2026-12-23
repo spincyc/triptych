@@ -220,7 +220,7 @@
         groups.get(group.id)[entity ? 'entities' : 'entries'].push(row);
         endpoints.set(row.id, {id:row.id, title:row.title || row.label,
           group:group.label, groupId:group.id, entity:entity,
-          date:entity ? 'Context entity; no dated witness plotted' : row.date_label,
+          date:entity ? 'No dated book shown' : row.date_label,
           chronology:entity ? null : row.chronology, record:row});
       });
       const relations = (data.relationships || []).map(function (row, i) {
@@ -328,16 +328,50 @@
       });
     }
 
+    // An act of Church government (a diocese erected, a union, a bishop named) is a date in a
+    // Church's life and not a change to its books. Such a record names no part of the Mass.
+    function isChurchEvent(stage) {
+      const held = stage.components || [];
+      return held.length === 1 && held[0] === 'governance';
+    }
+    function partsLine(stage, say) {
+      if (isChurchEvent(stage)) return 'Church government: no change to the Mass recorded';
+      return 'Parts: ' + (stage.components || []).filter(function (one) { return one !== 'governance'; })
+        .map(function (one) { return say ? say(one) : one; }).join(', ');
+    }
+    /** The transitions a layout may draw: with Church events off, none that ends at one. */
+    function drawable(history, options) {
+      const all = history.transitions || [];
+      if (!options.hideChurchEvents) return all;
+      const events = new Set((history.stages || []).filter(isChurchEvent).map(function (s) { return s.id; }));
+      return all.filter(function (t) { return !events.has(t.from_stage) && !events.has(t.to_stage); });
+    }
+
+    // The data's own terms, in words a reader knows.
+    const SAID = {
+      'text-collated':'words compared', 'primary-description':'described in a source of the time',
+      'scholarly-description':'described by a scholar', 'bibliographic-only':'known from book lists only',
+      'documented':'shown by a source', 'provisional':'not yet confirmed',
+      'not-transcribed':'text not read here', 'partial':'part of the text read here', 'complete':'whole text read here',
+      'established':'made from the earlier book', 'attributed':'said by scholars to come from the earlier book',
+      'unestablished':'not known to come from the earlier book',
+      'attestation':'first known witness', 'publication':'published', 'approval':'approved',
+      'effective':'in force', 'reconstruction':'date worked out by scholars',
+      'witness-succession':'next known book', 'recension-branch':'new form of the book',
+      'revision':'revision', 'reception':'taken over from elsewhere'
+    };
+    function say(term) { return SAID[term] || String(term || '').replace(/-/g,' '); }
+
     function stageStyle(level, status) {
       const styles = {
-        'text-collated':{dash:'',width:3,label:'Text collated'},
-        'primary-description':{dash:'',width:2,label:'Primary description'},
-        'scholarly-description':{dash:'8 5',width:2,label:'Scholarly description'},
-        'bibliographic-only':{dash:'2 5',width:2,label:'Bibliographic succession only'}
+        'text-collated':{dash:'',width:3,label:'Words compared'},
+        'primary-description':{dash:'',width:2,label:'Described in a source of the time'},
+        'scholarly-description':{dash:'8 5',width:2,label:'Described by a scholar'},
+        'bibliographic-only':{dash:'2 5',width:2,label:'Known from book lists only'}
       };
       const style = styles[level] || styles['bibliographic-only'];
       return {dash:status === 'provisional' ? '2 7' : style.dash,width:style.width,
-        label:style.label+(status === 'provisional' ? ' · provisional' : '')};
+        label:style.label+(status === 'provisional' ? ' · not yet confirmed' : '')};
     }
 
     // A dated chart, not an ancestry layout: equal years share x coordinates.
@@ -345,16 +379,16 @@
     // supply connecting paths; sorting never supplies a historical parent.
     function stageLayout(history, options) {
       options = options || {};
-      const stages = history.stages || [], transitions = history.transitions || [];
+      const stages = history.stages || [], transitions = drawable(history, options);
       const stageKeys = new Map(stages.map(function (s,i) { return [s.id,'S'+String(i+1).padStart(3,'0')]; }));
-      const transitionKeys = new Map(transitions.map(function (t,i) { return [t.id,'T'+String(i+1).padStart(3,'0')]; }));
+      const transitionKeys = new Map((history.transitions || []).map(function (t,i) { return [t.id,'T'+String(i+1).padStart(3,'0')]; }));
       const byId = new Map(stages.map(function (s) { return [s.id,s]; }));
       const sourceKeys=new Map((history.sources || []).map(function (s,i) { return [s.id,'C'+String(i+1).padStart(3,'0')]; }));
       const selected = options.traditions || (options.tradition ? [options.tradition] : null);
       const traditions = (history.traditions || []).filter(function (t) { return !selected || selected.includes(t.id); });
       const traditionIds = new Set(traditions.map(function (t) { return t.id; }));
       const inLanes = stages.filter(function (s) { return traditionIds.has(s.tradition_id); });
-      const eligible = inLanes.filter(function (s) { return options.includeProvisional || s.status === 'documented'; });
+      const eligible = inLanes.filter(function (s) { return (options.includeProvisional || s.status === 'documented') && !(options.hideChurchEvents && isChurchEvent(s)); });
       const dated = eligible.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year); });
       const allDated = stages.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year) && (options.includeProvisional || s.status === 'documented'); });
       const min = allDated.length ? Math.min.apply(null,allDated.map(function (s) { return s.start_year; })) : null;
@@ -388,11 +422,11 @@
             const year = (stage.start_year+stage.end_year)/2;
             const labelX = Math.max(x0,Math.min(x1-cardWidth,clamp(x(year))-20));
             const labelLines = wrapLabel(stage.label,26);
-            const dateLines = wrapLabel(stage.date_label+' · '+stage.date_kind,34).concat(
-              stage.start_year<start || stage.end_year>end ? ['Bounds continue beyond this window'] : []);
-            const fullScopeLines = wrapLabel('Parts: '+(stage.components || []).join(', '),34);
+            const dateLines = wrapLabel(compactDateLine(stage),34).concat(
+              stage.start_year<start || stage.end_year>end ? ['Its dates run past the years shown'] : []);
+            const fullScopeLines = wrapLabel(partsLine(stage),34);
             const scopeLines=options.compact && !options.inlineSummary ? [] : fullScopeLines;
-            const coverageLines = wrapLabel((stage.status === 'provisional' ? 'Provisional lead' : 'Documented state')+' · text: '+stage.text_coverage,34);
+            const coverageLines = wrapLabel((stage.status === 'provisional' ? 'Not yet confirmed' : 'Shown by a source')+' · '+say(stage.text_coverage),34);
             const fullChangeLines = incoming.flatMap(function (entry) {
               const transition=entry.transition;
               const origin=byId.get(transition.from_stage);
@@ -404,11 +438,11 @@
                 return wrapLabel(label+(clipped ? ' (excerpt)' : '')+': '+(clipped ? text.slice(0,217)+'…' : text),34);
               };
               const details=change ? excerpt('Before',change.before).concat(excerpt('After',change.after)) : [];
-              if ((transition.changes || []).length>1) details.push('More components in transition detail.');
+              if ((transition.changes || []).length>1) details.push('More parts changed: open the entry.');
               const evidence=(transition.evidence || []).concat(change ? change.evidence || [] : []);
               const refs=Array.from(new Set(evidence.map(function (e) { return (sourceKeys.get(e.source_id) || e.source_id)+' · '+e.locus; })));
-              return fromLines.concat(wrapLabel(entry.key+' · '+transition.kind.replace(/-/g,' ')+' · '+
-                transition.evidence_level.replace(/-/g,' ')+(transition.status==='provisional' ? ' · provisional' : ''),34))
+              return fromLines.concat(wrapLabel(entry.key+' · '+say(transition.kind)+' · '+
+                say(transition.evidence_level)+(transition.status==='provisional' ? ' · not yet confirmed' : ''),34))
                 .concat(wrapLabel(transition.summary,34),details,wrapLabel('Evidence: '+refs.join('; '),34));
             });
             const changeLines=options.compact
@@ -548,7 +582,7 @@
       const kind = String(stage.date_kind || '').trim();
       if (!kind) return label;
       if (label.toLowerCase().indexOf(kind.toLowerCase()) !== -1) return label;
-      return label + ' · ' + kind;
+      return label + ' · ' + say(kind);
     }
 
     // Interactive Chronicle rail layout: compact typographic milestone cards on
@@ -557,9 +591,9 @@
     // Print previews continue to use `stageLayout` unchanged.
     function railLayout(history, options) {
       options = options || {};
-      const stages = history.stages || [], transitions = history.transitions || [];
+      const stages = history.stages || [], transitions = drawable(history, options);
       const stageKeys = new Map(stages.map(function (s, i) { return [s.id, 'S' + String(i + 1).padStart(3, '0')]; }));
-      const transitionKeys = new Map(transitions.map(function (t, i) { return [t.id, 'T' + String(i + 1).padStart(3, '0')]; }));
+      const transitionKeys = new Map((history.transitions || []).map(function (t, i) { return [t.id, 'T' + String(i + 1).padStart(3, '0')]; }));
       const byId = new Map(stages.map(function (s) { return [s.id, s]; }));
       const selected = options.traditions || (options.tradition ? [options.tradition] : null);
       const rawTraditions = (history.traditions || []).filter(function (t) { return !selected || selected.includes(t.id); });
@@ -568,7 +602,7 @@
         : rawTraditions;
       const traditionIds = new Set(traditions.map(function (t) { return t.id; }));
       const inLanes = stages.filter(function (s) { return traditionIds.has(s.tradition_id); });
-      const eligible = inLanes.filter(function (s) { return options.includeProvisional || s.status === 'documented'; });
+      const eligible = inLanes.filter(function (s) { return (options.includeProvisional || s.status === 'documented') && !(options.hideChurchEvents && isChurchEvent(s)); });
       const dated = eligible.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year); });
       const allDated = stages.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year) && (options.includeProvisional || s.status === 'documented'); });
       const min = allDated.length ? Math.min.apply(null, allDated.map(function (s) { return s.start_year; })) : null;
@@ -596,7 +630,7 @@
         if (full.length <= 27) return full;
         const yr = stage.start_year === stage.end_year ? String(stage.start_year) : (stage.start_year + '–' + stage.end_year);
         const kind = String(stage.date_kind || '').trim();
-        const brief = kind ? yr + ' · ' + kind : yr;
+        const brief = kind ? yr + ' · ' + say(kind) : yr;
         return brief.length <= 28 ? brief : brief.slice(0, 27) + '…';
       };
       let top = 72;
@@ -614,8 +648,8 @@
             const labelLines = wrapped.length > 2 ? [wrapped[0], wrapped[1].slice(0, 20) + '…'] : wrapped;
             const dateText = shortCardDate(stage);
             const clipped = stage.start_year < start || stage.end_year > end;
-            const rawHint = incoming.length === 1
-              ? incoming[0].key + ' · ' + incoming[0].transition.kind.replace(/-/g, ' ')
+            const rawHint = isChurchEvent(stage) ? 'Church government' : incoming.length === 1
+              ? incoming[0].key + ' · ' + say(incoming[0].transition.kind)
               : incoming.length > 1
                 ? incoming.length + ' recorded transitions'
                 : '';
@@ -637,7 +671,7 @@
               x: rawX, xStart: clamp(x(stage.start_year)), xEnd: clamp(x(stage.end_year)),
               clippedStart: stage.start_year < start, clippedEnd: stage.end_year > end,
               labelX: labelX, labelLines: labelLines, dateText: dateText,
-              clippedNote: clipped ? 'Bounds continue beyond this window' : '',
+              clippedNote: clipped ? 'Its dates run past the years shown' : '',
               changeHint: changeHint, incoming: incoming,
               cardWidth: cardWidth, cardHeight: cardHeight, leading: leading
             };
@@ -820,9 +854,9 @@
     // draws ONLY explicitly recorded cross-tradition transition arcs.
     function atlasLayout(history, options) {
       options = options || {};
-      const stages = history.stages || [], transitions = history.transitions || [];
+      const stages = history.stages || [], transitions = drawable(history, options);
       const stageKeys = new Map(stages.map(function (s, i) { return [s.id, 'S' + String(i + 1).padStart(3, '0')]; }));
-      const transitionKeys = new Map(transitions.map(function (t, i) { return [t.id, 'T' + String(i + 1).padStart(3, '0')]; }));
+      const transitionKeys = new Map((history.transitions || []).map(function (t, i) { return [t.id, 'T' + String(i + 1).padStart(3, '0')]; }));
       const byId = new Map(stages.map(function (s) { return [s.id, s]; }));
       const taxonomy = options.taxonomy || null;
       const taxMap = (taxonomy && taxonomy.traditions) || {};
@@ -831,7 +865,7 @@
       const traditions = (history.traditions || []).filter(function (t) { return !selected || selected.includes(t.id); });
       const traditionIds = new Set(traditions.map(function (t) { return t.id; }));
       const inLanes = stages.filter(function (s) { return traditionIds.has(s.tradition_id); });
-      const eligible = inLanes.filter(function (s) { return options.includeProvisional || s.status === 'documented'; });
+      const eligible = inLanes.filter(function (s) { return (options.includeProvisional || s.status === 'documented') && !(options.hideChurchEvents && isChurchEvent(s)); });
       const dated = eligible.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year); });
       const allDated = stages.filter(function (s) { return Number.isFinite(s.start_year) && Number.isFinite(s.end_year) && (options.includeProvisional || s.status === 'documented'); });
       const min = allDated.length ? Math.min.apply(null, allDated.map(function (s) { return s.start_year; })) : null;
@@ -1063,7 +1097,7 @@
       options = options || {};
       if (!taxonomy || !Array.isArray(taxonomy.rite_families) || !Array.isArray(taxonomy.regions)) return null;
       const taxMap = taxonomy.traditions || {};
-      const stages = (history.stages || []).filter(function (s) { return options.includeProvisional || s.status === 'documented'; });
+      const stages = (history.stages || []).filter(function (s) { return (options.includeProvisional || s.status === 'documented') && !(options.hideChurchEvents && isChurchEvent(s)); });
       const textSet = options.textStages || new Set();
       const diffSet = options.diffStages || new Set();
       const stagesByTrad = new Map();
@@ -1212,6 +1246,9 @@
         networkStyle: networkStyle,
         stageLayout: stageLayout,
         stageStyle: stageStyle,
+        isChurchEvent: isChurchEvent,
+        partsLine: partsLine,
+        say: say,
         railLayout: railLayout,
         atlasLayout: atlasLayout,
         matrixSummary: matrixSummary,
@@ -2549,6 +2586,7 @@
    * sorting records never supplies a parent edge or admits a new station. */
   const CATALOGUE = 'structure/act-history/catalogue.json';
   const STAGE_HISTORY = 'structure/act-history/stage-history.json';
+  const MASS_PARTS = 'structure/act-history/mass-parts.json';
   let catalogueData = null;
 
   function safeManifestPath(manifest, field, fallback) {
@@ -2722,7 +2760,7 @@
         link.href = historyURL('timeline', null, '#' + new URLSearchParams([['tradition', st.tradition_id], ['stage', st.id]]).toString());
         item.appendChild(link);
         if (st.text_coverage && st.text_coverage !== 'not-transcribed') {
-          item.appendChild(T.el('span', 'stage-badge stage-badge-text', ' ' + st.text_coverage));
+          item.appendChild(T.el('span', 'stage-badge stage-badge-text', ' ' + M.say(st.text_coverage)));
         }
         list.appendChild(item);
       });
@@ -3124,48 +3162,6 @@
     return hits;
   }
 
-  function memberAlignmentKey(member) {
-    if (Array.isArray(member.native_path) && member.native_path.length) {
-      return member.native_path.join('/').toLowerCase();
-    }
-    if (typeof member.element_key === 'string' && member.element_key.trim()) {
-      return member.element_key.trim().toLowerCase();
-    }
-    const uid = String(member.unit_id || '');
-    const parts = uid.split(/[./]/).filter(Boolean);
-    return (parts[parts.length - 1] || uid).toLowerCase();
-  }
-
-  function memberLeafKey(member) {
-    if (Array.isArray(member.native_path) && member.native_path.length) {
-      return String(member.native_path[member.native_path.length - 1]).toLowerCase();
-    }
-    if (typeof member.element_key === 'string' && member.element_key.trim()) {
-      return member.element_key.trim().toLowerCase();
-    }
-    const uid = String(member.unit_id || '');
-    const parts = uid.split(/[./]/).filter(Boolean);
-    return (parts[parts.length - 1] || uid).toLowerCase();
-  }
-
-  function memberCanonicalSlug(member) {
-    return memberLeafKey(member)
-      .replace(/^(?:main|body|text)-/, '')
-      .replace(/v/g, 'u')
-      .replace(/j/g, 'i');
-  }
-
-  function slugsCompatible(a, b) {
-    if (!a || !b) return false;
-    if (a === b) return true;
-    const isRubricA = /(?:^|-)rubric$|heading$|title$|usage$/.test(a);
-    const isRubricB = /(?:^|-)rubric$|heading$|title$|usage$/.test(b);
-    if (isRubricA !== isRubricB) return false;
-    const short = a.length <= b.length ? a : b;
-    const long = a.length <= b.length ? b : a;
-    return short.length >= 6 && long.startsWith(short + '-');
-  }
-
   function formatUnitHeading(member, orderNum) {
     const num = String(orderNum).padStart(2, '0');
     let raw = '';
@@ -3183,142 +3179,25 @@
     return num + ' · ' + titled + kind;
   }
 
-  function alignComparisonMembers(leftSide, rightSide) {
-    const left = (leftSide && leftSide.members) || [];
-    const right = (rightSide && rightSide.members) || [];
-    if (!left.length && !right.length) return [];
-    // Single-unit or 1-to-N single prayer comparison (e.g. Wilson 1 block vs Cummiskey 2 blocks)
-    if (left.length === 1 || right.length === 1) {
-      const heading = left.length === 1 && right.length === 1
-        ? formatUnitHeading(left[0], 1)
-        : formatUnitHeading(left[0] || right[0], 1) + ' (' + left.length + ' vs ' + right.length + ' source units)';
-      return [{
-        index: 1, title: heading, status: 'matched',
-        leftMember: left[0] || null, rightMember: right[0] || null,
-        leftText: leftSide.joined_source_text || '',
-        rightText: rightSide.joined_source_text || '',
-        language: (left[0] && left[0].language) || (right[0] && right[0].language) || ''
-      }];
-    }
-    // Multi-unit LCS alignment using exact path key first, then leaf/canonical slug
-    const runLcs = function (keyFn, eqFn) {
-      const lk = left.map(keyFn), rk = right.map(keyFn);
-      const match = eqFn || function (a, b) { return a === b; };
-      const n = lk.length, m = rk.length;
-      const dp = [];
-      for (let i = 0; i <= n; i += 1) dp.push(new Int32Array(m + 1));
-      for (let i = n - 1; i >= 0; i -= 1) {
-        for (let j = m - 1; j >= 0; j -= 1) {
-          dp[i][j] = match(lk[i], rk[j]) ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
-        }
-      }
-      const pairs = [];
-      let i = 0, j = 0;
-      while (i < n && j < m) {
-        if (match(lk[i], rk[j])) { pairs.push({ l: i, r: j }); i += 1; j += 1; }
-        else if (dp[i + 1][j] >= dp[i][j + 1]) { pairs.push({ l: i, r: -1 }); i += 1; }
-        else { pairs.push({ l: -1, r: j }); j += 1; }
-      }
-      while (i < n) { pairs.push({ l: i, r: -1 }); i += 1; }
-      while (j < m) { pairs.push({ l: -1, r: j }); j += 1; }
-      return { matches: dp[0][0], pairs: pairs };
+  /** The build's own pairing and word runs (scripts/_mass_parts.py): Git's answer under
+      the project's one comparison form. Without them nothing is marked, and that is said. */
+  function comparedUnits(payload) {
+    const words = payload.words, left = payload.left.members, right = payload.right.members;
+    if (!words || typeof words.form !== 'string' || !Array.isArray(words.units)) return null;
+    const covers = function (name, members) {
+      const seen = words.units.flatMap(function (unit) { return unit[name]; });
+      return seen.length === members.length && members.every(function (_, index) { return seen.indexOf(index) >= 0; });
     };
-    let chosen = runLcs(memberAlignmentKey);
-    if (chosen.matches === 0) {
-      const leaf = runLcs(memberLeafKey);
-      if (leaf.matches > 0) chosen = leaf;
-    }
-    if (chosen.matches === 0) {
-      const canon = runLcs(memberCanonicalSlug, slugsCompatible);
-      if (canon.matches > 0) chosen = canon;
-    }
-    // If zero key overlap and equal lengths (e.g. parallel liturgical compositions), pair by comparison_order
-    if (chosen.matches === 0 && left.length === right.length) {
-      chosen = {
-        matches: left.length,
-        pairs: left.map(function (_, idx) { return { l: idx, r: idx }; })
-      };
-    } else if (chosen.matches === 0 && left.length <= 8 && right.length <= 8) {
-      // Different granularity splits of one short prayer (e.g. 6 clauses vs 3): compare as one aligned passage
-      return [{
-        index: 1,
-        title: formatUnitHeading(left[0] || right[0], 1) + ' (' + left.length + ' vs ' + right.length + ' source units)',
-        status: 'matched',
-        leftMember: left[0] || null, rightMember: right[0] || null,
-        leftText: leftSide.joined_source_text || '',
-        rightText: rightSide.joined_source_text || '',
-        language: (left[0] && left[0].language) || (right[0] && right[0].language) || ''
-      }];
-    }
-    return chosen.pairs.map(function (pair, idx) {
-      const lm = pair.l >= 0 ? left[pair.l] : null;
-      const rm = pair.r >= 0 ? right[pair.r] : null;
-      const status = lm && rm ? 'matched' : lm ? 'left-only' : 'right-only';
-      const title = formatUnitHeading(lm || rm, idx + 1);
+    if (!covers('left', left) || !covers('right', right) || !words.units.every(function (unit) { return Array.isArray(unit.runs) && Number.isInteger(unit.words) && Number.isInteger(unit.rules); })) return null;
+    return words.units.map(function (unit, index) {
+      const first = unit.left.length ? left[unit.left[0]] : right[unit.right[0]];
+      const several = unit.left.length > 1 || unit.right.length > 1;
       return {
-        index: idx + 1, title: title, status: status,
-        leftMember: lm, rightMember: rm,
-        leftText: lm ? (lm.source_text || '') : '',
-        rightText: rm ? (rm.source_text || '') : '',
-        language: (lm && lm.language) || (rm && rm.language) || ''
+        title: formatUnitHeading(first, index + 1) + (several ? ' (' + unit.left.length + ' and ' + unit.right.length + ' source units)' : ''),
+        status: unit.left.length && unit.right.length ? 'matched' : unit.left.length ? 'left-only' : 'right-only',
+        runs: unit.runs, words: unit.words, rules: unit.rules, language: first.language || ''
       };
     });
-  }
-
-  function normalizeOrthoToken(token) {
-    let clean = String(token || '').replace(/^[\s.,;:!?«»"'()[\]†*·—–-]+|[\s.,;:!?«»"'()[\]†*·—–-]+$/g, '');
-    clean = clean.toLocaleLowerCase();
-    // Apply Latin orthographic equivalences (u/v, i/j, ae/æ/e, oe/œ/e) ONLY on Latin-script words
-    if (/^[a-zæœà-öø-ÿ]+$/.test(clean)) {
-      clean = clean.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-        .replace(/æ/g, 'e').replace(/ae/g, 'e')
-        .replace(/œ/g, 'e').replace(/oe/g, 'e')
-        .replace(/v/g, 'u').replace(/j/g, 'i');
-    }
-    return clean;
-  }
-
-  function classifyDiffRuns(runs) {
-    // Classify each diff span as 'eq', 'ortho' (case/punctuation/Latin orthography only),
-    // or 'substantive' (wording change), without ever altering original source tokens.
-    const out = [];
-    for (let i = 0; i < runs.length; i += 1) {
-      const cur = runs[i];
-      if (cur.op === '=') {
-        out.push({ op: '=', kind: 'eq', tokens: cur.tokens });
-        continue;
-      }
-      const next = runs[i + 1];
-      if (cur.op === '-' && next && next.op === '+') {
-        const aNorm = cur.tokens.map(normalizeOrthoToken);
-        const bNorm = next.tokens.map(normalizeOrthoToken);
-        const aligned = myersWordDiff(aNorm, bNorm);
-        if (aligned) {
-          let ai = 0, bi = 0;
-          aligned.forEach(function (step) {
-            const len = step.tokens.length;
-            if (step.op === '=') {
-              const delSlice = cur.tokens.slice(ai, ai + len);
-              const addSlice = next.tokens.slice(bi, bi + len);
-              out.push({ op: '-', kind: 'ortho', tokens: delSlice });
-              out.push({ op: '+', kind: 'ortho', tokens: addSlice });
-              ai += len;
-              bi += len;
-            } else if (step.op === '-') {
-              out.push({ op: '-', kind: 'substantive', tokens: cur.tokens.slice(ai, ai + len) });
-              ai += len;
-            } else {
-              out.push({ op: '+', kind: 'substantive', tokens: next.tokens.slice(bi, bi + len) });
-              bi += len;
-            }
-          });
-          i += 1;
-          continue;
-        }
-      }
-      out.push({ op: cur.op, kind: 'substantive', tokens: cur.tokens });
-    }
-    return out;
   }
 
   function copyCommandButton(cmdText) {
@@ -3342,7 +3221,7 @@
     return btn;
   }
 
-  function renderComparison(host, payload, declared, gitRepoMeta) {
+  function renderComparison(host, payload, declared, gitRepoMeta, kept) {
     if (!comparisonValid(payload, declared)) throw new Error('The witness comparison is malformed or does not match its declared source members.');
     T.clear(host);
     host.appendChild(T.el('p', 'comparison-identity', payload.kind === 'parallel-liturgical-unit-comparison'
@@ -3367,7 +3246,7 @@
 
     const panelVisual = T.el('div', 'diff-mode-panel');
     panelVisual.setAttribute('role', 'tabpanel');
-    panelVisual.appendChild(renderVisualDiff(payload, allLangs, gitRepoMeta));
+    panelVisual.appendChild(renderVisualDiff(payload, allLangs, gitRepoMeta, kept));
 
     // Side-by-side parallel witness columns wrapped in a CSS container query box
     const panelParallel = T.el('div', 'diff-mode-panel comparison-pair-wrap');
@@ -3477,16 +3356,32 @@
       { id: 'provenance', label: 'Provenance & JSON', panel: panelProvenance }
     ];
     const tabButtons = [];
+    const openTab = function (chosen) {
+      tabs.forEach(function (t, j) {
+        t.panel.hidden = j !== chosen;
+        tabButtons[j].setAttribute('aria-selected', j === chosen ? 'true' : 'false');
+        tabButtons[j].tabIndex = j === chosen ? 0 : -1;
+      });
+    };
     tabs.forEach(function (tab, idx) {
       const btn = T.el('button', 'diff-mode-tab', tab.label);
       btn.type = 'button';
       btn.setAttribute('role', 'tab');
       btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
-      btn.addEventListener('click', function () {
-        tabs.forEach(function (t, j) {
-          t.panel.hidden = j !== idx;
-          tabButtons[j].setAttribute('aria-selected', j === idx ? 'true' : 'false');
-        });
+      btn.id = 'comparison-' + payload.id + '-tab-' + tab.id;
+      tab.panel.id = 'comparison-' + payload.id + '-panel-' + tab.id;
+      tab.panel.setAttribute('aria-labelledby', btn.id);
+      btn.setAttribute('aria-controls', tab.panel.id);
+      btn.tabIndex = idx === 0 ? 0 : -1;
+      btn.addEventListener('click', function () { openTab(idx); if (kept) kept.set({ show: idx ? tab.id : '' }); });
+      btn.addEventListener('keydown', function (event) {
+        const to = { ArrowRight: idx + 1, ArrowLeft: idx - 1, Home: 0, End: tabs.length - 1 }[event.key];
+        if (to === undefined) return;
+        event.preventDefault();
+        const at = (to + tabs.length) % tabs.length;
+        openTab(at);
+        tabButtons[at].focus();
+        if (kept) kept.set({ show: at ? tabs[at].id : '' });
       });
       tabButtons.push(btn);
       modeBar.appendChild(btn);
@@ -3497,220 +3392,96 @@
     studioWrap.appendChild(panelUnified);
     studioWrap.appendChild(panelProvenance);
     host.appendChild(studioWrap);
+    const asked = kept ? tabs.findIndex(function (tab) { return tab.id === kept.choice.show; }) : 0;
+    if (asked > 0) openTab(asked);
   }
 
-  function myersWordDiff(a, b) {
-    // Exact O((N+M)D) Myers shortest edit script over whitespace-separated words.
-    // Bounded to prevent slow paths on massive payloads; preserves every exact token.
-    const n = a.length, m = b.length, max = Math.min(n + m, 2400);
-    if (!n && !m) return [];
-    const offset = max;
-    let v = new Int32Array(2 * max + 1);
-    const trace = [];
-    let foundD = -1;
-    for (let d = 0; d <= max; d += 1) {
-      trace.push(v.slice());
-      for (let k = -d; k <= d; k += 2) {
-        let x;
-        if (k === -d || (k !== d && v[offset + k - 1] < v[offset + k + 1])) {
-          x = v[offset + k + 1];
-        } else {
-          x = v[offset + k - 1] + 1;
-        }
-        let y = x - k;
-        while (x < n && y < m && a[x] === b[y]) { x += 1; y += 1; }
-        v[offset + k] = x;
-        if (x >= n && y >= m) { foundD = d; break; }
-      }
-      if (foundD !== -1) break;
-    }
-    if (foundD === -1) return null;
-    const ops = [];
-    let x = n, y = m;
-    for (let d = foundD; d > 0; d -= 1) {
-      const prev = trace[d];
-      const k = x - y;
-      const prevK = (k === -d || (k !== d && prev[offset + k - 1] < prev[offset + k + 1])) ? k + 1 : k - 1;
-      const prevX = prev[offset + prevK];
-      const prevY = prevX - prevK;
-      while (x > prevX && y > prevY) { ops.push({op: '=', tok: a[x - 1]}); x -= 1; y -= 1; }
-      if (x === prevX) ops.push({op: '+', tok: b[y - 1]});
-      else ops.push({op: '-', tok: a[x - 1]});
-      x = prevX; y = prevY;
-    }
-    while (x > 0 && y > 0) { ops.push({op: '=', tok: a[x - 1]}); x -= 1; y -= 1; }
-    while (x > 0) { ops.push({op: '-', tok: a[x - 1]}); x -= 1; }
-    while (y > 0) { ops.push({op: '+', tok: b[y - 1]}); y -= 1; }
-    ops.reverse();
-    // Coalesce adjacent runs of the same op
-    const runs = [];
-    ops.forEach(function (step) {
-      const last = runs[runs.length - 1];
-      if (last && last.op === step.op) last.tokens.push(step.tok);
-      else runs.push({op: step.op, tokens: [step.tok]});
-    });
-    return runs;
-  }
-
-  function renderVisualDiff(payload, languages, gitRepoMeta) {
+  function renderVisualDiff(payload, languages, gitRepoMeta, kept) {
     const studio = T.el('section', 'diff-studio');
     const head = T.el('div', 'diff-studio-head');
     head.appendChild(T.el('p', 'diff-studio-title', 'Visual word-by-word witness diff'));
-    const rawLines = (payload.unified_diff || '').split('\n');
-    const bodyLines = rawLines.filter(function (line, index) {
-      if (index === rawLines.length - 1 && line === '') return false;
-      return !line.startsWith('--- ') && !line.startsWith('+++ ');
-    });
     const stats = T.el('p', 'diff-studio-stats');
     const rtlLangs = ['ar', 'he', 'syr', 'arc'];
-    const alignedUnits = alignComparisonMembers(payload.left, payload.right);
-
-    let totalSame = 0, totalDel = 0, totalAdd = 0, totalOrtho = 0, totalSubstantive = 0, changedUnitCount = 0;
-    const unitCards = [];
-
-    if (!bodyLines.length) {
-      stats.appendChild(T.el('span', null, 'Identical serialized clauses'));
-      head.appendChild(stats);
-      studio.appendChild(head);
-      const list = T.el('ol', 'diff-lines');
-      const item = T.el('li', 'diff-line diff-line-ctx');
-      item.appendChild(T.el('span', 'diff-line-sign', '='));
-      item.appendChild(T.el('span', null, 'The serialized witness texts are identical across all compared clauses.'));
-      list.appendChild(item);
-      studio.appendChild(list);
+    const units = comparedUnits(payload);
+    const size = function (text) { return text ? text.split(' ').length : 0; };
+    head.appendChild(stats);
+    studio.appendChild(head);
+    if (!units) {
+      stats.appendChild(T.el('span', null, 'The differences are not marked in this data. Both texts are given in full in the next two views.'));
     } else {
-      const unitResults = alignedUnits.map(function (unit) {
-        const lw = unit.leftText.trim() ? unit.leftText.trim().split(/\s+/) : [];
-        const rw = unit.rightText.trim() ? unit.rightText.trim().split(/\s+/) : [];
-        let runs = null;
-        if (unit.status === 'left-only') {
-          runs = lw.length ? [{ op: '-', kind: 'substantive', tokens: lw }] : [];
-        } else if (unit.status === 'right-only') {
-          runs = rw.length ? [{ op: '+', kind: 'substantive', tokens: rw }] : [];
-        } else {
-          const rawRuns = (lw.length || rw.length) ? myersWordDiff(lw, rw) : [];
-          runs = rawRuns ? classifyDiffRuns(rawRuns) : null;
-        }
-        let uSame = 0, uDel = 0, uAdd = 0, uOrtho = 0, uSubst = 0;
-        if (runs) {
-          runs.forEach(function (r) {
-            if (r.op === '=') uSame += r.tokens.length;
-            else if (r.op === '-') {
-              uDel += r.tokens.length;
-              if (r.kind === 'ortho') uOrtho += r.tokens.length;
-              else uSubst += r.tokens.length;
-            } else if (r.op === '+') {
-              uAdd += r.tokens.length;
-              if (r.kind === 'ortho') uOrtho += r.tokens.length;
-              else uSubst += r.tokens.length;
-            }
-          });
-        }
-        totalSame += uSame;
-        totalDel += uDel;
-        totalAdd += uAdd;
-        totalOrtho += Math.ceil(uOrtho / 2);
-        totalSubstantive += uSubst;
-        const identical = unit.status === 'matched' && runs !== null && uDel === 0 && uAdd === 0;
-        if (!identical) changedUnitCount += 1;
-        return { unit: unit, runs: runs, identical: identical, uDel: uDel, uAdd: uAdd, uOrtho: Math.ceil(uOrtho / 2), uSubst: uSubst };
+      // A run is [class, left, right]: = the same, s spelling or punctuation, w other words,
+      // d a direction to the priest; =d and sd are the first two inside a direction.
+      let wording = 0, spelling = 0, rules = 0, changed = 0;
+      const results = units.map(function (unit) {
+        // The counts are the build's: one printed word can stand for two compared ones.
+        const sum = { w: unit.words, s: 0, d: unit.rules };
+        unit.runs.forEach(function (run) { if (run[0].charAt(0) === 's') sum.s += Math.max(size(run[1]), size(run[2])); });
+        wording += sum.w; spelling += sum.s; rules += sum.d;
+        const same = unit.status === 'matched' && !sum.w && !sum.d;
+        if (!same) changed += 1;
+        return { unit: unit, sum: sum, same: same };
       });
+      const said = function (count, one, many) { return count + ' ' + (count === 1 ? one : many); };
+      stats.appendChild(T.el('span', wording ? 'diff-stat-mod' : null, wording ? said(wording, 'word differs', 'words differ') : 'The same words'));
+      if (rules) stats.appendChild(T.el('span', null, rules + ' in directions to the priest'));
+      if (spelling) stats.appendChild(T.el('span', 'diff-stat-ortho', spelling + ' in spelling or punctuation only'));
 
-      stats.appendChild(T.el('span', null, totalSame + ' shared'));
-      stats.appendChild(T.el('span', 'diff-stat-del', '−' + totalDel + ' left'));
-      stats.appendChild(T.el('span', 'diff-stat-add', '+' + totalAdd + ' right'));
-      if (totalOrtho > 0) {
-        stats.appendChild(T.el('span', 'diff-stat-ortho', totalOrtho + ' orthographic'));
-      }
-      head.appendChild(stats);
-      studio.appendChild(head);
-
-      // Studio toolbar: legend + display-only orthography filter + changed-units-only toggle
       const toolbar = T.el('div', 'diff-studio-controls');
       const keyRow = T.el('div', 'diff-witness-key');
-      const leftChip = T.el('span', 'diff-key-left', '− ' + (payload.left ? payload.left.title : 'Left'));
-      const rightChip = T.el('span', 'diff-key-right', '+ ' + (payload.right ? payload.right.title : 'Right'));
-      keyRow.appendChild(leftChip);
-      keyRow.appendChild(rightChip);
+      keyRow.appendChild(T.el('span', 'diff-key-left', '− ' + payload.left.title));
+      keyRow.appendChild(T.el('span', 'diff-key-right', '+ ' + payload.right.title));
       toolbar.appendChild(keyRow);
-
       const toggles = T.el('div', 'diff-toggle-group');
-      let substantiveFocus = false;
-      const orthoBtn = T.el('button', 'diff-filter-btn', 'Substantive variants focus');
-      orthoBtn.type = 'button';
-      orthoBtn.setAttribute('aria-pressed', 'false');
-      orthoBtn.setAttribute('title', 'Display filter only: softens case, punctuation, and Latin u/v, i/j, ae/æ/e, oe/œ/e spelling variants while preserving exact source wording.');
-      const orthoNote = T.el('p', 'diff-ortho-note',
-        'Display filter active: pure capitalization, punctuation, and Latin orthographic variants (u/v, i/j, ae/æ/e, oe/œ/e) are visually softened; exact original spelling is preserved.');
-      orthoNote.hidden = true;
-      orthoBtn.addEventListener('click', function () {
-        substantiveFocus = !substantiveFocus;
-        orthoBtn.setAttribute('aria-pressed', substantiveFocus ? 'true' : 'false');
-        studio.className = substantiveFocus ? 'diff-studio diff-substantive-focus' : 'diff-studio';
-        orthoNote.hidden = !substantiveFocus;
-      });
-      toggles.appendChild(orthoBtn);
-
-      let changedOnly = false;
-      if (unitResults.length > 3 && changedUnitCount < unitResults.length) {
-        const changedBtn = T.el('button', 'diff-filter-btn',
-          'Changed units only (' + changedUnitCount + '/' + unitResults.length + ')');
-        changedBtn.type = 'button';
-        changedBtn.setAttribute('aria-pressed', 'false');
-        changedBtn.addEventListener('click', function () {
-          changedOnly = !changedOnly;
-          changedBtn.setAttribute('aria-pressed', changedOnly ? 'true' : 'false');
-          unitCards.forEach(function (entry) {
-            entry.card.hidden = changedOnly && entry.identical;
-          });
+      const toggle = function (label, name, act) {
+        const button = T.el('button', 'diff-filter-btn', label);
+        let on = false;
+        button.type = 'button';
+        button.setAttribute('aria-pressed', 'false');
+        const turn = function () { on = !on; button.setAttribute('aria-pressed', on ? 'true' : 'false'); act(on); };
+        button.addEventListener('click', function () { turn(); if (kept) kept.set({ [name]: on ? '1' : '' }); });
+        toggles.appendChild(button);
+        if (kept && kept.choice[name]) asked.push(turn);
+      };
+      const cards = [], asked = [];  // what the link asks for is applied once the prayers are drawn
+      if (spelling) toggle('Show spelling and punctuation', 'spell', function (on) { studio.className = on ? 'diff-studio diff-show-spelling' : 'diff-studio'; });
+      if (results.length > 3 && changed < results.length) {
+        toggle('Changed prayers only (' + changed + ' of ' + results.length + ')', 'changed', function (on) {
+          cards.forEach(function (entry) { entry.card.hidden = on && entry.same; });
         });
-        toggles.appendChild(changedBtn);
       }
       toolbar.appendChild(toggles);
       studio.appendChild(toolbar);
-      studio.appendChild(orthoNote);
 
-      const unitList = T.el('div', 'diff-unit-list');
-      unitResults.forEach(function (res) {
-        const card = T.el('article', 'diff-unit-card' + (res.identical ? ' diff-unit-identical' : ''));
-        const uHead = T.el('div', 'diff-unit-head');
-        uHead.appendChild(T.el('h5', 'diff-unit-title', res.unit.title));
-        const uBadge = res.unit.status === 'left-only'
-          ? T.el('span', 'diff-unit-badge diff-unit-badge-del', 'Left witness only · −' + res.uDel)
-          : res.unit.status === 'right-only'
-            ? T.el('span', 'diff-unit-badge diff-unit-badge-add', 'Right witness only · +' + res.uAdd)
-            : res.identical
-              ? T.el('span', 'diff-unit-badge diff-unit-badge-eq', 'Identical')
-              : T.el('span', 'diff-unit-badge diff-unit-badge-mod', '+' + res.uAdd + ' −' + res.uDel);
-        uHead.appendChild(uBadge);
-        card.appendChild(uHead);
-
-        const lang = res.unit.language || (languages && languages.length === 1 ? languages[0] : '');
-        const isRtl = lang && rtlLangs.indexOf(lang.split('-')[0]) !== -1;
-
-        if (res.runs) {
-          const flow = T.el('div', 'diff-word-flow');
-          if (lang) flow.setAttribute('lang', lang);
-          if (isRtl) flow.setAttribute('dir', 'rtl');
-          res.runs.forEach(function (r, idx) {
-            const text = r.tokens.join(' ');
-            if (idx > 0) flow.appendChild(T.el('span', null, ' '));
-            const orthoCls = r.kind === 'ortho' ? ' diff-word-ortho' : '';
-            if (r.op === '-') flow.appendChild(T.el('del', 'diff-word-del' + orthoCls, text));
-            else if (r.op === '+') flow.appendChild(T.el('ins', 'diff-word-add' + orthoCls, text));
-            else flow.appendChild(T.el('span', 'diff-word-eq', text));
-          });
-          card.appendChild(flow);
-        } else {
-          // Graceful fallback if one massive unit exceeded Myers edit bound
-          const fallback = T.el('p', 'panel-note',
-            'This unit exceeds the word-diff edit bound; switch to Unified diff or Side-by-side parallel above.');
-          card.appendChild(fallback);
+      const list = T.el('div', 'diff-unit-list');
+      results.forEach(function (res) {
+        const card = T.el('article', 'diff-unit-card' + (res.same ? ' diff-unit-identical' : ''));
+        const top = T.el('div', 'diff-unit-head');
+        top.appendChild(T.el('h5', 'diff-unit-title', res.unit.title));
+        top.appendChild(res.unit.status === 'left-only' ? T.el('span', 'diff-unit-badge diff-unit-badge-del', 'Only in the first')
+          : res.unit.status === 'right-only' ? T.el('span', 'diff-unit-badge diff-unit-badge-add', 'Only in the second')
+          : res.same ? T.el('span', 'diff-unit-badge diff-unit-badge-eq', 'The same words')
+          : T.el('span', 'diff-unit-badge diff-unit-badge-mod', res.sum.w ? said(res.sum.w, 'word differs', 'words differ') : 'Only the directions differ'));
+        card.appendChild(top);
+        const language = res.unit.language || (languages && languages.length === 1 ? languages[0] : '');
+        const flow = T.el('div', 'diff-word-flow');
+        if (language) {
+          flow.setAttribute('lang', language);
+          if (rtlLangs.indexOf(language.split('-')[0]) !== -1) flow.setAttribute('dir', 'rtl');
         }
-        unitCards.push({ card: card, identical: res.identical });
-        unitList.appendChild(card);
+        res.unit.runs.forEach(function (run, index) {
+          const kind = run[0], extra = (kind.charAt(0) === 's' ? ' diff-word-ortho' : '') + (kind.slice(-1) === 'd' ? ' diff-word-direction' : '');
+          if (index) flow.appendChild(T.el('span', null, ' '));
+          if (kind.charAt(0) === '=') { flow.appendChild(T.el('span', 'diff-word-eq' + extra, run[2])); return; }
+          if (run[1]) flow.appendChild(T.el('del', 'diff-word-del' + extra, run[1]));
+          if (run[1] && run[2]) flow.appendChild(T.el('span', null, ' '));
+          if (run[2]) flow.appendChild(T.el('ins', 'diff-word-add' + extra, run[2]));
+        });
+        card.appendChild(flow);
+        cards.push({ card: card, same: res.same });
+        list.appendChild(card);
       });
-      studio.appendChild(unitList);
+      studio.appendChild(list);
+      asked.forEach(function (turn) { turn(); });
     }
 
     if (payload.left && payload.right && (payload.left.text_set || payload.right.text_set || (gitRepoMeta && gitRepoMeta.stage_comparisons && gitRepoMeta.stage_comparisons[payload.id]))) {
@@ -3878,11 +3649,11 @@
     const witnesses=new Map(payload.witnesses.map(function (w) { return [w.id,w]; }));
     host.appendChild(T.el('h4',null,payload.title));
     host.appendChild(T.el('p','native-text-extent',
-      'Complete declared '+payload.scope.extent_kind+': '+payload.counts.units+' source unit'+(payload.counts.units===1 ? '' : 's')+
-      '. Whole-book text coverage: '+(payload.scope.whole_book_complete ? 'complete.' : 'partial.')));
+      'Given here in full, in '+payload.counts.units+(payload.counts.units===1 ? ' passage. ' : ' passages. ')+
+      (payload.scope.whole_book_complete ? 'This is the whole book.' : 'This is only part of the book.')));
     host.appendChild(T.el('p','native-text-scope',payload.scope.description));
     if (payload.scope.omitted_book_divisions.length) {
-      host.appendChild(T.el('p',null,'Excluded book divisions:'));
+      host.appendChild(T.el('p',null,'Parts of the book not given here:'));
       const exclusions=T.el('ul','native-text-exclusions');
       payload.scope.omitted_book_divisions.forEach(function (text) { exclusions.appendChild(T.el('li',null,text)); });
       host.appendChild(exclusions);
@@ -3932,6 +3703,47 @@
     });
   }
 
+  // One search rule for every list on these pages. Accents, case and apostrophes are ignored, a
+  // hyphen is a space, and a typed word must begin a word of the name: "Paris" is not "comparison".
+  const FOLDED = { 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'æ': 'ae', 'œ': 'oe', 'ß': 'ss', 'ı': 'i', 'þ': 'th' };
+  function searchWords(value) {
+    const plain = String(value === null || value === undefined ? '' : value).normalize('NFD')
+      .replace(/\p{M}/gu, '').toLowerCase().replace(/[łøđðæœßıþ]/g, function (c) { return FOLDED[c]; })
+      .replace(/['\u2018\u2019\u02bb\u02bc`]/g, '');
+    const joined = plain.match(/[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)+/gu) || [];
+    return (plain.match(/[\p{L}\p{N}]+/gu) || []).concat(joined.map(function (w) { return w.replace(/-/g, ''); }));
+  }
+  // 0 no match; 1 found in the description; 2 found in the name; 3 the name begins with it.
+  function searchRank(query, name, description) {
+    const terms = String(query || '').split(/\s+/).flatMap(function (part) {
+      const words = searchWords(part);
+      return part.indexOf('-') > 0 && words.length > 1 ? words.slice(0, -1) : words;
+    });
+    if (!terms.length) return 1;
+    const own = searchWords(name), rest = own.concat(searchWords(description));
+    const starts = function (words) {
+      return terms.every(function (t) { return words.some(function (w) { return w.indexOf(t) === 0; }); });
+    };
+    if (starts(own)) return own[0].indexOf(terms[0]) === 0 ? 3 : 2;
+    return starts(rest) ? 1 : 0;
+  }
+
+  // What is open among the comparisons, and how it is shown, belongs to the link too.
+  // These keys are written beside the source filters and never replace them.
+  const comparisonLink = {
+    choice: {},
+    read: function (hash) {
+      comparisonLink.choice = { group: hash.get('group') || '', find: (hash.get('find') || '').slice(0, 120), compare: hash.get('compare') || '',
+        show: hash.get('show') || '', spell: hash.get('spell') === '1' ? '1' : '', changed: hash.get('changed') === '1' ? '1' : '' };
+    },
+    set: function (change) {
+      const choice = Object.assign(comparisonLink.choice, change || {}), hash = T.readHash();
+      if (typeof T.replaceHash !== 'function') return;
+      T.replaceHash(['family', 'q', 'record'].map(function (key) { return [key, hash.get(key)]; })
+        .concat(['group', 'find', 'compare', 'show', 'spell', 'changed'].map(function (key) { return [key, choice[key]]; })));
+    }
+  };
+
   function catalogueComparisons(data) {
     const rows = data.comparisons;
     if (!Array.isArray(rows) || !rows.length) return;
@@ -3940,6 +3752,7 @@
     const filterHost = document.getElementById('catalogue-comparison-filter');
     container.hidden = false;
     const entries = [];
+    const byRecord = new Map((data.entries || []).map(function (entry) { return [entry.id, entry]; }));
     rows.forEach(function (row) {
       if (!row || !/^[a-z0-9][a-z0-9-]*$/.test(row.id || '') ||
           !row.left || !row.right || typeof row.apparatus_caveat !== 'string' ||
@@ -3952,16 +3765,32 @@
       const path = 'structure/act-history/' + row.projection_path;
       const item = T.el('div', 'cat-comp-item');
       const fold = lazyBlock('Read comparison: ' + title, path, function (host, payload) {
-        renderComparison(host, payload, row, data && data.git_repository);
+        renderComparison(host, payload, row, data && data.git_repository, {
+          choice: comparisonLink.choice.compare === row.id ? comparisonLink.choice : {},
+          set: function (change) { comparisonLink.set(Object.assign({ compare: row.id }, change)); }
+        });
       });
       fold.classList.add('comparison-fold');
+      // The link names the comparison opened last; another one opens as it always does.
+      fold.addEventListener('toggle', function () {
+        const named = comparisonLink.choice.compare === row.id;
+        if (fold.open && !named) comparisonLink.set({ compare: row.id, show: '', spell: '', changed: '' });
+        else if (!fold.open && named) comparisonLink.set({ compare: '', show: '', spell: '', changed: '' });
+      });
       item.appendChild(fold);
       item.appendChild(bidiEl('p', 'panel-note', row.apparatus_caveat));
       list.appendChild(item);
-      const hay = [row.id, title, row.basis || '', row.apparatus_caveat || '',
-        row.left.text_set || '', row.right.text_set || '',
-        row.left.record_id || '', row.right.record_id || ''].join(' ').toLocaleLowerCase();
-      entries.push({ item: item, row: row, hay: hay });
+      // The records compared say which Churches they belong to. Free text does not: a caveat
+      // may name a book only to say that it was not used.
+      const groups = new Map();
+      ['left', 'right'].forEach(function (side) {
+        const entry = byRecord.get(row[side].record_id);
+        const group = entry && entry.presentation_group;
+        if (group) groups.set(group.id, group.label);
+      });
+      entries.push({ item: item, row: row, fold: fold, groups: groups,
+        name: [title, row.id.replace(/-/g, ' ')].concat(Array.from(groups.values())).join(' '),
+        rest: [row.left.text_set, row.right.text_set].join(' ').replace(/-/g, ' ') });
     });
 
     if (filterHost && entries.length > 3) {
@@ -3975,20 +3804,13 @@
       searchLabel.appendChild(searchInput);
       bar.appendChild(searchLabel);
 
-      const facets = [
-        { id: '', label: 'All', re: null },
-        { id: 'roman', label: 'Roman Canon', re: /\b(roman|gregorian|gelasian|stowe|cummiskey|1570|paris|tarazona)\b/ },
-        { id: 'cistercian', label: 'Cistercian', re: /\bcistercian\b/ },
-        { id: 'mozarabic', label: 'Mozarabic', re: /\bmozarabic\b/ },
-        { id: 'dominican', label: 'Dominican & Orders', re: /\b(dominican|carthusian|carmelite|premonstratensian)\b/ },
-        { id: 'greek', label: 'Byzantine & Greek', re: /\b(greek|byzantine|chrysostom|basil|brightman|slavonic)\b/ },
-        { id: 'syriac', label: 'Syriac', re: /\b(syriac|maronite|chaldean|malabar|addai|anaphora)\b/ },
-        { id: 'eastern', label: 'Armenian & Coptic', re: /\b(armenian|coptic|alexandrian|ethiopic|geez)\b/ }
-      ].filter(function (f) {
-        return !f.re || entries.some(function (e) { return f.re.test(e.hay); });
-      });
+      const labels = new Map();
+      entries.forEach(function (e) { e.groups.forEach(function (label, id) { labels.set(id, label); }); });
+      const facets = [{ id: '', label: 'All' }].concat(Array.from(labels, function (pair) {
+        return { id: pair[0], label: pair[1], count: entries.filter(function (e) { return e.groups.has(pair[0]); }).length };
+      }).sort(function (a, b) { return b.count - a.count || a.label.localeCompare(b.label); }));
 
-      let activeFacet = '';
+      let activeFacet = labels.has(comparisonLink.choice.group) ? comparisonLink.choice.group : '';
       const chips = T.el('div', 'cat-comp-chips');
       chips.setAttribute('role', 'group');
       chips.setAttribute('aria-label', 'Filter witness comparisons by tradition');
@@ -3996,14 +3818,10 @@
       const chipBtns = [];
 
       const applyCompFilter = function () {
-        const q = (searchInput.value || '').trim().toLocaleLowerCase();
-        const terms = q ? q.split(/\s+/).filter(Boolean) : [];
-        const facetObj = facets.find(function (f) { return f.id === activeFacet; });
         let shown = 0;
         entries.forEach(function (entry) {
-          const okFacet = !facetObj || !facetObj.re || facetObj.re.test(entry.hay);
-          const okTerms = !terms.length || terms.every(function (t) { return entry.hay.indexOf(t) !== -1; });
-          const visible = okFacet && okTerms;
+          const visible = (!activeFacet || entry.groups.has(activeFacet)) &&
+            searchRank(searchInput.value, entry.name, entry.rest) > 0;
           entry.item.hidden = !visible;
           if (visible) shown += 1;
         });
@@ -4011,27 +3829,37 @@
       };
 
       facets.forEach(function (f) {
-        const cnt = f.re ? entries.filter(function (e) { return f.re.test(e.hay); }).length : entries.length;
-        const btn = T.el('button', 'cat-comp-chip', f.label + ' (' + cnt + ')');
+        const btn = T.el('button', 'cat-comp-chip', f.label + ' (' + (f.id ? f.count : entries.length) + ')');
         btn.type = 'button';
-        btn.setAttribute('aria-pressed', f.id === '' ? 'true' : 'false');
+        btn.setAttribute('aria-pressed', f.id === activeFacet ? 'true' : 'false');
         btn.addEventListener('click', function () {
           activeFacet = activeFacet === f.id ? '' : f.id;
           chipBtns.forEach(function (pair) {
             pair.btn.setAttribute('aria-pressed', pair.id === activeFacet ? 'true' : 'false');
           });
           applyCompFilter();
+          comparisonLink.set({ group: activeFacet });
         });
         chipBtns.push({ id: f.id, btn: btn });
         chips.appendChild(btn);
       });
 
-      searchInput.addEventListener('input', applyCompFilter);
+      searchInput.value = comparisonLink.choice.find || '';
+      searchInput.addEventListener('input', function () { applyCompFilter(); comparisonLink.set({ find: searchInput.value.trim() }); });
       bar.appendChild(chips);
       filterHost.appendChild(bar);
       filterHost.appendChild(countEl);
       filterHost.hidden = false;
+      if (activeFacet || searchInput.value) applyCompFilter();
     }
+    const asked = comparisonLink.choice.compare, held = entries.find(function (entry) { return entry.row.id === asked; });
+    if (held) {
+      held.item.hidden = false;
+      held.fold.open = true;
+      return held.fold;
+    }
+    if (asked) list.insertBefore(T.el('p', 'error', 'This link names a comparison that is not here: ' + asked), list.firstChild);
+    return null;
   }
 
   async function startCatalogue() {
@@ -4046,7 +3874,8 @@
       if (!catalogueValid(data)) throw new Error('The source catalogue has an unsupported or malformed record.');
       T.doneBootstrapping();
       catalogueData = data;
-      catalogueComparisons(data);
+      comparisonLink.read(T.readHash());
+      const linked = catalogueComparisons(data);
       const groups = M.overviewModel(data).groups;
       const families = groups.map(function (g) { return 'group:' + g.id; });
       groups.forEach(function (group) {
@@ -4126,6 +3955,7 @@
               if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
               event.preventDefault();
               T.writeHash([['family', selectedFamily], ['q', search], ['record', row.id]]);
+              comparisonLink.set();
               // Keep the list's DOM and keyboard focus intact on selection.
               catalogueRecord(row, panel);
               results.querySelectorAll('[aria-current]').forEach(function (node) { node.removeAttribute('aria-current'); });
@@ -4160,12 +3990,14 @@
       function filter(event) {
         event.preventDefault();
         T.writeHash([['family', family.value], ['q', query.value.trim()]]);
+        comparisonLink.set();
         render(T.readHash(), false);
       }
       document.getElementById('catalogue-filter').addEventListener('submit', filter);
       family.addEventListener('change', filter);
       T.onHashChange(function (params) { render(params, false); });
       render(T.readHash(), false);
+      if (linked) linked.scrollIntoView({ block: 'start' });
     } catch (error) {
       T.doneBootstrapping();
       T.clear(results);
@@ -4247,6 +4079,7 @@
       stage: params.get('stage'),
       transition: params.get('transition'),
       leads: params.get('leads') === '1',
+      events: params.get('events') === '0' ? '0' : '',
       presentation: params.get('presentation'),
       rite: params.get('rite') || '',
       region: params.get('region') || '',
@@ -4254,7 +4087,10 @@
       q: (params.get('q') || '').slice(0, 120),
       text: params.get('text') === '1',
       pin: pin,
-      lens: lens
+      lens: lens,
+      by: params.get('by') === 'region' ? 'region' : '',
+      open: params.get('open') === null ? null
+        : params.get('open').split(',').filter(function (id) { return /^[a-z0-9-]+$/.test(id) && id !== 'none'; })
     };
   }
 
@@ -4262,11 +4098,15 @@
     const pinVal = Array.isArray(state.pin) && state.pin.length
       ? state.pin.slice(0, 4).join(',')
       : (typeof state.pin === 'string' ? state.pin : '');
+    // Years the page chose for itself are not the reader's choice, so they stay out of the link.
+    const own = state.fitted && state.fitted.start === state.start && state.fitted.end === state.end;
+    const year = function (value) { return own || value === null || value === undefined ? '' : String(value); };
     return [
       ['tradition', state.tradition],
-      ['start', state.start === null || state.start === undefined ? '' : String(state.start)],
-      ['end', state.end === null || state.end === undefined ? '' : String(state.end)],
+      ['start', year(state.start)],
+      ['end', year(state.end)],
       ['leads', state.leads ? '1' : ''],
+      ['events', state.events || ''],
       ['stage', state.stage],
       ['transition', state.transition],
       ['presentation', state.presentation],
@@ -4276,7 +4116,9 @@
       ['q', state.q || ''],
       ['text', state.text ? '1' : ''],
       ['pin', pinVal],
-      ['lens', state.lens || '']
+      ['lens', state.lens || ''],
+      ['by', state.by || ''],
+      ['open', Array.isArray(state.open) ? (state.open.length ? state.open.join(',') : 'none') : '']
     ];
   }
 
@@ -4287,9 +4129,13 @@
     const readingShell=document.getElementById('timeline-reading');
     const traditionControl=document.getElementById('timeline-tradition');
     const startControl=document.getElementById('timeline-start'),endControl=document.getElementById('timeline-end');
+    const eventControl=document.getElementById('timeline-events');
     const leadControl=document.getElementById('timeline-leads'),presentation=document.getElementById('timeline-presentation');
     let data,history,current,model;
     let dossierDocked = false;
+    let chosenLayout = null;
+    let fillList = function () {};
+    // Both follow the address: `by` and `open` are part of the state, so Back restores them.
     let atlasGroupBy = 'rite';
     let expandedGroups = new Set();
     let activeLens = 'chronicle';
@@ -4311,6 +4157,8 @@
         T.clear(chart); chart.setAttribute('aria-busy','false'); return;
       }
       const byStage=new Map(history.stages.map(function (s) { return [s.id,s]; }));
+      const eventChoice=document.getElementById('timeline-events-choice'), eventLegend=document.getElementById('timeline-events-legend');
+      [eventChoice,eventLegend].forEach(function (node) { if (node) node.hidden=!history.stages.some(M.isChurchEvent); });
       const byTransition=new Map(history.transitions.map(function (t) { return [t.id,t]; }));
       const bySource=new Map(history.sources.map(function (s) { return [s.id,s]; }));
       const byEntry=new Map(data.entries.map(function (e) { return [e.id,e]; }));
@@ -4321,6 +4169,13 @@
       const riteMap = new Map(((taxonomy && taxonomy.rite_families) || []).map(function (r) { return [r.id, r]; }));
       const regionMap = new Map(((taxonomy && taxonomy.regions) || []).map(function (r) { return [r.id, r]; }));
       const taxByTradition = (taxonomy && taxonomy.traditions) || {};
+      const namesByTradition = {};
+      if (manifest && manifest.mass_parts_path) {
+        const parts = await T.loadJSON(safeManifestPath(manifest, 'mass_parts_path', MASS_PARTS)).catch(function () { return null; });
+        ((parts && parts.names) || []).forEach(function (row) {
+          namesByTradition[row.tradition] = (namesByTradition[row.tradition] || []).concat(row.names);
+        });
+      }
       const defaultRite = {id:'default',label:'Tradition',color:'#2c7a51',ink:'#1d5739',wash:'#eef6f1'};
       const riteOf = function (tid) {
         const info = taxByTradition[tid];
@@ -4333,6 +4188,11 @@
       const subregionOf = function (tid) {
         const info = taxByTradition[tid];
         return (info && info.subregion) || '';
+      };
+      // The names people use for a Church or a Mass, where a record supports them.
+      const alsoCalled = function (tid) {
+        const info = taxByTradition[tid];
+        return ((info && info.also_called) || []).concat(namesByTradition[tid] || []);
       };
       const stageHasText = function (stage) {
         return Boolean(stage && (stage.text_binding || (stage.text_bindings && stage.text_bindings.length) || stage.text_coverage !== 'not-transcribed'));
@@ -4414,18 +4274,22 @@
 
       function matchingTraditions(stateObj) {
         const st = stateObj || current || {};
-        const q = (st.q || '').trim().toLocaleLowerCase();
-        return history.traditions.filter(function (t) {
+        const q = (st.q || '').trim();
+        const rank = new Map();
+        const found = history.traditions.filter(function (t) {
           if (st.rite && ((taxByTradition[t.id] || {}).rite_family !== st.rite)) return false;
           if (st.region && regionOf(t.id) !== st.region) return false;
           if (st.subregion && subregionOf(t.id) !== st.subregion) return false;
           if (st.text && !traditionHasTextOrDiff(t.id)) return false;
           if (q) {
-            const hay = [t.label, t.id, t.scope, t.family, riteOf(t.id).label, subregionOf(t.id)].join(' ').toLocaleLowerCase();
-            if (hay.indexOf(q) === -1) return false;
+            const score = searchRank(q, [t.label].concat(alsoCalled(t.id)).join(' '),
+              [t.id.replace(/[:-]/g, ' '), t.scope, t.family, riteOf(t.id).label, subregionOf(t.id)].join(' '));
+            if (!score) return false;
+            rank.set(t.id, score);
           }
           return true;
         });
+        return q ? found.sort(function (a, b) { return rank.get(b.id) - rank.get(a.id); }) : found;
       }
 
       function isDiscoveryFiltered(st) {
@@ -4552,11 +4416,8 @@
               nextState.tradition = matched[0].id;
               nextState.lens = 'chronicle';
             }
-            if (nextRite) {
-              expandedGroups = new Set([nextRite]);
-            } else {
-              expandedGroups = new Set();
-            }
+            nextState.by = '';
+            nextState.open = nextRite ? [nextRite] : null;
             update(nextState);
           });
           pillButtons.push({id: id, button: btn});
@@ -4601,9 +4462,9 @@
             ? (filtered.length === 1 ? 'chronicle' : (current.lens === 'matrix' ? 'matrix' : 'atlas'))
             : current.lens;
           if (nextRegion) {
-            atlasGroupBy = 'rite';
             const rids = Array.from(new Set(filtered.map(function (t) { return riteOf(t.id).id; })));
-            if (rids.length <= 2) expandedGroups = new Set(rids);
+            draft.by = '';
+            draft.open = rids.length <= 2 ? rids : null;
           }
           update({
             ...draft,
@@ -4633,6 +4494,7 @@
         });
       }
 
+      const asChart = function () { chosenLayout = 'chart'; return { presentation: null }; };
       if (lensChronicleBtn) {
         lensChronicleBtn.addEventListener('click', function () {
           let nextTrad = current.tradition;
@@ -4643,17 +4505,17 @@
               matched[0] || history.traditions[0];
             nextTrad = preferred ? preferred.id : (history.default_tradition_id || 'all');
           }
-          update({ ...current, lens: 'chronicle', tradition: nextTrad, presentation: 'chart', start: null, end: null });
+          update({ ...current, lens: 'chronicle', tradition: nextTrad, ...asChart(), start: null, end: null });
         });
       }
       if (lensAtlasBtn) {
         lensAtlasBtn.addEventListener('click', function () {
-          update({ ...current, lens: 'atlas', tradition: 'all', pin: [], presentation: 'chart', start: null, end: null });
+          update({ ...current, lens: 'atlas', tradition: 'all', pin: [], ...asChart(), start: null, end: null });
         });
       }
       if (lensMatrixBtn) {
         lensMatrixBtn.addEventListener('click', function () {
-          update({ ...current, lens: 'matrix', presentation: 'chart' });
+          update({ ...current, lens: 'matrix', ...asChart() });
         });
       }
 
@@ -4734,12 +4596,11 @@
         const card = T.el('article', 'dossier-transition-card');
         const head = T.el('div', 'dossier-transition-head');
         head.appendChild(T.el('span', 'dossier-key-chip', keys.transitionKeys[transition.id]));
-        head.appendChild(T.el('h4', 'dossier-transition-title', words(transition.kind)));
-        head.appendChild(T.el('span', 'stage-badge stage-badge-evidence', words(transition.evidence_level)));
+        head.appendChild(T.el('h4', 'dossier-transition-title', M.say(transition.kind)));
+        head.appendChild(T.el('span', 'stage-badge stage-badge-evidence', M.say(transition.evidence_level)));
         card.appendChild(head);
         card.appendChild(bidiEl('p','stage-transition-summary',transition.summary));
-        card.appendChild(T.el('p','panel-note',words(transition.evidence_level)+' · '+transition.status+
-          ' · historical parentage: '+transition.historical_parentage));
+        card.appendChild(T.el('p','panel-note','This step is '+M.say(transition.status)+'. The later book is '+M.say(transition.historical_parentage)+'.'));
         const endpoints=T.el('div','stage-endpoints');
         endpoints.appendChild(stageButton(from,from.date_label+' · '+from.label));
         endpoints.appendChild(T.el('span','stage-endpoints-arrow',' → '));
@@ -4751,17 +4612,17 @@
           const baGrid = T.el('div', 'stage-change-ba');
           const beforeBox = T.el('div', 'stage-change-col stage-change-before');
           beforeBox.appendChild(bidiEl('p',null,'Before: '+change.before));
-          beforeBox.appendChild(bidiEl('p','panel-note','Before locus: '+change.locus_before));
+          beforeBox.appendChild(bidiEl('p','panel-note','Where: '+change.locus_before));
           const afterBox = T.el('div', 'stage-change-col stage-change-after');
           afterBox.appendChild(bidiEl('p',null,'After: '+change.after));
-          afterBox.appendChild(bidiEl('p','panel-note','After locus: '+change.locus_after));
+          afterBox.appendChild(bidiEl('p','panel-note','Where: '+change.locus_after));
           baGrid.appendChild(beforeBox);
           baGrid.appendChild(afterBox);
           part.appendChild(baGrid);
           citation(change.evidence,part);
           card.appendChild(part);
         });
-        if (!transition.changes.length) card.appendChild(T.el('p','panel-note','No component-level before/after collation is recorded for this transition.'));
+        if (!transition.changes.length) card.appendChild(T.el('p','panel-note','We have not recorded what changed between these two books.'));
         card.appendChild(bidiEl('p','detail-weak',transition.limitations));
         citation(transition.evidence,card);
         (transition.comparison_ids || []).forEach(function (id) {
@@ -4778,7 +4639,11 @@
       }
 
       function showDetail() {
+        const focused = document.activeElement;
+        const heldFocus = !!focused && (focused === detail || (typeof detail.contains === 'function' && detail.contains(focused)));
         T.clear(detail); detail.hidden=!current.stage && !current.transition;
+        // A closed panel must not keep the keyboard: the line that says what is shown takes it.
+        if (detail.hidden && heldFocus) { status.setAttribute('tabindex','-1'); status.focus(); }
         detail.setAttribute('aria-label','Selected state or transition evidence');
         if (readingShell) {
           readingShell.className = dossierDocked ? 'timeline-reading timeline-reading-docked' : 'timeline-reading';
@@ -4803,26 +4668,26 @@
         detail.appendChild(back);
 
         const utilBar = T.el('div', 'dossier-util-bar');
-        const dockBtn = T.el('button', 'dossier-dock-btn', dossierDocked ? '◧ Side by side' : '⤢ Expand dossier');
+        const dockBtn = T.el('button', 'dossier-dock-btn', dossierDocked ? '◧ Side by side' : '⤢ Open wide');
         dockBtn.type = 'button';
         dockBtn.addEventListener('click', function () {
           dossierDocked = !dossierDocked;
           if (readingShell) {
             readingShell.className = dossierDocked ? 'timeline-reading timeline-reading-docked' : 'timeline-reading';
           }
-          dockBtn.textContent = dossierDocked ? '◧ Side by side' : '⤢ Expand dossier';
+          dockBtn.textContent = dossierDocked ? '◧ Side by side' : '⤢ Open wide';
         });
         utilBar.appendChild(dockBtn);
         detail.appendChild(utilBar);
 
         if (current.transition) {
           const transition=byTransition.get(current.transition);
-          if (!transition) { detail.appendChild(T.el('p',null,'This transition is not in the current record: '+current.transition)); return; }
+          if (!transition) { detail.appendChild(T.el('p',null,'We have no change with this address: '+current.transition)); return; }
           detail.setAttribute('aria-label','Selected transition: '+transition.summary);
           transitionContent(transition,detail); return;
         }
         const stage=byStage.get(current.stage);
-        if (!stage) { detail.appendChild(T.el('p',null,'This stage is not in the current record: '+current.stage)); return; }
+        if (!stage) { detail.appendChild(T.el('p',null,'We have no book with this address: '+current.stage)); return; }
         detail.setAttribute('aria-label','Selected state: '+stage.label+'; '+stage.date_label);
 
         const stageRite = riteOf(stage.tradition_id);
@@ -4841,8 +4706,8 @@
           const sub = subregionOf(stage.tradition_id);
           if (sub) eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-subregion', sub));
         }
-        if (stageHasText(stage)) eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-text', 'Original text: ' + words(stage.text_coverage)));
-        if (stageHasComparison(stage.id)) eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-diff', 'Witness diff available'));
+        if (stageHasText(stage)) eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-text', M.say(stage.text_coverage).replace(/^./, function (c) { return c.toUpperCase(); })));
+        if (stageHasComparison(stage.id)) eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-diff', 'Compared with another book'));
         if (history.traditions.length > 1) {
           const isPinned = (current.pin || []).includes(stage.tradition_id);
           const pinBtn = T.el('button', 'dossier-pin-btn', isPinned ? 'Pinned ✓' : '+ Pin tradition');
@@ -4855,7 +4720,7 @@
 
         detail.appendChild(bidiEl('h3', 'dossier-title', stage.label));
         const trad = byTradition.get(stage.tradition_id);
-        const dateLine = M.compactDateLine(stage) + ' · ' + stage.status + (trad ? ' · ' + trad.label : '');
+        const dateLine = M.compactDateLine(stage) + ' · ' + M.say(stage.status) + (trad ? ' · ' + trad.label : '');
         detail.appendChild(T.el('p', 'dossier-date-line', dateLine));
 
         // Structured metadata grid
@@ -4864,14 +4729,16 @@
           metaGrid.appendChild(T.el('dt', null, dt));
           metaGrid.appendChild(bidiEl('dd', cls || null, dd));
         };
-        addMeta('Date bounds', stage.start_year === null
-          ? 'No year is positioned for this state.'
-          : stage.start_year + '–' + stage.end_year + ' (dates this attestation; not a period of validity)');
-        addMeta('Text coverage', 'Text coverage: ' + words(stage.text_coverage) + '. This is independent of historical evidence.', 'stage-coverage');
-        addMeta('Parts represented', stage.components.map(words).join(', '));
-        addMeta('Identified witness', stage.witness_label);
-        addMeta('Scope', stage.scope);
-        addMeta('Community reception', stage.reception);
+        addMeta('Date', stage.start_year === null
+          ? 'No year is known.'
+          : (stage.start_year === stage.end_year ? String(stage.start_year) : 'Between ' + stage.start_year + ' and ' + stage.end_year) +
+            '. This dates the book or act; it does not say how long it was used.');
+        addMeta('Its words', M.say(stage.text_coverage).replace(/^./, function (c) { return c.toUpperCase(); }) + '.', 'stage-coverage');
+        if (M.isChurchEvent(stage)) addMeta('Kind of entry', M.partsLine(stage));
+        else addMeta('Parts of the Mass', M.partsLine(stage, words).replace(/^Parts: /, ''));
+        addMeta('Book or document', stage.witness_label);
+        addMeta('What it covers', stage.scope);
+        addMeta('Who used it', stage.reception);
         detail.appendChild(metaGrid);
 
         detail.appendChild(bidiEl('p', 'dossier-summary', stage.summary));
@@ -4895,9 +4762,9 @@
           detail.appendChild(T.el('p','error','The available source text has invalid routing metadata and cannot be opened.'));
         } else if (bindings.length || uniqueVersionIds.length) {
           const textSec = T.el('section', 'dossier-section');
-          textSec.appendChild(T.el('h4', 'dossier-section-head', bindings.length ? 'Original-language texts' : 'Parallel Git corpus'));
+          textSec.appendChild(T.el('h4', 'dossier-section-head', bindings.length ? 'The text in its own language' : 'The text as a Git history'));
           bindings.forEach(function (binding) {
-            const label=binding===stage ? 'Read available source text' : 'Read available source text: '+binding.title;
+            const label=binding===stage ? 'Read the text' : 'Read the text: '+binding.title;
             const fold=lazyBlock(label,'structure/act-history/'+binding.text_projection_path,
               function (host,payload) { renderNativeText(host,payload,stage,binding); });
             fold.classList.add('native-text-fold'); fold.setAttribute('data-text-binding',binding.text_binding);
@@ -4940,7 +4807,7 @@
 
         // Evidence citations
         const evSec = T.el('section', 'dossier-section');
-        evSec.appendChild(T.el('h4', 'dossier-section-head', 'Cited evidence'));
+        evSec.appendChild(T.el('h4', 'dossier-section-head', 'How we know'));
         citation(stage.evidence, evSec);
         detail.appendChild(evSec);
 
@@ -4974,10 +4841,10 @@
 
         // Changes: Incoming & Outgoing Transitions
         const changeSec = T.el('section', 'dossier-section');
-        changeSec.appendChild(T.el('h3', 'dossier-section-head', 'What changed into this state'));
+        changeSec.appendChild(T.el('h3', 'dossier-section-head', 'What changed before it'));
         if (!incoming.length) changeSec.appendChild(T.el('p','panel-note','No transition into this state has been established here. Its position in date order does not supply a parent.'));
         incoming.forEach(function (transition) { transitionContent(transition, changeSec); });
-        changeSec.appendChild(T.el('h3', 'dossier-section-head', 'What follows from this state'));
+        changeSec.appendChild(T.el('h3', 'dossier-section-head', 'What came after it'));
         if (!outgoing.length) changeSec.appendChild(T.el('p','panel-note','No onward transition is established here. This does not establish an end to its use.'));
         outgoing.forEach(function (transition) { transitionContent(transition, changeSec); });
         detail.appendChild(changeSec);
@@ -5033,7 +4900,7 @@
         });
         if (witnessLinks.childNodes.length) {
           const wSec = T.el('section', 'dossier-section');
-          wSec.appendChild(T.el('h4', 'dossier-section-head', 'Witness catalogue records'));
+          wSec.appendChild(T.el('h4', 'dossier-section-head', 'Books in the catalogue'));
           wSec.appendChild(witnessLinks);
           detail.appendChild(wSec);
         }
@@ -5050,7 +4917,7 @@
 
       function readingCard(stage,context) {
         context=context || 'timeline-list';
-        const article=T.el('article','timeline-list-card'); article.setAttribute('data-stage',stage.id);
+        const article=T.el('article',M.isChurchEvent(stage) ? 'timeline-list-card is-church-event' : 'timeline-list-card'); article.setAttribute('data-stage',stage.id);
         const cardRite = riteOf(stage.tradition_id);
         if (article.style) article.style.setProperty('--card-accent', cardRite.color);
         const selection=stageButton(stage,keys.stageKeys[stage.id]+' · '+stage.label);
@@ -5064,15 +4931,15 @@
           article.appendChild(rowBadges);
         }
         article.appendChild(T.el('p','stage-date',M.compactDateLine(stage)));
-        article.appendChild(T.el('p','panel-note',stage.status+' · Parts: '+stage.components.map(words).join(', ')+' · Text: '+words(stage.text_coverage)));
+        article.appendChild(T.el('p','panel-note',M.say(stage.status)+' · '+M.partsLine(stage,words)+(M.isChurchEvent(stage) ? '' : ' · '+M.say(stage.text_coverage))));
         article.appendChild(bidiEl('p',null,stage.scope));
         history.transitions.filter(function (t) { return t.to_stage===stage.id && (current.leads || t.status==='documented'); }).forEach(function (transition) {
-          const summary=T.el('button','timeline-change-link',keys.transitionKeys[transition.id]+' · '+words(transition.kind)+' · '+transition.summary);
+          const summary=T.el('button','timeline-change-link',keys.transitionKeys[transition.id]+' · '+M.say(transition.kind)+' · '+transition.summary);
           summary.type='button'; summary.setAttribute('data-transition',transition.id);
           summary.id=context+'-transition-'+transition.id;
           if (current.transition===transition.id) summary.setAttribute('aria-current','true');
           summary.addEventListener('click',function () { select('transition',transition.id); }); article.appendChild(summary);
-          article.appendChild(T.el('p','panel-note',words(transition.evidence_level)+' · '+transition.status+' · parentage '+transition.historical_parentage));
+          article.appendChild(T.el('p','panel-note',M.say(transition.evidence_level)+' · '+M.say(transition.status)));
         }); return article;
       }
 
@@ -5110,12 +4977,13 @@
             const count = era.start === null
               ? datedScope.length
               : datedScope.filter(function (s) { return s.end_year >= era.start && s.start_year <= era.end; }).length;
-            const isActive = era.start !== null && current.start === era.start && current.end === era.end;
+            const whole = era.start === null ? dateBounds(current.tradition, true, current) : era;
+            const isActive = current.start === whole.start && current.end === whole.end;
             const cls = 'timeline-era-btn' + (era.start !== null && count === 0 ? ' is-empty' : '');
             const btn = T.el('button', cls);
             btn.type = 'button';
             btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            btn.setAttribute('title', era.label + ' — ' + count + ' dated states in current scope');
+            btn.setAttribute('title', era.label + ' — ' + count + ' dated books and acts in view');
             btn.appendChild(T.el('span', null, era.short));
             btn.appendChild(T.el('span', 'timeline-era-count', String(count)));
             btn.addEventListener('click', function () {
@@ -5155,7 +5023,7 @@
             const bEnd = Math.round(gStart + ((i + 1) / bins) * span);
             const col = T.el('button', 'minimap-bin' + (textCounts[i] > 0 ? ' minimap-bin-has-text' : ''));
             col.type = 'button';
-            col.setAttribute('aria-label', bStart + '–' + bEnd + ': ' + counts[i] + ' states');
+            col.setAttribute('aria-label', bStart + '–' + bEnd + ': ' + counts[i] + ' books and acts');
             const pct = counts[i] ? Math.max(16, Math.round((counts[i] / maxCount) * 100)) : 4;
             if (col.style) col.style.setProperty('--bin-h', pct + '%');
             col.addEventListener('click', function () {
@@ -5248,9 +5116,7 @@
             btn.type = 'button';
             btn.setAttribute('aria-pressed', atlasGroupBy === pair[0] ? 'true' : 'false');
             btn.addEventListener('click', function () {
-              atlasGroupBy = pair[0];
-              expandedGroups = new Set();
-              render(current);
+              update({ ...current, by: pair[0] === 'region' ? 'region' : '', open: null });
             });
             left.appendChild(btn);
           });
@@ -5258,14 +5124,12 @@
           expAll.type = 'button';
           expAll.addEventListener('click', function () {
             const listMeta = atlasGroupBy === 'region' ? ((taxonomy && taxonomy.regions) || []) : ((taxonomy && taxonomy.rite_families) || []);
-            expandedGroups = new Set(listMeta.map(function (m) { return m.id; }));
-            render(current);
+            update({ ...current, open: listMeta.map(function (m) { return m.id; }) });
           });
           const colAll = T.el('button', 'compare-action-btn', 'Collapse');
           colAll.type = 'button';
           colAll.addEventListener('click', function () {
-            expandedGroups = new Set();
-            render(current);
+            update({ ...current, open: isDiscoveryFiltered(current) ? [] : null });
           });
           left.appendChild(expAll);
           left.appendChild(colAll);
@@ -5273,8 +5137,7 @@
             const reset = T.el('button', 'compare-clear-btn', 'Reset');
             reset.type = 'button';
             reset.addEventListener('click', function () {
-              expandedGroups = new Set();
-              update({ ...current, rite: '', region: '', subregion: '', q: '', text: false, tradition: 'all', lens: 'atlas', start: null, end: null });
+              update({ ...current, rite: '', region: '', subregion: '', q: '', text: false, tradition: 'all', lens: 'atlas', start: null, end: null, open: null });
             });
             left.appendChild(reset);
           }
@@ -5364,14 +5227,60 @@
           const bx = xAt(bs), bw = xAt(be) - bx;
           drawing.appendChild(svg('rect',{x:bx,y:50,width:bw,height:Math.max(0,m.height-58),fill:band.fill}));
           if (bw >= 96) {
-            const bl = svg('text',{x:bx+8,y:66,'font-size':10,'font-weight':700,'letter-spacing':'0.06em',fill:'#7c756b'});
+            const bl = svg('text',{x:bx+8,y:66,'font-size':11,'font-weight':700,'letter-spacing':'0.06em',fill:'#5a534b'});
             bl.textContent = band.name.toUpperCase();
             drawing.appendChild(bl);
           }
         });
       }
 
+      // Boxes already spoken for, and the first of the offered places that is still free.
+      function placer() {
+        const taken = [];
+        const free = function (b) {
+          return taken.every(function (t) { return b.x + b.w <= t.x || t.x + t.w <= b.x || b.y + b.h <= t.y || t.y + t.h <= b.y; });
+        };
+        return {
+          take: function (x, y, w, h) { taken.push({ x: x, y: y, w: w, h: h }); },
+          find: function (places, w, h) {
+            const spot = places.find(function (p) { return free({ x: p.x, y: p.y, w: w, h: h }); });
+            if (spot) taken.push({ x: spot.x, y: spot.y, w: w, h: h });
+            return spot || null;
+          }
+        };
+      }
+
       function renderChronicleSVG(m) {
+        const room = placer();
+        room.take(0, 0, m.width, 72); // the years and the names of the periods
+        m.lanes.forEach(function (lane) {
+          lane.nodes.forEach(function (node) {
+            const left = node.x + 110 > m.width;
+            room.take(node.labelX - 8, node.labelY - 18, node.cardWidth + 16, node.cardHeight + 4);
+            room.take(left ? node.x - 136 : node.x - 8, node.y - 22, 144, 30);
+          });
+        });
+        m.edges.forEach(function (edge) { // a transition's own label stays on its own line
+          const at = edge.keyLabel, places = [{ x: at.x - 21, y: at.y - 13 }];
+          const line = svg('path', { d: edge.path });
+          if (typeof line.getPointAtLength === 'function') {
+            const total = line.getTotalLength();
+            for (let step = 0; step <= 22; step += 1) {
+              [1, -1].forEach(function (side) {
+                const p = line.getPointAtLength(total * (0.5 + side * step * 0.022));
+                places.push({ x: p.x - 21, y: p.y - 10 });
+              });
+            }
+          }
+          for (let far = 1; far <= 9; far += 1) {
+            for (let turn = 0; turn < 12; turn += 1) {
+              places.push({ x: at.x - 21 + Math.cos(turn * Math.PI / 6) * far * 22, y: at.y - 13 + Math.sin(turn * Math.PI / 6) * far * 18 });
+            }
+          }
+          const spot = room.find(places, 42, 20) || places[0];
+          edge.keyLabel = { x: spot.x + 21, y: spot.y + 13 };
+        });
+        const outside = new Set();
         const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+m.height,width:m.width,height:m.height,'class':'stage-timeline',role:'group','aria-label':'Book states on a proportional year axis'});
         const defs=svg('defs',{});
         const marker=svg('marker',{id:'stage-arrow',viewBox:'0 0 12 12',refX:21,refY:6,markerWidth:12,markerHeight:12,markerUnits:'userSpaceOnUse',orient:'auto'});
@@ -5390,7 +5299,7 @@
           drawing.appendChild(label);
         });
         const axisTitle=svg('text',{x:20,y:34,'font-size':13,'font-weight':700,fill:'#453f38'});
-        axisTitle.textContent='Proportional year axis';
+        axisTitle.textContent='Years, to scale';
         drawing.appendChild(axisTitle);
 
         m.lanes.forEach(function (lane, laneIdx) {
@@ -5411,7 +5320,7 @@
           count.textContent=lane.visibleCount+' state'+(lane.visibleCount===1?'':'s')+(taxonomy && taxByTradition[lane.id] ? ' · '+lRite.label : '');
           drawing.appendChild(count);
           if (sub) {
-            const subTxt = svg('text',{x:24,y:metaY+16,'font-size':11,fill:'#7b7369'});
+            const subTxt = svg('text',{x:24,y:metaY+16,'font-size':11.5,fill:'#5e5850'});
             subTxt.textContent = sub.length > 28 ? sub.slice(0, 26) + '…' : sub;
             drawing.appendChild(subTxt);
           }
@@ -5426,7 +5335,7 @@
         m.edges.forEach(function (edge) {
           const linkAttrs={
             href:'#'+new URLSearchParams(timelinePairs({...current,stage:null,transition:edge.id}).filter(function (p) { return p[1]; })),
-            'aria-label':edge.key+' '+words(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
+            'aria-label':edge.key+' '+M.say(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
           };
           const link=svg('a',linkAttrs);
           link.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
@@ -5449,7 +5358,7 @@
             fill:edge.crossLane ? '#e7f4ec' : '#fffdf8',stroke:edge.crossLane ? '#2c7a51' : '#cbc2b4','stroke-width':1
           }));
           const key=svg('text',{
-            x:edge.keyLabel.x,y:edge.keyLabel.y,'text-anchor':'middle','font-size':10.5,'font-weight':700,
+            x:edge.keyLabel.x,y:edge.keyLabel.y,'text-anchor':'middle','font-size':11,'font-weight':700,
             fill:edge.crossLane ? '#1d5739' : '#302d29','data-transition-key':edge.id,'class':'svg-tabular'
           });
           key.textContent=edge.key;
@@ -5460,9 +5369,21 @@
             if (!end[1]) return;
             const point=end[2],st=end[3],left=point.x+230>m.width;
             const year=st.start_year===null ? 'undated' : st.start_year===st.end_year ? String(st.start_year) : st.start_year+'–'+st.end_year;
-            link.appendChild(svg('circle',{cx:point.x,cy:point.y,r:4,fill:'#fffdf8',stroke:'#4f4a44','stroke-width':1.5,'data-continuation':st.id}));
-            const label=svg('text',{x:point.x+(left ? -8 : 8),y:point.y-9,'font-size':11.5,'text-anchor':left ? 'end' : 'start',fill:'#453f38'});
-            label.textContent=(end[0]==='from' ? 'From ' : 'To ')+end[4]+' · '+year+' · outside this view';
+            const dot=link.appendChild(svg('circle',{cx:point.x,cy:point.y,r:4,fill:'#fffdf8',stroke:'#4f4a44','stroke-width':1.5,'data-continuation':st.id}));
+            const words=(end[0]==='from' ? 'From ' : 'To ')+end[4]+' · '+year+' · outside this view';
+            const note=svg('title',{}); note.textContent=words+': '+st.label;
+            dot.appendChild(note);
+            const spot=words+Math.round(point.x)+' '+Math.round(point.y);
+            if (outside.has(spot)) return;
+            outside.add(spot);
+            const wide=words.length*6.3, places=[];
+            for (let row=0; row<9; row+=1) [-1,1].forEach(function (way) {
+              places.push({x:left ? point.x-8-wide : point.x+8,y:point.y+(way<0 ? -21-row*16 : 7+row*16)});
+            });
+            const at=room.find(places,wide,15);
+            if (!at) return; // the open circle and its title still say where the line goes
+            const label=svg('text',{x:left ? at.x+wide : at.x,y:at.y+12,'font-size':11.5,'text-anchor':left ? 'end' : 'start',fill:'#453f38'});
+            label.textContent=words;
             link.appendChild(label);
           });
           drawing.appendChild(link);
@@ -5475,8 +5396,9 @@
             const stage=node.stage;
             const link=svg('a',{
               href:'#'+new URLSearchParams(timelinePairs({...current,stage:stage.id,transition:null}).filter(function (p) { return p[1]; })),
-              'data-stage':stage.id,'aria-label':stage.label+'; '+stage.date_label+'; '+stage.status+'; text '+stage.text_coverage
+              'data-stage':stage.id,'aria-label':stage.label+'; '+stage.date_label+'; '+M.say(stage.status)+(M.isChurchEvent(stage) ? '; '+M.partsLine(stage) : '; '+M.say(stage.text_coverage))
             });
+            const quiet = M.isChurchEvent(stage);
             link.id='timeline-chart-stage-'+stage.id;
             if (current.stage===stage.id) link.setAttribute('aria-current','true');
             link.addEventListener('click',function (event) { event.preventDefault(); select('stage',stage.id); });
@@ -5493,9 +5415,9 @@
               x:node.labelX-6,y:node.labelY-16,width:node.cardWidth+12,height:node.cardHeight,rx:5,
               fill:isSelected ? '#f4faf6' : '#fffefb',
               stroke:isSelected ? lRite.ink : (hasText ? lRite.color : '#d7d0c4'),
-              'stroke-width':isSelected ? 2 : (hasText ? 1.4 : 1),'class':'stage-card-box'
+              'stroke-width':isSelected ? 2 : (hasText ? 1.4 : 1),'stroke-dasharray':quiet && !isSelected ? '2 3' : 'none','class':'stage-card-box'
             }));
-            link.appendChild(svg('rect',{x:node.labelX-6,y:node.labelY-16,width:3.5,height:node.cardHeight,rx:1.5,fill:lRite.color}));
+            if (!quiet) link.appendChild(svg('rect',{x:node.labelX-6,y:node.labelY-16,width:3.5,height:node.cardHeight,rx:1.5,fill:lRite.color}));
 
             // Date uncertainty bracket
             if (stage.start_year!==stage.end_year) {
@@ -5509,7 +5431,8 @@
             }
 
             // Milestone marker dot (r=6 for documented, diamond for provisional)
-            link.appendChild(svg(stage.status==='provisional' ? 'path' : 'circle',stage.status==='provisional'
+            if (quiet) link.appendChild(svg('rect',{x:node.x-4,y:node.y-4,width:8,height:8,fill:'#fffdf8',stroke:'#6b645a','stroke-width':1.5}));
+            else link.appendChild(svg(stage.status==='provisional' ? 'path' : 'circle',stage.status==='provisional'
               ? {d:'M '+node.x+' '+(node.y-7)+' l 7 7 -7 7 -7 -7 z',fill:'#fff',stroke:lRite.color,'stroke-width':2}
               : {cx:node.x,cy:node.y,r:6,fill:lRite.color,stroke:'#fffdf8','stroke-width':1.8}));
 
@@ -5527,15 +5450,15 @@
             let badgeCursor = keyLeft ? node.x - 54 : node.x + 52;
             if (hasText) {
               const bx = keyLeft ? badgeCursor - 36 : badgeCursor;
-              link.appendChild(svg('rect',{x:bx,y:node.y-19,width:35,height:13.5,rx:3,fill:'#e3f3ea',stroke:'#96c7ac','stroke-width':0.9}));
-              const pill=svg('text',{x:bx+17.5,y:node.y-9.5,'text-anchor':'middle','font-size':8.5,'font-weight':700,fill:'#165434'});
+              link.appendChild(svg('rect',{x:bx,y:node.y-20,width:37,height:15,rx:3,fill:'#e3f3ea',stroke:'#96c7ac','stroke-width':0.9}));
+              const pill=svg('text',{x:bx+18.5,y:node.y-8.5,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#165434'});
               pill.textContent='TEXT'; link.appendChild(pill);
-              badgeCursor = keyLeft ? bx - 4 : bx + 39;
+              badgeCursor = keyLeft ? bx - 4 : bx + 41;
             }
             if (hasDiff) {
-              const bx = keyLeft ? badgeCursor - 34 : badgeCursor;
-              link.appendChild(svg('rect',{x:bx,y:node.y-19,width:33,height:13.5,rx:3,fill:'#eaf1f8',stroke:'#a8c4df','stroke-width':0.9}));
-              const pill=svg('text',{x:bx+16.5,y:node.y-9.5,'text-anchor':'middle','font-size':8.5,'font-weight':700,fill:'#1f4870'});
+              const bx = keyLeft ? badgeCursor - 36 : badgeCursor;
+              link.appendChild(svg('rect',{x:bx,y:node.y-20,width:36,height:15,rx:3,fill:'#eaf1f8',stroke:'#a8c4df','stroke-width':0.9}));
+              const pill=svg('text',{x:bx+18,y:node.y-8.5,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#1f4870'});
               pill.textContent='DIFF'; link.appendChild(pill);
             }
 
@@ -5552,7 +5475,7 @@
               ty += node.leading;
             });
             if (node.clippedNote) {
-              const clipEl = svg('text',{x:node.labelX+3,y:ty,'font-size':10.5,'font-style':'italic',fill:'#6a635a'});
+              const clipEl = svg('text',{x:node.labelX+3,y:ty,'font-size':11,'font-style':'italic',fill:'#6a635a'});
               clipEl.textContent = node.clippedNote;
               link.appendChild(clipEl);
               ty += 15;
@@ -5599,9 +5522,10 @@
             const toggle = svg('a', { href: '#expand-' + band.groupId, 'class': 'atlas-band-toggle', 'aria-label': (band.expanded ? 'Collapse ' : 'Expand ') + band.label });
             toggle.addEventListener('click', function (ev) {
               ev.preventDefault();
-              if (expandedGroups.has(band.groupId)) expandedGroups.delete(band.groupId);
-              else expandedGroups.add(band.groupId);
-              render(current);
+              const open = new Set(expandedGroups);
+              if (open.has(band.groupId)) open.delete(band.groupId);
+              else open.add(band.groupId);
+              update({ ...current, open: open.size || isDiscoveryFiltered(current) ? Array.from(open) : null });
             });
             toggle.appendChild(svg('rect',{x:18,y:band.top+4,width:m.axis.x0-28,height:Math.max(30,band.height-8),rx:4,fill:'transparent','class':'atlas-toggle-hit'}));
             const chevron = band.expanded ? '▾ ' : '▸ ';
@@ -5609,7 +5533,7 @@
             title.textContent = chevron + band.label;
             toggle.appendChild(title);
             const sub = svg('text',{x:26,y:band.top+(band.kind==='super-header' ? 35 : 46),'font-size':11.5,fill:'#5e5850','class':'svg-tabular'});
-            sub.textContent = band.activeTraditionCount + ' trad · ' + band.stageCount + ' states' +
+            sub.textContent = band.activeTraditionCount + ' uses · ' + band.stageCount + ' entries' +
               (band.textCount ? ' · ' + band.textCount + ' text' : '') +
               (band.emptyTraditionCount ? ' (+' + band.emptyTraditionCount + ' empty)' : '');
             toggle.appendChild(sub);
@@ -5634,7 +5558,7 @@
             const fTitle = svg('title',{}); fTitle.textContent = 'Focus ' + band.label + ' in Chronicle';
             focusLink.appendChild(fTitle);
             focusLink.appendChild(title);
-            const meta = svg('text',{x:32,y:band.top+37,'font-size':10.5,fill:'#6c655c'});
+            const meta = svg('text',{x:32,y:band.top+37,'font-size':11,fill:'#6c655c'});
             meta.textContent = (band.subregion ? band.subregion.slice(0, 24) + ' · ' : '') + band.stageCount + ' st' + (band.textCount ? ' · TEXT' : '');
             focusLink.appendChild(meta);
             drawing.appendChild(focusLink);
@@ -5647,7 +5571,7 @@
         m.edges.forEach(function (edge) {
           const linkAttrs = {
             href:'#'+new URLSearchParams(timelinePairs({...current,stage:null,transition:edge.id}).filter(function (p) { return p[1]; })),
-            'aria-label':edge.key+' '+words(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
+            'aria-label':edge.key+' '+M.say(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
           };
           const link = svg('a', { ...linkAttrs, 'class': 'atlas-edge-link' });
           link.addEventListener('click', function (ev) { ev.preventDefault(); select('transition', edge.id); });
@@ -5679,8 +5603,8 @@
           link.addEventListener('mouseleave', function () { setHot(false); });
           keyLink.addEventListener('mouseenter', function () { setHot(true); });
           keyLink.addEventListener('mouseleave', function () { setHot(false); });
-          keyLink.appendChild(svg('rect',{x:edge.keyLabel.x-15,y:edge.keyLabel.y-8.5,width:30,height:13,rx:6.5,fill:'#fffdf8',stroke:'#2c7a51','stroke-width':0.9}));
-          const kText = svg('text',{x:edge.keyLabel.x,y:edge.keyLabel.y+1,'text-anchor':'middle','font-size':8.5,'font-weight':700,fill:'#1d5739','data-transition-key':edge.id,'class':'svg-tabular'});
+          keyLink.appendChild(svg('rect',{x:edge.keyLabel.x-18,y:edge.keyLabel.y-10,width:36,height:16,rx:8,fill:'#fffdf8',stroke:'#2c7a51','stroke-width':0.9}));
+          const kText = svg('text',{x:edge.keyLabel.x,y:edge.keyLabel.y+2,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#1d5739','data-transition-key':edge.id,'class':'svg-tabular'});
           kText.textContent = edge.key;
           keyLink.appendChild(kText);
           transitionKeys.appendChild(keyLink);
@@ -5694,7 +5618,7 @@
             const nRite = riteOf(stage.tradition_id);
             const link = svg('a',{
               href:'#'+new URLSearchParams(timelinePairs({...current,stage:stage.id,transition:null}).filter(function (p) { return p[1]; })),
-              'data-stage':stage.id,'aria-label':stage.label+'; '+stage.date_label+'; '+stage.status+'; text '+stage.text_coverage
+              'data-stage':stage.id,'aria-label':stage.label+'; '+stage.date_label+'; '+M.say(stage.status)+(M.isChurchEvent(stage) ? '; '+M.partsLine(stage) : '; '+M.say(stage.text_coverage))
             });
             link.id = 'timeline-chart-stage-' + stage.id;
             if (current.stage === stage.id) link.setAttribute('aria-current', 'true');
@@ -5702,7 +5626,7 @@
             const trad = byTradition.get(stage.tradition_id);
             const tip = svg('title', {});
             tip.textContent = node.key + ' · ' + stage.date_label + ' · ' + stage.label + (trad ? ' (' + trad.label + ')' : '') +
-              (node.hasText ? ' [TEXT]' : '') + (node.hasDiff ? ' [DIFF]' : '');
+              (node.hasText ? ' [TEXT]' : '') + (node.hasDiff ? ' [DIFF]' : '') + (M.isChurchEvent(stage) ? ' · ' + M.partsLine(stage) : '');
             link.appendChild(tip);
 
             if (stage.start_year !== stage.end_year) {
@@ -5713,7 +5637,8 @@
               }));
             }
             const isSel = current.stage === stage.id;
-            link.appendChild(svg(stage.status === 'provisional' ? 'path' : 'circle', stage.status === 'provisional'
+            if (M.isChurchEvent(stage)) link.appendChild(svg('rect',{x:node.x-3.5,y:node.y-3.5,width:7,height:7,fill:'#fffdf8',stroke:isSel ? '#1d1b17' : '#6b645a','stroke-width':isSel ? 2 : 1.4}));
+            else link.appendChild(svg(stage.status === 'provisional' ? 'path' : 'circle', stage.status === 'provisional'
               ? {d:'M '+node.x+' '+(node.y-6)+' l 6 6 -6 6 -6 -6 z',fill:'#fffdf8',stroke:nRite.color,'stroke-width':1.8}
               : {cx:node.x,cy:node.y,r:isSel ? 6 : 5,fill:nRite.color,stroke:isSel ? '#1d1b17' : '#fffdf8','stroke-width':isSel ? 2 : 1.3}));
             if (node.hasText) {
@@ -5732,7 +5657,7 @@
         if (!matrixHost) return;
         T.clear(matrixHost);
         const summary = M.matrixSummary(history, taxonomy, {
-          includeProvisional: current.leads,
+          includeProvisional: current.leads, hideChurchEvents: current.events === '0',
           textStages: textStageSet,
           diffStages: diffStageSet
         });
@@ -5741,21 +5666,22 @@
           return;
         }
         matrixHost.appendChild(T.el('p', 'matrix-intro',
-          'Click any Rite × Region cell to open those traditions on the shared year axis, or inspect subregions below. Numbers show traditions (top), dated states (middle), and text-verified states (sage dot).'));
+          'Open a number to see those traditions on one year scale. The line just above the table names the places. In each cell: traditions, then dated books and acts, then those with a checked text (green dot).'));
 
         const scrollWrap = T.el('div', 'matrix-scroll');
         const table = T.el('table', 'matrix-table');
         const thead = T.el('thead', null);
         const headRow = T.el('tr', null);
         headRow.appendChild(T.el('th', 'matrix-corner', 'Rite family \\ Region'));
+        const heads = [];
         summary.cols.forEach(function (col) {
           const th = T.el('th', 'matrix-col-head');
           const btn = T.el('button', 'matrix-axis-btn', col.label);
+          heads.push(btn);
           btn.type = 'button';
           btn.setAttribute('title', 'Filter Atlas by ' + col.label + ' (' + summary.colTotals[col.id].traditions + ' traditions)');
           btn.addEventListener('click', function () {
-            expandedGroups = new Set();
-            update({ ...current, rite: '', region: col.id, subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
+            update({ ...current, by: '', open: null, rite: '', region: col.id, subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
           });
           th.appendChild(btn);
           th.appendChild(T.el('span', 'matrix-axis-total', String(summary.colTotals[col.id].traditions)));
@@ -5765,24 +5691,49 @@
         thead.appendChild(headRow);
         table.appendChild(thead);
 
+        // It stands above the table, so nothing below it moves out of view, and the table is one
+        // Tab stop: arrows move between cells, Shift+Tab goes back to these places.
         const subDrawer = T.el('div', 'matrix-subregions');
-        subDrawer.hidden = true;
+        subDrawer.id = 'matrix-places';
+        subDrawer.appendChild(T.el('p', 'matrix-sub-head', 'Move to a number to see its places.'));
+        const grid = [];
+        const reach = function (btn, row, column) {
+          (grid[row] = grid[row] || [])[column] = btn;
+          btn.tabIndex = row === 1 && column === 0 ? 0 : -1;
+          btn.addEventListener('focus', function () {
+            grid.forEach(function (line) { line.forEach(function (b) { b.tabIndex = b === btn ? 0 : -1; }); });
+          });
+          btn.addEventListener('keydown', function (event) {
+            const move = { ArrowRight: [0, 1], ArrowLeft: [0, -1], ArrowDown: [1, 0], ArrowUp: [-1, 0] }[event.key];
+            const line = event.key === 'Home' ? 0 : event.key === 'End' ? grid[row].length - 1 : -1;
+            let r = row, c = column;
+            if (!move && line < 0) return;
+            event.preventDefault();
+            if (!move) {
+              const across = grid[row].filter(Boolean);
+              across[line ? across.length - 1 : 0].focus(); return;
+            }
+            do { r += move[0]; c += move[1]; } while (grid[r] && c >= 0 && c < 40 && !grid[r][c]);
+            if (grid[r] && grid[r][c]) grid[r][c].focus();
+          });
+        };
 
+        heads.forEach(function (btn, index) { reach(btn, 0, index + 1); });
         const tbody = T.el('tbody', null);
-        summary.rows.forEach(function (row) {
+        summary.rows.forEach(function (row, rowIndex) {
           const tr = T.el('tr', null);
           const th = T.el('th', 'matrix-row-head');
           if (th.style) th.style.setProperty('--row-color', row.color || '#2c7a51');
           const rBtn = T.el('button', 'matrix-axis-btn', row.label);
           rBtn.type = 'button';
           rBtn.addEventListener('click', function () {
-            expandedGroups = new Set([row.id]);
-            update({ ...current, rite: row.id, region: '', subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
+            update({ ...current, by: '', open: [row.id], rite: row.id, region: '', subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
           });
+          reach(rBtn, rowIndex + 1, 0);
           th.appendChild(rBtn);
           tr.appendChild(th);
 
-          summary.cols.forEach(function (col) {
+          summary.cols.forEach(function (col, colIndex) {
             const cell = summary.cells[row.id][col.id];
             const td = T.el('td', 'matrix-cell' + (cell.traditionIds.length ? ' matrix-cell-active' : ' matrix-cell-empty'));
             if (!cell.traditionIds.length) {
@@ -5802,34 +5753,33 @@
                 btn.appendChild(T.el('span', 'matrix-cell-text', '● ' + cell.textStages));
               }
               btn.addEventListener('click', function () {
-                const subList = Object.values(cell.subregions || {});
                 if (cell.traditionIds.length === 1) {
                   update({ ...current, rite: row.id, region: col.id, subregion: '', tradition: cell.traditionIds[0], pin: [], lens: 'chronicle', start: null, end: null, stage: null, transition: null });
                 } else {
-                  expandedGroups = new Set([row.id]);
-                  update({ ...current, rite: row.id, region: col.id, subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
+                  update({ ...current, by: '', open: [row.id], rite: row.id, region: col.id, subregion: '', tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
                 }
-                if (subList.length) { subDrawer.hidden = false; }
               });
-              btn.addEventListener('mouseenter', function () {
+              reach(btn, rowIndex + 1, colIndex + 1);
+              btn.setAttribute('aria-describedby', 'matrix-places');
+              const showPlaces = function () {
                 const subList = Object.values(cell.subregions || {}).sort(function (a, b) { return b.stages - a.stages || a.label.localeCompare(b.label); });
                 T.clear(subDrawer);
-                subDrawer.appendChild(T.el('p', 'matrix-sub-head', row.label + ' × ' + col.label + ' — ' + cell.traditionIds.length + ' traditions, ' + cell.stages + ' states'));
+                subDrawer.appendChild(T.el('p', 'matrix-sub-head', row.label + ' × ' + col.label + ' — ' + cell.traditionIds.length + ' traditions, ' + cell.stages + ' books and acts'));
                 if (subList.length) {
                   const chipWrap = T.el('div', 'matrix-sub-chips');
                   subList.forEach(function (sub) {
                     const sBtn = T.el('button', 'matrix-sub-chip', sub.label + ' (' + sub.traditions + ' · ' + sub.stages + ' st)');
                     sBtn.type = 'button';
                     sBtn.addEventListener('click', function () {
-                      expandedGroups = new Set([row.id]);
-                      update({ ...current, rite: row.id, region: col.id, subregion: sub.label, tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
+                      update({ ...current, by: '', open: [row.id], rite: row.id, region: col.id, subregion: sub.label, tradition: 'all', pin: [], lens: 'atlas', start: null, end: null, stage: null, transition: null });
                     });
                     chipWrap.appendChild(sBtn);
                   });
                   subDrawer.appendChild(chipWrap);
                 }
-                subDrawer.hidden = false;
-              });
+              };
+              btn.addEventListener('mouseenter', showPlaces);
+              btn.addEventListener('focus', showPlaces);
               td.appendChild(btn);
             }
             tr.appendChild(td);
@@ -5844,8 +5794,8 @@
         });
         table.appendChild(tbody);
         scrollWrap.appendChild(table);
-        matrixHost.appendChild(scrollWrap);
         matrixHost.appendChild(subDrawer);
+        matrixHost.appendChild(scrollWrap);
       }
 
       function update(state, replace) {
@@ -5861,8 +5811,13 @@
           ...state
         };
         if (!Array.isArray(current.pin)) current.pin = [];
-        presentation.value = ['chart', 'list'].includes(current.presentation) ? current.presentation : defaultPresentation;
-        current.presentation = presentation.value;
+        atlasGroupBy = current.by === 'region' ? 'region' : 'rite';
+        expandedGroups = new Set(Array.isArray(current.open) ? current.open : []);
+        // A link never settles the layout for another reader's screen. The list may be asked for
+        // anywhere; the wide chart, only by the reader who has this screen before them.
+        const asked = current.presentation === 'list' ? 'list' : (chosenLayout || defaultPresentation);
+        presentation.value = asked;
+        current.presentation = asked === 'list' && defaultPresentation === 'chart' ? 'list' : null;
 
         // Sync discovery controls from state (so Back/Forward always stays coherent)
         pillButtons.forEach(function (entry) {
@@ -5872,8 +5827,11 @@
         populateSubregions(current.region || '', current.subregion || '');
         if (searchControl && searchControl.value !== (current.q || '')) searchControl.value = current.q || '';
         if (hasTextControl) hasTextControl.checked = Boolean(current.text);
+        // A link to a Church event shows it, whatever the switch says.
+        if (current.events && byStage.has(current.stage) && M.isChurchEvent(byStage.get(current.stage))) current.events = '';
+        if (eventControl) eventControl.checked = !current.events;
         if (moreSummary) {
-          const activeOpts = (current.leads ? 1 : 0) + (current.text ? 1 : 0);
+          const activeOpts = (current.leads ? 1 : 0) + (current.text ? 1 : 0) + (current.events ? 1 : 0);
           moreSummary.textContent = activeOpts ? 'Filters (' + activeOpts + ')' : 'Filters';
         }
 
@@ -5910,7 +5868,17 @@
         if (lensAtlasBtn) lensAtlasBtn.setAttribute('aria-pressed', activeLens === 'atlas' ? 'true' : 'false');
         if (lensMatrixBtn) lensMatrixBtn.setAttribute('aria-pressed', activeLens === 'matrix' ? 'true' : 'false');
 
-        if (current.start === null || current.end === null) {
+        // Years arrive in either order, and one of them is enough.
+        const oneYear = (current.start === null) !== (current.end === null);
+        if (current.start !== null && current.end !== null && current.end < current.start) {
+          [current.start, current.end] = [current.end, current.start];
+        }
+        if (current.start !== null && current.start === current.end) { current.start -= 5; current.end += 5; }
+        if (oneYear) {
+          const bounds = dateBounds(current.tradition, false, current);
+          if (current.start === null) current.start = Math.min(bounds.start, current.end - 50);
+          else current.end = Math.max(bounds.end, current.start + 50);
+        } else if (current.start === null) {
           const bounds = dateBounds(current.tradition, false, current);
           current.start = bounds.start;
           current.end = bounds.end;
@@ -5922,17 +5890,11 @@
               current.end = Math.max(current.start + 600, Math.ceil(selected.end_year / 50) * 50);
             }
           }
+          current.fitted = { start: current.start, end: current.end };
         }
-        if ((current.start !== null || current.end !== null) && (!Number.isFinite(current.start) || !Number.isFinite(current.end) || current.end <= current.start)) {
-          T.clear(detail); detail.hidden = true;
-          detail.setAttribute('aria-label', 'Selected state or transition evidence');
-          status.textContent = 'Choose an ending year later than the starting year.';
-          status.setAttribute('tabindex', '-1'); status.focus(); return;
-        }
-
         const isFiltered = isDiscoveryFiltered(current);
         const scopedTradIds = scopeTraditionIds(current);
-        const options = { start: current.start, end: current.end, includeProvisional: current.leads, width: 1320 };
+        const options = { start: current.start, end: current.end, includeProvisional: current.leads, hideChurchEvents: current.events === '0', width: 1320 };
         if (current.pin.length) options.traditions = current.pin;
         else if (current.tradition !== 'all') options.tradition = current.tradition;
         else if (isFiltered) options.traditions = matchingTraditions(current).map(function (t) { return t.id; });
@@ -5940,7 +5902,7 @@
         if (activeLens === 'atlas' && presentation.value === 'chart') {
           const matchedT = options.traditions ? options.traditions : null;
           // Auto-expand when filtered to a single rite/region bucket
-          if (isFiltered && expandedGroups.size === 0 && taxonomy) {
+          if (isFiltered && !Array.isArray(current.open) && taxonomy) {
             const matchedObjs = matchingTraditions(current);
             const gids = Array.from(new Set(matchedObjs.map(function (t) {
               return atlasGroupBy === 'region' ? regionOf(t.id) : riteOf(t.id).id;
@@ -5950,7 +5912,7 @@
           model = M.atlasLayout(history, {
             taxonomy: taxonomy, groupBy: atlasGroupBy, traditions: matchedT,
             expandedGroups: expandedGroups, start: current.start, end: current.end,
-            includeProvisional: current.leads, width: 1320,
+            includeProvisional: current.leads, hideChurchEvents: current.events === '0', width: 1320,
             textStages: textStageSet, diffStages: diffStageSet
           });
         } else {
@@ -5972,29 +5934,31 @@
           return !activeTradSet || activeTradSet.has(s.tradition_id);
         });
         const scopedIds = new Set(scopedStages.map(function (s) { return s.id; }));
-        const documented = history.transitions.filter(function (t) { return t.status === 'documented' && scopedIds.has(t.to_stage); });
+        const churchEvents = scopedStages.filter(function (s) { return s.status === 'documented' && M.isChurchEvent(s); }).length;
+        const documented = history.transitions.filter(function (t) { return t.status === 'documented' && scopedIds.has(t.to_stage) && !M.isChurchEvent(byStage.get(t.to_stage)); });
         const substantive = documented.filter(function (t) { return t.kind !== 'witness-succession'; }).length;
-        tally.textContent = model.counts.documented + ' documented states · ' + substantive + ' documented revisions, branches or receptions · ' +
-          (documented.length - substantive) + ' witness successions · ' + model.counts.provisional + ' provisional leads in the selected history.';
+        tally.textContent = model.counts.documented + ' books and acts shown by a source · ' + substantive + ' changes between them · ' +
+          (documented.length - substantive) + ' later books with no change shown · ' + model.counts.provisional + ' entries not yet confirmed.' +
+          (churchEvents ? ' ' + churchEvents + (churchEvents === 1 ? ' of them is an act' : ' of them are acts') + ' of Church government, not a change to the Mass.' : '');
 
         const emptyNote = model.mode === 'atlas' && model.hiddenEmptyTraditions > 0
-          ? ' ' + model.hiddenEmptyTraditions + ' traditions with no dated states in this window are omitted from swimlanes.'
+          ? ' ' + model.hiddenEmptyTraditions + ' traditions with nothing dated in these years are left out.'
           : '';
-        status.textContent = (current.start === null ? 'No dated states; see unpositioned records below. ' : 'Showing ' + current.start + '–' + current.end + ': ') +
-          model.counts.visible + ' dated states; ' + model.counts.outsideWindow + ' dated states outside this window.' + emptyNote +
-          ' Date brackets are uncertainty bounds, not lifespans.';
+        status.textContent = (current.start === null ? 'Nothing here has a year; see the entries without a date below. ' : 'Showing ' + current.start + '–' + current.end + ': ') +
+          model.counts.visible + ' dated books and acts; ' + model.counts.outsideWindow + ' more outside these years.' + emptyNote +
+          ' A bracket shows how sure the date is, not how long a book was used.' + (current.events && churchEvents ? ' Church events are hidden.' : '');
 
         const hasVisibleContent = model.mode === 'atlas' ? model.bands.length > 0 : model.lanes.length > 0;
         if (!hasVisibleContent) {
           status.textContent = (current.tradition === 'all' && isFiltered)
             ? 'No traditions match the active rite, region, search, or text filters.'
-            : 'This tradition is not in the current stage record: ' + current.tradition;
+            : 'We have no tradition with this address: ' + current.tradition;
         }
 
         renderCompareOrAtlasBar();
-        renderErasAndMinimap(scopedStages);
+        renderErasAndMinimap(scopedStages.filter(function (s) { return !(current.events && M.isChurchEvent(s)); }));
 
-        if (presentation.value === 'list') {
+        fillList = function () {
           const listModel = model.lanes ? model : M.railLayout(history, options);
           const listFragment = batchHost(list);
           listModel.lanes.forEach(function (lane) {
@@ -6007,6 +5971,9 @@
             listFragment.appendChild(section);
           });
           flushBatch(list, listFragment);
+        };
+        if (presentation.value === 'list') {
+          fillList();
         } else if (activeLens === 'matrix') {
           renderMatrixView();
         } else if (model.mode === 'atlas') {
@@ -6045,6 +6012,20 @@
         centerSelectedInChart();
       }
 
+      // Paper: a chart too tall for one sheet gives way to the list of the same books.
+      if (typeof window.addEventListener === 'function') {
+        window.addEventListener('beforeprint', function () {
+          if (chart.hidden || !model || model.height <= model.width * 0.62) return;
+          chart.setAttribute('data-print', 'list');
+          fillList(); list.hidden = false;
+        });
+        window.addEventListener('afterprint', function () {
+          if (!chart.getAttribute('data-print')) return;
+          chart.removeAttribute('data-print');
+          T.clear(list); list.hidden = true;
+        });
+      }
+
       function centerSelectedInChart() {
         if (!current || (!current.stage && !current.transition) || chart.hidden || !model) return;
         if (typeof chart.clientWidth !== 'number' || typeof chart.scrollWidth !== 'number') return;
@@ -6067,10 +6048,11 @@
           if (edge && edge.keyLabel) { targetX = edge.keyLabel.x; targetY = edge.keyLabel.y; }
         }
         if (targetX === null) return;
+        const stillness = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const align = function () {
           if (chart.scrollWidth > chart.clientWidth) {
             const desiredLeft = Math.max(0, Math.min(chart.scrollWidth - chart.clientWidth, Math.round(targetX - chart.clientWidth / 2)));
-            if (typeof chart.scrollTo === 'function') chart.scrollTo({ left: desiredLeft, behavior: 'smooth' });
+            if (typeof chart.scrollTo === 'function') chart.scrollTo({ left: desiredLeft, behavior: stillness ? 'auto' : 'smooth' });
             else chart.scrollLeft = desiredLeft;
           }
           if (targetY !== null && chart.scrollHeight > chart.clientHeight) {
@@ -6087,11 +6069,13 @@
 
       document.getElementById('timeline-filter').addEventListener('submit', function (event) {
         event.preventDefault();
-        const first = Number(startControl.value), last = Number(endControl.value);
-        if (!startControl.value || !endControl.value || !Number.isInteger(first) || !Number.isInteger(last) || last <= first) {
-          status.textContent = 'Enter whole years, with the ending year later than the starting year.'; return;
+        const year = function (control) { return control.value === '' ? null : Number(control.value); };
+        const first = year(startControl), last = year(endControl);
+        if ([first, last].some(function (y) { return y !== null && !Number.isInteger(y); })) {
+          status.textContent = 'Enter whole years. One year alone is enough.'; return;
         }
-        update({ ...current, tradition: traditionControl.value, start: first, end: last, leads: leadControl.checked });
+        const swap = first !== null && last !== null && last < first;
+        update({ ...current, tradition: traditionControl.value, start: swap ? last : first, end: swap ? first : last, leads: leadControl.checked });
       });
       traditionControl.addEventListener('change', function () {
         const val = traditionControl.value;
@@ -6099,7 +6083,11 @@
         update({ ...current, tradition: val, pin: [], lens: nextLens, start: null, end: null, stage: null, transition: null });
       });
       leadControl.addEventListener('change', function () { update({ ...current, leads: leadControl.checked }); });
-      presentation.addEventListener('change', function () { update({ ...current, presentation: presentation.value }); });
+      if (eventControl) eventControl.addEventListener('change', function () { update({ ...current, events: eventControl.checked ? '' : '0' }); });
+      presentation.addEventListener('change', function () {
+        chosenLayout = presentation.value === 'chart' ? 'chart' : null;
+        update({ ...current, presentation: presentation.value === 'list' && defaultPresentation === 'chart' ? 'list' : null });
+      });
       document.getElementById('timeline-all-years').addEventListener('click', function () { update({ ...current, ...dateBounds(current.tradition, true, current) }); });
       document.getElementById('timeline-local-years').addEventListener('click', function () { update({ ...current, ...dateBounds(current.tradition, false, current) }); });
       [['timeline-earlier', -1], ['timeline-later', 1]].forEach(function (pair) {
@@ -6126,7 +6114,10 @@
   const overviewMode = new URLSearchParams(window.location.search).get('view') === 'overview';
   const requestedView = new URLSearchParams(window.location.search).get('view');
   const legacyMapAddress = new URLSearchParams(window.location.search).has('slice') || T.readHash().has('station') || T.readHash().has('unit');
-  const timelineMode = requestedView==='timeline' || (!requestedView && !legacyMapAddress);
+  // The Mass pages (mass.js) are the front of this reader. The year line keeps
+  // `?view=timeline` and every bare link that names one of its own choices.
+  const massPage = window.MassPages && !legacyMapAddress ? window.MassPages.wanted(requestedView, T.readHash()) : null;
+  const timelineMode = !massPage && (requestedView==='timeline' || (!requestedView && !legacyMapAddress));
   const timelineNav=document.getElementById('history-timeline-link');
   if (timelineNav) timelineNav.href=historyURL('timeline');
   const mapLink = document.getElementById('history-map-link');
@@ -6154,7 +6145,7 @@
     startCatalogue();
     return;
   }
-  if (timelineMode) {
+  const openTimeline = function () {
     document.getElementById('historical-map').hidden=true;
     document.getElementById('catalogue').hidden=true;
     document.getElementById('timeline').hidden=false;
@@ -6162,8 +6153,16 @@
     if (mapLink) mapLink.removeAttribute('aria-current');
     T.setInlineNotice('The historical timeline could not be reached. Serve this page with its generated source data.');
     startTimeline();
+  };
+  if (massPage) {
+    document.getElementById('historical-map').hidden=true;
+    if (mapLink) mapLink.removeAttribute('aria-current');
+    // Data built before these pages existed still opens the year line.
+    window.MassPages.start(massPage, { searchRank: searchRank }).catch(function () { return false; })
+      .then(function (held) { if (!held) openTimeline(); });
     return;
   }
+  if (timelineMode) { openTimeline(); return; }
 
   if (ASKED === 'code-of-canon-law') {
     const incoming = T.readHash();

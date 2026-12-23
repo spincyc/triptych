@@ -1,0 +1,284 @@
+"""mass-parts-v1.toml classifies records; it may not state what they do not bear out."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+from types import SimpleNamespace
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import _act_history_mass as mass
+import _mass_parts as parts
+
+FORM = mass.Form.from_record(mass.load_inventory(ROOT / mass.INVENTORY)["comparison_form"])
+HEAD = """schema_version = 1
+record_type = "mass-parts"
+default_use = "test"
+[[states]]
+id = "added"
+[[states]]
+id = "removed"
+[[states]]
+id = "reworded"
+[[states]]
+id = "rubric"
+[[states]]
+id = "unchanged"
+[[uses]]
+id = "test"
+[[uses.parts]]
+id = "canon"
+[[uses.parts]]
+id = "creed"
+"""
+
+
+def constructed_records() -> parts.Records:
+    """Constructed records test the rules, never history."""
+    records = parts.Records.__new__(parts.Records)
+    records.root = ROOT
+    transition = {
+        "id": "t1", "status": "documented", "evidence_level": "text-collated", "to_stage": "s2", "limitations": ["One copy."],
+        "evidence": [{"source_id": "book", "locus": "p. 1"}],
+        "changes": [{"component": "canon", "before": "Old words.", "after": "New words. The Creed is said."}]}
+    records.transitions = {"t1": transition, "t2": {**transition, "id": "t2", "status": "provisional"},
+                           "t3": {**transition, "id": "t3", "evidence_level": "bibliographic-only"}}
+    records.sources = {"book": {"id": "book", "title": "A constructed book", "url": "https://example.org/book"}}
+    records.stages = {}
+    records.traditions = {"kyiv": {"id": "kyiv", "label": "Kyivan Church (Ukrainian)"}}
+    act = {"title": "A decree", "effect": "The Creed is said on one day.", "effect_established": True}
+    records.acts = SimpleNamespace(rows={"slice/act": act, "slice/unproved": {**act, "effect_established": False}})
+    records.departures = {"slice/act": [{"act": "act", "kind": "absent", "unit": "prayer"},
+                                        {"act": "act", "kind": "unrecorded", "unit": "unread"}]}
+    records.units = {"slice/prayer": {"name": "A prayer"}, "slice/unread": {"name": "Another"}}
+    return records
+
+
+class Inventory(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory(prefix="mass-parts-")
+        self.addCleanup(folder.cleanup)
+        self.path = Path(folder.name) / "mass-parts-v1.toml"
+        self.records = constructed_records()
+
+    def rows(self, *rows: str, pin: bool = True, tail: str = "", strict: bool = True):
+        text = HEAD + "".join(f'\n[[changes]]\nuse = "test"\n{row}\n' for row in rows) + tail
+        self.path.write_text(parts.pinned(text, self.records) if pin else text, encoding="utf-8")
+        return parts.check_rows(parts.load(self.path), self.records, strict=strict)
+
+    def refused(self, words: str, *rows: str, **options):
+        with self.assertRaisesRegex(parts.MassPartsError, words):
+            self.rows(*rows, **options)
+
+    def test_a_row_takes_its_facts_from_the_record(self):
+        found = self.rows('part = "canon"\nstate = "reworded"\nsays = "Some words are new."\ntransition = "t1"')[0]["found"]
+        self.assertEqual((found["before"], found["after"], found["limits"]), ("Old words.", "New words. The Creed is said.", "One copy."))
+        self.assertEqual(found["sources"], [{"title": "A constructed book", "url": "https://example.org/book", "at": "p. 1"}])
+
+    def test_unknown_names_are_refused(self):
+        self.refused("no change 0 in transition 'none'", 'part = "canon"\nstate = "added"\ntransition = "none"')
+        self.refused("no change 1", 'part = "canon"\nstate = "added"\ntransition = "t1"\nchange = 1')
+        self.refused("no act", 'part = "canon"\nstate = "added"\nact = "slice/none"')
+        self.refused("unknown part", 'part = "gospel"\nstate = "added"\ntransition = "t1"')
+        self.refused("unknown state", 'part = "canon"\nstate = "improved"\ntransition = "t1"')
+        self.refused("exactly one record", 'part = "canon"\nstate = "added"')
+        self.refused("exactly one record", 'part = "canon"\nstate = "added"\ntransition = "t1"\nact = "slice/act"')
+
+    def test_unchanged_needs_a_compared_text(self):
+        self.refused("compared text on both sides", 'part = "canon"\nstate = "unchanged"\ntransition = "t1"')
+        self.rows('part = "canon"\nstate = "unchanged"\ntext = "book-1604"')
+
+    def test_no_sentence_for_a_change_that_is_not_established(self):
+        for record in ('transition = "t2"', 'transition = "t3"', 'act = "slice/unproved"', 'act = "slice/act"\nunits = ["unread"]'):
+            with self.subTest(record=record):
+                self.refused("not established", f'part = "creed"\nstate = "removed"\nsays = "It went."\n{record}')
+                self.assertFalse(self.rows(f'part = "creed"\nstate = "removed"\n{record}')[0]["found"]["established"])
+
+    def test_one_before_and_after_describes_one_part(self):
+        self.refused("describes one part", 'part = "canon"\nstate = "reworded"\ntransition = "t1"',
+                     'part = "creed"\nstate = "reworded"\ntransition = "t1"')
+        # A record that speaks of several parts is quoted for each, without its before and after.
+        rows = self.rows('part = "canon"\nstate = "reworded"\ntransition = "t1"\nnames = "New words."',
+                         'part = "creed"\nstate = "added"\ntransition = "t1"\nnames = "The Creed is said."')
+        self.assertTrue(all("before" not in row["found"] and "after" not in row["found"] for row in rows))
+        self.refused("does not say", 'part = "creed"\nstate = "added"\ntransition = "t1"\nnames = "The Creed is sung."')
+
+    def test_the_state_agrees_with_the_departure(self):
+        row = 'part = "canon"\nact = "slice/act"\nunits = ["prayer"]\nstate = '
+        self.rows(row + '"removed"')
+        self.refused("the record says 'absent'", row + '"added"')
+        # One prayer both moved and reworded may be shown as either, and as nothing else.
+        self.records.departures["slice/act"] += [{"act": "act", "kind": kind, "unit": "both"} for kind in ("reslotted", "replaced")]
+        row = 'part = "canon"\nact = "slice/act"\nunits = ["both"]\nstate = '
+        self.assertEqual(len(self.rows(row + '"reworded"')[0]["found"]["items"]), 2)
+        self.refused("replaced/reslotted", row + '"removed"')
+
+    def test_an_act_is_told_whole(self):
+        """A difference the act lists and no row shows is a gap the page must name."""
+        self.records.acts.rows["slice/act"]["date"] = "1604-07-07"
+        self.records.departures["slice/act"] = [
+            {"act": "act", "kind": "absent", "unit": "prayer"},
+            {"act": "act", "kind": "replaced", "unit": "unread", "note": "One word is new."}]
+        use = {"traditions": []}
+        told = lambda *cited: [(one["unit"], one["component"], one["after"]) for one in parts.unplaced(use, self.records, set(cited))]
+        self.assertEqual(told("slice/act#prayer"), [("unread", "Another", "One word is new.")])
+        self.assertEqual(told("slice/act#prayer", "slice/act#replaced:unread"), [])
+        self.assertEqual(told(), [])  # an act with no line in this use belongs to another page
+
+    def test_church_government_is_no_change_to_the_mass(self):
+        stage = {"id": "s", "tradition_id": "kyiv", "status": "documented", "start_year": 1596, "end_year": 1596,
+                 "date_label": "1596", "label": "A union", "summary": "Bishops are received."}
+        self.records.stages = {
+            "book": {**stage, "id": "book", "components": ["ordinary"]},
+            "union": {**stage, "id": "union", "components": ["governance"]},
+            "undated": {**stage, "id": "undated", "components": ["governance"], "start_year": None, "end_year": None},
+            "reported": {**stage, "id": "reported", "components": ["governance"], "status": "provisional"}}
+        self.assertEqual([one["stage"] for one in parts.life({"traditions": ["kyiv"]}, self.records)], ["union"])
+        self.assertEqual(parts.life({"traditions": ["roman"]}, self.records), [])
+
+    def test_a_changed_record_calls_its_sentence_back(self):
+        row = 'part = "canon"\nstate = "reworded"\nsays = "Some words are new."\ntransition = "t1"'
+        self.assertFalse(self.rows(row)[0]["stale"])
+        self.records.transitions["t1"]["changes"][0]["after"] = "Other words."
+        data = parts.load(self.path)
+        with self.assertRaisesRegex(parts.MassPartsError, "record has changed"):
+            parts.check_rows(data, self.records)
+        self.assertTrue(parts.check_rows(data, self.records, strict=False)[0]["stale"])
+        # `check` names every such row and quotes the record as it stands now.
+        told = parts.problems(data, self.records)
+        self.assertEqual(len(told), 1)
+        self.assertIn("Some words are new.", told[0])
+        self.assertIn("Other words.", told[0])
+
+    def test_a_name_must_stand_in_the_record(self):
+        name = '\n[[names]]\ntradition = "{}"\nnames = ["{}"]\nbasis = "Kyivan Church (Ukrainian)"\n'
+        self.rows(tail=name.format("kyiv", "Ukrainian"))
+        with self.assertRaises(parts.MassPartsError):
+            self.rows(tail=name.format("kyiv", "Belarusian"))
+        self.refused("no tradition", tail=name.format("lviv", "Ukrainian"))
+
+
+class Connections(unittest.TestCase):
+    def check(self, change=None):
+        data = {"schema_version": 1, "record_type": "eucharistic-connections", "title": "What is shared",
+                "chains": [{"id": "c", "title": "T", "one_sentence": "S.", "links": ["one", "two"], "certainty": "disputed",
+                            "what_would_change_our_mind": "A book."}],
+                "parallels": [{"id": "p", "relationship_ids": ["one"], "witnesses": [{"key": "a"}, {"key": "b"}],
+                               "rows": [{"text": {"a": "x", "b": None}}]}]}
+        if change:
+            change(data)
+        with tempfile.TemporaryDirectory(prefix="mass-links-") as folder:
+            path = Path(folder) / "connections.json"
+            path.write_text(json.dumps(data), encoding="utf-8")
+            return parts.load_connections(path, {"one": {}, "two": {}})
+
+    def test_every_relationship_resolves(self):
+        self.assertEqual(len(self.check()["chains"]), 1)
+        with self.assertRaisesRegex(parts.MassPartsError, "title is required"):
+            self.check(lambda data: data.pop("title"))
+        for table, key in (("chains", "links"), ("parallels", "relationship_ids")):
+            for value in (["one", "none"], []):
+                with self.subTest(table=table, value=value), self.assertRaisesRegex(parts.MassPartsError, "no relationship"):
+                    self.check(lambda data: data[table][0].update({key: value}))
+
+    def test_certainty_is_required_and_rows_name_listed_books(self):
+        with self.assertRaisesRegex(parts.MassPartsError, "certainty is required"):
+            self.check(lambda data: data["chains"][0].update(certainty=" "))
+        with self.assertRaisesRegex(parts.MassPartsError, "not listed"):
+            self.check(lambda data: data["parallels"][0]["rows"][0]["text"].update(c="x"))
+
+
+class Words(unittest.TestCase):
+    """Git finds the differing words; the page only draws what it is given."""
+
+    def compared(self, left: list[tuple[str, str]], right: list[tuple[str, str]]):
+        a, b = parts.pieces(FORM, left), parts.pieces(FORM, right)
+        old = mass.own_layout([mass.Token(word) for _, _, words in a for word in words])
+        new = mass.carried_layout(old, [mass.Token(word) for _, _, words in b for word in words])
+        shown = tuple("".join(mass._shown(line) + "\n" for line in lines) for lines in (old, new))
+        with tempfile.TemporaryDirectory(prefix="mass-words-") as folder:
+            runs = parts.git_words(Path(folder), [shown])[0]
+        return parts.segments(runs, a, b), parts.tally(runs, parts._kinds(a), parts._kinds(b))
+
+    def test_spelling_wording_and_directions_are_three_things(self):
+        runs, counted = self.compared([("p", "seruitutis nostræ, placatus accipias"), ("d", "Iungit manus.")],
+                                      [("p", "servitutis nostrae placatus suscipias"), ("d", "Extendit manus.")])
+        self.assertEqual(counted, (1, 1))
+        self.assertEqual({run[0] for run in runs}, {"s", "=", "w", "d", "=d"})
+        self.assertIn(["w", "accipias", "suscipias"], runs)
+
+    def test_a_cross_is_a_gesture_and_not_a_word_of_the_prayer(self):
+        _, counted = self.compared([("p", "haec dona")], [("p", "haec ✠ dona")])
+        self.assertEqual(counted, (0, 1))
+
+    def test_nothing_printed_is_lost(self):
+        left, right = "Te ígitur, clementíssime Pater : per Iesum.", "TE igitur clementissime Pater, per Jesum Christum"
+        runs, _ = self.compared([("p", left)], [("p", right)])
+        self.assertEqual(" ".join(run[1] for run in runs if run[1]), left)
+        self.assertEqual(" ".join(run[2] for run in runs if run[2]), right)
+
+
+@unittest.skipIf(shutil.which("node") is None, "node is not installed")
+class Page(unittest.TestCase):
+    """The page draws the build's word runs; these are the few sums it does itself."""
+
+    def ask(self, expression: str):
+        page = (ROOT / "src/web/browser/history/mass.js").read_text(encoding="utf-8")
+        script = "const window = globalThis; window.Triptych = {};" + page + (
+            f"\nconst model = window.MassPages.model; process.stdout.write(JSON.stringify({expression}));")
+        run = subprocess.run(["node", "-e", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        return json.loads(run.stdout)
+
+    def test_two_texts_are_merged_in_either_order(self):
+        shelf = {"texts": {"a": {"p": [["p", "Hanc", "seruitutis", "tibi"]]}, "b": {"p": [["p", "Hanc", "servitutis", "tibique", "amen"]]}},
+                 "pairs": {"a|b": {"p": [2, 0, 2, 1, 2, 2]}}}
+        words = lambda left, right: self.ask(
+            f"model.merged({json.dumps(shelf)}, '{left}', '{right}', 'p').pieces.map(one => [one.side, one.word, one.was || ''])")
+        self.assertEqual(words("a", "b"), [["=", "Hanc", ""], ["=", "servitutis", "seruitutis"], ["-", "tibi", ""],
+                                           ["+", "tibique", ""], ["+", "amen", ""]])
+        self.assertEqual(words("b", "a"), [["=", "Hanc", ""], ["=", "seruitutis", "servitutis"], ["-", "tibique", ""],
+                                           ["-", "amen", ""], ["+", "tibi", ""]])
+
+    def test_an_uncompared_pair_is_not_drawn_as_the_same(self):
+        shelf = {"texts": {"a": {"p": [["p", "Hanc"]]}, "b": {"p": [["p", "Hanc"]]}}, "pairs": {}}
+        self.assertIsNone(self.ask(f"model.merged({json.dumps(shelf)}, 'a', 'b', 'p')"))
+
+    def test_years_gaps_and_order(self):
+        self.assertEqual(self.ask("[model.years({from: '2000', to: '1500'}), model.years({from: '1500', to: ''}), model.years({from: 'x', to: ''})]"),
+                         [[1500, 2000], [1500, None], [None, None]])
+        self.assertEqual(self.ask("[model.gapBefore({date: '1634'}, {date: '1714'}), model.gapBefore({date: '1604'}, {date: '1634'}), model.gapBefore(undefined, {date: '1634'})]"),
+                         ["80 years with no change recorded", "", ""])
+        self.assertEqual(self.ask("Array.from(model.strays(['a', 'b', 'c', 'd'], [['a', 'c', 'd', 'b'], ['a', 'b', 'c', 'd']]))"), ["b"])
+
+
+class Dates(unittest.TestCase):
+    def test_a_short_date_keeps_the_doubt_of_the_record(self):
+        for start, end, said, short in (
+                (1604, None, "1604", "1604"), (1762, 1763, "1762-1763", "1762–1763"), (None, None, "undated", "Date not known"),
+                (1101, 1200, "twelfth century", "12th century"), (780, 800, "about 780-800", "about 780–800"),
+                (1244, 1300, "after 1244", "after 1244")):
+            with self.subTest(said=said):
+                self.assertEqual(parts._years({"start_year": start, "end_year": end, "date_label": said}), short)
+
+
+@unittest.skipUnless((ROOT / parts.INVENTORY).is_file(), "the inventory is not in the repository yet")
+class TrackedInventory(unittest.TestCase):
+    def test_every_row_agrees_with_its_record(self):
+        self.assertTrue(parts.check_rows(parts.load(ROOT / parts.INVENTORY), parts.Records(ROOT)))
+
+    def test_every_connection_resolves(self):
+        path = ROOT / parts.CONNECTIONS
+        if not path.is_file():
+            self.skipTest("the connections are not in the repository yet")
+        parts.load_connections(path, parts.relationship_table(ROOT / parts.RELATIONSHIPS)[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

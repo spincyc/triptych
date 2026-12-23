@@ -96,7 +96,7 @@ class HistoryReceptionBrowserTests(unittest.TestCase):
               rings: [...document.querySelectorAll('.station-interchange')].map(p => p.dataset.station),
               legend: document.getElementById('legend').textContent,
               evidence: document.querySelector('.detail-receptions').textContent,
-              coverage: document.querySelector('.page-header').textContent
+              coverage: document.querySelector('.page-footer').innerText
             })"""},
             {"do": "cdp", "method": "Accessibility.getFullAXTree", "name": "ax"},
             {"do": "eval", "expression": "document.querySelector('.station[data-station=\"editio-typica-1962\"]').dispatchEvent(new Event('click')); document.querySelector('.station-interchange').focus()"},
@@ -125,7 +125,10 @@ class HistoryReceptionBrowserTests(unittest.TestCase):
         for field in ("instrument", "citation", "basis"):
             self.assertIn(self.edges["receptions"][0][field], seen["map"]["evidence"])
         self.assertIn("ancestry, not a copy", seen["map"]["evidence"])
-        self.assertIn("Text coverage is partial", seen["map"]["coverage"])
+        # The same limit in plain words, moved from the heading to the foot of every view.
+        # innerText, so a hidden sentence does not count.
+        self.assertIn("We have not read every book. Where a text is unread, or may not be shown, the page says so.",
+                      " ".join(seen["map"]["coverage"].split()))
         buttons = [node for node in seen["ax"]["nodes"]
                    if not node.get("ignored") and node.get("role", {}).get("value") == "button"]
         self.assertTrue(any("documented reception from" in node.get("name", {}).get("value", "")
