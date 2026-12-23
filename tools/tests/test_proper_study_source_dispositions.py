@@ -165,9 +165,32 @@ path="{target}"
                 else:
                     row.pop("source_fingerprint", None)
 
-    def check(self):
+    def check(self, *, source_mode=True):
+        """Both modes answer alike: source mode reads records as they are named.
+
+        Only the print mode reads witness payloads, so a test about their bytes
+        asks it alone.
+        """
         self.save_rows()
-        return study.source_dispositions(self.root, "gpt", DOCUMENT)
+        if not source_mode:
+            return study.source_dispositions(self.root, "gpt", DOCUMENT)
+
+        def answer(metadata_only):
+            try:
+                return study.source_dispositions(
+                    self.root, "gpt", DOCUMENT, metadata_only=metadata_only), None
+            except ValueError as error:
+                return None, error
+
+        paths, refusal = answer(True)
+        whole, whole_refusal = answer(False)
+        self.assertEqual(str(refusal), str(whole_refusal))
+        if whole_refusal is not None:
+            raise whole_refusal
+        # The whole load also seals witness payloads, which source mode leaves out.
+        self.assertLessEqual(paths, whole)
+        self.assertEqual({path for path in whole - paths if path.suffix == ".toml"}, set())
+        return whole
 
     def admit(self):
         self.rows[0].update(disposition="admitted", passage_ids=[PASSAGE_ID],
@@ -185,6 +208,21 @@ path="{target}"
         return self.write("src/sources/commentary/fragment-loci.yaml", yaml.safe_dump({
             "schema": _catena.SCHEMA, "updated": "2026-07-22", "numbering": "vulgate",
             "fragments": [fragment]}))
+
+    def test_source_mode_never_loads_the_whole_library(self):
+        with patch.object(study, "_source_library", wraps=study._source_library) as opened:
+            self.save_rows()
+            study.source_dispositions(self.root, "gpt", DOCUMENT, metadata_only=True)
+        tool, library = study._source_library(self.root, metadata_only=True)
+        self.assertTrue(opened.called)
+        with self.assertRaises(tool.WholeLibraryRequired):
+            list(library.records)
+
+    def test_source_mode_reports_a_defect_in_an_unbound_ancestor(self):
+        self.edition.write_text(self.edition.read_text() + 'unknown_field = "stray"\n')
+        self.pin_bindings()
+        with self.assertRaisesRegex(ValueError, "unknown_field"):
+            self.check()
 
     def test_missing_handoff_fails_even_with_valid_checked_bindings(self):
         (self.leaf / study.SOURCE_DISPOSITIONS).unlink()
@@ -372,7 +410,7 @@ composed_basis="Synthetic fixture date only."
         payload = self.artifact.parent / "city-of-god.txt"
         payload.write_text("Different bytes, same false metadata.\n")
         with self.assertRaisesRegex(ValueError, "invalid reusable-source evidence"):
-            self.check()
+            self.check(source_mode=False)
 
     def test_restricted_text_cannot_be_admitted_even_with_refreshed_identity_pins(self):
         self.admit()

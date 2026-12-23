@@ -1121,6 +1121,90 @@ def _parse_toml_batch_forked(
     return stream()
 
 
+def _admit_record(library: Library, path: Path, data: dict[str, Any]) -> Record | None:
+    """Hold one parsed manifest to its own schema, strings and canonical path."""
+    common = _validate_common_record(library, path, data)
+    if common is None:
+        return None
+    record_type, record_id = common
+    record = Record(path=path, record_type=record_type, record_id=record_id, data=data)
+    _validate_strings(library, record)
+    _validate_record_path(library, record)
+    return record
+
+
+class WholeLibraryRequired(SourceLibraryQueryError):
+    """A question reached past the records it named and needs every record."""
+
+
+class NamedRecords(dict):
+    """Source records read when they are named, never enumerated.
+
+    One leaf's bindings name about a hundred of some 170,000 records, and a
+    question about those bindings follows only their declared ancestry.
+    Parsing the rest cost three minutes of CPU and over two gigabytes for each
+    asking. A record read here meets the same per-record validation as in a
+    whole load, and its errors land on the same library.
+
+    Enumeration raises `WholeLibraryRequired`: a partial mapping that iterated
+    would answer a whole-corpus question from the few records already read.
+    Two manifests claiming one id are likewise a whole-corpus fact, which
+    `validate` without a scope reports.
+    """
+
+    def __init__(self, library: Library) -> None:
+        super().__init__()
+        self._library = library
+        self._index: Any = None
+        self._absent: set[str] = set()
+        self._read: dict[Path, Record | None] = {}
+
+    def read(self, path: Path) -> Record | None:
+        """Read and validate one manifest once, wherever its name came from."""
+        if path not in self._read:
+            data = _read_toml(self._library, path)
+            self._read[path] = None if data is None else _admit_record(self._library, path, data)
+        return self._read[path]
+
+    def _resolve(self, source_id: object) -> Record | None:
+        if not isinstance(source_id, str) or source_id in self._absent:
+            return None
+        if dict.__contains__(self, source_id):
+            return dict.__getitem__(self, source_id)
+        if self._index is None:
+            from _document_schema import _LazySourceIndex
+
+            self._index = _LazySourceIndex(self._library.root)
+        path = self._index.get(source_id)
+        record = self.read(path) if path is not None else None
+        if record is None or record.record_id != source_id:
+            self._absent.add(source_id)
+            return None
+        dict.__setitem__(self, source_id, record)
+        return record
+
+    def __contains__(self, source_id: object) -> bool:
+        return self._resolve(source_id) is not None
+
+    def __getitem__(self, source_id: str) -> Record:
+        record = self._resolve(source_id)
+        if record is None:
+            raise KeyError(source_id)
+        return record
+
+    def get(self, source_id: str, default: Any = None) -> Any:
+        record = self._resolve(source_id)
+        return default if record is None else record
+
+    def records_read(self) -> int:
+        return dict.__len__(self)
+
+    def _whole(self, *_: object) -> Any:
+        raise WholeLibraryRequired("this query enumerates the library; load all of it")
+
+    __iter__ = __len__ = keys = values = items = _whole
+
+
 def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = None) -> None:
     if not library.source_root.exists():
         library.errors.append(f"{library.relative(library.source_root)}: source root does not exist")
@@ -1148,13 +1232,10 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
                 data = _read_toml(library, path)
                 if data is None:
                     continue
-            common = _validate_common_record(library, path, data)
-            if common is None:
+            record = _admit_record(library, path, data)
+            if record is None:
                 continue
-            record_type, record_id = common
-            record = Record(path=path, record_type=record_type, record_id=record_id, data=data)
-            _validate_strings(library, record)
-            _validate_record_path(library, record)
+            record_id = record.record_id
             if record_id in library.records:
                 prior = library.relative(library.records[record_id].path)
                 library.error(path, f"duplicate id {record_id}; first declared in {prior}")
@@ -1288,14 +1369,13 @@ def _load_bindings(library: Library) -> None:
         )
         library.errors.append(f"{joined}: no publication root exists")
         return
-    pattern = "**/research/source-bindings.toml"
     for publication_root in publication_roots:
         if _path_contains_symlink(publication_root, library.root):
             library.errors.append(
                 f"{library.relative(publication_root)}: publication root path must not contain symbolic links"
             )
             continue
-        _load_bindings_under_root(library, publication_root, pattern)
+        _load_bindings_under_root(library, publication_root)
 
 
 def _discover_bindings_under_root(publication_root: Path) -> list[Path]:
@@ -1365,11 +1445,15 @@ def _discover_leaf_statuses_under_root(publication_root: Path) -> list[Path]:
 
 
 def _load_leaf_statuses_under_root(
-    library: Library, publication_root: Path
+    library: Library, publication_root: Path, *, only: Path | None = None
 ) -> set[str]:
     """Validate research/status.toml records and return valid research-only leaves."""
     research_only: set[str] = set()
-    for path in _discover_leaf_statuses_under_root(publication_root):
+    if only is None:
+        discovered = _discover_leaf_statuses_under_root(publication_root)
+    else:
+        discovered = [only] if only.is_symlink() or only.exists() else []
+    for path in discovered:
         if _path_contains_symlink(path, publication_root):
             library.error(path, "leaf status path must not contain symbolic links")
             continue
@@ -1429,10 +1513,12 @@ def _load_leaf_statuses_under_root(
 
 
 def _load_bindings_under_root(
-    library: Library, publication_root: Path, pattern: str
+    library: Library, publication_root: Path, *, only: Path | None = None
 ) -> None:
-    research_only = _load_leaf_statuses_under_root(library, publication_root)
-    for path in _discover_bindings_under_root(publication_root):
+    research_only = _load_leaf_statuses_under_root(
+        library, publication_root, only=None if only is None else only.with_name("status.toml")
+    )
+    for path in _discover_bindings_under_root(publication_root) if only is None else [only]:
         if _path_contains_symlink(path, publication_root):
             library.error(path, "binding manifest path must not contain symbolic links")
             continue
@@ -1836,6 +1922,11 @@ def _validate_relationships(library: Library) -> None:
                         f"snapshot must be {expected_snapshot!r} for the declared artifacts",
                     )
 
+    _validate_binding_targets(library)
+
+
+def _validate_binding_targets(library: Library) -> None:
+    """Hold each binding's role and states to the source record it names."""
     for binding in library.bindings:
         target = library.records.get(binding.source_id)
         if target is None:
@@ -3372,6 +3463,10 @@ def _validate_loci(library: Library) -> None:
             elif "verified_on" in record.data:
                 library.error(record.path, "verified_on requires the verified state")
 
+    _validate_binding_loci(library)
+
+
+def _validate_binding_loci(library: Library) -> None:
     for binding in library.bindings:
         loci = binding.data.get("loci", [])
         if not isinstance(loci, list):
@@ -4016,6 +4111,45 @@ def load_library(
     return library
 
 
+def named_library(root: Path = ROOT) -> Library:
+    """A library whose records are read as they are named; see `NamedRecords`."""
+    root = root.resolve()
+    library = Library(
+        root=root,
+        source_root=root / "src/sources",
+        publication_roots=[root / "src/gpt", root / "src/claude", root / "src/gemini"],
+    )
+    library.records = NamedRecords(library)
+    return library
+
+
+def load_bound_library(root: Path, bindings_path: Path) -> Library:
+    """Validate one publication's bindings over exactly the records they reach.
+
+    Every error a whole load attributes to a bindings file is a function of
+    that file, its leaf, and the declared ancestry of the sources it names, so
+    this reports those same errors without reading the other publications or
+    the records nothing here cites. It proves nothing about the rest of the
+    library: registering a source still ends in an unscoped `validate`.
+    """
+    library = named_library(root)
+    path = bindings_path if bindings_path.is_absolute() else library.root / bindings_path
+    owner = next((one for one in library.publication_roots if path.is_relative_to(one)), None)
+    if owner is None or path.name != "source-bindings.toml" or path.parent.name != "research":
+        library.error(path, "is not a publication's research/source-bindings.toml")
+        return library
+    try:
+        _load_bindings_under_root(library, owner, only=path)
+        _validate_binding_targets(library)
+        _validate_binding_loci(library)
+        _validate_search_receipts(library)
+        _validate_binding_fingerprints(library)
+    except WholeLibraryRequired:
+        return load_library(root)
+    library.errors.sort()
+    return library
+
+
 def binding_rows(library: Library, source_id: str, locus: str | None = None) -> list[dict[str, Any]]:
     """Return consumer bindings whose source depends on *source_id*."""
 
@@ -4267,6 +4401,16 @@ def command_validate(args: argparse.Namespace) -> int:
     if args.fetch and not args.full_evidence:
         print("source-library error: --fetch requires --full-evidence", file=sys.stderr)
         return 1
+    if args.bindings:
+        if args.full_evidence:
+            print("source-library error: --bindings reads no witness bytes; omit --full-evidence", file=sys.stderr)
+            return 1
+        library = load_bound_library(Path(args.root), Path(args.bindings))
+        if library.errors:
+            return _print_errors(library)
+        print(f"source-library valid: scope={args.bindings} bindings={len(library.bindings)}; "
+              "the rest of the library was not read")
+        return 0
     library = load_library(
         Path(args.root), check_external_bytes=args.full_evidence, fetch=args.fetch
     )
@@ -4370,6 +4514,10 @@ def build_parser() -> argparse.ArgumentParser:
     validate.add_argument(
         "--fetch", action="store_true",
         help="explicitly retrieve missing declared witnesses during --full-evidence validation",
+    )
+    validate.add_argument(
+        "--bindings", metavar="PATH",
+        help="validate one research/source-bindings.toml over only the records it reaches",
     )
 
     fingerprint = with_examples(
