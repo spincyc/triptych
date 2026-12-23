@@ -1687,22 +1687,23 @@ cycle = "all"
 occurrence = 1
 incipit = "Annue, quaesumus, Domine"
 witness = "lasance-1945"
-artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
-passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.dedication-secret"
 printed_page = "1392"
 ia_leaf = 1410
 ia_leaf_range = [1410, 1410]
-collated = "page-image, 2026-08-21; reverified 2026-08-27"
-collation_result = "read-from-page"
-witness_note = "Leaf n1410, printed p. 1392. The witness prints the within-the-church clause in parentheses and directs that it is said only inside the church whose dedication is celebrated. This exact row addresses the extra-ecclesiam branch but preserves the witness's parenthesis instead of silently rewriting its English."
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-commune-dedicationis-ecclesiae--main--secret-extra-ecclesiam-ipsam-dedicatam--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-commune-dedicationis-ecclesiae--main--secret-extra-ecclesiam-ipsam-dedicatam--all--1"
+witness_note = "The page prints one Secret for both cases, with the words (that all of us who are within ... body and soul) in parentheses, and directs: The words within parentheses in the following Secret are said only when the Mass is offered within the very walls of the church, the feast of whose dedication is being celebrated. This row is the Secret said elsewhere, so those words are left out as the book itself directs. No other word is changed. The complete Secret stays with the row for the dedicated church. Target Latin SHA-256 0236daaed756e5b2cb045cfd4dc5ed5a089b44549dbedbeed6a3268be038dd6e. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-text = """
-Bow down to our prayers, O Lord, we beseech Thee (that all of us who are within the precincts of this temple, the anniversary of whose dedication we celebrate, may please thee with full and perfect devotion of body and soul) that, while we pay our vows here below, we may, by Thine assistance, be worthy to attain unto everlasting rewards. Through our Lord.
-"""
+text = "Bow down to our prayers, O Lord, we beseech Thee that, while we pay our vows here below, we may, by Thine assistance, be worthy to attain unto everlasting rewards. Through our Lord."
 
 [[entries]]
 mass = "commune-dedicationis-ecclesiae"
@@ -4435,24 +4436,24 @@ proper = "Collect"
 cycle = "all"
 occurrence = 1
 incipit = "Adesto supplicationibus nostris"
-witness = "cummiskey-1861"
-artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
-passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-s-augustini-episcopi-confessoris-ecclesiae-doctoris--main--collect--all--1"
-printed_page = "652"
-ia_leaf = 660
-ia_leaf_range = [660, 660]
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.augustine-collect-en"
-publication_artifact_sha256 = "fceb029190e1f7a651a095cc808e758ab0fe9da08dad67f9c1c6eab32346b47c"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-s-augustini-episcopi-confessoris-ecclesiae-doctoris--main--collect--all--1"
-collated = "page-image and tracked transcription, 2026-08-28"
+witness = "lasance-1945"
+printed_page = "1177"
+ia_leaf = 1171
+ia_leaf_range = [1171, 1171]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-s-augustini-episcopi-confessoris-ecclesiae-doctoris--main--collect--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
 collation_result = "confirmed"
-witness_note = "Leaf n660, printed p. 652, running head `28th AUGUST.`, under `COLLECT. Adesto.—` in the entry headed `XXVIII. St. AUGUSTIN, bp. c. D.` after `All as in Mass XII. p. 485, except`. The feast, exception, Latin cue and complete English clause sequence establish the target `Adesto supplicationibus nostris`. Page-image collation confirms that this historical English body answers the complete target Latin identity; publication is limited to the exact 1861 wording and does not claim an approved liturgical translation."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-s-augustini-episcopi-confessoris-ecclesiae-doctoris--main--collect--all--1"
+witness_note = "The feast's own prayer; the facing Latin is the target prayer word for word. Replaces the 1861 lay missal, which abbreviates confessor, bishop and the conclusion. Target Latin SHA-256 adb6e37ca93273dd9ced3fab625a0855ad3d4c3d73275d1c7679ad4160121255. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
-source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "Give ear, O Lord, to our prayers, and by the intercession of blessed Augustin, thy conf. and bp. favourably bestow the effects of thy accustomed mercy on us, to whom thou hast given reason to trust in thy goodness. Thro’."
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "Give ear to our prayers, O almighty God, and, by the intercession of blessed Augustine, Thy confessor and bishop, graciously grant the effect of Thine accustomed mercy to those in whom Thou dost encourage a strong trust in the kindness which is their hope. Through our Lord."
 
 [[entries]]
 mass = "most-holy-name-of-jesus"
@@ -4461,24 +4462,24 @@ proper = "Collect"
 cycle = "all"
 occurrence = 1
 incipit = "Deus, qui Unigenitum"
-witness = "cummiskey-1861"
-printed_page = "95"
-ia_leaf = 105
-ia_leaf_range = [105, 105]
-artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
-passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-most-holy-name-of-jesus--main--collect--all--1"
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.roman-1962-recovered-en"
-publication_artifact_sha256 = "c61752839c8b04282bac27592749d63a4f0227d3fa051e62418f609c562eb54a"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-most-holy-name-of-jesus--main--collect--all--1"
-collated = "page-image and tracked transcription, 2026-08-27"
+witness = "lasance-1945"
+printed_page = "170"
+ia_leaf = 170
+ia_leaf_range = [170, 170]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-most-holy-name-of-jesus--main--collect--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
 collation_result = "confirmed"
-witness_note = "The 1861 keeps this feast on the Second Sunday after Epiphany, not on the Sunday between 2 and 5 January as the 1962 does. Leaf n104, printed p. 94, heads it `II. SUNDAY after EPIPHANY. The FEAST of the HOLY NAME JESUS.` over the Introit `In nomine Jesu`, and its Kalendar at leaf n774, printed p. 766, prints `Second Sunday after Epiphany- Feast of the most Holy Name of Jesus, d. of II. class 94`. The formulary is the same one, and the Latin cue set before this English is `Deus qui`, which answers the 1962's `Deus, qui Unigenitum`. The day placement is a recension difference and not a difference of text. Page-image collation confirms that this historical English body answers the complete target Latin identity; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration. Locator erratum, independently image-checked 2026-11-12 at actual 200 and 400 dpi: the complete Collect is on artifact PDF p. 106, printed p. 95, Internet Archive leaf n105. The former PDF p. 104 / leaf n103 locator instead reaches printed p. 93 and does not contain this Collect. The source English, source IDs, rights, source appointment, target relation and immutable publication payload are unchanged. The publication TSV row 57 retains its earlier leaf/PDF locator metadata as historical bytes; the corrected locator is owned by this entry and its verification passage."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-most-holy-name-of-jesus--main--collect--all--1"
+witness_note = "The feast's own prayer; the facing Latin is the target prayer word for word and ends Per eumdem. Replaces the 1861 lay missal, whose conclusion Thro'. does not say the same. Target Latin SHA-256 78f24b01c48ae24fc1a903845a6b00fe7b3a6ed530faaa2e306ff03c062a4ab6. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
-source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "O God, who didst appoint thy only begotten Son the Saviour of mankind, and commandest that his name should be called JESUS: mercifully grant, that we who venerate his holy name on earth, may also enjoy his sight in heaven. Thro'."
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "O God, Who didst appoint Thine only-begotten Son to be the Saviour of the human race, and didst command that He be called Jesus, mercifully grant that we may enjoy in heaven the vision of Him Whose holy name we venerate on earth. Through the same."
 
 [[entries]]
 mass = "most-holy-name-of-jesus"
@@ -4721,24 +4722,24 @@ proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
 incipit = "Refecti participatione muneris sacri"
-witness = "cummiskey-1861"
-printed_page = "579"
-ia_leaf = 587
-ia_leaf_range = [587, 587]
-artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
-passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-comm-ss-alexandri-eventii-theoduli-martyrum--main--postcommunion--all--1"
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.roman-1962-recovered-en"
-publication_artifact_sha256 = "c61752839c8b04282bac27592749d63a4f0227d3fa051e62418f609c562eb54a"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-comm-ss-alexandri-eventii-theoduli-martyrum--main--postcommunion--all--1"
-collated = "page-image and tracked transcription, 2026-08-27"
+witness = "lasance-1945"
+printed_page = "1013"
+ia_leaf = 1005
+ia_leaf_range = [1005, 1005]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-comm-ss-alexandri-eventii-theoduli-martyrum--main--postcommunion--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
 collation_result = "confirmed"
-witness_note = "Same leaf as the Secret above, headed `P. COMM. Of SS. ALEXANDER, &c.` The witness abbreviates the companions as `Alexander, &c.` where the 1962 writes `Alexandro, Eventio, Theodulo, et Juvenale`. Page-image collation confirms that this historical English body answers the complete target Latin identity; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-comm-ss-alexandri-eventii-theoduli-martyrum--main--postcommunion--all--1"
+witness_note = "Commemoration of the same saints; the facing Latin is the target prayer word for word. The comma after pray is the witness's own. Replaces the 1861 lay missal, which names only Alexander and prints &c. for the other three. Target Latin SHA-256 29f3b83ed1b97962f387f549ee58ff2febcd15915110992273f023cb494048cd. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
-source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "Being refreshed by the participation of these sacred mysteries, we beseech thee, O Lord, that we may find the effects of what we celebrate, by the intercession of thy blessed Martyrs, Alexander, &c. Thro'."
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "Refreshed by partaking of Thy sacred gift, we pray, Thee, O Lord, our God, that by the intercessions of Thy saints Alexander, Eventius, Theodulus, and Juvenal, we may experience the effect of that to which we pay our worship. Through our Lord."
 
 [[entries]]
 mass = "comm-s-bonifatii-martyris"
@@ -5085,24 +5086,24 @@ proper = "Collect"
 cycle = "all"
 occurrence = 1
 incipit = "Deus, qui per"
-witness = "cummiskey-1861"
-printed_page = "664"
-ia_leaf = 672
-ia_leaf_range = [672, 672]
-artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
-passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-comm-beatae-mariae-virginis-a-mercede--main--collect--all--1"
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.roman-1962-recovered-en"
-publication_artifact_sha256 = "c61752839c8b04282bac27592749d63a4f0227d3fa051e62418f609c562eb54a"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-comm-beatae-mariae-virginis-a-mercede--main--collect--all--1"
-collated = "page-image and tracked transcription, 2026-08-27"
+witness = "lasance-1945"
+printed_page = "1210"
+ia_leaf = 1204
+ia_leaf_range = [1204, 1204]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-comm-beatae-mariae-virginis-a-mercede--main--collect--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
 collation_result = "confirmed"
-witness_note = "Leaf n672, printed p. 664, running head `23d, 24th AND 26th SEPTEMBER`, heading `XXIV. B. V. MARY of Mercy.`, rubric `All as in the Votive Mass, Salve, p. 507, except`. Latin cue `Deus, qui.`, answering `Deus, qui per gloriosissimam Filii tui Matrem`. The Kalendar at leaf n782, printed p. 774, prints `24 The B. V. Mary of Mercy, gr. d. 664`. The witness names the feast Our Lady of Mercy where the 1962 names it a Mercede. Page-image collation confirms that this historical English body answers the complete target Latin identity; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-comm-beatae-mariae-virginis-a-mercede--main--collect--all--1"
+witness_note = "The feast's own prayer; the facing Latin is the target prayer word for word and ends Per eumdem. Replaces the 1861 lay missal, whose conclusion Thro'. does not say the same. Target Latin SHA-256 76f3a9b90d8f6f85948693d7f906d181ffec83599c43bae624c7950b4f564906. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
-source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "O God, who by the most glorious Mother of thy Son, wast pleased to appoint a new order in thy Church for delivering the faithful out of the hands of infidels: grant, we beseech thee, that we also may be delivered from the slavery of the devil, by her merits and prayers whom we devoutly honour in the institution of so charitable a work. Thro'."
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "O God, Who for the ransoming from slavery of the Christians held captive by pagans wast pleased, through the most glorious mother of Thy Son to enrich Thy Church by a new order: grant, we beseech Thee, that she, whom we piously venerate as the founder of so great a work, may, through her merits and prayers, deliver us from all our sins and from the captivity of the devil. Through the same."
 
 [[entries]]
 mass = "comm-ss-cypriani-iustinae-virginis-martyrum"
@@ -5423,24 +5424,24 @@ proper = "Blessing of the New Fire"
 cycle = "all"
 occurrence = 1
 incipit = "Deus, qui per Filium tuum, angularem scilicet lapidem"
-witness = "cummiskey-1861"
-printed_page = "300"
-ia_leaf = 308
-ia_leaf_range = [308, 308]
-artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
-passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-easter-vigil--main--blessing-of-the-new-fire--all--1"
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.roman-1962-recovered-en"
-publication_artifact_sha256 = "c61752839c8b04282bac27592749d63a4f0227d3fa051e62418f609c562eb54a"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-easter-vigil--main--blessing-of-the-new-fire--all--1"
-collated = "page-image and tracked transcription, 2026-08-27"
+witness = "lasance-1945"
+printed_page = "494"
+ia_leaf = 491
+ia_leaf_range = [491, 491]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-easter-vigil--main--blessing-of-the-new-fire--all--1"
+collated = "page-image, facing Latin and English columns, 2026-12-23"
 collation_result = "confirmed"
-witness_note = "The 1862 prints this as the FIRST of three prayers over the new fire; the 1955 order kept this one and dropped `Domine Deus, Pater omnipotens` and `Domine sancte, Pater omnipotens` (both of which the 1861 also prints, in English, on the same page). Its text at p. 179 is the 1962 index's word for word, the only difference being that the page sets the blessing cross inside the word, `sancti + fica`, where the index writes `sanctifica`. The 1861 renders that as `bless + this new fire`. The witness's `during this paschal solemnity. we may be so inflamed` reproduces a full stop the type sets there for a comma; it is left as printed. Page-image collation confirms that this historical English body answers the complete target Latin identity; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-easter-vigil--main--blessing-of-the-new-fire--all--1"
+witness_note = "The facing Latin is the target prayer word for word, with the cross at the same word. The mark after the first brightness is a worn comma: in the 1946 printing of the same plates (printed p. 494) its head stands below the line of the true stops and a fragment of the tail remains. Replaces the 1861 lay missal, which prints a full stop inside the sentence, a plus-shaped cross and an abbreviated conclusion. Target Latin SHA-256 1948440b7d05eb17b2d005fba03cdfe43f02d8bc3d1746d64edaa15e19de4e08. This is historical lay English, not an approved liturgical translation."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
-source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "O God, who by thy only Son, the chief corner-stone of thy Church, hast bestowed on the faithful the fire of thy divine love: bless + this new fire produced from a flint for our use: and grant that during this paschal solemnity. we may be so inflamed with heavenly desires, that with purity of mind, we may come to those festivals, where we may enjoy a light which will never end. Thro' the same. R. Amen."
+source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+text = "O God, Who through Thy Son, the cornerstone, hast given to Thy faithful the fire of Thy brightness, sanctify ✠ this new fire, produced out of a flint-stone, to be serviceable for our uses; and grant unto us to be so fired with heavenly aspirations through these paschal festivities, that with pure hearts we may be able to attain to the festivities of perpetual brightness. Through the same Christ our Lord. R. Amen."
 
 [[entries]]
 mass = "easter-vigil"
@@ -5585,18 +5586,18 @@ ia_leaf = 331
 ia_leaf_range = [331, 335]
 artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
 passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-easter-vigil--main--blessing-of-the-baptismal-water--all--1"
-publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.roman-1962-recovered-en"
-publication_artifact_sha256 = "c61752839c8b04282bac27592749d63a4f0227d3fa051e62418f609c562eb54a"
-publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-easter-vigil--main--blessing-of-the-baptismal-water--all--1"
+publication_artifact_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.baptismal-water-crosses-en-20261223"
+publication_artifact_sha256 = "9e0c30d10929dfa938d1159738ad6d822d9a7c92186d987793b109df9005218e"
+publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.baptismal-water-crosses-en-20261223-publish-easter-vigil--main--blessing-of-the-baptismal-water--all--1"
 collated = "page-image and tracked transcription, 2026-08-27"
 collation_result = "confirmed"
-witness_note = "The longest of the fourteen and the one that took five leaves to read: n331 (p. 323), n332 (p. 324), n333 (p. 325), n334 (p. 326), n335 (p. 327). The 1862 at p. 201 prints the opening prayer `Omnipotens sempiterne Deus, adesto magnae pietatis tuae mysteriis, adesto sacramentis ...` under the heading Benedictio Fontis, and continues into the preface `Vere dignum et justum est ...`; its full opening conclusion includes `ejusdem` before `Spiritus sancti`, absent from the target and Mame 1922. The selected historical English excerpt spans the opening prayer, long blessing and three oil-and-chrism formulas. It omits the preface dialogue printed in Cummiskey at artifact PDF pp. 332–333 (printed pp. 323–324), as well as the initial greeting, and retains the source's abbreviated conclusion cues and historical cross positions. It is not a complete or exact performed-text rendering of the 1962 nn. 992–996; the printed `word by fire` remains unchanged. The book's ceremonial rubrics include italic directions and some bracketed text; this project selection omits them. The selected English is a normalized transcription, not diplomatic punctuation. The printed `the word by fire` is retained without correction. The closing `Thro’—who is to come` is the source's abbreviated conclusion cue followed by a dash; it is not expanded here. Page-image collation confirms these selected 1861 readings, subject to the stated omissions and historical qualifications; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration."
+witness_note = "The longest of the fourteen and the one that took five leaves to read: n331 (p. 323), n332 (p. 324), n333 (p. 325), n334 (p. 326), n335 (p. 327). The 1862 at p. 201 prints the opening prayer `Omnipotens sempiterne Deus, adesto magnae pietatis tuae mysteriis, adesto sacramentis ...` under the heading Benedictio Fontis, and continues into the preface `Vere dignum et justum est ...`; its full opening conclusion includes `ejusdem` before `Spiritus sancti`, absent from the target and Mame 1922. The selected historical English excerpt spans the opening prayer, long blessing and three oil-and-chrism formulas. It omits the preface dialogue printed in Cummiskey at artifact PDF pp. 332–333 (printed pp. 323–324), as well as the initial greeting, and retains the source's abbreviated conclusion cues and historical cross positions. It is not a complete or exact performed-text rendering of the 1962 nn. 992–996; the printed `word by fire` remains unchanged. The book's ceremonial rubrics include italic directions and some bracketed text; this project selection omits them. The selected English is a normalized transcription, not diplomatic punctuation. The printed `the word by fire` is retained without correction. The closing `Thro’—who is to come` is the source's abbreviated conclusion cue followed by a dash; it is not expanded here. Page-image collation confirms these selected 1861 readings, subject to the stated omissions and historical qualifications; publication is limited to the 1861 wording and does not claim that Cummiskey appoints the 1962 celebration. Corrected 2026-12-23: “living + God” to “living ✠ God”; “true + God” to “true ✠ God”; “holy + God” to “holy ✠ God”; “I + bless” to “I ✠ bless”. The page (printed p. 325, IA leaf n333) prints four signs of the cross, which the earlier transcription typed as plus signs. The witness's own misprint the word by fire, for the world by fire (printed p. 326, IA leaf n334), is kept as printed. The earlier publication row passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-easter-vigil--main--blessing-of-the-baptismal-water--all--1 is kept as history."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-text = "O Almighty and eternal God, be present at these mysteries, be present at these sacraments of thy great goodness: and send forth the spirit of thy adoption to regenerate the new people, whom the font of baptism bringeth forth: that what is to be done by the ministry of us thy servants, may be accomplished by the effect of thy power. Thro'. R. Amen. It is truly meet and just, right and available to salvation, to give thee thanks always, and in all places, O holy Lord, almighty Father, and eternal God: who, by thy invisible power, dost wonderfully produce the effects of thy sacraments: and, though we are unworthy to administer such great mysteries, yet, as thou dost not abandon the gifts of thy grace, so thou inclinest the ears of thy goodness even to our prayers. O God, whose spirit in the very beginning of the world moved upon the waters; that even then the nature of water might receive the virtue of sanctification: O God, who by water didst wash away the crimes of a guilty world, and by the overflowing of the deluge didst give us a figure of regeneration; that one and the same element might, in a mystery, be the end of vice, and the origin of virtue: look down, O Lord, on thy Church, and multiply in her thy regenerations, who by the streams of thy abundant grace, fillest thy city with joy, and openest the fonts of baptism all over the world for the renewal of the Gentiles; that by the command of thy majesty it may receive the grace of thy Son from the Holy Ghost. Who, by a secret mixture of his divine virtue, may render this water fruitful for the regeneration of men: to the end that those, who are to be sanctified in the immaculate womb of this divine font, and are to be born again new creatures, may come forth a heavenly offspring; and that all, however, distinguished by age in time, or sex in body, may be brought forth to the same infancy by grace, their spiritual mother. Therefore may all unclean spirits, by thy command, O Lord, depart from hence; may all the malice of diabolical wiles be entirely banished; may no power of the enemy prevail here; let him not fly about to lay his snares: let him not creep in by his secret artifices; let him not corrupt with his infection. May this holy and innocent creature be free from all assaults of the enemy, and purified by the destruction of all his malice. May it become a living fountain, a regenerating water, a purifying stream: that all those, that are to be washed in this saving bath, may obtain, by the efficacy of the Holy Ghost, the grace of a perfect purification. Wherefore I bless thee, O creature of water, by the living + God, by the true + God, by the holy + God; by that God, who in the beginning separated thee by his word from the dry land, and whose spirit moved upon thee. Who made thee flow from the fountain of paradise, and commanded thee to water the whole earth with thy four rivers. Who changing thy bitterness in the desert into sweetness, made thee fit to drink; and produced thee out of a rock to quench the thirst of the people. I + bless thee also by our Lord Jesus Christ, his only Son: who, in Cana of Galilee, changed thee into wine, by a wonderful miracle of his power. Who walked upon thee dry-foot, and was baptized in thee by John in the Jordan. Who made thee flow out of his side, together with his blood, and commanded his disciples that such as believed should be baptized in thee, saying: Go, teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Do thou, O Almighty God, mercifully assist us who observe this commandment: do thou graciously inspire us. Do thou with thy mouth bless these clear waters; that besides their natural virtue of cleansing the body, they may also prove effectual for purifying the soul. May the virtue of the Holy Ghost descend into all the water of this font. And make the whole substance of this water fruitful, and capable of bringing to a new life. Here may the stains of all sin be washed out; here may human nature, created to thy image, and reformed to the honour of its author, be cleansed from the filth of the old man: that all who receive this sacrament of regeneration, may be born again new children of true innocence. Thro'--who is to come to judge the living and the dead, and the word by fire. R. Amen. May this font be sanctified and made fruitful by the oil of salvation for such as are to be born anew in it, unto life everlasting. R. Amen. May this infusion of the chrism of our Lord Jesus Christ, and of the Holy Ghost the Comforter, be performed in the name of the Holy Trinity. R. Amen. May this mixture of the chrism of sanctification, and of the oil of salvation, and of the water of baptism, be performed in the name of the Father, and of the Son, and of the Holy Ghost. R. Amen."
+text = "O Almighty and eternal God, be present at these mysteries, be present at these sacraments of thy great goodness: and send forth the spirit of thy adoption to regenerate the new people, whom the font of baptism bringeth forth: that what is to be done by the ministry of us thy servants, may be accomplished by the effect of thy power. Thro'. R. Amen. It is truly meet and just, right and available to salvation, to give thee thanks always, and in all places, O holy Lord, almighty Father, and eternal God: who, by thy invisible power, dost wonderfully produce the effects of thy sacraments: and, though we are unworthy to administer such great mysteries, yet, as thou dost not abandon the gifts of thy grace, so thou inclinest the ears of thy goodness even to our prayers. O God, whose spirit in the very beginning of the world moved upon the waters; that even then the nature of water might receive the virtue of sanctification: O God, who by water didst wash away the crimes of a guilty world, and by the overflowing of the deluge didst give us a figure of regeneration; that one and the same element might, in a mystery, be the end of vice, and the origin of virtue: look down, O Lord, on thy Church, and multiply in her thy regenerations, who by the streams of thy abundant grace, fillest thy city with joy, and openest the fonts of baptism all over the world for the renewal of the Gentiles; that by the command of thy majesty it may receive the grace of thy Son from the Holy Ghost. Who, by a secret mixture of his divine virtue, may render this water fruitful for the regeneration of men: to the end that those, who are to be sanctified in the immaculate womb of this divine font, and are to be born again new creatures, may come forth a heavenly offspring; and that all, however, distinguished by age in time, or sex in body, may be brought forth to the same infancy by grace, their spiritual mother. Therefore may all unclean spirits, by thy command, O Lord, depart from hence; may all the malice of diabolical wiles be entirely banished; may no power of the enemy prevail here; let him not fly about to lay his snares: let him not creep in by his secret artifices; let him not corrupt with his infection. May this holy and innocent creature be free from all assaults of the enemy, and purified by the destruction of all his malice. May it become a living fountain, a regenerating water, a purifying stream: that all those, that are to be washed in this saving bath, may obtain, by the efficacy of the Holy Ghost, the grace of a perfect purification. Wherefore I bless thee, O creature of water, by the living ✠ God, by the true ✠ God, by the holy ✠ God; by that God, who in the beginning separated thee by his word from the dry land, and whose spirit moved upon thee. Who made thee flow from the fountain of paradise, and commanded thee to water the whole earth with thy four rivers. Who changing thy bitterness in the desert into sweetness, made thee fit to drink; and produced thee out of a rock to quench the thirst of the people. I ✠ bless thee also by our Lord Jesus Christ, his only Son: who, in Cana of Galilee, changed thee into wine, by a wonderful miracle of his power. Who walked upon thee dry-foot, and was baptized in thee by John in the Jordan. Who made thee flow out of his side, together with his blood, and commanded his disciples that such as believed should be baptized in thee, saying: Go, teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Do thou, O Almighty God, mercifully assist us who observe this commandment: do thou graciously inspire us. Do thou with thy mouth bless these clear waters; that besides their natural virtue of cleansing the body, they may also prove effectual for purifying the soul. May the virtue of the Holy Ghost descend into all the water of this font. And make the whole substance of this water fruitful, and capable of bringing to a new life. Here may the stains of all sin be washed out; here may human nature, created to thy image, and reformed to the honour of its author, be cleansed from the filth of the old man: that all who receive this sacrament of regeneration, may be born again new children of true innocence. Thro'--who is to come to judge the living and the dead, and the word by fire. R. Amen. May this font be sanctified and made fruitful by the oil of salvation for such as are to be born anew in it, unto life everlasting. R. Amen. May this infusion of the chrism of our Lord Jesus Christ, and of the Holy Ghost the Comforter, be performed in the name of the Holy Trinity. R. Amen. May this mixture of the chrism of sanctification, and of the oil of salvation, and of the water of baptism, be performed in the name of the Father, and of the Son, and of the Holy Ghost. R. Amen."
 
 [[entries]]
 mass = "commune-confessoris-non-pontificis-1"
@@ -26808,16 +26809,16 @@ artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-rev
 passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-orth43-2026-10-23-verify-s-stephani-regis-confessoris--main--postcommunion--all--1"
 collated = "page-image, same-witness conclusion table where needed, and bounded tracked transcription, 2026-10-23"
 collation_result = "confirmed"
-publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-orth43-2026-10-23-ff8416a9"
-publication_artifact_sha256 = "ff8416a9e72b84eb92e55ebbf78d6c7990cba89cc0a1f85c0ddd83bc405e3d46"
-publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-orth43-2026-10-23-publish-s-stephani-regis-confessoris--main--postcommunion--all--1"
-witness_note = "Historical source s-stephani-regis-confessoris/main/Postcommunion/all/1; declared-orthography-own-appointment. Own-appointment complete words/actual ending correspond after exactly the recorded spelling substitutions [{\"source_word_1_based\": 23, \"target_word_1_based\": 23, \"source\": \"coelestis\", \"target\": \"caelestis\", \"rule\": \"declared-coel-cael\"}]. Source/target/English bytes unchanged. No donor fanout is performed in this own-appointment batch. Any separate cross-owner reuse would require entire literal canonical Latin equality including conclusion, punctuation, wraps and final LF, SHA256 d88784a06b1dda1e5e22e1f4e597e5071ec5804dcaf69814ab29878870b1dbda. Original target proof passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-s-stephani-regis-confessoris-orations retained. No source-recipient calendar attestation or official 1962 English claimed."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-s-stephani-regis-confessoris--main--postcommunion--all--1"
+witness_note = "Historical source s-stephani-regis-confessoris/main/Postcommunion/all/1; declared-orthography-own-appointment. Own-appointment complete words/actual ending correspond after exactly the recorded spelling substitutions [{\"source_word_1_based\": 23, \"target_word_1_based\": 23, \"source\": \"coelestis\", \"target\": \"caelestis\", \"rule\": \"declared-coel-cael\"}]. Source/target/English bytes unchanged. No donor fanout is performed in this own-appointment batch. Any separate cross-owner reuse would require entire literal canonical Latin equality including conclusion, punctuation, wraps and final LF, SHA256 d88784a06b1dda1e5e22e1f4e597e5071ec5804dcaf69814ab29878870b1dbda. Original target proof passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-s-stephani-regis-confessoris-orations retained. No source-recipient calendar attestation or official 1962 English claimed. Corrected 2026-12-23: “O almighty God. that” to “O almighty God, that”. The comma after God is damaged in this printing and had been read as a full stop; the sentence runs on. The 1946 printing of the same plates (artifact PDF p. 1197) was compared. The earlier publication row passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-orth43-2026-10-23-publish-s-stephani-regis-confessoris--main--postcommunion--all--1 is kept as history."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-text = "Grant, we beseech Thee, O almighty God. that we may follow with due devotion the faith of blessed Stephen, Thy confessor, who, by spreading abroad the same faith, merited to go from an earthly kingdom into the glory of Thy heavenly kingdom. Through our Lord."
+text = "Grant, we beseech Thee, O almighty God, that we may follow with due devotion the faith of blessed Stephen, Thy confessor, who, by spreading abroad the same faith, merited to go from an earthly kingdom into the glory of Thy heavenly kingdom. Through our Lord."
 
 [[entries]]
 mass = "s-vincentii-a-paulo-confessoris"
@@ -28433,16 +28434,16 @@ artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-rev
 passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-verify-exaltatione-s-crucis--main--postcommunion--all--1"
 collated = "Independently checked complete own-source page images, typography-only complete-Latin comparison and own-witness conclusion table where needed, 2026-10-23"
 collation_result = "confirmed"
-publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-a160a2e7"
-publication_artifact_sha256 = "a160a2e7dc466334d7382eddb4b598ccbc8c0d378d93d9f6b96426ced0116b0b"
-publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-publish-exaltatione-s-crucis--main--postcommunion--all--1"
-witness_note = "Own-appointment historical witness. Complete petitions agree under declared typography only; actual Latin conclusions are prefixes of the same own-book family through-our-lord, with person God the Father. Source rule passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-verify; tracked formula artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-7dbb4a25. Target response tokens [] remain separate and are not added to English. Exact current target UTF8 SHA256 7a472c8d124d2dcc4d1bae8954fb5dc9a5d18aed7f8b2e52a60a444e35704a35; original full target proof passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-exaltatione-s-crucis-orations. Recorded typography-only own-book conclusion proof {\"comparison\": \"typography-only-complete-petition-and-actual-own-book-ending-prefix\", \"subroute\": \"same-witness-conclusion-table\", \"family\": \"through-our-lord\", \"source_table_artifact_id\": \"artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-7dbb4a25\", \"donor_fanout\": false}. Received English and short cue retained literally; no normalized donor lookup, source/target emendation, name substitution, new translation or added response."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-exaltatione-s-crucis--main--postcommunion--all--1"
+witness_note = "Own-appointment historical witness. Complete petitions agree under declared typography only; actual Latin conclusions are prefixes of the same own-book family through-our-lord, with person God the Father. Source rule passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-verify; tracked formula artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-7dbb4a25. Target response tokens [] remain separate and are not added to English. Exact current target UTF8 SHA256 7a472c8d124d2dcc4d1bae8954fb5dc9a5d18aed7f8b2e52a60a444e35704a35; original full target proof passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-exaltatione-s-crucis-orations. Recorded typography-only own-book conclusion proof {\"comparison\": \"typography-only-complete-petition-and-actual-own-book-ending-prefix\", \"subroute\": \"same-witness-conclusion-table\", \"family\": \"through-our-lord\", \"source_table_artifact_id\": \"artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-7dbb4a25\", \"donor_fanout\": false}. Received English and short cue retained literally; no normalized donor lookup, source/target emendation, name substitution, new translation or added response. Corrected 2026-12-23: “O Lord. our God” to “O Lord, our God”. The comma after Lord is worn in this printing and had been read as a full stop. The 1946 printing of the same plates (printed p. 1197, artifact PDF p. 1209) shows the comma. The earlier publication row passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-publish-exaltatione-s-crucis--main--postcommunion--all--1 is kept as history."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-text = "Be Thou with us, O Lord. our God, and as Thou dost make us rejoice in honor of the holy cross, defend us also by its perpetual assistance. Through our Lord."
+text = "Be Thou with us, O Lord, our God, and as Thou dost make us rejoice in honor of the holy cross, defend us also by its perpetual assistance. Through our Lord."
 
 [[entries]]
 mass = "nativitate-domini-octave"
@@ -30812,16 +30813,16 @@ artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lo
 passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-lefebvre8-verify-commemoratione-omnium-fidelium-defunctorum--third--postcommunion--all--1"
 collated = "Independently checked complete own-source page images, complete-Latin comparison with separately recorded existing-guide spellings where needed and own-witness conclusion table where needed, 2026-10-26"
 collation_result = "confirmed"
-publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-lefebvre8-9d130225"
-publication_artifact_sha256 = "9d130225b418559c6c3c78efd1852276fabbfecab69e1b7f7410770656e51522"
-publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-lefebvre8-publish-commemoratione-omnium-fidelium-defunctorum--third--postcommunion--all--1"
-witness_note = "Own-appointment historical witness. Entire Latin word sequences and actual endings agree under declared typography and the separately recorded spelling pairs, if any. Exact current target UTF8 SHA256 abad7626ab3256d18b99f84e123d0c83632915aa45ccf74fb3f02fb7d57ec8cb; original full target proof passage.catholic-church.missale-romanum.vatican-typica-1962.all-souls-sixteen-own-bodies-word-collation-2026-10-20. Recorded complete-Latin and own-book conclusion proof {\"comparison\": \"complete-petition-and-actual-ending-with-exact-separate-known-spelling-records\", \"subroute\": \"strict\", \"orthography_differences\": [], \"donor_fanout\": false, \"source_qualification\": [\"Own Third-Mass Postcommunion on PDF1779/printed1739 ends before the November3 heading. A small isolated point is visible after sin at both200and400dpi. Retain sin. and in the literal transcription. These images alone do not establish whether the mark was intentional compositor punctuation, an impression defect or later scan noise. No deletion or English rewriting is approved.\"]}. Received English and short cue retained literally; no normalized donor lookup, source/target emendation, name substitution, new translation or added response."
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.all-souls-third-postcommunion-en-20261223"
+publication_artifact_sha256 = "4d92de6911ee562993b2c90e7955c26ee1e9cdfecb89ac68ebd25745eaeac815"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.all-souls-third-postcommunion-en-20261223-publish-commemoratione-omnium-fidelium-defunctorum--third--postcommunion--all--1"
+witness_note = "Own-appointment historical witness. Entire Latin word sequences and actual endings agree under declared typography and the separately recorded spelling pairs, if any. Exact current target UTF8 SHA256 abad7626ab3256d18b99f84e123d0c83632915aa45ccf74fb3f02fb7d57ec8cb; original full target proof passage.catholic-church.missale-romanum.vatican-typica-1962.all-souls-sixteen-own-bodies-word-collation-2026-10-20. Recorded complete-Latin and own-book conclusion proof {\"comparison\": \"complete-petition-and-actual-ending-with-exact-separate-known-spelling-records\", \"subroute\": \"strict\", \"orthography_differences\": [], \"donor_fanout\": false, \"source_qualification\": [\"Own Third-Mass Postcommunion on PDF1779/printed1739 ends before the November3 heading. A small isolated point is visible after sin at both200and400dpi. Retain sin. and in the literal transcription. These images alone do not establish whether the mark was intentional compositor punctuation, an impression defect or later scan noise. No deletion or English rewriting is approved.\"]}. Received English and short cue retained literally; no normalized donor lookup, source/target emendation, name substitution, new translation or added response. Corrected 2026-12-23: “all sin. and by” to “all sin and by”. Rendered at 500 dpi, the mark after sin is far smaller than the full stops of the same page (compare light. two lines below), floats above the line in the middle of the word space, and has companions elsewhere on the page. It is a speck of the scan, not a stop, and the sentence runs on. The earlier publication row passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-lefebvre8-publish-commemoratione-omnium-fidelium-defunctorum--third--postcommunion--all--1 is kept as history."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
-text = "Grant, we beseech Thee, Almighty and merciful God, that the souls of Thy servants and handmaids, for whom we offer up this sacrifice of praise to Thy Majesty, may by virtue of this sacrament be cleansed from all sin. and by Thy mercy receive the happiness of eternal light. Through our Lord."
+text = "Grant, we beseech Thee, Almighty and merciful God, that the souls of Thy servants and handmaids, for whom we offer up this sacrifice of praise to Thy Majesty, may by virtue of this sacrament be cleansed from all sin and by Thy mercy receive the happiness of eternal light. Through our Lord."
 
 [[entries]]
 mass = "commemoratione-omnium-fidelium-defunctorum"
@@ -31059,19 +31060,19 @@ printed_page = "1403"
 ia_leaf = 1421
 ia_leaf_range = [1421, 1421]
 artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
-passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-missa-de-s-maria-in-sabbato-2--main--collect--all--1"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-verify-octava-nativitatis-domini--main--collect--all--1"
 collated = "Existing Saturday BVM source verification retained; independently source-reviewed one-semicolon receiving relation and new recipient publication row checked2026-10-26. No new historical appointment or source image inspection claimed."
 collation_result = "confirmed"
-publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.receiving-jan1-pointing-reuse-20261026-2804f73c"
-publication_artifact_sha256 = "2804f73cb6c4f25d0517464678a278397e5b69c312223aa27d20a247399df994"
-publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.receiving-jan1-pointing-reuse-20261026-publication"
-witness_note = "Received historical Saturday BVM English through the exact separately approved Jan1 one-semicolon relation. Canonical Latin values have distinct full hashes. Historical donor source/locus/pagebounds and literal English remain unchanged; recipient independent Latin verification passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations retained. Exact receiving relation {\"id\": \"jan1-collect-one-semicolon-receiving-relation-2026-10-26\", \"authority\": {\"id\": \"roman-1962-eighteen-reviewed-source-relations-2026-10-26\", \"method_path\": \"workflows/reviews/missal-reader-completion-2026-10-26/finite-source-methods-next18.json\", \"method_sha256\": \"a77956cf5baa782c575c482add76f08a341fcf4343f32c0681ec0a7171ada87b\", \"decision\": \"APPROVED_EXACT_EIGHTEEN_SOURCE_AND_COMPARISON_RELATIONS_ONLY\", \"scope\": \"Only the eighteen exact contexts and receiving relations in the pinned method. No generic ending matcher, spelling closure, donor fanout, source emendation or English conclusion expansion.\"}, \"donor\": [\"missa-de-s-maria-in-sabbato-2\", \"main\", \"Collect\", \"all\", 1], \"recipient\": [\"octava-nativitatis-domini\", \"main\", \"Collect\", \"all\", 1], \"donor_complete_Latin_sha256\": \"bab4157cb0010e3d003bb0a8974c3d38653d7a525de13f00545aeffef43c92bd\", \"recipient_complete_Latin_sha256\": \"9cddb71fbf9eb08abc14814574aef82e7939fde5068551293d53dbc7ff8d6589\", \"permitted_difference\": [{\"operation\": \"delete\", \"recipient_span\": [116, 117], \"donor_span\": [116, 116], \"recipient\": \";\", \"donor\": \"\"}], \"canonical_UTF8_values_identical\": false, \"all_other_characters_wraps_actual_ending_and_final_LF_identical\": true, \"English_sha256\": \"93489dd401b4cb18f6cae4aa0d07a7fc143b11c2c317aff247bffa0a606250ed\", \"donor_positive_dictionary_sha256\": \"f71b8126ec411b9c01a5ee6edae8e20b24b73c4c84f92d33cf7ab05d28421309\", \"donor_fullproof_sha256\": \"b70b8aef0aed51ef8225297a63ab75c1cbda213f7cbf23dcd78a9756f214dd9a\", \"recipient_fullproof_sha256\": \"686433d697c9666f3d515d9020f9c8b37899bef6baeab177ad0fb25363826729\", \"donor_source_verification_id\": \"passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-missa-de-s-maria-in-sabbato-2--main--collect--all--1\", \"donor_publication_passage_id\": \"passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-missa-de-s-maria-in-sabbato-2--main--collect--all--1\", \"historical_source_PDF_pages\": [1422], \"historical_source_context_PDF_pages\": [1421], \"new_historical_source_inspection_claimed\": false, \"historical_Jan1_source_appointment_claimed\": false, \"finite_source_comparison_applied_to_recipient\": false, \"automatic_fanout\": false}. No finite comparator is applied to the recipient; no word changes or expansion. Old own-Jan1 source refusal remains recorded."
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223"
+publication_artifact_sha256 = "666b214da955a10e4af910873af97c09cf2ef767530d179ec582e9c17c963ee7"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-corrections-en-20261223-publish-octava-nativitatis-domini--main--collect--all--1"
+witness_note = "Received historical Saturday BVM English through the exact separately approved Jan1 one-semicolon relation. Canonical Latin values have distinct full hashes. Historical donor source/locus/pagebounds and literal English remain unchanged; recipient independent Latin verification passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations retained. Exact receiving relation {\"id\": \"jan1-collect-one-semicolon-receiving-relation-2026-10-26\", \"authority\": {\"id\": \"roman-1962-eighteen-reviewed-source-relations-2026-10-26\", \"method_path\": \"workflows/reviews/missal-reader-completion-2026-10-26/finite-source-methods-next18.json\", \"method_sha256\": \"a77956cf5baa782c575c482add76f08a341fcf4343f32c0681ec0a7171ada87b\", \"decision\": \"APPROVED_EXACT_EIGHTEEN_SOURCE_AND_COMPARISON_RELATIONS_ONLY\", \"scope\": \"Only the eighteen exact contexts and receiving relations in the pinned method. No generic ending matcher, spelling closure, donor fanout, source emendation or English conclusion expansion.\"}, \"donor\": [\"missa-de-s-maria-in-sabbato-2\", \"main\", \"Collect\", \"all\", 1], \"recipient\": [\"octava-nativitatis-domini\", \"main\", \"Collect\", \"all\", 1], \"donor_complete_Latin_sha256\": \"bab4157cb0010e3d003bb0a8974c3d38653d7a525de13f00545aeffef43c92bd\", \"recipient_complete_Latin_sha256\": \"9cddb71fbf9eb08abc14814574aef82e7939fde5068551293d53dbc7ff8d6589\", \"permitted_difference\": [{\"operation\": \"delete\", \"recipient_span\": [116, 117], \"donor_span\": [116, 116], \"recipient\": \";\", \"donor\": \"\"}], \"canonical_UTF8_values_identical\": false, \"all_other_characters_wraps_actual_ending_and_final_LF_identical\": true, \"English_sha256\": \"93489dd401b4cb18f6cae4aa0d07a7fc143b11c2c317aff247bffa0a606250ed\", \"donor_positive_dictionary_sha256\": \"f71b8126ec411b9c01a5ee6edae8e20b24b73c4c84f92d33cf7ab05d28421309\", \"donor_fullproof_sha256\": \"b70b8aef0aed51ef8225297a63ab75c1cbda213f7cbf23dcd78a9756f214dd9a\", \"recipient_fullproof_sha256\": \"686433d697c9666f3d515d9020f9c8b37899bef6baeab177ad0fb25363826729\", \"donor_source_verification_id\": \"passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-missa-de-s-maria-in-sabbato-2--main--collect--all--1\", \"donor_publication_passage_id\": \"passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-missa-de-s-maria-in-sabbato-2--main--collect--all--1\", \"historical_source_PDF_pages\": [1422], \"historical_source_context_PDF_pages\": [1421], \"new_historical_source_inspection_claimed\": false, \"historical_Jan1_source_appointment_claimed\": false, \"finite_source_comparison_applied_to_recipient\": false, \"automatic_fanout\": false}. No finite comparator is applied to the recipient; no word changes or expansion. Old own-Jan1 source refusal remains recorded. Corrected 2026-12-23: “Our Lord Jesus Christ; Thy Son.” to “Our Lord Jesus Christ, Thy Son.”. The page prints a comma after Christ. The semicolon was an error of transcription, not a reading of the witness. The earlier publication row passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.receiving-jan1-pointing-reuse-20261026-publication is kept as history."
 
 [[entries.translations]]
 lang = "en"
 rights = "public-domain"
 source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-text = "O God, Who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the rewards of eternal salvation, grant, we beseech Thee, that we may evermore experience the intercession in our behalf of her through whom we have been found worthy to receive the author of life, Our Lord Jesus Christ; Thy Son. Who with Thee."
+text = "O God, Who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the rewards of eternal salvation, grant, we beseech Thee, that we may evermore experience the intercession in our behalf of her through whom we have been found worthy to receive the author of life, Our Lord Jesus Christ, Thy Son. Who with Thee."
 
 [[entries]]
 mass = "pentecost-ember-friday"
@@ -34261,9 +34262,9 @@ form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "ac408697159e9eaa194807a8f126766c6fb09171ab795e0a3aaade8b7203d579"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.friday-after-ash-wednesday-postcommunion"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.gap-seasonal-1-orations-33ba218a", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+source_latin_sha256 = "cb7777a9c6df3318d70c65079ab1370ec8455cdfad7bcad29cc11edccfc8b2d9"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.friday-after-ash-wednesday-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.seven-corrected-bodies-20261223", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
 translation_review = "workflows/reviews/missal-english-completion-2026-10-29/roman-1962/translation-review.json"
 [[entries.translations]]
 lang = "en"
@@ -34378,15 +34379,15 @@ form_id = "main"
 proper = "Prayer at the Font"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "ae7f12dec913d798932f0694e31a97bb70e876ba180e80073bbbb090b0a7c8c8"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.easter-vigil-prayer-at-the-font"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.triduum-orations-21aa7a98", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+source_latin_sha256 = "b491a8073cdf9c0bc5ddd87f3e5f2640c39a516ab4541e883a6a05b6e5aebc39"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.easter-vigil-prayer-at-the-font"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.seven-corrected-bodies-20261223", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
 translation_review = "workflows/reviews/missal-english-completion-2026-10-29/roman-1962/translation-review.json"
-translation_note = "In 'fidei ipsius sitis,' ipsius is read as referring to the people being born anew; it can also emphasize faith itself. The supplied Latin's terminal comma is retained."
+translation_note = "In 'fidei ipsius sitis,' ipsius is read as referring to the people being born anew; it can also emphasize faith itself. The final comma of the reviewed text was changed to a full stop on 2026-12-23, when the Latin was corrected to the 1962 page; no word was changed."
 [[entries.translations]]
 lang = "en"
 rights = "project-created"
-text = "Almighty, everlasting God, look favorably upon the devotion of the people being born anew, who, like a deer, long for the spring of your waters; and graciously grant that the thirst of their faith may sanctify soul and body through the mystery of baptism. Through Christ our Lord,\n"
+text = "Almighty, everlasting God, look favorably upon the devotion of the people being born anew, who, like a deer, long for the spring of your waters; and graciously grant that the thirst of their faith may sanctify soul and body through the mystery of baptism. Through Christ our Lord.\n"
 
 [[entries]]
 mass = "easter-vigil"
@@ -34441,9 +34442,9 @@ form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "cd1322688c8967f077e8f449d647025a488c01110222d49a9d9e988a9fde30ee"
-source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.easter-monday-postcommunion"
-source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.gap-seasonal-2-orations-7f669120", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+source_latin_sha256 = "01b8ab46c812aca237911f89003474998dad95ca0ffe6795078203db4ca9afd8"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.easter-monday-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-proper-corrections.seven-corrected-bodies-20261223", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
 translation_review = "workflows/reviews/missal-english-completion-2026-10-29/roman-1962/translation-review.json"
 translation_note = "The printed ellipsis and conclusion ending ejusdem ('of the same') are retained without supplying the omitted words."
 [[entries.translations]]

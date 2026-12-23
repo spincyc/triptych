@@ -64,16 +64,17 @@ Communicantes continuation also has a separately attributed project study \
 English from its independently distributable Latin projection; the Chrism \
 Preface has its own separately attributed Latin projection and new study \
 English from the identified older witnesses. The May 1 Saint Joseph Preface \
-also has distinct new study English, limited to its exact formulary and \
-separately adopted source-and-functional-word basis. These are new \
+also has distinct study English, the Lasance Preface with one word changed, \
+limited to its exact formulary and separately adopted source-and-functional-word basis. These are new \
 AI-authored study English, not historical or approved English, and cannot be \
 used for recitation. Explicit \
 English replacements select independently checked Lasance bodies from the opening, \
 Oblatio, Canon, Communion and conclusion, \
 binding the old projected body by exact witness, artifact and text hash; \
 the original 1861 artifacts, target Latin, frame order and conditions remain intact. \
-The Oblatio Gloria Patri retains its complete earlier English rather than the \
-Lasance source's local abbreviation; unsupported English remains absent. \
+The Oblatio Gloria Patri is complete from the 1946 Lasance printing; seven rows of \
+the 1861 book that only refer to its own pages or explain its own marks are \
+excluded; unsupported English remains absent. \
 The headings and rubrics joined on 2026-11-14 add Latin sides only, by \
 additional_texts, from a Mame 1922 artifact and a qualified-basis Triptych \
 transcription of the 1962 typical edition; the Preface headings' English is \
@@ -206,8 +207,8 @@ id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-
 lang = "en"
 label = "The New Roman Missal in Latin and English, by F. X. Lasance and F. A. Walsh (New York: Benziger Brothers), revised edition of 1945, 1946 printing"
 rights = "public-domain"
-caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies page-image-verified ordinary-page historical English (printed pp. 775, 778, 793, 809-810, outside excluded lettered inserts) under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
-artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en"]
+caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies page-image-verified ordinary-page historical English (printed pp. 84, 95, 769, 775, 778, 793, 809-810, 813-814, 816-817, outside excluded lettered inserts) under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
+artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en"]
 
 [[witnesses]]
 id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
@@ -224,7 +225,7 @@ lang = "la"
 label = "Missale Romanum, editio quarta juxta typicam (Tours: Alfred Mame, 1922), Gospel-adjacent prayers, proper Canon, historical Joseph and Dead Prefaces, final blessing Latin, and the Missal's own headings and rubrics of the Ordo Missae and Canon"
 rights = "public-domain"
 caution = "Checked Gospel-adjacent prayer bodies and Accendat from a 1922 altar missal, retained in that printing's own spelling and pointing. This is an antecedent witness, not the 1962 typical edition, and the reader is never a book to celebrate from. Its Ordo Missae and Canon headings and rubrics are the Missal's own words at the places this frame names, each word-exact with the 1962 typical edition; where the 1861 English beside one is the lay book's paraphrase, the element says that the Latin is not its source. The Munda cor meum priest cue is limited to the source's express reuse at Mass without deacon and subdeacon; its fully printed solemn-Mass occurrence belongs to the deacon. Cummiskey's English source and actor assignments remain separate. The complete historical Joseph body retains unselected alternatives under March 19 applicability only; the final blessing retains its own priest formula and unassigned response cue."
-artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"]
+artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"]
 
 [[witnesses]]
 id = "edition.triptych.english-completion-20261029-ordinary-joseph.study-english-20261029"
@@ -252,12 +253,21 @@ caution = "New AI-authored study English from the separately identified old-witn
 artifacts = ["artifact.triptych.english-completion-20261029-ordinary-chrism.study-english-20261030.ordinary-chrism-study-en-3a4dbe81"]
 
 [[witnesses]]
-id = "edition.triptych.english-completion-20261029-ordinary-joseph-preface-may1.study-english-20261030"
+id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
 lang = "en"
-label = "Triptych study English of the May 1 Preface of Saint Joseph (30 October 2026)"
+label = "Triptych study English of 1962 rubrics and of the May 1 Preface of Saint Joseph (23 December 2026)"
 rights = "project-created"
-caution = "New AI-authored study English from the complete independently identified 1922 Mame Latin foundation plus the exact separately adopted May 1 functional-word basis. This is not historical English, approved liturgical English or a text for recitation. No human review is claimed. Applies only to the named Roman 1962 May 1 formulary; no selected modern Latin body or target image is published."
-artifacts = ["artifact.triptych.english-completion-20261029-ordinary-joseph-preface-may1.study-english-20261030.joseph-preface-may1-study-en-240fd178"]
+caution = "AI-authored study English. The two rubrics are translated from public-domain Latin. The Preface is the historical Lasance/Walsh English with one word changed. Not approved liturgical English and not for recitation; no human review is claimed."
+artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.joseph-preface-may1-study-en"]
+
+[[witnesses]]
+id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+lang = "en"
+label = "Triptych study English of the 1962 rubric before the Introit (23 December 2026)"
+rights = "project-created"
+acknowledgement = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+caution = "AI-authored study translation of one 1962 rubric, whose Latin is published on a qualified basis. Not approved liturgical English and not for recitation; no human review is claimed."
+artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.introit-rubric-study-en"]
 
 [[witnesses]]
 id = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
@@ -987,15 +997,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-praeparatio-la seq 13, printed p. xvi, IA leaf 26), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1018, printed p. 216, artifact PDF p. 297, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. The closing Amen stands in a 1962 rubric (Sacerdos dicit)."
 
 [[sections.element_provenance]]
-element = "confiteor-ministrorum"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-ad-gradum; n. 1017, printed p. 216, artifact PDF p. 297, as applied by the rubric before n. 1019, printed p. 217, artifact PDF p. 298"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-praeparatio-la seq 14, printed p. xvi-xvii, IA leaf 26-27), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1017, printed p. 216, artifact PDF p. 297, as applied by the rubric before n. 1019, printed p. 217, artifact PDF p. 298, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. The 1962 does not print the ministers' Confiteor; its rubric directs n. 1017 with two substitutions, which are exactly the 1861's two differing places (tokens 22-23 and 58-59). Inline striking rubric is rubric."
-
-[[sections.element_provenance]]
 element = "misereatur-vestri"
 lang = "la"
 relation = "antecedent"
@@ -1564,16 +1565,7 @@ artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified
 element = "praeparatio-rubrica-benedictio-incensi-et-introitus"
 column = "latin"
 relation = "own"
-counterpart = "rubric-at-place"
-reading_note = "Latin: the 1962 Missal's own rubric at this place (1960-1962 wording), published on a qualified basis. The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
-
-[[sections.element_provenance]]
-element = "rubrica-benedictio-incensi-et-introitus"
-lang = "en"
-relation = "antecedent"
-collation = "uncollated"
-reading_note = "At a Requiem the altar is not incensed at the Introit. The Introit and Kyrie remain. Ritus servandus XIII.2."
-note = "Historical Cummiskey lay-missal English. The 1962 Ritus servandus governs the execution of this rubric."
+reading_note = "Latin: the 1962 Missal's own rubric at this place (1960-1962 wording), published on a qualified basis. The English beside it is a Triptych study translation of this Latin."
 
 [[sections.element_conditions]]
 element = "rubrica-sacerdos-ad-pedes-altaris"
@@ -1666,6 +1658,36 @@ conditions = [{ kind = "include-when-any", predicates = ["1962-psalm-42"], basis
 [[sections.element_conditions]]
 element = "introibo-ad-altare-dei-repetitio"
 conditions = [{ kind = "include-when-any", predicates = ["1962-psalm-42"], basis = "Missale Romanum 1962, RGMR 424–425 and Ordo Missae nn. 1013–1016. The initial antiphon is retained when only Psalm 42, its doxology and its repetition are omitted." }]
+
+[[sections.latin_replacements]]
+element = "confiteor-ministrorum"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-la-turn-divided-complete-2026-10-20", text_sha256 = "416f83a256a176cd324decdef38b58fac4c05a8b5479ed308fca91ae8d73ea42" }
+latin_turns = [{ key = "server-1", seq = [1], speaker = "server" }]
+turns_basis = "The ministers' form, as the rubric at Mame 1922 printed p. 272 directs it; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-confiteor-ministrorum. No R. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "confiteor-ministrorum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-ad-gradum; n. 1017, printed p. 216, artifact PDF p. 297, as applied by the rubric before n. 1019, printed p. 217, artifact PDF p. 298"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 272, artifact PDF p. 386, compared word for word with the 1962 typical edition, n. 1017 with the rubric before n. 1019, printed p. 216-217, artifact PDF p. 297-298, on the page images on 2026-12-23. The 1861 facing Latin prints 'beato, Joanni'. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.english_replacements]]
+element = "rubrica-benedictio-incensi-et-introitus"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-en-turn-divided-complete-2026-10-20", text_sha256 = "ec81a10bf14bcaaa8f4ad912d1c8ac04b4c0501154362c7e9645a73269a77b9d" }
+[sections.english_replacements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.introit-rubric-study-en"
+element = "rubrica-benedictio-incensi-et-introitus"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval. At a Requiem the altar is not incensed at the Introit. The Introit and Kyrie remain. Ritus servandus XIII.2."
+note = "PROJECT STUDY ENGLISH of the whole 1962 rubric. The 1861 lay book has a paraphrase here that ends by sending its reader to another page for the Introit."
+
+
 
 
 [[sections]]
@@ -1862,6 +1884,18 @@ basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philade
 element = "rubrica-secreta-concede"
 basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en seq 56 explicitly records NOT IN THE 1962 ORDO MISSAE: this is a seasonal substitution rule for the second Secret."
 
+[[sections.exclusions]]
+element = "rubrica-post-collectam"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20 seq 1, printed p. xx (IA leaf 30). NOT IN THE 1962 MISSAL. This row sends the reader to a page of the 1861 book ('found amongst the Occasional Prayers, page') and describes the second and third Collects of a discipline that the 1960 Code of Rubrics abolished. The 1962 Missal has no such rubric."
+
+[[sections.exclusions]]
+element = "rubrica-evangelium-proprium"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20 seq 9, printed p. xxi (IA leaf 31). NOT IN THE 1962 MISSAL. This row is a reference within the 1861 lay book ('The Gospel may be seen in its proper place.'), not a rubric of any Missal. The day's Gospel stands here itself."
+
+[[sections.exclusions]]
+element = "rubrica-offertorium"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20 seq 21, printed p. xxiii (IA leaf 33). NOT IN THE 1962 MISSAL. This row is a reference within the 1861 lay book ('Here follows the OFFERTORY, which may be seen in its proper place.'), not a rubric of any Missal. The day's Offertory stands here itself."
+
 # C4 step 2 (2026-10-19). Each block below is held as child rows, one per
 # printed turn (seq*100+n), in this section's `-turn-divided` artifacts: new
 # artifact records derived from the block-per-line transcriptions, which stay
@@ -1946,15 +1980,6 @@ printed_marker = "P."
 # page images, under the 2026-09-03 words rule. Word-exact elements are
 # exact-target; the others record their differences and stay antecedents.
 [[sections.element_provenance]]
-element = "dominus-vobiscum-ante-evangelium"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; nn. 1027-1028 rubrics, printed p. 219, artifact PDF p. 300"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 8, printed p. xxi, IA leaf 31), collated word by word on 2026-10-19 with the 1962 typical edition, nn. 1027-1028 rubrics, printed p. 219, artifact PDF p. 300, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; rubrical blank (secundum N. / &c.). The 1962 gives the greeting, the announcement and the response inside rubrics; the 1861's parenthetical alternative (vel) answers the rubric's sive and is not said."
-
-[[sections.element_provenance]]
 element = "laus-tibi-christe"
 lang = "la"
 relation = "antecedent"
@@ -1971,15 +1996,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; n. 1029, printed p. 220, artifact PDF p. 301"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 15, printed p. xxi, IA leaf 31), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1029, printed p. 220, artifact PDF p. 301, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "et-in-unum-dominum"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; n. 1029, printed p. 220, artifact PDF p. 301"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 16, printed p. xxi-xxii, IA leaf 31-32), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1029, printed p. 220, artifact PDF p. 301, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. 1962 parenthetical genuflection rubric is rubric; the 1861 asterisk is its note sign."
 
 [[sections.element_provenance]]
 element = "et-in-spiritum-sanctum"
@@ -2016,33 +2032,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1031, printed p. 221, artifact PDF p. 302"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 25, printed p. xxiii, IA leaf 33), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1031, printed p. 221, artifact PDF p. 302, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "offerimus-tibi-domine"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1032, printed p. 221, artifact PDF p. 302"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 27, printed p. xxiv, IA leaf 34), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1032, printed p. 221, artifact PDF p. 302, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "veni-sanctificator"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1034, printed p. 221, artifact PDF p. 302"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 31, printed p. xxiv, IA leaf 34), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1034, printed p. 221, artifact PDF p. 302, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. 1962 inline blessing rubric is rubric."
-
-[[sections.element_provenance]]
-element = "per-intercessionem"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1035, printed pp. 221-221, artifact PDF pp. 302-302"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 33, printed p. xxiv, IA leaf 34), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1035, printed pp. 221-221, artifact PDF pp. 302-302, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; dexteris/dextris (syncopated spelling of one word). The 1861 prints the unsyncopated form of one word where the 1962 prints it syncopated; that is classed as two received spellings of one word under the 2026-09-03 rule, and a reading that took the extra syllable for a different word would make this element a variant."
 
 [[sections.element_provenance]]
 element = "incensum-istud"
@@ -2117,15 +2106,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 47, printed p. xxvi, IA leaf 36), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1039, printed p. 222, artifact PDF p. 303, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
 
 [[sections.element_provenance]]
-element = "suscipe-sancta-trinitas"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1040, printed p. 222, artifact PDF p. 303"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 50, printed p. xxvi, IA leaf 36), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1040, printed p. 222, artifact PDF p. 303, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; conclusion length (1861 abbreviates with &c.)."
-
-[[sections.element_provenance]]
 element = "orate-fratres"
 lang = "la"
 relation = "antecedent"
@@ -2133,15 +2113,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1041, printed p. 222, artifact PDF p. 303"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 52, printed p. xxvii, IA leaf 37), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1041, printed p. 222, artifact PDF p. 303, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "per-omnia-saecula"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; n. 1081, printed p. 292, artifact PDF p. 373"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-oblatio-la seq 5701-5702, printed p. xxvii, IA leaf 37), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1081, printed p. 292, artifact PDF p. 373, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; the 1861 misprinted full stop inside the formula is pointing. Also printed identically at n. 1080, artifact p. 372."
 
 [[sections.element_provenance]]
 element = "sursum-corda"
@@ -2394,16 +2365,16 @@ note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED1962ENGLISH. Exact checked sourc
 [[sections.english_replacements]]
 element = "dirigatur-domine"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20", text_sha256 = "1ae448d8f63f70bdd40bf6e38f82c14afadfbef8506239dc6ebc1f0d6feab43a" }
-english_turns = [{ key = "priest-1", seq = [24], speaker = "priest" }]
-turns_basis = "Lasance AP761–770 / printed763–772 actual source-image all-word and marker review, independently repeated in oblatio-independent-review. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-oblatio-checked-english-v1. Source P./barred-R are witness-specific cues; actors are not borrowed from Cummiskey."
+english_turns = [{ key = "priest-1", seq = [5], speaker = "priest" }]
+turns_basis = "Lasance 1946 printed p. 769, artifact PDF p. 779; passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223-dirigatur-domine. The celebrant says the prayer; no P. is printed or supplied."
 [sections.english_replacements.english]
-witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-oblatio-checked-english-v1"
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
 element = "dirigatur-domine"
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED1962ENGLISH. Exact checked source words from printed769 / artifact767 in the registered1945revision, later ca1955–56printing. Source actors only where positively established; unknown actors remain null. No complete English-to-target clause collation or exact-target wording claim. Original1861source bytes and target Latin/frame/order/conditions remain unchanged."
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 769, artifact PDF p. 779), 2026-12-23. The other printing sets a comma in 'that my heart, may not incline'; this one does not. Not an approved liturgical translation."
 
 [[sections.english_replacements]]
 element = "accendat-in-nobis"
@@ -2647,8 +2618,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-kyrie-gloria; 1962 printed p. 219, artifact PDF p. 300, rubric after n. 1025; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-epistola"
 target_wording = "word-exact"
-counterpart = "rubric-at-place"
-reading_note = "Latin: the Missal's own rubric at this place (1922 Mame, word for word as in the 1962 typical edition). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame, word for word as in the 1962 typical edition). The English beside it is a Triptych study translation of this Latin."
 note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The complete rubric the Missal prints here, from the 1922 Tours Mame, printed p. 274, original PDF p. 388, compared word for word on page images on 2026-11-14 (200 dpi, doubtful letters at 400 dpi) with the 1962 typical edition, printed p. 219, artifact PDF p. 300, rubric after n. 1025: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The English beside it is the 1861 Cummiskey lay missal's own paraphrase of the direction at this place, not a translation of this Latin, and this Latin is not its source. The 1861 book prints no Latin here; that absence remains its own. The speck before 'vel' on the Mame page is not a letter (checked at 400 dpi)."
 
 [[sections.additional_texts]]
@@ -2809,14 +2779,6 @@ counterpart = "rubric-at-place"
 reading_note = "Latin: the 1962 Missal's own rubric at this place (1960-1962 wording), published on a qualified basis. The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
 
 [[sections.element_provenance]]
-element = "rubrica-post-collectam"
-lang = "en"
-relation = "antecedent"
-collation = "uncollated"
-reading_note = "Historical 1861 direction, not the 1962 discipline: it describes the second and third Collects of the oration regime the 1960 Code of Rubrics abolished. The 1962 Missal prints no counterpart here."
-note = "ANTECEDENT, NOT THE TARGET EDITION. This English is the anonymous translation printed by the 1861 Cummiskey lay hand missal, not an approved translation of the 1962 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted. Read against the 1962 Ordo Missae page images on 2026-11-14: the direction states practice the 1962 book does not prescribe, so it carries a caution at the element and no Latin."
-
-[[sections.element_provenance]]
 element = "rubrica-cum-sacerdote"
 lang = "en"
 relation = "antecedent"
@@ -2905,6 +2867,153 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1042, printed p. 222, artifact PDF p. 303"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin (printed p. 278, artifact PDF p. 392) replacing abbreviated or split 1861 Cummiskey Latin; collated word-for-word against Missale Romanum 1962 (n. 1042, printed p. 222, artifact PDF p. 303) on 200 dpi page images on 2026-11-25. Differences from 1962 are declared ligature, accent, i/j, capitalization, pointing, and cross-glyph normalization only."
+
+[[sections.latin_replacements]]
+element = "dominus-vobiscum-ante-evangelium"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "7b5e273f3db3c37dbebb417b6be127ef5423243567e01ee52aee0c66cff658c4" }
+latin_turns = [{ key = "priest-1", seq = [2], speaker = "priest", dialogue_role = "versicle" }, { key = "server-1", seq = [3], speaker = "server", dialogue_role = "response", printed_marker = "R." }, { key = "priest-2", seq = [4], speaker = "priest" }, { key = "server-2", seq = [5], speaker = "server" }]
+turns_basis = "Mame 1922 printed p. 275, artifact PDF p. 389; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-dominus-vobiscum-ante-evangelium. The response stands after the printed response sign."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "dominus-vobiscum-ante-evangelium"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; nn. 1027-1028 rubrics, printed p. 219, artifact PDF p. 300"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 275, artifact PDF p. 389, compared word for word with the 1962 typical edition, rubric before n. 1028, printed p. 219, artifact PDF p. 300, on the page images on 2026-12-23. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "et-in-unum-dominum"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "545c58a0ed121807dd355866b618104c366a08b0fa50a6e8fb6427f4e4ebaacc" }
+latin_turns = [{ key = "priest-1", seq = [6], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 275-276, artifact PDF p. 389-390; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-et-in-unum-dominum. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "et-in-unum-dominum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; n. 1029, printed p. 220, artifact PDF p. 301"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 275-276, artifact PDF p. 389-390, compared word for word with the 1962 typical edition, n. 1029, printed p. 220, artifact PDF p. 301, on the page images on 2026-12-23. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "offerimus-tibi-domine"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "7a772eae459ea3043be4ed2c00161fc4913d2f8adacd67f1421c9dd7d659091f" }
+latin_turns = [{ key = "priest-1", seq = [7], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 277, artifact PDF p. 391; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-offerimus-tibi-domine. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "offerimus-tibi-domine"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1032, printed p. 221, artifact PDF p. 302"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 277, artifact PDF p. 391, compared word for word with the 1962 typical edition, n. 1032, printed p. 221, artifact PDF p. 302, on the page images on 2026-12-23. The 1861 facing Latin prints 'calicem, salutaris, tuam'. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "veni-sanctificator"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "1117c94fe7073b5b8dac504b47eab00b723860c75e25b75564d873fff376e619" }
+latin_turns = [{ key = "priest-1", seq = [8], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 277, artifact PDF p. 391; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-veni-sanctificator. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "veni-sanctificator"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1034, printed p. 221, artifact PDF p. 302"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 277, artifact PDF p. 391, compared word for word with the 1962 typical edition, n. 1034, printed p. 221, artifact PDF p. 302, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "per-intercessionem"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "898d76d799f9ee07d8151714222f6c337c19c5664756f8d3dec99913541dba92" }
+latin_turns = [{ key = "priest-1", seq = [9], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 277, artifact PDF p. 391; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-per-intercessionem. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "per-intercessionem"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1035, printed pp. 221-221, artifact PDF pp. 302-302"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 277, artifact PDF p. 391, compared word for word with the 1962 typical edition, n. 1035, printed p. 221, artifact PDF p. 302, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "suscipe-sancta-trinitas"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "4a41485b00af8124361bc6eefeea8d166b42dd241979ceb0631ebd0c1cb981f6" }
+latin_turns = [{ key = "priest-1", seq = [10], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 278, artifact PDF p. 392; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-suscipe-sancta-trinitas. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "suscipe-sancta-trinitas"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; n. 1040, printed p. 222, artifact PDF p. 303"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 278, artifact PDF p. 392, compared word for word with the 1962 typical edition, n. 1040, printed p. 222, artifact PDF p. 303, on the page images on 2026-12-23. The 1861 facing Latin abbreviates the conclusion to 'Per eumdem, &c.' Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "per-omnia-saecula"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20", text_sha256 = "d157a4fbc88c4b22503110318d8fbd114d41286c57c457461710d30c6b7ae791" }
+latin_turns = [{ key = "priest-1", seq = [11], speaker = "priest", dialogue_role = "versicle" }, { key = "server-1", seq = [12], speaker = "server", dialogue_role = "response", printed_marker = "R." }]
+turns_basis = "Mame 1922 printed p. 334, artifact PDF p. 448; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-per-omnia-saecula. The response stands after the printed response sign."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "per-omnia-saecula"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; n. 1081, printed p. 292, artifact PDF p. 373"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 334, artifact PDF p. 448, compared word for word with the 1962 typical edition, n. 1081, printed p. 292, artifact PDF p. 373, on the page images on 2026-12-23. The 1861 facing Latin prints 'sæcula. sæculorum'. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.english_replacements]]
+element = "gloria-patri"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20", text_sha256 = "45ae159912e210ebdecdb93b6d1c8071ef7bf95672a0c843e7eabcbe444e54f1" }
+english_turns = [{ key = "priest-1", seq = [1, 2], speaker = "priest" }]
+turns_basis = "Lasance 1946 printed p. 84, artifact PDF p. 94; passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223-gloria-patri. The priest says both halves after the Lavabo; no speaker sign is printed or supplied."
+[sections.english_replacements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
+element = "gloria-patri"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 84, artifact PDF p. 94), 2026-12-23. The 1861 book shortens it to 'Glory be to the Father &c.' Not an approved liturgical translation."
+
+[[sections.english_replacements]]
+element = "rubrica-epistola"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided-complete-2026-10-20", text_sha256 = "88643e3ba4bfbc78a055c7dacff53e33b4d869624932f81d7c60637b2251e723" }
+[sections.english_replacements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en"
+element = "rubrica-epistola"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book has a direction of its own here that sends its reader to other pages for the Gradual and Tract."
+
+
+
+
+
+
+
+
+
 
 [[sections]]
 key = "praefatio"
@@ -3005,24 +3114,12 @@ element = "praefatio-de-beata-maria-virgine"
 conditions = [{ kind = "appointed", variable = "preface", options = ["beata-maria-virgine"], basis = "This row prints the Preface of the Blessed Virgin Mary; it stands only when the day appoints that Preface (RGMR 482: the Preface proper to the Mass, else de Tempore, else common)." }]
 
 [[sections.element_conditions]]
-element = "rubrica-nota-nominis"
-conditions = [{ kind = "appointed", variable = "preface", options = ["beata-maria-virgine"], basis = "This row prints the Preface of the Blessed Virgin Mary; it stands only when the day appoints that Preface (RGMR 482: the Preface proper to the Mass, else de Tempore, else common)." }]
-
-[[sections.element_conditions]]
 element = "praefatio-de-apostolis-heading"
 conditions = [{ kind = "appointed", variable = "preface", options = ["apostolis"], basis = "This row prints the Preface of the Apostles; it stands only when the day appoints that Preface (RGMR 482: the Preface proper to the Mass, else de Tempore, else common)." }]
 
 [[sections.element_conditions]]
 element = "praefatio-de-apostolis"
 conditions = [{ kind = "appointed", variable = "preface", options = ["apostolis"], basis = "This row prints the Preface of the Apostles; it stands only when the day appoints that Preface (RGMR 482: the Preface proper to the Mass, else de Tempore, else common)." }]
-
-[[sections.element_conditions]]
-element = "rubrica-nota-asterisci"
-conditions = [{ kind = "appointed", variable = "preface", options = ["trinitate", "nativitate", "epiphania", "quadragesima", "sancta-cruce", "paschalis", "ascensione", "spiritu-sancto", "beata-maria-virgine", "apostolis"], basis = "The 1861 book's own note that an asterisk marks where a proper Preface's clause joins the common Preface (praefationes-en seq 2); it stands with every proper Preface this witness prints." }]
-
-[[sections.element_conditions]]
-element = "rubrica-nota-obeli"
-conditions = [{ kind = "appointed", variable = "preface", options = ["nativitate", "epiphania", "ascensione", "paschalis"], basis = "The 1861 book's own note that a Preface marked with a dagger takes the Christmas conclusion (praefationes-en seq 8); it stands with the four Prefaces that end at a dagger." }]
 
 [[sections.element_conditions]]
 element = "sanctus"
@@ -3040,7 +3137,7 @@ conditions = [{ kind = "unappointed", variable = "preface", basis = "Shown only 
 
 [[sections.inserted]]
 key = "praefatio-missa-chrismatis"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of the Chrism Mass"
@@ -3067,7 +3164,7 @@ reading_note = "Triptych study translation of the Chrism Preface from separately
 
 [[sections.inserted]]
 key = "praefatio-sacro-corde"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of the Sacred Heart"
@@ -3096,20 +3193,20 @@ note = "Complete historical body with its own opening and conclusion before the 
 
 [[sections.inserted]]
 key = "praefatio-christo-rege"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of Christ the King"
 conditions = [{ kind = "appointed", variable = "preface", options = ["christo-rege"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
 latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }]
 [sections.inserted.english]
-witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-en"
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
 element = "praefatio-christo-rege"
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "HISTORICAL HUMAN ENGLISH. Exact source body at Lasance ordinary printed pages 812–818, independently image-checked and source-fidelity reviewed. The complete body includes its own opening and conclusion, ending before the separately printed Sanctus; no Cummiskey opening or conclusion is spliced into it. The frame’s subsequent Sanctus retains its separate existing source identity. Source spelling, capitals and punctuation remain; no approved target-English or whole-execution claim is made."
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 813-814, artifact PDF p. 823-824), 2026-12-23. The complete Preface to the colon before the separately printed Sanctus. The other printing sets a semicolon in 'for us; at all times'; this one has the comma. Not an approved liturgical translation."
 
 [sections.inserted.latin]
 witness = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
@@ -3125,12 +3222,12 @@ note = "Complete historical body with its own opening and conclusion before the 
 
 [[sections.inserted]]
 key = "praefatio-sancto-ioseph"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of St Joseph"
 conditions = [{ kind = "appointed", variable = "preface", options = ["sancto-ioseph"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
-english_alternatives = [{ witness = "edition.triptych.english-completion-20261029-ordinary-joseph-preface-may1.study-english-20261030", artifact = "artifact.triptych.english-completion-20261029-ordinary-joseph-preface-may1.study-english-20261030.joseph-preface-may1-study-en-240fd178", element = "praefatio-sancto-ioseph-may1", column = "english", relation = "own", reading_note = "Triptych study translation for the May 1 Preface of Saint Joseph. This English has no liturgical approval and is not for recitation.", applicability = { kind = "formulary", calendar = "roman-1962", formularies = ["s-ioseph-opificis-sponsi-beatae-mariae"], basis = "The independently reviewed new study English renders the complete 99-word body for the May 1 solemnitate selection. The complete 1922 Mame Latin foundation and sole later functional-word replacement at word 25 have the exact separate root-adopted basis recorded in workflows/reviews/missal-english-completion-2026-10-29/ordinary/joseph-may1-rights-adoption-v2.json. No target Latin publication, March 19 or votive application follows." }, note = "NEW PROJECT STUDY ENGLISH. Whole body from thanksgiving opening through the conclusion before the separate Sanctus, independently reviewed for semantic fidelity. Its source graph identifies the full old Latin witness and the bounded source-plus-functional-word adoption. This source is distinct from the unchanged historical March 19 English; no historical May 1 identity, liturgical approval or recitation authority is claimed." }]
+english_alternatives = [{ witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223", artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.joseph-preface-may1-study-en", element = "praefatio-sancto-ioseph-may1", column = "english", relation = "own", reading_note = "Historical English of the Preface of Saint Joseph from the Lasance/Walsh missal, with Triptych's 'solemnity' for its 'festivity (veneration)'. This English has no liturgical approval and is not for recitation.", applicability = { kind = "formulary", calendar = "roman-1962", formularies = ["s-ioseph-opificis-sponsi-beatae-mariae"], basis = "The 1962 Missal gives May 1 the Preface of March 19 with solemnitate as the name of the day. This English renders that form only. The basis for the one Latin word is recorded in workflows/reviews/missal-english-completion-2026-10-29/ordinary/joseph-may1-rights-adoption-v2.json. No target Latin publication, March 19 or votive application follows." }, note = "PROJECT STUDY ENGLISH. One word is Triptych's, 'solemnity'; every other word is the public-domain Lasance/Walsh Preface of Saint Joseph, so that this Preface reads like the other Prefaces. The modern study English of 30 October 2026 stays as a record. No liturgical approval is claimed." }]
 latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }]
 [sections.inserted.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
@@ -3158,7 +3255,7 @@ note = "Reuses the exact already admitted Mame source body through a mechanical 
 
 [[sections.inserted]]
 key = "praefatio-defunctis"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of the Dead"
@@ -3205,28 +3302,10 @@ through = { la = "æterne Deus.", en = "eternal God." }
 note = "The common Preface's opening, praefationes-en/-la seq 3 at printed p. xxviii, cut at the asterisk the book prints before its seam; the proper clause that follows opens at the same asterisk."
 conditions = [{ kind = "appointed", variable = "preface", options = ["spiritu-sancto"], basis = "The Holy Spirit Preface opens with the common Preface's words up to the asterisk (1861 praefationes-en seq 2; 1962 n. 1081, printed p. 292)." }]
 
-[[sections.element_provenance]]
-element = "praefatio-de-spiritu-sancto-initium"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pentecost-preface-and-canon-proper-forms"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. The 1861 Cummiskey facing Latin of the common Preface (praefationes-la seq 3, printed p. xxviii, IA leaf 38), as far as its asterisk, collated on 2026-10-19 with the 1962 typical edition, n. 1081 (printed p. 292), and the 1922 Mame (printed p. 334): the words agree. Spelling, ligatures, capitals and pointing are the 1861 printing's own and differ as transformations only."
-
-[[sections.element_provenance]]
-element = "praefatio-de-spiritu-sancto"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pentecost-preface-and-canon-proper-forms"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. The 1861 Cummiskey facing Latin (praefationes-la seq 21, printed pp. xxxi-xxxii), collated on 2026-10-19 with the 1962 typical edition, n. 1081 (printed p. 292), and the 1922 Mame (printed p. 334): the words agree. The differences are transformations: j, the ligatures, coelos for caelos, exultat for exsultat, capitals, pointing, square brackets for the 1962's round ones, and the cue 'Sanctus, &c.' where the 1962 prints the Sanctus, which the frame supplies next. The bracketed words are conditional; see conditional_spans."
-
 [[sections.conditional_spans]]
 element = "praefatio-de-spiritu-sancto"
 lang = "la"
-text = "[ hodierna die ]"
+text = "(hodierna die)"
 said = { anchor = "pentecost", from = -1, to = 6 }
 rubric = "The bracketed words are said from the vigil of Pentecost through the following Saturday, and omitted at every other Mass that takes this Preface."
 locus = "1962 n. 1081, printed p. 292, rubric under the heading; 1922 Mame printed p. 334"
@@ -3241,7 +3320,7 @@ locus = "1962 n. 1081, printed p. 292, rubric under the heading; 1922 Mame print
 
 [[sections.inserted]]
 key = "sanctus-post-praefationem"
-after = "rubrica-nota-nominis"
+after = "praefatio-de-apostolis"
 kind = "prayer"
 text_of = "sanctus"
 name = "Sanctus"
@@ -3271,15 +3350,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (praefationes-la seq 4, printed p. xxviii, IA leaf 38), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1081, printed p. 292, artifact PDF p. 373, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. Sanctus with Benedictus as printed after the Holy Spirit Preface sine cantu. The same printed row as praefatio/sanctus-post-praefationem, whose collation this is."
 
 # C26 bounded Latin comparisons only: no new source occurrence or target event.
-[[sections.element_provenance]]
-element = "praefatio-communis"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "Missale Romanum, editio typica 1962; Praefationes sine cantu, Praefatio communis, n. 1086, printed p. 297, artifact PDF p. 378; direct 200 and 400 dpi page-image collation on 2026-10-20"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. The 1861 Cummiskey facing Latin (praefationes-la seq 3, printed p. xxviii, IA leaf 38), collated in full with the 1962 typical edition's Common Preface at n. 1086, printed p. 297, artifact PDF p. 378, read at 200 and 400 dpi on 2026-10-20: all prayer words agree. The differences are transformations only: j for i, ae/oe ligatures and coeli for caeli, exultatione for exsultatione, accents, capitals and pointing. The source's asterisk after aeterne Deus is its own insertion apparatus and remains in the held text; the 1962 prayer is continuous. Neither the 1861 heading's applicability to Masses for the Dead nor its explanatory N.B. is collated here as a 1962 rubric. The source's separate Sanctus follows this body."
-
 [[sections.english_replacements]]
 element = "praefatio-de-ss-trinitate"
 english_turns = [{"key" = "source-body", "seq" = [1]}]
@@ -3427,22 +3497,18 @@ reading_note = "Historical English from Lasance/Walsh. The source leaves the fea
 
 [[sections.english_replacements]]
 element = "praefatio-de-apostolis"
-english_turns = [{"key" = "source-body", "seq" = [4]}]
-turns_basis = "Lasance source printed pp.816–817, original PDF pp.815–816. The English prayer is one continuous source block from its own opening through the pre-Sanctus colon. No local P/R or actor cue is attached to this body, so no role is inherited from Cummiskey. Dialogue, headings, source rubrics and Sanctus remain outside its one source-row turn."
-[sections.english_replacements.replaces]
-witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
-artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en"
-text_sha256 = "354a7a10b1fa39ed57c61154d537bfd3386bcb9db4bffed746bcbfaf25fdcc5c"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en", text_sha256 = "354a7a10b1fa39ed57c61154d537bfd3386bcb9db4bffed746bcbfaf25fdcc5c" }
+english_turns = [{ key = "source-body", seq = [7] }]
+turns_basis = "Lasance 1946 printed p. 816-817, artifact PDF p. 826-827; passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223-praefatio-de-apostolis. One block from the opening to the colon before the separately printed Sanctus; no speaker sign."
 [sections.english_replacements.english]
-witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-b-en"
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
 element = "praefatio-de-apostolis"
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "HISTORICAL HUMAN ENGLISH. Complete Lasance 1945 source body with its own opening and conclusion through the colon before its separately printed Sanctus. No source-foreign opening or conclusion is supplied. Source wording, capitals, punctuation and historical variants remain. No approved target-English or exact-target claim. Complete historical source body before Sanctus. Preserve exact source theological rendering and punctuation. No target-English exactness or full execution claim. The source comma in its pastors under Thee, And therefore is retained before capital And."
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 816-817, artifact PDF p. 826-827), 2026-12-23. The other printing sets a comma in 'its pastors under Thee, And therefore'; this one has the full stop. Not an approved liturgical translation."
 reading_note = "Historical English from the Lasance/Walsh hand missal. Its source wording and alternatives are retained."
-
 
 [[sections.english_replacements]]
 element = "praefatio-communis-heading"
@@ -3910,6 +3976,66 @@ relation = "antecedent"
 collation = "uncollated"
 note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Page-image-verified ordinary-page English from Lasance/Walsh 1945 revision, 1946 printing (printed p. 809-810, artifact PDF p. 819-820, checked 2026-11-25), replacing 1861 Cummiskey English. Not an approved liturgical translation."
 
+[[sections.latin_replacements]]
+element = "praefatio-communis"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-la", text_sha256 = "8fc4354a489714ecbebf7b47aa5ad5a826037fc2f8c1eb1f8662b5751d663981" }
+latin_turns = [{ key = "priest-1", seq = [13], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 338, artifact PDF p. 452; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-praefatio-communis. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "praefatio-communis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "Missale Romanum, editio typica 1962; Praefationes sine cantu, Praefatio communis, n. 1086, printed p. 297, artifact PDF p. 378; direct 200 and 400 dpi page-image collation on 2026-10-20"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 338, artifact PDF p. 452, compared word for word with the 1962 typical edition, n. 1086, printed p. 297, artifact PDF p. 378, on the page images on 2026-12-23. The 1861 facing Latin sets an asterisk within the Preface and ends 'Sanctus, &c.' Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "praefatio-de-spiritu-sancto-initium"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-la", text_sha256 = "81ae673c0c0d33da0fb2db9e4070cbd2433170b427498d286a1e949d424514c0" }
+latin_turns = [{ key = "priest-1", seq = [14], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 334, artifact PDF p. 448; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-praefatio-de-spiritu-sancto-initium. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "praefatio-de-spiritu-sancto-initium"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pentecost-preface-and-canon-proper-forms"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 334, artifact PDF p. 448, compared word for word with the 1962 typical edition, n. 1081, printed p. 292, artifact PDF p. 373, on the page images on 2026-12-23. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "praefatio-de-spiritu-sancto"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-la", text_sha256 = "ee5b8469bdb7cc084d538e13ad3eca5706896295a8840daa3380a718c2615859" }
+latin_turns = [{ key = "priest-1", seq = [15], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 334, artifact PDF p. 448; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-praefatio-de-spiritu-sancto. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "praefatio-de-spiritu-sancto"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefatio-de-spiritu-sancto; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pentecost-preface-and-canon-proper-forms"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 334, artifact PDF p. 448, compared word for word with the 1962 typical edition, n. 1081, printed p. 292, artifact PDF p. 373, on the page images on 2026-12-23. The 1861 facing Latin opens at an asterisk and ends 'Sanctus, &c.', both cues of that book's page layout. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.exclusions]]
+element = "rubrica-nota-asterisci"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en seq 2, printed p. xxviii (IA leaf 38). NOT IN THE 1962 MISSAL. This row explains an asterisk of the 1861 book's page layout ('N. B. This mark* refers to the subsequent part of the proper Prefaces.'). The 1962 Missal prints neither the mark nor the note, and each Preface here is complete."
+
+[[sections.exclusions]]
+element = "rubrica-nota-obeli"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en seq 8, printed p. xxix (IA leaf 39). NOT IN THE 1962 MISSAL. This row explains a dagger of the 1861 book's page layout ('N. B. Prefaces thus marked † are concluded in the same manner as this.'). The 1962 Missal prints neither the mark nor the note, and each Preface here is complete."
+
+[[sections.exclusions]]
+element = "rubrica-nota-nominis"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en seq 26, printed p. xxxii (IA leaf 42). NOT IN THE 1962 MISSAL. This row is the 1861 book's footnote to a double dagger in its own Preface of the Blessed Virgin. The 1962 Missal prints no such note."
+
 [[sections]]
 key = "canon"
 name = "The Canon of the Mass"
@@ -4211,15 +4337,6 @@ conditions = [{ kind = "unappointed", variable = "hanc_igitur", basis = "Shown o
 # page images, under the 2026-09-03 words rule. Word-exact elements are
 # exact-target; the others record their differences and stay antecedents.
 [[sections.element_provenance]]
-element = "te-igitur"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-te-igitur; n. 1088, printed p. 301, artifact PDF p. 382"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 2, printed p. xxxiii, IA leaf 43), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1088, printed p. 301, artifact PDF p. 382, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; imprimis/in primis (word division). 1962 inline rubrics are rubric."
-
-[[sections.element_provenance]]
 element = "te-igitur-cultoribus"
 lang = "la"
 relation = "antecedent"
@@ -4247,24 +4364,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 7, printed p. xxxiii-xxxiv, IA leaf 43-44), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1089, printed pp. 301-302, artifact PDF pp. 382-383, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
 
 [[sections.element_provenance]]
-element = "quam-oblationem"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes; n. 1100, printed p. 305, artifact PDF p. 386"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 11, printed p. xxxv, IA leaf 45), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1100, printed p. 305, artifact PDF p. 386, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. 1962 inline signing rubrics are rubric."
-
-[[sections.element_provenance]]
-element = "qui-pridie"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-consecratio; n. 1101, printed p. 306, artifact PDF p. 387"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 12, printed p. xxxv, IA leaf 45), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1101, printed p. 306, artifact PDF p. 387, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. 1962 inline rubrics are rubric."
-
-[[sections.element_provenance]]
 element = "forma-corporis"
 lang = "la"
 relation = "antecedent"
@@ -4281,15 +4380,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-consecratio; n. 1105, printed p. 307, artifact PDF p. 388"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 17, printed p. xxxvi, IA leaf 46), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1105, printed p. 307, artifact PDF p. 388, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "unde-et-memores"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis; n. 1106, printed p. 308, artifact PDF p. 389"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 19, printed p. xxxvi, IA leaf 46), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1106, printed p. 308, artifact PDF p. 389, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; necnon/nec non (word division). Flagged deletions were OCR around printed crosses."
 
 [[sections.element_provenance]]
 element = "supra-quae"
@@ -4328,15 +4418,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 27, printed p. xxxviii, IA leaf 48), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1110, printed pp. 310-311, artifact PDF pp. 391-392, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
 
 [[sections.element_provenance]]
-element = "per-ipsum"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis; n. 1112, printed p. 311, artifact PDF p. 392"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 29, printed p. xxxviii, IA leaf 48), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1112, printed p. 311, artifact PDF p. 392, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. 1962 inline rubrics are rubric."
-
-[[sections.element_provenance]]
 element = "per-omnia-saecula"
 lang = "la"
 relation = "antecedent"
@@ -4344,17 +4425,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis; before n. 1113 (unnumbered), printed p. 312, artifact PDF p. 393"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (canon-missae-la seq 30, printed p. xxxix, IA leaf 49), collated word by word on 2026-10-19 with the 1962 typical edition, before n. 1113 (unnumbered), printed p. 312, artifact PDF p. 393, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. Chant setting."
-
-[[sections.element_provenance]]
-element = "hanc-igitur"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "Missale Romanum, editio typica 1962; Canon Missae n. 1091, printed p. 303, artifact PDF p. 384; complete source and target prayer read on page images at 200 and 400 dpi on 2026-10-20"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C26 common Hanc igitur). The 1861 Cummiskey facing Latin (canon-missae-la seq 10, unchanged in canon-missae-la-turn-divided-2026-10-20, printed pp. xxxiv-xxxv, IA leaves n44-n45, artifact PDF pp. 45-46) was collated in full, Hanc through Amen, on 2026-10-20 with the 1962 typical edition, n. 1091, printed p. 303, artifact PDF p. 384, both read on page images at 200 and 400 dpi. All 39 spoken words agree exactly under the declared orthography; no prayer word is added, omitted or substituted. Differences are transformations only: ligatures, stress accents, capitals, jubeas/iubeas and pointing, including the source em rule between nostrum. and Amen., which is retained. The target Iungit manus. after numerari. and before Per Christum is an inline hand-joining rubric, absent from this source Latin row and separately accounted as ritual action, not a spoken wording variant. This finding establishes prayer wording only and supplies no target rubric, source change, new role or rights basis."
-
-
 
 [[sections.english_replacements]]
 element = "te-igitur"
@@ -4470,30 +4540,30 @@ note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complet
 [[sections.english_replacements]]
 element = "simili-modo"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en-turn-divided-2026-10-20", text_sha256 = "5c50aa75efce17c70bbf7e1ddc9256f58d825b38370bcfe631efb3f089f3e577" }
-english_turns = [{ key = "priest-1", seq = [1401], speaker = "priest" }]
+english_turns = [{ key = "priest-1", seq = [1401], speaker = "priest" }, { key = "priest-2", seq = [1402], speaker = "priest" }]
 turns_basis = "Actual registered Lasance English source page images, independently checked in the frozen source-word review. Source sequence 14; exact actor turns and printed cue presence only. Printed actor cues do not create functional versicle roles; no functional dialogue role is inferred from either the former witness or the target. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
 [sections.english_replacements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
-element = "simili-modo"
+elements = ["simili-modo", "forma-sanguinis-invitation"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complete selected current spoken extent from the independently checked numbered source pages; original source words, source actors and printed cues are retained. Source-specific ceremonies, unsupported variants and target witness gaps are not resolved. The original base artifacts and all target Latin, element order, slots and conditions remain unchanged. The separately printed invitatory paragraph is selected with the chalice form to match the existing paired Latin extents; every checked source word appears once across the two neighboring targets."
+note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complete selected current spoken extent from the independently checked numbered source pages; original source words, source actors and printed cues are retained. Source-specific ceremonies, unsupported variants and target witness gaps are not resolved. The original base artifacts and all target Latin, element order, slots and conditions remain unchanged. The invitation 'Take ye; and drink ye all of this:', a paragraph of its own in Lasance, stands here with the words of institution, where the 1962 Canon (n. 1103, printed p. 307) and the facing Latin print 'Accipite, et bibite ex eo omnes.' It is no part of the words of consecration."
 
 [[sections.english_replacements]]
 element = "forma-sanguinis"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en-turn-divided-2026-10-20", text_sha256 = "2263732bdefd34826a9de24979b2b84b81efc15bcba8e32087492e8e30c9ec6e" }
-english_turns = [{ key = "priest-1", seq = [1402], speaker = "priest" }, { key = "priest-2", seq = [1501], speaker = "priest" }]
-turns_basis = "Actual registered Lasance English source page images, independently checked in the frozen source-word review. Source sequence 14,15; exact actor turns and printed cue presence only. Printed actor cues do not create functional versicle roles; no functional dialogue role is inferred from either the former witness or the target. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
+english_turns = [{ key = "priest-1", seq = [1501], speaker = "priest" }]
+turns_basis = "Actual registered Lasance English source page images, independently checked in the frozen source-word review. Source sequence 15; exact actor turns and printed cue presence only. Printed actor cues do not create functional versicle roles; no functional dialogue role is inferred from either the former witness or the target. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
 [sections.english_replacements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
-elements = ["forma-sanguinis-invitation", "forma-sanguinis"]
+element = "forma-sanguinis"
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complete selected current spoken extent from the independently checked numbered source pages; original source words, source actors and printed cues are retained. Source-specific ceremonies, unsupported variants and target witness gaps are not resolved. The original base artifacts and all target Latin, element order, slots and conditions remain unchanged. The separately printed invitatory paragraph is selected with the chalice form to match the existing paired Latin extents; every checked source word appears once across the two neighboring targets."
+note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complete selected current spoken extent from the independently checked numbered source pages; original source words, source actors and printed cues are retained. Source-specific ceremonies, unsupported variants and target witness gaps are not resolved. The original base artifacts and all target Latin, element order, slots and conditions remain unchanged. This is the form of consecration alone. The invitation before it stands with simili-modo."
 
 [[sections.english_replacements]]
 element = "haec-quotiescumque"
@@ -4851,6 +4921,108 @@ relation = "antecedent"
 collation = "uncollated"
 note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Page-image-verified ordinary-page English from Lasance/Walsh 1945 revision, 1946 printing (printed p. 778, artifact PDF p. 788, checked 2026-11-25), replacing 1861 Cummiskey English. Not an approved liturgical translation."
 
+[[sections.latin_replacements]]
+element = "te-igitur"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "a5a138c5457dd325619d32283467bcbdd088a8b2c04a0e349b0967a5650d17ab" }
+latin_turns = [{ key = "priest-1", seq = [17], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 340, artifact PDF p. 454; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-te-igitur. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "te-igitur"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-te-igitur; n. 1088, printed p. 301, artifact PDF p. 382"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 340, artifact PDF p. 454, compared word for word with the 1962 typical edition, n. 1088, printed p. 301, artifact PDF p. 382, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "hanc-igitur"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "4f3bb53b2984c9e0b13dfc3c7701100865273700445332210ab2b216a596691a" }
+latin_turns = [{ key = "priest-1", seq = [18], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 341, artifact PDF p. 455; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-hanc-igitur. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "hanc-igitur"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "Missale Romanum, editio typica 1962; Canon Missae n. 1091, printed p. 303, artifact PDF p. 384; complete source and target prayer read on page images at 200 and 400 dpi on 2026-10-20"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 341, artifact PDF p. 455, compared word for word with the 1962 typical edition, n. 1091, printed p. 303, artifact PDF p. 384, on the page images on 2026-12-23. The 1861 facing Latin sets a dash before Amen. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "quam-oblationem"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "c5202c79e2419551fe5edbd8ff63d98397f8cc3a1fae5ba77518b3f6a45224da" }
+latin_turns = [{ key = "priest-1", seq = [19], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 341-342, artifact PDF p. 455-456; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-quam-oblationem. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "quam-oblationem"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes; n. 1100, printed p. 305, artifact PDF p. 386"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 341-342, artifact PDF p. 455-456, compared word for word with the 1962 typical edition, n. 1092, printed p. 303, artifact PDF p. 384, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "qui-pridie"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "a91a115112e4d7b072a16299008936d52152889370f1220634bd90313db4a921" }
+latin_turns = [{ key = "priest-1", seq = [20], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 342, artifact PDF p. 456; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-qui-pridie. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "qui-pridie"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-consecratio; n. 1101, printed p. 306, artifact PDF p. 387"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 342, artifact PDF p. 456, compared word for word with the 1962 typical edition, n. 1101, printed p. 306, artifact PDF p. 387, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "unde-et-memores"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "c5efca6d908fb12b778b1f208eb72a5a4a7887f9338b2d75584ff030d8066151" }
+latin_turns = [{ key = "priest-1", seq = [21], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 343, artifact PDF p. 457; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-unde-et-memores. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "unde-et-memores"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis; n. 1106, printed p. 308, artifact PDF p. 389"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 343, artifact PDF p. 457, compared word for word with the 1962 typical edition, n. 1106, printed p. 308, artifact PDF p. 389, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "per-ipsum"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-la-turn-divided-2026-10-20", text_sha256 = "9a9ca1402a16a05f7c7ca406b29f221b7f4e4c03e7377d46c8c79fa3b86cbd7c" }
+latin_turns = [{ key = "priest-1", seq = [22], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 345, artifact PDF p. 459; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-per-ipsum. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "per-ipsum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis; n. 1112, printed p. 311, artifact PDF p. 392"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 345, artifact PDF p. 459, compared word for word with the 1962 typical edition, n. 1112, printed p. 311, artifact PDF p. 392, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+
+
+
+
+
+
 [[sections]]
 key = "communio"
 name = "The Communion"
@@ -5002,15 +5174,6 @@ target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-communio-la seq 5, printed p. xl, IA leaf 50), collated word by word on 2026-10-19 with the 1962 typical edition, before n. 1118, printed p. 317, artifact PDF p. 398, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. Chant setting."
 
 [[sections.element_provenance]]
-element = "pax-domini"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; n. 1118, printed p. 317, artifact PDF p. 398"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-communio-la seq 601-602, printed p. xl, IA leaf 50), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1118, printed p. 317, artifact PDF p. 398, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing. Chant setting; words read on the image."
-
-[[sections.element_provenance]]
 element = "domine-jesu-christe-qui-dixisti"
 lang = "la"
 relation = "antecedent"
@@ -5018,15 +5181,6 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; n. 1121, printed p. 318, artifact PDF p. 399"
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-communio-la seq 12, printed p. xl-xli, IA leaf 50-51), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1121, printed p. 318, artifact PDF p. 399, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing."
-
-[[sections.element_provenance]]
-element = "domine-jesu-christe-fili-dei-vivi"
-lang = "la"
-relation = "antecedent"
-collation = "collated"
-collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; n. 1123, printed p. 319, artifact PDF p. 400"
-target_wording = "word-exact"
-note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey facing Latin (ordinarium-communio-la seq 13, printed p. xli, IA leaf 51), collated word by word on 2026-10-19 with the 1962 typical edition, n. 1123, printed p. 319, artifact PDF p. 400, read on the page image: the words agree. The differences are transformations under the 2026-09-03 words rule only: j, ae/oe ligatures, accents, capitals, pointing; nunquam/numquam (spelling)."
 
 [[sections.element_provenance]]
 element = "perceptio-corporis-tui"
@@ -5156,16 +5310,16 @@ note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complet
 [[sections.english_replacements]]
 element = "pax-domini"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided-complete-2026-10-20", text_sha256 = "0461fd60879a61bac7609b3a264f4ff1d62088a3a610540fff4476649ec93b36" }
-english_turns = [{ key = "priest-1", seq = [3801], speaker = "priest", printed_marker = "P." }, { key = "server-1", seq = [3901], speaker = "server", printed_marker = "R." }]
-turns_basis = "Actual registered Lasance English source page images, independently checked in the frozen source-word review. Source sequence 38,39; exact actor turns and printed cue presence only. Printed actor cues do not create functional versicle roles; no functional dialogue role is inferred from either the former witness or the target. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-communio-checked-english-v1"
+english_turns = [{ key = "priest-1", seq = [3], speaker = "priest", printed_marker = "P." }, { key = "server-1", seq = [4], speaker = "server", printed_marker = "R." }]
+turns_basis = "Lasance 1946 printed p. 95, artifact PDF p. 105; passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223-pax-domini. The turns follow the printed versicle and response signs."
 [sections.english_replacements.english]
-witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-communio-checked-english-v1"
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223"
 element = "pax-domini"
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. Complete selected current spoken extent from the independently checked numbered source pages; original source words, source actors and printed cues are retained. Source-specific ceremonies, unsupported variants and target witness gaps are not resolved. The original base artifacts and all target Latin, element order, slots and conditions remain unchanged."
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 95, artifact PDF p. 105), 2026-12-23. Here the book prints 'And with thy spirit.', as it does everywhere else the server answers the priest; at printed p. 787 it has 'Thy'. Not an approved liturgical translation."
 
 [[sections.english_replacements]]
 element = "agnus-dei"
@@ -5519,6 +5673,53 @@ collation_finding = "Missale Romanum, editio typica 1962, Ordo Missae n. 1120, p
 target_wording = "word-exact"
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Three complete Requiem invocations printed in Lasance/Walsh p. 788 (PDF p. 787); collated word-for-word against Missale Romanum 1962 n. 1120 (printed p. 318 / PDF p. 399) and Mame 1922 (printed p. 350 / PDF p. 464) on 200 dpi page images on 2026-11-25."
 
+[[sections.latin_replacements]]
+element = "pax-domini"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-la-turn-divided-complete-2026-10-20", text_sha256 = "0af54396bf50bed1b621ad05d9c358136ece9e607021bd8e6d9162be43b8cc48" }
+latin_turns = [{ key = "priest-1", seq = [23], speaker = "priest" }, { key = "server-1", seq = [24], speaker = "server", dialogue_role = "response", printed_marker = "R." }]
+turns_basis = "Mame 1922 printed p. 349, artifact PDF p. 463; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-pax-domini. The response stands after the printed response sign."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "pax-domini"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; n. 1118, printed p. 317, artifact PDF p. 398"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 349, artifact PDF p. 463, compared word for word with the 1962 typical edition, n. 1118, printed p. 317, artifact PDF p. 398, on the page images on 2026-12-23. The 1861 facing Latin prints this text without its crosses. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.latin_replacements]]
+element = "domine-jesu-christe-fili-dei-vivi"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-la-turn-divided-complete-2026-10-20", text_sha256 = "f0294b2c33f126b165ee8aebc40b7b6a4485ade5f3c261d1b49a4abd54afebc7" }
+latin_turns = [{ key = "priest-1", seq = [25], speaker = "priest" }]
+turns_basis = "Mame 1922 printed p. 350, artifact PDF p. 464; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223-domine-jesu-christe-fili-dei-vivi. The priest says the prayer; no P. is printed or supplied."
+[sections.latin_replacements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+element = "domine-jesu-christe-fili-dei-vivi"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; n. 1123, printed p. 319, artifact PDF p. 400"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. Complete Mame 1922 Latin, printed p. 350, artifact PDF p. 464, compared word for word with the 1962 typical edition, n. 1123, printed p. 319, artifact PDF p. 400, on the page images on 2026-12-23. The 1861 facing Latin prints 'tuis, semper inhærere'. Spelling, ligatures, accents, pointing and capitals are the 1922 printing's own."
+
+[[sections.english_replacements]]
+element = "rubrica-agnus-dei-in-missis-defunctorum"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided-complete-2026-10-20", text_sha256 = "b9c03c7cec72285fdd574a62d16f894388fe0fe7731a1a0d3c4e875b8b999979" }
+[sections.english_replacements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en"
+element = "rubrica-agnus-dei-in-missis-defunctorum"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book's version carries an asterisk of its own page layout."
+
+
+
+
 [[sections]]
 key = "conclusio"
 name = "The Ablutions and the Last Gospel"
@@ -5630,6 +5831,10 @@ basis = "Source row ...ordinarium-conclusio-en seq 10 is the heading of the adde
 [[sections.exclusions]]
 element = "et-famulos"
 basis = "Source row ...ordinarium-conclusio-en seq 11 is the added prayer Et famulos printed bodily; this inventory's absence class not-in-the-1962-ordo already types it so. The verified page-image passages of the 1962 Ordo Missae, passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio (marginal nn. 1113-1131) and passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-conclusio (nn. 1132-1139), run from Corpus tuum straight to Ite missa est and print no second Postcommunion, no seasonal Postcommunion rubric and no added prayer; RGMR 505 makes the Postcommunions follow the number and order of the orations at the beginning of Mass, and the seasonal second-oration regime they answered to is abolished by the 1960 code (see oblatio/a-cunctis). Excluded 2026-10-19 (C2 gap G6)."
+
+[[sections.exclusions]]
+element = "rubrica-communio"
+basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en-turn-divided-complete-2026-10-20 seq 4, printed p. xliii (IA leaf 53). NOT IN THE 1962 MISSAL. This row is a reference within the 1861 lay book ('... reads the COMMUNION, which may be seen in its proper place.'), not a rubric of any Missal. The day's Communion stands here itself."
 
 [[sections.turn_partitions]]
 element = "deo-gratias"
@@ -5963,7 +6168,7 @@ locus = "Ritus servandus VI, 1, which carries the gradual, the Alleluia, the tra
 
 [[slots]]
 key = "evangelium"
-after = "oblatio/rubrica-evangelium-proprium"
+after = "oblatio/dominus-vobiscum-ante-evangelium"
 propers = [
   "Gospel",
   "Gospel (vel)",
@@ -5979,7 +6184,7 @@ locus = "Ritus servandus VI, 2"
 
 [[slots]]
 key = "offertorium"
-after = "oblatio/rubrica-offertorium"
+before = "oblatio/oblatio-hostiae-heading"
 propers = ["Offertory"]
 locus = "Ritus servandus VII, 1"
 
@@ -5998,7 +6203,7 @@ locus = "Missale Romanum 1962, De Missa chrismatis, rubric 14, printed p. 153 (P
 
 [[slots]]
 key = "communio"
-after = "conclusio/rubrica-communio"
+before = "conclusio/dominus-vobiscum-ante-postcommunionem"
 propers = ["Communion"]
 locus = "Ritus servandus XI, 1"
 
@@ -6635,7 +6840,7 @@ chant_before = "oblatio/munda-cor-meum"
 reading_after = "oblatio/dominus-sit-in-corde-meo"
 omit = [
   "oblatio/rubrica-munda-cor-meum", "oblatio/dominus-vobiscum-ante-evangelium",
-  "oblatio/rubrica-evangelium-proprium", "oblatio/rubrica-post-evangelium",
+  "oblatio/rubrica-post-evangelium",
   "oblatio/laus-tibi-christe", "oblatio/rubrica-cum-sacerdote", "oblatio/per-evangelica-dicta",
 ]
 
@@ -6932,7 +7137,7 @@ exclude_ranges = [
   {first = "communio/rubrica-agnus-dei", last = "communio/domine-jesu-christe-qui-dixisti"},
   {first = "conclusio/initium-sancti-evangelii", last = "conclusio/deo-gratias"},
 ]
-exclude = ["oblatio/rubrica-offertorium", "praefatio/praefatio-paschalis", "canon/communicantes-pascha", "conclusio/rubrica-communio", "conclusio/dominus-vobiscum-ite-missa-est"]
+exclude = ["praefatio/praefatio-paschalis", "canon/communicantes-pascha", "conclusio/dominus-vobiscum-ite-missa-est"]
 include = ["praeparatio/gloria-in-excelsis-heading", "praeparatio/gloria-in-excelsis", "oblatio/gloria-patri", "canon/communicantes-continuatio", "canon/hanc-igitur-pascha-pentecoste"]
 
 [[special_mass_frames.seats]]
@@ -7037,22 +7242,17 @@ what = "No independently approved historical study source has been selected for 
 spanish-study-unavailable = [
   "praeparatio/rubrica-sacerdos-ad-pedes-altaris",
   "praeparatio/rubrica-benedictio-incensi-et-introitus",
-  "oblatio/rubrica-post-collectam",
   "oblatio/rubrica-munda-cor-meum",
-  "oblatio/rubrica-evangelium-proprium",
   "oblatio/rubrica-cum-sacerdote",
   "oblatio/credo-heading",
-  "oblatio/rubrica-offertorium",
   "oblatio/oblatio-hostiae-heading",
   "oblatio/rubrica-vinum-et-aqua",
   "oblatio/oblatio-calicis-heading",
   "oblatio/rubrica-incensatio-oblatorum",
   "oblatio/praefatio-heading",
   "praefatio/praefatio-communis-heading",
-  "praefatio/rubrica-nota-asterisci",
   "praefatio/praefatio-de-ss-trinitate-heading",
   "praefatio/praefatio-de-nativitate-heading",
-  "praefatio/rubrica-nota-obeli",
   "praefatio/praefatio-de-epiphania-heading",
   "praefatio/praefatio-de-quadragesima-heading",
   "praefatio/praefatio-de-sancta-cruce-heading",
@@ -7061,8 +7261,6 @@ spanish-study-unavailable = [
   "praefatio/praefatio-de-spiritu-sancto-heading",
   "praefatio/praefatio-de-beata-maria-virgine-heading",
   "praefatio/praefatio-de-apostolis-heading",
-  "praefatio/rubrica-nota-nominis",
-  "conclusio/rubrica-communio",
   "conclusio/rubrica-inclinatus-ante-altare",
 ]
 appointment-not-established = [
@@ -7093,7 +7291,7 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "praeparatio/adjutorium-nostrum" = { element = "praeparatio-adjutorium-nostrum", basis_sha256 = "684c56e6c4393137dd39bfcc2e2bd9a32205456b1e0d4c93ce5a4487fffd4a32", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [16], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [17], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "praeparatio/confiteor-sacerdotis" = { element = "praeparatio-confiteor-sacerdotis", basis_sha256 = "e9da5e061a06f7e926200a847fc0daf38870b9c878b8c5f831e6c1a15ebc331c", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [18], key = "priest-1", speaker = "priest" }] }
 "praeparatio/misereatur-tui" = { element = "praeparatio-misereatur-tui", basis_sha256 = "66eb645b8e1a019bf3a355be681e2a471f67c645fd633440c05937eabe673b37", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [19], key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [20], key = "priest-1", printed_marker = "P.", speaker = "priest" }] }
-"praeparatio/confiteor-ministrorum" = { element = "praeparatio-confiteor-ministrorum", basis_sha256 = "2fc1b8555f7e5a95f10fe5195cfeec20aa568cd78d29a27ee946b0faf7a2fe28", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [21], key = "confiteor-ministrorum", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/confiteor-ministrorum" = { element = "praeparatio-confiteor-ministrorum", basis_sha256 = "340049f0be09cc892a1a30fab15fb5043589454d9dee9f1cc0274d516a7cde41", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [21], key = "confiteor-ministrorum", printed_marker = "R.", speaker = "server" }] }
 "praeparatio/misereatur-vestri" = { element = "praeparatio-misereatur-vestri", basis_sha256 = "a5779fbaa15d2b2fb0cd298c8c6131be890e2b3b42b41aa68379c11f705a4afd", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [22], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [23], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "praeparatio/indulgentiam" = { element = "praeparatio-indulgentiam", basis_sha256 = "842bd508a5a916caef47c7c0994620fee6672331dbeeef1b7ebe732ce1ed0435", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [24], key = "priest-1", speaker = "priest" }, { seq = [25], dialogue_role = "response", key = "response-1", printed_marker = "R." }] }
 "praeparatio/deus-tu-conversus" = { element = "praeparatio-deus-tu-conversus", basis_sha256 = "a3cb67d627b3cf9e53ee4b989c45f09017eebb51256710e15d4ca8c851955379", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [26], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [27], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
@@ -7116,24 +7314,24 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "oblatio/munda-cor-meum" = { element = "oblatio-munda-cor-meum", basis_sha256 = "0e73ff7c005f98070d31a00467f53b0a12ceeb66601d762a675928a0cc131e02", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [48], key = "priest-prayer", speaker = "priest" }] }
 "oblatio/iube-domine-benedicere" = { element = "oblatio-iube-domine-benedicere", basis_sha256 = "1b334abad6d4a83f702a039ad2fdfc858c89e48e3423a28ecbe58e22d58994ec", reading_note = "Traducción de estudio de Triptych del latín de Lasance (1945). Sin aprobación litúrgica." }
 "oblatio/dominus-sit-in-corde-meo" = { element = "oblatio-dominus-sit-in-corde-meo", basis_sha256 = "ed5c5825012761080830eac5ac589fe07513f9260c1f32c4b1e34e9108df7276", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [50], key = "priest-prayer", speaker = "priest" }] }
-"oblatio/dominus-vobiscum-ante-evangelium" = { element = "oblatio-dominus-vobiscum-ante-evangelium", basis_sha256 = "06441916782db5b4fd50cfb2dce976da0a2f3112bcd065f444eeea182471f95a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [51], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [52], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [53], key = "priest-2", printed_marker = "P.", speaker = "priest" }, { seq = [54], key = "server-2", printed_marker = "R.", speaker = "server" }] }
+"oblatio/dominus-vobiscum-ante-evangelium" = { element = "oblatio-dominus-vobiscum-ante-evangelium", basis_sha256 = "12d10beed9f73c061a6bc7422cd3601b122c492f42fc624e8bda375a2ddef027", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [51], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [52], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [53], key = "priest-2", printed_marker = "P.", speaker = "priest" }, { seq = [54], key = "server-2", printed_marker = "R.", speaker = "server" }] }
 "oblatio/rubrica-post-evangelium" = { element = "oblatio-rubrica-post-evangelium", basis_sha256 = "36d893b573ff4a65c151c7806fe475f170ab4dfa651029683b6f418b4abed965", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "oblatio/laus-tibi-christe" = { element = "oblatio-laus-tibi-christe", basis_sha256 = "66c8325dfaa1a62f70de36a2a905c9e5d607398a94e3d2e0a6e38c06898d6571", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [56], key = "laus-tibi-christe", printed_marker = "R.", speaker = "server" }] }
 "oblatio/per-evangelica-dicta" = { element = "oblatio-per-evangelica-dicta", basis_sha256 = "e41c2c39d7d3c7922aa6747d820c9a45f8c5d9e6e5ee62e5211c6622b086a29e", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [57], key = "priest-prayer", speaker = "priest" }] }
 "oblatio/credo-in-unum-deum" = { element = "oblatio-credo-in-unum-deum", basis_sha256 = "e1a1a89f5a3bf28e0b4ef52cdcc2d3e01643f5e2bdb57c24f5fb6eea6bf39a46", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"oblatio/et-in-unum-dominum" = { element = "oblatio-et-in-unum-dominum", basis_sha256 = "a43e571ad82d5e7d1baf3512bc632004bc7482dbd40867bf06406018456045de", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/et-in-unum-dominum" = { element = "oblatio-et-in-unum-dominum", basis_sha256 = "2b96f830a783afa067c01b75a847029610df6672ab6a6f273276ca9dd4e7e545", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [59], key = "priest-1", speaker = "priest" }] }
 "oblatio/et-in-spiritum-sanctum" = { element = "oblatio-et-in-spiritum-sanctum", basis_sha256 = "0ab9d4fd2a7b548533a32f191a74691f6faed22f0de54e214ccc795295169706", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "oblatio/oremus-ante-offertorium" = { element = "oblatio-oremus-ante-offertorium", basis_sha256 = "ce57857b339ee2d6c2f833313440badf7d042813abbd62cd29268e0a66338b5d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "communio/oremus-ante-pater-noster" = { element = "oblatio-oremus-ante-offertorium", basis_sha256 = "5e1abda73fe97c5f88abf2c5045a96f017904ac3ca225a4c4c66b6cb04a56509", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "oblatio/suscipe-sancte-pater" = { element = "oblatio-suscipe-sancte-pater", basis_sha256 = "e4df62a4b7efb6c162c12de87c47b9e77003a771957ca34b15283dd73d55ec12", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [62], key = "priest-1", speaker = "priest" }] }
 "oblatio/deus-qui-humanae-substantiae" = { element = "oblatio-deus-qui-humanae-substantiae", basis_sha256 = "01d99f220071f13db26501571e24315bd2baf2e20810bc0deb9c5f2a7578f2c2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"oblatio/offerimus-tibi-domine" = { element = "oblatio-offerimus-tibi-domine", basis_sha256 = "1dc5304bac642ecc829501f3283d1b2b198ba29d7978f70a725388737fa65597", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/offerimus-tibi-domine" = { element = "oblatio-offerimus-tibi-domine", basis_sha256 = "4f2c70cb8c1a04586b0454d0be4ef9c4cab9c97a95dd310db517f924d505b974", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [64], key = "priest-1", speaker = "priest" }] }
 "oblatio/rubrica-inclinatus-ante-altare" = { element = "oblatio-rubrica-inclinatus-ante-altare", basis_sha256 = "e5c41caaecd28b1e68cc6bbe60284c4ba0fb81cab88c281a6d0fd4a63c49b082", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "oblatio/in-spiritu-humilitatis" = { element = "oblatio-in-spiritu-humilitatis", basis_sha256 = "a450c09ebfce5ecdb4d6751b136bd2ba86dc2f33acaacb503d8d9fee68019523", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [66], key = "priest-1", speaker = "priest" }] }
 "oblatio/rubrica-benedictio-panis-et-vini" = { element = "oblatio-rubrica-benedictio-panis-et-vini", basis_sha256 = "7e0527195e80c18b33b94f2757e5e7522f6acc97a6348059d3ace4895426cb42", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"oblatio/veni-sanctificator" = { element = "oblatio-veni-sanctificator", basis_sha256 = "a1fc7b72082f8d5c1102c15f0ee35bd04d6af649ed8c6134e05e5c386fb3cbbb", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/veni-sanctificator" = { element = "oblatio-veni-sanctificator", basis_sha256 = "72747f92665c889f55e7ed75bd9800d4c2ba671e9c9f464497bd9f36301ed885", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [68], key = "priest-1", speaker = "priest" }] }
 "oblatio/rubrica-benedictio-incensi" = { element = "oblatio-rubrica-benedictio-incensi", basis_sha256 = "71b0d1c979ed85b4af5e9b5aeec87573a20a390bbe13505d5fd92d973c6d0533", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"oblatio/per-intercessionem" = { element = "oblatio-per-intercessionem", basis_sha256 = "e0df5e4228479e631f88a0b86fc53811b37cc5eb163f31ad7f53e7531de40202", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/per-intercessionem" = { element = "oblatio-per-intercessionem", basis_sha256 = "1ae2fa42d0a753723a05fd1b768aabcdb694f652e626103d03b342b6f0204f27", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [70], key = "priest-1", speaker = "priest" }] }
 "oblatio/incensum-istud" = { element = "oblatio-incensum-istud", basis_sha256 = "8917103b6b24cfc1dd1fb7b81617eec195ca0fa2b6d269b40ff5adf951528642", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "oblatio/rubrica-incensatio-altaris" = { element = "oblatio-rubrica-incensatio-altaris", basis_sha256 = "d964e5d21796f4ada93704c08021417cc9db1c43a8f786da4c251779d30b249b", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "oblatio/dirigatur-domine" = { element = "oblatio-dirigatur-domine", basis_sha256 = "539bb6d4e09d64cc98d1c83317cb2c22d1249d469416e0f57a1767cab8a7b9b3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
@@ -7149,28 +7347,28 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "oblatio/pes-meus-stetit" = { element = "oblatio-pes-meus-stetit", basis_sha256 = "d483f300985c41e2d23b65115cd482277fed5167e33e30ac33fa51b147cbf62b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "oblatio/gloria-patri" = { element = "oblatio-gloria-patri", basis_sha256 = "8c80eebd4a11696fb8fa9b3fbbc60253696623a2368b455171caf8b2b07661a7", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [86], key = "priest-1", speaker = "priest" }] }
 "oblatio/rubrica-inclinatus-ante-medium-altaris" = { element = "oblatio-rubrica-inclinatus-ante-medium-altaris", basis_sha256 = "75ccf3c54a88f449cb3eace089747ba10fe625c1e281c9517db62e283b316ad7", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"oblatio/suscipe-sancta-trinitas" = { element = "oblatio-suscipe-sancta-trinitas", basis_sha256 = "29bb4960527318d120b260d2add2e32004a46ef97fff0463bd738418ab41edc7", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/suscipe-sancta-trinitas" = { element = "oblatio-suscipe-sancta-trinitas", basis_sha256 = "13a4eda2119ea6a393be7d03a04c52f749b1ae6d2aeaaf9f6dbf2e20912f2cf3", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [88], key = "priest-1", speaker = "priest" }] }
 "oblatio/rubrica-conversus-ad-populum" = { element = "oblatio-rubrica-conversus-ad-populum", basis_sha256 = "21e181d9955c185ca60d8fdb40bea996519cbe36d96e1745370766ab79d58bfb", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "oblatio/orate-fratres" = { element = "oblatio-orate-fratres", basis_sha256 = "3248b4be9dd005d9e01be816c6ea4ad1452996c845963f6f34e6f3c883fd5641", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "oblatio/suscipiat-dominus" = { element = "oblatio-suscipiat-dominus", basis_sha256 = "19659d354d3432101b4c3774ab556dd6b5ff0fad0642449420da2b0097881217", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [91], key = "suscipiat-dominus", speaker = "server" }] }
-"oblatio/per-omnia-saecula" = { element = "oblatio-per-omnia-saecula", basis_sha256 = "2aaa4980e4845f26a6dea029ef63d60145cf62190ddfd8efcae47cb06484a83e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [92], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [93], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"oblatio/per-omnia-saecula" = { element = "oblatio-per-omnia-saecula", basis_sha256 = "05adf6ee9bdec8e2d3520d9205c21d0cf746523d30e74f4d1b833d9dff99b60e", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [92], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [93], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "oblatio/sursum-corda" = { element = "oblatio-sursum-corda", basis_sha256 = "b635226f872bd410ce5d2e040315ab2d178b22583de74cc3fc0f34eda94a80c3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [94], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [95], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [96], dialogue_role = "versicle", key = "priest-2", printed_marker = "P.", speaker = "priest" }, { seq = [97], dialogue_role = "response", key = "server-2", printed_marker = "R.", speaker = "server" }, { seq = [98], dialogue_role = "versicle", key = "priest-3", printed_marker = "P.", speaker = "priest" }, { seq = [99], dialogue_role = "response", key = "server-3", printed_marker = "R.", speaker = "server" }] }
-"praefatio/praefatio-communis" = { element = "praefatio-praefatio-communis", basis_sha256 = "06988995eb8f336db903e199d943381f27d276911e593c8dea793eef083681fb", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-communis" = { element = "praefatio-praefatio-communis", basis_sha256 = "d879564ea7ace654b85a0ec1b473002f2b70988bf8181679479d6120d5245efc", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [100], key = "priest-1", speaker = "priest" }] }
 "praefatio/sanctus" = { element = "praefatio-sanctus", basis_sha256 = "7cfbd7e7ef71135efb8d42f59592639cdc125ad9aa82a24653c9663af2253d9a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "praefatio/sanctus-post-praefationem" = { element = "praefatio-sanctus", basis_sha256 = "45540342b5040f5ddb1eca6cca9381a2cf93808272abcebb3d3950a82a466a85", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "praefatio/praefatio-de-ss-trinitate" = { element = "praefatio-praefatio-de-ss-trinitate", basis_sha256 = "46444d8e2e26edd9176269ecc79ca55789a3a152c477bbd09e0ba002e8bf089a", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [102], key = "source-body" }] }
 "praefatio/praefatio-de-epiphania" = { element = "praefatio-praefatio-de-epiphania", basis_sha256 = "12266d41b6b9baa02c349ec0763c4fcb677c6d786efcc044f6509f90c931d290", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [103], key = "source-body" }] }
 "praefatio/praefatio-paschalis" = { element = "praefatio-praefatio-paschalis", basis_sha256 = "5bdb65cf76e4cd1f9f003ac5c57ee9f65ca8fc9d58c1d3b9c0351dae2a628abb", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [104], key = "source-body" }] }
 "praefatio/praefatio-de-ascensione" = { element = "praefatio-praefatio-de-ascensione", basis_sha256 = "ca5273c4eca5f38a2089fd0ecafd29f46e8b77510cd3d2d8aca6471726a7766e", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [105], key = "source-body" }] }
-"praefatio/praefatio-de-spiritu-sancto-initium" = { element = "praefatio-praefatio-de-spiritu-sancto-initium", basis_sha256 = "4787a10f92743d79d1467b6640c09d27d6102e61bdaab27a9fca11d204c0bbae", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", through = "Dios todopoderoso y eterno." }
-"praefatio/praefatio-de-spiritu-sancto" = { element = "praefatio-praefatio-de-spiritu-sancto", basis_sha256 = "162b1a39b019d1b411bc3af32efeb5b396259c2273ce721bab5f5aebd275c661", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", spanish_span = { text = "[ en este día ]", rubric = "Las palabras entre corchetes se dicen desde la vigilia de Pentecostés hasta el sábado siguiente. En las demás Misas se omiten." } }
+"praefatio/praefatio-de-spiritu-sancto-initium" = { element = "praefatio-praefatio-de-spiritu-sancto-initium", basis_sha256 = "f40da5ac13a2fa64e28a2ddad537749b854b606159aff20a74db43ccd9d2f37b", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [106], key = "priest-1", speaker = "priest" }] }
+"praefatio/praefatio-de-spiritu-sancto" = { element = "praefatio-praefatio-de-spiritu-sancto", basis_sha256 = "ada7de9ea4011b93a3e3add8510cab98333a8ddf6e1f82df5b1c5333f973e6d3", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", spanish_span = { text = "[ en este día ]", rubric = "Las palabras entre corchetes se dicen desde la vigilia de Pentecostés hasta el sábado siguiente. En las demás Misas se omiten." }, turns = [{ seq = [107], key = "priest-1", speaker = "priest" }] }
 "praefatio/praefatio-de-beata-maria-virgine" = { element = "praefatio-praefatio-de-beata-maria-virgine", basis_sha256 = "0b6d6c860752dfef66ad6802323840208ccd51d950644459941a18fe3cdb51c5", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [108], key = "source-body" }] }
 "praefatio/praefatio-de-apostolis" = { element = "praefatio-praefatio-de-apostolis", basis_sha256 = "bbc9e1743dfdde61f6794aa312a852ac0ca52723f20893480df2ce8b14959741", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [109], key = "source-body" }] }
 "praefatio/praefatio-sacro-corde" = { element = "praefatio-praefatio-sacro-corde", basis_sha256 = "fc83dad3dbc63800bb77cb88ac7bb4794c4ee7a6203265b86801cab8b2a442ac", reading_note = "Traducción de estudio de Triptych del latín de Schott (1929). Sin aprobación litúrgica.", turns = [{ seq = [110], key = "priest-1", speaker = "priest" }] }
 "praefatio/praefatio-christo-rege" = { element = "praefatio-praefatio-christo-rege", basis_sha256 = "87efbd5704f2ee142b544e4bfdf67cf6fe44ee188f3bdc9f7ccb820128aa2181", reading_note = "Traducción de estudio de Triptych del latín de Schott (1929). Sin aprobación litúrgica.", turns = [{ seq = [111], key = "priest-1", speaker = "priest" }] }
 "praefatio/praefatio-sancto-ioseph" = { element = "praefatio-praefatio-sancto-ioseph", basis_sha256 = "ce4f3fe70a3248366ff839226e85151214e6b0b1c78b4b38fcc2362ea06ca237", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica. Se conservan las dos opciones impresas en 1922.", turns = [{ seq = [112], key = "priest-1", speaker = "priest" }] }
 "canon/canon-heading" = { element = "canon-canon-heading", basis_sha256 = "8aa56f73cf10e62bd75cadb085271a567a43b55d877464be7beffbd947fc2fa7", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"canon/te-igitur" = { element = "canon-te-igitur", basis_sha256 = "0e5deca27ccc4327dfd5e6b36d9f07f02e26054c1e124004de26a052b596a0e6", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/te-igitur" = { element = "canon-te-igitur", basis_sha256 = "d9138a4f9512eeae1baf9302b542958409b096c1ed3ddc79b743023c3cff6ae6", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [114], key = "priest-1", speaker = "priest" }] }
 "canon/te-igitur-cultoribus" = { element = "canon-te-igitur-cultoribus", basis_sha256 = "f6a8120d5aa700e5cdd213bbb6a10127d17b44cf3643272a247d3f7eff0b05f2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/commemoratio-vivorum-heading" = { element = "canon-commemoratio-vivorum-heading", basis_sha256 = "d36b276a2bd2b68c12c679c27de64ed21e872dbef9db60dbe9cf2f087468ce38", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "canon/memento-domine" = { element = "canon-memento-domine", basis_sha256 = "cdde39170add1bcb7909eeb082b5069c2afa02b7e95de75d2b01be3e84a25edc", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
@@ -7178,16 +7376,16 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "canon/et-omnium-circumstantium" = { element = "canon-et-omnium-circumstantium", basis_sha256 = "24032de50cbad8fabf06b2ef70620a32f7120f1d3a89f921462da8e05f03cc3a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/communicantes" = { element = "canon-communicantes", basis_sha256 = "d6c53ef19bd35b51a6f0543d8db0b65bf26c38c801323827d0b2a663c5beb802", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", through = "nuestro Dios y Señor," }
 "canon/rubrica-manus-expansae" = { element = "canon-rubrica-manus-expansae", basis_sha256 = "93021b019144197b61e4338524214abe5542f6f04b58454985b50e011948991f", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"canon/hanc-igitur" = { element = "canon-hanc-igitur", basis_sha256 = "087d4dbf6f93bf579ef404d6a783a3abf90003bb0bae03211ca2d42f62cc3581", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"canon/quam-oblationem" = { element = "canon-quam-oblationem", basis_sha256 = "ae2b0f47ee89b1c64f92819f4b62f45370f2f41a6bc6e5282dcee752cca15a3b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"canon/qui-pridie" = { element = "canon-qui-pridie", basis_sha256 = "d4699a424b766551e632ef69be7347e15ff41d84e0c1d2c4e34e1789ec951325", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/hanc-igitur" = { element = "canon-hanc-igitur", basis_sha256 = "a5bd111dc15552c1bb6403fdfb6c4dc0ca03d940f2d00e4495dbc94845d60c10", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [122], key = "priest-1", speaker = "priest" }] }
+"canon/quam-oblationem" = { element = "canon-quam-oblationem", basis_sha256 = "f56221c6139664fccc9b3c5744b46720514f19ec49affe6302ee34e0b510b99c", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [123], key = "priest-1", speaker = "priest" }] }
+"canon/qui-pridie" = { element = "canon-qui-pridie", basis_sha256 = "92f016a6283e4740ab8e90098c1a9cd57c26953e73ff5ea5d6ae766f5eddbc03", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [124], key = "priest-1", speaker = "priest" }] }
 "canon/forma-corporis" = { element = "canon-forma-corporis", basis_sha256 = "665e6db0ce5f37579d715c5e3d7268d46234755b7e49246d5cd346c9eae821a9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/rubrica-elevatio-hostiae" = { element = "canon-rubrica-elevatio-hostiae", basis_sha256 = "9a938f1a3e7f56f2a38dd08023ad14d85a8061dcb15b71b7618733406668a6c1", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "canon/simili-modo" = { element = "canon-simili-modo", basis_sha256 = "800829a8131177d9aae4f4a119142a8ee95b8b8af3a04a681451b1c764e861c5", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [127], key = "priest-1", speaker = "priest" }] }
 "canon/forma-sanguinis" = { element = "canon-forma-sanguinis", basis_sha256 = "72c3b9f3f3940d192c41e77c94f9c7d73fe665910789ffa9f5ffc324dda84f24", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [128], key = "priest-1", speaker = "priest" }] }
 "canon/haec-quotiescumque" = { element = "canon-haec-quotiescumque", basis_sha256 = "9fd33d6bf3813d146e1a6cd340d80ca548cafdf1ee90dcfa8e2e952de8b4421f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/rubrica-elevatio-calicis" = { element = "canon-rubrica-elevatio-calicis", basis_sha256 = "ae9c9662425ad10a5f30760027da5225deccfdd3d5cc89d68c89104473bba140", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
-"canon/unde-et-memores" = { element = "canon-unde-et-memores", basis_sha256 = "6d465e26669828066d0b730f24b0948d65b1a86a95ac462912297e9ac80e461b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/unde-et-memores" = { element = "canon-unde-et-memores", basis_sha256 = "48ebbd7e67674f2445db4ebaccb8fa8b48e636fed54702234d09bb29c7b2966a", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [131], key = "priest-1", speaker = "priest" }] }
 "canon/supra-quae" = { element = "canon-supra-quae", basis_sha256 = "5f11686afe6b0c4581b6f8ce263b46e6b62badb4650e5356af88d99e4706c249", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/supplices" = { element = "canon-supplices", basis_sha256 = "78374903f12fc5c4a1f0a20aa46c936b05ab4df4deef9ce5b6522897370121ad", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [133], key = "priest-1", speaker = "priest" }] }
 "canon/commemoratio-defunctorum-heading" = { element = "canon-commemoratio-defunctorum-heading", basis_sha256 = "b0362a2e8e1b63edc2cc75f53a16c3423b693872164986b53d748af3f86f8f3e", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
@@ -7197,13 +7395,13 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "canon/rubrica-percussio-pectoris" = { element = "canon-rubrica-percussio-pectoris", basis_sha256 = "7e0b041e364576ae1d88ffbf5aaa40e0d33020d41d96ccdcdae9dde4cfbe026d", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "canon/nobis-quoque" = { element = "canon-nobis-quoque", basis_sha256 = "04eac5ea42c72b5ff123fb5889a32c9e03f5a3041520957137a41fd731c1fe1e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "canon/per-quem" = { element = "canon-per-quem", basis_sha256 = "2d11e3ea743b34e8c85c5171512243a8506c03b682907a3a550667bfc9269323", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [140], key = "priest-1", speaker = "priest" }] }
-"canon/per-ipsum" = { element = "canon-per-ipsum", basis_sha256 = "d159b8ac3f47ee3a837e09262f4343ea6c71ad553d4f59d8263fbea99830a755", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/per-ipsum" = { element = "canon-per-ipsum", basis_sha256 = "0e54b329c04162afffe38e58b2a25cf95452b4e270af8f022180720f963411e0", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [141], key = "priest-1", speaker = "priest" }] }
 "canon/per-omnia-saecula" = { element = "canon-per-omnia-saecula", basis_sha256 = "6d9500f242422ce87ba1a39a98d5752fdd9341d0b33de8a37857c284c16e6ccb", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [142], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [143], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "communio/per-omnia-saecula-post-libera-nos" = { element = "canon-per-omnia-saecula", basis_sha256 = "13044997ac8e5512b27b63e11a4652a5b722945f5111eb92fa8edfc7d09896c3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [142], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [143], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "communio/praeceptis-salutaribus" = { element = "communio-praeceptis-salutaribus", basis_sha256 = "3b60bf59882b9f8fdbed18360080c1303ea6a1a0f996d1f3b898097892769d20", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "communio/pater-noster" = { element = "communio-pater-noster", basis_sha256 = "b9057fa922c9192e7eab7acbcb65aae76838584f6269630247384179269b020e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [145], key = "priest-1", speaker = "priest" }, { seq = [146], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [147], key = "priest-2", printed_marker = "P.", speaker = "priest" }] }
 "communio/libera-nos" = { element = "communio-libera-nos", basis_sha256 = "3eda70f03175629e6d16b97c3c44996fa92893d40e58b034f8c8b45733403725", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"communio/pax-domini" = { element = "communio-pax-domini", basis_sha256 = "1c0553af781a7eda6e34e2a56c1dddb0cddbd6e5fb6d7e84b6d54085881cd6ee", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [149], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [150], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"communio/pax-domini" = { element = "communio-pax-domini", basis_sha256 = "fd0632362897a10f34e22ce02b6c8e333e6a3ad389db4e9f4d368355a25eb29c", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [149], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [150], dialogue_role = "response", key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "communio/rubrica-commixtio" = { element = "communio-rubrica-commixtio", basis_sha256 = "ecc329ff81476541da685cf4b705d92128059acf1bcee87a4693930273d03dd8", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "communio/rubrica-agnus-dei" = { element = "communio-rubrica-agnus-dei", basis_sha256 = "2299bca0a5dd93851fe68ef6ec8aad6d5fb066e52b623a541ab090b167ab1da1", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "communio/agnus-dei" = { element = "communio-agnus-dei", basis_sha256 = "6dbb3efb92290a20624552132c7fddd8c15235bb25a5a296a4a59bfe71d7a2e3", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [154, 155, 156], key = "priest-1", speaker = "priest" }] }
@@ -7211,7 +7409,7 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "communio/agnus-dei-defunctorum" = { element = "communio-agnus-dei-defunctorum", basis_sha256 = "c837fb163482048c29f570c84d21c3777ac5db3518c3a2d583eed3448f0caf2c", reading_note = "Traducción de estudio de Triptych del latín de Lasance (1945). Sin aprobación litúrgica.", turns = [{ seq = [158, 159, 160], key = "priest", speaker = "priest" }] }
 "communio/rubrica-oratio-omittenda" = { element = "communio-rubrica-oratio-omittenda", basis_sha256 = "df2d1a000c5ba90c2a8d120e4b6d65173e77cba426bb5666a92a961d9952446a", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "communio/domine-jesu-christe-qui-dixisti" = { element = "communio-domine-jesu-christe-qui-dixisti", basis_sha256 = "ad8e0d23b22ed5b15c651bf9656f4017a185052d3557170664072cd2685516e7", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
-"communio/domine-jesu-christe-fili-dei-vivi" = { element = "communio-domine-jesu-christe-fili-dei-vivi", basis_sha256 = "9d33b328af6b9e8549f7918fdd3616146eb205cd4245fe7583caa753cc448122", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/domine-jesu-christe-fili-dei-vivi" = { element = "communio-domine-jesu-christe-fili-dei-vivi", basis_sha256 = "62678e486c269ec52963429faac8c4046909646197af9a9fdd2a650db33a124e", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [163], key = "priest-1", speaker = "priest" }] }
 "communio/perceptio-corporis-tui" = { element = "communio-perceptio-corporis-tui", basis_sha256 = "53f48f9381fe0121d0385ea36437d18fa76578a7d1029574e7936704201cdc6e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "communio/rubrica-panem-coelestem" = { element = "communio-rubrica-panem-coelestem", basis_sha256 = "09cc9c5107dc01effe8dfdefb955a2f0a24d4aae44856f968e9b5fcfbee50394", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
 "communio/panem-coelestem" = { element = "communio-panem-coelestem", basis_sha256 = "c2412ea91319411a0a5a053e683fe4c513e9a87effb247d4a44a7bafe49995ca", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
@@ -7303,11 +7501,6 @@ basis = "[hymn_rules] and its locus: the Creed state of each principal Mass, cre
 [[undated.rules]]
 predicate = "1962-lavabo-doxology"
 text = "Left out in Masses of the Dead, and in Masses of the season from Passion Sunday to Holy Thursday."
-
-[[undated.rules]]
-elements = ["praefatio/rubrica-nota-asterisci"]
-unfolded = true
-text = "This note belongs to the Prefaces for certain days."
 
 [[undated.rules]]
 elements = ["praefatio/sanctus-post-praefationem"]

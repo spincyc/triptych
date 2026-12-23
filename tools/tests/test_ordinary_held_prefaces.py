@@ -26,6 +26,13 @@ class HeldPrefaceExtents(unittest.TestCase):
             with artifact.open(newline='') as stream:
                 cls.sources[lang] = {row['element_key']: row['english' if lang == 'en' else 'latin']
                                      for row in csv.DictReader(stream, delimiter='\t')}
+        # The complete Latin of these Prefaces is carried from Mame 1922.
+        mame = ROOT / ('src/sources/works/catholic-church/missale-romanum/editions/'
+                       '1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/'
+                       'coldrev-1962-ordinary-exact-latin/text.tsv')
+        with mame.open(newline='') as stream:
+            cls.complete_latin = {row['element_key']: row['latin']
+                                  for row in csv.DictReader(stream, delimiter='\t')}
         cls.complete_english = {}
         for group in ('a', 'b'):
             artifact = ROOT / ('src/sources/works/francis-xavier-lasance/the-new-roman-missal/'
@@ -38,10 +45,10 @@ class HeldPrefaceExtents(unittest.TestCase):
     def translation(self, key, lang):
         return next(row for row in self.elements['praefatio/' + key]['translations'] if row['lang'] == lang)
 
-    def test_trinity_keeps_partial_latin_and_complete_historical_english(self):
+    def test_trinity_keeps_complete_latin_and_complete_historical_english(self):
         row = self.translation('praefatio-de-ss-trinitate', 'la')
-        self.assertEqual(row['text'], self.sources['la']['praefatio-de-ss-trinitate'])
-        self.assertNotIn('target_wording', row)
+        self.assertEqual(row['text'], self.complete_latin['praefatio-de-ss-trinitate'])
+        self.assertEqual(row['target_wording'], 'word-exact')
         self.assertEqual(row['collation'], 'collated')
         english_artifact = ROOT / ('src/sources/works/francis-xavier-lasance/the-new-roman-missal/'
             'editions/benziger-revised-1945/artifacts/'
@@ -55,44 +62,56 @@ class HeldPrefaceExtents(unittest.TestCase):
         self.assertNotIn('target_wording', english)
         self.assertNotIn('praefatio/praefatio-de-ss-trinitate-initium', self.elements)
         self.assertNotIn('junction', self.elements['praefatio/praefatio-de-ss-trinitate'])
-        self.assertTrue(self.translation('praefatio-de-ss-trinitate', 'la')['text'].endswith(' Sanctus, &c.'))
+        self.assertTrue(row['text'].endswith(' dicentes:'))
+        self.assertNotIn('&c.', row['text'])
         self.assertTrue(english['text'].endswith(':'))
         self.assertNotIn('&c.', english['text'])
         self.assertTrue(english['text'].startswith('IT IS'))
 
-    def test_eight_partial_prefaces_keep_their_cues_variants_and_no_exact_grade(self):
+    def test_eight_prefaces_are_complete_and_word_exact(self):
         keys = ['praefatio-de-nativitate', 'praefatio-de-epiphania', 'praefatio-de-quadragesima',
                 'praefatio-de-sancta-cruce', 'praefatio-paschalis', 'praefatio-de-ascensione',
                 'praefatio-de-beata-maria-virgine', 'praefatio-de-apostolis']
         for key in keys:
             with self.subTest(key=key):
                 row = self.translation(key, 'la')
-                self.assertEqual(row['text'], self.sources['la'][key])
-                self.assertEqual((row['relation'], row['collation']), ('antecedent', 'collated'))
-                self.assertNotIn('target_wording', row)
-                self.assertIn('&c.', row['text'])
-        self.assertIn('infusit', self.translation('praefatio-de-nativitate', 'la')['text'])
-        self.assertIn('humam', self.translation('praefatio-de-sancta-cruce', 'la')['text'])
-        self.assertIn('[ in hoc potissimum nocte vel die, vel ] in hoc', self.translation('praefatio-paschalis', 'la')['text'])
-        self.assertIn('colaudare', self.translation('praefatio-de-beata-maria-virgine', 'la')['text'])
+                self.assertEqual(row['text'], self.complete_latin[key])
+                self.assertEqual((row['relation'], row['collation'], row['target_wording']),
+                                 ('antecedent', 'collated', 'word-exact'))
+                self.assertNotIn('&c.', row['text'])
+                self.assertTrue(row['text'].startswith('Vere dignum'))
+                self.assertTrue(row['text'].endswith('dicentes:'))
+        # The 1861 book's own slips are not carried any more.
+        self.assertIn('infulsit', self.translation('praefatio-de-nativitate', 'la')['text'])
+        self.assertIn('humani', self.translation('praefatio-de-sancta-cruce', 'la')['text'])
+        self.assertIn('collaudare', self.translation('praefatio-de-beata-maria-virgine', 'la')['text'])
 
     def test_nine_complete_historical_english_bodies_keep_their_source_extent_in_both_frames(self):
         self.assertEqual(len(self.complete_english), 9)
+        # 2026-12-23: the Preface of the Apostles is read again on the 1946
+        # printing, which prints its full point before "And therefore".
+        sources = dict.fromkeys(self.complete_english,
+                                'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945')
+        sources['praefatio-de-apostolis'] += '-printing-1946'
+        lasance_1946 = ROOT / ('src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/'
+                               '1946-benziger-revised-1945/artifacts/ordinary-corrections-en-20261223/text.tsv')
+        with lasance_1946.open(newline='') as stream:
+            reread = {row['element_key']: row['english'] for row in csv.DictReader(stream, delimiter='	')}
+        bodies = {**self.complete_english, 'praefatio-de-apostolis': reread['praefatio-de-apostolis']}
         for calendar in ('roman-1962', 'roman-pre-1955'):
             document = json.loads((browser_data_root(ROOT) / f'structure/ordinary/{calendar}.json').read_text())
             elements = {element['key']: element for section in document['sections']
                         for element in section['elements']}
-            for key, source in self.complete_english.items():
+            for key, source in bodies.items():
                 with self.subTest(calendar=calendar, key=key):
                     element = elements['praefatio/' + key]
                     english = next(row for row in element['translations'] if row['lang'] == 'en')
                     self.assertEqual(english['text'], source)
-                    self.assertEqual(english['source_id'],
-                        'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945')
+                    self.assertEqual(english['source_id'], sources[key])
                     self.assertEqual((english['relation'], english['collation']),
                                      ('antecedent', 'uncollated'))
                     self.assertNotIn('target_wording', english)
-                    self.assertTrue(source.startswith('IT IS'))
+                    self.assertTrue(source.upper().startswith('IT IS'))
                     self.assertTrue(source.endswith(':'))
                     self.assertNotIn('&c.', source)
                     self.assertNotIn('junction', element)

@@ -104,6 +104,15 @@ def elements(file: dict):
             yield element
 
 
+def lasance_1946_prefaces() -> dict[str, str]:
+    """The Prefaces read again on the 1946 printing on 2026-12-23."""
+    source = ROOT / ("src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/"
+                     "1946-benziger-revised-1945/artifacts/ordinary-corrections-en-20261223/text.tsv")
+    with source.open(newline="") as stream:
+        return {row["element_key"]: row["english"] for row in csv.DictReader(stream, delimiter="\t")
+                if row["element_key"].startswith("praefatio-")}
+
+
 class OrdinaryStructure(unittest.TestCase):
     """What the generated files must say, whatever the page does with them."""
 
@@ -602,25 +611,39 @@ class OrdinaryStructure(unittest.TestCase):
         headings = [(section, row) for section, row in replacements
                     if section == "praefatio" and row["element"].endswith("-heading")]
         self.assertEqual(len(headings), 11)
-        replacements = [one for one in replacements if one not in headings]
-        self.assertEqual(len(replacements), 118)
+        # 2026-12-23: three rubrics likewise take a study English of the
+        # Missal's own rubric. They are read, not spoken.
+        rubrics = [(section, row) for section, row in replacements if row["element"] in (
+            "rubrica-benedictio-incensi-et-introitus", "rubrica-epistola",
+            "rubrica-agnus-dei-in-missis-defunctorum")]
+        self.assertEqual(len(rubrics), 3)
+        replacements = [one for one in replacements if one not in headings and one not in rubrics]
+        self.assertEqual(len(replacements), 119)
         replacement_keys = {("roman-1962", section + "/" + row["element"], "en")
                             for section, row in replacements}
         expected |= replacement_keys
         # 2026-11-12 ordinary-eight + 2026-11-25 exact-target Latin upgrades:
-        # 21 existing 1962 Latin bodies are replaced by Mame 1922 source rows
-        # with their own reviewed turns. The original 8 remain bound to the
+        # 40 existing 1962 Latin bodies are replaced by Mame 1922 source rows
+        # with their own reviewed turns (19 of them on 2026-12-23). The original 8 remain bound to the
         # parser review's exact new_source_turns.
         latin_replacements = [
             (section["key"], row)
             for section in inventory["sections"]
             for row in section.get("latin_replacements", [])
         ]
-        self.assertEqual(len(latin_replacements), 21)
+        self.assertEqual(len(latin_replacements), 40)
         latin_replacement_keys = {("roman-1962", section + "/" + row["element"], "la")
                                   for section, row in latin_replacements}
         expected |= latin_replacement_keys
         replacement_keys = replacement_keys | latin_replacement_keys
+        # 2026-12-23: the pre-1955 frame takes the same kinds of row.
+        pre_inventory = tomllib.loads((ROMAN_1962_INVENTORY.parent / "roman-pre-1955-ordo-missae-v1.toml").read_text())
+        pre_keys = {("roman-pre-1955", section["key"] + "/" + row["element"], lang)
+                    for section in pre_inventory["sections"]
+                    for lang, field in (("en", "english"), ("la", "latin"))
+                    for row in section.get(field + "_replacements", []) if field + "_turns" in row}
+        expected |= pre_keys
+        replacement_keys |= pre_keys
         review = json.loads((ROOT / (
             "workflows/reviews/missal-reader-resume-2026-11-12/ordinary-eight/"
             "parser-review.json")).read_text(encoding="utf-8"))
@@ -673,6 +696,7 @@ class OrdinaryStructure(unittest.TestCase):
                 source_rows = {row["element_key"]: row["english"]
                                for row in csv.DictReader(stream, delimiter="\t")}
             self.assertEqual(set(source_rows), set(keys))
+            source_rows.update({key: row for key, row in lasance_1946_prefaces().items() if key in keys})
             for key in keys:
                 reach = ("roman-pre-1955", "praefatio/" + key, "en")
                 expected.add(reach)
@@ -689,7 +713,7 @@ class OrdinaryStructure(unittest.TestCase):
         # The Spanish study partitions each selected source with turns.
         # Vilariño’s four Prefaces are whole paragraphs from a separate book.
         spanish = {(calendar, key, "es") for calendar, key, lang in expected
-                   if lang == "la" and not (calendar == "roman-1962" and key in {
+                   if lang == "la" and not (calendar.startswith("roman-") and key in {
                        "praefatio/praefatio-de-nativitate", "praefatio/praefatio-de-sancta-cruce",
                        "praefatio/praefatio-de-quadragesima", "praefatio/praefatio-defunctis"})}
         # The 1922 Missal's own Latin for the pre-1955 frame; it has no Spanish.
@@ -746,7 +770,14 @@ class OrdinaryStructure(unittest.TestCase):
 
         for calendar, key, lang, turns in found:
             if lang == "es":
-                self.assertEqual(voices(turns), voices(by_reach[calendar, key, "la"]))
+                latin = by_reach[calendar, key, "la"]
+                if key in ("praeparatio/confiteor-ministrorum", "oblatio/dominus-vobiscum-ante-evangelium",
+                           "oblatio/per-omnia-saecula", "communio/pax-domini"):
+                    # The study keeps the P. and R. letters of the 1861 Latin
+                    # it was made from; the 1922 Latin beside it prints fewer.
+                    self.assertEqual([one[1:4] for one in voices(turns)], [one[1:4] for one in voices(latin)])
+                else:
+                    self.assertEqual(voices(turns), voices(latin))
                 continue
             if key.startswith("canon/") and any(turn["action"] is True for turn in turns):
                 self.assertEqual(
@@ -834,8 +865,10 @@ class OrdinaryStructure(unittest.TestCase):
                 # qualified basis, give Latin to the 1861 rubric rows and the
                 # three remaining no-facing-Latin rows; the lay missal's own
                 # apparatus has no Missal counterpart and is classified so.
-                "lay-apparatus-no-missal-counterpart": 13,
-                "spanish-study-unavailable": 29,
+                # 2026-12-23: seven rows that only point to pages of the 1861
+                # book are excluded; six rows of its apparatus remain.
+                "lay-apparatus-no-missal-counterpart": 6,
+                "spanish-study-unavailable": 22,
                 "no-facing-latin": 0,
                 "not-in-the-1962-ordo": 0,
                 "preface-not-in-witness": 0,
@@ -844,7 +877,7 @@ class OrdinaryStructure(unittest.TestCase):
                 "witness-own-english": 0,
             },
         )
-        self.assertEqual(sum(row["count"] for row in roman["absences"]), 51)
+        self.assertEqual(sum(row["count"] for row in roman["absences"]), 37)
         by_key = {element["key"]: element for element in elements(roman)}
         self.assertEqual(
             by_key["oblatio/accendat-in-nobis"]["absent"]["latin"],
@@ -854,10 +887,7 @@ class OrdinaryStructure(unittest.TestCase):
         # so the class now accounts only for source rows, not emitted elements.
         self.assertNotIn("conclusio/postcommunio-mundet", by_key)
         self.assertNotIn("conclusio/et-famulos", by_key)
-        self.assertEqual(
-            by_key["praefatio/rubrica-nota-asterisci"]["absent"]["latin"],
-            "lay-apparatus-no-missal-counterpart",
-        )
+        self.assertNotIn("praefatio/rubrica-nota-asterisci", by_key)
 
         pre = self.files["roman-pre-1955"]
         self.assertEqual(
@@ -865,9 +895,8 @@ class OrdinaryStructure(unittest.TestCase):
             # 2026-10-19 (C2 G5): the recension's own appointment stand-ins.
             {
                 "appointment-not-established": 9,
-                # Four prayers and two Prefaces take their Latin from the 1922 Missal.
-                "no-facing-latin": 79,
-                "spanish-study-unavailable": 93,
+                "no-facing-latin": 70,
+                "spanish-study-unavailable": 84,
                 "preface-not-in-witness": 2,
                 "proper-canon-form-not-held": 6,
             },
@@ -920,6 +949,8 @@ class OrdinaryStructure(unittest.TestCase):
             "english-completion-20261029-ordinary-prefaces-en/text.tsv")
         with artifact.open(newline="") as stream:
             expected = {row["element_key"]: row["english"] for row in csv.DictReader(stream, delimiter="\t")}
+        # 2026-12-23: the Preface of Christ the King is read again on the 1946 printing.
+        expected.update({key: row for key, row in lasance_1946_prefaces().items() if key in expected})
         # 2026-11-12 Roman Ordinary Latin admission (workflows/reviews/
         # missal-reader-resume-2026-11-12/ordinary-latin/admission.json):
         # the 1962 frame joins each complete historical Latin body. The pre-1955
@@ -1159,7 +1190,10 @@ class OrdinaryStructure(unittest.TestCase):
                     self.assertEqual(offer["relationship"], "historical-antecedent")
                     self.assertIn("remigio-vilarino.", study["source_id"])
                     quoted.add(study["text"])
-            self.assertEqual(quoted, set() if name == "roman-pre-1955" else historical)
+            # 2026-12-23: the older frame now holds the whole Latin of three of
+            # the four, so it offers the same historical Spanish beside it.
+            self.assertEqual(quoted, {text for text in historical if "esperanza de resurrección" not in text}
+                             if name == "roman-pre-1955" else historical)
 
     def test_the_index_names_every_calendar(self) -> None:
         listed = {row["calendar"] for row in load("index")["calendars"]}
@@ -1429,7 +1463,7 @@ const sequence = [
 assert.deepEqual(order.filter(label => sequence.includes(label)), sequence);
 const ordinaryKeys = shown.map(row => row.element.key);
 for (const key of ['rubrica-munda-cor-meum', 'dominus-vobiscum-ante-evangelium',
-                   'rubrica-evangelium-proprium', 'rubrica-post-evangelium', 'laus-tibi-christe',
+                   'rubrica-post-evangelium', 'laus-tibi-christe',
                    'rubrica-cum-sacerdote', 'per-evangelica-dicta']) {
   assert(!ordinaryKeys.includes('oblatio/' + key), key);
 }
@@ -2099,7 +2133,8 @@ process.stdin.on('end', () => {
             # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
             # (qualified basis) give 52 more elements Latin; 13 of the 16 left
             # are the lay missal's apparatus, which no Missal prints.
-            [("en", 201, 3), ("la", 188, 16), ("es", 172, 32)],
+            # 2026-12-23: seven page-reference rows of the 1861 book are excluded.
+            [("en", 194, 3), ("la", 188, 9), ("es", 172, 25)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],
@@ -2109,15 +2144,22 @@ process.stdin.on('end', () => {
                 "conclusio/et-famulos",
                 "conclusio/oratio-et-famulos-heading",
                 "conclusio/postcommunio-mundet",
+                "conclusio/rubrica-communio",
                 "conclusio/rubrica-oratio-addita",
                 "conclusio/rubrica-postcommunio-paschalis",
                 "conclusio/rubrica-postcommunio-secunda",
                 "oblatio/a-cunctis",
                 "oblatio/nota-incarnationis",
                 "oblatio/rubrica-collecta-concede",
+                "oblatio/rubrica-evangelium-proprium",
+                "oblatio/rubrica-offertorium",
+                "oblatio/rubrica-post-collectam",
                 "oblatio/rubrica-secreta",
                 "oblatio/rubrica-secreta-concede",
                 "oblatio/secreta-ii",
+                "praefatio/rubrica-nota-asterisci",
+                "praefatio/rubrica-nota-nominis",
+                "praefatio/rubrica-nota-obeli",
             ],
         )
         for exclusion in roman["exclusions"]:
@@ -3655,13 +3697,13 @@ process.stdout.write(JSON.stringify({
         # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
         # (qualified basis) give 52 more elements Latin.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["roman-1962"]], [201, 188, 172])
+            [one["held"] for one in report["languages"]["roman-1962"]], [194, 188, 172])
         self.assertEqual([one["elements"] for one in
                           report["languages"]["postconciliar"]], [83, 83, 83])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
-        self.assertEqual(elements - 188, 16)
+        self.assertEqual(elements - 188, 9)
 
         pater = report["kyrie_in_each"]
         self.assertIn("Padre nuestro, que estás en los cielos", pater["es"])
@@ -3698,7 +3740,7 @@ process.stdout.write(JSON.stringify({
         canon = report["te_igitur_in_each"]
         self.assertIn("Wherefore, we humbly pray and beseech Thee", canon["en"])
         self.assertNotIn("Wherefore, we humbly pray and beseech Thee", canon["la"])
-        self.assertIn("TE igitur, clementissime Pater", canon["la"])
+        self.assertIn("Te igitur, clementissime Pater", canon["la"])
         self.assertNotIn("Not shown: its Latin.", canon["la"])
         self.assertNotIn("The 1861 witness prints this block only in English", canon["la"])
 
@@ -3725,22 +3767,24 @@ process.stdout.write(JSON.stringify({
         source-appointed prayer-over-the-people cue, held in both languages.
         Since 2026-11-14 the 1962 Missal's own rubrics and Preface headings
         (qualified basis) give Latin to the three English-only blocks and all
-        but one own-English row; thirteen rows are the lay missal's apparatus.
+        but one own-English row. Since 2026-12-23 the seven rows that only point
+        to pages of the 1861 book are excluded, so 197 elements are shown and
+        six rows of its apparatus remain.
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 witness prints this block only in English — 0 of 204 elements", preamble)
-        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 204 elements", preamble)
-        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 204 elements",
+        self.assertIn("The 1861 witness prints this block only in English — 0 of 197 elements", preamble)
+        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 197 elements", preamble)
+        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 197 elements",
                       preamble)
         self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
-                      "13 of 204 elements", preamble)
-        self.assertIn("This day’s Ordinary appointment is not established — 6 of 204 elements", preamble)
-        self.assertIn("The appointed proper Canon form is not held here — 0 of 204 elements", preamble)
-        self.assertIn("Held English differs from this proper Communicantes — 0 of 204 elements", preamble)
+                      "6 of 197 elements", preamble)
+        self.assertIn("This day’s Ordinary appointment is not established — 6 of 197 elements", preamble)
+        self.assertIn("The appointed proper Canon form is not held here — 0 of 197 elements", preamble)
+        self.assertIn("Held English differs from this proper Communicantes — 0 of 197 elements", preamble)
         self.assertIn(
-            "The historical English lacks the 1962 Saint Joseph clause — 0 of 204 elements", preamble)
-        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 204 elements", preamble)
+            "The historical English lacks the 1962 Saint Joseph clause — 0 of 197 elements", preamble)
+        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 197 elements", preamble)
         self.assertNotIn("of 200 elements", preamble)
         self.assertNotIn("undefined", preamble)
         self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])
@@ -4038,6 +4082,17 @@ process.stdout.write(JSON.stringify({
             rows = [row for row in dialogue["rendered_turns"] if row.get("gloss") != "true"]
             spoken_source = [turn for turn in dialogue["source_turns"] if turn.get("gloss") is not True]
             wanted = expected_cues[key]
+            if calendar == "roman-1962" and lang == "la":
+                # 2026-12-23: the 1922 Latin of these four prints no P. or R. there.
+                wanted = {
+                    "praeparatio/confiteor-ministrorum": [("S", "Server", None)],
+                    "oblatio/dominus-vobiscum-ante-evangelium": [
+                        ("℣", "Versicle — Priest", None), ("℟", "Response — Server", "R."),
+                        ("P", "Priest", None), ("S", "Server", None)],
+                    "oblatio/per-omnia-saecula": [
+                        ("℣", "Versicle — Priest", None), ("℟", "Response — Server", "R.")],
+                    "communio/pax-domini": [("P", "Priest", None), ("℟", "Response — Server", "R.")],
+                }.get(key, wanted)
             if calendar == "roman-1962" and lang == "en":
                 # The new witness supplies its own actors and roles. An
                 # unassigned printed R. keeps its sign without inheriting

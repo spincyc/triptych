@@ -12,8 +12,8 @@ from pathlib import Path
 
 import _oration_endings as endings
 
-AUTHORITY_PATH = "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v3.json"
-AUTHORITY_SHA256 = "ad5dec69a0a3cf74b728c0cd56a8ece57c3a87cc07821b758d7eb80c0394f13c"
+AUTHORITY_PATH = "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v4.json"
+AUTHORITY_SHA256 = "6dc4a768ea27dfc1ed53b4517f502bb8f719e234e85ee58f6aeadd33cc04d13c"
 METHOD_ID = "roman-1962-finite-english-editorial-readings-20261112"
 BROWSER_PATH = "src/web/browser/liturgy/oration-conclusions.js"
 

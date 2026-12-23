@@ -12,7 +12,7 @@
   const V2_METHOD_ID = 'missal-finite-oration-conclusion-execution-20261112-v2';
   const GROUP_RULE = 'RGMR 436-437; 442-443; 480; 505';
   // BEGIN GENERATED DISPLAY READINGS
-  const DISPLAY_AUTHORITY_SHA256 = "ad5dec69a0a3cf74b728c0cd56a8ece57c3a87cc07821b758d7eb80c0394f13c";
+  const DISPLAY_AUTHORITY_SHA256 = "6dc4a768ea27dfc1ed53b4517f502bb8f719e234e85ee58f6aeadd33cc04d13c";
   const DISPLAY_METHOD_ID = "roman-1962-finite-english-editorial-readings-20261112";
   const DISPLAY_SOURCE_REVIEW_SHA256 = "5afefdfd76d2a96c61448f4d7c733a3205a06eba457325acbe5419438f2bfa40";
   const DISPLAY_READINGS = {

@@ -16,6 +16,8 @@ from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
+from tools.tests._source_corrections_20261223 import prior_english
+
 
 ROOT = Path(__file__).resolve().parents[2]
 RECORD = ROOT / "src/sources/inventories/roman-1962-finding-aid-coverage-v1.toml"
@@ -602,10 +604,11 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
     @classmethod
     def exact_publication_bound_identities(
         cls,
+        entries: list[dict],
     ) -> set[tuple[str, str, str, str, int]]:
         return {
             cls.identity(row)
-            for row in cls.base["entries"]
+            for row in entries
             if any(
                 translation.get("source_id") == CUMMISKEY_SOURCE
                 for translation in row.get("translations") or []
@@ -926,10 +929,15 @@ class HistoricalEnglishAccountingTest(unittest.TestCase):
     def test_cummiskey_publication_bindings_cover_every_deliberate_positive(
         self,
     ) -> None:
-        expected = self.exact_publication_bound_identities()
+        # On 2026-12-23 five of these rows were replaced from Lasance 1945 and
+        # one took a carrier with its printed crosses. The 1861 carriers below
+        # are checked against the rows as they stood before that date.
+        self.assertEqual(len(self.exact_publication_bound_identities(self.base["entries"])), 95)
+        entries = [prior_english(row) for row in self.base["entries"]]
+        expected = self.exact_publication_bound_identities(entries)
         bound = {
             self.identity(row): row
-            for row in self.base["entries"]
+            for row in entries
             if any(
                 translation.get("source_id") == CUMMISKEY_SOURCE
                 for translation in row.get("translations") or []

@@ -117,6 +117,7 @@ _ORDINARY_WORKS = (
     "src/sources/works/triptych/postconciliar-ordinary-supplices-study-english-20261030",
     "src/sources/works/triptych/roman-1962-ordinary-editorial-projection",
     "src/sources/works/triptych/roman-1962-ordinary-preface-rubrics-study-english-20261114",
+    "src/sources/works/triptych/roman-1962-ordinary-study-english-20261223",
 )
 
 _CHRONOLOGY_AND_BIBLE_WORKS = tuple(sorted({
@@ -227,6 +228,7 @@ _EXECUTION_AUTHORITIES = (
     "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v2.json",
     "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v4.json",
     "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v5.json",
+    "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v6.json",
     "workflows/reviews/missal-english-completion-2026-11-12/postconciliar/lent-two-orations/actor-authority-v1.json",
     "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/next-cohort/1946-formula-metadata-successor-review.json",
     "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/next-cohort/data-source-review.json",

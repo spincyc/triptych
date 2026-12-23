@@ -18,6 +18,8 @@ import _calendars
 import _missal_coverage as coverage
 from _proper_latin import (LatinKey, STRUCTURE_SURFACES, publication_records,
                            sanitize_proper, text_sha256)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _source_corrections_20261223 import prior_english
 
 MASS = 'commemoratione-omnium-fidelium-defunctorum'
 NAMES = {'Collect', 'Tract', 'Sequence', 'Offertory', 'Secret', 'Postcommunion'}
@@ -259,7 +261,7 @@ class AllSoulsBodyTests(unittest.TestCase):
         self.assertEqual((len(owners['entries']), len(owners.get('untranslated', []))), (16, 0))
         corrected = accepted_requiem_english()
         entries = {(row['form_id'], row['proper'], row['cycle'], row['occurrence']): row
-                   for row in owners['entries']}
+                   for row in map(prior_english, owners['entries'])}
         self.assertLessEqual(set(corrected), set(entries))
         uncorrected = {'entries': [row for key, row in entries.items() if key not in corrected],
                        'untranslated': owners.get('untranslated', [])}

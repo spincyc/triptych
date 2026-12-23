@@ -1,0 +1,192 @@
+{
+  "schema": "triptych-oration-conclusion-authority-successor-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "text_free": "Hashes, identities and reasons only; no prayer wording.",
+  "predecessor": {
+    "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v5.json",
+    "sha256": "e531d4070207cf28bb168ac35c7d604b129e6908b43711e8b686477362b6ffaa"
+  },
+  "successor": {
+    "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v6.json",
+    "sha256": "b8ade886ea495177020f0ff9d97c87a7212a3bc113f2dd154c25defe3cb45ea7"
+  },
+  "editorial_display_successor": {
+    "predecessor": {
+      "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v3.json",
+      "sha256": "ad5dec69a0a3cf74b728c0cd56a8ece57c3a87cc07821b758d7eb80c0394f13c"
+    },
+    "successor": {
+      "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v4.json",
+      "sha256": "6dc4a768ea27dfc1ed53b4517f502bb8f719e234e85ee58f6aeadd33cc04d13c"
+    },
+    "review": {
+      "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/source-corrections-v6-ending-successor-review.json",
+      "sha256": "689322f62e471d2c1f23950d4308fe27b9ad1238f5f9f232432dd6d8abc76be2"
+    }
+  },
+  "builder": "workflows/reviews/missal-source-corrections-2026-12-23/oration-conclusions/build_authority_v6.py",
+  "changed_records": [
+    {
+      "calendar": "roman-1962",
+      "section": "records",
+      "target": [
+        "s-stephani-regis-confessoris",
+        "main",
+        "Postcommunion",
+        "all",
+        1
+      ],
+      "justification": "English transcription corrected to its page image, 2026-12-23",
+      "changes": [
+        {
+          "field": "binding_sha256",
+          "old": "02619427b4739edd2a9b121c791ae3469656f369392f245829566b9f4b7480f9",
+          "new": "6b12f5a3572344587b55bae32c3d07820e07084802a963255b0867d3564eedd3"
+        },
+        {
+          "field": "english_sha256",
+          "old": "e29e988617e208093c224632d4db069bd0be82afb65667fad20549fcb85903e3",
+          "new": "2eec6b7328af6e612534348632cd9ee1fba55f945abb2a296201cae3a878cf72"
+        },
+        {
+          "field": "public_sha256",
+          "old": "e9332a6044afe188b91da5c1ad07bb40b057155c2623cbb678abf694bdc0e48e",
+          "new": "573837a82b73a19c0d237b424fe3f92442d92d32385e17690af113eaf05d37ca"
+        }
+      ]
+    },
+    {
+      "calendar": "roman-1962",
+      "section": "records",
+      "target": [
+        "comm-beatae-mariae-virginis-monte-carmelo",
+        "main",
+        "Postcommunion",
+        "all",
+        1
+      ],
+      "justification": "Latin capital corrected to the 1962 page image, 2026-12-23 (concordes); length and cue position unchanged",
+      "changes": [
+        {
+          "field": "latin_proof_sha256",
+          "old": "ec65b18af230636fc0baf66792f6b56c6077141f629489b933d4b0773e3cbdea",
+          "new": "03ae7d20ab771fad29a861f55bb2cfacf8883606b261b8d650132338017ca3c3"
+        },
+        {
+          "field": "public_sha256",
+          "old": "d38fbcac0c76d3d4ddeb0d82496b5c0188ae3d9f3fde0f210c8d18d8aa93f5a0",
+          "new": "9cda4d85ddacd84f8cf7801bfb77f10a283c0c1b65be135f5885bba442cca93c"
+        },
+        {
+          "field": "latin_sha256",
+          "old": "d9674f3c5e762421f51021f092b2fa89b37ae1b5d7c18578005b0e44a8e1d6e9",
+          "new": "34c06536701a7a5f6eec0a08fe3b64f6ab3385a97fcbb1f3d6241a27b955603a"
+        }
+      ]
+    },
+    {
+      "calendar": "roman-1962",
+      "section": "records",
+      "target": [
+        "exaltatione-s-crucis",
+        "main",
+        "Postcommunion",
+        "all",
+        1
+      ],
+      "justification": "English transcription corrected to its page image, 2026-12-23",
+      "changes": [
+        {
+          "field": "binding_sha256",
+          "old": "77658f1ee582dd63d2f109979e8b4a84f84cb864e40f298fd93c63b5bde3a0be",
+          "new": "e10a8763c584987a1c2971dc14b0d5ed3b274a7b0106e0ae534b69f2ba41e598"
+        },
+        {
+          "field": "english_sha256",
+          "old": "a3d442c90e795113eddc33949e294e188141416f767a8e5bafb606381604bef1",
+          "new": "d89d9c82795b6b7b25a7215ae86345a157f6c08aa87e41ed96767acdc6a89047"
+        },
+        {
+          "field": "public_sha256",
+          "old": "666500d56c5d0232fff07bbcefdf1ac8bf9700f6b0bff5dba73e0a64928030e5",
+          "new": "dbd653d2bf51ae17f33f4d9f057a6c347bc5a60143a25fd0084061f506992aa1"
+        }
+      ]
+    },
+    {
+      "calendar": "roman-1962",
+      "section": "records",
+      "target": [
+        "octava-nativitatis-domini",
+        "main",
+        "Collect",
+        "all",
+        1
+      ],
+      "justification": "English transcription corrected to its page image, 2026-12-23",
+      "changes": [
+        {
+          "field": "binding_sha256",
+          "old": "92d5fdf51992004051982a31c0ea9028b3cb4aa9f2ff879b0b8bcef4707f6d83",
+          "new": "94a206729e33a4bcdb4c42cf16f04bfb2570bc8b8112e404feb1105dd938a939"
+        },
+        {
+          "field": "english_sha256",
+          "old": "93489dd401b4cb18f6cae4aa0d07a7fc143b11c2c317aff247bffa0a606250ed",
+          "new": "d1a2c238de69175b9f1c62ae5102c63448c68b5405c292612340cffa7b785742"
+        },
+        {
+          "field": "public_sha256",
+          "old": "615b148251309bb842793aed7065b0d4fe5b7cd7adefaa05450c01ede11d44f8",
+          "new": "e86a69a0efe408461ad729136d14cfd10f04ddfcecdab7a77d517428f255638c"
+        }
+      ]
+    },
+    {
+      "calendar": "roman-1962",
+      "section": "supplemental_records",
+      "target": [
+        "commemoratione-omnium-fidelium-defunctorum",
+        "third",
+        "Postcommunion",
+        "all",
+        1
+      ],
+      "justification": "English transcription corrected to its page image, 2026-12-23",
+      "changes": [
+        {
+          "field": "languages.en.body_sha256",
+          "old": "4e39613d72ae9a86c794b7c46e4b8de529daa03dc9a3fa1938cc99f2a432a52b",
+          "new": "6c944ed56004f4787c8656291a8be27319bb1103741760c689dd6a1c03c598c6"
+        },
+        {
+          "field": "languages.en.cue_end",
+          "old": 291,
+          "new": 290
+        },
+        {
+          "field": "languages.en.cue_start",
+          "old": 274,
+          "new": 273
+        },
+        {
+          "field": "languages.en.source_controls[11].sha256",
+          "path": "src/sources/inventories/roman-1962-proper-translations-v1.toml",
+          "kind": "translation-binding",
+          "old": "a9107c5a3b1fae69eaa8ba4c37e4b13b2a29cd5cf343d7119594ba69d7784bbc",
+          "new": "d5deb42f858913536f7d4494e19d514d8100261fa4752bf768e57a6a970afb39"
+        },
+        {
+          "field": "languages.en.translation_binding_sha256",
+          "old": "a9107c5a3b1fae69eaa8ba4c37e4b13b2a29cd5cf343d7119594ba69d7784bbc",
+          "new": "d5deb42f858913536f7d4494e19d514d8100261fa4752bf768e57a6a970afb39"
+        },
+        {
+          "field": "public_sha256",
+          "old": "cedcfe0fa600fdaea45f4f90e2038c5fcca13b079034caf12ed0f28863d16738",
+          "new": "13a1fbdc60b54ac99906f38ef93e21e0c9bf83e824f859f38f6026d88a71d17a"
+        }
+      ]
+    }
+  ]
+}

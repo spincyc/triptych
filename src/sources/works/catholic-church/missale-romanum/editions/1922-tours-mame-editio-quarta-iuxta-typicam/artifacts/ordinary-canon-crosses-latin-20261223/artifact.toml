@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only Latin already printed in the 1922 Tours Mame Missale Romanum is transcribed (published before 1931, public domain in the United States). Faithful transcription adds no authorship and is excluded from Triptych CC BY 4.0."
+provenance = "Read on the page images of the registered Mame 1922 PDF (sha256 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005), artifact PDF pages 386, 389-392, 448, 452, 454-457, 459 and 463-464, and compared word for word and cross for cross with the 1962 typical edition (CMAA facsimile PDF, sha256 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a), artifact PDF pages 297-303, 373, 378, 382, 384, 387, 389, 392, 398 and 400, on 2026-12-23."
+retrieved = "2026-12-23"
+sha256 = "fc3f5b5a3ccf629fe20b10e39052fa248acd2d657a7824da7e9fd9726806f4ce"
+byte_size = 6647
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-canon-crosses-latin-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join physical wraps and line-end hyphens; remove stress accents; keep the printed ae and oe ligatures, j spellings, words, pointing and crosses; set decorative initials and small capitals in sentence case; leave out red rubrics and marginal numbers. Two rows are not a bare transcription and say so in their passages: confiteor-ministrorum applies the substitutions the book's own rubric prints, and qui-pridie leaves out one misprinted cross."
+notes = "Complete Latin of 20 Ordinary texts whose 1861 Cummiskey facing column abbreviates, mispoints, or prints without the crosses of the Canon. The words agree with the 1962 typical edition; spelling, pointing and capitals are the 1922 printing's own."

@@ -112,9 +112,11 @@ ST_AUGUSTINE_LATIN_ORATIONS = {
     ),
 }
 ST_AUGUSTINE_ENGLISH_COLLECT = (
-    "Give ear, O Lord, to our prayers, and by the intercession of blessed Augustin, "
-    "thy conf. and bp. favourably bestow the effects of thy accustomed mercy on "
-    "us, to whom thou hast given reason to trust in thy goodness. Thro’."
+    # 2026-12-23: Lasance 1945, printed p. 1177. The 1861 book shortens the titles.
+    "Give ear to our prayers, O almighty God, and, by the intercession of blessed "
+    "Augustine, Thy confessor and bishop, graciously grant the effect of Thine "
+    "accustomed mercy to those in whom Thou dost encourage a strong trust in the "
+    "kindness which is their hope. Through our Lord."
 )
 
 sys.path.insert(0, str(ROOT / "scripts"))

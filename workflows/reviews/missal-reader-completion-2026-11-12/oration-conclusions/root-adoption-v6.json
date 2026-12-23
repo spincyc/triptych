@@ -1,0 +1,25 @@
+{
+  "schema": "triptych-oration-conclusion-successor-activation/v1",
+  "date": "2026-12-23",
+  "independent_review": "None is claimed. The builder's loaders check that every undeclared record is unchanged; the five declared records follow source corrections recorded with their page images in the two 1962 proper inventories.",
+  "authority": {
+    "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v6.json",
+    "sha256": "b8ade886ea495177020f0ff9d97c87a7212a3bc113f2dd154c25defe3cb45ea7",
+    "predecessor": {
+      "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v5.json",
+      "sha256": "e531d4070207cf28bb168ac35c7d604b129e6908b43711e8b686477362b6ffaa"
+    }
+  },
+  "editorial_display_authority": {
+    "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v4.json",
+    "sha256": "6dc4a768ea27dfc1ed53b4517f502bb8f719e234e85ee58f6aeadd33cc04d13c"
+  },
+  "receipt": {
+    "path": "workflows/reviews/missal-source-corrections-2026-12-23/oration-conclusions/v6-successor-receipt.json",
+    "sha256": "b1e709c0c47b82eec22ee51da0f677ccfffccd5bfd01ecba29cdfe24ded1349f"
+  },
+  "limits": [
+    "No record outside the declared set changes; v5's scope, formulas and execution rules are unchanged.",
+    "The corrected spellings in src/web/browser/liturgy/oration-conclusions.js are generated from the editorial display authority; the publishing gate refuses any other."
+  ]
+}

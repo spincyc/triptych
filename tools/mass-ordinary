@@ -1460,7 +1460,24 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
     rows = source["formulary_ordinary"]
     keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany",
             "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael",
-            "vigil-saint-matthias"}
+            "vigil-saint-matthias",
+            # The Missal's own rubrics omit the Gloria from Septuagesima to
+            # Wednesday of Holy Week, in Advent, on the September Ember days
+            # and on these Vigils.
+            "advent-1", "advent-2", "advent-3", "advent-4", "advent-ember-wednesday",
+            "advent-ember-friday", "advent-ember-saturday", "septuagesima", "sexagesima",
+            "quinquagesima", "ash-wednesday", "thursday-after-ash-wednesday",
+            "friday-after-ash-wednesday", "saturday-after-ash-wednesday",
+            "lent-1", "lent-1-monday", "lent-1-tuesday", "lent-1-ember-wednesday",
+            "lent-1-thursday", "lent-1-ember-friday", "lent-1-ember-saturday",
+            *(f"lent-{week}{day}" for week in (2, 3, 4) for day in (
+                "", "-monday", "-tuesday", "-wednesday", "-thursday", "-friday", "-saturday")),
+            *(f"passion-{day}" for day in (
+                "sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday")),
+            "palm-sunday", "holy-monday", "holy-tuesday", "holy-wednesday",
+            "september-ember-wednesday", "september-ember-friday", "september-ember-saturday",
+            "vigil-nativity-saint-john-baptist", "vigil-saints-peter-paul",
+            "vigil-saint-lawrence", "vigil-assumption"}
     if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
         raise SourceError(f"{name}: malformed formulary Ordinary appointments")
     prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
@@ -1637,8 +1654,8 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
                     or passion["reading_after"] != "oblatio/dominus-sit-in-corde-meo"
                     or passion["omit"] != ["oblatio/" + key for key in (
                         "rubrica-munda-cor-meum", "dominus-vobiscum-ante-evangelium",
-                        "rubrica-evangelium-proprium", "rubrica-post-evangelium",
-                        "laus-tibi-christe", "rubrica-cum-sacerdote", "per-evangelica-dicta")]):
+                        "rubrica-post-evangelium", "laus-tibi-christe", "rubrica-cum-sacerdote",
+                        "per-evangelica-dicta")]):
                 raise SourceError(f"{name}: invalid Passion reading or ceremonies for {address}")
             appointments = passion["appointments"]
             if (not isinstance(appointments, list) or len(appointments) != 2
