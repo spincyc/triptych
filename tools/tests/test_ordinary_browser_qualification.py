@@ -106,6 +106,55 @@ assert.equal(la.textContent.includes(english.reading_note), false);
 assert.ok(en.querySelector('.text-side-label').textContent.includes('historical antecedent'));
 """)
 
+    def test_a_seated_proper_answers_for_the_element_that_announced_it(self):
+        self.run_case(r"""
+file.absences = [
+  {key: 'elsewhere', kind: 'outside-layer', state: 'unavailable',
+    label: 'The appointed text belongs to the day’s formulary'},
+  {key: 'withheld', kind: 'rights-withheld', state: 'rights-restricted',
+    label: 'Approved English text is not published here'}
+];
+const stub = {key: 'rites/collect', kind: 'prayer', name: 'The Collect', latin_incipit: 'Oremus',
+  translations: [], absent: {english: 'elsewhere', latin: 'elsewhere'}};
+const response = {key: 'word/reading', kind: 'rubric', name: 'The First Reading',
+  translations: [], absent: {english: 'withheld', latin: 'withheld'}};
+renderer.configure({ordinaryLang: 'en', textDisplay: 'selected', why: false});
+function frame(seats) {
+  const events = [stub, response].map(row => ({kind: 'ordinary-element', id: 'ordinary-element/' + row.key, row}))
+    .concat(seats.map(anchor => ({kind: 'proper', id: 'p', seat: {anchor}})));
+  const made = [];
+  renderer.renderSemanticFrame(events, {
+    element: event => { const node = renderer.renderElement(event.row, file); made.push(node); return node; },
+    proper: () => document.createElement('section')
+  });
+  return made;
+}
+const [seated, withheld] = frame(['rites/collect', 'word/reading']);
+assert.equal(seated.hasAttribute('data-seated-proper'), true);
+assert.ok(seated.textContent.includes('belongs to the day’s formulary.'));
+assert.ok(seated.textContent.includes('The Collect'));
+assert.equal(withheld.hasAttribute('data-seated-proper'), false);
+assert.ok(withheld.textContent.includes('not published here — withheld for copyright.'));
+const [alone] = frame([]);
+assert.equal(alone.hasAttribute('data-seated-proper'), false);
+for (const node of [seated, withheld, alone]) {
+  assert.ok(!/outside layer|not applicable|no exemplar|rights withheld/.test(node.textContent));
+}
+""")
+
+    def test_a_heading_is_latin_only_where_the_record_says_so(self):
+        self.run_case(r"""
+const named = (name, latin_incipit) => render('selected', false,
+  Object.assign({}, element, {name, latin_incipit})).querySelector('.proper-name');
+assert.equal(named('Te igitur', 'Te igitur').lang, 'la');
+assert.equal(named('Verba fontis', null).lang, 'la');
+assert.notEqual(named('The Collect', 'Oremus').lang, 'la');
+const mixed = named('Eucharistic Prayer I — Te igitur', 'Te igitur, clementissime Pater');
+assert.notEqual(mixed.lang, 'la');
+assert.equal(mixed.textContent, 'Eucharistic Prayer I — Te igitur');
+assert.equal(mixed.querySelector('.proper-name-latin').lang, 'la');
+""")
+
     def test_study_retains_the_full_source_and_element_research(self):
         self.run_case(r"""
 for (const mode of ['selected', 'latin-and-selected']) {

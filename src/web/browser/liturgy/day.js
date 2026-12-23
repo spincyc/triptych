@@ -1175,12 +1175,35 @@
    * 195 times the moment a reader asked the 1962 Ordinary for its Latin. Each
    * key stays on the source row as a stable identifier, not reading prose.
    */
+  // The kinds are the record's own vocabulary. A reader gets a plain clause, or
+  // none where the label already says everything the kind would add: that the
+  // rite prints nothing here, or that the text stands in the day's formulary.
   const ABSENCE_KIND_PROSE = Object.freeze({
     'witness-gap': 'not in this source edition',
-    'model-gap': 'appointment not yet modeled',
+    'model-gap': 'not yet settled here',
     'rights': 'withheld for copyright',
-    'not-applicable': 'not applicable'
+    'rights-withheld': 'withheld for copyright',
+    'rights-unresolved': 'its copyright standing is not settled',
+    'no-exemplar': '',
+    'not-applicable': '',
+    'outside-layer': ''
   });
+  // Two recorded labels speak of exemplars and payloads. The record keeps them;
+  // the page says the same fact in a reader's words.
+  const ABSENCE_LABEL_PROSE = Object.freeze({
+    'official-exemplar-not-carried': 'The official text of this part is not held here',
+    'priest-prayer-said-quietly': 'No printed source of this quiet prayer is held here'
+  });
+  const ABSENCE_STATE_PROSE = Object.freeze({
+    'rights-restricted': 'withheld for copyright',
+    'unresolved': 'not yet settled'
+  });
+
+  /** The plain clause for a kind; '' where the reason's own label suffices. */
+  function absenceKindWord(kind) {
+    return Object.prototype.hasOwnProperty.call(ABSENCE_KIND_PROSE, kind)
+      ? ABSENCE_KIND_PROSE[kind] : 'not available here';
+  }
 
   function absenceWord(file, key) {
     if (!key) {
@@ -1189,14 +1212,16 @@
     }
     const found = (file.absences || []).find((one) => one.key === key);
     if (!found) return 'The reason for this absence is not recorded.';
-    const kind = String(found.kind || 'unavailable');
-    const detail = ABSENCE_KIND_PROSE[kind] || kind.replace(/-/g, ' ');
-    return absenceLabel(found).replace(/\.\s*$/, '') + ' — ' + detail + '.';
+    const detail = absenceKindWord(String(found.kind || 'unavailable'));
+    return absenceLabel(found).replace(/\.\s*$/, '') + (detail ? ' — ' + detail : '') + '.';
   }
 
   function absenceLabel(row) {
     // A cached older Ordinary may lack labels while this script is newer.
     // Keep the silence explicit without exposing the storage key or `undefined`.
+    if (row && Object.prototype.hasOwnProperty.call(ABSENCE_LABEL_PROSE, row.key)) {
+      return ABSENCE_LABEL_PROSE[row.key];
+    }
     return row && typeof row.label === 'string' && row.label.trim()
       ? row.label : 'This text is not shown here';
   }
@@ -1215,10 +1240,17 @@
       return note;
     }
     const reason = applicability ? (applicability.state === 'unresolved'
-      ? 'Applicability is unresolved: no appointed formulary context is established for this held source text.'
-      : 'This held source text is not applicable to the appointed formulary.')
+      ? 'Whether the text held here belongs to this Mass is not established.'
+      : 'The text held here belongs to a different Mass.')
       : absenceWord(file, key);
     return T.notice('its ' + T.languageName(lang) + '. ' + reason);
+  }
+
+  /** Whether the record says the Missal itself prints no text at this place. */
+  function missalPrintsNothing(element, file) {
+    const key = element.absent && element.absent.latin;
+    const found = key && (file.absences || []).find((one) => one.key === key);
+    return !!found && found.kind === 'not-applicable';
   }
 
   function hasNoOrdinaryWords(element, file, lang) {
@@ -1243,6 +1275,29 @@
   }
 
   /**
+   * Say which words of a heading are Latin, so they are spoken as Latin.
+   *
+   * The record is the judge: a name that is the element's own incipit is Latin,
+   * and so is the tail of "Eucharistic Prayer I — Te igitur". Any other name is
+   * the page's own language and stays so.
+   */
+  function markLatinName(heading, element) {
+    // A record without an incipit may still open its held Latin with its name.
+    const latin = (element.translations || []).find((one) => one.lang === 'la' && one.text);
+    const incipit = element.latin_incipit ||
+      (latin && T.repeatsOpening && T.repeatsOpening(element.name, latin.text, true) ? element.name : null);
+    if (!incipit) return;
+    if (element.name === incipit) { heading.lang = 'la'; return; }
+    const at = element.name.lastIndexOf(' — ');
+    const tail = at < 0 ? '' : element.name.slice(at + 3);
+    if (!tail || incipit.slice(0, tail.length) !== tail) return;
+    heading.textContent = element.name.slice(0, at + 3);
+    const words = T.el('span', 'proper-name-latin', tail);
+    words.lang = 'la';
+    heading.appendChild(words);
+  }
+
+  /**
    * The heading an element gets, or none.
    *
    * A rubric and a section head are printed matter and not prayers with names:
@@ -1257,11 +1312,16 @@
     const name = T.massPartName(element.name, language);
     const heading = T.el(PART_HEADING, 'proper-name', name);
     if (name !== element.name) heading.lang = 'es';
+    else markLatinName(heading, element);
     // The speaker is deliberately NOT set here any more. It rode in the heading
     // as a small grey span, which meant the 9 elements that carry a speaker and
     // no name showed none at all, and the rest showed it where a reader looking
     // at the words was not looking. It is now set against the words themselves.
-    if (element.locus) heading.appendChild(T.el('span', 'proper-ref', element.locus));
+    if (element.locus) {
+      const ref = T.el('span', 'proper-ref', element.locus);
+      if (heading.lang === 'la') ref.lang = 'en';
+      heading.appendChild(ref);
+    }
     return heading;
   }
 
@@ -1373,6 +1433,11 @@
         const note = T.el('p', 'composed-note ordinary-reading-note',
           String(held.reading_note).replace(/Cummiskey,1861\b/g, 'Cummiskey, 1861'));
         note.lang = noteLanguage;
+        // What the note is about, for the page to name it by.
+        note.setAttribute('data-text-language', held.lang);
+        note.setAttribute('data-text-relationship', held.coverage_relationship || held.relation || '');
+        if (held.rights) note.setAttribute('data-text-rights', held.rights);
+        if (missalPrintsNothing(element, file)) note.setAttribute('data-no-counterpart', '');
         section.appendChild(note);
       }
       // No label above the words. "Composed text — not scripture" is true of
@@ -1419,7 +1484,9 @@
         // repeating it 195 times said nothing 194 of those times. It is named
         // once, above, where the Ordinary declares what it was taken from.
         if (witness.acknowledgement) {
-          section.appendChild(T.el('p', 'composed-note ordinary-grant', witness.acknowledgement));
+          const grant = T.el('p', 'composed-note ordinary-grant', witness.acknowledgement);
+          if (witness.rights) grant.setAttribute('data-publication-basis', witness.rights);
+          section.appendChild(grant);
         }
       }
     }
@@ -1454,6 +1521,9 @@
           hasNoOrdinaryWords(element, file, language.lang))) {
       const note = ordinaryAbsence(file, language.lang, selected.absenceKey, selected.applicability);
       note.setAttribute('data-text-absence', language.lang + ':' + selected.reason);
+      const typed = !selected.applicability &&
+        (file.absences || []).find((one) => one.key === selected.absenceKey);
+      if (typed && typed.kind) note.setAttribute('data-absence-kind', typed.kind);
       section.appendChild(note);
     }
     // The publisher prints the Eucharistic Prayer in one place. Each dismissal
@@ -1542,11 +1612,11 @@
     for (const absence of file.absences || []) {
       const line = T.el('p', 'row-meta ordinary-absence');
       line.appendChild(T.el('span', 'ordinary-absence-key', absenceLabel(absence)));
-      const kind = String(absence.kind || 'unavailable').replace(/-/g, ' ');
-      const state = String(absence.state || 'unavailable').replace(/-/g, ' ');
+      const words = [absenceKindWord(String(absence.kind || 'unavailable')),
+        ABSENCE_STATE_PROSE[absence.state] || '']
+        .filter((word, index, all) => word && all.indexOf(word) === index);
       line.appendChild(document.createTextNode(
-        ' — ' + absence.count + ' of ' + frameSize(file) + ' elements · ' + kind +
-        ' · ' + state + '.'));
+        ' — ' + [absence.count + ' of ' + frameSize(file) + ' elements'].concat(words).join(' · ') + '.'));
       body.appendChild(line);
     }
 
@@ -1624,15 +1694,39 @@
 
   const massEvents = Seating.massEvents;
 
+  /**
+   * An Ordinary element that only announces the Proper seated at it.
+   *
+   * "The Collect. Not shown: the appointed text belongs to the day's formulary"
+   * is an answer while no Collect stands there and a contradiction when one
+   * does. The element keeps its place, its name and its reason in the document;
+   * it is marked, and the stylesheet lets the Proper answer for it. An element
+   * that withholds words of its own (a response after a reading) is not marked.
+   */
+  function markSeatedProper(node, event, seated) {
+    const key = event.element ? event.element.key
+      : String(event.id || '').replace(/^ordinary-element\//, '');
+    if (!node || !seated.has(key) || typeof node.querySelector !== 'function') return;
+    const own = node.nodeType === 11 ? node.querySelector('.ordinary-element') : node;
+    if (!own || own.querySelector('.composed, .text-pair .text-side[data-text-availability="held"]')) return;
+    const reasons = Array.from(own.querySelectorAll('.notice'));
+    if (reasons.some((one) => !['outside-layer', 'not-applicable']
+      .includes(one.getAttribute('data-absence-kind')))) return;
+    own.setAttribute('data-seated-proper', '');
+  }
+
   /** Present an already ordered semantic Mass stream in one continuous frame. */
   function renderSemanticFrame(events, presenters) {
     const wrapper = T.el('section', 'ordinary-frame');
+    const seated = new Set((events || []).filter((event) => event.kind === 'proper' &&
+      event.seat && event.seat.anchor).map((event) => event.seat.anchor));
     for (const event of events || []) {
       let node = null;
       if (event.kind === 'begin_section' || event.kind === 'ordinary-section') {
         node = presenters.section(event);
       } else if (event.kind === 'ordinary_element' || event.kind === 'ordinary-element') {
         node = presenters.element(event);
+        markSeatedProper(node, event, seated);
       } else if (event.kind === 'proper') {
         node = presenters.proper(event);
       } else {

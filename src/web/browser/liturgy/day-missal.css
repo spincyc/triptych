@@ -161,9 +161,11 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   cursor: pointer;
 }
 
-.page-browser .contents-disclosure button:hover {
-  border-bottom-color: var(--section-line);
-  color: var(--missal-rubric);
+@media (hover: hover) {
+  .page-browser .contents-disclosure button:hover {
+    border-bottom-color: var(--section-line);
+    color: var(--missal-rubric);
+  }
 }
 
 .page-browser .contents-disclosure button:focus-visible {
@@ -357,9 +359,11 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   content: "Why here?";
 }
 
-.page-browser .reading-annotated .proper-placement-toggle:hover {
-  border-bottom-color: currentColor;
-  color: var(--missal-rubric);
+@media (hover: hover) {
+  .page-browser .reading-annotated .proper-placement-toggle:hover {
+    border-bottom-color: currentColor;
+    color: var(--missal-rubric);
+  }
 }
 
 .page-browser .reading-annotated .proper-placement-toggle:focus-visible {

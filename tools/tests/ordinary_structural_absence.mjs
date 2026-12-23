@@ -50,7 +50,7 @@ for (const lang of ['en', 'la']) for (const display of ['selected', 'latin-and-s
   check('actual unavailable prayer ' + state, () => {
     const node = render(unavailable, ordinary, lang, display);
     assert.equal(node.querySelectorAll('.notice').length, 2);
-    assert.ok(node.textContent.includes('No exact exemplar of this quiet prayer is held here'));
+    assert.ok(node.textContent.includes('No printed source of this quiet prayer is held here'));
     assert.ok(node.textContent.includes('New target wording has no publication basis here'));
     assert.ok(node.textContent.includes(unavailable.latin_incipit));
   });

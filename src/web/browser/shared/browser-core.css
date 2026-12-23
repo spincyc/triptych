@@ -443,11 +443,13 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   }
 }
 
-.steps button:hover:not(:disabled),
-.passage-focus button:hover:not(:disabled),
-.finder-pages button:hover:not(:disabled) {
-  border-color: var(--section-accent);
-  background: color-mix(in srgb, var(--section-accent) 9%, var(--panel));
+@media (hover: hover) {
+  .steps button:hover:not(:disabled),
+  .passage-focus button:hover:not(:disabled),
+  .finder-pages button:hover:not(:disabled) {
+    border-color: var(--section-accent);
+    background: color-mix(in srgb, var(--section-accent) 9%, var(--panel));
+  }
 }
 
 :is(.steps, .passage-focus, .finder-pages) button:disabled {
@@ -841,9 +843,11 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   font-weight: 600;
 }
 
-.fold-summary:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.16em;
+@media (hover: hover) {
+  .fold-summary:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
 }
 
 .fold-body { margin-top: 0.65rem; }
@@ -944,7 +948,9 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   text-underline-offset: 0.16em;
 }
 
-.page-footer-nav a:hover { text-decoration-color: currentColor; }
+@media (hover: hover) {
+  .page-footer-nav a:hover { text-decoration-color: currentColor; }
+}
 
 @media (max-width: 47.5rem), (pointer: coarse) {
   .page-footer a,

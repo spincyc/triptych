@@ -3386,6 +3386,15 @@ window.Triptych = (function () {
     return node;
   }
 
+  /** The Bibles a claim is about, by their own names, for the page's one note. */
+  function nameClaimedBibles(claim, bible, companion) {
+    const names = [companion && companion.bible, bible].filter(Boolean)
+      .map(function (one) { return String(one.label || one.id || '').trim(); }).filter(Boolean)
+      .filter(function (name, index, all) { return all.indexOf(name) === index; });
+    if (claim && names.length) claim.setAttribute('data-unit-bible', names.join('|'));
+    return claim;
+  }
+
   /** Which claim a unit's citation passages carry, given what was shown above. */
   function citationClaim(owner, fallbackOwner, source, missalTextShown, bible, language) {
     if (!isBibleReconstruction(owner, fallbackOwner)) return null;
@@ -3693,6 +3702,10 @@ window.Triptych = (function () {
         [study.note].concat(study.notice === study.note ? [] : [study.notice]).forEach(function (text) {
           const note = el('p', 'composed-note latin-source-qualification', text);
           note.lang = 'en'; note.setAttribute('role', 'note'); note.setAttribute('data-copy', 'skip');
+          // Only the rights notice carries its basis; what the text IS stays open.
+          if (text === study.notice && study.notice !== study.note) {
+            note.setAttribute('data-publication-basis', owner.latin.publication.basis);
+          }
           container.appendChild(note);
         });
         const credit = el('p', 'composed-note latin-source-credit', study.credit);
@@ -3864,7 +3877,11 @@ window.Triptych = (function () {
     if (oration.rights === QUALIFIED_PUBLIC_DOMAIN && !(typeof oration.notice === 'string' && oration.notice.trim())) {
       throw new Error('qualified-public-domain translation lacks its rights notice');
     }
-    if (oration.notice) credits.appendChild(el('p', 'composed-note translation-notice', oration.notice));
+    if (oration.notice) {
+      const notice = el('p', 'composed-note translation-notice', oration.notice);
+      if (oration.rights) notice.setAttribute('data-publication-basis', oration.rights);
+      credits.appendChild(notice);
+    }
     return credits;
   }
 
@@ -4407,7 +4424,7 @@ window.Triptych = (function () {
       const role = citationReadingRole(citation, proper.source);
       return !role || role.kind === 'embedded-quotation' && !missalTextShown;
     }) ? citationClaim(proper, null, proper.source, missalTextShown, companion ? null : bible, held.orations) : null;
-    if (claim) section.appendChild(claim);
+    if (claim) section.appendChild(nameClaimedBibles(claim, bible, companion));
     for (const citation of citations) {
       appendProperCitation(section, citation, proper.source, missalTextShown,
         bible, fragments, numbering, companion);
@@ -4439,7 +4456,7 @@ window.Triptych = (function () {
         const role = citationReadingRole(citation, cycle.source || proper.source);
         return !role || role.kind === 'embedded-quotation' && !cycleTextShown;
       }) ? citationClaim(cycle, proper, cycle.source || proper.source, cycleTextShown, companion ? null : bible, held.orations) : null;
-      if (cycleClaim) block.appendChild(cycleClaim);
+      if (cycleClaim) block.appendChild(nameClaimedBibles(cycleClaim, bible, companion));
       for (const citation of cycle.citations) {
         appendProperCitation(block, citation, cycle.source || proper.source, cycleTextShown,
           bible, fragments, numbering, companion, true);
@@ -4540,6 +4557,340 @@ window.Triptych = (function () {
     return node;
   }
 
+  /* ------------------------------------------------------------------------
+   * Composing the page a reader reads
+   *
+   * The renderers above state every fact beside every unit, because each unit
+   * must stand alone in Study, in Compare, in the terminal and in a test. Set
+   * one after another down a whole Mass, the same facts drown the words: three
+   * hundred language labels and a paragraph of copyright law inside a prayer.
+   *
+   * So the finished page is composed once, here, for both entrances. NOTHING IS
+   * REMOVED. A fact that repeats is said in full where it first applies and
+   * marked where it applies again; a rights notice stays beside its words behind
+   * one press; and each full sentence stays in the document and in the
+   * accessibility tree. Which of these a mode shows is the stylesheet's decision
+   * (`reader-instrument.css`): Study and Compare keep every label in full.
+   *
+   * It reads only what the renderers wrote and may run twice without harm.
+   * --------------------------------------------------------------------- */
+
+  // Matter set around the words, and never part of them.
+  const PAGE_FURNITURE = '.visually-hidden, .composed-label, .speaker-tag, .cue-mark, ' +
+    '.ordinary-locus, .proper-ref, .verse-num, .vr-mark, .text-side-label, .inline-rubric';
+
+  // Bases whose notice is this project's own account of why it may print the
+  // words. An acknowledgement a rightsholder requires is never on this list: it
+  // stays open beside the text.
+  const PROJECT_NOTICE_BASES = new Set([
+    'qualified-public-domain', 'qualified-nonoriginal-adaptation', 'project-created'
+  ]);
+
+  /** What a witness is, in words a reader uses. Study keeps the exact terms. */
+  function plainRelation(language, relationship, rights) {
+    const latin = language === SOURCE_LANGUAGE;
+    const ours = rights === 'project-created';
+    switch (relationship) {
+      case 'exact-target': return 'Missal text';
+      case 'own':
+        if (!ours) return 'Missal text';
+        return latin ? 'edited by Triptych from older printings' : 'Triptych study translation';
+      case 'historical-antecedent':
+      case 'antecedent':
+        // The antecedent may be the source this project translated from.
+        if (ours) return latin ? 'edited by Triptych from older printings' : 'Triptych study translation';
+        return latin ? 'older printing' : 'older translation';
+      case 'study-translation': return ours ? 'Triptych study translation' : 'study translation';
+      case 'bible-reconstruction': return 'from the Bible';
+      case 'derived-name-execution': return 'older translation, with the name supplied';
+      case 'historical-template-quotation': return 'older translation';
+      case 'execution-petition-only': return 'older translation, petition only';
+      case 'unresolved': return 'wording not verified';
+      default: return relationship ? 'see Study for its source' : '';
+    }
+  }
+
+  const SPANISH_PLAIN_RELATIONS = Object.freeze({
+    'Missal text': 'texto del Misal',
+    'edited by Triptych from older printings': 'editado por Triptych según impresos antiguos',
+    'Triptych study translation': 'traducción de estudio de Triptych',
+    'older printing': 'impreso antiguo',
+    'older translation': 'traducción antigua',
+    'study translation': 'traducción de estudio',
+    'from the Bible': 'de la Biblia',
+    'older translation, with the name supplied': 'traducción antigua, con el nombre añadido',
+    'older translation, petition only': 'traducción antigua, solo la petición',
+    'wording not verified': 'texto sin verificar',
+    'see Study for its source': 'véase la fuente en Estudio'
+  });
+
+  /** The same words in the page's own language. */
+  function readerRelation(language, relationship, rights) {
+    const plain = plainRelation(language, relationship, rights);
+    return SPANISH && plain ? SPANISH_PLAIN_RELATIONS[plain] || plain : plain;
+  }
+
+  /** Words without case, accent, ligature or point, for comparing openings. */
+  function openingWords(text) {
+    return String(text || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/&c\.?/g, ' ')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(' ').filter(Boolean);
+  }
+
+  /** Whether a heading only says again the words that stand under it. */
+  function repeatsOpening(heading, text, whole) {
+    const title = openingWords(heading);
+    const words = openingWords(text);
+    if (!title.length) return false;
+    // A printed Ant., V., R. or P. opens the line but is not one of its words.
+    while (words.length && /^(?:ant|[vrps])$/.test(words[0]) && words[0] !== title[0]) words.shift();
+    let same = 0;
+    while (same < title.length && title[same] === words[same]) same += 1;
+    // An incipit may pass over a word of the text; three words identify it.
+    return same === title.length || (!whole && same >= 3);
+  }
+
+  // The parts of the Mass that every missal calls by name. Their incipit is
+  // their title, so it stays, once, even above the same words.
+  const NAMED_PART =
+    /^(?:Kyrie(?:,? eleison)?|Gloria in excelsis(?: Deo)?|Credo|Sanctus|Pater noster|Agnus Dei|Confiteor)(?![\p{L}])/iu;
+
+  /** The words of a rendered node, without the furniture set around them. */
+  function wordsOf(node) {
+    let said = '';
+    (function walk(one) {
+      if (one.nodeType === 3) { said += one.nodeValue; return; }
+      if (one.nodeType !== 1 || one.matches(PAGE_FURNITURE)) return;
+      if (/^(?:BR|P|DIV|SECTION)$/.test(one.nodeName)) said += ' ';
+      Array.from(one.childNodes).forEach(walk);
+    }(node));
+    return said;
+  }
+
+  function wordNodes(node) {
+    const found = [];
+    (function walk(one) {
+      if (one.nodeType === 3) { if (one.nodeValue.trim()) found.push(one); return; }
+      if (one.nodeType === 1 && !one.matches(PAGE_FURNITURE)) Array.from(one.childNodes).forEach(walk);
+    }(node));
+    return found;
+  }
+
+  /** Set [start, end) of one text node inside a span; the text is unchanged. */
+  function wrapWords(node, start, end, className) {
+    const match = start > 0 ? node.splitText(start) : node;
+    const rest = match.nodeValue.length > end - start ? match.splitText(end - start) : null;
+    const span = el('span', className);
+    match.parentNode.replaceChild(span, match);
+    span.appendChild(match);
+    return rest;
+  }
+
+  // The capitals a compositor sets after a drop initial: "BESTIR, O Lord",
+  // "WE BESEECH Thee", "PRæceptis". Two capitals at least, from the first word.
+  const OPENING_CAPITALS =
+    /^([^\p{L}]*)(\p{Lu}(?:\p{Lu}+(?:[ \u00a0]\p{Lu}{2,})*|(?:[ \u00a0]\p{Lu}{2,})+))(?!\p{Lu})/u;
+
+  function dressOpening(body) {
+    if (body.querySelector('.opening-capitals')) return;
+    const node = wordNodes(body)[0];
+    const found = node && OPENING_CAPITALS.exec(node.nodeValue);
+    if (!found) return;
+    const after = wordsOf(body).trim().slice(found[0].trim().length);
+    // A text wholly in capitals is set so on purpose (HOC EST ENIM CORPUS
+    // MEUM), and "III." is a number.
+    if (!/\p{Ll}/u.test(after) || (/^[IVXLCDM]+$/.test(found[2]) && /^\s*\./.test(after))) return;
+    // The first letter keeps its height, as the initial it stands for did.
+    wrapWords(node, found[1].length + 1, found[0].length, 'opening-capitals');
+  }
+
+  function dressCrosses(body) {
+    wordNodes(body).forEach(function (node) {
+      if (node.parentNode.className === 'cross-mark') return;
+      let held = node;
+      while (held) {
+        const at = held.nodeValue.search(/[✠✝☩]/);
+        if (at < 0) return;
+        held = wrapWords(held, at, at + 1, 'cross-mark');
+      }
+    });
+  }
+
+  /** One press shows the whole note; the note itself is moved, never reworded. */
+  function foldNote(note, className, summary, open) {
+    if (note.closest('details')) return null;
+    const details = el('details', className);
+    details.setAttribute('data-copy', 'skip');
+    if (open) details.setAttribute('open', '');
+    const head = el('summary', null, summary);
+    head.lang = SPANISH ? 'es' : 'en';
+    details.appendChild(head);
+    note.parentNode.insertBefore(details, note);
+    details.appendChild(note);
+    return details;
+  }
+
+  /** The language and witness of each column, said when it changes. */
+  function composeLabels(root) {
+    const last = {};
+    const repeated = new Map();
+    root.querySelectorAll('.text-side').forEach(function (side) {
+      const label = side.querySelector(':scope > .text-side-label');
+      if (!label) return;
+      const language = side.getAttribute('data-text-language');
+      const scripture = side.classList.contains('scripture-side');
+      const held = side.getAttribute('data-text-availability');
+      const plain = scripture ? '' : readerRelation(language,
+        side.getAttribute('data-text-relationship'), side.getAttribute('data-text-rights'));
+      if (plain && !label.querySelector('.text-side-plain')) {
+        const words = el('span', 'text-side-plain', ' · ' + plain);
+        if (SPANISH) words.lang = 'es';
+        const exact = label.querySelector('.text-side-relation');
+        label.insertBefore(words, exact || null);
+      }
+      const stream = language + (scripture ? '/scripture' : '/text');
+      const said = scripture ? side.getAttribute('data-bible-edition') : plain;
+      const absent = !scripture && held && held !== 'held';
+      // An absent side names itself in its own notice and changes nothing.
+      const repeats = absent ? stream in last : last[stream] === said;
+      repeated.set(side, repeats);
+      if (!absent) last[stream] = said;
+    });
+    // Facing columns keep their first lines level: both are named, or neither.
+    repeated.forEach(function (repeats, side) {
+      const row = Array.from(side.parentNode.children).filter(function (one) { return repeated.has(one); });
+      side.toggleAttribute('data-label-repeats', row.every(function (one) { return repeated.get(one); }));
+    });
+  }
+
+  /** The Scripture qualification: in full at the head, marked at each unit. */
+  function composeScriptureClaims(root) {
+    const names = [];
+    let language = 'en';
+    let marked = 0;
+    root.querySelectorAll('.unit-claim[data-unit-claim="bible-reconstruction"][data-unit-bible]')
+      .forEach(function (claim) {
+        const owner = claim.parentNode;
+        const refs = owner.classList.contains('cycle')
+          ? owner.querySelectorAll('.citation-ref')
+          : owner.querySelectorAll(':scope > .proper-name > .proper-ref');
+        if (!refs.length) return;
+        claim.getAttribute('data-unit-bible').split('|').forEach(function (name) {
+          const short = name.replace(/\s*\([^()]*\)\s*$/, '');
+          if (names.indexOf(short) < 0) names.push(short);
+        });
+        refs.forEach(function (ref) {
+          ref.setAttribute('data-claim-mark', '');
+          ref.title = claim.textContent;
+        });
+        claim.setAttribute('data-claim-marked', '');
+        if (claim.lang === 'es') language = 'es';
+        marked += 1;
+      });
+    const old = root.querySelector(':scope > .scripture-basis');
+    if (old) old.remove();
+    if (!marked) return;
+    const called = names.map(function (name) {
+      return language === 'es' || /^the /i.test(name) ? name : 'the ' + name;
+    });
+    const listed = called.length < 2 ? called[0]
+      : called.slice(0, -1).join(', ') + (language === 'es' ? ' y ' : ' and ') + called[called.length - 1];
+    const note = el('p', 'scripture-basis');
+    note.lang = language;
+    note.setAttribute('role', 'note');
+    note.setAttribute('data-copy', 'skip');
+    note.appendChild(el('span', 'scripture-basis-mark', '†'));
+    note.firstChild.setAttribute('aria-hidden', 'true');
+    note.appendChild(document.createTextNode(language === 'es'
+      ? ' El texto bíblico se toma de ' + listed + '; puede diferir del Misal y del Leccionario.'
+      : ' Scripture is set from ' + listed + '; the Missal’s own wording may differ.'));
+    root.insertBefore(note, root.firstChild);
+  }
+
+  /** Ordinary headings that only repeat the line under them, and named parts. */
+  function composeIncipits(root) {
+    let named = '';
+    root.querySelectorAll('.ordinary-element, .ordinary-division').forEach(function (node) {
+      if (node.classList.contains('ordinary-division')) { named = ''; return; }
+      if (node.classList.contains('is-heading')) { named = openingWords(wordsOf(node)).join(' '); return; }
+      const heading = node.querySelector(':scope > .proper-name');
+      if (!heading || heading.hasAttribute('data-incipit')) return;
+      const title = wordsOf(heading).trim();
+      const bodies = Array.from(node.querySelectorAll('.composed'));
+      if (!bodies.some(function (body) { return repeatsOpening(title, wordsOf(body)); })) return;
+      const part = NAMED_PART.exec(title);
+      const key = part && openingWords(part[0])[0];
+      // A printed head already names this part, or it was named just above.
+      const already = !!key && (' ' + named + ' ').indexOf(' ' + key + ' ') >= 0;
+      heading.setAttribute('data-incipit', part && !already ? 'title' : 'repeats-text');
+      if (!part) return;
+      named = key;
+      const first = heading.firstChild;
+      if (!already && first && first.nodeType === 3 && first.nodeValue.length > part[0].length) {
+        wrapWords(first, part[0].length, first.nodeValue.length, 'incipit-rest');
+      }
+    });
+  }
+
+  function composeReading(root) {
+    if (!root || typeof root.querySelectorAll !== 'function') return;
+    const shell = root.closest('[data-reader-mode]');
+    const mode = shell && shell.getAttribute('data-reader-mode');
+    const reading = mode === 'read' || mode === 'missal';
+    composeLabels(root);
+    composeIncipits(root);
+    if (reading) composeScriptureClaims(root);
+    root.querySelectorAll('[data-publication-basis]').forEach(function (note) {
+      if (!PROJECT_NOTICE_BASES.has(note.getAttribute('data-publication-basis'))) return;
+      foldNote(note, 'publication-note', SPANISH ? 'Nota de publicación' : 'Publication note', !reading);
+    });
+    // A note that the Missal prints no such text here warns before the words.
+    // Any other note follows them, and names the witness when it changes.
+    let named = null;
+    root.querySelectorAll('.ordinary-reading-note:not([data-no-counterpart])').forEach(function (note) {
+      const kind = readerRelation(note.getAttribute('data-text-language'),
+        note.getAttribute('data-text-relationship'), note.getAttribute('data-text-rights'));
+      const folded = foldNote(note, 'text-note', (SPANISH ? 'Sobre este texto' : 'About this text') +
+        (kind && kind !== named ? ': ' + kind : ''), !reading);
+      if (folded && kind && kind !== named) folded.setAttribute('data-names-witness', '');
+      if (folded && reading) folded.parentNode.appendChild(folded);
+      named = kind;
+    });
+    root.querySelectorAll('.composed, .ordinary-turn-text').forEach(function (body) {
+      if (body.classList.contains('ordinary-dialogue')) return;
+      dressCrosses(body);
+      if (!body.closest('.is-rubric, .is-heading, .is-action, .ordinary-head-rubric')) dressOpening(body);
+    });
+  }
+
+  /**
+   * Compose each reading as it lands. Both controllers end a render by setting
+   * `aria-busy="false"` on the one reading landmark, so that is the signal; the
+   * observer runs before the browser paints, and a loading line is left alone.
+   */
+  function installComposition() {
+    if (typeof window.MutationObserver !== 'function') return;
+    const root = document.getElementById('reader-document');
+    if (!root) return;
+    const compose = function () {
+      if (root.getAttribute('aria-busy') === 'false') composeReading(root);
+    };
+    new window.MutationObserver(compose).observe(root, { attributes: true, attributeFilter: ['aria-busy'] });
+    compose();
+    // A printed page cannot be pressed: a rights notice is open on paper.
+    let opened = [];
+    window.addEventListener('beforeprint', function () {
+      root.querySelectorAll('details.publication-note:not([open])').forEach(function (one) {
+        one.open = true;
+        opened.push(one);
+      });
+    });
+    window.addEventListener('afterprint', function () {
+      opened.forEach(function (one) { one.open = false; });
+      opened = [];
+    });
+  }
+
   /** Prepare the complete route selection before opening browser print.
    * beforeprint itself cannot await a lazy source request. */
   function bindPrint(options) {
@@ -4635,6 +4986,8 @@ window.Triptych = (function () {
    * What the pages may use
    * --------------------------------------------------------------------- */
 
+  installComposition();
+
   return {
     // configuration
     params: PARAMS,
@@ -4727,6 +5080,8 @@ window.Triptych = (function () {
     renderProper: renderProper,
     orationContextText: orationContextText,
     uncompiledNote: uncompiledNote,
+    composeReading: composeReading,
+    repeatsOpening: repeatsOpening,
 
     // rendering
     el: el,
