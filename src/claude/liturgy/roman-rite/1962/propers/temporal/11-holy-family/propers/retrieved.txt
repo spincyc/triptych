@@ -1,0 +1,751 @@
+RETRIEVED -- Sanctae Familiae Iesu, Mariae, Ioseph (the Holy Family), Dominica I post
+Epiphaniam, 1962 Missale Romanum, with its antecedent in the Mame 1922 Missal and the 1945
+Lasance hand missal that prints the formulary in English
+Unedited finding aid. NOT publication text. Optical-reading errors are preserved deliberately.
+
+Four machine pulls follow. None controls any published wording. Every Latin form in
+propers/verified.md was read on page images: the 1962 facsimile in 400-dpi crops of each
+column section (PDF pp. 120-121); the Mame 1922 scan at 360 dpi in quarter-page crops (PDF
+pp. 614-616); the Lasance pages at 240 dpi (PDF pp. 179-183 for the formulary and PDF pp.
+196-197 for the Epistle, to which the formulary refers). The pulls are kept so that a later
+reader can see what each text layer gives and where it fails. Retrieved and recorded on
+2026-12-16 in the research stage (iteration 0) of proper-study run cc7705b5ed2c972f.
+
+Each pull is reproduced byte for byte between its BEGIN and END lines, form feeds included.
+Where an extract does not end in a line feed, one line feed is added before the END line;
+each stated extract SHA-256 is of the bytes as the tool emitted them.
+
+==============================================================================
+PULL 1 -- the controlling facsimile's own embedded text layer, the formulary
+==============================================================================
+Represented edition : Missale Romanum, editio typica (Typis Polyglottis Vaticanis, 1962)
+Artifact            : artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+Retrieval URL       : https://media.churchmusicassociation.org/pdf/missale62.pdf
+Whole-file SHA-256  : 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a
+                      82,815,941 bytes; fetched whole on 2026-12-16 and matched to the registered SHA-256.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 120-121
+                      (printed pp. 39-40). The two-column layout is flattened line by line,
+                      so the columns interleave; drop capitals are detached or lost.
+Boundaries shown    : printed p. 39 opens under the running head "Sanctae Familiae Iesu,
+                      Mariae, Ioseph" with the rubric on the First Sunday after the Epiphany,
+                      the heading SANCTAE FAMILIAE IESU, MARIAE, IOSEPH, II classis, and
+                      nos. 261-267;
+                      printed p. 40 has nos. 268-272 and then the Missa dominicae primae post
+                      Epiphaniam (In excelso throno), which is not this formulary.
+Known misreadings   : the text layer carries no accents or ligatures in many words, and reads
+                      "MARINE", "exsiiltet", "siibditus", "G16ria", "Ciredo", "tune",
+                      "quserebatis", "dicituf" and the Gospel reference as "Luc. 2, 42-5-2".
+Extract SHA-256     : b1789ef1cea416ce065137d70629ddcbec0f812efaca0ef575d07a0ffe3b6c68
+                      (8,148 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 1
+                             Sanctae Familiae Iesu, Mariae, Ioseph                         39
+
+        ^De dominica I post Epiphaniam suo die et Dominus donavit vobis, ita et vos.
+     nihil fit, sed eius locum tenet festum Sanc- Super omnia autem haec, caritatem ha-
+     tae Familiae Iesu, Mariae, Ioseph, cum omni-
+     bus iuribus et privilegiis dominicae.        bete, quod est vinculum perfectionis:
+        Diebus ferialibus a 7 ad 12 ianuarii ante et pax Christi exsultet in cordibus ve-
+     dominicam I post Epiphaniam occurren- stris, in qua et vocati estis in uno cor-
+     tibus, dicitur Missa de festo Epiphaniae; pore: et grati estote. Verbum Christi
+     post eandem dominicam vero Missa de ea-
+     dem dominica In excelso throno, ut infra habitet in vobis abundanter, in omni
+     40 cum G16ria et praefatione de Epiphania, sapientia, docentes, et commonentes
+     sine Ciredo et Communicantes proprio.        vosmetipsos, psalmis, hymnis, et can-
+                                                 ticis spiritualibus, in gratia cantantes in
+          Dominica I post Epiphaniam             cordibus vestris Deo. Omne, quodcum-
+         SANCTAE FAMILIAE                        que facitis in verbo, aut in opere, om-
+       IESU, MARINE, IOSEPH                      nia in nomine Domini Iesu Christi, gra-
+                      II classis                 tias agentes Deo et Patri per ipsum.
+                                                 Graduate                           Ps. 26, 4 264
+             Antiphona ad Introitum
+                Prov. 23, 24 et 25                  Unam petii a Domino, hanc requi-
+                                                 ram, ut inhabitem in domo Domini
+
+
+     E
+261          xsultat gaudio pater Iusti, gau-
+              deat Pater tuus et Mater tua,      omnibus diebus vitae meae. V. Ps. 83, 5
+              et exsiiltet quae genuit te.       Beati, qui habitant in domo tua, Domi-
+              Ps. 83, 2-3 Quam dilecta taber-    ne: in saecula saeculorum laudabunt te.
+    nacula tua, Domine virtutum! concupi-           Alleluia, alleluia. V. Isai. 45, 15 Vere 265
+    scit, et deficit anima mea in atria Do-      tu es Rex absconditus, Deus Israel Sal-
+    mini. V. Gloria Patri.                       vator. Alleluia.
+                                                     ^ In Missis votivis post Septuagesi-
+                       Oratio                      mam, omissis Alleluia et versu sequenti,
+262       omine Iesu Christe, qui, Mariae
+     D     et Ioseph siibditus, domesticam
+    vitam ineffabilibus virtutibus consecra-
+                                                   dicitur
+                                                   Tractus                    Hebr. 10, 5 266
+                                                      Hostiam et oblationem noluisti,
+    sti: fac nos, utriiisque auxilio, Familiae     corpus autem aptasti mihi. V. Ps. 39,
+    sanctae tuae exemplis instrui; et consor-      7-8 Holocaustum et pro peccato non
+    tium consequi sempiternum: Qui vivis           postulasti: tune dixi: Ecce venio.
+    et regnas cum Deo Patre in unitate.            V. Hebr. 10, 7 In capite libri scrip-
+       Et non fit commemoratio dominicae.          turn est de me: Ut faciam, Deus,
+                                                   voluntatem tuam.
+2(
+ >3 Lectio Epistolae beati Pauli Apostoli            ^ Tempore autem paschali omittitur
+       ad Colossenses.           Col. 3, 12-17     graduale, et eius loco dicitur :
+        ratres: Induite vos sicut electi Dei,         AUeliiia, aUeliiia. V. Prov. 8, 34 267
+     F   sancti et dilecti, viscera misericor-
+    diae, benignitatem, humilitatem, mo-
+                                                   Beatus homo qui audit me, et qui vi-
+                                                   gilat ad fores meas cotidie, et obser-
+    destiam, patientiam: supportantes invi-        vat ad postes ostii mei. Alleluia.
+    cem, et donantes vobismetipsis si quis         V. Col. 3, 3 Vita nostra est abscondita
+    adversus aliquem habet querelam: sicut         cum Christo in Deo. Alleluia.
+   40                            Dominica I post Epiphaniam
+
+268 ^TjSequentia sancti Evangelii secun-            Per e u n d e m D o m i n u m n o s t r u m I e s u m
+    r
+       I 1 dum Lucam.              Luc. 2, 42-5-2   Christum, Filium t u u m : Q u i t e c u m vi-
+     / ° l u m factus esset Iesus annorum duo-      vit et regnat in unit ate.
+    K~s decim, ascendentibus illis Ieroso-             Et non fit commemoratio dominicae.
+    lymam secundum consuetudinem diei                  Praefatio de Epiphania, ratione temporis.
+    festi, consummatisque diebus, cum red-
+    irent, remansit puer Iesus in Ierusa-           Ant. ad Communionem           Luc. 2, 51 2 7 1
+    lem, et non cognoverunt parentes eius.            Descendit Iesus cum eis, et venit
+    Existimantes autem ilium esse in comi-          Nazareth, et erat subditus illis.
+    tatu, venerunt iter diei, et requirebant
+    eum inter cognatos et notos. Et non                             Postcommunio
+    invenientes, regressi sunt in Ierusalem,
+    requirentes eum. Et factum est, post
+    triduum invenerunt ilium in templo se-
+                                                    Q      uos caelestibus reficis sacramentis, 272
+                                                            fac, Domine Iesu, sanctae Familiae
+                                                    tuae exempla iugiter imitari: ut, in ho-
+    dentem in medio doctorum, audientem             ra mortis nostrae, occurrente gloriosa
+    illos, et interrogantem eos. Stupebant          Virgine Matre tua cum beato Ioseph;
+    autem omnes, qui eum audiebant, su-             per te in aeterna tabernacula recipi me-
+    per prudentia, et responsis eius. Et vi-        reamur: Qui vivis et regnas cum Deo
+    dentes admirati sunt. Et dixit mater eius       Patre in unitate.
+    ad ilium: Fili, quid fecistinobis sic? ec-         Et non fit commemoratio dominicae.
+    ce pater tuus, et ego dolentes quaereba-           T Si festum S. Familiae occurrerit die
+    mus te. Et ait ad illos: Quid est quod          13 ianuarii, Missa dicituf de festo S. Fami-
+    me quserebatis ? nesciebatis quia in his,       liae, sine commemoratione Baptismatis D.N.
+                                                    I. C , et sine commemoratione dominicae.
+    quae Patris mei sunt, oportet me esse?
+    Et ipsi non intellexerunt verbum, quod                               MISSA
+    locutus est ad eos. Et descendit cum
+    eis, et venit Nazareth: et erat subditus              DOMINICAE PRIMiE
+    illis. Et mater eius conservabat omnia                  post Epiphaniam
+    verba haec in corde suo. Et Iesus profi-          •[ Haec Missa dicenda est diebus feriali-
+    ciebat sapientia, et aetate, et gratia apud     bus huius hebdomadae.
+    Deum et homines.
+                                                         Antiphona ad Introitum
+        Credo.
+
+
+
+                                                    I
+                                                     n excelso throno vidi sedere virum, ^
+269
+    Ant. ad Offertorium            L u c . 2, 22      quern adorat multitudo Angelo-
+        Tulerunt Iesum parentes eius in Ie-           rum, psallentes in unum: ecce cu-
+    rusalem, u t sisterent e u m Domino.             .ius imperii nomen est in aeternum.
+                      Secreta                    Ps. 99, 1 Iubilate Deo, omnis terra: ser-
+270      acat    n s                             vite Domino in laetitia.
+    T)l       i ° i hostiam offerimus tibi,
+                                                    V. Gloria Patri.
+    JL Domine, suppliciter deprecantes:
+                                                   ^
+    ut, per intercessionem Deiparae Virginis minicae  Dicitur Gloria in excelsis, si Missa do-
+                                                          celebratur in feriis temporis Epi-
+    c u m beato Ioseph, familias nostras in phaniae, non vero, si post diem 13 ianuarii
+    pace et gratia t u a firmiter constituas. adhibetur.
+
+---------------------------------------------------------------- END PULL 1
+
+==============================================================================
+PULL 2 -- the Mame 1922 scan's embedded text layer, the formulary
+==============================================================================
+Represented edition : Missale Romanum, editio quarta iuxta typicam, Tours: A. Mame et fils, 1922
+Artifact            : artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a
+Retrieval URL       : https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf
+Whole-file SHA-256  : 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005
+                      51,720,493 bytes; fetched whole on 2026-12-16 and matched to the registered SHA-256.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 614-616
+                      (printed pp. 500-502, Proper of Saints, January).
+Boundaries shown    : printed p. 500 opens with the end of the preceding January Mass and its
+                      rubrics, then DOM. INFRA OCT. EPIPHANIAE, SANCTAE FAMILIAE JESU, MARIAE,
+                      JOSEPH; the formulary, with the commemorations of the Sunday and of the
+                      Octave, runs into printed p. 502.
+Known misreadings   : "Sancte Familie Jesu, Mariz", "Apdéstolo", "custddi", "conyentualibus",
+                      "allelija", "Y-" and "¥." for the versicle sign; drop capitals detached.
+Extract SHA-256     : 0990d2debd33504c9bf801e2fd0419873ed8af3f5144332c9885c1c329fb7d41
+                      (8,465 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 2
+500         Sancte Familie Jesu, Mariz, Joseph
+Apdéstolo, tua circa nos Quam dilécta tabernacula
+propitiatus dona custddi. tua, Domine virtutum! con-
+Per Dominum.                     cupiscit, et déficit anima
+   Et fit Commemoratio Fe- mea in atria Domini. Y-
+ria, ut supra; et de ea legi- Gloria Patri.
+tur Evang. in fine in Missis
+non conyentualibus, si occur-                Oratio
+rat Feria Quatuor Temporum.          6mINE Jesu Christe, qui,
+   « In Missis votivis post           Mariz et Joseph subdi-
+Septuagesimam omnia dicun- tus, domésticam vitam inef-
+tur ut supra, sed post Gra-
+duale,    omissis   Alleluja_ et
+                                 fabilibus virtutibus conse-
+Versu sequenti, dicitur Tra- crasti : fac nos, utriusque
+clus.   Desidérium    ex Missa   auxilio,    Familie   sanctz
+ Statuit, de Communi unius tue exémplis instrui;            et
+Martyris 1° loco 3*              consortium consequi sem-
+   Tempore     autem    Paschali pitérnum : Qui vivis.
+Introitus et Offertorium su-       Et fit Com. Dominice infra
+muntur ex Missa Protexisti, Oct. Epiphanie :
+de Communi Martyrum 1° lo-
+co 16‘,reliqua dicuntur ut su-               Oratio
+pra, sed post Epistolam omit-        OTA, quesumus, Domi-
+tituar Graduale, et ejus loco         ne, supplicantis populi
+dicitur ¢                      celésti pietate proséquere :
+  Alleluja, allelija. V. Ps.   ut et que agénda sunt
+32,1. Gaudéte, justi, in Dé-   videant, et adimplénda que
+mino: rectos decet collau- viderint, convaléscant. Per.
+datio. Alleluja. ¥. Ps. 88, 6.   Deinde Com. Octava Epi-
+Confitebuintur cli           mirabi-
+                                       phaniee :
+lia tua,        Domine      : étenim               Oratio
+veritatem        tuam    in ecclésia   D™:       qui hodiérna die
+sanctorum. Alleluja.                        Unigénitum tuum gén-
+                                       tibus stella duce revelasti :
+        FESTA      JANUARII            concéde propitius; ut, qui
+                                       jam te ex fide cognovimus,
+ DOM.    INFRA OCT.      EPIPHANIZ     usque ad contemplandam
+                                       spéciem tuz        celsitudinis
+      SANCTZ FAMILIA                   perducamur. Per eumdem
+   JESU, MARIZ, JOSEPH                 Dominum.
+                Introitus
+                            Léctio Epistole beati Pauli
+        Proy.    23, 24 et 25 Apostoli ad Colossénses
+FR seetcestP paterJu-               Col. 3, 12-17
+    sti: gaudeat Patertuus iPere : Induite vos sic-
+    et Matertua,etexsultet      ut elécti Dei, sancti et
+que génuit te. Ps. 83, 2-3. dilécti, viscera misericor-
+           Sanctez Familiz Jesu, Mariz, Joseph                           501
+diz, benignitatem, humili-         sti, corpus          autem        aptasti
+tatem, modéstiam, patién-          mihi.       y. Ps.   39,   7-8.    Holo-
+tiam : supportantes invi-          caustum et pro peccato
+cem, et donantes vobismet-         non postulasti: tune dixi:
+ipsis si quis advérsus 4li-        Ecce     vénio. ¥. Hebr.           10, 7.
+quem    habet   querélam           In capite libri scriptum est
+sicut et Dominus donavit           de me: Ut faciam, Deus,
+vobis,   ita   et   vos.   Super   voluntatem tuam.
+omnia autem hec, carita-              Tempore   autem  Paschali
+tem habéte, quod est vin-          omittitur Graduale; et ejus
+culum perfectionis: et pax         loco dicitur :
+Christi exsultet in cordibus
+                                        Alleluja, alleluja. 7. Prov.
+vestris, in qua et vocati
+                                   8,    34.     Beatus       homo      qui
+estis in uno corpore : et
+                                   audit me, et qui vigilat ad
+grati_estote. Verbum Chri-
+                                   fores meas quotidie, et ob-
+sti habitet in vobis abun-
+                                   séryat ad postes Ostii mei.
+danter, in omni sapiéntia,
+                                   Alleluja. ¥. Col. 3, 3. Vita
+docéntes, et commonéntes
+                                   nostra est abscondita cum
+vosmetipsos, psalmis, hym-
+                                   Christo in Deo. Alleluja.
+nis et canticis spiritualibus,
+in gratia cantantes in cor-        4a Sequéntia sancti Evan-
+dibus vestris Deo. Omne              gélii secundum Lucam
+quodcumque facitis in ver-
+                                                Luc.    2, 42-52
+bo aut in Opere, Omnia in
+nomine Domini Jesu Chri-            um         factus esset Jesus an-
+sti, gratias agéntes Deo et   C norum duddecim, ascen-
+Patri per ipsum.             déntibus illis Jerosohlymam
+   Graduale,    Ps.  26,  4. secundum     consuetudinem
+Unam pétii a Domino, hanc diéi festi, consummatisque
+requiram, ut inhabitem in diébus, cum redirent, re-
+domo Démini émnibus dié- mansit puer Jesus in Jeru-
+bus vite mez. y. Ps. 83, 5. salem, et non cognovérunt
+Beati, gui habitant in domo paréntes ejus. Existimantes
+tua, Domine : in sécula autem illum esse in comi-
+seeculorum laudabunt te.     tatu, venérunt iter diéi, et
+   Alleluja, alleluja. y. Isai. requirébant eum inter co-
+45, 15. Vere tu es Rex abs-     gnatos et notos. Et non in-
+conditus, Deus Israél Sal-      veniéntes, regréssi sunt in
+vator. Alleluja.                Jerusalem, requirénteseum.
+  « In Missis votivis post Sep- Et factum est, post triduum
+tuagesimam, omissis Alleluja invenérunt illum in templo
+et Versu sequenti, dicitur      sedéntem in médio docto-
+   Tractus. Hebr. 10, 5. Hé- rum, audiéntem illos, et in-
+stiam et oblationem nolui- terrogantem eos. Stupébant
+502            Sanctz Familize Jesu, Mariz, Joseph
+autem omnes qui eum au-                  Pro Octava Epiphanie
+diébant super prudéntia et                                    Secreta
+responsis ejus. Et vidéntes              CCLESLZ tue, quéesumus,
+admirati sunt. Et dixit ma-              4 Domine, dona propitius
+ter ejus ad illum: Fili, quid          intuére : quibus non jam
+fecisti nobis sic? ecce pater          aurum,     thus   et     myrrha
+tuus et ego doléntes quz-              profértur : sed quod eisdem
+rebamus te. Et ait ad illos:           munéribus declaratur, im-
+Quid est quod me quere-                molatur et sumitur, Jesus
+batis? nesciebatis quia in             Christus Filius tuus Domi-
+his    que     Patris     mei sunt,    nus noster : Qui tecum.
+oportet me esse? Et ipsi non             Preefatio de Epiphania.
+intellexérunt verbum quod                Infra    Octavam     tantum
+locutus est ad eos. Et des-            etiam, Communicantes de ea-
+céndit cum eis, et venit               dem Epiphania.
+Nazareth : et erat subditus              Communio. Luc. 2, 51.
+illis. Et mater ejus conser-           Descéndit Jesus cum eis,
+vabat Omnia verba hec in               et venit Nazareth,        et erat
+corde suo.       Et Jesus     profi-   subditus illis.
+ciébat sapiéntia, et etate,                     Postcommunio
+et gratia apud Deum et ho-
+mines.                                 ()res celéstibus réficis
+      Credo.                                sacraméntis, fac, Do-
+  Offertorium. Luc. 2, 22.             mine Jesu, sancte Familie
+                                       tuee exémpla jugiter imi-
+Tulérunt Jesum paréntes
+                                       tari : ut, in hora mortis
+ejus in Jerusalem, ut siste-
+                                       nostre, occurrénte gloriosa
+rent eum Domino.
+                                       Virgine Matre tua cum bea-
+                Secreta                to Joseph; per te in eterna
+|BI inate hostiam offé-                tabernacula récipi merea-
+   rimus tibi, Domine,                 mur:     Qui vivis.
+suppliciter deprecantes : ut,   Pro Com. Dominice
+per intercessidnem Deiparee              Postcommunio
+Virginis cum beato Joseph, Sraremcidt te rogamus, om-
+familias nostras in pace et       nipotens Deus: ut quos
+gratia tua firmiter consti- tuis réficis sacraméntis, tibi
+tuas. Per eumdem Domi- étiam placitis moribus di-
+num.                          gnanter deservire concédas.
+      Pro Com. Dominice                   Pro Octava Epiphaniz
+                           Secreta                  Postcommunio
+ Qo               tibi,     Domine,        RESTA,    quesumus, om-
+     sacrificium,  vivificet                nipotens Deus : ut que
+ nos semper et muniat.                  solémni celebramus officio,
+
+---------------------------------------------------------------- END PULL 2
+
+==============================================================================
+PULL 3 -- the 1945 Lasance hand missal's embedded text layer, the formulary, both columns
+==============================================================================
+Represented edition : F. X. Lasance and F. A. Walsh, The New Roman Missal, New York: Benziger Brothers,
+                      revised 1945
+Artifact            : artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0
+Retrieval URL       : https://archive.org/download/fr-lasance-missal-1937/fr-lasance-missal-1937.pdf
+Whole-file SHA-256  : 6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70
+                      75,268,976 bytes; fetched whole on 2026-12-16 (a first attempt returned
+                      HTTP 500 and 170 bytes, discarded) and matched to the registered SHA-256.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 179-183
+                      (printed pp. 178-182).
+Boundaries shown    : printed p. 178 opens with the end of the Epiphany Mass, then "Sunday
+                      Within the Octave of the Epiphany / The Holy Family, Jesus, Mary, Joseph
+                      (White) / Double Major"; the formulary runs to printed p. 182, where the
+                      Mass of the Sunday within the Octave begins.
+Known misreadings   : the black-letter heading reads "~unbap MitfJin tfJe edabe Qf tbe
+                      QEpipbanp"; "l78", "HOLY FAMIloY", "HOLY FAntULY", "blesseEl Jos-";
+                      drop capitals garbled ("dXSULTAT"); the scan's ccwatershed.org stamp is
+                      read as text at each page foot.
+Extract SHA-256     : 10d5fd86ab1563b7f0c6522ec8af71e914ddc0204ad90158dc753f6b62153560
+                      (12,564 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 3
+l78                      HOLY FAMILY
+
+kings of the Arabians and of bum et saba dona adducent:
+Saba shall bring gifts: and all et adorabunt eum oIIlIles re-
+kings of the earth shall adore ges terrre: omnes gentes ser-
+Him; all nations shall serve vient ei.
+Him.
+  Offertory Prayers, page 767.
+
+                                 Secret
+""1:::1.AVORABLY regard the giftsdccLfsIlE: ture, quresumus
+.,.L:1 of Thy Ohurch, 0 Lord, q Domine, dona propitius
+wherein no longer gold is of- intuere: quibus non jam au-
+fered, nor frankincense, nor rum, thus et myrrha· profer-
+myrrh, but He who by these tur; sed quod eisdem muneri-
+gifts is signified is become our bus declaratur, immolatur et
+sacrifice and our food, Jesus sUmitur, Jesus Christus,Fi-
+Christ, our Lord, Who with !ius tuus, Dominus noster:
+Thee.       .                    Qui tecum vivit.
+  Preface No.2, Canon and Special Communicantes, page 800.
+
+                  Communion. Matt. 2, 2
+  We have seen His star in the   Vidimus stellam ejus in
+east, and are come with gifts Oriente, et venimus cum mu-
+to adore the Lord.             neribus adorare D6minum.
+                        Postcommunion
+d RANT, we beseech Thee 0 'T;;\RlESTA quresumus, omni-
+ID almighty Gcid, by the un- ,..a.:::- potens Deus: ut qure
+derstanding of hearts made solemni celebramus officio,
+pure we may comprehend that purificatre mentis intelligen-
+which by solemn rite we cele- tia consequamur. Per Domi-
+brate. Through our Lord.      num.
+  Concluding Prayers, page 793.
+  Thill Mass is said daily during the octave, with a commemo-
+ration oj our Blessed Lady, page 824, and a third prayer for
+the Church or jor the Pope, page 826.
+
+
+       ~unbap MitfJin tfJe edabe Qf tbe QEpipbanp
+       WfJe ~olp .:!famap, Jesus, _atp, J05£PfJ (White)
+                          Double Major
+  The Beginning of Mass, page 756.
+
+                  Introit. Prov. 23, 24, 25
+"T"': ET the father of the Just dXSULTAT gaudio pater
+,..L.! rejoice greatly; let thy q   Justi, gaudeat Pater
+father and thy mother be joy- tuus et Mater tua, et exsl1ltet
+
+
+                    http://ccwatershed.org
+                             HOLY FAMILY                        179
+
+ que genuit teo P8. 82, 2,3. ful, and let her rejoice that
+ QiIam dilecta tabernacula bore thee. P8. 82, 2, 3. How
+ tua, DOmine virtiituni! con- lovely are Thy tabernacles 0
+ cupiscit, et deficit anima mea Lord of hosts; my soul longeth
+ in atria D6mini. y. Gl6ria and fainteth for' the courts of
+ Patri.                         the Lord. Y. Glory.
+      Kyrie, page 761; Gloria, Page 762.
+
+                                 Prayer
+                                      0
+ P         6IUNE Jesu Christe, qui
+     . Madre et Joseph sub-
+                                      LORD Jesus Christ, Who,
+                                      in the days of Thy sub-
+ ditus, domesticam vitam in- jection to Mary and Joseph,
+ effabillbus virtutibus conse- didst consecrate home' life by
+ crasti: fac nos, utrilisque ineffable acts of virtue; by the
+ auxillo, Familire sanctre ture intercession of Thy holy
+ exemplis instrui; et cons6r- Mother and of Thy foster-
+ tium c6nsequi sempiternum: Father, make us so to profit by
+ Qui vivfs.                     the example they with Thee
+                                have set us, that we may be
+ counted members of Thy household for evermore. Who livest;
+   Second Prayer oj the Sunday within the octave oj the
+ Epiphany, page 182; third Prayer oj Epiphany, page, 175.
+   Epistle, Put ye on, page 196.
+   From Septuagesima to Easter the Lesser Alleluia is replaced.
+ by the Tract, in Paschal-time the Gradual and. Tract are re-
+ pLaced. by the Greater Alleluia.
+
+                         Gradual. Ps. 26, 4
+     Unam petti a D6mino, hane      One thing I have asked of
+,requiram, ut inhabitem in the Lord: this will I seek after:
+  domo D6mini 6mnibus diebus that I may dwell in the house
+  vitre mere. y. Ps. 83,5. Beati, of the Lord all the days of my
+  qui habitant .in domo tua, life. J'. Ps. 83, 5. Blessed are
+  D6mine: in srecula srecul6rum they who dwell in Thy house.
+  laudabunt teo                   0 Lord; they shall praise The~
+                                  for ever and ever.
+
+                            Lesser Alleluia
+   Alleluja, alleluja. J'. 'Is. 45,   Alleluia, alleluia. J'. Isaias
+ 15. Vere tu es Rex absc6ndi- 45,15. TrUly Thou art a hidden
+ tus, Deus Israel Salvator. King, the God of Israel, the
+ Alleluja.                          Saviour. Alleluia.
+
+                          Tract. Reb. 10, :5
+   H6stiam. et oblati6nem no-    Sacrifice and oblation Thou
+ luisti; corpUs autem'aptasti wouldst not, but a bOdy Thou
+ mihi. J'. 1I010caustum et pro has fittetl unto me." J'. Burnt.
+
+  \                           http://ccwatershed.org
+      \.
+180                    HOLY FAMIloY                            \If
+offering and sin-offering Thou peccato non post~lasti: tunc j
+didst not reqUire: then said I: dixi: Ecce venio. y. In ca-
+Behold I come. y. In the head pite libri scriptum est de
+of the book it is written of Me me: utfBclam.De~.vclun­
+that I should do Thy will.      tatem tuam.
+
+                     Greater Alleluia
+  Alleluia. alleluia.. y. Blessed   Alleluja. alleluja. Y. Be-
+is the man that heareth Me at~ homo qui audit me, et
+and that watcheth daily at My qui vfgilat ad foresmeas
+gates, and waiteth at the post quotfdie, et observatad pos-
+of My doors. Alleluia. y. Our tes 6stii mei. Alleluja. Y.
+l1feis. hidden with Ohrist in Vita nostra est absc6ndita
+God.                              cum Ohristo in Deo. AilelUja.
+  Monda Cor Mewn, page 763.
+
+                     Gospel. Luke 2, 42-52
+   III ·Oontinuation of the holy  III Sequentia sancti Evan-
+Gospel according to st. Luke. gelii secundum Lucam.
+        ND when Jes~ was twelve qUlllI FACTUS esset Jes~
+
+J!       years old, they going up     ann6rum dU6declm, .as-
+  to Jerusalem according to cendentibus ill1s Jeros6ly-
+the custom of the feast, and roam secundum consuetudi-
+having fulfilled the days. whennem diei fesU, consummatis-
+they returned, the child Jesus que diebus, cum redfrent, re-
+remained in Jerusalem; and mansit puer Jesus in Jemsa-
+His parents knew it not. And lem, et non cognoverunt pa-
+thinking that He was in the rentes ejus. Existi:mRntes au-
+company. they came a day's tem illum esse in comitatu, ,..
+journey, and sought Him venerunt iter diet, etrequi-
+among their 1dnsfolks and ac- rebant eum inter cognatos, et
+quaintance. And not finding notos. Et non invenientes,
+Him, they returned into Jeru- regressi~sunt in Jemsalem,
+salem, seeking Him. And it requirentes eum. Et factum
+came to pass, that after three est, post trfduum invenerunt
+days they found Him in the illum in templo sedentem in
+temple sitting in the midst· of medio doct6rum, audientem I
+the doctors, hearing them and illos, et interrogantem eos.
+asking them questions. And all Stupebant autem orones, qui
+that heard Him were aston- eum aUdiebant, super pru-
+ished at His wisdom and His dentia et resp6nsisejus. Et
+answers. And' seeing HiIri, videntes admirati sunt: Et
+they wondered.. And His diXit Mater ej~ ad illum:
+mother said to Him, Son, why Fili, quid fecisti nobis sic?
+hast Thou done so to us? be- ecce pater tuus, et ego dolen-
+hold Thy father and I have tes qUErebamus teo Et ait ad
+wught Thee sorrQWing. And illas: quid est quod me qUEl'e-
+                                                               ,I
+                http://ccwatershed.org
+                                                           f
+                           HOLY FAntULY                      181
+
+bAtts? nesciebAtts quia in his. He said to them, Howls it that
+qure Patris meisunt. op6rtet you sought Me? did you not
+me esse? Et ipsi non intel- know that I must be about My
+lexerunt verbum, quod locu- Father's business? And they
+tus est ad eos. Et descendit understood not the word that
+cumeis. et venit Nazareth: et He spoke unto them. And He
+erat s11bditus illis. Et mater went down with them, and
+ejus conservabit 6mnia verba came to Nazareth; and was
+hlec in corde suo. Et Jesus subject ,to them. And His
+profl.ciebat sapientia, et Ieta- mother kept all these words in
+te et gratia apud Deum, et her heart. And Jesus advanced
+h6mines.                         in Wisdom, and age. and grace
+                                 with God and man.
+  Creed, page 765.
+
+                     Offertory. Luke 2, 22
+  Tulerunt Jesum parentes         The parents of Jesus carried
+ejus in Jerusalem, ut sisterent Him to the temple, to present
+eum D6mino.                     Him to the Lord.
+  Offertory Prayers, page '76'7.
+
+                                   Secret
+'y;;)LACATI6NIS h6stiam oife-        0 APPEASE Thee, 0 Lord, we
+...a=  r1mus tibi, D6mine. sup-
+                                      UY'
+
+                                      oifer the Victim of Salva-
+pliciter deprecantes: ut, per tion, humbly beseeching Thee
+intercessi6nem Deiparle· Vir- that. through the prayers of
+ginis cum beato Joseph, fami- the Virgin Mother of God and
+lias nostras, in pace et gratia of St. Joseph, Thou wouldst
+tua firmiter constituas. Per establish our households in
+el1mdem D6minum.                Thy peace and favor. Through
+                                the same.                     .
+ Second Secret of the Sunday Within the octave of the
+Epiphany, page 184; third Secret Of the Epiphllny, page 178.
+  Preface No.2, Canon and Special,Communicantes, page 800.
+
+                  Communion. Luke 2, 51
+  Descendit Jesus cum eis, et Jesus went down with them,
+venit Nazareth, et erat sub- and came to Nazareth and was
+dltus lllis.                 subject to them.
+                         Postcomtnunion
+
+m    tTOS cre.leStibus. refl.cis;Q0 THOtT, 0 Lord, brin.gus
+      sacramentis, fac, D6-           Whom Thou hast ra-
+mine, Jesu 'sanctll! Familile reshed with heavenly mys-
+tule exempla jugiter imitari: teries to imitate the example of
+ut, in hora mortis nostrle, Thy holy Family, that at the
+occurrente glori6sa Virgine hour of our death, with the
+
+                           http://ccwatershed.org
+182           SUNDAY WITHIN THE OCTAVE
+
+Virgin Mother and blesseEl Jos- Matre tua cum beato Joseph;
+eph at hand, we may be re- p:r te in re~rna tabe:n~cula
+ceived by Thee into our ever- recipi mereamur: QUI Vlvis.
+lasting home. Who livest.
+  Second postcommunion 0/ the Sunday within the oc~ave 0/
+the Epiphany, page 184; third PostcommuniOn Of the Eptphany,
+page 1.78.
+
+
+          ~unba!, .ttfjtn tfje c9dabe (White)
+            STATION AT THE TrrLE OF PAMMACHIUS
+                         Semi-Double
+  When the Epiphany /alls on a Sunday, this Mass is satlZ on
+the following Saturday.
+  The Beginning of Mass, page 756.
+
+                            Introit
+7T'!'ON a   high throne I saw
+\.Jl. So man sitting, whom a
+                                 IN  EXCELSO throno vidi se-
+                                   dere virum, quem ad6rat
+mUltitude of angels adore multitudo angel6rum psal-
+singing together: Behold Him lentes in unum: Ecce cujus
+the name of Whose empire is imperii nomen est in reter-
+to eternity. Ps. 99, 1. Sing num. Ps. 99, 1. Jubilate Deo
+joyfully to God, all the earth: omnis terra: servite Domino
+Berve the Lord with gladness. in lmtitia. ". Gl6ria Patri.
+)1. Glory.                                                        1
+
+  Kyne,page 761; Gloria; page 762.
+                                                                  j
+
+                           Prayer                                 I
+»     0 THOU, 0 Lord, out of Thy VOTA
+      heavenly goodness foster
+                                            qumsumus Domine
+                                      supplicantis populi cre-
+the holy desires of Thy people; Jesti pietate prosequere: ut et
+that they may both see What qure agenda sunt, videant; et
+                                                                  1
+they ought to do and have the ad implenda qUal viderint,
+strength to accomplish What cOIl,valescant. Per Dominum.
+they have seen. Through our Lord.
+  Second Prayer Of the octave of the Epiphany, page 184.
+
+                  Epistle. Rom. 12. 1-5
+  Lesson from the Epistle of       Lectio Epistolre beati Pauli
+blessed Paul the Apostle to the Apostoli ad Romanos.
+Romans.
+
+§     RETHREN' I beseech you '"DRATRES: Obsecrovos per
+       by the mercy of God, ,.J::1 miseriCordiam Dei, ut
+  at you present your bodies, exhibeatis c6rpora v est r a
+a living sacrifice, holy, pleas- h6stiam viventem, sanctam,
+
+
+                  http://ccwatershed.org
+
+---------------------------------------------------------------- END PULL 3
+
+==============================================================================
+PULL 4 -- the 1945 Lasance hand missal's embedded text layer, the Epistle Col. 3, 12-17
+==============================================================================
+Represented edition : as Pull 3
+Artifact            : artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0
+Retrieval URL       : as Pull 3; the same whole file
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 196-197
+                      (printed pp. 196-197; the scan lacks printed p. 191, so the PDF offset is
+                      0 here and +1 at the Holy Family).
+Boundaries shown    : the Fifth Sunday after the Epiphany, from the end of its Introit to the
+                      opening of its Gospel (Matt. 13, 24-30). The Holy Family formulary sends
+                      the reader here for its Epistle ("Epistle, Put ye on, page 196").
+Known misreadings   : "Uctio Epistolrebeatl Pauli", "RETBREN", "12·17", "'lOS"; drop
+                      capitals garbled.
+Extract SHA-256     : f73b2a576589075ea91131d1b19a201497de365a2a75dcff8f1eb94d572f9554
+                      (5,212 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 4
+196            FIFTH SUNDAY AFTER EPIPHANY
+
+The Lord hath reigned; let the D6minus regnavit, exsu1tet
+earth rejoice: let many islands terra: 1retentur insulre multre.
+be glad. y. Glory.              ;V. Gl6ria.
+  Kyrie. page ~61; Gloria. page 762.
+
+                              Prayer
+"1::rEEP   Thy family, we be- "1::::1AMILIAM: tuam. qUlESU-
+~"seech Thee, 0           Lord, ,.L1 mus, D6mine, continua
+with Thy continual mercy pietate cust6di: ut qUlE in
+that, leaning only upon the sola spe gratilE crelestis inniti-
+hope of Thy heavenly grace, it tur, tua semper protectl6ne
+may ever be defended by Thy muniatur. Per D6minum.
+protection. Through our Lord.
+  Before the feast of the Purification, Feb. 2.
+      Second Prayer oj our Blessed Lady, page 824.
+      Third Prayer jor the Church or Pope, pages 825, 826.
+  After the feast of the Purification.
+   Second Prayer, A cunctls, page 827.
+      Third Prayer at choice of the priest, pages 1494-1500.
+
+                     Epistle. Col. 3, 12·17
+   Lesson from the Epistle of     Uctio Epistolrebeatl Pauli
+blessed Paul the Apostle to the Ap6stoli· ad Colossenses.
+Colossians.
+"r.:> RETBREN. put ye on. as
+~ the elect of God. holy            ERATRES: Induite 'lOS sicut
+                                      electi Dei, sancti, et
+and beloved. the bowels of dilecti, viscera misericordire,
+mercy, benignity. humility. benignitatem, humilitaWm.
+modesty, patience; bearing modestiam, patientiam: sup-
+with one another. and forgiv- portanws invicem. et do-
+ing one another, if any have a nantes vobismetipsis si quis
+complaint against another. adversus aliquf:m habet que-
+even as the Lord hath forgiven relam: sicut et D6minus do-
+you, so you also. But above all navit vobis, ita et 'los. Super
+these things, have charity, omnia autem hrec, caritatem
+which Is the bond of perfec- habete, quod est vinculum
+tion: and let the peace of perfecti6nis et pax Christi ex-
+Christ rejoice in your hearts, su1wt in c6rdibus vestris, in
+Wherein also you are called in qua et \Tocll.ti estls in uno c6r-
+one body: and be ye thankful. pore: et grati est6te. Verbum
+Let the word of Christ dwell in Christi habitet in vobis abun-
+you abundantly, in all wisdom; danter, in omni sapientia
+Wachingandadmo~ingone docentes, et commonentes
+another. in psalms, hymns, and vosmetlpsos, psalmis, hymnis,
+spiritual canticles, singing in et canticis spiritualibUS, in
+grace in Your hearts to God. gratia c'antantes in cordibus
+All whatsoe\Ter you do in word vestr1s Deo. Omne quodcum-
+
+
+                       http://ccwatershed.org
+              Fl1l'TH SUNDAY· AFTER. EPIPHANY             197
+que facltis In verbo aut In or In work, all things do ye in
+6pere, 6mnia in n6mine D6- the name of the Lord Jesus
+mini Jesu Christi, gratlas Christ, giving thanks to God
+agentes Deo et Patri per and the Father through Jesus
+Jesum Christum.             Christ our Lord.
+    Gradual as on Fourth Sunday, page 194.
+    Munda Cor Meum, page 763. .
+
+                   Gospel. Matt. 13, 24·30
+    ffi Sequentia. sancti Evan-    ~ Continuation of the holy
+gelii secUndum Matt1lreum.      Gospel according to st. Mat-
+                                thew.
+    N noLO tempore: Dixit ~T THA.T time, Jesus spoke
+I     Jesus turbis parabolam tJ;:I.. this parable to the mul-
+hanc: Simile factum est reg- titudes: The kingdom of
+num cml6rum h6mini, qui heaven is likened to a man
+seminavit bonum semen in that sowed good seed in his
+agro suo. Cum aUtem dor- field. But while men were
+mirent· h6mines, venit inimi- asleep, his enemy came, and
+cus ejus, et superseminavit oversowed cockle among the
+zlzania, in medio tritlci, et Wheat, and went his way. And
+abiit. Cum aUtem crevisset when the blade was sprung up,
+herba, et fructum fecisset, and had brought forth fruit,
+tunc apparuerunt et Zizanla. then appeared also the cockle.
+Accedentes autem servi pat- And the servants of the good
+risfamillas, dixeruntel: D6- man of the house coming, said
+mine, nonne bonum semen to him, Sir, didst thou not sow
+seminaati inagro tuo? Unde good seed in thy field? whence
+ergo habet ztzanla? Etait then hath it cockle? And he
+iltis: lnimicus homo hoc said to them, An enemy hath
+fecit. Servi autem dixerunt done this. And the servants
+ei: Vis, imus, et colligimus said to him, Wilt thou that we
+ea? Et ait: Non: ne forte go and gather it up? And he
+colligentes Zizania, eradicetis said, No: lest perhaps gather-
+simul cum eis et triticum. ing up the cockle you root up
+Sinite utraque crescere usque the wheat also together with it.
+ad messem et in tempore Suffer ·both to grow until the
+messis dicam mess6ribus: harvest; and in the time of the
+Colligite primum Zizania, et harvest, I will say to the reap-
+alligate ea in fasciculos ad ers, Gather up first the cockle,
+comburendum, triticum au- and bind it Into bundles to
+tem congregate in horreum burn, but the wheat gather ye
+meum.                           into my bam.
+    Creed, page 765.
+
+                  Offertory. Ps. 117, 16, 17
+   Dextera D6mini fecit vir-  The right hand of the Lord
+tlitem, dextera D6mini ex- hath wrought strength, the
+altavit me: non m6riar, sed right hand of the Lord hath
+
+                       http://ccwatershed.org
+
+---------------------------------------------------------------- END PULL 4

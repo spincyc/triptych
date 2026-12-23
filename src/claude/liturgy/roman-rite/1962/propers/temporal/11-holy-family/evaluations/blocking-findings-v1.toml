@@ -1,0 +1,121 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+provider = "claude"
+run_id = "cc7705b5ed2c972f"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 3
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "cc7705b5ed2c972f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 3
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 8.1; src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 3 `hidden-king` (question table row 3; Carrying authors, Cyril bullet; Difficulty and disagreement)"
+problem = "The consequential difficulty (Lk 2:52) is staged as Cyril against Bede on a point they share, and Cyril is misstated. The record says Cyril infers that 'the advance is one of manifestation in the human being' while 'Bede infers from the parallel of body and soul that the soul truly advanced'. But Cyril, Comm. in Luc. on 2:40 (PG 72:505; bound passage luke-02-40-47), in the sentence group that supplies the quoted κατὰ βραχὺ τῆς σοφίας τὴν ἔκφανσιν, states that parallel himself: Προκόπτει δὲ ἡλικίᾳ μὲν σῶμα, σοφίᾳ δὲ ψυχή· Θεότης γὰρ οὐδετέραν ἐπίδοσιν ἐπιδέχεται. On 2:52 (PG 72:507; luke-02-48-52) he assigns the advance to τὸ ἀνθρώπινον ('Jesus', not 'the Word', advanced) and adds that it is more truly the growth of wonder in the beholders. Bede (In Luc. I, PL 92:350) adds that the soul could not advance si naturalem intelligentiam ... non haberet, and gives the saving purpose (pro remedio nostrae salutis). The κατὰ βραχὺ clause is also cited as Cyril 'on 2:52'; it is his comment on 2:40. The profile forbids dramatizing complementary emphases as a dispute and requires crediting each author only with the clause he states; as recorded, a study would tell the assembly that Cyril denied what he affirms."
+required_result = "Restate scope 8.1 and reading 3's Cyril bullet, table row and Difficulty paragraph from both Cyril loci, cited exactly (2:40 at PG 72:505; 2:52 at PG 72:507). Record that Cyril and Bede both place the advance in the assumed humanity, body in stature and soul in wisdom, and deny growth in the Godhead. Give Cyril's distinctive clauses (the Word's gradual disclosure of his wisdom in step with bodily age; growing wonder in beholders), Bede's (the soul's natural intelligence; proof of true flesh and soul against Manichaeans and Apollinarists; the saving purpose) and Aquinas's (a real advance in acquired knowledge; infused and beatific knowledge not growing). Then state only the disagreement these texts carry and conform the controlling claim's 'the Fathers do not agree on what that growth is' to it."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 4 `one-thing-asked` (Controlling claim; question table row 4, answer; Difficulty and disagreement; Four senses, Literal); src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 8.4"
+problem = "The controlling claim says 'Augustine and Bellarmine read the house as the Church and, at the end, heaven', and the table answers 'The house is the Church in this life and heaven at the end'. Bellarmine (Ps 26 expl. 4; bound passage psalm-26-explanation-4) reads the house only as heaven, 'not only the true, but even the literal meaning', and expressly denies the this-life dwelling: 'while here on earth ... we do not dwell with, but rather walk with God; nor do we rest in his house, but in his tent.' Augustine's first exposition (En. 26 I.4) makes the dwelling this life's remaining among those who hold the unity of faith throughout the world. The two carrying authors therefore do not agree on the controlling claim's first half; 'The reading keeps both' smooths Bellarmine's explicit denial into a combined account he rejects; and the Literal sense ('longs for the courts of the temple') stands without Bellarmine's contrary judgment of the literal sense of Ps 26:4. Bede and Chrysostom, also listed, do not expound the psalm's house."
+required_result = "Make reading 4's controlling claim and table answer state only what its carrying authors agree on (the one thing asked is the eternal house: Augustine En. 26 II.7-9 and 83.8; Bellarmine Ps 26 expl. 4 and Ps 83 expl. 1-2), credit Bellarmine with heaven only, and record beside the claim, as a disagreement and not a synthesis, Augustine I.4's this-life reading against Bellarmine's 'nor do we rest in his house, but in his tent'. Show Bellarmine's literal-sense judgment beside the Literal sense. Keep any Nazareth-to-heaven bridge marked editorial."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 4 matrix, row 'Epistle: Col 3:12-15 | Chrysostom, Hom. in Col. 8'; src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 1 `subject-at-nazareth`, What each element contributes, Epistle bullet"
+problem = "The matrix puts 'as a garment' and 'bowels of mercy' in quotation marks as Chrysostom's words. The bound passage (8.col-3.12-15, NPNF 13 lines 26655-26769) has neither: Paul 'shows the easiness of virtue, so that they might both possess it continually, and use it as the greatest ornament', and the lemma is 'A heart of compassion' ('as fathers towards children'). Reading 1 then says Chrysostom and Aquinas 'expound them as the new man's garments'. That clause is Aquinas's (Super Col. 3 lect. 3: induere novi hominis partes, sc. virtutes); Chrysostom's comment on 3:9-10 in the same homily (NPNF 13 lines 26610-26636) treats old and new man as moral choice and does not call the virtues the new man's garments. A study drawing on these records would quote words the witness does not contain."
+required_result = "Quote Chrysostom's Hom. in Col. 8 only in the bound translation's words ('the greatest ornament'; 'A heart of compassion' ... 'as fathers towards children'; the girding ropes; peace as umpire), take quotation marks off paraphrase, and credit the new man's garments to Aquinas alone in reading 1, citing Chrysostom there only for what he says of 3:12-14."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-004"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 2 `two-fathers`, Controlling claim; reading 1 `subject-at-nazareth`, Controlling claim"
+problem = "Reading 2 says 'Ambrose and Bede read the exchange as the first open showing of his two generations'. Ambrose (Exp. Luc. II.63-64) names the two generations at 2:49 but says nothing of a first showing; 'first' is Bede's pandere coepit, Cyril's πρώτως and Rupert's primum testatus est. Reading 1 says 'the Doctors read it as humility without example'; that is Bernard's humilitas absque exemplo, while the Alphonsus sentence recorded (p. 266) says only that the Son made himself the servant of his creatures."
+required_result = "Credit 'first' to Bede (with Cyril and Rupert as recorded) and Ambrose only with the two generations; credit 'humility without example' to Bernard and give Alphonsus his own clause."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-005"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 2 `two-fathers`, What each element contributes (Introit) and Four senses (Allegorical)"
+problem = "Bede on Prov 23:25 (PL 91:1007 as quoted in scope section 4, and as Cornelius cites him mystice) reads the son as the baptized believer: Gaudeat Deus Pater de tua justitia; gaudeat et Ecclesia mater; sed et sacerdos, qui te per gratiam baptismi regeneravit. Reading 2 summarizes this as the Church 'rejoicing in the just son' and, in its allegorical sense, 'the eternal Father and the Church as mother rejoicing in the just (Bede)', inside a reading about Christ's two generations; it drops the priest and does not say whose justice it is, so a study could take Bede to read the Introit's son as Christ."
+required_result = "Say that Bede's just son is the believer regenerated in baptism, keep the priest clause, and mark any application of the verse to Christ's Father and Mother as editorial, consistent with the reading's Limits."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-006"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/context.md Ordinary table, row 'After the Kyrie' (Gloria); src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 10"
+problem = "Context requires research to cite the Breviary rule behind RGMR 431 a (Te Deum said at Matins) from the 1960 Acta before the study states the Gloria's reason; scope section 10 leaves it open. RGMR 431 a and 432 are confirmed in the 1962 Missal's text layer; the Breviary rubric is not bound."
+required_result = "Either bind the 1960 Breviary rubric that prescribes the Te Deum for this Office, or record that the study says only that the Gloria is said (RGMR 431 a; ICRSP Ordo) and gives no Te Deum reason."
