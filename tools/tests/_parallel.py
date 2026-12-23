@@ -38,9 +38,11 @@ from typing import Callable, Iterable, Sequence, TypeVar
 T = TypeVar("T")
 R = TypeVar("R")
 
-# Twice the cores: these workers are waiting on child processes rather than
-# using a core each, and the suite itself already runs several of these at once.
-DEFAULT_WORKERS = (os.cpu_count() or 4) * 2
+# These workers wait, but the children they wait on compute and hold a few hundred
+# megabytes each, so a machine with many cores does not get a child for each: at
+# twice the cores, one test held 24 preflights and ten gigabytes. The count
+# honours `PYTHON_CPU_COUNT`, which is how a shared machine asks for less.
+DEFAULT_WORKERS = min(8, (getattr(os, "process_cpu_count", os.cpu_count)() or 4) * 2)
 
 
 def gather(
