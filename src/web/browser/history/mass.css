@@ -49,7 +49,7 @@
 .mass-mark { width: 15px; height: 15px; flex: none; display: block; color: var(--worded); }
 .mass-mark .fill { fill: currentColor; }
 .mass-mark .line { fill: none; stroke: currentColor; }
-.mass-mark.is-added { color: var(--added); }
+.mass-mark:is(.is-added, .is-first) { color: var(--added); }
 .mass-mark.is-removed { color: var(--removed); }
 .mass-mark.is-replaced { color: var(--replaced); }
 .mass-mark.is-moved { color: var(--moved); }

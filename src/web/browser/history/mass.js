@@ -97,6 +97,7 @@ window.MassPages = (function () {
     reworded: [['circle', { cx: 8, cy: 8, r: 5.5, class: 'fill' }]],
     rubric: [['circle', { cx: 8, cy: 8, r: 4.6, class: 'line', 'stroke-width': 2.4 }]],
     added: [['path', { d: 'M8 2v12M2 8h12', class: 'line', 'stroke-width': 3.2 }]],
+    first: [['circle', { cx: 8, cy: 8, r: 6, class: 'line', 'stroke-width': 1.8 }], ['path', { d: 'M8 5v6M5 8h6', class: 'line', 'stroke-width': 1.8 }]],
     removed: [['path', { d: 'M2 8h12', class: 'line', 'stroke-width': 3.6 }]],
     replaced: [['path', { d: 'M8 1.2 14.8 8 8 14.8 1.2 8z', class: 'fill' }]],
     moved: [['path', { d: 'M1 8h12M9 3.6 13.8 8 9 12.4', class: 'line', 'stroke-width': 2.6 }]],

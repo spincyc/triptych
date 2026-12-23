@@ -37,6 +37,9 @@ for_comparison = [
   "armenian-eucharistic-stages:ancestral",
   "byzantine-depth-2026-12:patristic-byzantine",
   "global-mission-ancient-north-africa",
+  "eastern-origins-2026-12:slavonic-manuscripts",
+  "byzantine-greek-manuscript-witnesses",
+  "geez-rome-1548-print"
 ]
 
 [[states]]
@@ -46,6 +49,10 @@ label = "Read here in full"
 [[states]]
 id = "added"
 label = "Added"
+
+[[states]]
+id = "first"
+label = "First record"
 
 [[states]]
 id = "removed"
@@ -319,6 +326,24 @@ change = 1
 
 [[changes]]
 use = "roman"
+part = "canon"
+state = "rubric"
+says = "One set of directions replaces those of the printers. After the words over the bread, and again after those over the chalice, the priest genuflects; two Paris Missals had him bow."
+pin = "20a94a305994"
+transition = "western-collations-2026-12:roman-printed-1481-1561-to-1570"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "reworded"
+says = "The prayers of the Canon are those of 1474, but for four small words and two “Amens” that are left out."
+pin = "016bbff47894"
+transition = "western-collations-2026-12:roman-1474-to-1570"
+change = 5
+
+[[changes]]
+use = "roman"
 part = "pater"
 state = "reworded"
 says = "The prayer after the Our Father has “sanctis apostolis tuis”, where the book of 1474 has “beatis apostolis tuis”."
@@ -340,7 +365,7 @@ use = "roman"
 part = "communion"
 state = "reworded"
 says = "Two prayers before Communion change: “sacrosanctum corpus” for “sacrificium corpus”, and “corporis et sanguinis tui” for “corporis tui”."
-pin = "7a01d32fdf36"
+pin = "acd2f640e319"
 transition = "western-collations-2026-12:roman-1474-to-1570"
 change = 3
 
@@ -446,7 +471,7 @@ units = ["ordo.offertorium.rubrica-secretae"]
 use = "roman"
 part = "canon"
 state = "reworded"
-says = "“Amen” is printed at the end of two prayers. The names of the dead are said earlier in their prayer, and “tibi reddunt” becomes “tibique reddunt”."
+says = "“Amen” stands again at the end of two prayers, as in 1474; the book of 1570 had left it out. The names of the dead are said earlier, and “tibi reddunt” becomes “tibique reddunt”, as Paris and Kraków had printed it since the 1480s."
 pin = "5231baef102e"
 act = "latin-missal/cum-sanctissimum-1604"
 units = [
@@ -1788,6 +1813,15 @@ pin = "6543797b9465"
 transition = "western-collations-2026-12:roman-1474-to-printed-1481-1561"
 change = 2
 
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "Directions for the priest now fill the Canon: when to kiss the altar, make a cross, or lift the host so that people can see it. The book of 1474 has five short ones; Venice prints many from 1505."
+pin = "6f3cb8493b87"
+transition = "western-collations-2026-12:roman-1474-to-printed-1481-1561"
+change = 3
+
 # ---- Roman, 2014
 
 [[events]]
@@ -2174,9 +2208,9 @@ id = "ruthenian"
 title = "Ruthenian and Ukrainian"
 called = "the Divine Liturgy in the Ruthenian books"
 group = "Byzantine"
-about = "The Church Slavonic books of the Ruthenian Greek Catholics, printed at Vilnius, Univ, Supraśl, Pochaiv, Lviv and Rome."
+about = "The Church Slavonic Liturgy: first in manuscripts of Rus’, then in the books of the Ruthenian Greek Catholics, printed at Vilnius, Univ, Supraśl, Pochaiv, Lviv and Rome. For the time before the 12th century, see Greek."
 open = "1692.creed"
-traditions = ["byzantine-ruthenian", "eastern-expansion-2026-11:belarusian-uniate"]
+traditions = ["byzantine-ruthenian", "eastern-expansion-2026-11:belarusian-uniate", "eastern-origins-2026-12:slavonic-manuscripts"]
 
 [[uses.parts]]
 id = "preparation"
@@ -2222,6 +2256,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "feasts"
 name = "Feasts and their prayers"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
 group = "The whole book"
 
 # ---- Ruthenian and Ukrainian, 1727
@@ -2747,6 +2786,126 @@ pin = "fba66dd8b6dc"
 transition = "byzantine-collations-2026-12:lviv-1905-to-1929"
 change = 5
 
+# ---- Ruthenian and Ukrainian, 1965
+
+[[events]]
+use = "ruthenian"
+id = "1965"
+title = "Ukrainian beside Church Slavonic"
+stages = ["eastern-local-2026-12:ukrainian-synod-1965"]
+
+# ---- Ruthenian and Ukrainian, 1968
+
+[[events]]
+use = "ruthenian"
+id = "1968"
+title = "The first Ukrainian book is printed in Rome"
+stages = ["eastern-local-2026-12:ukrainian-chrysostom-1968"]
+
+# ---- Ruthenian and Ukrainian, 2024
+
+[[events]]
+use = "ruthenian"
+id = "2024"
+title = "One new Ukrainian text for all"
+stages = ["byzantine-depth-2026-12:ugcc-service-book-2024"]
+
+[[changes]]
+use = "ruthenian"
+part = "language"
+state = "added"
+says = "The bishops, led by Josyf Slipyj, accept Ukrainian in the Liturgy beside Church Slavonic."
+pin = "ffa605fa90e2"
+transition = "eastern-local-2026-12:ruth1942-to-ukrainian-1965"
+change = 0
+
+[[changes]]
+use = "ruthenian"
+part = "language"
+state = "added"
+says = "Ukrainians in exile translate the Liturgy from two Roman books, the Slavonic of 1942 and the Greek of 1950. After 1990 thousands of parishes in Ukraine use this text."
+pin = "e10e9b50a8c6"
+transition = "eastern-local-2026-12:ukrainian-1965-to-1968"
+change = 0
+
+[[changes]]
+use = "ruthenian"
+part = "language"
+state = "replaced"
+says = "A new translation into present-day Ukrainian replaces all others, in Ukraine and abroad. It is in force from 25 March 2024."
+pin = "ef65dc86661a"
+transition = "eastern-local-2026-12:ukrainian-1968-to-2024"
+change = 0
+
+# ---- Ruthenian and Ukrainian, slavonic-12c
+
+[[events]]
+use = "ruthenian"
+id = "slavonic-12c"
+title = "The oldest Slavonic books"
+stages = ["eastern-origins-2026-12:slavonic-12c"]
+
+# ---- Ruthenian and Ukrainian, slavonic-13c
+
+[[events]]
+use = "ruthenian"
+id = "slavonic-13c"
+title = "Slavonic books of the 13th century"
+stages = ["eastern-origins-2026-12:slavonic-13c"]
+
+# ---- Ruthenian and Ukrainian, cyprian
+
+[[events]]
+use = "ruthenian"
+id = "cyprian"
+title = "Metropolitan Cyprian brings the Greek rule book"
+stages = ["eastern-origins-2026-12:slavonic-cyprian"]
+
+[[changes]]
+use = "ruthenian"
+part = "preparation"
+state = "rubric"
+says = "The deacon prepares one piece of bread, the Lamb. No pieces are set out yet for the saints, the living or the dead."
+pin = "d14c598b83cc"
+transition = "eastern-origins-2026-12:slav-first-books"
+change = 0
+
+[[changes]]
+use = "ruthenian"
+part = "preparation"
+state = "added"
+says = "Five loaves are used: for the Lamb, the Mother of God, the saints, the living and the dead."
+pin = "c408aef57ffe"
+transition = "eastern-origins-2026-12:slav-13c-growth"
+change = 0
+
+[[changes]]
+use = "ruthenian"
+part = "creed"
+state = "rubric"
+says = "The priest says the Creed with raised hands."
+pin = "f33a79b7b9c9"
+transition = "eastern-origins-2026-12:slav-13c-growth"
+change = 1
+
+[[changes]]
+use = "ruthenian"
+part = "communion"
+state = "first"
+says = "In one book hot water is poured into the chalice before Communion. A hundred years later this is still not done everywhere."
+pin = "1e6f2cef4701"
+transition = "eastern-origins-2026-12:slav-13c-growth"
+change = 2
+
+[[changes]]
+use = "ruthenian"
+part = "directions"
+state = "rubric"
+says = "The rule book of Philotheos of Mount Athos is put into Slavonic. It tells priest and deacon what to do at each step, and in the 1400s it prevails."
+pin = "de345b6f7600"
+transition = "eastern-origins-2026-12:slav-cyprian-order"
+change = 0
+
 [[set_aside]]
 transition = "byzantine-stages:greek-rubrics-received"
 change = 0
@@ -2771,10 +2930,40 @@ id = "greek"
 title = "Greek, printed at Rome"
 called = "the Divine Liturgy in the Greek books of Rome"
 group = "Byzantine"
-about = "The anaphora of Saint John Chrysostom in the Greek books printed at Rome, beside the oldest manuscript we have read."
+about = "The Liturgy of Saint John Chrysostom in Greek: how it grew at Constantinople, the oldest manuscript we have read, and the books printed at Rome."
 open = "1873.saints"
-traditions = ["byzantine-roman-greek"]
+traditions = ["byzantine-roman-greek", "eastern-local-round2:roman-greek", "greek-italo-local-reception:athens", "byzantine-depth-2026-12:patristic-byzantine", "byzantine-greek-manuscript-witnesses"]
 texts = "byzantine-greek"
+
+[[uses.parts]]
+id = "preparation"
+name = "Preparation of the gifts"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "opening"
+name = "Opening hymns and litany"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "entrances"
+name = "The two entrances and the Cherubic Hymn"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace and curtain"
+group = "Word and offering"
 
 [[uses.parts]]
 id = "dialogue"
@@ -2836,6 +3025,16 @@ name = "Closing praise and blessing"
 group = "Eucharistic Prayer"
 units = ["anaphora/concluding-doxology-and-blessing"]
 
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions"
+group = "The whole book"
+
 # ---- Greek, printed at Rome, barberini
 
 [[events]]
@@ -2843,6 +3042,7 @@ use = "greek"
 id = "barberini"
 title = "The oldest manuscript we have read"
 texts = ["byzantine-greek/barberini-336"]
+stages = ["byzantine-stages:barberini"]
 
 # ---- Greek, printed at Rome, 1738
 
@@ -2890,6 +3090,364 @@ pin = "97d9cbfb1c9f"
 transition = "byzantine-stages:greek1754-to-1873-choir-printing"
 change = 0
 
+# ---- Greek, printed at Rome, 1950
+
+[[events]]
+use = "greek"
+id = "1950"
+title = "Rome’s new Greek altar book, dated 1950"
+stages = ["eastern-local-round2:greek-1950"]
+
+[[changes]]
+use = "greek"
+part = "peace"
+state = "added"
+says = "The priest has a short quiet prayer at the kiss of peace. The book says when the curtain is opened and closed."
+pin = "00d8d8101587"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 6
+
+[[changes]]
+use = "greek"
+part = "creed"
+state = "added"
+says = "The Creed is printed in full, without “and the Son”. The book of 1873 gives only its first words."
+pin = "3297425cf4c3"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "dialogue"
+state = "added"
+says = "The people’s long answer is printed: it is right to worship the Trinity. The book of 1873 gives only its first words."
+pin = "707594342b51"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 5
+
+[[changes]]
+use = "greek"
+part = "epiclesis"
+state = "removed"
+says = "The hymn of the third hour is no longer printed before the calling down of the Spirit."
+pin = "9c9d570361c8"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "departed"
+state = "removed"
+says = "The words for naming the living and the dead are gone. The priest is only told to name the dead."
+pin = "29c353cf4ddd"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 4
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "added"
+says = "The pope is named in the prayer itself. In the book of 1873 only a footnote speaks of him."
+pin = "4278896128dd"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 2
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "removed"
+says = "Before “Holy things for the holy” the choir no longer answers with a prayer for all pious and orthodox Christians."
+pin = "98ab5d02f2e2"
+transition = "eastern-local-2026-12:greek-1873-to-1950-collation"
+change = 3
+
+# ---- Greek, printed at Rome, 397
+
+[[events]]
+use = "greek"
+id = "397"
+title = "Did Saint John Chrysostom write the prayer?"
+stages = ["eastern-origins-2026-12:chrysostom-reworking"]
+
+# ---- Greek, printed at Rome, 451
+
+[[events]]
+use = "greek"
+id = "451"
+title = "“Holy God” is sung"
+stages = ["eastern-origins-2026-12:trisagion-constantinople"]
+
+# ---- Greek, printed at Rome, 512
+
+[[events]]
+use = "greek"
+id = "512"
+title = "Patriarch Timothy and the Creed"
+stages = ["eastern-origins-2026-12:creed-timothy"]
+
+# ---- Greek, printed at Rome, 535
+
+[[events]]
+use = "greek"
+id = "535"
+title = "A hymn from Emperor Justinian"
+stages = ["eastern-origins-2026-12:only-begotten-son"]
+
+# ---- Greek, printed at Rome, 527
+
+[[events]]
+use = "greek"
+id = "527"
+title = "Emperor Justinian’s law on praying aloud"
+stages = ["eastern-origins-2026-12:justinian-aloud"]
+
+# ---- Greek, printed at Rome, 573
+
+[[events]]
+use = "greek"
+id = "573"
+title = "The Cherubic Hymn"
+stages = ["eastern-origins-2026-12:cherubic-hymn"]
+
+# ---- Greek, printed at Rome, 624
+
+[[events]]
+use = "greek"
+id = "624"
+title = "A hymn after Communion"
+stages = ["eastern-origins-2026-12:let-our-mouth"]
+
+# ---- Greek, printed at Rome, 630
+
+[[events]]
+use = "greek"
+id = "630"
+title = "Three psalms before the Liturgy"
+stages = ["eastern-origins-2026-12:three-antiphons"]
+
+# ---- Greek, printed at Rome, germanus
+
+[[events]]
+use = "greek"
+id = "germanus"
+title = "The commentary of Patriarch Germanus"
+stages = ["eastern-origins-2026-12:germanus-preparation"]
+
+# ---- Greek, printed at Rome, lamb
+
+[[events]]
+use = "greek"
+id = "lamb"
+title = "The Lamb is cut from the loaf"
+stages = ["eastern-origins-2026-12:lamb-cut-out"]
+
+# ---- Greek, printed at Rome, litany
+
+[[events]]
+use = "greek"
+id = "litany"
+title = "The great litany comes first"
+stages = ["eastern-origins-2026-12:prayers-before-entrance"]
+
+# ---- Greek, printed at Rome, 1055
+
+[[events]]
+use = "greek"
+id = "1055"
+title = "Hot water in the chalice"
+stages = ["eastern-origins-2026-12:hot-water"]
+
+# ---- Greek, printed at Rome, third-hour
+
+[[events]]
+use = "greek"
+id = "third-hour"
+title = "A hymn of the third hour"
+stages = ["eastern-origins-2026-12:third-hour-hymn"]
+
+# ---- Greek, printed at Rome, 1342
+
+[[events]]
+use = "greek"
+id = "1342"
+title = "Philotheos writes a rule book"
+stages = ["eastern-origins-2026-12:philotheos-order"]
+
+# ---- Greek, printed at Rome, 1526
+
+[[events]]
+use = "greek"
+id = "1526"
+title = "The first printed book, Rome"
+stages = ["byzantine-depth-2026-12:doucas-rome-1526"]
+
+[[changes]]
+use = "greek"
+part = "thanksgiving"
+state = "reworded"
+transition = "eastern-origins-2026-12:byz-apostles-to-chrysostom"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "opening"
+state = "first"
+says = "The hymn “Holy God, Holy Mighty, Holy Immortal” is first heard of in 451. By the early 500s it opens the Liturgy. The tale that a boy learned it from angels is a later legend."
+pin = "f379a41a2e69"
+transition = "eastern-origins-2026-12:byz-trisagion-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "creed"
+state = "added"
+says = "The Creed is said at every Liturgy. Before, it was said once a year, on Good Friday, for those about to be baptized."
+pin = "339ddf21e22f"
+transition = "eastern-origins-2026-12:byz-creed-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "opening"
+state = "added"
+says = "The hymn “Only-begotten Son and Word of God” is sung. A later chronicle says that Emperor Justinian gave it to the church."
+pin = "d7fbb6bd64a6"
+transition = "eastern-origins-2026-12:byz-only-begotten-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "directions"
+state = "rubric"
+says = "Bishops and priests must say the great prayer so that the people can hear it. Many had begun to say it unheard. In later books most of it is said in a low voice."
+pin = "963125ee89f3"
+transition = "eastern-origins-2026-12:byz-anaphora-aloud"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "entrances"
+state = "added"
+says = "The Cherubic Hymn is sung while the bread and wine are brought in."
+pin = "c295a0d0522b"
+transition = "eastern-origins-2026-12:byz-cherubic-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "added"
+says = "“At your mystical supper” is sung on Holy Thursday."
+pin = "3dce58905079"
+transition = "eastern-origins-2026-12:byz-cherubic-enters"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "added"
+says = "After Communion the people sing “Let our mouth be filled with your praise, Lord”. A chronicle of the time gives the month: May 624."
+pin = "dbce70db3651"
+transition = "eastern-origins-2026-12:byz-let-our-mouth-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "opening"
+state = "added"
+says = "Three psalms with refrains are sung before the entrance. They come from processions in the streets."
+pin = "35b8bcf6cfd4"
+transition = "eastern-origins-2026-12:byz-antiphons-enter"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "first"
+says = "The priest prepares the bread with words about the Passion: “like a sheep he was led to the slaughter”. Before, a deacon laid it on the plate."
+pin = "1cbb7ff10c0a"
+transition = "eastern-origins-2026-12:byz-germanus-preparation"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "readings"
+state = "removed"
+says = "The reading from the Old Testament is gone. The Apostle and the Gospel are left."
+pin = "a64b8be35a9c"
+transition = "eastern-origins-2026-12:byz-antiphons-to-barberini"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "readings"
+state = "first"
+says = "After the Gospel comes a litany with “Lord, have mercy” said again and again."
+pin = "aa8ba94f29a7"
+transition = "eastern-origins-2026-12:byz-antiphons-to-barberini"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "rubric"
+says = "The priest no longer lays down the whole loaf. He cuts a piece from it, called the Lamb. Other loaves are given for the saints, the living and the dead."
+pin = "32cb65e1d831"
+transition = "eastern-origins-2026-12:byz-lamb-cut"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "opening"
+state = "moved"
+says = "The great litany, once said later in the Liturgy, comes to stand at the very beginning."
+pin = "9119e283445e"
+transition = "eastern-origins-2026-12:byz-litany-moves"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "first"
+says = "A commentary of 1055–1063 tells of hot water poured into the chalice just before Communion. The custom may be much older."
+pin = "3272ea67e69f"
+transition = "eastern-origins-2026-12:byz-hot-water-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "epiclesis"
+state = "added"
+transition = "eastern-origins-2026-12:byz-third-hour-enters"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "rubric"
+says = "It is laid down where the small pieces of bread lie: those for the Mother of God and the saints to the left of the Lamb, the others below it."
+pin = "2d84f642a22f"
+transition = "eastern-origins-2026-12:byz-philotheos-orders"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "directions"
+state = "rubric"
+says = "An abbot of Mount Athos writes down what priest and deacon do at each step. In time his book becomes the rule everywhere except in Italy."
+pin = "f104623b2fe1"
+transition = "eastern-origins-2026-12:byz-philotheos-orders"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "directions"
+state = "added"
+says = "The rule book of Philotheos is printed with the Liturgies."
+pin = "0050bbee751b"
+transition = "eastern-origins-2026-12:byz-philotheos-to-print"
+change = 0
+
 # ============================================================================
 # Melkite
 # ============================================================================
@@ -2899,7 +3457,7 @@ id = "melkite"
 title = "Melkite"
 called = "the Divine Liturgy of the Melkites"
 group = "Byzantine"
-about = "The Greek and Arabic books of the Melkite Greek Catholic Church."
+about = "The Liturgy of the Melkite Greek Catholic Church, the Byzantine Church of the Arabic-speaking Middle East. Its books are in Greek and Arabic."
 open = "1839.anaphora"
 traditions = ["eastern-local-round2:melkite"]
 
@@ -3131,7 +3689,7 @@ id = "romanian"
 title = "Romanian"
 called = "the Divine Liturgy of the Romanian Greek Catholics"
 group = "Byzantine"
-about = "The Romanian books of Blaj, where the search for words is part of the history."
+about = "The Liturgy of the Romanian Greek Catholics, whose books were printed at Blaj from 1756. They are in Romanian, and the search for the right words is part of their history."
 open = "1870.institution"
 traditions = ["romanian-blaj:historical"]
 
@@ -3232,6 +3790,1201 @@ pin = "133e1b746d69"
 transition = "eastern-expansion-2026-11:romanian-1996-to-2014"
 change = 1
 
+# ============================================================================
+# Hungarian
+# ============================================================================
+
+[[uses]]
+id = "hungarian"
+title = "Hungarian"
+called = "the Divine Liturgy of the Hungarian Greek Catholics"
+group = "Byzantine"
+about = "The Liturgy of the Greek Catholics of Hungary, a Church of its own since 2015. They prayed in Hungarian long before Rome allowed it, and the text of 1882, revised in 1920, is still the one they use."
+open = "1912.language"
+traditions = ["hungarian-reception:hajdudorog"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "ruler"
+name = "Prayers for the king and the country"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "anaphora"
+name = "Anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "feasts"
+name = "Sundays, feasts and their prayers"
+group = "The whole book"
+
+# ---- Hungarian, 1773
+
+[[events]]
+use = "hungarian"
+id = "1773"
+title = "The bishops meet at Vienna"
+stages = ["eastern-local-2026-12:mukachevo-vienna-synod-1773"]
+
+# ---- Hungarian, 1795
+
+[[events]]
+use = "hungarian"
+id = "1795"
+title = "A teacher translates the whole Liturgy"
+stages = ["eastern-local-2026-12:hungarian-kritsfalusi-1795"]
+
+# ---- Hungarian, 1825
+
+[[events]]
+use = "hungarian"
+id = "1825"
+title = "A Hungarian prayer book for the people"
+stages = ["eastern-local-2026-12:hungarian-prayerbook-1825"]
+
+# ---- Hungarian, 1862
+
+[[events]]
+use = "hungarian"
+id = "1862"
+title = "Roskovics’s hymn book, Debrecen"
+stages = ["eastern-local-2026-12:hungarian-roskovics-1862"]
+
+# ---- Hungarian, 1882
+
+[[events]]
+use = "hungarian"
+id = "1882"
+title = "A committee prints the Liturgy in Hungarian"
+stages = ["eastern-expansion-2026-11:hungarian-debrecen-1882-1890"]
+
+# ---- Hungarian, 1896
+
+[[events]]
+use = "hungarian"
+id = "1896"
+title = "A Hungarian Liturgy in Budapest, and a ban"
+stages = ["eastern-local-2026-12:hungarian-budapest-1896"]
+
+# ---- Hungarian, 1912
+
+[[events]]
+use = "hungarian"
+id = "1912"
+title = "Pius X founds a diocese and prescribes Greek"
+stages = ["byzantine-depth-2026-12:hungarian-christifideles-graeci-1912"]
+
+# ---- Hungarian, 1918
+
+[[events]]
+use = "hungarian"
+id = "1918"
+title = "The monarchy ends"
+stages = ["eastern-expansion-2026-11:hungarian-post-habsburg-revisions-1918-1919"]
+
+# ---- Hungarian, 1920
+
+[[events]]
+use = "hungarian"
+id = "1920"
+title = "The Hungarian book is revised"
+stages = ["hungarian-reception:1920-liturgikon"]
+
+# ---- Hungarian, 1965
+
+[[events]]
+use = "hungarian"
+id = "1965"
+title = "Hungarian is sung at the Council"
+stages = ["byzantine-depth-2026-12:hungarian-vatican-ii-liturgy-1965"]
+
+[[changes]]
+use = "hungarian"
+part = "creed"
+state = "rubric"
+says = "The synod decides that “and the Son” must stand in the Creed. The bishop of Mukachevo had argued against it."
+pin = "be953604d659"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 0
+names = "The synod decides that “and the Son” must stand in the Creed."
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "added"
+says = "György Kritsfalusi, a teacher at Uzhhorod, writes the first full Hungarian Liturgy as a gift for the bishop. The model is a book printed in Moscow."
+pin = "cf661fddb286"
+transition = "eastern-local-2026-12:hungarian-1773-to-kritsfalusi-1795"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "creed"
+state = "added"
+says = "The Creed in this prayer book has “and the Son”. An Orthodox prayer book of 1795 with much the same content does not."
+pin = "0bc366ba666a"
+transition = "eastern-local-2026-12:hungarian-creed-1795-to-1825"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "creed"
+state = "rubric"
+says = "In this hymn book “and the Son” stands in brackets."
+pin = "cbb7a637f00e"
+transition = "eastern-local-2026-12:hungarian-creed-1825-to-1862"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "replaced"
+says = "Nine translators make a new Hungarian text from several Slavonic books and the custom of the parishes. No Church authority approves it, but parishes use it."
+pin = "bc5df8d48502"
+transition = "eastern-local-2026-12:hungarian-1795-to-1882"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "rubric"
+says = "A solemn Hungarian service in Budapest draws notice. Rome then forbids Hungarian in the Liturgy; we do not know the day."
+pin = "780fa25d4dae"
+transition = "eastern-local-2026-12:hungarian-1882-to-ban-1896"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "rubric"
+says = "The Liturgy is to be in ancient Greek. Hungarian is allowed only outside it. Many priests do not understand Greek, and Hungarian goes on."
+pin = "6d47743fe952"
+transition = "eastern-local-2026-12:hungarian-ban-1896-to-bull-1912"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "ruler"
+state = "removed"
+says = "The prayers for the king are left out of the litanies."
+pin = "4c589089028a"
+transition = "eastern-local-2026-12:hungarian-1912-to-ruler-1918-1919"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "ruler"
+state = "reworded"
+says = "The hymns of the Holy Cross now name the country where they named the king."
+pin = "b89db71d26e5"
+transition = "eastern-local-2026-12:hungarian-1912-to-ruler-1918-1919"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "reworded"
+says = "The two older books become one, and the Hungarian is corrected after the Greek. The bishop permits it “for private use”."
+pin = "59b19c79b16a"
+transition = "eastern-expansion-2026-11:hungarian-1882-1890-to-1920"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "anaphora"
+state = "added"
+says = "The Greek text is printed beside the Hungarian, so that priests can say at least this part in Greek."
+pin = "6c834028a72e"
+transition = "eastern-expansion-2026-11:hungarian-1882-1890-to-1920"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "feasts"
+state = "added"
+says = "The book now has the prayers of the Sundays, the daily offices, a full calendar and a table of Easter dates to 1960."
+pin = "a820de7ea4f2"
+transition = "eastern-expansion-2026-11:hungarian-1882-1890-to-1920"
+change = 2
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "rubric"
+says = "On 19 November Bishop Miklós Dudás sings the Liturgy in Hungarian in Saint Peter’s, as the Mass of the Council for that day. We have found no Roman decree that approves the Hungarian book."
+pin = "f02f45c0a825"
+transition = "eastern-local-2026-12:hungarian-1920-to-council-1965"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "anaphora"
+state = "rubric"
+says = "By now many priests say the anaphora in Hungarian. Pius XII had asked only that the words of institution be said in Greek."
+pin = "5d72d8ec8a9e"
+transition = "eastern-local-2026-12:hungarian-1920-to-council-1965"
+change = 1
+
+# ============================================================================
+# Slovak
+# ============================================================================
+
+[[uses]]
+id = "slovak"
+title = "Slovak"
+called = "the Divine Liturgy of the Slovak Greek Catholics"
+group = "Byzantine"
+about = "The Liturgy of the Greek Catholics of Slovakia, in Slovak and in Church Slavonic. A much shortened book of 1986 gave way in 1998 to a full and exact translation."
+open = "1986.anaphora"
+traditions = ["byzantine-depth-2026-12:slovak-presov"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "preparation"
+name = "Preparation of the gifts"
+original = "Proskomedia"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "antiphons"
+name = "Antiphons"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "litanies"
+name = "Litanies"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "anaphora"
+name = "Anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions to the clergy"
+group = "The whole book"
+
+# ---- Slovak, 1773
+
+[[events]]
+use = "slovak"
+id = "1773"
+title = "The bishops meet at Vienna"
+stages = ["eastern-local-2026-12:mukachevo-vienna-synod-1773"]
+
+# ---- Slovak, 1986
+
+[[events]]
+use = "slovak"
+id = "1986"
+title = "A shortened Slovak book"
+stages = ["byzantine-collations-2026-12:slovak-liturgikon-1986"]
+
+# ---- Slovak, 1997
+
+[[events]]
+use = "slovak"
+id = "1997"
+title = "Rome approves a full Slovak text"
+stages = ["byzantine-depth-2026-12:slovak-chrysostom-approval-1997"]
+
+# ---- Slovak, 2022
+
+[[events]]
+use = "slovak"
+id = "2022"
+title = "New directions for the three dioceses"
+stages = ["eastern-local-2026-12:slovak-rules-2022"]
+
+[[changes]]
+use = "slovak"
+part = "creed"
+state = "rubric"
+says = "The synod decides that “and the Son” must stand in the Creed. The later diocese of Prešov was then part of Mukachevo."
+pin = "be953604d659"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 0
+names = "The synod decides that “and the Son” must stand in the Creed."
+
+[[changes]]
+use = "slovak"
+part = "language"
+state = "replaced"
+says = "One Slovak book holds all three Liturgies. More than half of the Slavonic text is missing. Rome later forbids the book."
+pin = "55fc0f9282ba"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "preparation"
+state = "removed"
+says = "The preparation is cut. The deacon has no part in it, and the veils over the gifts are not mentioned."
+pin = "2569223da1b2"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 1
+
+[[changes]]
+use = "slovak"
+part = "antiphons"
+state = "removed"
+says = "Each antiphon keeps only one or two verses of its psalm."
+pin = "5d4bfefbfe9a"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 2
+
+[[changes]]
+use = "slovak"
+part = "litanies"
+state = "removed"
+says = "The first litany has five petitions and the one after the Gospel a single one. The litany before the Our Father is left out."
+pin = "46a7d8dd8c35"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 3
+
+[[changes]]
+use = "slovak"
+part = "readings"
+state = "replaced"
+says = "The book of Sunday readings has three yearly cycles, as in the Roman Mass."
+pin = "56199a6aa98d"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 6
+
+[[changes]]
+use = "slovak"
+part = "creed"
+state = "rubric"
+says = "The Creed is said on Sundays and holy days only. It has “and the Son”."
+pin = "6068b27ad8d3"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 4
+
+[[changes]]
+use = "slovak"
+part = "anaphora"
+state = "reworded"
+says = "The calling down of the Spirit is put in the past, as if it had already happened. The words over the bread follow the Latin Mass."
+pin = "090e25f3d909"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 5
+
+[[changes]]
+use = "slovak"
+part = "communion"
+state = "rubric"
+says = "The priest washes his fingers before he breaks the bread."
+pin = "aa5e2975c3f1"
+transition = "eastern-local-2026-12:ruth1942-to-slovak-1986"
+change = 7
+
+[[changes]]
+use = "slovak"
+part = "language"
+state = "replaced"
+says = "A new translation follows the Slavonic text of 1940 exactly. It is the only Slovak text allowed, in use from 22 February 1998."
+pin = "9433c40dbd79"
+transition = "eastern-local-2026-12:slovak-1986-to-1998-order"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "preparation"
+state = "added"
+says = "The preparation is complete again."
+pin = "8ecd6a9d7adf"
+transition = "eastern-local-2026-12:slovak-1986-to-1998-order"
+change = 1
+
+[[changes]]
+use = "slovak"
+part = "antiphons"
+state = "added"
+says = "The people’s books print all three antiphons in full."
+pin = "5d1feee594f2"
+transition = "eastern-local-2026-12:slovak-1986-to-1998-order"
+change = 2
+
+[[changes]]
+use = "slovak"
+part = "litanies"
+state = "added"
+says = "The petitions that were cut are back."
+pin = "e391b1505cd0"
+transition = "eastern-local-2026-12:slovak-1986-to-1998-order"
+change = 3
+
+[[changes]]
+use = "slovak"
+part = "creed"
+state = "rubric"
+says = "The Creed is back in its place. “And the Son” stands in square brackets."
+pin = "9fe7e1ad4c0d"
+transition = "eastern-local-2026-12:slovak-1986-to-1998-order"
+change = 4
+
+[[changes]]
+use = "slovak"
+part = "anaphora"
+state = "reworded"
+says = "The words of institution and the calling down of the Spirit follow the Slavonic exactly. The Spirit is again asked to come."
+pin = "b9edf008ad4e"
+transition = "byzantine-collations-2026-12:slovak-1986-to-1997-anaphora"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "directions"
+state = "replaced"
+says = "From 1 October 2022 new directions replace those of 1997. The prayers stay the same. We have not seen the directions, so we cannot say what they changed."
+pin = "346e4478f75e"
+transition = "eastern-local-2026-12:slovak-1998-to-rules-2022"
+change = 0
+
+# ============================================================================
+# Ruthenian in America
+# ============================================================================
+
+[[uses]]
+id = "pittsburgh"
+title = "Ruthenian in America"
+called = "the Divine Liturgy of the Byzantine Catholics of Pittsburgh"
+group = "Byzantine"
+about = "The Liturgy of the Byzantine Catholics of the United States, who come in large part from the old diocese of Mukachevo. They have prayed in English since 1965, and since 2007 from a new translation."
+open = "2007.creed"
+traditions = ["pittsburgh-divine-liturgies", "byzantine-collations-2026-12:mukachevo-uzhhorod"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "pope"
+name = "Naming of the pope"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "antiphons"
+name = "Antiphons"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "litanies"
+name = "Litanies"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "anaphora"
+name = "Opening of the anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "aloud"
+name = "Prayers said aloud"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "wording"
+name = "Words used throughout"
+group = "The whole book"
+
+[[uses.parts]]
+id = "directions"
+name = "Posture, doors and directions"
+group = "The whole book"
+
+# ---- Ruthenian in America, 1773
+
+[[events]]
+use = "pittsburgh"
+id = "1773"
+title = "Mukachevo, the old diocese: the synod of Vienna"
+stages = ["eastern-local-2026-12:mukachevo-vienna-synod-1773"]
+
+# ---- Ruthenian in America, 1953
+
+[[events]]
+use = "pittsburgh"
+id = "1953"
+title = "Exceptions to the new Roman books"
+stages = ["eastern-local-2026-12:pittsburgh-exceptions-1953"]
+
+# ---- Ruthenian in America, 1965
+
+[[events]]
+use = "pittsburgh"
+id = "1965"
+title = "The Liturgy in English"
+stages = ["byzantine-depth-2026-12:pittsburgh-1964-1965-english"]
+
+# ---- Ruthenian in America, 2007
+
+[[events]]
+use = "pittsburgh"
+id = "2007"
+title = "A new English translation"
+stages = ["regional-variants:pittsburgh2007"]
+
+[[changes]]
+use = "pittsburgh"
+part = "creed"
+state = "rubric"
+says = "The synod decides that “and the Son” must stand in the Creed. Empress Maria Theresa adds a note: Eastern Catholics need not say it if they accept that it is true."
+pin = "f26e3f8a964b"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "pope"
+state = "rubric"
+says = "The pope is to be named three times: when the gifts are prepared, in the litany after the Gospel and at the Great Entrance."
+pin = "a8a9de3ad604"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 1
+
+[[changes]]
+use = "pittsburgh"
+part = "directions"
+state = "rubric"
+says = "The service book is to follow the Greek book of Rome and the older Ruthenian books. Whether it was printed we do not know."
+pin = "ee5b00cbf1f8"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 2
+
+[[changes]]
+use = "pittsburgh"
+part = "directions"
+state = "rubric"
+says = "The bishop asks to depart from the new Roman books in twenty-three points. Rome allows ten, for a time."
+pin = "e93a674dc85d"
+transition = "eastern-local-2026-12:ruth1942-to-pittsburgh-1953"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "language"
+state = "added"
+says = "Rome approves an English translation in December 1964. Until then the Liturgy was in Church Slavonic, often from the Lviv book of 1905."
+pin = "2223e9361125"
+transition = "eastern-local-2026-12:ruth1942-to-pittsburgh-1965-language"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "language"
+state = "replaced"
+says = "A new translation is made from the Greek and compared with the Slavonic. From 29 June 2007 no other may be used."
+pin = "fca344717de2"
+transition = "byzantine-depth-2026-12:pittsburgh-1978-to-2006-2007-revised"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "antiphons"
+state = "added"
+says = "The third antiphon is back. The people’s book has one verse for each antiphon; parishes may sing more."
+pin = "74a55565de9a"
+transition = "eastern-local-2026-12:pittsburgh-1978-to-2007-rubrics"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "litanies"
+state = "added"
+says = "Several litanies that had been left out return. Two short ones are still missing."
+pin = "3db86ecf90cb"
+transition = "eastern-local-2026-12:pittsburgh-1978-to-2007-rubrics"
+change = 1
+
+[[changes]]
+use = "pittsburgh"
+part = "creed"
+state = "removed"
+says = "“And the Son” is gone. The book of 1965 had it in brackets."
+pin = "ebc55ee6aa73"
+transition = "byzantine-collations-2026-12:pittsburgh-1964-to-2007-words"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "creed"
+state = "reworded"
+says = "Three phrases are translated anew. They say how the Son is one with the Father, for whom he came down, and that the Spirit gives life."
+pin = "cb92b95e7830"
+transition = "byzantine-collations-2026-12:pittsburgh-1964-to-2007-words"
+change = 1
+
+[[changes]]
+use = "pittsburgh"
+part = "anaphora"
+state = "reworded"
+says = "The people’s answer to “Let us give thanks” is short. The praise of the Trinity that followed it is left out."
+pin = "d6f9cc72dbd0"
+transition = "byzantine-collations-2026-12:pittsburgh-1964-to-2007-words"
+change = 2
+
+[[changes]]
+use = "pittsburgh"
+part = "aloud"
+state = "rubric"
+says = "The priest says the prayers before “Holy, holy, holy” aloud. Before, he said them silently while the people sang."
+pin = "84e0eec8e8bf"
+transition = "byzantine-collations-2026-12:pittsburgh-1964-to-2007-words"
+change = 3
+
+[[changes]]
+use = "pittsburgh"
+part = "wording"
+state = "reworded"
+says = "Mary has her Greek title, Theotokos, which means Mother of God. God’s love for mankind is put in other words."
+pin = "f495c59647f6"
+transition = "byzantine-collations-2026-12:pittsburgh-1964-to-2007-words"
+change = 4
+
+[[changes]]
+use = "pittsburgh"
+part = "wording"
+state = "reworded"
+says = "“Men” and “mankind” are avoided where all people are meant. Some criticised this and others defended it."
+pin = "ec6ac4aabeb7"
+transition = "eastern-local-2026-12:pittsburgh-1965-to-2007-quarrel"
+change = 0
+
+[[changes]]
+use = "pittsburgh"
+part = "directions"
+state = "removed"
+says = "The people are no longer told to kneel. Standing is called the proper posture."
+pin = "0befe0f8753c"
+transition = "eastern-local-2026-12:pittsburgh-1978-to-2007-rubrics"
+change = 2
+
+[[changes]]
+use = "pittsburgh"
+part = "directions"
+state = "rubric"
+says = "The Royal Doors, in the middle of the icon screen, stay open during the whole Liturgy."
+pin = "6b9c9d69b23a"
+transition = "eastern-local-2026-12:pittsburgh-1978-to-2007-rubrics"
+change = 3
+
+# ============================================================================
+# Croatia and Serbia
+# ============================================================================
+
+[[uses]]
+id = "krizevci"
+title = "Croatia and Serbia"
+called = "the Divine Liturgy of the Greek Catholics of Križevci"
+group = "Byzantine"
+about = "The Liturgy of the Greek Catholics of Croatia, Slovenia and Serbia, in Church Slavonic, Croatian and Slovene. The Ruthenians of Serbia have had their own diocese since 2018; we have found no record of the books they use."
+open = "2022.antiphons"
+traditions = ["eastern-expansion-2026-11:croatia-serbia-krizevci"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "preparation"
+name = "Preparation of the gifts"
+original = "Proskomedia"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "pope"
+name = "Naming of the pope"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "antiphons"
+name = "Antiphons"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+# ---- Croatia and Serbia, 1773
+
+[[events]]
+use = "krizevci"
+id = "1773"
+title = "The bishops meet at Vienna"
+stages = ["eastern-local-2026-12:mukachevo-vienna-synod-1773"]
+
+# ---- Croatia and Serbia, 2018
+
+[[events]]
+use = "krizevci"
+id = "2018"
+title = "The Croatian altar book"
+stages = ["eastern-expansion-2026-11:krizevci-croatian-2018"]
+
+# ---- Croatia and Serbia, 2022
+
+[[events]]
+use = "krizevci"
+id = "2022"
+title = "The Slovene altar book"
+stages = ["eastern-expansion-2026-11:krizevci-slovenian-2022-2023"]
+
+[[changes]]
+use = "krizevci"
+part = "pope"
+state = "reworded"
+says = "A prayer book spoke only of “the ecumenical high priest”. The bishop of Križevci has “the Pope of Rome” put in, to make the meaning plain."
+pin = "12bccd48813f"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 3
+
+[[changes]]
+use = "krizevci"
+part = "creed"
+state = "rubric"
+says = "The synod decides that “and the Son” must stand in the Creed."
+pin = "be953604d659"
+transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
+change = 0
+names = "The synod decides that “and the Son” must stand in the Creed."
+
+[[changes]]
+use = "krizevci"
+part = "language"
+state = "added"
+says = "The Liturgy is printed in Croatian. Rome approved the text in 2017; the bishop allowed it for five years. What has held since 2023 we do not know."
+pin = "c5418bd921d6"
+transition = "eastern-local-2026-12:ruth1942-to-croatian-2018"
+change = 0
+
+[[changes]]
+use = "krizevci"
+part = "creed"
+state = "rubric"
+says = "“And the Son” stands in brackets, as in the Slavonic book of 1942."
+pin = "9783760b8bcc"
+transition = "eastern-local-2026-12:ruth1942-to-croatian-2018"
+change = 1
+
+[[changes]]
+use = "krizevci"
+part = "communion"
+state = "rubric"
+says = "Hot water is poured into the chalice where that is the custom."
+pin = "8e9bd47cc2dc"
+transition = "eastern-local-2026-12:ruth1942-to-croatian-2018"
+change = 2
+
+[[changes]]
+use = "krizevci"
+part = "language"
+state = "replaced"
+says = "This is the first Slovene Liturgy that Rome has approved. The one of 1965 had only the permission of the Latin diocese of Trieste."
+pin = "fc7c0b23d658"
+transition = "eastern-local-2026-12:krizevci-1965-to-2022-approval"
+change = 0
+
+[[changes]]
+use = "krizevci"
+part = "preparation"
+state = "added"
+says = "Saint Josaphat and four saints honoured in Slovenia are named when the gifts are prepared. Rome suggested it."
+pin = "9815504d115c"
+transition = "eastern-expansion-2026-11:krizevci-slovenian1965-to-2022"
+change = 1
+
+[[changes]]
+use = "krizevci"
+part = "antiphons"
+state = "added"
+says = "The antiphons for Sundays, feasts and weekdays are printed in full. The book of 1965 had cut some and left out those of Sunday."
+pin = "cb99221515b8"
+transition = "eastern-expansion-2026-11:krizevci-slovenian1965-to-2022"
+change = 0
+
+# ============================================================================
+# Italo-Albanian
+# ============================================================================
+
+[[uses]]
+id = "italo-albanian"
+title = "Italo-Albanian"
+called = "the Divine Liturgy of the Italo-Albanians"
+group = "Byzantine"
+about = "The Liturgy of the Albanians of southern Italy and Sicily, with the dioceses of Lungro and Piana, and of the Greek abbey of Grottaferrata near Rome. It is in Greek, and since 1968 also in Albanian; many customs taken from the Roman Mass have been given up again since 1881."
+open = "1967.creed"
+traditions = ["greek-italo-local-reception:lungro", "greek-italo-local-reception:piana", "eastern-local-round2:grottaferrata", "byzantine-collations-2026-12:italo-greek-historic"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "bread"
+name = "Bread and vestments"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "anaphora"
+name = "Anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "names"
+name = "Naming of the pope and the bishop"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "book"
+name = "Order of the book"
+group = "The whole book"
+
+# ---- Italo-Albanian, clement
+
+[[events]]
+use = "italo-albanian"
+id = "clement"
+title = "Clement VIII on the Creed of the Greeks"
+stages = ["byzantine-collations-2026-12:italo-greek-clement-viii-creed"]
+
+# ---- Italo-Albanian, 1683
+
+[[events]]
+use = "italo-albanian"
+id = "1683"
+title = "A book shaped like the Roman Missal"
+stages = ["byzantine-depth-2026-12:grottaferrata-1683-bussotti"]
+
+# ---- Italo-Albanian, 1742
+
+[[events]]
+use = "italo-albanian"
+id = "1742"
+title = "Benedict XIV’s law for the Greeks of Italy"
+stages = ["byzantine-depth-2026-12:italo-greek-etsi-pastoralis-1742"]
+
+# ---- Italo-Albanian, 1881
+
+[[events]]
+use = "italo-albanian"
+id = "1881"
+title = "Grottaferrata returns to the Greek rite"
+stages = ["byzantine-depth-2026-12:grottaferrata-1881-restoration"]
+
+# ---- Italo-Albanian, 1967
+
+[[events]]
+use = "italo-albanian"
+id = "1967"
+title = "A book in Greek and Albanian"
+stages = ["byzantine-depth-2026-12:lungro-roma-1967-1968-arberesh"]
+
+# ---- Italo-Albanian, 1999
+
+[[events]]
+use = "italo-albanian"
+id = "1999"
+title = "A book for the people of Lungro"
+stages = ["byzantine-depth-2026-12:lungro-1999-faithful-book"]
+
+[[changes]]
+use = "italo-albanian"
+part = "creed"
+state = "rubric"
+says = "Greeks in Italy need not say “and the Son” if they accept the teaching. A council at Melfi had ordered it in 1284."
+pin = "80a4009812fc"
+transition = "byzantine-collations-2026-12:melfi-to-clement-viii-creed"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "book"
+state = "replaced"
+says = "The abbey of Grottaferrata gets a Greek book arranged like the Roman Missal, with everything the priest needs in one volume."
+pin = "1d540c86fbcc"
+transition = "byzantine-depth-2026-12:grottaferrata-1601-to-1683"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "creed"
+state = "rubric"
+says = "Greeks must believe what “and the Son” says, but need not say it. The Albanians, who have the custom, are to keep it."
+pin = "47452b457f07"
+transition = "eastern-local-2026-12:italo-greek-clement-to-etsi-pastoralis"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "names"
+state = "rubric"
+says = "The priest names the pope and his own bishop, and not the patriarchs of the East."
+pin = "d50bf3045f92"
+transition = "eastern-local-2026-12:italo-greek-clement-to-etsi-pastoralis"
+change = 2
+
+[[changes]]
+use = "italo-albanian"
+part = "communion"
+state = "rubric"
+says = "The people may receive from the chalice only in places where the custom has lasted."
+pin = "19e5a1b11d0b"
+transition = "eastern-local-2026-12:italo-greek-clement-to-etsi-pastoralis"
+change = 1
+
+[[changes]]
+use = "italo-albanian"
+part = "bread"
+state = "replaced"
+says = "The monks use leavened bread and Byzantine vestments again, first on 15 August 1881."
+pin = "8fe76ad2e370"
+transition = "eastern-local-2026-12:grottaferrata-before-to-after-1881"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "readings"
+state = "removed"
+says = "The epistle and the gospel are no longer read a second time in Latin."
+pin = "3c54c607aa45"
+transition = "eastern-local-2026-12:grottaferrata-before-to-after-1881"
+change = 1
+
+[[changes]]
+use = "italo-albanian"
+part = "anaphora"
+state = "removed"
+says = "The priest no longer lifts up the gifts after the words of institution. That was a custom of the Roman Mass."
+pin = "a2028cb89aef"
+transition = "eastern-local-2026-12:grottaferrata-before-to-after-1881"
+change = 2
+
+[[changes]]
+use = "italo-albanian"
+part = "language"
+state = "added"
+says = "Albanian stands beside the Greek. In August 1968 the bishop of Lungro allows it in the Liturgy, and Italian in two places."
+pin = "89c7178585b7"
+transition = "eastern-local-2026-12:italo-albanian-1923-to-1967"
+change = 1
+
+[[changes]]
+use = "italo-albanian"
+part = "creed"
+state = "removed"
+says = "The Creed is printed without “and the Son”. An English scholar wrote in 1923 that the Italo-Albanians said it."
+pin = "de5048589a29"
+transition = "eastern-local-2026-12:italo-albanian-1923-to-1967"
+change = 0
+
+[[changes]]
+use = "italo-albanian"
+part = "language"
+state = "added"
+says = "The people’s book has the Liturgy in Greek with Latin letters, in Albanian and in Italian. None of the three has “and the Son” in the Creed."
+pin = "92f4f6c5cb30"
+transition = "eastern-local-2026-12:italo-albanian-1967-to-1999"
+change = 0
+
+# ============================================================================
+# Russian
+# ============================================================================
+
+[[uses]]
+id = "russian"
+title = "Russian"
+called = "the Divine Liturgy of the Russian Catholics"
+group = "Byzantine"
+about = "The Liturgy of the small communities of Russian Catholics, who keep the rite as it is used in Russia. Rome printed Church Slavonic books for them from 1940 and allowed modern Russian on trial in 2013."
+open = "1940.pope"
+traditions = ["eastern-local-round2:russian", "byzantine-vulgata"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "preparation"
+name = "Preparation of the gifts"
+original = "Proskomedia"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "pope"
+name = "Naming of the pope and the rulers"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "anaphora"
+name = "Anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their prayers"
+group = "The whole book"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions to the clergy"
+group = "The whole book"
+
+# ---- Russian, 1917
+
+[[events]]
+use = "russian"
+id = "1917"
+title = "The synod of Petrograd"
+stages = ["byzantine-depth-2026-12:russian-petrograd-synod-1917"]
+
+# ---- Russian, 1940
+
+[[events]]
+use = "russian"
+id = "1940"
+title = "Rome prints the Liturgy for the Russians"
+stages = ["byzantine-stages:vulgata1940"]
+
+# ---- Russian, 1953
+
+[[events]]
+use = "russian"
+id = "1953"
+title = "A feast of the saints of Russia"
+stages = ["byzantine-stages:vulgata1953"]
+
+# ---- Russian, 2013
+
+[[events]]
+use = "russian"
+id = "2013"
+title = "Modern Russian on trial"
+stages = ["byzantine-collations-2026-12:russian-modern-2013"]
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "rubric"
+says = "The Russian Catholics keep the rite as it is used in Russia and add nothing. A priest may follow the old or the new Russian form, but not mix them."
+pin = "f4e39452e2b7"
+transition = "eastern-local-2026-12:russian-books-to-synod-1917"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "preparation"
+state = "rubric"
+says = "Six Russian saints are named when the gifts are prepared, among them Sergius of Radonezh. All lived before the Council of Florence of 1439."
+pin = "277578f0cf7c"
+transition = "eastern-local-2026-12:russian-books-to-rome-1940"
+change = 1
+
+[[changes]]
+use = "russian"
+part = "pope"
+state = "replaced"
+says = "The pope is named where the Russian books named the Holy Synod, and before the rulers of the state."
+pin = "33836913339a"
+transition = "eastern-local-2026-12:russian-books-to-rome-1940"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "anaphora"
+state = "rubric"
+says = "The hymn of the third hour stays before the calling down of the Spirit, but the priest may leave it out."
+pin = "886e41ef3864"
+transition = "eastern-local-2026-12:russian-books-to-rome-1940"
+change = 2
+
+[[changes]]
+use = "russian"
+part = "feasts"
+state = "added"
+says = "The second Sunday after Pentecost becomes the feast of all the saints of Rus."
+pin = "640806c83d7d"
+transition = "byzantine-stages:vulgata-calendar-addition"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "feasts"
+state = "added"
+says = "The new feast has its own chants. The saints are not listed one by one."
+pin = "ad45fb458e04"
+transition = "byzantine-stages:vulgata-calendar-addition"
+change = 1
+
+[[changes]]
+use = "russian"
+part = "language"
+state = "added"
+says = "Rome allows both Liturgies in modern Russian for five years. Whether the permission was renewed we do not know."
+pin = "853d481aa95f"
+transition = "eastern-local-2026-12:russian-slavonic-to-russian-2013"
+change = 0
+
 [[set_aside]]
 transition = "romanian-blaj:1807-to-1870-latinizing-revision"
 change = 0
@@ -3251,7 +5004,7 @@ id = "chaldean"
 title = "Chaldean"
 called = "the Chaldean Mass"
 group = "East Syriac"
-about = "The Mass of the Apostles Addai and Mari in the Chaldean Catholic books, with two earlier steps in the Church of the East."
+about = "The Mass of the Apostles Addai and Mari: how it grew in the Church of the East, and how it stands in the Chaldean Catholic books."
 open = "1901.institution"
 traditions = ["chaldean-catholic", "east-syriac-ancestral"]
 texts = "chaldean"
@@ -3331,6 +5084,11 @@ group = "Communion"
 id = "dismissal"
 name = "Last blessing"
 group = "Conclusion"
+
+[[uses.parts]]
+id = "rules"
+name = "Rules for the service"
+group = "The whole book"
 
 [[uses.parts]]
 id = "book"
@@ -3495,6 +5253,142 @@ pin = "2b262918a298"
 transition = "chaldean-east-syriac:expanded-collection2020"
 change = 1
 
+# ---- Chaldean, 410
+
+[[events]]
+use = "chaldean"
+id = "410"
+title = "The bishops of Persia agree on one way"
+stages = ["eastern-origins-2026-12:synod-410"]
+
+# ---- Chaldean, persian-leaves
+
+[[events]]
+use = "chaldean"
+id = "persian-leaves"
+title = "Two leaves of an old prayer"
+stages = ["eastern-origins-2026-12:persian-fragment"]
+
+# ---- Chaldean, 540
+
+[[events]]
+use = "chaldean"
+id = "540"
+title = "Prayers from the Greek world"
+stages = ["eastern-origins-2026-12:mar-aba"]
+
+# ---- Chaldean, 585
+
+[[events]]
+use = "chaldean"
+id = "585"
+title = "Isho‘yahb I answers a bishop"
+stages = ["eastern-origins-2026-12:ishoyahb-i"]
+
+# ---- Chaldean, gabriel
+
+[[events]]
+use = "chaldean"
+id = "gabriel"
+title = "Gabriel of Qatar explains the Mass"
+stages = ["eastern-origins-2026-12:gabriel-qatar"]
+
+# ---- Chaldean, mar-eshaya
+
+[[events]]
+use = "chaldean"
+id = "mar-eshaya"
+title = "The oldest copy of Addai and Mari"
+stages = ["chaldean-east-syriac:mar-eshaya"]
+
+[[changes]]
+use = "chaldean"
+part = "rules"
+state = "rubric"
+says = "All the churches in the Persian Empire are to celebrate alike: the deacon’s call, the readings, and one offering on one altar. Sacrifice in private houses is forbidden."
+pin = "ddeabfe17543"
+transition = "eastern-origins-2026-12:es-one-order"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "institution"
+state = "added"
+says = "A prayer from Persia tells that Jesus took bread and wine and left us this mystery. It does not repeat his words. The old text of Addai and Mari does not tell of the Supper."
+pin = "86a7e9f17d47"
+transition = "eastern-origins-2026-12:es-persian-no-words"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "opening"
+state = "added"
+says = "“Holy God, Holy Mighty, Holy Immortal” is sung near the beginning. It came from Constantinople, probably with Patriarch Mar Aba."
+pin = "5718d86a9377"
+transition = "eastern-origins-2026-12:es-greek-prayers"
+change = 1
+
+[[changes]]
+use = "chaldean"
+part = "anaphoras"
+state = "added"
+says = "Two more great prayers come into use, under the names of Theodore and Nestorius. A medieval list says that Mar Aba translated the second from Greek."
+pin = "473db7a9340d"
+transition = "eastern-origins-2026-12:es-greek-prayers"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "communion"
+state = "rubric"
+says = "The priest receives Communion first and then gives it to the others."
+pin = "e98b703ebc12"
+transition = "eastern-origins-2026-12:es-ishoyahb-rules"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "creed"
+state = "first"
+says = "The Creed is said when the priests enter the sanctuary. This is its first dated record in this Church; the custom may be older."
+pin = "3d5e75761377"
+transition = "eastern-origins-2026-12:es-gabriel-describes"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "thanksgiving"
+state = "rubric"
+says = "The priest says the great prayer in a low voice. At the end he raises his voice, so that the people can answer “Amen”."
+pin = "58e9f0c4f440"
+transition = "eastern-origins-2026-12:es-gabriel-describes"
+change = 2
+
+[[changes]]
+use = "chaldean"
+part = "epiclesis"
+state = "rubric"
+says = "When the Holy Spirit is called down, the deacon asks for silence and all bow to the ground."
+pin = "7961fab7edf3"
+transition = "eastern-origins-2026-12:es-gabriel-describes"
+change = 3
+
+[[changes]]
+use = "chaldean"
+part = "anaphoras"
+state = "rubric"
+says = "Each of the three great prayers has its days: Theodore at Christmas, Nestorius at Epiphany, Addai and Mari at Easter."
+pin = "97610102097d"
+transition = "eastern-origins-2026-12:es-prayers-by-feast"
+change = 0
+
+[[changes]]
+use = "chaldean"
+part = "institution"
+state = "removed"
+transition = "eastern-origins-2026-12:es-words-in-doubt"
+change = 0
+
 # ============================================================================
 # Syro-Malabar
 # ============================================================================
@@ -3504,7 +5398,7 @@ id = "malabar"
 title = "Syro-Malabar"
 called = "the Syro-Malabar Qurbana"
 group = "East Syriac"
-about = "The Mass of the Syro-Malabar Church in Kerala, in Syriac and then in Malayalam."
+about = "The Mass of the Syro-Malabar Church of Kerala in India. It was in Syriac for centuries and is now in Malayalam."
 open = "1599.anaphora"
 traditions = ["stages-malabar-tradition"]
 texts = "syro-malabar"
@@ -3973,7 +5867,7 @@ id = "maronite"
 title = "Maronite"
 called = "the Maronite Qurbono"
 group = "West Syriac"
-about = "The Mass of the Maronite Church, printed at Rome from 1594 and in Lebanon since."
+about = "The Mass of the Maronite Church: its old Syriac prayer, its manuscripts, and the Missals printed at Rome from 1594 and in Lebanon since."
 open = "1594.epiclesis"
 traditions = ["maronite-antiochene"]
 texts = "maronite"
@@ -4319,6 +6213,62 @@ pin = "e98839193e72"
 transition = "maronite-anaphoras2005"
 change = 2
 
+# ---- Maronite, sharar
+
+[[events]]
+use = "maronite"
+id = "sharar"
+title = "The old prayer called Sharar"
+stages = ["maronite-sharar-pre1594"]
+
+# ---- Maronite, 1454
+
+[[events]]
+use = "maronite"
+id = "1454"
+title = "The oldest dated Missal"
+stages = ["eastern-origins-2026-12:missal-1454"]
+
+# ---- Maronite, 1500
+
+[[events]]
+use = "maronite"
+id = "1500"
+title = "The opening is reshaped"
+stages = ["eastern-origins-2026-12:preparation-1500"]
+
+[[changes]]
+use = "maronite"
+part = "anaphoras"
+state = "added"
+transition = "eastern-origins-2026-12:mar-sharar-kept"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+transition = "eastern-origins-2026-12:mar-sharar-kept"
+change = 1
+
+[[changes]]
+use = "maronite"
+part = "anaphoras"
+state = "added"
+says = "Six great prayers of the Syriac Orthodox kind stand in the book. The Maronites had taken them over by then, perhaps long before."
+pin = "af29e5da9126"
+transition = "eastern-origins-2026-12:mar-syrian-prayers"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "opening"
+state = "replaced"
+says = "The prayers of preparation are widely modelled on those of the Syriac Orthodox. Later in the century part of this is undone."
+pin = "18b81d07f514"
+transition = "eastern-origins-2026-12:mar-preparation"
+change = 0
+
 # ============================================================================
 # Syriac Catholic
 # ============================================================================
@@ -4328,7 +6278,7 @@ id = "syriac"
 title = "Syriac Catholic"
 called = "the Syriac Catholic Mass"
 group = "West Syriac"
-about = "The Mass of the Syriac Catholic Church, above all the anaphora of Saint James."
+about = "The Mass of the Syriac Catholic Church, above all the prayer of Saint James, from Jerusalem and Antioch to the printed books."
 open = "1922.anaphoras"
 traditions = ["syriac-catholic-celebrant", "west-syriac-ancestral"]
 texts = ["syriac", "syriac-deacon"]
@@ -4339,8 +6289,23 @@ name = "Entrance prayers"
 group = "Opening"
 
 [[uses.parts]]
+id = "dismissals"
+name = "Sending out of the learners"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+group = "Word and offering"
+
+[[uses.parts]]
 id = "anaphoras"
 name = "Choice of anaphora"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "dialogue"
+name = "Opening greeting"
 group = "Eucharistic Prayer"
 
 [[uses.parts]]
@@ -4485,6 +6450,116 @@ pin = "3dac6b6856ad"
 transition = "west-syriac-stages-rome1843-to-sharfeh1922"
 change = 1
 
+# ---- Syriac Catholic, jerusalem
+
+[[events]]
+use = "syriac"
+id = "jerusalem"
+title = "The prayer of Saint James at Jerusalem"
+stages = ["west-syriac-stages-greek-james-patristic-core"]
+
+# ---- Syriac Catholic, peter
+
+[[events]]
+use = "syriac"
+id = "peter"
+title = "Patriarch Peter of Antioch"
+stages = ["eastern-origins-2026-12:peter-fuller"]
+
+# ---- Syriac Catholic, jacob
+
+[[events]]
+use = "syriac"
+id = "jacob"
+title = "Jacob of Edessa tells what has changed"
+stages = ["west-syriac-stages-jacob-edessa-c700"]
+
+# ---- Syriac Catholic, moses
+
+[[events]]
+use = "syriac"
+id = "moses"
+title = "Moses bar Kepha explains the Mass"
+stages = ["eastern-origins-2026-12:moses-bar-kepha"]
+
+# ---- Syriac Catholic, barhebraeus
+
+[[events]]
+use = "syriac"
+id = "barhebraeus"
+title = "Barhebraeus shortens Saint James"
+stages = ["eastern-origins-2026-12:short-james"]
+
+[[changes]]
+use = "syriac"
+part = "institution"
+state = "first"
+says = "The prayer of Saint James tells the Last Supper with the words of Jesus. The bishop of Jerusalem, who explained the Mass about 350, does not say that they were part of it."
+pin = "f2e16a6dbb12"
+transition = "eastern-origins-2026-12:ws-lectures-to-james"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "opening"
+state = "added"
+says = "The words “who was crucified for us” are added to the hymn “Holy God”. Four hundred years later Moses bar Kepha still defends them, as words about Christ."
+pin = "1120f36f48b8"
+transition = "eastern-origins-2026-12:ws-peter-additions"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "creed"
+state = "added"
+transition = "eastern-origins-2026-12:ws-peter-creed"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "dismissals"
+state = "removed"
+says = "Learners, the possessed and penitents are no longer prayed over and sent out. Jacob writes that this has “vanished from the church”."
+pin = "be7c3010b392"
+transition = "eastern-origins-2026-12:ws-jacob-tells-changes"
+change = 0
+
+[[changes]]
+use = "syriac"
+part = "creed"
+state = "added"
+says = "The Creed is said after the doors are shut."
+pin = "4e710869df41"
+transition = "eastern-origins-2026-12:ws-jacob-tells-changes"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "dialogue"
+state = "replaced"
+says = "The priest greets the people with “The love of God the Father…” and three crosses. Before, he said “Peace be to you all” with one cross."
+pin = "4cba5d788637"
+transition = "eastern-origins-2026-12:ws-jacob-tells-changes"
+change = 2
+
+[[changes]]
+use = "syriac"
+part = "deacon"
+state = "added"
+says = "The deacon says a litany after the names of the living and the dead. Moses writes that the fathers added it after the time of the apostles."
+pin = "7972afa9f5d6"
+transition = "eastern-origins-2026-12:ws-moses-explains"
+change = 1
+
+[[changes]]
+use = "syriac"
+part = "anaphoras"
+state = "added"
+says = "A short form of the prayer of Saint James is made beside the long one."
+pin = "58fbd76b0ae6"
+transition = "eastern-origins-2026-12:ws-short-james"
+change = 0
+
 # ============================================================================
 # Syro-Malankara
 # ============================================================================
@@ -4494,7 +6569,7 @@ id = "malankara"
 title = "Syro-Malankara"
 called = "the Syro-Malankara Qurbana"
 group = "West Syriac"
-about = "The Mass of the Syro-Malankara Church in India."
+about = "The Mass of the Syro-Malankara Church in India, in communion with Rome since 1930. It has the West Syriac form and is in Syriac and Malayalam."
 open = "1987.anaphora"
 traditions = ["syro-malankara-catholic"]
 
@@ -4560,7 +6635,7 @@ id = "armenian"
 title = "Armenian"
 called = "the Armenian Divine Liturgy"
 group = "Armenian"
-about = "The Mass of the Armenian Catholic Church, with earlier Armenian books and one manuscript of Lviv."
+about = "The Mass of the Armenian Catholic Church: its growth in Armenia and Cilicia, the printed books, and one manuscript of Lviv."
 open = "1677.creed"
 traditions = [
   "armenian-eucharistic-stages:catholic",
@@ -4568,6 +6643,16 @@ traditions = [
   "armenian-eucharistic-stages:ancestral",
 ]
 texts = "armenian"
+
+[[uses.parts]]
+id = "opening"
+name = "Opening"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
 
 [[uses.parts]]
 id = "creed"
@@ -4808,6 +6893,84 @@ state = "removed"
 transition = "armenian-eucharistic-stages:creed1823-2007"
 change = 2
 
+# ---- Armenian, stepanos
+
+[[events]]
+use = "armenian"
+id = "stepanos"
+title = "Bishop Step‘anos describes the Mass"
+stages = ["armenian-eucharistic-stages:stepanos-siwneci-pre735"]
+
+# ---- Armenian, 1177
+
+[[events]]
+use = "armenian"
+id = "1177"
+title = "Nerses of Lambron looks at Greeks and Franks"
+stages = ["armenian-eucharistic-stages:lambronatsi-1177"]
+
+# ---- Armenian, latin
+
+[[events]]
+use = "armenian"
+id = "latin"
+title = "Latin prayers before and after the Mass"
+stages = ["eastern-origins-2026-12:latin-beginning-and-end"]
+
+[[changes]]
+use = "armenian"
+part = "opening"
+state = "first"
+says = "A psalm is sung at the entrance, and “Holy God” while the Gospel book is carried in."
+pin = "57d2b191d58d"
+transition = "eastern-origins-2026-12:arm-stepanos-outline"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "readings"
+state = "first"
+says = "There is always a reading from the Old Testament, then from the New. The Greeks had dropped the first; the Armenians kept it."
+pin = "a1576e9321f9"
+transition = "eastern-origins-2026-12:arm-stepanos-outline"
+change = 1
+
+[[changes]]
+use = "armenian"
+part = "creed"
+state = "first"
+says = "The people say the Creed right after the Gospel, about three hundred years before this was done at Rome."
+pin = "58dcd0892130"
+transition = "eastern-origins-2026-12:arm-stepanos-outline"
+change = 2
+
+[[changes]]
+use = "armenian"
+part = "opening"
+state = "added"
+says = "Between the 8th and the 12th century three psalms with their prayers come in from the Greeks. Only traces of them are left today."
+pin = "81f6783df3a9"
+transition = "eastern-origins-2026-12:arm-greek-antiphons"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "opening"
+state = "added"
+says = "The priest first confesses his sins and goes to the altar with a psalm, as in the Latin Mass. This came through the crusaders and spread slowly."
+pin = "53f4feedb060"
+transition = "eastern-origins-2026-12:arm-latin-frame"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "last"
+state = "added"
+says = "The opening of the Gospel of John is read at the end, as in the Latin Mass. Some books still lack it about 1650."
+pin = "91334ff332fa"
+transition = "eastern-origins-2026-12:arm-latin-frame"
+change = 1
+
 [[set_aside]]
 transition = "armenian-eucharistic-stages:lviv-torosowicz-to-theatine"
 change = 0
@@ -4822,9 +6985,9 @@ id = "coptic"
 title = "Coptic Catholic"
 called = "the Coptic Catholic Mass"
 group = "Alexandrian"
-about = "The Mass of the Coptic Catholic Church, with one earlier decree of the Coptic patriarchs."
+about = "The Mass of the Coptic Catholic Church, with what is known of the prayers of Egypt from the 4th century on."
 open = "1898.intercession"
-traditions = ["coptic-catholic", "coptic-bohairic-manuscripts"]
+traditions = ["coptic-catholic", "coptic-bohairic-manuscripts", "alexandrian-greek-patristic", "coptic-sahidic-manuscripts"]
 
 [[uses.parts]]
 id = "thanksgiving"
@@ -4862,9 +7025,9 @@ stages = ["alexandrian-stages-gabriel-ii-1131-1145"]
 [[changes]]
 use = "coptic"
 part = "anaphoras"
-state = "removed"
-says = "Three anaphoras are left: Basil, Gregory and Cyril. Fragments of at least thirteen survive from earlier."
-pin = "5fdf67fa201e"
+state = "rubric"
+says = "Only the three known prayers may be used: Basil, Gregory and Cyril. Some people in Upper Egypt still used others; pieces of at least thirteen survive."
+pin = "5bdcb2e1358f"
 transition = "alexandrian-stages-monbve-to-gabriel-ii"
 change = 0
 
@@ -4928,6 +7091,91 @@ pin = "b6e8394a944e"
 transition = "alexandrian-stages-coptic1971-to-1990"
 change = 1
 
+# ---- Coptic Catholic, sarapion
+
+[[events]]
+use = "coptic"
+id = "sarapion"
+title = "The prayer of Bishop Sarapion"
+stages = ["alexandrian-stages-sarapion-4th"]
+
+# ---- Coptic Catholic, strasbourg
+
+[[events]]
+use = "coptic"
+id = "strasbourg"
+title = "The oldest piece of the prayer of Saint Mark"
+stages = ["alexandrian-stages-strasbourg254"]
+
+# ---- Coptic Catholic, balyzeh
+
+[[events]]
+use = "coptic"
+id = "balyzeh"
+title = "The papyrus of Deir Balyzeh"
+stages = ["alexandrian-stages-deir-balyzeh"]
+
+# ---- Coptic Catholic, basil
+
+[[events]]
+use = "coptic"
+id = "basil"
+title = "Saint Basil’s prayer in Coptic"
+stages = ["eastern-origins-2026-12:sahidic-basil"]
+
+# ---- Coptic Catholic, gabriel-v
+
+[[events]]
+use = "coptic"
+id = "gabriel-v"
+title = "Patriarch Gabriel V orders the ceremonies"
+stages = ["eastern-origins-2026-12:gabriel-v"]
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "replaced"
+says = "God is asked to send his holy Word on the bread and cup, after the words of Jesus. Another papyrus of that century asks for the Holy Spirit, before them."
+pin = "e8cd3227c8b9"
+transition = "eastern-origins-2026-12:alex-barcelona-sarapion"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "intercession"
+state = "first"
+says = "Prayers for the Church, the living and the dead stand early, before “Holy, holy, holy”. This became the mark of the prayer of Saint Mark, later called Saint Cyril’s."
+pin = "ef5277eff3b0"
+transition = "eastern-origins-2026-12:alex-barcelona-strasbourg"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "moved"
+says = "God is asked to send the Holy Spirit before the words of Jesus are told, as in the oldest papyrus."
+pin = "26f8b11f83ba"
+transition = "eastern-origins-2026-12:alex-sarapion-balyzeh"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "anaphoras"
+state = "first"
+says = "The prayer of Saint Basil is copied in Coptic, in a short form. The oldest large copy is said to be of the 7th century."
+pin = "475cfade7eaa"
+transition = "eastern-origins-2026-12:alex-basil-in-coptic"
+change = 0
+
+[[changes]]
+use = "coptic"
+part = "directions"
+state = "rubric"
+says = "A book tells step by step how the Mass and the other rites are done. Priests had done them in different ways."
+pin = "bfbab4f2aa33"
+transition = "eastern-origins-2026-12:alex-gabriel-v-order"
+change = 0
+
 # ============================================================================
 # Ge’ez (Ethiopian and Eritrean)
 # ============================================================================
@@ -4937,9 +7185,9 @@ id = "geez"
 title = "Ge’ez (Ethiopian and Eritrean)"
 called = "the Ge’ez Mass"
 group = "Alexandrian"
-about = "The Ge’ez Missal of the Ethiopian and Eritrean Catholics."
+about = "The Mass in Ge’ez, the old language of Ethiopia and Eritrea: its first translations from Greek, its own prayers, and the Missal of the Catholics."
 open = "1945.epiclesis"
-traditions = ["geez-catholic"]
+traditions = ["geez-catholic", "global-mission-keren-blin-geez", "geez-aksumite-euchologion", "geez-orthodox-manuscripts", "geez-rome-1548-print"]
 
 [[uses.parts]]
 id = "anaphoras"
@@ -4959,6 +7207,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "directions"
 name = "Directions to the clergy"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
 group = "The whole book"
 
 # ---- Ge’ez (Ethiopian and Eritrean), 1945
@@ -5024,6 +7277,74 @@ use = "geez"
 part = "anaphoras"
 state = "removed"
 transition = "alexandrian-stages-geez-dioscorus-to-leo"
+change = 0
+
+# ---- Ge’ez (Ethiopian and Eritrean), 2008
+
+[[events]]
+use = "geez"
+id = "2008"
+title = "The Mass in Blin at Keren"
+stages = ["global-mission-regional-2026-11:keren-blin-2008-2010"]
+
+[[changes]]
+use = "geez"
+part = "language"
+state = "added"
+says = "The diocese of Keren in Eritrea has the Mass in Blin, the language of the people there, beside the Ge’ez."
+pin = "7fc16058fe63"
+transition = "eastern-local-2026-12:geez-1945-to-blin-2008"
+change = 0
+
+# ---- Ge’ez (Ethiopian and Eritrean), aksum
+
+[[events]]
+use = "geez"
+id = "aksum"
+title = "Greek prayers are put into Ge’ez"
+stages = ["eastern-origins-2026-12:aksum-translations"]
+
+# ---- Ge’ez (Ethiopian and Eritrean), mary
+
+[[events]]
+use = "geez"
+id = "mary"
+title = "A prayer in honour of Mary"
+stages = ["eastern-origins-2026-12:anaphora-of-mary"]
+
+# ---- Ge’ez (Ethiopian and Eritrean), 1548
+
+[[events]]
+use = "geez"
+id = "1548"
+title = "The first printed book, Rome"
+stages = ["alexandrian-stages-geez1548"]
+
+[[changes]]
+use = "geez"
+part = "anaphoras"
+state = "added"
+says = "A great prayer of Saint Mark, from Egypt, is put into Ge’ez in the 5th or 6th century."
+pin = "174c3441fbee"
+transition = "eastern-origins-2026-12:geez-mark-translated"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "anaphoras"
+state = "added"
+says = "A new great prayer in honour of Mary is written in Ethiopia. It bears the name of an Egyptian bishop, Cyriacus, but it uses Ethiopian writings."
+pin = "7038b9471568"
+transition = "eastern-origins-2026-12:geez-new-prayers"
+change = 0
+
+[[changes]]
+use = "geez"
+part = "anaphoras"
+state = "added"
+says = "The prayer in honour of Mary is printed."
+pin = "7b44be338946"
+transition = "eastern-origins-2026-12:geez-mary-printed"
 change = 0
 
 # ============================================================================
@@ -5944,6 +8265,24 @@ says = "“Receive, holy Trinity” has other words."
 pin = "8da3a59b48f8"
 transition = "cistercian-1606-1657-revision"
 change = 2
+
+[[changes]]
+use = "cistercian"
+part = "offertory"
+state = "replaced"
+says = "Rome’s offertory takes the place of the order’s own. In 1606 the priest lifted bread and wine together and said three short prayers. Now he offers them one after the other, with all the Roman prayers."
+pin = "4de834596930"
+transition = "cistercian-1606-1657-revision"
+change = 6
+
+[[changes]]
+use = "cistercian"
+part = "canon"
+state = "rubric"
+says = "The Canon now has Rome’s directions for the hands and head, even the bow of the head that Urban VIII had added in 1634."
+pin = "dca62aa645f9"
+transition = "cistercian-1606-1657-revision"
+change = 7
 
 [[changes]]
 use = "cistercian"
@@ -6952,6 +9291,46 @@ transition = "global-mission-regional-2026-11:zaire1973-to-zaire1988"
 change = 0
 why = "The text on trial has not been read, so what changed before 1988 is not known."
 
+[[set_aside]]
+transition = "byzantine-collations-2026-12:slovak-1986-to-1997-anaphora"
+change = 1
+why = "Told in smaller steps by eastern-local-2026-12:slovak-1986-to-1998-order: preparation, antiphons, litanies and Creed."
+
+[[set_aside]]
+transition = "byzantine-depth-2026-12:grottaferrata-1683-to-1881-restoration"
+change = 0
+why = "Told in smaller steps by eastern-local-2026-12:grottaferrata-before-to-after-1881: bread, readings and elevation."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:es-gabriel-describes"
+change = 1
+why = "The witness and the oldest manuscript disagree. This is shown in the row on the oldest copy of Addai and Mari."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:ws-lectures-to-james"
+change = 1
+why = "The two agree. No change is shown."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:ws-peter-creed"
+change = 1
+why = "This stands in the same doubtful passage as the Creed, and no part of the page fits it."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:ws-moses-explains"
+change = 0
+why = "This is the wish of one writer. No change is reported."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:arm-nerses-compares"
+change = 0
+why = "The custom stays the same. No change is shown."
+
+[[set_aside]]
+transition = "eastern-origins-2026-12:arm-nerses-compares"
+change = 1
+why = "The custom stays the same. No change is shown."
+
 # ============================================================================
 # Ordinariates (Anglican heritage)
 # ============================================================================
@@ -7944,6 +10323,66 @@ parts = ["malabar/anaphora"]
 # Each line is quoted whole, as the compared book has it. A line that mixes a
 # direction with spoken words is left with the prayer.
 # --------------------------------------------------------------------------
+
+[[connections]]
+relationship = "eastern-local-slavonic-to-english"
+parts = ["pittsburgh/language"]
+
+[[connections]]
+relationship = "eastern-local-slavonic-to-ukrainian"
+parts = ["ruthenian/language"]
+
+[[connections]]
+relationship = "eastern-local-greek-to-ukrainian"
+parts = ["ruthenian/language"]
+
+[[connections]]
+relationship = "eastern-local-slavonic-to-slovak"
+parts = ["slovak/language"]
+
+[[connections]]
+relationship = "ruthenian1970-to-croatian2018"
+parts = ["krizevci/language"]
+
+[[connections]]
+relationship = "ruthenian1942-to-slovenian2022"
+parts = ["krizevci/language"]
+
+[[connections]]
+relationship = "eastern-origins-philotheos-to-cyprian"
+parts = ["ruthenian/directions"]
+
+[[connections]]
+relationship = "eastern-origins-philotheos-to-1526"
+parts = ["greek/directions"]
+
+[[connections]]
+relationship = "eastern-origins-trisagion-to-east"
+parts = ["chaldean/opening"]
+
+[[connections]]
+relationship = "eastern-origins-greek-to-nestorius"
+parts = ["chaldean/anaphoras"]
+
+[[connections]]
+relationship = "eastern-origins-latin-opening-to-armenian"
+parts = ["armenian/opening"]
+
+[[connections]]
+relationship = "eastern-origins-latin-last-gospel-to-armenian"
+parts = ["armenian/last"]
+
+[[connections]]
+relationship = "eastern-origins-west-syriac-to-maronite"
+parts = ["maronite/anaphoras"]
+
+[[connections]]
+relationship = "eastern-origins-chrysostom-twelve-apostles"
+parts = ["greek/thanksgiving"]
+
+[[connections]]
+relationship = "dc-tibique-paris-1604"
+parts = ["roman/canon"]
 
 [[directions]]
 book = "roman-1570-canon-missae"

@@ -381,7 +381,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "Further Romanization changes three complete Ordinary prayer units and the printed Holy Saturday ending: expanded Confiteor, replaced Orate and response, revised and relocated Suscipe Trinitas, and relocation of Spiritum nobis from a Postcommunio heading to the integrated Vespers sequence. A paired Pentecost Sunday example also changes numbering and Gospel while retaining the epistle, gradual and Alleluia. The March calendar is also recast: grades change from lessons-and-Masses notation to M./MM./Sermo, Albinus and Cuthbert disappear, and Lucius, the Forty Martyrs, Joseph, Joachim and Gabriel are printed.",
+      "summary": "The Roman offertory replaces the short one of the order. The confession is longer, Orate fratres and its answer are replaced, and Suscipe sancta Trinitas is reworded and moved. On Holy Saturday Spiritum nobis moves from a heading Postcommunio into Vespers. A paired Pentecost Sunday example also changes numbering and Gospel while retaining the epistle, gradual and Alleluia. The March calendar is also recast: grades change from lessons-and-Masses notation to M./MM./Sermo, Albinus and Cuthbert disappear, and Lucius, the Forty Martyrs, Joseph, Joachim and Gabriel are printed.",
       "components": [
         "ordinary",
         "rubrics",
@@ -506,6 +506,44 @@
               "source_id": "cistercian-1606-1657-1657-book",
               "locus": "FIDES page-file 0025",
               "claim": "Printed March entries as listed."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest lifts paten and chalice together, with bread and wine, and says three prayers: Suscipe sancta Trinitas for both, In spiritu humilitatis, and Orate fratres.",
+          "after": "The offertory of the Roman Missal is printed whole. The host and the chalice are offered one after the other with Suscipe sancte Pater, Deus qui humanae substantiae and Offerimus tibi. In spiritu humilitatis, Veni sanctificator, the blessing of incense, two incensings and the Lavabo follow, each with the Roman directions for the hands.",
+          "locus_before": "1606 printed 181, right column",
+          "locus_after": "1657 printed 172-174",
+          "evidence": [
+            {
+              "source_id": "cistercian-1606-1657-1606-book",
+              "locus": "printed 181",
+              "claim": "The whole offertory, from the lifting of paten and chalice to the answer."
+            },
+            {
+              "source_id": "cistercian-1606-1657-1657-book",
+              "locus": "printed 172-174",
+              "claim": "The whole offertory, from Dominus vobiscum to the Preface."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Canon is printed without the Roman directions for the hands. The prayer for the dead has none for the head.",
+          "after": "The Canon has the Roman directions. At the end of the prayer for the dead the priest joins his hands and bows his head, a direction that came into the Roman Missal in 1634.",
+          "locus_before": "1606 printed 190-197",
+          "locus_after": "1657 printed 211, for the prayer for the dead",
+          "evidence": [
+            {
+              "source_id": "cistercian-1606-1657-1606-book",
+              "locus": "printed 190-197",
+              "claim": "The Canon. No direction for the hands or the head is printed in it."
+            },
+            {
+              "source_id": "cistercian-1606-1657-1657-book",
+              "locus": "printed 211, FIDES page-file 0273",
+              "claim": "'iungit manus et caput inclinat'."
             }
           ]
         }

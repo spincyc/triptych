@@ -53,7 +53,7 @@
       "title": "Robert Lippe, Missale Romanum Mediolani 1474, vol. II: a collation with other editions printed before 1570 (London: Henry Bradshaw Society, 1907)",
       "url": "https://archive.org/details/missaleromanumme02cath",
       "kind": "critical-edition",
-      "inspection": "Read the list of collated editions, and the collation of vol. I pp. 197-212 (vol. II pp. 98-116); page images of pp. 98, 99 and 104 viewed, the rest read in the scan's OCR.",
+      "inspection": "Read the list of collated editions, and the collation of vol. I pp. 197-212 (vol. II pp. 98-116); page images of pp. 98, 99, 104 and 110 viewed, the rest read in the scan's OCR.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A printed comparison, not the editions themselves. The Antwerp copy of 1574 of the missal of Pius V (P. 74) is expressly NOT compared for vol. I pp. 198-212, so this volume cannot give the reading of 1570 for the Ordo or Canon (note at the head of 'Page 198', p. 98)."
@@ -696,7 +696,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Editions 1481, 1485, 1493, 1505, 1508, 1509, 1515, 1516, 1530, 1540, 1543, 1558 (two), 1560 (two), 1561, as compared by Lippe",
-      "summary": "Against Milan 1474 every edition compared prints the Gloria with its Marian additions, and nearly all drop 'pro me' from the Orate. Two Paris editions, 1530 and 1540, also print the last Gospel and much fuller directions.",
+      "summary": "Against Milan 1474 every edition compared prints the Gloria with its Marian additions, and nearly all drop 'pro me' from the Orate. Two Paris editions, 1530 and 1540, also print the last Gospel and much fuller directions. From 1505 most of them print directions all through the Canon.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1210,6 +1210,25 @@
               "claim": "Editions 30 and 40 add the Gospel of St John."
             }
           ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Canon has five short directions: take the host; lay it down and lift the chalice; bow; strike the breast; do not say Amen.",
+          "after": "The Venice Missals of 1505, 1509, 1543, 1558, 1560 and 1561 print directions all through the Canon: when to kiss the altar, when to make each cross, and to lift the host 'adeo ut a circumstantibus possit videri'. The Paris Missals of 1530 and 1540 print other and longer ones. Lippe notes none of these for the books of 1485, 1493 and 1516.",
+          "locus_before": "Milan 1474, HBS I pp. 206-208",
+          "locus_after": "HBS II pp. 110-112",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "Pp. 206-208",
+              "claim": "The Canon of 1474 with its directions."
+            },
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-collation",
+              "locus": "Pp. 110-112, on vol. I pp. 206-209",
+              "claim": "The directions of each edition, with the sign of the edition."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1219,7 +1238,7 @@
           "claim": "A line-by-line comparison of the later editions with the text of 1474."
         }
       ],
-      "limitations": "Known through a printed comparison. The editions differ among themselves and are not one line in which each comes from the last.",
+      "limitations": "Known through a printed comparison. The editions differ among themselves and are not one line in which each comes from the last. For the words of the Canon it notes few differences; that it is silent about a word does not prove that all the editions agree.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1278,6 +1297,30 @@
               "claim": "The same rubric in the Venice printing."
             }
           ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The directions in the Canon are not the same in all books. In those of Paris 1530 and 1540 the priest adores the host 'cum mediocri inclinatione', with a moderate bow, and then lifts it.",
+          "after": "The Canon has one set of directions, 37 places with about 270 words. After the words over the bread and again after those over the chalice the priest genuflects ('genuflexus adorat'), and he keeps thumb and finger together until they are washed.",
+          "locus_before": "HBS II p. 110, on vol. I p. 207 l. 22",
+          "locus_after": "Rome 1570 pp. 281-286; also Venice 1570 ff. 126r-127r",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-collation",
+              "locus": "P. 110, page image",
+              "claim": "The bow in the editions of 1530 and 1540."
+            },
+            {
+              "source_id": "roman-stages-source-1570-rome",
+              "locus": "Pp. 281-286, openings 169-172",
+              "claim": "The directions of the Canon, counted in the checked text."
+            },
+            {
+              "source_id": "roman-stages-source-1570-venice",
+              "locus": "Ff. 126v-127r, leaves n330-n331, page images",
+              "claim": "The same directions in the Venice printing, as far as these pages."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1301,6 +1344,7 @@
       "summary": "Between the first printed Roman missal and that of Pius V the foot-of-the-altar prayers are written out, several communion prayers are reworded, and blessing and last Gospel close the Mass.",
       "components": [
         "ordinary",
+        "anaphoras",
         "rubrics"
       ],
       "changes": [
@@ -1398,6 +1442,30 @@
               "claim": "Order and formula at the end of Mass."
             }
           ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "'vel qui offerunt'; 'gloriose semperque virginis marie'; 'Petri. Pauli'; 'plebs tua sancta christi filii tui'. Amen stands after Communicantes and after Hanc igitur.",
+          "after": "'vel qui tibi offerunt'; 'gloriosae semper virginis Mariae'; 'Petri et Pauli'; 'plebs tua sancta eiusdem Christi filii tui'. No Amen stands after Communicantes or Hanc igitur. The other words of the Canon are the same, spelling apart, but for the name sign N., which is missing in the prayer for the dead.",
+          "locus_before": "Milan 1474, HBS I pp. 206-208",
+          "locus_after": "Rome 1570 pp. 281-285; Venice 1570 ff. 126v-127r for the first three and for both missing Amens",
+          "evidence": [
+            {
+              "source_id": "western-collations-2026-12:hbs-1474-text",
+              "locus": "P. 206 l. 25 - p. 208 l. 25",
+              "claim": "The Canon of 1474."
+            },
+            {
+              "source_id": "roman-stages-source-1570-rome",
+              "locus": "Pp. 281-285, openings 169-171",
+              "claim": "The Canon of 1570, checked text."
+            },
+            {
+              "source_id": "roman-stages-source-1570-venice",
+              "locus": "Ff. 126v-127r, leaves n330-n331, page images",
+              "claim": "The same readings in the Venice printing."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1412,7 +1480,7 @@
           "claim": "The 1570 Ordo and communion rite."
         }
       ],
-      "limitations": "Selected differences, not a full comparison; spelling is ignored. The offertory prayers and most of the Canon agree closely. For the old formula at the commixture Lippe records no other reading in the later editions he compared, which suggests that it stood until 1570. It is not said that the book of 1570 comes from that of 1474. 'Et sanguinis' is absent again in 1604 (p. 257). The edition of 1474 prints \"per hoc sacrificium corpus\" (p. 210 l. 27) where the book of 1570 has \"sacrosanctum corpus\". The editor expanded the contractions without marking them and the page of 1474 was not seen, so no change is claimed there.",
+      "limitations": "Selected differences, not a full comparison; spelling is ignored. The offertory prayers agree closely. The Canon was compared word by word. For the old formula at the commixture Lippe records no other reading in the later editions he compared, which suggests that it stood until 1570. It is not said that the book of 1570 comes from that of 1474. 'Et sanguinis' is absent again in 1604 (p. 257). The edition of 1474 prints \"per hoc sacrificium corpus\" (p. 210 l. 27) where the book of 1570 has \"sacrosanctum corpus\". The editor expanded the contractions without marking them and the page of 1474 was not seen, so no change is claimed there.",
       "comparison_ids": [
         "milan-1474-roman-1570-ordo-missae-praeparatio",
         "milan-1474-roman-1570-ordo-missae-evangelium",
