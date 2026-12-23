@@ -211,6 +211,7 @@
     runtime.normalized = null;
     runtime.result = null;
     runtime.derived = null;
+    runtime.colour = null;
     runtime.structure = null;
     runtime.ordinary = null;
     runtime.compareView = null;
@@ -658,7 +659,8 @@
       calendar.appendChild(definitionList([
         ['Celebration', winner && window.TriptychReaderPlace.displayName(winner.name)],
         ['Rank', winner && (winner.rank || winner.grade || winner.class)],
-        ['Color', winner && winner.color],
+        ['Vestments', runtime.colour && window.TriptychReaderPlace.colourText(runtime.colour)],
+        ['Rule for the vestments', runtime.colour && runtime.colour.rule],
         ['Season', (function (season) { return season && T.titleCase(season); })(
           runtime.branch && runtime.branch.season !== undefined
             ? runtime.branch.season : runtime.derived && runtime.derived.season)],
@@ -1426,6 +1428,13 @@
     };
   }
 
+  /** The vestments of the Mass on the page: the day's, unless another was chosen. */
+  function dayColour(row, selected, assembled) {
+    const winner = row.branch.winner;
+    const key = selected && selected.standing !== 'said' ? selected.formulary : winner && winner.key;
+    return window.TriptychReaderPlace.coloursOf(assembled.rubrics, winner, key, assembled.derived.date);
+  }
+
   function commitUnresolvedChoice(result, branch, assembled, state) {
     const documentChoice = unresolvedChoiceDocument(
       result, branch, assembled.structure
@@ -1706,8 +1715,10 @@
     if (selected && selected.standing && selected.standing !== 'said') {
       dateLine.textContent += ' · ' + T.titleCase(selected.standing);
     }
+    const colour = !multiple && dayColour(rows[0], selected, assembled);
+    runtime.colour = colour || null;
     dayIdentity.update({
-      canStep: true, derived: assembled.derived,
+      canStep: true, derived: assembled.derived, colour: colour,
       branch: multiple ? null : rows[0].branch,
       result: multiple ? null : rows[0].result,
       multiple: multiple, branchCount: rows.length,
@@ -2456,6 +2467,7 @@
       runtime.compareView = null;
       runtime.normalized = normalized;
       runtime.derived = assembled.derived;
+      runtime.colour = null;
       runtime.rubrics = assembled.rubrics;
       runtime.structure = assembled.structure;
       T.useTitles(assembled.structure, normalized.state);

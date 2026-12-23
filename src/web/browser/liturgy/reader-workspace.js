@@ -1496,7 +1496,7 @@
         if (snap.winner && (snap.winner.rank || snap.winner.grade || snap.winner.class)) {
           addKv(wdl, 'Rank', snap.winner.rank || snap.winner.grade || ('Class ' + snap.winner.class));
         }
-        if (snap.winner && snap.winner.color) addKv(wdl, 'Vestments', humanRights(snap.winner.color));
+        if (snap.colour) addKv(wdl, 'Vestments', root.TriptychReaderPlace.colourText(snap.colour));
         if (snap.season) addKv(wdl, 'Season', humanRights(snap.season) + (snap.week ? ' · Week ' + snap.week : ''));
         secWhy.appendChild(wdl);
         const shown = Boolean(state.apparatus && state.apparatus.why);

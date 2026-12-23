@@ -406,6 +406,40 @@ class ReaderKeepsThePageTest(unittest.TestCase):
 
 
 @unittest.skipUnless(shutil.which("node"), "needs Node")
+class VestmentColoursTest(unittest.TestCase):
+    """The colour shown is the Mass's own, or the day's where it has no Mass."""
+
+    def said(self, winner: dict, key: str | None, date: str) -> str:
+        rubrics = {
+            "keys": {
+                "palm-sunday": {"colour": {"uses": [
+                    {"colour": "red", "part": "Procession"}, {"colour": "violet", "part": "Mass"}]}},
+                "advent-3": {"colour": {"uses": [
+                    {"colour": "violet"}, {"colour": "rose", "optional": True}]}},
+                "uncoloured": {}},
+            "colours": {"days": {
+                "epiphanytide-feria": {"uses": [{"colour": "green"}], "before": {
+                    "date": "01-14", "uses": [{"colour": "white"}]}},
+                "saturday_office": {"uses": [{"colour": "white"}]}}}}
+        script = (f"const P=require({json.dumps(str(PLACE))});"
+                  f"console.log(P.colourText(P.coloursOf({json.dumps(rubrics)},{json.dumps(winner)},"
+                  f"{json.dumps(key)},{json.dumps(date)})))")
+        return subprocess.run(["node", "-e", script], text=True, capture_output=True,
+                              check=True).stdout.strip()
+
+    def test_a_mass_has_its_own_colours_and_a_feria_the_days(self):
+        feria = {"id": "implied:epiphanytide-feria"}
+        for winner, key, date, words in (
+                ({"id": "x"}, "palm-sunday", "2027-03-21", "Red (Procession), violet (Mass)"),
+                ({"id": "x"}, "advent-3", "2027-12-12", "Violet or rose"),
+                (feria, None, "2027-01-12", "White"),
+                (feria, None, "2027-01-20", "Green"),
+                ({"id": "implied:x", "office": {}}, None, "2027-07-10", "White"),
+                ({"id": "x"}, "uncoloured", "2027-07-10", "")):
+            with self.subTest(key=key, date=date):
+                self.assertEqual(self.said(winner, key, date), words)
+
+
 class LandmarksTest(unittest.TestCase):
     """Each named place is a stable key of the edition's own Ordinary inventory."""
 

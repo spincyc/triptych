@@ -252,6 +252,46 @@
     return years && Number.isInteger(years.first) && Number.isInteger(years.last) ? years : null;
   }
 
+  /**
+   * The vestments the calendar gives a day: its Mass's own, or the day's where
+   * it has none. `key` is a Mass; `winner` is the celebration that has the day.
+   */
+  function coloursOf(rubrics, winner, key, date) {
+    const keyed = key && (rubrics.keys || {})[key];
+    if (key) return keyed && keyed.colour || null;
+    if (!winner) return null;
+    const days = rubrics.colours && rubrics.colours.days || {};
+    const row = days[winner.office ? 'saturday_office' : String(winner.id || '').replace(/^implied:/, '')];
+    return row && row.before && date.slice(5) < row.before.date ? row.before : row || null;
+  }
+
+  /** `Red (Blessing and procession of palms), violet (Mass)`, `Violet or rose`. */
+  function colourWords(colour) {
+    return (colour && colour.uses || []).map(function (use, index) {
+      const aside = [use.part, use.when].filter(Boolean).join('; ');
+      const word = index ? use.colour : use.colour.charAt(0).toUpperCase() + use.colour.slice(1);
+      return { colour: use.colour, join: !index ? '' : use.optional ? ' or ' : ', ',
+        text: word + (aside ? ' (' + aside + ')' : '') };
+    });
+  }
+
+  function colourText(colour) {
+    return colourWords(colour).map(function (one) { return one.join + one.text; }).join('');
+  }
+
+  /** The same words, each beside a patch of its colour. */
+  function colourNode(T, colour) {
+    const line = T.el('span');
+    colourWords(colour).forEach(function (one) {
+      line.append(one.join);
+      const patch = T.el('span', 'vestment-swatch');
+      patch.dataset.color = one.colour;
+      patch.setAttribute('aria-hidden', 'true');
+      line.append(patch, one.text);
+    });
+    return line;
+  }
+
   /* -------------------------------------------------------------- the page */
 
   function create(input) {
@@ -711,6 +751,7 @@
   }
 
   return Object.freeze({
+    colourNode: colourNode, colourText: colourText, coloursOf: coloursOf,
     create: create, createStore: createStore, displayName: displayName, hashWithout: hashWithout,
     LANDMARKS: LANDMARKS, loadProblem: loadProblem, moduleFailure: moduleFailure, publishedYears: publishedYears,
     refusedKeys: refusedKeys, sameSelection: sameSelection, selectionKey: selectionKey,

@@ -1078,6 +1078,7 @@
         formLabel: activeFormRow ? activeFormParts.label : null,
         readingOptions: readingOptions,
         winner: winner,
+        colour: runtime.colour || null,
         season: (branch && branch.season) || (runtime.derived && runtime.derived.season) || null,
         week: (branch && branch.week !== undefined ? branch.week : runtime.derived && runtime.derived.week) || null,
         witnesses: witnessInventory,
@@ -1283,12 +1284,9 @@
       const result = held.result;
       const winner = branch && branch.winner;
       const chips = [];
-      if (winner && winner.color) {
+      if (held.colour) {
         const chip = T.el('span', 'identity-chip');
-        const pip = T.el('span', 'vestment-swatch');
-        pip.dataset.color = String(winner.color).toLowerCase();
-        pip.setAttribute('aria-hidden', 'true');
-        chip.append(pip, doc.createTextNode(T.titleCase(winner.color)));
+        chip.append(root.TriptychReaderPlace.colourNode(T, held.colour));
         chips.push(chip);
       }
       const season = (result && result.calendarResult && result.calendarResult.season) ||
