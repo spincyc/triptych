@@ -6,6 +6,9 @@
 # ligatures dropped (ae, oe), and capital headings set in the calendar's case.
 # A dash joins the two printed headings of a weekday, in printed order. The
 # 2002 Missal comes first, the 1969 calendar where its heading is cut short.
+# The Missal gives an Ordinary Time weekday no heading. The 1969 calendar prints
+# one, "Feria II Hebdomadae VII per annum" (PDF p. 168), and then only the day;
+# each of these weekdays is written on that pattern with its own day and week.
 schema: triptych-calendar-titles/v1
 calendar: postconciliar
 sources:
@@ -1286,412 +1289,616 @@ titles:
     la: {text: Immaculati Cordis beatae Mariae Virginis, from: missal, at: glp.htm#rk}
     en: {text: The Immaculate Heart of the Blessed Virgin Mary, from: project}
   ot-1-monday:
+    la: {text: Feria II Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the First Week in Ordinary Time, from: project}
   ot-1-tuesday:
+    la: {text: Feria III Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the First Week in Ordinary Time, from: project}
   ot-1-wednesday:
+    la: {text: Feria IV Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the First Week in Ordinary Time, from: project}
   ot-1-thursday:
+    la: {text: Feria V Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the First Week in Ordinary Time, from: project}
   ot-1-friday:
+    la: {text: Feria VI Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the First Week in Ordinary Time, from: project}
   ot-1-saturday:
+    la: {text: Sabbato Hebdomadae I per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the First Week in Ordinary Time, from: project}
   ot-2-monday:
+    la: {text: Feria II Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Second Week in Ordinary Time, from: project}
   ot-2-tuesday:
+    la: {text: Feria III Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Second Week in Ordinary Time, from: project}
   ot-2-wednesday:
+    la: {text: Feria IV Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Second Week in Ordinary Time, from: project}
   ot-2-thursday:
+    la: {text: Feria V Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Second Week in Ordinary Time, from: project}
   ot-2-friday:
+    la: {text: Feria VI Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Second Week in Ordinary Time, from: project}
   ot-2-saturday:
+    la: {text: Sabbato Hebdomadae II per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Second Week in Ordinary Time, from: project}
   ot-3-monday:
+    la: {text: Feria II Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Third Week in Ordinary Time, from: project}
   ot-3-tuesday:
+    la: {text: Feria III Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Third Week in Ordinary Time, from: project}
   ot-3-wednesday:
+    la: {text: Feria IV Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Third Week in Ordinary Time, from: project}
   ot-3-thursday:
+    la: {text: Feria V Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Third Week in Ordinary Time, from: project}
   ot-3-friday:
+    la: {text: Feria VI Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Third Week in Ordinary Time, from: project}
   ot-3-saturday:
+    la: {text: Sabbato Hebdomadae III per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Third Week in Ordinary Time, from: project}
   ot-4-monday:
+    la: {text: Feria II Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Fourth Week in Ordinary Time, from: project}
   ot-4-tuesday:
+    la: {text: Feria III Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Fourth Week in Ordinary Time, from: project}
   ot-4-wednesday:
+    la: {text: Feria IV Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Fourth Week in Ordinary Time, from: project}
   ot-4-thursday:
+    la: {text: Feria V Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Fourth Week in Ordinary Time, from: project}
   ot-4-friday:
+    la: {text: Feria VI Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Fourth Week in Ordinary Time, from: project}
   ot-4-saturday:
+    la: {text: Sabbato Hebdomadae IV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Fourth Week in Ordinary Time, from: project}
   ot-5-monday:
+    la: {text: Feria II Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Fifth Week in Ordinary Time, from: project}
   ot-5-tuesday:
+    la: {text: Feria III Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Fifth Week in Ordinary Time, from: project}
   ot-5-wednesday:
+    la: {text: Feria IV Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Fifth Week in Ordinary Time, from: project}
   ot-5-thursday:
+    la: {text: Feria V Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Fifth Week in Ordinary Time, from: project}
   ot-5-friday:
+    la: {text: Feria VI Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Fifth Week in Ordinary Time, from: project}
   ot-5-saturday:
+    la: {text: Sabbato Hebdomadae V per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Fifth Week in Ordinary Time, from: project}
   ot-6-monday:
+    la: {text: Feria II Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Sixth Week in Ordinary Time, from: project}
   ot-6-tuesday:
+    la: {text: Feria III Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Sixth Week in Ordinary Time, from: project}
   ot-6-wednesday:
+    la: {text: Feria IV Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Sixth Week in Ordinary Time, from: project}
   ot-6-thursday:
+    la: {text: Feria V Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Sixth Week in Ordinary Time, from: project}
   ot-6-friday:
+    la: {text: Feria VI Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Sixth Week in Ordinary Time, from: project}
   ot-6-saturday:
+    la: {text: Sabbato Hebdomadae VI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Sixth Week in Ordinary Time, from: project}
   ot-7-monday:
+    la: {text: Feria II Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Seventh Week in Ordinary Time, from: project}
   ot-7-tuesday:
+    la: {text: Feria III Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Seventh Week in Ordinary Time, from: project}
   ot-7-wednesday:
+    la: {text: Feria IV Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Seventh Week in Ordinary Time, from: project}
   ot-7-thursday:
+    la: {text: Feria V Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Seventh Week in Ordinary Time, from: project}
   ot-7-friday:
+    la: {text: Feria VI Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Seventh Week in Ordinary Time, from: project}
   ot-7-saturday:
+    la: {text: Sabbato Hebdomadae VII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Seventh Week in Ordinary Time, from: project}
   ot-8-monday:
+    la: {text: Feria II Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Eighth Week in Ordinary Time, from: project}
   ot-8-tuesday:
+    la: {text: Feria III Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Eighth Week in Ordinary Time, from: project}
   ot-8-wednesday:
+    la: {text: Feria IV Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Eighth Week in Ordinary Time, from: project}
   ot-8-thursday:
+    la: {text: Feria V Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Eighth Week in Ordinary Time, from: project}
   ot-8-friday:
+    la: {text: Feria VI Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Eighth Week in Ordinary Time, from: project}
   ot-8-saturday:
+    la: {text: Sabbato Hebdomadae VIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Eighth Week in Ordinary Time, from: project}
   ot-9-monday:
+    la: {text: Feria II Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Ninth Week in Ordinary Time, from: project}
   ot-9-tuesday:
+    la: {text: Feria III Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Ninth Week in Ordinary Time, from: project}
   ot-9-wednesday:
+    la: {text: Feria IV Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Ninth Week in Ordinary Time, from: project}
   ot-9-thursday:
+    la: {text: Feria V Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Ninth Week in Ordinary Time, from: project}
   ot-9-friday:
+    la: {text: Feria VI Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Ninth Week in Ordinary Time, from: project}
   ot-9-saturday:
+    la: {text: Sabbato Hebdomadae IX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Ninth Week in Ordinary Time, from: project}
   ot-10-monday:
+    la: {text: Feria II Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Tenth Week in Ordinary Time, from: project}
   ot-10-tuesday:
+    la: {text: Feria III Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Tenth Week in Ordinary Time, from: project}
   ot-10-wednesday:
+    la: {text: Feria IV Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Tenth Week in Ordinary Time, from: project}
   ot-10-thursday:
+    la: {text: Feria V Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Tenth Week in Ordinary Time, from: project}
   ot-10-friday:
+    la: {text: Feria VI Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Tenth Week in Ordinary Time, from: project}
   ot-10-saturday:
+    la: {text: Sabbato Hebdomadae X per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Tenth Week in Ordinary Time, from: project}
   ot-11-monday:
+    la: {text: Feria II Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Eleventh Week in Ordinary Time, from: project}
   ot-11-tuesday:
+    la: {text: Feria III Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Eleventh Week in Ordinary Time, from: project}
   ot-11-wednesday:
+    la: {text: Feria IV Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Eleventh Week in Ordinary Time, from: project}
   ot-11-thursday:
+    la: {text: Feria V Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Eleventh Week in Ordinary Time, from: project}
   ot-11-friday:
+    la: {text: Feria VI Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Eleventh Week in Ordinary Time, from: project}
   ot-11-saturday:
+    la: {text: Sabbato Hebdomadae XI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Eleventh Week in Ordinary Time, from: project}
   ot-12-monday:
+    la: {text: Feria II Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twelfth Week in Ordinary Time, from: project}
   ot-12-tuesday:
+    la: {text: Feria III Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twelfth Week in Ordinary Time, from: project}
   ot-12-wednesday:
+    la: {text: Feria IV Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twelfth Week in Ordinary Time, from: project}
   ot-12-thursday:
+    la: {text: Feria V Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twelfth Week in Ordinary Time, from: project}
   ot-12-friday:
+    la: {text: Feria VI Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twelfth Week in Ordinary Time, from: project}
   ot-12-saturday:
+    la: {text: Sabbato Hebdomadae XII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twelfth Week in Ordinary Time, from: project}
   ot-13-monday:
+    la: {text: Feria II Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirteenth Week in Ordinary Time, from: project}
   ot-13-tuesday:
+    la: {text: Feria III Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirteenth Week in Ordinary Time, from: project}
   ot-13-wednesday:
+    la: {text: Feria IV Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirteenth Week in Ordinary Time, from: project}
   ot-13-thursday:
+    la: {text: Feria V Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirteenth Week in Ordinary Time, from: project}
   ot-13-friday:
+    la: {text: Feria VI Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirteenth Week in Ordinary Time, from: project}
   ot-13-saturday:
+    la: {text: Sabbato Hebdomadae XIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirteenth Week in Ordinary Time, from: project}
   ot-14-monday:
+    la: {text: Feria II Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Fourteenth Week in Ordinary Time, from: project}
   ot-14-tuesday:
+    la: {text: Feria III Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Fourteenth Week in Ordinary Time, from: project}
   ot-14-wednesday:
+    la: {text: Feria IV Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Fourteenth Week in Ordinary Time, from: project}
   ot-14-thursday:
+    la: {text: Feria V Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Fourteenth Week in Ordinary Time, from: project}
   ot-14-friday:
+    la: {text: Feria VI Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Fourteenth Week in Ordinary Time, from: project}
   ot-14-saturday:
+    la: {text: Sabbato Hebdomadae XIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Fourteenth Week in Ordinary Time, from: project}
   ot-15-monday:
+    la: {text: Feria II Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Fifteenth Week in Ordinary Time, from: project}
   ot-15-tuesday:
+    la: {text: Feria III Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Fifteenth Week in Ordinary Time, from: project}
   ot-15-wednesday:
+    la: {text: Feria IV Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Fifteenth Week in Ordinary Time, from: project}
   ot-15-thursday:
+    la: {text: Feria V Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Fifteenth Week in Ordinary Time, from: project}
   ot-15-friday:
+    la: {text: Feria VI Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Fifteenth Week in Ordinary Time, from: project}
   ot-15-saturday:
+    la: {text: Sabbato Hebdomadae XV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Fifteenth Week in Ordinary Time, from: project}
   ot-16-monday:
+    la: {text: Feria II Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Sixteenth Week in Ordinary Time, from: project}
   ot-16-tuesday:
+    la: {text: Feria III Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Sixteenth Week in Ordinary Time, from: project}
   ot-16-wednesday:
+    la: {text: Feria IV Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Sixteenth Week in Ordinary Time, from: project}
   ot-16-thursday:
+    la: {text: Feria V Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Sixteenth Week in Ordinary Time, from: project}
   ot-16-friday:
+    la: {text: Feria VI Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Sixteenth Week in Ordinary Time, from: project}
   ot-16-saturday:
+    la: {text: Sabbato Hebdomadae XVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Sixteenth Week in Ordinary Time, from: project}
   ot-17-monday:
+    la: {text: Feria II Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Seventeenth Week in Ordinary Time, from: project}
   ot-17-tuesday:
+    la: {text: Feria III Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Seventeenth Week in Ordinary Time, from: project}
   ot-17-wednesday:
+    la: {text: Feria IV Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Seventeenth Week in Ordinary Time, from: project}
   ot-17-thursday:
+    la: {text: Feria V Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Seventeenth Week in Ordinary Time, from: project}
   ot-17-friday:
+    la: {text: Feria VI Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Seventeenth Week in Ordinary Time, from: project}
   ot-17-saturday:
+    la: {text: Sabbato Hebdomadae XVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Seventeenth Week in Ordinary Time, from: project}
   ot-18-monday:
+    la: {text: Feria II Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Eighteenth Week in Ordinary Time, from: project}
   ot-18-tuesday:
+    la: {text: Feria III Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Eighteenth Week in Ordinary Time, from: project}
   ot-18-wednesday:
+    la: {text: Feria IV Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Eighteenth Week in Ordinary Time, from: project}
   ot-18-thursday:
+    la: {text: Feria V Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Eighteenth Week in Ordinary Time, from: project}
   ot-18-friday:
+    la: {text: Feria VI Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Eighteenth Week in Ordinary Time, from: project}
   ot-18-saturday:
+    la: {text: Sabbato Hebdomadae XVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Eighteenth Week in Ordinary Time, from: project}
   ot-19-monday:
+    la: {text: Feria II Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Nineteenth Week in Ordinary Time, from: project}
   ot-19-tuesday:
+    la: {text: Feria III Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Nineteenth Week in Ordinary Time, from: project}
   ot-19-wednesday:
+    la: {text: Feria IV Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Nineteenth Week in Ordinary Time, from: project}
   ot-19-thursday:
+    la: {text: Feria V Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Nineteenth Week in Ordinary Time, from: project}
   ot-19-friday:
+    la: {text: Feria VI Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Nineteenth Week in Ordinary Time, from: project}
   ot-19-saturday:
+    la: {text: Sabbato Hebdomadae XIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Nineteenth Week in Ordinary Time, from: project}
   ot-20-monday:
+    la: {text: Feria II Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twentieth Week in Ordinary Time, from: project}
   ot-20-tuesday:
+    la: {text: Feria III Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twentieth Week in Ordinary Time, from: project}
   ot-20-wednesday:
+    la: {text: Feria IV Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twentieth Week in Ordinary Time, from: project}
   ot-20-thursday:
+    la: {text: Feria V Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twentieth Week in Ordinary Time, from: project}
   ot-20-friday:
+    la: {text: Feria VI Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twentieth Week in Ordinary Time, from: project}
   ot-20-saturday:
+    la: {text: Sabbato Hebdomadae XX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twentieth Week in Ordinary Time, from: project}
   ot-21-monday:
+    la: {text: Feria II Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-first Week in Ordinary Time, from: project}
   ot-21-tuesday:
+    la: {text: Feria III Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-first Week in Ordinary Time, from: project}
   ot-21-wednesday:
+    la: {text: Feria IV Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-first Week in Ordinary Time, from: project}
   ot-21-thursday:
+    la: {text: Feria V Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-first Week in Ordinary Time, from: project}
   ot-21-friday:
+    la: {text: Feria VI Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-first Week in Ordinary Time, from: project}
   ot-21-saturday:
+    la: {text: Sabbato Hebdomadae XXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-first Week in Ordinary Time, from: project}
   ot-22-monday:
+    la: {text: Feria II Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-second Week in Ordinary Time, from: project}
   ot-22-tuesday:
+    la: {text: Feria III Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-second Week in Ordinary Time, from: project}
   ot-22-wednesday:
+    la: {text: Feria IV Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-second Week in Ordinary Time, from: project}
   ot-22-thursday:
+    la: {text: Feria V Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-second Week in Ordinary Time, from: project}
   ot-22-friday:
+    la: {text: Feria VI Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-second Week in Ordinary Time, from: project}
   ot-22-saturday:
+    la: {text: Sabbato Hebdomadae XXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-second Week in Ordinary Time, from: project}
   ot-23-monday:
+    la: {text: Feria II Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-third Week in Ordinary Time, from: project}
   ot-23-tuesday:
+    la: {text: Feria III Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-third Week in Ordinary Time, from: project}
   ot-23-wednesday:
+    la: {text: Feria IV Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-third Week in Ordinary Time, from: project}
   ot-23-thursday:
+    la: {text: Feria V Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-third Week in Ordinary Time, from: project}
   ot-23-friday:
+    la: {text: Feria VI Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-third Week in Ordinary Time, from: project}
   ot-23-saturday:
+    la: {text: Sabbato Hebdomadae XXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-third Week in Ordinary Time, from: project}
   ot-24-monday:
+    la: {text: Feria II Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-24-tuesday:
+    la: {text: Feria III Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-24-wednesday:
+    la: {text: Feria IV Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-24-thursday:
+    la: {text: Feria V Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-24-friday:
+    la: {text: Feria VI Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-24-saturday:
+    la: {text: Sabbato Hebdomadae XXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-fourth Week in Ordinary Time, from: project}
   ot-25-monday:
+    la: {text: Feria II Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-25-tuesday:
+    la: {text: Feria III Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-25-wednesday:
+    la: {text: Feria IV Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-25-thursday:
+    la: {text: Feria V Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-25-friday:
+    la: {text: Feria VI Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-25-saturday:
+    la: {text: Sabbato Hebdomadae XXV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-fifth Week in Ordinary Time, from: project}
   ot-26-monday:
+    la: {text: Feria II Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-26-tuesday:
+    la: {text: Feria III Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-26-wednesday:
+    la: {text: Feria IV Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-26-thursday:
+    la: {text: Feria V Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-26-friday:
+    la: {text: Feria VI Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-26-saturday:
+    la: {text: Sabbato Hebdomadae XXVI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-sixth Week in Ordinary Time, from: project}
   ot-27-monday:
+    la: {text: Feria II Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-27-tuesday:
+    la: {text: Feria III Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-27-wednesday:
+    la: {text: Feria IV Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-27-thursday:
+    la: {text: Feria V Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-27-friday:
+    la: {text: Feria VI Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-27-saturday:
+    la: {text: Sabbato Hebdomadae XXVII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-seventh Week in Ordinary Time, from: project}
   ot-28-monday:
+    la: {text: Feria II Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-28-tuesday:
+    la: {text: Feria III Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-28-wednesday:
+    la: {text: Feria IV Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-28-thursday:
+    la: {text: Feria V Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-28-friday:
+    la: {text: Feria VI Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-28-saturday:
+    la: {text: Sabbato Hebdomadae XXVIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-eighth Week in Ordinary Time, from: project}
   ot-29-monday:
+    la: {text: Feria II Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-29-tuesday:
+    la: {text: Feria III Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-29-wednesday:
+    la: {text: Feria IV Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-29-thursday:
+    la: {text: Feria V Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-29-friday:
+    la: {text: Feria VI Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-29-saturday:
+    la: {text: Sabbato Hebdomadae XXIX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Twenty-ninth Week in Ordinary Time, from: project}
   ot-30-monday:
+    la: {text: Feria II Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirtieth Week in Ordinary Time, from: project}
   ot-30-tuesday:
+    la: {text: Feria III Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirtieth Week in Ordinary Time, from: project}
   ot-30-wednesday:
+    la: {text: Feria IV Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirtieth Week in Ordinary Time, from: project}
   ot-30-thursday:
+    la: {text: Feria V Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirtieth Week in Ordinary Time, from: project}
   ot-30-friday:
+    la: {text: Feria VI Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirtieth Week in Ordinary Time, from: project}
   ot-30-saturday:
+    la: {text: Sabbato Hebdomadae XXX per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirtieth Week in Ordinary Time, from: project}
   ot-31-monday:
+    la: {text: Feria II Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirty-first Week in Ordinary Time, from: project}
   ot-31-tuesday:
+    la: {text: Feria III Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirty-first Week in Ordinary Time, from: project}
   ot-31-wednesday:
+    la: {text: Feria IV Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirty-first Week in Ordinary Time, from: project}
   ot-31-thursday:
+    la: {text: Feria V Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirty-first Week in Ordinary Time, from: project}
   ot-31-friday:
+    la: {text: Feria VI Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirty-first Week in Ordinary Time, from: project}
   ot-31-saturday:
+    la: {text: Sabbato Hebdomadae XXXI per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirty-first Week in Ordinary Time, from: project}
   ot-32-monday:
+    la: {text: Feria II Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirty-second Week in Ordinary Time, from: project}
   ot-32-tuesday:
+    la: {text: Feria III Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirty-second Week in Ordinary Time, from: project}
   ot-32-wednesday:
+    la: {text: Feria IV Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirty-second Week in Ordinary Time, from: project}
   ot-32-thursday:
+    la: {text: Feria V Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirty-second Week in Ordinary Time, from: project}
   ot-32-friday:
+    la: {text: Feria VI Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirty-second Week in Ordinary Time, from: project}
   ot-32-saturday:
+    la: {text: Sabbato Hebdomadae XXXII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirty-second Week in Ordinary Time, from: project}
   ot-33-monday:
+    la: {text: Feria II Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirty-third Week in Ordinary Time, from: project}
   ot-33-tuesday:
+    la: {text: Feria III Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirty-third Week in Ordinary Time, from: project}
   ot-33-wednesday:
+    la: {text: Feria IV Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirty-third Week in Ordinary Time, from: project}
   ot-33-thursday:
+    la: {text: Feria V Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirty-third Week in Ordinary Time, from: project}
   ot-33-friday:
+    la: {text: Feria VI Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirty-third Week in Ordinary Time, from: project}
   ot-33-saturday:
+    la: {text: Sabbato Hebdomadae XXXIII per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirty-third Week in Ordinary Time, from: project}
   ot-34-monday:
+    la: {text: Feria II Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Monday of the Thirty-fourth Week in Ordinary Time, from: project}
   ot-34-tuesday:
+    la: {text: Feria III Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Tuesday of the Thirty-fourth Week in Ordinary Time, from: project}
   ot-34-wednesday:
+    la: {text: Feria IV Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Wednesday of the Thirty-fourth Week in Ordinary Time, from: project}
   ot-34-thursday:
+    la: {text: Feria V Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Thursday of the Thirty-fourth Week in Ordinary Time, from: project}
   ot-34-friday:
+    la: {text: Feria VI Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Friday of the Thirty-fourth Week in Ordinary Time, from: project}
   ot-34-saturday:
+    la: {text: Sabbato Hebdomadae XXXIV per annum, from: calendarium-1969, at: 168 (its pattern)}
     en: {text: Saturday of the Thirty-fourth Week in Ordinary Time, from: project}
   christ-the-king:
     la: {text: Domini nostri Iesu Christi universorum Regis, from: missal, at: glj.htm#kr}
@@ -1703,213 +1910,6 @@ titles:
     la: {text: Hebdomada XXXIV per annum, from: missal, at: glj.htm#kg}
     en: {text: Week XXXIV in Ordinary Time, from: project}
 gaps:
-  - language: la
-    reason: "the Missal gives these weekdays no heading, only the week's Mass"
-    keys:
-      - ot-1-monday
-      - ot-1-tuesday
-      - ot-1-wednesday
-      - ot-1-thursday
-      - ot-1-friday
-      - ot-1-saturday
-      - ot-2-monday
-      - ot-2-tuesday
-      - ot-2-wednesday
-      - ot-2-thursday
-      - ot-2-friday
-      - ot-2-saturday
-      - ot-3-monday
-      - ot-3-tuesday
-      - ot-3-wednesday
-      - ot-3-thursday
-      - ot-3-friday
-      - ot-3-saturday
-      - ot-4-monday
-      - ot-4-tuesday
-      - ot-4-wednesday
-      - ot-4-thursday
-      - ot-4-friday
-      - ot-4-saturday
-      - ot-5-monday
-      - ot-5-tuesday
-      - ot-5-wednesday
-      - ot-5-thursday
-      - ot-5-friday
-      - ot-5-saturday
-      - ot-6-monday
-      - ot-6-tuesday
-      - ot-6-wednesday
-      - ot-6-thursday
-      - ot-6-friday
-      - ot-6-saturday
-      - ot-7-monday
-      - ot-7-tuesday
-      - ot-7-wednesday
-      - ot-7-thursday
-      - ot-7-friday
-      - ot-7-saturday
-      - ot-8-monday
-      - ot-8-tuesday
-      - ot-8-wednesday
-      - ot-8-thursday
-      - ot-8-friday
-      - ot-8-saturday
-      - ot-9-monday
-      - ot-9-tuesday
-      - ot-9-wednesday
-      - ot-9-thursday
-      - ot-9-friday
-      - ot-9-saturday
-      - ot-10-monday
-      - ot-10-tuesday
-      - ot-10-wednesday
-      - ot-10-thursday
-      - ot-10-friday
-      - ot-10-saturday
-      - ot-11-monday
-      - ot-11-tuesday
-      - ot-11-wednesday
-      - ot-11-thursday
-      - ot-11-friday
-      - ot-11-saturday
-      - ot-12-monday
-      - ot-12-tuesday
-      - ot-12-wednesday
-      - ot-12-thursday
-      - ot-12-friday
-      - ot-12-saturday
-      - ot-13-monday
-      - ot-13-tuesday
-      - ot-13-wednesday
-      - ot-13-thursday
-      - ot-13-friday
-      - ot-13-saturday
-      - ot-14-monday
-      - ot-14-tuesday
-      - ot-14-wednesday
-      - ot-14-thursday
-      - ot-14-friday
-      - ot-14-saturday
-      - ot-15-monday
-      - ot-15-tuesday
-      - ot-15-wednesday
-      - ot-15-thursday
-      - ot-15-friday
-      - ot-15-saturday
-      - ot-16-monday
-      - ot-16-tuesday
-      - ot-16-wednesday
-      - ot-16-thursday
-      - ot-16-friday
-      - ot-16-saturday
-      - ot-17-monday
-      - ot-17-tuesday
-      - ot-17-wednesday
-      - ot-17-thursday
-      - ot-17-friday
-      - ot-17-saturday
-      - ot-18-monday
-      - ot-18-tuesday
-      - ot-18-wednesday
-      - ot-18-thursday
-      - ot-18-friday
-      - ot-18-saturday
-      - ot-19-monday
-      - ot-19-tuesday
-      - ot-19-wednesday
-      - ot-19-thursday
-      - ot-19-friday
-      - ot-19-saturday
-      - ot-20-monday
-      - ot-20-tuesday
-      - ot-20-wednesday
-      - ot-20-thursday
-      - ot-20-friday
-      - ot-20-saturday
-      - ot-21-monday
-      - ot-21-tuesday
-      - ot-21-wednesday
-      - ot-21-thursday
-      - ot-21-friday
-      - ot-21-saturday
-      - ot-22-monday
-      - ot-22-tuesday
-      - ot-22-wednesday
-      - ot-22-thursday
-      - ot-22-friday
-      - ot-22-saturday
-      - ot-23-monday
-      - ot-23-tuesday
-      - ot-23-wednesday
-      - ot-23-thursday
-      - ot-23-friday
-      - ot-23-saturday
-      - ot-24-monday
-      - ot-24-tuesday
-      - ot-24-wednesday
-      - ot-24-thursday
-      - ot-24-friday
-      - ot-24-saturday
-      - ot-25-monday
-      - ot-25-tuesday
-      - ot-25-wednesday
-      - ot-25-thursday
-      - ot-25-friday
-      - ot-25-saturday
-      - ot-26-monday
-      - ot-26-tuesday
-      - ot-26-wednesday
-      - ot-26-thursday
-      - ot-26-friday
-      - ot-26-saturday
-      - ot-27-monday
-      - ot-27-tuesday
-      - ot-27-wednesday
-      - ot-27-thursday
-      - ot-27-friday
-      - ot-27-saturday
-      - ot-28-monday
-      - ot-28-tuesday
-      - ot-28-wednesday
-      - ot-28-thursday
-      - ot-28-friday
-      - ot-28-saturday
-      - ot-29-monday
-      - ot-29-tuesday
-      - ot-29-wednesday
-      - ot-29-thursday
-      - ot-29-friday
-      - ot-29-saturday
-      - ot-30-monday
-      - ot-30-tuesday
-      - ot-30-wednesday
-      - ot-30-thursday
-      - ot-30-friday
-      - ot-30-saturday
-      - ot-31-monday
-      - ot-31-tuesday
-      - ot-31-wednesday
-      - ot-31-thursday
-      - ot-31-friday
-      - ot-31-saturday
-      - ot-32-monday
-      - ot-32-tuesday
-      - ot-32-wednesday
-      - ot-32-thursday
-      - ot-32-friday
-      - ot-32-saturday
-      - ot-33-monday
-      - ot-33-tuesday
-      - ot-33-wednesday
-      - ot-33-thursday
-      - ot-33-friday
-      - ot-33-saturday
-      - ot-34-monday
-      - ot-34-tuesday
-      - ot-34-wednesday
-      - ot-34-thursday
-      - ot-34-friday
-      - ot-34-saturday
   - language: la
     reason: "the Missal prints one formulary for these days by weekday, not a heading a day"
     keys:
