@@ -1,20 +1,22 @@
 # Controlling evidence this leaf's research reads outside the leaf and outside
-# the ancestry of its registered source bindings. Written on 2026-12-16 by the
-# research stage (iteration 0) of proper-study run e3dd5bd7419f92ff
-# (proper-study v22). The engine separately seals the leaf's own research/,
+# the ancestry of its registered source bindings. Begun on 2026-12-16 by
+# proper-study run e3dd5bd7419f92ff (v22); checked on 2026-12-23 by the
+# research stage (iteration 0) of proper-study run b770fda8da586ebf (v23),
+# which left the paths as they were. The engine separately seals the leaf's own research/,
 # propers/ and instance/ records, every bound source record with its ancestry
 # and available payloads, and every file and source the chronology record
 # opens or cites.
 #
 # - The Nativity of the Lord directory is this edition's canonical shared
 #   Missal owner for the four Christmas Masses. Context resolution opened it;
-#   this stage added findings 5-8 (early seats of the Vigil orations, the
-#   Hadrianum's chant incipits, the 1862 antiphons and the Alleluia verse).
+#   the v22 run's research added findings 5-8 (early seats of the Vigil
+#   orations, the Hadrianum's chant incipits, the 1862 antiphons and the
+#   Alleluia verse).
 # - The edition registry directory holds the index and the formula
 #   dispositions that research/context.md resolves for PC-S05-ABC-VIGIL.
 # - The two postconciliar calendar files are the finding aids context
 #   resolution used for the day and precedence. The 1962 calendar's propers
-#   file, where this stage read a report of the older Missal's rubric for the
+#   file, where the v22 research read a report of the older Missal's rubric for the
 #   Alleluia verse (owner finding 8), belongs to another calendar family and
 #   may not be declared here; the Tours 1922 Missal record that the finding
 #   also cites is bound in research/source-bindings.toml.
@@ -27,7 +29,8 @@
 # - The author-standing registry decides which authors carry a reading. The
 #   formulary-loci file, the passage-commentary index and the held-passage
 #   review are the finding aids behind commentary-work-index discover and
-#   formulary (scope.md section 1).
+#   formulary (scope.md section 1). The Scripture edges of the
+#   admitted passages are sealed with their dispositions and are not declared.
 # - The six Scripture-chronology files are the corpus whose answer is
 #   research/chronology.toml, chronology-annotations.tex and
 #   chronology-table.tex. This stage changed none of them.

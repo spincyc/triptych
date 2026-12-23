@@ -2,7 +2,7 @@
 
 **Full publication slug:** `pc-s05-nativity-of-the-lord-abc-vigil`
 **Provider:** Anthropic Claude
-**As of:** 2026-12-16 (research stage of the `proper-study` v22 production, run `e3dd5bd7419f92ff`; Gospel forms keyed separately at research iteration 1)
+**As of:** 2026-12-23 (context resolution of the `proper-study` v23 production, run `b770fda8da586ebf`, which checked this record against its witnesses; the research stage of the same run found nothing in it to change); first written 2026-12-16 by the research stage of the v22 run `e3dd5bd7419f92ff`
 
 This is the authoritative identity and resolution record of the leaf. The
 witnesses behind each resolution, with their hashes and page locators, are in
@@ -25,9 +25,9 @@ evidence is in the canonical owner and is not restated here.
 
 | Field | Resolution |
 | --- | --- |
-| Missal | *Roman Missal, Third Edition, for Use in the Dioceses of the United States of America* (2011); Latin base *Missale Romanum*, editio typica tertia (2002), *reimpressio emendata* (2008) |
+| Missal | *Roman Missal, Third Edition, for Use in the Dioceses of the United States of America* (2011); Latin base *Missale Romanum*, editio typica tertia (2002), *reimpressio emendata* (2008). The United States book was read in a registered third-party file, unauthenticated |
 | Lectionary | *Lectionary for Mass for Use in the Dioceses of the United States of America*, second typical edition, Volume I, no. 13; based on the *Ordo lectionum Missae*, editio typica altera (1981). The printed United States volume was not inspected |
-| General Instruction | United States English edition of 2011 with the 2021 emendations, in the states listed in `research/context.md`; Latin of the 2002 Missal where that record names it |
+| General Instruction | United States English edition of 2011 with the 2021 emendations, in the states listed in `research/context.md`; Latin of the 2002 Missal and English of the altar book where that record names them |
 | Calendar | *Normae universales* and *Calendarium Romanum generale*, in the Latin printed in the 2002 Missal; USCCB *Liturgical Calendar for the Dioceses of the United States of America*, 2026 and 2027 |
 | Territory and language | Dioceses of the United States of America; English. No diocesan, religious, parish, titular, dedication or patronal calendar is resolved |
 
