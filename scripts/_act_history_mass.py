@@ -826,7 +826,7 @@ def _amended(form: Form, parent: State, row: Mapping[str, object], where: str) -
             unit.carried_from = None
             if not unit.tokens:
                 del units[path]
-        elif path in units or (status == "withheld" and beside):  # a move, or a new prayer in its place
+        elif path in units or (status in ("withheld", "kept") and beside):  # a move, a new prayer in its place, or one that comes back
             if beside is None:
                 raise MassHistoryError(f"{where}: {path}: a move needs stands_after or stands_before")
             unit = units.pop(path, None) or Unit(path, new)

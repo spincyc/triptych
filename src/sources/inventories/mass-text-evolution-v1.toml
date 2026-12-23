@@ -12,7 +12,8 @@
 #            book of the state, or, for an act that amends a text, the act graph.
 #   spans    for an act whose book is not read here: its changes alone, set into
 #            the carried words of the parent. `status` is `omitted`, `moved`,
-#            `kept` (words an earlier state of the line already has), `bracketed`
+#            `kept` (words an earlier state of the line already has; with
+#            `stands_after` a prayer that had gone comes back), `bracketed`
 #            (words that may now be left out), `withheld` or `published`. New
 #            words after 1930 are `withheld` unless the span holds a recorded
 #            rights basis. `[withheld]` in an anchor means the notice of an
@@ -1924,21 +1925,23 @@ after = "deponit cooperit et iterum adorat"
 text = "mysterium fidei"
 
 [[uses.states]]
-id = "1970"
-date = "1970-03-26"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+id = "1969-order"
+date = "1969-11-30"
+date_role = "in-force"
+act = "latin-missal/ordo-missae-typica-1969"
 parent = "1969"
 change = "The new Order of Mass drops many prayers and recasts the confession, the offertory and the communion"
 detail = """
-This Order was first published on 6 April 1969 and in force from 30 November 1969. That printing was not read. The
-words here are those of the Missal of 26 March 1970, so the change is dated by that book. One confession said by
-all replaces two. At the prayer Perceptio the Blood is named again, as it was in 1570 and not since 1604. Brackets
+This Order was published on 6 April 1969 and in force from 30 November 1969. That printing was not read. The words
+here were read in the Missal of 1970; the Holy See listed what that book changed in the Order of 1969 (Notitiae 6
+(1970), pp. 192-193), and nothing shown here is on the list except Quod ore sumpsimus. One confession said by all
+replaces two. At the prayer Perceptio the Blood is named again, as it was in 1570 and not since 1604. Brackets
 stand around names and endings that may now be left out.
 """
-shows = ["-aufer a nobis", "-suscipe sancte pater", "-veni sanctificator", "-suscipe sancta trinitas", "-placeat tibi sancta trinitas", "-et consecratio", "+et sanguinis", "~communio/oratio-domine-qui-dixisti"]
+shows = ["-aufer a nobis", "-suscipe sancte pater", "-veni sanctificator", "-suscipe sancta trinitas", "-placeat tibi sancta trinitas", "-quod ore sumpsimus", "-et consecratio", "+et sanguinis", "~communio/oratio-domine-qui-dixisti"]
 not_drawn = [
   "the priest says either Domine Iesu Christe, Fili Dei vivi or Perceptio, and no longer both",
-  "rubrics, and prayers not named above, are carried from the state before and were not compared with the book of 1970, except these, found the same: Orate fratres, In spiritu humilitatis, Agnus Dei, Quod ore sumpsimus, Gloria and Credo",
+  "rubrics, and prayers not named above, are carried from the state before and were not compared with the book of 1970, except these, found the same: Orate fratres, In spiritu humilitatis, Agnus Dei, Gloria and Credo",
 ]
 
 [[uses.states.spans]]
@@ -2400,6 +2403,36 @@ unit = "conclusio/oratio-placeat-tibi"
 status = "omitted"
 citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
 
+[[uses.states.spans]]
+unit = "communio/quod-ore-sumpsimus"
+status = "omitted"
+citation = "Notitiae 6 (1970) 193, n. 138 (109)"
+
+[[uses.states]]
+id = "1970"
+date = "1970-03-26"
+act = "latin-missal/celebrationis-eucharisticae-1970"
+parent = "1969-order"
+change = "The Missal of 1970 brings back the prayer said while the chalice is cleansed"
+detail = """
+The first complete Missal prints the Order of 1969 with five small changes. The Holy See listed them. One is a
+prayer: Quod ore sumpsimus, left out in 1969, is said again.
+"""
+shows = ["+quod ore sumpsimus"]
+not_drawn = [
+  "the Gospel is announced in other words",
+  "at every Mass the priest may sing the parts of the Eucharistic Prayer that are sung at a concelebrated Mass",
+  "the insertions of Easter in Communicantes and Hanc igitur last until the Second Sunday of Easter",
+  "the priest turns to the people at Pax Domini",
+]
+
+[[uses.states.spans]]
+unit = "communio/quod-ore-sumpsimus"
+status = "kept"
+citation = "Notitiae 6 (1970) 193, n. 138 (109)"
+stands_after = "communio/sanguis-domini"
+text = "Quod ore sumpsimus, Domine, pura mente capiamus, et de munere temporali fiat nobis remedium sempiternum."
+
 [[uses.no_commit]]
 act = "latin-missal/dominicae-resurrectionis-1951"
 reason = "Psalm 42, the confession and the Last Gospel are left out at the Mass of the Easter Vigil only."
@@ -2418,10 +2451,6 @@ act = "latin-missal/quo-actuosius-1964"
 [[uses.no_commit]]
 act = "latin-missal/ordo-missae-1965"
 reason = "This booklet prints the Order as the instruction of 1964 changed it. It was not read, so its text is not shown."
-
-[[uses.no_commit]]
-act = "latin-missal/ordo-missae-typica-1969"
-reason = "This act publishes the new Order of Mass. Its words were read in the Missal of 1970 and are shown there."
 
 [[uses.no_commit]]
 act = "latin-missal/paternas-vices-2013"

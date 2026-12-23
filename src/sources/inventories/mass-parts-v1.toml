@@ -364,7 +364,7 @@ change = 2
 use = "roman"
 part = "communion"
 state = "reworded"
-says = "Two prayers before Communion change: “sacrosanctum corpus” for “sacrificium corpus”, and “corporis et sanguinis tui” for “corporis tui”."
+says = "In the prayer “Perceptio”, “corporis tui” (“of your Body”) becomes “corporis et sanguinis tui” (“of your Body and Blood”)."
 pin = "acd2f640e319"
 transition = "western-collations-2026-12:roman-1474-to-1570"
 change = 3
@@ -403,7 +403,7 @@ texts = ["roman/1604"]
 use = "roman"
 part = "foot"
 state = "rubric"
-says = "The psalm “Iudica me” is also left out from Passion Sunday to Holy Saturday. In 1570 it is left out only at Requiem Masses."
+says = "The Order of Mass now prints that “Iudica me” is left out from Passion Sunday to Holy Saturday. The rules at the front of the 1570 book already said so."
 pin = "40e93b1f5731"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.praeparatio.rubrica-psalmus-omittitur"]
@@ -453,7 +453,7 @@ units = ["ordo.offertorium.per-intercessionem", "ordo.offertorium.suscipe-sancta
 use = "roman"
 part = "offertory"
 state = "rubric"
-says = "The “Gloria Patri” at the washing of hands is also left out in Passiontide."
+says = "The Order of Mass now prints that the “Gloria Patri” at the washing of hands is left out in Passiontide. The rules at the front of the 1570 book already said so."
 pin = "f30cca4f83a3"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.offertorium.rubrica-lavabo-gloria-omittitur"]
@@ -462,7 +462,7 @@ units = ["ordo.offertorium.rubrica-lavabo-gloria-omittitur"]
 use = "roman"
 part = "secret"
 state = "rubric"
-says = "The direction is put in other words, and says that no “Oremus” comes before the prayer."
+says = "The direction is put in other words. It now says outright that no “Oremus” comes before the prayer, as the rules of 1570 had meant."
 pin = "eaeef589f141"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.offertorium.rubrica-secretae"]
@@ -521,7 +521,7 @@ units = ["ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio"]
 use = "roman"
 part = "dismissal"
 state = "rubric"
-says = "One sign of the cross is made at the blessing, where there had been three."
+says = "The Order of Mass prints one sign of the cross at the blessing, where it had printed three. The rules of 1570 already gave one blessing at a low Mass and three at a solemn one."
 pin = "fa1e5c2b5456"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.conclusio.benedictio", "ordo.conclusio.rubrica-dimissio"]
@@ -530,7 +530,7 @@ units = ["ordo.conclusio.benedictio", "ordo.conclusio.rubrica-dimissio"]
 use = "roman"
 part = "dismissal"
 state = "added"
-says = "The book prints that no blessing is given at Requiem Masses."
+says = "The Order of Mass now prints that no blessing is given at Requiem Masses. The rules at the front of the 1570 book already said so."
 pin = "e0b81ff3f788"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.conclusio.rubrica-conclusio-defunctorum"]
@@ -539,7 +539,7 @@ units = ["ordo.conclusio.rubrica-conclusio-defunctorum"]
 use = "roman"
 part = "last"
 state = "rubric"
-says = "A full direction is printed. On certain days another Gospel may take the place of Saint John’s."
+says = "A full direction is printed. Another Gospel could already take the place of Saint John’s on certain days in 1570."
 pin = "bf6ef8ed9dc0"
 act = "latin-missal/cum-sanctissimum-1604"
 units = ["ordo.conclusio.rubrica-ultimum-evangelium"]
@@ -603,7 +603,7 @@ stages = ["roman-stages-1714-decrees"]
 use = "roman"
 part = "rubrics"
 state = "added"
-says = "The rulings limit Requiem Masses, votive Masses and privileged altars on certain feasts and octaves."
+says = "The rulings limit Requiem Masses and votive Masses on certain feasts and octaves, and also Masses at privileged altars, where a Mass for the dead carried an indulgence."
 pin = "757ca01ce8eb"
 transition = "roman-stages-urbanian-to-1714"
 change = 0
@@ -929,15 +929,10 @@ units = [
 use = "roman"
 part = "holyweek"
 state = "moved"
-says = "The other four are read as the first to the fourth lesson."
+says = "The four readings that stay are read as the first to the fourth."
 pin = "cb5e1b4cb927"
 act = "roman-holy-week/maxima-redemptionis-1955"
-units = [
-  "reslotted:sabbato.prophetiae.01",
-  "reslotted:sabbato.prophetiae.04",
-  "reslotted:sabbato.prophetiae.08",
-  "reslotted:sabbato.prophetiae.11",
-]
+units = ["reslotted:sabbato.prophetiae.01", "reslotted:sabbato.prophetiae.04", "reslotted:sabbato.prophetiae.08", "reslotted:sabbato.prophetiae.11"]
 
 [[changes]]
 use = "roman"
@@ -974,6 +969,24 @@ says = "The psalm “Iudica me” and the confession are no longer said at the M
 pin = "fc578edb7b52"
 act = "roman-holy-week/maxima-redemptionis-1955"
 units = ["sabbato.missa.rubrica-iudica-et-confessio", "sabbato.missa.rubrica-nec-postcommunio"]
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "added"
+says = "Each of the great prayers of Good Friday has a heading. The eighth is headed “For the conversion of the Jews”."
+pin = "7f086b73fe49"
+act = "roman-holy-week/maxima-redemptionis-1955"
+units = ["parasceve.orationes.titulus-pro-conversione"]
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "rubric"
+says = "All kneel at the prayer for the Jews too, as at the other prayers. The older books had forbidden it."
+pin = "5e95b440e5da"
+act = "roman-holy-week/maxima-redemptionis-1955"
+units = ["parasceve.orationes.pro-iudaeis-rubrica"]
 
 # ---- Roman, 1957
 
@@ -1046,6 +1059,23 @@ pin = "2fa882a7e6d1"
 act = "latin-missal/codex-rubricarum-1960"
 units = ["ordo.conclusio.rubrica-ultimum-evangelium"]
 
+# ---- The Roman Mass, 1959
+
+[[events]]
+use = "roman"
+id = "1959"
+title = "John XXIII changes the prayer for the Jews"
+acts = ["roman-holy-week/pro-iudaeis-1959"]
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "reworded"
+says = "The Good Friday prayer no longer calls the Jews “perfidis” (“faithless”), nor speaks of their “perfidiam”. John XXIII ordered this at Rome for 27 March 1959, and in May it was extended to the whole Church."
+pin = "c88e1744c5e1"
+act = "roman-holy-week/pro-iudaeis-1959"
+units = ["parasceve.orationes.pro-iudaeis-invitatorium", "parasceve.orationes.pro-iudaeis-oratio"]
+
 # ---- Roman, 1962
 
 [[events]]
@@ -1063,26 +1093,6 @@ says = "The new code replaces the old general rules and the additions of Pius X.
 pin = "14442aa603fa"
 transition = "roman-stages-new-rubrics"
 change = 0
-
-[[changes]]
-use = "roman"
-part = "holyweek"
-state = "added"
-says = "The eighth prayer of Good Friday has a new title: “For the conversion of the Jews”."
-pin = "7f086b73fe49"
-act = "roman-holy-week/editio-typica-1962"
-units = ["parasceve.orationes.titulus-pro-conversione"]
-
-[[changes]]
-use = "roman"
-part = "holyweek"
-state = "reworded"
-act = "roman-holy-week/editio-typica-1962"
-units = [
-  "parasceve.orationes.pro-iudaeis-invitatorium",
-  "parasceve.orationes.pro-iudaeis-oratio",
-  "parasceve.orationes.pro-iudaeis-rubrica",
-]
 
 # ---- Roman, 1962-joseph
 
@@ -1169,7 +1179,7 @@ units = ["ordo.canon.per-ipsum"]
 use = "roman"
 part = "pater"
 state = "rubric"
-says = "The people may say the whole Our Father with the priest."
+says = "The people may say or sing the whole Our Father with the priest, also in their own language. An instruction of 1958 had already let them say it at low Mass, in Latin."
 pin = "1fc5a8076427"
 act = "latin-missal/inter-oecumenici-1964"
 names = "The people may say the whole Our Father with the priest"
@@ -1200,6 +1210,24 @@ says = "A prayer that heretics and schismatics return becomes a prayer for the u
 pin = "a97345404c3e"
 transition = "roman-stages-recast-christian-unity-prayer"
 change = 0
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "replaced"
+says = "The prayer for the Jews is written anew. Its heading no longer speaks of conversion, and it recalls God’s promises to Abraham. It still asks that they recognise Christ as the Redeemer of all."
+pin = "19095682ef94"
+transition = "roman-stages-recast-good-friday-1965"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "replaced"
+says = "The prayer “for the conversion of unbelievers” becomes a prayer “for those who do not yet believe in Christ”, with new words."
+pin = "c2801ed08c1a"
+transition = "roman-stages-recast-good-friday-1965"
+change = 1
 
 # ---- Roman, 1967
 
@@ -1363,11 +1391,47 @@ stages = ["roman-stages-1969-1970"]
 
 [[changes]]
 use = "roman"
+part = "communion"
+state = "added"
+says = "“Quod ore sumpsimus” is back: the priest says it again while he cleanses the chalice. The booklet of 1969 had left it out."
+pin = "0c6794f74c14"
+act = "latin-missal/celebrationis-eucharisticae-1970"
+units = ["ordo.communio.quod-ore-sumpsimus"]
+
+[[changes]]
+use = "roman"
+part = "readings"
+state = "reworded"
+says = "The Gospel is announced as “a reading of the holy Gospel”."
+pin = "614c90cc357e"
+transition = "roman-stages-1969-ordo-to-1970"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "At every Mass the priest may sing the parts of the Eucharistic Prayer that are sung when several priests celebrate together."
+pin = "2c75b74f5e31"
+transition = "roman-stages-1969-ordo-to-1970"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "rubric"
+says = "The priest turns to the people for “Pax Domini”."
+pin = "467f72102366"
+transition = "roman-stages-1969-ordo-to-1970"
+change = 2
+
+[[changes]]
+use = "roman"
 part = "foot"
 state = "removed"
 says = "The prayers at the foot of the altar are gone, among them “Introibo”, “Aufer a nobis” and “Oramus te”."
 pin = "9a5b09f9e1ee"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = [
   "ordo.praeparatio.antiphona-introibo",
   "ordo.praeparatio.adiutorium-nostrum",
@@ -1386,7 +1450,7 @@ part = "foot"
 state = "added"
 says = "The priest greets the people and asks all to call their sins to mind."
 pin = "53838acf2aad"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.praeparatio.salutatio", "ordo.praeparatio.invitatio-paenitentialis"]
 
 [[changes]]
@@ -1395,7 +1459,7 @@ part = "foot"
 state = "replaced"
 says = "Priest and people say the Confiteor together, once. It names fewer saints and adds sins of omission. The priest then prays for “us”, not for “you”."
 pin = "16180a0e2fb3"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-vestri"]
 
 [[changes]]
@@ -1404,7 +1468,7 @@ part = "gloria"
 state = "rubric"
 says = "Each call of the Kyrie is said twice, once by the priest and once by the people. There had been nine calls in all."
 pin = "eace51054632"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.praeparatio.kyrie"]
 
 [[changes]]
@@ -1413,7 +1477,7 @@ part = "readings"
 state = "reworded"
 says = "“Munda cor meum” is shorter. The words about Isaiah and the burning coal are left out."
 pin = "6df68c08e1d6"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.evangelium.munda-cor-meum"]
 
 [[changes]]
@@ -1422,7 +1486,7 @@ part = "offertory"
 state = "removed"
 says = "Eight prayers are gone, from “Suscipe, sancte Pater” to “Suscipe, sancta Trinitas”. Four of them belonged to the incensing."
 pin = "3cba390a39c4"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = [
   "ordo.offertorium.suscipe-sancte-pater",
   "ordo.offertorium.offerimus-tibi-calicem",
@@ -1441,16 +1505,16 @@ part = "offertory"
 state = "added"
 says = "New blessings are said over the bread and over the wine."
 pin = "774d8cb103a1"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.offertorium.benedictus-es-panis", "ordo.offertorium.benedictus-es-vinum"]
 
 [[changes]]
 use = "roman"
 part = "offertory"
 state = "reworded"
-says = "The prayer at the mixing of water and wine is shorter. The people answer “Suscipiat Dominus”."
+says = "The prayer at the mixing of water and wine is shorter. In “Suscipiat Dominus” the words “or mine” are gone: the priest no longer gives this answer himself."
 pin = "075fcee58b2d"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.suscipiat-dominus"]
 
 [[changes]]
@@ -1459,7 +1523,7 @@ part = "offertory"
 state = "replaced"
 says = "At the washing of hands the priest says one verse of Psalm 50, in place of the end of Psalm 25."
 pin = "e8a1d48a783d"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.offertorium.lavabo"]
 
 [[changes]]
@@ -1468,7 +1532,7 @@ part = "preface"
 state = "reworded"
 says = "The greeting opens with “Dominus vobiscum”. The end of the prayer over the offerings no longer comes just before it."
 pin = "43b601fccdf6"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.praefatio.dialogus"]
 
 [[changes]]
@@ -1477,7 +1541,7 @@ part = "canon"
 state = "rubric"
 says = "In the Roman Canon most names of the saints, and the endings of some prayers, stand in brackets and may be left out."
 pin = "c8239ce7faf0"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = [
   "ordo.canon.communicantes",
   "ordo.canon.hanc-igitur",
@@ -1492,7 +1556,7 @@ part = "canon"
 state = "rubric"
 says = "The bow of the head at the prayer for the dead is no longer printed."
 pin = "839e9779a9ab"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.canon.rubrica-memento-defunctorum"]
 
 [[changes]]
@@ -1501,7 +1565,7 @@ part = "pater"
 state = "rubric"
 says = "Priest and people say the whole prayer together, with no “Oremus” before it and no “Amen” after it. Its words do not change."
 pin = "1c24bd8db8f5"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster"]
 
 [[changes]]
@@ -1510,16 +1574,16 @@ part = "pater"
 state = "reworded"
 says = "The prayer after it no longer names our Lady, the Apostles and the Saints. Its new ending looks to the coming of our Saviour."
 pin = "5dabf31e5340"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.libera-nos"]
 
 [[changes]]
 use = "roman"
 part = "pater"
 state = "added"
-says = "The people end that prayer with an acclamation."
+says = "The people end the prayer after the Our Father with an acclamation."
 pin = "6f8ba9f7c350"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.quia-tuum-est-regnum"]
 
 [[changes]]
@@ -1528,7 +1592,7 @@ part = "communion"
 state = "moved"
 says = "The prayer for peace comes before “Pax Domini” and is said aloud. “My sins” becomes “our sins”."
 pin = "4cb97103cb59"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.domine-qui-dixisti"]
 
 [[changes]]
@@ -1537,7 +1601,7 @@ part = "communion"
 state = "added"
 says = "All may be invited to give one another a sign of peace. A new sentence follows “Ecce Agnus Dei”."
 pin = "2e7c5314acd5"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.offerte-vobis-pacem", "ordo.communio.beati-qui-ad-cenam"]
 
 [[changes]]
@@ -1546,7 +1610,7 @@ part = "communion"
 state = "reworded"
 says = "The priest says one of the two prayers before Communion, not both, and their endings are left out."
 pin = "733f02c3e80d"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio"]
 
 [[changes]]
@@ -1555,7 +1619,7 @@ part = "communion"
 state = "reworded"
 says = "The words at Communion are shorter: “Corpus Christi” and “Sanguis Christi”."
 pin = "dda3e54ef4f5"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.corpus-domini", "ordo.communio.sanguis-domini"]
 
 [[changes]]
@@ -1564,7 +1628,7 @@ part = "communion"
 state = "removed"
 says = "“Pax tecum”, “Panem caelestem”, “Quid retribuam” and “Corpus tuum, Domine” are gone."
 pin = "16e886152e2b"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = [
   "ordo.communio.pax-tecum",
   "ordo.communio.panem-caelestem",
@@ -1574,11 +1638,20 @@ units = [
 
 [[changes]]
 use = "roman"
+part = "communion"
+state = "removed"
+says = "“Quod ore sumpsimus” (“what we have taken with our lips”), which the priest said while he cleansed the chalice, is left out."
+pin = "7f0fd31bf371"
+act = "latin-missal/ordo-missae-typica-1969"
+units = ["ordo.communio.quod-ore-sumpsimus"]
+
+[[changes]]
+use = "roman"
 part = "dismissal"
 state = "rubric"
 says = "“Ite, missa est” is the only dismissal. It is left out when another service follows at once."
 pin = "7332469d988e"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.conclusio.dimissio"]
 
 [[changes]]
@@ -1587,7 +1660,7 @@ part = "dismissal"
 state = "removed"
 says = "“Placeat tibi” is gone."
 pin = "6c914491467c"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.conclusio.placeat-tibi", "ordo.conclusio.rubrica-dimissio"]
 
 [[changes]]
@@ -1605,7 +1678,7 @@ part = "communion"
 state = "reworded"
 says = "“Et consecratio” is left out at the mingling, and no crosses are made over the chalice at “Pax Domini”."
 pin = "83f748d7ef9c"
-act = "latin-missal/celebrationis-eucharisticae-1970"
+act = "latin-missal/ordo-missae-typica-1969"
 units = ["ordo.communio.pax-domini", "ordo.communio.haec-commixtio"]
 
 # ---- Roman, 1971
@@ -1686,6 +1759,23 @@ state = "added"
 says = "The General Instruction gains a ninth chapter, and is clearer about Communion under both kinds."
 pin = "62125d6014ca"
 transition = "roman-stages-third-typical"
+change = 0
+
+# ---- The Roman Mass, 2008, Good Friday
+
+[[events]]
+use = "roman"
+id = "2008-good-friday"
+title = "A new prayer for the Jews in the Missal of 1962"
+stages = ["roman-stages-2008-good-friday"]
+
+[[changes]]
+use = "roman"
+part = "holyweek"
+state = "replaced"
+says = "Benedict XVI gives the Missal of 1962 a new prayer for the Jews. It asks God to enlighten their hearts so that they acknowledge Jesus Christ. The Missal of 1970 keeps its own prayer."
+pin = "b7e26b0a0b85"
+transition = "roman-stages-good-friday-2008-change"
 change = 0
 
 # ---- Roman, 2008
@@ -2503,7 +2593,7 @@ change = 4
 use = "roman"
 part = "rubrics"
 state = "first"
-says = "People meet on Sunday. They give each other the kiss of peace after the common prayers, before the bread and wine are brought."
+says = "People meet on Sunday. At the Mass after a baptism they give each other the kiss of peace after the common prayers, before the bread and wine are brought."
 pin = "d0b35c82cabf"
 transition = "roman-origins:clement-to-justin"
 change = 5
@@ -2528,7 +2618,7 @@ change = 0
 use = "roman"
 part = "canon"
 state = "replaced"
-says = "The prayer is now in Latin: a writer at Rome quotes “summus sacerdos”, words still in the Canon. When Greek was given up, and by whose order, is not recorded."
+says = "A writer at Rome quotes the prayer in Latin: “summus sacerdos” (“high priest”), words still in the Canon. When Greek was given up, and by whose order, is not recorded."
 pin = "ede1a79d254e"
 transition = "roman-origins:victorinus-to-ambrosiaster"
 change = 0
@@ -2852,7 +2942,7 @@ change = 0
 use = "roman"
 part = "offertory"
 state = "first"
-says = "After receiving the gifts the priest turns and asks the people to pray for him. This is the root of “Pray, brethren”. The fixed words come later."
+says = "After receiving the gifts the priest turns and asks the people to pray for him, as he later does with “Pray, brethren”. The fixed words come later."
 pin = "6b1cd4e58839"
 transition = "roman-origins:ordo-1-to-amalarius"
 change = 0
@@ -2870,7 +2960,7 @@ change = 1
 use = "roman"
 part = "secret"
 state = "rubric"
-says = "The prayer over the gifts is now called the “Secret”, because the priest says it secretly."
+says = "The prayer over the gifts is called the “Secret”. Amalarius explains the name: the priest says it secretly."
 pin = "c19215557664"
 transition = "roman-origins:hadrian-to-amalarius"
 change = 0
@@ -2897,7 +2987,7 @@ change = 0
 use = "roman"
 part = "last"
 state = "first"
-says = "Lay people want to hear “In the beginning was the Word” every day. A German council allows it only at its proper time. It is not yet the end of every Mass."
+says = "Lay people want to hear “In the beginning was the Word” every day. A German council allows it at its proper time, or when someone asks to hear it in honour of the Trinity. It is not yet the end of every Mass."
 pin = "27839ae0cd7a"
 transition = "roman-origins:ordo-1-to-seligenstadt"
 change = 0
@@ -3176,7 +3266,7 @@ change = 7
 use = "roman"
 part = "post"
 state = "added"
-says = "On the twenty-sixth Sunday of the year and on the Transfiguration the priest says a prayer from the old Paris Missal, word for word."
+says = "On the twenty-sixth Sunday of the year the priest says an old Roman prayer with the ending that the Paris Missal gave it. The prayer of the Transfiguration is in the Paris Missal too, word for word."
 pin = "bda2bc530cd4"
 transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
 change = 8
@@ -3203,7 +3293,7 @@ change = 10
 use = "roman"
 part = "holyweek"
 state = "replaced"
-says = "Five of the great prayers of Good Friday are newly written: for the unity of Christians, for the Jews, for those who do not believe in Christ, for those who do not believe in God, and for rulers."
+says = "Five of the great prayers of Good Friday are newly written: for the unity of Christians, for the Jews, for those who do not believe in Christ, for those who do not believe in God, and for rulers. The first three had already been rewritten in 1965."
 pin = "8e36847426e8"
 transition = "sources-of-1970:where-the-prayers-of-1970-come-from"
 change = 11
@@ -3212,7 +3302,7 @@ change = 11
 use = "roman"
 part = "preface"
 state = "added"
-says = "Three of the seven come word for word from the Paris Missal of 1738: All Saints, the Blessed Sacrament, and the dedication of a church. French and Belgian dioceses already had them."
+says = "Three of the seven prefaces added in 2020 come word for word from the Paris Missal of 1738: All Saints, the Blessed Sacrament, and the dedication of a church. French and Belgian dioceses already had them."
 pin = "2e9132f8b4a2"
 transition = "sources-of-1970:paris-1738-to-roman-2020"
 change = 0
@@ -4384,7 +4474,7 @@ change = 0
 use = "greek"
 part = "creed"
 state = "added"
-says = "The Creed is said at every Liturgy. Before, it was said once a year, on Good Friday, for those about to be baptized."
+says = "A writer hostile to Patriarch Timothy says that he had the Creed said at every Liturgy. Before, it was said once a year, on Good Friday, when the bishop taught those about to be baptized."
 pin = "339ddf21e22f"
 transition = "eastern-origins-2026-12:byz-creed-enters"
 change = 0
@@ -4411,7 +4501,7 @@ change = 0
 use = "greek"
 part = "entrances"
 state = "added"
-says = "The Cherubic Hymn is sung while the bread and wine are brought in."
+says = "The Cherubic Hymn is sung while the bread and wine are brought in. A chronicle written some five hundred years later gives this date."
 pin = "c295a0d0522b"
 transition = "eastern-origins-2026-12:byz-cherubic-enters"
 change = 0
@@ -4420,7 +4510,7 @@ change = 0
 use = "greek"
 part = "communion"
 state = "added"
-says = "“At your mystical supper” is sung on Holy Thursday."
+says = "“At your mystical supper” is sung on Holy Thursday. A chronicle written some five hundred years later gives this date."
 pin = "3dce58905079"
 transition = "eastern-origins-2026-12:byz-cherubic-enters"
 change = 1
@@ -4882,7 +4972,7 @@ id = "hungarian"
 title = "Hungarian"
 called = "the Divine Liturgy of the Hungarian Greek Catholics"
 group = "Byzantine"
-about = "The Liturgy of the Greek Catholics of Hungary, a Church of its own since 2015. They prayed in Hungarian long before Rome allowed it, and the text of 1882, revised in 1920, is still the one they use."
+about = "The Liturgy of the Greek Catholics of Hungary, a Church of its own since 2015. They prayed in Hungarian although Rome forbade it in the Liturgy in 1896 and again in 1912. The text of 1882, revised in 1920, is still the one they use."
 open = "1912.language"
 traditions = ["hungarian-reception:hajdudorog"]
 
@@ -4995,7 +5085,7 @@ stages = ["byzantine-depth-2026-12:hungarian-vatican-ii-liturgy-1965"]
 use = "hungarian"
 part = "creed"
 state = "rubric"
-says = "The synod decides that “and the Son” must stand in the Creed. The bishop of Mukachevo had argued against it."
+says = "After a dispute the synod decides that “and the Son” is to be printed in the Creed. Empress Maria Theresa has a note added: Eastern Catholics need not say it if they accept that it is true. One study says that another creed was meant, the Athanasian."
 pin = "be953604d659"
 transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
 change = 0
@@ -5213,7 +5303,7 @@ stages = ["eastern-local-2026-12:slovak-rules-2022"]
 use = "slovak"
 part = "creed"
 state = "rubric"
-says = "The synod decides that “and the Son” must stand in the Creed. The later diocese of Prešov was then part of Mukachevo."
+says = "After a dispute the synod decides that “and the Son” is to be printed in the Creed. Empress Maria Theresa has a note added: Eastern Catholics need not say it if they accept that it is true. One study says that another creed was meant, the Athanasian."
 pin = "be953604d659"
 transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
 change = 0
@@ -5448,7 +5538,7 @@ stages = ["regional-variants:pittsburgh2007"]
 use = "pittsburgh"
 part = "creed"
 state = "rubric"
-says = "The synod decides that “and the Son” must stand in the Creed. Empress Maria Theresa adds a note: Eastern Catholics need not say it if they accept that it is true."
+says = "After a dispute the synod decides that “and the Son” is to be printed in the Creed. Empress Maria Theresa has a note added: Eastern Catholics need not say it if they accept that it is true. One study says that another creed was meant, the Athanasian."
 pin = "f26e3f8a964b"
 transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
 change = 0
@@ -5669,7 +5759,7 @@ change = 3
 use = "krizevci"
 part = "creed"
 state = "rubric"
-says = "The synod decides that “and the Son” must stand in the Creed."
+says = "After a dispute the synod decides that “and the Son” is to be printed in the Creed. Empress Maria Theresa has a note added: Eastern Catholics need not say it if they accept that it is true. One study says that another creed was meant, the Athanasian."
 pin = "be953604d659"
 transition = "eastern-local-2026-12:mukachevo-primer-to-vienna-1773"
 change = 0
@@ -6890,7 +6980,7 @@ change = 0
 use = "malabar"
 part = "directions"
 state = "rubric"
-says = "All are to celebrate alike: facing the people for the readings and again after Communion, and facing the altar for the Eucharist."
+says = "The Synod orders one way for all from 28 November 2021: facing the people for the readings and after Communion, facing the altar for the Eucharist. In the archeparchy of Ernakulam-Angamaly there has been lasting opposition."
 pin = "0acdce450b1a"
 transition = "stages-malabar-1989-to-2021"
 change = 1
@@ -6926,7 +7016,7 @@ stages = ["stages-malabar-settlement-2025"]
 use = "malabar"
 part = "directions"
 state = "rubric"
-says = "In this archeparchy at least one Mass on Sundays and days of obligation must be in the uniform way."
+says = "At least one Mass on Sundays and days of obligation must have the priest face the altar for the Eucharist. The other Masses may stay as they are until the Synod decides."
 pin = "65585cb03227"
 transition = "stages-malabar-2024-to-2025"
 change = 0
@@ -7347,7 +7437,7 @@ change = 0
 use = "maronite"
 part = "opening"
 state = "replaced"
-says = "The prayers of preparation are widely modelled on those of the Syriac Orthodox. Later in the century part of this is undone."
+says = "The prayers of preparation are widely modelled on those of the Syriac Orthodox."
 pin = "18b81d07f514"
 transition = "eastern-origins-2026-12:mar-preparation"
 change = 0
@@ -7860,7 +7950,7 @@ texts = ["armenian/1677"]
 use = "armenian"
 part = "creed"
 state = "replaced"
-says = "The Creed has its Armenian form, with the anathema of Nicaea after it. In 1642 it had the Western form."
+says = "The Creed has its Armenian form, with the anathema of Nicaea after it, but it still says that the Spirit proceeds from the Father and the Son. In 1642 it had the Western form."
 pin = "70f9cfc389a9"
 transition = "armenian-eucharistic-stages:creed1642-1677"
 change = 0
@@ -7903,7 +7993,7 @@ stages = ["armenian-eucharistic-stages:lviv-theatine-1664-1681"]
 use = "armenian"
 part = "creed"
 state = "reworded"
-says = "The Creed is brought into agreement with the Catholic profession. Before, it did not speak of the procession of the Spirit."
+says = "The Theatines correct the Creed to agree with the Catholic profession of faith. Before, it did not speak of the procession of the Spirit."
 pin = "7b8082bcaa98"
 transition = "armenian-eucharistic-stages:lviv-before-to-theatine"
 change = 0
@@ -8217,8 +8307,8 @@ stages = ["eastern-origins-2026-12:gabriel-v"]
 [[changes]]
 use = "coptic"
 part = "anaphora"
-state = "replaced"
-says = "God is asked to send his holy Word on the bread and cup, after the words of Jesus. Another papyrus of that century asks for the Holy Spirit, before them."
+state = "added"
+says = "Another Egyptian prayer of that century, under the name of Bishop Sarapion, asks God to send his holy Word on the bread and cup, after the words of Jesus. We know it from one later copy."
 pin = "e8cd3227c8b9"
 transition = "eastern-origins-2026-12:alex-barcelona-sarapion"
 change = 0
@@ -8235,8 +8325,8 @@ change = 0
 [[changes]]
 use = "coptic"
 part = "anaphora"
-state = "moved"
-says = "God is asked to send the Holy Spirit before the words of Jesus are told, as in the oldest papyrus."
+state = "added"
+says = "In another papyrus God is asked to send the Holy Spirit before the words of Jesus are told, as in the oldest one."
 pin = "26f8b11f83ba"
 transition = "eastern-origins-2026-12:alex-sarapion-balyzeh"
 change = 0
@@ -8492,7 +8582,7 @@ stages = ["ambrosian-1594"]
 use = "ambrosian"
 part = "feasts"
 state = "removed"
-says = "The Mass of Saint Veronica is taken out."
+says = "The Mass of Saint Veronica, printed in 1475, is no longer in the book. When it was taken out is not known."
 pin = "33b7b8a33c1d"
 transition = "ambrosian-veronica-removal"
 change = 0
@@ -8505,15 +8595,6 @@ id = "1609"
 title = "Federico Borromeo’s Missal"
 stages = ["ambrosian-1609"]
 
-[[changes]]
-use = "ambrosian"
-part = "feasts"
-state = "removed"
-says = "The Mass of Saint Veronica, printed in 1475, is not in this book."
-pin = "e18f39c801b2"
-transition = "ambrosian-1475-to-1609-veronica"
-change = 0
-
 # ---- Ambrosian, 1640
 
 [[events]]
@@ -8521,15 +8602,6 @@ use = "ambrosian"
 id = "1640"
 title = "Archbishop Monti’s Missal"
 stages = ["ambrosian-1640"]
-
-[[changes]]
-use = "ambrosian"
-part = "feasts"
-state = "removed"
-says = "The Mass of Saint Veronica, printed in 1475, is not in this book."
-pin = "603b8f857b8f"
-transition = "ambrosian-1475-to-1640-veronica"
-change = 0
 
 # ---- Ambrosian, 1981
 
@@ -9371,7 +9443,7 @@ change = 7
 use = "cistercian"
 part = "holyweek"
 state = "rubric"
-says = "The directions name the three usual prayers before Communion, and say that the kiss of peace is not given. The prayer after Communion now follows Vespers."
+says = "On Holy Saturday the directions name the three usual prayers before Communion, and say that the kiss of peace is not given. The prayer after Communion now follows Vespers."
 pin = "73d87b8a6d83"
 transition = "cistercian-1606-1657-revision"
 change = 3
@@ -9623,7 +9695,7 @@ stages = ["canonical-orders:premon-1739"]
 use = "premonstratensian"
 part = "communion"
 state = "rubric"
-says = "The Roman direction for the paten is printed."
+says = "The priest kisses the paten again, as in the Roman book. We know this from a modern description of the book of 1739."
 pin = "322b1a5b7bf7"
 transition = "canonical-orders:premon-paten-rubric"
 change = 0
@@ -9980,7 +10052,7 @@ stages = ["latin-uses:braga-1924"]
 use = "braga"
 part = "holyweek"
 state = "replaced"
-says = "The prayers that bless the palms stand in another order, some are others, and the preface is another one."
+says = "The book has six prayers to bless the palms, in another order, and another preface. A modern study finds six already in 1558."
 pin = "814a41b12a82"
 transition = "latin-uses:braga-1538-1924-palm-blessing"
 change = 0
@@ -9997,7 +10069,7 @@ stages = ["latin-uses:braga-1924-supplemented"]
 use = "braga"
 part = "feasts"
 state = "replaced"
-says = "The Sacred Heart has another Mass, “Cogitationes”, with its own preface."
+says = "A leaf of 1929 gives the Sacred Heart the Mass “Cogitationes” with its own preface, as in the whole Roman rite."
 pin = "b7cb800b8382"
 transition = "latin-uses:braga-1924-supplement-propers"
 change = 0
@@ -10006,7 +10078,7 @@ change = 0
 use = "braga"
 part = "feasts"
 state = "replaced"
-says = "The Assumption has another Mass, “Signum magnum”."
+says = "A leaf of 1950 gives the Assumption the Mass “Signum magnum”, as in the whole Roman rite."
 pin = "ccab20e5d5fe"
 transition = "latin-uses:braga-1924-supplement-propers"
 change = 1
@@ -10015,7 +10087,7 @@ change = 1
 use = "braga"
 part = "feasts"
 state = "added"
-says = "A Mass of Christ the King is added for the last Sunday of October."
+says = "A leaf of 1927 adds the Mass of Christ the King for the last Sunday of October, as in the whole Roman rite."
 pin = "831fa99880a7"
 transition = "latin-uses:braga-1924-supplement-propers"
 change = 2
@@ -10061,7 +10133,7 @@ stages = ["regional-variants:lyon-1737-rochebonne"]
 use = "lyon"
 part = "book"
 state = "reworded"
-says = "The Missal departs from the text that had been printed, with small changes, down to 1620."
+says = "Until 1620 Lyon printed its old text with small changes. The Missal of 1737 leaves that text."
 pin = "86353afd75a5"
 transition = "regional-variants:lyon-post-tridentine-to-1737"
 change = 0
@@ -10179,7 +10251,7 @@ stages = ["slavonic-roman:1741"]
 use = "glagolitic"
 part = "calendar"
 state = "added"
-says = "13, 15 and 20 November each receive a feast."
+says = "13, 15 and 20 November, empty before, each receive a feast. We have not read the names; the dates agree with new feasts of the Roman calendar."
 pin = "dfd0075baef3"
 transition = "slavonic-roman:1631-to-1741-calendar-additions"
 change = 0
@@ -10188,7 +10260,7 @@ change = 0
 use = "glagolitic"
 part = "calendar"
 state = "added"
-says = "10, 19 and 24 November begin with a new feast, and the old one follows."
+says = "10, 19 and 24 November begin with a new feast, and the old one follows. We have not read the names."
 pin = "88c1645f16d7"
 transition = "slavonic-roman:1631-to-1741-calendar-additions"
 change = 1
@@ -10197,7 +10269,7 @@ change = 1
 use = "glagolitic"
 part = "calendar"
 state = "added"
-says = "2 October receives a feast."
+says = "2 October receives a feast. We have not read its name; Rome keeps the Guardian Angels on that day."
 pin = "09f7da892997"
 transition = "slavonic-roman:1631-to-1741-calendar-additions"
 change = 2
@@ -10391,7 +10463,7 @@ stages = ["latin-uses:esztergom-1484"]
 use = "esztergom"
 part = "preparation"
 state = "moved"
-says = "The preparation moves to the front of the book."
+says = "The prayers that the priest says before Mass are now printed at the front of the book. In the older book they came after Holy Saturday."
 pin = "555741ee548f"
 transition = "latin-uses:esztergom-medieval-repertory-change"
 change = 2
@@ -11501,9 +11573,9 @@ change = 5
 [[changes]]
 use = "paris"
 part = "post"
-state = "added"
-says = "On the eighth Sunday after Pentecost the prayer after Communion is no longer the Roman one. In 1970 Rome took this Paris prayer over, word for word, for the twenty-sixth Sunday of the year."
-pin = "8ac875f70e54"
+state = "reworded"
+says = "On the eighth Sunday after Pentecost the prayer after Communion opens like the Roman one and has a new ending. In 1970 Rome took over this Paris form for the twenty-sixth Sunday of the year."
+pin = "d50c72866325"
 transition = "sources-of-1970:paris-1685-to-1716"
 change = 0
 
@@ -11720,7 +11792,7 @@ stages = ["early-western-round2-gregorian-reg337"]
 use = "sacramentaries"
 part = "feasts"
 state = "added"
-says = "The supplement follows the pope’s book, without that preface."
+says = "The supplement follows the pope’s book, without the note “Hucusque” (“up to this point”) that introduces it in other copies."
 pin = "2a40648b30ca"
 transition = "early-western-round2-hadrianum-to-reg337"
 change = 0
@@ -11861,6 +11933,16 @@ why = "The same step is told in six rows, one for each part of the Mass."
 transition = "french-local-round2:paris-1685-to-1738"
 change = 0
 why = "The same step is told in nine rows, one for each part of the Mass."
+
+[[set_aside]]
+transition = "ambrosian-1475-to-1609-veronica"
+change = 0
+why = "The same change is told once, at the act that is named for it."
+
+[[set_aside]]
+transition = "ambrosian-1475-to-1640-veronica"
+change = 0
+why = "The same change is told once, at the act that is named for it."
 
 [[uses]]
 id = "ordinariates"
@@ -13718,16 +13800,16 @@ steps = [
 [[stories]]
 id = "private-prayers"
 title = "The priest’s own prayers come in, and most go out again"
-one_sentence = "Prayers for the priest came to Rome from the north in the eleventh century, were printed for all in 1570, and mostly left between 1964 and 1970."
-certainty = "A writer of about 1080 says of some of these prayers that they are not from the old Roman order. The later steps are read from the books and acts themselves."
+one_sentence = "Prayers for the priest that a German writer of about 1080 says are not from the Roman order were printed for all in 1570, and mostly left between 1964 and 1969."
+certainty = "When these prayers reached Rome is not known. The later steps are read from the books and acts themselves."
 steps = [
   { at = "roman/1080.foot" },
   { at = "roman/1080.offertory" },
   { at = "roman/1080.communion" },
   { at = "roman/1570.foot" },
   { at = "roman/1964.foot", says = "Psalm 42" },
-  { at = "roman/1970.foot", says = "The prayers at the foot" },
-  { at = "roman/1970.offertory", says = "Eight prayers" },
+  { at = "roman/1969.foot", says = "The prayers at the foot" },
+  { at = "roman/1969.offertory", says = "Eight prayers" },
 ]
 
 [[stories]]
@@ -13771,12 +13853,12 @@ steps = [
 [[stories]]
 id = "peace"
 title = "The kiss of peace changes its place"
-one_sentence = "Around 150 it came before the gifts were brought; since 416 it has stood near Communion."
+one_sentence = "Around 150 it came before the gifts were brought; by 416 at the latest it stood near Communion at Rome."
 certainty = "Both places are told by writers of the time. When it moved is not known."
 steps = [
   { at = "roman/150.rubrics" },
   { at = "roman/416.communion" },
-  { at = "roman/1970.communion", says = "All may be invited" },
+  { at = "roman/1969.communion", says = "All may be invited" },
 ]
 
 [[stories]]
@@ -13805,7 +13887,7 @@ steps = [
 [[stories]]
 id = "own-missal"
 title = "Dioceses close their own Missals"
-one_sentence = "Rome let old local Missals stay in 1570; over three centuries bishops gave them up, some at once and some only around 1900."
+one_sentence = "In 1570 Rome let Missals at least two hundred years old stay; over three centuries bishops gave them up, some at once and some only around 1900."
 certainty = "The dates are those of the orders. In most places the change took years, and both Missals were in use side by side."
 steps = [
   { at = "augsburg/1597.book" },
@@ -13844,4 +13926,27 @@ steps = [
   { at = "hungarian/1912.language" },
   { at = "hungarian/1920.anaphora" },
   { at = "hungarian/1965.language" },
+]
+
+[[stories]]
+id = "good-friday-jews"
+title = "The Good Friday prayer for the Jews"
+one_sentence = "Kneeling was brought in in 1955, two insulting words were taken out in 1959, and the prayer was written anew in 1965 and again for 1970; the Missal of 1962 got its own new prayer in 2008."
+certainty = "The dates come from modern studies, a press report of 1965 and the Holy See’s own note of 2008. The order of 1959 itself was not read."
+steps = [
+  { at = "roman/1955.holyweek", says = "All kneel" },
+  { at = "roman/1959.holyweek" },
+  { at = "roman/1965-holy-week.holyweek", says = "The prayer for the Jews" },
+  { at = "roman/1970.holyweek", says = "Five of the great" },
+  { at = "roman/2008-good-friday.holyweek" },
+]
+
+[[stories]]
+id = "quod-ore"
+title = "A short prayer goes for one year"
+one_sentence = "The priest’s prayer while he cleanses the chalice was left out of the new Order of Mass in 1969 and put back in the Missal of 1970."
+certainty = "It rests on the Holy See’s own list of what the Missal changed in the Order of 1969, which marks the prayer as added. The booklet of 1969 was not read."
+steps = [
+  { at = "roman/1969.communion", says = "“Quod ore" },
+  { at = "roman/1970.communion", says = "“Quod ore" },
 ]

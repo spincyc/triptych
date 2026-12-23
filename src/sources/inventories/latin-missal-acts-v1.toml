@@ -704,13 +704,14 @@ date = "1970-03-26"
 authority = "Sacred Congregation for Divine Worship, by mandate of Paul VI"
 instrument = "Decree Celebrationis eucharisticae, Prot. n. 166/70"
 title = "The first postconciliar typical edition is declared typical"
-parents = ["missale-romanum-1969"]
+parents = ["ordo-missae-typica-1969"]
 parent_kind = "act-states-it"
 parent_basis = """
-The decree names the constitution it executes, by title, by pope and by day: the
-texts belonging to the Roman Missal having been approved through the Apostolic
-Constitution Missale Romanum given by the Supreme Pontiff Paul VI on 3 April
-1969. An act that recites what it is executing has drawn its own edge.
+The decree opens by saying that the Order for celebrating the Eucharist had been
+established (“Celebrationis eucharisticae Ordine statuto”). That was done by the
+decree of 6 April 1969, which carries out the constitution of 3 April 1969. The
+decree of 1970 names that constitution too, by title, by pope and by day; it is
+the parent of the Order of 1969, so both stand above this act.
 """
 parent_quotation = "Celebrationis eucharisticæ Ordine statuto, atque approbatis textibus ad Missale Romanum pertinentibus per Constitutionem Apostolicam Missale Romanum a Summo Pontifice Paulo VI die 3 aprilis 1969 datam, hæc Sacra Congregatio pro Cultu Divino, de mandato eiusdem Summi Pontificis, novam hanc editionem Missalis Romani ad normam decretorum Concilii Vaticani II confectam promulgat et uti typicam declarat."
 act_citation = "cited-in-corpus"
@@ -720,9 +721,9 @@ read_from = "page-image"
 locus = "1970-missale-romanum-typica, PDF p. 7; the same decree stands in the 2002 typical edition at 2002-missale-romanum-typica-tertia lines 22-44"
 dateline = "Ex ædibus Sacræ Congregationis pro Cultu Divino, die 26 martii anni 1970, Feria V in Cena Domini."
 signatories = "Benno Card. Gut, Praefectus; A. Bugnini, a Secretis"
-effect = "The new Order of Mass appears in the Missal. The private prayers of the priest at the start, at the Offertory and at Communion mostly go; many prayers are shortened; the people gain a greeting, a common confession and several acclamations."
+effect = "The whole Missal appears, with the Order of Mass of 1969 in it. The prayer Quod ore sumpsimus, left out in 1969, is said again at the cleansing of the chalice."
 effect_established = true
-effect_note = "The comparison is between the Missal as the acts of 1962-1969 left it and the typical edition of 1970. The Order of Mass issued on 6 April 1969 was not read; some of these changes were probably already in it. The decree is also printed in the typical edition of 2002, with the same words."
+effect_note = "Notitiae 6 (1970), pp. 192-193, lists what this book changed in the Order of 1969: the words that announce the Gospel; leave to sing parts of the Eucharistic Prayer at every Mass; how long two insertions of Easter last; that the priest turns to the people at Pax Domini; and Quod ore sumpsimus. Only the last is a prayer followed here. The decree is also printed in the typical edition of 2002, with the same words."
 
 [[acts]]
 id = "reimpressio-emendata-1971"
@@ -4180,19 +4181,19 @@ text_note = "Said to each communicant. This part of the Mass is printed in the R
 
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.aufer-a-nobis"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `aufer a nobis` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `aufer a nobis` returns zero [verified]. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.oramus-te"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `oramus te domine` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `oramus te domine` returns zero [verified]. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.suscipe-sancte-pater"
 basis = """
@@ -4202,52 +4203,53 @@ pater` returns ONE hit which is NOT this unit: at line 14902 the book reads
 `suscipe, sancte Pater, laudis huius sacrificium vespertinum`, which is the
 Exsultet of the paschal vigil [verified]. The Offertory prayer is gone; a
 three-word search would have said it was not.
+Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969.
 """
 
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.offerimus-tibi-calicem"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `offerimus tibi domine calicem` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `offerimus tibi domine calicem` returns zero [verified]. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.veni-sanctificator"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `veni sanctificator` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `veni sanctificator` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.suscipe-sancta-trinitas"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `suscipe sancta trinitas` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `suscipe sancta trinitas` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.conclusio.placeat-tibi"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `placeat tibi sancta trinitas` returns zero [verified]."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `placeat tibi sancta trinitas` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.offertorium.lavabo"
 name = "Psalmus 50, 4"
 incipit = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
-basis = "1970 typical edition, p. 391, n. 24."
+basis = "1970 typical edition, p. 391, n. 24. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 text = ""
 note = "The priest still washes his hands, but says one verse of Psalm 50 in place of the end of Psalm 25."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.praeparatio.confiteor"
 incipit = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
-basis = "1970 typical edition, p. 385, n. 3."
+basis = "1970 typical edition, p. 385, n. 3. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 text = ""
 note = "Priest and people now say it once, together. Our Lady is still named, and the other saints only together with the angels. Sins of omission are added."
 
@@ -4257,7 +4259,7 @@ kind = "replaced"
 unit = "ordo.praeparatio.rubrica-psalmus-omittitur"
 incipit = "In Missis Defunctorum, et in Missis de Tempore"
 text = "In Missis Defunctorum, et in Missis de Tempore a Dominica Passionis usque ad Sabbatum Sanctum exclusive, omittitur Psalmus Iudica me, Deus, cum Gloria Patri, et repetitione Antiphonæ, sed dicto In nomine Patris, Introibo, et Adiutorium, fit Confessio, ut sequitur."
-basis = "In 1570 the rubric leaves the psalm out only at Requiem Masses. In 1604 it is left out also from Passion Sunday to Holy Saturday. The general rubrics of 1570 were not read; they may already have had the rule. Rome 1570, p. 233 col. 2; Vatican 1604, p. 215 col. 2."
+basis = "In 1570 the rubric leaves the psalm out only at Requiem Masses. In 1604 it is left out also from Passion Sunday to Holy Saturday. This changes the Order of Mass, not the practice. The rules at the front of the 1570 book (Ritus servandus), read in a Venice printing of 1570 (sig. b3r), already leave the psalm out in Passiontide. Rome 1570, p. 233 col. 2; Vatican 1604, p. 215 col. 2."
 
 [[departures]]
 act = "cum-sanctissimum-1604"
@@ -4310,7 +4312,7 @@ act = "cum-sanctissimum-1604"
 kind = "replaced"
 unit = "ordo.offertorium.rubrica-lavabo-gloria-omittitur"
 text = "In Missis pro Defunctis, et Tempore Passionis in Missis de Tempore omittitur Gloria Patri."
-basis = "In 1570 the Gloria Patri is left out only at Requiem Masses; in 1604 also in Passiontide. The general rubrics of 1570 were not read. Rome 1570, p. 238 col. 2; Vatican 1604, p. 220 col. 1."
+basis = "In 1570 the Gloria Patri is left out only at Requiem Masses; in 1604 also in Passiontide. This changes the Order of Mass, not the practice. The rules at the front of the 1570 book (Ritus servandus), read in a Venice printing of 1570 (PDF p. 36), already have the rule. Rome 1570, p. 238 col. 2; Vatican 1604, p. 220 col. 1."
 
 [[departures]]
 act = "cum-sanctissimum-1604"
@@ -4418,7 +4420,7 @@ to_slot = "rubrica-conclusio-defunctorum"
 name = "Rubrica"
 text = "In Missis Defunctorum non datur benedictio, sed dicto Requiescant in pace, dicit: Placeat tibi, sancta Trinitas: deinde osculato Altari, legit Evangelium sancti Ioannis."
 order = 780
-basis = "Not in the Order of Mass of 1570. Vatican 1604, p. 259 col. 2: no blessing at Requiem Masses. The general rubrics and the Ritus of 1570 were not read; they may already have had the rule."
+basis = "Not in the Order of Mass of 1570. Vatican 1604, p. 259 col. 2: no blessing at Requiem Masses. This changes the Order of Mass, not the practice. The rules at the front of the 1570 book (Ritus servandus), read in a Venice printing of 1570 (PDF p. 41), already say twice that no blessing is given."
 
 [[departures]]
 act = "cum-sanctissimum-1604"
@@ -4784,221 +4786,221 @@ order = 474
 basis = "Constitution Missale Romanum, AAS 61 (1969), pp. 219-220; also in the 1970 typical edition, PDF p. 11. In force from 30 November 1969 (p. 222). The words come out of the form over the chalice. The priest now says them after it, and the people acclaim."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.antiphona-introibo"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “introibo ad altare” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “introibo ad altare” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.adiutorium-nostrum"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “adiutorium nostrum in nomine” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “adiutorium nostrum in nomine” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.misereatur-tui"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “misereatur tui” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “misereatur tui” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.indulgentiam"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “indulgentiam absolutionem” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “indulgentiam absolutionem” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.versiculi-deus-tu-conversus"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “deus tu conversus” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “deus tu conversus” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.incensum-ab-illo-benedicaris"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “ab illo benedicaris” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “ab illo benedicaris” finds nothing. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.per-intercessionem"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “per intercessionem beati michaelis” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “per intercessionem beati michaelis” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.incensum-istud"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “incensum istud” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “incensum istud” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.dirigatur-domine"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “dirigatur domine oratio” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “dirigatur domine oratio” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.accendat-in-nobis"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “accendat in nobis” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “accendat in nobis” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.pax-tecum"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “pax tecum” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “pax tecum” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.panem-caelestem"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “panem caelestem accipiam” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “panem caelestem accipiam” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.corpus-tuum"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “corpus tuum domine quod sumpsi” finds nothing."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “corpus tuum domine quod sumpsi” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.praeparatio.rubrica-psalmus-omittitur"
-basis = "It falls with the prayers at the foot of the altar: 1970 typical edition, pp. 385-386."
+basis = "It falls with the prayers at the foot of the altar: 1970 typical edition, pp. 385-386. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.rubrica-lavabo-gloria-omittitur"
-basis = "It falls with Psalm 25: 1970 typical edition, p. 391."
+basis = "It falls with Psalm 25: 1970 typical edition, p. 391. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.quid-retribuam"
-basis = "1970 typical edition, p. 474: the priest drinks from the chalice without this prayer. The words occur in the book only once, in another place (PDF p. 803)."
+basis = "1970 typical edition, p. 474: the priest drinks from the chalice without this prayer. The words occur in the book only once, in another place (PDF p. 803). Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.praeparatio.kyrie"
 text = "Kýrie, eléison. ℟ Kýrie, eléison. ℣ Christe, eléison. ℟ Christe, eléison. ℣ Kýrie, eléison. ℟ Kýrie, eléison."
-basis = "1970 typical edition, p. 386. Each invocation is said twice, once by the priest and once by the people, in place of nine in all. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 386. Each invocation is said twice, once by the priest and once by the people, in place of nine in all. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.praeparatio.misereatur-vestri"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "It stays as the priest's prayer after the confession, but he now prays for “us” and not for “you”."
-basis = "1970 typical edition, p. 386."
+basis = "1970 typical edition, p. 386. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.evangelium.munda-cor-meum"
 incipit = "Munda cor meum ac lábia mea, omnípotens Deus"
 text = "Munda cor meum ac lábia mea, omnípotens Deus, ut sanctum evangélium tuum digne váleam nuntiáre."
-basis = "1970 typical edition, p. 388, n. 11. The clause about Isaiah and the burning coal, and the ending, are left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 388, n. 11. The clause about Isaiah and the burning coal, and the ending, are left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.offertorium.deus-qui-humanae-substantiae"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "The prayer at the mixing of water and wine stays in a shorter form. It opens “Per huius aquae et vini mysterium”; the first half, about the creation of man, is gone, and the ending is recast."
-basis = "1970 typical edition, p. 390, n. 20; also p. 482, n. 15."
+basis = "1970 typical edition, p. 390, n. 20; also p. 482, n. 15. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.offertorium.suscipiat-dominus"
 incipit = "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui"
 text = "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ sanctæ."
-basis = "1970 typical edition, p. 391, n. 25. The people answer, so “vel meis” and the priest's Amen are gone. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 391, n. 25. The people answer, so “vel meis” and the priest's Amen are gone. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.praefatio.dialogus"
 incipit = "Dóminus vobíscum"
 text = "Dóminus vobíscum. ℟ Et cum spíritu tuo. ℣ Sursum corda. ℟ Habémus ad Dóminum. ℣ Grátias agámus Dómino Deo nostro. ℟ Dignum et iustum est."
-basis = "1970 typical edition, p. 392, n. 27. It opens with Dominus vobiscum. The end of the Secret, “Per omnia saecula saeculorum”, no longer comes just before it. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 392, n. 27. It opens with Dominus vobiscum. The end of the Secret, “Per omnia saecula saeculorum”, no longer comes just before it. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.communicantes"
 text = "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genitrícis Dei et Dómini nostri Iesu Christi: sed et beáti Ioseph, eiúsdem Vírginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, (Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni) et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Per Christum Dóminum nostrum. Amen.)"
-basis = "1970 typical edition, p. 448, n. 82. Most of the names, and the ending, are put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 448, n. 82. Most of the names, and the ending, are put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.hanc-igitur"
 text = "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári. (Per Christum Dóminum nostrum. Amen.)"
-basis = "1970 typical edition, p. 450, n. 88. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 450, n. 88. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.supplices"
 text = "Súpplices te rogámus, omnípotens Deus: iube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ maiestátis tuæ: ut quotquot, ex hac altáris participatióne sacrosánctum Fílii tui, Corpus, et Sánguinem sumpsérimus, omni benedictióne cælésti et grátia repleámur. (Per Christum Dóminum nostrum. Amen.)"
-basis = "1970 typical edition, p. 453, n. 96. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 453, n. 96. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.memento-defunctorum"
 text = "Meménto étiam, Dómine, famulórum, famularúmque tuárum N. et N. qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis. Ipsis, Dómine, et ómnibus in Christo quiescéntibus, locum refrigérii, lucis et pacis, ut indúlgeas, deprecámur. (Per Christum Dóminum nostrum. Amen.)"
-basis = "1970 typical edition, p. 454, n. 97. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 454, n. 97. The ending is put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.rubrica-memento-defunctorum"
 incipit = "Iungit manus"
 text = "Iungit manus."
-basis = "1970 typical edition, p. 454, n. 97. The bow of the head is no longer printed here. The words left are those of 1604."
+basis = "1970 typical edition, p. 454, n. 97. The bow of the head is no longer printed here. The words left are those of 1604. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.canon.nobis-quoque"
 text = "Nobis quoque peccatóribus fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam, et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Ioánne, Stéphano, Matthía, Bárnaba, (Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia) et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quǽsumus, largítor admítte. Per Christum Dóminum nostrum."
-basis = "1970 typical edition, p. 454, n. 98. The names from Ignatius to Anastasia are put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 454, n. 98. The names from Ignatius to Anastasia are put in brackets. What stands in brackets may be left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.praeceptis-salutaribus"
 text = "Præcéptis salutáribus móniti, et divína institutióne formáti, audémus dícere:"
-basis = "1970 typical edition, p. 472, n. 125. Oremus is left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 472, n. 125. Oremus is left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.pater-noster"
 text = "Pater noster, qui es in cælis: Sanctificétur nomen tuum: Advéniat regnum tuum: Fiat volúntas tua, sicut in cælo, et in terra. Panem nostrum quotidiánum da nobis hódie: Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem. Sed líbera nos a malo."
-basis = "1970 typical edition, p. 472, n. 125. Priest and people say the whole prayer together, and there is no Amen. The words do not change."
+basis = "1970 typical edition, p. 472, n. 125. Priest and people say the whole prayer together, and there is no Amen. The words do not change. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.libera-nos"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "The names of our Lady, the Apostles and the Saints are gone, and so is “past, present and to come”. A new ending looks to the coming of our Saviour."
-basis = "1970 typical edition, p. 472, n. 126."
+basis = "1970 typical edition, p. 472, n. 126. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.communio.quia-tuum-est-regnum"
 to_mass = "ordo-missae"
@@ -5008,37 +5010,37 @@ to_slot = "quia-tuum-est-regnum"
 name = "Acclamatio populi"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 572
-basis = "1970 typical edition, p. 472, n. 126. The people end the prayer with an acclamation."
+basis = "1970 typical edition, p. 472, n. 126. The people end the prayer with an acclamation. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "reslotted"
 unit = "ordo.communio.domine-qui-dixisti"
 to_slot = "oratio-ad-pacem"
 name = "Oratio ad pacem"
 order = 575
-basis = "1970 typical edition, p. 473, n. 127. The prayer for peace now comes before Pax Domini, and is said aloud."
+basis = "1970 typical edition, p. 473, n. 127. The prayer for peace now comes before Pax Domini, and is said aloud. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.domine-qui-dixisti"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "“Look not on my sins” becomes “our sins”, and the ending is shorter."
-basis = "1970 typical edition, p. 473, n. 127."
+basis = "1970 typical edition, p. 473, n. 127. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.pax-domini"
 incipit = "Pax Dómini sit semper vobíscum"
 text = "Pax Dómini sit semper vobíscum. ℟ Et cum spíritu tuo."
-basis = "1970 typical edition, p. 473, n. 128. The three crosses over the chalice are gone. The words do not change."
+basis = "1970 typical edition, p. 473, n. 128. The three crosses over the chalice are gone. The words do not change. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.communio.offerte-vobis-pacem"
 to_mass = "ordo-missae"
@@ -5048,33 +5050,33 @@ to_slot = "offerte-vobis-pacem"
 name = "Signum pacis"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 582
-basis = "1970 typical edition, p. 473, n. 129. The deacon or the priest may invite all to give one another a sign of peace."
+basis = "1970 typical edition, p. 473, n. 129. The deacon or the priest may invite all to give one another a sign of peace. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.haec-commixtio"
 incipit = "Hæc commíxtio Córporis et Sánguinis Dómini nostri Iesu Christi"
 text = "Hæc commíxtio Córporis et Sánguinis Dómini nostri Iesu Christi fiat accipiéntibus nobis in vitam ætérnam."
-basis = "1970 typical edition, p. 473, n. 130. “Et consecratio” and Amen are left out. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 473, n. 130. “Et consecratio” and Amen are left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.domine-fili-dei-vivi"
 text = "Dómine Iesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas."
-basis = "1970 typical edition, p. 474, n. 132. The ending is left out. The priest says either this prayer or the next, not both. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 474, n. 132. The ending is left out. The priest says either this prayer or the next, not both. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.perceptio"
 incipit = "Percéptio Córporis et Sánguinis tui, Dómine Iesu Christe"
 text = "Percéptio Córporis et Sánguinis tui, Dómine Iesu Christe, non mihi provéniat in iudícium et condemnatiónem: sed pro tua pietáte prosit mihi ad tutaméntum mentis et córporis, et ad medélam percipiéndam."
-basis = "1970 typical edition, p. 474, n. 132. “Quod ego indignus sumere praesumo” and the ending are left out. “Et Sanguinis”, which stood here in 1570 and was taken out in 1604, is back. Every word is in the Rome printing of 1570, p. 290."
+basis = "1970 typical edition, p. 474, n. 132. “Quod ego indignus sumere praesumo” and the ending are left out. “Et Sanguinis”, which stood here in 1570 and was taken out in 1604, is back. Every word is in the Rome printing of 1570, p. 290. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.communio.beati-qui-ad-cenam"
 to_mass = "ordo-missae"
@@ -5084,43 +5086,43 @@ to_slot = "beati-qui-ad-cenam"
 name = "Beati qui ad cenam"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 657
-basis = "1970 typical edition, p. 474, n. 133. A new sentence follows Ecce Agnus Dei. Domine, non sum dignus is then said once and no longer three times."
+basis = "1970 typical edition, p. 474, n. 133. A new sentence follows Ecce Agnus Dei. Domine, non sum dignus is then said once and no longer three times. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.corpus-domini"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "A shorter form, opening “Corpus Christi”."
-basis = "1970 typical edition, p. 474, n. 134."
+basis = "1970 typical edition, p. 474, n. 134. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.sanguis-domini"
 incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "A shorter form, opening “Sanguis Christi”."
-basis = "1970 typical edition, p. 474, n. 134."
+basis = "1970 typical edition, p. 474, n. 134. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.conclusio.dimissio"
 text = "Ite, missa est."
-basis = "1970 typical edition, p. 476, nn. 143 and 145. Ite, missa est is the only dismissal; it is left out when another service follows at once. Every word that stays is in the older Missals, from which the text is given."
+basis = "1970 typical edition, p. 476, nn. 143 and 145. Ite, missa est is the only dismissal; it is left out when another service follows at once. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.conclusio.rubrica-dimissio"
-basis = "1970 typical edition, p. 476, nn. 143-145. With one form only, no choice is left to rule."
+basis = "1970 typical edition, p. 476, nn. 143-145. With one form only, no choice is left to rule. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.praeparatio.salutatio"
 to_mass = "ordo-missae"
@@ -5130,10 +5132,10 @@ to_slot = "salutatio-populi"
 name = "Salutatio"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 15
-basis = "1970 typical edition, p. 385: after the sign of the cross the priest greets the people."
+basis = "1970 typical edition, p. 385: after the sign of the cross the priest greets the people. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.praeparatio.invitatio-paenitentialis"
 to_mass = "ordo-missae"
@@ -5143,10 +5145,10 @@ to_slot = "invitatio-ad-actum-paenitentialem"
 name = "Invitatio ad actum pænitentialem"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 55
-basis = "1970 typical edition, p. 385: the priest asks all to call their sins to mind. Priest and people then say the Confiteor together, once."
+basis = "1970 typical edition, p. 385: the priest asks all to call their sins to mind. Priest and people then say the Confiteor together, once. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.offertorium.benedictus-es-panis"
 to_mass = "ordo-missae"
@@ -5156,10 +5158,10 @@ to_slot = "benedictus-es-super-panem"
 name = "Oblatio panis"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 215
-basis = "1970 typical edition, p. 390, n. 19: a new blessing over the bread stands where Suscipe, sancte Pater stood."
+basis = "1970 typical edition, p. 390, n. 19: a new blessing over the bread stands where Suscipe, sancte Pater stood. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
 
 [[departures]]
-act = "celebrationis-eucharisticae-1970"
+act = "ordo-missae-typica-1969"
 kind = "added"
 unit = "ordo.offertorium.benedictus-es-vinum"
 to_mass = "ordo-missae"
@@ -5169,7 +5171,26 @@ to_slot = "benedictus-es-super-vinum"
 name = "Oblatio vini"
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 order = 235
-basis = "1970 typical edition, pp. 390-391, n. 21: a new blessing over the wine stands where Offerimus tibi stood."
+basis = "1970 typical edition, pp. 390-391, n. 21: a new blessing over the wine stands where Offerimus tibi stood. Dated to 1969: Notitiae 5 (1969), pp. 148-150, describes this change in the Order of 6 April 1969."
+
+[[departures]]
+act = "ordo-missae-typica-1969"
+kind = "absent"
+unit = "ordo.communio.quod-ore-sumpsimus"
+basis = "Notitiae 6 (1970), p. 193, n. 138 (109), prints this prayer, and the direction to say it, in the italics that mark what the Missal of 1970 added to the Order of 1969. So the Order of 1969 did not have it. The booklet of 1969 itself was not read."
+
+[[departures]]
+act = "celebrationis-eucharisticae-1970"
+kind = "added"
+unit = "ordo.communio.quod-ore-sumpsimus"
+to_mass = "ordo-missae"
+to_slot = "quod-ore-sumpsimus"
+name = "Purificatio"
+incipit = "Quod ore súmpsimus, Dómine, pura mente capiámus"
+text = "Quod ore súmpsimus, Dómine, pura mente capiámus: et de múnere temporáli fiat nobis remédium sempitérnum."
+order = 700
+note = "The prayer at the cleansing of the chalice, left out in 1969, is said again."
+basis = "Notitiae 6 (1970), p. 193, n. 138 (109): added to the Order of 1969. The words are those of the older Missals, from which the text is given."
 
 [[departures]]
 act = "maxima-redemptionis-1955"
@@ -9384,10 +9405,11 @@ act_citation = "cited-externally"
 citation = "Sacred Congregation of Rites, Decree of 6 April 1969 promulgating Ordo Missae editio typica, in Notitiae 5 (1969), p. 147; cataloged in Notitiae 21 (1985), p. 397 item I.1.1.4."
 attested_in = []
 read_from = "not-read"
-locus = "Notitiae 5 (1969), p. 147."
+locus = "Notitiae 5 (1969), p. 147 (the decree) and pp. 148-150 (what the new Order changes)."
 in_force = "from 30 November 1969"
-effect = "Publishes the typical postconciliar Ordo Missae and original Institutio Generalis Missalis Romani."
+effect = "The new Order of Mass appears. The private prayers of the priest at the start, at the Offertory and at Communion mostly go; many prayers are shortened; the people gain a greeting, a common confession and several acclamations. A General Instruction replaces the old rules."
 effect_established = true
+effect_note = "The booklet of 1969 was not read. Its changes are known in two ways. Notitiae 5 (1969), pp. 148-150, describes the most important ones. Notitiae 6 (1970), pp. 192-193, lists what the Missal of 1970 then changed in this Order: five small things, none of them recorded here except the prayer Quod ore sumpsimus. So the rest of what the Missal of 1970 prints was already in the booklet. The words were read in the Missal of 1970. The comparison is with the Missal as the acts of 1962-1968 and the constitution of 3 April 1969 left it."
 
 [[acts]]
 id = "paternas-vices-2013"
@@ -9740,7 +9762,7 @@ id = "cum-sanctissimum-1604"
 amends = "The base slice covers Holy Week only. The Order of Mass and the Canon of this book have now been read and compared with those of 1570."
 effect = "Corrects small words in nine prayers of the Order of Mass and the Canon, moves the place for naming the dead, prints Amen in five places, makes the final blessing with one cross in place of three, drops the psalm at the first incensing, shows the chalice only after “Haec quotiescumque”, and prints fuller rubrics."
 effect_established = true
-effect_note = "The Vatican printing of 1604 was compared, word by word, with the Rome printing of 1570. The two printings show the change; the bull says that the Missal was corrected but does not list the corrections. Two sets of rubrics that later books print in the Order of Mass (the kiss of the paten, from 1635; fuller directions for the priest's Communion, by 1922) stand already in the Ritus celebrandi of this book, IX.2 and X.1-X.5. They were moved into the Order of Mass and are not counted as later changes. The people's Communion also comes from that Ritus. It enters this history here because the Ritus and the general rubrics of 1570 were not read; it is not new in 1604. Some of the new readings may already stand in printings made between the two. Some smaller directions of the Canon also change and have no row, such as the sign of the cross that the priest makes on himself at Supplices. Holy Week was not compared."
+effect_note = "The Vatican printing of 1604 was compared, word by word, with the Rome printing of 1570. The two printings show the change; the bull says that the Missal was corrected but does not list the corrections. Two sets of rubrics that later books print in the Order of Mass (the kiss of the paten, from 1635; fuller directions for the priest's Communion, by 1922) stand already in the Ritus celebrandi of this book, IX.2 and X.1-X.5. They were moved into the Order of Mass and are not counted as later changes. The people's Communion also comes from that Ritus. It enters this history here because it was first read in the book of 1604; it is not new in 1604. The Ritus of 1570 was read later, in a Venice printing, and already has several rules that the Order of Mass prints only in 1604. Some of the new readings may already stand in printings made between the two. Some smaller directions of the Canon also change and have no row, such as the sign of the cross that the priest makes on himself at Supplices. Holy Week was not compared."
 
 [[acts]]
 id = "si-quid-est-1634"

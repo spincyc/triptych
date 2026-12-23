@@ -640,20 +640,22 @@ different acts, and the encoding keeps them apart.
 > of `act_citation = "not-found"` cannot see that "not found" meant "not in
 > these seven text layers".
 
-### 7.3 A famous change has no instrument, and therefore no station
+### 7.3 A famous change had no instrument, until one was found
 
 Between the pre-1955 witnesses and the 1962 witness, the Good Friday prayer for
 the Jews changes in three ways: *Oremus et pro perfidis Judaeis* becomes *Oremus
 et pro Iudaeis*; *qui etiam judaicam perfidiam a tua misericordia non repellis*
 becomes *qui Iudaeos etiam a tua misericordia non repellis*; and the rubric
 forbidding the kneeling is gone, replaced by *Oremus. Flectamus genua. Levate.*
-A whole-file search of the 1962 scan for `perfid` returns nothing [verified].
 
-The change is commonly attributed to John XXIII in 1959. **No instrument for it
-was found in this corpus, so no station carries it**, and all three units are
-recorded `unrecorded` — removed from the liturgy at that point, with a marker
-saying the state is not established. The rule bit hard on a change everyone
-knows, and that is the rule working.
+At first no instrument was found, so the three units stood as `unrecorded` at the
+book of 1962, removed from the liturgy with a marker saying the state is not
+established. On 2026-12-23 two studies settled it. The kneeling and the titles
+of the prayers came with the Holy Week of 1955; the two words went in 1959, at
+Rome for 27 March and for the whole Church by a letter of the Congregation of
+Rites in May. The rows now stand at `maxima-redemptionis-1955` and at the new act
+`pro-iudaeis-1959`, and each says what was not read. **A gap that is named can be
+filled; a guess would have put all three at the wrong act.**
 
 ### 7.4 The encoding the brief asked for cannot be derived from these scans
 

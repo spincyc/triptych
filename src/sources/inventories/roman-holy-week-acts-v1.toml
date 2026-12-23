@@ -43,7 +43,7 @@ later act records only its DEPARTURES from the state it inherits. An act that
 changed nothing in Holy Week writes no row and still gets its station:
 `divino-afflatu-1911` is here for exactly that reason. The departure vocabulary
 is the one guidance/recensions.md section 3 fixes -- absent, added, replaced,
-renamed, moved, reslotted, unrecorded -- and this file exercises all seven.
+renamed, moved, reslotted, unrecorded -- and this file exercises the first six.
 """
 
 evidence = """
@@ -92,13 +92,12 @@ where the new words are withheld.
 """
 
 open_items = """
-- The instrument that removed `perfidis` and `perfidiam` from the Good Friday
-  prayer for the Jews is not cited here. The change is visible between the
-  witnesses, and it is commonly attributed to John XXIII in 1959, but no
-  instrument for it was found in this corpus and none is asserted from memory.
-  It is recorded as a departure of kind `unrecorded` against the act it cannot
-  be attached to, and it must not be moved onto `editio-typica-1962` merely
-  because that is the first witness in which the words are gone.
+- The order that took `perfidis` and `perfidiam` out of the Good Friday prayer
+  for the Jews was not read. That it was given, by John XXIII at Rome for 27
+  March 1959 and by the Congregation of Rites for the whole Church in May 1959,
+  is known from a study made from the papers of the time (see the act
+  `pro-iudaeis-1959`). The study names the Congregation's text in Ephemerides
+  liturgicae 74 (1960), pp. 133-134; it is still to be read.
 - The typical edition of 1900 stands between `si-quid-est-1634` and
   `editio-typica-1920` and is not represented: the 1920 decree says its text was
   drawn from it. The edge is drawn with `via_unrepresented` set, so the history
@@ -511,6 +510,31 @@ effect = "Renames the Introit in every mass of this slice for which a unit was r
 effect_established = true
 
 [[acts]]
+id = "pro-iudaeis-1959"
+station_kind = "promulgated"
+line = "typica"
+kind = "liturgical-decree"
+date = "1959-05"
+date_precision = "month"
+authority = "John XXIII, through the Sacred Congregation of Rites"
+instrument = "Order to take “perfidis” and “perfidiam” out of the Good Friday prayer for the Jews: for the diocese of Rome on 27 March 1959, for the whole Church by a letter of the Congregation in May 1959"
+title = "John XXIII takes two words out of the prayer for the Jews"
+parents = ["maxima-redemptionis-1955"]
+parent_kind = "line-order"
+parent_basis = """
+The prayer stood in the order of Holy Week that Pius XII had given in 1955. The
+letter itself was not read, so what it says of that book is not known.
+"""
+citation = "D. I. Kertzer and R. Benedetti, In the Wake of the Holocaust, Studies in Christian-Jewish Relations 17, no. 1 (2023), pp. 22-23, with n. 82; they name (p. 2, n. 5) the text of the Congregation: Variationes in Missali et in Rituali Romano in precibus pro Iudaeis, Ephemerides liturgicae 74 (1960), pp. 133-134."
+act_citation = "cited-externally"
+attested_in = ["benziger-iuxta-typicam-1962"]
+read_from = "not-read"
+locus = "benziger-iuxta-typicam-1962 39247-39284: the prayer as the act left it."
+effect = "The prayer no longer calls the Jews “perfidis” and no longer speaks of their “perfidiam”."
+effect_established = true
+effect_note = "A newspaper of 27 March 1959 reports the order of the day before (Jewish Telegraphic Agency, Daily News Bulletin). The day of the letter of May is given as 19 May in one report that could not be checked."
+
+[[acts]]
 id = "editio-typica-1962"
 station_kind = "promulgated"
 line = "typica"
@@ -520,11 +544,12 @@ date_precision = "day"
 authority = "John XXIII, through the Sacred Congregation of Rites"
 instrument = "Decree Novo rubricarum corpore, promulgating the typical edition of the Missale Romanum of 1962"
 title = "The 1962 typical edition carries the reform and the new code"
-parents = ["maxima-redemptionis-1955", "codex-rubricarum-1960"]
+parents = ["pro-iudaeis-1959", "codex-rubricarum-1960"]
 parent_kind = "act-states-it"
 parent_basis = """
 Two lines of descent, both on the same line of the rite: the reformed Holy Week
-of 1955 and the code of rubrics of 1960. Neither alone accounts for the book.
+of 1955, with the change made to one of its prayers in 1959, and the code of
+rubrics of 1960. Neither alone accounts for the book.
 """
 reception_basis = """
 The merge is drawn because the reception is visible in the book itself, to the
@@ -534,6 +559,7 @@ From the 1955 side: section 9 of Maxima redemptionis, fixing the Vigil at
 midnight, is reproduced word for word in the witness. The Acta print it at
 aas-47-1955 51915-51921 and the book prints it at benziger-iuxta-typicam-1962
 40203-40212. An act and a book agreeing letter for letter is a reception shown.
+The two words taken out in 1959 are gone in the same book, at 39247-39284.
 
 From the 1960 side: the Code of Rubrics is printed entire in the same book's
 front matter, from benziger-iuxta-typicam-1962 1276, with its promulgating decree
@@ -1810,48 +1836,51 @@ name = "Antiphona ad Introitum"
 basis = "The same rename, at the same citation: missale-romanum-later-composite-pre-1955-body 34818 prints `Introitus. Gal. 6, 14.`"
 
 [[departures]]
-act = "editio-typica-1962"
-kind = "unrecorded"
+act = "pro-iudaeis-1959"
+kind = "replaced"
 unit = "parasceve.orationes.pro-iudaeis-invitatorium"
-note = """
-The witnesses differ and the act is not established. The pre-1955 books print
-`Oremus et pro perfidis Judaeis` (missale-romanum-later-composite-pre-1955-body 36442, pustet-1862
-32769-32770); the 1962 witness prints `Oremus et pro Iudaeis` under a numbered
-title `8. PRO CONVERSIONE IUDAEORUM` (benziger-iuxta-typicam-1962 39247, 39252),
-and a whole-file search of it for `perfid` returns nothing. The removal is
-commonly attributed to John XXIII in 1959; no instrument for it was found in
-this corpus and none is asserted from memory, so no station carries it and the
-unit's state after this act is not established rather than assumed unchanged.
+incipit = "Orémus et pro Judæis"
+text = "Orémus et pro Judæis: ut Deus, et Dóminus noster aúferat velámen de córdibus eórum; ut et ipsi agnóscant Jesum Christum Dóminum nostrum."
+note = "“Perfidis” (“faithless”) is taken out."
+basis = """
+The older books print `Oremus et pro perfidis Judaeis`; the witness of 1962
+prints `Oremus et pro Iudaeis` (benziger-iuxta-typicam-1962 39252), and a search
+of the whole file for `perfid` finds nothing. Every word that stays is in the
+older Missals, from which the text is given. For the act see its own record.
 """
-basis = "Both readings quoted above, from the witnesses' own text layers; the act that stands between them was not found."
 
 [[departures]]
-act = "editio-typica-1962"
-kind = "unrecorded"
+act = "pro-iudaeis-1959"
+kind = "replaced"
 unit = "parasceve.orationes.pro-iudaeis-oratio"
-note = """
-Same case, same missing instrument. The 1962 witness prints `Omnipotens
-sempiterne Deus, qui Iudaeos etiam a tua misericordia non repellis`
-(benziger-iuxta-typicam-1962 39281-39284) where the pre-1955 books print `qui
-etiam judaicam perfidiam a tua misericordia non repellis`.
+incipit = ""
+text = ""
+withheld = "new wording of 1959, for which the rights record has no basis yet"
+note = "“Who dost not drive away from thy mercy even the faithlessness of the Jews” becomes “even the Jews”. The rest of the prayer does not change."
+basis = """
+The older books print `qui etiam judaicam perfidiam a tua misericordia non
+repellis`; the witness of 1962 prints `qui Iudaeos etiam a tua misericordia non
+repellis` (benziger-iuxta-typicam-1962 39281-39284). For the act see its own
+record.
 """
-basis = "Both readings quoted above; the act that stands between them was not found."
 
 [[departures]]
-act = "editio-typica-1962"
-kind = "unrecorded"
+act = "maxima-redemptionis-1955"
+kind = "replaced"
 unit = "parasceve.orationes.pro-iudaeis-rubrica"
-note = """
-Same case again, and the third face of it. The pre-1955 rubric forbids the
-kneeling that every other solemn prayer has; the 1962 witness prints `Oremus.
-Flectamus genua. Levate.` at benziger-iuxta-typicam-1962 39279 and carries no
-such rubric. The pre-1955 books also
-differ among themselves in the length of the rubric, with no act between them.
+incipit = "Oremus. Flectamus genua. Levate."
+text = "Oremus. ℣ Flectamus genua. ℟ Levate."
+note = "All kneel at the prayer for the Jews too, as at the other prayers."
+basis = """
+The order of Holy Week of 1955 brings in the kneeling at the prayer for the
+Jews: D. Mielnik, Poznanskie Studia Teologiczne 39 (2021), p. 87, n. 7. The
+older books forbid it (the wording of the direction differs among them). The
+words are those of the witness of 1962, benziger-iuxta-typicam-1962 39279; the
+older books have the same words at the other prayers.
 """
-basis = "The readings quoted on the unit and above; no instrument was found for the change."
 
 [[departures]]
-act = "editio-typica-1962"
+act = "maxima-redemptionis-1955"
 kind = "added"
 unit = "parasceve.orationes.titulus-pro-conversione"
 to_mass = "feria-vi-in-parasceve"
@@ -1860,11 +1889,13 @@ name = "Titulus"
 incipit = "8. PRO CONVERSIONE IUDÆORUM"
 order = 290
 basis = """
-The witness gives each of the nine solemn prayers a numbered title, which the
-pre-1955 witnesses do not print at all: benziger-iuxta-typicam-1962 38786, 38865,
-38939, 38993, 39073, 39126, 39197, 39247, 39288. Recorded as an addition at this
-station because that is where it becomes visible, and it is deliberately not
-attributed to the 1955 decree, whose text says nothing about titling the prayers.
+Each of the great prayers has a title in the order of Holy Week of 1955; before,
+the prayers had none: D. Mielnik, Poznanskie Studia Teologiczne 39 (2021), p. 87
+with n. 8, from the printing Ordo Hebdomadae Sanctae instauratus (Regensburg).
+The decree says nothing of titles, and the book of 1955 was not read here. The
+words of the title are those of the witness of 1962, which numbers all nine:
+benziger-iuxta-typicam-1962 38786, 38865, 38939, 38993, 39073, 39126, 39197,
+39247, 39288.
 """
 
 [[departures]]
