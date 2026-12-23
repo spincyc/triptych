@@ -1,23 +1,22 @@
 # Interpretations: Mary, the Holy Mother of God (`PC-S07-ABC`)
 
-**Run:** proper-study `0e0ad05fb611bf9b`, research stage, iteration 0, 2026-12-16;
-Reading 1 revised at iteration 1 the same day (Cyril's Sermons I and II and
-the bounded search for the title, `scope.md` §5.6 and §6)
-**Evidence:** every author locus named here was read on 2026-12-16 and is
-listed with its witness in [`scope.md`](scope.md) §3 and bound in
-[`source-bindings.toml`](source-bindings.toml). Bede's homilies and Bernard's
-first Circumcision sermon were read in optical text (OCR), which is discovery
-text; their wording here is kept short and the studies must label it.
+**Run:** proper-study `cc0ceefc7f798c67`, research stage, iteration 0,
+2026-12-23, by `claude-opus-5-6`; first written on 2026-12-16 for run
+`0e0ad05fb611bf9b` and revised here
+**Evidence:** every author locus named here is listed with its witness in
+[`scope.md`](scope.md) §3 and bound in
+[`source-bindings.toml`](source-bindings.toml). Bede's homilies, Bernard's
+Circumcision sermons outside the checked passage and the *Catena* on Luke were
+read in optical text. Their wording is kept short here, and the studies must
+label it.
 
 ## Ground rules for what follows
 
-- **The formulary is a compilation.** The readings, chants and prayers have
-  separate origins: the Collect comes from the Roman book of the eighth
-  century (Hadrianum, *In Octabas Domini ad Sanctam Mariam ad Martyres*); the
-  first Entrance antiphon from Sedulius's fifth-century poem; the readings
-  from the 1969/1981 *Ordo*. No Father commented on this Mass. Each author is
-  credited only with what he said about his own passage, and every link
-  between elements carries its relation class:
+- **The formulary is a compilation.** The Collect is in the Roman book of the
+  eighth century (Hadrianum); the first Entrance antiphon adapts a
+  fifth-century poem; the readings are those of the *Ordo* of 1981. No Father
+  commented on this Mass. Each author is credited only with what he said about
+  his own passage, and every link between elements carries its class:
   - *seasonal or ritual*: the readings as a set, under *Ordo* no. 95 a, concern
     the Virgin Mother of God and the conferral of the Name of Jesus;
   - *responsorial / acclamatory*: the psalm and the Alleluia answer by
@@ -27,268 +26,279 @@ text; their wording here is kept short and the studies must label it.
   - *source-grounded synthesis*: the editor joins two read loci, each of which
     supports one side;
   - *editorial proposal*: the editor's own reading, with no witness.
-- **The Mass's own doctrinal key** (owner summaries). The Collect: God gave
-  the human race the rewards of salvation by Mary's fruitful virginity, and
-  through her we received the author of life. The Prayer over the Offerings:
-  on the solemnity of the holy Mother of God the Church glories in the
-  beginnings of grace and asks to rejoice in its completion. The Preface: the
-  motherhood of the ever-Virgin, who conceived the Only-begotten by the
-  Spirit's overshadowing. The Prayer after Communion: Mary, Mother of the Son
-  and Mother of the Church. The *Communicantes*: the day her inviolate
-  virginity brought forth the Saviour.
-- **What the Fathers read here did not say.** None applies the priestly
-  blessing of Numbers 6 to Mary or to the Name of Jesus (`scope.md` §5.4, §6).
-  None reads the fruitful "earth" of Ps 67:7 as Mary, and the verse is not
-  sung. The title "Mother of the Church" is not in any Father read; its ground
-  is Augustine's "mother of the members" (*De sancta virginitate* 6), which
-  *Lumen gentium* 53 quotes.
-- **Standing.** Theodoret, Severian of Gabala and Cornelius a Lapide are
-  ecclesiastical writers; they supply structure only and are counted among no
-  reading's authors. Origen was not read. Sedulius is the source of an
-  antiphon, not an interpreter.
+- **What the prayers say** (from the owner's summaries). Collect: by Mary's
+  fruitful virginity God gave the human race the rewards of salvation, and
+  through her we received the author of life. Prayer over the Offerings: on the
+  solemnity of the holy Mother of God the people glory in the beginnings of
+  grace and ask to rejoice in its completion. Preface: the motherhood of the
+  ever-Virgin, who conceived the Only-begotten by the overshadowing of the Holy
+  Spirit. *Communicantes*: the day on which her inviolate virginity brought
+  forth the Saviour. Prayer after Communion: Mary, Mother of the Son and Mother
+  of the Church. Each use of a prayer below is a *textual observation* about
+  these statements, and its place in a reading is the editor's.
+- **What the authors read did not say.** None applies the priestly blessing of
+  Numbers 6 to Mary or to the Name of Jesus. None reads the fruitful "earth" of
+  Ps 67:7 as Mary, and the verse is not sung. None calls Mary "Mother of the
+  Church"; the ground of that title is Augustine's "mother of His members" (*De
+  sancta virginitate* 6), which *Lumen gentium* 53 quotes. These negatives reach
+  as far as the searches of `scope.md` §6 and no further.
+- **Standing.** Theodoret, Eusebius, Severian of Gabala, Origen and Cornelius a
+  Lapide supply structure only and are counted among no reading's authors. The
+  *Expositiones in Psalmos* printed under Athanasius's name are used in the
+  same way, because their authorship was not examined. Sedulius is the source
+  of an antiphon, not an interpreter.
 
 ---
 
 ## Reading 1. "Made of a woman": the Mother of God and the truth of the flesh
 
 **Exegetical question.** Gal 4:4 says that God sent his Son *factum ex
-muliere*. Why "woman", and not "virgin"? Why "made"? And how does the
-Gospel's Mary, with the child in the manger, warrant the Collect's and the
-Preface's claim that the one she bore is God's own Son, so that she is
-*Dei Genetrix*?
+muliere*. Why "woman", and not "virgin"? Why "made"? And how does the Gospel's
+infant in the manger warrant the prayers' claim that his mother is *Dei
+Genetrix*?
 
-**Controlling claim (author-verified).** The Fathers read *ex muliere* as the
-proof that the eternal Son took true flesh from his mother, so that the one
-born of her is the Son of God himself. Cyril reaches the same point from the
-Gospel's own scene: the babe the shepherds find in the manger is God made
-flesh and born of a woman; and on the Nativity verses just before the
-appointed text he gives that same Incarnation, God the Word made flesh, as
-his ground for proclaiming the Virgin Θεοτόκος.
+**Controlling claim (author-verified).** The Son whom God sent took true flesh
+from his mother. The one born of her is therefore the Son of God himself, and
+what the shepherds see in the manger is God made flesh.
 
-- Cyril, *Comm. Luke*, Sermon II, on Lk 2:8–18 (which contains the appointed
-  vv. 16–18; English from the Syriac, Greek in PG 72 col. 485 where it
-  survives): to the objection that one "still a child, and wrapped in
-  swaddling-clothes, and laid in a manger" cannot be praised as God, he
-  answers that "the Only-begotten was made flesh; that He endured to be born
-  of a woman for our sakes" (English only); "a woman has brought forth in the
-  flesh the Immanuel, Who is Life" (γυνὴ τέτοκε κατὰ σάρκα τὸν Ἐμμανουὴλ);
-  "Look not therefore upon Him Who was laid in the manger as a babe merely"
-  (μὴ ὡς βρέφος ἴδῃς ἁπλῶς τὸν ἐν φάτνῃ κείμενον). He does not use the title
-  in this sermon.
-- Cyril, Sermon I, on the adjacent Lk 2:4–5 (illumination, not exegesis of
-  the appointed text): "we proclaim the holy Virgin to be the mother of God,
-  because God the Word was made flesh and became man"; the Greek is
-  Θεοτόκον τὴν ἁγίαν Παρθένον κηρύττομεν (PG 72 col. 483).
-- Cyril on Lk 2:21 (Sermon III; PG 72 col. 495): the Father willed that his
-  own Son, "born in the flesh of a woman" (γεννηθέντα κατὰ σάρκα ἐκ
-  γυναικός), be named Jesus; Gal 4:4 is quoted there for the Law, not for
-  the title. The same Greek text names τῆς ἁγίας Θεοτόκου at v. 22, after the
-  appointed Gospel, in a sentence the English of Sermon III lacks.
-- Jerome on Gal 4:4: *ex muliere, ut non per illam, sed ex illa natus esse
-  credatur*, against those who make the flesh putative; *mulier* names the
-  sex, not union with a man.
-- Augustine, *Exp. Gal.* 30: *mulier* is Hebrew idiom (Eve is called woman
-  before she knew a man); *factum* because of the creature assumed.
-- Irenaeus, AH III.22.1: had he received nothing from the Virgin he would be
-  neither man nor Son of man; "God sent His Son, made of a woman". V.21.1: the
-  seed of the woman of Gn 3:15 is the one "made of a woman".
-- Aquinas, *Super Gal.* 4 lect. 2: the verse refutes Photinus, Ebion,
-  Valentinus and Nestorius; *Si ergo filius Dei est factus ex muliere … manifestum
-  est, quod beata virgo est mater filii Dei*.
-- Ambrose, *Exp. Luc.* II.53, on the shepherds who came to see "this word":
-  *cum caro Domini videtur, Verbum videtur, quod est Filius*. Bede, Hom. I.7
-  (OCR), on the same verse: the Word born of the Father was not made, but was
-  made flesh that it might be seen.
-- Augustine, *En. in Ps.* 66, on *salutare tuum*: the child in the Virgin's
-  womb and in Simeon's hands is the one *per quem facta sunt omnia; et si
-  omnia, et ipsa mater*.
+**Compatible authors and their reasoning.**
+
+- *From Paul's words.* Jerome: *ex muliere, ut non per illam, sed ex illa natus
+  esse credatur*, against those who make the flesh putative; *mulier* names the
+  sex, not union with a man. Augustine: *mulier* is Hebrew idiom, for Eve is so
+  called before she knew a man; *factum* because of the creature assumed. He
+  makes the same point from Numbers itself, where a girl under vow is called
+  *mulier* though a virgin (*Locutiones* 4.93). Irenaeus: had he received
+  nothing from the Virgin he would be neither man nor Son of man (III.22.1);
+  the seed of the woman promised in Gn 3:15 is the one "made of a woman"
+  (V.21.1). Aquinas: *manifestum est, quod beata virgo est mater filii Dei*,
+  against Nestorius by name.
+- *From the Gospel's scene.* Ambrose, on the shepherds who came to see "this
+  word": *cum caro Domini videtur, Verbum videtur, quod est Filius*. Cyril,
+  Sermon II, on Lk 2:8–18: "a woman has brought forth in the flesh the
+  Immanuel, Who is Life"; "Look not therefore upon Him Who was laid in the
+  manger as a babe merely". On the adjacent vv. 4–5 he gives this as the ground
+  of the title: "we proclaim the holy Virgin to be the mother of God, because
+  God the Word was made flesh and became man" (Θεοτόκον … κηρύττομεν).
+- *From the prophet.* Cyril on Is 9:6: where there is truly a birth from a
+  woman, no room is left for a coming in appearance only. Jerome on the same
+  verse: *natus est nobis de Virgine*.
+- *From the psalm.* Augustine on *salutare tuum*: *Ille in utero virginis, qui
+  in manibus senis … per quem facta sunt omnia; et si omnia, et ipsa mater*.
+  Bellarmine on v. 2: God lets us see his face "through the mystery of the
+  Incarnation".
 
 **Contribution of every element.**
 
 | Element | What it contributes | Relation |
 | --- | --- | --- |
-| Gal 4:4-7 | *factum ex muliere*: the Son's flesh from a woman; the titulus is this phrase | appointed; titulus |
-| Lk 2:16-21 | They "found Mary and Joseph, and the infant"; the shepherds see the Word made visible (Ambrose, Bede); the babe in the manger is the Immanuel born of a woman, not "a babe merely" (Cyril) | documented reception (Ambrose II.53; Bede I.7; Cyril, Sermon II on 2:8–18) |
-| Collect | The fruitful virginity through which we received the author of life | textual observation (the owner's summary) |
-| Preface; *Communicantes* | The motherhood of the ever-Virgin; the day her virginity brought forth the Saviour | textual observation |
-| *Salve, sancta Parens* | "Holy Parent", who in childbirth brought forth the King of heaven and earth (Sedulius) | textual observation |
-| Heb 1:1-2 | The Son through whom God now speaks; Chrysostom: the Only-begotten alone saw God | source-grounded synthesis |
-| Heb 13:8 | The same yesterday and today: the one born is the eternal one (Chrysostom: "He is the same") | source-grounded synthesis |
-| Ps 67; Nm 6 | The face that shines (Augustine: God reveals his face); Theodoret's structural reading of the blessing as the Saviour's epiphany | source-grounded synthesis; analogue |
-| *Lux fulgebit* | The child born "to us" bears divine names (Is 9:6; Jerome: *natus est nobis de Virgine*) | documented reception (Jerome) |
+| *Salve, sancta Parens* | She who bore the King of heaven and earth is greeted as "holy Parent" | textual observation |
+| *Lux fulgebit* | The child born "to us" bears divine names; a true birth of a woman (Cyril), *de Virgine* (Jerome) | documented reception at Is 9:6 |
+| Collect | Through her we received the author of life | textual observation |
+| Nm 6:22-27 | The face that shines on Israel. Theodoret reads it of the appearing of our God and Saviour | source-grounded synthesis; the christological step rests on an analogue |
+| Ps 67 (66) | The shining face is seen in the Incarnation (Bellarmine); the salvation of all nations is the Virgin's child (Augustine) | documented reception |
+| Gal 4:4-7 | *factum ex muliere*; the titulus is this phrase | appointed; titulus |
+| Heb 1:1-2 | He through whom God now speaks is the Son. Chrysostom: the prophets did not see God, the Only-begotten did | direct exegesis; its place here is synthesis |
+| Lk 2:16-21 | The infant with his mother; the Word seen in the flesh (Ambrose, Cyril) | direct exegesis |
+| Prayer over the Offerings | Names her "holy Mother of God" | textual observation |
+| Preface | She conceived the Only-begotten by the Spirit's overshadowing | textual observation |
+| *Communicantes* | The day her virginity brought forth the Saviour | textual observation |
+| Heb 13:8 | The one born in time is "the same … for ever". Aquinas: *ostendit apostolus aeternitatem Christi* | direct exegesis for his eternity; the link to the birth is synthesis |
+| Prayer after Communion | She is Mother of the Son, whose sacrament has just been received | textual observation |
+| *Initio anni* | Asks God's blessing for the year; it adds nothing particular to this reading | editorial note |
 
-**Four senses.** *Literal*: Paul says the Son was born of a woman and under
-the law; Luke shows the infant with his mother, and Cyril reads that infant
-as God born in the flesh of a woman. *Allegorical*: the seed of the
-woman (Irenaeus) and the Word made visible (Ambrose). *Tropological*: to
-confess the true flesh is to refuse a Christ who only seemed to be born
-(Jerome against Marcion). *Anagogical*: the one who is "the same for ever"
-(Heb 13:8) is the one held in his mother's arms.
+**Four senses.** *Literal*: Paul says that the Son was born of a woman; Luke
+shows the infant with her. *Allegorical*: the woman's seed (Irenaeus) and the
+Word made visible (Ambrose). *Tropological*: to confess the true flesh is to
+refuse a Christ who only seemed to be born, and to look on him as God.
+*Anagogical*: the one held in her arms is "the same … for ever".
 
-**Consequential difficulty.** *Appointed words*: *factum ex muliere* (Gal
-4:4); "the infant lying in the manger" (Lk 2:16). *What the witnesses infer*:
-Jerome and Augustine from *mulier* that no man's part is implied; Aquinas from
-*factum* (not *natum*) that the active principle was the Spirit, and from *ex
-muliere* that the Virgin is *mater filii Dei*, against Nestorius by name;
-Cyril from the Gospel's scene that the swaddled babe is God made flesh and
-born of a woman, having proclaimed the Virgin Θεοτόκος on the adjacent
-vv. 4–5 because God the Word was made flesh. *What their answers change*:
-Augustine's and Jerome's reading defends the true flesh and the Virgin's
-integrity; Aquinas's makes the Epistle a proof of the title; Cyril's reads
-the Gospel's own scene as showing what the title says, a Father's reading of
-this Nativity narrative and not a scholastic inference, though the word
-itself stands on the adjacent verses. The inferences are kept apart (`scope.md` §5.1, §5.6),
-and neither is the editor's joining of the readings to the orations.
+**Consequential difficulty.**
 
-**Limits.** The arguments on Galatians are made on the Latin; the Greek of
-Galatians was not read. Cyril's Sermons I and II are read in Payne Smith's
-English from the Syriac, controlled by the held Greek of PG 72 where it
-survives; Sermon II's objection, its sentence on the Only-begotten born of a
-woman and its question "Wouldst thou see that He is by nature God, Who in the
-flesh was of woman?" have no Greek here (`scope.md` §4). On the appointed
-verses Cyril states what the title means without the word: in the bounded
-search (`scope.md` §6) the title occurs at an appointed verse only in Aquinas
-on Gal 4:4, and Cyril's uses of Θεοτόκος fall at Lk 2:4–5 and 2:22. No Father
-read here quotes Gal 4:4 against Nestorius by name; that is Aquinas. *Dei
-Genetrix* as the Mass prays it is the orations' word.
+- *Appointed words*: *factum ex muliere*; "the infant lying in the manger". The
+  assembly hears "born of a woman"; "made" belongs to the Latin and the
+  Douay–Rheims.
+- *What the witnesses infer*: Jerome and Augustine, from *mulier*, only that
+  the word does not deny her virginity. Aquinas, from *factum* and not *natum*,
+  that the active principle was the Spirit; and from *ex muliere* with "his
+  Son", that she is *mater filii Dei*. Cyril, from the manger, that the babe is
+  God made flesh; and he grounds the title on that same Incarnation, on the
+  adjacent verses.
+- *What the answers change*: if the verse only defends true flesh, the Epistle
+  supports the day's title without stating it. If Aquinas is right, the Epistle
+  proves it. Cyril makes the Gospel's own scene show what the title says.
+
+**Limits.** The arguments from *factum*, *ex* and *per* are made on the Latin.
+Paul does not name Mary. In the bounded search the title occurs at an appointed
+verse only in Aquinas on Gal 4:4; Cyril's Θεοτόκος stands at Lk 2:4–5 and 2:22.
+The first of Cyril's sentences above has Greek support and the title sentence
+too; other parts of Sermon II survive here only in English from the Syriac
+(`scope.md` §4).
 
 ---
 
 ## Reading 2. "His name was called Jesus": the Law kept and the Name given
 
 **Exegetical question.** Lk 2:21 joins the circumcision and the naming. Why is
-the sinless child, the giver of the Law, circumcised; why is the Name given
-then; and what has the priestly blessing, which "puts" God's name on Israel,
-to do with it?
+the sinless giver of the Law circumcised? Why is the Name given then? And what
+has the priestly blessing, which puts God's name on Israel, to do with it?
 
-**Controlling claim (author-verified).** Several Fathers and saints themselves
-join Gal 4:4 or Is 9:6 to Lk 2:21: the Son made under the Law is circumcised
-to redeem those under the Law, and receives on that day the Name that means
-Saviour, which was his before he was conceived.
+**Controlling claim (author-verified).** The Son made under the Law is
+circumcised to redeem those under the Law, and on that day he receives openly
+the Name that was his before he was conceived. It means Saviour, and the saved
+share in it.
 
-- Augustine, *Exp. Gal.* 30: *Factum autem sub Lege dixit, quia et circumcisus
-  est, et hostia pro illo legitima oblata est* (Lk 2:21, 24).
-- Cyril, *Comm. Luke*, Sermon III: "we have seen Him Who as God is the
-  Legislator, subject to His own decrees", explained by Gal 4:4-5; on the
-  eighth day "He receives His Name, even Jesus, which by interpretation
-  signifies, the Salvation of the people".
-- Ambrose, *Exp. Luc.* II.55-56: the circumcised child is *Puer natus est
-  nobis* (Is 9:6); *Factus est enim sub Lege; ut eos qui sub Lege essent,
-  lucrifaceret*; the rite signifies purgation, the eighth day the
-  resurrection.
-- Bede, Hom. I.11 (OCR): Gal 4:4-5 gives the feast's meaning; the child
-  needed no cleansing; he receives the name *Jesu, id est Salvatoris*, the
-  child of Is 9:6, as the angel said (Mt 1:21).
-- Bernard, *In Circumcisione* II (checked text): the child "receive[d] the name
-  of Jesus, that is, Saviour, at the time of His circumcision; because it was
-  then He began the work of our salvation"; "Jesus has been His name from
-  everlasting". Sermon II (OCR) seeks the name in Isaiah's titles, each needed
-  for him to be Saviour.
-- Hilary, *Tract. in Ps.* 66: *quod nobiscum salutare est, id apud Hebraeum
-  Iesus est*, with the angel's *vocabis nomen eius Iesum*: the psalm's
-  "salvation in all nations" is the Name.
-- Jerome, *In Isaiam* on 9:6: the six names of the child born of the Virgin,
-  each to be read apart.
+**Compatible authors and their reasoning.**
+
+- *Why circumcised.* Augustine, *Exp. Gal.* 30: *Factum autem sub Lege dixit,
+  quia et circumcisus est*. Cyril, Sermon III: "we have seen Him Who as God is
+  the Legislator, subject to His own decrees", explained from Gal 4:4–5. Aquinas
+  gives seven reasons (ST III.37.1), the last being that he bore the burden of
+  the Law to free others from it, *secundum illud Galat. IV*. Bede, *In Lucam*:
+  he had nothing to cleanse, but taught in himself that our nature must be made
+  new, now from vice and on the last day from death. Ambrose: circumcision
+  signifies purgation, and the eighth day the resurrection.
+- *Why named then.* Bernard: "because it was then He began the work of our
+  salvation". Bede and Aquinas: from Abraham, who received his new name with
+  the commandment of circumcision (Gn 17); so children now receive names at
+  Baptism (Aquinas, III.37.2 ad 3).
+- *What the Name says.* Aquinas: through this man all were to be saved, *ideo
+  convenienter vocatum est nomen eius Iesus*; Isaiah's titles in some way
+  signify this one name (III.37.2 ad 1). Bernard seeks the Name in the same
+  titles. Hilary, on the psalm: *quod nobiscum salutare est, id apud Hebr[ae]um
+  Iesus est*. Cyril: "the Salvation of the people".
+- *Who shares it.* Bede on Lk 2:21: the faithful rejoice to share the Name,
+  *ut sicut a Christo Christiani, ita etiam a Salvatore salvati nuncupentur*,
+  now in hope and then in vision.
 
 **Contribution of every element.**
 
 | Element | What it contributes | Relation |
 | --- | --- | --- |
-| Lk 2:21 | Circumcision and naming on the eighth day; the titulus joins v. 21 to v. 16 | appointed; titulus |
-| Gal 4:4-5 | *factum sub lege, ut eos qui sub lege erant redimeret* | documented reception (Augustine, Cyril, Ambrose, Bede) |
-| Nm 6:22-27 | The titulus *Invocabunt nomen meum super filios Israel*; the threefold blessing | seasonal (No. 95 a); the link to the Name of Jesus is an editorial synthesis (§5.4) |
-| Ps 67 (66):2-3 | *salutare tuum* in all nations; Hilary: that is the Name Jesus | documented reception (Hilary) |
-| *Lux fulgebit* | "and he shall be called" (*vocabitur*) with Isaiah's names; Bernard and Ambrose read Is 9:6 of the named child | documented reception |
-| Prayer over the Offerings | The beginnings of grace and their completion, on the first day of the year | source-grounded synthesis (Ambrose's eighth day; Bernard's beginning of salvation) |
-| Solemn blessing *Initio anni* | Blessing at the year's beginning | textual observation |
-| Heb 13:8 | The name "Jesus Christ" heads the antiphon; the same yesterday and today | textual observation |
+| *Salve, sancta Parens* | She bore the King. The poet's next words, which the antiphon omits, are *cuius nomen* | textual observation |
+| *Lux fulgebit* | *Vocabitur*: Isaiah's names, given to the circumcised child (Ambrose, Bede, Bernard) and summed up in "Jesus" (Aquinas) | documented reception |
+| Collect | The rewards of salvation given to the human race: the Name's meaning | source-grounded synthesis |
+| Nm 6:22-27 | The titulus *Invocabunt nomen meum super filios Israel*: the Name put on the people, and God blessing | seasonal (no. 95 a) and textual observation; its application to the Name of Jesus is an editorial synthesis |
+| Ps 67 (66) | "Thy salvation in all nations": Hilary, that is the Name Jesus | documented reception |
+| Gal 4:4-7 | *factum sub lege, ut eos qui sub lege erant redimeret* | documented reception (Augustine, Cyril, Ambrose, Bede, Aquinas) |
+| Heb 1:1-2 | He who spoke in the prophets now speaks in the Son: the Lawgiver has come himself | source-grounded synthesis (Cyril's "Legislator") |
+| Lk 2:16-21 | v. 21, circumcision and naming; the titulus joins it to v. 16 | appointed; titulus |
+| Prayer over the Offerings | God begins good things and completes them; the people glory in the beginnings of grace | source-grounded synthesis (Bernard: he then began our salvation; Bede: now and at the last day) |
+| Preface | Through her came the light, Jesus Christ our Lord: the Name closes the day's praise | textual observation |
+| *Communicantes* | She brought forth the *Saviour* | textual observation |
+| Heb 13:8 | The verse begins with the Name. Lapide: it speaks of the man named Jesus at his circumcision. Aquinas: he who helped Joshua can help us | textual observation; Lapide is an analogue |
+| Prayer after Communion | Those who are saved profess whose Mother she is | editorial proposal |
+| *Initio anni* | A blessing at the year's beginning, as Numbers gives the blessing | textual observation |
 
 **Four senses.** *Literal*: the child is circumcised by the Law and named as
 the angel said. *Allegorical*: the eighth day figures the resurrection
-(Ambrose, Cyril, Bede); the Name is the Saviour's, eternal (Bernard).
-*Tropological*: spiritual circumcision of heart and senses, received in
-baptism (Cyril, Bede). *Anagogical*: the eighth day as the age of the
-resurrection (Ambrose, Bede).
+(Ambrose, Cyril, Bede). *Tropological*: circumcision of heart and senses,
+received in Baptism; and to bear the Name is to live as one saved (Bede).
+*Anagogical*: the full renewal of our nature on the last day (Bede).
 
-**Consequential difficulty.** *Appointed words*: *ut circumcideretur …
-vocatum est nomen ejus Jesus*; *factum sub lege*. *What the witnesses infer*:
-obedience in our stead (Cyril); observance, not oppression (Aquinas, Augustine);
-a sign of purgation and of the resurrection (Ambrose, Bede); the first blood of
-our salvation (Bernard). *What their answers change*: Cyril's and Bernard's
-readings make the day a beginning of the Passion; Ambrose's and Bede's make it
-a sacramental type of baptism and the resurrection. They are compatible and
-are kept together (`scope.md` §5.2).
+**Consequential difficulty.**
 
-**Limits.** No Father or saint read here joins Numbers 6 to the Name of Jesus;
-that link rests on the *Ordo*'s tituli and No. 95 a and is the editor's. The
-formulary has no oration for the Name (`context.md`). The 1962 Circumcision is
-another liturgical object and is not used.
+- *Appointed words*: *ut circumcideretur … vocatum est nomen ejus Jesus*;
+  *factum sub lege*.
+- *What the witnesses infer*: obedience in our stead (Cyril); observance freely
+  taken up (Augustine, Aquinas); a sign of cleansing and renewal (Ambrose,
+  Bede); the first blood of our salvation (Bernard).
+- *What the answers change*: Cyril's and Bernard's readings make the day a
+  beginning of the Passion, and the homily will speak of the price. Ambrose's
+  and Bede's make it a figure of Baptism and resurrection, and the homily will
+  speak of renewal. They are compatible and are kept distinct (`scope.md` §5.2).
+
+**Limits.** No Father or saint read here joins Numbers 6 to the Name of Jesus.
+Bede comes nearest, since he puts the Name on the faithful, but he does not
+cite Numbers; the study may set the two side by side and must say that it does
+so. The formulary has no oration for the Name (`context.md`). The 1962
+Circumcision is another liturgical object and is not used.
 
 ---
 
 ## Reading 3. "Mary kept all these words": the Mother who ponders and the sons who cry *Abba*
 
-**Exegetical question.** What does Mary do when she "keeps" the words and
-"confers" them in her heart (Lk 2:19, συμβάλλουσα)? And how does the Prayer
-after Communion's "Mother of the Church" belong with a Gospel of shepherds and
-an Epistle of adoption?
+**Exegetical question.** What does Mary do when she keeps the words and
+"confers" them in her heart (Lk 2:19, συμβάλλουσα)? And what has her motherhood
+to do with our being made sons (Gal 4:5–7)?
 
-**Controlling claim (author-verified).** The Fathers read Mary's pondering as
-faith gathering and comparing the words of God, and read her as the type of
-the Church; Augustine, whom the Council quotes, makes her the mother of the
-members of Christ, who by adoption cry *Abba*.
+**Controlling claim (author-verified).** The Only-begotten did not disdain to be
+made of a woman so that he might have brothers; so his mother is mother of his
+members too. In her pondering the Church sees how the word given to her is to
+be kept.
 
-- Ambrose, *Exp. Luc.* II.53-54: *a pastoribus etiam Maria fidem colligit*;
-  *argumenta fidei conferebat in corde*.
-- Bede, Hom. I.7 (OCR): *Conferebat … ea quae fienda legerat, cum his quae jam
-  facta cognovit*: she compared the prophecies with the events.
-- Aquinas, *Catena* on 2:19 (OCR), gathering a Greek expositor: she put
-  together all she had heard and "perceived in all one harmony"; and Bede: the
-  pastors find in Bethlehem "the virgin beauty of the Church, that is, Mary".
-- Augustine, *De sancta virginitate* 6: Mary is "clearly the mother of His
-  members, which are we: in that she wrought together by charity, that
-  faithful ones should be born in the Church"; *Lumen gentium* 53 quotes it.
-- Augustine, *Exp. Gal.* 30-31: adoption makes the Only-begotten *Primogenitus
-  in multis fratribus*; *Abba Pater* in two tongues for one people of Jews and
-  Gentiles. Jerome on 4:6: we dare say *Pater noster* only by the Spirit
-  crying *Abba*. Chrysostom: "Had not we been first made sons, we could not
-  have called Him Father."
-- Augustine, *En. in Ps.* 66 on v. 8: *Unicum genuit, et unum esse noluit …
-  adoptando fecit ei cohaeredes*.
-- Aquinas, *Super Heb.* 1 lect. 1: God spoke *multifarie* and *olim*, because
-  great things had to be learned with the growth of time, all ordered to the
-  Son.
+**Compatible authors and their reasoning.**
+
+- *Her motherhood and our adoption.* Augustine, *Exp. Gal.* 30, notes that Paul
+  proposed two things, "made of a woman" and "made under the Law", and answered
+  them in the reverse order. Redemption answers the Law. Adoption answers the
+  woman: *Hinc enim adoptionem recipimus, quod ille Unicus non dedignatus est
+  participationem naturae nostrae, factus ex muliere*, to be *Primogenitus in
+  multis fratribus*. On Ps 66:8: *Unicum genuit, et unum esse noluit …
+  adoptando fecit ei cohaeredes*. On "heir through God": God sent his only Son
+  "that he might not be alone, but might have adopted brethren" (*In Ioh.*
+  2.13). In *De sancta virginitate* 6 Mary is "clearly the mother of His
+  members, which are we". Irenaeus, quoting Lk 1:32–33: he became Son of man
+  "that man also might become the son of God" (III.10.2).
+- *The sons' cry.* Jerome: no one would dare say *Pater noster* but by the
+  Spirit crying *Abba*. Chrysostom: "Had not we been first made sons, we could
+  not have called Him Father." Augustine: *Abba, Pater* in two tongues for one
+  people of Jews and Gentiles.
+- *Her pondering.* Ambrose: *a pastoribus etiam Maria fidem colligit*;
+  *argumenta fidei conferebat in corde*; if Mary learns from shepherds, why do
+  you refuse to learn from priests? Bede, *In Lucam*: *conferebat quae legerat,
+  et comparabat his quae audiebat et videbat*, Isaiah and Micah with Gabriel
+  and the shepherds. The Greek expositor in the *Catena*: she "perceived in all
+  one harmony".
+- *Mary and the Church.* Bede: the pastors who go to Bethlehem find *virginalem
+  catholicae Ecclesiae pulchritudinem, quasi Mariam*, and the Lord's coming
+  laid in Scripture as in a manger. Irenaeus: she prophesied "on behalf of the
+  Church".
 
 **Contribution of every element.**
 
 | Element | What it contributes | Relation |
 | --- | --- | --- |
-| Lk 2:19 | Mary keeps and confers the words | appointed |
-| Lk 2:17-18, 20 | The shepherds make known, all wonder, the shepherds return praising | appointed; Bede reads them as pastors of the Church |
-| Heb 1:1-2 | God spoke of old in the prophets, now in the Son: what Mary compares (Bede) | source-grounded synthesis (Bede's prophecies-and-events; Aquinas on Heb 1:1) |
-| Gal 4:5-7 | Adoption, the Spirit crying *Abba*, heirs | appointed; documented reception for adoption and the many brethren (Augustine) |
-| Ps 67 (66) | All peoples praise; the blessing reaches the ends of the earth; Augustine: coheirs by adoption | documented reception (Augustine on v. 8) |
-| Prayer after Communion | Mary, Mother of the Son and Mother of the Church | doctrinal illumination (Augustine, *De s. virg.* 6; LG 53) |
-| Nm 6:24-26 | The blessing put on the sons of Israel | editorial proposal: the sons blessed are the adopted sons of Gal 4 |
+| *Salve, sancta Parens* | "Parent": the assembly greets the King's mother as its own | editorial proposal, on Augustine's "mother of His members" |
+| *Lux fulgebit* | Born "to us". His reign without end is over the Church (Bede on Lk 1:33), and in the hearts of the faithful (Bernard) | documented reception |
+| Collect | We ask to know her intercession, through whom we received the author of life | textual observation |
+| Nm 6:22-27 | The blessing is put on "the sons of Israel" | editorial proposal: those now blessed are the adopted sons of Gal 4 |
+| Ps 67 (66) | All peoples praise. Augustine: the blessing makes coheirs of the Only-begotten | documented reception |
+| Gal 4:4-7 | Adoption answers *factum ex muliere* (Augustine); the Spirit's cry; heirs | direct exegesis |
+| Heb 1:1-2 | God spoke in the prophets, and now in the Son: the two words that Mary compares, as Bede has it | source-grounded synthesis (Bede on Lk 2:19; Aquinas on Heb 1:1) |
+| Lk 2:16-21 | Mary keeps and confers the words; the shepherds tell, and return praising (Bede: teachers contemplate, then preach) | direct exegesis |
+| Prayer over the Offerings | Grace begun and brought to completion: sons now, heirs in hope | source-grounded synthesis (Augustine; Bede on 2:21) |
+| Preface | The Church praises God for her motherhood | textual observation |
+| *Communicantes* | The Church stands in communion with her first among the saints | textual observation |
+| Heb 13:8 | He teaches us as he taught the apostles (Aquinas): the word is still given to be kept | direct exegesis; its place here is synthesis |
+| Prayer after Communion | Mother of the Son and Mother of the Church | doctrinal illumination (Augustine, *De s. virg.* 6; LG 53) |
+| *Initio anni* | Asks that the faithful persevere under God's blessing through the year | textual observation |
 
-**Four senses.** *Literal*: Mary keeps and ponders the events and words.
-*Allegorical*: Mary as the Church that keeps the word (Bede in the *Catena*).
-*Tropological*: every believer is to gather and compare God's words in the
-heart (Ambrose: modesty of speech; Bede). *Anagogical*: heirs through God
-(Gal 4:7), coheirs of the Only-begotten (Augustine).
+**Four senses.** *Literal*: Mary keeps the events and words and puts them
+together; Paul tells the Galatians that they are sons. *Allegorical*: Mary as
+the Church, in whom the Lord's coming is found (Bede). *Tropological*: to
+gather and compare God's words, and to learn even from the simple (Ambrose);
+to pray as sons. *Anagogical*: heirs through God, coheirs of the Only-begotten.
 
-**Consequential difficulty.** *Appointed word*: *conferens* (συμβάλλουσα).
-*What the witnesses infer*: Ambrose, that she learned faith even from the
-shepherds; Bede, that she interpreted events by the prophets she had read; the
-Greek expositor, that she saw one harmony in all she had heard. *What their
-answers change*: Ambrose's Mary is a learner, a model for hearers; Bede's is a
-reader of Scripture, a model for the Church's understanding. Both stand
-(`scope.md` §5.3).
+**Consequential difficulty.**
 
-**Limits.** The joining of Gal 4 (adoption) to the Prayer after Communion
-(Mother of the Church) is the editor's synthesis of Augustinian pieces; no
-Father read here joins those two texts. The title *Mater Ecclesiae* is later
-than every Father read.
+- *Appointed word*: *conferens*, συμβάλλουσα. Luke does not say what she
+  compared.
+- *What the witnesses infer*: Bede, the prophets with the events. Lapide, an
+  ecclesiastical writer, denies this by name and claims Ambrose for his own
+  view: the shepherds' report with what she had herself known. The Greek expositor also names only what she had heard
+  in her own days. Ambrose stresses that she learned from shepherds and kept
+  silence.
+- *What the answers change*: with Bede, Mary is the Church reading Scripture,
+  and the hearer is sent to the Bible. With the other view she reads her own
+  life in faith, and the hearer is sent to memory and prayer. With Ambrose she
+  is a pupil, and the hearer is told to listen. The study should say that the
+  text leaves the matter open.
+
+**Limits.** Augustine joins the birth from a woman to our adoption, and
+elsewhere calls Mary mother of Christ's members. He does not join those two
+passages, and he does not write of Lk 2:19 at the loci read. The joining is the
+editor's. *Mater Ecclesiae* is later than every Father read.
 
 ---
 
@@ -296,16 +306,22 @@ than every Father read.
 
 | | Reading 1 | Reading 2 | Reading 3 |
 | --- | --- | --- | --- |
-| Governing verse | Gal 4:4a, *ex muliere* | Lk 2:21 with Gal 4:4b-5 | Lk 2:19 with Gal 4:6-7 |
-| Question | Who is born, and of whom? | Why circumcision, and why the Name? | What does Mary do, and what are we? |
-| Strongest witnesses | Cyril, Jerome, Augustine, Irenaeus, Aquinas | Augustine, Cyril, Ambrose, Bede, Bernard, Hilary | Ambrose, Bede, Augustine, Jerome, Chrysostom |
-| Prayers it explains best | Collect, Preface, *Communicantes*, *Salve, sancta Parens* | Prayer over the Offerings, *Lux fulgebit*, blessing | Prayer after Communion |
-| Weakest link | On the appointed verses Cyril gives the title's content (the babe in the manger is God born of a woman) but uses Θεοτόκος only on the adjacent Lk 2:4–5 and at 2:22; in so many words at an appointed verse, only Aquinas on Gal 4:4 (bounded search, `scope.md` §6) | Numbers 6 joins the Name only by the tituli | "Mother of the Church" rests on doctrine, not exegesis |
+| Governing verse | Gal 4:4, *ex muliere*, with Lk 2:16 | Lk 2:21 with Gal 4:4–5, *sub lege* | Lk 2:19 with Gal 4:5–7 |
+| Question | Who is born, and of whom? | Why circumcised, and why this Name? | What does Mary do, and what are we? |
+| Strongest witnesses | Cyril, Jerome, Augustine, Irenaeus, Aquinas | Bede, Cyril, Aquinas, Augustine, Bernard, Hilary | Augustine, Bede, Ambrose, Jerome, Chrysostom |
+| What it asks of the hearer | To adore the child as God | To bear the Name as one saved | To keep the word and pray as a son |
+| Prayers it explains best | Collect, Preface, *Communicantes*, *Salve, sancta Parens* | Prayer over the Offerings, *Lux fulgebit*, *Initio anni* | Prayer after Communion |
+| Weakest link | The title itself stands at an appointed verse only in Aquinas | Numbers 6 meets the Name of Jesus only by the tituli and no. 95 a | The step from Augustine's two passages to "Mother of the Church" |
 
-**Author interpretation and editorial synthesis.** Each reading's controlling
-claim is said by its authors. The whole-formulary syntheses (the three
-readings as one celebration of the Mother, the Law and the Name; Numbers'
-blessing as the blessing given in the Name) are the editor's, and the
-studies must mark them so. A homily may follow any one reading; the three are
-compatible, and the day's own rubric (*Normae universales* 35 f; *Ordo*
-no. 95 a) holds Readings 1 and 2 together.
+The three share one verse. Reading 1 takes *factum ex muliere* for who he is,
+Reading 2 takes *factum sub lege* for what he undertook, and Reading 3 takes
+both purposes, redemption and adoption, for what we become. They do not
+compete. *Normae universales* 35 f and *Ordo* no. 95 a hold Readings 1 and 2
+together on this day.
+
+**Author interpretation and editorial synthesis.** Each controlling claim is
+assembled from what its authors say at the loci named; the wording is the
+editor's. The whole-formulary syntheses are the editor's: the three readings as
+one celebration of the Mother, the Law and the Name; Numbers' blessing as given
+in the Name of Jesus; the sons of Israel as the adopted sons. The studies must
+mark them so. A homily may follow any one reading.

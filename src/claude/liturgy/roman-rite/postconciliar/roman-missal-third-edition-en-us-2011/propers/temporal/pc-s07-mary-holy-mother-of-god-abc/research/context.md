@@ -1,21 +1,39 @@
 # Celebration context and complete appointed inventory
 
-Resolved on 16 December 2026 for the `proper-study` v22 production of this
-Claude postconciliar leaf, run `0e0ad05fb611bf9b`, seeded at commit
-`833c623ec62c468d3a28093e13252e653609cd28`, with no research handoff, by
-`claude-opus-5-5` in a fresh Claude Code harness subagent. The requested civil
+Resolved for the `proper-study` v23 production of this Claude postconciliar
+leaf, run `cc0ceefc7f798c67`, on 23 December 2026 at commit
+`69b8cf05cbe054b59ffd48be97312e714e48ba40`, by `claude-opus-5-6` in a fresh
+Claude Code harness subagent. There is no research handoff. The requested civil
 date, Friday 1 January 2027, is still to come; the resolution is of that date.
 
-This is a new leaf and the first of this provider's edition for the Christmas
-Time parent `PC-S07`. The form of this record and the names of its branch IDs
-follow this provider's record for the Immaculate Conception in the same
-edition, which was read for its layout only. Every authority below was read for
-this celebration, and no conclusion rests on that leaf. No other provider's
-leaf, shared owner, production record or release record was opened, and no
-other Claude Christmas leaf was sought. Nothing here comes from the 1962
-calendar, Missal or propers: the 1962 Octave of the Nativity is another
-liturgical object and was not opened. This record settles what is studied.
-Research collates the sources and may correct it from evidence.
+The record was first written on 16 December 2026 by `claude-opus-5-5` for run
+`0e0ad05fb611bf9b` (v22), which did not reach a study. On 23 December every
+controlling witness named below was fetched or opened again, its bytes compared
+with the registered hash where it has one, and the statements that rest on it
+checked. The
+celebration, the fourteen elements, their order, keys and status, and the branch
+IDs stand. *Corrections of 23 December 2026* lists what changed.
+
+This is the first leaf of this provider's edition for the Christmas Time parent
+`PC-S07`. The form of this record and the names of its branch IDs follow this
+provider's record for the Immaculate Conception in the same edition, which was
+read for its layout only, and no conclusion rests on that leaf. No other
+provider's leaf, shared owner, production record or release record of this
+celebration was opened, and no other Claude Christmas leaf was sought. Nothing
+here comes from the 1962 calendar, Missal or propers: the 1962 Octave of the
+Nativity is another liturgical object and was not opened. This record settles
+what is studied. Research collates the sources and may correct it from evidence.
+
+## Corrections of 23 December 2026
+
+| Place | Before | Now |
+| --- | --- | --- |
+| Psalm (inventory, order 4) | Four strophes | Three. The *Ordo* prints "2-3. 5. 6 et 8": vv. 6 and 8 are one strophe, as the national readings page sets them |
+| `nativity-preface` branch, and the owner | The Nativity Prefaces' rubrics except every Mass that has its own Preface | They extend those Prefaces within the octave even to Masses that would otherwise have their own, and except only Masses with a proper Preface of the divine mysteries or Persons. The Marian Preface is said because this formulary's own rubric names it |
+| `eucharistic-prayer-with-marian-preface` branch | GIRM 365 c given only as allowing any Preface | 365 c also prefers Prayer III on Sundays and festive days |
+| Boundary checks | — | Three differences added between the Douay–Rheims and the proclaimed text: Galatians 4:4 "made", Psalm 67 (66):2 "and may he have mercy on us", Hebrews 1:1 |
+| Dated witnesses | The readings page for 1 January 2027 could not be obtained; the 2026 page stood in | The 2027 page was read, and agrees with the *Ordo*, the national calendar and the 2026 page |
+| Build edge | A Makefile edge requested | The Makefile no longer carries owner edges; the dependency is declared in the leaf's `research/review-dependencies.toml` |
 
 ## Identity, governing books and territory
 
@@ -24,9 +42,9 @@ Research collates the sources and may correct it from evidence.
 | Canonical identity | `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc`; calendar family `postconciliar`, path family `temporal` |
 | Stable registry | `guidance/liturgy/postconciliar-propers-registry.md`, *Canonical Sunday-proper production order*: parent `PC-S07`, Mary, the Holy Mother of God; formula table: one target, `PC-S07-ABC`, Lectionary no. 18; *Weekday spillover*: fixed on 1 January, whether Sunday or weekday, reusing the same target |
 | Formula key and slug | `PC-S07-ABC`; the slug is the stem plus `-abc`. The *Ordo lectionum Missae* gives the solemnity one set of readings, no. 18, with no cycle division, so the target is not cycle-dependent and the registry's fail-closed rule is not triggered. Every reading has one form, so the target has no reading branch. A weekday occurrence, as in 2027, changes no treated text and adds no key |
-| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), *Evaluated targets*, row `PC-S07-ABC`, and [2027 occurrences](../../../registry/occurrences-2027.md), row `PC-S07-ABC`, both added at this resolution and noted in the registry [README](../../../registry/README.md). Adopted as the stable registry lists it. Before this resolution the edition had not assessed `PC-S07` |
-| Canonical Missal owner | [Mary, the Holy Mother of God](../../shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md), at the registry-fixed path `temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/`, opened at this resolution. It alone carries the formulary's witnesses, locators, variation check and rights disposition; this record cites it |
-| Build edge | **Not declared.** The collection Makefile has an owner edge for each other `temporal/shared/formularies/` leaf of this edition but none for this identity. The Makefile is reserved to the run's driver, so the edge is requested in this stage's result and not written here: the study, `-synthesis` and `-homily` PDFs of `pc-s07-mary-holy-mother-of-god-abc` against `$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md`, beside the `pc-s06` and `pc-s09` edges |
+| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), *Evaluated targets*, row `PC-S07-ABC`, and [2027 occurrences](../../../registry/occurrences-2027.md), row `PC-S07-ABC`, both added on 16 December 2026 and noted in the registry [README](../../../registry/README.md). Adopted as the stable registry lists it. The edition had not assessed `PC-S07` before that date |
+| Canonical Missal owner | [Mary, the Holy Mother of God](../../shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md), at the registry-fixed path `temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/`, opened on 16 December 2026 and rechecked on 23 December. It alone carries the formulary's witnesses, locators, variation check and rights disposition; this record cites it |
+| Owner dependency | Declared: [`review-dependencies.toml`](review-dependencies.toml) lists the owner's `verified.md` and the three edition registry records, and the document schema follows that file into the leaf's evidence closure. The hand-written owner edges that the Makefile once carried were removed for every formulary by commit `ff29e4d351` (16 December 2026), so there is no Makefile edge to add |
 | Missal | *Roman Missal, Third Edition, for Use in the Dioceses of the United States of America*, English, implemented 27 November 2011; Latin base *Missale Romanum*, editio typica tertia (2002), in its *reimpressio emendata* (2008) |
 | Lectionary | *Lectionary for Mass for Use in the Dioceses of the United States of America*, second typical edition, *Proper of Seasons*, Christmas Time, no. 18; based on the *Ordo lectionum Missae*, editio typica altera (1981) |
 | Other controlling books | *General Instruction of the Roman Missal*, United States English edition, in the states listed below; *Normae universales* and *Calendarium Romanum generale* in the Latin printed in the 2002 Missal; the USCCB *Liturgical Calendar for the Dioceses of the United States of America* for 2027 |
@@ -49,7 +67,8 @@ maternitate* (owner, finding 4). The first entry's note on *Salve, sancta
 Parens* calls it the alternative (*Vel*), where the Missal prints it first and
 *Lux fulgebit* under *Vel:*. And neither entry lists the proper *Communicantes*
 or the solemn blessing. The index is shared calendar data and is not edited
-here; the three points are reported in this stage's result.
+here; the three points still stood on 23 December and are reported in this
+stage's result.
 
 ## Occurrence on 1 January 2027
 
@@ -76,20 +95,20 @@ is fixed and no transfer arises.
 
 **Dated official witnesses.**
 
-| Witness | Identity and check (16 December 2026) | What it states |
+| Witness | Identity and check (23 December 2026) | What it states |
 | --- | --- | --- |
-| USCCB *Liturgical Calendar* 2027 | `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`; a fresh copy matched SHA-256 `d7997b57…` and 662,348 bytes before reading. Restricted; not retained | Printed p. 14 (PDF p. 15), text layer: 1 January, Friday, Solemnity of Mary, the Holy Mother of God, *The Octave Day of the Nativity of the Lord*, white, Solemnity, [Holyday of Obligation]; Nm 6:22-27 / Gal 4:4-7 / Lk 2:16-21; (18); Pss Prop. The cycles table on printed p. 5 gives Year B from 29 November 2026 to 21 November 2027 |
-| USCCB readings page for 1 January 2027, `https://bible.usccb.org/bible/readings/010127.cfm` | Not obtained. Two direct requests on 16 December 2026, with and without browser request headers, were answered HTTP 403 with a 15,748-byte challenge page, which was not circumvented. The Internet Archive's CDX index holds no capture of the page with status 200 | — |
-| USCCB readings page for 1 January 2026, the same formulary a year earlier | Internet Archive raw replay `https://web.archive.org/web/20260103111042id_/https://bible.usccb.org/bible/readings/010126.cfm`, fetched 16 December 2026: HTTP 200, gzip transfer 14,395 bytes (SHA-256 `0fd8260aecc0023fc027c06a80cecda8ab7a472fbac6b3cec85be81e1c3179b1`), decoded 60,668 bytes (SHA-256 `ca364e5dc8e81195e09d3af89499b20b311c0801898170bc31ed775ecda13293`), hashed before reading. Not registered. Unbound corroboration of the national Lectionary's citations for no. 18; it is not a witness of the 2027 occurrence, and nothing rests on it alone. Restricted; no wording retained | Solemnity of Mary, the Holy Mother of God, The Octave Day of the Nativity of the Lord; Lectionary 18; Numbers 6:22-27; Psalm 67:2-3, 5, 6, 8 with response (2a); Galatians 4:4-7; Alleluia Hebrews 1:1-2; Luke 2:16-21. One form of every unit, and no "Or" alternative |
+| USCCB *Liturgical Calendar* 2027 | `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`; a fresh copy matched SHA-256 `d7997b57…` and 662,348 bytes before reading. Restricted; not retained | Printed p. 14 (PDF p. 15), text layer: 1 January, Friday, Solemnity of Mary, the Holy Mother of God, *The Octave Day of the Nativity of the Lord*, white, Solemnity, [Holyday of Obligation]; Nm 6:22-27 / Gal 4:4-7 / Lk 2:16-21; (18); Pss Prop (the proper psalter of the Liturgy of the Hours, not the Mass psalm). The cycles table on printed p. 5 gives Year B from 29 November 2026 to 21 November 2027 |
+| USCCB readings page for 1 January 2027, `https://bible.usccb.org/bible/readings/010127.cfm` | Requested directly on 23 December 2026: HTTP 200, decoded 54,907 bytes, SHA-256 `989e8097079b700f2e0ad82ae77103f8a14813bacc922ae2288e676d8b0b35f0`, hashed before reading. The site had answered the 16 December requests, and others on 23 December, with HTTP 403 and a challenge page, which was not circumvented; this was an ordinary request that it served. Registered the same day, after this reading, as `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-23-page-for-2027-01-01.lectionary-18-html-989e8097`. A text extraction made on 16 December is a separate record and was not read. Restricted; no wording retained | Solemnity of Mary, the Holy Mother of God, The Octave Day of the Nativity of the Lord; Lectionary 18; Numbers 6:22-27; Psalm 67:2-3, 5, 6, 8 with response (2a), in three strophes, vv. 2-3, v. 5, and vv. 6 and 8; Galatians 4:4-7; Alleluia Hebrews 1:1-2; Luke 2:16-21. One form of every unit, and no "Or" alternative |
+| USCCB readings page for 1 January 2026, the same formulary a year earlier | `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-01-03-page-for-2026-01-01.lectionary-18-ca364e5d`, the Internet Archive replay of 3 January 2026; a fresh copy matched SHA-256 `ca364e5d…` and 60,668 decoded bytes. Not a witness of the 2027 occurrence. Restricted; no wording retained | The same heading, number, citations and readings as the 2027 page |
 
 Computation and the dated calendar agree on celebration, rank, colour and
 readings. Nothing fails closed. The calendar does not print the psalm or the
-Alleluia verse; for 1 January 2027 they rest on the *Ordo* and on the 2026
-page's citations of the same number. The printed United States Lectionary
-volume was not inspected.
+Alleluia verse; they rest on the *Ordo* and on the dated readings page.
+The printed United States Lectionary volume was not inspected; the publisher's
+sample the library identifies for Volume I has no page of no. 18.
 
 **The obligation.** The 2027 calendar marks the day a holyday of obligation. Its
-note 6 (printed p. 7) records the abrogation of the obligation for All Saints
+note 6 d (printed p. 7) records the abrogation of the obligation for All Saints
 in 2027 because it falls on a Monday and says nothing of 1 January, which falls
 on a Friday. Its note 4 (printed p. 6) records that in Hawaii Christmas and the
 Immaculate Conception are the only holydays. The obligation adds no text. Where
@@ -115,7 +134,8 @@ optional. The Gloria and the Creed, said by the formulary's rubrics, are Order
 of Mass texts and are listed in the second table under *Branches*. Missal
 elements are cited to the owner. Lectionary boundaries were read in the
 witnesses above and in the *Ordo lectionum Missae* (1981), no. 18, printed
-p. 14, artifact p. 68, in the page image at 150 dpi, of
+p. 14, artifact p. 68, in the page image at 150 dpi, read again on
+23 December, of
 `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e`
 (fresh copy, SHA-256 `ed4bc14e…`, 21,487,058 bytes, matched before reading).
 The *Ordo* prints the psalm in Vulgate numbering, Ps 66; the United States
@@ -123,13 +143,13 @@ witnesses cite it as Psalm 67. The verse numbers are the same in both.
 
 | Order | Key | Element and exact locus | Liturgical place, extent and boundary | Status |
 | ---: | --- | --- | --- | --- |
-| 1a | `entrance-antiphon-a` | *Salve, sancta Parens*; owner; no locator printed | Introductory Rites. Printed first. A greeting to the holy Mother who bore the King who rules heaven and earth for ever, in two lines of verse whose source neither book names (owner, finding 1) | appointed alternative |
+| 1a | `entrance-antiphon-a` | *Salve, sancta Parens*; owner; no locator printed | Introductory Rites. Printed first. A greeting to the holy Mother who bore the King who rules heaven and earth for ever, in two lines of verse adapted from Sedulius, whom neither book names (owner, finding 1) | appointed alternative |
 | 1b | `entrance-antiphon-b` | *Lux fulgebit hodie super nos*, Cf. Isaiah 9:1, 5 (*Nova Vulgata* numbering; Vulgate 9:2, 6) and Luke 1:33; owner | Introductory Rites. Printed under *Vel:*. Light today for the Lord born to us, his titles and his unending reign. A free composition from the two passages, also the Dawn Mass's antiphon; the 2008 list corrected its Isaiah numbering (owner, finding 2) | appointed alternative |
 | 2 | `collect` | *Deus, qui salutis aeternae*; owner | Concludes the Introductory Rites. Long conclusion. Its relative clause on the author of life stands in its 2008 form (owner, finding 3) | required |
 | 3 | `first-reading` | Numbers 6:22–27; no. 18 | First reading, one form. The *Ordo*'s incipit, *Locutus est Dominus ad Moysen, dicens*, is the narrative frame of v. 22. The Lord tells Moses to tell Aaron and his sons how to bless the Israelites (vv. 22–23); the threefold blessing: that the Lord bless and keep, make his face shine and be gracious, turn his face and give peace (vv. 24–26); and the promise that they will put the Lord's name upon the Israelites and he will bless them (v. 27). Not read: the Nazirite law that precedes (6:1–21); the offerings of the chiefs at the tabernacle's dedication that follow (7:1–89) | required |
-| 4 | `responsorial-psalm` | Psalm 67 (66):2–3, 5, 6, 8, response v. 2a; no. 18 | After the first reading. Four strophes: that God have mercy and bless and let his face shine, so that his way and his salvation be known among all nations (vv. 2–3); that the nations be glad, since he rules the peoples justly and guides the nations (v. 5); that the peoples, all of them, praise him (v. 6); that God bless us and all the ends of the earth fear him (v. 8). Not sung: the title (v. 1); v. 4, which has the same words as v. 6; and v. 7, the earth that has yielded its fruit. Response: *Deus misereatur nostri, et benedicat nobis*. The *Ordo* and the 2026 page both mark the response 2a | required |
+| 4 | `responsorial-psalm` | Psalm 67 (66):2–3, 5, 6, 8, response v. 2a; no. 18 | After the first reading. Three strophes, as the *Ordo* divides them (2-3. 5. 6 et 8): that God have mercy and bless and let his face shine, so that his way and his salvation be known among all nations (vv. 2–3); that the nations be glad, since he rules the peoples justly and guides the nations (v. 5); that the peoples, all of them, praise him, and that God bless us and all the ends of the earth fear him (vv. 6 and 8). Not sung: the title (v. 1); v. 4, which has the same words as v. 6; and v. 7, the earth that has yielded its fruit. Response: *Deus misereatur nostri, et benedicat nobis*. The *Ordo* and both readings pages mark the response 2a | required |
 | 5 | `second-reading` | Galatians 4:4–7; no. 18 | Second reading, one form. When the fullness of time came, God sent his Son, born of a woman, born under the law, to redeem those under the law, that we might receive adoption as sons (vv. 4–5); because they are sons, God sent the Spirit of his Son into hearts, crying *Abba*, Father (v. 6); so the hearer is no longer a slave but a son, and if a son, an heir through God (v. 7). Not read: the heir who as a child differs nothing from a slave, under guardians until the father's appointed time (vv. 1–3), on which v. 4 turns; the return to the weak elements (vv. 8–11) | required |
-| 6 | `gospel-acclamation` | Alleluia with Hebrews 1:1–2; no. 18 | Before the Gospel. *Multifariam olim Deus locutus patribus in prophetis, in novissimis his diebus locutus est nobis in Filio*: God who spoke of old to the fathers in the prophets has in these last days spoken to us in the Son. The *Ordo* prints no *Cf.*, but the verse omits *et multis modis* from v. 1 and stops before the Son is named heir and maker of the ages in v. 2. The 2026 page cites "Hebrews 1:1-2". Hebrews 1:1–6 is the second reading of the Mass during the Day of the Nativity, no. 16 | required |
+| 6 | `gospel-acclamation` | Alleluia with Hebrews 1:1–2; no. 18 | Before the Gospel. *Multifariam olim Deus locutus patribus in prophetis, in novissimis his diebus locutus est nobis in Filio*: God who spoke of old to the fathers in the prophets has in these last days spoken to us in the Son. The *Ordo* prints no *Cf.*, but the verse omits *et multis modis* from v. 1 and stops before the Son is named heir and maker of the ages in v. 2. The readings page cites "Hebrews 1:1-2". Hebrews 1:1–6 is the second reading of the Mass during the Day of the Nativity, no. 16 | required |
 | 7 | `gospel` | Luke 2:16–21; no. 18 | Gospel, one form. The *Ordo*'s incipit, *In illo tempore: Venerunt pastores festinantes usque Bethleem et invenerunt*, supplies the subject and the place that v. 16 leaves to v. 15. The shepherds come in haste and find Mary and Joseph and the infant lying in the manger (v. 16); seeing, they make known what had been told them about this child, and all who hear wonder (vv. 17–18); Mary keeps all these words, pondering them in her heart (v. 19); the shepherds return glorifying and praising God (v. 20); and when eight days are completed for his circumcision he is named Jesus, the name given by the angel before he was conceived (v. 21). The *Ordo*'s titulus joins v. 16 to v. 21. Not read: the angels' message and the shepherds' decision to go (vv. 8–15); the purification and presentation (vv. 22–40). Luke 2:15–20 is the Gospel of the Mass at Dawn of the Nativity, no. 15 | required |
 | 8 | `prayer-over-offerings` | *Deus, qui bona cuncta inchoas benignus et perficis*; owner | Liturgy of the Eucharist. Names the solemnity of the holy Mother of God and asks that, as the people glory in the beginnings of grace, they rejoice in its completion. Short conclusion | required |
 | 9 | `preface` | Preface of the motherhood of the Blessed Virgin Mary, sung in the formulary; without chant, Preface I of the Blessed Virgin Mary with the embolism *Et te in maternitate* (2008); owner | Opens the Eucharistic Prayer. The formulary's own appointment; no Nativity Preface is used (owner, *Rubrical dependencies*) | required |
@@ -154,33 +174,47 @@ reading, second response or second verse.
 were read at Numbers 6:21–27, Psalm 66 (67):1–8, Galatians 4:1–8,
 Hebrews 1:1–3 and 13:7–9, Luke 2:15–22, Isaiah 9:1–7 and Luke 1:31–33. The
 *Nova Vulgata* on the Holy See's site was read at the same places in the
-registered states of the Psalms, Luke and Isaiah and in three states the
-library does not hold (Numbers, Galatians, Hebrews; see *Sources read*). The
+registered states of Numbers, the Psalms, Isaiah, Luke, Galatians and Hebrews
+(see *Sources read*). All were read again on 23 December. The
 Clementine, Douay–Rheims and *Nova Vulgata* number every appointed verse as the
 Lectionary does, except for Isaiah 9 (below).
 
 - *Numbers 6:25.* The Clementine reads *Ostendat Dominus faciem suam tibi*,
   whence the Douay–Rheims "The Lord shew his face to thee"; the *Nova Vulgata*
   reads *Illuminet Dominus faciem suam super te*, the face made to shine, and
-  the United States text read on the 2026 page has the face shine. Say so at
+  the United States text read on the 2027 page has the face shine. Say so at
   the verse. In v. 27 the three Latin texts agree, *Invocabunt(que) nomen meum
   super filios Israel, et ego benedicam eis*; the *Ordo*'s titulus is this verse.
+- *Psalm 67 (66):2.* The Clementine closes the verse with a second *et
+  misereatur nostri*, whence the Douay–Rheims "and may he have mercy on us"; the
+  *Nova Vulgata* and the United States text read on the 2027 page have no such
+  clause. Say so at the verse. Title (v. 1, not sung): the Clementine and
+  Douay–Rheims name David; the *Nova Vulgata* has *Magistro chori. Fidibus.
+  Psalmus. Canticum*, and names no one.
 - *Psalm 67 (66):3.* The Clementine and Douay–Rheims make the people the ones
   who know, *ut cognoscamus in terra viam tuam*, "That we may know thy way upon
   earth"; the *Nova Vulgata* has the way made known, *ut cognoscatur in terra
   via tua*. The Clementine and Douay–Rheims count the title as v. 1, as the
   Hebrew numbering does, so no conversion of verse numbers is needed.
+- *Galatians 4:4.* Both Latin texts read *factum ex muliere, factum sub lege*,
+  whence the Douay–Rheims "made of a woman, made under the law". The United
+  States text read on the 2027 page has "born" in both places. The verse is the
+  *Ordo*'s titulus and carries the solemnity's title, and the Latin Fathers and
+  Aquinas argue from *factum*; the study must tell the reader that he will hear
+  "born".
 - *Galatians 4:6–7.* The Clementine has *in corda vestra* and *jam non est
   servus*, whence the Douay–Rheims "into your hearts" and "he is not a
   servant"; the *Nova Vulgata* has *in corda nostra* and *iam non es servus*,
   "our hearts" and "you are not". Say so at the verses, so that the reader does
-  not take the study text's persons for the proclaimed ones. Both Latin texts
-  read *factum ex muliere, factum sub lege* in v. 4.
-- *Hebrews 1:1–2.* The Clementine's *novissime, diebus istis* is the *Nova
-  Vulgata*'s *in novissimis his diebus*, which the Alleluia verse follows.
+  not take the study text's persons for the proclaimed ones.
+- *Hebrews 1:1–2.* In v. 1 the Clementine has *Deus loquens*, and the *Nova
+  Vulgata* and the Alleluia verse *Deus locutus*. In v. 2 the Clementine's
+  *novissime, diebus istis* is the *Nova Vulgata*'s *in novissimis his diebus*,
+  which the Alleluia verse follows. The Douay–Rheims divides the verses
+  differently, with "last of all" closing v. 1.
 - *Luke 2:17 and 2:21.* In v. 17 the Clementine has *cognoverunt*, whence the
   Douay–Rheims "they understood of the word"; the *Nova Vulgata* has *notum
-  fecerunt*, "they made known", as the United States text read on the 2026 page
+  fecerunt*, "they made known", as the United States text read on the 2027 page
   does. Say so at the verse. In v. 21 the Clementine has *ut circumcideretur
   puer*; the *Nova Vulgata* lacks *puer*. In v. 19 both have *conservabat …
   conferens in corde suo*.
@@ -233,10 +267,10 @@ are from the United States English, in the states listed below.
 | Branch ID | Authority and trigger | Status | Places affected | Resolution |
 | --- | --- | --- | --- | --- |
 | `entrance-antiphon-choice` | The Missal prints *Salve, sancta Parens*, then *Vel:* *Lux fulgebit* | appointed alternative | 1a, 1b | Unselected; both antiphons receive full treatment. The Missal states no preference |
-| `eucharistic-prayer-with-marian-preface` | GIRM 365 a–c | permitted | 9, 10 and the Eucharistic Prayer | Unselected among I, II and III. No. 365 a makes Prayer I especially suited to days with a proper *Communicantes*, which this day has; no. 365 b lets Prayer II be used with another Preface than its own; no. 365 c lets Prayer III take any Preface. The appointed Preface is said in every case |
+| `eucharistic-prayer-with-marian-preface` | GIRM 365 a–c | permitted | 9, 10 and the Eucharistic Prayer | Unselected among I, II and III. No. 365 a makes Prayer I especially suited to days with a proper *Communicantes*, which this day has; no. 365 b finds Prayer II more suited to weekdays or special circumstances and lets it be used with another Preface than its own; no. 365 c lets Prayer III take any Preface and prefers it on Sundays and festive days. The appointed Preface is said in every case |
 | `communicantes-with-roman-canon` | The formulary's rubric; the rubric after Preface I of the Nativity | conditional | 10 | Said if and only if Prayer I is chosen. Unselected with the branch above |
 | `eucharistic-prayer-iv-with-preface` | GIRM 365 d: when a Mass has no Preface of its own, and on Sundays in Ordinary Time | not applicable | 9 and the Eucharistic Prayer | Neither condition is met: the formulary appoints its Preface |
-| `nativity-preface` | Rubrics of the Nativity Prefaces, nos. 35–37, which reach the octave except where a Mass has its own Preface | not applicable | 9 | The formulary names the Marian Preface; no Nativity Preface is said |
+| `nativity-preface` | Rubrics of the Nativity Prefaces, nos. 35–37 (2002 artifact pp. 312–314), which within the octave extend them even to Masses that would otherwise have their own Preface, except those with a proper Preface of the divine mysteries or Persons | not applicable | 9 | The formulary's own rubric names the Marian Preface of the motherhood for this Mass, and the particular rubric governs; no Nativity Preface is said. No book read here says whether that Preface counts as one "of the divine mysteries", and nothing depends on it |
 | `entrance-or-communion-chant-substitution` | GIRM 48 and 87, four options for each chant | permitted | 1a, 1b, 11 | Unselected. The Missal antiphons are studied. A sung substitute replaces the antiphon's text at that celebration. The ICEL Antiphonary's *Graduale Romanum* sub-lines are not appointments |
 | `psalm-or-acclamation-chant-substitution` | GIRM 61 and 62 a; *Ordo* no. 89 (artifact p. 39), which admits common psalms and responses for seasons when the psalm is sung | permitted | 4, 6 | Unselected. Which common text would apply is not settled here. Where one is sung, Psalm 67 is not heard |
 | `offertory-chant` | GIRM 74 | permitted | preparation of the gifts | Unselected. The Missal prints no Offertory antiphon |
@@ -260,15 +294,17 @@ and the national calendar; the formulary prints no colour rubric.
 
 ## General Instruction states read
 
-On 16 December 2026 the loci were read in the registered Internet Archive
-captures, fetched that day; each response was gzip-encoded, and its decompressed
-bytes matched the registered hash and length. The official pages were not
-requested directly; the same publisher answered the readings-page requests
-with its 15,748-byte challenge page (*Dated official witnesses*).
+The loci were read on 16 December 2026 in the registered Internet Archive
+captures and again on 23 December. On 23 December chapters VII and VIII matched
+their registered hashes and lengths. The registered address for chapter II now
+redirects to a later capture (4 December 2026, 110,622 bytes, SHA-256
+`5636017bac910b65d2b29ab530626d81135ccccb5a21488440a44d48be1614d8`,
+registered as `…usccb-chapter-ii-html-2026-12-03-5636017b`); the nine loci were read there and say what this record reports
+of them. The two captures' wording was not compared.
 
 | Chapter | Registered capture read | Loci |
 | --- | --- | --- |
-| II | `artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79`, 108,769 bytes | 48, 51, 53, 61, 62, 66, 68, 74, 87 |
+| II | `artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79`, 108,769 bytes (16 December), and the later capture above (23 December) | 48, 51, 53, 61, 62, 66, 68, 74, 87 |
 | VII | `…usccb-chapter-vii-wayback-2026-06-13-e973bb8f`, 58,095 bytes | 365 a–d |
 | VIII | `…usccb-chapter-viii-wayback-2026-06-18-dbdf98d9`, 53,258 bytes | 372, 374, 376 |
 
@@ -284,10 +320,11 @@ to this one.
   `guidance/liturgy/postconciliar-propers.md`. Give the psalm as Psalm 67 (66);
   its verse numbers need no conversion in the Douay–Rheims. Show the psalm's
   omitted vv. 4 and 7 as omissions. Where the study text differs from the
-  proclaimed sense (Numbers 6:25 "shew his face"; Psalm 67 (66):3 "that we may
-  know"; Galatians 4:6–7 "your hearts" and "he is not a servant"; Luke 2:17
-  "they understood"), say so at the verse. Quote only the bound Challoner text,
-  and not the 1899 American Douay–Rheims as if it were the same.
+  proclaimed sense (Numbers 6:25 "shew his face"; Psalm 67 (66):2 "and may he
+  have mercy on us" and v. 3 "that we may know"; Galatians 4:4 "made of a woman,
+  made under the law", and vv. 6–7 "your hearts" and "he is not a servant";
+  Luke 2:17 "they understood"), say so at the verse. Quote only the bound
+  Challoner text, and not the 1899 American Douay–Rheims as if it were the same.
 - **Adapted texts.** The first Entrance antiphon has no scriptural source. The
   alternative Entrance antiphon recasts Isaiah 9 and Luke 1:33; the Alleluia
   verse abridges Hebrews 1:1–2. Douay–Rheims verses may stand beside them as
@@ -299,55 +336,80 @@ to this one.
 - **Orations, Preface, insert and blessing.** Latin incipit and original
   description, cited to the owner; the Collect described in its 2008 form. The
   Latin of the Collect and of both Entrance antiphons has a recorded
-  public-domain route (owner, *Rights*), unchecked here.
+  public-domain route: `postconciliar-proper-latin-provenance-v1.toml`, rows
+  `mary-mother-of-god`, which find the Collect in the 1862 Pustet Missal
+  (printed p. 30) and the antiphons in the 1922 Mame Missal (printed pp. 49*
+  and 21) and mark all three `permitted`. The rows were read on 23 December;
+  those Missal pages were not opened. The other prayers have no such route.
 - **Approved English.** Not reproduced. The controlling rights records are named
   by the owner.
 
 ## Sources read for this resolution
 
-The library's records were read before anything was fetched.
+The library's records were read before anything was fetched. Everything below
+was fetched whole into the run's ignored scratch space and matched to its
+registered hash and length before reading, on 16 December and again on
+23 December 2026, unless a line says otherwise. Nothing fetched is retained in
+the repository.
 
-**16 December 2026.** Fetched whole into the run's ignored scratch space and
-matched to their registered hashes and lengths before reading: the 2027
-national calendar; the 2002 Missal
-(`artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944`,
-3,333,382 bytes; read at pp. 52, 64–67, 70–72, 105, 108–111, 312–313, 332–333,
-348–350, 370–372, 539–540, 546–547, 700–701, 819 and 826, the formulary in page
-images); the 1981 *Ordo* (read in the page image at artifact p. 68 and at
-p. 41, and in its optical text layer, a discovery aid only, at pp. 38–41 and 49);
-the *Notitiae* issue (`…official-pdf-74c8d174`, pp. 50–53); the ICEL Antiphonary
-(`…2010-english-icel-antiphonary.antiphonary-pdf`, pp. 22–23); the three General
-Instruction captures; and the *Nova Vulgata* states of Isaiah
-(`artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4`),
-the Psalms (`…liber-psalmorum-e508ed1c`) and Luke
-(`…evangelium-secundum-lucam-e87c89af`). The 2026 national calendar
-(`…2026.usccb-pdf-4bd9add0`) was fetched, matched and searched; it ends on
-31 December 2026 and has no entry for 1 January 2027. The tracked Clementine
-and Douay–Rheims were read in the repository at the places listed under
-*Boundary checks*.
+- The 2027 national calendar (`…2027.usccb-pdf-d7997b57`), printed pp. 5–7 and
+  12–14. The 2026 calendar (`…2026.usccb-pdf-4bd9add0`), searched on 16 December
+  only, ends on 31 December 2026 and has no entry for 1 January 2027.
+- The 2002 Missal
+  (`artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944`,
+  3,333,382 bytes): pp. 52, 65–67, 70–72, 105, 110–111, 206, 312–314, 332–333,
+  349–350, 370–372, 540, 547, 700–701 and 819.
+- The 1981 *Ordo* (`…ed4bc14e`): artifact p. 68 in the page image; no. 89
+  (p. 39), no. 95 a (pp. 40–41) and no. 123 (p. 49) in the optical text layer,
+  a discovery aid, with p. 41 also in the page image on 16 December.
+- The *Notitiae* issue (`…official-pdf-74c8d174`), p. 52, and the ICEL
+  Antiphonary (`…2010-english-icel-antiphonary.antiphonary-pdf`), pp. 22–23.
+- The three General Instruction chapters (see above for chapter II).
+- The *Nova Vulgata* on the Holy See's site, all under
+  `artifact.catholic-church.nova-vulgata.vatican-official-web.`:
+  `liber-numeri-5b4b519f`, `liber-psalmorum-e508ed1c`, `liber-isaiae-9c9c78c4`,
+  `evangelium-secundum-lucam-e87c89af`, `epistula-ad-galatas-dac3e5dd` and
+  `epistula-ad-hebraeos-35c3de46`.
+- The readings pages named under *Dated official witnesses*.
+- The tracked Clementine and Douay–Rheims, in the repository, at the places
+  listed under *Boundary checks*.
 
-States read on 16 December 2026 that the library does not hold, for
-registration at the source-registration stage:
+Two states read on 23 December replaced or joined earlier ones: the readings
+page for 1 January 2027 (54,907 bytes, SHA-256 `989e8097…`), registered after
+this reading, and the 4 December capture of General Instruction chapter II
+(110,622 bytes, SHA-256 `5636017b…`), whose bytes the library had already
+registered.
 
-| Source | State of 16 December 2026 |
-| --- | --- |
-| *Nova Vulgata*, *Liber Numeri*, `https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_numeri_lt.html`; 6:21–27 read | 158,866 bytes, SHA-256 `5b4b519f908262f4cda0ff8d682b612768b0d9e476028b04c12307aa1cc819eb` |
-| *Nova Vulgata*, *Epistula ad Galatas*, `…/nova-vulgata_nt_epist-galatas_lt.html`; 4:1–9 read | 21,142 bytes, SHA-256 `dac3e5ddb13fa4876d9bd280d6224d714eebc9be59de4fc4e32951339f5f48b1` |
-| *Nova Vulgata*, *Epistula ad Hebraeos*, `…/nova-vulgata_nt_epist-hebraeos_lt.html`; 1:1–4 and 13:7–9 read | 42,204 bytes, SHA-256 `35c3de463524bb90d16c7d6df1ec0fea49199cea6e83cf247ced20edfb5201d9` |
-| USCCB readings page for 1 January 2026, Internet Archive raw replay of 3 January 2026 (see *Dated official witnesses*); heading, Lectionary number and citations read | Decoded 60,668 bytes, SHA-256 `ca364e5dc8e81195e09d3af89499b20b311c0801898170bc31ed775ecda13293`. Unbound corroboration; register it only if a claim comes to rest on it |
-
-Nothing fetched is retained in the repository. No printing of the United States
-English altar book or of the printed Lectionary was read.
+No printing of the United States English altar book or of the printed Lectionary
+was read.
 
 ## What remains for research
 
-- **Missal texts.** The source of *Salve, sancta Parens* (owner, finding 1),
-  which neither book names; the early sources of the Collect, the two other
-  prayers, the alternative Entrance antiphon, the Communion antiphon's use here,
-  the Preface, the *Communicantes* and the blessing (owner, *Outstanding*); and
-  a check of the owner's findings 2–4 at their witnesses. The provenance
-  inventory's public-domain routes for the Collect and the two Entrance
-  antiphons are leads, unchecked here.
+The leaf already holds the 16 December run's scope, interpretations, bindings,
+dispositions, manifest, leaf audit and chronology. Its research review raised
+two blocking findings (`RES-001`, Cyril of Alexandria on Luke; `RES-002`, the
+Davidic title of Psalm 66). Both were repaired, and no reviewer has read the
+repairs. This stage did not check those records beyond the points below.
+
+- **Bring the records to this run.** The manifest, leaf audit, scope and
+  interpretations name run `0e0ad05fb611bf9b`, v22. The manifest and leaf audit
+  carry the fourteen keys above in the same order. The leaf audit's *Study-text
+  divergences* and *Discrepancies* need the three differences added here
+  (Galatians 4:4, Psalm 67 (66):2, Hebrews 1:1).
+- **Chronology.** On 23 December `tools/tpt proper-chronology record --check`
+  and `annotations --check` both refused this leaf: the shared corpus has moved.
+  In particular it now attributes the whole of Psalm 66 to David by its Latin
+  and Douay titles, where the scope record describes a binding of single verses.
+  Regenerate, and correct scope §7.
+- **Dependencies.** `review-dependencies.toml` names the owner and the registry
+  records. It does not name the two calendar files used here as finding aids
+  (`src/sources/calendars/postconciliar/propers.yaml` and `rubrics.yaml`) or the
+  chronology corpus.
+- **Missal texts.** Still without an early source: the Prayer over the Offerings,
+  the Prayer after Communion, the Preface, the *Communicantes* and the blessing.
+  The first Entrance antiphon is traced to Sedulius (owner, finding 1) and the
+  Collect to the Hadrianum (scope §1). The owner's finding 1 adds that another
+  Entrance antiphon of this Missal takes the lines that follow in Sedulius.
 - **Texts that carry weight.** Numbers 6:22–27, the priestly blessing and the
   putting of the Lord's name on Israel (v. 27), with the face that shines in the
   Hebrew and the face that is shown in the Clementine; Psalm 67 (66) and its
@@ -363,12 +425,8 @@ English altar book or of the printed Lectionary was read.
 - **The Name.** The commemoration of the conferral of the Name of Jesus on this
   day rests on *Normae universales* 35 f and *Ordo* no. 95 a; the formulary
   itself has no oration for it. Research should keep that distinction.
-- **Instance, audit and dependencies.** `instance/manifest.md`,
-  `propers/verified.md`, `research/review-dependencies.toml` and the chronology
-  inputs are not yet written. They must name the owner above, the edition
-  registry records and the Makefile edge, and carry the fourteen keys listed
-  under *Appointed inventory* in that order.
-- **Registration.** The four states listed above are unregistered. Any read in
-  research is registered as metadata only, with its binding.
+- **Registration.** Done on 23 December 2026: the readings page, this record's
+  dated witness for the psalm and the Alleluia verse, and the later state of
+  General Instruction chapter II are both registered and bound.
 - **Shared records.** The finding-aid index's three discrepancies (*Identity*)
   are for that file's owner.

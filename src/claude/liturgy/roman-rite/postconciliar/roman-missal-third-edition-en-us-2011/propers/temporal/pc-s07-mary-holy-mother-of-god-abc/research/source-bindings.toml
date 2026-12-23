@@ -414,7 +414,7 @@ source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scri
 loci = ["66.1-9"]
 role = "direct-witness"
 states = ["inspected", "verified"]
-context = "Hilary, Tractatus super Ps 66 (CSEL 22), read whole at research: the psalm is the prayer of prophets and apostles; illuminet vultum is the light of knowledge in darkened hearts; 'Iesum salutarem dici ... nam quod nobiscum salutare est, id apud Hebraeum Iesus est', confirmed by the angel's 'vocabis nomen eius Iesum' (Mt 1:21); all peoples without exception; on v. 7 (not sung) the earth gave its fruit first 'in ipso illo primum domino nostro, qui terrenum corpus adsumpsit nihil peccans' (Readings 1 and 2)."
+context = "Hilary, Tractatus super Ps 66 (CSEL 22), read whole at research: the psalm is the prayer of prophets and apostles; illuminet vultum is the light of knowledge in darkened hearts; 'Iesum salutarem dici ... nam quod nobiscum salutare est, id apud Hebr[ae]um Iesus est', confirmed by the angel's 'vocabis nomen eius Iesum' (Mt 1:21); all peoples without exception; on v. 7 (not sung) the earth gave its fruit first 'in ipso illo primum domino nostro, qui terrenum corpus adsumpsit nihil peccans' (Readings 1 and 2)."
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:3130ad8ce98cad92c6eb64baadad171b3b9b38574d5a5790514340a7a727cedc"
 
@@ -546,10 +546,13 @@ matching_line_count = 0
 source_fingerprint = "sha256:ecc3651273d55724127f2c8a3880dd4ac941567d2c4362203b08ece40466965e"
 
 [[bindings]]
-source_id = "work.bede.in-lucae-evangelium-expositio"
-role = "lead"
-states = ["cataloged"]
-context = "Bede, In Lucam on 2:16-21; held, not read at the locus (the homilies were read instead)."
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.19"
+loci = ["Lc.2.19"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on Lk 2:19: because Mary had read the Scriptures and knew the prophets, 'conferebat ea quae secum sunt acta de Domino cum his quae noverat a prophetis scripta de Domino'; he sets Isaiah 7, Micah and Isaiah 1 beside Gabriel's words, the shepherds' report and the manger. 'Conferebat quae legerat, et comparabat his quae audiebat et videbat.' Clean text for the sense that his Homily I.7 gives in optical text (Reading 3; scope 5.3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:ac627f0b57aae6de6bffec350edf221df7ee27e325ddce7996150b294b37b4b9"
 
 [[bindings]]
 source_id = "work.cassiodorus.expositio-psalmorum"
@@ -558,10 +561,13 @@ states = ["cataloged"]
 context = "Cassiodorus on Ps 66; held, not read."
 
 [[bindings]]
-source_id = "work.origen.homiliae-in-lucam"
-role = "lead"
-states = ["cataloged"]
-context = "Origen, Homilies on Luke 12-14 on Lk 2:16-21; held, not read; a censured writer, structural use only if read."
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.14"
+loci = ["14"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Origen, Homily 14 on Luke, in Jerome's Latin: 'Et mors igitur, et resurrectio, et circumcisio ejus, pro nobis factae sunt', on Lk 2:21, from Col 2. Aquinas cites the homily at ST III.37.1 ad 2. A writer with recorded censures: structural only. His following argument that Jesus too needed purification from 'sordes' is not used and is not to be repeated without its context."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2238f3df394925e3f21969aec254a3b4f2ae36c62ee2f2b8b8eadbb3fef16f0b"
 
 [[bindings]]
 source_id = "artifact.sedulius.carmen-paschale.the-latin-library-web-2026-12-16.book-2-html-b637bce4"
@@ -664,3 +670,282 @@ states = ["inspected", "verified"]
 context = "Greek of Cyril on Lk 2:10-14 and 2:21-24 (the Sermon III text with further catena matter), read whole at research and matched to the artifact line. At v. 21 it quotes Gal 4:4 (γενόμενον ἐκ γυναικὸς, γενόμενον ὑπὸ νόμον) for the Lawgiver under his own law, and says the Father willed τὸν ἴδιον Υἱὸν γεννηθέντα κατὰ σάρκα ἐκ γυναικός to be named Jesus, Σωτηρία λαοῦ. After v. 21, the holy Virgin, τὸ θεῖον ἡμῖν ἀποκυήσασα βρέφος, is exempt from the law of Lev 12 (vv. 22-23); and the title occurs once, at v. 22: to refer 'their purification' περὶ τῆς ἁγίας Θεοτόκου, Joseph or the Lord would be impious. No title is used at v. 21. Neither of those two sentences is in Payne Smith's English of Sermon III; they rest on the catena (Reading 1, Reading 2)."
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-23-page-for-2027-01-01.lectionary-18-html-989e8097"
+loci = ["Lectionary 18"]
+role = "official-control"
+states = ["acquired", "inspected", "verified"]
+context = "USCCB readings page for 1 January 2027, the HTML state read at context resolution and again at source registration: Lectionary 18, one form of every unit, the psalm verses 67:2-3, 5, 6, 8 in three strophes with response 2a, and the Alleluia from Heb 1:1-2. Dated witness of the citations; no wording retained."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f88b9c2527e93474932687b1ebc6ba9eae05da063c8ea8b7d7b1734a6da0d1e9"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-1.32-33"
+loci = ["Lc.1.33"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on Lk 1:33: 'Et Isaias ait: Multiplicabitur ejus imperium, et pacis non erit finis'; the reign grows 'et in singulis quibusque fidelibus, et in universa per orbem ... Ecclesia'; 'Domum namque Jacob totam Ecclesiam dicit'. He himself joins the two sources of the alternative Entrance antiphon, though by Is 9:7 and not by the verses the antiphon takes (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:a2ed5df13cfdfa2c52293d98b8cd958db5f3c03ece265df1b03dd6bdc4988c3d"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.16-17"
+loci = ["Lc.2.16"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on Lk 2:16-17: 'Neque enim cum desidia Christi est quaerenda praesentia'; the pastors of the Lord's flock find 'virginalem catholicae Ecclesiae pulchritudinem, quasi Mariam', the company of spiritual teachers 'quasi Joseph', and the Mediator's coming 'Scripturae sacrae paginis insertum, quasi in praesepio positum infantem' (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2a21b6a58f692769e6fe8a65e86f36ef6c24df6905a20725b4e5a7c1450d304e"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.20"
+loci = ["Lc.2.20"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on Lk 2:20: the shepherds glorify God because they found what they were told; the teachers of spiritual flocks rise in contemplation and return to preach, 'ad publicum pastoralis officii docendo redeunt' (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:e0ce60c96040e63ef6493d01c09fa426cfaa3edb19c0a147ebf563d2054f584b"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.21"
+loci = ["Lc.2.21"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bede, In Lucam, on Lk 2:21, read whole: the naming at circumcision goes back to Abraham; the Redeemer 'non sua quae nulla erant admissa purgavit, sed nostrae in se naturae vetustatem docuit innovandam'; the eighth day is the resurrection, his and ours; 'Jesus Salvator interpretatur, cujus nominis etiam fideles et electi quique ... participes existere gaudent, ut sicut a Christo Christiani, ita etiam a Salvatore salvati nuncupentur', in hope now and in vision then. He does not cite Numbers 6; the comparison with Num 6:27 is the editor's (Reading 2)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:819459ff6af2a00a9fb3ff559d49ead93c4109f380fc09351e56992883e0a2d4"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-corpus"
+loci = ["III.37.1.corpus"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Aquinas gives seven reasons for the circumcision: the truth of the flesh, approval of the rite, descent from Abraham, no excuse left for unbelief, the example of obedience, the remedy not refused, and 'ut, legis onus in se sustinens, alios a legis onere liberaret, secundum illud Galat. IV'. Joins Lk 2:21 to Gal 4:4-5 (Reading 2)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:d0684adfa05003b9bb09af79fa5a88bdcacdf2a99930b528074223fe2b74d9aa"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-corpus"
+loci = ["III.37.2.corpus"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Aquinas: names given by God signify a gratuitous gift; since it was given to this man 'ut per ipsum omnes salvarentur, ideo convenienter vocatum est nomen eius Iesus, idest salvator' (Reading 2)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:72949fbed1ab30d8a32a75214102ba82160a0eb7857221fddd8d10108d1e6bd8"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-1"
+loci = ["III.37.2.reply-1"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Aquinas: in all the names of the prophets 'quodammodo significatur hoc nomen Iesus'; 'admirabilis, etc.' signifies 'via et terminus nostrae salutis', the inheritance of the world to come 'in quo erit pax perfecta filiorum Dei'. Joins the names of Is 9:6 to the Name of Jesus (Reading 2)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:1841ab268d992b8b26335fc664f61b14c5746fea41722325398461c74dd5fcb0"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-3"
+loci = ["III.37.2.reply-3"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Aquinas: Abraham received his name and the commandment of circumcision together, so the Jews named children on that day, 'sicut etiam nunc pueris in Baptismo nomina imponuntur' (Reading 2)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:122d8d8cbbc5788cd8493cb25135449d3c893601960ed430eccaea52ff9c570c"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-37-1-corpus"
+loci = ["III.37.1.corpus"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "English Dominican translation of ST III.37.1, corpus, read beside the Latin."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:05713142ea8dabc62048989f995d8968e159933b36622d2ae5ddecd205449d52"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-37-2-corpus"
+loci = ["III.37.2.corpus"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "English Dominican translation of ST III.37.2, corpus, read beside the Latin."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:b2e1d2dbaeb49827dbe002772b6692a56beba10d0274a6b6a62829fa67f3e57d"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-37-2-reply-1"
+loci = ["III.37.2.reply-1"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "English Dominican translation of ST III.37.2 ad 1, read beside the Latin."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c384e88e789cf0da51fe773f65b8a23667f6de33399e5afb38a78120b4f0f960"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-1"
+loci = ["Psalm 66, explanation 1"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bellarmine on Ps 66:2, in O'Sullivan's abridged English: David asks for a Saviour; God lets his countenance shine when he regards us as friends, when he enlightens us, and when he lets us see him, 'which he did through the mystery of the Incarnation' (Baruch 3). A doctor of the Church (Reading 1; scope 5.5)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:b699be97c2ba8e8a005b65104ec88c59a55749ba23da72b16dc28550fab375a1"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-2"
+loci = ["Psalm 66, explanation 2"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Bellarmine on Ps 66:3: the way 'most undoubtedly is Christ himself', and he is also the light by which it is known, 'of which Isaias, chap. 9, says, The people that walked in darkness have seen a great light'. He joins the psalm to the Isaian source of the alternative Entrance antiphon."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:a1cc150b0395234e04ea197ad0896421e33b1eb5f5f064aea06099e6d0502a29"
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-7"
+loci = ["Psalm 66, explanation 7"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bellarmine on the close of Ps 66: the name of God, said three times, 'would also seem to foreshadow the mystery of the Most Holy Trinity'. The threefold naming spans v. 7, which is not sung."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:b0adc396b251add35f6a668ce82bdd5aab7d541d546962be9550e855143a741a"
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.66"
+loci = ["66"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "The Expositiones in Psalmos printed under Athanasius's name (authorship not examined here): the apostles speak; the psalm ἰδίωμα ... ἔχει τῆς τῶν ἱερῶν εὐλογίας, taken here as the priests' blessing, and proclaims τὴν θείαν ἀνθρώπησιν καὶ ἐπιφάνειαν. It says that the prayer stands in Judges, not Numbers. The one witness read that likens the psalm to the priestly blessing; structural only. Its lemma names David in the title."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:375fb3033b9745df526d3851245ba141f0e152b000ee41090eb99a2fe29ff9a6"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-66"
+loci = ["Psalm 66"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret (ecclesiastical writer) on Ps 66: the psalm proclaims τοῦ Θεοῦ Λόγου τὴν ἐνανθρώπησιν; in a sentence the edition brackets, God had mercy σώσας ἡμᾶς διὰ τῆς ἐκ Παρθένου παρουσίας, and this is the shining of his face. Structural only. His title names David."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:07ba65a660bc460e43e76a5a0bafc5ae1048e280ba9ab2703bc1c04840695155"
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-66"
+loci = ["66.1–66.4"]
+role = "textual-control"
+states = ["inspected", "verified"]
+context = "Eusebius on Ps 66: neither this title nor the one before it shows whose words these are, and the apostles are the speakers; the clause καὶ ἐλεήσαι ἡμᾶς in v. 2 stands neither in the Hebrew nor in the other translators and is obelized. Controls the title and the Douay-Rheims's second petition for mercy (scope 4)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c5ab2c1fdb670b0f7308023e3fb8c381573f568868692872bcaa05b4dcdce673"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-github-digitisation-2026-09-05.lxx-swete-psalmi-d9a8fe86"
+loci = ["Ps.66.1-2"]
+role = "textual-control"
+states = ["acquired", "inspected", "verified"]
+context = "Swete's Greek Psalter: the title has ψαλμὸς τῷ Δαυείδ, and the verse of petition ends without a second 'have mercy on us'. Controls the attribution to David, which the Hebrew title lacks (scope 4, 7)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:a397778b31439304f932a294673fda1dada3ce33d62705f4c3004297f6ce9881"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-19"
+loci = ["1.5.19"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Cyril, In Isaiam, on Is 9:2: light shone on those who did not know God, through Christ and the Gospel decree, and those called from the nations are far more than those who believed from Israel. Background of the alternative Entrance antiphon."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:7f7b1a2b84069c8762bd1c7516094fbc4ff3654752b00e521af4d3197dab4521"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
+loci = ["1.5.21"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Cyril, In Isaiam, on Is 9:6: the child born refutes the Manichaeans: Ὅπου γὰρ τόκος ἐκ γυναικὸς ἀληθῶς, what place is left for a coming in appearance only? The Son is given to us, for he became man not for himself (Reading 1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:e1ae21c679b9bdf5e3e07e48ba33b92d3102ae6be777ba8e46e114421db398ee"
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.10.2"
+loci = ["3.10.2"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Irenaeus quotes Lk 1:32-33: only the Son of the Most High can reign for ever, and he became the Son of man 'that man also might become the son of God'; Mary cried out 'prophesying on behalf of the Church' (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:4421b30ea52b3dc730ada074da15eb97feca24bc92a6b81a8f27bc7ea184beef"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.2"
+loci = ["4.2"]
+role = "direct-witness"
+states = ["inspected", "verified"]
+context = "Bernard on Lk 1:33, Latin: the eternal house of Jacob is those found in Jacob's faith, in whom the Lord Jesus reigns (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:4087c7f59b2d238b223711f82aebe7cdd798d7ade038a12c3ecfb0309cb40fb2"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.4.2"
+loci = ["4.2"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "English of Bernard, Super Missus est IV.2: 'that ... Jesus may reign in him, here by grace and hereafter by glory' (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:cfacd83308f874da85b49645177ed7abca54a3a9218e59af06d583d28e9b315f"
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.13"
+loci = ["2.13"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Augustine on Jn 1:12, citing Gal 4:7, 'if a son, then an heir through God': God sent his only Son 'that He might not be alone, but might have adopted brethren'. Read in English only (Reading 3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:e87038b335fdbc19edd8d6aa59ae9ee86100ed86fa1a3c0aba1e1c61fa768cef"
+
+[[bindings]]
+source_id = "passage.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.4.93"
+loci = ["4.93"]
+role = "reception"
+states = ["inspected", "verified"]
+context = "Augustine on Num 30:4: 'hic mulierem feminam dicit, etiamsi uirgo sit, more scripturarum: unde etiam de Christo est, quod ait apostolus: factum ex muliere'. His own link between Numbers and Gal 4:4, on another verse of Numbers than the appointed ones (Reading 1)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2980aebbc7909d5e4e8623099eebe0dbffffba54a48be71dfa300b28adad6c4a"
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.13-7"
+loci = ["Heb 13:7–8 (sec. 13.7)"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Theodoret on Heb 13:8: 'yesterday and today' names the human nature and 'for ever' the Godhead, and one only-begotten Son is both. Structural only (scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:236c8450502215a0b670d17bc4dece2bf6b7c12942a1aeae589e9fc5cdaaa1e3"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-13-verse-8"
+loci = ["Hebrews 13, Versus 8: Jesus Christus Heri et Hodie, Ipse et in Saecula"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Lapide on Heb 13:8: the verse speaks of Christ as man and redeemer, 'hominis enim hujus proprium nomen, illi in circumcisione inditum, est Jesus'. He denies that 'heri' means eternity, as he reports Cyril and Ambrose to say; neither was read here. Structural only (Reading 2; scope 5.8)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:bab1a44f2b061151958473fd5377e9a2f048b5e29c63c97922dad935baeee0c5"
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-19"
+loci = ["Luke 2:19"]
+role = "analogue"
+states = ["inspected", "verified"]
+context = "Lapide on Lk 2:19: Mary compared 'non oracula Prophetarum de Christo, ut vult Beda, sed dicta et visa pastorum' with what she had herself known; he claims Ambrose for this. An explicit dissent from Bede; structural only (Reading 3; scope 5.3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:ccf689d2d88c506f3f3c21ba05cc069333ba6dd240fd4492c6c6f66c60624326"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che11-html-66e8bbc4"
+loci = ["13.l1"]
+role = "direct-witness"
+states = ["acquired", "inspected", "verified"]
+context = "Aquinas on Heb 13:8, read in a copy fetched on 23 December 2026 that matches the registered hash: he who promised Joshua 'non te deseram' can help us as he helped him; or, as he taught the apostles, he teaches us; 'In hoc ergo ostendit apostolus aeternitatem Christi'. Restricted page: short quotation only (scope 5.8; Readings 1-3)."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:6dbb3726e364676f6665ed18b924d573f3e376931030be1a8bbcff247a625008"
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-03-5636017b"
+loci = ["48", "51", "53", "61", "62", "66", "68", "74", "87"]
+role = "official-control"
+states = ["acquired", "inspected", "verified"]
+context = "A later state of General Instruction (United States) chapter II, read at the same nine loci on 23 December 2026 in an Internet Archive capture that matches the registered hash; it supports what binding 6 is cited for. The two states were not compared word for word."
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"

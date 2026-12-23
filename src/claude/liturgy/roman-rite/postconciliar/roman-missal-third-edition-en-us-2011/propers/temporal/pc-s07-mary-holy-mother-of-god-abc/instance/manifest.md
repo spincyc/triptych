@@ -1,9 +1,10 @@
 # Instance manifest
 
-Authoritative identity and resolution record for this leaf, written at the
-research stage of the `proper-study` v22 production, run `0e0ad05fb611bf9b`,
-seeded at commit `833c623ec62c468d3a28093e13252e653609cd28`, on 16 December
-2026. It restates no Missal evidence: the formulary's witnesses, locators,
+Authoritative identity and resolution record for this leaf, for the
+`proper-study` v23 production, run `cc0ceefc7f798c67`, at commit
+`69b8cf05cbe054b59ffd48be97312e714e48ba40`, checked at the research stage on
+23 December 2026. It was first written on 16 December 2026 for run
+`0e0ad05fb611bf9b` (v22), which did not reach a study. It restates no Missal evidence: the formulary's witnesses, locators,
 variation check and rights disposition belong to the canonical owner named
 below, and the dated evidence for the occurrence belongs to
 [`research/context.md`](../research/context.md).
@@ -26,7 +27,7 @@ below, and the dated evidence for the occurrence belongs to
 | Language | Approved United States English governs the celebration; none of it is printed. Study texts: Douay–Rheims (Challoner), Latin incipits |
 | Territory | Dioceses of the United States of America; national calendar only |
 | Calendars | *Calendarium Romanum generale* and *Normae universales* (2002 Missal); USCCB *Liturgical Calendar* 2027 |
-| As-of date | 16 December 2026, for the occurrence of Friday 1 January 2027 |
+| As-of date | 23 December 2026, for the occurrence of Friday 1 January 2027 |
 | Rank | Solemnity (*Normae universales* no. 59, place 3); in the Octave of the Nativity (no. 35 f), which also commemorates the conferral of the Name of Jesus; holyday of obligation in the 2027 national calendar |
 | Colour | White |
 | Cycle | `ABC`: one set of readings, no. 18, the same in every Sunday cycle. 1 January 2027 falls in Year B; the letter selects nothing |
@@ -48,7 +49,7 @@ formulary's rubrics; they are Order of Mass texts, not keyed elements.
 | 1b | `entrance-antiphon-b` | Entrance Antiphon, *Lux fulgebit hodie super nos* | Cf. Is 9:1, 5 (*Nova Vulgata*; Vulgate 9:2, 6); Lk 1:33 | canonical owner | appointed alternative |
 | 2 | `collect` | Collect, *Deus, qui salutis aeternae* | composed prayer | canonical owner | required |
 | 3 | `first-reading` | First Reading | Nm 6:22-27 | this leaf | required |
-| 4 | `responsorial-psalm` | Responsorial Psalm, response v. 2a | Ps 67 (66):2-3, 5, 6, 8 | this leaf | required |
+| 4 | `responsorial-psalm` | Responsorial Psalm, response v. 2a | Ps 67 (66):2-3, 5, 6, 8, in three strophes (2-3; 5; 6 and 8) | this leaf | required |
 | 5 | `second-reading` | Second Reading | Gal 4:4-7 | this leaf | required |
 | 6 | `gospel-acclamation` | Gospel Acclamation (Alleluia) | Heb 1:1-2, abridged | this leaf | required |
 | 7 | `gospel` | Gospel | Lk 2:16-21 | this leaf | required |
@@ -70,7 +71,7 @@ audit.
 | `eucharistic-prayer-with-marian-preface` | permitted | 9, 10 and the Eucharistic Prayer | Unselected among Prayers I, II and III; the Marian Preface is said in every case |
 | `communicantes-with-roman-canon` | conditional | 10 | Said only with Prayer I; unselected |
 | `eucharistic-prayer-iv-with-preface` | not applicable | 9 | The Mass has its own Preface |
-| `nativity-preface` | not applicable | 9 | The formulary names the Marian Preface |
+| `nativity-preface` | not applicable | 9 | The formulary's own rubric names the Marian Preface, and the particular rubric governs |
 | `entrance-or-communion-chant-substitution` | permitted | 1a, 1b, 11 | Unselected; the Missal antiphons are studied |
 | `psalm-or-acclamation-chant-substitution` | permitted | 4, 6 | Unselected; no. 18 is studied |
 | `offertory-chant` | permitted | preparation of the gifts | Unselected; no Missal text |

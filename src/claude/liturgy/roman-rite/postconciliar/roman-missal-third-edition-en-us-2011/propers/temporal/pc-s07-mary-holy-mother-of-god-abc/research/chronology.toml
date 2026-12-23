@@ -54,15 +54,15 @@ sha256 = "c9d9e984613993cb364687a73137896facf0e665fd65fd1afa3435302aa0cfbf"
 
 [[appointment_dependencies]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "e9999e36ef0bc94bdeb264b9afb8023c70b7f6db036786e1e23bb2445d53d5b6"
+sha256 = "38c274a3f3c08c6c540310d0e5374ce5d305f5a2907c3cd3850c9e8cd7cd46a8"
 
 [[appointment_dependencies]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
-sha256 = "6eeca0e7d9ddb09c9693f96e661bee2247990841e64443ac25b3773c2ebeb5eb"
+sha256 = "c9e7d9f180bde88063459438fd5d6d8516a1a9474235ff323533a33bb61a3d6c"
 
 [[appointment_dependencies]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
-sha256 = "d2333c6b20761466ea012fd38b01c2a183a789371e0360619c50794318efc033"
+sha256 = "171d9d3713307acc450ba35475b2a38c77adb40a17ba4add60a147b91459a1a2"
 
 [[appointment_dependencies]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
@@ -70,7 +70,7 @@ sha256 = "bc6b643fc18555558d31b7bd2e186eb3770423920f94fb8524907fd697ec9e60"
 
 [[appointment_dependencies]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
-sha256 = "e6c061eaa27aaa0bebd4e22b83c6fa11346db9b56eb3d1859577ef606df036b3"
+sha256 = "7daed9865e5e881abb7cd8d882214058b37dd3c718a2e1b4c77fe283e706c4b6"
 
 [[elements]]
 key = "entrance-antiphon-a"
@@ -338,28 +338,28 @@ sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-u
 
 [[elements.claims.reaches]]
 locus = "Ps.66.2"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.claims.reaches]]
 locus = "Ps.66.3"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.claims.reaches]]
 locus = "Ps.66.5"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.claims.reaches]]
 locus = "Ps.66.6"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.claims.reaches]]
 locus = "Ps.66.8"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.publication_claims]]
 relation = "composition"
@@ -414,28 +414,28 @@ sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-u
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.66.2"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.66.3"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.66.5"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.66.6"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.66.8"
-inherited = false
-scope = "Ps.66.2-3 Ps.66.5-6 Ps.66.8"
+inherited = true
+scope = "Ps.66"
 
 [[elements]]
 key = "second-reading"
@@ -454,7 +454,7 @@ title = "The Epistle to the Galatians"
 label = "A.D. 49-50"
 date = "49 A.D. to 50 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
@@ -487,7 +487,7 @@ title = "The Epistle to the Galatians"
 label = "about A.D. 53, 54"
 date = "53 A.D. to 54 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -517,10 +517,43 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
 label = "(1 and 2 Corinthians; Galatians), 56"
 date = "56 A.D."
 precision = "year"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -550,12 +583,78 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
-label = "A.D. 57 or 58"
-date = "57 A.D. to 58 A.D."
-precision = "interval"
-disposition = "alternate"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
 
@@ -586,11 +685,110 @@ title = "The Epistle to the Galatians"
 label = "anno Christi 58"
 date = "58 A.D."
 precision = "year"
-disposition = "preferred"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
-sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.prooemium-galatians-ad-58", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
 
 [[elements.claims.reaches]]
 locus = "Gal.4.4"
@@ -619,7 +817,7 @@ title = "The Epistle to the Galatians"
 label = "A.D. 49-50"
 date = "49 A.D. to 50 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
@@ -652,7 +850,7 @@ title = "The Epistle to the Galatians"
 label = "about A.D. 53, 54"
 date = "53 A.D. to 54 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -682,10 +880,43 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
 label = "(1 and 2 Corinthians; Galatians), 56"
 date = "56 A.D."
 precision = "year"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -715,12 +946,78 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
-label = "A.D. 57 or 58"
-date = "57 A.D. to 58 A.D."
-precision = "interval"
-disposition = "alternate"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
 
@@ -751,11 +1048,110 @@ title = "The Epistle to the Galatians"
 label = "anno Christi 58"
 date = "58 A.D."
 precision = "year"
-disposition = "preferred"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
-sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.prooemium-galatians-ad-58", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
 
 [[elements.publication_claims.reaches]]
 locus = "Gal.4.4"
@@ -791,10 +1187,56 @@ publication_reason = ""
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
 title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -810,6 +1252,98 @@ locus = "Heb.1.2"
 inherited = true
 scope = "Heb"
 
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
@@ -817,11 +1351,57 @@ title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
 
 [[elements.publication_claims.reaches]]
 locus = "Heb.1.1"
@@ -981,27 +1561,27 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.17"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.18"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.19"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.20"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims]]
 relation = "narrated-event"
@@ -1019,27 +1599,27 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.17"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.18"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.19"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims.reaches]]
 locus = "Luke.2.20"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.publication_claims]]
 relation = "composition"
@@ -1171,16 +1751,124 @@ publication_reason = ""
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
 title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
 
 [[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
 locus = "Heb.13.8"
 inherited = true
 scope = "Heb"
@@ -1192,11 +1880,47 @@ title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
 
 [[elements.publication_claims.reaches]]
 locus = "Heb.13.8"
