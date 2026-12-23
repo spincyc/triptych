@@ -385,6 +385,7 @@ body:has(.reader-instrument) > .site-footer,
 }
 .reader-instrument[data-reader-mode="missal"] .reader-identity .reader-context { display: none; }
 .reader-instrument .reader-inline-sources { display: none; }
+.witness-context-repeats { display: none; }
 @media screen {
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-inline-sources {
     display: flex;
@@ -410,6 +411,11 @@ body:has(.reader-instrument) > .site-footer,
     :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .ordinary-locus, details.translation-apparatus) {
     display: none;
   }
+  /* A note word for word the same as one above it is said once and counted there. */
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
+    .unit-witness-context.is-repeated { display: none; }
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
+    .witness-context-repeats { display: inline; }
   .reader-instrument[data-reader-mode="missal"]:has(.reader-inline-sources input:not(:checked))
     .ordinary-element > .proper-name > .proper-ref {
     display: none;

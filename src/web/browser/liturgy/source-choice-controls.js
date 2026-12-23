@@ -1993,7 +1993,25 @@
   // One study notice for the whole selection, including both comparison
   // sides and every territorial branch. A dated USCCB page belongs to Day,
   // never to an undated formulary or to an earlier Missal.
+  /** Marks a witness note that repeats one above it, and counts them on the first. */
+  function markRepeatedNotes(content) {
+    const said = new Map();
+    Array.from(content.querySelectorAll('.unit-witness-context')).forEach(function (note) {
+      const words = note.textContent;
+      if (!said.has(words)) { said.set(words, { note: note, repeats: 0 }); return; }
+      said.get(words).repeats += 1;
+      note.classList.add('is-repeated');
+    });
+    said.forEach(function (one) {
+      if (!one.repeats) return;
+      one.note.appendChild(root.Triptych.el('span', 'witness-context-repeats', one.repeats === 1
+        ? ' The same is true of one more text below.'
+        : ' The same is true of ' + one.repeats + ' more texts below.'));
+    });
+  }
+
   function replaceReading(reading, content, runtime) {
+    markRepeatedNotes(content);
     const state = runtime.normalized && runtime.normalized.state;
     const selections = state ? [state].concat(state.comparison?.sides || []) : [];
     const edition = runtime.bibles.find(row => row.language === 'es' &&
