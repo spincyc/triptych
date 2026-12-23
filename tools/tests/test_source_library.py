@@ -93,6 +93,61 @@ class SourceLibraryTests(unittest.TestCase):
             check=False,
         )
 
+    def test_one_bindings_file_gets_the_same_errors_alone_as_in_a_whole_load(self) -> None:
+        """`validate --bindings` may read less; it may not find less."""
+        self.add_valid_vertical_fixture()
+        path = self.root / "src/gpt/theology/demo/research/source-bindings.toml"
+        clean = path.read_text(encoding="utf-8")
+        manifests = {
+            one: one.read_text(encoding="utf-8") for one in self.root.rglob("*.toml") if one != path
+        }
+        passage = next(one for one in manifests if one.name == "10-6.toml")
+        edition = next(one for one in manifests if one.name == "edition.toml")
+
+        def rebind(old: str, new: str):
+            self.assertIn(old, clean)
+            return lambda: path.write_text(clean.replace(old, new, 1), encoding="utf-8")
+
+        cases = {
+            "clean": lambda: None,
+            "unknown source": rebind(f'source_id = "{PASSAGE_ID}"', 'source_id = "passage.nobody.nothing.none.1"'),
+            "work bound as inspected": rebind(f'source_id = "{PASSAGE_ID}"', 'source_id = "work.augustine.de-civitate-dei"'),
+            "locus outside the work's pattern": rebind(f'loci = ["{LOCUS}"]', 'loci = ["chapter six"]'),
+            "wrong search count": rebind("matching_line_count = 0", "matching_line_count = 3"),
+            "duplicate state": rebind('states = ["inspected", "verified"]', 'states = ["inspected", "inspected"]'),
+            "wrong document": rebind('document = "theology/demo"', 'document = "theology/other"'),
+            "ancestor changed under a pin": lambda: edition.write_text(
+                manifests[edition].replace("Marcus Dods", "Another Hand"), encoding="utf-8"),
+            "cited record removed": passage.unlink,
+            "no main.tex": (self.root / "src/gpt/theology/demo/main.tex").unlink,
+        }
+        prefix = path.relative_to(self.root).as_posix() + ": "
+        for name, break_it in cases.items():
+            with self.subTest(name):
+                break_it()
+                whole = [e for e in SOURCE_LIBRARY.load_library(self.root).errors if e.startswith(prefix)]
+                alone = [e for e in SOURCE_LIBRARY.load_bound_library(self.root, path).errors if e.startswith(prefix)]
+                self.assertEqual(alone, whole)
+                self.assertEqual(bool(whole), name != "clean", whole)
+                result = self.run_cli("validate", "--bindings", str(path))
+                self.assertEqual(result.returncode, int(name != "clean"), result.stderr)
+                path.write_text(clean, encoding="utf-8")
+                for one, text in manifests.items():
+                    one.write_text(text, encoding="utf-8")
+
+    def test_records_read_by_name_refuse_to_be_enumerated(self) -> None:
+        self.add_valid_vertical_fixture()
+        library = SOURCE_LIBRARY.named_library(self.root)
+        whole = SOURCE_LIBRARY.load_library(self.root)
+        for source_id, record in whole.records.items():
+            self.assertEqual(library.records[source_id], record)
+            self.assertEqual(SOURCE_LIBRARY.source_fingerprint(library, source_id),
+                             SOURCE_LIBRARY.source_fingerprint(whole, source_id))
+        self.assertNotIn("work.nobody.nothing", library.records)
+        for enumerate_it in (list, len, lambda r: list(r.values()), lambda r: list(r.items())):
+            with self.assertRaises(SOURCE_LIBRARY.WholeLibraryRequired):
+                enumerate_it(library.records)
+
     def add_valid_vertical_fixture(self, passage_text: str = "The City offers Sacrifice.") -> bytes:
         artifact_bytes = (
             "No match here.\n"
