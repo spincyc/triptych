@@ -282,7 +282,12 @@ elif args in ([".github/scripts/pages-native-reference.py"], ["--digest"]):
         Path(str(reference) + ".sha256").write_text(digest + "\n")
     with open(os.environ["GITHUB_OUTPUT"], "a") as output:
         output.write("native-reference-sha256=" + digest + "\n")
+elif args == ["tools/tpt", "source-library", "prepare"]:
+    (root / "library-prepared").touch()
 elif tuple(args) in allowed:
+    if args[1:] in (["source-library", "validate"], ["check-calendar-masses"], ["mass-propers", "structure", "--check"]):
+        if not (root / "library-prepared").is_file():
+            raise SystemExit("a source-library consumer ran before its shared producer")
     writer = "PAGES_WRITER_REFERENCE_FD" in os.environ
     if writer and args not in json.loads(os.environ["DEPLOYMENT_TEST_WRITER_CHECKS"]):
         raise SystemExit("canonical source check unexpectedly ran in the writer checkout")

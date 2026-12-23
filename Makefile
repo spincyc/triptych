@@ -819,6 +819,7 @@ help:
 		'make check-artifact-delivery  Validate external evidence delivery metadata without hydration' \
 		'make check-snapshot-delivery  Validate exact historical-input delivery metadata without archives or network' \
 		'make check-papal-inputs  Validate mechanically extracted release records against current canonical selections' \
+		'make source-library  Build the shared source-library cache once for the checks that read it' \
 		'make check-source-library  Test reusable source-library tooling' \
 		'make check-source-inventory  Replay the exhaustive legacy-source inventory' \
 		'make check-source-inventory-tool  Test legacy-source inventory tooling' \

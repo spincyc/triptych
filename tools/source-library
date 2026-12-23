@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
 import dataclasses
 import datetime as dt
 import functools
+import gc
 import hashlib
 import ipaddress
 import json
@@ -55,6 +57,15 @@ EXAMPLES = {
                 "... 5 more lines",
             ),
             "validation covers the whole library; --full-evidence also checks external witness bytes",
+        ),
+    ),
+    "prepare": (
+        Example(
+            "tools/source-library prepare",
+            (
+                "source-library cache: current",
+            ),
+            "`make source-library` runs this once before the checks that share the entry",
         ),
     ),
     "fingerprint": (
@@ -396,6 +407,56 @@ class Binding:
     data: dict[str, Any]
 
 
+class _WithheldText:
+    """Stands where passage text was left on disk; any use of it is refused.
+
+    A missing key or a None would let a caller conclude that the passage has no
+    text. This value is neither, and it cannot be printed, compared by content,
+    iterated or serialized into an answer.
+    """
+
+    __slots__ = ()
+
+    def _refuse(self, *_args: Any, **_kwargs: Any) -> Any:
+        raise SourceLibraryQueryError(
+            "passage text was deferred; read it with record_data(library, record)"
+        )
+
+    __str__ = __format__ = __iter__ = __len__ = __getitem__ = __contains__ = _refuse
+    __bool__ = __add__ = __radd__ = __eq__ = __ne__ = _refuse
+    __hash__ = object.__hash__
+
+    def __repr__(self) -> str:
+        return "<passage text deferred>"
+
+
+_WITHHELD_TEXT = _WithheldText()
+_DEFERRED_FIELDS = ("text", "transcription_segments")
+
+
+class _DeferredText:
+    """Exact passage rows, read back from the open cache entry when asked for.
+
+    The descriptor stays open, so an entry pruned or replaced while the library
+    is in use still answers with the bytes that library was loaded from.
+    """
+
+    def __init__(self, handle) -> None:
+        self._descriptor = os.dup(handle.fileno())
+        self.spans: dict[str, tuple[int, int]] = {}
+
+    def __del__(self) -> None:
+        with contextlib.suppress(AttributeError, OSError):
+            os.close(self._descriptor)
+
+    def data(self, record_id: str) -> dict[str, Any]:
+        offset, length = self.spans[record_id]
+        key, row = _cache_row(os.pread(self._descriptor, length, offset))
+        if key != record_id:
+            raise SourceLibraryQueryError(f"deferred passage row is not {record_id}")
+        return _cache_record_data(row)
+
+
 @dataclasses.dataclass
 class Library:
     """Loaded records, bindings, and deterministic validation errors."""
@@ -408,6 +469,10 @@ class Library:
     payload_paths: set[Path] = dataclasses.field(default_factory=set)
     external_payloads: dict[str, dict[str, Any]] = dataclasses.field(default_factory=dict)
     errors: list[str] = dataclasses.field(default_factory=list)
+    # Set only by `load_library(..., defer_text=True)`.
+    deferred_text: _DeferredText | None = dataclasses.field(
+        default=None, compare=False, repr=False
+    )
 
     def relative(self, path: Path) -> str:
         try:
@@ -1815,6 +1880,14 @@ def _corpus_snapshot(library: Library, members: Sequence[str]) -> str | None:
     return f"sha256:{hashlib.sha256(payload).hexdigest()}"
 
 
+def record_data(library: Library, record: Record) -> dict[str, Any]:
+    """The record's complete table, including text a deferred load left on disk."""
+    deferred = library.deferred_text
+    if deferred is None or record.record_id not in deferred.spans:
+        return record.data
+    return deferred.data(record.record_id)
+
+
 def source_fingerprint(
     library: Library,
     source_id: str,
@@ -1844,7 +1917,7 @@ def source_fingerprint(
         if expanded:
             payload = json.dumps(
                 {
-                    "record": record.data,
+                    "record": record_data(library, record),
                     "dependencies": [
                         {"id": dependency, "fingerprint": _cache[dependency]}
                         for dependency in dependencies
@@ -4121,49 +4194,240 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
 _CACHE_HEADER = '{"records":{\n'
 
 
-def _write_library_cache(handle, library: Library) -> None:
-    """Keep one JSON document, with one record per line in manifest order."""
+def _write_library_cache(handle, library: Library) -> dict[str, tuple[int, int]]:
+    """Keep one JSON document, with one record per line in manifest order.
+
+    Returns where each transcribed passage landed. The encoder writes ASCII, so
+    a character count is a byte count.
+    """
     encode = json.JSONEncoder(separators=(",", ":"), allow_nan=False).encode
     handle.write(_CACHE_HEADER)
+    offset = len(_CACHE_HEADER)
+    spans: dict[str, tuple[int, int]] = {}
     for index, (key, record) in enumerate(library.records.items()):
-        if index:
-            handle.write(",")
-        handle.write(encode(key) + ":" + encode(_cache_record(record)) + "\n")
+        line = ("," if index else "") + encode(key) + ":" + encode(_cache_record(record)) + "\n"
+        handle.write(line)
+        if "transcription_segments" in record.data:
+            spans[key] = (offset, len(line))
+        offset += len(line)
     metadata = _library_as_json(library, include_records=False)
     del metadata["records"]
     metadata["record_count"] = len(library.records)
     handle.write("},\n" + encode(metadata)[1:])
+    return spans
 
 
-def _read_library_cache(handle) -> Library:
-    """Restore each record before reading the next, bounding the parse buffer."""
+def _cache_row(line: bytes) -> tuple[str, dict[str, Any]]:
+    """One record line of an entry, with or without its leading separator."""
+    item = json.loads(b"{" + line.removeprefix(b",") + b"}")
+    if len(item) != 1:
+        raise ValueError("expected one library record")
+    return item.popitem()
+
+
+def _cache_rows(handle):
+    """Yield every (id, row, offset, length), then the metadata as (None, ...).
+
+    Every reader goes through this walk, so a missing, repeated, mismatched or
+    truncated record is refused however little of the entry the caller wanted.
+    """
     if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
         raise ValueError("invalid library cache header")
-    records = {}
+    offset = len(_CACHE_HEADER)
+    seen: set[str] = set()
     for line in handle:
         if line == b"},\n":
             break
-        if records:
-            if not line.startswith(b","):
-                raise ValueError("missing library record separator")
-            line = line[1:]
-        item = json.loads(b"{" + line + b"}")
-        if len(item) != 1:
-            raise ValueError("expected one library record")
-        key, row = item.popitem()
-        if (key in records or key != row["record_id"] or key != row["data"]["id"]
+        if seen and not line.startswith(b","):
+            raise ValueError("missing library record separator")
+        key, row = _cache_row(line)
+        if (key in seen or key != row["record_id"] or key != row["data"]["id"]
                 or row["record_type"] != row["data"]["record_type"]):
             raise ValueError("duplicate or mismatched library record")
-        records[key] = _restore_record(row)
+        seen.add(key)
+        yield key, row, offset, len(line)
+        offset += len(line)
     else:
         raise ValueError("truncated library cache")
     metadata = json.loads(b"{" + handle.read())
-    if metadata["record_count"] != len(records) or "records" in metadata:
+    if metadata["record_count"] != len(seen) or "records" in metadata:
         raise ValueError("inconsistent library record count")
-    metadata["records"] = {}
-    library = _library_from_json(metadata, consume=True)
+    yield None, metadata, offset, 0
+
+
+def _read_library_cache(handle, *, deferred: _DeferredText | None = None) -> Library:
+    """Restore each record before reading the next, bounding the parse buffer."""
+    records: dict[str, Record] = {}
+    with _collector_paused():
+        for key, row, offset, length in _cache_rows(handle):
+            if key is None:
+                metadata = row
+                break
+            if deferred is not None and "transcription_segments" in row["data"]:
+                deferred.spans[key] = (offset, length)
+                row.pop("joined_text_sha256", None)
+                for name in _DEFERRED_FIELDS:
+                    if name in row["data"]:
+                        row["data"][name] = _WITHHELD_TEXT
+            records[key] = _restore_record(row)
+        metadata["records"] = {}
+        library = _library_from_json(metadata, consume=True)
     library.records = records
+    library.deferred_text = deferred
     return library
+
+
+@contextlib.contextmanager
+def _collector_paused():
+    """Build a large acyclic graph without rescanning it as it grows.
+
+    A load creates millions of containers and frees almost none, so each
+    collection walks the whole library to find nothing.
+    """
+    enabled = gc.isenabled()
+    gc.disable()
+    try:
+        yield
+    finally:
+        if enabled:
+            gc.enable()
+
+
+_CACHE_READ_ERRORS = (OSError, ValueError, KeyError, TypeError, AttributeError, IndexError)
+
+
+def _open_library_cache(entry: Path, *, defer_text: bool = False) -> Library | None:
+    """The library *entry* holds, or None where it is absent or unreadable."""
+    try:
+        with entry.open("rb") as handle:
+            return _read_library_cache(
+                handle, deferred=_DeferredText(handle) if defer_text else None
+            )
+    except _CACHE_READ_ERRORS:
+        return None
+
+
+@dataclasses.dataclass
+class _LibrarySummary:
+    counts: dict[str, int]
+    bindings: int
+    external_payloads: int
+    errors: list[str]
+
+
+def _cached_summary(entry: Path) -> _LibrarySummary | None:
+    """What `validate` reports, from an entry read one record at a time."""
+    counts: dict[str, int] = defaultdict(int)
+    try:
+        with entry.open("rb") as handle, _collector_paused():
+            for key, row, _offset, _length in _cache_rows(handle):
+                if key is None:
+                    return _LibrarySummary(
+                        counts,
+                        len(row["bindings"]),
+                        len(row["external_payloads"]),
+                        list(row["errors"]),
+                    )
+                counts[row["record_type"]] += 1
+    except _CACHE_READ_ERRORS:
+        pass
+    return None
+
+
+@contextlib.contextmanager
+def _sole_builder(entry: Path):
+    """Let one process build an entry while the others wait to read it.
+
+    Without this, every checker that starts after an edit parses the same
+    corpus beside the others. The lock file sits beside the cache directory,
+    which stays absent until there is an entry to put in it. Where a lock
+    cannot be taken, each process builds for itself as before.
+    """
+    handle = None
+    try:
+        import fcntl
+
+        lock = entry.parent.with_name(entry.parent.name + ".lock")
+        lock.parent.mkdir(parents=True, exist_ok=True)
+        handle = lock.open("a")
+        fcntl.flock(handle, fcntl.LOCK_EX)
+    except (ImportError, OSError):
+        pass
+    else:
+        # Only a builder writes these and this is now the only builder, so
+        # whatever is here was left by one that was killed.
+        for stale in entry.parent.glob(f"{LIBRARY_CACHE_VERSION}-*.tmp"):
+            with contextlib.suppress(OSError):
+                stale.unlink()
+    try:
+        yield
+    finally:
+        if handle is not None:
+            handle.close()
+
+
+def _sibling_library(
+    entry: Path, check_binding_fingerprints: bool, *, defer_text: bool
+) -> Library | None:
+    """Answer from this same tree's other validation mode, where that is exact.
+
+    The two modes differ only in the binding-fingerprint errors. When that last
+    validation finds none, one entry is both, so it is linked under the second
+    name instead of being written again. Otherwise the caller builds.
+    """
+    stem = entry.name.removesuffix("-fp.json").removesuffix("-nofp.json")
+    other = entry.with_name(f"{stem}-{'nofp' if check_binding_fingerprints else 'fp'}.json")
+    library = _open_library_cache(other, defer_text=defer_text)
+    if library is None:
+        return None
+    if check_binding_fingerprints:
+        held = len(library.errors)
+        _validate_binding_fingerprints(library)
+        if len(library.errors) != held:
+            return None
+    elif library.errors:
+        return None
+    with contextlib.suppress(OSError):
+        entry.unlink(missing_ok=True)
+        os.link(other, entry)
+        prune_cache(entry.parent, keep=4)
+    return library
+
+
+def _store_library(entry: Path, library: Library, *, defer_text: bool) -> None:
+    """Keep *library* under *entry* when JSON holds it exactly."""
+    aside: Path | None = None
+    try:
+        if not _library_roundtrips_json(library):
+            return
+        entry.parent.mkdir(parents=True, exist_ok=True)
+        # Written aside and renamed: these run in parallel, and a
+        # half-written entry read by a sibling is a wrong answer.
+        aside = entry.with_suffix(f".{os.getpid()}.tmp")
+        with aside.open("w", encoding="utf-8") as handle:
+            spans = _write_library_cache(handle, library)
+        if defer_text:
+            with aside.open("rb") as handle:
+                deferred = _DeferredText(handle)
+        os.replace(aside, entry)
+        aside = None
+        if defer_text:
+            # A miss hands back the same kind of library a hit does.
+            deferred.spans = spans
+            for record_id in spans:
+                data = library.records[record_id].data
+                for name in _DEFERRED_FIELDS:
+                    if name in data:
+                        data[name] = _WITHHELD_TEXT
+            library.deferred_text = deferred
+        # Four, not two: this cache keeps a `-fp` and a `-nofp` name per
+        # tree, both in active use, so two leaves no spare at all and any
+        # third fingerprint evicts a live entry.
+        prune_cache(entry.parent, keep=4)
+    except (OSError, TypeError, ValueError, RecursionError):
+        if aside is not None:
+            with contextlib.suppress(OSError):
+                aside.unlink(missing_ok=True)
 
 
 _UNSET_CACHE_ENTRY = object()
@@ -4175,17 +4439,24 @@ def load_library(
     check_binding_fingerprints: bool = True,
     check_external_bytes: bool = False,
     fetch: bool = False,
+    defer_text: bool = False,
     _cache_entry: object = _UNSET_CACHE_ENTRY,
 ) -> Library:
     """Load and validate the source graph rooted at *root*.
 
     The result is cached on disk under ignored `build/`, keyed by a stat
-    fingerprint of the trees it reads. Loading parses 8,632 TOML manifests and
-    validates the graph over them: three seconds, and every tool that answers
-    any question about a source pays it in a fresh process. One workflow gate
-    runs the content preflight nine times, of which `bindings-valid` alone
-    was 3.16s of the 3.6s; the shell suite runs hundreds of such tools. The
-    fingerprint costs 60ms and the cached load about 50ms.
+    fingerprint of the trees it reads, because every tool that answers any
+    question about a source asks for it in a fresh process. After an edit, one
+    process builds the new entry while others wait for it, and `_ParsedRecords`
+    parses only the authors whose manifests changed; every validation still
+    runs over the whole graph. For the 173,000 manifests held in December 2026
+    a build from nothing measured 276 CPU seconds.
+
+    `defer_text=True` leaves passage `text` and `transcription_segments`, about
+    three quarters of the library's memory, in the cache entry. Those fields
+    then refuse use; `record_data` reads the exact table back and
+    `source_fingerprint` already does. It changes nothing where no entry can be
+    kept.
 
     A cached library is written only when it survives its own round trip ---
     `_library_from_json(_library_as_json(library)) == library`, compared with
@@ -4221,13 +4492,59 @@ def load_library(
             else _cache_entry
         )
     )
-    if entry is not None:
-        try:
-            with entry.open("rb") as handle:
-                return _read_library_cache(handle)
-        except (OSError, ValueError, KeyError, TypeError):
-            pass
+    if entry is None:
+        return _build_library(
+            root,
+            check_binding_fingerprints=check_binding_fingerprints,
+            check_external_bytes=check_external_bytes,
+            fetch=fetch,
+        )
+    library = _open_library_cache(entry, defer_text=defer_text)
+    if library is not None:
+        return library
+    with _sole_builder(entry):
+        # Another process may have built it while this one waited.
+        library = _open_library_cache(entry, defer_text=defer_text)
+        if library is not None:
+            return library
+        library = _sibling_library(
+            entry, check_binding_fingerprints, defer_text=defer_text
+        )
+        if library is None:
+            library = _build_library(
+                root, check_binding_fingerprints=check_binding_fingerprints, entry=entry
+            )
+            _store_library(entry, library, defer_text=defer_text)
+    return library
 
+
+def _build_library(
+    root: Path,
+    *,
+    check_binding_fingerprints: bool,
+    check_external_bytes: bool = False,
+    fetch: bool = False,
+    entry: Path | None = None,
+) -> Library:
+    """Load and validate every record, reusing parses an earlier *entry* holds."""
+    with _collector_paused():
+        return _build_library_from_sources(
+            root,
+            check_binding_fingerprints=check_binding_fingerprints,
+            check_external_bytes=check_external_bytes,
+            fetch=fetch,
+            entry=entry,
+        )
+
+
+def _build_library_from_sources(
+    root: Path,
+    *,
+    check_binding_fingerprints: bool,
+    check_external_bytes: bool,
+    fetch: bool,
+    entry: Path | None,
+) -> Library:
     library = Library(
         root=root,
         source_root=root / "src/sources",
@@ -4280,30 +4597,6 @@ def load_library(
         _validate_external_witness_bytes(library, fetch=fetch)
         _validate_support_artifact_references(library, check_external_bytes=True)
     library.errors.sort()
-
-    if entry is not None:
-        aside: Path | None = None
-        try:
-            if _library_roundtrips_json(library):
-                entry.parent.mkdir(parents=True, exist_ok=True)
-                # Written aside and renamed: these run in parallel, and a
-                # half-written entry read by a sibling is a wrong answer.
-                aside = entry.with_suffix(f".{os.getpid()}.tmp")
-                with aside.open("w", encoding="utf-8") as handle:
-                    _write_library_cache(handle, library)
-                os.replace(aside, entry)
-                aside = None
-                # Four, not two: this cache writes a `-fp` and a `-nofp` variant per
-                # tree, both in active use, so two leaves no spare at all and any
-                # third fingerprint evicts a live entry.
-                prune_cache(entry.parent, keep=4)
-        except (OSError, TypeError, ValueError, RecursionError):
-            if aside is not None:
-                try:
-                    aside.unlink(missing_ok=True)
-                except OSError:
-                    pass
-
     return library
 
 
@@ -4565,7 +4858,7 @@ def search_rows(library: Library, source_id: str, query: str, *, case_sensitive:
     return rows
 
 
-def _print_errors(library: Library) -> int:
+def _print_errors(library: Library | _LibrarySummary) -> int:
     for error in library.errors:
         print(f"source-library error: {error}", file=sys.stderr)
     return 1
@@ -4586,7 +4879,7 @@ def _print_rows(rows: Sequence[dict[str, Any]], output_format: str, fields: Sequ
 
 
 def _validated_library(args: argparse.Namespace) -> Library | None:
-    library = load_library(Path(args.root))
+    library = load_library(Path(args.root), defer_text=True)
     if library.errors:
         _print_errors(library)
         return None
@@ -4607,20 +4900,50 @@ def command_validate(args: argparse.Namespace) -> int:
         print(f"source-library valid: scope={args.bindings} bindings={len(library.bindings)}; "
               "the rest of the library was not read")
         return 0
-    library = load_library(
-        Path(args.root), check_external_bytes=args.full_evidence, fetch=args.fetch
-    )
-    if library.errors:
-        return _print_errors(library)
-    counts = defaultdict(int)
-    for record in library.records.values():
-        counts[record.record_type] += 1
-    summary = " ".join(f"{kind}={counts[kind]}" for kind in sorted(RECORD_TYPES))
+    root = Path(args.root).resolve()
+    entry = None if args.full_evidence else _library_cache_entry(root, True)
+    summary = _cached_summary(entry) if entry is not None else None
+    if summary is None:
+        library = load_library(
+            root,
+            check_external_bytes=args.full_evidence,
+            fetch=args.fetch,
+            _cache_entry=entry,
+        )
+        counts: dict[str, int] = defaultdict(int)
+        for record in library.records.values():
+            counts[record.record_type] += 1
+        summary = _LibrarySummary(
+            counts, len(library.bindings), len(library.external_payloads), library.errors
+        )
+    if summary.errors:
+        return _print_errors(summary)
+    described = " ".join(f"{kind}={summary.counts[kind]}" for kind in sorted(RECORD_TYPES))
     external_summary = ""
-    if library.external_payloads:
+    if summary.external_payloads:
         mode = "bytes-verified" if args.full_evidence else "metadata-only"
-        external_summary = f" external-witnesses={len(library.external_payloads)}:{mode}"
-    print(f"source-library valid: {summary} bindings={len(library.bindings)}{external_summary}")
+        external_summary = f" external-witnesses={summary.external_payloads}:{mode}"
+    print(f"source-library valid: {described} bindings={summary.bindings}{external_summary}")
+    return 0
+
+
+def command_prepare(args: argparse.Namespace) -> int:
+    """Build the shared entry once, before the checks that will read it.
+
+    A graph with errors is still prepared: `validate` and each consumer own the
+    refusal, and reporting it here too would hide which check found it.
+    """
+    root = Path(args.root).resolve()
+    entry = _library_cache_entry(root, True)
+    if entry is None:
+        print("source-library cache: not kept for this tree")
+        return 0
+    if entry.is_file():
+        print("source-library cache: current")
+        return 0
+    errors = len(load_library(root, _cache_entry=entry).errors)
+    noted = f"; {errors} validation error(s), reported by validate" if errors else ""
+    print(f"source-library cache: {'built' if entry.is_file() else 'not kept'}{noted}")
     return 0
 
 
@@ -4641,6 +4964,7 @@ def command_fingerprint(args: argparse.Namespace) -> int:
     library = load_library(
         Path(args.root),
         check_binding_fingerprints=False,
+        defer_text=True,
     )
     if library.errors:
         _print_errors(library)
@@ -4715,6 +5039,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--bindings", metavar="PATH",
         help="validate one research/source-bindings.toml over only the records it reaches",
     )
+
+    prepare = with_examples(
+        subparsers.add_parser("prepare", help="build the shared library cache for later commands"),
+        EXAMPLES["prepare"],
+    )
+    prepare.set_defaults(function=command_prepare)
 
     fingerprint = with_examples(
         subparsers.add_parser(
