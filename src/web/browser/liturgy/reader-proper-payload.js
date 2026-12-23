@@ -12,7 +12,7 @@
   const DEFAULT_PACK_BUCKETS = 128;
   const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   const SHA = /^[a-f0-9]{64}$/;
-  const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'coverage', 'forms'];
+  const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'titles', 'coverage', 'forms'];
   const UTF8_ENCODER = typeof TextEncoder === 'function' ? new TextEncoder() : null;
 
   function fnv1a32(text) {
@@ -72,7 +72,7 @@
     return {
       key: mass.key, name: mass.name, kind: mass.kind,
       season: mass.season ?? null, date: mass.date ?? null,
-      listing: mass.listing ?? null,
+      listing: mass.listing ?? null, titles: mass.titles ?? null,
       coverage: mass.coverage,
       forms: (mass.forms || []).map(function (form) {
         return { id: form.id, name: form.name, ordinal: form.ordinal };
@@ -442,6 +442,7 @@
           typeof descriptor.name !== 'string' || !descriptor.name ||
           typeof descriptor.kind !== 'string' || !descriptor.kind ||
           (descriptor.listing !== null && !object(descriptor.listing)) ||
+          (descriptor.titles !== null && !object(descriptor.titles)) ||
           !object(descriptor.coverage) || !Array.isArray(descriptor.forms) ||
           descriptor.forms.some(function (form) {
             return !object(form) || !same(Object.keys(form).sort(), ['id', 'name', 'ordinal']) ||

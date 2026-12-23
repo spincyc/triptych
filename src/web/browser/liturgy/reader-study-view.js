@@ -180,7 +180,7 @@
             conclusion_group: group.conclusion_group || null,
             execution: group.execution || null,
             members: group.members.map(function (member) {
-              return {id: member.id, label: member.of_name, selected: selectedFacts(member.selected),
+              return {id: member.id, label: member.of_name && root.Triptych?.titleOf ? root.Triptych.titleOf(member.of_name).text : member.of_name, selected: selectedFacts(member.selected),
                 sourceHooks: sourceFacts(member.sourceHooks),
                 ...(member.nameExecution ? {nameExecutionFacts: nameExecutionFacts(member.nameExecution)} : {}),
                 ...(member.executionSource ? {executionFacts: executionFacts(member.executionSource)} : {})};
@@ -458,7 +458,7 @@
       const taken = source && source.proper.taken_from;
       if (taken && taken.mass !== source.mass.key) {
         const lender = (context.structure.masses || []).find(function (one) { return one.key === taken.mass; });
-        add('This Mass shares the text with ' + (lender && lender.name || spoken(taken.mass)) + '.');
+        add('This Mass shares the text with ' + (lender && lender.name ? T.titleText(lender) : spoken(taken.mass)) + '.');
       }
     }
     if (event.orationContext) add(T.orationContextText(event.orationContext));
@@ -644,7 +644,7 @@
     const summaryText = [
       'Study overview',
       context.edition,
-      resolvedMass && resolvedMass.name ||
+      resolvedMass && resolvedMass.name && T.titleText(resolvedMass) ||
         (study.resolved && study.resolved.formulary ? humanSlug(study.resolved.formulary) : '')
     ].filter(Boolean).join(' · ');
     overviewDetails.appendChild(T.el('summary', null, summaryText));
@@ -669,7 +669,7 @@
     if (study.calendar) {
       const node = section(overviewDetails, 'Calendar result', 'study-calendar');
       const winner = input.result.calendarResult.winner;
-      const named = resolvedMass && resolvedMass.name;
+      const named = resolvedMass && resolvedMass.name && T.titleText(resolvedMass);
       sentences(node, [{ text: 'On ' + longDate(study.calendar.date) +
         ' this calendar appoints ' + (named || humanSlug(typeof winner === 'string' ? winner : study.calendar.winner)) +
         (study.calendar.territory === 'universal' ? ', as kept throughout the Church.'

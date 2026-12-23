@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _calendar_titles  # noqa: E402
 import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
 import _missal_coverage  # noqa: E402
@@ -4373,6 +4374,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         build_divergences,
     )
     listings = list_presentation(document)
+    titles = _calendar_titles.titles_of(root, calendar)
     masses = []
     for kind, mass in (selected if selected is not None else masses_of(document)):
         propers = []
@@ -4796,6 +4798,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         # plainly; see RESUMED_SUNDAYS.
         if built["key"] in listings:
             built["listing"] = dict(listings[built["key"]])
+        if built["key"] in titles:
+            built["titles"] = titles[built["key"]]
         masses.append(built)
     manifest = (translation_manifest(masses, witnesses) if mass_keys is None
                 else translation_order)
@@ -4992,6 +4996,7 @@ def read_payloads(structure: dict, generation: str) -> tuple[dict, dict[str, dic
             "season": mass.get("season"),
             "date": mass.get("date"),
             "listing": mass.get("listing"),
+            "titles": mass.get("titles"),
             "coverage": mass.get("coverage"),
             "forms": [
                 {"id": form.get("id"), "name": form.get("name"),
@@ -5071,6 +5076,7 @@ def search_structure(structure: dict) -> dict:
                 "key": mass["key"], "name": mass["name"],
                 "kind": mass["kind"], "season": mass.get("season"),
                 "fixed_date": mass.get("date"), "listing": mass.get("listing"),
+                "titles": mass.get("titles"),
                 "form_id": form["id"], "form_name": form["name"],
                 "incipits": incipits, "citations": citations,
                 "witnesses": witnesses,

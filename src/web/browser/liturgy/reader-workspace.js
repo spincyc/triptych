@@ -1492,7 +1492,7 @@
         const secWhy = makeSection('Why this Mass');
         const wdl = doc.createElement('dl');
         wdl.className = 'ws-kv';
-        if (snap.winner && snap.winner.name) addKv(wdl, 'Appointed', snap.winner.name);
+        if (snap.winner && snap.winner.name) addKv(wdl, 'Appointed', win.Triptych.titleText(snap.winner));
         if (snap.winner && (snap.winner.rank || snap.winner.grade || snap.winner.class)) {
           addKv(wdl, 'Rank', snap.winner.rank || snap.winner.grade || ('Class ' + snap.winner.class));
         }

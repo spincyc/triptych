@@ -1858,6 +1858,81 @@ window.Triptych = (function () {
       .replace('(glorifying the Lord by one’s life)', '(glorificación del Señor con la vida)');
   }
 
+  /* A Mass's `name` is its identity; `titles` is what a reader reads (la, en,
+   * and a note or incipit kept apart). The day's rubrics carry names alone, so
+   * a name finds its titles through the Masses last shown. */
+  const celebrationTitles = new Map();
+  let titleOrder = ['en'];
+
+  /** Latin leads where the page sets Latin first; Spanish reads English over Latin. */
+  function useTitles(structure, state) {
+    const wanted = state && state.languages && state.languages.orations || 'en';
+    titleOrder = state && state.textDisplay === 'latin-and-selected' && wanted !== 'la' ? ['la', 'en']
+      : wanted === 'es' ? ['en', 'la'] : [wanted];
+    celebrationTitles.clear();
+    (structure && structure.masses || []).forEach(function (mass) {
+      if (mass.titles) celebrationTitles.set(mass.name, mass.titles);
+    });
+  }
+
+  /** A Mass, or its name, as {text, lang, note, incipit, second}. */
+  function titleOf(row) {
+    const name = String(typeof row === 'string' ? row : row && (row.name || row.key) || '');
+    const titles = row && row.titles || celebrationTitles.get(name);
+    const before = row && row.before || '';
+    if (!titles) return { text: before + name, lang: null };
+    const other = { la: 'en', en: 'la' };
+    const lang = titles[titleOrder[0]] ? titleOrder[0] : other[titleOrder[0]] || (titles.en ? 'en' : 'la');
+    const second = titleOrder[1] && titles[other[lang]];
+    return { text: before + titles[lang], lang: before ? null : lang, note: titles.note && titles.note[lang] || null,
+      incipit: titles.incipit || null, second: second ? { text: second, lang: other[lang] } : null };
+  }
+
+  /** One line for lists, links and tabs. */
+  function titleText(row) {
+    const title = titleOf(row);
+    const aside = [title.note, title.incipit].filter(Boolean).join(' · ');
+    return title.text + (aside ? ' (' + aside + ')' : '');
+  }
+
+  /** The one-line title as an element that says which language it is in; `bare` leaves out the note. */
+  function titleNode(tag, row, className, bare) {
+    const title = titleOf(row);
+    const node = el(tag, className || null, bare ? title.text : titleText(row));
+    if (title.lang) node.lang = title.lang;
+    if (!bare && title.incipit && title.lang !== 'la') {
+      const incipit = el('span', null, title.incipit);
+      incipit.lang = 'la';
+      node.textContent = node.textContent.slice(0, -title.incipit.length - 1);
+      node.append(incipit, ')');
+    }
+    return node;
+  }
+
+  /** Writes a heading and the quiet line under it; returns the one-line title. */
+  function showTitle(node, row) {
+    const title = titleOf(row);
+    node.textContent = title.text.charAt(0).toLocaleUpperCase() + title.text.slice(1);
+    if (title.lang) node.lang = title.lang;
+    else node.removeAttribute('lang');
+    const held = node.nextElementSibling;
+    if (held && held.classList.contains('celebration-aside')) held.remove();
+    const parts = [title.second, title.note && { text: title.note, lang: title.lang },
+      title.incipit && { text: title.incipit, lang: 'la' }].filter(Boolean);
+    if (parts.length) {
+      const aside = el('p', 'celebration-aside');
+      parts.forEach(function (part, index) {
+        if (index) aside.append(' · ');
+        const span = el('span', null, part.text);
+        span.lang = part.lang;
+        aside.appendChild(span);
+      });
+      node.after(aside);
+    }
+    const line = titleText(row);
+    return line.charAt(0).toLocaleUpperCase() + line.slice(1);
+  }
+
   /**
    * One year of a cycle-varying proper: its citations and its own words.
    *
@@ -4560,7 +4635,10 @@ window.Triptych = (function () {
           conclusionExecution: member.conclusionExecution || null, heading: 'h' + Math.min(6, level + 1)
         }));
         const title = rendered.querySelector('.proper-name');
-        if (title && member.of_name) title.textContent = proper.name + ' — ' + member.of_name;
+        if (title && member.of_name) {
+          title.textContent = proper.name + ' — ';
+          title.appendChild(titleNode('span', member.of_name, null, true));
+        }
         wrapper.appendChild(rendered);
       });
       wrapper.appendChild(el('p', group.kind === 'inseparable' ? 'composed-note inseparable-oration-note' : 'composed-note commemoration-conclusion-note',
@@ -5101,6 +5179,11 @@ window.Triptych = (function () {
     SOURCE_LANGUAGE: SOURCE_LANGUAGE,
     languageName: languageName,
     massPartName: massPartName,
+    useTitles: useTitles,
+    titleOf: titleOf,
+    titleText: titleText,
+    titleNode: titleNode,
+    showTitle: showTitle,
     cycleOf: cycleOf,
     cycleKeysOf: cycleKeysOf,
     sundayCycleOf: sundayCycleOf,

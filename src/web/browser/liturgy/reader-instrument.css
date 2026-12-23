@@ -215,6 +215,15 @@ body:has(.reader-instrument) > .site-footer,
   font: 400 clamp(2rem, 4vw, 2.85rem)/1.12 var(--instrument-display);
   letter-spacing: -0.012em;
 }
+/* The other language's title, a note or an incipit, under the heading. */
+.reader-instrument .celebration-aside {
+  max-width: 60ch;
+  margin: 0.3rem 0 0;
+  color: var(--instrument-faint);
+  font: 400 1.02rem/1.35 var(--instrument-display);
+  overflow-wrap: anywhere;
+}
+.reader-instrument .celebration-aside [lang="la"] { font-style: italic; }
 
 .reader-instrument .reader-date-row {
   display: flex;

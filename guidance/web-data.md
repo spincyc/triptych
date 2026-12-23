@@ -759,6 +759,15 @@ presentation, never a calendar fact: the Mass keeps its own `season`.
 [Reader list presentation](liturgy/roman-1962-propers.md#reader-list-presentation)
 owns the rule, and `proper-search.js` reads it for the web and terminal lists.
 
+`name` identifies a Mass; `titles` is what a reader sees. It holds `la` and
+`en`, at least one of them, with any `note` ("With octave", "First Mass") or
+`incipit` kept apart, and comes from the calendar's `titles.yaml`, which says
+where each title was read. Descriptors and search rows carry it. Pages ask
+`browser-core.js` (`titleOf`, `titleText`, `showTitle`) and never print `name`:
+English readers see `en`, Latin readers `la`, Spanish readers `en` over `la`,
+and Latin beside a translation sets `la` first, as the page does. A missing
+title falls back to the other language. Search matches both titles and `name`.
+
 The index carries no Proper body, source-side absence note, rights record,
 page locus, or citation conversion. It supplies only search and result-preview
 facts already admitted in the served structure. `public-alpha` enforces its

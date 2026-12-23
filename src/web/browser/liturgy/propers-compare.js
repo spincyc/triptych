@@ -207,7 +207,7 @@
     root.TriptychSourceChoiceControls.replaceReading(input.reading, built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(built.rendered.contents);
-    input.title.textContent = built.mass.name || built.mass.key;
+    const named = root.Triptych.showTitle(input.title, built.mass);
     const bibles = built.view.dimension === 'bible-edition';
     const witnesses = built.view.dimension === 'translation-witness';
     const cycles = built.view.dimension === 'lectionary-cycle';
@@ -234,7 +234,7 @@
     }
     input.coverageNotice.textContent = notices.join(' ');
     input.coverageNotice.hidden = !notices.length;
-    root.document.title = (built.mass.name || built.mass.key) + ' — Compare — Triptych';
+    root.document.title = named + ' — Compare — Triptych';
     return { view: built.view, semantic: summary(built.view), semanticIds: built.rendered.semanticIds };
   }
 

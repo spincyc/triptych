@@ -101,6 +101,7 @@ class ProperReadPayloadTests(unittest.TestCase):
                 "season": original.get("season"),
                 "date": original.get("date"),
                 "listing": original.get("listing"),
+                "titles": original.get("titles"),
                 "coverage": original.get("coverage"),
                 "forms": [{"id": form.get("id"), "name": form.get("name"),
                            "ordinal": form.get("ordinal")}

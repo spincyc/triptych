@@ -3876,6 +3876,19 @@ def valid_proper_listing(value: object) -> bool:
         and not RESTRICTED_AUTHORITY_REFERENCE_RE.search(note))
 
 
+def valid_titles(value: object) -> bool:
+    """A celebration's reader titles; `scripts/_calendar_titles.py` owns the values."""
+    def line(text: object) -> bool:
+        return isinstance(text, str) and " ".join(text.split()) == text and 0 < len(text) <= 200
+
+    if not isinstance(value, dict) or not {"la", "en"} & set(value) or set(value) - {"la", "en", "note", "incipit"}:
+        return False
+    note = value.get("note", {"en": "-"})
+    return (all(line(text) for field, text in value.items() if field != "note")
+            and isinstance(note, dict) and bool(note) and set(note) <= {"la", "en"}
+            and all(line(text) for text in note.values()))
+
+
 def validate_proper_search_payload(payload: object, label: str, calendar: str) -> None:
     """Admit only a text-free, edition-qualified Proper discovery projection."""
     def fail(location: str, reason: str) -> None:
@@ -3918,11 +3931,13 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
     for ordinal, candidate in enumerate(root["rows"]):
         where = f"$.rows[{ordinal}]"
         row = fields(candidate, {
-            "key", "name", "kind", "season", "fixed_date", "listing", "form_id",
+            "key", "name", "kind", "season", "fixed_date", "listing", "titles", "form_id",
             "form_name", "incipits", "citations", "witnesses", "coverage",
         }, where)
         if row["listing"] is not None and not valid_proper_listing(row["listing"]):
             fail(f"{where}.listing", "must state only a list season and a public note")
+        if row["titles"] is not None and not valid_titles(row["titles"]):
+            fail(f"{where}.titles", "must state only la, en, note and incipit lines")
         for field in ("key", "kind", "form_id"):
             key(row[field], f"{where}.{field}")
         identity = (row["key"], row["form_id"])
@@ -4278,7 +4293,7 @@ def _validate_proper_read_calendar(
             "name", "propers", "registry", "season", "takes_from", "text_status",
         }
         optional_mass_fields = {"forms", "ordinary_appointments", "ordinary_frame", "oration_relation",
-                                "listing"}
+                                "listing", "titles"}
         if calendar == "postconciliar":
             optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "january_prayer_sources"})
         if calendar in {"postconciliar", "roman-1962", "roman-pre-1955"}:
@@ -4293,6 +4308,8 @@ def _validate_proper_read_calendar(
             fail(f"source Mass {ordinal} has unbound fields")
         if "listing" in mass and not valid_proper_listing(mass["listing"]):
             fail(f"source Mass {ordinal} has an invalid formulary-list presentation")
+        if "titles" in mass and not valid_titles(mass["titles"]):
+            fail(f"source Mass {ordinal} has invalid titles")
         key = mass.get("key")
         if (not isinstance(key, str)
                 or re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) is None
@@ -4319,6 +4336,7 @@ def _validate_proper_read_calendar(
             "season": mass.get("season"),
             "date": mass.get("date"),
             "listing": mass.get("listing"),
+            "titles": mass.get("titles"),
             "coverage": mass.get("coverage"),
             "forms": [{"id": form.get("id"), "name": form.get("name"),
                        "ordinal": form.get("ordinal")} for form in forms],

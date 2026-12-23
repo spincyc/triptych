@@ -259,7 +259,7 @@
       record(intro, ['Date: ' + projected.anchor.civilDate,
         'Territory: ' + projected.anchor.territorialContext]);
     } else {
-      const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name;
+      const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name && T.titleText(sides[0].mass);
       intro.appendChild(T.el('p', 'compare-anchor',
         (formularyTitle || humanSlug(projected.anchor.correspondingFormulary)) +
         ', opened by its name, not by a date.'));
@@ -299,7 +299,7 @@
         const side = sides[index];
         const item = T.el('div', 'compare-calendar-side');
         item.appendChild(T.el('h3', null, side.label || side.id));
-        if (side.mass.name) item.appendChild(T.el('p', 'compare-calendar-name', side.mass.name));
+        if (side.mass.name) item.appendChild(T.titleNode('p', side.mass, 'compare-calendar-name'));
         if (!row.winner) {
           item.appendChild(T.el('p', 'compare-calendar-meta', 'The calendar leaves this day open.'));
         } else if (row.formulary && row.formulary !== row.winner) {

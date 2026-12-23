@@ -212,6 +212,7 @@ class PublicAlphaTest(unittest.TestCase):
                 # The producer writes `listing` on every descriptor, null
                 # where the Mass carries no formulary-list presentation.
                 "listing": mass.get("listing"),
+                "titles": mass.get("titles"),
                 "forms": [{field: form.get(field) for field in ("id", "name", "ordinal")}
                           for form in mass.get("forms") or []],
             } for mass in masses],

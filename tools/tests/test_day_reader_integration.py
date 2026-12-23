@@ -81,7 +81,9 @@ const document = {
   createElement(tag) { return new Node(tag); },
   createTextNode(value) { return new Node('#text', '', String(value)); }
 };
-const T = { el(tag, className, value) { return new Node(tag, className, value); } };
+const T = { el(tag, className, value) { return new Node(tag, className, value); },
+  titleText(row) { return row.name || row; },
+  titleNode(tag, row, className) { return new Node(tag, className, T.titleText(row)); } };
 const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
 const navigations = [];
 const readerShell = { close(value) { this.closed = value; } };
@@ -301,7 +303,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "branch.dataset.territorialBranch = row.branch.option",
             "runtime.branches = rendered.map(function (row)",
             "runtime.branch = multiple ? null : rendered[0].branch",
-            "title.textContent = multiple\n      ? 'Regional Observances'",
+            "T.showTitle(title, multiple\n      ? 'Regional Observances'",
             "territory: row.branch.option",
         ):
             self.assertIn(token, source)
@@ -500,7 +502,7 @@ for(const [date,key,name]of [
  assert.equal(result.resolved.formulary,key);assert.equal(result.resolved.standing,'unresolved');
  assert.equal(result.events.length,4);assert(result.events.every(event=>event.selected.kind==='scripture'));
  const row={result,branch},before=JSON.stringify({row,structure});
- assert.equal(heading(row,structure),'Readings for '+name);
+ const shown=heading(row,structure);assert.equal(shown.before+shown.name,'Readings for '+name);
  assert.equal(JSON.stringify({row,structure}),before,'heading cannot alter source/assembly/standing');cases++;
  for(const mutate of [
   r=>{r.result.resolved.formulary='not-held';},
@@ -518,7 +520,7 @@ for(const [date,key,name]of [
   r=>{r.branch.massChoices=[{id:'other'}];}
  ]){const candidate=structuredClone(row);mutate(candidate);assert.equal(heading(candidate,structure),'No day is settled here');negatives++;}
  const winner=structuredClone(row);winner.branch.winner={name:'Settled source celebration'};
- assert.equal(heading(winner,structure),'Settled source celebration');settled++;
+ assert.equal(heading(winner,structure).name,'Settled source celebration');settled++;
 }
 console.log(JSON.stringify({cases,negatives,settled}));
 """

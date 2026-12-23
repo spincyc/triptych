@@ -211,7 +211,7 @@
     root.TriptychSourceChoiceControls.replaceReading(input.reading, input.built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(input.built.rendered.contents);
-    input.title.textContent = 'Compare calendar results';
+    root.Triptych.showTitle(input.title, 'Compare calendar results');
     input.dateLine.textContent = input.longDate(
       input.built.derived[0].date, input.built.derived[0].weekday
     );

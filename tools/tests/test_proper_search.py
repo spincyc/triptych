@@ -104,6 +104,9 @@ class ProperSearchTests(unittest.TestCase):
                 registry="64")),
             ("listing unsafe season", lambda doc: doc["rows"][1]["listing"].update(
                 season="Epiphany Time")),
+            ("titles extra field", lambda doc: doc["rows"][0]["titles"].update(
+                es="Pentecostés")),
+            ("titles missing", lambda doc: doc["rows"][0].pop("titles")),
         )
         for name, mutate in mutations:
             changed = copy.deepcopy(valid)

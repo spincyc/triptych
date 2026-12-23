@@ -138,6 +138,7 @@ class PublicAlphaPacksTest(unittest.TestCase):
                 "season": mass["season"],
                 "date": mass["date"],
                 "listing": mass.get("listing"),
+                "titles": mass.get("titles"),
                 "coverage": mass["coverage"],
                 "forms": [],
             }],

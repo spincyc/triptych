@@ -593,7 +593,7 @@
   };
 
   function readableLabel(row) {
-    return (row.label || row.name || row.key) + (row.state ? ' · ' + (dayStanding[row.state] || row.state) : '');
+    return root.Triptych.titleText(row.label || row) + (row.state ? ' · ' + (dayStanding[row.state] || row.state) : '');
   }
 
   /** One press opens each Mass a day offers; none is preselected. */
@@ -604,7 +604,7 @@
       button.type = 'button';
       button.dataset.choiceOption = one.id;
       button.appendChild(isForm ? dayFormTitle(T, one.row)
-        : T.el('span', null, one.row.label || one.row.name || one.id));
+        : T.titleNode('span', one.row.label || (one.row.name ? one.row : one.id)));
       if (!isForm && one.row.state) {
         button.appendChild(T.el('small', null, dayStanding[one.row.state] || one.row.state));
       }
@@ -1005,7 +1005,7 @@
       const commemorations = orationSeries.filter(function (one) { return one && one.position > 1 && one.of_name; }).map(function (one) {
         const commMass = one.of && (runtime.structure.masses || []).find(function (m) { return m.key === one.of; });
         return {
-          name: one.of_name,
+          name: T.titleOf(one.of_name).text,
           key: one.of || null,
           kind: one.kind || 'commemoration',
           href: commMass ? propersMassHref(runtime.structure, commMass, state) : null
@@ -1033,7 +1033,7 @@
             territory: multiple ? (row.branch.option || 'universal') : null,
             territoryLabel: multiple ? T.titleCase(String(row.branch.option || 'universal').replace(/-/g, ' ')) : null,
             massKey: bMass ? bMass.key : row.result.resolved.formulary,
-            massName: bMass ? (bMass.name || bMass.key) : row.result.resolved.formulary,
+            massName: bMass ? T.titleText(bMass) : row.result.resolved.formulary,
             formId: selectedForm ? selectedForm.id : null,
             formLabel: selectedForm ? selectedParts.shortLabel : null,
             formOriginal: selectedParts.original,
@@ -1049,7 +1049,7 @@
             readable: bReadable.length > 1 ? bReadable.map(function (entry) {
               return {
                 key: entry.key,
-                label: entry.label || entry.name || entry.key,
+                label: T.titleText(entry.label || entry),
                 standing: entry.state ? (dayStanding[entry.state] || entry.state) : '',
                 active: Boolean(bMass && entry.key === bMass.key)
               };
@@ -1073,7 +1073,7 @@
         date: state.civilDate,
         missal: missal,
         bible: bible,
-        mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
+        mass: mass ? { key: mass.key, name: T.titleText(mass), kind: mass.kind } : null,
         form: runtime.result && runtime.result.resolved && runtime.result.resolved.form || null,
         formLabel: activeFormRow ? activeFormParts.label : null,
         readingOptions: readingOptions,
@@ -1320,12 +1320,16 @@
         const commMass = comms[0].of && held.structure && (held.structure.masses || []).find(function (m) {
           return m.key === comms[0].of;
         });
+        const named = T.el('span', null, 'Commemoration: ');
+        named.appendChild(T.titleNode('span', comms[0].of_name, null, true));
         if (commMass && held.state) {
-          const link = T.el('a', 'identity-chip is-commemoration is-commemoration-link', 'Commemoration: ' + comms[0].of_name);
+          const link = T.el('a', 'identity-chip is-commemoration is-commemoration-link');
+          link.appendChild(named);
           link.href = propersMassHref(held.structure, commMass, held.state);
           chips.push(link);
         } else {
-          chips.push(T.el('span', 'identity-chip is-commemoration', 'Commemoration: ' + comms[0].of_name));
+          chips.push(T.el('span', 'identity-chip is-commemoration'));
+          chips[chips.length - 1].appendChild(named);
         }
       } else if (comms.length > 1) {
         chips.push(T.el('span', 'identity-chip is-commemoration', comms.length + ' commemorations'));
@@ -1444,7 +1448,7 @@
         (reading.wholeVerseContext ? ' Where the printed reading starts or ends within a verse, the Bible gives the whole verse.' : '') +
         ' The remaining prayers and ceremonies are not transcribed here.';
     }
-    const referral = reading.referral ? 'This edition refers the formulary to ' + reading.referral.name + '. ' : '';
+    const referral = reading.referral ? 'This edition refers the formulary to ' + root.Triptych.titleText(reading.referral.name) + '. ' : '';
     return referral + 'The following texts come through the ' + (reading.sourceLabel || editionName(reading.sourceEdition)) +
       '. Their wording has not been fully compared with this edition. Sections whose use is uncertain are marked in place.';
   }
@@ -1573,7 +1577,7 @@
     const coverage = (mass.coverage && mass.coverage.languages || []).find(function (row) {
       return row.lang === language;
     });
-    const base = (mass.name || mass.key) + (mark ? ' ' + mark : '');
+    const base = T.titleText(mass) + (mark ? ' ' + mark : '');
     if (!coverage) return base;
     if (!Number.isInteger(coverage.targets) || coverage.targets === 0) return base + ' (no composed texts)';
     if (coverage.available_targets >= coverage.targets) return base;
@@ -1946,7 +1950,7 @@
         territory: null,
         territoryLabel: null,
         massKey: mass.key,
-        massName: mass.name || mass.key,
+        massName: T.titleText(mass),
         formId: propersFormRow.id,
         formLabel: propersFormParts.shortLabel,
         formOriginal: propersFormParts.original,
@@ -1972,7 +1976,7 @@
       date: null,
       missal: missal,
       bible: bible,
-      mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
+      mass: mass ? { key: mass.key, name: T.titleText(mass), kind: mass.kind } : null,
       form: propersFormId,
       formLabel: propersFormRow ? propersFormParts.label : null,
       readingOptions: propersReadingOptions,

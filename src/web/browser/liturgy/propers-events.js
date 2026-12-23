@@ -22,7 +22,7 @@
     });
     if (!choice) return null;
     const section = T.el('section', 'candidate-entry proper-form-choice');
-    section.appendChild(T.el('h2', null, mass.name || mass.key));
+    section.appendChild(T.titleNode('h2', mass));
     section.appendChild(T.el('p', 'cycle-choice-note', choice.reason ||
       'Several source-appointed forms are held. Choose one explicitly.'));
     const controls = T.el('div', 'cycle-choice-controls');

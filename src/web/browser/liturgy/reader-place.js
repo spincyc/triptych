@@ -31,9 +31,9 @@
     return selectionKey(entrance, left) === selectionKey(entrance, right);
   }
 
-  /** Names come from the books, some in lower case; a title starts with a capital. */
+  /** A Mass's title in the reader's language; other names only start with a capital. */
   function displayName(name) {
-    const text = String(name || '');
+    const text = name && root.Triptych?.titleText ? root.Triptych.titleText(name) : String(name || '');
     return text ? text.charAt(0).toLocaleUpperCase() + text.slice(1) : text;
   }
 

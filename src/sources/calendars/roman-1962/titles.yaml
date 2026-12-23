@@ -1,0 +1,1650 @@
+# Reader titles, one row a Mass. `name` in propers.yaml stays the identity;
+# this table says what a reader sees. scripts/_calendar_titles.py checks it.
+#
+# from: a source below; at: the place in it. A `project` title was written here.
+# Latin follows the page: abbreviated words are written out, accents and
+# ligatures dropped (ae, oe), and capital headings set in the calendar's case.
+# A colon joins two printed headings of one day.
+# Lasance prints St. and Sts.; a leading "Feast of" is dropped.
+schema: triptych-calendar-titles/v1
+calendar: roman-1962
+sources:
+  missal:
+    artifact: artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+    at: PDF page of the calendar or of the Mass
+  lasance:
+    artifact: artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759
+    at: printed page, counted between running heads where its own is misread
+  project:
+    written: a plain English title, where Lasance has none for this day
+titles:
+  octava-nativitatis-domini:
+    la: {text: In octava Nativitatis Domini, from: missal, at: 114}
+    en: {text: Octave Day of the Nativity of the Lord, from: project}
+  epiphania-domini:
+    la: {text: In Epiphania Domini, from: missal, at: 118}
+    en: {text: The Epiphany of Our Lord Jesus Christ, from: lasance, at: 175}
+  commemoratione-baptismatis-domini-nostri-iesu-christi:
+    la: {text: In Commemoratione Baptismatis Domini Nostri Iesu Christi, from: missal, at: 123}
+    en: {text: The Commemoration of the Baptism of Our Lord Jesus Christ, from: project}
+  pretiosissimi-sanguinis-domini-nostri-iesu-christi:
+    la: {text: Pretiosissimi Sanguinis Domini Nostri Iesu Christi, from: missal, at: 51}
+    en: {text: The Most Precious Blood of Our Lord, from: lasance, at: 1083}
+  transfiguratione-domini-nostri-iesu-christi:
+    la: {text: In Transfiguratione Domini Nostri Iesu Christi, from: missal, at: 695}
+    en: {text: The Transfiguration of Our Lord Jesus Christ, from: lasance, at: 1141}
+  exaltatione-s-crucis:
+    la: {text: In Exaltatione S. Crucis, from: missal, at: 735}
+    en: {text: The Exaltation of the Holy Cross, from: lasance, at: 1195}
+  vigil-nativity-lord:
+    la: {text: In vigilia Nativitatis Domini, from: missal, at: 96}
+    en: {text: Christmas Eve, from: lasance, at: 133}
+  nativitate-domini-octave:
+    la: {text: In Nativitate Domini, from: missal, at: 98}
+    en: {text: Christmas Day, from: lasance, at: 136}
+    note: {la: Cum octava, en: With octave}
+  commune-summorum-pontificum:
+    la: {text: Commune unius aut plurium Summorum Pontificum, from: missal, at: 809}
+    en: {text: Common of One or More Supreme Pontiffs, from: lasance, at: 1302}
+  commune-unius-martyris-1:
+    la: {text: Commune unius Martyris extra tempus paschale, from: missal, at: 812}
+    en: {text: Common of a Martyr Bishop outside Paschal-time, from: project}
+    note: {la: Pro Martyre Pontifice, en: First Mass}
+    incipit: Statuit ei Dominus
+  commune-unius-martyris-2:
+    la: {text: Commune unius Martyris extra tempus paschale, from: missal, at: 813}
+    en: {text: Common of a Martyr Bishop outside Paschal-time, from: project}
+    note: {la: "Pro Martyre Pontifice, altera Missa", en: Second Mass}
+    incipit: Sacerdotes Dei
+  commune-unius-martyris-3:
+    la: {text: Commune unius Martyris extra tempus paschale, from: missal, at: 814}
+    en: {text: Common of a Martyr not a Bishop outside Paschal-time, from: project}
+    note: {la: Pro Martyre non Pontifice, en: First Mass}
+    incipit: In virtute tua
+  commune-unius-martyris-4:
+    la: {text: Commune unius Martyris extra tempus paschale, from: missal, at: 816}
+    en: {text: Common of a Martyr not a Bishop outside Paschal-time, from: project}
+    note: {la: "Pro Martyre non Pontifice, altera Missa", en: Second Mass}
+    incipit: Laetabitur justus
+  commune-plurimorum-martyrum-1:
+    la: {text: Commune plurimorum Martyrum extra tempus paschale, from: missal, at: 818}
+    en: {text: Common of Two or More Martyrs outside Paschal-time, from: lasance, at: 1316}
+    note: {la: Pro pluribus Martyribus, en: First Mass}
+    incipit: Intret in conspectu tuo
+  commune-plurimorum-martyrum-2:
+    la: {text: Commune plurimorum Martyrum extra tempus paschale, from: missal, at: 819}
+    en: {text: Common of Two or More Martyrs outside Paschal-time, from: lasance, at: 1316}
+    note: {la: Altera Missa, en: Second Mass}
+    incipit: Sapientiam Sanctorum
+  commune-plurimorum-martyrum-3:
+    la: {text: Commune plurimorum Martyrum extra tempus paschale, from: missal, at: 820}
+    en: {text: Common of Two or More Martyrs outside Paschal-time, from: lasance, at: 1316}
+    note: {la: Tertia Missa, en: Third Mass}
+    incipit: Salus autem justorum
+  commune-martyrum-tempore-paschali-1:
+    la: {text: Commune Martyrum tempore paschali, from: missal, at: 823}
+    en: {text: Common of One Martyr in Paschal-time, from: lasance, at: 1328}
+    note: {la: Pro uno Martyre}
+    incipit: "Protexisti me, Deus"
+  commune-martyrum-tempore-paschali-2:
+    la: {text: Commune Martyrum tempore paschali, from: missal, at: 825}
+    en: {text: Common of Two or More Martyrs in Paschal-time, from: lasance, at: 1333}
+    note: {la: Pro pluribus Martyribus}
+    incipit: "Sancti tui, Domine"
+  commune-confessoris-pontificis-1:
+    la: {text: Commune Confessoris Pontificis, from: missal, at: 827}
+    en: {text: Common of a Confessor-Bishop, from: lasance, at: 1337}
+    note: {la: Pro Confessore Pontifice, en: First Mass}
+    incipit: Statuit ei Dominus
+  commune-confessoris-pontificis-2:
+    la: {text: Commune Confessoris Pontificis, from: missal, at: 828}
+    en: {text: Common of a Confessor-Bishop, from: lasance, at: 1337}
+    note: {la: Altera Missa, en: Second Mass}
+    incipit: "Sacerdotes tui, Domine"
+  commune-doctorum-pontificis:
+    la: {text: Commune Doctorum, from: missal, at: 830}
+    en: {text: Common of a Doctor of the Church, from: lasance, at: 1344}
+    note: {la: Pro Doctore Pontifice, en: For a Doctor who was a bishop}
+  commune-doctorum-non-pontificis:
+    la: {text: Commune Doctorum, from: missal, at: 830}
+    en: {text: Common of a Doctor of the Church, from: lasance, at: 1344}
+    note: {la: Pro Doctore non Pontifice, en: For a Doctor who was not a bishop}
+  commune-confessoris-non-pontificis-1:
+    la: {text: Commune Confessoris non Pontificis, from: missal, at: 832}
+    en: {text: Common of a Confessor not a Bishop, from: lasance, at: 1349}
+    note: {la: Pro Confessore non Pontifice, en: First Mass}
+    incipit: Os justi meditabitur
+  commune-confessoris-non-pontificis-2:
+    la: {text: Commune Confessoris non Pontificis, from: missal, at: 833}
+    en: {text: Common of a Confessor not a Bishop, from: lasance, at: 1349}
+    note: {la: Altera Missa, en: Second Mass}
+    incipit: Justus ut palma florebit
+  commune-abbatum:
+    la: {text: Commune Abbatum, from: missal, at: 835}
+    en: {text: Common of an Abbot, from: lasance, at: 1356}
+  commune-virginum-1:
+    la: {text: Commune Virginum, from: missal, at: 836}
+    en: {text: Common of a Virgin-Martyr, from: lasance, at: 1359}
+    note: {la: Pro Virgine et Martyre, en: First Mass}
+    incipit: Loquebar de testimoniis
+  commune-virginum-2:
+    la: {text: Commune Virginum, from: missal, at: 838}
+    en: {text: Common of a Virgin-Martyr, from: lasance, at: 1359}
+    note: {la: "Pro Virgine et Martyre, altera Missa", en: Second Mass}
+    incipit: Me exspectaverunt peccatores
+  commune-virginum-3:
+    la: {text: Commune Virginum, from: missal, at: 840}
+    en: {text: Common of a Virgin not a Martyr, from: lasance, at: 1370}
+    note: {la: Pro Virgine tantum, en: First Mass}
+    incipit: Dilexisti justitiam
+  commune-virginum-4:
+    la: {text: Commune Virginum, from: missal, at: 841}
+    en: {text: Common of a Virgin not a Martyr, from: lasance, at: 1370}
+    note: {la: "Pro Virgine tantum, altera Missa", en: Second Mass}
+    incipit: Vultum tuum deprecabuntur
+  commune-non-virginum-1:
+    la: {text: Commune non Virginum, from: missal, at: 843}
+    en: {text: Common of a Holy Woman Martyr not a Virgin, from: lasance, at: 1378}
+    note: {la: Pro Martyre non Virgine}
+    incipit: Me exspectaverunt peccatores
+  commune-non-virginum-2:
+    la: {text: Commune non Virginum, from: missal, at: 845}
+    en: {text: Common of a Holy Woman neither Virgin nor Martyr, from: lasance, at: 1383}
+    note: {la: Pro nec Virgine nec Martyre}
+    incipit: "Cognovi, Domine, quia aequitas"
+  commune-dedicationis-ecclesiae:
+    la: {text: Commune Dedicationis ecclesiae, from: missal, at: 847}
+    en: {text: Common of the Dedication of a Church, from: project}
+  commune-festorum-bmv:
+    la: {text: Commune festorum Beatae Mariae Virginis, from: missal, at: 849}
+    en: {text: Common of the Blessed Virgin Mary, from: lasance, at: 1394}
+  missa-de-s-maria-in-sabbato-1:
+    la: {text: De S. Maria in sabbato, from: missal, at: 851}
+    en: {text: Mass of Our Lady on Saturday, from: project}
+    note: {la: Tempore Adventus, en: Advent}
+  missa-de-s-maria-in-sabbato-2:
+    la: {text: De S. Maria in sabbato, from: missal, at: 852}
+    en: {text: Mass of Our Lady on Saturday, from: project}
+    note: {la: A Nativitate Domini usque ad Purificationem, en: From Christmas to the Purification}
+  missa-de-s-maria-in-sabbato-3:
+    la: {text: De S. Maria in sabbato, from: missal, at: 853}
+    en: {text: Mass of Our Lady on Saturday, from: project}
+    note: {la: A die 3 februarii usque ad feriam IV Hebdomadae sanctae, en: From 3 February to Wednesday in Holy Week}
+  missa-de-s-maria-in-sabbato-4:
+    la: {text: De S. Maria in sabbato, from: missal, at: 854}
+    en: {text: Mass of Our Lady on Saturday, from: project}
+    note: {la: Tempore paschali, en: Paschal-time}
+  missa-de-s-maria-in-sabbato-5:
+    la: {text: De S. Maria in sabbato, from: missal, at: 855}
+    en: {text: Mass of Our Lady on Saturday, from: project}
+    note: {la: A festo Ss. Trinitatis usque ad sabbatum ante dominicam I Adventus, en: From Trinity Sunday to the Saturday before Advent}
+  purificatione-beatae-mariae-virginis:
+    la: {text: In Purificatione Beatae Mariae Virginis, from: missal, at: 47}
+    en: {text: "The Purification of the Blessed Virgin Mary, or Candlemas Day", from: lasance, at: 900}
+  apparitione-beatae-mariae-virginis-immaculatae:
+    la: {text: In Apparitione Beatae Mariae Virginis Immaculatae, from: missal, at: 554}
+    en: {text: The Apparition of Our Blessed Lady at Lourdes, from: lasance, at: 1681}
+  annuntiatio-beatae-mariae-virginis:
+    la: {text: In Annuntiatione Beatae Mariae Virginis, from: missal, at: 576}
+    en: {text: The Annunciation of the Blessed Virgin Mary, from: lasance, at: 1685}
+  comm-septem-dolorum-beatae-mariae-virginis:
+    la: {text: Septem Dolorum Beatae Mariae Virginis, from: missal, at: 49}
+    en: {text: The Seven Dolors of the Blessed Virgin Mary, from: lasance, at: 1728}
+    note: {la: "Commemoratio, feria VI post dominicam I Passionis", en: "Commemoration, Friday in Passion Week"}
+  beatae-mariae-virginis-reginae:
+    la: {text: Beatae Mariae Virginis Reginae, from: missal, at: 50}
+    en: {text: "The Blessed Virgin Mary, Queen", from: project}
+  visitatione-beatae-mariae-virginis:
+    la: {text: In Visitatione Beatae Mariae Virginis, from: missal, at: 51}
+    en: {text: The Visitation of Our Blessed Lady, from: lasance, at: 1087}
+  comm-beatae-mariae-virginis-monte-carmelo:
+    la: {text: Beatae Mariae Virginis de Monte Carmelo, from: missal, at: 668}
+    en: {text: Our Lady of Mount Carmel, from: lasance, at: 1106}
+    note: {la: Commemoratio, en: Commemoration}
+  vigil-assumption:
+    la: {text: In vigilia Assumptionis Beatae Mariae Virginis, from: missal, at: 706}
+    en: {text: The Vigil of the Feast of the Assumption of Our Blessed Lady, from: lasance, at: 1156}
+  assumptione-beatae-mariae-virginis:
+    la: {text: In Assumptione Beatae Mariae Virginis, from: missal, at: 52}
+    en: {text: The Assumption of the Blessed Virgin Mary, from: lasance, at: 1720}
+  immaculati-cordis-beatae-mariae-virginis:
+    la: {text: Immaculati Cordis Beatae Mariae Virginis, from: missal, at: 52}
+    en: {text: The Immaculate Heart of the Blessed Virgin Mary, from: lasance, at: 1168}
+  nativitate-beatae-mariae-virginis:
+    la: {text: In Nativitate Beatae Mariae Virginis, from: missal, at: 52}
+    en: {text: The Nativity of the Blessed Virgin Mary, from: lasance, at: 1186}
+  sanctissimi-nominis-beatae-mariae-virginis:
+    la: {text: Sanctissimi Nominis Beatae Mariae Virginis, from: missal, at: 52}
+    en: {text: The Most Holy Name of Mary, from: lasance, at: 1727}
+  septem-dolorum-beatae-mariae-virginis:
+    la: {text: Septem Dolorum Beatae Mariae Virginis, from: missal, at: 52}
+    en: {text: The Seven Dolors of the Blessed Virgin Mary, from: lasance, at: 1728}
+  comm-beatae-mariae-virginis-a-mercede:
+    la: {text: Beatae Mariae Virginis a Mercede, from: missal, at: 748}
+    en: {text: Our Lady of Ransom, from: lasance, at: 1730}
+    note: {la: Commemoratio, en: Commemoration}
+  beatae-mariae-virginis-a-rosario:
+    la: {text: Beatae Mariae Virginis a Rosario, from: missal, at: 53}
+    en: {text: The Most Holy Rosary of the Blessed Virgin Mary, from: lasance, at: 1734}
+  maternitatis-beatae-mariae-virginis:
+    la: {text: Maternitatis Beatae Mariae Virginis, from: missal, at: 53}
+    en: {text: The Maternity of the Blessed Virgin Mary, from: lasance, at: 1735}
+  praesentatione-beatae-mariae-virginis:
+    la: {text: In Praesentatione Beatae Mariae Virginis, from: missal, at: 54}
+    en: {text: The Presentation of the Blessed Virgin Mary, from: lasance, at: 1747}
+  conceptione-immaculata-beatae-mariae-virginis:
+    la: {text: In Conceptione Immaculata Beatae Mariae Virginis, from: missal, at: 54}
+    en: {text: The Immaculate Conception of the Blessed Virgin Mary, from: lasance, at: 1751}
+  comm-s-telesphori-papae-martyris:
+    la: {text: S. Telesphori Papae et Martyris, from: missal, at: 47}
+    en: {text: "Saint Telesphorus, Pope and Martyr", from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-hygini-papae-martyris:
+    la: {text: S. Hygini Papae et Martyris, from: missal, at: 47}
+    en: {text: "Saint Hyginus, Pope, Martyr", from: lasance, at: 862}
+    note: {la: Commemoratio, en: Commemoration}
+  s-hilarii-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Hilarii Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 47}
+    en: {text: "Saint Hilary, Bishop, Confessor, Doctor of the Church", from: lasance, at: 862}
+  comm-s-felicis-presbyteri-martyris:
+    la: {text: S. Felicis Presbyteri et Martyris, from: missal, at: 47}
+    en: {text: "Saint Felix, Martyr", from: lasance, at: 1675}
+    note: {la: Commemoratio, en: Commemoration}
+  s-pauli-primi-eremitae-confessoris:
+    la: {text: "S. Pauli primi Eremitae, Confessoris", from: missal, at: 47}
+    en: {text: "Saint Paul, the First Hermit, Confessor", from: lasance, at: 863}
+  comm-s-mauri-abbatis:
+    la: {text: S. Mauri Abbatis, from: missal, at: 47}
+    en: {text: "Saint Maurus, Abbot", from: lasance, at: 863}
+    note: {la: Commemoratio, en: Commemoration}
+  s-marcelli-i-papae-martyris:
+    la: {text: S. Marcelli I Papae et Martyris, from: missal, at: 47}
+    en: {text: "Saint Marcellus, Pope, Martyr", from: lasance, at: 867}
+  s-antonii-abbatis:
+    la: {text: S. Antonii Abbatis, from: missal, at: 47}
+    en: {text: "Saint Anthony, Abbot", from: lasance, at: 1676}
+  comm-s-priscae-virginis-martyris:
+    la: {text: S. Priscae Virginis et Martyris, from: missal, at: 47}
+    en: {text: "Saint Prisca, Virgin, Martyr", from: lasance, at: 868}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-marii-marthae-audifacis-abachum:
+    la: {text: "Ss. Marii, Marthae, Audifacis et Abachum Martyrum", from: missal, at: 47}
+    en: {text: "Saints Marius, Martha, Audifax, and Abachum, Martyrs", from: lasance, at: 1676}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-canuti-regis-martyris:
+    la: {text: "S. Canuti Regis, Martyris", from: missal, at: 47}
+    en: {text: "Saint Canute, King, Martyr", from: lasance, at: 873}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-fabiani-papae-sebastiani-martyrum:
+    la: {text: Ss. Fabiani Papae et Sebastiani Martyrum, from: missal, at: 47}
+    en: {text: "Saints Fabian, Pope, and Sebastian, Martyrs", from: lasance, at: 1676}
+  s-agnetis-virginis-martyris:
+    la: {text: S. Agnetis Virginis et Martyris, from: missal, at: 531}
+    en: {text: "Saint Agnes, Virgin, Martyr", from: lasance, at: 880}
+  ss-vincentii-anastasii-martyrum:
+    la: {text: Ss. Vincentii et Anastasii Martyrum, from: missal, at: 532}
+    en: {text: "Saints Vincent and Anastasius, Martyrs", from: lasance, at: 882}
+  s-raymundi-penafort-confessoris:
+    la: {text: S. Raymundi de Penafort Confessoris, from: missal, at: 47}
+    en: {text: "Saint Raymund of Pennafort, Confessor", from: lasance, at: 1677}
+  comm-s-emerentianae-virginis-martyris:
+    la: {text: S. Emerentianae Virginis et Martyris, from: missal, at: 533}
+    en: {text: "Saint Emerentiana, Virgin, Martyr", from: lasance, at: 883}
+    note: {la: Commemoratio, en: Commemoration}
+  s-timothei-episcopi-martyris:
+    la: {text: S. Timothei Episcopi et Martyris, from: missal, at: 47}
+    en: {text: "Saint Timothy, Bishop, Martyr", from: lasance, at: 884}
+  conversione-s-pauli-apostoli:
+    la: {text: In Conversione S. Pauli Apostoli, from: missal, at: 535}
+    en: {text: The Conversion of Saint Paul the Apostle, from: lasance, at: 1677}
+  comm-s-petri-apostoli:
+    la: {text: S. Petri Apostoli, from: missal, at: 535}
+    en: {text: Saint Peter the Apostle, from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  s-polycarpi-episcopi-martyris:
+    la: {text: S. Polycarpi Episcopi et Martyris, from: missal, at: 537}
+    en: {text: "Saint Polycarp, Bishop, Martyr", from: lasance, at: 1678}
+  s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Ioannis Chrysostomi Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 538}
+    en: {text: "Saint John Chrysostom, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1678}
+  s-petri-nolasci-confessoris:
+    la: {text: S. Petri Nolasci Confessoris, from: missal, at: 539}
+    en: {text: "Saint Peter Nolasco, Confessor", from: lasance, at: 1678}
+  comm-s-agnetis-virginis-martyris-secundo:
+    la: {text: "S. Agnetis Virginis et Martyris, secundo", from: missal, at: 540}
+    en: {text: "The Second Feast of Saint Agnes, Virgin, Martyr", from: lasance, at: 1678}
+    note: {la: Commemoratio, en: Commemoration}
+  s-francisci-salesii-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Francisci Salesii Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 541}
+    en: {text: "Saint Francis de Sales, Bishop, Confessor, and Doctor of the Church", from: lasance, at: 1678}
+  s-martinae-virginis-martyris:
+    la: {text: S. Martinae Virginis et Martyris, from: missal, at: 542}
+    en: {text: "Saint Martina, Virgin, Martyr", from: lasance, at: 893}
+  s-ioannis-bosco-confessoris:
+    la: {text: S. Ioannis Bosco Confessoris, from: missal, at: 542}
+    en: {text: "Saint John Bosco, Confessor", from: lasance, at: 893}
+  s-ignatii-episcopi-martyris:
+    la: {text: S. Ignatii Episcopi et Martyris, from: missal, at: 47}
+    en: {text: "Saint Ignatius, Bishop, Martyr", from: lasance, at: 897}
+  comm-s-blasii-episcopi-martyris:
+    la: {text: S. Blasii Episcopi et Martyris, from: missal, at: 549}
+    en: {text: "Saint Blaise, Bishop, Martyr", from: lasance, at: 1679}
+    note: {la: Commemoratio, en: Commemoration}
+  s-andreae-corsini-episcopi-confessoris:
+    la: {text: S. Andreae Corsini Episcopi et Confessoris, from: missal, at: 549}
+    en: {text: "Saint Andrew Corsini, Bishop, Confessor", from: lasance, at: 909}
+  s-agathae-virginis-martyris:
+    la: {text: S. Agathae Virginis et Martyris, from: missal, at: 550}
+    en: {text: "Saint Agatha, Virgin, Martyr", from: lasance, at: 909}
+  s-titi-episcopi-confessoris:
+    la: {text: S. Titi Episcopi et Confessoris, from: missal, at: 551}
+    en: {text: "Saint Titus, Bishop, Confessor", from: lasance, at: 913}
+  comm-s-dorotheae-virginis-martyris:
+    la: {text: S. Dorotheae Virginis et Martyris, from: missal, at: 551}
+    en: {text: "Saint Dorothy, Virgin, Martyr", from: lasance, at: 1679}
+    note: {la: Commemoratio, en: Commemoration}
+  s-romualdi-abbatis:
+    la: {text: S. Romualdi Abbatis, from: missal, at: 553}
+    en: {text: "Saint Romuald, Abbot", from: lasance, at: 913}
+  s-ioannis-matha-confessoris:
+    la: {text: S. Ioannis de Matha Confessoris, from: missal, at: 553}
+    en: {text: "Saint John of Matha, Confessor", from: lasance, at: 914}
+  s-cyrilli-episcopi-alexandrini-confessoris-ecclesiae:
+    la: {text: "S. Cyrilli Episcopi Alexandrini, Confessoris et Ecclesiae Doctoris", from: missal, at: 553}
+    en: {text: "Saint Cyril of Alexandria, Bishop, Confessor, Doctor of the Church", from: lasance, at: 914}
+  comm-s-apolloniae-virginis-martyris:
+    la: {text: S. Apolloniae Virginis et Martyris, from: missal, at: 554}
+    en: {text: "Saint Apollonia, Virgin, Martyr", from: lasance, at: 914}
+    note: {la: Commemoratio, en: Commemoration}
+  s-scholasticae-virginis:
+    la: {text: S. Scholasticae Virginis, from: missal, at: 554}
+    en: {text: "Saint Scholastica, Virgin", from: lasance, at: 915}
+  ss-septem-fundatorum-ordinis-servorum-beatae:
+    la: {text: "Ss. septem Fundatorum Ordinis Servorum Beatae Mariae Virginis, Confessorum", from: missal, at: 48}
+    en: {text: The Holy Seven Founders of the Servites, from: lasance, at: 919}
+  comm-s-valentini-presbyteri-martyris:
+    la: {text: S. Valentini Presbyteri et Martyris, from: missal, at: 557}
+    en: {text: "Saint Valentine, Martyr", from: lasance, at: 922}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-faustini-iovitae-martyrum:
+    la: {text: Ss. Faustini et Iovitae Martyrum, from: missal, at: 557}
+    en: {text: "Saints Faustinus and Jovita, Martyrs", from: lasance, at: 923}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-simeonis-episcopi-martyris:
+    la: {text: S. Simeonis Episcopi et Martyris, from: missal, at: 558}
+    en: {text: "Saint Simeon, Bishop, Martyr", from: lasance, at: 929}
+    note: {la: Commemoratio, en: Commemoration}
+  cathedrae-s-petri-apostoli:
+    la: {text: Cathedrae S. Petri Apostoli, from: missal, at: 48}
+    en: {text: The Chair of Saint Peter the Apostle, from: project}
+  comm-s-pauli-apostoli:
+    la: {text: S. Pauli Apostoli, from: missal, at: 558}
+    en: {text: Saint Paul the Apostle, from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  s-petri-damiani-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Petri Damiani Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 560}
+    en: {text: "Saint Peter Damian, Bishop, Confessor, Doctor of the Church", from: lasance, at: 929}
+  s-matthiae-apostoli:
+    la: {text: S. Matthiae Apostoli, from: missal, at: 561}
+    en: {text: "Saint Matthias, Apostle", from: lasance, at: 930}
+  s-gabrielis-a-virgine-perdolente-confessoris:
+    la: {text: "S. Gabrielis a Virgine Perdolente, Confessoris", from: missal, at: 562}
+    en: {text: "Saint Gabriel of Our Lady of Sorrows, Confessor", from: lasance, at: 932}
+  s-casimiri-confessoris:
+    la: {text: S. Casimiri Confessoris, from: missal, at: 563}
+    en: {text: "Saint Casimir, Confessor", from: lasance, at: 936}
+  comm-s-lucii-i-papae-martyris:
+    la: {text: S. Lucii I Papae et Martyris, from: missal, at: 564}
+    en: {text: "Saint Lucius, Pope, Martyr", from: lasance, at: 936}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-perpetuae-felicitatis-martyrum:
+    la: {text: Ss. Perpetuae et Felicitatis Martyrum, from: missal, at: 564}
+    en: {text: "Saints Perpetua and Felicitas, Martyrs", from: lasance, at: 937}
+  s-thomae-aquino-confessoris-ecclesiae-doctoris:
+    la: {text: S. Thomae de Aquino Confessoris et Ecclesiae Doctoris, from: missal, at: 565}
+    en: {text: "Saint Thomas Aquinas, Confessor, Doctor", from: lasance, at: 938}
+  s-ioannis-a-deo-confessoris:
+    la: {text: S. Ioannis a Deo Confessoris, from: missal, at: 566}
+    en: {text: "Saint John of God, Confessor", from: lasance, at: 939}
+  s-franciscae-romanae-viduae:
+    la: {text: S. Franciscae Romanae Viduae, from: missal, at: 48}
+    en: {text: "Saint Frances of Rome, Widow", from: lasance, at: 940}
+  ss-quadraginta-martyrum:
+    la: {text: Ss. Quadraginta Martyrum, from: missal, at: 567}
+    en: {text: The Forty Holy Martyrs of Sebaste, from: lasance, at: 1683}
+  s-gregorii-i-papae-confessoris-ecclesiae:
+    la: {text: "S. Gregorii I Papae, Confessoris et Ecclesiae Doctoris", from: missal, at: 569}
+    en: {text: "Saint Gregory the Great, Pope, Confessor, Doctor of the Church", from: lasance, at: 942}
+  s-patricii-episcopi-confessoris:
+    la: {text: S. Patricii Episcopi et Confessoris, from: missal, at: 48}
+    en: {text: "Saint Patrick, Bishop, Confessor", from: lasance, at: 944}
+  s-cyrilli-episcopi-hierosolymitani-confessoris-ecclesiae:
+    la: {text: "S. Cyrilli Episcopi Hierosolymitani, Confessoris et Ecclesiae Doctoris", from: missal, at: 569}
+    en: {text: "Saint Cyril of Jerusalem, Bishop, Confessor, Doctor of the Church", from: lasance, at: 944}
+  s-ioseph-sponsi-beatae-mariae-virginis:
+    la: {text: "S. Ioseph, Sponsi Beatae Mariae Virginis, Confessoris et Ecclesiae universae Patroni", from: missal, at: 572}
+    en: {text: "Saint Joseph, Spouse of the Blessed Virgin Mary, Confessor", from: lasance, at: 1684}
+  s-benedicti-abbatis:
+    la: {text: S. Benedicti Abbatis, from: missal, at: 573}
+    en: {text: "Saint Benedict, Abbot", from: lasance, at: 950}
+  s-gabrielis-archangeli:
+    la: {text: S. Gabrielis Archangeli, from: missal, at: 574}
+    en: {text: "Saint Gabriel, Archangel", from: lasance, at: 950}
+  s-ioannis-damasceni-confessoris-ecclesiae-doctoris:
+    la: {text: S. Ioannis Damasceni Confessoris et Ecclesiae Doctoris, from: missal, at: 577}
+    en: {text: "Saint John Damascene, Confessor, Doctor of the Church", from: lasance, at: 1685}
+  s-ioannis-capistrano-confessoris:
+    la: {text: S. Ioannis de Capistrano Confessoris, from: missal, at: 579}
+    en: {text: "Saint John Capistran, Confessor", from: lasance, at: 1686}
+  s-francisci-paula-confessoris:
+    la: {text: S. Francisci de Paula Confessoris, from: missal, at: 583}
+    en: {text: "Saint Francis of Paula, Confessor", from: lasance, at: 1686}
+  s-isidori-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Isidori Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 584}
+    en: {text: "Saint Isidore, Bishop, Confessor, Doctor of the Church", from: lasance, at: 974}
+  s-vincentii-ferrerii-confessoris:
+    la: {text: S. Vincentii Ferrerii Confessoris, from: missal, at: 584}
+    en: {text: "Saint Vincent Ferrer, Confessor", from: lasance, at: 1686}
+  s-leonis-i-papae-confessoris-ecclesiae:
+    la: {text: "S. Leonis I Papae, Confessoris et Ecclesiae Doctoris", from: missal, at: 49}
+    en: {text: "Saint Leo the Great, Pope, Confessor, Doctor of the Church", from: lasance, at: 975}
+  s-hermenegildi-martyris:
+    la: {text: S. Hermenegildi Martyris, from: missal, at: 585}
+    en: {text: "Saint Hermenegild, Martyr", from: lasance, at: 979}
+  s-iustini-martyris:
+    la: {text: S. Iustini Martyris, from: missal, at: 586}
+    en: {text: "Saint Justin, Martyr", from: lasance, at: 979}
+  comm-ss-tiburtii-valeriani-maximi-martyrum:
+    la: {text: "Ss. Tiburtii, Valeriani et Maximi Martyrum", from: missal, at: 586}
+    en: {text: "Saints Tiburtius, Valerian and Maximus, Martyrs", from: lasance, at: 1687}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-aniceti-papae-martyris:
+    la: {text: S. Aniceti Papae et Martyris, from: missal, at: 588}
+    en: {text: "Saint Anicetus, Pope, Martyr", from: lasance, at: 1688}
+    note: {la: Commemoratio, en: Commemoration}
+  s-anselmi-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Anselmi Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 589}
+    en: {text: "Saint Anselm, Bishop, Confessor, Doctor of the Church", from: lasance, at: 985}
+  ss-soteris-caii-paparum-martyrum:
+    la: {text: Ss. Soteris et Caii Paparum et Martyrum, from: missal, at: 49}
+    en: {text: "Saints Soter and Caius, Popes, Martyrs", from: lasance, at: 985}
+  comm-s-georgii-martyris:
+    la: {text: S. Georgii Martyris, from: missal, at: 589}
+    en: {text: "Saint George, Martyr", from: lasance, at: 986}
+    note: {la: Commemoratio, en: Commemoration}
+  s-fidelis-sigmaringa-martyris:
+    la: {text: S. Fidelis de Sigmaringa Martyris, from: missal, at: 590}
+    en: {text: "Saint Fidelis of Sigmaringen, Martyr", from: lasance, at: 987}
+  litania-maior:
+    la: {text: S. Marci Evangelistae, from: missal, at: 49}
+    en: {text: Saint Mark the Evangelist, from: lasance, at: 987}
+    note: {la: Litania maior, en: Greater Litanies}
+  ss-cleti-marcellini-paparum-martyrum:
+    la: {text: Ss. Cleti et Marcellini Paparum et Martyrum, from: missal, at: 49}
+    en: {text: "Saints Cletus and Marcellinus, Popes and Martyrs", from: lasance, at: 1689}
+  s-petri-canisii-confessoris-ecclesiae-doctoris:
+    la: {text: S. Petri Canisii Confessoris et Ecclesiae Doctoris, from: missal, at: 593}
+    en: {text: "Saint Peter Canisius, Confessor and Doctor of the Church", from: lasance, at: 991}
+  s-pauli-a-cruce-confessoris:
+    la: {text: S. Pauli a Cruce Confessoris, from: missal, at: 593}
+    en: {text: "Saint Paul of the Cross, Confessor", from: lasance, at: 991}
+  s-petri-martyris:
+    la: {text: S. Petri Martyris, from: missal, at: 595}
+    en: {text: "Saint Peter of Verona, Martyr", from: lasance, at: 996}
+  s-catharinae-senensis-virginis:
+    la: {text: S. Catharinae Senensis Virginis, from: missal, at: 596}
+    en: {text: "Saint Catharine of Siena, Virgin", from: lasance, at: 996}
+  s-ioseph-opificis-sponsi-beatae-mariae:
+    la: {text: "S. Ioseph Opificis, Sponsi Beatae Mariae Virginis, Confessoris", from: missal, at: 49}
+    en: {text: "Saint Joseph the Workman, Spouse of the Blessed Virgin Mary, Confessor", from: project}
+  s-athanasii-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Athanasii Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 598}
+    en: {text: "Saint Athanasius, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1691}
+  comm-ss-alexandri-eventii-theoduli-martyrum:
+    la: {text: "Ss. Alexandri, Eventii et Theoduli Martyrum, ac S. Iuvenalis Episcopi et Confessoris", from: missal, at: 600}
+    en: {text: "Saints Alexander, Eventius, Theodulus, and Juvenal, Martyrs", from: lasance, at: 1692}
+    note: {la: Commemoratio, en: Commemoration}
+  s-monicae-viduae:
+    la: {text: S. Monicae Viduae, from: missal, at: 600}
+    en: {text: "Saint Monica, Widow", from: lasance, at: 1013}
+  s-pii-v-papae-confessoris:
+    la: {text: S. Pii V Papae et Confessoris, from: missal, at: 601}
+    en: {text: "Saint Pius V, Pope, Confessor", from: lasance, at: 1013}
+  s-stanislai-episcopi-martyris:
+    la: {text: S. Stanislai Episcopi et Martyris, from: missal, at: 49}
+    en: {text: "Saint Stanislaus, Bishop, Martyr", from: lasance, at: 1015}
+  s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Gregorii Nazianzeni Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 602}
+    en: {text: "Saint Gregory Nazianzen, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1693}
+  s-antonini-episcopi-confessoris:
+    la: {text: S. Antonini Episcopi et Confessoris, from: missal, at: 603}
+    en: {text: "Saint Antoninus, Bishop, Confessor", from: lasance, at: 1016}
+  comm-ss-gordiani-epimachi-martyrum:
+    la: {text: Ss. Gordiani et Epimachi Martyrum, from: missal, at: 603}
+    en: {text: "Saints Gordian and Epimachus, Martyrs", from: lasance, at: 1694}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-philippi-iacobi-apostolorum:
+    la: {text: Ss. Philippi et Iacobi Apostolorum, from: missal, at: 605}
+    en: {text: "Saints Philip and James, Apostles", from: lasance, at: 1000}
+  ss-nerei-achillei-domitillae-virginis-atque:
+    la: {text: "Ss. Nerei, Achillei et Domitillae Virginis, atque Pancratii, Martyrum", from: missal, at: 50}
+    en: {text: "Saints Nereus, Achilleus, Domitilla, and Pancras, Martyrs", from: lasance, at: 1694}
+  s-roberti-bellarmino-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Roberti Bellarmino Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 609}
+    en: {text: "Saint Robert Bellarmine, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1019}
+  comm-s-bonifatii-martyris:
+    la: {text: S. Bonifatii Martyris, from: missal, at: 611}
+    en: {text: "Saint Boniface, Martyr", from: lasance, at: 1694}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-baptistae-la-salle-confessoris:
+    la: {text: S. Ioannis Baptistae de la Salle Confessoris, from: missal, at: 50}
+    en: {text: "Saint John Baptist de la Salle, Confessor", from: lasance, at: 1021}
+  s-ubaldi-episcopi-confessoris:
+    la: {text: S. Ubaldi Episcopi et Confessoris, from: missal, at: 612}
+    en: {text: "Saint Ubaldus, Bishop, Confessor", from: lasance, at: 1695}
+  s-paschalis-baylon-confessoris:
+    la: {text: S. Paschalis Baylon Confessoris, from: missal, at: 613}
+    en: {text: "Saint Paschal Baylon, Confessor", from: lasance, at: 1695}
+  s-venantii-martyris:
+    la: {text: S. Venantii Martyris, from: missal, at: 613}
+    en: {text: "Saint Venantius, Martyr", from: lasance, at: 1023}
+  s-petri-caelestini-papae-confessoris:
+    la: {text: S. Petri Caelestini Papae et Confessoris, from: missal, at: 613}
+    en: {text: "Saint Peter Celestine, Pope, Confessor", from: lasance, at: 1024}
+  comm-s-pudentianae-virginis:
+    la: {text: S. Pudentianae Virginis, from: missal, at: 614}
+    en: {text: "Saint Pudentiana, Virgin", from: lasance, at: 1024}
+    note: {la: Commemoratio, en: Commemoration}
+  s-bernardini-senensis-confessoris:
+    la: {text: S. Bernardini Senensis Confessoris, from: missal, at: 614}
+    en: {text: "Saint Bernardine of Siena, Confessor", from: lasance, at: 1695}
+  s-gregorii-vii-papae-confessoris:
+    la: {text: S. Gregorii VII Papae et Confessoris, from: missal, at: 615}
+    en: {text: "Saint Gregory VII, Pope, Confessor", from: lasance, at: 1696}
+  comm-s-urbani-i-papae-martyris:
+    la: {text: S. Urbani I Papae et Martyris, from: missal, at: 616}
+    en: {text: "Saint Urban I, Pope, Martyr", from: lasance, at: 1696}
+    note: {la: Commemoratio, en: Commemoration}
+  s-philippi-nerii-confessoris:
+    la: {text: S. Philippi Nerii Confessoris, from: missal, at: 616}
+    en: {text: "Saint Philip Neri, Confessor", from: lasance, at: 1696}
+  comm-s-eleutherii-papae-martyris:
+    la: {text: S. Eleutherii Papae et Martyris, from: missal, at: 618}
+    en: {text: "Saint Eleutherius, Pope, Martyr", from: lasance, at: 1026}
+    note: {la: Commemoratio, en: Commemoration}
+  s-bedae-venerabilis-confessoris-ecclesiae-doctoris:
+    la: {text: S. Bedae Venerabilis Confessoris et Ecclesiae Doctoris, from: missal, at: 50}
+    en: {text: "Saint Bede, Confessor, Doctor of the Church", from: lasance, at: 1696}
+  comm-s-ioannis-i-papae-martyris:
+    la: {text: S. Ioannis I Papae et Martyris, from: missal, at: 618}
+    en: {text: "Saint John I, Pope, Martyr", from: lasance, at: 1697}
+    note: {la: Commemoratio, en: Commemoration}
+  s-augustini-episcopi-confessoris:
+    la: {text: S. Augustini Episcopi et Confessoris, from: missal, at: 50}
+    en: {text: "Saint Augustine of Canterbury, Bishop, Confessor", from: lasance, at: 1697}
+  s-mariae-magdalenae-pazzis-virginis:
+    la: {text: S. Mariae Magdalenae de Pazzis Virginis, from: missal, at: 620}
+    en: {text: "Saint Mary Magdalen dei Pazzi, Virgin", from: lasance, at: 1031}
+  comm-s-felicis-i-papae-martyris:
+    la: {text: S. Felicis I Papae et Martyris, from: missal, at: 620}
+    en: {text: "Saint Felix I, Pope, Martyr", from: lasance, at: 1697}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-petronillae-virginis:
+    la: {text: S. Petronillae Virginis, from: missal, at: 621}
+    en: {text: "Saint Petronilla, Virgin", from: lasance, at: 1698}
+    note: {la: Commemoratio, en: Commemoration}
+  s-angelae-mericiae-virginis:
+    la: {text: S. Angelae Mericiae Virginis, from: missal, at: 623}
+    en: {text: "Saint Angela Merici, Virgin", from: lasance, at: 1697}
+  comm-ss-marcellini-petri-atque-erasmi:
+    la: {text: "Ss. Marcellini, Petri atque Erasmi Episcopi, Martyrum", from: missal, at: 623}
+    en: {text: "Saints Marcellinus, Peter, and Erasmus, Martyrs", from: lasance, at: 1032}
+    note: {la: Commemoratio, en: Commemoration}
+  s-francisci-caracciolo-confessoris:
+    la: {text: S. Francisci Caracciolo Confessoris, from: missal, at: 624}
+    en: {text: "Saint Francis Caracciolo, Confessor", from: lasance, at: 1034}
+  s-bonifatii-episcopi-martyris:
+    la: {text: S. Bonifatii Episcopi et Martyris, from: missal, at: 626}
+    en: {text: "Saint Boniface, Bishop, Martyr", from: lasance, at: 1036}
+  s-norberti-episcopi-confessoris:
+    la: {text: S. Norberti Episcopi et Confessoris, from: missal, at: 627}
+    en: {text: "Saint Norbert, Bishop, Confessor", from: lasance, at: 1039}
+  comm-ss-primi-feliciani-martyrum:
+    la: {text: Ss. Primi et Feliciani Martyrum, from: missal, at: 628}
+    en: {text: "Saints Primus and Felician, Martyrs", from: lasance, at: 1039}
+    note: {la: Commemoratio, en: Commemoration}
+  s-margaritae-reginae-viduae:
+    la: {text: "S. Margaritae Reginae, Viduae", from: missal, at: 629}
+    en: {text: "Saint Margaret, Queen of Scotland, Widow", from: lasance, at: 1699}
+  s-barnabae-apostoli:
+    la: {text: S. Barnabae Apostoli, from: missal, at: 629}
+    en: {text: "Saint Barnabas, Apostle", from: lasance, at: 1041}
+  s-ioannis-s-facundo-confessoris:
+    la: {text: S. Ioannis de S. Facundo Confessoris, from: missal, at: 630}
+    en: {text: "Saint John of Sahagún, Confessor", from: project}
+  comm-ss-basilidis-cyrini-naboris-nazarii:
+    la: {text: "Ss. Basilidis, Cyrini, Naboris et Nazarii Martyrum", from: missal, at: 631}
+    en: {text: "Saints Basilides, Cyrinus, Nabor, and Nazarius, Martyrs", from: lasance, at: 1700}
+    note: {la: Commemoratio, en: Commemoration}
+  s-antonii-padua-confessoris-ecclesiae-doctoris:
+    la: {text: S. Antonii de Padua Confessoris et Ecclesiae Doctoris, from: missal, at: 632}
+    en: {text: "Saint Anthony of Padua, Confessor, Doctor of the Church", from: lasance, at: 1046}
+  s-basilii-magni-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Basilii Magni Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 633}
+    en: {text: "Saint Basil, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1700}
+  comm-ss-viti-modesti-atque-crescentiae:
+    la: {text: "Ss. Viti, Modesti atque Crescentiae Martyrum", from: missal, at: 634}
+    en: {text: "Saints Vitus, Modestus and Crescentia, Martyrs", from: lasance, at: 1049}
+    note: {la: Commemoratio, en: Commemoration}
+  s-gregorii-barbadici-episcopi-confessoris:
+    la: {text: S. Gregorii Barbadici Episcopi et Confessoris, from: missal, at: 635}
+    en: {text: "Saint Gregory Barbarigo, Bishop and Confessor", from: project}
+  s-ephraem-syri-diaconi-confessoris-ecclesiae:
+    la: {text: "S. Ephraem Syri Diaconi, Confessoris et Ecclesiae Doctoris", from: missal, at: 50}
+    en: {text: "Saint Ephrem the Syrian, Deacon, Confessor and Doctor of the Church", from: lasance, at: 1701}
+  comm-ss-marci-marcelliani-martyrum:
+    la: {text: Ss. Marci et Marcelliani Martyrum, from: missal, at: 636}
+    en: {text: "Saints Mark and Marcellianus, Martyrs", from: lasance, at: 1701}
+    note: {la: Commemoratio, en: Commemoration}
+  s-iulianae-falconeriis-virginis:
+    la: {text: S. Iulianae de Falconeriis Virginis, from: missal, at: 50}
+    en: {text: "Saint Juliana Falconieri, Virgin", from: lasance, at: 1701}
+  comm-ss-gervasii-protasii-martyrum:
+    la: {text: Ss. Gervasii et Protasii Martyrum, from: missal, at: 638}
+    en: {text: "Saints Gervase and Protase, Martyrs", from: lasance, at: 1702}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-silverii-papae-martyris:
+    la: {text: S. Silverii Papae et Martyris, from: missal, at: 639}
+    en: {text: "Saint Silverius, Pope, Martyr", from: lasance, at: 1702}
+    note: {la: Commemoratio, en: Commemoration}
+  s-aloisii-gonzagae-confessoris:
+    la: {text: S. Aloisii Gonzagae Confessoris, from: missal, at: 640}
+    en: {text: "Saint Aloysius, Confessor", from: lasance, at: 1055}
+  s-paulini-episcopi-confessoris:
+    la: {text: S. Paulini Episcopi et Confessoris, from: missal, at: 641}
+    en: {text: "Saint Paulinus, Bishop, Confessor", from: lasance, at: 1058}
+  vigil-nativity-saint-john-baptist:
+    la: {text: In vigilia Nativitatis S. Ioannis Baptistae, from: missal, at: 642}
+    en: {text: The Vigil of the Nativity of Saint John the Baptist, from: lasance, at: 1060}
+  nativitate-s-ioannis-baptistae:
+    la: {text: In Nativitate S. Ioannis Baptistae, from: missal, at: 644}
+    en: {text: The Nativity of Saint John the Baptist, from: lasance, at: 1703}
+  s-gulielmi-abbatis:
+    la: {text: S. Gulielmi Abbatis, from: missal, at: 645}
+    en: {text: "Saint William, Abbot", from: lasance, at: 1067}
+  ss-ioannis-pauli-martyrum:
+    la: {text: Ss. Ioannis et Pauli Martyrum, from: missal, at: 646}
+    en: {text: "Saints John and Paul, Martyrs", from: lasance, at: 1067}
+  vigil-saints-peter-paul:
+    la: {text: In vigilia Ss. Petri et Pauli Apostolorum, from: missal, at: 647}
+    en: {text: Vigil of the Feast of Saints Peter and Paul, from: lasance, at: 1704}
+  ss-petri-pauli-apostolorum:
+    la: {text: Ss. Petri et Pauli Apostolorum, from: missal, at: 51}
+    en: {text: "The Holy Apostles, Saints Peter and Paul", from: lasance, at: 1077}
+  commemoratione-s-pauli-apostoli:
+    la: {text: In Commemoratione S. Pauli Apostoli, from: missal, at: 652}
+    en: {text: "Commemoration of Saint Paul, Apostle", from: lasance, at: 1080}
+  comm-s-petri-apostoli-2:
+    la: {text: S. Petri Apostoli, from: missal, at: 652}
+    en: {text: Saint Peter the Apostle, from: project}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-processi-martiniani-martyrum:
+    la: {text: Ss. Processi et Martiniani Martyrum, from: missal, at: 656}
+    en: {text: "Saints Processus and Martinian, Martyrs", from: lasance, at: 1087}
+    note: {la: Commemoratio, en: Commemoration}
+  s-irenaei-episcopi-martyris:
+    la: {text: S. Irenaei Episcopi et Martyris, from: missal, at: 658}
+    en: {text: "Saint Irenaeus, Bishop, Martyr", from: lasance, at: 1069}
+  s-antonii-mariae-zaccaria-confessoris:
+    la: {text: S. Antonii Mariae Zaccaria Confessoris, from: missal, at: 660}
+    en: {text: "Saint Anthony Mary Zaccaria, Confessor", from: lasance, at: 1706}
+  ss-cyrilli-methodii-episcoporum-confessorum:
+    la: {text: Ss. Cyrilli et Methodii Episcoporum et Confessorum, from: missal, at: 51}
+    en: {text: "Saints Cyril and Methodius, Bishops, Confessors", from: lasance, at: 1100}
+  s-elisabeth-reginae-viduae:
+    la: {text: "S. Elisabeth Reginae, Viduae", from: missal, at: 663}
+    en: {text: "Saint Elisabeth, Queen of Portugal, Widow", from: lasance, at: 1707}
+  ss-septem-fratrum-martyrum-ac-ss:
+    la: {text: "Ss. septem Fratrum Martyrum, ac Ss. Rufinae et Secundae Virginum et Martyrum", from: missal, at: 51}
+    en: {text: "The Holy Seven Brothers, Martyrs, with Saints Rufina and Secunda, Virgins and Martyrs", from: lasance, at: 1101}
+  comm-s-pii-i-papae-martyris:
+    la: {text: S. Pii I Papae et Martyris, from: missal, at: 664}
+    en: {text: "Saint Pius I, Pope, Martyr", from: lasance, at: 1708}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-gualberti-abbatis:
+    la: {text: S. Ioannis Gualberti Abbatis, from: missal, at: 665}
+    en: {text: "Saint John Gualbert, Abbot", from: lasance, at: 1104}
+  comm-ss-naboris-felicis-martyrum:
+    la: {text: Ss. Naboris et Felicis Martyrum, from: missal, at: 665}
+    en: {text: "Saints Nabor and Felix, Martyrs", from: lasance, at: 1708}
+    note: {la: Commemoratio, en: Commemoration}
+  s-bonaventurae-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Bonaventurae Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 666}
+    en: {text: "Saint Bonaventure, Confessor, Bishop, Doctor of the Church", from: lasance, at: 1105}
+  s-henrici-imperatoris-confessoris:
+    la: {text: "S. Henrici Imperatoris, Confessoris", from: missal, at: 668}
+    en: {text: "Saint Henry, Emperor of Germany, Confessor", from: lasance, at: 1105}
+  comm-s-alexii-confessoris:
+    la: {text: S. Alexii Confessoris, from: missal, at: 669}
+    en: {text: "Saint Alexius, Confessor", from: lasance, at: 1710}
+    note: {la: Commemoratio, en: Commemoration}
+  s-camilli-lellis-confessoris:
+    la: {text: S. Camilli de Lellis Confessoris, from: missal, at: 671}
+    en: {text: "Saint Camillus of Lellis, Confessor", from: lasance, at: 1710}
+  comm-ss-symphorosae-septem-eius-filiorum:
+    la: {text: Ss. Symphorosae et septem eius filiorum Martyrum, from: missal, at: 51}
+    en: {text: "Saint Symphorosa and Her Children, Martyrs", from: lasance, at: 1710}
+    note: {la: Commemoratio, en: Commemoration}
+  s-vincentii-a-paulo-confessoris:
+    la: {text: S. Vincentii a Paulo Confessoris, from: missal, at: 672}
+    en: {text: "Saint Vincent de Paul, Confessor", from: lasance, at: 1112}
+  s-hieronymi-aemiliani-confessoris:
+    la: {text: S. Hieronymi Aemiliani Confessoris, from: missal, at: 674}
+    en: {text: "Saint Jerome Emilian, Confessor", from: lasance, at: 1711}
+  comm-s-margaritae-virginis-martyris:
+    la: {text: S. Margaritae Virginis et Martyris, from: missal, at: 675}
+    en: {text: "Saint Margaret, Virgin, Martyr", from: lasance, at: 1711}
+    note: {la: Commemoratio, en: Commemoration}
+  s-laurentii-brundusio-confessoris-ecclesiae-doctoris:
+    la: {text: S. Laurentii de Brundusio Confessoris et Ecclesiae Doctoris, from: missal, at: 675}
+    en: {text: "Saint Lawrence of Brindisi, Confessor and Doctor of the Church", from: project}
+  comm-s-praxedis-virginis:
+    la: {text: S. Praxedis Virginis, from: missal, at: 676}
+    en: {text: "Saint Praxedes, Virgin", from: lasance, at: 1116}
+    note: {la: Commemoratio, en: Commemoration}
+  s-mariae-magdalenae-paenitentis:
+    la: {text: S. Mariae Magdalenae Paenitentis, from: missal, at: 677}
+    en: {text: "Saint Mary Magdalen, Penitent", from: lasance, at: 1711}
+  s-apollinaris-episcopi-martyris:
+    la: {text: S. Apollinaris Episcopi et Martyris, from: missal, at: 679}
+    en: {text: "Saint Apollinaris, Bishop, Martyr", from: lasance, at: 1119}
+  comm-s-liborii-episcopi-confessoris:
+    la: {text: S. Liborii Episcopi et Confessoris, from: missal, at: 679}
+    en: {text: "Saint Liborius, Bishop, Confessor", from: lasance, at: 1119}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-christinae-virginis-martyris:
+    la: {text: S. Christinae Virginis et Martyris, from: missal, at: 681}
+    en: {text: "Saint Christina, Virgin, Martyr", from: lasance, at: 1123}
+    note: {la: Commemoratio, en: Commemoration}
+  s-iacobi-apostoli:
+    la: {text: S. Iacobi Apostoli, from: missal, at: 681}
+    en: {text: "Saint James the Greater, Apostle", from: lasance, at: 1712}
+  comm-s-christophori-martyris:
+    la: {text: S. Christophori Martyris, from: missal, at: 681}
+    en: {text: "Saint Christopher, Martyr", from: lasance, at: 1123}
+    note: {la: Commemoratio, en: Commemoration}
+  s-annae-matris-beatae-mariae-virginis:
+    la: {text: S. Annae Matris Beatae Mariae Virginis, from: missal, at: 51}
+    en: {text: "Saint Anne, Mother of Our Blessed Lady", from: lasance, at: 1126}
+  comm-s-pantaleonis-martyris:
+    la: {text: S. Pantaleonis Martyris, from: missal, at: 684}
+    en: {text: "Saint Pantaleon, Martyr", from: lasance, at: 1127}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-nazarii-celsi-martyrum-victoris-i:
+    la: {text: "Ss. Nazarii et Celsi Martyrum, Victoris I Papae et Martyris, ac Innocentii I Papae et Confessoris", from: missal, at: 685}
+    en: {text: "Saints Nazarius, Celsus, Victor I, and Innocent I, Martyrs", from: lasance, at: 1713}
+  s-marthae-virginis:
+    la: {text: S. Marthae Virginis, from: missal, at: 686}
+    en: {text: "Saint Martha, Virgin", from: lasance, at: 1129}
+  comm-ss-felicis-simplicii-faustini-beatricis:
+    la: {text: "Ss. Felicis, Simplicii, Faustini et Beatricis Martyrum", from: missal, at: 686}
+    en: {text: "Saints Felix II, Simplicius, Faustinus, and Beatrice, Martyrs", from: lasance, at: 1714}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-abdon-sennen-martyrum:
+    la: {text: Ss. Abdon et Sennen Martyrum, from: missal, at: 688}
+    en: {text: "Saints Abdon and Sennen, Martyrs", from: lasance, at: 1715}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ignatii-confessoris:
+    la: {text: S. Ignatii Confessoris, from: missal, at: 689}
+    en: {text: "Saint Ignatius of Loyola, Confessor", from: lasance, at: 1715}
+  comm-ss-machabaeorum-martyrum:
+    la: {text: Ss. Machabaeorum Martyrum, from: missal, at: 690}
+    en: {text: "The Holy Machabees, Martyrs", from: lasance, at: 1133}
+    note: {la: Commemoratio, en: Commemoration}
+  s-alfonsi-mariae-ligorio-episcopi-confessoris:
+    la: {text: "S. Alfonsi Mariae de Ligorio Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 691}
+    en: {text: "Saint Alphonsus Mary de Liguori, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1136}
+  comm-s-stephani-i-papae-martyris:
+    la: {text: S. Stephani I Papae et Martyris, from: missal, at: 692}
+    en: {text: "Saint Stephen I, Pope, Martyr", from: lasance, at: 1717}
+    note: {la: Commemoratio, en: Commemoration}
+  s-dominici-confessoris:
+    la: {text: S. Dominici Confessoris, from: missal, at: 693}
+    en: {text: "Saint Dominic, Confessor", from: lasance, at: 1140}
+  dedicatione-s-mariae-ad-nives:
+    la: {text: In Dedicatione S. Mariae ad Nives, from: missal, at: 52}
+    en: {text: The Dedication of the Church of Our Lady-of-the-Snows, from: lasance, at: 1141}
+  comm-ss-xysti-ii-papae-felicissimi:
+    la: {text: "Ss. Xysti II Papae, Felicissimi et Agapiti Martyrum", from: missal, at: 696}
+    en: {text: "Saints Sixtus, Felicissimus, and Agapitus, Martyrs", from: lasance, at: 1717}
+    note: {la: Commemoratio, en: Commemoration}
+  s-caietani-confessoris:
+    la: {text: S. Caietani Confessoris, from: missal, at: 696}
+    en: {text: "Saint Cajetan, Confessor", from: lasance, at: 1145}
+  comm-s-donati-episcopi-martyris:
+    la: {text: S. Donati Episcopi et Martyris, from: missal, at: 696}
+    en: {text: "Saint Donatus, Bishop and Martyr", from: lasance, at: 1145}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-mariae-vianney-confessoris:
+    la: {text: S. Ioannis Mariae Vianney Confessoris, from: missal, at: 699}
+    en: {text: "Saint John Mary Vianney, Confessor", from: lasance, at: 1149}
+  comm-ss-cyriaci-largi-smaragdi-martyrum:
+    la: {text: "Ss. Cyriaci, Largi et Smaragdi Martyrum", from: missal, at: 699}
+    en: {text: "Saints Cyriacus, Largus and Smaragdus, Martyrs", from: lasance, at: 1718}
+    note: {la: Commemoratio, en: Commemoration}
+  vigil-saint-lawrence:
+    la: {text: In vigilia S. Laurentii Martyris, from: missal, at: 701}
+    en: {text: The Vigil of Saint Lawrence, from: lasance, at: 1719}
+  comm-s-romani-martyris:
+    la: {text: S. Romani Martyris, from: missal, at: 701}
+    en: {text: "Saint Romanus, Martyr", from: lasance, at: 1149}
+    note: {la: Commemoratio, en: Commemoration}
+  s-laurentii-martyris:
+    la: {text: S. Laurentii Martyris, from: missal, at: 701}
+    en: {text: "Saint Lawrence, Martyr", from: lasance, at: 1151}
+  comm-ss-tiburtii-susannae-virginis-martyrum:
+    la: {text: "Ss. Tiburtii et Susannae Virginis, Martyrum", from: missal, at: 704}
+    en: {text: "Saints Tiburtius and Susanna, Martyrs", from: lasance, at: 1719}
+    note: {la: Commemoratio, en: Commemoration}
+  s-clarae-virginis:
+    la: {text: S. Clarae Virginis, from: missal, at: 705}
+    en: {text: "Saint Clare, Virgin", from: lasance, at: 1155}
+  comm-ss-hippolyti-cassiani-martyrum:
+    la: {text: Ss. Hippolyti et Cassiani Martyrum, from: missal, at: 705}
+    en: {text: "Saints Hippolytus and Cassian, Martyrs", from: lasance, at: 1155}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-eusebii-confessoris:
+    la: {text: S. Eusebii Confessoris, from: missal, at: 706}
+    en: {text: "Saint Eusebius, Confessor", from: lasance, at: 1156}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioachim-patris-beatae-mariae-virginis:
+    la: {text: "S. Ioachim, Patris Beatae Mariae Virginis, Confessoris", from: missal, at: 52}
+    en: {text: "Saint Joachim, Father of the Blessed Virgin Mary, Confessor", from: lasance, at: 1721}
+  s-hyacinthi-confessoris:
+    la: {text: S. Hyacinthi Confessoris, from: missal, at: 711}
+    en: {text: "Saint Hyacinth, Confessor", from: lasance, at: 1162}
+  comm-s-agapiti-martyris:
+    la: {text: S. Agapiti Martyris, from: missal, at: 711}
+    en: {text: "Saint Agapitus, Martyr", from: lasance, at: 1164}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-eudes-confessoris:
+    la: {text: S. Ioannis Eudes Confessoris, from: missal, at: 712}
+    en: {text: "Saint John Eudes, Confessor", from: lasance, at: 1164}
+  s-bernardi-abbatis-ecclesiae-doctoris:
+    la: {text: S. Bernardi Abbatis et Ecclesiae Doctoris, from: missal, at: 712}
+    en: {text: "Saint Bernard, Abbot, Doctor", from: lasance, at: 1165}
+  s-ioannae-franciscae-fremiot-chantal-viduae:
+    la: {text: S. Ioannae Franciscae Fremiot de Chantal Viduae, from: missal, at: 713}
+    en: {text: "Saint Jane Frances de Chantal, Widow", from: lasance, at: 1165}
+  comm-ss-timothei-sociorum-martyrum:
+    la: {text: Ss. Timothei et Sociorum Martyrum, from: missal, at: 52}
+    en: {text: "Saints Timothy, Hippolytus, and Symphorian, Martyrs", from: lasance, at: 1166}
+    note: {la: Commemoratio, en: Commemoration}
+  s-philippi-benitii-confessoris:
+    la: {text: S. Philippi Benitii Confessoris, from: missal, at: 716}
+    en: {text: "Saint Philip Benizi, Confessor", from: lasance, at: 1169}
+  s-bartholomaei-apostoli:
+    la: {text: S. Bartholomaei Apostoli, from: missal, at: 52}
+    en: {text: "Saint Bartholomew, Apostle", from: lasance, at: 1169}
+  s-ludovici-regis-confessoris:
+    la: {text: "S. Ludovici Regis, Confessoris", from: missal, at: 717}
+    en: {text: "Saint Louis, King of France, Confessor", from: lasance, at: 1172}
+  comm-s-zephyrini-papae-martyris:
+    la: {text: S. Zephyrini Papae et Martyris, from: missal, at: 719}
+    en: {text: "Saint Zephyrinus, Pope, Martyr", from: lasance, at: 1724}
+    note: {la: Commemoratio, en: Commemoration}
+  s-iosephi-calasanctii-confessoris:
+    la: {text: S. Iosephi Calasanctii Confessoris, from: missal, at: 719}
+    en: {text: "Saint Joseph Calasanctius, Confessor", from: lasance, at: 1175}
+  s-augustini-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Augustini Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 720}
+    en: {text: "Saint Augustine, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1177}
+  comm-s-hermetis-martyris:
+    la: {text: S. Hermetis Martyris, from: missal, at: 721}
+    en: {text: "Saint Hermes, Martyr", from: lasance, at: 1177}
+    note: {la: Commemoratio, en: Commemoration}
+  decollatione-s-ioannis-baptistae:
+    la: {text: In Decollatione S. Ioannis Baptistae, from: missal, at: 722}
+    en: {text: The Beheading of Saint John the Baptist, from: lasance, at: 1725}
+  comm-s-sabinae-martyris:
+    la: {text: S. Sabinae Martyris, from: missal, at: 722}
+    en: {text: "Saint Sabina, Martyr", from: lasance, at: 1179}
+    note: {la: Commemoratio, en: Commemoration}
+  s-rosae-limanae-virginis:
+    la: {text: S. Rosae Limanae Virginis, from: missal, at: 52}
+    en: {text: "Saint Rose of Lima, Virgin", from: lasance, at: 1182}
+  comm-ss-felicis-adaucti-martyrum:
+    la: {text: Ss. Felicis et Adaucti Martyrum, from: missal, at: 724}
+    en: {text: "Saints Felix and Adauctus, Martyrs", from: lasance, at: 1725}
+    note: {la: Commemoratio, en: Commemoration}
+  s-raymundi-nonnati-confessoris:
+    la: {text: S. Raymundi Nonnati Confessoris, from: missal, at: 726}
+    en: {text: "Saint Raymund Nonnatus, Confessor", from: lasance, at: 1725}
+  comm-s-aegidii-abbatis:
+    la: {text: S. Aegidii Abbatis, from: missal, at: 726}
+    en: {text: "Saint Giles, Abbot", from: lasance, at: 1184}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-duodecim-fratrum-martyrum:
+    la: {text: Ss. duodecim Fratrum Martyrum, from: missal, at: 726}
+    en: {text: "The Holy Twelve Brothers, Martyrs", from: lasance, at: 1726}
+    note: {la: Commemoratio, en: Commemoration}
+  s-stephani-regis-confessoris:
+    la: {text: "S. Stephani Regis, Confessoris", from: missal, at: 728}
+    en: {text: "Saint Stephen, King of Hungary, Confessor", from: lasance, at: 1184}
+  s-pii-x-papae-confessoris:
+    la: {text: S. Pii X Papae et Confessoris, from: missal, at: 729}
+    en: {text: "Saint Pius X, Pope and Confessor", from: project}
+  s-laurentii-iustiniani-episcopi-confessoris:
+    la: {text: S. Laurentii Iustiniani Episcopi et Confessoris, from: missal, at: 730}
+    en: {text: "Saint Laurence Justinian, Bishop, Confessor", from: lasance, at: 1185}
+  comm-s-hadriani-martyris:
+    la: {text: S. Hadriani Martyris, from: missal, at: 733}
+    en: {text: "Saint Hadrian, Martyr", from: lasance, at: 1186}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-gorgonii-martyris:
+    la: {text: S. Gorgonii Martyris, from: missal, at: 733}
+    en: {text: "Saint Gorgonius, Martyr", from: lasance, at: 1188}
+    note: {la: Commemoratio, en: Commemoration}
+  s-nicolai-tolentino-confessoris:
+    la: {text: S. Nicolai de Tolentino Confessoris, from: missal, at: 733}
+    en: {text: "Saint Nicholas of Tolentino, Confessor", from: lasance, at: 1727}
+  comm-ss-proti-hyacinthi-martyrum:
+    la: {text: Ss. Proti et Hyacinthi Martyrum, from: missal, at: 733}
+    en: {text: "Saints Protus and Hyacinth, Martyrs", from: lasance, at: 1192}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-nicomedis-martyris:
+    la: {text: S. Nicomedis Martyris, from: missal, at: 737}
+    en: {text: "Saint Nicomedes, Martyr", from: lasance, at: 1728}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-cornelii-papae-cypriani-episcopi-martyrum:
+    la: {text: "Ss. Cornelii Papae et Cypriani Episcopi, Martyrum", from: missal, at: 739}
+    en: {text: "Saints Cornelius and Cyprian, Bishops, Martyrs", from: lasance, at: 1728}
+  comm-ss-euphemiae-virginis-luciae-geminiani:
+    la: {text: "Ss. Euphemiae Virginis, Luciae et Geminiani Martyrum", from: missal, at: 739}
+    en: {text: "Saints Euphemia, Lucy, and Geminianus, Martyrs", from: lasance, at: 1728}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-impressionis-sacrorum-stigmatum-s-francisci:
+    la: {text: Impressionis Sacrorum Stigmatum S. Francisci Confessoris, from: missal, at: 741}
+    en: {text: The Impression of the Stigmata of Saint Francis, from: lasance, at: 1729}
+    note: {la: Commemoratio, en: Commemoration}
+  s-iosephi-cupertino-confessoris:
+    la: {text: S. Iosephi de Cupertino Confessoris, from: missal, at: 742}
+    en: {text: "Saint Joseph of Cupertino, Confessor", from: lasance, at: 1202}
+  ss-ianuarii-episcopi-sociorum-martyrum:
+    la: {text: Ss. Ianuarii Episcopi et Sociorum Martyrum, from: missal, at: 743}
+    en: {text: "Saint Januarius and His Companions, Martyrs", from: lasance, at: 1205}
+  comm-ss-eustachii-sociorum-martyrum:
+    la: {text: Ss. Eustachii et Sociorum Martyrum, from: missal, at: 745}
+    en: {text: "Saint Eustace and Companions, Martyrs", from: lasance, at: 1729}
+    note: {la: Commemoratio, en: Commemoration}
+  s-matthaei-apostoli-evangelistae:
+    la: {text: S. Matthaei Apostoli et Evangelistae, from: missal, at: 745}
+    en: {text: "Saint Matthew, Apostle, Evangelist", from: lasance, at: 1206}
+  s-thomae-villanova-episcopi-confessoris:
+    la: {text: S. Thomae de Villanova Episcopi et Confessoris, from: missal, at: 746}
+    en: {text: "Saint Thomas of Villanova, Bishop, Confessor", from: lasance, at: 1730}
+  comm-ss-mauritii-sociorum-martyrum:
+    la: {text: Ss. Mauritii et Sociorum Martyrum, from: missal, at: 747}
+    en: {text: "Saint Maurice and Companions, Martyrs", from: lasance, at: 1730}
+    note: {la: Commemoratio, en: Commemoration}
+  s-lini-papae-martyris:
+    la: {text: S. Lini Papae et Martyris, from: missal, at: 748}
+    en: {text: "Saint Linus, Pope, Martyr", from: lasance, at: 1209}
+  comm-s-theclae-virginis-martyris:
+    la: {text: S. Theclae Virginis et Martyris, from: missal, at: 748}
+    en: {text: "Saint Thecla, Virgin, Martyr", from: lasance, at: 1209}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-cypriani-iustinae-virginis-martyrum:
+    la: {text: "Ss. Cypriani et Iustinae Virginis, Martyrum", from: missal, at: 749}
+    en: {text: "Saints Cyprian and Justina, Martyrs", from: lasance, at: 1210}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-cosmae-damiani-martyrum:
+    la: {text: Ss. Cosmae et Damiani Martyrum, from: missal, at: 749}
+    en: {text: "Saints Cosmas and Damian, Martyrs", from: lasance, at: 1210}
+  s-wenceslai-ducis-martyris:
+    la: {text: "S. Wenceslai Ducis, Martyris", from: missal, at: 750}
+    en: {text: "Saint Wenceslaus, Martyr", from: lasance, at: 1212}
+  dedicatione-s-michaelis-archangeli:
+    la: {text: In Dedicatione S. Michaelis Archangeli, from: missal, at: 751}
+    en: {text: The Dedication of Saint Michael the Archangel, from: lasance, at: 1731}
+  s-hieronymi-presbyteri-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Hieronymi Presbyteri, Confessoris et Ecclesiae Doctoris", from: missal, at: 753}
+    en: {text: "Saint Jerome, Confessor, Doctor of the Church", from: lasance, at: 1732}
+  comm-s-remigii-episcopi-confessoris:
+    la: {text: S. Remigii Episcopi et Confessoris, from: missal, at: 753}
+    en: {text: "Saint Remigius, Bishop, Confessor", from: lasance, at: 1732}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-angelorum-custodum:
+    la: {text: Ss. Angelorum Custodum, from: missal, at: 753}
+    en: {text: The Holy Guardian Angels, from: lasance, at: 1217}
+  s-teresiae-a-iesu-infante-virginis:
+    la: {text: S. Teresiae a Iesu Infante Virginis, from: missal, at: 53}
+    en: {text: "Saint Teresa of the Infant Jesus, Virgin", from: lasance, at: 1220}
+  s-francisci-confessoris:
+    la: {text: S. Francisci Confessoris, from: missal, at: 756}
+    en: {text: "Saint Francis of Assisi, Confessor", from: lasance, at: 1733}
+  comm-ss-placidi-sociorum-martyrum:
+    la: {text: Ss. Placidi et Sociorum Martyrum, from: missal, at: 757}
+    en: {text: "Saint Placidus and His Companions, Martyrs", from: lasance, at: 1224}
+    note: {la: Commemoratio, en: Commemoration}
+  s-brunonis-confessoris:
+    la: {text: S. Brunonis Confessoris, from: missal, at: 758}
+    en: {text: "Saint Bruno, Confessor", from: lasance, at: 1224}
+  comm-s-marci-papae-confessoris:
+    la: {text: S. Marci Papae et Confessoris, from: missal, at: 758}
+    en: {text: "Saint Mark, Pope, Confessor", from: lasance, at: 1225}
+    note: {la: Commemoratio, en: Commemoration}
+  s-birgittae-viduae:
+    la: {text: S. Birgittae Viduae, from: missal, at: 760}
+    en: {text: "Saint Bridget, Widow", from: lasance, at: 1230}
+  comm-ss-sergii-bacchi-marcelli-apuleii:
+    la: {text: "Ss. Sergii, Bacchi, Marcelli et Apuleii Martyrum", from: missal, at: 760}
+    en: {text: "Saints Sergius, Bacchus, Marcellus, and Apuleius, Martyrs", from: lasance, at: 1225}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-leonardi-confessoris:
+    la: {text: S. Ioannis Leonardi Confessoris, from: missal, at: 762}
+    en: {text: "Saint John Leonardi, Confessor", from: project}
+  comm-ss-dionysii-episcopi-rustici-eleutherii:
+    la: {text: "Ss. Dionysii Episcopi, Rustici et Eleutherii Martyrum", from: missal, at: 53}
+    en: {text: "Saints Dionysius, Rusticus and Eleutherius, Martyrs", from: lasance, at: 1236}
+    note: {la: Commemoratio, en: Commemoration}
+  s-francisci-borgiae-confessoris:
+    la: {text: S. Francisci Borgiae Confessoris, from: missal, at: 766}
+    en: {text: "Saint Francis Borgia, Confessor", from: lasance, at: 1232}
+  s-eduardi-regis-confessoris:
+    la: {text: "S. Eduardi Regis, Confessoris", from: missal, at: 767}
+    en: {text: "Saint Edward, King, Confessor", from: lasance, at: 1236}
+  s-callisti-i-papae-martyris:
+    la: {text: S. Callisti I Papae et Martyris, from: missal, at: 768}
+    en: {text: "Saint Callistus, Pope, Martyr", from: lasance, at: 1236}
+  s-teresiae-virginis:
+    la: {text: S. Teresiae Virginis, from: missal, at: 755}
+    en: {text: "Saint Teresa, Virgin", from: lasance, at: 1238}
+  s-hedwigis-viduae:
+    la: {text: S. Hedwigis Viduae, from: missal, at: 768}
+    en: {text: "Saint Hedwig, Widow", from: lasance, at: 1238}
+  s-margaritae-mariae-alacoque-virginis:
+    la: {text: S. Margaritae Mariae Alacoque Virginis, from: missal, at: 53}
+    en: {text: "Saint Margaret Mary Alacoque, Virgin", from: lasance, at: 1239}
+  s-lucae-evangelistae:
+    la: {text: S. Lucae Evangelistae, from: missal, at: 53}
+    en: {text: Saint Luke the Evangelist, from: lasance, at: 1241}
+  s-petri-alcantara-confessoris:
+    la: {text: S. Petri de Alcantara Confessoris, from: missal, at: 772}
+    en: {text: "Saint Peter of Alcantara, Confessor", from: lasance, at: 1244}
+  s-ioannis-cantii-confessoris:
+    la: {text: S. Ioannis Cantii Confessoris, from: missal, at: 773}
+    en: {text: "Saint John Cantius, Confessor", from: lasance, at: 1244}
+  comm-s-hilarionis-abbatis:
+    la: {text: S. Hilarionis Abbatis, from: missal, at: 774}
+    en: {text: "Saint Hilarion, Abbot", from: lasance, at: 1247}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-ursulae-ac-sociarum-virginum:
+    la: {text: Ss. Ursulae ac Sociarum Virginum et Martyrum, from: missal, at: 775}
+    en: {text: "Saint Ursula and Her Companions, Virgin-Martyrs", from: lasance, at: 1247}
+    note: {la: Commemoratio, en: Commemoration}
+  s-antonii-mariae-claret-episcopi-confessoris:
+    la: {text: S. Antonii Mariae Claret Episcopi et Confessoris, from: missal, at: 775}
+    en: {text: "Saint Anthony Mary Claret, Bishop and Confessor", from: project}
+  s-raphaelis-archangeli:
+    la: {text: S. Raphaelis Archangeli, from: missal, at: 776}
+    en: {text: "Saint Raphael, Archangel", from: lasance, at: 1247}
+  comm-ss-chrysanthi-dariae-martyrum:
+    la: {text: Ss. Chrysanthi et Dariae Martyrum, from: missal, at: 780}
+    en: {text: "Saints Chrysanthus and Daria, Martyrs", from: lasance, at: 1738}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-evaristi-papae-martyris:
+    la: {text: S. Evaristi Papae et Martyris, from: missal, at: 781}
+    en: {text: "Saint Evaristus, Pope, Martyr", from: lasance, at: 1251}
+    note: {la: Commemoratio, en: Commemoration}
+  ss-simonis-iudae-apostolorum:
+    la: {text: Ss. Simonis et Iudae Apostolorum, from: missal, at: 53}
+    en: {text: The Holy Apostles Simon and Jude, from: lasance, at: 1253}
+  omnium-sanctorum:
+    la: {text: Omnium Sanctorum, from: missal, at: 783}
+    en: {text: All Saints, from: lasance, at: 1264}
+  commemoratione-omnium-fidelium-defunctorum:
+    la: {text: In Commemoratione Omnium Fidelium Defunctorum, from: missal, at: 786}
+    en: {text: The Commemoration of All the Faithful Departed, from: lasance, at: 1740}
+  s-caroli-episcopi-confessoris:
+    la: {text: S. Caroli Episcopi et Confessoris, from: missal, at: 54}
+    en: {text: "Saint Charles Borromeo, Bishop, Confessor", from: lasance, at: 1280}
+  comm-ss-vitalis-agricolae-martyrum:
+    la: {text: Ss. Vitalis et Agricolae Martyrum, from: missal, at: 791}
+    en: {text: "Saints Vitalis and Agricola, Martyrs", from: lasance, at: 1280}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-ss-quatuor-coronatorum-martyrum:
+    la: {text: Ss. Quatuor Coronatorum Martyrum, from: missal, at: 793}
+    en: {text: The Holy Four Crowned Martyrs, from: lasance, at: 1741}
+    note: {la: Commemoratio, en: Commemoration}
+  dedicatione-archibasilicae-mi-salvatoris:
+    la: {text: In Dedicatione Archibasilicae Sanctissimi Salvatoris, from: missal, at: 794}
+    en: {text: Dedication of the Basilica of Our Saviour, from: lasance, at: 1741}
+  comm-s-theodori-martyris:
+    la: {text: S. Theodori Martyris, from: missal, at: 794}
+    en: {text: "Saint Theodore, Martyr", from: lasance, at: 1282}
+    note: {la: Commemoratio, en: Commemoration}
+  s-andreae-avellini-confessoris:
+    la: {text: S. Andreae Avellini Confessoris, from: missal, at: 794}
+    en: {text: "Saint Andrew Avellino, Confessor", from: lasance, at: 1283}
+  comm-ss-tryphonis-respicii-nymphae-virginis:
+    la: {text: "Ss. Tryphonis, Respicii et Nymphae Virginis, Martyrum", from: missal, at: 795}
+    en: {text: "Saints Tryphon, Respicius, and Nympha, Martyrs", from: lasance, at: 1743}
+    note: {la: Commemoratio, en: Commemoration}
+  s-martini-episcopi-confessoris:
+    la: {text: S. Martini Episcopi et Confessoris, from: missal, at: 54}
+    en: {text: "Saint Martin, Bishop, Confessor", from: lasance, at: 1284}
+  comm-s-mennae-martyris:
+    la: {text: S. Mennae Martyris, from: missal, at: 798}
+    en: {text: "Saint Mennas, Martyr", from: lasance, at: 1284}
+    note: {la: Commemoratio, en: Commemoration}
+  s-martini-i-papae-martyris:
+    la: {text: S. Martini I Papae et Martyris, from: missal, at: 798}
+    en: {text: "Saint Martin, Pope, Martyr", from: lasance, at: 1286}
+  s-didaci-confessoris:
+    la: {text: S. Didaci Confessoris, from: missal, at: 798}
+    en: {text: "Saint Didacus, Confessor", from: lasance, at: 1744}
+  s-iosaphat-episcopi-martyris:
+    la: {text: S. Iosaphat Episcopi et Martyris, from: missal, at: 799}
+    en: {text: "Saint Josaphat, Bishop, Martyr", from: lasance, at: 1287}
+  s-alberti-magni-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Alberti Magni Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 800}
+    en: {text: "Saint Albert the Great, Bishop, Confessor and Doctor of the Church", from: lasance, at: 1289}
+  s-gertrudis-virginis:
+    la: {text: S. Gertrudis Virginis, from: missal, at: 800}
+    en: {text: "Saint Gertrude, Virgin, Abbess", from: lasance, at: 1290}
+  s-gregorii-thaumaturgi-episcopi-confessoris:
+    la: {text: S. Gregorii Thaumaturgi Episcopi et Confessoris, from: missal, at: 801}
+    en: {text: "Saint Gregory Thaumaturgus, Bishop, Confessor", from: lasance, at: 1290}
+  dedicatione-basilicarum-ss-petri-pauli-apostolorum:
+    la: {text: In Dedicatione Basilicarum Ss. Petri et Pauli Apostolorum, from: missal, at: 802}
+    en: {text: The Dedication of the Basilicas of Saint Peter and Saint Paul, from: lasance, at: 1745}
+  s-elisabeth-viduae:
+    la: {text: S. Elisabeth Viduae, from: missal, at: 802}
+    en: {text: "Saint Elisabeth, Queen of Hungary, Widow", from: lasance, at: 1291}
+  comm-s-pontiani-papae-martyris:
+    la: {text: S. Pontiani Papae et Martyris, from: missal, at: 802}
+    en: {text: "Saint Pontianus, Pope, Martyr", from: lasance, at: 1291}
+    note: {la: Commemoratio, en: Commemoration}
+  s-felicis-valois-confessoris:
+    la: {text: S. Felicis de Valois Confessoris, from: missal, at: 802}
+    en: {text: "Saint Felix of Valois, Confessor", from: lasance, at: 1292}
+  s-caeciliae-virginis-martyris:
+    la: {text: S. Caeciliae Virginis et Martyris, from: missal, at: 54}
+    en: {text: "Saint Cecilia, Virgin, Martyr", from: lasance, at: 1292}
+  s-clementis-i-papae-martyris:
+    la: {text: S. Clementis I Papae et Martyris, from: missal, at: 805}
+    en: {text: "Saint Clement, Pope, Martyr", from: lasance, at: 1293}
+  comm-s-felicitatis-martyris:
+    la: {text: S. Felicitatis Martyris, from: missal, at: 805}
+    en: {text: "Saint Felicitas, Martyr", from: lasance, at: 1293}
+    note: {la: Commemoratio, en: Commemoration}
+  s-ioannis-a-cruce-confessoris-ecclesiae:
+    la: {text: S. Ioannis a Cruce Confessoris et Ecclesiae Doctoris, from: missal, at: 806}
+    en: {text: "Saint John of the Cross, Confessor, Doctor", from: lasance, at: 1296}
+  comm-s-chrysogoni-martyris:
+    la: {text: S. Chrysogoni Martyris, from: missal, at: 807}
+    en: {text: "Saint Chrysogonus, Martyr", from: lasance, at: 1748}
+    note: {la: Commemoratio, en: Commemoration}
+  s-catharinae-virginis-martyris:
+    la: {text: S. Catharinae Virginis et Martyris, from: missal, at: 807}
+    en: {text: "Saint Catharine, Virgin, Martyr", from: lasance, at: 1297}
+  s-silvestri-abbatis:
+    la: {text: S. Silvestri Abbatis, from: missal, at: 807}
+    en: {text: "Saint Sylvester, Abbot", from: lasance, at: 1749}
+  comm-s-petri-alexandrini-episcopi-martyris:
+    la: {text: S. Petri Alexandrini Episcopi et Martyris, from: missal, at: 808}
+    en: {text: "Saint Peter of Alexandria, Bishop, Martyr", from: lasance, at: 1297}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-saturnini-martyris:
+    la: {text: S. Saturnini Martyris, from: missal, at: 509}
+    en: {text: "Saint Saturninus, Martyr", from: lasance, at: 1749}
+    note: {la: Commemoratio, en: Commemoration}
+  s-andreae-apostoli:
+    la: {text: S. Andreae Apostoli, from: missal, at: 54}
+    en: {text: "Saint Andrew, Apostle", from: lasance, at: 835}
+  s-bibianae-virginis-martyris:
+    la: {text: S. Bibianae Virginis et Martyris, from: missal, at: 511}
+    en: {text: "Saint Bibiana, Virgin, Martyr", from: lasance, at: 838}
+  s-francisci-xaverii-confessoris:
+    la: {text: S. Francisci Xaverii Confessoris, from: missal, at: 511}
+    en: {text: "Saint Francis Xavier, Confessor", from: lasance, at: 1750}
+  s-petri-chrysologi-episcopi-confessoris-ecclesiae:
+    la: {text: "S. Petri Chrysologi Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 513}
+    en: {text: "Saint Peter Chrysologus, Bishop, Confessor, Doctor of the Church", from: lasance, at: 1750}
+  comm-s-barbarae-virginis-martyris:
+    la: {text: S. Barbarae Virginis et Martyris, from: missal, at: 54}
+    en: {text: "Saint Barbara, Virgin, Martyr", from: lasance, at: 841}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-sabbae-abbatis:
+    la: {text: S. Sabbae Abbatis, from: missal, at: 514}
+    en: {text: "Saint Sabbas, Abbot", from: lasance, at: 842}
+    note: {la: Commemoratio, en: Commemoration}
+  s-nicolai-episcopi-confessoris:
+    la: {text: S. Nicolai Episcopi et Confessoris, from: missal, at: 515}
+    en: {text: "Saint Nicholas, Bishop, Confessor", from: lasance, at: 1750}
+  s-ambrosii-episcopi-confessoris-ecclesiae-doctoris:
+    la: {text: "S. Ambrosii Episcopi, Confessoris et Ecclesiae Doctoris", from: missal, at: 516}
+    en: {text: "Saint Ambrose, Bishop, Confessor, Doctor of the Church", from: lasance, at: 845}
+  comm-s-melchiadis-papae-martyris:
+    la: {text: S. Melchiadis Papae et Martyris, from: missal, at: 520}
+    en: {text: "Saint Melchiades, Pope, Martyr", from: lasance, at: 1751}
+    note: {la: Commemoratio, en: Commemoration}
+  s-damasi-i-papae-confessoris:
+    la: {text: S. Damasi I Papae et Confessoris, from: missal, at: 520}
+    en: {text: "Saint Damasus, Pope, Confessor", from: lasance, at: 1751}
+  s-luciae-virginis-martyris:
+    la: {text: S. Luciae Virginis et Martyris, from: missal, at: 520}
+    en: {text: "Saint Lucy, Virgin, Martyr", from: lasance, at: 1752}
+  s-eusebii-episcopi-martyris:
+    la: {text: S. Eusebii Episcopi et Martyris, from: missal, at: 521}
+    en: {text: "Saint Eusebius, Bishop, Martyr", from: lasance, at: 859}
+  s-thomae-apostoli:
+    la: {text: S. Thomae Apostoli, from: missal, at: 55}
+    en: {text: "Saint Thomas, Apostle", from: lasance, at: 859}
+  second-day-within-octave-s-stephani:
+    la: {text: S. Stephani Protomartyris, from: missal, at: 104}
+    en: {text: "Saint Stephen, the First Martyr", from: lasance, at: 146}
+    note: {la: De II die infra octavam Nativitatis Domini, en: Second day within the Octave of Christmas}
+  third-day-within-octave-s-ioannis:
+    la: {text: S. Ioannis Apostoli et Evangelistae, from: missal, at: 106}
+    en: {text: "Saint John, Apostle and Evangelist", from: lasance, at: 150}
+    note: {la: De III die infra octavam Nativitatis Domini, en: Third day within the Octave of Christmas}
+  fourth-day-within-octave-ss-innocentium:
+    la: {text: Ss. Innocentium Martyrum, from: missal, at: 108}
+    en: {text: The Holy Innocents, from: lasance, at: 153}
+    note: {la: De IV die infra octavam Nativitatis Domini, en: Fourth day within the Octave of Christmas}
+  comm-s-thomae-episcopi-martyris:
+    la: {text: S. Thomae Episcopi et Martyris, from: missal, at: 110}
+    en: {text: "Saint Thomas, Bishop and Martyr", from: lasance, at: 157}
+    note: {la: Commemoratio, en: Commemoration}
+  comm-s-silvestri-i-papae-confessoris:
+    la: {text: S. Silvestri I Papae et Confessoris, from: missal, at: 112}
+    en: {text: "Saint Sylvester, Pope", from: lasance, at: 163}
+    note: {la: Commemoratio, en: Commemoration}
+  advent-1:
+    la: {text: Dominica prima Adventus, from: missal, at: 83}
+    en: {text: First Sunday of Advent, from: lasance, at: 104}
+  advent-2:
+    la: {text: Dominica secunda Adventus, from: missal, at: 84}
+    en: {text: Second Sunday of Advent, from: lasance, at: 106}
+  advent-3:
+    la: {text: Dominica tertia Adventus, from: missal, at: 85}
+    en: {text: Third Sunday of Advent, from: lasance, at: 110}
+  advent-ember-wednesday:
+    la: {text: Feria IV Quatuor Temporum Adventus, from: missal, at: 86}
+    en: {text: Ember Wednesday of Advent, from: project}
+  advent-ember-friday:
+    la: {text: Feria VI Quatuor Temporum Adventus, from: missal, at: 88}
+    en: {text: Ember Friday of Advent, from: project}
+  advent-ember-saturday:
+    la: {text: Sabbato Quatuor Temporum Adventus, from: missal, at: 90}
+    en: {text: Ember Saturday of Advent, from: project}
+  advent-4:
+    la: {text: Dominica quarta Adventus, from: missal, at: 95}
+    en: {text: Fourth Sunday of Advent, from: lasance, at: 130}
+  sunday-within-octave-of-nativity:
+    la: {text: Dominica infra octavam Nativitatis Domini, from: missal, at: 103}
+    en: {text: Sunday within the Octave of Christmas, from: lasance, at: 160}
+  fifth-day-within-octave:
+    la: {text: De V die infra octavam Nativitatis Domini, from: missal, at: 110}
+    en: {text: Fifth Day within the Octave of Christmas, from: project}
+  sixth-day-within-octave:
+    la: {text: De VI die infra octavam Nativitatis Domini, from: missal, at: 110}
+    en: {text: Sixth Day within the Octave of Christmas, from: project}
+  seventh-day-within-octave:
+    la: {text: De VII die infra octavam Nativitatis Domini, from: missal, at: 112}
+    en: {text: Seventh Day within the Octave of Christmas, from: project}
+  most-holy-name-of-jesus:
+    la: {text: Sanctissimi Nominis Iesu, from: missal, at: 115}
+    en: {text: The Most Holy Name of Jesus, from: lasance, at: 169}
+  holy-family:
+    la: {text: "Sanctae Familiae Iesu, Mariae, Ioseph", from: missal, at: 120}
+    en: {text: "The Holy Family, Jesus, Mary, Joseph", from: lasance, at: 178}
+    note: {la: Dominica I post Epiphaniam, en: First Sunday after the Epiphany}
+  mass-of-the-first-sunday-after-epiphany:
+    la: {text: Dominica I post Epiphaniam, from: missal, at: 121}
+    en: {text: First Sunday after the Epiphany, from: project}
+  epiphany-2:
+    la: {text: Dominica II post Epiphaniam, from: missal, at: 124}
+    en: {text: Second Sunday after the Epiphany, from: lasance, at: 186}
+  epiphany-3:
+    la: {text: Dominica III post Epiphaniam, from: missal, at: 126}
+    en: {text: Third Sunday after the Epiphany, from: lasance, at: 189}
+  epiphany-4:
+    la: {text: Dominica IV post Epiphaniam, from: missal, at: 127}
+    en: {text: Fourth Sunday after the Epiphany, from: lasance, at: 193}
+  epiphany-5:
+    la: {text: Dominica V post Epiphaniam, from: missal, at: 128}
+    en: {text: Fifth Sunday after the Epiphany, from: lasance, at: 195}
+  epiphany-6:
+    la: {text: Dominica VI post Epiphaniam, from: missal, at: 130}
+    en: {text: Sixth Sunday after the Epiphany, from: lasance, at: 198}
+  septuagesima:
+    la: {text: Dominica in Septuagesima, from: missal, at: 131}
+    en: {text: Septuagesima Sunday, from: lasance, at: 202}
+  sexagesima:
+    la: {text: Dominica in Sexagesima, from: missal, at: 132}
+    en: {text: Sexagesima Sunday, from: lasance, at: 206}
+  quinquagesima:
+    la: {text: Dominica in Quinquagesima, from: missal, at: 134}
+    en: {text: Quinquagesima Sunday, from: lasance, at: 211}
+  ash-wednesday:
+    la: {text: Feria IV cinerum, from: missal, at: 136}
+    en: {text: Ash Wednesday, from: lasance, at: 215}
+  thursday-after-ash-wednesday:
+    la: {text: Feria V post cineres, from: missal, at: 140}
+    en: {text: Thursday after Ash Wednesday, from: lasance, at: 222}
+  friday-after-ash-wednesday:
+    la: {text: Feria VI post cineres, from: missal, at: 142}
+    en: {text: Friday after Ash Wednesday, from: lasance, at: 226}
+  saturday-after-ash-wednesday:
+    la: {text: Sabbato post cineres, from: missal, at: 143}
+    en: {text: Saturday after Ash Wednesday, from: lasance, at: 230}
+  lent-1:
+    la: {text: Dominica I in Quadragesima, from: missal, at: 144}
+    en: {text: First Sunday of Lent, from: lasance, at: 233}
+  lent-1-monday:
+    la: {text: Feria II post dominicam I in Quadragesima, from: missal, at: 146}
+    en: {text: "Monday, First Week of Lent", from: lasance, at: 238}
+  lent-1-tuesday:
+    la: {text: Feria III post dominicam I in Quadragesima, from: missal, at: 148}
+    en: {text: "Tuesday, First Week of Lent", from: lasance, at: 242}
+  lent-1-ember-wednesday:
+    la: {text: Feria IV Quatuor Temporum Quadragesimae, from: missal, at: 150}
+    en: {text: Ember Wednesday of Lent, from: project}
+  lent-1-thursday:
+    la: {text: Feria V post dominicam I in Quadragesima, from: missal, at: 151}
+    en: {text: "Thursday, First Week of Lent", from: lasance, at: 250}
+  lent-1-ember-friday:
+    la: {text: Feria VI Quatuor Temporum Quadragesimae, from: missal, at: 152}
+    en: {text: Ember Friday of Lent, from: project}
+  lent-1-ember-saturday:
+    la: {text: Sabbato Quatuor Temporum Quadragesimae, from: missal, at: 154}
+    en: {text: Ember Saturday of Lent, from: project}
+  lent-2:
+    la: {text: Dominica II in Quadragesima, from: missal, at: 160}
+    en: {text: Second Sunday of Lent, from: lasance, at: 264}
+  lent-2-monday:
+    la: {text: Feria II post dominicam II in Quadragesima, from: missal, at: 161}
+    en: {text: "Monday, Second Week of Lent", from: lasance, at: 268}
+  lent-2-tuesday:
+    la: {text: Feria III post dominicam II in Quadragesima, from: missal, at: 163}
+    en: {text: "Tuesday, Second Week of Lent", from: lasance, at: 271}
+  lent-2-wednesday:
+    la: {text: Feria IV post dominicam II in Quadragesima, from: missal, at: 165}
+    en: {text: "Wednesday, Second Week of Lent", from: lasance, at: 275}
+  lent-2-thursday:
+    la: {text: Feria V post dominicam II in Quadragesima, from: missal, at: 167}
+    en: {text: "Thursday, Second Week of Lent", from: lasance, at: 279}
+  lent-2-friday:
+    la: {text: Feria VI post dominicam II in Quadragesima, from: missal, at: 168}
+    en: {text: "Friday, Second Week of Lent", from: lasance, at: 283}
+  lent-2-saturday:
+    la: {text: Sabbato post dominicam II in Quadragesima, from: missal, at: 171}
+    en: {text: "Saturday, Second Week of Lent", from: lasance, at: 287}
+  lent-3:
+    la: {text: Dominica III in Quadragesima, from: missal, at: 172}
+    en: {text: Third Sunday of Lent, from: lasance, at: 294}
+  lent-3-monday:
+    la: {text: Feria II post dominicam III in Quadragesima, from: missal, at: 174}
+    en: {text: "Monday, Third Week of Lent", from: lasance, at: 298}
+  lent-3-tuesday:
+    la: {text: Feria III post dominicam III in Quadragesima, from: missal, at: 175}
+    en: {text: "Tuesday, Third Week of Lent", from: lasance, at: 303}
+  lent-3-wednesday:
+    la: {text: Feria IV post dominicam III in Quadragesima, from: missal, at: 177}
+    en: {text: "Wednesday, Third Week of Lent", from: lasance, at: 306}
+  lent-3-thursday:
+    la: {text: Feria V post dominicam III in Quadragesima, from: missal, at: 179}
+    en: {text: "Thursday, Third Week of Lent", from: lasance, at: 310}
+  lent-3-friday:
+    la: {text: Feria VI post dominicam III in Quadragesima, from: missal, at: 181}
+    en: {text: "Friday, Third Week of Lent", from: lasance, at: 313}
+  lent-3-saturday:
+    la: {text: Sabbato post dominicam III in Quadragesima, from: missal, at: 183}
+    en: {text: "Saturday, Third Week of Lent", from: lasance, at: 319}
+  lent-4:
+    la: {text: Dominica IV in Quadragesima, from: missal, at: 185}
+    en: {text: Fourth Sunday of Lent, from: lasance, at: 326}
+  lent-4-monday:
+    la: {text: Feria II post dominicam IV in Quadragesima, from: missal, at: 187}
+    en: {text: "Monday, Fourth Week of Lent", from: lasance, at: 331}
+  lent-4-tuesday:
+    la: {text: Feria III post dominicam IV in Quadragesima, from: missal, at: 188}
+    en: {text: "Tuesday, Fourth Week of Lent", from: lasance, at: 335}
+  lent-4-wednesday:
+    la: {text: Feria IV post dominicam IV in Quadragesima, from: missal, at: 190}
+    en: {text: "Wednesday, Fourth Week of Lent", from: lasance, at: 339}
+  lent-4-thursday:
+    la: {text: Feria V post dominicam IV in Quadragesima, from: missal, at: 193}
+    en: {text: "Thursday, Fourth Week of Lent", from: lasance, at: 345}
+  lent-4-friday:
+    la: {text: Feria VI post dominicam IV in Quadragesima, from: missal, at: 194}
+    en: {text: "Friday, Fourth Week of Lent", from: lasance, at: 349}
+  lent-4-saturday:
+    la: {text: Sabbato post dominicam IV in Quadragesima, from: missal, at: 197}
+    en: {text: "Saturday, Fourth Week of Lent", from: lasance, at: 355}
+  passion-sunday:
+    la: {text: Dominica I Passionis, from: missal, at: 199}
+    en: {text: First Sunday of the Passion, from: project}
+  passion-monday:
+    la: {text: Feria II post dominicam I Passionis, from: missal, at: 200}
+    en: {text: Monday in Passion Week, from: lasance, at: 363}
+  passion-tuesday:
+    la: {text: Feria III post dominicam I Passionis, from: missal, at: 202}
+    en: {text: Tuesday in Passion Week, from: lasance, at: 366}
+  passion-wednesday:
+    la: {text: Feria IV post dominicam I Passionis, from: missal, at: 203}
+    en: {text: Wednesday in Passion Week, from: lasance, at: 371}
+  passion-thursday:
+    la: {text: Feria V post dominicam I Passionis, from: missal, at: 205}
+    en: {text: Thursday in Passion Week, from: lasance, at: 375}
+  passion-friday:
+    la: {text: Feria VI post dominicam I Passionis, from: missal, at: 207}
+    en: {text: Friday in Passion Week, from: lasance, at: 379}
+  passion-saturday:
+    la: {text: Sabbato post dominicam I Passionis, from: missal, at: 210}
+    en: {text: Saturday in Passion Week, from: lasance, at: 382}
+  palm-sunday:
+    la: {text: Dominica II Passionis seu in palmis, from: missal, at: 211}
+    en: {text: "Second Sunday of the Passion, or Palm Sunday", from: project}
+  holy-monday:
+    la: {text: Feria II Hebdomadae sanctae, from: missal, at: 222}
+    en: {text: Monday in Holy Week, from: lasance, at: 415}
+  holy-tuesday:
+    la: {text: Feria III Hebdomadae sanctae, from: missal, at: 224}
+    en: {text: Tuesday in Holy Week, from: lasance, at: 418}
+  holy-wednesday:
+    la: {text: Feria IV Hebdomadae sanctae, from: missal, at: 228}
+    en: {text: Wednesday in Holy Week, from: lasance, at: 431}
+  chrism-mass:
+    la: {text: "Feria V in Cena Domini: De Missa chrismatis", from: missal, at: 233}
+    en: {text: Chrism Mass, from: project}
+  mass-of-the-lords-supper:
+    la: {text: "Feria V in Cena Domini: De Missa solemni vespertina", from: missal, at: 234}
+    en: {text: Mass of the Lord's Supper, from: project}
+  good-friday:
+    la: {text: Feria VI in Passione et Morte Domini, from: missal, at: 242}
+    en: {text: Good Friday, from: lasance, at: 469}
+  easter-vigil:
+    la: {text: "Sabbato sancto: De Vigilia paschali", from: missal, at: 263}
+    en: {text: The Easter Vigil, from: project}
+  easter-sunday:
+    la: {text: Dominica Resurrectionis, from: missal, at: 410}
+    en: {text: Easter Sunday, from: lasance, at: 538}
+  easter-monday:
+    la: {text: Feria II infra octavam Paschae, from: missal, at: 412}
+    en: {text: Monday in Easter Week, from: lasance, at: 542}
+  easter-tuesday:
+    la: {text: Feria III infra octavam Paschae, from: missal, at: 414}
+    en: {text: Tuesday in Easter Week, from: lasance, at: 546}
+  easter-wednesday:
+    la: {text: Feria IV infra octavam Paschae, from: missal, at: 415}
+    en: {text: Wednesday in Easter Week, from: lasance, at: 549}
+  easter-thursday:
+    la: {text: Feria V infra octavam Paschae, from: missal, at: 417}
+    en: {text: Thursday in Easter Week, from: lasance, at: 554}
+  easter-friday:
+    la: {text: Feria VI infra octavam Paschae, from: missal, at: 419}
+    en: {text: Friday in Easter Week, from: lasance, at: 557}
+  easter-saturday:
+    la: {text: Sabbato in albis, from: missal, at: 420}
+    en: {text: Saturday in Easter Week, from: lasance, at: 560}
+  low-sunday:
+    la: {text: Dominica in albis, from: missal, at: 422}
+    en: {text: Low Sunday, from: lasance, at: 563}
+  easter-2:
+    la: {text: Dominica II post Pascha, from: missal, at: 424}
+    en: {text: Second Sunday after Easter, from: lasance, at: 567}
+  easter-3:
+    la: {text: Dominica III post Pascha, from: missal, at: 425}
+    en: {text: Third Sunday after Easter, from: lasance, at: 569}
+  easter-4:
+    la: {text: Dominica IV post Pascha, from: missal, at: 426}
+    en: {text: Fourth Sunday after Easter, from: lasance, at: 572}
+  easter-5:
+    la: {text: Dominica V post Pascha, from: missal, at: 427}
+    en: {text: Fifth Sunday after Easter, from: lasance, at: 575}
+  rogation-mass:
+    la: {text: In Litaniis maioribus et minoribus, from: missal, at: 428}
+    en: {text: Mass of the Rogation Days, from: lasance, at: 578}
+  vigil-of-the-ascension:
+    la: {text: In vigilia Ascensionis, from: missal, at: 430}
+    en: {text: Vigil of the Ascension, from: project}
+  ascension:
+    la: {text: In Ascensione Domini, from: missal, at: 432}
+    en: {text: Ascension Day, from: lasance, at: 584}
+  sunday-after-ascension:
+    la: {text: Dominica post Ascensionem, from: missal, at: 434}
+    en: {text: Sunday after the Ascension, from: project}
+  vigil-of-pentecost:
+    la: {text: Sabbato in vigilia Pentecostes, from: missal, at: 435}
+    en: {text: Whitsun-Eve, from: lasance, at: 591}
+  pentecost:
+    la: {text: Dominica Pentecostes, from: missal, at: 437}
+    en: {text: Whitsunday, from: lasance, at: 597}
+    note: {en: Pentecost Sunday}
+  pentecost-monday:
+    la: {text: Feria II infra octavam Pentecostes, from: missal, at: 440}
+    en: {text: Whit-Monday, from: lasance, at: 602}
+  pentecost-tuesday:
+    la: {text: Feria III infra octavam Pentecostes, from: missal, at: 441}
+    en: {text: Whit-Tuesday, from: lasance, at: 605}
+  pentecost-ember-wednesday:
+    la: {text: Feria IV Quatuor Temporum Pentecostes, from: missal, at: 442}
+    en: {text: Ember Wednesday of Pentecost, from: project}
+  pentecost-thursday:
+    la: {text: Feria V infra octavam Pentecostes, from: missal, at: 444}
+    en: {text: Whit-Thursday, from: lasance, at: 611}
+  pentecost-ember-friday:
+    la: {text: Feria VI Quatuor Temporum Pentecostes, from: missal, at: 446}
+    en: {text: Ember Friday of Pentecost, from: project}
+  pentecost-ember-saturday:
+    la: {text: Sabbato Quatuor Temporum Pentecostes, from: missal, at: 448}
+    en: {text: Ember Saturday of Pentecost, from: project}
+  trinity:
+    la: {text: In festo Sanctissimae Trinitatis, from: missal, at: 453}
+    en: {text: Trinity Sunday, from: lasance, at: 626}
+  mass-of-the-first-sunday-after-pentecost:
+    la: {text: Dominica I post Pentecosten, from: missal, at: 454}
+    en: {text: First Sunday after Pentecost, from: lasance, at: 630}
+  corpus-christi:
+    la: {text: In festo Sanctissimi Corporis Christi, from: missal, at: 456}
+    en: {text: Corpus Christi, from: lasance, at: 634}
+  pentecost-2:
+    la: {text: Dominica II post Pentecosten, from: missal, at: 458}
+    en: {text: Second Sunday after Pentecost, from: project}
+  sacred-heart:
+    la: {text: In festo Sacratissimi Cordis Iesu, from: missal, at: 460}
+    en: {text: The Sacred Heart of Jesus, from: lasance, at: 644}
+  pentecost-3:
+    la: {text: Dominica III post Pentecosten, from: missal, at: 461}
+    en: {text: Third Sunday after Pentecost, from: lasance, at: 649}
+  pentecost-4:
+    la: {text: Dominica IV post Pentecosten, from: missal, at: 463}
+    en: {text: Fourth Sunday after Pentecost, from: lasance, at: 652}
+  pentecost-5:
+    la: {text: Dominica V post Pentecosten, from: missal, at: 464}
+    en: {text: Fifth Sunday after Pentecost, from: lasance, at: 656}
+  pentecost-6:
+    la: {text: Dominica VI post Pentecosten, from: missal, at: 465}
+    en: {text: Sixth Sunday after Pentecost, from: lasance, at: 659}
+  pentecost-7:
+    la: {text: Dominica VII post Pentecosten, from: missal, at: 467}
+    en: {text: Seventh Sunday after Pentecost, from: lasance, at: 662}
+  pentecost-8:
+    la: {text: Dominica VIII post Pentecosten, from: missal, at: 468}
+    en: {text: Eighth Sunday after Pentecost, from: lasance, at: 665}
+  pentecost-9:
+    la: {text: Dominica IX post Pentecosten, from: missal, at: 469}
+    en: {text: Ninth Sunday after Pentecost, from: lasance, at: 669}
+  pentecost-10:
+    la: {text: Dominica X post Pentecosten, from: missal, at: 470}
+    en: {text: Tenth Sunday after Pentecost, from: lasance, at: 672}
+  pentecost-11:
+    la: {text: Dominica XI post Pentecosten, from: missal, at: 471}
+    en: {text: Eleventh Sunday after Pentecost, from: lasance, at: 675}
+  pentecost-12:
+    la: {text: Dominica XII post Pentecosten, from: missal, at: 473}
+    en: {text: Twelfth Sunday after Pentecost, from: lasance, at: 679}
+  pentecost-13:
+    la: {text: Dominica XIII post Pentecosten, from: missal, at: 474}
+    en: {text: Thirteenth Sunday after Pentecost, from: lasance, at: 682}
+  pentecost-14:
+    la: {text: Dominica XIV post Pentecosten, from: missal, at: 475}
+    en: {text: Fourteenth Sunday after Pentecost, from: lasance, at: 686}
+  pentecost-15:
+    la: {text: Dominica XV post Pentecosten, from: missal, at: 477}
+    en: {text: Fifteenth Sunday after Pentecost, from: lasance, at: 689}
+  pentecost-16:
+    la: {text: Dominica XVI post Pentecosten, from: missal, at: 478}
+    en: {text: Sixteenth Sunday after Pentecost, from: lasance, at: 692}
+  pentecost-17:
+    la: {text: Dominica XVII post Pentecosten, from: missal, at: 479}
+    en: {text: Seventeenth Sunday after Pentecost, from: lasance, at: 696}
+  september-ember-wednesday:
+    la: {text: Feria IV Quatuor Temporum septembris, from: missal, at: 481}
+    en: {text: Ember Wednesday of September, from: project}
+  september-ember-friday:
+    la: {text: Feria VI Quatuor Temporum septembris, from: missal, at: 483}
+    en: {text: Ember Friday of September, from: project}
+  september-ember-saturday:
+    la: {text: Sabbato Quatuor Temporum septembris, from: missal, at: 484}
+    en: {text: Ember Saturday of September, from: project}
+  pentecost-18:
+    la: {text: Dominica XVIII post Pentecosten, from: missal, at: 491}
+    en: {text: Eighteenth Sunday after Pentecost, from: lasance, at: 717}
+  pentecost-19:
+    la: {text: Dominica XIX post Pentecosten, from: missal, at: 492}
+    en: {text: Nineteenth Sunday after Pentecost, from: lasance, at: 720}
+  pentecost-20:
+    la: {text: Dominica XX post Pentecosten, from: missal, at: 493}
+    en: {text: Twentieth Sunday after Pentecost, from: lasance, at: 723}
+  pentecost-21:
+    la: {text: Dominica XXI post Pentecosten, from: missal, at: 494}
+    en: {text: Twenty-first Sunday after Pentecost, from: lasance, at: 726}
+  pentecost-22:
+    la: {text: Dominica XXII post Pentecosten, from: missal, at: 496}
+    en: {text: Twenty-second Sunday after Pentecost, from: lasance, at: 730}
+  pentecost-23:
+    la: {text: Dominica XXIII post Pentecosten, from: missal, at: 497}
+    en: {text: Twenty-third Sunday after Pentecost, from: lasance, at: 733}
+  christ-the-king:
+    la: {text: Domini Nostri Iesu Christi Regis, from: missal, at: 778}
+    en: {text: "Our Lord Jesus Christ, King", from: lasance, at: 1257}
+  last-sunday-after-pentecost:
+    la: {text: Dominica XXIV et ultima post Pentecosten, from: missal, at: 503}
+    en: {text: Twenty-fourth and Last Sunday after Pentecost, from: lasance, at: 736}
+  resumed-epiphany-3:
+    la: {text: Dominica III quae superfuit post Epiphaniam, from: missal, at: 499}
+    en: {text: "Third Sunday after the Epiphany, resumed after Pentecost", from: project}
+  resumed-epiphany-4:
+    la: {text: Dominica IV quae superfuit post Epiphaniam, from: missal, at: 500}
+    en: {text: "Fourth Sunday after the Epiphany, resumed after Pentecost", from: project}
+  resumed-epiphany-5:
+    la: {text: Dominica V quae superfuit post Epiphaniam, from: missal, at: 501}
+    en: {text: "Fifth Sunday after the Epiphany, resumed after Pentecost", from: project}
+  resumed-epiphany-6:
+    la: {text: Dominica VI quae superfuit post Epiphaniam, from: missal, at: 502}
+    en: {text: "Sixth Sunday after the Epiphany, resumed after Pentecost", from: project}

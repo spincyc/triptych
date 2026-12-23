@@ -582,7 +582,7 @@
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
     replaceReading(place.refusal({ errors, load, heading,
       explanation: 'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.' }));
-    title.textContent = 'Selection unavailable';
+    T.showTitle(title, 'Selection unavailable');
     typeLine.textContent = '';
     metaLine.textContent = 'Propers · explicit state rejected';
     coverageNotice.hidden = true;
@@ -601,7 +601,7 @@
     const section = T.el('section', 'candidate-entry');
     if (properSearch) section.appendChild(properSearch.landing(runtime.normalized.state.edition.id));
     replaceReading(section);
-    title.textContent = 'Choose a Mass';
+    T.showTitle(title, 'Choose a Mass');
     typeLine.textContent = 'Read any Mass of this missal by its name or season';
     const state = runtime.normalized.state;
     const missal = missalRow(state.edition.id);
@@ -780,7 +780,7 @@
     const section = ProperEvents.renderFormChoice(result, mass);
     if (!section) return false;
     replaceReading(section);
-    title.textContent = window.TriptychReaderPlace.displayName(mass.name || mass.key);
+    const named = T.showTitle(title, mass);
     typeLine.textContent = 'Source-appointed form required';
     metaLine.textContent = 'Propers · ' +
       (runtime.normalized.state.requestedMode === 'missal' ? 'Missal' : 'Read') +
@@ -792,7 +792,7 @@
       recension && recension.notice
     ].filter(Boolean).join(' ');
     coverageNotice.hidden = false;
-    document.title = (mass.name || mass.key) + ' — Choose a form — Triptych';
+    document.title = named + ' — Choose a form — Triptych';
     return true;
   }
 
@@ -923,7 +923,7 @@
     const witnessId = state.languages.translationWitness || null;
     const witness = translationWitnessRow(runtime.structure, witnessId);
     const recension = recensionContext(runtime.structure, mass);
-    title.textContent = window.TriptychReaderPlace.displayName(mass.name || mass.key);
+    const named = T.showTitle(title, mass);
     typeLine.textContent = group && group.label || T.titleCase(state.formulary.type);
     const cycle = Object.prototype.hasOwnProperty.call(state, 'cycle') ? T.cycleLabel(state.cycle) : null;
     metaLine.textContent = [
@@ -950,7 +950,7 @@
       coverageNotice.hidden = !notice;
     }
     document.title = [
-      mass.name || mass.key,
+      named,
       selectedForm && Choices.dayFormLabel(selectedForm),
       state.requestedMode === 'read' ? 'Propers' : MODE_LABELS[state.requestedMode], 'Triptych'
     ].filter(Boolean).join(' — ');
@@ -1227,7 +1227,7 @@
       ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal?.qualification],
       ['Kind of Mass', state.formulary && groupRow(state.formulary.type)?.label],
-      ['Mass', runtime.mass?.name || runtime.mass?.key],
+      ['Mass', runtime.mass && T.titleText(runtime.mass)],
       ['Mass form', selectedForm ? Choices.dayFormLabel(selectedForm) :
         ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
       ['Scripture', bible?.label || state.bible.id],
@@ -1330,7 +1330,7 @@
       reading.setAttribute('aria-busy', 'true');
       reading.replaceChildren(T.el('p', 'placeholder', 'Loading the Mass…'));
       readerShell.setContents([]);
-      title.textContent = 'Loading the Mass…';
+      T.showTitle(title, 'Loading the Mass…');
       typeLine.textContent = '';
       metaLine.textContent = 'Propers · selection loading';
       document.title = 'Propers — Triptych';
@@ -1407,6 +1407,7 @@
       runtime.mass = null;
       runtime.compareView = null;
       runtime.normalized = normalized;
+      T.useTitles(runtime.structure, normalized.state);
       window.propersReaderDebug.state = normalized.state;
       window.propersReaderDebug.legacy = normalized.legacy;
       if (!{ read: true, missal: true, compare: Compare, study: Study }[normalized.state.requestedMode]) {
@@ -1696,7 +1697,8 @@
         shellRoot.querySelector('.reader-context')?.textContent].filter(Boolean).join('. ') + '.',
       describe: hash => {
         const key = new URLSearchParams(hash.replace(/^#/, '')).get('mass');
-        return key && (runtime.structure?.masses || []).find(row => row.key === key)?.name || '';
+        const wanted = key && (runtime.structure?.masses || []).find(row => row.key === key);
+        return wanted ? T.titleText(wanted) : '';
       },
       sync: populateBrowseSurface
     });

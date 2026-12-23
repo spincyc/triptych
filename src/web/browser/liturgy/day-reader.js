@@ -254,7 +254,7 @@
     replaceReading(place.refusal({ errors: errors, load: held.load, heading: held.heading,
       explanation: held.explanation || 'The reader rejected the explicit state and did not ' +
         'substitute another edition, date, Bible, language, locality, or formulary.' }));
-    title.textContent = 'Selection unavailable';
+    T.showTitle(title, 'Selection unavailable');
     document.title = 'Selection unavailable — Day — Triptych';
     dateLine.textContent = '';
     dayIdentity.update({ canStep: Boolean(place.requestedDate()) });
@@ -717,7 +717,7 @@
     });
     const selected = result.request && result.request.selectedReadableFormulary;
     return (resolved.standing === 'unresolved' && !selected
-      ? 'Readable formulary: ' : 'Selected formulary: ') + (mass.name || mass.key) +
+      ? 'Readable formulary: ' : 'Selected formulary: ') + T.titleText(mass) +
       (resolved.form ? '; form: ' + (form ? form.name : resolved.form) : '') + '.' +
       (open.length ? ' Still to be chosen: ' + open.join('; ') + '. No option is selected silently.' : '');
   }
@@ -882,7 +882,7 @@
   function appendOrationRuleReasoning(item, oration, branch) {
     if (oration.members) {
       item.appendChild(reasoningParagraph(oration.members.map(function (member) {
-        return member.of_name;
+        return T.titleOf(member.of_name).text;
       }).join(' and ') + ': two inseparable prayers count as one.', oration.group_locus));
     }
     if (oration.why) item.appendChild(reasoningParagraph(oration.why, oration.locus));
@@ -891,7 +891,7 @@
     }
     if (oration.alternative) {
       item.appendChild(reasoningParagraph(
-        'The collect of ' + oration.alternative.of_name +
+        'The collect of ' + T.titleOf(oration.alternative.of_name).text +
         ' may be said in its place: ' + oration.alternative.what,
         oration.alternative.locus));
     }
@@ -931,7 +931,7 @@
       subordinate.forEach(function (oration) {
         const item = T.el('li');
         item.appendChild(T.el('strong', null,
-          reasoningOrdinal(oration.position) + ' oration of ' + oration.of_name));
+          reasoningOrdinal(oration.position) + ' oration of ' + T.titleOf(oration.of_name).text));
         if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
         const orationMass = (structure.masses || []).find(function (row) {
           return row.key === oration.of;
@@ -958,7 +958,7 @@
         const item = T.el('li');
         item.appendChild(T.el('strong', null,
           reasoningOrdinal(oration.position) + ' ' + String(slot.slot).toLowerCase() +
-          ' of ' + oration.of_name));
+          ' of ' + T.titleOf(oration.of_name).text));
         if (oration.kind) item.appendChild(document.createTextNode(' — ' + oration.kind + '.'));
         const orationMass = (structure.masses || []).find(function (row) {
           return row.key === oration.of;
@@ -1038,7 +1038,7 @@
     const winner = branch.winner;
     if (winner) {
       const lead = T.el('p', 'reasoning-lead');
-      lead.appendChild(T.el('strong', null, winner.name));
+      lead.appendChild(T.titleNode('strong', winner.name));
       lead.appendChild(document.createTextNode(winner.row !== null && winner.row !== undefined
         ? (winner.optional ? ' stands highest at ' : ' takes the day at ') +
           Model.placeWord(rubrics) + ' ' + winner.row +
@@ -1074,7 +1074,7 @@
         if (winner.formulary.note) body.appendChild(reasoningParagraph(winner.formulary.note));
       } else if (winner.formulary && winner.formulary.kind === 'borrowed') {
         body.appendChild(reasoningParagraph(
-          'This day takes ' + winner.formulary.name + '.',
+          'This day takes ' + T.titleText(winner.formulary.name) + '.',
           winner.formulary.rule && winner.formulary.rule.locus));
         if (winner.formulary.rule && winner.formulary.rule.rule) {
           body.appendChild(reasoningParagraph(winner.formulary.rule.rule));
@@ -1083,7 +1083,7 @@
     } else if (branch.choice) {
       body.appendChild(reasoningParagraph(
         branch.choice.what + ': ' + (branch.choice.among || []).map(function (row) {
-          return row.name;
+          return T.titleText(row.name);
         }).join('; '), branch.choice.locus));
     }
 
@@ -1098,7 +1098,7 @@
           return row.id === candidate.id;
         });
         const item = T.el('li');
-        item.appendChild(T.el('strong', null, candidate.name));
+        item.appendChild(T.titleNode('strong', candidate.name));
         if (loser && loser.disposition) {
           item.appendChild(document.createTextNode(' — ' + loser.disposition + '.'));
         }
@@ -1437,8 +1437,7 @@
       result.resolved && (assembled.structure.masses || []).find(function (row) {
         return row.key === result.resolved.formulary;
       });
-    title.textContent = window.TriptychReaderPlace.displayName(resolvedMass && resolvedMass.name ||
-      documentChoice.title);
+    const named = T.showTitle(title, resolvedMass || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result, multiple: false });
     commitOutcomePresentation({
@@ -1454,7 +1453,7 @@
     });
     coverageNotice.textContent = withRecensionNotice(result, coverageMessage(result));
     coverageNotice.hidden = false;
-    document.title = title.textContent + ' — Day — Triptych';
+    document.title = named + ' — Day — Triptych';
     refreshDetailsAfterOutcome();
   }
 
@@ -1593,7 +1592,7 @@
     const identity = T.titleCase(String(branch.option || 'universal').replace(/-/g, ' '));
     heading.appendChild(T.el('p', 'territorial-branch-label', 'Territorial branch · ' + identity));
     const resultTitle = T.el('h2', null,
-      branch.winner && branch.winner.name || 'Branch result unavailable');
+      T.titleText(branch.winner && branch.winner.name || 'Branch result unavailable'));
     resultTitle.id = 'territorial-branch-' + String(ordinal + 1).padStart(2, '0');
     heading.appendChild(resultTitle);
     return { node: heading, titleId: resultTitle.id, identity: identity };
@@ -1612,15 +1611,15 @@
         readable.length === 1 && readable[0].key === resolved.formulary &&
         readable[0].state === 'unresolved' && unsettled.length === 1 &&
         unsettled[0].scope === 'oration-owner' && course && course.name) {
-      return 'Readings for ' + course.name;
+      return { before: 'Readings for ', name: course.name, titles: course.titles };
     }
     const selected = row && row.result && row.result.request && row.result.request.selectedReadableFormulary;
     if (selected && resolved && selected.id === resolved.formulary &&
         resolved.standing !== 'said' && course && course.name &&
         readable.some(one => one.key === selected.id && one.state === resolved.standing)) {
-      return course.name;
+      return course;
     }
-    if (branch.winner && branch.winner.name) return branch.winner.name;
+    if (branch.winner && branch.winner.name) return branch.winner;
     return 'No day is settled here';
   }
 
@@ -1650,8 +1649,7 @@
         branch.dataset.territorialBranch = row.branch.option;
         const heading = branchHeading(row.branch, ordinal);
         if (row.result && row.result.resolved) {
-          heading.node.querySelector('h2').textContent = window.TriptychReaderPlace.displayName(
-            resultHeading(row, assembled.structure));
+          T.showTitle(heading.node.querySelector('h2'), resultHeading(row, assembled.structure));
           const resolved = row.result.resolved;
           const bMass = resultMass(row.result);
           const bForm = bMass && (bMass.forms || []).length > 1 &&
@@ -1689,9 +1687,8 @@
     const missal = missalRow(state.edition.id);
     const bible = rows[0] && rows[0].bible;
     const formattedDate = longDate(assembled.derived.date, assembled.derived.weekday);
-    title.textContent = multiple
-      ? 'Regional Observances'
-      : window.TriptychReaderPlace.displayName(resultHeading(rows[0], assembled.structure));
+    const named = T.showTitle(title, multiple
+      ? 'Regional Observances' : resultHeading(rows[0], assembled.structure));
     dateLine.textContent = formattedDate;
     const selected = !multiple && state.selectedReadableFormulary && rows[0].result && rows[0].result.resolved;
     if (selected && selected.standing && selected.standing !== 'said') {
@@ -1722,9 +1719,7 @@
       outcomeClass: hasUnresolved ? 'unresolved' : 'ready',
       metadata: metadata.filter(Boolean).join(' · ')
     });
-    document.title = multiple
-      ? 'Regional Observances — Day — Triptych'
-      : title.textContent + ' — Day — Triptych';
+    document.title = named + ' — Day — Triptych';
     refreshDetailsAfterOutcome();
 
     const notices = rows.flatMap(function (row) {
@@ -2360,7 +2355,7 @@
       reading.setAttribute('aria-busy', 'true');
       reading.replaceChildren(T.el('p', 'placeholder', 'Loading the Mass…'));
       readerShell.setContents([]);
-      title.textContent = 'Loading the Mass…';
+      T.showTitle(title, 'Loading the Mass…');
       document.title = 'Day — Triptych';
       dateLine.textContent = '';
       commitOutcomePresentation({
@@ -2451,6 +2446,7 @@
       runtime.derived = assembled.derived;
       runtime.rubrics = assembled.rubrics;
       runtime.structure = assembled.structure;
+      T.useTitles(assembled.structure, normalized.state);
       runtime.mode = normalized.state.requestedMode;
       runtime.ordinary = assembled.ordinary;
       runtime.branch = assembled.derived.options.length === 1 ? assembled.derived.options[0] : null;

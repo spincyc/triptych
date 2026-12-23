@@ -84,6 +84,7 @@
   text-underline-offset: 0.18em;
   overflow-wrap: anywhere;
 }
+.reader-instrument .proper-title-second { color: var(--instrument-faint, inherit); font-weight: 400; }
 .reader-instrument .reader-document .proper-landing-group a:hover { color: var(--instrument-accent, inherit); }
 @media (pointer: coarse) {
   .reader-instrument .reader-document .proper-landing-group a { display: flex; align-items: center; min-height: 44px; }

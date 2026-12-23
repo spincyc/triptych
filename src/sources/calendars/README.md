@@ -18,6 +18,11 @@ src/sources/calendars/
     propers.yaml
 ```
 
+Beside each index stands `titles.yaml`: the Latin and English title of every
+Mass, each with its source and place, and the titles that could not be
+established. Change a displayed title there, not in `name`, which other files
+use as an identity. `check-calendar-masses` checks the table.
+
 ## Recension capability catalog
 
 `recensions.json` is the single identity and capability catalog for the Roman

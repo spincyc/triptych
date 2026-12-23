@@ -87,6 +87,8 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* A flex box cuts a long title at both ends; a block one ends it with dots. */
+.reader-instrument[data-entrance="propers"] .ws-locus-chip { display: block; }
 
 .reader-instrument .ws-today-btn {
   color: var(--instrument-accent);

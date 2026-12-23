@@ -103,12 +103,13 @@
   function prepared(row) {
     let entry = rowCache.get(row);
     if (entry) return entry;
-    const name = folded(row.name);
+    const names = [row.name, row.titles && row.titles.en, row.titles && row.titles.la].filter(Boolean).map(folded);
+    const name = names[0] || '';
     const key = folded(row.key);
     const incipits = (row.incipits || []).map(function (item) { return folded(item.text); });
     const citations = (row.citations || []).map(function (item) { return folded(item.ref); });
-    const fields = [name, key, folded(row.kind), folded(row.season),
-      folded(row.fixed_date), folded(row.form_name), folded(row.form_id)]
+    const fields = names.concat([key, folded(row.kind), folded(row.season),
+      folded(row.fixed_date), folded(row.form_name), folded(row.form_id)])
       .concat(incipits)
       .concat(citations)
       // Public witness labels only, as the status line promises: a witness's
@@ -116,7 +117,7 @@
       // civil-date query must never match a mass through it.
       .concat((row.witnesses || []).map(function (item) { return folded(item.label); }))
       .join(' ');
-    entry = { fields: fields, titles: ' ' + name + ' ' + key + ' ', name: name, key: key,
+    entry = { fields: fields, titles: ' ' + names.join(' ') + ' ' + key + ' ', name: name, names: names, key: key,
       date: folded(row.fixed_date), incipits: incipits, citations: citations };
     rowCache.set(row, entry);
     return entry;
@@ -159,9 +160,9 @@
   function matches(row, query) { return matchesPrepared(prepared(row), tokensOf(query)); }
 
   function scorePrepared(entry, wanted, tokens) {
-    if (entry.name === wanted || entry.key === wanted) return 0;
-    if (entry.name.startsWith(wanted)) return 1;
-    if (entry.name.includes(wanted)) return 2;
+    if (entry.names.includes(wanted) || entry.key === wanted) return 0;
+    if (entry.names.some(function (name) { return name.startsWith(wanted); })) return 1;
+    if (entry.names.some(function (name) { return name.includes(wanted); })) return 2;
     if (entry.incipits.some(function (text) { return text.startsWith(wanted); })) return 3;
     if (tokens.every(function (token) {
       return entry.titles.includes(' ' + token) || (WORDS[token] || []).some(function (word) {
@@ -197,11 +198,39 @@
     });
   }
 
+  /** The title a page shows in its reader's language, or the row's own name. */
+  function shownTitle(row) {
+    const T = typeof window === 'object' && window.Triptych;
+    return T && T.titleOf ? T.titleOf(row) : { text: row.name || row.key, lang: null };
+  }
+
+  /** The title, and the second one where the page shows both languages. */
+  function titleSpan(row) {
+    const T = window.Triptych;
+    const title = shownTitle(row);
+    const span = document.createElement('span');
+    if (!title.lang) { span.textContent = title.text; return span; }
+    span.appendChild(T.titleNode('span', row));
+    if (title.second) {
+      const second = document.createElement('span');
+      second.className = 'proper-title-second';
+      second.textContent = title.second.text;
+      second.lang = title.second.lang;
+      span.append(' · ', second);
+    }
+    return span;
+  }
+
   /** Why a row was found, where its title and date do not already show it. */
   function preview(row, query) {
     const wanted = folded(query);
     const year = function (item) { return item.cycle ? ' (Year ' + item.cycle + ')' : ''; };
+    const shown = shownTitle(row);
     const hits = [
+      ...['la', 'en'].filter(function (lang) {
+        return row.titles && row.titles[lang] && row.titles[lang] !== shown.text &&
+          !(shown.second && shown.second.text === row.titles[lang]);
+      }).map(function (lang) { return { value: row.titles[lang], label: LANGUAGES[lang] + ' title', lang: lang }; }),
       ...(row.incipits || []).map(function (item) {
         return { value: item.text, label: item.slot + year(item) + ' begins' };
       }),
@@ -412,7 +441,8 @@
       const row = { key: mass.key, kind: mass.kind, form_id: 'main' };
       const item = make('li');
       if (dated) item.appendChild(make('span', 'proper-landing-date', String(Number((mass.date || mass.fixed_date).slice(3)))));
-      const anchor = make('a', null, (mass.name || mass.key) + (listMark(mass, notes) ? ' ' + listMark(mass, notes) : ''));
+      const anchor = make('a');
+      anchor.append(titleSpan(mass), listMark(mass, notes) ? ' ' + listMark(mass, notes) : '');
       anchor.href = options.href(edition, row);
       anchor.addEventListener('click', function (click) {
         if (click.button !== 0 || click.metaKey || click.ctrlKey || click.altKey || click.shiftKey) return;
@@ -525,14 +555,14 @@
         const item = document.createElement('li');
         const link = document.createElement('a');
         link.href = options.href(edition, row);
-        link.textContent = row.name + (row.form_name ? ' · ' + row.form_name : '');
+        link.append(titleSpan(row), row.form_name ? ' · ' + row.form_name : '');
         link.addEventListener('click', function (click) {
           if (click.button !== 0 || click.metaKey || click.ctrlKey || click.altKey || click.shiftKey) return;
           click.preventDefault();
           options.select(edition, row);
         });
         const mark = listMark(row, notes);
-        if (mark) link.textContent += ' ' + mark;
+        if (mark) link.append(' ' + mark);
         item.appendChild(link);
         const identity = document.createElement('span');
         identity.className = 'proper-search-identity';
@@ -542,7 +572,11 @@
         if (hit) {
           const line = document.createElement('span');
           line.className = 'proper-search-hit';
-          line.textContent = hit.label + ': ' + hit.value;
+          line.textContent = hit.label + ': ';
+          const value = document.createElement('span');
+          value.textContent = hit.value;
+          if (hit.lang) value.lang = hit.lang;
+          line.appendChild(value);
           item.appendChild(line);
         }
         const extent = document.createElement('span');

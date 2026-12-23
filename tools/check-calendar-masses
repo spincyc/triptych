@@ -63,6 +63,7 @@ from _calendars import (
     validate_proper_source_paths,
 )
 from _recensions import catalog_problems
+import _calendar_titles
 from _source_records import RecordData
 from _tooling import (
     Example,
@@ -3033,6 +3034,9 @@ def _run(root: Path, calendar: str | None) -> dict[str, object]:
     # `edition` was hand-typed in both files of both calendar directories, four
     # copies of two strings, and nothing here compared them.
     problems.extend(restated_identity(root, calendar))
+    for path in paths:
+        name = path.parent.name
+        problems.extend(_calendar_titles.problems(root, name, set(mass_index(load_document(root, name)))))
     # Reported here and once: the cache is populated only if some translation
     # actually asked for it, so a calendar with none never raises it at all.
     unreadable = (_SOURCE_RECORDS or (None, None))[1]
