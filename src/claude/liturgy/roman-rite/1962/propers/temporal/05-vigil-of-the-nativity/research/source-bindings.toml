@@ -16,6 +16,16 @@ document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
 # Bindings 73-74 were added on 2026-12-16 by the source-registration stage's re-entry (iteration 1),
 # also a Claude Code harness subagent (model claude-opus-5-5): the two dated Ordo states it
 # retrieved and read for this occurrence (research/scope.md 13).
+# On 2026-12-23 the research stage (iteration 0) of run 4467138fb64e25c0, a Claude Code harness
+# subagent (model claude-opus-5-6), revised bindings 68-74 in place (leads now read, and the two
+# Ordo passages' current fingerprints) and appended bindings 75 onward. No binding was moved or
+# removed. Gregory of Nyssa's sermon on the Ascension (PG 46), Augustine's Sermo 51 (PL 38) and De
+# praedestinatione sanctorum 15 (PL 44) were read on page images that are not yet registered
+# (research/scope.md 13).
+# On 2026-12-23 the source-registration stage (iteration 0) of the same run, a Claude Code harness
+# subagent (model claude-opus-5-6), registered those three and eight sections of Bernard's Vigil
+# sermons, each with its English where one is free to use, and appended bindings 106 onward. No
+# earlier binding was changed, moved or removed.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
@@ -527,46 +537,481 @@ context = "Whole file fetched and re-hashed (matched); the two pages read at 200
 
 [[bindings]]
 source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-38"
-role = "lead"
-states = ["cataloged"]
-context = "Hilary, Tractatus mysteriorum I.38, held with a canonical edge on Exod 16:2-34; not read in this run."
+loci = ["1.38"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e4062818a23ab252e47e4e63cbae1b7bf36177b464fbadbc7411f60052371eed"
+context = "Tractatus mysteriorum I.38 (Exod 16:2-34). Hilary summarises the quails and the manna before expounding them. Read whole on 2026-12-23 with I.39; earlier a lead."
 
 [[bindings]]
 source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-39"
-role = "lead"
-states = ["cataloged"]
-context = "Hilary, Tractatus mysteriorum I.39, held with a canonical edge on Exod 16:4-12; not read in this run."
+loci = ["1.39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cab84b038a9dc9a67c5a0b4ab63d8a18595edc4421d1befac4e3a235777e9589"
+context = "Tractatus mysteriorum I.39 (Exod 16:4, 8, 12). Hilary on evening flesh and morning manna: the evening is the end of the age, to which the people cling to Egypt; the manna tries whether they are worthy of the true bread from heaven. Read whole on 2026-12-23; supports reading 1."
 
 [[bindings]]
 source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-095"
 role = "lead"
 states = ["cataloged"]
-context = "Ambrosiaster, Quaestiones Veteris et Novi Testamenti 95, held with a canonical edge reaching Exod 16:1-26; not read in this run."
+context = "Ambrosiaster, Quaestiones Veteris et Novi Testamenti 95, the Latin, with a canonical edge reaching Exod 16:1-26. The question was read in the registered English, which is bound separately below; the Latin was not read."
 
 [[bindings]]
 source_id = "edition.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17"
 role = "lead"
 states = ["cataloged"]
-context = "Augustine, De praedestinatione sanctorum 15 on Rom 1:4 (praedestinatus Filius Dei): the edition is registered with no passage at that chapter; not read (research/scope.md 10)."
+context = "Augustine, De praedestinatione sanctorum, English edition. Superseded as a lead: chapter 15 on Rom 1:1-4 has now been read, in this edition's registered passage 1.31 and in Latin, both bound below (research/scope.md 8.6)."
 
 [[bindings]]
 source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
 role = "lead"
 states = ["cataloged"]
-context = "Berno of Reichenau, PL 142 optical text: two Hodie scietis hits located by search and not read (research/scope.md 10)."
+context = "Berno of Reichenau, PL 142 optical text: the two Hodie scietis hits are chant lists in a tonary, not commentary on this Mass; nothing is drawn from them (research/scope.md 10)."
 
 [[bindings]]
 source_id = "passage.fssp-france.ordo-du-mois.2026-12-16-web.2026-12-24"
 loci = ["2026-12-24"]
 role = "currentness-control"
 states = ["cataloged", "acquired", "inspected"]
-source_fingerprint = "sha256:8b810b3b4dfb9784bfffdebc566ec09c6767c137eff7fa5dc2bb419f3793119b"
-context = "Dated witness of the occurrence for 24 December 2026: the FSSP France Ordo du mois lists Jeudi 24 décembre, Vigile de la Nativité (1ère classe, Violet), between the Férie Majeure de l'Avent of Wednesday 23 December and the Nativité de Notre-Seigneur on Friday 25 December. One line per day; it names no commemoration either way. This is the source-registration stage's own response of 2026-12-16, read whole; the resolve-context stage's earlier response of the same day (research/context.md) was not available to this stage, and the page now returns different bytes."
+source_fingerprint = "sha256:46f8da0afabb05e4a0d74a608b2b69554694a467e51e9669267093ff9d979da8"
+context = "Dated witness of the occurrence for 24 December 2026: the FSSP France Ordo du mois lists Jeudi 24 décembre, Vigile de la Nativité (1ère classe, Violet), between the Férie Majeure de l'Avent of Wednesday 23 December and the Nativité de Notre-Seigneur on Friday 25 December. One line per day; it names no commemoration either way. Retrieved and read whole by the source-registration stage of run e37e95465b120408 on 2026-12-16."
 
 [[bindings]]
 source_id = "passage.icrsp-france.ordo.2026-12-16-web.2026-12-24"
 loci = ["2026-12-24"]
 role = "currentness-control"
 states = ["cataloged", "acquired", "inspected"]
-source_fingerprint = "sha256:589ee9e1bc437d736b76d3a8f2fd0cad31362e1f99f86f41f8a66a7158094a41"
-context = "Dated witness of the occurrence for 24 December 2026: the ICRSP France Ordo gives the Vigile de Noël, Ire classe, violet; no Gloria, no Credo, no Oratio pro Papa; Common Preface; Messe propre (Hodie scietis). No saint is named. This is the source-registration stage's own response of 2026-12-16, read whole; the resolve-context stage's earlier response of the same day (research/context.md) was not available to this stage, and the page now returns different bytes."
+source_fingerprint = "sha256:04ef0d98fa64fe81dcebf64459e94f232b808e2dd24281a1eef901958b7438c4"
+context = "Dated witness of the occurrence for 24 December 2026: the ICRSP France Ordo gives the Vigile de Noël, Ire classe, violet; no Gloria, no Credo, no Oratio pro Papa; Common Preface; Messe propre (Hodie scietis). No saint is named. Retrieved and read whole by the source-registration stage of run e37e95465b120408 on 2026-12-16."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.1-2"
+loci = ["23.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7049078cf32cc575c13a1a6145f65f85b67dce73fb8b496119050b9761627ad0"
+context = "Enarratio in Psalmum 23, 1-2 (Ps 23:1-2). Augustine: the psalm is of the Lord's glorification and resurrection; when he is preached to all nations the whole world becomes his Church. The passage record of a text bound above at artifact level."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.7-8"
+loci = ["23.7-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0b264e7eb3e2425f7543f7321302e27432e6d334160fd8a03d39053341769241"
+context = "Enarratio in Psalmum 23, 7-8 (Ps 23:7-8). Augustine: those who seek rule among men take away the entrances of desire and fear; the entrances of eternal life, of renouncing the world and turning to God, are raised. Carries the moral sense of the Offertory in reading 3."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-23-coxe-7-8"
+loci = ["23.7-8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1c2ef1b2c456200522feebe8e6a8bac25188c7dd14f5b554562fa3d43f0fceb2"
+context = "English of Enarratio in Psalmum 23, 7-8. Public-domain English of the passage above, for quotation in the studies."
+
+[[bindings]]
+source_id = "artifact.augustine.de-praedestinatione-sanctorum.2026-12-16-latin-augustinus-it.predestinazione-santi-857150a5"
+loci = ["De praedestinatione sanctorum 15.30-31"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d3b0f4856331c939e5e0fb0bb304347ec92ea65e6bb53eaacb3a42cbc841e086"
+context = "Augustine on Rom 1:1-4: the man Jesus predestined, without preceding merit, to be Son of God, because born of the Holy Spirit and the Virgin Mary. Latin read in bytes fetched on 2026-12-23 and identical to this artifact, and compared with PL 44:981-983 on page images. A carrier of reading 3."
+
+[[bindings]]
+source_id = "passage.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17.1.31"
+loci = ["1.31 (XV.31)"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b83dd303c1d7a4d896eee12c0e5d5cfb8a4742445a3ae19c2e7bcba7b996478f"
+context = "De praedestinatione sanctorum 15.31. Public-domain English of 15.31, for quotation in the studies."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-51.2026-12-16-latin-augustinus-it.discorso-063-64e5e26f"
+loci = ["51.9-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:def8a640db1ea8667e0c30c5e24ef4d15b9b880362208e1c5cea6d8abf1cb39f"
+context = "Sermo 51.6.9-7.10 (Mt 1:18-21). Augustine: Joseph took Mary for an adulteress, would neither keep nor punish her, and spared her in mercy; a fit witness of her virginity. Latin read in bytes fetched on 2026-12-23 and identical to this artifact, and compared with PL 38:338 on a page image. A carrier of reading 2."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-2"
+loci = ["III.24.1.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:33eef48786b76f499a377b34c3139b0879b7f51f19b2fb35389673f658e60a88"
+context = "ST III q. 24 a. 1 ad 2. Aquinas on Rom 1:4: how predestination is said of Christ as man."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-3"
+loci = ["III.24.1.reply-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:016580f8cb093534ef0f97899f8483a10487645a88b83227044583d745788c73"
+context = "ST III q. 24 a. 1 ad 3. Aquinas on Rom 1:4: the reading that refers predestination to the manifestation is an improper use of the word."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.chapter-1-verse-2"
+loci = ["1.2"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f8547f60324fb24478a11dfad925410987f8c3a136ccff6f6abfbf092483e225"
+context = "In Rom. 1:2-4. Ambrosiaster: predestined to be manifested Son of God in power at the resurrection. One of the three positions on Rom 1:4; context only. OCR-quality Latin."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.rom-1-4"
+loci = ["Rom.1.4"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d877e156f79200d851c9bbd60b3705cb649c47469c9dedf8475d213095bea82e"
+context = "Note on Rom 1:4. Challoner keeps both senses: predestined as man, and declared so by power, sanctification and resurrection."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos.lapide-org-claude.chapter-1-verse-4"
+loci = ["Rom 1:4"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3dd0b6dacfdeb8de50d8ac4e69d0719757a064135aca13f1b20fa8e1dcbca33c"
+context = "In Rom. 1:4. Cornelius maps the Fathers on the word and sides with Augustine. A map only."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.1.rom-1.3-4"
+loci = ["1"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:800183605eadacb1975a210533faf898386fafa6e5fa56498967c00d376fc7fa"
+context = "Homily 1 on Romans, on Rom 1:3-4. Public-domain English of Chrysostom's five proofs, for quotation in the studies."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.7"
+loci = ["4.7"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eb878d3d89c80f96ccdec5916d05f951c9b35e1636296157a0a6c1e88c48b770"
+context = "Homily 4 on Matthew, 7 (Mt 1:19). Public-domain English of Chrysostom on Joseph's justice."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.fear-and-name"
+loci = ["4"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6927b5f6c73587446287a0a73e77d6c335dc276dcf419ca0f5e4f9eeb302a5b"
+context = "Homily 4 on Matthew, 11-13 (Mt 1:20-21). Public-domain English of Chrysostom on the angel's words, the name and the forgiveness of sins."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.11"
+loci = ["3.11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe3aced25a77e5667546bce9448f502d6f5ecac7cbae4e0e1b60d1de24ce8ef9"
+context = "Super Missus est III.11 (Mt 1:21). Bernard on the name: other leaders called Jesus did not save from sins; one belongs to his people by doing what Jesus says. Supports reading 2."
+
+[[bindings]]
+source_id = "passage.ambrose.de-mysteriis.latin-library.36"
+loci = ["36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c48548ff30e3e1b65ef48f099254107679b37c1984debca3f3888757ffd77fa5"
+context = "De mysteriis 36 (Ps 23:7-10). Ambrose: the powers of heaven doubt when flesh ascends. The ascension reading of the gates."
+
+[[bindings]]
+source_id = "passage.ambrose.de-mysteriis.latin-library.53"
+loci = ["53"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:621c09e7a805b5105cfe202cfdf684c4497a94b21ccfc217e4027c2f6cb3eaf0"
+context = "De mysteriis 53 (Mt 1:18). Ambrose: the Virgin bore beyond the order of nature, and the body made on the altar is from the Virgin. Supports the Postcommunion in reading 3, by an editorial application."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.8"
+loci = ["8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c11be68dc5a2aca4635edc96d3637d977b4c4f9c87ffa21ebb41079b4f4db6af"
+context = "Ad Marcellinum 8 (Ps 23:7). Athanasius: the verse foretells the bodily ascent into heaven."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.23"
+loci = ["23"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0cdcf15645d8aa68cb77e8ea20b04e205e503228af7063952068710ff761f1"
+context = "Expositiones in Psalmos 23. Under Athanasius's name, authorship disputed: the kingdom founded when the Word came among us (v. 1); the ascension (v. 7). Read in English."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79"
+loci = ["79"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9c0c184075e8f29e63e20cc885d86f1db947d796adfd9b0f362bfbe02b6571a7"
+context = "Expositiones in Psalmos 79. Under Athanasius's name, authorship disputed: a literal plea for captives of the Assyrian and, in the higher sense, for the Saviour's appearing."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-title"
+loci = ["Psalm 23, Titulus et argumentum (Vivès I, 133, opening)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b995ca7dd1089cf50af10d45f59fd083728606ae0128f370159991db5faa783a"
+context = "In Ps. 23, title. Bellarmine: prima Sabbati is not in the Hebrew; the psalm foretells the ascension, not the resurrection."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-1"
+loci = ["Psalm 23, explicatio 1 (Vivès I, 133a, opening)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:13d48aaab7a671a37adce78799e318dd82967c4195a6e2b7747e365699b9a1d2"
+context = "In Ps. 23, explanation 1. Bellarmine: the literal sense of v. 1, God Creator and Lord of all."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-7"
+loci = ["Psalm 23, explicatio 7 (Vivès I, 135a, opening)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a549df5241d93fda6371a97257d7722556982c48c2871764ce0e642a5cbbf391"
+context = "In Ps. 23, explanation 7. Bellarmine: the gates of heaven opened to Christ."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-79-explanation-2"
+loci = ["Psalm 79, explicatio 2 (Vivès II, 35a–b, opening)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7fa6af1ee8d236b951d61787ee5e94f5e9fc5bff683588d20de975ea413ff8e6"
+context = "In Ps. 79, explanation 2. Bellarmine: the literal sense of the Gradual verse, a prayer that God show his face to the tribes."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-111"
+loci = ["Question 111"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f575eb5c2e0a3d40166e76c3d924fb77c80da0f6b80bef279c1c4e385509258"
+context = "Quaestio 111 (Ps 23). Ambrosiaster: the gates are the devil's, to be taken away so that Christ may enter by faith."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-claude.q-095"
+loci = ["Question 95"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b7f1a33718267a443da9d6f4165393c3264abb6879fdf86443fe334476d6b2e3"
+context = "Quaestio 95 (Exod 16:1-26). Ambrosiaster: the quails came on a Sabbath evening and the manna on the morning of the Lord's day. Read in English; no Nativity reading."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-46.1845-migne-pl38.46.23"
+loci = ["46.23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4eda9101b88d2c405965deeffe23d31fc957aad526a79c427aa87c5d13ec86b2"
+context = "Sermo 46.23 (Ps 79:2). Augustine: Joseph is Israel spread among the Gentiles, as Joseph sold into Egypt prefigures Christ."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-79-a"
+loci = ["79.1–79.5"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:12daa65c348d3b016d59ebd0bed147539a3f77310480b0933a8dbc3d5ce5a61f"
+context = "In Ps. 79:1-10. Eusebius: the psalm sets out a supplication for the manifestation of Christ. Read in English in part (the opening to v. 2)."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.40-2"
+loci = ["40.2"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:19fcc32e5df17daa145f607c00303fd91039e72c9d48fe94255af724b5c2883b"
+context = "In Is. 40:3-9. Eusebius: fulfilled when John preached and at the baptism of Christ. Read in English."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"
+loci = ["3.21.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf6701f0fa73959a7a07d6956c4001145043936ac7d50eac25a07265a29f4690"
+context = "Adversus haereses III.21.4 (Mt 1:18). Irenaeus: the Virgin's conception by the Holy Spirit, announced by the same Spirit who spoke by the prophets."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.22.1"
+loci = ["3.22.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fc56b30934b845480bc2721cb12a610755140a33817064fa99b44024a7964eef"
+context = "Adversus haereses III.22.1 (Rom 1:3-4). Irenaeus: born of David's seed, the Son took true flesh from the Virgin. Supports reading 3."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-ps-23-1-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:0e9d0de4de1c137c630e49f788873fefd31f2bfb150fe06cf590bc73a74e9036"
+context = "In ascensionem Christi, PG 46:692 (Ps 23:1-6), Greek transcribed from the page image. Gregory reads the psalm's first verse of God seen on earth and living with men, who came to his own. A carrier of reading 3."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-693-ps-23-7-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c7bbff30f75de2fdf14f2961da771fe63286ea43863ff9cd262ad0ee453c2289"
+context = "In ascensionem Christi, PG 46:692-693 (Ps 23:7-10), Greek transcribed from the page images. Two entrances: the angels about the earth are bidden to raise theirs, and then the gates above are opened. A carrier of reading 3. κάθοδος can mean a going down or a coming back, and Migne's Latin takes it of the return to heaven (passage notes)."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-ps-23-1-6"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:78efe69630f778f267a085b156fba2e577069d8a06883d3b2c11493d5e7a6b59"
+context = "Richard McCambley's English of the same Greek, free to use by the translator's own statement. Free in its wording."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-693-ps-23-7-10"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:6241aac821c0f29ff11d88e675226ffb86e8348912dd6379006cd8c61f9d3664"
+context = "Richard McCambley's English of the same Greek. It loses the first entrance: do not quote its sentence on the angels and the throne for the direction of the descent (passage notes)."
+
+[[bindings]]
+source_id = "passage.augustine.de-praedestinatione-sanctorum.1845-migne-pl44.15.30-31"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f3cc338034e83d175e6c67fcb9f9f529542a21391175464e0ad1fe5f5df05149"
+context = "De praedestinatione sanctorum 15.30-31, PL 44:981-983 (Rom 1:1-4), Latin transcribed from the page images. The man Jesus was predestined, with no merit going before, to be Son of God in power. A carrier of reading 3."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.1845-migne-pl38.51.9-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:65003bc6b797330af26e2eda33e940a3033b7af48dc3bdd7e986f8e00924281d"
+context = "Sermo 51.9-10, PL 38:338-339 (Mt 1:18-21), Latin transcribed from the page images. Joseph's justice and mercy, and the name Jesus. A carrier of reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.ccel-web-2026-09-17.51.9-10"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:65d64701492f378135ed47490824d88bdb7995dd7fb4e27da1c064d1e93a7920"
+context = "MacMullen's English of the same two sections (NPNF I.6, Sermon I), public domain, for quotation in the studies."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-2.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:50a61458da9b79ed0c1f0e543e2c5794a67d218019650f93b5528540f880402a"
+context = "Bernard, In vigilia Nativitatis Domini II.8 whole, PL 183:94, transcribed from 300-dpi page images: the end of the second sermon: the bright tomorrow of heaven, and the next tomorrow, on which the Lord is asked to visit us."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:93afbf99a0e3b6ed418569bfb0ecb50f25ec2e1771d8146ee778462c8f8b0efb"
+context = "Bernard, In vigilia Nativitatis Domini III.2 whole, PL 183:95, transcribed from 300-dpi page images: the two days in Hodie scietis, this life and the day of glory."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:4dc8343850774932e8e770d61609192c49ce60bbb01deb34a530668876b85bdc"
+context = "Bernard, In vigilia Nativitatis Domini III.3 whole, PL 183:95-96, transcribed from 300-dpi page images: to know that the Lord will come, though not when."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c6bba2bdf76a7e81a90594975c6fe4b480d4c8be9ab9e3fdc4405a45b495f4b6"
+context = "Bernard, In vigilia Nativitatis Domini III.4 whole, PL 183:96, transcribed from 300-dpi page images: the three degrees of that knowledge."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:8c7ec958206adc8db798ec5b89e4df195d3b298928fe4e134fe904a1cc74939d"
+context = "Bernard, In vigilia Nativitatis Domini III.5 whole, PL 183:96-97, transcribed from 300-dpi page images: fear of the Judge tempered by hope in the Saviour."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:81fefb35ceecb99223d2c6396649c94eccf8d85ab43d6aa5ae388afa484dd093"
+context = "Bernard, In vigilia Nativitatis Domini III.6 whole, PL 183:97, transcribed from 300-dpi page images: the three watches of the night."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:ada7ae5d0686d841b903d0e2ea493debceecf77bb38ccebec414fe697d8a987e"
+context = "Bernard, In vigilia Nativitatis Domini III.7 whole, PL 183:97-98, transcribed from 300-dpi page images: Et mane videbitis gloriam eius, and the three unions made when God took our flesh."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:463818d583567ab4d3cece5a396b26dbbf13b615086a590511c8c9fbd5e7e33b"
+context = "Bernard, In vigilia Nativitatis Domini III.10 whole, PL 183:99-100, transcribed from 300-dpi page images: ear, eye and heart given in turn to the three unions, with Joseph as witness of the second."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-2.8"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:f1e9786b7a0e8d03c7c36cb8c0e70adff3f23b867d26491f15ebde1766e8ffcd"
+context = "The Mount Melleray English (Dublin 1921) of II.8, printed pp. 326-327, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.2"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:234d9acee976aebb9dd82e410ce66765704e9cc04ec5e6cf89d96349be0823b0"
+context = "The Mount Melleray English (Dublin 1921) of III.2, printed pp. 329-331, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.3"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:a294128e43963439a2fa30f5b45595ce5e03a673a4bdcf52734939bd7a853a92"
+context = "The Mount Melleray English (Dublin 1921) of III.3, printed pp. 331-332, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.4"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:68ff9dfa3d6ca65473893e0a1cc4cf7dbfb24362ee03a2e6279e4e50606d13ed"
+context = "The Mount Melleray English (Dublin 1921) of III.4, printed pp. 332-333, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.5"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:31cb49d90f693abc6a9957cc5fdf6308b7f9ba62c526af71bc320b3c0e324a96"
+context = "The Mount Melleray English (Dublin 1921) of III.5, printed pp. 333-335, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.6"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:9ea713cc6e06e400270e16c65ddd014d6df6367df028e72bea482cb976e3c851"
+context = "The Mount Melleray English (Dublin 1921) of III.6, printed pp. 335-336, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:0a535d2418dfd9fe2f23a7616ef1796b57d22bf1a13f5a1c4eacb12bdbe88845"
+context = "The Mount Melleray English (Dublin 1921) of III.7, printed pp. 336-337, transcribed from page images and compared with the Latin. The passage notes name where it is free."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.10"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:c680b5e197239036786d67de7cf51c378d3cfcad5cb39e67d2c75a3d26db1fb1"
+context = "The Mount Melleray English (Dublin 1921) of III.10, printed pp. 341-342, transcribed from page images and compared with the Latin. The passage notes name where it is free."

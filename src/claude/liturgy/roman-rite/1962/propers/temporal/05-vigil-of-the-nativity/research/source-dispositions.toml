@@ -5,6 +5,9 @@
 # binding's own pin. Bindings 58-72 were added by this stage (research/scope.md 13). Rows for
 # bindings 73-74 were added on 2026-12-16 by the same stage's re-entry (iteration 1), also a
 # Claude Code harness subagent (model claude-opus-5-5).
+# On 2026-12-23 the source-registration stage (iteration 0) of run 4467138fb64e25c0, a Claude Code
+# harness subagent (model claude-opus-5-6), revised rows 28, 29, 42 and 67-74 and added rows for
+# bindings 75 onward (research/scope.md 13).
 schema = 1
 contract = "proper-study-source-dispositions-v1"
 document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
@@ -318,7 +321,7 @@ relationship = "liturgical-commentary"
 disposition = "deferred"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
 missing_criteria = ["passage-record", "natural-excerpt-boundary"]
-reason = "Re-hashed against the research receipt (SHA-256 7a1e1e7a...5fd1, matched); pages 53-54 rendered again here at 300 dpi. Sermo III on the chant Hodie scietis (headed Exod. 16:6-7) was read whole on the images by research. Section 1 is now a verified passage (binding 65, admitted); sections 2-10 have no passage record, so nothing else is admitted from these pages. The end of Sermo II (col. 94) is context for the Office's cras, not commentary on an appointed passage."
+reason = "The sermons were read on 300-dpi page images of the hashed scan. Admitted from these pages as passages: Sermo III.1 (binding 65), and II.8, III.2-7 and III.10 (bindings 113-120). Sections 8 and 9 of Sermo III, on the first two unions, and the rest of Sermo II have no passage record, so nothing more is admitted from this volume."
 
 [[sources]]
 id = "bernard-vigil-sermons-pl183-ocr"
@@ -331,7 +334,7 @@ relationship = "liturgical-commentary"
 disposition = "rejected"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
 missing_criteria = ["dependent-copy", "page-image-collation"]
-reason = "The optical text of the same volume, used only to locate the sermons; every quotation was checked on the page image, which (binding 28) and the passage cut from it (binding 65) control. A dependent copy is not a second candidate."
+reason = "The optical text of the same volume, used only to find the sermons and as a comparison. The page images (binding 28) and the passages cut from them (bindings 65 and 113-120) control. A dependent copy is not a second candidate."
 
 [[sources]]
 id = "bernard-washbourne-1909"
@@ -487,9 +490,9 @@ source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227
 locus = "Enarrationes in Psalmos 23.1-2, 23.7-9 (Wikisource part 3, raw)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-scripture_extents = [{ token = "Ps", first_chapter = 23, first_verse = 1, last_chapter = 23, last_verse = 2 }, { token = "Ps", first_chapter = 23, first_verse = 7, last_chapter = 23, last_verse = 9 }]
+scripture_extents = [{ token = "Ps", first_chapter = 23, first_verse = 9, last_chapter = 23, last_verse = 9 }]
 missing_criteria = ["passage-record", "page-image-collation"]
-reason = "Read by research in the tracked Wikisource Latin of Migne, a digital transcription; the lines on Ps 23 (de clarificatione et resurrectione Domini; Tollite portas principes vestri) were spot-checked here in the raw artifact. No passage record exists for this enarratio and it has not been collated with a page image, so nothing is admitted."
+reason = "Sections 1-2 and 7-8 of this enarratio now have verified passage records with edges and are admitted through bindings 75 and 76. Section 9, on the second Tollite portas, has no passage record. The Wikisource Latin of Migne has not been collated with a page image."
 
 [[sources]]
 id = "chrysostom-hom-matt-4"
@@ -788,69 +791,73 @@ binding_index = 67
 binding_sha256 = "75f7a01725565facfdd00f2281762ef544f4cf235882ef9f7992bd53ff14315e"
 source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-pdf-a943f64a"
 source_fingerprint = "sha256:a4871fcceccbac98a79b2404c8b36f29e0df078e88295d41550359ed9f0e8fcc"
-locus = "printed pp. 328-329 = PDF pp. 350-351"
+locus = "Third Sermon for Christmas Eve, from printed p. 328"
 relationship = "liturgical-commentary"
 disposition = "deferred"
 scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
 missing_criteria = ["passage-record", "page-image-collation"]
-reason = "The hashed facsimile read on two pages: section 1 is admitted through binding 66; the translator's footnote there (an adaptation of Exod 16:6-7, found in the Introit of Christmas Eve) is a modern translator's note, not an author's. The rest of the Third Sermon in English was not read and has no passage record."
+reason = "The hashed facsimile. Its passages are admitted through bindings 66 and 121-128 (Second Sermon, end; Third Sermon except sections 8 and 9). The translator's footnote on p. 328, an adaptation of Exod 16:6-7 found in the Introit of Christmas Eve, is a modern note and not an author's. Sections 8 and 9 were not read in English and have no passage record."
 
 [[sources]]
 id = "hilary-tract-myst-1-38"
 binding_index = 68
-binding_sha256 = "9725a773bd9234be6cd6db87301d18b878755fd78be16cba3d4a09a6f9ac2f4c"
+binding_sha256 = "0243cb9e78224a8aeda2328a0771feacc758ef8da1046752c342ba15ea948ef9"
 source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-38"
+source_fingerprint = "sha256:e4062818a23ab252e47e4e63cbae1b7bf36177b464fbadbc7411f60052371eed"
 locus = "Tractatus mysteriorum I.38 (CSEL 65)"
-relationship = "lead"
-disposition = "lead"
-reason = "Catalog-only lead: a verified passage with a canonical Exodus 16 edge, named by discover and not read by research or by this stage. It supports no claim."
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-38"]
+reason = "Read whole by research on 2026-12-23; a verified passage with its edge on Exodus 16. Hilary summarises the quails and the manna before he expounds them."
 
 [[sources]]
 id = "hilary-tract-myst-1-39"
 binding_index = 69
-binding_sha256 = "abe2e4119d90602a0b87b1606a1fd9a8e6cb8700addea27b370d4a9754e6378a"
+binding_sha256 = "c6038823fc676decfe7e42084f7dfe62a7464d0eb357a82e46f7e8607df421a4"
 source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-39"
+source_fingerprint = "sha256:cab84b038a9dc9a67c5a0b4ab63d8a18595edc4421d1befac4e3a235777e9589"
 locus = "Tractatus mysteriorum I.39 (CSEL 65)"
-relationship = "lead"
-disposition = "lead"
-reason = "Catalog-only lead, as row hilary-tract-myst-1-38; not read."
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-csel65-latin.1-39"]
+reason = "Read whole by research on 2026-12-23; a verified passage with its edge on Exodus 16. Evening flesh and morning manna, which tries whether the people are worthy of the true bread from heaven."
 
 [[sources]]
 id = "ambrosiaster-qvnt-95"
 binding_index = 70
-binding_sha256 = "89605f20a4779877eb414b0cac0c2ac30f04cfebc43a235534c1fdc5b88f8045"
+binding_sha256 = "e204c5563c802963c1e5ac4c087f027dd5d249da7c5bb13a8f5b9d0651a46223"
 source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-095"
 locus = "Quaestiones Veteris et Novi Testamenti 95 (CSEL 50)"
 relationship = "lead"
 disposition = "lead"
-reason = "Catalog-only lead: a verified passage whose edge reaches Exod 16:1-26, named by discover and not read. It supports no claim."
+reason = "Not read in Latin. The question was read in the registered English, which is admitted through binding 100. This row supports no claim."
 
 [[sources]]
 id = "augustine-de-praedestinatione-15"
 binding_index = 71
-binding_sha256 = "bd7989553bd9b70bb5e9a27c317a5f3ad40e22f024067cbb9940ef7e23e32fa4"
+binding_sha256 = "a138f8fc8b11259d543749174a3418cd8fa5a1a098169c15eaa40c9e87ee0934"
 source_id = "edition.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17"
 locus = "De praedestinatione sanctorum 15"
 relationship = "lead"
 disposition = "lead"
-reason = "Catalog-only lead on Rom 1:4: the edition is registered and no passage at chapter 15 was found or read (research/scope.md 7.3, 10)."
+reason = "Superseded as a lead. Chapter 15 was read in Latin, now a verified passage (binding 110), and section 31 in this edition's English (binding 79)."
 
 [[sources]]
 id = "berno-pl-142-hodie-scietis"
 binding_index = 72
-binding_sha256 = "21519d54babc321c62b994273ee7105dd45709009418ac278dc2553199488344"
+binding_sha256 = "12bed23ecff0c31139eb194d2df45defaaca22ad8379fc2c8d384b78467c8cb6"
 source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
 locus = "Berno, Libellus (PL 142 OCR)"
 relationship = "lead"
 disposition = "lead"
-reason = "Catalog-only lead: two Hodie scietis hits located by search and not read (research/scope.md 10)."
+reason = "The two Hodie scietis hits were read by research and are chant lists in a tonary, not commentary. Nothing is drawn from them."
 
 [[sources]]
 id = "fssp-france-ordo-2026-12-16-vigil"
 binding_index = 73
-binding_sha256 = "7e4dd3b50649722a9b35ed3f0cda26cc3c631ade170c27b04ca9ed83dfed33eb"
+binding_sha256 = "7a3cd47d0de3307e7ea33118f6a40eb0582e7527345ce6a53ec06d5d6347016e"
 source_id = "passage.fssp-france.ordo-du-mois.2026-12-16-web.2026-12-24"
-source_fingerprint = "sha256:8b810b3b4dfb9784bfffdebc566ec09c6767c137eff7fa5dc2bb419f3793119b"
+source_fingerprint = "sha256:46f8da0afabb05e4a0d74a608b2b69554694a467e51e9669267093ff9d979da8"
 locus = "Ordo du mois, December list, Jeudi 24 décembre"
 relationship = "not-commentary"
 disposition = "not-commentary"
@@ -859,10 +866,661 @@ reason = "A dated institutional calendar entry, read as a currentness witness of
 [[sources]]
 id = "icrsp-france-ordo-2026-12-16-vigil"
 binding_index = 74
-binding_sha256 = "4452014c9715cec80d9d83e75f96bf01bc81ed51af8ad8d5aa17844f8746b1dc"
+binding_sha256 = "6e705ed10df9b706b3e16f55ffff55267b19ee596fb430ba156464523ed0767b"
 source_id = "passage.icrsp-france.ordo.2026-12-16-web.2026-12-24"
-source_fingerprint = "sha256:589ee9e1bc437d736b76d3a8f2fd0cad31362e1f99f86f41f8a66a7158094a41"
+source_fingerprint = "sha256:04ef0d98fa64fe81dcebf64459e94f232b808e2dd24281a1eef901958b7438c4"
 locus = "Ordo liturgique, entry for jeudi 24 décembre 2026"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "A dated institutional calendar entry, read as a currentness witness of the occurrence; it expounds no Scripture."
+
+[[sources]]
+id = "augustine-en-ps-23-1-2"
+binding_index = 75
+binding_sha256 = "cfc41a236d780fdd2052bd76cedb788c51eaf4d1b137e233f6aa337b9570ee93"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.1-2"
+source_fingerprint = "sha256:7049078cf32cc575c13a1a6145f65f85b67dce73fb8b496119050b9761627ad0"
+locus = "Enarratio in Psalmum 23, 1-2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.1-2"]
+reason = "Read by research; already a verified passage with a canonical edge. Augustine reads the psalm of the Lord's glorification and resurrection. The Wikisource Latin of Migne was not collated with a page image here."
+
+[[sources]]
+id = "augustine-en-ps-23-7-8"
+binding_index = 76
+binding_sha256 = "c42825d1fa23c51573040717eaf5b88234d82ef10bdd629c12f82392c70a78a8"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.7-8"
+source_fingerprint = "sha256:0b264e7eb3e2425f7543f7321302e27432e6d334160fd8a03d39053341769241"
+locus = "Enarratio in Psalmum 23, 7-8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.23.7-8"]
+reason = "Read by research; already a verified passage with a canonical edge. Augustine's moral sense of the gates. The Wikisource Latin of Migne was not collated with a page image here."
+
+[[sources]]
+id = "augustine-en-ps-23-7-8-english"
+binding_index = 77
+binding_sha256 = "55235ff3f92b5cf3f2facf8540b716b22a82cb154801393f3e225f3b4a16d568"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-23-coxe-7-8"
+source_fingerprint = "sha256:1c2ef1b2c456200522feebe8e6a8bac25188c7dd14f5b554562fa3d43f0fceb2"
+locus = "Enarratio in Psalmum 23, 7-8 (NPNF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-23-coxe-7-8"]
+reason = "Read by research; already a verified passage with a canonical edge. The public-domain English of the passage in row augustine-en-ps-23-7-8."
+
+[[sources]]
+id = "augustine-de-praedestinatione-15-30-31-augustinus-it"
+binding_index = 78
+binding_sha256 = "55a2647e1ac6fc7169113b93b82e90fc52ee1aed862ac2a274c5ba9d3d314dff"
+source_id = "artifact.augustine.de-praedestinatione-sanctorum.2026-12-16-latin-augustinus-it.predestinazione-santi-857150a5"
+source_fingerprint = "sha256:d3b0f4856331c939e5e0fb0bb304347ec92ea65e6bb53eaacb3a42cbc841e086"
+locus = "De praedestinatione sanctorum 15.30-31"
+relationship = "direct-exegesis"
+disposition = "rejected"
+scripture_extents = [{ token = "Rom", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 4 }]
+missing_criteria = ["dependent-copy"]
+reason = "A restricted web copy that research read beside the page images. The PL 44 passage cut from those images (binding 110) is admitted instead, and nothing is quoted from this copy."
+
+[[sources]]
+id = "augustine-de-praedestinatione-1-31-english"
+binding_index = 79
+binding_sha256 = "c640cde122dddc953332b152468f7a9ed6525f7d2f70f130b41e54e1f58cdfc6"
+source_id = "passage.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17.1.31"
+source_fingerprint = "sha256:b83dd303c1d7a4d896eee12c0e5d5cfb8a4742445a3ae19c2e7bcba7b996478f"
+locus = "De praedestinatione sanctorum 15.31 (NPNF, passage 1.31)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Rom", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 4 }]
+missing_criteria = ["translator-credit"]
+reason = "The passage record exists, but its edition record does not credit its translator, Robert Ernest Wallis, and src/sources/commentary/held-passage-review.yaml holds it as needs-admission. The edition is a shared record whose correction would move other documents' pins, so this stage reports it. The English also lacks section 30. The Latin (binding 110) is admitted."
+
+[[sources]]
+id = "augustine-sermo-51-augustinus-it"
+binding_index = 80
+binding_sha256 = "10b7d1d21c6ae37bbaa617c48560c4a54df40153a037d71b40336e09439fbabc"
+source_id = "artifact.augustine.sermo-51.2026-12-16-latin-augustinus-it.discorso-063-64e5e26f"
+source_fingerprint = "sha256:def8a640db1ea8667e0c30c5e24ef4d15b9b880362208e1c5cea6d8abf1cb39f"
+locus = "Sermo 51.6.9-7.10"
+relationship = "direct-exegesis"
+disposition = "rejected"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }]
+missing_criteria = ["dependent-copy"]
+reason = "A restricted web copy that research read beside the page image. The PL 38 passage cut from the page images (binding 111) is admitted instead, and nothing is quoted from this copy."
+
+[[sources]]
+id = "aquinas-st-3-24-1-ad-2"
+binding_index = 81
+binding_sha256 = "c3a5506b6397e2057527d9234544e3031e72cf162c0c31e3276d34be361d3cdd"
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-2"
+source_fingerprint = "sha256:33eef48786b76f499a377b34c3139b0879b7f51f19b2fb35389673f658e60a88"
+locus = "Summa theologiae III q. 24 a. 1 ad 2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-2"]
+reason = "Read by research; already a verified passage with a canonical edge. Aquinas on how predestination is said of Christ as man, with Rom 1:4 in view."
+
+[[sources]]
+id = "aquinas-st-3-24-1-ad-3"
+binding_index = 82
+binding_sha256 = "8bd2867f5e883310fab4126d68cf6265584abb074c9e72cef58760dbf33878e2"
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-3"
+source_fingerprint = "sha256:016580f8cb093534ef0f97899f8483a10487645a88b83227044583d745788c73"
+locus = "Summa theologiae III q. 24 a. 1 ad 3"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-24-1-reply-3"]
+reason = "Read by research; already a verified passage with a canonical edge. Aquinas on the reading that refers the predestination of Rom 1:4 to its manifestation."
+
+[[sources]]
+id = "ambrosiaster-in-rom-1-2"
+binding_index = 83
+binding_sha256 = "5d01009b1f41e79d3a6220c0f226fec57a94801d2a68c3a874a10fc0825f6072"
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.chapter-1-verse-2"
+source_fingerprint = "sha256:f8547f60324fb24478a11dfad925410987f8c3a136ccff6f6abfbf092483e225"
+locus = "In Rom. 1:2-4 (PL 17)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.chapter-1-verse-2"]
+reason = "Read by research; already a verified passage with a canonical edge. One of the positions on Rom 1:4, used as context. The Latin is of optical-text quality and is not quoted exactly."
+
+[[sources]]
+id = "challoner-rom-1-4"
+binding_index = 84
+binding_sha256 = "9eae38cf54bd538c4b63f8e2d913d7eadeb9cdc442d194e694c8a4dcf910b99c"
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.rom-1-4"
+source_fingerprint = "sha256:d877e156f79200d851c9bbd60b3705cb649c47469c9dedf8475d213095bea82e"
+locus = "Note on Rom 1:4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.richard-challoner.new-testament-annotations.gutenberg-1581.rom-1-4"]
+reason = "Read by research; already a verified passage with a canonical edge. Challoner's note keeps both senses of predestined. Context only."
+
+[[sources]]
+id = "cornelius-in-rom-1-4"
+binding_index = 85
+binding_sha256 = "dcfd361d1ec9a445fcc2c4bb509bb34002fa7d44bc5f7d813f5867ca909b0fcd"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos.lapide-org-claude.chapter-1-verse-4"
+source_fingerprint = "sha256:3dd0b6dacfdeb8de50d8ac4e69d0719757a064135aca13f1b20fa8e1dcbca33c"
+locus = "In Rom. 1:4 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos.lapide-org-claude.chapter-1-verse-4"]
+reason = "Read by research; already a verified passage with a canonical edge. Cornelius sets out the parties on the word and sides with Augustine. Used as a map; nothing is attributed to another author on its word alone."
+
+[[sources]]
+id = "chrysostom-hom-rom-1-english"
+binding_index = 86
+binding_sha256 = "e9d7d82f05a3e28aa73606b305d3b2ccd66e198e398f93fc950a059dc152fac0"
+source_id = "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.1.rom-1.3-4"
+source_fingerprint = "sha256:800183605eadacb1975a210533faf898386fafa6e5fa56498967c00d376fc7fa"
+locus = "Homily 1 on Romans, on Rom 1:3-4 (NPNF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.1.rom-1.3-4"]
+reason = "Read by research; already a verified passage with a canonical edge. The public-domain English of the passage in row chrysostom-hom-rom-1, in part."
+
+[[sources]]
+id = "chrysostom-hom-matt-4-7-english"
+binding_index = 87
+binding_sha256 = "0d2f437b5d686d3a46168561a281fd6fbc4ad8b81c8f85e9f912177f585aa1bd"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.7"
+source_fingerprint = "sha256:eb878d3d89c80f96ccdec5916d05f951c9b35e1636296157a0a6c1e88c48b770"
+locus = "Homily 4 on Matthew, 7 (NPNF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.7"]
+reason = "Read by research; already a verified passage with a canonical edge. The public-domain English of part of the homily in row chrysostom-hom-matt-4: Joseph's justice."
+
+[[sources]]
+id = "chrysostom-hom-matt-4-11-13-english"
+binding_index = 88
+binding_sha256 = "169f0e98e45e5c8f1bab70c926608a5087d9c187f7b25208e274b463680e8fd0"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.fear-and-name"
+source_fingerprint = "sha256:b6927b5f6c73587446287a0a73e77d6c335dc276dcf419ca0f5e4f9eeb302a5b"
+locus = "Homily 4 on Matthew, 11-13 (NPNF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.4.fear-and-name"]
+reason = "Read by research; already a verified passage with a canonical edge. The public-domain English of part of the homily in row chrysostom-hom-matt-4: the angel's words and the name."
+
+[[sources]]
+id = "bernard-missus-est-3-11"
+binding_index = 89
+binding_sha256 = "6ed07ef2d67a2e34c8d2f735e9249959982b072510af0ef842abca58607840ad"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.11"
+source_fingerprint = "sha256:fe3aced25a77e5667546bce9448f502d6f5ecac7cbae4e0e1b60d1de24ce8ef9"
+locus = "Super Missus est III.11 (PL 183)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.11"]
+reason = "Read by research; already a verified passage with a canonical edge. Bernard on the name Jesus and the people saved from their sins."
+
+[[sources]]
+id = "ambrose-de-mysteriis-36"
+binding_index = 90
+binding_sha256 = "1e5d33e76ba1318681e0d337c94b84789b44a15d69263a94f9352e841e19b333"
+source_id = "passage.ambrose.de-mysteriis.latin-library.36"
+source_fingerprint = "sha256:c48548ff30e3e1b65ef48f099254107679b37c1984debca3f3888757ffd77fa5"
+locus = "De mysteriis 36"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.de-mysteriis.latin-library.36"]
+reason = "Read by research; already a verified passage with a canonical edge. Ambrose on Ps 23:7-10: the powers of heaven doubt when flesh ascends."
+
+[[sources]]
+id = "ambrose-de-mysteriis-53"
+binding_index = 91
+binding_sha256 = "dc4c7fa7e4b089c41e11648168c7c3c184cf355dd959c655fceac42c30e4a14c"
+source_id = "passage.ambrose.de-mysteriis.latin-library.53"
+source_fingerprint = "sha256:621c09e7a805b5105cfe202cfdf684c4497a94b21ccfc217e4027c2f6cb3eaf0"
+locus = "De mysteriis 53"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.de-mysteriis.latin-library.53"]
+reason = "Read by research; already a verified passage with a canonical edge. Ambrose sets the Virgin's childbearing (Mt 1:18) beside the body made on the altar. Doctrine, not an exposition of the verse."
+
+[[sources]]
+id = "athanasius-ad-marcellinum-8"
+binding_index = 92
+binding_sha256 = "70929ef8e51144e66b3e7cac7bb22fc0659f2e755be8b2b072c39fe17163b314"
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.8"
+source_fingerprint = "sha256:c11be68dc5a2aca4635edc96d3637d977b4c4f9c87ffa21ebb41079b4f4db6af"
+locus = "Ad Marcellinum 8 (PG 27)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.8"]
+reason = "Read by research; already a verified passage with a canonical edge. Athanasius takes Ps 23:7 of the bodily ascent into heaven."
+
+[[sources]]
+id = "expositiones-in-psalmos-23"
+binding_index = 93
+binding_sha256 = "ba0d1f9f48bf5a42592559d82bd6117ef33413db162643380cf41b169cfcaf75"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.23"
+source_fingerprint = "sha256:3a0cdcf15645d8aa68cb77e8ea20b04e205e503228af7063952068710ff761f1"
+locus = "Expositiones in Psalmos 23 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.23"]
+reason = "Read by research; already a verified passage with a canonical edge. Under Athanasius's name, authorship disputed. Read in English and used as context."
+
+[[sources]]
+id = "expositiones-in-psalmos-79"
+binding_index = 94
+binding_sha256 = "09de1b8c72b34a181c0838e97a43913a1cb751b8e25adf0f729d8c2c17f63db3"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79"
+source_fingerprint = "sha256:9c0c184075e8f29e63e20cc885d86f1db947d796adfd9b0f362bfbe02b6571a7"
+locus = "Expositiones in Psalmos 79 (PG 27)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79"]
+reason = "Read by research; already a verified passage with a canonical edge. Under Athanasius's name, authorship disputed. Used as context."
+
+[[sources]]
+id = "bellarmine-ps-23-title"
+binding_index = 95
+binding_sha256 = "35893243c642e6a8ed470cb006f8f354ea57772f07dc9ddac347ce18caf8c35e"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-title"
+source_fingerprint = "sha256:b995ca7dd1089cf50af10d45f59fd083728606ae0128f370159991db5faa783a"
+locus = "In Ps. 23, title"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-title"]
+reason = "Read by research; already a verified passage with a canonical edge. Bellarmine on the psalm's title and its reference to the ascension."
+
+[[sources]]
+id = "bellarmine-ps-23-1"
+binding_index = 96
+binding_sha256 = "0b3247f1421689da5d91ceda35fb712275c822f26f5140ca1232a5ade7635d19"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-1"
+source_fingerprint = "sha256:13d48aaab7a671a37adce78799e318dd82967c4195a6e2b7747e365699b9a1d2"
+locus = "In Ps. 23, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-1"]
+reason = "Read by research; already a verified passage with a canonical edge. Bellarmine's literal sense of the Introit's verse."
+
+[[sources]]
+id = "bellarmine-ps-23-7"
+binding_index = 97
+binding_sha256 = "39a627de41d372a515d60c1482a5fd588f220f6f7234f39d7518a99dbb8d5772"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-7"
+source_fingerprint = "sha256:a549df5241d93fda6371a97257d7722556982c48c2871764ce0e642a5cbbf391"
+locus = "In Ps. 23, explanation 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-23-explanation-7"]
+reason = "Read by research; already a verified passage with a canonical edge. Bellarmine on the Offertory's verse: the gates of heaven opened to Christ."
+
+[[sources]]
+id = "bellarmine-ps-79-2"
+binding_index = 98
+binding_sha256 = "599d5215df4a887976eb3f129371103996c562c0c8e9360167bd6233fb49615b"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-79-explanation-2"
+source_fingerprint = "sha256:7fa6af1ee8d236b951d61787ee5e94f5e9fc5bff683588d20de975ea413ff8e6"
+locus = "In Ps. 79, explanation 2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-79-explanation-2"]
+reason = "Read by research; already a verified passage with a canonical edge. Bellarmine's literal sense of the Gradual's verse."
+
+[[sources]]
+id = "ambrosiaster-qvnt-111"
+binding_index = 99
+binding_sha256 = "e9c32da1f5777312e94e4f4309e7d6d17a46053e2ec30aeae4ccb526d65e9f55"
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-111"
+source_fingerprint = "sha256:1f575eb5c2e0a3d40166e76c3d924fb77c80da0f6b80bef279c1c4e385509258"
+locus = "Quaestiones Veteris et Novi Testamenti 111 (CSEL 50)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-111"]
+reason = "Read by research; already a verified passage with a canonical edge. Ambrosiaster takes the gates of Ps 23 as the devil's. Used as context."
+
+[[sources]]
+id = "ambrosiaster-qvnt-95-english"
+binding_index = 100
+binding_sha256 = "2d906da5676e77031392e4d4a7e8a74b39f84afef317c4faea3ae5e4cad1dd96"
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-claude.q-095"
+source_fingerprint = "sha256:b7f1a33718267a443da9d6f4165393c3264abb6879fdf86443fe334476d6b2e3"
+locus = "Quaestiones Veteris et Novi Testamenti 95 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-claude.q-095"]
+reason = "Read by research; already a verified passage with a canonical edge. A calendar argument about the quails and the manna, read in English and used as context. It gives no reading of the Nativity."
+
+[[sources]]
+id = "augustine-sermo-46-23"
+binding_index = 101
+binding_sha256 = "8cf6246de73c8b578922e7e9eb2b9571f02622821fe4ce66bd50df3086cacaa2"
+source_id = "passage.augustine.sermo-46.1845-migne-pl38.46.23"
+source_fingerprint = "sha256:4eda9101b88d2c405965deeffe23d31fc957aad526a79c427aa87c5d13ec86b2"
+locus = "Sermo 46.23 (PL 38)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.sermo-46.1845-migne-pl38.46.23"]
+reason = "Read by research; already a verified passage with a canonical edge. Augustine on Ps 79:2: Joseph as Israel spread among the nations."
+
+[[sources]]
+id = "eusebius-in-ps-79"
+binding_index = 102
+binding_sha256 = "3be3b80f21ccd6f2de95bb74f42586a8c6e7cea9e2f9356a424af72f35232deb"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-79-a"
+source_fingerprint = "sha256:12daa65c348d3b016d59ebd0bed147539a3f77310480b0933a8dbc3d5ce5a61f"
+locus = "Commentaria in Psalmos, on Ps 79 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-79-a"]
+reason = "Read by research; already a verified passage with a canonical edge. Eusebius takes the psalm as a prayer for the manifestation of Christ. Read in English, in part, and used as context."
+
+[[sources]]
+id = "eusebius-in-is-40-2"
+binding_index = 103
+binding_sha256 = "2557ae260d2225c8ddf539a2e38544d071f20007e00eae08f086bbdf397a784b"
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.40-2"
+source_fingerprint = "sha256:19fcc32e5df17daa145f607c00303fd91039e72c9d48fe94255af724b5c2883b"
+locus = "Commentarius in Isaiam 40.2 (English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.40-2"]
+reason = "Read by research; already a verified passage with a canonical edge. Eusebius finds Is 40:5 fulfilled at John's preaching and the baptism. Read in English and used as context."
+
+[[sources]]
+id = "irenaeus-3-21-4"
+binding_index = 104
+binding_sha256 = "8c91641fed42e7b36c3e8ec0b94ec672511b13540b46df14432e1e895b26a503"
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"
+source_fingerprint = "sha256:bf6701f0fa73959a7a07d6956c4001145043936ac7d50eac25a07265a29f4690"
+locus = "Adversus haereses III.21.4 (ANF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"]
+reason = "Read by research; already a verified passage with a canonical edge. Irenaeus on Mt 1:18: the Virgin's conception by the Holy Spirit."
+
+[[sources]]
+id = "irenaeus-3-22-1"
+binding_index = 105
+binding_sha256 = "cdca507502da537f15ef471b8be7a11292dc00120be88835179e15b2800972ba"
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.22.1"
+source_fingerprint = "sha256:fc56b30934b845480bc2721cb12a610755140a33817064fa99b44024a7964eef"
+locus = "Adversus haereses III.22.1 (ANF)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.22.1"]
+reason = "Read by research; already a verified passage with a canonical edge. Irenaeus on Rom 1:3-4: true flesh taken from the Virgin."
+
+[[sources]]
+id = "gregory-in-ascensionem-ps-23-1-6-greek"
+binding_index = 106
+binding_sha256 = "d7bf9aa4ecc08ca12e77546fc3e6efdee10c78b73a5c8d19faff1605910c67d2"
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-ps-23-1-6"
+source_fingerprint = "sha256:0e9d0de4de1c137c630e49f788873fefd31f2bfb150fe06cf590bc73a74e9036"
+locus = "In ascensionem Christi (PG 46:692)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-ps-23-1-6"]
+reason = "Registered by this stage from the page image of PG 46 (1863), with its edge on Ps 23:1-6. Gregory quotes the Introit's verse and explains it of the coming of God among men."
+
+[[sources]]
+id = "gregory-in-ascensionem-ps-23-7-10-greek"
+binding_index = 107
+binding_sha256 = "d330c2b1905e224535827ddd1977f6420cd8377fbed8786ec06ccd593742022f"
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-693-ps-23-7-10"
+source_fingerprint = "sha256:c7bbff30f75de2fdf14f2961da771fe63286ea43863ff9cd262ad0ee453c2289"
+locus = "In ascensionem Christi (PG 46:692-693)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-693-ps-23-7-10"]
+reason = "Registered by this stage from the page images of PG 46 (1863), with its edge on Ps 23:7-10. Gregory explains the Offertory's verse and its repetition. The passage notes give the words that decide between the two senses of κάθοδος."
+
+[[sources]]
+id = "gregory-in-ascensionem-ps-23-1-6-english"
+binding_index = 108
+binding_sha256 = "8a629c12014984040aa31e4776207c064ef5eea014450b3dd67d68cc6084049d"
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-ps-23-1-6"
+source_fingerprint = "sha256:78efe69630f778f267a085b156fba2e577069d8a06883d3b2c11493d5e7a6b59"
+locus = "In ascensionem Christi, McCambley, PDF p. 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-ps-23-1-6"]
+reason = "Registered by this stage from the translator's own PDF and linked to the Greek. The Greek controls."
+
+[[sources]]
+id = "gregory-in-ascensionem-ps-23-7-10-english"
+binding_index = 109
+binding_sha256 = "6d85cc5cffaf5bd3cf5d0db822a4741ba4a41db12b51fe32b49e2b3f538947cd"
+source_id = "passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-693-ps-23-7-10"
+source_fingerprint = "sha256:6241aac821c0f29ff11d88e675226ffb86e8348912dd6379006cd8c61f9d3664"
+locus = "In ascensionem Christi, McCambley, PDF p. 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-of-nyssa.in-ascensionem-christi.mccambley-lectio-divina.692-693-ps-23-7-10"]
+reason = "Registered by this stage from the translator's own PDF and linked to the Greek. The Greek controls, and must be used for the first of the two entrances, which this English loses."
+
+[[sources]]
+id = "augustine-de-praedestinatione-15-30-31-latin"
+binding_index = 110
+binding_sha256 = "ad2d3b52e1d0b046164f7c15dcc0cbb3dc367f46569141e8b61342cd237d4b0c"
+source_id = "passage.augustine.de-praedestinatione-sanctorum.1845-migne-pl44.15.30-31"
+source_fingerprint = "sha256:f3cc338034e83d175e6c67fcb9f9f529542a21391175464e0ad1fe5f5df05149"
+locus = "De praedestinatione sanctorum 15.30-31 (PL 44:981-983)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.de-praedestinatione-sanctorum.1845-migne-pl44.15.30-31"]
+reason = "Registered by this stage from the page images of PL 44 (1845), with its edge on Rom 1:1-4. Augustine quotes the Epistle's four verses and explains the word prædestinatus. No English is linked: see row augustine-de-praedestinatione-1-31-english."
+
+[[sources]]
+id = "augustine-sermo-51-9-10-latin"
+binding_index = 111
+binding_sha256 = "e5f758cce95ab09889437b9782a4834462da652fd6a496544377612c1b9ba313"
+source_id = "passage.augustine.sermo-51.1845-migne-pl38.51.9-10"
+source_fingerprint = "sha256:65003bc6b797330af26e2eda33e940a3033b7af48dc3bdd7e986f8e00924281d"
+locus = "Sermo 51.9-10 (PL 38:338-339)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.sermo-51.1845-migne-pl38.51.9-10"]
+reason = "Registered by this stage from the page images of PL 38 (1845), with its edge on Mt 1:18-21. Augustine explains the Gospel's words verse by verse."
+
+[[sources]]
+id = "augustine-sermo-51-9-10-english"
+binding_index = 112
+binding_sha256 = "ca5a99dda4ed5bbc7d47215996c9e2532da41a2e1f9e43fd07717c2e90ba17c3"
+source_id = "passage.augustine.sermo-51.ccel-web-2026-09-17.51.9-10"
+source_fingerprint = "sha256:65d64701492f378135ed47490824d88bdb7995dd7fb4e27da1c064d1e93a7920"
+locus = "Sermo 51.9-10 (NPNF I.6, Sermon I)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.sermo-51.ccel-web-2026-09-17.51.9-10"]
+reason = "Registered by this stage from the held text of NPNF I.6, compared with the Latin and linked to it."
+
+[[sources]]
+id = "bernard-vigil-sermon-2-8-latin"
+binding_index = 113
+binding_sha256 = "fbe2fe0eabeac3f64b005649c011cff68ecde7d663aea611457d89d77155b272"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-2.8"
+source_fingerprint = "sha256:50a61458da9b79ed0c1f0e543e2c5794a67d218019650f93b5528540f880402a"
+locus = "In vigilia Nativitatis Domini II.8 (PL 183:94)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-2.8"]
+reason = "Registered by this stage from the page images, with its edge on 2 Par 20:17, whose words Cras egrediemini the sermon expounds. It bears on the Alleluia's tomorrow and on no appointed Scripture. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-2-latin"
+binding_index = 114
+binding_sha256 = "b467337a298d8b39f9343ef2c7a6a0a797320bc7afe867cc14de00f06700ae72"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.2"
+source_fingerprint = "sha256:93afbf99a0e3b6ed418569bfb0ecb50f25ec2e1771d8146ee778462c8f8b0efb"
+locus = "In vigilia Nativitatis Domini III.2 (PL 183:95)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.2"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:6-7. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-3-latin"
+binding_index = 115
+binding_sha256 = "0d3a296835462cf7fab2dee5bcd12ac831d133a174ab17a0fd2004abc6e26174"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.3"
+source_fingerprint = "sha256:4dc8343850774932e8e770d61609192c49ce60bbb01deb34a530668876b85bdc"
+locus = "In vigilia Nativitatis Domini III.3 (PL 183:95-96)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.3"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:6. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-4-latin"
+binding_index = 116
+binding_sha256 = "55745013ea2768b8f3f9544a930f1604bfb1857da63b794a1f0374d93bdbb1c0"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.4"
+source_fingerprint = "sha256:c6bba2bdf76a7e81a90594975c6fe4b480d4c8be9ab9e3fdc4405a45b495f4b6"
+locus = "In vigilia Nativitatis Domini III.4 (PL 183:96)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.4"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:6. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-5-latin"
+binding_index = 117
+binding_sha256 = "bee031f5a183ea0092d45ffd3d0e978cc2b0374b8212a4bab2210b04092cb0d0"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.5"
+source_fingerprint = "sha256:8c7ec958206adc8db798ec5b89e4df195d3b298928fe4e134fe904a1cc74939d"
+locus = "In vigilia Nativitatis Domini III.5 (PL 183:96-97)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.5"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:6. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-6-latin"
+binding_index = 118
+binding_sha256 = "c0d800ee818c57e5b55fe884bb870c57636a2e4b882f4ccc3aefcac8121a101b"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.6"
+source_fingerprint = "sha256:81fefb35ceecb99223d2c6396649c94eccf8d85ab43d6aa5ae388afa484dd093"
+locus = "In vigilia Nativitatis Domini III.6 (PL 183:97)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.6"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:6. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-7-latin"
+binding_index = 119
+binding_sha256 = "2712d4ed957319ec847454c02d6b9a247e98de88cfc582647900c39ebc2869ad"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7"
+source_fingerprint = "sha256:ada7ae5d0686d841b903d0e2ea493debceecf77bb38ccebec414fe697d8a987e"
+locus = "In vigilia Nativitatis Domini III.7 (PL 183:97-98)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7"]
+reason = "Registered by this stage from the page images, with its edge on Exod 16:7. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-10-latin"
+binding_index = 120
+binding_sha256 = "239cb5fe944b7ac576786efc125f13b47105dbd2e85d7b349edfb71c3787a34b"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.10"
+source_fingerprint = "sha256:463818d583567ab4d3cece5a396b26dbbf13b615086a590511c8c9fbd5e7e33b"
+locus = "In vigilia Nativitatis Domini III.10 (PL 183:99-100)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.10"]
+reason = "Registered by this stage from the page images, with its edge on 1 Cor 2:9, whose words it distributes. It names Joseph and quotes no verse of the Gospel, so it has no edge there. The sermon expounds the day's liturgical words, so the relationship is liturgical commentary."
+
+[[sources]]
+id = "bernard-vigil-sermon-2-8-english"
+binding_index = 121
+binding_sha256 = "e458f5ed696242d7ae21f96983cd5699d9cc826509aaab1a5617af9ac9e06db1"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-2.8"
+source_fingerprint = "sha256:f1e9786b7a0e8d03c7c36cb8c0e70adff3f23b867d26491f15ebde1766e8ffcd"
+locus = "Christmas Eve sermon II.8 (Mount Melleray, pp. 326-327)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-2.8"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-2-english"
+binding_index = 122
+binding_sha256 = "73d221f56f88ee1dac5774a9c2d3eb37c6e154a5f6c0f2160b6d6bb27c140b44"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.2"
+source_fingerprint = "sha256:234d9acee976aebb9dd82e410ce66765704e9cc04ec5e6cf89d96349be0823b0"
+locus = "Christmas Eve sermon III.2 (Mount Melleray, pp. 329-331)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.2"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-3-english"
+binding_index = 123
+binding_sha256 = "efc2ca4e24fc146ef947ccd0ca5fc0998f03f34d312a2430dfea0155e0a6cd5f"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.3"
+source_fingerprint = "sha256:a294128e43963439a2fa30f5b45595ce5e03a673a4bdcf52734939bd7a853a92"
+locus = "Christmas Eve sermon III.3 (Mount Melleray, pp. 331-332)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.3"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-4-english"
+binding_index = 124
+binding_sha256 = "0efe783c219e97bcada065b8ccc0f304787bec3ece1ad720e55eff64d26a7327"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.4"
+source_fingerprint = "sha256:68ff9dfa3d6ca65473893e0a1cc4cf7dbfb24362ee03a2e6279e4e50606d13ed"
+locus = "Christmas Eve sermon III.4 (Mount Melleray, pp. 332-333)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.4"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-5-english"
+binding_index = 125
+binding_sha256 = "3d681380e8290f4e05fda86584a5dd614b608e8c624d4efc4276929c5265bde7"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.5"
+source_fingerprint = "sha256:31cb49d90f693abc6a9957cc5fdf6308b7f9ba62c526af71bc320b3c0e324a96"
+locus = "Christmas Eve sermon III.5 (Mount Melleray, pp. 333-335)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.5"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-6-english"
+binding_index = 126
+binding_sha256 = "6e0dc50a85248c483461c26bca367523a851c6f93ba925ad6e560cf918ad87b6"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.6"
+source_fingerprint = "sha256:9ea713cc6e06e400270e16c65ddd014d6df6367df028e72bea482cb976e3c851"
+locus = "Christmas Eve sermon III.6 (Mount Melleray, pp. 335-336)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.6"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-7-english"
+binding_index = 127
+binding_sha256 = "961c9e3a7d4f84274772b7cf9767a6b5aeba0f4259d7f650b99b1700ec3b3849"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7"
+source_fingerprint = "sha256:0a535d2418dfd9fe2f23a7616ef1796b57d22bf1a13f5a1c4eacb12bdbe88845"
+locus = "Christmas Eve sermon III.7 (Mount Melleray, pp. 336-337)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."
+
+[[sources]]
+id = "bernard-vigil-sermon-3-10-english"
+binding_index = 128
+binding_sha256 = "bd897331b0d1771e4ada971cca599e191db30eb306ded4bff64ff59033757417"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.10"
+source_fingerprint = "sha256:c680b5e197239036786d67de7cf51c378d3cfcad5cb39e67d2c75a3d26db1fb1"
+locus = "Christmas Eve sermon III.10 (Mount Melleray, pp. 341-342)"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.10"]
+reason = "Registered by this stage from the page images and linked to its Latin, which controls."

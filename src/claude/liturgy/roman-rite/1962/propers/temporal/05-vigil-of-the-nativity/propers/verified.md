@@ -4,10 +4,15 @@ The words said in every Mass of Thursday 24 December 2026 under the 1962 books:
 the formulary *In vigilia Nativitatis Domini*, I classis, violet, station at
 St Mary Major, without Gloria and without Credo, with the Common Preface; the
 Alleluia (no. 102) is not said, because the Vigil does not fall on a Sunday
-this year. One Collect; no commemoration (research/context.md, occurrence
-section). Read and recorded on 16 December 2026 in the research stage
-(iteration 0) of proper-study run `e37e95465b120408`. The study is in the
-ordinary appointed-text mode, not reference-only.
+this year. The Mass of the day has one Collect and admits no commemoration;
+the few local or personal orations that the rubrics could still join to the
+Collect depend on facts not supplied (research/context.md, *Local additions*).
+Read and recorded on 16 December 2026 in the research stage (iteration 0) of
+proper-study run `e37e95465b120408`; on 23 December 2026 the research stage of
+run `4467138fb64e25c0` collated all ten elements, their citations and their
+rubrics again, word by word, with PDF pp. 96-97 (260 dpi, from a copy whose
+SHA-256 matches the registered artifact) and found no difference. The study is
+in the ordinary appointed-text mode, not reference-only.
 
 ## Provenance
 
