@@ -1219,7 +1219,6 @@ IDENTIFIER = re.compile(
     r"\.[a-z0-9][a-z0-9.-]*[a-z0-9]$")
 PRINTED_ID = re.compile(r"\\(?:texttt|nolinkurl)\{([^{}]*)\}", re.S)
 ALLOWBREAK = re.compile(r"\\allowbreak")
-RECORD_ID = re.compile(r'^id = "([^"]+)"$')
 
 
 def printed_identifiers(leaf: Path,
@@ -1241,26 +1240,6 @@ def printed_identifiers(leaf: Path,
     return sorted(found)
 
 
-def registered_ids(root: Path) -> set[str]:
-    """Every id the source library registers.
-
-    Read from the records rather than from their paths: 185 of the 5977 ids
-    do not match the directory their record lives in, so a path-derived
-    answer would call one registered source in thirty unregistered. The
-    inventories under `src/sources/inventories/` are deliberately not read —
-    they carry `id =` lines that are audit rows, not registrations.
-    """
-    ids = set()
-    for directory in ("works", "corpora"):
-        library = root / "src" / "sources" / directory
-        for path in sorted(library.rglob("*.toml")):
-            for line in path.read_text(encoding="utf-8").splitlines():
-                match = RECORD_ID.match(line)
-                if match:
-                    ids.add(match.group(1))
-    return ids
-
-
 def check_identifiers_resolve(leaf: Path, root: Path,
                              edition: str = LEAF_EDITION
                              ) -> tuple[list[str], str]:
@@ -1272,10 +1251,10 @@ def check_identifiers_resolve(leaf: Path, root: Path,
     printed = printed_identifiers(leaf, edition)
     if not printed:
         return [], "the leaf prints no source identifier"
-    known = registered_ids(root)
+    known = SourceRecords(root)
     missing = [f"printed source identifier is registered nowhere in "
                f"src/sources: {value}" for value in printed
-               if value not in known]
+               if known.get(value) is None]
     return missing, f"{len(printed)} source identifiers, every one registered"
 
 
@@ -1530,10 +1509,8 @@ def check_unquoted_not_quoted(leaf: Path, root: Path,
 
 # --- Rights ----------------------------------------------------------------
 
-# The source library is 5,977 TOML files. Every field this needs is a scalar
-# on its own line, so the records are read by line rather than parsed: a full
-# TOML parse of the library costs seconds on every gate run and answers no
-# question this one does not.
+# Every field this needs is a scalar on its own line, so a record is read by
+# line rather than parsed.
 RECORD_FIELD = re.compile(
     r'^(id|record_type|artifact_id|segment_id|edition_id|work_id|storage'
     r'|rights_status) = "([^"]*)"$')
@@ -1541,29 +1518,66 @@ RECORD_FIELD = re.compile(
 RESTRICTED = "restricted"
 
 
-def source_records(root: Path) -> dict[str, dict[str, str]]:
-    """Every source record the library registers, keyed by its own id.
+class SourceRecords:
+    """The library's source records, each read when it is named.
 
-    Keyed by the recorded `id` and not by path, for the same reason
-    `registered_ids` is: 185 of the ids do not match the directory their
-    record lives in. `inventories/` is left out, as there: its `id =` lines
-    are audit rows and register nothing.
+    Keyed by the recorded `id` and not by path: some ids do not match the
+    directory their record lives in. `inventories/` is left out: its `id =`
+    lines are audit rows and register nothing.
+
+    A leaf binds about a hundred of some 170,000 records. Reading them all to
+    judge those took most of a preflight's time and memory, so a name is
+    resolved directly and only a genuine miss walks the library.
     """
-    records: dict[str, dict[str, str]] = {}
-    for directory in ("works", "corpora"):
-        library = root / "src" / "sources" / directory
-        for path in sorted(library.rglob("*.toml")):
+
+    def __init__(self, root: Path) -> None:
+        from _document_schema import _LazySourceIndex
+
+        self._library = root / "src" / "sources"
+        self._index = _LazySourceIndex(root)
+        self._fields: dict[Path, dict[str, str]] = {}
+
+    def _read(self, path: Path) -> dict[str, str]:
+        if path not in self._fields:
             fields: dict[str, str] = {}
             for line in path.read_text(encoding="utf-8").splitlines():
                 match = RECORD_FIELD.match(line)
                 if match:
                     fields.setdefault(match.group(1), match.group(2))
-            if "id" in fields:
-                records[fields["id"]] = fields
-    return records
+            self._fields[path] = fields
+        return self._fields[path]
+
+    def _path(self, source_id: str) -> Path | None:
+        path = self._index.get(source_id) if source_id else None
+        if path is None or not any(
+                path.is_relative_to(self._library / kept)
+                for kept in ("works", "corpora")):
+            return None
+        return path
+
+    def get(self, source_id: str) -> dict[str, str] | None:
+        path = self._path(source_id)
+        return None if path is None else self._read(path)
+
+    def children(self, source_id: str, kind: str) -> list[str]:
+        """The editions of a work, or the artifacts of an edition, by id.
+
+        `tools/source-library validate` refuses either one anywhere but directly
+        beneath the record it names as its parent, so that is where to look.
+        """
+        path = self._path(source_id)
+        if path is None:
+            return []
+        parent = {"edition": "work_id", "artifact": "edition_id"}[kind]
+        found = (self._read(one)
+                 for one in path.parent.glob(f"{kind}s/*/{kind}.toml"))
+        return sorted(
+            fields["id"] for fields in found
+            if fields.get("record_type") == kind and "id" in fields
+            and fields.get(parent) == source_id)
 
 
-def artifact_is_restricted(records: dict[str, dict[str, str]],
+def artifact_is_restricted(records: SourceRecords,
                            artifact_id: str) -> bool:
     """Whether an artifact's own record forbids republishing its bytes.
 
@@ -1576,7 +1590,7 @@ def artifact_is_restricted(records: dict[str, dict[str, str]],
     return RESTRICTED in (record.get("storage"), record.get("rights_status"))
 
 
-def controlling_artifacts(records: dict[str, dict[str, str]],
+def controlling_artifacts(records: SourceRecords,
                           source_id: str) -> list[str]:
     """The artifacts whose bytes a bound source id would be reproduced from.
 
@@ -1597,17 +1611,10 @@ def controlling_artifacts(records: dict[str, dict[str, str]],
         segment = records.get(record.get("segment_id", "")) or {}
         return [segment["artifact_id"]] if segment.get("artifact_id") else []
     if kind in ("edition", "work"):
-        editions = (
-            [source_id] if kind == "edition"
-            else [rid for rid, other in records.items()
-                  if other.get("record_type") == "edition"
-                  and other.get("work_id") == source_id]
-        )
-        return sorted(
-            rid for rid, other in records.items()
-            if other.get("record_type") == "artifact"
-            and other.get("edition_id") in set(editions)
-        )
+        editions = ([source_id] if kind == "edition"
+                    else records.children(source_id, "edition"))
+        return sorted(artifact for edition in editions
+                      for artifact in records.children(edition, "artifact"))
     if kind == "corpus":
         # A corpus record lists its members in an array this line reader does
         # not see. Its members are artifacts, and each is bound in its own
@@ -1616,7 +1623,7 @@ def controlling_artifacts(records: dict[str, dict[str, str]],
     return []
 
 
-def source_is_restricted(records: dict[str, dict[str, str]],
+def source_is_restricted(records: SourceRecords,
                          source_id: str) -> bool | None:
     """Whether reproducing this source means reproducing restricted bytes.
 
@@ -1664,7 +1671,7 @@ def bound_sources(leaf: Path) -> list[tuple[str, str]]:
             if b.get("source_id")]
 
 
-def source_anchors(records: dict[str, dict[str, str]],
+def source_anchors(records: SourceRecords,
                    source_id: str) -> set[str]:
     """The distinctive words by which a printed attribution could name a source.
 
@@ -1711,7 +1718,7 @@ def check_restricted_not_reproduced(
     bound = bound_sources(leaf)
     if not bound:
         return (["the leaf records no research/source-bindings.toml"], "")
-    records = source_records(root)
+    records = SourceRecords(root)
 
     problems = []
     restricted = []

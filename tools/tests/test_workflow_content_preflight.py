@@ -378,10 +378,9 @@ class CheckBehaviourTests(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.tree, ignore_errors=True)
         self.leaf = self.tree / "src" / "claude" / "probe"
         self.leaf.mkdir(parents=True)
-        library = self.tree / "src" / "sources" / "works" / "probe"
-        library.mkdir(parents=True)
-        (library / "work.toml").write_text(
-            'id = "work.catholic-church.missale-romanum"\n', encoding="utf-8")
+        self.write_record(
+            "catholic-church/missale-romanum/work.toml",
+            'id = "work.catholic-church.missale-romanum"\n')
         self.write_library()
         self.write_leaf()
         self.write_manifest(['"introit"', '"collect"'])
@@ -399,22 +398,42 @@ class CheckBehaviourTests(unittest.TestCase):
         "artifact.united-states-conference-of-catholic-bishops."
         "new-american-bible-revised-edition.usccb-web-2026-08-21.galatians")
 
+    PUBLIC_EDITION = ("english-college-of-douay/douay-rheims-bible/editions/"
+                      "challoner-1749")
+    RESTRICTED_WORK = ("united-states-conference-of-catholic-bishops/"
+                       "new-american-bible-revised-edition")
+    RESTRICTED_EDITION = f"{RESTRICTED_WORK}/editions/usccb-web-2026-08-21"
+
+    def write_record(self, relative, text):
+        """One record, at the only path the library accepts it from."""
+        path = self.tree / "src" / "sources" / "works" / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+    def write_nabre_artifact(self, storage="restricted", rights="restricted",
+                             name="galatians"):
+        artifact = self.RESTRICTED_ARTIFACT.rpartition(".")[0]
+        self.write_record(
+            f"{self.RESTRICTED_EDITION}/artifacts/{name}/artifact.toml",
+            'record_type = "artifact"\n'
+            f'id = "{artifact}.{name}"\n'
+            f'edition_id = "{artifact.replace("artifact.", "edition.", 1)}"\n'
+            f'storage = "{storage}"\n'
+            f'rights_status = "{rights}"\n')
+
     def write_library(self):
-        library = self.tree / "src" / "sources" / "works" / "probe"
-        (library / "douay.toml").write_text(
+        self.write_record(
+            f"{self.PUBLIC_EDITION}/artifacts/verse-text/artifact.toml",
             'record_type = "artifact"\n'
             f'id = "{self.PUBLIC_ARTIFACT}"\n'
             'storage = "tracked"\n'
-            'rights_status = "public-domain"\n', encoding="utf-8")
-        (library / "nabre-artifact.toml").write_text(
-            'record_type = "artifact"\n'
-            f'id = "{self.RESTRICTED_ARTIFACT}"\n'
-            'storage = "restricted"\n'
-            'rights_status = "restricted"\n', encoding="utf-8")
-        (library / "nabre-passage.toml").write_text(
+            'rights_status = "public-domain"\n')
+        self.write_nabre_artifact()
+        self.write_record(
+            f"{self.RESTRICTED_EDITION}/passages/galatians.toml",
             'record_type = "passage"\n'
             f'id = "{self.RESTRICTED_PASSAGE}"\n'
-            f'artifact_id = "{self.RESTRICTED_ARTIFACT}"\n', encoding="utf-8")
+            f'artifact_id = "{self.RESTRICTED_ARTIFACT}"\n')
 
     def write_bindings(self, restricted_role="context"):
         research = self.leaf / "research"
@@ -654,16 +673,37 @@ evidence = ["source-grounded-synthesis"]
         reaches the record that carries `storage`. A check that stopped at the
         bound id would find no rights at all and pass everything.
         """
-        library = self.tree / "src" / "sources" / "works" / "probe"
-        (library / "nabre-artifact.toml").write_text(
-            'record_type = "artifact"\n'
-            f'id = "{self.RESTRICTED_ARTIFACT}"\n'
-            'storage = "tracked"\n'
-            'rights_status = "public-domain"\n', encoding="utf-8")
+        self.write_nabre_artifact("tracked", "public-domain")
         self.write_bindings(restricted_role="translation-control")
         self.assertEqual(
             self.probe("restricted-not-reproduced").returncode, 0,
             "with the artifact unrestricted the same binding is lawful")
+
+    def test_restricted_reads_every_artifact_under_a_bound_edition_or_work(self):
+        """A whole edition or work is restricted only when all of it is."""
+        edition = self.RESTRICTED_ARTIFACT.rpartition(".")[0].replace(
+            "artifact.", "edition.", 1)
+        work = edition.rpartition(".")[0].replace("edition.", "work.", 1)
+        self.write_record(f"{self.RESTRICTED_EDITION}/edition.toml",
+                          f'record_type = "edition"\nid = "{edition}"\n'
+                          f'work_id = "{work}"\n')
+        self.write_record(f"{self.RESTRICTED_WORK}/work.toml",
+                          f'record_type = "work"\nid = "{work}"\n')
+        bindings = self.leaf / "research" / "source-bindings.toml"
+        for bound in (edition, work):
+            with self.subTest(bound=bound):
+                self.write_bindings(restricted_role="translation-control")
+                bindings.write_text(
+                    bindings.read_text(encoding="utf-8").replace(
+                        self.RESTRICTED_PASSAGE, bound), encoding="utf-8")
+                self.write_nabre_artifact(name="romans")
+                refused = self.probe("restricted-not-reproduced")
+                self.assertEqual(refused.returncode, 1, refused.stdout)
+                self.assertIn(bound, refused.stderr)
+                self.write_nabre_artifact("tracked", "public-domain", "romans")
+                self.assertEqual(
+                    self.probe("restricted-not-reproduced").returncode, 0,
+                    "one lawful artifact leaves the source undecided")
 
     def test_restricted_passes_a_public_domain_translation_control(self):
         """The Douay is bound as the translation control and printed. Fine."""
