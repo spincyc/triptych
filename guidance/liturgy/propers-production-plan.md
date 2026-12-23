@@ -766,9 +766,11 @@ research records only as leads to re-verify, and is written natively in
 Spanish, never translated from the English prose; the 1962 Spanish editions
 keep the Latin appointments. Each is an independent Claude production; no
 other provider's leaf of these identities, including GPT's `11` and Year B
-`pc-s06`, is an input. These authorizations cover preparation on the feature
-branch. Publication to main is not part of this decision. They open these
-twenty identities for that one provider and nothing else.
+`pc-s06`, is an input. On 23 December 2026 the maintainer extended the decision
+from preparation on the feature branch to publication on `main`: each set may be
+pushed once its run is accepted, its record archived and the deploy gates pass.
+These authorizations open the twenty identities for that one provider and
+nothing else.
 
 - Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity`.
 - Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord`.
