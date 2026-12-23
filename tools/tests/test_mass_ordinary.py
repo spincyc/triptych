@@ -1361,6 +1361,32 @@ class OrdinaryTool(unittest.TestCase):
                     ordinary, propers, key, mass=key, full=True,
                 )
 
+    def test_the_pre_1955_missal_may_declare_a_special_mass_frame(self):
+        """Holy Thursday and Holy Saturday before 1955 have exceptional Masses too."""
+        tool = self.tool_module
+        sections = [{"key": "canon", "elements": [{"key": "canon/te-igitur"}, {"key": "canon/amen"}]}]
+        frame = {"mass": "supper", "form_id": "main", "locus": "Bonn PDF 309", "exclude": ["canon/amen"],
+                 "seats": [{"id": "supper-canon", "anchor": "canon/te-igitur", "where": "after",
+                            "propers": ["Communicantes"]}]}
+        with tempfile.TemporaryDirectory() as temporary:
+            sources = Path(temporary)
+            for calendar in ("roman-pre-1955", "roman-1604"):
+                (sources / "calendars" / calendar).mkdir(parents=True)
+                (sources / "calendars" / calendar / "propers.yaml").write_text(
+                    f"schema: triptych-calendar-masses/v1\ncalendar: {calendar}\nsections:\n  seasonal:\n"
+                    "    kind: seasonal\n    masses:\n    - key: supper\n      name: Supper\n      propers:\n"
+                    "      - {name: Communicantes, source: composed, text: Communicantes.}\n", encoding="utf-8")
+            def table(calendar, row=frame):
+                return tool.special_mass_frame_table(
+                    {"calendar": calendar, "special_mass_frames": [row]}, sources, sections, "fixture")
+            self.assertEqual(table("roman-pre-1955")[0]["seats"][0]["propers"],
+                             [{"name": "Communicantes", "occurrence": 1}])
+            with self.assertRaisesRegex(tool.SourceError, "calendar-specific"):
+                table("roman-1604")
+            url = "https://media.churchmusicassociation.org/pdf/other.pdf#page=1"
+            with self.assertRaisesRegex(tool.SourceError, "invalid special Mass frame seat"):
+                table("roman-pre-1955", {**frame, "seats": [{**frame["seats"][0], "source_url": url}]})
+
     def test_nativity_vigil_ordinary_requires_native_office_and_known_prefaces(self):
         tool = self.tool_module
         path = ROOT / "src/sources/inventories/roman-pre-1955-ordo-missae-v1.toml"

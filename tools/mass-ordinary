@@ -1696,7 +1696,7 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
     if "special_mass_frames" not in source:
         return []
     declarations = source["special_mass_frames"]
-    if source["calendar"] not in {"roman-1962", "postconciliar"} or not isinstance(declarations, list) or not declarations:
+    if source["calendar"] not in {"roman-1962", "roman-pre-1955", "postconciliar"} or not isinstance(declarations, list) or not declarations:
         raise SourceError(f"{name}: special_mass_frames requires calendar-specific source declarations")
     masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=False))
     keys = [e["key"] for section in sections for e in section["elements"]]
