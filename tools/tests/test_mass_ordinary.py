@@ -692,7 +692,12 @@ class OrdinaryStructure(unittest.TestCase):
                    if lang == "la" and not (calendar == "roman-1962" and key in {
                        "praefatio/praefatio-de-nativitate", "praefatio/praefatio-de-sancta-cruce",
                        "praefatio/praefatio-de-quadragesima", "praefatio/praefatio-defunctis"})}
-        self.assertEqual(reached, expected | spanish)
+        # The 1922 Missal's own Latin for the pre-1955 frame; it has no Spanish.
+        mame_1922 = {("roman-pre-1955", key, "la") for key in (
+            "oblatio/munda-cor-meum", "oblatio/dominus-sit-in-corde-meo",
+            "oblatio/per-evangelica-dicta", "praefatio/praefatio-sancto-ioseph",
+            "praefatio/praefatio-defunctis", "conclusio/benedicat-vos-omnipotens-deus")}
+        self.assertEqual(reached, expected | spanish | mame_1922)
         # Postconciliar: speakers priest/all; roles only where the 2002
         # Praefationes print versicle and response marks, none for the Pax.
         by_reach = {(calendar, key, lang): turns for calendar, key, lang, turns in found}
@@ -860,9 +865,10 @@ class OrdinaryStructure(unittest.TestCase):
             # 2026-10-19 (C2 G5): the recension's own appointment stand-ins.
             {
                 "appointment-not-established": 9,
-                "no-facing-latin": 83,
+                # Four prayers and two Prefaces take their Latin from the 1922 Missal.
+                "no-facing-latin": 79,
                 "spanish-study-unavailable": 93,
-                "preface-not-in-witness": 4,
+                "preface-not-in-witness": 2,
                 "proper-canon-form-not-held": 6,
             },
         )
@@ -916,8 +922,9 @@ class OrdinaryStructure(unittest.TestCase):
             expected = {row["element_key"]: row["english"] for row in csv.DictReader(stream, delimiter="\t")}
         # 2026-11-12 Roman Ordinary Latin admission (workflows/reviews/
         # missal-reader-resume-2026-11-12/ordinary-latin/admission.json):
-        # the 1962 frame alone joins each complete historical Latin body; the
-        # pre-1955 frame keeps its typed Latin gap.
+        # the 1962 frame joins each complete historical Latin body. The pre-1955
+        # frame joins the two that its 1922 control prints, and keeps its typed
+        # Latin gap for the Prefaces introduced later.
         mame = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
         herder = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
         latin_1962 = {"praefatio-sacro-corde": herder, "praefatio-christo-rege": herder,
@@ -937,6 +944,10 @@ class OrdinaryStructure(unittest.TestCase):
                     self.assertEqual([one["source_id"] for one in latin], [latin_1962[key]], key)
                     self.assertEqual((latin[0]["rights"], latin[0]["relation"]),
                                      ("public-domain", "antecedent"), key)
+                elif latin_1962[key] == mame:
+                    self.assertIsNone(by_key["praefatio/" + key]["absent"]["latin"], key)
+                    self.assertEqual([(one["source_id"], one["rights"], one["relation"], one["collation"])
+                                      for one in latin], [(mame, "public-domain", "antecedent", "collated")], key)
                 else:
                     self.assertEqual(latin, [], key)
                     self.assertEqual(by_key["praefatio/" + key]["absent"]["latin"], "preface-not-in-witness")

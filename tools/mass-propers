@@ -6956,7 +6956,9 @@ def select_texts(
     context = latin.get("target_context") if isinstance(latin, dict) else None
     if lang == "la" and _missal_coverage.is_witness_state_body(latin):
         return [(str(proper.get("text") or ""), str(context["label"]),
-                 "Checked wording of this witness state; its use on this civil date is unverified.")]
+                 "Checked wording of this witness state"
+                 + (f" ({context['evidence']})" if context.get("evidence") else "")
+                 + "; its use on this civil date is unverified.")]
     available = [
         translation
         for translation in proper.get("translations") or []

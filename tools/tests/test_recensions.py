@@ -699,7 +699,9 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(coverage["inheritance"]["source_calendar"], "roman-1962")
         self.assertEqual(coverage["inheritance"]["status"], "partial")
         advisory = document["advisory"].lower()
-        self.assertIn("exactly fourteen separately attested latin", advisory)
+        self.assertIn("separately attested, prayer by prayer", advisory)
+        self.assertIn("chants, are not attested", advisory)
+        self.assertIn("each prayer says how it was checked", advisory)
         self.assertIn("witness-state-only", advisory)
         self.assertIn("no civil-date authority", advisory)
         self.assertIn("not a complete 1920 corpus", advisory)
@@ -742,6 +744,15 @@ class TrackedRecensionTest(unittest.TestCase):
                         for proper in ("Secret", "Postcommunion"))
         expected.update(latin.LatinKey(f"advent-{n}", "", proper, "", "", 1)
                         for n in (1, 2, 3) for proper in ("Collect", "Secret", "Postcommunion"))
+        self.assertEqual(len(expected), 14)
+        rows, problems = latin.target_overrides(self.root, "roman-pre-1955")
+        self.assertEqual(problems, [])
+        batches = [row for row in rows if "context" in row]
+        attested = {latin.LatinKey(*(row["provenance"][field] for field in (
+            "mass", "form", "proper", "course", "cycle", "occurrence"))) for row in batches}
+        self.assertEqual(len(attested), len(batches))
+        self.assertFalse(expected & attested)
+        expected |= attested
         self.assertEqual(admitted, expected)
         self.assertGreater(len(decisions), len(admitted))
         for key, decision in decisions:

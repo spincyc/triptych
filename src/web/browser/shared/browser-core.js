@@ -3846,7 +3846,10 @@ window.Triptych = (function () {
         }
       }
       const context = shownLang === SOURCE_LANGUAGE && owner.latin && owner.latin.target_context;
-      if (context && Object.keys(context).length === 3 &&
+      // `evidence` says how the wording was checked; the three frozen cohorts have none.
+      const evidence = context && context.evidence;
+      if (context && Object.keys(context).length === (evidence === undefined ? 3 : 4) &&
+          (evidence === undefined || (typeof evidence === 'string' && evidence.trim())) &&
           context.scope === 'witness-state-only' && context.civil_date_authority === false &&
           typeof context.label === 'string' && context.label.trim() &&
           owner.latin.withheld === false &&
@@ -3855,7 +3858,8 @@ window.Triptych = (function () {
           owner.latin.provenance && owner.latin.provenance.status === 'collated' &&
           owner.latin.provenance.relationship === 'editorial-projection-exact-to-target') {
         const note = el('p', 'composed-note unit-witness-context',
-          context.label + ' · checked witness wording; its use on this civil date is unverified.');
+          context.label + ' · checked witness wording; its use on this civil date is unverified.' +
+          (evidence ? ' How it was checked: ' + evidence + '.' : ''));
         note.lang = 'en';
         note.setAttribute('data-target-witness-context', context.scope);
         container.appendChild(note);

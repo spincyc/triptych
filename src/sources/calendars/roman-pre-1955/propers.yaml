@@ -39,8 +39,9 @@ calendar: roman-pre-1955
 # below supports it. Flipping residence — moving 2,312 propers into this
 # directory and leaving 1962 as the departure file — is refused HERE and now for
 # one reason, stated in guidance/recensions.md section 6 as precondition 0:
-# corpus-wide per-witness attestation remains incomplete. Fourteen bounded Bonn
-# prayer attestations do not establish every inherited Proper. Moving the
+# corpus-wide per-witness attestation remains incomplete. The Collects, Secrets
+# and Postcommunions are attested prayer by prayer (section 10.5), but the
+# chants are not. Moving the
 # remaining transcriptions under a 1920 heading would assert a
 # provenance nobody established, which is the defect the whole apparatus exists
 # to catch. The flip is the work; declaring the recension is not blocked on it.
@@ -493,11 +494,12 @@ replaced_chant_groups:
 # it beside the coverage record so a projected 1962 formulary cannot be
 # described as a complete transcription of the target recension.
 advisory: >-
-  Partial projection of the 1920 typical edition with exactly fourteen separately attested Latin
-  prayer bodies in the Bonn 2004 reimpressio of a conformed edition of about
-  1954. Pentecost and the first three Sundays of Advent supply their Collect,
-  Secret and Postcommunion. The Fourth
-  Sunday of Advent supplies its Secret and Postcommunion. This
+  Partial projection of the 1920 typical edition. Most of its Latin Collects,
+  Secrets and Postcommunions are separately attested, prayer by prayer, in the
+  Bonn 2004 reimpressio of a conformed edition of about 1954 and in the 1922
+  Tours printing. Each prayer says how it was checked: read in full on both page
+  images, or compared by machine with the doubtful words read on the page.
+  Prayers on which the printings differ, and the chants, are not attested. This
   witness-state-only attestation gives no civil-date authority or authenticated
   Vatican 1920 claim. Six Holy Week departures and the exact absences of St
   Joseph the Worker and the Queenship of the Blessed Virgin Mary are also
@@ -510,7 +512,7 @@ advisory: >-
 
 recension_coverage:
   schema: triptych-recension-coverage/v1
-  as_of: '2026-12-01'
+  as_of: '2026-12-23'
   status: partial
   domains:
     calendar:
@@ -536,14 +538,18 @@ recension_coverage:
     propers:
       state: partial
       basis: >-
-        Three hash-bound inventories attest the Collect, Secret and Postcommunion
+        Three frozen hash-bound inventories attest the Collect, Secret and Postcommunion
         of Pentecost and of the first three Sundays of Advent, plus the Secret
         and Postcommunion of the Fourth Sunday of Advent.
         Each is the first occurrence of its main form in the identified Bonn
         2004 reimpressio of a conformed edition of about 1954. The printed conclusions are
-        retained. This establishes fourteen witness-state bodies, without
+        retained. Four further inventories attest most of the other orations
+        in Bonn and in the 1922 Tours printing. They cover the Sundays and feasts
+        of the Lord, the weekdays and Ember days, the Commons and the
+        sanctoral, name how each prayer was checked, and list every unresolved
+        body with its reason. These are witness-state bodies, without
         civil-date authority, an authenticated Vatican 1920 claim or generic
-        exact-target identity. All other resident inherited prayer owners
+        exact-target identity. All other resident inherited Latin bodies
         remain withheld; English dictionaries and inheritance are unchanged.
         Other unstated wording is supplied by the 1962 typical edition.
         Five Holy Week rites carry the Scripture readings appointed in the Bonn
@@ -560,7 +566,8 @@ recension_coverage:
       state: partial
       basis: >-
         A separate Ordinary inventory transcribes the 1861 Cummiskey lay
-        missal, including its facing Latin where printed. It is neither the 1920
+        missal, including its facing Latin where printed, and takes the Latin
+        of four prayers and two Prefaces from the 1922 Tours printing. It is neither the 1920
         altar book nor an element-by-element collation against that typical
         edition.
     ceremonies:
@@ -574,8 +581,8 @@ recension_coverage:
     status: partial
     basis: >-
       `text_from` remains a mechanical fallback to the resident roman-1962
-      altar-book corpus. Fourteen separately selected Pentecost and Advent prayer
-      bodies have current per-body Bonn witness-state attestations. Their
+      altar-book corpus. The prayer bodies listed in the attestation inventories
+      have current per-body Bonn witness-state attestations. Their
       generic relationship remains unresolved, collation collated and generic
       exact-target count zero. All other inherited wording remains uncollated
       for this target; source ownership and English inheritance are unchanged.
@@ -615,6 +622,49 @@ recension_coverage:
       the Fourth Sunday of Advent Secret and Postcommunion, including the
       short conclusion. The Collect on Bonn p. 119 differs from Mame p. 130
       in the reading after præpédiunt and in the printed conclusion cue.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-sundays-and-feasts-of-the-lord
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-sundays-and-feasts-of-the-lord-v1.toml
+    basis: >-
+      Every attested prayer of the Sundays and feasts of the Lord was read in
+      full, with its conclusion, on both page images by independent readers.
+      Unresolved bodies are listed with their reasons.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-weekdays-and-ember-days
+    domains: [propers]
+    grade: text-layer-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-weekdays-and-ember-days-v1.toml
+    basis: >-
+      The typeset text of Bonn was compared word by word with two machine
+      readings of the 1922 scan. Words these did not settle were read on the
+      1922 page image, and a random sample was read in full on both.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-commons
+    domains: [propers]
+    grade: text-layer-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-commons-v1.toml
+    basis: >-
+      The same comparison and readings as for the weekdays, applied to the
+      Commons. Prayers that have no counterpart in 1922 are unresolved.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-sanctoral
+    domains: [propers]
+    grade: text-layer-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-sanctoral-v1.toml
+    basis: >-
+      The same comparison and readings, applied to the feasts of saints. Where
+      the two printings differ the prayer is unresolved, and texts introduced
+      after 1922 have no public-domain control.
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
@@ -695,8 +745,9 @@ recension_coverage:
       accepted Bonn 2004 reimpressio of the conformed 28th edition of about
       1954, with the 1922 Mame conformed printing as the control for later
       additions. The completed section-body inventory establishes identities,
-      not general wording agreement. Fourteen Pentecost and Advent prayer attestations
-      are separately accepted; the remainder stays open. An exact Vatican 1920
+      not general wording agreement. The prayers in the attestation inventories
+      are separately accepted; the chants and the bodies those inventories
+      list as unresolved stay open. An exact Vatican 1920
       impression remains unauthenticated; acquiring it is not a prerequisite
       under the maintainer's 2026-10-19 witness decision. OCR may locate text
       but may not supply it.
@@ -750,11 +801,12 @@ ordering: departures in the order the Missal prints the days they fall on
 registry: src/sources/inventories/roman-holy-week-acts-v1.toml (unit-level record)
 psalm_numbering: vulgate
 citation_convention: Vulgate book names and Vulgate psalm numbering
-orthography: inherited Latin retains j and ae/oe digraphs; fourteen separate Bonn prayer bodies retain their literal witness pointing and conclusions, without generic 1920 attestation
+orthography: inherited Latin retains j and ae/oe digraphs; separately attested Bonn prayer bodies retain their literal witness pointing and conclusions, without generic 1920 attestation
 
 verification: |
   Fourteen Pentecost and Advent Latin bodies are separately attested in bounded
-  Bonn target-override inventories. The Holy Week rows also record the passages
+  Bonn target-override inventories, and most other orations in the attestation
+  batches of guidance/recensions.md section 10.5. The Holy Week rows also record the passages
   appointed in that printing. The Bible reader supplies their words from the
   selected Bible. The cited pages preserve the Missal’s wording, rubrics and
   service boundaries, including part-verses.

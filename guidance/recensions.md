@@ -695,6 +695,7 @@ library's evidence vocabulary:
 | --- | --- |
 | `located-only` | an identified lead, not read |
 | `ocr-structure-read` | enough to establish large-scale structure, never wording |
+| `text-layer-collated` | two printings' text was compared by machine and the unsettled words were read on the page image |
 | `source-read` | the cited source was read at the basis the evidence row states |
 | `page-image-collated` | the stated witness text was checked against its page image |
 
@@ -767,8 +768,9 @@ Nine Common families have dated referrals with independently confirmed chant
 appointments. Attestation attaches to the named feast, donor, role and seasonal
 rubric. The calendar records separately whether the words of that role have
 been established. Other inherited words can be consulted with their edition
-of residence shown. Fourteen Latin prayer bodies have independent review
-against the Bonn witness and the 1922 Tours printing. The Ordinary draws in
+of residence shown. Most Latin Collects, Secrets and Postcommunions are attested
+against the Bonn witness and the 1922 Tours printing, each with the way it was
+checked (section 10.5). The chants are not. The Ordinary draws in
 part on an 1861 lay witness. The coverage header reports what each domain
 supplies. [Calendar record](../src/sources/calendars/roman-pre-1955/propers.yaml)
 
@@ -837,8 +839,62 @@ Latin bodies remain governed by the existing withholding rule.
 This small inventory is not a change to frozen source-library schema v1. Its
 custom source/publication validator is `_proper_target_overrides.py`, called
 by `_proper_latin.py` and `mass-propers`; the owning calendar check validates
-it too. Its exact three-owner boundary requires an explicit successor schema
-and source-reviewed cohort before expansion.
+it too. Its exact three-owner boundary stays closed. Later prayers use the
+successor schema in section 10.5.
+
+### 10.5 Attestation batches: any number of bodies, each saying how it was checked
+
+`_proper_target_attestations.py` owns
+`roman-pre-1955-proper-target-attestations-<batch>-v1.toml`
+(`triptych-proper-target-attestations/v1`). The three frozen inventories keep
+their own validator and take precedence at their coordinates.
+
+A batch names whole Masses and accounts for every direct Latin body in them:
+attested, or `unresolved` with a reason. A prayer that only the collator has
+read stays `awaiting-independent-reading`. Each attested row binds the owner, the
+hash of the inherited body, the hash and line of the attested body in a tracked
+text artifact, the printed page, image number and column in Bonn and in the
+1922 Tours missal, the conclusion Bonn prints, and one evidence class:
+
+| Class | What was done |
+| --- | --- |
+| `page-images-read` | the whole prayer was read on both page images |
+| `typeset-and-scan-text-spots-read` | Bonn's typeset text and two machine readings of the 1922 scan were compared; each word they did not settle was read on the 1922 page image and is listed |
+| `typeset-and-scan-text` | the same comparison, with every word settled |
+
+The class is a claim about method. A machine class may cite only passages
+recorded as `acquired`, and a page class only passages recorded as `verified`,
+so neither can stand in for the other. The reader shows the class in plain
+words beside the prayer.
+
+The validator recomputes agreement on each load. Words must agree with the
+inherited body after the closed spelling table; conclusions are compared by
+kind, never by length. A different word needs `page-images-read` and a stated
+variant. Each corrected Bonn misprint is listed with its basis. A stale body,
+an unknown, repeated or missing owner, a changed source graph, or a review that
+does not cover the rows refuses the whole batch.
+
+Five rules came from errors the page readings caught:
+
+- **Search the scan's text only inside the place named.** One page prints the
+  Secret for a Doctor who was a bishop above the Secret for one who was not.
+  Text taken from the whole page confirmed a word from the wrong prayer.
+- **Agreement of two printings settles nothing where they differ.** When Bonn
+  and the 1922 missal disagree and neither word is an evident misprint, the
+  prayer stays unresolved, even
+  when one of them has the 1962 word.
+- **One scanned letter cannot vouch for two words.** «supérbi sǽculi» passed as
+  «supérbis sǽculi». If a neighbour sharing the boundary letter is
+  damaged, read both.
+- **A name may hide a difference.** The Common's «beátus N. Abbas» passed as
+  «beátus Sabbas», and one Bonn prayer has no `N.` where the text has two
+  names. Read the name and the words beside it in both printings.
+- **Look at the day's own Mass.** Words found elsewhere in the 1922 missal do
+  not show that it agrees here. On 15 September it has the 1962 Collect, and
+  Bonn does not.
+
+If an inherited body is corrected, its row goes stale and the batch refuses.
+Collate that prayer again; do not re-pin the hash alone.
 
 ## 11. The book a recension names, and the key it keeps
 

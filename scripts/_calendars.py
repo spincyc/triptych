@@ -709,7 +709,8 @@ RECENSION_EVIDENCE_FIELDS = frozenset(
     {"id", "domains", "grade", "record", "basis", "witnesses"}
 )
 RECENSION_EVIDENCE_GRADES = frozenset(
-    {"located-only", "ocr-structure-read", "source-read", "page-image-collated"}
+    {"located-only", "ocr-structure-read", "text-layer-collated", "source-read",
+     "page-image-collated"}
 )
 RECENSION_BLOCKER_FIELDS = frozenset({"id", "kind", "status", "record", "requirement"})
 RECENSION_BLOCKER_KINDS = frozenset(

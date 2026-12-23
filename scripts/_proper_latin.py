@@ -247,8 +247,10 @@ class LatinDecision:
         publication.update(self.first_publication)
         projected_context = None
         if permitted and self.target_context:
-            from _proper_target_overrides import public_context
-            projected_context = public_context(self.target_context)
+            import _proper_target_attestations as attested
+            import _proper_target_overrides as target
+            projected_context = (target.public_context(self.target_context)
+                                 or attested.public_context(self.target_context))
         return {
             "text_sha256": self.text_sha256,
             "provenance": provenance,
@@ -934,10 +936,12 @@ def _source_record_problems(
 
 def target_overrides(calendar_root: Path, calendar: str, *, document: dict | None = None,
                      registered_sources: Mapping | None = None) -> tuple[list[dict], list[str]]:
-    """The bounded, independently reviewed target-witness body overlay."""
+    """The independently reviewed target-witness bodies: frozen cohorts, then attestation batches."""
+    import _proper_target_attestations as attested
     import _proper_target_overrides as target
     inventory_root = calendar_root.parent / "inventories"
-    if not any((inventory_root / (calendar + suffix)).is_file() for suffix, *_ in target.COHORTS):
+    if (not any((inventory_root / (calendar + suffix)).is_file() for suffix, *_ in target.COHORTS)
+            and not attested.batch_paths(calendar_root, calendar)):
         return [], []
     if document is None:
         document = _calendars.load_document(calendar_root, calendar)
@@ -945,18 +949,26 @@ def target_overrides(calendar_root: Path, calendar: str, *, document: dict | Non
         registered_sources, trouble = _source_library_records(calendar_root)
         if trouble:
             return [], list(trouble)
-    return target.load(calendar_root.resolve().parents[2], calendar_root, calendar,
-                       document, registered_sources,
-                       row_problems=_row_problems, source_problems=_source_record_problems)
+    rows, problems = [], []
+    for owner in (target, attested):
+        found, trouble = owner.load(calendar_root.resolve().parents[2], calendar_root, calendar,
+                                    document, registered_sources,
+                                    row_problems=_row_problems, source_problems=_source_record_problems)
+        rows += found
+        problems += trouble
+    return ([], problems) if problems else (rows, [])
 
 
 def target_document(calendar_root: Path, calendar: str, document: dict) -> dict:
     """Replace only target-owned bodies after validation; pending review is inert."""
+    import _proper_target_attestations as attested
     import _proper_target_overrides as target
     overrides, problems = target_overrides(calendar_root, calendar, document=document)
     if problems:
         raise ValueError("; ".join(problems))
-    return target.apply(document, overrides)
+    result = target.apply(document, [row for row in overrides if "context" not in row])
+    return attested.apply(result, [row for row in overrides if "context" in row],
+                          copied=result is not document)
 
 
 def publication_records(
@@ -1028,7 +1040,8 @@ def publication_records(
         if not trouble:
             import _proper_target_overrides as target
             for override in overrides:
-                row = dict(override["provenance"], _target_context=dict(target.CONTEXT))
+                row = dict(override["provenance"],
+                           _target_context=dict(override.get("context") or target.CONTEXT))
                 records[LatinKey.from_mapping(row)] = row
     if not problems:
         for key, row in records.items():

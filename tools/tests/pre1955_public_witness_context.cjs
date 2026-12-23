@@ -77,4 +77,11 @@ for (const mutation of [
   const one = structuredClone(owner); mutation(one);
   assert.equal(notes(render(one)).length, 0); count++;
 }
+// A later batch adds one key: how the wording was checked, in plain words.
+const checked = structuredClone(owner); checked.latin.target_context.evidence = 'read on both page images';
+assert.match(notes(render(checked))[0].textContent, /unverified\. How it was checked: read on both page images\.$/); count++;
+for (const evidence of ['  ', 1]) {
+  const one = structuredClone(checked); one.latin.target_context.evidence = evidence;
+  assert.equal(notes(render(one)).length, 0); count++;
+}
 console.log(JSON.stringify({status:'pass',pure_ui_controls:count,scope:'Exact sealed render/selection function bytes; minimal DOM fixture; no generator or print-layout acceptance'}));

@@ -141,6 +141,20 @@ artifacts = [
   "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-b-en",
 ]
 
+[[witnesses]]
+id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+lang = "la"
+label = "Missale Romanum, editio quarta juxta typicam (Tours: Alfred Mame, 1922), Latin of prayers the 1861 book prints only in English or lacks"
+rights = "public-domain"
+caution = "Checked Latin from a 1922 altar missal conformed to the 1920 typical edition, kept in that printing's own spelling and pointing. It is a separate witness from the 1861 book and is named beside each text it supplies. Nothing here may be used for recitation."
+artifacts = [
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112",
+]
+
 # ---------------------------------------------------------------- absences
 
 [[absences]]
@@ -159,7 +173,7 @@ what = "Nothing in this repository yet establishes which text the day appoints h
 key = "preface-not-in-witness"
 label = "An exact source for this Preface is not joined in this language"
 kind = "witness-gap"
-what = "The 1861 Cummiskey witness has no Sacred Heart, Christ the King, St Joseph or Dead Preface. Four separate complete historical English bodies are joined from the Lasance witness; this remaining gap applies to the unjoined Latin sides. Historical St Joseph alternatives remain unselected and its English has a closed formulary scope. No other Preface is substituted for a missing language."
+what = "The 1861 Cummiskey witness has no Sacred Heart, Christ the King, St Joseph or Dead Preface. Four separate complete historical English bodies are joined from the Lasance witness, and the Latin of the St Joseph and Dead Prefaces from the 1922 Tours Missal; this remaining gap applies to the Latin of the Sacred Heart and Christ the King Prefaces. Historical St Joseph alternatives remain unselected and its English has a closed formulary scope. No other Preface is substituted for a missing language."
 
 [[absences]]
 key = "proper-canon-form-not-held"
@@ -589,6 +603,55 @@ printed_marker = "P."
 element = "sursum-corda"
 printed_marker = "P."
 
+[[sections.additional_texts]]
+element = "munda-cor-meum"
+latin_turns = [{ key = "priest-prayer", seq = [1], speaker = "priest" }]
+turns_basis = "Printed whole under the deacon's rubric at printed p. 274, PDF p. 388. Printed p. 275, PDF p. 389, reuses it 'ut supra' for the priest who celebrates without sacred ministers. This turn is that use."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd"
+element = "munda-cor-meum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-missae-munda-cor-meum; Bonn printed p. 274, PDF p. 378, right column."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
+
+[[sections.additional_texts]]
+element = "dominus-sit-in-corde-meo"
+latin_turns = [{ key = "priest-prayer", seq = [3], speaker = "priest" }]
+turns_basis = "Printed for the priest who celebrates without sacred ministers, 1922 printed p. 275, PDF p. 389, lower left. The blessing of the deacon is a separate text."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd"
+element = "dominus-sit-in-corde-meo"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-missae-dominus-sit-in-corde-meo; Bonn printed p. 274, PDF p. 378, right column."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
+
+[[sections.additional_texts]]
+element = "per-evangelica-dicta"
+latin_turns = [{ key = "priest-prayer", seq = [2], speaker = "priest" }]
+turns_basis = "The 1922 rubric at printed p. 275, PDF p. 389, gives this sentence to the priest as he kisses the Gospel. The 1861 English, said with the assistants, keeps its own speakers."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd"
+element = "per-evangelica-dicta"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-missae-per-evangelica-dicta; Bonn printed p. 274, PDF p. 378."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
+
+
 [[sections]]
 key = "praefatio"
 name = "The Prefaces"
@@ -763,7 +826,7 @@ after = "rubrica-nota-nominis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of St Joseph"
-absent_latin = "preface-not-in-witness"
+latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "preface", options = ["sancto-ioseph"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
 [sections.inserted.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
@@ -775,13 +838,26 @@ collation = "uncollated"
 applicability = { kind = "formulary", calendar = "roman-pre-1955", formularies = ["s-ioseph-sponsi-beatae-mariae-virginis"], basis = "The checked historical source prints festivity (veneration), which remains unselected. The 1962 May 1 solemnity reading is absent. This body is held only for the March 19 formulary; a date-free or other formulary context establishes no use. No target appointment or alternative selection is inferred." }
 note = "HISTORICAL HUMAN ENGLISH. Exact source body at Lasance ordinary printed pages 812–818, independently image-checked and source-fidelity reviewed. The complete body includes its own opening and conclusion, ending before the separately printed Sanctus; no Cummiskey opening or conclusion is spliced into it. The frame’s subsequent Sanctus retains its separate existing source identity. Source spelling, capitals and punctuation remain; no approved target-English or whole-execution claim is made. Source festivity (veneration) alternatives remain visible and unselected; this source cannot supply May 1 solemnity."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112"
+element = "praefatio-sancto-ioseph"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "1922 printed p. 337, PDF p. 451; Bonn printed p. 331, PDF p. 435. Both print Festivitate (Veneratione), and neither alternative is selected here."
+reading_note = "The 1922 Missal's own Latin for this Preface."
+applicability = { kind = "formulary", calendar = "roman-pre-1955", formularies = ["s-ioseph-sponsi-beatae-mariae-virginis"], basis = "Both printings give Festivitate (Veneratione), which remains unselected. This body is held for the March 19 formulary, the same scope as its English." }
+note = "The complete Preface as one priest turn, before the separately printed Sanctus. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
+
+
 [[sections.inserted]]
 key = "praefatio-defunctis"
 after = "rubrica-nota-nominis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of the Dead"
-absent_latin = "preface-not-in-witness"
+latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "preface", options = ["defunctis"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
 [sections.inserted.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
@@ -792,6 +868,16 @@ relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH. Exact source body at Lasance ordinary printed pages 812–818, independently image-checked and source-fidelity reviewed. The complete body includes its own opening and conclusion, ending before the separately printed Sanctus; no Cummiskey opening or conclusion is spliced into it. The frame’s subsequent Sanctus retains its separate existing source identity. Source spelling, capitals and punctuation remain; no approved target-English or whole-execution claim is made. Its dominions and powers is a historical translation variant against facing Latin Thronis et Dominationibus; retain it without an exact-target grade."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112"
+element = "praefatio-defunctis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "1922 printed p. 339, PDF p. 453; Bonn printed p. 333, PDF p. 437. Bonn spells condício where 1922 has conditio."
+reading_note = "The 1922 Missal's own Latin for this Preface."
+note = "The complete Preface as one priest turn, before the separately printed Sanctus. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
 
 
 [[sections.inserted]]
@@ -1256,6 +1342,22 @@ parts = [
 # stand only on the days their windows admit, and a seat anchored on a row
 # that is not shown would lose the day's own Secret or Postcommunion. The
 # position is unchanged.
+
+[[sections.additional_texts]]
+element = "benedicat-vos-omnipotens-deus"
+latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }, { key = "response-1", seq = [2], printed_marker = "R.", dialogue_role = "response" }]
+turns_basis = "1922 printed p. 355, PDF p. 469, gives the formula to the priest and marks Amen with its response sign. No server is named there."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112"
+element = "benedicat-vos-omnipotens-deus"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112; Bonn printed pp. 347-348, PDF pp. 451-452."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
 
 [[slots]]
 key = "introitus"
