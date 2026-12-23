@@ -488,7 +488,11 @@ citation_divergences:
     n. 729,3, is printed at n. 552 as Io 6, 64b et 69b and at n. 567 as Io 6, 63c. 68c - the
     Vulgate's numbering at the first and the Greek's at the second, with different part letters
     as well. Both were read at 400 dpi on artifact pages 338 and 342 and each is carried
-    as printed under its independently keyed celebration
+    as printed under its independently keyed celebration. A Bible numbered from the Greek is
+    given its own target row by row for the same reason - the readings and acclamations keep
+    the Lectionary's number, while the Communion antiphons the Missal numbers from the Vulgate
+    (Ego sum panis vivus, 6:51-52; Qui manducat meam carnem, 6:57; Sicut misit me vivens Pater,
+    6:58) stand one verse lower there
   numbering:
     hebrew: unrecorded
   citations:
@@ -505,36 +509,62 @@ citation_divergences:
     John 6:22-29:
       vulgate: John 6:22-29
       hebrew: John 6:22-29
-    John 6:24-35: John 6:24-35
+    John 6:24-35:
+      vulgate: John 6:24-35
+      hebrew: John 6:24-35
     John 6:30-35:
       vulgate: John 6:30-35
       hebrew: John 6:30-35
-    John 6:35: John 6:35
+    John 6:35:
+      vulgate: John 6:35
+      hebrew: John 6:35
     John 6:35-40:
       vulgate: John 6:35-40
       hebrew: John 6:35-40
-    John 6:41-51: John 6:41-52
-    John 6:44-51: John 6:44-52
-    John 6:51: John 6:51-52
-    John 6:51-52: John 6:51-52
-    John 6:51-58: John 6:51-59
+    John 6:41-51:
+      vulgate: John 6:41-52
+      hebrew: John 6:41-51
+    John 6:44-51:
+      vulgate: John 6:44-52
+      hebrew: John 6:44-51
+    John 6:51:
+      vulgate: John 6:51-52
+      hebrew: John 6:51
+    John 6:51-52:
+      vulgate: John 6:51-52
+      hebrew: John 6:51
+    John 6:51-58:
+      vulgate: John 6:51-59
+      hebrew: John 6:51-58
     John 6:52-59:
       vulgate: John 6:53-60
       hebrew: John 6:52-59
-    "John 6:54": "John 6:55"
-    John 6:56: John 6:57
-    John 6:57: John 6:57
-    John 6:58: John 6:58
+    John 6:54:
+      vulgate: John 6:55
+      hebrew: John 6:54
+    John 6:56:
+      vulgate: John 6:57
+      hebrew: John 6:56
+    John 6:57:
+      vulgate: John 6:57
+      hebrew: John 6:56
+    John 6:58:
+      vulgate: John 6:58
+      hebrew: John 6:57
     John 6:60-69:
       vulgate: John 6:61-70
       hebrew: John 6:60-69
-    John 6:63c, 68c: John 6:64c, 69
+    John 6:63c, 68c:
+      vulgate: John 6:64c, 69
+      hebrew: John 6:63c, 68c
     # Exact dated n. 552 -> Common n. 729.3 (OLM1981 artifact pp. 338,390).
     # Containing whole verses only; b/b and c/c establish no translated cuts.
     John 6:64b, 69b:
       vulgate: John 6:64b, 69b
       hebrew: John 6:63c, 68c
-    John 6:68c: John 6:69
+    John 6:68c:
+      vulgate: John 6:69
+      hebrew: John 6:68c
 - book: Mark
   chapters:
   - 4
@@ -547,8 +577,10 @@ citation_divergences:
     The Ordo lectionum does not speak one system here either, and this is not this file's
     doing - it prints the Transfiguration Gospel at Mc 9, 2-10 in Greek numbering (n. 26,
     artifact page 74) and the Baptism's Alleluia at Cf. Mc 9, 6 in the Vulgate's (n. 21, artifact
-    page 69), and both were read in the page images. Each is recorded as printed, so 9:6 resolves
-    to itself and 9:2-10 is corrected
+    page 69), and both were read in the page images. Each is recorded as printed, so for a
+    Vulgate-numbered Bible 9:6 resolves to itself and 9:2-10 is corrected, while a Bible
+    numbered from the Greek needs 9:7 for the voice from the cloud, its own 9:6 being Peter not
+    knowing what to say
   numbering:
     hebrew: as-cited
   citations:
@@ -561,7 +593,9 @@ citation_divergences:
     Mark 8:34-9:1: Mark 8:34-39
     Mark 9:2-10: Mark 9:1-9
     Mark 9:2-13: Mark 9:1-12
-    Mark 9:6: Mark 9:6
+    Mark 9:6:
+      vulgate: Mark 9:6
+      hebrew: Mark 9:7
     Mark 9:14-29: Mark 9:13-28
     Mark 9:30-37: Mark 9:29-36
     Mark 9:34-37: Mark 9:33-36
@@ -621,9 +655,11 @@ citation_divergences:
     Vulgate's 6:11-27. Daniel 1, 2, 3, 5 and 7, which this calendar also cites, were read
     the same way and align; only chapter 6 shifts, which is why the locus is declared by chapter
     and not by book. Nothing declared it, the Vulgate's chapter runs to 28, and so the citation
-    resolved as printed and to other words
+    resolved as printed and to other words. The offered English Bibles keep the Vulgate's
+    division here, with 5:31 and a chapter 6 of twenty-eight verses, so the resolution corrects
+    them too
   numbering:
-    hebrew: as-cited
+    hebrew: resolved
   citations:
     Daniel 6:12-28: Daniel 6:11-27
 - book: Wisdom
@@ -726,6 +762,299 @@ citation_divergences:
     Haggai 2:7: Haggai 2:8
     Haggai 1:1-8: Haggai 1:1-8
     Haggai 1:15b-2:9: Haggai 2:1b-10
+- book: Judith
+  chapters:
+  - 13
+  divergence: the Nova Vulgata numbers Judith from the Greek, whose chapter 13 ends at 20,
+    while the Vulgate follows another recension and its chapter 13 ends at 31. Ozias blesses
+    Judith at 13:18 in the Greek and at 13:23 in the Vulgate; the blessing of God who guided
+    her stands inside the Greek's 13:18 and is the Vulgate's 13:24, and the praise that shall
+    not depart is the Greek's 13:19 and the Vulgate's 13:25. The Vulgate's own 13:18-19 are
+    Judith taking the head of Holofernes out of the wallet, which is what these citations were
+    showing. The three offered English Bibles translated from the Greek hold the cited numbers
+  numbering:
+    hebrew: as-cited
+  citations:
+    Judith 13:18-19: Judith 13:23-25
+    Judith 13:18bcde, 19: Judith 13:23bc-25
+- book: Nahum
+  chapters:
+  - 2
+  divergence: the Nova Vulgata numbers Nahum from the Hebrew, which carries the Vulgate's 1:15
+    into chapter 2 as its first verse, so Nova Vulgata 2:1 is Vulgate 1:15 and the rest of its
+    chapter 2 stands one verse higher than the Vulgate's. The offered English Bibles keep the
+    Vulgate's division here, with 1:15 and a chapter 2 of thirteen verses, so the resolution
+    corrects them too. Chapter 3 aligns
+  numbering:
+    hebrew: resolved
+  citations:
+    Nahum 2:1, 3; 3:1-3, 6-7: Nahum 1:15; 2:2; 3:1-3, 6-7
+- book: Job
+  chapters:
+  - 40
+  divergence: the Nova Vulgata ends Job 39 at 30, where the eagle's young suck up blood, and opens
+    chapter 40 at the Lord's challenge; the Vulgate carries those five verses as its 39:31-35 and
+    opens its chapter 40 at the answer out of the whirlwind. Nova Vulgata 40:3-5, Job laying his
+    hand on his mouth, is therefore Vulgate 39:33-35. The offered English Bibles divide where the
+    Nova Vulgata does as far as these verses
+  numbering:
+    hebrew: as-cited
+  citations:
+    Job 38:1, 12-21; 40:3-5: Job 38:1, 12-21; 39:33-35
+- book: Numbers
+  chapters:
+  - 13
+  divergence: the Vulgate counts the departure from Haseroth as 13:1, which the Hebrew and the
+    Nova Vulgata count as the last verse of chapter 12, so throughout chapter 13 the cited n is
+    the Vulgate's n+1 and the Vulgate's chapter ends at 34 where the Hebrew's ends at 33. Chapter
+    14 aligns verse for verse. The offered English Bibles hold the cited numbers
+  numbering:
+    hebrew: as-cited
+  citations:
+    Numbers 13:1-2, 25-14:1, 26-29, 34-35: Numbers 13:2-3, 26-14:1, 26-29, 34-35
+- book: Jonah
+  chapters:
+  - 1
+  - 2
+  divergence: the Nova Vulgata and the Vulgate both open Jonah 2 at the great fish, which the
+    offered English Bibles count as 1:17, so their chapter 2 stands one verse lower throughout
+    and ends at 10 where the Latin ends at 11. The Vulgate-numbered Bibles hold the cited
+    numbers; only the English coordinates move
+  numbering:
+    hebrew: unrecorded
+  citations:
+    Jonah 1:1-2:1; 2:11:
+      vulgate: Jonah 1:1-2:1; 2:11
+      hebrew: Jonah 1:1-17; 2:10
+    Jonah 2:2, 3, 4, 5, 8:
+      vulgate: Jonah 2:2, 3, 4, 5, 8
+      hebrew: Jonah 2:1, 2, 3, 4, 7
+- book: 1 Samuel
+  chapters:
+  - 24
+  divergence: the Nova Vulgata and the Vulgate both open 1 Samuel 24 at David going up to
+    Engaddi, which the offered English Bibles count as 23:29, so their chapter 24 stands one
+    verse lower throughout and ends at 22 where the Latin ends at 23. The Vulgate-numbered
+    Bibles hold the cited numbers; only the English coordinates move
+  numbering:
+    hebrew: unrecorded
+  citations:
+    1 Samuel 24:3-21:
+      vulgate: 1 Samuel 24:3-21
+      hebrew: 1 Samuel 24:2-20
+- book: 2 Corinthians
+  chapters:
+  - 13
+  divergence: the Nova Vulgata and the Vulgate join the kiss and the greeting of the saints
+    in 13:12, so the closing blessing is their 13:13; the offered English Bibles give the
+    greeting its own number and print the blessing as 13:14. A reading appointed to end with
+    the blessing stopped one verse short of it in those Bibles
+  numbering:
+    hebrew: unrecorded
+  citations:
+    2 Corinthians 13:11-13:
+      vulgate: 2 Corinthians 13:11-13
+      hebrew: 2 Corinthians 13:11-14
+- book: Luke
+  chapters:
+  - 9
+  divergence: the Vulgate divides the healing of the possessed boy after "tore him", so its 9:43
+    is the second half of the Greek's 9:42, and it joins the wonder of the crowd with the
+    saying about the Son of man in 9:44, which the Greek divides into 9:43 and 9:44. The cited
+    9:43b therefore opens the Vulgate's 9:44. Every other verse of the chapter aligns, which is
+    why the other citations below resolve to themselves
+  numbering:
+    hebrew: as-cited
+  citations:
+    Luke 9:1-6: Luke 9:1-6
+    Luke 9:7-9: Luke 9:7-9
+    Luke 9:11b-17: Luke 9:11b-17
+    Luke 9:18-22: Luke 9:18-22
+    Luke 9:18-24: Luke 9:18-24
+    Luke 9:22-25: Luke 9:22-25
+    Luke 9:23-26: Luke 9:23-26
+    Luke 9:28b-36: Luke 9:28b-36
+    Luke 9:43b-45: Luke 9:44-45
+    Luke 9:46-50: Luke 9:46-50
+    Luke 9:51-56: Luke 9:51-56
+    Luke 9:51-62: Luke 9:51-62
+    Luke 9:57-62: Luke 9:57-62
+- book: Matthew
+  chapters:
+  - 5
+  divergence: the Vulgate blesses the meek at 5:4 and them that mourn at 5:5, where the Greek
+    and the Nova Vulgata have the mourners first. The Roman Missal numbers its two Communion
+    antiphons from the Vulgate - Beati pauperes and Beati mites as 5:3-4, Beati qui lugent and
+    Beati qui esuriunt as 5:5-6 - so a Bible numbered from the Greek needs 5:3, 5 and 5:4, 6 for
+    them. The Lectionary's readings cite the passage whole and the other verses align, which is
+    why the rest resolve to themselves
+  numbering:
+    hebrew: as-cited
+  citations:
+    Matthew 5:1-12a: Matthew 5:1-12a
+    Matthew 5:1-12: Matthew 5:1-12
+    Matthew 5:3: Matthew 5:3
+    Matthew 5:3-4:
+      vulgate: Matthew 5:3-4
+      hebrew: Matthew 5:3, 5
+    Matthew 5:5-6:
+      vulgate: Matthew 5:5-6
+      hebrew: Matthew 5:4, 6
+    Matthew 5:6: Matthew 5:6
+    Matthew 5:7-8: Matthew 5:7-8
+    Matthew 5:8-10: Matthew 5:8-10
+    Matthew 5:9-10: Matthew 5:9-10
+    Matthew 5:10: Matthew 5:10
+    Matthew 5:12a: Matthew 5:12a
+    Matthew 5:13-16: Matthew 5:13-16
+    Matthew 5:13-19: Matthew 5:13-19
+    Matthew 5:16: Matthew 5:16
+    Matthew 5:17-19: Matthew 5:17-19
+    Matthew 5:17-37: Matthew 5:17-37
+    Matthew 5:20-22a, 27-28, 33-34a, 37: Matthew 5:20-22a, 27-28, 33-34a, 37
+    Matthew 5:20-26: Matthew 5:20-26
+    Matthew 5:27-32: Matthew 5:27-32
+    Matthew 5:33-37: Matthew 5:33-37
+    Matthew 5:38-42: Matthew 5:38-42
+    Matthew 5:38-48: Matthew 5:38-48
+    Matthew 5:43-48: Matthew 5:43-48
+    Matthew 5:48: Matthew 5:48
+- book: 2 Samuel
+  chapters:
+  - 18
+  - 19
+  divergence: the Nova Vulgata numbers 2 Samuel 19 from the Hebrew, which opens the chapter
+    at David weeping for Absalom, where the Vulgate prints that verse as 18:33 and opens its
+    chapter 19 at the news brought to Joab. Nova Vulgata 19:n is therefore Vulgate 19:n-1, and
+    a reading appointed to end with the king grieving for his son ran one verse past its end.
+    The offered English Bibles keep the Vulgate's division here, so the resolution corrects them
+    too
+  numbering:
+    hebrew: resolved
+  citations:
+    2 Samuel 18:9-10, 14b, 24-25a, 30-19:3: 2 Samuel 18:9-10, 14b, 24-25a, 30-19:2
+- book: Romans
+  chapters:
+  - 5
+  divergence: the Vulgate closes 5:8 before the words Christ died for us, which it prints at
+    the head of 5:9; the Greek and the Nova Vulgata have them in 5:8. A reading that ends at
+    5:8 therefore ended in the middle of its own sentence in a Vulgate-numbered Bible and lost
+    the clause it is read for. The other citations below reach past that seam or stop short of
+    it and resolve to themselves
+  numbering:
+    hebrew: as-cited
+  citations:
+    Romans 5:1-2, 5-8: Romans 5:1-2, 5-9a
+    Romans 5:1-5: Romans 5:1-5
+    Romans 5:5: Romans 5:5
+    Romans 5:5; 8:11: Romans 5:5; 8:11
+    Romans 5:5b-11: Romans 5:5b-11
+    Romans 5:6-11: Romans 5:6-11
+    Romans 5:12, 15b, 17-19, 20b-21: Romans 5:12, 15b, 17-19, 20b-21
+    Romans 5:12, 17-19: Romans 5:12, 17-19
+    Romans 5:12-15: Romans 5:12-15
+    Romans 5:12-19: Romans 5:12-19
+- book: Galatians
+  chapters:
+  - 5
+  divergence: the Nova Vulgata opens Galatians 5:1 with the freedom for which Christ has set
+    us free, as the Greek does; the Vulgate prints that clause at the end of 4:31 and opens
+    5:1 at Stand fast. A reading appointed from 5:1 therefore lost its first clause in a
+    Vulgate-numbered Bible, and the opening part b of 4:31 supplies it. The other citations
+    below either begin before the seam or after it
+  numbering:
+    hebrew: as-cited
+  citations:
+    Galatians 4:22-24, 26-27, 31-5:1: Galatians 4:22-24, 26-27, 31-5:1
+    Galatians 5:1, 13-18: Galatians 4:31b-5:1, 13-18
+    Galatians 5:1-6: Galatians 4:31b-5:6
+    Galatians 5:16-25: Galatians 5:16-25
+    Galatians 5:18-25: Galatians 5:18-25
+- book: Wisdom
+  chapters:
+  - 2
+  - 9
+  divergence: the Vulgate divides the close of chapter 2 so that the followers of the devil have
+    a verse of their own, 2:25, which the Greek and the Nova Vulgata carry inside 2:24. And its
+    9:19, those healed by wisdom from the beginning, is a verse the Greek does not number, its
+    chapter 9 ending at 18; the Ordo lectionum prints the Latin number there with the Greek in
+    parentheses, Sap 9, 13-19 (gr. 13-18b), at n. 129
+  numbering:
+    hebrew: as-cited
+  citations:
+    Wisdom 1:13-15; 2:23-24: Wisdom 1:13-15; 2:23-25
+    Wisdom 2:1a, 12-22: Wisdom 2:1a, 12-22
+    Wisdom 2:12, 17-20: Wisdom 2:12, 17-20
+    Wisdom 2:23-3:9: Wisdom 2:23-3:9
+    Wisdom 9:13-19:
+      vulgate: Wisdom 9:13-19
+      hebrew: Wisdom 9:13-18
+- book: Luke
+  chapters:
+  - 4
+  divergence: the Vulgate closes 4:18 at the healing of the contrite and opens 4:19 with the
+    release of the captives, which the Greek and the Nova Vulgata have inside 4:18. The Gospel
+    Acclamation cited as Cf. Lc 4, 18 joins the good news to the poor with the release of the
+    captives, so a Vulgate-numbered Bible needs both verses for it. The other citations below
+    take in both verses or neither
+  numbering:
+    hebrew: as-cited
+  citations:
+    Luke 4:1-13: Luke 4:1-13
+    Luke 4:14-21: Luke 4:14-21
+    Luke 4:14-22a: Luke 4:14-22a
+    Luke 4:16-21: Luke 4:16-21
+    Luke 4:16-30: Luke 4:16-30
+    Luke 4:18: Luke 4:18-19
+    Luke 4:21-30: Luke 4:21-30
+    Luke 4:24-30: Luke 4:24-30
+    Luke 4:31-37: Luke 4:31-37
+    Luke 4:38-44: Luke 4:38-44
+- book: Ezekiel
+  chapters:
+  - 1
+  divergence: the Vulgate closes Ezekiel 1 at the brightness round about and opens chapter 2
+    with the vision of the likeness of the glory of the Lord, which the Hebrew and the Nova
+    Vulgata carry as the close of 1:28. The appointed 28c is that sentence, so a Vulgate-numbered
+    Bible needs its 2:1a
+  numbering:
+    hebrew: as-cited
+  citations:
+    Ezekiel 1:2-5, 24-28c: Ezekiel 1:2-5, 24-2:1a
+- book: 2 Timothy
+  chapters:
+  - 4
+  divergence: the Vulgate joins the call to come quickly to 4:8 and prints Demas's desertion
+    as its 4:9, which the Greek and the Nova Vulgata number 4:10. A reading appointed to begin
+    with Demas began in the middle of his companions in a Vulgate-numbered Bible. From 4:11 the
+    numbers agree again, and the other citations below stop short of the seam or begin after it
+  numbering:
+    hebrew: as-cited
+  citations:
+    2 Timothy 1:12; 4:8: 2 Timothy 1:12; 4:8
+    2 Timothy 3:14-4:2: 2 Timothy 3:14-4:2
+    2 Timothy 4:1-5: 2 Timothy 4:1-5
+    2 Timothy 4:1-8: 2 Timothy 4:1-8
+    2 Timothy 4:6-8, 16-18: 2 Timothy 4:6-8, 16-18
+    2 Timothy 4:6-8, 17-18: 2 Timothy 4:6-8, 17-18
+    2 Timothy 4:8: 2 Timothy 4:8
+    2 Timothy 4:10-17b: 2 Timothy 4:9-17b
+psalm_verse_counts:
+  reason: The Lectionary counts the verses of these psalms as the Nova Vulgata does. The concordance
+    that converts every psalm counts them as the older Vulgate does, which divides a verse
+    elsewhere. Each pair gives the citation as printed and the same words in the concordance's
+    count.
+  citations:
+    Psalm 4:2, 4, 7, 9: Psalm 4:2, 4, 7, 9-10
+    Psalm 11:4, 5, 7: Psalm 11:5, 6, 8
+    Psalm 44:10-11, 14-15, 24-25: Psalm 44:10-11, 14-15, 23-24
+    Psalm 56:2-3, 9-10ab, 10c-11, 12-13: Psalm 56:2-3, 9-10ab, 10c-11, 11-12
+    Psalm 60:3, 4-5, 12-13: Psalm 60:3, 4-5, 12-14
+citation_recensions:
+- book: Tobit
+  numbering: vulgate
+  note: This Bible's Book of Tobit was translated from a different ancient text than the one the
+    Lectionary uses. The verses match only roughly, and details of the story differ.
 proper_order_exceptions:
 - mass: easter-vigil
   reason: the Vigil prints seven Old Testament readings, each followed by its own
@@ -1906,6 +2235,17 @@ sections:
           - begin: {chapter: 72, verse: 17}
             end: {chapter: 72, verse: 17}
           ref: Psalm 72:2, 7-8, 12-13, 17
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 176 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2023,6 +2363,17 @@ sections:
           - begin: {chapter: 23, verse: 6}
             end: {chapter: 23, verse: 6}
           ref: Psalm 23:1-3a, 3b-4, 5, 6
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 177 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2246,6 +2597,17 @@ sections:
           - begin: {chapter: 27, verse: 13}
             end: {chapter: 27, verse: 14}
           ref: Psalm 27:1, 4, 13-14
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 179 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2485,6 +2847,17 @@ sections:
           - begin: {chapter: 85, verse: 13}
             end: {chapter: 85, verse: 14}
           ref: Psalm 85:9ab-10, 11-12, 13-14
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 181 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2607,6 +2980,17 @@ sections:
           - begin: {chapter: 96, verse: 13}
             end: {chapter: 96, verse: 13}
           ref: Psalm 96:1-2, 3, 10ac, 11-12, 13
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 182 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2724,6 +3108,17 @@ sections:
           - begin: {chapter: 103, verse: 10}
             end: {chapter: 103, verse: 10}
           ref: Psalm 103:1-2, 3-4, 8, 10
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 183 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -2948,6 +3343,17 @@ sections:
           - begin: {chapter: 1, verse: 6}
             end: {chapter: 1, verse: 6}
           ref: Psalm 1:1-2, 3, 4, 6
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 185 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -3330,6 +3736,17 @@ sections:
           - begin: {chapter: 34, verse: 23}
             end: {chapter: 34, verse: 23}
           ref: Psalm 34:2-3, 6-7, 17-18, 19, 23
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 188 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -3683,6 +4100,17 @@ sections:
           - begin: {chapter: 67, verse: 7}
             end: {chapter: 67, verse: 8}
           ref: Psalm 67:2-3, 5, 7-8
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 191 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -3780,6 +4208,18 @@ sections:
           - begin: {chapter: 72, verse: 17}
             end: {chapter: 72, verse: 17}
           ref: Psalm 72:2, 3-4ab, 7-8, 17
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 193 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -3873,6 +4313,18 @@ sections:
             end: {chapter: 72, verse: 19}
           ref: Psalm 72:2, 12-13, 18-19
         notes: 'The book prints the response as a reference back to n. 193; no response text is carried here.'
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 194 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -3977,6 +4429,18 @@ sections:
           - begin: {chapter: 71, verse: 16}
             end: {chapter: 71, verse: 17}
           ref: Psalm 71:3-4a, 5-6ab, 16-17
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 195 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -4096,6 +4560,18 @@ sections:
           - begin: {chapter: 24, verse: 5}
             end: {chapter: 24, verse: 6}
           ref: Psalm 24:1-2, 3-4ab, 5-6
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 196 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -4240,6 +4716,18 @@ sections:
           - begin: {chapter: 33, verse: 20}
             end: {chapter: 33, verse: 21}
           ref: Psalm 33:2-3, 11-12, 20-21
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 197 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -4349,6 +4837,18 @@ sections:
           ref: 1 Samuel 2:1, 4-5, 6-7, 8abcd
         notes: 'The responsorial text is the canticle of Hannah, not a psalm, so no numbering conversion
           applies.'
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 198 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -4479,6 +4979,18 @@ sections:
           - begin: {chapter: 25, verse: 14}
             end: {chapter: 25, verse: 14}
           ref: 'Psalm 25:4-5ab, 8-9, 10, 14'
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 199 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -4599,6 +5111,18 @@ sections:
           - begin: {chapter: 89, verse: 29}
             end: {chapter: 89, verse: 29}
           ref: Psalm 89:2-3, 4-5, 27, 29
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 200 prints the acclamation of this Mass without a Scripture reference, and n. 201
+          repeats it among the seven for these days. The wording is composed, so no citation is inferred. The
+          printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -6688,6 +7212,17 @@ sections:
           - begin: {chapter: 100, verse: 5}
             end: {chapter: 100, verse: 5}
           ref: Psalm 100:2, 3, 4, 5
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 208 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -7368,6 +7903,17 @@ sections:
           - begin: {chapter: 96, verse: 10}
             end: {chapter: 96, verse: 10}
           ref: Psalm 96:7-8a, 8b-9, 10
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 203 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -30084,6 +30630,16 @@ sections:
           ref: Psalm 87:1-2, 3, 5, 6-7
         notes: Both witnesses print the second stanza as one group, '3 and 5' / '3 et 5'; the extents
           are unchanged.
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - kind: no-exemplar
+        notes: 'The Congregation for Divine Worship''s 2018 annex, IN ORDINEM LECTIONUM MISSAE, n. 572 bis,
+          prints an acclamation of this Mass without a Scripture reference. Its wording is composed, so no
+          citation is inferred, and no exemplar that may be published is held.'
       - name: Gospel
         source: scripture
         verses:
@@ -30147,8 +30703,8 @@ sections:
         fetched 2026-08-21; the two agree on all four slots. The annex''s psalm is cited ''Ps 86 (87)''
         and is carried in the hebrew numbering this file declares, converted through scripts/_psalms,
         which moves the chapter and no verse. The Gospel Acclamation is proper and NON-SCRIPTURAL (''O
-        felix Virgo, quae Dominum genuisti...''), so it has no citation to carry and no slot is written
-        for it rather than a slot with an invented reference. No antiphon text and no oration is carried:
+        felix Virgo, quae Dominum genuisti...''), so its slot carries the reason
+        its words are absent and no invented reference. No antiphon text and no oration is carried:
         the whole formulary is printed in the Missale Romanum, which is in copyright and not held here.'
     - key: ot-2
       name: Second Sunday in Ordinary Time
@@ -40008,6 +40564,17 @@ sections:
               - begin: {chapter: 89, verse: 29}
                 end: {chapter: 89, verse: 30}
               ref: Psalm 89:4-5, 27-28, 29-30
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 319 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -46450,6 +47017,17 @@ sections:
               - begin: {chapter: 71, verse: 17}
                 end: {chapter: 71, verse: 17}
               ref: Psalm 71:1-2, 3-4a, 5-6ab, 15ab, 17
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 397 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -46862,6 +47440,17 @@ sections:
               - begin: {chapter: 79, verse: 13}
                 end: {chapter: 79, verse: 13}
               ref: Psalm 79:8, 9, 11, 13
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 402 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -56662,6 +57251,17 @@ sections:
           - begin: {chapter: 13, verse: 6, part: cd}
             end: {chapter: 13, verse: 6, part: cd}
           ref: Psalm 13:6ab, 6cd
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 636 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         ordinary_disposition:
           kind: alternative
@@ -56835,6 +57435,17 @@ sections:
           - begin: {chapter: 31, verse: 20}
             end: {chapter: 31, verse: 20}
           ref: Psalm 31:2-3a, 3bc-4, 5-6, 15-16, 20
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 639 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         ordinary_disposition:
           kind: alternative
@@ -57936,6 +58547,17 @@ sections:
           - begin: {chapter: 2, verse: 6}
             end: {chapter: 2, verse: 11}
           ref: Philippians 2:6-11
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 638 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -67262,6 +67884,17 @@ sections:
           - begin: {chapter: 63, verse: 8}
             end: {chapter: 63, verse: 9}
           ref: Psalm 63:2, 3-4, 5-6, 8-9
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 603 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -71201,6 +71834,17 @@ sections:
           - begin: {chapter: 19, verse: 4}
             end: {chapter: 19, verse: 5}
           ref: Psalm 19:2-3, 4-5
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 643 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -73848,6 +74492,17 @@ sections:
           - begin: {chapter: 19, verse: 4}
             end: {chapter: 19, verse: 5}
           ref: Psalm 19:2-3, 4-5
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 666 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -75263,6 +75918,17 @@ sections:
           - begin: {chapter: 98, verse: 5}
             end: {chapter: 98, verse: 6}
           ref: Psalm 98:1, 2-3ab, 3c-4, 5-6
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 679 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -76966,6 +77632,17 @@ sections:
           - begin: {chapter: 97, verse: 11}
             end: {chapter: 97, verse: 12}
           ref: Psalm 97:1-2, 5-6, 11-12
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 697 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:
@@ -77071,6 +77748,17 @@ sections:
           - begin: {chapter: 124, verse: 7, part: b}
             end: {chapter: 124, verse: 8}
           ref: Psalm 124:2-3, 4-5, 7b-8
+      - name: Gospel Acclamation
+        source: composed
+        text_status:
+          state: unavailable
+          scope: proper-body
+          body_status: held-unpublished
+          reasons:
+          - kind: rights-withheld
+            source_id: artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e
+        notes: 'OLM 1981 n. 698 prints the acclamation of this Mass without a Scripture reference. The wording
+          is composed, so no citation is inferred. The printed words are held and not published.'
       - name: Gospel
         source: scripture
         verses:

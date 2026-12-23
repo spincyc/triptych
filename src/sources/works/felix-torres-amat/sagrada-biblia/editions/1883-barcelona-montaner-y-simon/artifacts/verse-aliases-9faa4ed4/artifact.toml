@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-9faa4ed4"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference facts and qualification prose; no third-party scripture body is copied into this table."
+rights_jurisdiction = "United States"
+projected_from = ["artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-d8a95b4d", "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-40-habacuc-d85fe140", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-40-habacuc-d6e5d8f1"]
+transformation = "Preserve the previous immutable alias payload as an exact byte prefix and append the rows for Habakkuk 3:1-2. No previous row or source wording is edited."
+provenance = "New immutable 2026-12-23 reference revision. The previous artifact verse-aliases-d8a95b4d, SHA256 d8a95b4deec1ccde2841f9893a3badb3ca915a9f377d89b641747d970e0eef5a, is unchanged. Every verse of the named chapters was read beside the held Clementine ; 0 exact renumberings, 2 single-verse refusals and 1 whole ranges are recorded."
+retrieved = "2026-12-23"
+sha256 = "9faa4ed4d21a64c8f095cb4fb4428667b711a8295f658d8cc87bbe45066836d2"
+byte_size = 10447
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-aliases-9faa4ed4/verse-aliases.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "A verse this edition divides is refused when it is cited alone and addressable whole through its range row. Native verse bodies, divisions and printed order are unchanged."

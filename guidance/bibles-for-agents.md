@@ -98,7 +98,8 @@ and evidence of a commentary lead in
   in both directions: an unlisted psalm-bounds breach fails, and a listed locus
   that has stopped breaching fails.
 - Psalms are excluded from `citation_divergences` by construction — a second
-  mechanism could only contradict the concordance.
+  mechanism could only contradict the concordance. `psalm_verse_counts` is not
+  one: it restates a citation in the concordance's own count, then converts it.
 - Structure files resolve every citation for every addressing — `vulgate`,
   `hebrew`, and `hebrew-unnumbered-titles` (`_psalms.ADDRESSINGS`) — and carry
   each offered edition's own departures from its alias table under

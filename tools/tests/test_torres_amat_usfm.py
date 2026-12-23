@@ -165,15 +165,24 @@ class Registration(unittest.TestCase):
 
     def test_isaiah_range_preserves_the_earlier_correspondences(self):
         previous = ARTIFACTS / "verse-aliases-fb680fb9"
-        selected = _bible_artifacts.select_verse_aliases(EDITION)
-        record = manifest(selected.parent)
+        isaiah = ARTIFACTS / "verse-aliases-d8a95b4d" / "verse-aliases.tsv"
+        record = manifest(isaiah.parent)
         self.assertIn(manifest(previous)["id"], record["projected_from"])
         self.assertIn(manifest(ARTIFACTS / "scan-collation-f5fb50f1")["id"], record["projected_from"])
-        rows = table(selected)
+        rows = table(isaiah)
         added, = [row for row in rows if row["kind"] == _projection.WHOLE_RANGE]
         self.assertEqual((added["cited_locus"], added["resolves_to"]), ("Is.45.23-23", "Is.45.23-24"))
         rows.remove(added)
         self.assertEqual(rows, table(previous / "verse-aliases.tsv"))
+
+    def test_habakkuk_rows_are_appended_to_the_earlier_table(self):
+        earlier = ARTIFACTS / "verse-aliases-d8a95b4d"
+        selected = _bible_artifacts.select_verse_aliases(EDITION)
+        self.assertIn(manifest(earlier)["id"], manifest(selected.parent)["projected_from"])
+        before, after = table(earlier / "verse-aliases.tsv"), table(selected)
+        self.assertEqual(after[:len(before)], before)
+        self.assertEqual([(row["cited_locus"], row["resolves_to"]) for row in after[len(before):]],
+                         [("Hab.3.1", ""), ("Hab.3.2", ""), ("Hab.3.2-2", "Hab.3.1-2")])
 
     def test_divergent_chapters_and_their_alias_rows(self):
         clementine = verses(CLEMENTINE)
@@ -200,7 +209,8 @@ class Registration(unittest.TestCase):
             if row.resolves_to:
                 self.assertIn(locus(row.resolves_to), self.text, row)
             else:
-                self.assertEqual(row.kind, "unrecorded", row)
+                # The canticle's title stands outside this printing's numbered text.
+                self.assertEqual(row.kind, "absent" if row.cited_locus == "Hab.3.1" else "unrecorded", row)
             if row.kind == "merge" and row.resolves_to != row.cited_locus:
                 self.assertNotIn((token, chapter, verse), self.text, row)
         # Psalm 15 is divergent from the Clementine only: this printing numbers

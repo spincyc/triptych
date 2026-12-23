@@ -4295,7 +4295,8 @@ def _validate_proper_read_calendar(
         optional_mass_fields = {"forms", "ordinary_appointments", "ordinary_frame", "oration_relation",
                                 "listing", "titles"}
         if calendar == "postconciliar":
-            optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "january_prayer_sources"})
+            optional_mass_fields.update({"proper_source_paths", "memorial_prayer_sources", "memorial_readings",
+                                         "january_prayer_sources"})
         if calendar in {"postconciliar", "roman-1962", "roman-pre-1955"}:
             optional_mass_fields.add("missal_witness_links")
         if calendar == "roman-1962":

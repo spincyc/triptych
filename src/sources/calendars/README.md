@@ -1042,8 +1042,56 @@ no correspondence recorded is refused: left out of every index and reported
 unresolved. That is deliberate. A missing passage is a question; a plausible
 wrong one is an answer, and this defect is what answering wrongly looks like.
 
+Where a book's Vulgate renders another ancient text, no verse can be named that
+carries the cited words, and a row above would only force one. The calendar says
+so instead, once per book, in a top-level list:
+
+```yaml
+citation_recensions:
+- book: Tobit
+  numbering: vulgate           # the Bibles this is true of
+  note: This Bible's Tobit was translated from another ancient text...
+```
+
+The passage is still served as cited, and every citation of the book carries
+the note under `recension`, by addressing, for the reader to print beside it. A
+book nothing cites is an error.
+
+Psalms go through the concordance alone. Where the Lectionary counts a psalm's
+verses otherwise than the concordance does, the calendar names the same words in
+the concordance's count, and every Bible is then reached as usual:
+
+```yaml
+psalm_verse_counts:
+  reason: The Lectionary counts these psalms as the Nova Vulgata does...
+  citations:
+    Psalm 11:4, 5, 7: Psalm 11:5, 6, 8   # as printed: as the concordance counts
+```
+
+Both sides must be the same psalm, and a citation nothing makes is an error.
+
+Two inventories stand behind these lists. `scripts/_citation_numbering.py`
+compares, for every citation of the three calendars, the words the offered
+Bibles actually print, and `citation-numbering-review-v1.toml` answers each
+place where they part. A new finding with no row fails the tests.
+
 These entries resolve text. They do not settle the collation question of which
 numbering the file should print, which stays an `open_collation_items` entry.
+
+## Facts a Mass's readings carry from an inventory
+
+Two facts about the postconciliar readings are kept beside the calendar, in
+`src/sources/inventories/`, because each was read through one book in one pass.
+`mass-propers` refuses either file when it falls out of step with the calendar.
+
+- `postconciliar-memorial-readings-v1.toml` says which readings a memorial must
+  have. The rest are suggestions, and the weekday's are read by default. Every
+  memorial needs a ruling. The structure carries it on the Mass as
+  `memorial_readings`.
+- `postconciliar-psalm-responses-v1.toml` gives the verse each responsorial
+  psalm's response is taken from, as a citation and never as wording. Every
+  appointed psalm needs a row or a reason. The structure carries it on the
+  psalm's citation as `response`.
 
 ## Validating
 
@@ -1074,10 +1122,10 @@ owns the canon. Both run inside `make check` and need PyYAML
 | Roman Missal, 1962 typical edition | marian | 18 | 169 | 0 |
 | Roman Missal, 1962 typical edition | sanctoral | 307 | 1721 | 0 |
 | Roman Missal, 1962 typical edition | common | 30 | 382 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2860 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 96 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 99 | 0 |
-| Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1229 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2883 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 97 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 101 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1235 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 390 | 0 |
 | Roman Missal, 2002 third typical edition, 2008 emended reprint | weekday-orations | 2 | 6 | 0 |
 
@@ -1108,7 +1156,7 @@ owns the canon. Both run inside `make check` and need PyYAML
 | Measure | Roman Missal, 1920 typical edition | Roman Missal, 1962 typical edition | Roman Missal, 2002 third typical edition, 2008 emended reprint |
 | --- | ---: | ---: | ---: |
 | Masses | 29 | 491 | 621 |
-| Propers | 108 | 3815 | 4680 |
+| Propers | 108 | 3815 | 4712 |
 | — named `Placeholder` | 0 | 0 | 0 |
 | — inside a `forms` block | 0 | 214 | 639 |
 | — carrying a `cycles` mapping | 0 | 0 | 306 |
@@ -1116,9 +1164,9 @@ owns the canon. Both run inside `make check` and need PyYAML
 | Masses holding only placeholders | 0 | 0 | 0 |
 | Masses taking a formulary from another entry | 3 | 166 | 0 |
 | Propers taking their text from another entry | 37 | 109 | 51 |
-| Propers that are not placeholders | 108 | 3815 | 4680 |
+| Propers that are not placeholders | 108 | 3815 | 4712 |
 | — of those, scripture-bearing | 46 | 2296 | 3061 |
-| Encoded passages | 55 | 2787 | 4040 |
+| Encoded passages | 55 | 2789 | 4040 |
 | Distinct books cited | 20 | 58 | 73 |
 | Distinct slot names | 33 | 143 | 117 |
 

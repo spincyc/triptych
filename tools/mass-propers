@@ -28,12 +28,14 @@ import _calendars  # noqa: E402
 import _calendar_titles  # noqa: E402
 import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
+import _memorial_readings  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _oration_execution  # noqa: E402
 import _name_execution  # noqa: E402
 import _oration_endings  # noqa: E402
 import _source_local_actor_sequences  # noqa: E402
 import _proper_qualified_latin  # noqa: E402
+import _psalm_responses  # noqa: E402
 import _qualified_public_domain  # noqa: E402
 from _psalms import (  # noqa: E402
     PSALMS,
@@ -44,7 +46,7 @@ from _psalms import (  # noqa: E402
     convert_range_whole,
     convert_reference,
 )
-from _loci import Divergences, RESOLVED_IN, edition_departures, range_to_loci  # noqa: E402
+from _loci import Divergences, RESOLVED_IN, edition_departures, edition_readers, range_to_loci  # noqa: E402
 from _lasance_publication import (  # noqa: E402
     LASANCE_1945_RIGHTS_ARTIFACT,
     LASANCE_1945_PAGE_ARTIFACT,
@@ -1674,6 +1676,26 @@ def spans_in(entry: dict, source: str, target: str) -> list[dict]:
     return loci_of(pieces_in(entry, source, target))
 
 
+# The Missal sings from one book the Catholic canon leaves out. The two Protestant
+# Bibles that print the Apocrypha carry it, under the English name and in the same
+# chapters and verses; every other Bible here says why it has nothing to show.
+OUTSIDE_THE_CANON = {
+    "4 Esdras": ("2Esdras", ("king-james-version", "revised-version-1895"),
+                 "This Bible does not contain 4 Esdras. The Missal takes these words from that book, "
+                 "which is not part of the Catholic canon of Scripture."),
+}
+
+
+def outside_the_canon(entry: dict, book: str) -> dict:
+    token, holders, reason = OUTSIDE_THE_CANON[book]
+    loci = loci_of(entry.get("ranges") or [])
+    return {
+        "token": token,
+        "edition_loci": {edition: loci for edition in holders},
+        "refused": {reader.id: reason for reader in edition_readers() if reader.id not in holders},
+    }
+
+
 def citation_structure(
     entry: dict, source: str, tokens: dict[str, str], divergences: dict | None = None,
     owner_source: str | None = None,
@@ -1693,6 +1715,9 @@ def citation_structure(
     carries the reason in `unresolved` and no loci, because a page that renders
     nothing is better than one that renders the wrong psalm.
 
+    `recension` gives, by addressing, the note a reader is owed where a Bible's
+    book renders another ancient text than the one cited (Tobit in the Vulgate).
+
     A psalm citation also carries the `numbering` it is written in -- its
     cycle's, else its proper's, else the calendar's -- because a psalm number
     names nothing until its system is said, and one calendar cites in both.
@@ -1710,6 +1735,8 @@ def citation_structure(
         structure["reading_role"] = role
     if book == PSALMS:
         structure["numbering"] = source
+    if book in OUTSIDE_THE_CANON:
+        return {**structure, **outside_the_canon(entry, book)}
     if structure["token"] is None:
         structure["unresolved"] = f"no book named {book!r} in this library"
         return structure
@@ -1723,14 +1750,19 @@ def citation_structure(
             for group in ("vulgate", "hebrew_unnumbered") for edition in mapped[group]["editions"]}
         return structure
     try:
-        converted = {target: pieces_in(entry, source, target) for target in SYSTEMS}
+        counted = divergences[RESOLVED_IN].counted(entry) if divergences is not None else entry
+        converted = {target: pieces_in(counted, source, target) for target in SYSTEMS}
     except NumberingError as error:
         structure["unresolved"] = str(error)
         return structure
     # The calendar's citation divergences are owned by index-bible. Reuse
     # its decisions before the edition's own departures are applied below.
     problems = {}
+    notes = {}
     if divergences is not None:
+        notes = {key: divergences[target].recensions[book][target]
+                 for key, (target, _) in ADDRESSINGS.items()
+                 if target in divergences[target].recensions.get(book, {})}
         for target, pieces in converted.items():
             converted[target], problem = divergences[target].apply(entry, pieces)
             if problem:
@@ -1746,7 +1778,35 @@ def citation_structure(
         structure["edition_loci"] = departures
     if refused:
         structure["refused"] = refused
+    if notes := {key: note for key, note in notes.items() if key in structure["loci"]}:
+        structure["recension"] = notes
     return structure
+
+
+def response_structure(row: dict, source: str, tokens: dict[str, str], divergences: dict | None) -> dict:
+    """The verse a psalm's response is taken from, resolved like any citation.
+
+    `adapted` says the Lectionary marks its wording as only based on the verse.
+    A row that names its verse for each numbering is read there directly.
+    """
+    entry = row["entry"]
+    if row["targets"]:
+        built = {"ref": entry["ref"], "book": entry["book"], "token": tokens.get(entry["book"]),
+                 "unresolved": None}
+        loci = {key: loci_of(row["targets"][target]["ranges"]) for key, (target, _) in ADDRESSINGS.items()}
+        departures, refused = edition_departures(built["token"], loci, {})
+        built["loci"] = loci
+        built.update({name: value for name, value in (("edition_loci", departures), ("refused", refused)) if value})
+        notes = {key: divergences[target].recensions[entry["book"]][target]
+                 for key, (target, _) in ADDRESSINGS.items()
+                 if divergences and target in divergences[target].recensions.get(entry["book"], {})}
+        if notes:
+            built["recension"] = notes
+    else:
+        counted = {**entry, "ranges": row["counted"]["ranges"]} if row["counted"] else entry
+        built = citation_structure(counted, source, tokens, divergences)
+    built["adapted"] = row["adapted"]
+    return built
 
 
 TRANSLATIONS_DIR = "inventories"
@@ -4141,6 +4201,28 @@ def memorial_prayer_sources(root: Path, calendar: str, document: dict) -> dict:
     return result
 
 
+def memorial_readings(root: Path, calendar: str, document: dict) -> dict:
+    """Say which readings each memorial keeps when the weekday's are read."""
+    path = inventory_root(root) / f"{calendar}-memorial-readings-v1.toml"
+    if not path.is_file():
+        return {}
+    records, problems = _source_library_records(root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return _memorial_readings.load(path, document, records)
+
+
+def psalm_responses(root: Path, calendar: str, document: dict) -> dict:
+    """The verse behind each responsorial psalm's response, by appointment."""
+    path = inventory_root(root) / f"{calendar}-psalm-responses-v1.toml"
+    if not path.is_file():
+        return {}
+    records, problems = _source_library_records(root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return _psalm_responses.load(path, document, _citations_tool(), records)
+
+
 def january_prayer_sources(root: Path, calendar: str, document: dict) -> dict:
     """Verify the weekday Missal appointments independently of their dated Lectionary carriers."""
     path = inventory_root(root) / f"{calendar}-january-weekday-prayers-v1.toml"
@@ -4329,6 +4411,14 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         ("memorial-prayer-sources", str(root), calendar),
         lambda: memorial_prayer_sources(root, calendar, document),
     )
+    memorial_lessons = session_derived(
+        ("memorial-readings", str(root), calendar),
+        lambda: memorial_readings(root, calendar, document),
+    )
+    responses = session_derived(
+        ("psalm-responses", str(root), calendar),
+        lambda: psalm_responses(root, calendar, document),
+    )
     january_sources = session_derived(
         ("january-prayer-sources", str(root), calendar),
         lambda: january_prayer_sources(root, calendar, document),
@@ -4422,13 +4512,19 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             # file to the wrong psalm, or to none, while `show` read it right.
             inherited = carried.get("psalm_numbering") or source
 
-            def cited(owner: dict) -> list[dict]:
+            def cited(owner: dict, cycle: str = "") -> list[dict]:
                 numbering = owner.get("psalm_numbering") or inherited
-                return [
-                    citation_structure(entry, numbering, tokens, divergences, owner.get("source") or carried.get("source"))
-                    for entry in (owner.get("verses") or [])
-                    if isinstance(entry, dict) and entry.get("ref")
-                ]
+                rows = []
+                for entry in owner.get("verses") or []:
+                    if not isinstance(entry, dict) or not entry.get("ref"):
+                        continue
+                    row = citation_structure(
+                        entry, numbering, tokens, divergences, owner.get("source") or carried.get("source"))
+                    # The responses are all written in the calendar's numbering.
+                    if response := responses.get((identity[0], cycle, str(entry["ref"]))):
+                        row["response"] = response_structure(response, source, tokens, divergences)
+                    rows.append(row)
+                return rows
 
             # A cycle-varying proper reads differently in years A, B and C, so
             # each year's citations are kept apart rather than merged into one
@@ -4442,7 +4538,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 for name, cycle, owner in cycle_owners(carried):
                     if name != wanted:
                         continue
-                    rows = cited(owner)
+                    rows = cited(owner, cycle)
                     cycle_absences = [
                         record
                         for record in absence_records
@@ -4727,6 +4823,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             built["january_prayer_sources"] = january_sources[mass["key"]]
         if mass["key"] in memorial_sources:
             built["memorial_prayer_sources"] = memorial_sources[mass["key"]]
+        if mass["key"] in memorial_lessons:
+            built["memorial_readings"] = memorial_lessons[mass["key"]]
         if mass.get("key") in joined_orations:
             built["oration_relation"] = joined_orations[mass["key"]]
         if mass["key"] in preceding:

@@ -166,7 +166,7 @@ class HeldNonseasonalAntiphonAddressingTests(unittest.TestCase):
                 self.assertEqual(before[numbering].apply(e, e['ranges']), self.tables[numbering].apply(e, e['ranges']))
                 checked += 1
         self.assertGreater(checked, 1000)
-        self.assertEqual(self.loci['John']['citations']['John 6:54'], 'John 6:55')
+        self.assertEqual(self.loci['John']['citations']['John 6:54'], {'vulgate': 'John 6:55', 'hebrew': 'John 6:54'})
         self.assertEqual(self.loci['John']['citations']['John 6:64b, 69b'],
                          {'vulgate': 'John 6:64b, 69b', 'hebrew': 'John 6:63c, 68c'})
 

@@ -1,0 +1,274 @@
+# Which readings a memorial must have, and which it only offers.
+#
+# On a memorial the weekday's readings are read, unless the memorial has proper
+# ones: those that speak of the saint, or of the mystery kept. The Ordo lectionum
+# says so (Praenotanda 82-83) and marks each proper reading at its place. Every
+# other reading printed for a saint is a suggestion, whether it is chosen to suit
+# that saint or taken from a Common.
+#
+# `proper` holds the marks. Each was read on the page image it names, on
+# 23 December 2026. `unmarked` lists every other memorial of this calendar, so a
+# memorial nobody has looked up fails the build. Only the marked slots are the
+# memorial's own: the psalm belongs to the first reading (Praenotanda 89), and the
+# reader keeps the acclamation with the Gospel it introduces.
+schema = 1
+rule_source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-82-84"
+rule_locus = "Ordo lectionum Missae 1981, Praenotanda 82-83"
+
+[[proper]]
+mass = "saints-timothy-titus-bishops"
+slots = ["First Reading"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n328"
+locus = "Ordo lectionum Missae 1981, n. 520, printed page 275"
+
+[[proper]]
+mass = "saint-joseph-worker"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n339"
+locus = "Ordo lectionum Missae 1981, n. 559, printed page 286"
+
+[[proper]]
+mass = "immaculate-heart-blessed-virgin-mary"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n342"
+locus = "Ordo lectionum Missae 1981, n. 573, printed page 289"
+
+[[proper]]
+mass = "saint-barnabas-apostle"
+slots = ["First Reading"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n344"
+locus = "Ordo lectionum Missae 1981, n. 580, printed page 291"
+
+[[proper]]
+mass = "saints-martha-mary-lazarus"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n351"
+locus = "Ordo lectionum Missae 1981, n. 607, printed page 298"
+
+[[proper]]
+mass = "passion-saint-john-baptist"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n357"
+locus = "Ordo lectionum Missae 1981, n. 634, printed page 304"
+
+[[proper]]
+mass = "our-lady-sorrows"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n359"
+locus = "Ordo lectionum Missae 1981, n. 639, printed page 306"
+
+[[proper]]
+mass = "holy-guardian-angels"
+slots = ["Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n362"
+locus = "Ordo lectionum Missae 1981, n. 650, printed page 309"
+
+[[proper]]
+mass = "dedication-basilicas-saints-peter-paul-apostles"
+slots = ["First Reading", "Responsorial Psalm", "Gospel Acclamation", "Gospel"]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+url = "https://archive.org/details/OLM1981/page/n368"
+locus = "Ordo lectionum Missae 1981, n. 679, printed page 315"
+
+[[proper]]
+mass = "blessed-virgin-mary-mother-church"
+slots = ["First Reading", "Responsorial Psalm", "Gospel Acclamation", "Gospel"]
+url = "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20180324_notificazione-mater-ecclesiae_en.html"
+locus = "Congregation for Divine Worship, Notification of 24 March 2018: the readings are proper"
+
+[[unmarked]]
+basis = "Printed in the Ordo lectionum of 1981 without the mark."
+masses = [
+  "our-lady-lourdes",
+  "our-lady-mount-carmel",
+  "queenship-blessed-virgin-mary",
+  "our-lady-rosary",
+  "presentation-blessed-virgin-mary",
+  "saints-basil-great-gregory-nazianzen-bishops",
+  "saint-raymond-penyafort-priest",
+  "saint-hilary-bishop-doctor-church",
+  "saint-anthony-abbot",
+  "saint-fabian-pope-martyr",
+  "saint-sebastian-martyr",
+  "saint-agnes-virgin-martyr",
+  "saint-vincent-deacon-martyr",
+  "saint-francis-sales-bishop-doctor-church",
+  "saint-angela-merici-virgin",
+  "saint-thomas-aquinas-priest-doctor-church",
+  "saint-john-bosco-priest",
+  "saint-blaise-bishop-martyr",
+  "saint-ansgar-bishop",
+  "saint-agatha-virgin-martyr",
+  "saints-paul-miki-companions-martyrs",
+  "saint-jerome-emiliani",
+  "saint-scholastica-virgin",
+  "saints-cyril-monk-methodius-bishop",
+  "seven-holy-founders-servite-order",
+  "saint-peter-damian-bishop-doctor-church",
+  "saint-polycarp-bishop-martyr",
+  "saint-casimir",
+  "saints-perpetua-felicity-martyrs",
+  "saint-john-god-religious",
+  "saint-frances-rome-religious",
+  "saint-patrick-bishop",
+  "saint-cyril-jerusalem-bishop-doctor-church",
+  "saint-turibius-mogrovejo-bishop",
+  "saint-francis-paola-hermit",
+  "saint-isidore-bishop-doctor-church",
+  "saint-vincent-ferrer-priest",
+  "saint-john-baptist-la-salle-priest",
+  "saint-stanislaus-bishop-martyr",
+  "saint-martin-i-pope-martyr",
+  "saint-anselm-bishop-doctor-church",
+  "saint-george-martyr",
+  "saint-fidelis-sigmaringen-priest-martyr",
+  "saint-peter-chanel-priest-martyr",
+  "saint-catherine-siena-virgin-doctor-church",
+  "saint-pius-v-pope",
+  "saint-athanasius-bishop-doctor-church",
+  "saints-nereus-achilleus-martyrs",
+  "saint-pancras-martyr",
+  "saint-john-i-pope-martyr",
+  "saint-bernardine-siena-priest",
+  "saint-bede-venerable-priest-doctor-church",
+  "saint-gregory-vii-pope",
+  "saint-mary-magdalene-pazzi-virgin",
+  "saint-philip-neri-priest",
+  "saint-augustine-canterbury-bishop",
+  "saint-justin-martyr",
+  "saints-marcellinus-peter-martyrs",
+  "saints-charles-lwanga-companions-martyrs",
+  "saint-boniface-bishop-martyr",
+  "saint-norbert-bishop",
+  "saint-ephrem-deacon-doctor-church",
+  "saint-anthony-padua-priest-doctor-church",
+  "saint-romuald-abbot",
+  "saint-aloysius-gonzaga-religious",
+  "saint-paulinus-nola-bishop",
+  "saints-john-fisher-bishop-thomas-more",
+  "saint-cyril-alexandria-bishop-doctor-church",
+  "saint-irenaeus-bishop-martyr-doctor-church",
+  "first-martyrs-holy-roman-church",
+  "saint-elizabeth-portugal",
+  "saint-anthony-zaccaria-priest",
+  "saint-maria-goretti-virgin-martyr",
+  "saint-benedict-abbot",
+  "saint-henry",
+  "saint-camillus-lellis-priest",
+  "saint-bonaventure-bishop-doctor-church",
+  "saint-lawrence-brindisi-priest-doctor-church",
+  "saint-bridget-religious",
+  "saints-joachim-anne-parents-blessed-virgin",
+  "saint-peter-chrysologus-bishop-doctor-church",
+  "saint-ignatius-loyola-priest",
+  "saint-alphonsus-liguori-bishop-doctor-church",
+  "saint-eusebius-vercelli-bishop",
+  "saint-john-vianney-priest",
+  "dedication-basilica-saint-mary-major",
+  "saints-sixtus-ii-pope-companions-martyrs",
+  "saint-cajetan-priest",
+  "saint-dominic-priest",
+  "saint-clare-virgin",
+  "saint-jane-frances-chantal-religious",
+  "saints-pontian-pope-hippolytus-priest-martyrs",
+  "saint-stephen-hungary",
+  "saint-john-eudes-priest",
+  "saint-bernard-abbot-doctor-church",
+  "saint-pius-x-pope",
+  "saint-rose-lima-virgin",
+  "saint-louis",
+  "saint-joseph-calasanz-priest",
+  "saint-monica",
+  "saint-augustine-bishop-doctor-church",
+  "saint-gregory-great-pope-doctor-church",
+  "saint-john-chrysostom-bishop-doctor-church",
+  "saints-cornelius-pope-cyprian-bishop-martyrs",
+  "saint-robert-bellarmine-bishop-doctor-church",
+  "saint-januarius-bishop-martyr",
+  "saints-cosmas-damian-martyrs",
+  "saint-vincent-paul-priest",
+  "saint-wenceslaus-martyr",
+  "saint-jerome-priest-doctor-church",
+  "saint-therese-child-jesus-virgin-doctor",
+  "saint-francis-assisi",
+  "saint-bruno-priest",
+  "saints-denis-bishop-companions-martyrs",
+  "saint-john-leonardi-priest",
+  "saint-callistus-i-pope-martyr",
+  "saint-teresa-jesus-virgin-doctor-church",
+  "saint-hedwig-religious",
+  "saint-margaret-mary-alacoque-virgin",
+  "saint-ignatius-antioch-bishop-martyr",
+  "saints-john-brebeuf-isaac-jogues-priests",
+  "saint-paul-cross-priest",
+  "saint-john-capistrano-priest",
+  "saint-anthony-mary-claret-bishop",
+  "saint-martin-porres-religious",
+  "saint-charles-borromeo-bishop",
+  "saint-leo-great-pope-doctor-church",
+  "saint-martin-tours-bishop",
+  "saint-josaphat-bishop-martyr",
+  "saint-albert-great-bishop-doctor-church",
+  "saint-margaret-scotland",
+  "saint-gertrude-virgin",
+  "saint-elizabeth-hungary-religious",
+  "saint-cecilia-virgin-martyr",
+  "saint-clement-i-pope-martyr",
+  "saint-columban-abbot",
+  "saint-francis-xavier-priest",
+  "saint-john-damascene-priest-doctor-church",
+  "saint-nicholas-bishop",
+  "saint-ambrose-bishop-doctor-church",
+  "saint-damasus-i-pope",
+  "saint-lucy-virgin-martyr",
+  "saint-john-cross-priest-doctor-church",
+  "saint-peter-canisius-priest-doctor-church",
+  "saint-john-kanty-priest",
+  "saint-thomas-becket-bishop-martyr",
+  "saint-sylvester-i-pope",
+]
+
+[[unmarked]]
+basis = "Entered in the calendar after that book was printed. No source read marks a reading of this memorial as proper."
+masses = [
+  "our-lady-fatima",
+  "our-lady-loreto",
+  "our-lady-guadalupe",
+  "most-holy-name-jesus",
+  "saint-josephine-bakhita-virgin",
+  "saint-gregory-narek-abbot-doctor-church",
+  "saint-adalbert-bishop-martyr",
+  "saint-louis-grignion-montfort-priest",
+  "saint-john-avila-priest-doctor-church",
+  "saints-christopher-magallanes-priest-companions-martyrs",
+  "saint-rita-cascia-religious",
+  "saint-paul-vi-pope",
+  "saints-augustine-zhao-rong-priest-companions",
+  "saint-apollinaris-bishop-martyr",
+  "saint-sharbel-makhluf-priest",
+  "saint-peter-julian-eymard-priest",
+  "saint-teresa-benedicta-cross-virgin-martyr",
+  "saint-maximilian-mary-kolbe-priest-martyr",
+  "saint-teresa-calcutta-virgin",
+  "saint-peter-claver-priest",
+  "most-holy-name-mary",
+  "saint-hildegard-bingen-virgin-doctor-church",
+  "saints-andrew-kim-tae-gon-priest",
+  "saint-pius-pietrelcina-priest",
+  "saints-lawrence-ruiz-companions-martyrs",
+  "saint-faustina-kowalska-virgin",
+  "saint-john-henry-newman-priest-doctor",
+  "saint-john-xxiii-pope",
+  "saint-john-paul-ii-pope",
+  "saints-andrew-dung-lac-priest-companions",
+  "saint-catherine-alexandria-virgin-martyr",
+  "saint-juan-diego-cuauhtlatoatzin",
+]

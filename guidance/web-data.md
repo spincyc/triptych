@@ -602,6 +602,25 @@ cross this boundary. Cycle-specific rows live inside that cycle's owner.
 Neither public state implies that a wording body is held: its language
 capability is `held: false, available: false`.
 
+A citation can carry three more keys, each only where it applies:
+
+- `recension`, by addressing: a note owed to the reader because that Bible's book
+  was translated from another ancient text (Tobit in the Vulgate). Print it
+  beside the passage.
+- `response`, on a responsorial psalm: the verse its response is taken from. It
+  has a citation's own shape, plus `adapted`, true where the Lectionary marks the
+  wording as only based on the verse. Render it from the chosen Bible and label it
+  as that Bible's words, because the approved response is not published here.
+- For 4 Esdras, `token` is `2Esdras` and `edition_loci` names the two Bibles that
+  print it. Every other Bible has its reason under `refused`.
+
+A postconciliar memorial also carries `memorial_readings` on the Mass:
+`{"proper": [...], "keep": [...], "locus": "...", "url": "..."}`. `proper` lists
+the slots the Lectionary marks proper. `keep` adds the psalm or acclamation that
+goes with them. Every reading outside `keep` is a suggestion, so the page reads
+the weekday's there and offers the memorial's as the alternative
+(`src/web/browser/liturgy/memorial-readings.js`).
+
 ### 4. Manifest — what may be offered
 
 `<out>/bibles.json`, written by `index-bible manifest`, lists exactly the
@@ -611,6 +630,13 @@ cannot offer what the project has no right to serve even if its fragments were
 somehow present beside it. Each entry names the structure `loci` key the
 edition reads (`_psalms.addressing` of its `numbering` and `psalm_titles`), so
 the page takes the key rather than deriving it.
+
+An entry also carries `verse_titles` where the Bible counts a title among its
+verses: `{book: {chapter: {verse: true | n}}}`. `true` means the whole verse is a
+title, as in "Unto the end, a psalm for David". A number means the title is the
+verse's first `n` UTF-16 code units and the prayer follows. The page sets the
+title apart, or leaves it out of a sung text; the Bible's own words are unchanged.
+The data is `src/sources/inventories/verse-titles-v1.toml`.
 
 The orations have the same manifest and it works the same way, but it is a key
 inside each propers structure file rather than a file of its own:

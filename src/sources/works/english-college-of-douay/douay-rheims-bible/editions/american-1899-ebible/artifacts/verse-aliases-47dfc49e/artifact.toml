@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-aliases-47dfc49e"
+edition_id = "edition.english-college-of-douay.douay-rheims-bible.american-1899-ebible"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference facts and qualification prose; no third-party scripture body is copied into this table."
+rights_jurisdiction = "United States"
+projected_from = ["artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-aliases-6aa4a25e", "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-27-isaias-f26c8f11", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"]
+transformation = "Preserve the previous immutable alias payload as an exact byte prefix and append the rows for Isaiah 45:23-25. No previous row or source wording is edited."
+provenance = "New immutable 2026-12-23 reference revision. The previous artifact verse-aliases-6aa4a25e, SHA256 6aa4a25eb8cdac2ed74a2b2b2777a756201a5ce19355b94981733e2f9d6ff7d4, is unchanged. Every verse of the named chapters was read beside the held Clementine and, for the English, beside the other held Douay printing; 2 exact renumberings, 1 single-verse refusals and 1 whole ranges are recorded."
+retrieved = "2026-12-23"
+sha256 = "47dfc49e0aa9afd3684960449783fd8133fad340e316b5ad4c5c896e6005cb5e"
+byte_size = 9542
+path = "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/american-1899-ebible/artifacts/verse-aliases-47dfc49e/verse-aliases.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "A verse this edition divides is refused when it is cited alone and addressable whole through its range row. Native verse bodies, divisions and printed order are unchanged."

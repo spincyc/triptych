@@ -1,0 +1,1503 @@
+# What was found when every citation's words were compared from Bible to Bible.
+# `scripts/_citation_numbering.py` makes the comparison and explains it; each row
+# here answers one of its findings, or keeps it open. A finding with no row fails
+# the test. Verdicts: `same-words` was read and is right; `recension` means the
+# two Bibles translate different ancient texts of the book; `open` is wrong or
+# unproven and waits for its owner.
+schema = 1
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Acts 7:51-8:1a"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "same-words"
+reason = "The Vulgate ends chapter 7 with Saul consenting to the death, which these Bibles print as 8:1. Each serves that clause."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Galatians 5:1, 13-18", "Galatians 5:1-6"]
+editions = ["king-james-version", "world-english-bible-catholic"]
+verdict = "same-words"
+reason = "The Vulgate carries the opening clause of 5:1 at the end of 4:31, so 4:31 is served whole and its first half has its counterpart outside the passage."
+
+[[findings]]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["Hosea 6:1-6"]
+editions = ["king-james-version"]
+verdict = "same-words"
+reason = "Vulgate 6:1 opens with the last clause of these Bibles' 5:15. The appointed words begin after it and are served."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Hosea 6:3-6"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Vulgate 6:3 also carries the clause these Bibles print as 6:2. The appointed words are served in both."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Jeremiah 1:4-5, 17-19"]
+editions = ["revised-version-1895"]
+verdict = "same-words"
+reason = "\"The word of the Lord came to me\" opens several chapters of Jeremiah alike."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Job 38:1, 12-21; 40:3-5"]
+editions = ["catholic-public-domain-version"]
+verdict = "same-words"
+reason = "\"The Lord answered Job out of the whirlwind\" opens both speeches alike."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["John 11:45-56"]
+editions = ["king-james-version"]
+verdict = "same-words"
+reason = "The Vulgate joins 11:56 and 11:57. The joined verse is served whole."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Judith 13:18-19", "Judith 13:18bcde, 19"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Vulgate 13:25 is longer than the Greek verse it renders and shares words with the next one."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 10:1-2, 3-4, 7-8, 14"]
+editions = ["revised-version-1895"]
+verdict = "same-words"
+reason = "Like wording in neighbouring verses. The concordance places the psalm correctly."
+
+[[findings]]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["Psalm 116:1, 2", "Psalm 117:1, 2", "Psalm 116:1-2", "Psalms 116:1-2"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Both verses of the psalm say \"praise the Lord\". The psalm is served whole."
+
+[[findings]]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["Psalm 129:3-4", "Psalm 130:1-2, 3-4ab, 7-8", "Psalm 129:1-4"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "The Gallican psalter divides verses 4 and 5 at another clause."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 96:1-2a, 2b-3, 7-8a, 9-10a, 10c", "Psalm 96:1, 3, 4-5, 7-8, 9-10a, 10c", "Psalm 96:7-8a, 8b-9, 10"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "\"The beauty of holiness\" in verse 9 recalls the wording of verse 6. The verses correspond."
+
+[[findings]]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["Psalms 118:46-47"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Verses 47 and 48 share a clause. The verses correspond."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Psalm 138:1-2", "Psalms 138:1-2"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "The Gallican psalter carries \"thou knowest my sitting down\" in verse 2 with the psalm's title before it, and divides the next clause at another place."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Tobit 13:2, 6, 7, 8", "Tobit 6:10-11; 7:1, 9-17; 8:4-9a"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "recension"
+reason = "The Vulgate of Tobit renders another ancient text than the Greek these Bibles translate. Its verses are fewer in some places, more in others, and differently told, so the Douay's verse of the same number can be another moment of the story."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Job 16:20"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 16:19."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:44-52"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:44-51."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:51-55"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:51-54."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:52"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:51."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:56-57"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:55-56."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:56-59"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:55-58."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:57"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:56."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["John 6:64"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:63."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Mark 9:16-28"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 9:17-29."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Song of Songs 6:2"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 6:3."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Wisdom 11:24-25, 27"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 11:23-24, 26."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Wisdom 5:16-20"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "open"
+reason = "Cited by the Vulgate's number, which this Bible does not share. Needs a `hebrew` resolution in this calendar's `citation_divergences`: 5:15-19."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Romans 5:1-2, 5-8"]
+editions = ["king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "same-words"
+reason = "The Nova Vulgata's 5:8 ends inside the Vulgate's 5:9, which is served whole so that no appointed word is lost. Its second half has its counterpart outside the passage."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["John 6:44-51"]
+editions = ["king-james-version"]
+verdict = "same-words"
+reason = "Verse 41 already says that Jesus is the bread come down from heaven, so 6:51 resembles it. The passage is served whole."
+
+[[findings]]
+calendars = ["postconciliar", "roman-1962"]
+refs = ["Matthew 9:18-26"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Verses 26 and 31 both say that the report spread through all that land."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 119:14, 24, 72, 103, 111, 131"]
+editions = ["world-english-bible-catholic"]
+verdict = "same-words"
+reason = "Verses 24 and 99 both speak of the testimonies. The concordance places the psalm correctly."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 130:1-2, 3-4b, 4c-6"]
+editions = ["king-james-version"]
+verdict = "same-words"
+reason = "The Gallican psalter ends verse 6 with Israel hoping in the Lord, which this Bible begins at verse 7. Psalm 131:3 repeats the words."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 24:6, 2, 22", "Psalm 25:6, 2, 22"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "Verses 2 and 20 of the psalm share the prayer not to be put to shame."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Psalm 24:17-18, 1-4"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "Verses 2 and 20 of the psalm share the prayer not to be put to shame."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Psalm 56:10, 11-12, 13-14"]
+editions = ["king-james-version"]
+verdict = "same-words"
+reason = "Verse 11 is a refrain that verse 5 also carries."
+
+[[findings]]
+calendars = ["postconciliar"]
+refs = ["Tobit 3:1-11a, 16-17a"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "recension"
+reason = "The Vulgate translates another ancient text of the book."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Matthew 4:19-20"]
+editions = ["catholic-public-domain-version", "king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "Verses 20 and 22 both say that the brothers left their nets and followed."
+
+[[findings]]
+calendars = ["roman-1962"]
+refs = ["Psalm 95:8-9"]
+editions = ["king-james-version", "revised-version-1895"]
+verdict = "same-words"
+reason = "Holiness and beauty stand in verses 6 and 9 alike. The concordance places the psalm correctly."
+
+[[findings]]
+calendars = ["roman-pre-1955"]
+refs = ["Genesis 5:32-6:22, 7:6, 11b-14a, 18b-21a, 23b-8:3, 6-12, 15-21a"]
+editions = ["catholic-public-domain-version", "king-james-version", "revised-version-1895", "world-english-bible-catholic"]
+verdict = "same-words"
+reason = "The Douay prints 5:31 and 5:32 as one verse, so the end of Lamech's years is served with the appointed 5:32."
+
+[[drift]]
+chapter = "Ecclus 1"
+editions = ["clementine-vulgate"]
+verdict = "same-words"
+reason = "The Clementine file prints the translator's prologue inside 1:1. `verse-titles-v1.toml` marks where the verse itself begins."
+
+[[drift]]
+chapter = "Matt 16"
+editions = ["clementine-vulgate"]
+verdict = "same-words"
+reason = "The Clementine and the Douay divide the sign of the sky between 16:2, 3 and 4 at different clauses. No citation begins or ends there."
+
+# Verses whose number in the Nova Vulgata, which the Ordo lectionum cites, is not
+# the number the Clementine gives the same words, or whose words the two divide
+# differently. Numbers only: the Nova Vulgata's text is not held here.
+[[lectionary_seams]]
+book = "Genesis"
+chapter = 5
+verses = "32"
+
+[[lectionary_seams]]
+book = "Genesis"
+chapter = 32
+verses = "1-33"
+
+[[lectionary_seams]]
+book = "Genesis"
+chapter = 50
+verses = "23-26"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 7
+verses = "26-29"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 8
+verses = "1-28"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 14
+verses = "30"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 21
+verses = "37"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 22
+verses = "1-30"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 38
+verses = "26-27"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 39
+verses = "23-38"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 40
+verses = "16-34"
+
+[[lectionary_seams]]
+book = "Exodus"
+chapter = 40
+verses = "38"
+
+[[lectionary_seams]]
+book = "Leviticus"
+chapter = 5
+verses = "20-26"
+
+[[lectionary_seams]]
+book = "Leviticus"
+chapter = 6
+verses = "1-23"
+
+[[lectionary_seams]]
+book = "Leviticus"
+chapter = 15
+verses = "19-22"
+
+[[lectionary_seams]]
+book = "Leviticus"
+chapter = 26
+verses = "4"
+
+[[lectionary_seams]]
+book = "Leviticus"
+chapter = 26
+verses = "46"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 3
+verses = "9"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 3
+verses = "25"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 11
+verses = "35"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 12
+verses = "16"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 13
+verses = "1-33"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 14
+verses = "2"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 15
+verses = "11"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 15
+verses = "16-18"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 17
+verses = "1-28"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 20
+verses = "28-29"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 22
+verses = "9"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 24
+verses = "24"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 26
+verses = "37"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 27
+verses = "4-8"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 27
+verses = "19"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 28
+verses = "31"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 30
+verses = "5"
+
+[[lectionary_seams]]
+book = "Numbers"
+chapter = 35
+verses = "2"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 1
+verses = "9"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 2
+verses = "1"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 6
+verses = "12"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 13
+verses = "1-19"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 23
+verses = "1-26"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 28
+verses = "69"
+
+[[lectionary_seams]]
+book = "Deuteronomy"
+chapter = 29
+verses = "1-28"
+
+[[lectionary_seams]]
+book = "Joshua"
+chapter = 12
+verses = "5"
+
+[[lectionary_seams]]
+book = "Joshua"
+chapter = 18
+verses = "17"
+
+[[lectionary_seams]]
+book = "Joshua"
+chapter = 21
+verses = "37-45"
+
+[[lectionary_seams]]
+book = "Judges"
+chapter = 21
+verses = "25"
+
+[[lectionary_seams]]
+book = "1 Samuel"
+chapter = 7
+verses = "16"
+
+[[lectionary_seams]]
+book = "1 Samuel"
+chapter = 21
+verses = "1-16"
+
+[[lectionary_seams]]
+book = "2 Samuel"
+chapter = 19
+verses = "1-44"
+
+[[lectionary_seams]]
+book = "1 Kings"
+chapter = 2
+verses = "46"
+
+[[lectionary_seams]]
+book = "1 Kings"
+chapter = 5
+verses = "1-32"
+
+[[lectionary_seams]]
+book = "1 Kings"
+chapter = 8
+verses = "42"
+
+[[lectionary_seams]]
+book = "2 Kings"
+chapter = 11
+verses = "5"
+
+[[lectionary_seams]]
+book = "2 Kings"
+chapter = 12
+verses = "1-22"
+
+[[lectionary_seams]]
+book = "1 Chronicles"
+chapter = 5
+verses = "27-41"
+
+[[lectionary_seams]]
+book = "1 Chronicles"
+chapter = 6
+verses = "1-66"
+
+[[lectionary_seams]]
+book = "1 Chronicles"
+chapter = 11
+verses = "34"
+
+[[lectionary_seams]]
+book = "1 Chronicles"
+chapter = 11
+verses = "47"
+
+[[lectionary_seams]]
+book = "1 Chronicles"
+chapter = 12
+verses = "5-41"
+
+[[lectionary_seams]]
+book = "2 Chronicles"
+chapter = 1
+verses = "18"
+
+[[lectionary_seams]]
+book = "2 Chronicles"
+chapter = 2
+verses = "1-17"
+
+[[lectionary_seams]]
+book = "2 Chronicles"
+chapter = 5
+verses = "1"
+
+[[lectionary_seams]]
+book = "2 Chronicles"
+chapter = 13
+verses = "23"
+
+[[lectionary_seams]]
+book = "2 Chronicles"
+chapter = 14
+verses = "1-14"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 3
+verses = "31-38"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 4
+verses = "1-17"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 7
+verses = "44-47"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 7
+verses = "72"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 10
+verses = "1-2"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 10
+verses = "9-11"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 10
+verses = "15"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 10
+verses = "29-40"
+
+[[lectionary_seams]]
+book = "Nehemiah"
+chapter = 12
+verses = "34-47"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 1
+verses = "12"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 1
+verses = "15"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 3
+verses = "12-16"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 4
+verses = "9-10"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 4
+verses = "17"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 4
+verses = "20-21"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 5
+verses = "5"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 5
+verses = "13"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 5
+verses = "21-22"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 7
+verses = "17"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 8
+verses = "12"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 8
+verses = "18"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 9
+verses = "3-4"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 10
+verses = "5"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 13
+verses = "8-10"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 13
+verses = "13-16"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 14
+verses = "3"
+
+[[lectionary_seams]]
+book = "Tobit"
+chapter = 14
+verses = "8-9"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 2
+verses = "14-15"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 2
+verses = "18"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 2
+verses = "23-27"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 3
+verses = "7-9"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 4
+verses = "5"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 4
+verses = "9"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 4
+verses = "12"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 4
+verses = "15"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 5
+verses = "12"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 5
+verses = "15-19"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 5
+verses = "22"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 6
+verses = "6-10"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 6
+verses = "15"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 6
+verses = "19-21"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 7
+verses = "16"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 7
+verses = "24-25"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 7
+verses = "28-30"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 8
+verses = "24"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 8
+verses = "35"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 9
+verses = "4-8"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 9
+verses = "11"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 10
+verses = "21"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 11
+verses = "7-8"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 11
+verses = "17-23"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 13
+verses = "6-15"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 13
+verses = "18-20"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 14
+verses = "10-11"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 14
+verses = "14-19"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 15
+verses = "1"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 15
+verses = "6"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 15
+verses = "9-10"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 16
+verses = "1-20"
+
+[[lectionary_seams]]
+book = "Judith"
+chapter = 16
+verses = "23-25"
+
+[[lectionary_seams]]
+book = "Esther"
+chapter = 10
+verses = "3"
+
+[[lectionary_seams]]
+book = "Job"
+chapter = 16
+verses = "5-22"
+
+[[lectionary_seams]]
+book = "Job"
+chapter = 40
+verses = "1-32"
+
+[[lectionary_seams]]
+book = "Job"
+chapter = 41
+verses = "1-2"
+
+[[lectionary_seams]]
+book = "Job"
+chapter = 41
+verses = "5-26"
+
+[[lectionary_seams]]
+book = "Proverbs"
+chapter = 2
+verses = "17"
+
+[[lectionary_seams]]
+book = "Ecclesiastes"
+chapter = 6
+verses = "12"
+
+[[lectionary_seams]]
+book = "Ecclesiastes"
+chapter = 7
+verses = "1-29"
+
+[[lectionary_seams]]
+book = "Ecclesiastes"
+chapter = 8
+verses = "1"
+
+[[lectionary_seams]]
+book = "Song of Songs"
+chapter = 1
+verses = "2-17"
+
+[[lectionary_seams]]
+book = "Song of Songs"
+chapter = 6
+verses = "1-11"
+
+[[lectionary_seams]]
+book = "Song of Songs"
+chapter = 7
+verses = "2-14"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 2
+verses = "4"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 2
+verses = "14"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 2
+verses = "24"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 4
+verses = "9"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 5
+verses = "4"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 5
+verses = "14-23"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 6
+verses = "1-25"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 11
+verses = "5-26"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 13
+verses = "18"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 16
+verses = "5"
+
+[[lectionary_seams]]
+book = "Wisdom"
+chapter = 19
+verses = "13-22"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 9
+verses = "23"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 10
+verses = "9"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 19
+verses = "2"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 33
+verses = "2"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 34
+verses = "21"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 37
+verses = "22"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 39
+verses = "1"
+
+[[lectionary_seams]]
+book = "Sirach"
+chapter = 41
+verses = "17"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 8
+verses = "23"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 9
+verses = "1-20"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 10
+verses = "8"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 13
+verses = "22"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 63
+verses = "19"
+
+[[lectionary_seams]]
+book = "Isaiah"
+chapter = 64
+verses = "1-11"
+
+[[lectionary_seams]]
+book = "Jeremiah"
+chapter = 8
+verses = "23"
+
+[[lectionary_seams]]
+book = "Jeremiah"
+chapter = 9
+verses = "1-25"
+
+[[lectionary_seams]]
+book = "Jeremiah"
+chapter = 27
+verses = "1"
+
+[[lectionary_seams]]
+book = "Jeremiah"
+chapter = 37
+verses = "5-21"
+
+[[lectionary_seams]]
+book = "Jeremiah"
+chapter = 47
+verses = "1"
+
+[[lectionary_seams]]
+book = "Baruch"
+chapter = 4
+verses = "15"
+
+[[lectionary_seams]]
+book = "Baruch"
+chapter = 4
+verses = "36-37"
+
+[[lectionary_seams]]
+book = "Baruch"
+chapter = 6
+verses = "50"
+
+[[lectionary_seams]]
+book = "Ezekiel"
+chapter = 1
+verses = "28"
+
+[[lectionary_seams]]
+book = "Ezekiel"
+chapter = 21
+verses = "1-37"
+
+[[lectionary_seams]]
+book = "Ezekiel"
+chapter = 40
+verses = "7-8"
+
+[[lectionary_seams]]
+book = "Daniel"
+chapter = 3
+verses = "39"
+
+[[lectionary_seams]]
+book = "Daniel"
+chapter = 6
+verses = "1-28"
+
+[[lectionary_seams]]
+book = "Daniel"
+chapter = 14
+verses = "1-42"
+
+[[lectionary_seams]]
+book = "Hosea"
+chapter = 2
+verses = "1-26"
+
+[[lectionary_seams]]
+book = "Hosea"
+chapter = 6
+verses = "1-2"
+
+[[lectionary_seams]]
+book = "Hosea"
+chapter = 12
+verses = "1-15"
+
+[[lectionary_seams]]
+book = "Joel"
+chapter = 2
+verses = "15"
+
+[[lectionary_seams]]
+book = "Joel"
+chapter = 3
+verses = "1-5"
+
+[[lectionary_seams]]
+book = "Joel"
+chapter = 4
+verses = "1-21"
+
+[[lectionary_seams]]
+book = "Amos"
+chapter = 6
+verses = "11-14"
+
+[[lectionary_seams]]
+book = "Amos"
+chapter = 8
+verses = "1"
+
+[[lectionary_seams]]
+book = "Micah"
+chapter = 4
+verses = "14"
+
+[[lectionary_seams]]
+book = "Micah"
+chapter = 5
+verses = "1-10"
+
+[[lectionary_seams]]
+book = "Nahum"
+chapter = 2
+verses = "1-14"
+
+[[lectionary_seams]]
+book = "Haggai"
+chapter = 1
+verses = "15"
+
+[[lectionary_seams]]
+book = "Haggai"
+chapter = 2
+verses = "1-23"
+
+[[lectionary_seams]]
+book = "Zechariah"
+chapter = 2
+verses = "1-17"
+
+[[lectionary_seams]]
+book = "Zechariah"
+chapter = 6
+verses = "1"
+
+[[lectionary_seams]]
+book = "Zechariah"
+chapter = 12
+verses = "12"
+
+[[lectionary_seams]]
+book = "Malachi"
+chapter = 3
+verses = "19-24"
+
+[[lectionary_seams]]
+book = "1 Maccabees"
+chapter = 1
+verses = "4-64"
+
+[[lectionary_seams]]
+book = "1 Maccabees"
+chapter = 5
+verses = "22"
+
+[[lectionary_seams]]
+book = "1 Maccabees"
+chapter = 10
+verses = "77"
+
+[[lectionary_seams]]
+book = "2 Maccabees"
+chapter = 2
+verses = "19-32"
+
+[[lectionary_seams]]
+book = "2 Maccabees"
+chapter = 15
+verses = "36-38"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 1
+verses = "6"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 4
+verses = "14"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 5
+verses = "4"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 16
+verses = "3"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 17
+verses = "15-27"
+
+[[lectionary_seams]]
+book = "Matthew"
+chapter = 21
+verses = "25"
+
+[[lectionary_seams]]
+book = "Mark"
+chapter = 2
+verses = "1"
+
+[[lectionary_seams]]
+book = "Mark"
+chapter = 4
+verses = "41"
+
+[[lectionary_seams]]
+book = "Mark"
+chapter = 9
+verses = "1-50"
+
+[[lectionary_seams]]
+book = "Mark"
+chapter = 11
+verses = "25"
+
+[[lectionary_seams]]
+book = "Luke"
+chapter = 1
+verses = "33"
+
+[[lectionary_seams]]
+book = "Luke"
+chapter = 4
+verses = "18"
+
+[[lectionary_seams]]
+book = "Luke"
+chapter = 9
+verses = "42-43"
+
+[[lectionary_seams]]
+book = "Luke"
+chapter = 22
+verses = "57"
+
+[[lectionary_seams]]
+book = "Luke"
+chapter = 22
+verses = "67"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 4
+verses = "14"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 6
+verses = "51-71"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 10
+verses = "41"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 11
+verses = "57"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 12
+verses = "24"
+
+[[lectionary_seams]]
+book = "John"
+chapter = 16
+verses = "4"
+
+[[lectionary_seams]]
+book = "Acts"
+chapter = 7
+verses = "56-60"
+
+[[lectionary_seams]]
+book = "Acts"
+chapter = 9
+verses = "6"
+
+[[lectionary_seams]]
+book = "Acts"
+chapter = 14
+verses = "7-28"
+
+[[lectionary_seams]]
+book = "Acts"
+chapter = 28
+verses = "2"
+
+[[lectionary_seams]]
+book = "Romans"
+chapter = 16
+verses = "10"
+
+[[lectionary_seams]]
+book = "1 Corinthians"
+chapter = 3
+verses = "5"
+
+[[lectionary_seams]]
+book = "1 Corinthians"
+chapter = 9
+verses = "20"
+
+[[lectionary_seams]]
+book = "1 Corinthians"
+chapter = 10
+verses = "23"
+
+[[lectionary_seams]]
+book = "1 Corinthians"
+chapter = 15
+verses = "27"
+
+[[lectionary_seams]]
+book = "2 Corinthians"
+chapter = 1
+verses = "24"
+
+[[lectionary_seams]]
+book = "Galatians"
+chapter = 6
+verses = "7"
+
+[[lectionary_seams]]
+book = "Philippians"
+chapter = 4
+verses = "21"
+
+[[lectionary_seams]]
+book = "Colossians"
+chapter = 1
+verses = "2"
+
+[[lectionary_seams]]
+book = "2 Timothy"
+chapter = 4
+verses = "9-10"
+
+[[lectionary_seams]]
+book = "James"
+chapter = 4
+verses = "12-14"
+
+[[lectionary_seams]]
+book = "3 John"
+chapter = 1
+verses = "15"
+
+[[lectionary_seams]]
+book = "Revelation"
+chapter = 20
+verses = "8-10"
+
+# Citations that reach such a verse and were read beside it.
+[[seams_read]]
+refs = ["1 Corinthians 15:20-26, 28", "1 Corinthians 15:20-27", "1 Corinthians 3:1-9", "1 Kings 8:41-43", "Acts 9:1-20", "Acts 9:1-22", "Colossians 1:1-8", "Daniel 3:25, 34-43", "Deuteronomy 6:4-13", "Exodus 14:15-15:1", "Exodus 14:21-15:1", "John 10:31-42", "John 12:20-33", "John 12:24-25", "John 12:24-26", "John 4:13-14", "John 4:5-15, 19b-26, 39a, 40-42", "John 4:5-42", "Luke 1:26-38", "Luke 22:14-23:56", "Mark 11:11-26", "Mark 2:1-12", "Matthew 1:1-16, 18-23", "Matthew 1:1-17", "Matthew 1:1-25", "Matthew 21:23-27", "Matthew 4:12-17", "Matthew 4:12-17, 23-25", "Matthew 4:12-23"]
+reason = "The clause stands on the other side of a verse boundary inside the passage. Both sides are served."
+
+[[seams_read]]
+refs = ["James 4:13-17"]
+reason = "The Vulgate's 4:13 also carries the question that closes the Nova Vulgata's 4:12. The appointed words are served after it."
+
+[[seams_read]]
+refs = ["Hosea 6:1-6"]
+reason = "The Vulgate's 6:1 also carries the clause before the appointed words."
+
+[[seams_read]]
+refs = ["John 15:26-16:4a"]
+reason = "The half verse the letter `a` names is the whole of the Vulgate's 16:4."
+
+[[seams_read]]
+refs = ["Luke 1:33"]
+reason = "The antiphon takes only \"of his kingdom there shall be no end\", which is the whole of the Vulgate's 1:33."
+
+[[seams_read]]
+refs = ["Baruch 4:36"]
+reason = "The verse has the same number in both; its wording recurs at 5:5."
+
+[[seams_read]]
+refs = ["Genesis 32:22-32"]
+reason = "The Ordo lectionum prints the Vulgate's number here and gives the Hebrew one, 23-33, beside it."
+
+[[seams_read]]
+refs = ["Tobit 13:2, 3-4a, 4bcd, 5, 8", "Tobit 13:2, 6, 7, 8", "Tobit 3:1-11a, 16-17a", "Tobit 6:10-11; 7:1, 9-17; 8:4-9a", "Tobit 11:5-17", "Tobit 12:6-13", "Tobit 12:1, 5-15, 20", "Tobit 1:3; 2:1a-8", "Tobit 2:9-14"]
+reason = "The Nova Vulgata's Tobit renders another ancient text than the Vulgate's. No verse table can join them; the reader has to be told."
