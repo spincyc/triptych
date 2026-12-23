@@ -160,6 +160,13 @@ class ComparisonFormTests(unittest.TestCase):
         words = FORM.words("Въ мірѣ и съ миромъ, твоа въсѧ чѧсть")
         self.assertEqual(words, FORM.words(" ".join(words)))
 
+    def test_the_old_slavonic_spellings_are_folded(self):
+        for one, other in (("безкръвнꙋю", "безкровнꙋю"), ("исплъненіе", "исполненіе")):
+            with self.subTest(one=one):
+                self.assertEqual(FORM.words(one), FORM.words(other))
+        old = FORM.for_book("byzantine-slavonic-1617-chrysostom")
+        self.assertEqual(old.words("іерей"), old.words("іереи"))  # one priest, printed without the mark on й
+
     def test_slavonic_words_that_look_alike_stay_apart(self):
         for one, other in (
             ("міръ", "миръ"), ("міромъ", "миромъ"), ("тебе", "тебѣ"), ("себе", "себѣ"), ("свой", "свои"), ("іерей", "іереи"),

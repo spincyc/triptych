@@ -49,7 +49,7 @@
       "title": "Литургиконъ или Служебникъ (Vilnius, 1692), Chrysostom formulary, page images",
       "url": "https://archive.org/details/1692_20250315",
       "kind": "primary-book",
-      "inspection": "666-image PDF downloaded. Read as page images: Chrysostom ff. 90r, 91v, 92r–94r and 96r–97r (images 215, 218–223, 226–229).",
+      "inspection": "666-image PDF downloaded. Read as page images: Chrysostom ff. 90r, 91v, 92r–94r and 96r–97r (images 215, 218–223, 226–229). Read in full on 2026-12-23 by two readers for the registered text byzantine-slavonic-1692-chrysostom: images 219-221, 223-225, 228-229.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Outer corners of several leaves are torn (images 217–219 and 223) and some letters are lost. This copy is not the NBUV Кир. 5232 copy already recorded."
@@ -69,7 +69,7 @@
       "title": "Литургикон (Lviv, 1929), Chrysostom formulary, page images",
       "url": "https://archive.org/details/sluzebnik-1929",
       "kind": "primary-book",
-      "inspection": "304-image PDF downloaded. Read as page images: printed pp. 68, 77, 82, 83, 86–88, 96–98 and 100 (image = printed page + 6).",
+      "inspection": "304-image PDF downloaded. Read as page images: printed pp. 68, 77, 82, 83, 86–88, 96–98 and 100 (image = printed page + 6). Read in full on 2026-12-23 by two readers for the registered text byzantine-slavonic-1929-chrysostom: images 74-75, 82-83, 87-98, 102-107.",
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "The copy is full of pencil notes; the brackets around the troparion before the epiclesis look hand-drawn. Selected leaves, one reader."
@@ -564,10 +564,13 @@
         "anaphoras",
         "rubrics"
       ],
-      "witness_ids": [],
+      "witness_ids": [
+        "eastern:byz-lviv1929"
+      ],
       "witness_label": "Литургикон (Lviv, 1929)",
       "summary": "The first Ruthenian book of the twentieth century to go back openly to older Eastern practice. Other bishops objected, and the bishops meeting in Rome in 1929 agreed on another text, printed in 1930.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:byzantine-slavonic-1929-chrysostom",
       "evidence": [
         {
           "source_id": "byzantine-stages:raes-ocp1942",
@@ -578,9 +581,14 @@
           "source_id": "byzantine-collations-2026-12:lviv-1929-chrysostom-images",
           "locus": "Printed pp. 68–100, selected leaves",
           "claim": "Creed, Great Entrance, anaphora and communion read."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:lviv-1929-chrysostom-images",
+          "locus": "p. 68 to p. 101, images 74-75, 82-83, 87-98, 102-107",
+          "claim": "Six parts of the Chrysostom liturgy, 34 units, are registered as a bounded text and were compared with a separate reading of the page images on 2026-12-23. This does not establish text coverage of the whole book."
         }
       ],
-      "limitations": "Selected Chrysostom leaves only.",
+      "limitations": "Selected Chrysostom leaves only. Six parts of the Chrysostom liturgy are registered.",
       "reception": "Not accepted by all the Ruthenian bishops."
     },
     {
@@ -1011,7 +1019,10 @@
         }
       ],
       "limitations": "Selected leaves of two copies, read by one person. Both books keep the Third-Hour troparion before the epiclesis, so that is not a difference. The 1692 book followed an intermediate history of manuscripts and orders (1661 and 1667), and Huculak derives much of it from the Roman Greek book of 1683; the 1617 book is not shown to be the book it follows. Raes (p. 100) calls the 1692 book the first missal published by the Ruthenian Catholics; Huculak calls that of 1617 the first under Catholic auspices.",
-      "comparison_ids": [],
+      "comparison_ids": [
+        "byzantine-slavonic-1617-1692-chrysostom-anaphora",
+        "byzantine-slavonic-1617-1692-chrysostom-communion"
+      ],
       "historical_parentage": "unestablished"
     },
     {
@@ -1746,9 +1757,16 @@
           "claim": "Page images read for the after side."
         }
       ],
-      "limitations": "Selected leaves, one reader.",
-      "comparison_ids": [],
-      "historical_parentage": "established"
+      "limitations": "Selected leaves, one reader. That the book of 1930 was made from the printing of 1929 is not shown by a source that was read; Raes only lists the differences between the two.",
+      "comparison_ids": [
+        "byzantine-slavonic-1929-1930-chrysostom-gospel",
+        "byzantine-slavonic-1929-1930-chrysostom-ektene",
+        "byzantine-slavonic-1929-1930-chrysostom-great-entrance",
+        "byzantine-slavonic-1929-1930-chrysostom-creed",
+        "byzantine-slavonic-1929-1930-chrysostom-anaphora",
+        "byzantine-slavonic-1929-1930-chrysostom-communion"
+      ],
+      "historical_parentage": "unestablished"
     },
     {
       "id": "byzantine-collations-2026-12:lviv-1905-to-rome-1942-text",

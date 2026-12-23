@@ -247,6 +247,16 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "One scholar's account. The two missals were not compared here."
+    },
+    {
+      "id": "polish-historic-uses:krakow-1484-berlin",
+      "title": "Missale Cracoviense (Mainz: Peter Schöffer, 10 November 1484), copy of the Staatsbibliothek zu Berlin, 2° Inc 1541",
+      "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN890785864",
+      "kind": "primary-book",
+      "inspection": "Read on 2026-12-23 by two readers for the registered text krakow-1484-ordo-missae: ff. 87r-88v and 91r-96v (images 0181-0184 and 0189-0200). Colophon on the last page (image 0578) read by one reader.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "One copy. Folio numbers are those in ink; the labels of the viewer are one higher. The rest of the book was not read."
     }
   ],
   "stages": [
@@ -413,23 +423,35 @@
         "ordinary",
         "propers",
         "rubrics",
-        "calendar"
+        "calendar",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:ce-krakow-krakow-1484"
       ],
       "witness_label": "Missale Cracoviense, Mainz: Peter Schöffer, 10 November 1484 (ISTC im00658000)",
-      "summary": "The first printed missal of the diocese of Kraków, made at Mainz by Peter Schöffer under Bishop Jan Rzeszowski.",
-      "text_coverage": "not-transcribed",
+      "summary": "The first printed Missal of the diocese of Kraków. Bishop Jan Rzeszowski had the text corrected, because good copies were scarce, and had it printed at Mainz by Peter Schöffer.",
+      "text_coverage": "partial",
+      "text_binding": "native-book:krakow-1484-ordo-missae",
       "evidence": [
         {
           "source_id": "polish-historic-uses:krakow-1484-istc",
           "locus": "GW M24350",
           "claim": "Records the edition, its printer and its date."
+        },
+        {
+          "source_id": "polish-historic-uses:krakow-1484-berlin",
+          "locus": "Colophon, last page, image 0578",
+          "claim": "Good Missals of the order of Kraków were scarce and many copies were faulty. Bishop Jan Rzeszowski had the text corrected and printed; Peter Schöffer finished it at Mainz on 10 November 1484."
+        },
+        {
+          "source_id": "polish-historic-uses:krakow-1484-berlin",
+          "locus": "Ff. 87r-88v and 91r-96v, images 0181-0184 and 0189-0200",
+          "claim": "The Order of Mass was transcribed in 74 sections, from the Offertory to the thanksgiving, with the prefaces and the Canon, and compared with a separate reading of the page images. The rest of the Missal is not covered."
         }
       ],
-      "limitations": "Known from the imprint in a catalogue; the text was not transcribed.",
-      "reception": "The printed liturgy that was binding in the Diocese of Kraków."
+      "limitations": "The Order of Mass with the prefaces and the Canon was transcribed from the copy in Berlin. The calendar and the Masses of the year were not transcribed.",
+      "reception": "The colophon says that the book was printed by the bishop’s authority and order. It does not say when the churches of the diocese began to use it."
     },
     {
       "id": "polish-historic-uses:krakow-1509-1545",
@@ -1072,7 +1094,7 @@
       "id": "polish-historic-uses:piotrkow-primary-acts-and-collation",
       "tradition_id": "polish-historic-uses:krakow",
       "period": "1577–1607",
-      "missing": "The printed texts of the Provincial Synods of Piotrków of 1577 and 1607; and a comparison of the Kraków prints of 1484 and 1532 and of the Warmia prints of 1497 and 1587.",
+      "missing": "The printed texts of the Provincial Synods of Piotrków of 1577 and 1607; and a comparison of the Warmia prints of 1497 and 1587, and of the Kraków prints of 1484 and 1532 outside the Order of Mass.",
       "next_source": "Polona / Jagiellonian Digital Library scans of Statuta Synodi Provincialis Petricoviensis (1577, 1607) and Missale Varmiense (1587).",
       "consequence": "All six historic Polish diocesan uses now have entries here, but the books themselves have not been fully compared."
     }

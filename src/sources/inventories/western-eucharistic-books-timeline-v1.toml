@@ -2099,7 +2099,7 @@ kind = "early-printed-witness"
 status = "recorded-existing-acquisition-audit"
 existing_record = "missale-romanum-mediolani-1474-lippe"
 route = "https://archive.org/details/missaleromanumme01cath"
-qualification = "Lippe 1899/1907 critical edition witnesses 1474; do not date liturgical recension to critical-edition publication. Not yet a station in latin-missal-acts-v1. Inspected critical edition identifies Roman-curial use, not Ambrosian use; its supplied lacunae are not original1474 surviving readings."
+qualification = "Lippe 1899/1907 critical edition witnesses 1474; do not date liturgical recension to critical-edition publication. Inspected critical edition identifies Roman-curial use, not Ambrosian use; its supplied lacunae are not original1474 surviving readings. The Order of Mass with the Canon (pp. 198-202 and 205-211 of the edition of 1899) is a bounded constituent of 66 units, read twice from the page images of the edition of 1899; words that rest on Lippe's expansions are not claimed for 1474."
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "printed-witness-publication"
 version_status = "witness-or-revision-candidate-see-qualification"
@@ -2110,6 +2110,9 @@ chronology_end = 1474
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "critical-edition-identification"
 source_locus = "Lippe1899 title, prefatory identification and edited opening rubric"
+transcription_status = "order-of-mass-with-canon-pp198-211-of-the-edition-of-1899; whole-book-not-transcribed"
+source_library_edition_id = "edition.catholic-church.missale-romanum.milan-1474-lippe-1899"
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597", "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-reading-0dbbd1a1"]
 
 [[candidates]]
 id = "roman-1884"
@@ -3578,7 +3581,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://www.digitale-sammlungen.de/en/view/bsb10869682"
 sources = ["western-dominican1553-bsb"]
-qualification = "Title (BSB canvas 5) states reform according to the general chapter held at Salamanca in 1551 and apostolic approval; imprint Venetiis apud Iuntas MDLIII. The Suscepimus Deus formulary (canvases 276-277) is directly checked; no whole-book collation."
+qualification = "Title (BSB canvas 5) states reform according to the general chapter held at Salamanca in 1551 and apostolic approval; imprint Venetiis apud Iuntas MDLIII. The Suscepimus Deus formulary (canvases 276-277) is directly checked; no whole-book collation. The Order of Mass outside the Canon (ff. 82v-83v, 87v-88r, 90r-90v and the leaf after f. 90 (numbered 92)) is a second constituent of 29 units, read on the page images by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
 date_role = "publication year printed on the title page"
@@ -3588,6 +3591,7 @@ chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
 source_locus = "Title canvas 5; Dominica septima (post octavam Trinitatis), canvases 276-277; renumbering rubric fol. 114r, canvas 269."
 source_library_edition_id = "edition.order-of-preachers.missale.1553-venice-giunta"
+transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
 [[candidates]]
 id = "dominican-1603-rome-ciacconi"
@@ -3598,7 +3602,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://www.digitale-sammlungen.de/en/view/bsb10164238"
 sources = ["western-dominican1603-bsb"]
-qualification = "Title (BSB canvas 7) dated MDCIII, Rome, Ciacconi officina apud Vulliettum; Clement VIII brief and Xavierre letter follow (canvases 9-11). A different setting from the 1604 printing already in the dossier: Suscepimus Deus falls on pp. 263-264 (canvases 333-334) rather than pp. 238-239. A second BSB copy dated 1603 (bsb11057591) was not inspected."
+qualification = "Title (BSB canvas 7) dated MDCIII, Rome, Ciacconi officina apud Vulliettum; Clement VIII brief and Xavierre letter follow (canvases 9-11). A different setting from the 1604 printing already in the dossier: Suscepimus Deus falls on pp. 263-264 (canvases 333-334) rather than pp. 238-239. A second BSB copy dated 1603 (bsb11057591) was not inspected. The Order of Mass outside the Canon (pp. 179-181, 191-192 and 198-203) is a second constituent of 30 units, read on the page images by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
 date_role = "publication year printed on the title page"
@@ -3608,6 +3612,7 @@ chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
 source_locus = "Title canvas 7; Dominica sexta post octavas Trinitatis pp. 263-264, canvases 333-334."
 source_library_edition_id = "edition.order-of-preachers.missale.1603-rome-ciacconi"
+transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
 [[candidates]]
 id = "premonstratensian-medieval"
@@ -6020,7 +6025,7 @@ title = "Missale Cracoviense 1484"
 date = "1484"
 kind = "printed-edition-candidate"
 status = "checked-bounded-research-candidate"
-qualification = "Independent bibliographic witness; substantive version not established by publication date alone."
+qualification = "Independent bibliographic witness; substantive version not established by publication date alone. Printed colophon on the last page: Mainz, Peter Schöffer, 10 November 1484, by authority and order of Bishop Jan Rzeszowski. The Order of Mass with the prefaces and the Canon (ff. 87r-88v and 91r-96v) is a bounded constituent of 74 units, read by two readers on 2026-12-23 in the Berlin copy (2° Inc 1541)."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date_role = "printed-witness-publication"
@@ -6030,6 +6035,9 @@ chronology_end = 1484
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "bibliographic-or-catalogue-year; see qualification"
 source_locus = "Per-ID source refs and inspected loci in pinned Central Europe research packet and cold addenda; no full-text collation"
+transcription_status = "order-of-mass-with-prefaces-and-canon-ff87-88-and-91-96; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer"
+source_library_artifact_ids = ["artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1", "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-reading-31a5d5d0"]
 
 [[candidates]]
 id = "ce-krakow-krakow-1487"
@@ -6230,7 +6238,7 @@ title = "Missale Cracoviense 1532"
 date = "1532"
 kind = "printed-edition-candidate"
 status = "checked-bounded-research-candidate"
-qualification = "Independent bibliographic witness; substantive version not established by publication date alone."
+qualification = "Independent bibliographic witness; substantive version not established by publication date alone. Printed colophon, f. 388r: Venice, Peter Liechtenstein, August 1532. The Order of Mass with the Canon (ff. 164r-166v and 187r-192r) is a bounded constituent of 63 units, read by two readers on 2026-12-23 in the copies of the Ossolineum (XVI.F.4100) and of the Princes Czartoryski Library (1240 III Cim)."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date_role = "printed-witness-publication"
@@ -6240,6 +6248,9 @@ chronology_end = 1532
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "bibliographic-or-catalogue-year; see qualification"
 source_locus = "Per-ID source refs and inspected loci in pinned Central Europe research packet and cold addenda; no full-text collation"
+transcription_status = "order-of-mass-with-canon-ff164-166-and-187-192; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein"
+source_library_artifact_ids = ["artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831", "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13", "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-reading-accff1e5"]
 
 [[candidates]]
 id = "ce-krakow-krakow-1545"
@@ -7248,8 +7259,8 @@ scope = "western-original-source-trajectory"
 id = "mainz"
 title = "Mainz trajectory"
 status = "selected-catalogue-witness-census-documented"
-sources = ["mainz-usuarium", "german-swiss-weale1886", "german-swiss-weale1928", "mainz-usuarium-book-28", "wr-mdz-bsb00032958", "wr-mdz-bsb00002033"]
-candidate_ids = ["mainz-medieval", "mainz-printed-series", "mainz-usuarium-28", "ce-mainz-c1503-pruess-bsb00002033"]
+sources = ["mainz-usuarium", "german-swiss-weale1886", "german-swiss-weale1928", "mainz-usuarium-book-28", "wr-mdz-bsb00032958", "wr-mdz-bsb00002033", "wr-columbia-canon-1458", "wr-gw-m23863"]
+candidate_ids = ["mainz-medieval", "mainz-printed-series", "mainz-usuarium-28", "ce-mainz-c1503-pruess-bsb00002033", "mainz-canon-missae-1458"]
 remaining_work = "Resolve duplicate and disputed catalogue entries; acquire/inspect whole witnesses, compare prayers, readings, chants, Ordinary, calendar and rubrics; read approval and local reception evidence."
 scope = "western-original-source-trajectory"
 
@@ -44814,3 +44825,35 @@ chronology_start = 1890
 chronology_end = 1900
 chronology_kind = "publication-witness-date"
 chronology_certainty = "1900 from a survey; 1890 not confirmed"
+
+[[sources]]
+id = "wr-columbia-canon-1458"
+url = "https://archive.org/details/ldpd_in00034280288_000"
+type = "acquired-original-facsimile"
+inspection = "Internet Archive images n184-n201 (nine vellum leaves of the Canon Missae of about 1458 at Columbia University), read in full on 2026-12-23."
+
+[[sources]]
+id = "wr-gw-m23863"
+url = "https://www.gesamtkatalogderwiegendrucke.de/docs/M23863.htm"
+type = "bibliographic-catalogue"
+inspection = "GW M23863 opened on 2026-12-23: Canon Missae, Mainz, Fust and Schöffer, about 1458; copies and fragments listed, among them nine leaves in the Butler Library, New York."
+
+[[candidates]]
+id = "mainz-canon-missae-1458"
+family = "historic-mainz-use"
+title = "Canon Missae ([Mainz: Johann Fust and Peter Schöffer, about 1458]), nine leaves at Columbia University"
+kind = "printed-missal"
+status = "original-images-inspected-bounded"
+sources = ["wr-columbia-canon-1458", "wr-gw-m23863"]
+qualification = "A Canon with the Order of Mass from the Gloria, printed by itself so that it could be bound into a Missal. It names no diocese. It stands with the books of Mainz because it was printed there and because its Offertory and communion prayers are those of the Mainz Missal of 1482. Undated; Wallau (1904) places it between August 1457 and August 1459. The parts of the Order of Mass on the nine leaves are a bounded constituent of 42 units, read by two readers on 2026-12-23; the leaves with the Sanctus and the Canon before Quam oblationem are lost."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "documented-book-state; bounded text compared"
+date = "about 1458"
+date_role = "printing range from the state of the initials"
+chronology_start = 1457
+chronology_end = 1459
+chronology_kind = "printed-witness-publication"
+chronology_certainty = "undated print; range of Wallau 1904"
+transcription_status = "order-of-mass-and-canon-from-quam-oblationem-on-nine-leaves; whole-book-not-transcribed"
+source_library_edition_id = "edition.catholic-church.canon-missae.1458-mainz-fust-schoeffer"
+source_library_artifact_ids = ["artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-facsimile-f11630ea", "artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-reading-e158c099"]

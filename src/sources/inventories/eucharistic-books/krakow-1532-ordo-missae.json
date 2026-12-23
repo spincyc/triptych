@@ -1,0 +1,1597 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "krakow-1532-ordo-missae",
+  "title": "Kraków Missal, Venice 1532: the Order of Mass with the Canon",
+  "scope": "The Order of Mass with the Canon in the Missal printed at Venice, Peter Liechtenstein, August 1532, at the expense of Michael Wechter, bookseller of Kraków: ff. 164r-166v and 187r-192r, from the Gloria, f. 164r col. 1 to the prayer \"Placeat tibi\", f. 192r. It has 63 units, with prayers and directions on separate lines. The Canon is part of this book, between the Sanctus and the introduction to the Lord’s Prayer. Read from two copies, because the Wrocław copy lacks ff. 186-192. The book prints two orders of the offertory, first \"more Romane ecclesie\" and then \"iuxta antiquam consuetudinem diocesis Cracoviensis\", and one Canon and one set of communion prayers for both. Units of the first order have names that end in -more-romano. Words added by hand in either copy are left out. Where the book prints only first words, or cuts a conclusion short, only the printed words are given (1 unit). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (western-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "western-collations-2026-12:krakow-1532-tomicki"
+  ],
+  "catalogue_witness_ids": [
+    "western:ce-krakow-krakow-1532"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The prefaces themselves, with the seasonal forms of Communicantes and Hanc igitur, the common preface on f. 166v, and the notated Kyrie, Gloria, Pater noster and dismissals (ff. 167r-185v)",
+    "The thanksgiving after Mass, \"Recessus altaris\" (f. 192v)",
+    "All propers, calendar, lectionary and other matter outside these pages",
+    "Handwriting, running heads, folio numbers, signatures, woodcuts and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Venice, August 1532",
+    "start_year": 1532,
+    "end_year": 1532,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-colophon",
+        "locus": "F. 388r, colophon: Missale secundum consuetudinem alme Ecclesie Cracoviensis feliciter explicit. Anno Domini M.D.xxxij. Mense Augusti. Venetijs impressum per Petrum Liechtenstein."
+      },
+      {
+        "source_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-title-page",
+        "locus": "Title page: Missale Secundum Ritum Insignis Ecclesie Cathedralis Cracoviensis Noviter Emendatum"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/krakow-1532-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/krakow-1532-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "krakow-1532-ossolineum-pages",
+      "edition_id": "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein",
+      "artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "scope_pages": [
+        [
+          1,
+          6
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile",
+          "locus": "Page file pp. 1-6: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    },
+    {
+      "id": "krakow-1532-czartoryski-pages",
+      "edition_id": "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein",
+      "artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "scope_pages": [
+        [
+          4,
+          14
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-second-copy",
+          "locus": "Page file pp. 4-14: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praeparatio-gloria",
+      "text_sha256": "0f50d1ff12c57fab37497fdcfae964ecb2119b464320c72ef4d611d1951c7a58",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-de-beata-virgine",
+      "slot": "gloria-de-beata-virgine",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-de-beata-virgine"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praeparatio-gloria-de-beata-virgine",
+      "text_sha256": "d3d04242df825d204a6731b40a986fcc4883c9ea8ceac5a0417f240ae0eb3b27",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-evangelium-credo",
+      "text_sha256": "2f0fdb0ed2380ea49003c471a199bf71b28890b2be3db4be8002ae8225a41da8",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater-more-romano",
+      "slot": "oratio-suscipe-sancte-pater-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater-more-romano"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-suscipe-sancte-pater-more-romano",
+      "text_sha256": "0316a83f4a38ba1f74fd1254535906dc6ffce678e73dae72ee9ad839242a5cf2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae-more-romano",
+      "slot": "oratio-deus-qui-humanae-substantiae-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae-more-romano"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-deus-qui-humanae-substantiae-more-romano",
+      "text_sha256": "059eb2a4074679a3e2d14e459d01a2675ed5e517dd12a8dcd48f5811f00f88d4",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem-more-romano",
+      "slot": "oratio-offerimus-tibi-calicem-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem-more-romano"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-offerimus-tibi-calicem-more-romano",
+      "text_sha256": "43da84e450116334583826f6660543a05fcd9f579093c9952ba01c74b29c386d",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis-more-romano",
+      "slot": "oratio-in-spiritu-humilitatis-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis-more-romano"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-in-spiritu-humilitatis-more-romano",
+      "text_sha256": "9ccba3e7059923897f5f992254963ee26ad5c8ecd0ab600d612ef760f26d9c2f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator-more-romano",
+      "slot": "oratio-veni-sanctificator-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator-more-romano"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-veni-sanctificator-more-romano",
+      "text_sha256": "44be7d83ec0ea691206ecc826c47cf280c98fdfb30030d27f0d59c6efe2f2425",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem-more-romano",
+      "slot": "oratio-per-intercessionem-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem-more-romano"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-per-intercessionem-more-romano",
+      "text_sha256": "f0d167090b321b2bd98f7e81a49b804352ad7a04419643110b66db68a09facfc",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud-more-romano",
+      "slot": "oratio-incensum-istud-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud-more-romano"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-incensum-istud-more-romano",
+      "text_sha256": "a59032c9bbd3fa48a8c2297e495de3c123e66fcf68c092416b488fe3b7f61064",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine-more-romano",
+      "slot": "psalmus-dirigatur-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur-more-romano"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-psalmus-dirigatur-more-romano",
+      "text_sha256": "e574327f4b756673ea516f8b5ac135e8b759369d48b8f72740c115517c6b09c3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.accendat-in-nobis-more-romano",
+      "slot": "oratio-accendat-in-nobis-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-accendat-in-nobis-more-romano"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-accendat-in-nobis-more-romano",
+      "text_sha256": "fbc4e0a484f6ed61e0ff67f372205006c98ba9a9c57717842707126d243ae068",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo-more-romano",
+      "slot": "psalmus-lavabo-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo-more-romano"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-psalmus-lavabo-more-romano",
+      "text_sha256": "9cde53ed2d94a09b3a8afa4552fefd488e1f224e6609ede5fcfad0b631e6a303",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas-more-romano",
+      "slot": "oratio-suscipe-sancta-trinitas-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas-more-romano"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-suscipe-sancta-trinitas-more-romano",
+      "text_sha256": "ecfd153932f1e1a5ef6d43fd9c08ce124d21c5052c94e5594da89a8007af1078",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres-more-romano",
+      "slot": "orate-fratres-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres-more-romano"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-orate-fratres-more-romano",
+      "text_sha256": "3a5af3a762e99ff3d7b071325ab20ee4de38aeb5f00b05189c8158a4a7d355d2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus-more-romano",
+      "slot": "suscipiat-dominus-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus-more-romano"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-suscipiat-dominus-more-romano",
+      "text_sha256": "575f63c1b151dc0ccd6f538c8a44a066b562490c69afb315441bf97f946a370d",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae-more-romano",
+      "slot": "rubrica-secretae-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae-more-romano"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-rubrica-secretae-more-romano",
+      "text_sha256": "ff699bbc5ada2c10e5889ffb6b3a18c92a8327cf521ff8b7aaaa2fcbf5cbe0a4",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus-more-romano",
+      "slot": "dialogus-praefationis-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis-more-romano"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praefatio-dialogus-praefationis-more-romano",
+      "text_sha256": "611b40348a7429082c40f3765c5491c3fc663cb95435b46d73c0a786291eb8c0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-sanctus-more-romano",
+      "slot": "rubrica-sanctus-more-romano",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-sanctus-more-romano"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praefatio-rubrica-sanctus-more-romano",
+      "text_sha256": "691e0082f67b5554fb293f86b752a5678a9b91d65cd7c1f738385b1bda57a88c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "1afb09898359f1fdf554b247e3fe3de88fe9f23d1eadd589572fa0a082fc65fa",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "b32a1faf0087646cd4857025850c5d02d740c48b7c119d4104451fcb7867f03c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sancte-spiritus",
+      "slot": "veni-sancte-spiritus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "veni-sancte-spiritus"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-veni-sancte-spiritus",
+      "text_sha256": "8577bbd759e1b6d79d6e9cd4e8ed382df3d13aa74082a0fd97d44f4990e46677",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.sanctifica-quaesumus",
+      "slot": "sanctifica-quaesumus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "sanctifica-quaesumus"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-sanctifica-quaesumus",
+      "text_sha256": "9e8990fa80f856f5d83388df159270201d68e552edbc0ad008d7f907ad4b6667",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "0f9301faa330f25fb9fdcbd115fcff5e6961dc8969eea3762749845e943b563a",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-orate-fratres",
+      "text_sha256": "0e5dbd2401e1bd3de070a9b2de1627305b8221e617adfeed276205342dcab340",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "a87e82f2a7ad846e2ea1f626726ab17000a76eefdd43549379dc6e26aa1a0fd2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "521d0a74dffb4a0baf710ff915543fca44379c375268aa88e68be7662b7f17f2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praefatio-sanctus",
+      "text_sha256": "c19a4be3f0b705198193c7a7beb362a508aa811c53194ffacf84df79d6482129",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-lotio-manuum",
+      "slot": "rubrica-lotio-manuum",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-lotio-manuum"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "krakow-1532-ossolineum-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-praefatio-rubrica-lotio-manuum",
+      "text_sha256": "d47d30e3b237f79e2055a1b32908dd79af229aaf9ba9502172689c8374d93038",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831",
+      "verified_against_artifact_sha256": "ab35683181361c840b95298241b82bf2599017085100012d14817cd0255269ec"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-te-igitur",
+      "text_sha256": "f65de55aa4de89d114fe8c12ed7d808a37e1471a359edbef8cfecd9823621656",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-memento-vivorum",
+      "text_sha256": "0f68bcb50f09a682fa7b2039216683e1c38204d39cdb648a4f404563ccb440d4",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-communicantes",
+      "text_sha256": "ff3c602e0915205904777e91a6df6e083e50c5e1e050439db11cdd51415c43f3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-hanc-igitur",
+      "text_sha256": "e016801123111827028491724b81ffdd94190d5ddec454b5573ff5c3d7fcad23",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-quam-oblationem",
+      "text_sha256": "677648e6235805115f008a9deab0699c7891514f903c71afe80081abdfbc959e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-qui-pridie",
+      "text_sha256": "131ffe63c2b88f9ba1ee64caf089b324d722b1a16506f8b7f712e2fa51d04ec3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-simili-modo",
+      "text_sha256": "7bcfeb3170ddf13b16eb2f659e757a7aa371e8263c5c4a518e2e719c7a0d5fd7",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-unde-et-memores",
+      "text_sha256": "6ac46b2a264cf093ac819a3e1ab3d661dc1fc5ae0fb204be05c92791b56b86c0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-supra-quae",
+      "text_sha256": "b550539278953023674aee31a0970a6c59544dc1d419f7fc3d1ef17c23f69931",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-supplices",
+      "text_sha256": "4a5c0d39a92f615e47079d030020efa6ffea9e591988e5fc55fe2bd760dc3a21",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          8,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-memento-defunctorum",
+      "text_sha256": "a94a8c2a7f11d27ee68183ca327ff8fb7150358ccb823f368bfbd0b64c2de5c5",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-nobis-quoque",
+      "text_sha256": "5ce2e13a0d9f960dd1a0006479eafbbe64088e433062ec0fd7a73f148d949711",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-per-quem",
+      "text_sha256": "be98760946c6a956e5ced6b0a44a02e95a3bbaa5692e1883bed8b9bf5993df25",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-per-ipsum",
+      "text_sha256": "f05591d72e1737052b5839a85b86406e625e2c717b07e0ffac9bdd10d49230de",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-canon-concluding-response",
+      "text_sha256": "4cdb69ebc562bbde63b612a0a791d7766b87e3f6ad8e958e423250f509900982",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f091e5346d4884513f636fdef1b554cc9a2d7f5fe9507635841ad0e282642f94",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-pater-noster",
+      "text_sha256": "030516a4948c48565bbc55b290688bc31be6f69f9581f9a5d798964d8dc18412",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-libera-nos",
+      "text_sha256": "64852edd3ac3cdae8b3f41ee32cf2ba48068646a86b489a323d441ca30cb83b9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-pax-domini",
+      "text_sha256": "449610e7caa651c6dfed8de09a822d1f90df3666301c6b56ef876693df8d3acc",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-haec-commixtio",
+      "text_sha256": "b085724254ce4913e5dcedfb15a7d3b383df22c43664934b5664f3135ec80bc3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-agnus-dei",
+      "text_sha256": "a86a90436fd675c3f55e736e4e4ccf2510687ba6843df81607918397cea13e6d",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "4dbb7602e49ad2d7e0f6903b20ce5343f303e4ba5e713fec5b4f736e1d951487",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-pax-tecum",
+      "text_sha256": "42bfe0e9185a0b9501a54a5d81641d0dfda0b7b2b8fdf0a087454ce7ede186f0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-agnus-dei-defunctorum",
+      "text_sha256": "88f7526a1375948611d01a2f65b8e6bb4ab3bfe5e9ab48b7e8c00db270af96b3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "b21420254e8cbeca08483888b23472199d2f05cc781a919ecdbd2a932178235a",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "d612e7527706162c86a35f9eb68be89752c6d380d60e5c57449c9d23c63740b4",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-panem-caelestem",
+      "text_sha256": "b7bf32701f5f3cc992fea18ed881d7545f25567ee6385a8b03e5c829739b3989",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "d40ddad422f879644393b2af51ab3ef0bb4f4fc1a0799bd65349918cadb1163b",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-corpus-domini",
+      "text_sha256": "e7e16d8ca02fe110064dbc484124f4ffc07e164a45e019866a2d31ac54993afe",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-quid-retribuam",
+      "text_sha256": "7f4d48525cc39828c0f2d0f78d1740360c8bc8ef01d01c3b24a4e24350430409",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-sanguis-domini",
+      "text_sha256": "a0fe400f2c8d9186b423a88ad39b5de4b25f527bd38455d6d42a9dd6417eb54f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "d955461cc651ce64bd926f62316573859654ed9430c4b988d6d4091baa39ba36",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "4be2d8ada51905ddd03cd837e806bb3d966f98c11340083a449cba10f1a7844e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1532-czartoryski-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "d1edbdc2988d1c2aaa485292d43797ec448c3a5dfd9a18b48fa054350e0374cb",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13",
+      "verified_against_artifact_sha256": "ef917d13abc353694d73a619954d278d852119ca3fb5dcd0a29e0907aab406c3"
+    }
+  ]
+}

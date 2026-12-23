@@ -77,7 +77,7 @@
       "title": "Missale juxta ritum sacri ordinis Praedicatorum S. P. N. Dominici (Rome, 1604)",
       "url": "https://archive.org/details/bub_gb_lefoIUlq2sgC",
       "kind": "primary-book",
-      "inspection": "Page images inspected: title (PDF 3), Clement VIII brief (PDF 5–6), Xavierre letter (PDF 7), pp. 238–239 (PDF 314–315).",
+      "inspection": "Page images inspected: title (PDF 3), Clement VIII brief (PDF 5–6), Xavierre letter (PDF 7), pp. 238–239 (PDF 314–315). Read in full on 2026-12-23 by two readers for the registered text dominican-1604-ordo-missae: leaves n223-n225, n240-n242, n248-n249 and n251-n255.",
       "checked_on": "2026-10-16",
       "status": "inspected",
       "limitations": "The year in the title is that of the printing. The brief printed in it is dated 2 April 1602 and the letter 17 February 1603. Only some Masses were compared; this is not a complete transcription."
@@ -87,7 +87,7 @@
       "title": "Missale secundum ordinem fratrum Praedicatorum iuxta decreta Capituli Generalis anno 1551 Salmanticae celebrati reformatum (Venice: Giunta, 1553), BSB",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10869682",
       "kind": "primary-book",
-      "inspection": "BSB IIIF page images viewed 2026-10-21: title canvas 5 (title and imprint read at 900 px); Sundays after Trinity canvases 270-281, with canvases 276-277 (Dominica septima, Suscepimus Deus) read at 1400 px. Second check 2026-10-21: fols 113r–114r (canvases 267–269), including the fol. 114r Sunday-renumbering rubric, and canvases 276–277 re-read from freshly fetched BSB images.",
+      "inspection": "BSB IIIF page images viewed 2026-10-21: title canvas 5 (title and imprint read at 900 px); Sundays after Trinity canvases 270-281, with canvases 276-277 (Dominica septima, Suscepimus Deus) read at 1400 px. Second check 2026-10-21: fols 113r–114r (canvases 267–269), including the fol. 114r Sunday-renumbering rubric, and canvases 276–277 re-read from freshly fetched BSB images. Read in full on 2026-12-23 by two readers for the registered text dominican-1553-ordo-missae: canvases 206-208, 216-217 and 221-224.",
       "checked_on": "2026-10-21",
       "status": "inspected",
       "limitations": "One Mass and those next to it were read; the whole book was not compared. On image 276 the number at the head of the page has a later stroke by hand; the printed rubric reads Dominica septima."
@@ -97,7 +97,7 @@
       "title": "Missale iuxta ritum sacri ordinis Praedicatorum S. P. N. Dominici sub Hieronymo Xavierre recognitum (Rome: Alfonso Ciacconi, apud Carolum Vulliettum, 1603), BSB",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10164238",
       "kind": "primary-book",
-      "inspection": "BSB IIIF page images viewed 2026-10-21: title canvas 7 (read at 900 px), Clement VIII brief and Xavierre letter canvases 9-11 (thumbnails), pp. 237-275 (canvases 306-345), with pp. 263-264 (canvases 333-334) read at 1300 px.",
+      "inspection": "BSB IIIF page images viewed 2026-10-21: title canvas 7 (read at 900 px), Clement VIII brief and Xavierre letter canvases 9-11 (thumbnails), pp. 237-275 (canvases 306-345), with pp. 263-264 (canvases 333-334) read at 1300 px. Read in full on 2026-12-23 by two readers for the registered text dominican-1603-ordo-missae: canvases 243, 244, 251, 261, 262 and 268-273.",
       "checked_on": "2026-10-21",
       "status": "inspected",
       "limitations": "Not printed from the same type as the book of 1604 (Suscepimus at pp. 263-264 rather than 238-239). Whether 1603 is the first printing of the Xavierre revision is not established; a second BSB copy dated 1603 (bsb11057591) was not read. Manuscript chant leaves are bound into this copy."
@@ -708,7 +708,8 @@
         "propers",
         "lectionary",
         "calendar",
-        "anaphoras"
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:dominican-1553-venice-giunta"
@@ -716,7 +717,10 @@
       "witness_label": "Missale secundum ordinem fratrum Praedicatorum, Venice: Giunta, 1553; BSB",
       "summary": "The title declares the missal reformed according to the decrees of the general chapter held at Salamanca in 1551 and apostolically approved. Suscepimus Deus is headed Dominica septima (counted post octavam Trinitatis under the fol. 114r renumbering rubric) and keeps the collect Deus cuius providentia, the epistle Debitores sumus and the Gospel Attendite a falsis prophetis.",
       "text_coverage": "partial",
-      "text_binding": "native-book:dominican-1553-canon",
+      "text_bindings": [
+        "native-book:dominican-1553-canon",
+        "native-book:dominican-1553-ordo-missae"
+      ],
       "evidence": [
         {
           "source_id": "latin-uses:dom1553",
@@ -727,9 +731,14 @@
           "source_id": "latin-uses:dom1553",
           "locus": "BSB canvases 276-277, Dominica septima",
           "claim": "Introit Suscepimus Deus; collect Deus cuius providentia; Romans 8 Debitores sumus; Matthew 7 Attendite a falsis prophetis; the preceding Mass ends with the same Sicut in holocausto offertory as in 1550."
+        },
+        {
+          "source_id": "latin-uses:dom1553",
+          "locus": "Ff. 82v-83v, 87v-88r, 90r-90v and the leaf after f. 90 (numbered 92)",
+          "claim": "The Order of Mass outside the Canon was transcribed in 29 sections, from the heading before the confession, f. 82v col. 1 to the notated dismissals on the verso of the leaf numbered 92, and compared with a separate reading of the page images on 23 December 2026. The rest of the Missal is not covered."
         }
       ],
-      "limitations": "Only one Mass was checked. The title claims a reform by the chapter, but this does not show which parts the chapter of 1551 changed.",
+      "limitations": "One Mass, the Canon and the Order of Mass were checked. The title claims a reform by the chapter, but this does not show which parts the chapter of 1551 changed.",
       "reception": "A printed missal for the Order; reception in particular provinces is not established."
     },
     {
@@ -747,7 +756,8 @@
         "propers",
         "lectionary",
         "calendar",
-        "anaphoras"
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:dominican-1603-rome-ciacconi"
@@ -755,7 +765,10 @@
       "witness_label": "Missale iuxta ritum sacri ordinis Praedicatorum, Rome: Ciacconi apud Vulliettum, 1603; BSB",
       "summary": "Already in 1603 Suscepimus Deus stands under Dominica sexta post octavas Trinitatis with the collect Largire nobis, the epistle Debitores sumus and the unjust-steward Gospel of Luke 16, as in the 1604 printing.",
       "text_coverage": "partial",
-      "text_binding": "native-book:dominican-1603-canon",
+      "text_bindings": [
+        "native-book:dominican-1603-canon",
+        "native-book:dominican-1603-ordo-missae"
+      ],
       "evidence": [
         {
           "source_id": "latin-uses:dom1603",
@@ -766,9 +779,14 @@
           "source_id": "latin-uses:dom1603",
           "locus": "pp. 263-264, BSB canvases 333-334",
           "claim": "Dominica sexta: introit Suscepimus Deus; collect Largire nobis quaesumus Domine semper spiritum cogitandi; Romans 8 Debitores sumus; Luke 16 Homo quidam erat dives qui habebat villicum."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Pp. 179-181, 191-192 and 198-203",
+          "claim": "The Order of Mass outside the Canon was transcribed in 30 sections, from the heading before the confession, p. 179 col. 2 to the notated dismissals on p. 203, and compared with a separate reading of the page images on 23 December 2026. The rest of the Missal is not covered."
         }
       ],
-      "limitations": "Only one Mass was read. The printings of 1603 and 1604 are set differently, so 1603 is the earliest known date for this new combination of texts, not proof of the first printing.",
+      "limitations": "One Mass, the Canon and the Order of Mass were read. The printings of 1603 and 1604 are set differently, so 1603 is the earliest known date for this new combination of texts, not proof of the first printing.",
       "reception": "The same Xavierre revision as in the printing of 1604. How far it was used is not known."
     },
     {
@@ -795,7 +813,10 @@
       "witness_label": "Missale juxta ritum sacri ordinis Praedicatorum S. P. N. Dominici, Rome, ex typographia Alfonsi Ciacconi, apud Carolum Vulliettum, 1604",
       "summary": "Suscepimus Deus now has Largire nobis as collect and the unjust-steward Gospel, with its heading moved to Dominica sexta after the octave of Trinity.",
       "text_coverage": "partial",
-      "text_binding": "native-book:dominican-1604-canon",
+      "text_bindings": [
+        "native-book:dominican-1604-canon",
+        "native-book:dominican-1604-ordo-missae"
+      ],
       "evidence": [
         {
           "source_id": "latin-uses:dom1604",
@@ -811,9 +832,14 @@
           "source_id": "latin-uses:dom1604",
           "locus": "1604 pp. 238–239 (PDF 314–315), Suscepimus Deus",
           "claim": "The revised combination is directly visible."
+        },
+        {
+          "source_id": "latin-uses:dom1604",
+          "locus": "Pp. 160-162, 177-179, 185-186 and 188-192",
+          "claim": "The Order of Mass outside the Canon was transcribed in 30 sections, from the heading before the confession, p. 160 col. 2 to the notated dismissals on p. 192, and compared with a separate reading of the page images on 23 December 2026. The rest of the Missal is not covered."
         }
       ],
-      "limitations": "The change was made before this printing. The year 1604 is not given as that of the first promulgation or the first revised edition. Only the Mass named was compared.",
+      "limitations": "The change was made before this printing. The year 1604 is not given as that of the first promulgation or the first revised edition. The Mass named, the Canon and the Order of Mass were compared.",
       "reception": "Clement VIII’s brief dated 2 April 1602 preserves the Order’s rite while authorizing conformity in specified matters. Its adoption windows depend on place and availability of copies; actual local uptake is not established."
     },
     {
@@ -2543,17 +2569,17 @@
           "component": "ordinary",
           "before": "Libera: 'et beatis apostolis tuis ... cum omnibus sanctis'.",
           "after": "Libera: 'cum beatis Apostolis ... & omnibus Sanctis'.",
-          "locus_before": "1553 f. 91v, canvas 222",
-          "locus_after": "1603 p. 178, leaf n246",
+          "locus_before": "1553 f. 90v col. 2 and the next recto (numbered 92), canvases 222-223",
+          "locus_after": "1603 p. 200, canvas 270",
           "evidence": [
             {
               "source_id": "latin-uses:dom1553",
-              "locus": "F. 91v, BSB canvas 222",
+              "locus": "F. 90v col. 2 and the next recto (numbered 92), BSB canvases 222-223",
               "claim": "Libera."
             },
             {
-              "source_id": "western-collations-2026-12:ordo-dominican-1603",
-              "locus": "P. 178, leaf n246",
+              "source_id": "latin-uses:dom1603",
+              "locus": "P. 200, BSB canvas 270",
               "claim": "Libera."
             }
           ]
@@ -2563,7 +2589,7 @@
           "before": "Domine Iesu Christe: 'obedire mandatis ... nunquam in perpetuum separari'.",
           "after": "'inhaerere mandatis ... numquam separari'.",
           "locus_before": "1553 f. 92r, canvas 223",
-          "locus_after": "1603 pp. 178-179",
+          "locus_after": "1603 p. 201, canvas 271",
           "evidence": [
             {
               "source_id": "latin-uses:dom1553",
@@ -2571,8 +2597,8 @@
               "claim": "Communion prayer."
             },
             {
-              "source_id": "western-collations-2026-12:ordo-dominican-1603",
-              "locus": "Pp. 178-179",
+              "source_id": "latin-uses:dom1603",
+              "locus": "P. 201, BSB canvas 271",
               "claim": "Communion prayer."
             }
           ]
@@ -2582,7 +2608,7 @@
           "before": "Placeat: 'hoc sacrificium ... Qui vivis'.",
           "after": "Placeat: 'sacrificium ... Per Christum Dominum nostrum'.",
           "locus_before": "1553 f. 92r, canvas 223",
-          "locus_after": "1603 p. 179",
+          "locus_after": "1603 p. 201 col. 2, canvas 271",
           "evidence": [
             {
               "source_id": "latin-uses:dom1553",
@@ -2590,8 +2616,8 @@
               "claim": "Placeat."
             },
             {
-              "source_id": "western-collations-2026-12:ordo-dominican-1603",
-              "locus": "P. 179",
+              "source_id": "latin-uses:dom1603",
+              "locus": "P. 201 col. 2, BSB canvas 271",
               "claim": "Placeat."
             }
           ]
@@ -2621,7 +2647,13 @@
       ],
       "limitations": "The printings of Bettini (1576) and Castrucci (1596/1600) were not checked, so the change may be older than the Xavierre revision. The Mass moves by one Sunday; this is not a change of name, for 1603 begins the series after the octave one Mass later than 1553. The epistle Debitores sumus stays the same. The secret (1553 Deus qui legalium → 1603 Suscipe … de tua largitate) and the postcommunion (Tua nos → Sit nobis Domine reparatio) also differ but are not listed as changes. A direct comparison of the collect in 1550 and 1604 (1550 fols 125r–125v against 1604 pp. 238–239) is shown elsewhere on this site; it spans more books than this step.",
       "comparison_ids": [
-        "dominican-1553-to-1603-canon"
+        "dominican-1553-to-1603-canon",
+        "dominican-1553-1603-ordo-missae-praeparatio",
+        "dominican-1553-1603-ordo-missae-evangelium",
+        "dominican-1553-1603-ordo-missae-offertorium",
+        "dominican-1553-1603-ordo-missae-praefatio",
+        "dominican-1553-1603-ordo-missae-communio",
+        "dominican-1553-1603-ordo-missae-conclusio"
       ],
       "historical_parentage": "unestablished"
     },
@@ -2643,17 +2675,17 @@
           "component": "ordinary",
           "before": "'a cunctis iniquitatibus'.",
           "after": "'ab omnibus iniquitatibus'.",
-          "locus_before": "1603 pp. 178-179",
-          "locus_after": "1604 pp. 188-190, leaves n251-n253",
+          "locus_before": "1603 p. 201, canvas 271",
+          "locus_after": "1604 p. 189, leaf n252",
           "evidence": [
             {
-              "source_id": "western-collations-2026-12:ordo-dominican-1603",
-              "locus": "Pp. 178-179",
+              "source_id": "latin-uses:dom1603",
+              "locus": "P. 201, BSB canvas 271",
               "claim": "Domine Iesu Christe."
             },
             {
               "source_id": "latin-uses:dom1604",
-              "locus": "Pp. 188-190",
+              "locus": "P. 189, leaf n252",
               "claim": "Domine Iesu Christe."
             }
           ]
@@ -2671,9 +2703,15 @@
           "claim": "Same combination in 1604."
         }
       ],
-      "limitations": "The Mass Suscepimus agrees in both. In the communion rite one reading differs. Other parts were not examined. The pages of 1604 (pp. 238–239, PDF 314–315) are also used in the comparison of the collect with the book of 1550. The collect itself changed between 1553 and 1603.",
+      "limitations": "The Mass Suscepimus agrees in both. The Canon and the Order of Mass are compared word for word on this page; only one of their differences, in the communion rite, is listed here. Other parts were not examined. The pages of 1604 (pp. 238–239, PDF 314–315) are also used in the comparison of the collect with the book of 1550. The collect itself changed between 1553 and 1603.",
       "comparison_ids": [
-        "dominican-1603-to-1604-canon"
+        "dominican-1603-to-1604-canon",
+        "dominican-1603-1604-ordo-missae-praeparatio",
+        "dominican-1603-1604-ordo-missae-evangelium",
+        "dominican-1603-1604-ordo-missae-offertorium",
+        "dominican-1603-1604-ordo-missae-praefatio",
+        "dominican-1603-1604-ordo-missae-communio",
+        "dominican-1603-1604-ordo-missae-conclusio"
       ],
       "historical_parentage": "unestablished"
     },

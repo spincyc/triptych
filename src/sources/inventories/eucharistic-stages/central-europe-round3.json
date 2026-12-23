@@ -8,7 +8,7 @@
       "id": "central-europe-round3:mainz",
       "label": "Mass books of Mainz",
       "family": "latin",
-      "scope": "A medieval summer-part manuscript and one identified Mainz print, not the whole printed series.",
+      "scope": "A medieval summer-part manuscript, the Canon printed at Mainz about 1458 and one identified Mainz Missal of 1482, not the whole printed series.",
       "coverage_note": "It is not said that the book of 1482 follows directly on the Frankfurt manuscript; other dated prints still have to be compared."
     },
     {
@@ -335,7 +335,7 @@
       "title": "BSB Rar. 957, Missale Moguntinum, [Würzburg: Georg Reyser 1482] (MDZ bsb00032958)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032958",
       "kind": "primary-book",
-      "inspection": "Canvases 7–8 (mandate of Archbishop Diether von Isenburg dated Aschaffenburg, Monday after Laetare 1482) and calendar canvases 9–12 (January–April) viewed 2026-10-21. May and June calendar pages (canvases 13–14) viewed at full size 2026-10-22.",
+      "inspection": "Canvases 7–8 (mandate of Archbishop Diether von Isenburg dated Aschaffenburg, Monday after Laetare 1482) and calendar canvases 9–12 (January–April) viewed 2026-10-21. May and June calendar pages (canvases 13–14) viewed at full size 2026-10-22. Canvases 239, 266 and 268-271 (Offertory and communion prayers) viewed 2026-12-23.",
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Printer and place are catalogue-supplied; the dating clause gives the mandate date, not a separate colophon."
@@ -419,6 +419,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "One scholar's account. Its origin in southern France disagrees with Novak (Ravenna) and Gavinelli (central Italy)."
+    },
+    {
+      "id": "central-europe-round3:source-canon-1458-columbia",
+      "title": "Canon Missae ([Mainz: Fust and Schöffer, about 1458]), nine vellum leaves at Columbia University, New York, bound into its copy of the Missale Cracoviense of 1484",
+      "url": "https://archive.org/details/ldpd_in00034280288_000",
+      "kind": "primary-book",
+      "inspection": "Read in full on 2026-12-23 by two readers for the registered text mainz-1458-canon-missae: leaves n184-n201 (ff. 92r-100v by the pencil numbers).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Nine leaves of twelve. The leaves have no title, printer or date. Four pages were compared with the Oxford copy in the reproduction of 1904."
+    },
+    {
+      "id": "central-europe-round3:source-canon-1458-study-1904",
+      "title": "Heinrich Wallau and Franz Falk, Der Canon Missae vom Jahre 1458 der Bibliotheca Bodleiana zu Oxford (Veröffentlichungen der Gutenberg-Gesellschaft III, Mainz 1904)",
+      "url": "https://archive.org/details/dasmainzerfragm00wallgoog",
+      "kind": "scholarship",
+      "inspection": "Read on 2026-12-23: pp. 37-51 (history, contents and dating) and plates V-XI (Oxford ff. 5b, 6a, 9a, 10b, 11a, 12a, 12b).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Plates II, III and IV are blank in this scan. The date is an inference from damage to the initials."
+    },
+    {
+      "id": "central-europe-round3:source-canon-1458-gw",
+      "title": "Gesamtkatalog der Wiegendrucke M23863: Canon Missae (Mainz: Johann Fust and Peter Schöffer, about 1458)",
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M23863.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "Entry opened: printer, date, copies and fragments, among them Oxford, Vienna and nine leaves in the Butler Library, New York.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue; printer and date are supplied, not printed in the book."
     }
   ],
   "stages": [
@@ -1199,6 +1229,57 @@
       ],
       "limitations": "Where the book was made is disputed. The manuscript itself was not seen.",
       "reception": "Not shown for the 12th century. Volarević supposes that Archbishop Bernard brought it to Split near the end of the century (p. 522), and says that no record proves it (p. 521)."
+    },
+    {
+      "id": "central-europe-round3:stage-mainz-canon-1458",
+      "tradition_id": "central-europe-round3:mainz",
+      "label": "Canon Missae printed at Mainz by Fust and Schöffer, about 1458",
+      "date_label": "about 1458",
+      "start_year": 1457,
+      "end_year": 1459,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The Order of Mass with the prefaces and the Canon, printed by itself to be bound into Missals; read in nine of its twelve leaves.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "western:mainz-canon-missae-1458"
+      ],
+      "witness_label": "Canon Missae, [Mainz: Fust and Schöffer, about 1458], GW M23863; nine leaves at Columbia University",
+      "summary": "A very early printed text of the Canon. The print holds the Order of Mass from the Gloria to the thanksgiving. A buyer could bind it into a Missal in place of worn leaves.",
+      "text_coverage": "partial",
+      "text_binding": "native-book:mainz-1458-canon-missae",
+      "evidence": [
+        {
+          "source_id": "central-europe-round3:source-canon-1458-columbia",
+          "locus": "Ff. 92r-93v and 96r-100r, leaves n184-n187 and n192-n200",
+          "claim": "The Order of Mass on these leaves was transcribed in 42 sections and compared with a separate reading of the page images. It holds the Gloria, the Creed, the Offertory, the dialogue before the Preface, the Canon from Quam oblationem and the communion prayers to Placeat."
+        },
+        {
+          "source_id": "central-europe-round3:source-canon-1458-study-1904",
+          "locus": "P. 43",
+          "claim": "The print is dated between 14 August 1457 and 29 August 1459 by damage to four initials; the author holds 1458 to be right."
+        },
+        {
+          "source_id": "central-europe-round3:source-canon-1458-study-1904",
+          "locus": "Pp. 38-39",
+          "claim": "Such copies were made to replace the worn part of a Missal; a bookseller’s list of 1469 or 1470 offers the Canon with its prefaces by itself."
+        },
+        {
+          "source_id": "central-europe-round3:source-canon-1458-gw",
+          "locus": "M23863",
+          "claim": "Names the printers and lists the copies, among them nine leaves in New York."
+        },
+        {
+          "source_id": "central-europe-round3:source-mdz-mainz1482",
+          "locus": "Canvases 239, 266 and 268-271",
+          "claim": "The Mainz Missal of 1482 prints the same Offertory prayers in the same order, with a few more, and the same communion prayers with nearly the same directions."
+        }
+      ],
+      "limitations": "Three leaves are lost: the last prefaces, the Sanctus, and the Canon from Te igitur to nearly the end of Hanc igitur. The Canon names no diocese. The study of 1904 says that it could serve many dioceses, because this part of the Mass was in the main the same for all. It stands here with the books of Mainz because it was printed there and because its prayers are those of the Mainz Missal of 1482; that likeness does not prove that it was made for Mainz.",
+      "reception": "No source seen says in which churches these copies were used."
     }
   ],
   "transitions": [

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1603-rome-ciacconi.ordo-facsimile-d9e47723"
+edition_id = "edition.order-of-preachers.missale.1603-rome-ciacconi"
+artifact_type = "facsimile-pdf-derivative"
+media_type = "application/pdf"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The identified 1603 printed text is public domain in the United States by expiration of its publication term. The Bayerische Staatsbibliothek digital images are supplied under No Copyright - Non-Commercial Use Only 1.0, https://rightsstatements.org/vocab/NoC-NC/1.0/ ; this is a rights statement, not a Creative Commons license. Noncommercial copying and redistribution retain that condition and attribution: München, Bayerische Staatsbibliothek, Res/2 Liturg. 234, bsb10164238. These source images and their derivative are excluded from Triptych’s CC BY 4.0 license. No unrestricted image reuse is asserted; the image condition is distinct from the public-domain historical Latin."
+rights_jurisdiction = "United States"
+source_url = "https://www.digitale-sammlungen.de/en/view/bsb10164238"
+provenance = "11 complete page images from the exact retained page-image package. PDF 1 = BSB canvas 243 (p. 179), sha256 9951ee9498e2c6fb979ecdcf7dcbbe2ac32ccd284e8764ad0964b6147b572f76; PDF 2 = BSB canvas 244 (p. 180), sha256 3cd65b2faeb08a913050a322cfe86fa5ece4679a288efad80229fbb89bd28805; PDF 3 = BSB canvas 251 (p. 181), sha256 7c3268063011c9a1474d539d0135604d985097c54be505395adf081163189953; PDF 4 = BSB canvas 261 (p. 191), sha256 9a9bb33250cd800d9d9c72a1523c23369fb4848e35338a8f5c49e43ef3f36886; PDF 5 = BSB canvas 262 (p. 192), sha256 4201f2fe797bec53b6a23693319463f3a1284eed7487cc5427a173771ee4ee66; PDF 6 = BSB canvas 268 (p. 198), sha256 8783e2f3a97165b6ac1085371670d233569cb19de0a9157825d462f4066096c2; PDF 7 = BSB canvas 269 (p. 199), sha256 d274ab4237a143b9b0828a098fa0e2ba9adcd455ffb0395a348b641e45b56e31; PDF 8 = BSB canvas 270 (p. 200), sha256 acc89fbfb64ed8468d5983de278b612b0f9ea8b2ce060ed47c5ae6661275bba7; PDF 9 = BSB canvas 271 (p. 201), sha256 b2179a01e1efecd717c2e758525cf0f73d8f262984ea92b2df307ca00515aac3; PDF 10 = BSB canvas 272 (p. 202), sha256 1284c83ea329d4c423fa3197774029bdfc50212e74f39998cba74fee68221051; PDF 11 = BSB canvas 273 (p. 203), sha256 83b6ba27f142ea5193e07d53dddced2de2e640aef240033c1f913af6acc7ae65."
+retrieved = "2026-12-23"
+sha256 = "d9e47723788acac2e548cecbe9b5b26ed03fce511d02493b804bc81cceb1286f"
+byte_size = 6529541
+path = "src/sources/works/order-of-preachers/missale/editions/1603-rome-ciacconi/artifacts/ordo-facsimile-d9e47723/ordo-pages.pdf"
+indexable = false
+page_count = 11
+derived_from = "artifact.order-of-preachers.missale.1603-rome-ciacconi.ordo-pages-575498b9"
+transformation = "ImageMagick decoded each exact package member, reduced it to at most 2000 pixels on the long side where it was larger, stripped metadata and wrote it as a quality-85 JPEG; a deterministic writer put one JPEG on each PDF page in package order. Colour is kept, because red and black ink distinguish directions from spoken words. JPEG is lossy; the provider's page files remain in the parent package. No crop, page omission, OCR or editorial text."

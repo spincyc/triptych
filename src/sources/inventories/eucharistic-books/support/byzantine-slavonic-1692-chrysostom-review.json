@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "byzantine-slavonic-1692-chrysostom",
+  "title": "Vilnius 1692: the Liturgy of St John Chrysostom, thirteen prayers on undamaged leaves: separate reading and comparison",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "AI second reader (register-slavonic lane, 2026-12-23), distinct from the transcribing lane and from the coordinator",
+  "checked_on": "2026-12-23",
+  "binding_sha256": "ee0b9bf2eb785940d497babecd45340d332843e4097f94ccb6ce1db80b485a28",
+  "extent_sha256": "d336ee44cf9246d42b7d7e5b1617c4120faa4158ba801b983c3142046210b112",
+  "witness_sha256": {
+    "vilnius-1692-pages": "21df01a73ee145f79b1c810929f5d4a43be9f14f1c9832c5f0722f1ce92af036"
+  },
+  "unit_sha256": {
+    "unit.ruthenian.chrysostom.anaphora.dialogue": "d066affd05e6e8b0c1a7585b1763d92c1e936042dee757cdbc6bcdecf76df33f",
+    "unit.ruthenian.chrysostom.anaphora.sanctus": "45559f8117a10102246258ead6da899e3d543cf0cb3163ff28655eedaac76ace",
+    "unit.ruthenian.chrysostom.anaphora.institution-cup": "fec9b75bcbd39be949e2dcc26a0c9b92975b8c09907081863de74ec57d1d894c",
+    "unit.ruthenian.chrysostom.anaphora.commemoration-saints": "0b1c0b95a2f5a2c598d4c434aea3315dde5f9ee3c0b54f108c1f0fa7801b9f07",
+    "unit.ruthenian.chrysostom.anaphora.intercession-episcopate": "2700deb3c1cbdd6ae12300c77deb3c5e15e8bb17de8a4bd03fc1b4db166776c2",
+    "unit.ruthenian.chrysostom.anaphora.intercession-world": "b429a7e52d48cf419c364134df8a3a0a5de983e3d9a7168f326b2232dbd03f62",
+    "unit.ruthenian.chrysostom.anaphora.intercession-city": "aea1cc75ce2edcafc0752fa9544793c9f13fb4a16d928f94e13ca9487e5fb54c",
+    "unit.ruthenian.chrysostom.anaphora.closing-ekphonesis": "f4127d6b3fb849c0e9e1968c1c5d0a482a2b557cdd2e91f605bc7cfbad935977",
+    "unit.ruthenian.chrysostom.fraction": "74d8c10f4b762b987e8b170291857645ae4a81e572c1563da64fb9f0b5e82030",
+    "unit.ruthenian.chrysostom.commixture": "c4e2fabf87e3f084d85756cfcd5f960a3a5262ee152b4accdb6a7c7b389e228e",
+    "unit.ruthenian.chrysostom.communion.prayers": "4bbf6fc235eb0407a5913792563206f95f56985f18a0f85a5724578751f0778e",
+    "unit.ruthenian.chrysostom.communion.priest-bread": "a8dbb6065de46f9c70747f7b50c00dcf91a364778524053d1cbbadfc65f9384d",
+    "unit.ruthenian.chrysostom.communion.invitation": "63040acfef2460c0a0dee6d60e99dc290bd81795c4f1b3f94f4df31db38d571c"
+  },
+  "literal_sha256": "5498d364a852b82bed2dc9d2eec0ec12bda6dca894f29cda4df38fee7f0ee3bb",
+  "scope": "Thirteen prayers of the Liturgy of St John Chrysostom in the Служебникъ printed at Vilnius in 1692, taken only where the leaf is whole and the print can be read to the end: eight prayers of the anaphora, and five from the breaking of the bread to the invitation. Every other part that was read is left out, because its leaf is torn, covered or mended by hand. The Creed with “and the Son”, the epiclesis and the words over the bread are among the parts left out; nothing in this book can show what they say. 13 units, with rubrics and spoken words on separate lines.",
+  "method": "A reader who had not made the transcription read every page of the book on the page images and wrote that reading to file before opening the text of that page. A program then compared the two readings word by word in their abbreviated form. Every difference was looked at again on an enlarged image, and the page decided.",
+  "method_limits": [
+    "Both readers are language models of the same family; a habit of reading that they share would not show as a difference. No human reader has checked the text.",
+    "Punctuation was compared only where a word differed. Accents, breathings and letter widths were not compared.",
+    "Capital letters were compared, but a difference of capital alone was not always enlarged.",
+    "One identified copy only."
+  ],
+  "counts": {
+    "semantic_units": 13,
+    "literal_lf_lines": 65,
+    "constituent_page_images": 8,
+    "words_compared": 759,
+    "words_that_agreed_before_settlement": 694,
+    "places_corrected": 22,
+    "places_corrected_in_the_written_out_text": 16
+  },
+  "words_that_still_differ": "49 words of the second reading differ from the settled text. Each was enlarged, and there the first reading was right.",
+  "findings_resolved": [
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.dialogue",
+      "images": [
+        219
+      ],
+      "working_text": "Бг҃е,",
+      "registered": "Бе҃,"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "images": [
+        221
+      ],
+      "working_text": "Х҃вꙋ,",
+      "registered": "Хв҃ꙋ,"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "images": [
+        221
+      ],
+      "working_text": "Х҃вꙋ,",
+      "registered": "Хв҃ꙋ,"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "images": [
+        221
+      ],
+      "working_text": "сіѧ",
+      "registered": "сіꙗ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-cup",
+      "images": [
+        221
+      ],
+      "working_text": "моѧ.",
+      "registered": "моꙗ."
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "images": [
+        224
+      ],
+      "working_text": "Апⷭлтѣй",
+      "registered": "Аплⷭтѣй"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "images": [
+        224
+      ],
+      "working_text": "бл҃говѣрномъ",
+      "registered": "Бл҃говѣрномъ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "images": [
+        224
+      ],
+      "working_text": "хрⷭтолюбивоⷨ",
+      "registered": "Хрⷭтолюбивоⷨ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-world",
+      "images": [
+        224
+      ],
+      "working_text": "воинствѣ",
+      "registered": "Воинствѣ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.intercession-city",
+      "images": [
+        224
+      ],
+      "working_text": "градъ",
+      "registered": "Градъ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.closing-ekphonesis",
+      "images": [
+        225
+      ],
+      "working_text": "І҃с",
+      "registered": "Іс҃"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.fraction",
+      "images": [
+        228
+      ],
+      "working_text": "Киноникон",
+      "registered": "Кинониконъ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.commixture",
+      "images": [
+        228
+      ],
+      "working_text": "Крестъ",
+      "registered": "Крест"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.commixture",
+      "images": [
+        228
+      ],
+      "working_text": "Дх҃а.",
+      "registered": "дх҃а."
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.commixture",
+      "images": [
+        228
+      ],
+      "working_text": "Х҃ва,",
+      "registered": "Хв҃а,"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "images": [
+        228
+      ],
+      "working_text": "бл҃гоговѣниемꙿ,",
+      "registered": "бл҃гоговѣніемꙿ,"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "images": [
+        228
+      ],
+      "working_text": "хрⷭтосъ",
+      "registered": "Хрⷭтосъ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "images": [
+        228
+      ],
+      "working_text": "пріими.",
+      "registered": "прійми."
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.prayers",
+      "images": [
+        228
+      ],
+      "working_text": "пріидеши",
+      "registered": "прійдеши"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-bread",
+      "images": [
+        228
+      ],
+      "working_text": "части",
+      "registered": "Части"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-bread",
+      "images": [
+        228
+      ],
+      "working_text": "аⷥъ",
+      "registered": "аⷥ"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.invitation",
+      "images": [
+        229
+      ],
+      "working_text": "имѧ",
+      "registered": "Имѧ"
+    }
+  ],
+  "uncertain_readings": [
+    "the raised letter in воⷥглашаеⷮ, ѿлагаеⷮ and раздраблѧеⷮ: т above the line, or a sign of abbreviation"
+  ],
+  "not_registered": [
+    {
+      "unit_id": "unit.ruthenian.chrysostom.gospel-greeting",
+      "what": "Announcement of the Gospel and what is said before and after it",
+      "locus": "f. 87v (image 210)",
+      "reason": "words lost on the leaf at 3 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-pope",
+      "what": "Litany after the Gospel: petition for the pope",
+      "locus": "f. 87v (image 210)",
+      "reason": "words lost on the leaf at 4 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-rulers",
+      "what": "Litany after the Gospel: petition for the ruler",
+      "locus": "f. 87v (image 210); f. 88r (image 211)",
+      "reason": "words lost on the leaf at 2 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.ektene-hierarch",
+      "what": "Litany after the Gospel: petition for the hierarch",
+      "locus": "f. 88r (image 211)",
+      "reason": "words lost on the leaf at 3 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.great-entrance",
+      "what": "Commemorations at the Great Entrance",
+      "locus": "f. 90r (image 215)",
+      "reason": "words lost on the leaf at 5 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.creed",
+      "what": "Creed with its rubrics",
+      "locus": "f. 91v (image 218)",
+      "reason": "words lost on the leaf at 5 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.preface",
+      "what": "Anaphora: “It is meet and right”",
+      "locus": "f. 92r (image 219); f. 92v (image 220)",
+      "reason": "words lost on the leaf at 6 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.post-sanctus",
+      "what": "Anaphora: “With these blessed powers”",
+      "locus": "f. 92v (image 220)",
+      "reason": "words lost on the leaf at 2 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.institution-bread",
+      "what": "Anaphora: words over the bread",
+      "locus": "f. 92v (image 220); f. 93r (image 221)",
+      "reason": "words lost on the leaf at 3 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.anamnesis-oblation",
+      "what": "Anaphora: remembrance and offering",
+      "locus": "f. 93r (image 221); f. 93v (image 222)",
+      "reason": "words lost on the leaf at 2 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.invocation-gifts",
+      "what": "Anaphora: calling down of the Holy Spirit on the gifts",
+      "locus": "f. 93v (image 222)",
+      "reason": "words lost on the leaf at 1 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.communion-fruits",
+      "what": "Anaphora: prayer for those who receive",
+      "locus": "f. 93v (image 222); f. 94r (image 223)",
+      "reason": "words lost on the leaf at 1 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-theotokos",
+      "what": "Anaphora: “Especially for the most holy” and the hymn to the Mother of God",
+      "locus": "f. 94r (image 223)",
+      "reason": "words lost on the leaf at 2 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.diptychs-departed",
+      "what": "Anaphora: John the Baptist, the saint of the day and the dead",
+      "locus": "f. 94r (image 223)",
+      "reason": "words lost on the leaf at 10 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.anaphora.commemoration-hierarch",
+      "what": "Anaphora: “Among the first remember”, the pope and bishops by name",
+      "locus": "f. 94v (image 224)",
+      "reason": "words lost on the leaf at 6 place(s); part of the text survives only in a later hand on repair paper, which is not print"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.pre-communion.elevation",
+      "what": "“Holy things for the holy”",
+      "locus": "f. 96r (image 227); f. 96v (image 228)",
+      "reason": "words lost on the leaf at 5 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.priest-chalice",
+      "what": "Priest receives the Blood",
+      "locus": "f. 97r (image 229)",
+      "reason": "words lost on the leaf at 2 place(s)"
+    },
+    {
+      "unit_id": "unit.ruthenian.chrysostom.communion.deacon-chalice",
+      "what": "Deacon receives the Blood",
+      "locus": "f. 97r (image 229)",
+      "reason": "words lost on the leaf at 1 place(s)"
+    }
+  ],
+  "normalization_limit": "One LF line for each printed segment: a rubric, or the words of priest, deacon, or choir and people. Letters are kept as printed (ѡ and о, оу and ꙋ, ѧ, ꙗ and ѩ, ѫ, е and ѥ, і and и, ѕ and з, ѣ, ѳ, ѵ, ъ and ь), and so are capitals and punctuation. Abbreviations are written out by one table for all the books, so the supplied letters are a convention and not a reading; ѿ is written ѡт. A dropped ъ at the end of a word is written; after a letter printed above the line at the end of a word nothing is added, except that г stands for го. Accents, breathings, the dots on і and broad letter shapes are not recorded. Numbers written with letters stay letters. Words divided at a line end are joined. Running heads, page numbers, catchwords, pictures of the hands, pencil notes and stamps are left out. A normalized reading, not a letter-by-letter edition; the abbreviated form of each line stands in the extent record.",
+  "checks": {
+    "all_unit_hashes_and_binding_pins": "passed",
+    "page_unit_census_incidence": "passed",
+    "package_members_equal_sequence_hashes": "passed",
+    "NFC_LF_lines": "passed"
+  },
+  "unresolved": [],
+  "review_limit": "Neither the whole Liturgy nor the whole book is claimed, nor another copy. Descent from an earlier book is not decided by this receipt."
+}

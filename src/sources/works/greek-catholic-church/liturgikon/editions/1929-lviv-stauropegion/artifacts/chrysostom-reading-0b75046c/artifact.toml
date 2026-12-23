@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.greek-catholic-church.liturgikon.1929-lviv-stauropegion.chrysostom-reading-0b75046c"
+edition_id = "edition.greek-catholic-church.liturgikon.1929-lviv-stauropegion"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Lviv 1929 printing is public domain in the United States by publication date (published abroad before the pre-1931 line derived for 2026). The scan is a faithful mechanical reproduction that adds no original authorship (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191 (S.D.N.Y. 1999)); the item page and its metadata state no licence or rights. Pencil notes by a later hand on the pages are not transcribed. Mechanical extraction, resampling and a faithful bounded reading add no separately claimed rights. Excluded from the Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/sluzebnik-1929"
+provenance = "Bounded 34-unit reading of the Liturgy of St John Chrysostom, made from the page images by one AI transcriber on 2026-12-23 and then read again, page by page, by a different AI reader, who wrote that reading down before opening this text. The two were compared word by word and every difference was settled on an enlarged image (review receipt src/sources/inventories/eucharistic-books/support/byzantine-slavonic-1929-chrysostom-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "0b75046c475ef8942759ebdb93d0fcc6741738ce8d53a2fb0d479529bb548912"
+byte_size = 37082
+path = "src/sources/works/greek-catholic-church/liturgikon/editions/1929-lviv-stauropegion/artifacts/chrysostom-reading-0b75046c/chrysostom-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.greek-catholic-church.liturgikon.1929-lviv-stauropegion.chrysostom-pages-614ebb89"
+transformation = "Render the 34-unit reading into 266 sequential UTF-8 LF lines. One LF line for each printed segment: a rubric, or the words of priest, deacon, or choir and people. Letters are kept as printed (ѡ and о, оу and ꙋ, ѧ, ꙗ and ѩ, ѫ, е and ѥ, і and и, ѕ and з, ѣ, ѳ, ѵ, ъ and ь), and so are capitals and punctuation. Abbreviations are written out by one table for all the books, so the supplied letters are a convention and not a reading; ѿ is written ѡт. A dropped ъ at the end of a word is written; after a letter printed above the line at the end of a word nothing is added, except that г stands for го. Accents, breathings, the dots on і and broad letter shapes are not recorded. Numbers written with letters stay letters. Words divided at a line end are joined. Running heads, page numbers, catchwords, pictures of the hands, pencil notes and stamps are left out. A normalized reading, not a letter-by-letter edition; the abbreviated form of each line stands in the extent record."

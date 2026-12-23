@@ -1026,6 +1026,14 @@ def compare(left: State, right: State) -> Step:
     """What a reader's own `git diff` shows, read back from Git and counted.
     A section that only one side has was not read in the other; it is no part of the comparison."""
     old, new, shared = left, right, ()
+    # Prayers that stood on leaves that are gone: no difference is counted for them on either side.
+    gone = set(left.row.get("lost_units", [])) | set(right.row.get("lost_units", []))
+    for state in (left, right):
+        if set(state.row.get("lost_units", [])) & set(state.units):
+            raise MassHistoryError(f"{state.tag}: lost_units names a unit that was read")
+    if gone:
+        left, right = (replace(one, units={path: unit for path, unit in one.units.items() if path not in gone})
+                       for one in (left, right))
     if left.sections != right.sections:
         shared = tuple(dict.fromkeys(path.split("/")[0] for path in right.units if path.split("/")[0] in left.sections))
         if not shared:

@@ -92,10 +92,10 @@
       "title": "Incipit missale secundum Ordinem Fratrum Predicatorum (Venice: Nicolaus de Frankfordia, 1484), Internet Archive BPL copy",
       "url": "https://archive.org/details/incipitmissalese00cath",
       "kind": "primary-book",
-      "inspection": "Read earlier for this site: 598 images, Boston Public Library copy, opening incipit verified as declaration of Dominican use.",
+      "inspection": "Read earlier for this site: 598 images, Boston Public Library copy, opening incipit verified as declaration of Dominican use. Read in full on 2026-12-23 by two readers for the registered text dominican-1484-ordo-missae: leaves n28, n238-n241, n252-n254, n256-n262 and n591 (ff. 1r, 106r-107v, 113r-114r, 115r-118r and the colophon).",
       "checked_on": "2026-10-20",
       "status": "inspected",
-      "limitations": "The imprint, the opening words and the number of leaves were checked. The liturgical text has not yet been compared."
+      "limitations": "The imprint, the opening words and the number of leaves were checked. Only the Order of Mass and the Canon have been read in full."
     },
     {
       "id": "western-uses-orders-2026-11:src-op-1933",
@@ -586,22 +586,30 @@
         "ordinary",
         "propers",
         "lectionary",
-        "calendar"
+        "calendar",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "latin-missal:praedicatorum-venetiis-1484"
       ],
       "witness_label": "Opening words: Incipit missale secundum Ordinem Fratrum Predicatorum (Venice: Nicolaus de Frankfordia, 1484)",
       "summary": "Digitized Boston Public Library copy (598 images) verifies the 1484 Venetian printing of the Dominican missal prior to the 1550 Giunta edition.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:dominican-1484-ordo-missae",
       "evidence": [
         {
           "source_id": "western-uses-orders-2026-11:src-op-1484-archive",
           "locus": "Opening incipit and metadata",
           "claim": "Verifies the 1484 Venice Nicolaus de Frankfordia Dominican missal (598 images)."
+        },
+        {
+          "source_id": "western-uses-orders-2026-11:src-op-1484-archive",
+          "locus": "Ff. 106r-107v, 113r-114r and 115r-118r",
+          "claim": "The Order of Mass with the Canon was transcribed in 44 sections, from the versicle before the confession, f. 106r col. 2 to the prayer \"Placeat tibi\", f. 118r col. 1, and compared with a separate reading of the page images on 23 December 2026. The rest of the Missal is not covered."
         }
       ],
-      "limitations": "The opening words and imprint were checked. The text was not compared with the master copy of 1256 or the Giunta missal of 1550.",
+      "limitations": "The opening words and imprint were checked. The Order of Mass with the Canon was transcribed and compared with the missal of 1553. The rest of the text was not compared with the master copy of 1256 or the Giunta missal of 1550.",
       "reception": "An early printed book of the Dominican use."
     },
     {

@@ -256,7 +256,7 @@
       "title": "Мікрон Леітоургікон сирѣчь Малый Служебникъ, Lviv 1930 (UGCC commission scan; public mirror on the Internet Archive)",
       "url": "https://archive.org/details/sluzebnik-1930",
       "kind": "primary-book",
-      "inspection": "Complete 174-image PDF held from earlier work (SHA-256 8f8c2d5122b6ce2edf9d2f8320eb2b94cc6dea6e5dc4f7bcd5333e9d408cef66; the Internet Archive file has the same byte size). Viewed 2026-10-22: title (image 1), blessing of eleven named bishops who met in Rome in October 1929 and the editor's note (images 2–4), Great Entrance (images 34–35 = printed pp. 28–29: deacon's exclamation on p. 28, priest's commemoration on p. 29), consecration and epiclesis (images 44–46 = printed pp. 38–40).",
+      "inspection": "Complete 174-image PDF held from earlier work (SHA-256 8f8c2d5122b6ce2edf9d2f8320eb2b94cc6dea6e5dc4f7bcd5333e9d408cef66; the Internet Archive file has the same byte size). Viewed 2026-10-22: title (image 1), blessing of eleven named bishops who met in Rome in October 1929 and the editor's note (images 2–4), Great Entrance (images 34–35 = printed pp. 28–29: deacon's exclamation on p. 28, priest's commemoration on p. 29), consecration and epiclesis (images 44–46 = printed pp. 38–40). Read in full on 2026-12-23 by two readers for the registered text byzantine-slavonic-1930-chrysostom: images 26-28, 34-35, 40-50, 54-59.",
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Only certain pages were read; the whole book was not compared. The bishops' blessing approves the text. It does not show that all parishes used it."
@@ -479,7 +479,8 @@
       "tradition_id": "byzantine-ruthenian",
       "date_kind": "publication",
       "status": "documented",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:byzantine-slavonic-1692-chrysostom",
       "id": "byzantine-stages:vilnius1692",
       "label": "Vilnius–Suprasl service book before the appended read-Liturgy order",
       "date_label": "1692–1695",
@@ -518,9 +519,14 @@
           "source_id": "byzantine-stages:raes-ocp1942",
           "locus": "Printed pp. 100-102",
           "claim": "Describes contents and rubrics of the 1692 book."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:vilnius-1692-chrysostom-images",
+          "locus": "f. 92r to f. 97r, images 219-221, 223-225, 228-229",
+          "claim": "Thirteen prayers of the Chrysostom liturgy, 13 units, are registered as a bounded text and were compared with a separate reading of the page images on 2026-12-23. This does not establish text coverage of the whole book."
         }
       ],
-      "limitations": "Some leaves of the Chrysostom liturgy were read in a second copy, and the last leaves in the Kyiv copy; the whole book was not compared. Whether the two copies are the same was not checked.",
+      "limitations": "Some leaves of the Chrysostom liturgy were read in a second copy, and the last leaves in the Kyiv copy; the whole book was not compared. Whether the two copies are the same was not checked. The registered text holds only thirteen prayers on whole leaves; the Creed, the epiclesis and the words over the bread stand on torn leaves and are not in it.",
       "reception": "Neither the imprint nor this copy shows that all Ruthenians adopted the book."
     },
     {
@@ -633,7 +639,8 @@
       ],
       "witness_label": "Мікрон Леітоургікон сирѣчь Малый Служебникъ, Lviv 1930",
       "summary": "A small Chrysostom Liturgy book issued with the blessing of eleven named bishops who met in Rome in October 1929 and fixed the order and rules of the Liturgy. Its epiclesis passes from the petition sending down the Spirit directly to the blessing of the bread, without the Third Hour troparion, and its Great Entrance commemoration ends with all of us, without Orthodox Christians.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:byzantine-slavonic-1930-chrysostom",
       "evidence": [
         {
           "source_id": "byzantine-stages:lviv1930-book",
@@ -649,9 +656,14 @@
           "source_id": "byzantine-stages:raes-ocp1942",
           "locus": "Printed p. 117; p. 120",
           "claim": "Describes the 1930 Petit Liturgicon as the text accepted by the bishops at Rome in 1929, its suppression of the troparia before the epiclesis and of the Orthodox Christians wording, and its restoration of the hand-position vignettes."
+        },
+        {
+          "source_id": "byzantine-stages:lviv1930-book",
+          "locus": "p. 20 to p. 53, images 26-28, 34-35, 40-50, 54-59",
+          "claim": "Six parts of the Chrysostom liturgy, 34 units, are registered as a bounded text and were compared with a separate reading of the page images on 2026-12-23. This does not establish text coverage of the whole book."
         }
       ],
-      "limitations": "Only certain pages were read; the whole book was not compared with 1905 or 1929. Raes says two different things about its acceptance (p. 117: not accepted by all bishops; p. 134: approved by all Ruthenian bishops).",
+      "limitations": "Only certain pages were read; the whole book was not compared with 1905 or 1929. Raes says two different things about its acceptance (p. 117: not accepted by all bishops; p. 134: approved by all Ruthenian bishops). Six parts of the Chrysostom liturgy are registered and were compared with the book of 1929.",
       "reception": "Authorized by bishops of Lviv, Stanislaviv, Križevci, Przemyśl, Pittsburgh, Philadelphia, Mukachevo, the Prešov administrator and Canada, with two auxiliaries; actual parish use is not established."
     },
     {
