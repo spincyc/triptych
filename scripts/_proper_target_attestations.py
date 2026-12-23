@@ -94,7 +94,8 @@ SPELLINGS = tuple((re.compile(pattern), to) for pattern, to in (
     (r"^eumdem$", "eundem"), (r"^eamdem$", "eandem"), (r"^obaed", "obed"),
     (r"^iustici", "iustiti"), (r"negoci", "negoti"), (r"^exsul", "exul"),
     (r"^exsp", "exp"), (r"^exst", "ext"), (r"^exsec", "exec"), (r"^exseq", "exeq"),
-    (r"intelleg", "intellig"),
+    (r"intelleg", "intellig"), (r"^bracch", "brach"), (r"umquam$", "unquam"),
+    (r"^caen(a|ae|am|is|as)$", r"cen\1"),
 ))
 # The words of the concluding formulas; "r" is the printed response sign before Amen.
 FORMULA_WORDS = frozenset(
