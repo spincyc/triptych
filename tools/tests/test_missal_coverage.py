@@ -823,8 +823,9 @@ class RealCorpusCoverageTests(unittest.TestCase):
         report = english(mass["coverage"])
         self.assertEqual(sum(bool(row["citations"]) for row in mass["propers"]), 7)
         self.assertEqual(report["scripture_occurrences"], 7)
-        self.assertEqual(report["mixed_occurrences"], 1)
-        self.assertEqual(report["occurrences"], 4)
+        # The five chants carry the Missal's own words; the two readings do not yet.
+        self.assertEqual(report["mixed_occurrences"], 5)
+        self.assertEqual(report["occurrences"], 8)
 
 
 class ExpectedInventoryTests(unittest.TestCase):
@@ -935,6 +936,12 @@ class ExpectedInventoryTests(unittest.TestCase):
     def test_ember_advent_lent_english_owners_keep_each_source_form_and_oratio_occurrence(self):
         expected = set([('advent-ember-saturday', 'longer', 'Collect', 1), ('advent-ember-saturday', 'longer', 'Oratio', 1), ('advent-ember-saturday', 'longer', 'Oratio', 2), ('advent-ember-saturday', 'longer', 'Oratio', 3), ('advent-ember-saturday', 'longer', 'Oratio', 4), ('advent-ember-saturday', 'longer', 'Oratio', 5), ('advent-ember-saturday', 'longer', 'Postcommunion', 1), ('advent-ember-saturday', 'longer', 'Secret', 1), ('advent-ember-saturday', 'shorter', 'Collect', 1), ('advent-ember-saturday', 'shorter', 'Oratio', 1), ('advent-ember-saturday', 'shorter', 'Postcommunion', 1), ('advent-ember-saturday', 'shorter', 'Secret', 1), ('lent-1-ember-saturday', 'longer', 'Collect', 1), ('lent-1-ember-saturday', 'longer', 'Oratio', 1), ('lent-1-ember-saturday', 'longer', 'Oratio', 2), ('lent-1-ember-saturday', 'longer', 'Oratio', 3), ('lent-1-ember-saturday', 'longer', 'Oratio', 4), ('lent-1-ember-saturday', 'longer', 'Oratio', 5), ('lent-1-ember-saturday', 'longer', 'Oratio', 6), ('lent-1-ember-saturday', 'longer', 'Postcommunion', 1), ('lent-1-ember-saturday', 'longer', 'Secret', 1), ('lent-1-ember-saturday', 'shorter', 'Collect', 1), ('lent-1-ember-saturday', 'shorter', 'Oratio', 1), ('lent-1-ember-saturday', 'shorter', 'Oratio', 2), ('lent-1-ember-saturday', 'shorter', 'Postcommunion', 1), ('lent-1-ember-saturday', 'shorter', 'Secret', 1)])
         expected.add(("lent-1-ember-saturday", "longer", "Hymn (Benedictus es)", 1))
+        # The sung propers landed on 2026-12-23, each with its own English gap.
+        graduals = {"longer": ("First Gradual", "Second Gradual", "Third Gradual", "Fourth Gradual"),
+                    "shorter": ("Gradual",)}
+        expected |= {(mass, form, name, 1) for mass in ("advent-ember-saturday", "lent-1-ember-saturday")
+                     for form, names in graduals.items()
+                     for name in ("Introit", *names, "Tract", "Offertory", "Communion")}
         positive, absent = current_english_owners()
         masses = {row[0] for row in expected}
         actual = {(mass, form, proper, occurrence)
@@ -953,6 +960,9 @@ class ExpectedInventoryTests(unittest.TestCase):
         expected = {(form, name) for form in ("night", "dawn", "day")
                     for name in ("Collect", "Secret", "Postcommunion")}
         expected.add(("day", "Alleluia"))
+        # The sung propers landed on 2026-12-23, each with its own English gap.
+        expected |= {(form, name) for form in ("night", "dawn", "day")
+                     for name in ("Introit", "Gradual", "Alleluia", "Offertory", "Communion")}
         positive, absent = current_english_owners()
         actual = {(form, name) for mass, form, name, cycle, occurrence in set(positive) | set(absent)
                   if mass == "nativitate-domini-octave"}

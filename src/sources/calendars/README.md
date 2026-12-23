@@ -1185,7 +1185,7 @@ owns the canon. Both run inside `make check` and need PyYAML
 | Propers taking their text from another entry | 46 | 109 | 51 |
 | Propers that are not placeholders | 224 | 3815 | 4712 |
 | — of those, scripture-bearing | 113 | 2296 | 3061 |
-| Encoded passages | 143 | 2789 | 4040 |
+| Encoded passages | 143 | 2839 | 4040 |
 | Distinct books cited | 25 | 58 | 73 |
 | Distinct slot names | 33 | 143 | 117 |
 
