@@ -6,7 +6,8 @@
  "latin_reading": {
   "collating_agent": "Read all 43 bodies in full on the Bonn and Tours page images.",
   "independent_agent": "Transcribed all 43 bodies from both page images without seeing the first transcription.",
-  "result": "The two readings agree in every word of the text they share. The opening «Alleluia, alleluia» of the three chants was read by the collating agent alone. The differences between the printings are listed for each text."
+  "result": "The two readings agree in every word of the text they share. The opening «Alleluia, alleluia» of the three chants was read by the collating agent alone. The differences between the printings are listed for each text.",
+  "oe_ae": "All 43 texts were checked again for œ and æ. The printings differ only in cœl- against cæl- (eight texts, counting the misprinted «éælésti») and in «cœcos». Bonn prints cœl- almost throughout. Tours was read again on enlarged crops."
  },
  "english_reading": {
   "collating_agent": "Transcribed 37 prayers from page images, 36 for use from Lefebvre and one from Lasance, and the Lefebvre Collect for the Finding of Stephen, which is not used.",
@@ -128,6 +129,7 @@
    "text_sha256": "b515d71e229d15593800a31ae4a91185bdc41857c33b3671b192752ed71f532e",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœléstibus», Tours «cæléstibus»",
     "conclusion: Bonn «Per Dominum nostrum.», Tours «Per Dominum.»"
    ],
    "scan_note": null
@@ -153,6 +155,7 @@
    "text_sha256": "45f0f2fa442a8ae9b21ce6a61430e44a769ba05ba919433d006148f7a1b5d701",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœlis», Tours «cælis»",
     "Bonn «Genetricis», Tours «Genitricis»"
    ],
    "scan_note": null
@@ -187,6 +190,7 @@
    "text_sha256": "82b15e1cfbb79965e9f100a80ffb6eb75e001e13cc79a5342ee9ca93d339147d",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœléstis», Tours «cæléstis»",
     "Bonn «Domine,», Tours «Domine»"
    ],
    "scan_note": null
@@ -212,6 +216,7 @@
    "text_sha256": "b515d71e229d15593800a31ae4a91185bdc41857c33b3671b192752ed71f532e",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœléstibus», Tours «cæléstibus»",
     "conclusion: Bonn «Per Dominum nostrum.», Tours «Per Dominum nostrum Jesum Christum.»"
    ],
    "scan_note": null
@@ -261,6 +266,7 @@
    "text_sha256": "7ff7eb47a6aed974ff71b4407327d1158e813fa0413ecd620f43b150bc2fb620",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœlésti», Tours «cælésti»",
     "conclusion: Bonn «Per Dominum nostrum.», Tours «Per Dominum nostrum Jesum Christum.»"
    ],
    "scan_note": null
@@ -322,6 +328,7 @@
    "text_sha256": "f8e4db54e08961e774d98e717a19f4b5b0315df1ed451301d2d575c5d946d4af",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœléstia», Tours «cæléstia»",
     "Bonn «facis,», Tours «facis»"
    ],
    "scan_note": null
@@ -381,9 +388,10 @@
    "bonn": "printed p. 747, PDF p. 851",
    "tours": "printed p. 695, PDF p. 809",
    "text_sha256": "197f737fc1392463d519c814fd6813e91234acb56f4b9d82a1dd04e52a32d3e8",
-   "corrected_misprint": null,
+   "corrected_misprint": "Bonn prints «cœcos» here. It writes the word with æ at almost every other place, and Tours prints «cæcos».",
    "differences": [],
-   "scan_note": "The second c of «crucis» is filled on the scan and looks like an e."
+   "scan_note": "The second c of «crucis» is filled on the scan and looks like an e.",
+   "tours_reading": "Read again on the enlarged page image: «cæcos»."
   },
   {
    "mass": "octave-day-saint-lawrence",
@@ -405,6 +413,7 @@
    "text_sha256": "ba4ac80757fede5a4f6fdba2fd9de3e1d70910952e78884fd6aca8c61f21112d",
    "corrected_misprint": null,
    "differences": [
+    "Bonn «cœléstibus», Tours «cæléstibus»",
     "conclusion: Bonn «Per Dominum nostrum.», Tours «Per.»"
    ],
    "scan_note": null

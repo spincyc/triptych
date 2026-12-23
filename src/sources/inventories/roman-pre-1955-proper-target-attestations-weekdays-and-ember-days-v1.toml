@@ -92,7 +92,7 @@ text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-weekdays-and-ember-days-review-v1.toml"
-sha256 = "5dc36051d7607833253909980b445e50aa9e9941f9d4338dd03e349925edbc5b"
+sha256 = "4acf9308505ba24ce0b14af5f6fa6f72b99bd375c3358b90c6c00147b4731eda"
 
 [[entries]]
 mass = "advent-ember-wednesday"
@@ -603,7 +603,7 @@ proper = "Postcommunion"
 course = ""
 cycle = ""
 occurrence = 1
-base_text_sha256 = "ac408697159e9eaa194807a8f126766c6fb09171ab795e0a3aaade8b7203d579"
+base_text_sha256 = "cb7777a9c6df3318d70c65079ab1370ec8455cdfad7bcad29cc11edccfc8b2d9"
 text_sha256 = "f0a2df6203b6d7f189a4866d00f20f7571169f1696c6caf13fde75bcc01247fc"
 line = 30
 evidence = "typeset-and-scan-text-spots-read"
@@ -611,7 +611,12 @@ witness_place = "printed p. 85, PDF p. 189, right column"
 control_place = "printed p. 78, PDF p. 192, right column"
 conclusion = "Per Dóminum... in unitáte ejusdem."
 inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate ejusdem Spiritus Sancti."
-spots_read = ["spiritum", "tuae", "caritatis"]
+spots_read = [
+  "spiritum",
+  "tuae",
+  "caritatis",
+  "concordes",
+]
 corrections = [{ printed = "cantátis", read = "caritátis", basis = "control-page-image" }]
 
 [[entries]]
@@ -3204,7 +3209,7 @@ proper = "Postcommunion"
 course = ""
 cycle = ""
 occurrence = 1
-base_text_sha256 = "cd1322688c8967f077e8f449d647025a488c01110222d49a9d9e988a9fde30ee"
+base_text_sha256 = "01b8ab46c812aca237911f89003474998dad95ca0ffe6795078203db4ca9afd8"
 text_sha256 = "ce970fb88f0bafd6d9ebad762ea9fb604a18bcc05e8b698e1e6cc8a1a792b59f"
 line = 182
 evidence = "page-images-read"
@@ -4650,3 +4655,3105 @@ occurrence = 1
 base_text_sha256 = "549ae56671df781349284412691153e94647f50c605a01ab7577d2a3d89481af"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
+
+[[unresolved]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7ae6a660802d3db7bfdf811e9b99878d413c4008eaaf53f84ae90ad701188d45"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8cb6fd3f52280c49783c05653d41a74e96f76fa9fb7acf8cc032b64993c8edae"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "97866954b701aa4e8488a8bf581074b84fc2e5039f7abace456ab63033c7c8a2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cef13a945ce2b76a8342f9c2d6d9052a0ba63a4c6942e1a856bf6bf288491f97"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4d849bfd4793970700d97342b93d0118f60db6f2b22c7f7363e7a2379dad6271"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d7ba017f3f9811beeafc0847d6c313a0a7cc4e34be649e16c83060fa6562243f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eda0efe3645c7dfa28efbafafd0106ae8425528bf19c66171352088b67927e10"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2b703256078c246a98c96ca75d0542b81d63240ee1684197435722cf9bed5bc3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "86e6f9f104cc3e2ecd021b0effb254cdc2ba1d8ac99f497238776a83224de810"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "622f7bbbec7761ddc9eabbd497c3beb8b95f3d683174d7a79b3c524c760a0703"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8ed73941384a348861661b7402b8f79c6f84595d5ff392ade15e386cede2fc75"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "003545c92cd988791a9190bebfaaf4fbd891082ca31d893f6ab9026ece85c57c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Third Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "212743a6508ce87b1f3f128aa93297912932cc2712fd9408717d04b66b5e053c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Fourth Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "666f3427654c231b9d35fff1d3c0af3c83fb3c708707bf25886bfc5d5339b51f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa70a043645a8661acd37af2222a811663f8cda1e53f029a7e1084ebe21bf3bf"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "04cf7697035e8fcee2c5dd6ac5eccc9c74abdb9c01c367b388ddb06af824e350"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "longer"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "23d86085dc34cc5758ef933db041c93d4a6783065c2992a2758e6f82934439d5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "shorter"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "622f7bbbec7761ddc9eabbd497c3beb8b95f3d683174d7a79b3c524c760a0703"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "shorter"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8ed73941384a348861661b7402b8f79c6f84595d5ff392ade15e386cede2fc75"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "shorter"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa70a043645a8661acd37af2222a811663f8cda1e53f029a7e1084ebe21bf3bf"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "shorter"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "04cf7697035e8fcee2c5dd6ac5eccc9c74abdb9c01c367b388ddb06af824e350"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "advent-ember-saturday"
+form_id = "shorter"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "23d86085dc34cc5758ef933db041c93d4a6783065c2992a2758e6f82934439d5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "ash-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cbf71ffb67a28f7028c5bf9abc2bc67862e000d315b3d058df2d27d8dc4c3599"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "ash-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0b81c8ebef6061eebbb0d84d0bf79b3571dd5aa504f6a85d2f718d696fdc6bc1"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "ash-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "ash-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ffd7fd0e4bbfa6dc4ba7d5c4a57d558021b065e08ce0b6786304738c32cfec11"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "ash-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f9be089a91ed4377da912de0439144b63d6d1e9b307c4a0c01300f70046eeb1b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "thursday-after-ash-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1f31a1d81e212f523e14c01643954cac81d2271c8a9d7e778230433447682fd1"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "thursday-after-ash-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a86f13b2cb4aab76ed3121ca30719009959d678b6857bcd4d6d75f64a3e096f9"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "thursday-after-ash-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e68b1e062af4db17a9fe240b1b5f579a16107974936d78117e38a3d6177ec7a8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "thursday-after-ash-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e3af6fbe679c13c2c041ce4868bf0373a7ca85c4f8bdfd3ae3baa11f6b43e269"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "047c9222aa6d5323200f7f631ce5f9c6a36c4a3057707b39e9a0c7933513a620"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "00c6ff4a2c30e2affa1cf72ac4cb4bf77b897293794e5acd5e87847ff0074419"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a60efc3e845547e6b721caa44bd17af525140f56cc59b9ad97e808a1cd2a43b6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "95e3ef2a882a7662172f5d43845e0934f1d1f0ffd419ed385d0f6f0bd5886c67"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "saturday-after-ash-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "047c9222aa6d5323200f7f631ce5f9c6a36c4a3057707b39e9a0c7933513a620"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "saturday-after-ash-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "00c6ff4a2c30e2affa1cf72ac4cb4bf77b897293794e5acd5e87847ff0074419"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "saturday-after-ash-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a60efc3e845547e6b721caa44bd17af525140f56cc59b9ad97e808a1cd2a43b6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "saturday-after-ash-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "95e3ef2a882a7662172f5d43845e0934f1d1f0ffd419ed385d0f6f0bd5886c67"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5d1392b6d4a0d88dfc09e196c44e6995c2c47cf9c6942b84e49c7b6f3d5c33f0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "799b10308801e55803ecad034a2ca2455f2dbec2cfeaf38968fe9b50b4e222ba"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "40e44e7267f5928f8c1d01221809459ff931f11afc60171ec118008e4199a675"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4c13b91f58a20cb66baa5fe9fd2c48b081bf0d40d1a1049d87e99b0c95a02801"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f4333dd344ff9fe143f9264124a3538962a1bad3e7956a2cafb22d2d8a133beb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1a551912502bde7bcd713002dfe2a1ac50f4e8b44904c71ff98497f0be8ceeef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c17e10314637f1487cbb1e6466d3dd57394d0286ec240d1ebee34164934c165d"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ad0a425e24d3ff642979556cfe550600d605b4bc64ca5de964db434a60edb6ca"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8d20ecf0d1dfdcd1b62ddfc418257f23b97d56cd0ce7a886f482e61c8292c8ff"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "751d20769b381da8dfda3fbe4c1eb90c2f8bf2ba25dddf2b5847cf8132f86dcd"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "504951bb229d84f2f9eb7adefd95ec34b94852adf4737c118c8fadf3469376fb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2ee00219a0977a6ed3efe2f57c0b7c127d95b18c131710b979814ea387da954c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e8e456bf9f1860f2471d8d979fd688934b03ea76164d1dfd677ede4c9962cc5b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3ee7a7e9298d851d462cbf9a4f5e613173e571b2fe55d72bf7c7e3403e150992"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b11d8c5040e860f29011e6b6e2089b1b0d11e25fbe595f8b6ee69c6a5fad1cf9"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "744bf9f651d20eb2b6f4455801312c2618c459e1c0fe0ce324c5afd9481c0241"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "082ca59cc604a3d452fc27adde1550ce13cea20621f5cabdddce4aa7f755c909"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e5d0a21a8c4c4f073e4b714c989d5cdcffe3d579e158c0da13b620fa4f03f714"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bbebca6281e038dff958089921c3a22f7b10c469a5c525b49fab5118656701c2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-friday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b0e9cc01c7e3916e8b62c0db8033b996a9034da47e4c8fd5896c6042a05e5af6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ebd18b07e4f2a60ce92e89cdd630f110b7fbc0f463f364ec907a1cede1d76702"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cae47c7ba5af0409b9ea552cb94a91ca05ace8f95a6a49a4eaea77ebc78e04de"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa041a9ae2484a403c8a4759b257cc2be87e0fad2c37b12e4000866ca88783f3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "799b10308801e55803ecad034a2ca2455f2dbec2cfeaf38968fe9b50b4e222ba"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Third Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7bc8d214772ff7a7bb0fc91a1d6034ea7f4d039e2e9f8809a42f89ee4daaeef2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Fourth Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1a551912502bde7bcd713002dfe2a1ac50f4e8b44904c71ff98497f0be8ceeef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6d8b05017346852bf176ceabebea8c155a928171c89e8ee3604159e2b17ebfdb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "longer"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "30d7edf03e57f5b5c631fb32443d8debc82ca466c59ff25f9fa46d5d1178175c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "shorter"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cae47c7ba5af0409b9ea552cb94a91ca05ace8f95a6a49a4eaea77ebc78e04de"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "shorter"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa041a9ae2484a403c8a4759b257cc2be87e0fad2c37b12e4000866ca88783f3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "shorter"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "shorter"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6d8b05017346852bf176ceabebea8c155a928171c89e8ee3604159e2b17ebfdb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-1-ember-saturday"
+form_id = "shorter"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "30d7edf03e57f5b5c631fb32443d8debc82ca466c59ff25f9fa46d5d1178175c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3a2a14fa2850365d7cca2f42df3cf6b36b38e777614d1303af5030a0c4c8097c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c2643557be8c53cf71516447f7fd53e90a757fd45aab829181910263792b06c0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c26ba25773a2798d562eed9509db8c45b1035c0b8cb409cf0db0b870d75d654"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c8ee9dc1e8d4f61b725192f88e3497ce733d011e804d43ae510c26910719c42f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "260047f43890816949b628dc86b73ddeae9acc875765cb6193b6434c6ba10aef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a86f13b2cb4aab76ed3121ca30719009959d678b6857bcd4d6d75f64a3e096f9"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb0d646ad206a51b008a0a3115917245edb883d4d5ad7cb08fcf99d63ee9dd99"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f1e24b768bd681ff351258cf3346d9649a2392fca5059e32ee026c76de50a296"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "89316b48c60e2a9256af8c60050a6d81183b1b2183f8196b3bc47ad79551d4cf"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ad9bd2bffb1f984788c79f67c965a1e224bdaeea7e1c76761e3ed68bab22083b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e68b1e062af4db17a9fe240b1b5f579a16107974936d78117e38a3d6177ec7a8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3c8673a3b930846713a5db00f722f953d5b7f26a063ad36b97cf886d27a00b19"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4d5bf382c1f14d0c709d095c9a0b4316e2e00017d2389312ab1f3796148d3dad"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa041a9ae2484a403c8a4759b257cc2be87e0fad2c37b12e4000866ca88783f3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4db40cd099323e6c474797a634802147d2ddb4af4b26e11caeb4177edbe57758"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ac2c66dfd4eb68199333b6ce354e84795dfbb574bfaa63fb4f8052d9b65575f4"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6aa90da32a7bd4bdf92a24d82292c0e98a61f4ecf8fdb45ddb9b6cf05662b616"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6c3687bbafe9652cc7fa88e0458da3cdcb7a2f7b8f67f021fbd5d83f5c3406a6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-friday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "71383dfa2cea8bd2bc38f1d75e9541d90d49d4a50b30164d76067c7b2c075b7b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8d1c2bdf1a5b0b3db7132550f9929a99ef6380be62c5833ceacb90ddf6cf7630"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-saturday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3176a6f93b954d3e06a40033c5060da3b0091575960b4ffcba147767d5bd9cf8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-saturday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6503f83bf43132b3e09b217412571fbeb05308c6371cdf001670d8c2ed6bbdd0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-saturday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e32153497e66259388fbb760a32c331280ee7c2aa6aacbad060bf3cedca3dd37"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-2-saturday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0ead560785b69d204c1e43f974d9f83e86be76765014375df11ac20183175cbc"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "55673de62a6dca2992d70f70dc8e192b2e51372efda7bf85abcbcd080eb6bf2a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7ef4c9230c18ac17e9d1a1c34c7369b9fbc2e3034f4e2f38299ca5fa5104f6f2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6a64f2fce9238a318413a7f5932101d3efb0be1731f9ace45b3ab43be494f890"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "69404b2ff484755e5f1bb0c49cfd6659ecd76ab12150a6a2c2a82ed2897832fd"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "70b22a0e5db46b06ec5d296b2243996359a5a89fdbd089b2347e2632cce93825"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b5c81aa35c245009308c55d71a99367d96383b8cf70f5019bf74bc7224796450"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a873d6323d27f5d442dd04be2ac8addff6408e5a1ed95a6b9dae8a48958f697a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3755d6e23ea91dec29ffb499933a5c3f74763c730db7f329fec103e859691b2e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6b7ddfe6212a04b4cc40cb03a60f5a27d3c2b7dc0bffcb8b276dd4d4641ed157"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "adc4f1219bef33314b70b6d37d045519b93374c371726f262a25440900aa584b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "01c3d09c3b52658a4ae5d23329f5790ae7445c0c2a31c9bcab5b50a65d14a74a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5ef28db0f1c64fbf95649d84bfffa8b45c6b6479a4868e3f9b87c56573b19f4c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9934acf27605c400243d2a094035f02a1c5fe3b9b60f0649ae00183e96819957"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "58898d20409886391fd5fb5bdd40952401aff176f23377602fba08f2d9011e77"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "130df98f4a4dc73cd3bccf8ab3122704da944734a76ad5e5fc254f64df638894"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fd807bd64765d9d78a4c1a45b033f6c9e256d1aa34bd81efa9e5ff4a7e17ee9c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "868e237ee1430ba0e5aba7bf6389c8d17c125c7fe2032ac4db8cf58b251d5b1c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-friday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a83b69084b5e7472e1e265d4fe6ef42158ddb53a433a5fa652e9d5c92627af87"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ef32f98fef525ee74302d4014c18dd49b61ddfeaacb7b289749c1ea3eaa67da0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-saturday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cc95387071c012bfec8ffc523418277cd7c99c4a6a106405ad04f7444509108a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-saturday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6b13ef4b614b799dd5d99172974410f50379cd75032a9bd538244739e6f95f1e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-saturday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ae9ab4468ef0df1457e312317c69875fd304af33823b6bcf2cb04ba7875cccbb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-3-saturday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "973c2ef9c97de77cda0d1292b83ce69f4299b1132c235cc62648e57513f3fb14"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb69c73d8b63c8fe822ce0eb1be07ed1bb327a589e9d91099c31a56ad2cece37"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8bfb56c0c9504ee1ad719a29c42724095e319eb3ac5c75d1f0e961184e5d52a0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b2103e80671b415cd669def95d4334a9a9af1822fabc567cc1c1fe9fd57e3a88"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "895bd03e1f3fe369866a16a182d972216f5246b3da8e9ac021cdf7a19a67ab93"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0206cde586ce0542b4828d5dc111886056a793fedf4fbe8f3006297772d3423f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb43a97709e9b2ab79ad411b14f4bb24762d0b4025f842ccf44d3a3178fcd1a0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "731d0bb020316af8794dd0586e35fa1f18e7635aad594b860a33fb6b64b7f130"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c341641ea49d075d770da2377ab8a4eec5bf93ced67e95c52ad3f8634b5424cf"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "48e6f9856454be08d678128633c237f04afff240ef37df68a5eaa127f60c0cae"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d0da6b42755649e343d4545260cdca905f6a900eb68472f61a27335723587827"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d6a31a2336b9a9740591ee4f3b0fb0942f961b03be44e8b0872bfd6fa6b4c759"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cbbeb6f2f7c04f3f00549d23342b0d194af9b9e8e681d48ce898f7925e8c8651"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7a4b35dbeb5ac2182ece18948ec0787abbac1ee374964f2ef515ea16eef812ca"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "394d2f58bd712c4eb294bbd398c7dd14e29cdff20b8ade71ef3c868c9c401d08"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "544e6c6ae48c7fff5777a849f78343fa716d7818fd539f737a076e40dcd6d0fd"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dd20124aed8403e4792e76999693354b993199c11d9e0d353b5138d57c4ea699"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "320254d36fc4edf681bab910996e1cc3b4e7ea8fb0eabdd6ff8f6c66fd2e4445"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2f36ad6cd02da6eb617469a6bec2156fa29ed409bd9dd8d8e499ecf9b36a229f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "13c2c0c5dad56486452e91fdd5b422639abb24ebd399b6f52b691e2a74122140"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-friday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9804f591974dbdc5cc9a68c81b2d692dc314ff0ec3e8d7391769ec41907fcc68"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ae4de23e3831defc7634192c7b557920a35caf65d41815232ab699ef5567225f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-saturday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d9b6c362a42bc10c88bcf92c71c46cbdff1e2396ebfde9346b619032f96fa9b5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-saturday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7fcf6cf544df078f7c584b4f5e8fed4bb20375058b404cbe910e1a80084e47bf"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-saturday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2e11cc00fc7aa7dadda386e2e548a4920a04b538c87cae5f8a78451ec462c900"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "lent-4-saturday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "11d3c835bda5dedd71abc75aa1ec4da8fcac08567077180b809d8471b9454cf4"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "77c267cf60e02cb8f8bd6a7925662d404a1114cc8cb0aeeec0e9582648d3963c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "90b7a7d17ca7bcef8d7bd12c76d9d47ffdcbef53080e861bfee3f6aab6765eca"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "69880e98f2ef03f602a7e56b9c32ab0b8f66f68872e21964be327025c90e8505"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1ec832ae68999a83f32f49347d808a3dc109929abff098d805f11053660be7e2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c441ff39096d18f31a78e5ffaf2f8ce03d523d192c9a2dc927b547d70ec959c8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1d907637b52a02aa957f29f8c426857ef1d607a1f0d31aa81fbced4873eb2442"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2bfdd8885e23724ca1aa65f85cbddb25d3c378ea0bd22f3726328a3c5c1f7450"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "946e6b08668caaaef16d92b6ef2e52d77bb0d2f2b6592f23f53ef34b2521076a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d2a6724ab0d05a4d13b81aa32403655b911c1f432f914b90d10690a1d287090b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7aac064fafa1cfe84422f4f5c80e7e06d8fe80910672033953646b7063fb1191"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "66bcad0815b0eb361e2cc0e01ed06ebe7f12401198cc7f1543e7b3d9bae1e49c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1f80f82c5e09eb0d558c579de2fa1283cd900b8927e71eaa52f0b38c63e8509f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c6f6f0e8def58cffc85cf6ebba34a51e1ab2c72d0a657508285a9b308da9e805"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9d592f6fcb96f9d98a3d2a2cd301a8bab054c775a70a410bbb18edb6fe4c0fc2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "001f843d4e23e1a6ec5e1a26dfba1ccf243d94a73a34882ca09c7cfb708cdf5f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "40239c84f78ac07bcc17e11f41409112967404d8078e0a82a9cc5878d6b40128"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "697b0864200b6a3a57b7785f4e7797488b80cc09b0d6ff4d4265575efb0ca415"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bdcd4fbe8e9ee2bfaab15376816590a6c222ef193b2771fe1c6afdca9c6db9bb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-friday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2f1553efe558287a0e25263a128fb61f3927e968c9d189409e553fb271070d11"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1be87aa9c8918d5ea0b47493432f60310137be8d464545aaa137e7385193be40"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-saturday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "697b0864200b6a3a57b7785f4e7797488b80cc09b0d6ff4d4265575efb0ca415"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-saturday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bdcd4fbe8e9ee2bfaab15376816590a6c222ef193b2771fe1c6afdca9c6db9bb"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-saturday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2f1553efe558287a0e25263a128fb61f3927e968c9d189409e553fb271070d11"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "passion-saturday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1be87aa9c8918d5ea0b47493432f60310137be8d464545aaa137e7385193be40"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3b193cbdc04a8245ddfb7f4815fb18532c8f8f1ca37b68be36f6828181564f4e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a3601481b9a0b5b0870cfeb715837e18c25d79aab590b85f80d814e2f25eb04e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-monday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c95d9304c13e3e7373d29a9b3585da2c2dd24bd2c8a9607f75cd33229e9b4e85"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1bc90405152390ded75f46bc13b201a5f9171d90b50629ac7e5007fb0111616b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1da4ff2ed7572596be913d20aff65107ef694fe81972e047f498f5a593d96272"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "70ace42246fb8a9f61b71c522ac4c629c58d8d67e19ea8ee80c3a685ab3f6b7a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b9dc740c45b9891dcbbff8684628fcce222ae5aef5b92f6cbfd75d988813ce48"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "48ef95a23f41132bf77dfea7bf4b90509615dc524ccbe83c44d947dad4006cf5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6804507c9ea929433d9d230fe20c45ad18c299db18cf961e3b77ae575eb77098"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ddc115c3141629f19aa9c357fffc358d70e5b30a34e8138cd6d23c1b706f161c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "892dfcd260be052a9a5c7894597fd9074f36ecc84dcbe7ebabece56e33f25b49"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d12b77cb7a1e10c7fe868673678cfab5ec3b6effefd59a966a442afe7cf77ac4"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "741689838df1dd2bb84946e2a1eae5c1baa567fa3d805eabdadeaca6b212b2de"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "25adc081f81e464f194b711496268920a6194ac426eee16f0a3d5336a6b86ade"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "daba40043af439bf6a250cd8737b1df6e2bb12f6d542f298dac4b7fcbe124496"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-monday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "681f99c3bec5b33bf333f626979bd57af3eee77603d78375b4a3c91f79658155"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-monday"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c11c72f7bf99e83407bef9787352d3ff61a8d709176c3721248c0aad17084fe4"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ef3386daabe37cba196c9ddd54c49426b60e9830158d7f218ba48813fe1e9e18"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c3bbab75311675fef63ce335c01adff63220d7af97e1d29f36c3d9b94af8980d"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-tuesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5d1d63121cd76dda859c4151e0de16d3bcadd3bf468f32dc398e6a9a9587ba6b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-tuesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f7b6a2005a58ce7da693bb91d57e466765c7dcfa7e24a87ef18252d4974ac6f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c5c7116cf79eab0be4d7a2a3e8ce7daf29b7e181db372dd7376053018bd5151"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5496bd440e0c3f1065bae6ba2ee4de23fccbc13484aa4dff7dde2819451df278"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5272db68b7f0043d75f2a5fbc5de31a854f5be3bfbdbe7a8795bd4f4f1a153b5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-wednesday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "64a01101c57bc86c4f1b0721cedff2da720aef20fec11854e69281cf5ca40fbe"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-wednesday"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5c6c4022881cf76a66c1a1e464f13ce66223b8529b7a5f732855c6caf94c09e5"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d274b1b4e0bab11511e40596e929e67a118d1b35f2b9eba86f21758efacda80f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e71155b38b3d980bb22b5b7e4fa7ea1b42d5848e23c08cca8cd5f2576c4c4db7"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5820dff2175e9a8ce9d688578385c23d5fc6d4c178c09b7f42ea3011f60229f7"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-thursday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8c801b9fba24acfdf435cd22dbce348bc6559f548bd61200cde832bcfb726dd8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "acdaed59cfbbf6f6455cfc2c26740ad9241b47e1e8246e6a313326fba747f98f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5144888bb501bd04065b9cb434b60eea946573acfe3d56ef2307d5dc64e67892"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "760f6aeff1e6a693713faad0d7cdee43229c79cf83dea6fa687c08ec1feb2b68"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e52332569049339442171a19a1e31cbef0342a097c3d0c2d16d9ef22d91409b0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3d68aa65a7317f7a0c6bcfa6d24155e76a50dce753aa7b6e942645192e29b627"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e8fd332545f23e41e9f5859aca3b42612ae096f4dc44450ed060fabf74ffde13"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d271c6a3b0670b18236d8a9eb3d1096a5a72b2e5c34c5754b809a6ad0d67b88e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-saturday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c7d9e71d71429de3d861f6c437f7a51b2bde10f1d50e34bbeee2311698f29957"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-saturday"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "801e6779dbf27e72ba727c027db482cb4439e7e8b3f7cf43bfe6633ac597679d"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-saturday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "80187afde2fc0e3c387ed5d31653f711c2d4c4229073ee034eeaffb395e41bf6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "easter-saturday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1fd85ab53f539aaba2c440576ca6afe72a9b9ebcdee76637ab0c3a03f9a2e66c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-the-ascension"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "39f8dcccfa5e1481cd6a7dec9e697f9a5da185f49a00010973ab59b890c43a04"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-the-ascension"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e828023509d18881518deba4fe8ecc9f543e20be275194100601c3b401680b76"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-the-ascension"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5ea48269bd2f057de096c02486ac21f83e25c43cc12060e5641e470c622bd148"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-pentecost"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "089ba7e934bb8c9662f8d162514bc6be1f42e61bc2b668b0d5108f6944f8a035"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-pentecost"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9aa2877bab3115251b467e197dea0d1de3ccfaa2d82a16667d77de0a0a4c9b9c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-pentecost"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-pentecost"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "95f9bd8305e372f448c9c847340f2bb61268bf14720275cff6d160a489759c37"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "vigil-of-pentecost"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "95adb194b021465401597072a67df97a02c28be34f4f9dd7253914d38eeba80b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-monday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "84daa3376024daa9ec7f386530bea5e9c71c90a94fb3da9963ba72edbfb51cf8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-monday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c5c7116cf79eab0be4d7a2a3e8ce7daf29b7e181db372dd7376053018bd5151"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-monday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1f7ce9de56df5b01e43e5794622ea735f9e88d24183d978a77920689c3ba65bd"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-tuesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2e74735d5d37e38fd8402ff7bba6d5e6d995cd12a45e96e0b3ae0ebaf82c2fe9"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-tuesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "175452455728519a59f1c402c245de63d2078540f0a17fcd16825f17970c4097"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c8eba3925a14276e2b1f784cb08f055015e3756ba99ec3a237c54551d57f2e37"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+proper = "First Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "adfb71fad6705b4e9fbc042a04bcb8e6866387dbf80f75d9825994d82ed7e6f2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fdde4d42d94875aaca16b8a09a23721833a5702fe341167edf57f174896ed727"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f21fcc1a35bde24266c7754806e7ce8a6ac097ffe4b8b9f1af78e6bcac97b93a"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-thursday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e17f616c1f365bfcfa3580c6486c42e179c6c4b4d4b617f9383ee574e4c36b75"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-thursday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0ea9d049ca9b1f97b47e373a34537c4246647f174b46827be45f36678340c3a0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-thursday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ca90e3658dc414bc328bd225b818a2117be66594acc32436f49fdf3db3a245ae"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4864d7aee6cb5a8e8b19e2b315d1427db32abe9ad9e2713551346624f0f78b27"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cbafa27869799a502b061103f57ac78d8482bb4d4558b22ffe2e422d86a4f17b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5e63ea360c0a66dff95b5d47af6dec68ec430bf17d9c1245458b8675587a3b70"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a2aa6d8d1fd6404b15bdc114a9905316af2a39f6d64c599ae50513bf9cae6b0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "First Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f76a8fb685e5da24c497eb0a6ebd7876a20aee34691a51314cfcd2a789581696"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Second Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "98c39cdca5a6851254daf0fd33abfe1005d09f76376bc4227b4b311fbffb7d72"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Third Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ec52da6567289940fed4c61882531e3cc61e2c455428bdff3f84539647e9c69f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Fifth Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "89a44629a59c7e561f11ffd51461dc54d26b99bf4dfea13332b0bd69eb3631ed"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2207777cc677a8309cdd7d85a23e1471b5a58c7b3e1f70a0ecee6399c0e9b99e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "longer"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d3fb77260bb024a053c5264ec935705e2b9b2f85b2a82eacf0900226fa40b3ef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "shorter"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a2aa6d8d1fd6404b15bdc114a9905316af2a39f6d64c599ae50513bf9cae6b0"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "shorter"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f76a8fb685e5da24c497eb0a6ebd7876a20aee34691a51314cfcd2a789581696"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "shorter"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2207777cc677a8309cdd7d85a23e1471b5a58c7b3e1f70a0ecee6399c0e9b99e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "pentecost-ember-saturday"
+form_id = "shorter"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d3fb77260bb024a053c5264ec935705e2b9b2f85b2a82eacf0900226fa40b3ef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f7b90978ad2ef9e0a2c5dbfe8ba2bac281c8f0bbd7a3ea225ce356224f541aac"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "011789f3ac11a0a1e877ac1baf99c9a567b5ffbeb0986717287298431450065d"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d6a31a2336b9a9740591ee4f3b0fb0942f961b03be44e8b0872bfd6fa6b4c759"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2ee00219a0977a6ed3efe2f57c0b7c127d95b18c131710b979814ea387da954c"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4042b78797f7e3146035f85dfeca30ad8f9a6d403f291fa80c33664f33b2247f"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-friday"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "394d2f58bd712c4eb294bbd398c7dd14e29cdff20b8ade71ef3c868c9c401d08"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-friday"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7bc8d214772ff7a7bb0fc91a1d6034ea7f4d039e2e9f8809a42f89ee4daaeef2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-friday"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b0e9cc01c7e3916e8b62c0db8033b996a9034da47e4c8fd5896c6042a05e5af6"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-friday"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "82e88a50002703ab9679565c9732084534380905bce56ba1b8c980fdb570eb38"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "91988b1b2d407c0a9e1e57a666854f3e0db6f0cb58e590facd333e373392d00e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "First Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa041a9ae2484a403c8a4759b257cc2be87e0fad2c37b12e4000866ca88783f3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Second Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "799b10308801e55803ecad034a2ca2455f2dbec2cfeaf38968fe9b50b4e222ba"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Third Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7bc8d214772ff7a7bb0fc91a1d6034ea7f4d039e2e9f8809a42f89ee4daaeef2"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Fourth Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1a551912502bde7bcd713002dfe2a1ac50f4e8b44904c71ff98497f0be8ceeef"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "29429152e9c839386794cac83539639cf67f3972633552e215e217874ad58287"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "longer"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "00d13d598182219d86b602dc729c71d1b4e5dc49a4ac6b69b16eff5e2c3be10b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "shorter"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "91988b1b2d407c0a9e1e57a666854f3e0db6f0cb58e590facd333e373392d00e"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "shorter"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa041a9ae2484a403c8a4759b257cc2be87e0fad2c37b12e4000866ca88783f3"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "shorter"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3eb00d69332be2b963d6266473c1bf5ac2e14b8cad230264077b1229460145e8"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "shorter"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "29429152e9c839386794cac83539639cf67f3972633552e215e217874ad58287"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
+
+[[unresolved]]
+mass = "september-ember-saturday"
+form_id = "shorter"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "00d13d598182219d86b602dc729c71d1b4e5dc49a4ac6b69b16eff5e2c3be10b"
+reason = "not-collated"
+detail = "This chant or composite body has not been compared with the two printings yet."
