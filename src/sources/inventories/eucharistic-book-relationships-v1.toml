@@ -2154,6 +2154,22 @@ inspection_status = "inspected"
 inspection = "Canon read from the page images, printed pp. 251–254."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-innocent-pl84"
+title = "Innocent I, letter to Decentius of Gubbio, 19 March 416, Patrologia Latina 84"
+url = "https://archive.org/details/patrologiaecursu84mign"
+inspection_status = "inspected"
+inspection = "Cols. 641–642 were read on the page image."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-admonitio-789"
+title = "Charlemagne, General Admonition of 789, MGH Capitularia regum Francorum I"
+url = "https://archive.org/details/capitulariaregum01bore"
+inspection_status = "inspected"
+inspection = "Chapters 53–54 (p. 57) and 80 (p. 61) were read. Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -2906,6 +2922,30 @@ basis = "Macomber lists its six prayers as West Syriac."
 limitations = "A prayer or custom, not one book."
 evidence = [
   { source_id = "eastern-origins-macomber1973", locus = "p. 242 with note 1" },
+]
+
+[[entities]]
+id = "ro-innocent-decentius-416"
+label = "Innocent I’s letter to Decentius of Gubbio"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The rules on the peace and on the names."
+basis = "Read in the Spanish collection of canons."
+limitations = "The entity stands for one letter or law, not for a Mass book."
+evidence = [
+  { source_id = "rel-innocent-pl84", locus = "chapters 1–2, cols. 641–642" },
+]
+
+[[entities]]
+id = "ro-admonition-789"
+label = "Charlemagne’s General Admonition"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Chapters 53 and 54."
+basis = "Read in the MGH edition."
+limitations = "The entity stands for one letter or law, not for a Mass book."
+evidence = [
+  { source_id = "rel-admonitio-789", locus = "chapters 53–54, p. 57" },
 ]
 
 [[relationships]]
@@ -4682,6 +4722,24 @@ evidence = [
   { source_id = "dc-krakow-1484", locus = "folios 91r–v" },
   { source_id = "dc-missale-1570", locus = "folio 126v" },
   { source_id = "dc-missale-1604", locus = "p. 251" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ro-innocent-to-admonition"
+kind = "reception"
+label = "A pope’s answer to one bishop becomes a law for the Frankish kingdom"
+from = "eucharistic-books:entity:ro-innocent-decentius-416"
+to = "eucharistic-books:entity:ro-admonition-789"
+certainty = "sourced"
+scope = "The place of the kiss of peace and of the reading of names."
+basis = "The law names its source: “In decretalibus Innocenti papae” and “Item eiusdem”."
+limitations = "The law takes the rules from a collection of papal letters. It does not show that churches obeyed."
+evidence = [
+  { source_id = "rel-admonitio-789", locus = "chapters 53–54, p. 57" },
+  { source_id = "rel-innocent-pl84", locus = "chapters 1–2, cols. 641–642" },
 ]
 comparison_ids = []
 git_ancestry = false

@@ -229,6 +229,16 @@
       "certainty": "Stated by a specialist. No date of the first book is known to us.",
       "what_would_change_our_mind": "A dated manuscript would tell when, and from which Latin rite.",
       "note": ""
+    },
+    {
+      "id": "chain-peace-names-416-789",
+      "title": "What a pope wrote to one bishop in 416 becomes law for the Franks in 789",
+      "one_sentence": "Innocent I told the bishop of Gubbio to give the peace after the consecration and to read the names after the priest’s prayer over the gifts; Charlemagne’s law of 789 orders both and names Innocent as its source.",
+      "links": [
+        "ro-innocent-to-admonition"
+      ],
+      "certainty": "Certain: the law itself names the pope’s letters.",
+      "what_would_change_our_mind": "Nothing likely. How far the law was obeyed is a separate question that is still open."
     }
   ],
   "parallels": [
@@ -1357,6 +1367,47 @@
         }
       ],
       "note": "The Roman Missal printed “tibique” from 1604 on. Local and religious books had printed it more than a century earlier. We do not know which book, if any, the editors of 1604 followed."
+    },
+    {
+      "id": "par-peace-names-416-789",
+      "title": "The peace and the names: the letter of 416 and the law of 789",
+      "relationship_ids": [
+        "ro-innocent-to-admonition"
+      ],
+      "witnesses": [
+        {
+          "key": "innocent",
+          "label": "Innocent I, 416",
+          "language": "la",
+          "locus": "Patrologia Latina 84, cols. 641–642",
+          "source_id": "rel-innocent-pl84",
+          "read_from": "page image"
+        },
+        {
+          "key": "admonition",
+          "label": "General Admonition, 789",
+          "language": "la",
+          "locus": "MGH Capitularia I, p. 57",
+          "source_id": "rel-admonitio-789",
+          "read_from": "page text of the scan"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "innocent": "finita esse pacis concludentis signaculo demonstrentur",
+            "admonition": "ut pax detur ab omnibus, confectis Christi sacramentis"
+          },
+          "english": "The peace is given when the sacraments of Christ have been completed (416: as the seal that shows they are finished)."
+        },
+        {
+          "text": {
+            "innocent": "Prius ergo oblationes sunt commendandae, ac tunc eorum nomina, quorum sunt, edicenda",
+            "admonition": "ut nomina publice non recitentur ante precem sacerdotalem"
+          },
+          "english": "First the gifts are commended to God, then the names are read (789: the names are not read out before the priest’s prayer)."
+        }
+      ]
     }
   ]
 }

@@ -183,6 +183,14 @@
 .mass-near .mass-link { margin-top: .6rem; }
 .mass-walk { display: grid; grid-template-columns: minmax(14rem, 22rem) minmax(0, 1fr); gap: 1.5rem; margin: 1rem 0; align-items: start; }
 .mass[data-width=phone] .mass-walk { grid-template-columns: 1fr; }
+.mass-thread { list-style: none; margin: 1rem 0; padding: 0; max-width: 46rem; }
+.mass-thread li { display: grid; grid-template-columns: 7.5rem 15px minmax(0, 1fr); gap: 0 .9rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.mass-thread .mass-when { font: 600 1.15rem/1.2 var(--display); text-align: right; }
+.mass-thread .mass-mark { margin-top: .2rem; }
+.mass-thread p { margin: 0 0 .3rem; }
+.mass-thread .mass-kind span { margin-left: .6rem; font-weight: 400; color: var(--ink-soft); }
+.mass[data-width=phone] .mass-thread li { grid-template-columns: 15px minmax(0, 1fr); }
+.mass[data-width=phone] .mass-thread .mass-when { grid-column: 1 / -1; text-align: left; margin-bottom: .2rem; }
 .mass-steps { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--rule-strong); }
 .mass-steps button { display: flex; gap: .7rem; width: 100%; min-height: 2.75rem; padding: .55rem .7rem; border: 0; background: none; text-align: left; font-size: .9375rem; line-height: 1.3; cursor: pointer; }
 .mass-steps button:hover { background: var(--wash); }

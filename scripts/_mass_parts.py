@@ -756,8 +756,34 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
     return {
         "schema": SCHEMA, "form": mass.FORM_ID, "default_use": data["default_use"],
         "states": [{key: limits[one][key] for key in ("id", "label") } for one in limits],
-        "uses": out_uses, "names": [_names(records, row) for row in data.get("names", [])],
+        "uses": out_uses, "stories": stories(data, out_uses), "names": [_names(records, row) for row in data.get("names", [])],
     }
+
+
+def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> list[dict]:
+    """One thread through the years. A step names a row of the page and is told in that row's own words."""
+    rows, held = {}, {}
+    for use in uses:
+        names = {part["id"]: part["name"] for part in use["parts"]}
+        for event in use["events"]:
+            for cell in event["changes"]:
+                rows.setdefault(f"{use['id']}/{event['id']}.{cell['part']}", []).append(
+                    {"use": use["id"], "at": f"{event['id']}.{cell['part']}", "part": names[cell["part"]], "when": event["when"],
+                     "title": event["title"], **{key: cell[key] for key in ("state", "says", "reported") if cell.get(key)}})
+    for story in data.get("stories", []):
+        for field in ("title", "one_sentence", "certainty", "steps"):
+            if not story.get(field):
+                raise MassPartsError(f"story {story['id']!r}: {field} is required")
+        if story["id"] in held:
+            raise MassPartsError(f"story {story['id']!r} is told twice")
+        steps = []
+        for step in story["steps"]:
+            found = [row for row in rows.get(step["at"], []) if row.get("says", "").startswith(step.get("says", ""))]
+            if len(found) != 1 or not found[0].get("says"):
+                raise MassPartsError(f"story {story['id']!r}: {step['at']}: {len(found)} rows, one with a sentence is needed")
+            steps.append(found[0])
+        held[story["id"]] = {**{key: story[key] for key in ("id", "title", "one_sentence", "certainty")}, "steps": steps}
+    return list(held.values())
 
 
 def is_church_event(stage: Mapping[str, object]) -> bool:
@@ -1125,6 +1151,7 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     made = compare_books(data, evolution, states, payloads, directions)
     parts = project(data, records, evolution=evolution, states=states, shelves_=made, strict=False)
     catalogue = _load(built, "catalogue.json")
+    told = parts.pop("stories")
     titles = {row["id"]: row.get("title") or row["source_record"].get("title") or row["id"] for row in catalogue["entries"]}
     for use in parts["uses"]:
         file = _write(built / "mass-parts" / f"{use['id']}.json", use, compressed)
@@ -1160,8 +1187,8 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     connections = connections or root / CONNECTIONS
     if connections.is_file():
         tables = relationship_table(root / RELATIONSHIPS, *relationships)
-        out["links"] = _write(built / "mass-links.json", links(data, load_connections(connections, tables[0]), tables, titles, seats, form),
-                              compressed)
+        out["links"] = _write(built / "mass-links.json", {**links(data, load_connections(connections, tables[0]), tables, titles, seats, form),
+                                                                "stories": told}, compressed)
     compared, jobs, answers, titled = [], [], [], {}
     for path in sorted((built / "comparisons").iterdir()):
         payload = read_json_or_gz(path)
@@ -1245,6 +1272,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "check" and (found := problems(data, records)):
             raise MassPartsError("\n".join([f"{len(found)} rows to read again", *found]))
         rows = check_rows(data, records)
+        if args.command == "check":
+            project(data, records)  # every event, name and story finds its record
         if args.command != "suggest":
             print(f"{len(rows)} rows in {len(data['uses'])} uses agree with their records")
             return 0

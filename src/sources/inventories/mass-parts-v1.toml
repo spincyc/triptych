@@ -88,9 +88,9 @@ id = "roman"
 title = "Roman"
 called = "the Roman Mass"
 group = "Roman"
-about = "The Mass of the Roman Missal, from the papal court of the Middle Ages to our own day."
+about = "The Mass at Rome, from the first description about the year 150 to our own day."
 open = "1604.canon"
-traditions = ["roman-stages-curial", "roman-stages-pian", "roman-stages-postconciliar"]
+traditions = ["roman-stages-curial", "roman-stages-pian", "roman-stages-postconciliar", "roman-origins:mass-at-rome"]
 texts = "roman"
 
 [[uses.parts]]
@@ -2133,6 +2133,927 @@ says = "“Haec quotiescumque” gives way to “Hoc facite in meam commemoratio
 pin = "503b36e57340"
 act = "latin-missal/missale-romanum-1969"
 units = ["ordo.canon.haec-quotiescumque"]
+
+# ---- Roman, 150
+
+[[events]]
+use = "roman"
+id = "150"
+title = "Justin describes the Sunday Eucharist"
+stages = ["roman-origins:justin-150"]
+
+# ---- Roman, 200
+
+[[events]]
+use = "roman"
+id = "200"
+title = "A model prayer in a church order"
+stages = ["roman-origins:apostolic-tradition"]
+
+# ---- Roman, 360
+
+[[events]]
+use = "roman"
+id = "360"
+title = "A prayer of the offering is quoted in Greek"
+stages = ["roman-origins:victorinus-360"]
+
+# ---- Roman, 370
+
+[[events]]
+use = "roman"
+id = "370"
+title = "The Canon speaks Latin"
+stages = ["roman-origins:ambrosiaster-370"]
+
+# ---- Roman, 390
+
+[[events]]
+use = "roman"
+id = "390"
+title = "Large parts of the Canon can be read"
+stages = ["roman-origins:de-sacramentis-390"]
+
+# ---- Roman, 416
+
+[[events]]
+use = "roman"
+id = "416"
+title = "Pope Innocent I answers a bishop"
+stages = ["roman-origins:innocent-416"]
+
+# ---- Roman, 422
+
+[[events]]
+use = "roman"
+id = "422"
+title = "A psalm before the sacrifice"
+stages = ["roman-origins:celestine-psalm"]
+
+# ---- Roman, 440
+
+[[events]]
+use = "roman"
+id = "440"
+title = "Four words are added to the Canon"
+stages = ["roman-origins:leo-sanctum"]
+
+# ---- Roman, 461
+
+[[events]]
+use = "roman"
+id = "461"
+title = "Vessels for the pope’s Masses across the city"
+stages = ["roman-origins:hilarus-stations"]
+
+# ---- Roman, 492
+
+[[events]]
+use = "roman"
+id = "492"
+title = "Both or neither"
+stages = ["roman-origins:gelasius-chalice"]
+
+# ---- Roman, 493
+
+[[events]]
+use = "roman"
+id = "493"
+title = "A litany for the whole Church"
+stages = ["roman-origins:gelasius-litany"]
+
+# ---- Roman, 498
+
+[[events]]
+use = "roman"
+id = "498"
+title = "The Gloria on Sundays"
+stages = ["roman-origins:symmachus-gloria"]
+
+# ---- Roman, 529
+
+[[events]]
+use = "roman"
+id = "529"
+title = "The Kyrie is heard at Rome"
+stages = ["roman-origins:kyrie-529"]
+
+# ---- Roman, 530
+
+[[events]]
+use = "roman"
+id = "530"
+title = "“Holy, holy, holy”"
+stages = ["roman-origins:popes-book-530"]
+
+# ---- Roman, 538
+
+[[events]]
+use = "roman"
+id = "538"
+title = "The Canon does not change with the day"
+stages = ["roman-origins:vigilius-538"]
+
+# ---- Roman, 600
+
+[[events]]
+use = "roman"
+id = "600"
+title = "“Order our days in your peace”"
+stages = ["roman-origins:gregory-canon"]
+
+# ---- Roman, 595
+
+[[events]]
+use = "roman"
+id = "595"
+title = "Deacons stop singing the psalms"
+stages = ["roman-origins:gregory-595"]
+
+# ---- Roman, 598
+
+[[events]]
+use = "roman"
+id = "598"
+title = "Gregory I explains his changes"
+stages = ["roman-origins:gregory-598"]
+
+# ---- Roman, 687
+
+[[events]]
+use = "roman"
+id = "687"
+title = "“Lamb of God”"
+stages = ["roman-origins:sergius-agnus"]
+
+# ---- Roman, 700
+
+[[events]]
+use = "roman"
+id = "700"
+title = "The pope’s Mass, step by step"
+stages = ["western-collations-2026-12:ordo-romanus-i"]
+
+# ---- Roman, 715
+
+[[events]]
+use = "roman"
+id = "715"
+title = "Mass on the Thursdays of Lent"
+stages = ["roman-origins:gregory2-thursdays"]
+
+# ---- Roman, 732
+
+[[events]]
+use = "roman"
+id = "732"
+title = "An addition for one chapel"
+stages = ["roman-origins:gregory3-oratory"]
+
+# ---- Roman, 790
+
+[[events]]
+use = "roman"
+id = "790"
+title = "A short order of Mass from Rome"
+stages = ["roman-origins:hadrian-order"]
+
+# ---- Roman, 789
+
+[[events]]
+use = "roman"
+id = "789"
+title = "Roman chant for the Franks"
+stages = ["roman-origins:admonition-789"]
+
+# ---- Roman, 810
+
+[[events]]
+use = "roman"
+id = "810"
+title = "Rome does not sing the Creed"
+stages = ["roman-origins:leo3-creed"]
+
+# ---- Roman, 830
+
+[[events]]
+use = "roman"
+id = "830"
+title = "“Pray for me”, and a silent Canon"
+stages = ["roman-origins:amalarius-830"]
+
+# ---- Roman, 840
+
+[[events]]
+use = "roman"
+id = "840"
+title = "The Creed spreads in Gaul and Germany"
+stages = ["roman-origins:walafrid-840"]
+
+# ---- Roman, 1014
+
+[[events]]
+use = "roman"
+id = "1014"
+title = "The Creed is sung at Rome"
+stages = ["roman-origins:berno-1014"]
+
+# ---- Roman, 1022
+
+[[events]]
+use = "roman"
+id = "1022"
+title = "“In the beginning was the Word”"
+stages = ["roman-origins:seligenstadt-1022"]
+
+# ---- Roman, 1054
+
+[[events]]
+use = "roman"
+id = "1054"
+title = "Thin wafers without yeast"
+stages = ["roman-origins:humbert-1054"]
+
+# ---- Roman, 1080
+
+[[events]]
+use = "roman"
+id = "1080"
+title = "The priest’s own prayers enter the Mass"
+stages = ["western-collations-2026-12:micrologus-ordo"]
+
+# ---- Roman, 1130
+
+[[events]]
+use = "roman"
+id = "1130"
+title = "Coins take the place of flour"
+stages = ["roman-origins:honorius-coins"]
+
+# ---- Roman, 1110
+
+[[events]]
+use = "roman"
+id = "1110"
+title = "Lay people no longer receive the cup"
+stages = ["roman-origins:lay-cup"]
+
+# ---- Roman, 1118
+
+[[events]]
+use = "roman"
+id = "1118"
+title = "Bread by itself, wine by itself"
+stages = ["roman-origins:paschal-1118"]
+
+# ---- Roman, 1198
+
+[[events]]
+use = "roman"
+id = "1198"
+title = "Lothar of Segni explains the pope’s Mass"
+stages = ["roman-origins:innocent3-mass"]
+
+# ---- Roman, 1200
+
+[[events]]
+use = "roman"
+id = "1200"
+title = "The host is lifted up after the words"
+stages = ["roman-origins:odo-elevation"]
+
+# ---- Roman, 1213
+
+[[events]]
+use = "roman"
+id = "1213"
+title = "The papal court writes down its year"
+stages = ["roman-origins:court-ordinal"]
+
+# ---- Roman, 1215
+
+[[events]]
+use = "roman"
+id = "1215"
+title = "Communion at least at Easter"
+stages = ["roman-origins:lateran-1215"]
+
+# ---- Roman, 1216
+
+[[events]]
+use = "roman"
+id = "1216"
+title = "The people bow when the host is lifted"
+stages = ["roman-origins:honorius3-bow"]
+
+# ---- Roman, 1243
+
+[[events]]
+use = "roman"
+id = "1243"
+title = "Directions for a priest’s Mass"
+stages = ["roman-origins:haymo-1243"]
+
+[[changes]]
+use = "roman"
+part = "readings"
+state = "first"
+says = "“The memoirs of the apostles or the writings of the prophets are read, as long as time permits.” Then the president speaks. The length is not fixed."
+pin = "721d7d0ba0ce"
+transition = "roman-origins:clement-to-justin"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "faithful"
+state = "first"
+says = "After the talk all stand up and pray together, for themselves, for the newly baptized and “for all others in every place”."
+pin = "9e35e7120862"
+transition = "roman-origins:clement-to-justin"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "first"
+says = "Bread and a cup of wine mixed with water are brought to the president. No prayer over them is mentioned at this point."
+pin = "90148fa196ed"
+transition = "roman-origins:clement-to-justin"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "first"
+says = "The president gives thanks at length, “according to his ability”, and all answer “Amen”. This probably means that he chose his own words, but the phrase is disputed."
+pin = "e20bc24ad78f"
+transition = "roman-origins:clement-to-justin"
+change = 3
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "first"
+says = "Everyone present receives the bread and the wine with water, and deacons take a share to those who are absent."
+pin = "26114632ccf3"
+transition = "roman-origins:clement-to-justin"
+change = 4
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "first"
+says = "People meet on Sunday. They give each other the kiss of peace after the common prayers, before the bread and wine are brought."
+pin = "d0b35c82cabf"
+transition = "roman-origins:clement-to-justin"
+change = 5
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "first"
+transition = "roman-origins:justin-to-apostolic-tradition"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "first"
+says = "A teacher from Rome quotes a few words of the prayer in Greek: “save a people of your own, zealous for good works”. He does not say in which city it was prayed."
+pin = "3804b98f2b7d"
+transition = "roman-origins:justin-to-victorinus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "replaced"
+says = "The prayer is now in Latin: a writer at Rome quotes “summus sacerdos”, words still in the Canon. When Greek was given up, and by whose order, is not recorded."
+pin = "ede1a79d254e"
+transition = "roman-origins:victorinus-to-ambrosiaster"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "first"
+says = "A long part of the prayer can be read for the first time, from “Make this offering for us approved” to Melchizedek. The bishop who quotes it taught in northern Italy, not at Rome."
+pin = "ad6e0ed761cd"
+transition = "roman-origins:ambrosiaster-to-de-sacramentis"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "first"
+says = "The priest says “The body of Christ”, and each person answers “Amen”. This is written in northern Italy."
+pin = "bf989d70c38a"
+transition = "roman-origins:justin-to-de-sacramentis"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "moved"
+says = "The kiss of peace now comes after the consecration, as a seal on all that was done. Justin had it before the gifts were brought."
+pin = "2b965b635bed"
+transition = "roman-origins:justin-to-innocent"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "first"
+says = "On Sundays the pope sends a piece of the bread he has consecrated, the “fermentum”, to the parish churches inside the city, as a sign that they are one with him."
+pin = "4a28bb5b45e4"
+transition = "roman-origins:justin-to-innocent"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "moved"
+says = "The names of those who bring gifts are to be read within the great prayer, after the gifts have been commended to God, not before. The pope refuses to write the prayer’s words down."
+pin = "c901def52d59"
+transition = "roman-origins:ambrosiaster-to-innocent"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "entrance"
+state = "added"
+says = "A psalm is sung before the sacrifice. A book of about 530 says that Pope Celestine I began this. Many take it as the entrance chant, but the words are not clear."
+pin = "b17486e8d162"
+transition = "roman-origins:justin-to-celestine"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "added"
+says = "“Sanctum sacrificium, immaculatam hostiam” (“a holy sacrifice, a spotless victim”) now follows the name of Melchizedek. A book of about 530 says that Pope Leo I added the words."
+pin = "cd82af99fb38"
+transition = "roman-origins:de-sacramentis-to-leo"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "added"
+says = "The pope says Mass in turn at appointed churches of the city, the “stations”. Pope Hilarus is said to have given a set of vessels that went with him."
+pin = "fc792124842c"
+transition = "roman-origins:innocent-to-hilarus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "rubric"
+says = "In one region some people take the bread and leave the cup. Pope Gelasius I orders them to take both or neither."
+pin = "21cf1d6249f3"
+transition = "roman-origins:justin-to-gelasius-chalice"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "faithful"
+state = "first"
+says = "A litany for the whole Church, with the answer “Lord, hear and have mercy”, carries the name of Pope Gelasius I. Where in the Mass it was sung is not stated."
+pin = "02150ccd064f"
+transition = "roman-origins:felix-to-litany"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "added"
+says = "“Glory to God in the highest” is to be said on every Sunday and on martyrs’ feasts. A story that a pope of the second century first put it in the Christmas Mass is not trusted."
+pin = "66d1394a48cf"
+transition = "roman-origins:justin-to-symmachus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "first"
+says = "“Kyrie eleison” (“Lord, have mercy”) is now sung often in the churches of Rome. We know it from bishops in southern Gaul, who took it up in 529. Who began it is not recorded."
+pin = "3c07380a6c9b"
+transition = "roman-origins:litany-to-kyrie"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "preface"
+state = "first"
+says = "The priest begins and the people sing “Holy, holy, holy”. A Roman book of the sixth century says that Pope Sixtus I ordered this in the second. Scholars do not trust such early reports."
+pin = "3aeefdca2afb"
+transition = "roman-origins:innocent-to-popes-book"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "The great prayer is now the same on every day of the year. Only short pieces are added on great feasts and saints’ days. The pope sent a copy to Braga, but it is lost."
+pin = "c307d9d8fb1d"
+transition = "roman-origins:justin-to-vigilius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "added"
+says = "Gregory I adds three requests: “order our days in your peace”, save us from eternal damnation, and count us among your chosen. Two old sources agree on this."
+pin = "8ecda81b6ea3"
+transition = "roman-origins:vigilius-to-gregory-canon"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "readings"
+state = "rubric"
+says = "Deacons may sing nothing at Mass but the Gospel. Psalms and other readings go to subdeacons. Gregory I says that men were being chosen as deacons for their voices, not their lives."
+pin = "61c51c84a3a3"
+transition = "roman-origins:justin-to-gregory-595"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "rubric"
+says = "Clergy sing the Kyrie and the people answer. “Christe eleison”, which the Greeks do not say, is sung as many times. On ordinary days other words that usually go with it are left out."
+pin = "6262d3e3220c"
+transition = "roman-origins:kyrie-to-gregory"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "chant"
+state = "rubric"
+says = "The alleluia is now said at Mass outside Eastertide as well. Critics say that Gregory I copied this from Constantinople. He says no: it came from Jerusalem in the time of Pope Damasus."
+pin = "efe1cd8dfeb6"
+transition = "roman-origins:gregory-595-to-598"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "pater"
+state = "moved"
+says = "Gregory I puts the Our Father straight after the Canon. He finds it wrong that a prayer “which a learned man had composed” should be said over the offering, and not the Lord’s own."
+pin = "7616583b8284"
+transition = "roman-origins:vigilius-to-gregory"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "added"
+says = "While the bread is broken, clergy and people sing “Lamb of God, you take away the sins of the world, have mercy on us”. Pope Sergius I, of a Syrian family, ordered it."
+pin = "008ea1bfe4d4"
+transition = "roman-origins:gregory-to-sergius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "faithful"
+state = "removed"
+says = "After the Gospel the pope says “Let us pray”, and no prayer follows. The prayers of the people had been said there. No act that ended them is known; scholars put it about the time of Gregory I."
+pin = "de4d7b709148"
+transition = "roman-origins:felix-to-ordo-1"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "entrance"
+state = "rubric"
+says = "The choir sings a psalm with its refrain while the pope walks in between seven candles and incense. When he is ready he nods, and they end with “Glory be to the Father”."
+pin = "79c795e12c64"
+transition = "roman-origins:celestine-to-ordo-1"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "foot"
+state = "first"
+says = "Before the altar the pope bows, makes the sign of the cross on his forehead, gives the kiss of peace to his ministers and prays in silence. No words are given."
+pin = "b1a22bd18f5c"
+transition = "roman-origins:celestine-to-ordo-1"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "rubric"
+says = "The pope goes down to the people and takes the loaves they have brought, first from the men, then from the women. The wine is poured into one large cup."
+pin = "9c98113ee1bf"
+transition = "roman-origins:justin-to-ordo-1"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "collect"
+state = "first"
+says = "After the Kyrie and the Gloria the pope greets the people, says “Let us pray”, and says one prayer."
+pin = "529b277cb626"
+transition = "roman-origins:justin-to-ordo-1"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "post"
+state = "first"
+says = "After communion the pope says one closing prayer, facing east."
+pin = "c2bd5df53c10"
+transition = "roman-origins:justin-to-ordo-1"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "dismissal"
+state = "first"
+says = "A deacon tells the people “Ite, missa est”: go, it is the dismissal. Nothing more is said at the altar. The pope blesses people on his way out."
+pin = "faec59f39332"
+transition = "roman-origins:justin-to-ordo-1"
+change = 3
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "rubric"
+says = "The pope and the bishops give the people the bread. The deacons give them the cup, from which they drink through a thin tube."
+pin = "d578f30fce41"
+transition = "roman-origins:gelasius-to-ordo-1"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "After the “Holy, holy, holy” the pope alone stands upright and “enters the Canon”. The ministers stay bowed. The order does not say whether he can be heard."
+pin = "466564ed3f62"
+transition = "roman-origins:vigilius-to-ordo-1"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "feasts"
+state = "added"
+says = "Rome now has Mass on the Thursdays of Lent. Until Gregory II these days had none."
+pin = "0f9682700d3b"
+transition = "roman-origins:hilarus-to-gregory2"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "added"
+says = "In one chapel of Saint Peter’s only, Gregory III adds a sentence on the saints whose feast “is kept today throughout the world”. It was cut in stone there. It did not stay in the Canon."
+pin = "f3b897557fb5"
+transition = "roman-origins:gregory-canon-to-gregory3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "rubric"
+says = "A bishop says the Gloria on Sundays and feasts. A priest may say it only at Easter."
+pin = "caa94887dcc5"
+transition = "roman-origins:symmachus-to-hadrian"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "secret"
+state = "first"
+says = "After the offertory comes one “prayer over the gifts”. Then the priest says aloud “for ever and ever”, and the preface begins."
+pin = "d2b5c4d013da"
+transition = "roman-origins:ordo-1-to-hadrian"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "chant"
+state = "replaced"
+says = "In the Frankish kingdom Roman chant takes the place of the chant of Gaul. King Pippin began it, and his son Charlemagne orders all clergy to learn it."
+pin = "e64a4f016eef"
+transition = "roman-origins:gregory-to-admonition"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "creed"
+state = "rubric"
+says = "The Creed is not sung at Mass in Rome. Pope Leo III tells Charlemagne’s envoys so and asks that the palace chapel give it up, little by little."
+pin = "202cf4111d80"
+transition = "roman-origins:hadrian-to-leo3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "first"
+says = "After receiving the gifts the priest turns and asks the people to pray for him. This is the root of “Pray, brethren”. The fixed words come later."
+pin = "6b1cd4e58839"
+transition = "roman-origins:ordo-1-to-amalarius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "The Canon is now said so that the people do not hear it. This is the custom among the Franks. When it began at Rome is not known."
+pin = "f4aa853398db"
+transition = "roman-origins:ordo-1-to-amalarius"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "secret"
+state = "rubric"
+says = "The prayer over the gifts is now called the “Secret”, because the priest says it secretly."
+pin = "c19215557664"
+transition = "roman-origins:hadrian-to-amalarius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "creed"
+state = "added"
+says = "In Gaul and Germany the Creed is sung at Mass more and more widely. In 810 Pope Leo III had asked for the opposite."
+pin = "dca7edc8c211"
+transition = "roman-origins:leo3-to-walafrid"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "creed"
+state = "added"
+says = "Rome begins to sing the Creed at public Mass. Emperor Henry II persuaded Pope Benedict VIII, says a monk who was there."
+pin = "195365737d1b"
+transition = "roman-origins:leo3-to-1014"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "last"
+state = "first"
+says = "Lay people want to hear “In the beginning was the Word” every day. A German council allows it only at its proper time. It is not yet the end of every Mass."
+pin = "27839ae0cd7a"
+transition = "roman-origins:ordo-1-to-seligenstadt"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "replaced"
+says = "The bread is now a thin wafer made without yeast. Ordinary bread was used at first. The change came slowly, from about the eighth century; its date at Rome is not known."
+pin = "4dd682670328"
+transition = "roman-origins:ordo-1-to-humbert"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "gloria"
+state = "rubric"
+says = "Priests now say the Gloria on every feast, just as bishops do."
+pin = "7d235f94603b"
+transition = "roman-origins:hadrian-to-micrologus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "foot"
+state = "added"
+says = "The priest now has words to say as he comes to the altar: the psalm “Judge me, O God”, with its refrain “I will go to the altar of God”, and a confession of sins."
+pin = "3b5dd93f9f7c"
+transition = "roman-origins:ordo-1-to-micrologus"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "added"
+says = "The priest says “Come, Sanctifier” and “Receive, holy Trinity” over the gifts. The writer knows that the first is from Gaul and that the old Roman order has neither."
+pin = "0d6a334cd42d"
+transition = "roman-origins:ordo-1-to-micrologus"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "added"
+says = "Before communion the priest says a private prayer, “Lord Jesus Christ, who by the will of the Father”. The writer says that it comes from pious custom, not from the Roman order."
+pin = "af9fe29248ce"
+transition = "roman-origins:ordo-1-to-micrologus"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "dismissal"
+state = "added"
+says = "The priest now blesses the people at the end. The writer says why: most of them no longer receive communion and should not go away with nothing."
+pin = "613db8eb5da3"
+transition = "roman-origins:ordo-1-to-micrologus"
+change = 3
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "replaced"
+says = "People now bring coins in place of flour for the bread, and the hosts are small, “in the shape of a coin”. The reason given is that few still received communion."
+pin = "78b88a38c8a0"
+transition = "roman-origins:humbert-to-honorius"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "removed"
+says = "Lay people slowly stop receiving the cup, first for fear of spilling it. No law began this. One scholar thinks it nearly complete by 1215; another shows that English councils of 1220 and 1287 still expected the cup."
+pin = "dc3bab71adcd"
+transition = "roman-origins:micrologus-to-lay-cup"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "rubric"
+says = "Bread and wine are to be given separately, writes Pope Paschal II. Only small children and the very sick, who cannot swallow bread, are the exception."
+pin = "8a99b707dded"
+transition = "roman-origins:micrologus-to-paschal"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "reworded"
+says = "“Lamb of God” is sung three times, and the last time many now end with “grant us peace”. The pope’s own choir, the Lateran church and several others keep the old words all three times."
+pin = "23e802c9f019"
+transition = "roman-origins:sergius-to-innocent3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "rubric"
+says = "Two candles stand on the altar, with a cross between them. In the older order seven candles were carried in before the pope."
+pin = "d962e33c59a3"
+transition = "roman-origins:ordo-1-to-innocent3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "creed"
+state = "rubric"
+says = "When the pope sings Mass, the Creed is sung by the subdeacons at the altar, not by the choir."
+pin = "9c2a9f1dbf31"
+transition = "roman-origins:berno-to-innocent3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "The priest lifts the host for all to see, but only after the words “This is my body”. The bishop of Paris orders it, because some lifted it before the words were said."
+pin = "7d30d981ee54"
+transition = "roman-origins:amalarius-to-odo"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "added"
+says = "The pope’s court has its services for the whole year written down in one book. The first Franciscan missals follow the use of this court."
+pin = "2c8a00852fbd"
+transition = "roman-origins:innocent3-to-ordinal"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "rubric"
+says = "Every Christian who is old enough must receive communion at least once a year, at Easter. Some twenty years before, the later Pope Innocent III had still written “at least three times a year”."
+pin = "982869e6006a"
+transition = "roman-origins:innocent3-to-lateran"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "rubric"
+says = "Pope Honorius III tells priests to teach the people to bow when the host is lifted. So the custom was now known to Rome. The lifting of the cup came later."
+pin = "95b091eb9594"
+transition = "roman-origins:odo-to-honorius3"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "added"
+says = "Haymo of Faversham gives the Franciscans exact directions for what a priest says and does at a Mass without singing. They follow the use of the pope’s court."
+pin = "ce2742631262"
+transition = "roman-origins:ordinal-to-haymo"
+change = 0
 
 [[set_aside]]
 transition = "roman-stages-revise-1951-vigil"
@@ -10384,6 +11305,10 @@ parts = ["greek/thanksgiving"]
 relationship = "dc-tibique-paris-1604"
 parts = ["roman/canon"]
 
+[[connections]]
+relationship = "ro-innocent-to-admonition"
+parts = ["roman/communion"]
+
 [[directions]]
 book = "roman-1570-canon-missae"
 
@@ -11103,4 +12028,91 @@ epiclesis = [
   "Եւ կանգնեալ խաչակնքեսցէ զընծայսն՝ ասելով ՚ի ցած։",
   "Երիցս անգամ կրկնեսցէ զաղօթս. և սարկաւագն ՚ի ցած, Ամէն։",
   "Եւ քահանայն ասասցէ ՚ի ձայն։",
+]
+
+[[stories]]
+id = "people-prayer"
+title = "The prayer of the people goes away and comes back"
+one_sentence = "In the second century all stood and prayed for everyone after the readings; by about 700 only the words “Let us pray” were left at Rome, and in 1964 the prayer itself returned."
+certainty = "Each step has its own source. No act that ended the prayer is known, and why it went is not told."
+steps = [
+  { at = "roman/150.faithful" },
+  { at = "roman/493.faithful" },
+  { at = "roman/700.faithful" },
+  { at = "roman/1964.faithful" },
+]
+
+[[stories]]
+id = "few-communicants"
+title = "Few people receive Communion, and the Mass changes"
+one_sentence = "Writers between about 1080 and 1198 give one reason for several customs: most people at Mass no longer received Communion."
+certainty = "The writers themselves give this reason. They explain customs that were already there, so they may be guessing about the past."
+steps = [
+  { at = "roman/1080.dismissal" },
+  { at = "roman/1130.offertory" },
+  { at = "roman/1215.communion" },
+]
+
+[[stories]]
+id = "private-prayers"
+title = "The priest’s own prayers come in, and most go out again"
+one_sentence = "Prayers for the priest came to Rome from the north in the eleventh century, were printed for all in 1570, and mostly left between 1964 and 1970."
+certainty = "A writer of about 1080 says of some of these prayers that they are not from the old Roman order. The later steps are read from the books and acts themselves."
+steps = [
+  { at = "roman/1080.foot" },
+  { at = "roman/1080.offertory" },
+  { at = "roman/1080.communion" },
+  { at = "roman/1570.foot" },
+  { at = "roman/1964.foot", says = "Psalm 42" },
+  { at = "roman/1970.foot", says = "The prayers at the foot" },
+  { at = "roman/1970.offertory", says = "Eight prayers" },
+]
+
+[[stories]]
+id = "canon-voice"
+title = "The Canon falls silent and is heard again"
+one_sentence = "Among the Franks of the ninth century the priest said the great prayer so that no one heard it; since 1967 it may be said aloud."
+certainty = "When the silence began at Rome is not known."
+steps = [
+  { at = "roman/150.canon" },
+  { at = "roman/830.canon" },
+  { at = "roman/1967.canon", says = "The Canon may" },
+]
+
+[[stories]]
+id = "last-gospel"
+title = "The last Gospel: asked for, printed, left out"
+one_sentence = "People wanted to hear the opening of Saint John every day; in 1570 it became the end of the Roman Mass, and in 1964 it was dropped."
+certainty = "The step from the council of 1022 to the printed books is not proved; it shows what people wished."
+steps = [
+  { at = "roman/1022.last" },
+  { at = "roman/1481.last" },
+  { at = "roman/1570.last" },
+  { at = "roman/1604.last" },
+  { at = "roman/1960.last" },
+  { at = "roman/1964.last" },
+]
+
+[[stories]]
+id = "peoples-cup"
+title = "The cup is given, withdrawn, and offered again"
+one_sentence = "At first everyone drank from the cup; in the Middle Ages lay people slowly stopped."
+certainty = "Scholars disagree on how fast the cup was withdrawn. No law began it."
+steps = [
+  { at = "roman/150.communion" },
+  { at = "roman/492.communion" },
+  { at = "roman/700.communion", says = "The pope and the bishops" },
+  { at = "roman/1110.communion" },
+  { at = "roman/2002.rubrics", says = "The General" },
+]
+
+[[stories]]
+id = "peace"
+title = "The kiss of peace changes its place"
+one_sentence = "Around 150 it came before the gifts were brought; since 416 it has stood near Communion."
+certainty = "Both places are told by writers of the time. When it moved is not known."
+steps = [
+  { at = "roman/150.rubrics" },
+  { at = "roman/416.communion" },
+  { at = "roman/1970.communion", says = "All may be invited" },
 ]

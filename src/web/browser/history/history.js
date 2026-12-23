@@ -651,7 +651,7 @@
             const rawHint = isChurchEvent(stage) ? 'Church government' : incoming.length === 1
               ? incoming[0].key + ' · ' + say(incoming[0].transition.kind)
               : incoming.length > 1
-                ? incoming.length + ' recorded transitions'
+                ? incoming.length + ' recorded changes'
                 : '';
             const changeHint = rawHint.length <= 28 ? rawHint : rawHint.slice(0, 27) + '…';
             const cardHeight = 16 + labelLines.length * leading + 15 + (clipped ? 14 : 0) + (changeHint ? 14 : 0);

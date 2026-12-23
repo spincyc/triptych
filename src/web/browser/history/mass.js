@@ -28,7 +28,7 @@ window.MassPages = (function () {
     time: { link: 'history-changes-link', keys: ['use', 'part', 'at', 'from', 'to', 'events'] },
     books: { link: 'history-books-link', keys: ['use', 'books', 'prayer', 'spell', 'rubrics'] },
     churches: { link: 'history-churches-link', keys: ['q'] },
-    connections: { link: 'history-connections-link', keys: ['chain', 'step', 'text', 'part'] }
+    connections: { link: 'history-connections-link', keys: ['story', 'chain', 'step', 'text', 'part'] }
   };
   const SVG = 'http://www.w3.org/2000/svg';
 
@@ -160,7 +160,7 @@ window.MassPages = (function () {
       spell: hash.get('spell') === '1' ? '1' : '', rubrics: hash.get('rubrics') === '1' ? '1' : '' };
   }
   function readShared(hash) {
-    return { chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
+    return { story: hash.get('story') || '', chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
   }
 
   /* ---------------------------------------------------------------- years */
@@ -1052,9 +1052,11 @@ window.MassPages = (function () {
 
     async function draw(state) {
       const chain = links.chains.find(function (one) { return one.id === state.chain; });
+      const story = links.stories.find(function (one) { return one.id === state.story; });
       const text = links.texts.find(function (one) { return one.id === state.text; });
       const place = placed.find(function (one) { return one.key === state.part; });
-      const lost = (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
+      const lost = (state.story && !story) || (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
+      if (story) return thread(story);
       if (chain) return walk(state, chain);
       if (text) return words(text);
       if (place) return byPart(place);
@@ -1063,6 +1065,10 @@ window.MassPages = (function () {
     function all(lost) {
       heading('What the rites share', 'Prayers that passed from one book to another, or stand in several. Each step says how sure it is, and what it does not prove.');
       put([lost ? notHere(lost) : null,
+        links.stories.length ? E('h2', {}, 'Follow one change through the centuries') : null, E('ul', { class: 'mass-stories' }, links.stories.map(function (one) {
+          return E('li', {}, E('h3', {}, E('a', { href: address('connections', { story: one.id }) }, one.title)), E('p', {}, one.one_sentence),
+            E('p', { class: 'mass-quiet' }, one.steps[0].when + ' to ' + one.steps[one.steps.length - 1].when + ', ' + count(one.steps.length, 'step')));
+        })),
         E('h2', {}, 'Follow a prayer from book to book'), E('ul', { class: 'mass-stories' }, links.chains.map(function (one) {
           return E('li', {}, E('h3', {}, E('a', { href: address('connections', { chain: one.id }) }, one.title)), E('p', {}, one.one_sentence),
             E('p', { class: 'mass-quiet' }, count(one.links.length, 'step') + '. How sure: ' + sentence(one.certainty)));
@@ -1082,6 +1088,21 @@ window.MassPages = (function () {
       put([back(), E('p', {}, E('a', { href: address('time', { use: place.use.id === index.default_use ? '' : place.use.id, part: place.part }) }, 'See how it changed through time')),
         E('div', { class: 'mass-links' }, links.parts[place.key].map(function (id) { return linkCard(id, links); }))]);
     }
+    // A story is told in the sentences of the changes themselves; each step leads to its change.
+    function thread(story) {
+      const label = new Map(index.states.map(function (one) { return [one.id, one.label]; }));
+      const several = new Set(story.steps.map(function (one) { return one.use; })).size > 1;
+      heading(story.title, story.one_sentence);
+      put([back(), E('ol', { class: 'mass-thread' }, story.steps.map(function (one) {
+        const use = index.uses.find(function (held) { return held.id === one.use; });
+        return E('li', { class: 'is-' + one.state }, E('b', { class: 'mass-when' }, upper(one.when)), mark(one.state),
+          E('div', {}, E('p', { class: 'mass-kind' }, label.get(one.state), E('span', {}, (several ? use.title + ': ' : '') + one.part)),
+            E('p', {}, one.says),
+            E('p', { class: 'mass-quiet' }, one.reported ? 'Reported by others; not established. ' : null,
+              E('a', { href: address('time', { use: one.use === index.default_use ? '' : one.use, at: one.at }) }, 'See this change: ' + one.title))));
+      })), E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(upper(story.certainty)))]);
+    }
+
     function walk(state, chain) {
       const asked = /^\d+$/.test(state.step) ? Number(state.step) : 1, step = Math.min(chain.links.length, Math.max(1, asked));
       heading(chain.title, chain.one_sentence);
