@@ -6,20 +6,25 @@
   if (typeof module === 'object' && module && module.exports) module.exports = api;
   else root.TriptychPropersStudy = api;
 }(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
+  // Held from bindControls so each note can name the edition and Bible in use.
+  let runtime = null;
+
   function attach(input) {
     const View = root.LiturgyReaderStudyView;
-    if (!View || typeof View.attach !== 'function') {
+    if (!View || typeof View.attach !== 'function' ||
+        typeof View.sourcesOf !== 'function') {
       throw new Error('Propers Study needs the shared source-adjacent apparatus');
     }
     if (!input || !input.result || input.result.entrance !== 'propers' ||
         input.result.calendarResult !== null) {
       throw new Error('Propers Study needs one date-independent adapter result');
     }
-    return View.attach({ result: input.result, fragment: input.fragment,
-      contents: input.contents, locationPrefix: '' });
+    return View.attach(Object.assign(View.sourcesOf(runtime), { result: input.result, fragment: input.fragment,
+      contents: input.contents, locationPrefix: '' }));
   }
 
   function bindControls(input) {
+    runtime = input.runtime;
     root.document.querySelectorAll('[data-mode="study"], [data-reader-action="study"]')
       .forEach(function (button) {
         button.addEventListener('click', function () {

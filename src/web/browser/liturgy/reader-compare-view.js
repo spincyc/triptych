@@ -1,6 +1,8 @@
 /* Shared two-side Proper Compare presentation over independently resolved results.
  * Calendar resolution and semantic pairing belong to the adapters and
- * reader-comparison.js. This module only presents their typed result.
+ * reader-comparison.js. This module only presents their typed result, in plain
+ * sentences: a side with no text says why, and the identifiers that support a
+ * unit stay in its "Record details".
  */
 'use strict';
 
@@ -23,16 +25,53 @@
     'communion-antiphon': 'Communion antiphon',
     'prayer-after-communion': 'Prayer after Communion'
   });
-  const STATUS_NOTES = Object.freeze({
-    'no-event-in-selected-formulary':
-      'No corresponding mapped Proper event belongs to this selected formulary.',
-    'text-unavailable':
-      'A Proper event is modeled here, but its selected text is unavailable.',
-    'selected-material-absent':
-      'This modeled Proper has an explicitly absent selected material state.',
-    'choice-required':
-      'A source choice is required here. No text has been selected.'
+  const REASONS = Object.freeze({
+    'not-publishable': function (what) {
+      return what + ' is protected by its publisher’s rights, so it cannot be printed here.';
+    },
+    'not-sourced': function (what) { return what + ' has not been found in a source yet.'; },
+    'absent-in-witness': function (what) { return what + ' is missing from the source chosen here.'; },
+    'inapplicable': function () { return 'This rite does not use a text here.'; },
+    'unresolved': function (what) { return what + ' has not been confirmed yet, so none is shown.'; }
   });
+
+  /** Why this side shows no text for this part of the Mass, in one sentence. */
+  function silence(T, cell, side, unit, day) {
+    const part = unit.label.charAt(0).toLowerCase() + unit.label.slice(1);
+    const book = side.shortLabel || side.label || side.id;
+    if (cell.status === 'no-event-in-selected-formulary') {
+      return day ? 'The Mass of this day in the ' + book + ' has no ' + part + '.'
+        : 'This Mass has no ' + part + ' on this side (' + book + ').';
+    }
+    if (cell.status === 'choice-required') {
+      return 'The Missal offers a choice of ' + part + ' here, and none has been made. ' +
+        'Open this Mass on its own to choose one.';
+    }
+    const selected = cell.event.selected || {};
+    if (cell.status === 'selected-material-absent') {
+      return selected.reason === 'cycle-not-applicable'
+        ? 'This text is not read in this year of the reading cycle.'
+        : 'The source gives no text for the ' + part + ' here.';
+    }
+    if (selected.reason === 'conflicting-witness') {
+      return 'The sources held here disagree about this text, so none is shown.';
+    }
+    if (selected.kind === 'scripture') {
+      return 'The ' + part + ' could not be shown from the chosen Bible.';
+    }
+    const code = selected.language || 'la';
+    const name = typeof T.languageName === 'function' ? T.languageName(code) : code === 'la' ? 'Latin' : code;
+    const proper = heldProper(side, cell.event);
+    const cycle = proper && selected.cycle && ((proper.cycles || {})[selected.cycle] ||
+      (proper.weekday_cycles || {})[selected.cycle]);
+    const coverage = cycle && cycle.coverage || proper && proper.coverage;
+    const row = coverage && (coverage.languages || []).find(function (one) { return one.lang === code; });
+    const recorded = row && row.availability;
+    const known = Object.prototype.hasOwnProperty.call(REASONS, recorded) ? recorded :
+      [selected.reason, selected.rights].indexOf('rights-restricted') >= 0 ? 'not-publishable' :
+        ['translation-missing', 'ledgered-untranslated'].indexOf(selected.reason) >= 0 ? 'not-sourced' : 'unresolved';
+    return REASONS[known]('The ' + name + ' wording of this ' + part);
+  }
 
   function fail(message) { throw new Error('reader Compare view: ' + message); }
 
@@ -109,6 +148,20 @@
     };
   }
 
+  function heldProper(side, event) {
+    const prefix = side.structure.calendar + '/' + side.mass.key + '/';
+    const hook = (event.sourceHooks || []).find(function (one) {
+      return one && one.kind === 'proper-structure' && String(one.id).startsWith(prefix);
+    });
+    return hook && (side.mass.propers || [])[Number(hook.id.slice(prefix.length)) - 1] || null;
+  }
+
+  function longDate(value) {
+    const date = new Date(value + 'T00:00:00Z');
+    return Number.isNaN(date.getTime()) ? value : date.toLocaleDateString('en-GB', {
+      weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(',', '');
+  }
+
   function properFor(side, event) {
     const hook = (event.sourceHooks || []).find(function (one) {
       return one && one.kind === 'proper-structure';
@@ -122,6 +175,25 @@
     const proper = (side.mass.propers || [])[Number(ordinal) - 1];
     if (!proper) fail('held Proper source hook does not resolve');
     return proper;
+  }
+
+  // The masthead wraps to a second row at some widths, so its height is read
+  // rather than assumed. The observer ends with the comparison it serves.
+  function keepBelowMasthead(heads) {
+    const masthead = typeof root.document.querySelector === 'function' &&
+      root.document.querySelector('.reader-masthead');
+    if (!masthead || typeof root.ResizeObserver !== 'function' || !heads.style) return;
+    let seen = false;
+    const observer = new root.ResizeObserver(function () {
+      if (!heads.isConnected) {
+        if (seen) observer.disconnect();
+        return;
+      }
+      seen = true;
+      heads.style.top = Math.round(masthead.getBoundingClientRect().height) + 'px';
+    });
+    observer.observe(masthead);
+    observer.observe(heads);
   }
 
   function render(input) {
@@ -139,11 +211,6 @@
           (side.bible.numbering || null) !== input.view.sides[index].result.request.bible.numbering);
     })) fail('each side needs its matching structure, Mass, Bible, and fragments');
 
-    const EDITION_LABELS = Object.freeze({
-      'roman-1962': 'Roman Missal (1962)',
-      'postconciliar': 'Postconciliar Roman Missal',
-      'roman-pre-1955': 'Pre-1955 Roman Missal'
-    });
     function humanSlug(value) {
       if (!value) return '';
       const cleaned = String(value).replace(/[-_]+/g, ' ').trim();
@@ -152,8 +219,26 @@
         ? T.titleCase(cleaned)
         : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
     }
-    function humanEdition(id) {
-      return EDITION_LABELS[id] || humanSlug(id);
+    // Printing opens every `study-event-disclosure`, so paper keeps the record.
+    function record(parent, rows) {
+      if (!rows.length) return;
+      const details = T.el('details', 'compare-record study-event-disclosure');
+      details.appendChild(T.el('summary', 'compare-record-summary', 'Record details'));
+      rows.forEach(function (fact) {
+        const p = T.el('p', 'compare-evidence');
+        const witnessMatch = /^(Witness: )((?:edition|passage)\.[a-z0-9_.-]+)$/i.exec(fact);
+        if (witnessMatch) {
+          p.appendChild(T.el('span', null, witnessMatch[1]));
+          const link = T.el('a', 'study-source-link', witnessMatch[2]);
+          const sourceKey = /^passage\./i.test(witnessMatch[2]) ? 'passage=' : 'edition=';
+          link.href = '../sources/#' + sourceKey + encodeURIComponent(witnessMatch[2]);
+          p.appendChild(link);
+        } else {
+          p.textContent = fact;
+        }
+        details.appendChild(p);
+      });
+      parent.appendChild(details);
     }
 
     const fragment = root.document.createDocumentFragment();
@@ -162,21 +247,23 @@
     intro.appendChild(T.el('h2', null, 'Compare corresponding Propers'));
     intro.appendChild(T.el('p', null,
       projected.dimension === 'bible-edition'
-        ? 'Pairs show the same source occurrences in two Bible editions. Each cited rendering keeps its own numbering and availability; exact Missal or Lectionary wording is not established.'
+        ? 'The same passages of this Mass in two Bibles. Each keeps its own verse numbering. Neither is claimed as the wording printed in the Missal or Lectionary.'
         : projected.dimension === 'translation-witness'
-        ? 'Pairs show the same appointed unit from one source formulary. Translation differences do not establish a historical change.'
-        : 'Pairs follow functional liturgical slots. A shared slot does not by itself establish identical wording or a historical change.'));
+        ? 'The same prayers of this Mass in two translations. Where the translations differ, the Latin behind them may still be the same.'
+        : 'Each row sets the same part of the Mass side by side. Sharing a place in the Mass does not mean that the words are the same, or that one text came from the other.'));
     if (projected.entrance === 'day') {
       intro.appendChild(T.el('p', 'compare-anchor',
-        'Fixed date: ' + projected.anchor.civilDate +
-        ' · Territorial context: ' + projected.anchor.territorialContext));
+        'Both books are opened at ' + longDate(projected.anchor.civilDate) +
+        (projected.anchor.territorialContext === 'universal' ? ', in the calendar kept throughout the Church.'
+          : ', as kept in ' + humanSlug(projected.anchor.territorialContext) + '.')));
+      record(intro, ['Date: ' + projected.anchor.civilDate,
+        'Territory: ' + projected.anchor.territorialContext]);
     } else {
       const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name;
       intro.appendChild(T.el('p', 'compare-anchor',
-        'Date-independent formulary: ' +
-        (formularyTitle
-          ? formularyTitle + ' (' + projected.anchor.correspondingFormulary + ')'
-          : projected.anchor.correspondingFormulary)));
+        (formularyTitle || humanSlug(projected.anchor.correspondingFormulary)) +
+        ', opened by its name, not by a date.'));
+      record(intro, ['Formulary: ' + projected.anchor.correspondingFormulary]);
     }
     if (projected.dimension === 'bible-edition') sides.forEach(function (side) {
       intro.appendChild(T.el('p', 'compare-evidence',
@@ -187,7 +274,7 @@
       const formId = input.view.sides[0].result.resolved.form || 'main';
       const form = (sides[0].mass.forms || []).find(function (one) { return one.id === formId; });
       const orationLang = input.view.sides[0].result.request.languages.orations;
-      intro.appendChild(T.el('p', 'compare-anchor', 'Edition: ' + humanEdition(sides[0].structure.calendar) +
+      intro.appendChild(T.el('p', 'compare-anchor', 'Edition: ' + T.missalLabel(sides[0].structure) +
         ' · Form: ' + (form && form.name || humanSlug(formId)) + ' · Bible: ' +
         (sides[0].bible.name || sides[0].bible.label || sides[0].bible.id) +
         ' · Orations: ' + (typeof T.languageName === 'function' ? T.languageName(orationLang) : orationLang)));
@@ -200,22 +287,27 @@
       calendar.dataset.semanticEventId = 'compare/calendar-result';
       calendar.tabIndex = -1;
       calendar.appendChild(T.el('h2', null, 'Calendar results on this date'));
-      const different = projected.calendars[0].winner !== projected.calendars[1].winner ||
-        projected.calendars[0].formulary !== projected.calendars[1].formulary;
-      calendar.appendChild(T.el('p', 'compare-calendar-relation', different
-        ? 'The two calendars appoint different results on this date.'
-        : 'The two calendars appoint the same identified result on this date.'));
+      const named = sides.map(function (side) { return String(side.mass.name || '').trim().toLowerCase(); });
+      const same = projected.calendars[0].winner === projected.calendars[1].winner &&
+        projected.calendars[0].formulary === projected.calendars[1].formulary ||
+        Boolean(named[0]) && named[0] === named[1];
+      calendar.appendChild(T.el('p', 'compare-calendar-relation', same
+        ? 'Both calendars keep the same celebration on this date.'
+        : 'The two calendars keep different celebrations on this date.'));
       const list = T.el('div', 'compare-calendar-pair');
       projected.calendars.forEach(function (row, index) {
         const side = sides[index];
         const item = T.el('div', 'compare-calendar-side');
-        item.appendChild(T.el('h3', null, side.label || humanEdition(side.id)));
+        item.appendChild(T.el('h3', null, side.label || side.id));
         if (side.mass.name) item.appendChild(T.el('p', 'compare-calendar-name', side.mass.name));
-        item.appendChild(T.el('p', 'compare-calendar-meta',
-          'Edition: ' + humanEdition(row.calendar) +
-          ' · Appointed: ' + (row.winner ? humanSlug(row.winner) : 'Unresolved') +
-          (row.formulary && row.formulary !== row.winner
-            ? ' · Formulary: ' + humanSlug(row.formulary) : '')));
+        if (!row.winner) {
+          item.appendChild(T.el('p', 'compare-calendar-meta', 'The calendar leaves this day open.'));
+        } else if (row.formulary && row.formulary !== row.winner) {
+          item.appendChild(T.el('p', 'compare-calendar-meta',
+            'The day itself is ' + humanSlug(row.winner) + ', which takes its texts from this Mass.'));
+        }
+        record(item, ['Calendar: ' + row.calendar, 'Appointed: ' + (row.winner || 'unresolved'),
+          'Formulary: ' + (row.formulary || 'none')]);
         list.appendChild(item);
       });
       calendar.appendChild(list);
@@ -223,6 +315,18 @@
       contents.push({
         id: 'compare/calendar-result', label: 'Calendar results', element: calendar
       });
+    }
+
+    // One pair of names stays in view above the columns. Each unit keeps its
+    // own side heading for the stacked layout, print and screen readers.
+    if (projected.units.length) {
+      const heads = T.el('div', 'compare-heads');
+      if (typeof heads.setAttribute === 'function') heads.setAttribute('aria-hidden', 'true');
+      sides.forEach(function (side) {
+        heads.appendChild(T.el('p', 'compare-head', side.label || side.id));
+      });
+      fragment.appendChild(heads);
+      keepBelowMasthead(heads);
     }
 
     projected.units.forEach(function (unit) {
@@ -239,7 +343,7 @@
         const column = T.el('div', 'compare-side');
         column.dataset.compareSide = cell.id;
         column.dataset.compareStatus = cell.status;
-        column.appendChild(T.el('h3', 'compare-side-title', side.label || side.id));
+        column.appendChild(T.el('h3', 'compare-side-title', side.shortLabel || side.label || side.id));
         if (projected.dimension === 'bible-edition') {
           column.dataset.bibleEdition = side.bible.id;
           column.appendChild(T.el('p', 'compare-evidence',
@@ -277,7 +381,8 @@
           }
           column.appendChild(renderedProper);
         } else {
-          column.appendChild(T.el('p', 'compare-status', STATUS_NOTES[cell.status]));
+          column.appendChild(T.el('p', 'compare-status',
+            silence(T, cell, side, unit, projected.entrance === 'day')));
         }
         if (cell.event) {
           const selected = cell.event.selected;
@@ -293,20 +398,7 @@
             (cell.event.sourceHooks || []).length && 'Source records: ' +
               cell.event.sourceHooks.map(function (one) { return one.id; }).filter(Boolean).join('; ')
           ].filter(Boolean);
-          facts.forEach(function (fact) {
-            const p = T.el('p', 'compare-evidence');
-            const witnessMatch = /^(Witness: )((?:edition|passage)\.[a-z0-9_.-]+)$/i.exec(fact);
-            if (witnessMatch) {
-              p.appendChild(root.document.createTextNode(witnessMatch[1]));
-              const link = T.el('a', 'study-source-link', witnessMatch[2]);
-              const sourceKey = /^passage\./i.test(witnessMatch[2]) ? 'passage=' : 'edition=';
-              link.href = '../sources/#' + sourceKey + encodeURIComponent(witnessMatch[2]);
-              p.appendChild(link);
-            } else {
-              p.textContent = fact;
-            }
-            column.appendChild(p);
-          });
+          record(column, facts);
         }
         pair.appendChild(column);
       });
@@ -316,7 +408,7 @@
     });
     if (!projected.units.length) {
       fragment.appendChild(T.el('p', 'compare-status',
-        'No mapped Proper slots are available for this comparison.'));
+        'These two books have no part of the Mass in common that can be set side by side here.'));
     }
     return {
       fragment: fragment, contents: contents,

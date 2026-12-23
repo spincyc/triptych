@@ -2,23 +2,28 @@
 'use strict';
 
 (function (root) {
+  // Held from bindControls so each note can name the edition and Bible in use.
+  let runtime = null;
+
   function attach(row) {
     const view = root.LiturgyReaderStudyView;
-    if (!view || typeof view.attach !== 'function') {
+    if (!view || typeof view.attach !== 'function' ||
+        typeof view.sourcesOf !== 'function') {
       throw new Error('Day Study needs the production Study view');
     }
-    const rendered = view.attach({
+    const rendered = view.attach(Object.assign(view.sourcesOf(runtime), {
       result: row.result,
       fragment: row.fragment,
       contents: row.contents,
       locationPrefix: row.prefix || ''
-    });
+    }));
     row.fragment = rendered.fragment;
     row.contents = rendered.contents;
     return rendered;
   }
 
   function bindControls(input) {
+    runtime = input.runtime;
     ['read', 'missal', 'study'].forEach(function (mode) {
       root.document.querySelectorAll('[data-mode="' + mode + '"], [data-reader-action="' + mode + '"]')
         .forEach(function (button) {

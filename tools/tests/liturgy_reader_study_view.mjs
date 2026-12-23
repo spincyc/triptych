@@ -111,11 +111,87 @@ test('Study expands the attributed source readings alongside the affected prayer
   assert.equal(comparison.open, true);
 });
 
+/** The visible words of a note, without its folded record. */
+function spokenOf(node) {
+  return node.tag === 'details' ? '' : node.textContent + node.children.map(spokenOf).join(' ');
+}
+
+function recordOf(node) {
+  if (node.tag === 'details' && /study-record/.test(node.className)) return textOf(node);
+  return node.children.map(recordOf).join('');
+}
+
+test('each Proper note speaks in sentences and folds every identifier into its record', () => {
+  const event = (id, label, selected) => ({
+    id: 'proper/roman-1962/advent-2/' + id, kind: 'proper', editionSlotLabel: label,
+    semanticSlot: {state: 'mapped', identity: {id: label.toLowerCase()}}, selected,
+    sourceHooks: [{kind: 'proper-structure', id: 'roman-1962/advent-2/' + id}]
+  });
+  const result = {entrance: 'propers', calendarResult: null,
+    request: {edition: {id: 'roman-1962'}}, resolved: {formulary: 'advent-2', form: 'main'},
+    coverage: [{state: 'unavailable', scope: 'proper-original:la',
+      reasons: [{kind: 'text-withheld', count: 2}]}], unresolvedChoices: [],
+    events: [
+      event('001', 'Introit', {kind: 'scripture', availability: 'held', bible: 'douay-rheims'}),
+      event('002', 'Collect', {kind: 'composed', availability: 'held', language: 'la'}),
+      event('003', 'Secret', {kind: 'composed', availability: 'unavailable', language: 'en', reason: 'rights-restricted'}),
+      event('004', 'Postcommunion', {kind: 'composed', availability: 'held', language: 'en', sourceId: 'hand-missal'})
+    ]};
+  const unit = (language, availability, relationship, collation) => ({
+    languages: [{lang: language, availability, relationship, collation}]});
+  const structure = {calendar: 'roman-1962', masses: [{key: 'advent-2', name: 'Second Sunday of Advent',
+    missal_witness_links: [{edition_label: 'Missale Romanum (1962), Latin facsimile', language: 'la',
+      locus: 'Collect (artifact p. 84)', url: 'https://example.org/missal.pdf#page=84'}],
+    propers: [
+      {name: 'Introit', citations: [
+        {book: 'Isaiah', ref: 'Isaiah 30:30', numbering: null, loci: {}},
+        {book: 'Psalms', ref: 'Psalm 79:2', numbering: 'vulgate', loci: {
+          vulgate: [{chapter: 79, first: 2, last: 2}], hebrew: [{chapter: 80, first: 1, last: 1}]}}]},
+      {name: 'Collect', coverage: unit('la', 'available', 'exact-target', 'collated'),
+        latin: {provenance: {verification_locator: 'printed p. 3, no. 9; artifact PDF p. 84',
+          source_id: 'passage.latin-collect'}}},
+      {name: 'Secret', coverage: unit('en', 'not-publishable', 'unresolved', 'unresolved')},
+      {name: 'Postcommunion', coverage: unit('en', 'available', 'historical-antecedent', 'unresolved'),
+        translations: [{source_id: 'hand-missal', source_label: 'A Hand Missal (1945 printing)', rights: 'public-domain'}]}
+    ]}]};
+  const helpers = {missalLabel: row => row.edition, languageName: code => ({en: 'English', la: 'Latin'}[code]),
+    missalWitnessLinks: mass => mass.missal_witness_links};
+  Object.assign(Triptych, helpers);
+  try {
+    const rendered = Study.attach({result, ...readingOf(result), structure,
+      missal: {id: 'roman-1962', edition: 'Roman Missal, 1962 typical edition'},
+      bible: {id: 'douay-rheims', label: 'Douay-Rheims (Challoner)'}});
+    const [overview, ...hosts] = rendered.fragment.children;
+    const notes = hosts.map(host => host.children[0]);
+    const said = notes.map(spokenOf);
+    assert.match(said[0], /Taken from Isaiah 30:30 and Psalm 79:2, in the Vulgate numbering\. In the Hebrew numbering this is Psalm 80:1\./);
+    assert.match(said[0], /words shown are those of the Douay-Rheims \(Challoner\)/);
+    assert.match(said[0], /See this Mass on the printed page: /);
+    assert.match(said[1], /text of the Roman Missal, 1962 typical edition, compared with the printed page \(printed p\. 3, no\. 9; PDF p\. 84\)/);
+    assert.match(said[1], /See it on the printed page: +Missale Romanum \(1962\), Latin facsimile, Collect \(PDF p\. 84\)/);
+    assert.match(said[2], /protected by its publisher’s rights/);
+    assert.match(said[3], /taken from A Hand Missal\. It is a historical translation/);
+    said.forEach((text, at) => {
+      assert.doesNotMatch(text, /proper\/|proper-structure|rights-restricted|passage\.|artifact/);
+      const record = recordOf(notes[at]);
+      for (const fact of [result.events[at].id, 'proper-structure: roman-1962/advent-2/00' + (at + 1)]) {
+        assert.ok(record.includes(fact), fact);
+      }
+    });
+    assert.match(recordOf(notes[2]), /rights-restricted/);
+    assert.match(recordOf(notes[1]), /passage\.latin-collect/);
+    assert.match(textOf(overview), /2 texts cannot be printed here in Latin because the wording is protected\./);
+    assert.match(textOf(overview), /proper-original:la/);
+  } finally {
+    Object.keys(helpers).forEach(name => { delete Triptych[name]; });
+  }
+});
+
 test('Propers Study names its date-independent boundary without a calendar result', () => {
   const result = fixture('propers-roman-1962-advent-1');
   const rendered = Study.attach({result, ...readingOf(result)});
   assert.deepEqual(rendered.semanticIds, result.events.map((one) => one.id));
-  assert.match(textOf(rendered.fragment.children[0]), /date-independent/);
+  assert.match(textOf(rendered.fragment.children[0]), /opened by its name, not by a date/);
   assert.doesNotMatch(textOf(rendered.fragment.children[0]), /Calendar result/);
   assert.match(textOf(rendered.fragment), /HELD SOURCE BODY/);
 });
@@ -211,4 +287,24 @@ test('Ordinary source events receive Study facts without adding Contents destina
   assert.equal(ordinary.children[0].tag, 'aside');
   assert.equal(ordinary.children[0].dataset.studyEventId, result.events[1].id);
   assert.match(textOf(ordinary.children[0]), /ordinary-element/);
+});
+
+test('a part the book leaves unnamed is named by what it is, never by its identifier', () => {
+  for (const [kind, words] of [['heading', 'this heading'], ['rubric', 'this rubric'], [null, 'this part of the Mass']]) {
+    const result = fixture('day-roman-1962-2026-08-02');
+    const source = readingOf(result);
+    const event = result.events[1];
+    event.kind = 'ordinary-element';
+    delete event.editionSlotLabel;
+    delete event.name;
+    const host = source.contents[1].element;
+    source.contents.splice(1, 1);
+    Object.assign(Triptych, {ordinaryElementIndex: () => new Map(kind ? [[event.id, {kind, name: null}]] : [])});
+    try {
+      Study.attach({result, ordinary: {}, ...source});
+    } finally { delete Triptych.ordinaryElementIndex; }
+    const heading = textOf(host.children[0]);
+    assert.ok(heading.startsWith('Study notes for ' + words), heading.slice(0, 80));
+    assert.ok(heading.includes(event.id), 'the identifier stays in the record');
+  }
 });

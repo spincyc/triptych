@@ -3289,10 +3289,13 @@ process.stdout.write(JSON.stringify({
         # Compared with upstream on 2026-11-24. This Sunday gains the priest’s
         # Gospel blessing request (Ordo Missae 1028). The two Requiem Agnus
         # directions and its two dismissal rows do not apply on Pentecost X.
+        # Re-pinned 2026-12-23: the Collect is seated after the greeting that
+        # introduces it (Ritus servandus V, 1), so the heading of the lessons
+        # follows it. Nothing else moves.
         self.assertEqual(len(sequence), 175)
         self.assertEqual(
             digest,
-            "42b54b709d3a02c6084a5fe7060d0218b752836ba517367dba3e7251c08f48fe",
+            "ddc00343652668e67674a4ad20ef4ec24c91bb6dc74dd8ec921a156d236bf44b",
         )
 
         sequence = report["ot_18_sequence"]
@@ -3329,11 +3332,20 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(hashlib.sha256(json.dumps(
             retained, ensure_ascii=False, separators=(",", ":")
         ).encode("utf-8")).hexdigest(),
-            "ea501e6d426d345d30e217f61395d54801d69f339f2fa1c24927cf6ef1325abd")
+            "4f42c01cea0d7a8b0d5eca7d7b56a08ab2fa61dadd9649c9468e1438ae7b6b49")
         self.assertEqual(len(sequence), 74)
+        # Re-pinned 2026-12-23, diffed against the de5c44135 engine: exactly
+        # three section headings now follow the prayer that closes the section
+        # before them (Collect, Prayer over the Offerings, Prayer after
+        # Communion). Every other event is unchanged and in the same order.
+        for prayer, heading in (("Collect", "liturgia-verbi"),
+                                ("Prayer over the Offerings", "prex-eucharistica"),
+                                ("Prayer after Communion", "ritus-conclusionis")):
+            self.assertEqual(sequence[sequence.index("proper:seated:" + prayer) + 1],
+                             "begin_section:" + heading)
         self.assertEqual(
             digest,
-            "d8206ba29e7879a9069c5fc514e0102afd3253df11ea2384f7f7db218ec3c5c3",
+            "579cf4d0bced21a791a9d69fb9eb7cbadb2b3460d7610e7580df59a1e2f5cafb",
         )
         self.assertNotIn("ordinary_element:ritus-initiales/greeting-bishop", sequence)
         pc = json.loads((DATA / "postconciliar.json").read_text())
@@ -3489,9 +3501,12 @@ process.stdout.write(JSON.stringify({
             # only addition to the upstream DOM text at these 74 positions.
             # At row 72 the first ordinary dismissal now carries its historical
             # wording and a link to the published English. Its position holds.
+            # Re-pinned 2026-12-23 with the sequence above: the same 74 rows,
+            # byte for byte, with three section headings after the prayer that
+            # closes the section before them.
             "ot_18_text": (
                 74,
-                "77e96b8a40cdd50378e9a063c96bf7b58232cb0039bb136da1cd1d2024dd8b55",
+                "e403cd7e569a0eb2a9786162151464d703e39712977309f37fb167cd4af44535",
             ),
         }
         for key, (count, wanted_digest) in expected.items():

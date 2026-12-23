@@ -385,7 +385,7 @@ class LiturgyParityTests(unittest.TestCase):
     def test_study_uses_the_production_source_and_seating_apparatus(self) -> None:
         blocks = bridge.call("liturgy", "studyPropers", "roman-1962", "pentecost", {})
         said = words(blocks)
-        for label in ("Study this selection", "Propers is date-independent", "Functional slot", "Source record"):
+        for label in ("Study this selection", "opened by its name, not by a date", "Functional slot", "Source record"):
             self.assertIn(label, said)
         self.assertIn("proper-structure", said)
         branches = bridge.call("liturgy", "studyDay", "roman-1962", "2026-05-24", {})

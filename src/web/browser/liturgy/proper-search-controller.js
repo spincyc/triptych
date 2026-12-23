@@ -42,12 +42,7 @@
       return { updates: updates, removals: removals };
     }
 
-    return Search.mount({
-      form: form,
-      input: root.document.getElementById('proper-search-input'),
-      status: root.document.getElementById('proper-search-status'),
-      caveat: root.document.getElementById('proper-search-caveat'),
-      results: root.document.getElementById('proper-search-results'),
+    const shared = {
       edition: function () { return missal.value; },
       editionLabel: function (id) {
         const row = input.missalRow(id); return root.Triptych.missalLabel(row, true);
@@ -77,6 +72,23 @@
         input.navigate(selected.updates, selected.removals, {
           location: null, focus: 'title', rememberPreferences: true
         });
+      }
+    };
+    const mounted = Search.mount(Object.assign({}, shared, {
+      form: form,
+      input: root.document.getElementById('proper-search-input'),
+      status: root.document.getElementById('proper-search-status'),
+      caveat: root.document.getElementById('proper-search-caveat'),
+      results: root.document.getElementById('proper-search-results')
+    }));
+    return Object.freeze({
+      clear: mounted.clear,
+      /** The search box and seasonal index of one edition's loaded catalogue. */
+      landing: function (edition) {
+        const held = structure(edition);
+        return Search.landing(Object.assign({}, shared, {
+          edition: function () { return edition; }, masses: held && held.masses || []
+        }));
       }
     });
   }

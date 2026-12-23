@@ -2039,6 +2039,25 @@
     return {candidates, conditional_rows: conditionalRows, choice_groups: choices, diagnostics};
   }
 
+  /**
+   * How many of the rows waiting where one section ends and another opens
+   * belong to the section that ends. A seat stands in its anchor's own
+   * section: `after` an element is that element's section, even when it was
+   * the last one shown; `before` an element is the section the element opens,
+   * unless the source declares the seat to precede the section itself. A row
+   * without a seat of its own rides with the row above it. No Proper name is
+   * consulted.
+   */
+  function closingRows(bucket) {
+    let count = 0;
+    let closes = false;
+    bucket.forEach((row, at) => {
+      if (row.seat) closes = row.seat.where === 'after' || Boolean(row.seat.beforeSection);
+      if (closes) count = at + 1;
+    });
+    return count;
+  }
+
   /** The seated frame in reading order, before either renderer presents it. */
   function massEvents(shown, placed) {
     const events = [];
@@ -2066,10 +2085,13 @@
     for (let index = 0; index < shown.length; index += 1) {
       const bucket = placed.buckets.get(index) || [];
       if (shown[index].section !== current) {
-        for (const row of bucket) if (row.seat && row.seat.beforeSection) proper(row, 'seated');
+        // The heading opens after the last row that closes the section before
+        // it, so a row is never moved past another to reach its own side.
+        const opening = closingRows(bucket);
+        for (const row of bucket.slice(0, opening)) proper(row, 'seated');
         current = shown[index].section;
         events.push({ kind: 'begin_section', section: current });
-        for (const row of bucket) if (!row.seat || !row.seat.beforeSection) proper(row, 'seated');
+        for (const row of bucket.slice(opening)) proper(row, 'seated');
       } else {
         for (const row of bucket) proper(row, 'seated');
       }

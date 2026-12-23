@@ -96,11 +96,52 @@ test('Day presents calendar differences before slot pairs and separates absent e
   assert.deepEqual(result.contents.map((one) => one.element.dataset.semanticLocation),
     result.semanticIds);
   assert.equal(result.fragment.children[1].className, 'compare-calendar-results');
-  assert.match(textOf(result.fragment.children[1]), /different results/);
-  assert.match(textOf(result.fragment), /selected text is unavailable/);
-  assert.match(textOf(result.fragment), /No corresponding mapped Proper event/);
+  // Two celebrations with one name are the same celebration, whatever the keys.
+  assert.match(textOf(result.fragment.children[1]), /Both calendars keep the same celebration/);
+  assert.match(textOf(result.fragment), /The Latin wording of this collect has not been confirmed yet, so none is shown\./);
+  assert.match(textOf(result.fragment), /The Mass of this day in the Postconciliar has no gradual\./);
   assert.equal(rendered.length, 2, 'only held cells reach the production text renderer');
   assert.ok(rendered.every((one) => one.options.orations === 'la'));
+});
+
+/** The visible words, without any folded record. */
+function spokenOf(node) {
+  return node.tag === 'details' ? '' : node.textContent + node.children.map(spokenOf).join(' ');
+}
+
+test('differently named celebrations are said to differ', () => {
+  const named = input();
+  named.sides[1].mass.name = 'Another Mass';
+  assert.match(textOf(View.render(named).fragment.children[1]), /keep different celebrations/);
+});
+
+test('each book is named once above the columns and its records are folded', () => {
+  const named = input();
+  named.sides[0].label = 'Roman Missal, 1962 typical edition';
+  named.sides[0].shortLabel = '1962 typical edition';
+  const result = View.render(named);
+  const heads = result.fragment.children.filter((one) => one.className === 'compare-heads');
+  assert.equal(heads.length, 1);
+  assert.deepEqual(heads[0].children.map(textOf), ['Roman Missal, 1962 typical edition', 'Postconciliar']);
+  const units = result.fragment.children.filter((one) => one.className === 'compare-unit');
+  for (const unit of units) {
+    assert.doesNotMatch(textOf(unit), /Roman Missal, 1962 typical edition/);
+    assert.doesNotMatch(spokenOf(unit), /Edition slot|Source records|latin-withheld|mass\/001|modeled|mapped/);
+  }
+  assert.match(textOf(units[0]), /Edition slot: Collect/);
+  assert.match(textOf(units[0]), /Availability reason: latin-withheld/);
+  assert.match(textOf(units[0]), /Source records: postconciliar\/mass\/001/);
+});
+
+test('an unavailable side gives its recorded reason in words', () => {
+  const reasons = {'not-publishable': /protected by its publisher’s rights/, 'not-sourced': /not been found in a source yet/,
+    'absent-in-witness': /missing from the source chosen here/, unresolved: /not been confirmed yet/};
+  for (const [availability, expected] of Object.entries(reasons)) {
+    const one = input();
+    one.sides[1].mass.propers[0].coverage = {languages: [{lang: 'la', availability}]};
+    const cell = View.render(one).fragment.children.find((node) => node.className === 'compare-unit').children[1].children[1];
+    assert.match(spokenOf(cell), expected);
+  }
 });
 
 test('Propers comparison remains date-independent and its Contents contain only Proper pairs', () => {

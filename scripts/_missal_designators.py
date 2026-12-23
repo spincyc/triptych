@@ -13,8 +13,10 @@ registry's `leads` table, never given a designator, so that they stay visible.
 A designator names what the book IS. Limits, cut-off dates, witnesses and
 inherited material belong in `qualification`, never in the designator, and the
 lexical check below refuses the relative words that once stood in for a name.
-The short form a control may show is derived here, never stored: it is the
-designator's final comma-separated segment.
+The short form a control may show is derived here, never stored. For the Roman
+Missal itself it is the designator's final comma-separated segment; any other
+book keeps its own name in front, because "1604 edition" alone would not say
+whose missal of 1604 is meant. No two rows may share a short form.
 
 Reader calendars keep their opaque directory keys (`roman-pre-1955` among
 them). A registry row's `calendar` joins the key to the book; every consumer
@@ -76,9 +78,20 @@ ACT_SOURCES = (
 CATALOG = Path("src/sources/calendars/recensions.json")
 
 
-def short_form(designator: str) -> str:
-    """The name a one-line control shows: the designator's final segment."""
+# The one book whose edition state names it without the book's own title.
+UNQUALIFIED_BOOK = "Roman Missal"
+
+
+def final_segment(designator: str) -> str:
+    """The edition state a designator ends with."""
     return designator.rsplit(", ", 1)[-1]
+
+
+def short_form(designator: str) -> str:
+    """The name a one-line control shows, unambiguous across every rite."""
+    book = designator.split(", ", 1)[0]
+    final = final_segment(designator)
+    return final if final == designator or book == UNQUALIFIED_BOOK else f"{book}, {final}"
 
 
 @lru_cache(maxsize=None)
@@ -116,6 +129,7 @@ def calendar_identity(repository: Path, calendar: str) -> dict | None:
                 "edition": row["designator"],
                 "edition_short": short_form(row["designator"]),
                 "edition_qualification": str(row.get("qualification") or ""),
+                "rite": str(row.get("rite") or ""),
             }
     return None
 
@@ -271,7 +285,7 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                     f"{relative.group(0)!r} rather than naming it; put limits in "
                     "qualification"
                 )
-            final = short_form(designator)
+            final = final_segment(designator)
             if isinstance(year, int) and not final.startswith(f"{year} "):
                 out.append(
                     f"{where}.designator must end with the segment for its own "
@@ -280,6 +294,10 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
             if designator in names:
                 out.append(f"{where}.designator repeats {names[designator]!r}")
             names[designator] = str(key)
+            short = short_form(designator)
+            if short in shorts:
+                out.append(f"{where}: short form {short!r} repeats {shorts[short]!r}")
+            shorts[short] = str(key)
         kind = row.get("kind")
         if kind not in KINDS:
             out.append(f"{where}.kind has unknown value {kind!r}")
@@ -338,11 +356,6 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                     out.append(f"{where}.calendar {calendar!r} has no propers.yaml")
             if not isinstance(row.get("qualification"), str):
                 out.append(f"{where}: a reader calendar's designator needs its qualification")
-            if isinstance(designator, str):
-                short = short_form(designator)
-                if short in shorts:
-                    out.append(f"{where}: short form {short!r} repeats {shorts[short]!r}")
-                shorts[short] = str(key)
 
     leads = document.get("leads", [])
     if not isinstance(leads, list):

@@ -914,7 +914,7 @@ async function assertions(cdp, base) {
     }))()`);
     assert.match(found.status, /1962 typical edition/);
     assert.match(found.first, /Spiritus Domini/);
-    assert.match(found.first, /Represented non-Scripture Proper units only/);
+    assert.match(found.first, /Prayers in Latin/);
     assert.match(found.href, /missal=roman-1962/);
     assert.match(found.href, /mass=pentecost/);
     assert.equal(found.loads, 1);
@@ -962,7 +962,7 @@ async function assertions(cdp, base) {
     await waitFor(cdp, `document.querySelector('#proper-search-status').textContent.startsWith('No results')`,
       'scoped no-result message');
     assert.match(await evaluate(cdp,
-      `document.querySelector('#proper-search-status').textContent`), /does not resolve civil dates/);
+      `document.querySelector('#proper-search-status').textContent`), /does not know which Mass falls on a day of a particular year/);
     assert.equal(await evaluate(cdp,
       `document.querySelectorAll('.proper-search-results a').length`), 0);
   });
@@ -1690,7 +1690,7 @@ async function assertions(cdp, base) {
     assert.deepEqual(study.text, readText);
     assert.deepEqual(study.dom, study.contents);
     assert.deepEqual(study.notes, study.dom);
-    assert.match(study.dateAbsence, /date-independent; no calendar result/);
+    assert.match(study.dateAbsence, /opened by its name, not by a date/);
     assert.equal(study.ordinaryNodes, 0);
     assert.match(study.title, /Study/);
     assert.match(study.hash, /mode=study/);
@@ -2051,11 +2051,11 @@ async function assertions(cdp, base) {
   await check('missing and malformed identity fail closed without liturgical text', async () => {
     await candidate(cdp, base, STATES.missing);
     assert.equal((await snapshot(cdp)).outcome, 'browse');
-    assert.equal(await evaluate(cdp, `document.querySelector('[data-reader-surface="browse"]').open`), true);
+    assert.equal(await evaluate(cdp, `document.querySelector('[data-reader-surface="browse"]').open`), false,
+      'the page is itself the index, so no sheet covers it');
     assert.equal(await evaluate(cdp, `document.querySelectorAll('#reader-document .proper').length`), 0);
-    // Browse foregrounded by the route stands open but takes neither the page
-    // nor focus: opened modally it made the document inert, and Tab never
-    // reached the skip link. The first Tab must, and dismisses the surface.
+    // Nothing opened by the route takes the page or focus: opened modally,
+    // Browse made the document inert, and Tab never reached the skip link.
     const surfaceState = `(() => ({
       open: document.querySelector('#browse-surface').open,
       modal: document.querySelector('#browse-surface').matches(':modal'),
@@ -2064,7 +2064,7 @@ async function assertions(cdp, base) {
       bodyFocused: document.activeElement === document.body
     }))()`;
     assert.deepEqual(await evaluate(cdp, surfaceState),
-      { open: true, modal: false, expanded: 'true', skipFocused: false, bodyFocused: true });
+      { open: false, modal: false, expanded: 'false', skipFocused: false, bodyFocused: true });
     for (const type of ['keyDown', 'keyUp']) {
       await cdp.send('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
     }

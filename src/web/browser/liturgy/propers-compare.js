@@ -157,7 +157,9 @@
           ? input.T.missalLabel(input.structure) + ' · ' + input.T.titleCase(side.id) + ' reading'
           : comparison.dimension === 'lectionary-cycle'
           ? input.T.missalLabel(input.structure) + ' · Cycle ' + side.id
-          : input.T.languageName(side.id) + ' orations',
+          : input.T.languageName(side.id) + ' prayers',
+        shortLabel: comparison.dimension === 'reading-alternative' ? input.T.titleCase(side.id) + ' reading'
+          : comparison.dimension === 'lectionary-cycle' ? 'Cycle ' + side.id : null,
         structure: input.structure, mass: mass, bible: sideBibles[index],
         fragments: loaded[index].fragments, companion: loaded[index].companion
       };
@@ -210,8 +212,8 @@
     const witnesses = built.view.dimension === 'translation-witness';
     const cycles = built.view.dimension === 'lectionary-cycle';
     const alternatives = built.view.dimension === 'reading-alternative';
-    input.typeLine.textContent = bibles ? 'Date-independent Bible renderings' : witnesses ? 'Date-independent translation witnesses' : alternatives ? 'Date-independent reading alternatives' :
-      cycles ? 'Date-independent lectionary cycles' : 'Date-independent oration languages';
+    input.typeLine.textContent = bibles ? 'Two Bibles compared' : witnesses ? 'Two translations compared' : alternatives ? 'Two readings compared' :
+      cycles ? 'Two years of readings compared' : 'Two languages compared';
     input.metaLine.textContent = root.Triptych.missalLabel(input.structure) + ' · ' +
       built.view.sides.map(function (side) {
         return bibles || witnesses ? side.id : alternatives ? root.Triptych.titleCase(side.id) + ' reading' :
@@ -222,7 +224,7 @@
         (cell.bibleCitations || []).some(function (citation) { return citation.state === 'refused'; }); });
     });
     const notices = [];
-    if (incomplete) notices.push('Some compared slots have unavailable text or are absent; each side is identified below.');
+    if (incomplete) notices.push('Some parts of the Mass have no text on one side; each says why below.');
     if (alternatives) {
       const pending = built.view.sides[0].result.unresolvedChoices.map(function (choice) {
         const event = built.view.sides[0].result.events.find(function (one) { return one.id === choice.id; });
@@ -243,14 +245,14 @@
     section.appendChild(T.el('h3', null, 'Compare selection'));
     section.appendChild(T.el('p', null,
       input.view.dimension === 'bible-edition'
-        ? 'One date-independent formulary and its other selections are held fixed. Each side renders its citations in the selected Bible edition, with that edition’s numbering and availability. These Bible renderings do not establish the Missal or Lectionary’s appointed wording.'
-        : 'One date-independent formulary and Bible are held fixed. Each side resolves its explicit language, cycle or source reading alternative. Shared functional slots do not assert identical wording or a historical change.'));
+        ? 'The same Mass, read with two Bibles. Each keeps its own verse numbering. Neither is claimed as the wording printed in the Missal or Lectionary.'
+        : 'The same Mass from one book, opened by its name and not by a date. Only the choice named below differs between the two sides.'));
     section.appendChild(T.el('p', null,
-      'Formulary: ' + input.view.anchor.correspondingFormulary +
-      (input.view.dimension === 'bible-edition' ? ' · Bible editions: ' :
-        input.view.dimension === 'translation-witness' ? ' · Translation witnesses: ' :
-        input.view.dimension === 'reading-alternative' ? ' · Reading alternatives: ' :
-        input.view.dimension === 'lectionary-cycle' ? ' · Cycles: ' : ' · Orations: ') +
+      'Mass: ' + input.view.anchor.correspondingFormulary +
+      (input.view.dimension === 'bible-edition' ? ' · Bibles: ' :
+        input.view.dimension === 'translation-witness' ? ' · Translations: ' :
+        input.view.dimension === 'reading-alternative' ? ' · Readings: ' :
+        input.view.dimension === 'lectionary-cycle' ? ' · Cycles: ' : ' · Prayers: ') +
       input.view.sides.map(function (side) { return side.id; }).join(' / ')));
     input.body.appendChild(section);
   }
@@ -323,22 +325,22 @@
         control.required = cycles;
       });
       note.textContent = bibles
-        ? 'Choose another Bible edition. The formulary, prayer language and other selections stay fixed; Bible citations retain their own numbering and availability.'
+        ? 'Choose another Bible. The Mass and its prayers stay the same; each Bible keeps its own verse numbering.'
         : witnesses
-        ? 'Choose two translation witnesses. Each keeps its own partial coverage and source qualifications.'
+        ? 'Choose two translations. Neither need translate every prayer; a missing one is marked.'
         : alternatives
-        ? 'Choose both source reading alternatives explicitly. This comparison appoints neither for a date.'
+        ? 'Choose the two readings to set side by side. Neither is recommended for a date.'
         : cycles
-        ? 'Choose both held cycles explicitly. Bible passages keep their edition and coverage qualifications.'
-        : 'The selected formulary will be resolved independently in each language.';
+        ? 'Choose the two years of readings to set side by side.'
+        : 'The same Mass, with its prayers in two languages.';
     }
     dimension.addEventListener('change', fields);
     button.addEventListener('click', function () {
       setup.hidden = false;
       const state = input.runtime.normalized && input.runtime.normalized.state;
-      select.replaceChildren(new Option('Choose another oration language', ''));
+      select.replaceChildren(new Option('Choose another language', ''));
       if (!state || !state.formulary) {
-        note.textContent = 'Choose an exact formulary before comparing.';
+        note.textContent = 'Choose a Mass before comparing.';
         return;
       }
       const languages = ['la'].concat((input.runtime.structure.coverage &&

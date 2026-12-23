@@ -170,7 +170,8 @@ try {
     const order = await evaluate(cdp, `Array.from(document.querySelector('#reader-document').children)
       .map((node) => node.className)`);
     assert.equal(order[1], 'compare-calendar-results');
-    assert.equal(order[2], 'compare-unit');
+    assert.equal(order[2], 'compare-heads');
+    assert.equal(order[3], 'compare-unit');
     checks += 1;
   }
 
@@ -182,7 +183,7 @@ try {
   })`);
   assert.deepEqual([statuses.gradual, statuses.psalm, statuses.collect],
     ['no-event-in-selected-formulary', 'no-event-in-selected-formulary', 'text-unavailable']);
-  assert.match(statuses.text, /text is unavailable/i);
+  assert.match(statuses.text, /protected by its publisher’s rights|has not been (?:confirmed|found)/);
   checks += 1;
 
   const source = await evaluate(cdp, `({

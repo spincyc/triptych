@@ -33,9 +33,32 @@ assert.notEqual(roman.calendar, earlier.calendar);
 
 const pentecost = search.find(roman, 'Spiritus Domini')[0].row;
 const extent = search.coverage(pentecost);
-assert.match(extent, /Represented non-Scripture Proper units only/);
-assert.match(extent, /exact target/);
-assert.match(extent, /Bible text is separate from exact Missal wording/);
+// The line speaks only of the Mass's own prayers, by language, and counts
+// whatever is short of the whole; it never uses the index's field names.
+for (const row of [...roman.rows, ...post.rows, ...earlier.rows]) {
+  const said = search.coverage(row);
+  assert.match(said, /^(?:Prayers in |Some prayers in |Its own prayers cannot be shown|Scripture only)/);
+  assert.doesNotMatch(said, /non-Scripture|exact|target|unit|occurrence/i);
+  for (const one of row.coverage.languages) {
+    const name = { la: 'Latin', en: 'English', es: 'Spanish' }[one.lang];
+    if (!name || !one.occurrences) continue;
+    assert.equal(said.includes(name), one.available > 0, `${row.key} ${one.lang}`);
+    if (one.available > 0 && one.available < one.occurrences)
+      assert.ok(said.includes(`${name} (${one.available} of ${one.occurrences})`), said);
+  }
+}
+assert.match(extent, /^Prayers in Latin/);
+for (const [index, asked, key] of [
+  [roman, 'Requiem', 'commemoratione-omnium-fidelium-defunctorum'],
+  [roman, 'All Souls', 'commemoratione-omnium-fidelium-defunctorum'],
+  [roman, 'Rorate', 'advent-4'], [roman, 'Gaudete', 'advent-3'],
+  [roman, 'Corpus Christi', 'corpus-christi'],
+  [post, 'Requiem', 'commemoration-all-faithful-departed-all-souls'],
+  [post, 'All Souls', 'commemoration-all-faithful-departed-all-souls'],
+  [post, 'Rorate', 'advent-4'], [post, 'Gaudete', 'advent-3']]) {
+  assert.ok(search.find(index, asked).slice(0, 3).some((hit) => hit.row.key === key), `${index.calendar}: ${asked}`);
+}
+assert.match(search.find(post, 'Corpus Christi')[0].row.name, /Body and Blood of Christ/);
 assert.doesNotMatch(extent, /complete Missal/i);
 // Formulary-list presentation arrives with the data (roman-1962-propers.md
 // § Reader list presentation): the after-Pentecost run ends at the Last

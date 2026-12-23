@@ -99,11 +99,17 @@ function assertShortOrdinaryPdf(pages, bbox, owners) {
     assert.deepEqual({language:owner.noteLanguage,sourceId:owner.noteSourceId,
       relation:owner.noteRelation,collation:owner.noteCollation}, owner.selected,
       'own Study facts describe the actual selected source witness');
-    const heading = new RegExp('Study notes for ' + id + '(?=\\s|$)');
-    const matches = normalized.map((page, index) => heading.test(page) ? index : -1)
-      .filter(index => index >= 0);
-    assert.equal(matches.length, 1, 'exactly one own Study heading for ' + id);
-    const page = normalized[matches[0]], at = page.search(heading);
+    // The heading names the part in words; the record under it carries the id.
+    // Both must be printed, once, on one page, with no other note between them.
+    assert.ok(owner.noteHeading.startsWith('Study notes for ') && !owner.noteHeading.includes(id),
+      id + ' heading is a name, not an identifier');
+    const record = new RegExp('Event ' + id + '(?=\\s|$)', 'g');
+    const matches = normalized.flatMap((page, index) => [...page.matchAll(record)].map(() => index));
+    assert.equal(matches.length, 1, 'exactly one own Study record for ' + id);
+    const page = normalized[matches[0]];
+    const at = page.lastIndexOf('Study notes for ', page.search(record));
+    assert.ok(at >= 0 && page.slice(at).startsWith(owner.noteHeading.replace(/\s+/g, ' ')),
+      id + ' own Study heading leads its own record');
     const noteAt = starts[matches[0]] + compactPdfText(page.slice(0, at)).length;
     // Bind repeated words to their authored language-label interval. The
     // English Kyrie/Christe body also repeats the Latin spoken words.
@@ -464,7 +470,7 @@ try {
     if (entrance === 'day') {
       assert.match(pdfText, /Sunday 22 November 2026/);
       if (state.requestedMode === 'compare') {
-        assert.match(pdfText, /Territorial context: universal/);
+        assert.match(pdfText, /calendar kept throughout the\s+Church/);
         assert.match(pdfText, /Calendar results on this date/);
       } else assert.match(pdfText, /Calendar result/);
     } else if (state.requestedMode === 'compare') {
@@ -482,7 +488,7 @@ try {
         expectedPrint.studyNotes);
       assert.equal((pdfText.match(/Source record/g) || []).length,
         expectedPrint.studySources);
-      assert.match(pdfText, /Coverage/);
+      assert.match(pdfText, /What is shown/);
     } else {
       assert.ok(expectedPrint.compareSources > 0);
       assert.equal((pdfText.match(/Source records:/g) || []).length,
@@ -592,6 +598,7 @@ try {
               .find(dt=>dt.textContent===label)?.nextElementSibling?.textContent||null;
             const selected=debug.semantic?.events.find(event=>event.id===id)?.selected;
             return {id,exists:Boolean(n),noteId:note?.dataset.studyEventId||null,
+              noteHeading:note?.querySelector('h3')?.textContent||'',
               noteLast:Boolean(note&&n.lastElementChild===note),
               noteLanguage:fact('Language'),noteSourceId:fact('Witness'),
               noteRelation:fact('Witness relation'),noteCollation:fact('Collation'),

@@ -91,6 +91,46 @@ process.stdout.write(JSON.stringify([name(row), name(row, true),
             source = (CALENDARS / calendar / "propers.yaml").read_text(encoding="utf-8")
             self.assertNotRegex(source, r"(?m)^edition(_short)?:")
 
+    def test_the_rite_reaches_every_calendar_consumer(self) -> None:
+        held = {row.get("calendar"): row["rite"] for row in _missal_designators.rows(ROOT)}
+        for calendar in READER:
+            with self.subTest(calendar=calendar):
+                identity = _missal_designators.calendar_identity(ROOT, calendar)
+                self.assertEqual(identity["rite"], held[calendar])
+                self.assertTrue(identity["rite"])
+
+    def test_short_forms_name_one_book_across_every_rite(self) -> None:
+        shorts = {}
+        for row in _missal_designators.rows(ROOT):
+            short = _missal_designators.short_form(row["designator"])
+            with self.subTest(key=row["key"]):
+                self.assertNotIn(short, shorts)
+                if row["rite"] != "roman":
+                    self.assertTrue(short.startswith(row["designator"].split(", ")[0]), short)
+            shorts[short] = row["key"]
+        self.assertEqual(_missal_designators.short_form("Dominican Missal, 1604 edition"),
+                         "Dominican Missal, 1604 edition")
+        self.assertEqual(
+            _missal_designators.short_form("Roman Missal in English for the United States, 2011 edition"),
+            "Roman Missal in English for the United States, 2011 edition")
+
+    def test_no_reader_script_holds_a_private_edition_name(self) -> None:
+        """A fourth edition must need no code: names come from the registry only."""
+        browser = ROOT / "src/web/browser"
+        keys = "|".join(re.escape(row["calendar"]) for row in _missal_designators.rows(ROOT)
+                        if row.get("calendar"))
+        # A calendar key used as an object key with a string value is a name table.
+        table = re.compile(r"""(?m)^\s*['"]?(?:%s)['"]?\s*:\s*(['"])(?P<name>[^'"]*)\1""" % keys)
+        relative = re.compile(r"\b(?:Pre-1955|Postconciliar)\b(?: Roman)? Missal|Roman Missal \(1962\)")
+        self.assertTrue(table.search("    'roman-1962': 'Roman Missal (1962)',"))
+        for script in sorted((browser / "liturgy").glob("*.js")) + sorted((browser / "shared").glob("*.js")):
+            source = script.read_text(encoding="utf-8")
+            with self.subTest(script=script.name):
+                named = [found.group(0).strip() for found in table.finditer(source)
+                         if re.search(r"\d{4}|[A-Z]", found["name"])]
+                self.assertEqual(named, [])
+                self.assertIsNone(relative.search(source))
+
     def test_the_short_form_is_the_final_segment(self) -> None:
         self.assertEqual(_missal_designators.short_form("Roman Missal, 1962 typical edition"),
                          "1962 typical edition")
@@ -183,6 +223,14 @@ sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
             "source_edition": "Roman Missal, 1920 typical edition", "source_edition_short": "1920 typical edition",
         })
         self.assertNotIn("source_edition", coverage["inheritance"])
+
+    def test_two_books_may_not_share_a_short_form(self) -> None:
+        first = self.ROW.format(designator="Roman Missal, 1920 typical edition")
+        second = first.replace('key = "demo"', 'key = "demo-two"').replace(
+            'calendar = "demo"\n', "").replace(
+            "Roman Missal, 1920 typical edition", "Roman Missal, 1914 state, 1920 typical edition")
+        problems = _missal_designators.problems(self.repository(first + second), required=True)
+        self.assertTrue(any("short form '1920 typical edition' repeats 'demo'" in row for row in problems), problems)
 
     def test_a_missal_without_an_act_row_must_say_so(self) -> None:
         held = self.repository(

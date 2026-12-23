@@ -2312,7 +2312,8 @@ window.Triptych = (function () {
     if (!row || typeof row !== 'object') return 'Missal edition';
     const short = row.edition_short || row.short;
     const label = row.label !== (row.id || row.calendar) ? row.label : null;
-    return (compact ? short || row.edition : row.edition || short) || label || 'Missal edition';
+    // A selector row keeps the short form as its label beside the full edition.
+    return (compact ? short || label || row.edition : row.edition || short || label) || 'Missal edition';
   }
 
   function sourceComparisonHash(comparison, bible) {

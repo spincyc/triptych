@@ -17,6 +17,13 @@ class ProperSearchUiTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_common_names_plain_lines_and_the_seasonal_index(self) -> None:
+        result = subprocess.run(
+            ["node", str(ROOT / "tools/tests/proper_search_names.mjs")],
+            cwd=ROOT, text=True, capture_output=True, check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,6 +2,9 @@
 'use strict';
 
 (function (root) {
+  // The offered editions, held when a comparison is shown so Details can name them.
+  let offered = [];
+
   function requireCompare() {
     const Comparison = root.LiturgyReaderComparison;
     const View = root.LiturgyReaderCompareView;
@@ -141,6 +144,7 @@
       return {
         id: side.id,
         label: root.Triptych.missalLabel(missal),
+        shortLabel: root.Triptych.missalLabel(missal, true),
         structure: side.structure,
         mass: mass,
         bible: bible,
@@ -199,6 +203,7 @@
     const view = input.built.view;
     const state = input.state;
     input.runtime.compareView = view;
+    offered = input.missals || [];
     input.runtime.result = view.sides[0].result;
     input.runtime.branch = input.built.derived[0].options.find(function (one) {
       return (one.option || 'universal') === view.anchor.territorialContext;
@@ -275,17 +280,22 @@
     const selection = input.T.el('section', 'details-section');
     selection.appendChild(input.T.el('h3', null, 'Compare selection'));
     selection.appendChild(input.T.el('p', null,
-      'One civil date and an explicit territory are held fixed. Each edition resolves its own calendar. Paired units share a functional slot; this does not assert identical text or a documented historical change.'));
+      'Both books are opened at the same date and place, and each follows its own calendar. Sharing a place in the Mass does not mean that the words are the same, or that one text came from the other.'));
+    const plain = function (id) {
+      return id ? input.T.titleCase(String(id).replace(/-/g, ' ')) : 'no celebration the calendar settles';
+    };
     const list = input.T.el('dl');
-    [['Date', view.anchor.civilDate], ['Territory', view.anchor.territorialContext]].forEach(function (row) {
+    [['Date', view.anchor.civilDate], ['Territory', view.anchor.territorialContext === 'universal'
+      ? 'The whole Church' : plain(view.anchor.territorialContext)]].forEach(function (row) {
       list.appendChild(input.T.el('dt', null, row[0]));
       list.appendChild(input.T.el('dd', null, row[1]));
     });
     view.calendarResults.forEach(function (row) {
-      list.appendChild(input.T.el('dt', null, row.id));
+      const missal = offered.find(function (one) { return one.id === row.id; });
+      list.appendChild(input.T.el('dt', null, missal ? input.T.missalLabel(missal) : row.id));
       list.appendChild(input.T.el('dd', null,
-        'Calendar winner: ' + row.calendarResult.winner + '; selected formulary: ' +
-        row.resolved.formulary));
+        'Keeps ' + plain(row.calendarResult.winner) + (row.resolved.formulary === row.calendarResult.winner ? ''
+          : ', with the texts of ' + plain(row.resolved.formulary))));
     });
     selection.appendChild(list);
     body.appendChild(selection);
@@ -310,7 +320,7 @@
       fill(territorySelect, [], 'Choose a territory');
       territorySelect.disabled = true;
       if (!peerSelect.value || !input.runtime.normalized) return;
-      note.textContent = 'Loading the other calendar’s held territorial branches…';
+      note.textContent = 'Loading the other book’s calendar…';
       try {
         const derived = await derivePeer({
           peer: peerSelect.value,
@@ -321,14 +331,14 @@
         if (sequence !== serial) return;
         const codes = territoryCodes(input.runtime.derived, derived);
         fill(territorySelect, codes.map(function (id) {
-          return { id: id, label: id === 'universal' ? 'Universal' :
+          return { id: id, label: id === 'universal' ? 'The whole Church' :
             input.T.titleCase(id.replace(/-/g, ' ')) };
         }), 'Choose a territory');
         territorySelect.disabled = !codes.length;
         territorySelect.value = codes.indexOf(wantedTerritory) >= 0 ? wantedTerritory : '';
         note.textContent = codes.length
-          ? 'Choose a territory explicitly. The calendars will be resolved independently.'
-          : 'These calendars have no comparable territorial branch for this date.';
+          ? 'Choose where the Mass is said. Each book then follows its own calendar.'
+          : 'These two calendars have no place in common for this date.';
       } catch (error) {
         if (sequence !== serial) return;
         note.textContent = 'The other calendar could not be loaded: ' + error.message;
@@ -339,7 +349,7 @@
       setup.hidden = false;
       const state = input.runtime.normalized && input.runtime.normalized.state;
       if (!state) {
-        note.textContent = 'Choose a valid Day selection before comparing editions.';
+        note.textContent = 'Choose a date before comparing two books.';
         fill(peerSelect, [], 'Choose an edition');
         fill(territorySelect, [], 'Choose a territory');
         return;

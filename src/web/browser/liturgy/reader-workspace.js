@@ -26,16 +26,6 @@
     { id: 'xrefs', label: 'Cross-Refs' },
     { id: 'share', label: 'Share' }
   ]);
-  const EDITION_SHORT = Object.freeze({
-    'roman-1962': '1962',
-    'postconciliar': 'Postconciliar',
-    'roman-pre-1955': 'Pre-1955'
-  });
-  const EDITION_FULL = Object.freeze({
-    'roman-1962': 'Roman Missal (1962)',
-    'postconciliar': 'Postconciliar Roman Missal',
-    'roman-pre-1955': 'Pre-1955 Roman Missal'
-  });
   const SHORT_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const VULGATE_BIBLES = new Set(['douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate', 'torres-amat']);
@@ -1167,7 +1157,6 @@
       const snap = currentSnapshot();
       popover.replaceChildren();
       if (!snap || !snap.state) return;
-      const editionId = snap.state.edition && snap.state.edition.id;
       const orations = snap.state.languages && snap.state.languages.orations || 'la';
       const head = doc.createElement('div');
       head.className = 'ws-pop-head';
@@ -1176,7 +1165,7 @@
       h.textContent = orations === 'la' ? 'Oration language & witnesses' : 'Translation witness';
       const sub = doc.createElement('p');
       sub.className = 'ws-pop-sub';
-      sub.textContent = EDITION_FULL[editionId] || editionId || '';
+      sub.textContent = win.Triptych.missalLabel(snap.missal);
       head.append(h, sub);
       popover.appendChild(head);
 
@@ -1408,8 +1397,7 @@
       const sec1 = makeSection('Active edition');
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
-      const edId = state.edition && state.edition.id;
-      addKv(dl, 'Missal', (snap.missal && snap.missal.label) || EDITION_FULL[edId] || edId);
+      addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
       addKv(dl, 'Scripture', (snap.bible && snap.bible.label) || (state.bible && state.bible.id));
       const langCode = state.languages && state.languages.orations || 'la';
       addKv(dl, 'Orations', langCode === 'la' ? 'Latin (original)' : win.Triptych.languageName(langCode));
@@ -1485,8 +1473,7 @@
       const sec1 = makeSection('Missal & translation witness');
       const dl = doc.createElement('dl');
       dl.className = 'ws-kv';
-      const edId = state.edition && state.edition.id;
-      addKv(dl, 'Missal', (snap.missal && (snap.missal.edition || snap.missal.label)) || EDITION_FULL[edId] || edId);
+      addKv(dl, 'Missal', win.Triptych.missalLabel(snap.missal));
       if (snap.missal && snap.missal.qualification) addKv(dl, 'Qualification', snap.missal.qualification);
       const active = snap.witnesses && snap.witnesses.active;
       if (active) {
@@ -1707,8 +1694,7 @@
         addKv(dl, entrance === 'day' ? 'Celebration' : 'Formulary', headingNode.textContent.trim());
       }
       if (snap.date) addKv(dl, 'Civil date', snap.date);
-      const edId = snap.state && snap.state.edition && snap.state.edition.id;
-      addKv(dl, 'Edition', EDITION_FULL[edId] || edId || '');
+      addKv(dl, 'Edition', win.Triptych.missalLabel(snap.missal));
       addKv(dl, 'Mode', humanRights(snap.mode || 'read'));
       sec.appendChild(dl);
 
@@ -1840,14 +1826,11 @@
         if (todayBtn) todayBtn.hidden = !iso || iso === todayISO();
       } else {
         const titleEl = doc.getElementById('formulary-title');
-        const edId = snap && snap.state && snap.state.edition && snap.state.edition.id;
-        const shortEd = EDITION_SHORT[edId] || '';
         const name = (snap && snap.mass && snap.mass.name) ||
-          (titleEl && titleEl.textContent && titleEl.textContent.trim() !== 'Choose a formulary'
+          (titleEl && titleEl.textContent && titleEl.textContent.trim() !== 'Choose a Mass'
             ? titleEl.textContent.trim() : '');
-        locusChip.textContent = name
-          ? (shortEd ? shortEd + ' · ' + name : name)
-          : 'Browse formularies';
+        // The witness chip beside this one already names the edition.
+        locusChip.textContent = name || 'Browse formularies';
       }
 
       // Sync Formularies & Mass Forms Config Chip
@@ -1896,8 +1879,7 @@
 
       // Sync Persistent Active Witness Chip (NEVER disappears after picking a witness!)
       if (snap && snap.state && snap.outcome !== 'loading' && snap.outcome !== 'invalid' && snap.outcome !== 'browse') {
-        const edId = snap.state.edition && snap.state.edition.id;
-        const shortEd = EDITION_SHORT[edId] || edId || '';
+        const shortEd = win.Triptych.missalLabel(snap.missal, true);
         const orations = snap.state.languages && snap.state.languages.orations || 'la';
         const w = snap.witnesses;
         witnessChip.replaceChildren();
