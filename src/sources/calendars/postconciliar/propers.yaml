@@ -57998,15 +57998,50 @@ sections:
       rank: Solemnity
       kind: christological
       propers:
+      - name: Entrance Antiphon
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Entrance Antiphon
       - name: Collect
         incipit: Deus, qui hodierna die
         source: composed
         text: "Deus, qui hodierna die Unigenitum tuum gentibus stella duce revelasti, concede propitius, ut, qui iam te ex fide cognovimus, usque ad contemplandam speciem tuae celsitudinis perducamur. Per Dominum."
         notes: "Dated 2026-11-14 Latin admission (gap campaign p4-ordinary-christological), superseding any statement above that no exact target Latin body is supplied: the complete body is word-identical with the public-domain Pustet 1862 unit at printed p. 33; its conclusion is supplied from a separately witnessed public-domain formula. Published in the calendar orthography with the target's pointing. Authentication of the complete 2008 altar Missal is not asserted."
+      - name: First Reading
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: First Reading
+      - name: Responsorial Psalm
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Responsorial Psalm
+      - name: Second Reading
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Second Reading
+      - name: Gospel Acclamation
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Gospel Acclamation
+      - name: Gospel
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Gospel
       - name: Prayer over the Offerings
         incipit: Ecclesiae tuae
         source: composed
         text: "Ecclesiae tuae, quæsumus, Domine, dona propitius intuere, quibus non iam aurum, thus et myrrha profertur, sed quod eisdem muneribus declaratur, immolatur et sumitur, Iesus Christus. Qui vivit et regnat in sæcula saeculorum."
+      - name: Communion Antiphon
+        takes_from:
+          mass: epiphany
+          form: Mass during the Day
+          proper: Communion Antiphon
       - name: Prayer after Communion
         incipit: "Caelesti lumine, quaesumus, Domine"
         source: composed
@@ -58020,7 +58055,10 @@ sections:
         edition, which is in copyright and is not held here. Whether the 2002 Missal appoints this same
         prayer on this day is an editorial determination that has NOT been made. Accents and ae/oe
         ligatures are normalized to this file''s declared orthography. Nothing here has been collated; the
-        entry stands in open_collation_items.'
+        entry stands in open_collation_items. Added 2026-12-23: this is the same
+        celebration as `epiphany`, listed a second time by its fixed date. Its antiphons and
+        readings are taken from the Mass during the Day held there, and nothing is copied. The
+        three prayers stay here because their own source records name this entry.'
     - key: presentation-lord
       name: The Presentation of the Lord
       registry: pc-02-02
