@@ -1,0 +1,17 @@
+schema = "triptych-source-locus-patterns/v1"
+reviewed_on = "2026-12-23"
+scope = """
+Loci that a work's divisions really have and its own `locus_pattern` does not admit.
+They stand beside the work record because a change to that record moves its fingerprint, and with it every reviewed binding pinned to the work.
+A locus is valid if the work's own pattern or the pattern given here admits it. A row only adds; it never narrows.
+"""
+
+[[patterns]]
+work_id = "work.augustine.enarrationes-in-psalmos"
+pattern = '[1-9][0-9]{0,2}\.(?:[1-9]\.)?(?:[1-9][0-9]{0,2}(?:-[1-9][0-9]{0,2})?)(?:,[1-9][0-9]{0,2}(?:-[1-9][0-9]{0,2})?)*'
+basis = "The exposition of Psalm 118 runs past a hundred sections in the Oxford translation. Where a later sermon on a psalm starts its sections again from 1, the number of the sermon stands between the psalm and the section, as in 36.2.1."
+
+[[patterns]]
+work_id = "work.gregory-the-great.moralia-in-iob"
+pattern = '(?:[1-9]|[1-2][0-9]|3[0-5])\.[6-9][0-9](?:\.[1-9][0-9]*)?|(?:Epistle|Preface)(?:\.[1-9][0-9]*)?'
+basis = "Books 9, 15 and 16 have more than fifty-nine chapters. The letter to Leander and the Preface stand before Book 1 and are cited by name."

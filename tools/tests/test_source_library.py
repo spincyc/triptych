@@ -531,6 +531,33 @@ class SourceLibraryTests(unittest.TestCase):
             joined,
         )
 
+    def test_a_locus_beside_the_work_record_is_admitted_and_moves_no_fingerprint(self) -> None:
+        self.add_valid_vertical_fixture()
+        before = SOURCE_LIBRARY.source_fingerprint(SOURCE_LIBRARY.load_library(self.root), WORK_ID)
+        passage = self.root / "src/sources/works/augustine/de-civitate-dei/editions/npnf-dods/passages/10-6.toml"
+        passage.write_text(
+            passage.read_text(encoding="utf-8").replace(f'locus = "{LOCUS}"', 'locus = "preface"'), encoding="utf-8")
+
+        def complaints(*rows: str, schema: str = SOURCE_LIBRARY.LOCUS_PATTERNS_SCHEMA) -> str:
+            self.write(str(SOURCE_LIBRARY.LOCUS_PATTERNS_RELATIVE), f'schema = "{schema}"\n' + "".join(
+                f"[[patterns]]\n{row}\n" for row in rows))
+            library = SOURCE_LIBRARY.load_library(self.root)
+            self.assertEqual(SOURCE_LIBRARY.source_fingerprint(library, WORK_ID), before)
+            return "\n".join(library.errors)
+
+        good = f'work_id = "{WORK_ID}"\npattern = "preface"\nbasis = "It stands before Book 1."'
+        self.assertNotIn("locus does not match", complaints(good))
+        self.assertIn("locus does not match", complaints(good.replace('"preface"', '"prefaces"')))
+        for wrong, said in (
+            ((good.replace(WORK_ID, "work.nobody.nothing"),), "is not a work with a locus_pattern"),
+            ((good, good), "repeats"),
+            ((good.replace('"preface"', '"(preface"'),), "has an invalid pattern"),
+            ((good.replace("basis", "reason"),), "needs exactly work_id, pattern and basis"),
+        ):
+            with self.subTest(said):
+                self.assertIn(said, complaints(*wrong))
+        self.assertIn("needs schema", complaints(good, schema="other/v1"))
+
     def test_cache_namespace_change_does_not_replay_prior_validator_errors(self) -> None:
         self.add_valid_vertical_fixture()
         directory = self.root / ".scratch/versioned-source-cache"

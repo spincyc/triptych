@@ -758,6 +758,13 @@ review obligation, not permission to copy a new value mechanically.
 Catalog-only leads have no fingerprint because no exact witness has yet been
 reviewed.
 
+A work's `locus_pattern` says which loci its passages and bindings may use.
+Widening it on the record moves the fingerprint of every binding on that work.
+When a division the work really has falls outside the pattern, add it instead
+to `src/sources/inventories/source-locus-patterns-v1.toml`: the `work_id`, a
+`pattern` for the further loci only, and its `basis` in the printed work. A
+locus is valid when either pattern admits it, and no fingerprint moves.
+
 An indexable segment with `physical_line_ranges` is searchable only within
 those ranges of its exact controlling artifact. A segment that has only
 `artifact_page_ranges` is not searchable by the repository's raw-line modes.

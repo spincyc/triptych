@@ -3337,7 +3337,57 @@ def _work_for_source(library: Library, source_id: str) -> Record | None:
     return works[0] if len(works) == 1 else None
 
 
+LOCUS_PATTERNS_RELATIVE = Path("src/sources/inventories/source-locus-patterns-v1.toml")
+LOCUS_PATTERNS_SCHEMA = "triptych-source-locus-patterns/v1"
+
+
+def _additional_locus_patterns(library: Library) -> dict[str, str]:
+    """Reviewed loci of a work beyond its own pattern, by work id.
+
+    Kept beside the work record, whose fingerprint reviewed bindings pin.
+    """
+    path = library.root / LOCUS_PATTERNS_RELATIVE
+    if not path.is_file():
+        return {}
+    data = _read_toml(library, path)
+    if data is None:
+        return {}
+    rows = data.get("patterns")
+    if data.get("schema") != LOCUS_PATTERNS_SCHEMA or not isinstance(rows, list):
+        library.error(path, f"needs schema {LOCUS_PATTERNS_SCHEMA} and a patterns array")
+        return {}
+    patterns: dict[str, str] = {}
+    for ordinal, row in enumerate(rows, start=1):
+        label = f"patterns[{ordinal}]"
+        if not isinstance(row, dict) or set(row) != {"work_id", "pattern", "basis"} or not all(
+            _is_string(value) for value in row.values()
+        ):
+            library.error(path, f"{label} needs exactly work_id, pattern and basis, each a nonempty string")
+            continue
+        work = library.records.get(row["work_id"])
+        if work is None or not _is_string(work.data.get("locus_pattern")):
+            library.error(path, f"{label}: {row['work_id']} is not a work with a locus_pattern")
+        elif row["work_id"] in patterns:
+            library.error(path, f"{label} repeats {row['work_id']}")
+        elif len(row["pattern"]) > 512:
+            library.error(path, f"{label}.pattern must not exceed 512 characters")
+        else:
+            try:
+                re.compile(row["pattern"])
+            except (re.error, OverflowError, RecursionError) as error:
+                library.error(path, f"{label} has an invalid pattern: {error}")
+            else:
+                patterns[row["work_id"]] = row["pattern"]
+    return patterns
+
+
 def _validate_loci(library: Library) -> None:
+    additional = _additional_locus_patterns(library)
+
+    def refused(work: Record, pattern: str, locus: str) -> bool:
+        more = additional.get(work.record_id)
+        return re.fullmatch(pattern, locus) is None and (more is None or re.fullmatch(more, locus) is None)
+
     for record in sorted(library.records.values(), key=lambda item: item.record_id):
         if record.record_type not in {"segment", "passage"}:
             continue
@@ -3346,7 +3396,7 @@ def _validate_loci(library: Library) -> None:
             pattern = work.data.get("locus_pattern") if work else None
             if _is_string(pattern) and _is_string(record.data.get("locus")):
                 try:
-                    if re.fullmatch(pattern, record.data["locus"]) is None:
+                    if refused(work, pattern, record.data["locus"]):
                         library.error(record.path, f"locus does not match {work.record_id} locus_pattern: "
                                                    f"{record.data['locus']} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -3383,7 +3433,7 @@ def _validate_loci(library: Library) -> None:
         for locus in loci:
             if _is_string(locus):
                 try:
-                    if re.fullmatch(pattern, locus) is None:
+                    if refused(work, pattern, locus):
                         library.error(binding.path, f"bindings[{binding.ordinal}] locus does not match "
                                       f"{work.record_id}: {locus} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -3626,7 +3676,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "8"
+LIBRARY_CACHE_VERSION = "9"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
