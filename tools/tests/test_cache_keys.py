@@ -148,6 +148,22 @@ class SourceLibraryStreamTests(unittest.TestCase):
         self.assertLess(max(sizes), 4096)
         self.assertGreater(self.entry.stat().st_size, 65536)
 
+    def test_a_passage_keeps_a_pointer_to_its_text_and_reads_back_the_same(self):
+        root = self.entry.parent
+        source = root / "passage.toml"
+        source.write_text('id = "passage.lean"\nrecord_type = "passage"\ntext = "' + "λόγος " * 400 + '"\n', encoding="utf-8")
+        cache = _proper_latin._parsed_cache
+        texts = cache.Records(root)
+        self.addCleanup(texts.close)
+        whole, key = texts.load(str(source))
+        texts.flush()
+        records = self.records | {"passage.lean": cache.Lean.of(whole, texts, key, str(source))}
+        _proper_latin._write_source_library_cache(self.entry, records, self.problems)
+        self.assertNotIn(json.dumps("λόγος")[1:-1], self.entry.read_text(encoding="utf-8"))
+        back, problems = _proper_latin._read_source_library_cache(self.entry, root)
+        self.assertIsInstance(back["passage.lean"], cache.Lean)
+        self.assertEqual((back, problems), (self.records | {"passage.lean": whole}, self.problems))
+
     def test_truncated_modified_and_extra_records_cannot_be_used(self):
         _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
         valid = self.entry.read_bytes()

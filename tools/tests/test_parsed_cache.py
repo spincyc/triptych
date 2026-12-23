@@ -1,12 +1,17 @@
 """The parsed-YAML cache may save time; it may never change what a caller reads."""
 
+import collections
+import copy
 import datetime
+import json
+import operator
 import os
 import pickle
 import subprocess
 import sys
 import tempfile
 import threading
+import types
 import unittest
 import zlib
 from pathlib import Path
@@ -331,6 +336,104 @@ class LazyRecordTests(unittest.TestCase):
         for one in self.ids[1:9]:
             self.records[one]
         self.assertEqual(self.records[self.ids[0]]["text"], "words 0")
+
+
+class LeanTests(unittest.TestCase):
+    """A record without its text must be a dict to everything that can take one."""
+
+    def setUp(self):
+        held = tempfile.TemporaryDirectory()
+        self.addCleanup(held.cleanup)
+        self.root = Path(held.name)
+        self.path = self.root / "passage.toml"
+        self.path.write_text(
+            'id = "passage.x"\ntext = "' + "In principio. " * 20 + '"\nlocus = "1.1"\nwhen = 2026-12-23\n'
+            '[[transcription_segments]]\nline = 4\ntext = "' + "In principio. " * 20 + '"\n', encoding="utf-8")
+        self.records = cache.Records(self.root)
+        self.addCleanup(self.records.close)
+        self.whole, self.key = self.records.load(str(self.path))
+        self.records.flush()
+
+    def lean(self, forget=True):
+        made = cache.Lean.of(dict(self.whole), self.records, self.key, str(self.path))
+        self.assertIsInstance(made, cache.Lean)
+        if forget:
+            self.records._last = (None, {})
+        return made
+
+    def test_the_text_is_not_held_until_it_is_asked_for(self):
+        lean = self.lean()
+        self.assertNotIn("In principio", "".join(str(value) for value in dict.values(lean)))
+        with mock.patch.object(self.records, "again", side_effect=AssertionError("read")):
+            self.assertEqual((lean["locus"], lean.get("id"), len(lean), "text" in lean, list(lean)),
+                             ("1.1", "passage.x", 5, True, list(self.whole)))
+            self.assertEqual(self.lean(forget=False)["text"], self.whole["text"])
+        self.assertEqual(lean["text"], self.whole["text"])
+
+    def test_every_way_of_reading_it_gives_the_text(self):
+        whole = self.whole
+        ways = {
+            "dict": dict, "unpack": lambda d: {**d}, "copy": lambda d: d.copy(), "copy.copy": copy.copy,
+            "deepcopy": copy.deepcopy, "pickle": lambda d: pickle.loads(pickle.dumps(d)),
+            "items": lambda d: dict(d.items()), "keys and values": lambda d: dict(zip(d.keys(), d.values())),
+            "comprehension": lambda d: {name: d[name] for name in d}, "union": lambda d: d | {}, "right union": lambda d: {} | d,
+            "keywords": lambda d: (lambda **given: given)(**d), "get": lambda d: {name: d.get(name) for name in d},
+            "itemgetter": lambda d: dict(zip(whole, operator.itemgetter(*whole)(d))),
+            "pop": lambda d: {name: d.pop(name) for name in list(d)}, "chain": lambda d: dict(collections.ChainMap(d)),
+            "popitem": lambda d: dict(reversed([d.popitem() for _ in range(len(d))])),
+            "setdefault": lambda d: {name: d.setdefault(name, "wrong") for name in list(d)},
+            "proxy": lambda d: dict(types.MappingProxyType(d)), "eval": lambda d: eval(repr(d), {"datetime": datetime}),
+        }
+        for name, way in ways.items():
+            with self.subTest(name):
+                got = way(self.lean())
+                self.assertEqual((got, list(got)), (whole, list(whole)))
+        update = {"id": "before"}
+        update.update(self.lean())
+        self.assertEqual(update, whole)
+        for write in (json.dumps, lambda d, **more: "".join(json.JSONEncoder(**more).iterencode(d))):
+            for more in ({}, {"sort_keys": True}, {"indent": 1}):
+                self.assertEqual(write(self.lean(), default=str, **more), write(whole, default=str, **more))
+        match self.lean():
+            case {"text": text}:
+                self.assertEqual(text, whole["text"])
+        self.assertEqual("%(text)s" % self.lean(), whole["text"])
+        self.assertEqual("{text}".format_map(self.lean()), whole["text"])
+
+    def test_equality_and_change(self):
+        lean, whole = self.lean(), self.whole
+        self.assertTrue(lean == whole and whole == lean and lean == self.lean() and [lean] == [whole])
+        self.assertFalse(lean != whole or whole != lean)
+        self.assertNotEqual({**whole, "text": "other"}, lean)
+        self.assertIsNotNone(lean.stored())
+        lean["text"] = None
+        self.assertIsNone(lean["text"])
+        self.assertIsNone(lean.stored())
+        self.assertNotEqual(lean, whole)
+        with self.assertRaises(KeyError):
+            lean["no such field"]
+        with self.assertRaises(KeyError):
+            lean.pop("no such field")
+        with self.assertRaises(TypeError):
+            hash(lean)
+
+    def test_a_lost_cache_is_replaced_by_the_source_and_never_by_a_changed_one(self):
+        lean = self.lean()
+        self.records.close()
+        for part in (self.root / "build/parsed-cache").glob(cache.Records.FILE + "*"):
+            part.unlink()
+        self.assertEqual(lean["text"], self.whole["text"])
+        self.records._last = (None, {})
+        self.records.close()
+        for part in (self.root / "build/parsed-cache").glob(cache.Records.FILE + "*"):
+            part.unlink()
+        self.path.write_text(self.path.read_text(encoding="utf-8").replace("principio", "fine"), encoding="utf-8")
+        with self.assertRaisesRegex(RuntimeError, "changed while its library was in use"):
+            lean["text"]
+
+    def test_a_record_that_would_save_nothing_stays_whole(self):
+        for data, key in ((dict(self.whole), None), ({"id": "x", "text": "short"}, self.key), ({"id": "x"}, self.key)):
+            self.assertIs(cache.Lean.of(data, self.records, key, str(self.path)), data)
 
 
 if __name__ == "__main__":

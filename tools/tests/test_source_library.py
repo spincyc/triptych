@@ -443,9 +443,18 @@ class SourceLibraryTests(unittest.TestCase):
                 kept.load(str(path))
             kept.close()
             paths[0].write_text('id = "work.changed"\n')
-            parsed = list(SOURCE_LIBRARY._parse_toml_batch_forked(paths, 2))
             cached = list(SOURCE_LIBRARY._parse_toml_from_cache(library, paths))
-        self.assertEqual(cached, parsed)
+            forked = SOURCE_LIBRARY._parse_toml_batch_forked(paths, 2)  # None beside another test's threads
+
+        def parsed(path: Path) -> tuple[dict | None, str | None]:
+            try:
+                return SOURCE_LIBRARY.tomllib.loads(path.read_text(encoding="utf-8")), None
+            except (OSError, ValueError) as error:
+                return None, f"cannot parse TOML: {error}"
+
+        self.assertEqual(cached, [parsed(path) for path in paths])
+        if forked is not None:
+            self.assertEqual(cached, list(forked))
         self.assertEqual(cached[0], ({"id": "work.changed"}, None))
         self.assertEqual([error is None for _, error in cached], [True] * 40 + [False] * 3)
 
@@ -505,6 +514,43 @@ class SourceLibraryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 SOURCE_LIBRARY._library_from_json(held)
 
+    def test_a_library_that_leaves_its_text_in_the_record_cache_is_the_same_library(self) -> None:
+        text = "The City offers Sacrifice. " * 4 + "ὁ λόγος"
+        self.add_valid_vertical_fixture(text)
+        whole = SOURCE_LIBRARY.load_library(self.root)
+        self.assertEqual([], whole.errors)
+        print_of = lambda library: SOURCE_LIBRARY.source_fingerprint(library, PASSAGE_ID)
+        Lean = SOURCE_LIBRARY._parsed_cache.Lean
+        self.assertNotIsInstance(whole.records[PASSAGE_ID].data, Lean)
+        kept = SOURCE_LIBRARY._parsed_cache.Records(self.root)
+        for record in whole.records.values():
+            kept.load(str(record.path))
+        kept.close()
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": ".scratch/lean"}), patch.multiple(
+            SOURCE_LIBRARY, LIBRARY_CACHE_FLOOR=0, PARSED_TOGETHER_FROM=0
+        ):
+            cold = SOURCE_LIBRARY.load_library(self.root)
+            entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
+            stored = entry.read_text(encoding="utf-8")
+            with patch.object(SOURCE_LIBRARY, "_load_source_records", side_effect=AssertionError("cache miss")):
+                warm = SOURCE_LIBRARY.load_library(self.root)
+            for library in (cold, warm, SOURCE_LIBRARY._library_from_json(json.loads(stored))):
+                self.assertIsInstance(library.records[PASSAGE_ID].data, Lean)
+                self.assertEqual(list(library.records), list(whole.records))
+                self.assertEqual(library, whole)
+                self.assertEqual(library.records[PASSAGE_ID].data["text"], text)
+                self.assertEqual(print_of(library), print_of(whole))
+            self.assertNotIn("offers Sacrifice", stored)
+            # A pointer to another record's text is refused, and the source is read.
+            other = next(record for record in whole.records.values() if record.record_id == WORK_ID)
+            held = json.loads(stored)
+            held["records"][PASSAGE_ID]["text_in_record_cache"] = kept.key(other.path.read_bytes()).hex()
+            with self.assertRaisesRegex(RuntimeError, "changed while its library was in use"):
+                SOURCE_LIBRARY._library_from_json(held).records[PASSAGE_ID].data["text"]
+            held["records"][PASSAGE_ID]["text_in_record_cache"] = "no digest"
+            with self.assertRaises(ValueError):
+                SOURCE_LIBRARY._library_from_json(held)
+
     def test_cache_stream_refuses_missing_duplicate_and_truncated_records(self) -> None:
         self.add_valid_vertical_fixture()
         library = SOURCE_LIBRARY.load_library(self.root)
@@ -512,7 +558,7 @@ class SourceLibraryTests(unittest.TestCase):
         SOURCE_LIBRARY._write_library_cache(stream, library)
         lines = stream.getvalue().encode().splitlines(keepends=True)
         self.assertEqual(len(library.records) + 3, len(lines))
-        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines))))
+        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines)), self.root))
         for damage, damaged in {
             "missing": lines[:2] + lines[3:],
             "duplicate": lines[:3] + lines[2:],
@@ -520,7 +566,7 @@ class SourceLibraryTests(unittest.TestCase):
             "missing comma": lines[:2] + [lines[2][1:]] + lines[3:],
         }.items():
             with self.subTest(damage=damage), self.assertRaises(ValueError):
-                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)))
+                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)), self.root)
 
     def test_only_exact_long_joins_are_compacted(self) -> None:
         parts = ["Æternum " * 10, "λόγος" * 8]
@@ -533,7 +579,8 @@ class SourceLibraryTests(unittest.TestCase):
                 record = SOURCE_LIBRARY.Record(self.root, "passage", PASSAGE_ID, data)
                 row = SOURCE_LIBRARY._cache_record(record)
                 self.assertEqual(separator == " ", "joined_text_sha256" in row)
-                self.assertEqual(data, SOURCE_LIBRARY._cache_record_data(row))
+                self.assertEqual(data, SOURCE_LIBRARY._cache_record_data(
+                    row, SOURCE_LIBRARY._parsed_cache.Records(self.root)))
                 self.assertEqual(text, data["text"])
         for text, segments in (("short", [{"text": "short"}]), ("x" * 100, []),
                                ("x" * 100, [None]), ("x" * 100, [{"text": 3}])):

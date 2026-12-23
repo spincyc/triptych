@@ -225,6 +225,7 @@ class Records:
         self._where, self._lock = _directory(root), threading.Lock()
         self._pid, self._link, self._full, self._new = 0, None, False, {}
         self._maker = f"triptych-parsed-toml/v1 {sys.version_info[:3]}\n".encode()
+        self._last: tuple[bytes | None, dict[str, Any]] = (None, {})
 
     def _open(self):
         if self._pid != os.getpid():  # a connection may not cross a fork
@@ -279,6 +280,11 @@ class Records:
                 self._link.close()
             self._pid = 0
 
+    def __del__(self):
+        link = getattr(self, "_link", None)
+        if link is not None and self._pid == os.getpid():
+            link.close()
+
     def holds(self) -> int:
         """How many records are kept, for a caller that has a faster way when there are none."""
         with self._lock:
@@ -322,9 +328,12 @@ class Records:
         except (OSError, UnicodeDecodeError, tomllib.TOMLDecodeError):
             return None, None
 
+    def key(self, body: bytes) -> bytes:
+        return hashlib.sha256(self._maker + body).digest()
+
     def parse(self, body: bytes) -> tuple[dict[str, Any], bytes | None]:
         """The record in these bytes and its key; what is wrong with them is raised."""
-        key = hashlib.sha256(self._maker + body).digest()
+        key = self.key(body)
         found = self.again(key)
         if found is not None:
             return found, key
@@ -336,6 +345,134 @@ class Records:
             if len(self._new) >= 256:
                 self._flush()
         return found, key
+
+
+LONG = ("text", "transcription_segments")
+
+
+class _Later:
+    """Stands in a ``Lean`` record for a field that is still in the cache."""
+
+    def __repr__(self) -> str:
+        return "<not read yet>"
+
+
+LATER = _Later()
+
+
+class Lean(dict):
+    """A record whose long text stays in the cache until something reads it.
+
+    A program that loads all the records to use a few of them held over a gigabyte of
+    text. This is an ordinary dict to everyone who uses it: reading ``text``, copying the
+    record, comparing it or writing it as JSON brings the text back first. What comes
+    back belongs to exactly the bytes that were loaded. If the cache has lost it, the
+    source file is parsed again, and refused if it has changed since.
+    """
+
+    __slots__ = ("_records", "_key", "_path")
+
+    @classmethod
+    def of(cls, data: dict[str, Any], records: Records, key: bytes | None, path: str) -> dict[str, Any]:
+        """``data`` without its long text, or as it is when that would save nothing."""
+        long = {name: data[name] for name in LONG if name in data}
+        if key is None or not long or not isinstance(data.get("text"), str) or len(data["text"]) < 96:
+            return data
+        records._last = (key, long)  # whoever checks the new record reads the text at once
+        return cls.back({name: LATER if name in long else value for name, value in data.items()}, records, key, path)
+
+    @classmethod
+    def back(cls, held: dict[str, Any], records: Records, key: bytes, path: str) -> Lean:
+        self = cls(held)
+        self._records, self._key, self._path = records, key, path
+        return self
+
+    @classmethod
+    def restored(cls, held: dict[str, Any], records: Records, key: str, path: str) -> Lean:
+        """The record that ``stored`` described."""
+        if "text" not in held or any(held[name] is not None for name in LONG if name in held):
+            raise ValueError("a record without its text must say so")
+        return cls.back({name: LATER if value is None else value for name, value in held.items()},
+                        records, bytes.fromhex(key), path)
+
+    def stored(self) -> tuple[dict[str, Any], str, str] | None:
+        """What a file needs to keep: the record with None for its long text, the key to that
+        text, and the source's path. None once the text was altered."""
+        held = {name: value for name, value in dict.items(self)}
+        if any(held.get(name) is not LATER for name in LONG if name in held):
+            return None
+        return {name: None if value is LATER else value for name, value in held.items()}, self._key.hex(), self._path
+
+    def _long(self) -> dict[str, Any]:
+        key, long = self._records._last
+        if key != self._key:
+            found = self._records.again(self._key)
+            if found is None or found.get("id") != dict.get(self, "id"):
+                body = Path(self._path).read_bytes()
+                found, key = self._records.parse(body)
+                if self._key != (key or self._records.key(body)):
+                    raise RuntimeError(f"{self._path} changed while its library was in use; run the command again")
+            long = {name: found[name] for name in LONG if name in found}
+            self._records._last = (self._key, long)
+        return long
+
+    def plain(self) -> dict[str, Any]:
+        return {name: self._long()[name] if value is LATER else value for name, value in dict.items(self)}
+
+    def __getitem__(self, name: Any) -> Any:
+        value = dict.__getitem__(self, name)
+        return self._long()[name] if value is LATER else value
+
+    def get(self, name: Any, default: Any = None) -> Any:
+        return self[name] if name in self else default
+
+    def __iter__(self):  # with its own iterator, dict(self) and {**self} also ask __getitem__
+        return dict.__iter__(self)
+
+    def items(self):
+        return self.plain().items()
+
+    def values(self):
+        return self.plain().values()
+
+    def copy(self) -> dict[str, Any]:
+        return self.plain()
+
+    def pop(self, name: Any, *default: Any) -> Any:
+        if name in self:
+            value = self[name]
+            del self[name]
+            return value
+        return dict.pop(self, name, *default)
+
+    def popitem(self) -> tuple[Any, Any]:
+        name = next(reversed(self))
+        return name, self.pop(name)
+
+    def setdefault(self, name: Any, default: Any = None) -> Any:
+        if name not in self:
+            self[name] = default
+        return self[name]
+
+    def __eq__(self, other: object) -> bool:
+        return self.plain() == (other.plain() if isinstance(other, Lean) else other)
+
+    def __ne__(self, other: object) -> bool:
+        return not self == other
+
+    __hash__ = None
+
+    def __or__(self, other: Any) -> Any:
+        return self.plain() | other
+
+    def __ror__(self, other: Any) -> Any:
+        return other | self.plain()
+
+    def __repr__(self) -> str:
+        return repr(self.plain())
+
+    def __reduce_ex__(self, protocol: Any) -> Any:
+        return dict, (self.plain(),)
 
 
 class Remembered(Mapping):
