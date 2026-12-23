@@ -1,0 +1,728 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+
+# How this leaf's research used the source library. 'inspected' means that the bound locus was read
+# in the bytes named; 'verified' means that it was read on a page image. Fingerprints are from
+# tools/source-library. 'direct-witness' is an author expounding the appointed words; 'reception' a
+# liturgical commentator or an OCR-only witness; 'context' a censured author, or a passage read and
+# not used for a claim. research/scope.md says what each contributes.
+#
+# Bindings 1-54 were made on 16 December 2026 (run cc7705b5ed2c972f). The research stage of run
+# a6bf0c92ed8c49e4, 23 December 2026, re-pinned binding 16, whose record had moved while its text had
+# not, and added bindings 55-98 (scope 16).
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["Sanctae Familiae Iesu, Mariae, Ioseph, printed pp. 39-40 = artifact PDF pp. 120-121, marginal nos. 261-272, with the rubric above no. 261"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "The 1962 formulary, all ten elements, the two conditional chants and the printed rubrics, read in 400-dpi crops of each column."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-holy-family-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f13720cb74f84e5558e185170cb0955a90879a35d68323537dc1becb4d537257"
+context = "The three 1962 prayers as already recorded; compared with the page images and found the same."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["Dom. infra Oct. Epiphaniae, Sanctae Familiae Jesu, Mariae, Joseph, printed pp. 500-502 = artifact PDF pp. 614-616"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "Public-domain antecedent of every element, the conditional chants included, collated word for word on the page images (propers/verified.md)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c85134f30cf4829b7f72d77cc447f6f61f455831e106c428e83f29deda266bd3"
+context = "The recorded Mame collation of the three prayers, confirmed on the page images."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["Sunday within the Octave of the Epiphany, The Holy Family, printed pp. 178-182 = artifact PDF pp. 179-183", "Fifth Sunday after the Epiphany, Epistle Col. 3, 12-17, printed pp. 196-197 = artifact PDF pp. 196-197"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+context = "Historical English for the chants, Gospel and prayers, read on 240-dpi page images. Its Epistle (p. 196) closes per Jesum Christum and is not this Mass's text at the close; the Introit verse is misprinted Ps. 82."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-collect"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0f323bdbeca8efa9ee20c5be3f4ac36288fd810a2e9305c77cb5a707047abb44"
+context = "Lasance's Collect as recorded in the English overlay; confirmed on the page image."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-secret"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b0c7b8621e01deb27e717036b6a0b0457a310aa6eaff0d0d0391a353f8eb8d37"
+context = "Lasance's Secret as recorded in the English overlay; confirmed on the page image."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-postcommunion"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b15c771b93f3b3a4207615930328c788303731d999eda8d009f1a64cc36545b"
+context = "Lasance's Postcommunion as recorded in the English overlay; confirmed on the page image."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+loci = ["Col.3.12-17"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+context = "Col 3:12-17, the Epistle's English, closing 'by him'; read within Col 3:1-4:1."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.2.22", "Luke.2.42-52"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Lk 2:22 and 2:42-52, read within Lk 2:21-52."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+loci = ["Prov.23.24-25"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+context = "Prov 23:24-25, read within Prov 23:15-25."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.26.4", "Ps.83.2-3", "Ps.83.5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "The appointed psalm verses; Ps 26 and Ps 83 were read whole."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.45.15"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Isa 45:15, read within the Cyrus oracle of Isa 45."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+context = "Vulgate Ps 26 and 83 are Hebrew Ps 27 and 84."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-63"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e5a834e003043580fa4d33bfc9c2aff1cb6512d8bcfd95fcf4627ddd6400febc"
+context = "Ambrose, Exp. Luc. II.63-66 on Lk 2:42-52 (CSEL 32.4). Carries readings 1 and 2; cited in reading 3."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
+context = "Ambrose, Exp. Luc. II.55-57 on the presentation, for the Offertory (Lk 2:22)."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-pdf-832f5281"
+loci = ["Lc.2.42", "Lc.2.43", "Lc.2.44", "Lc.2.45", "Lc.2.46", "Lc.2.47", "Lc.2.48", "Lc.2.49", "Lc.2.50", "Lc.2.51", "Lc.2.52"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:3981a2960807ec7791ccaeacea2ae22c4538de275394e485412579cc16338e5e"
+context = "Bede, In Luc. I on Lk 2:42-52, PL 92 cols. 348D-350D = artifact PDF pp. 178-179, read on 300-dpi page images (the tracked OCR is poor). Carries readings 1, 2 and 3; supports the Gospel element of reading 4."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-91.1862-paris.ia-pdf-ed4485d6"
+loci = ["Bede, Super Parabolas Salomonis allegorica expositio II, on Prov 23:25, PL 91 col. 1007 = artifact PDF p. 508"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:6b352d0e40c18da878b4a58e728f502f65a54acfadbb804871d3a2eb44cd2170"
+context = "Bede on the Introit's Prov 23:25 (Gaudeat Deus Pater de tua justitia; gaudeat et Ecclesia mater), read on a 300-dpi page image after the whole file was fetched and matched. No work record joins Bede's In Proverbia to this volume (scope 11). Cited in reading 2."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-40-47"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cef9ecaad9e981c60ae55eacb5ce477f01206b21b2ac43e0df277114005b82b5"
+context = "Cyril on Lk 2:40-47 (PG 72). Cited in reading 3."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-48-52"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e1b380fa823d40c8b8bba55b8b4b5f63d442b2169f410a41fa0835730ff0242d"
+context = "Cyril on Lk 2:48-52 (PG 72): 'your father' because of the Jews' suspicion; the advance as manifestation. Carries readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-5-opening"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9fe767626e4375c6aa570532910c4851b02bef7532912e6e0df80ed1c734aa54"
+context = "Payne Smith's English of Cyril's fifth sermon, beside the Greek."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.18"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bb9658dd06471533f701d9698db86d2cbae374ecf9f8ec0d5e0925b32185e78c"
+context = "Origen, Hom. in Luc. 18 (censured): context only; carries no reading."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.19"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:19e5fd046a2233e90c2f50ab6a1f9843fe2f33ece9d9b287aefd77af3ebea425"
+context = "Origen, Hom. in Luc. 19 (censured): context only."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.20"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f7ccf1512a991ecdf0f25cd7282ac10a09455b60c33670fb53ae0f4e35de97d"
+context = "Origen, Hom. in Luc. 20 (censured): context only."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-12-2-sed-contra"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:35bdd8d2f43ee72ea3fc7e3f26568f4ede11fb9ad049f12b2f3cbda416c46442"
+context = "Aquinas on Lk 2:52: Christ advanced in acquired knowledge. Reading 3."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-12-2-reply-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b9510cfc5b355aa000a47e290533bf668f714b34c256293c2a7638835e166ca7"
+context = "Aquinas, ST III q.12 a.2 ad 1, on the same."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8bfc36335bc3f18f4f1692011185bb749304caba68f6aa95217a3934818e6779"
+context = "Bernard on Lk 2:48 and 2:51 (PL 183). Carries readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c94e4a5d2ec241022871b70633899a72b9c24497ac99fb79e323122d16cbe122"
+context = "Bernard, Disce, homo, obedire (PL 183). Reading 1."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.1.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cccfb6f7495ec20948c70b4f71b507941c86da21d9eb0b0d813e1a9ff2612c30"
+context = "Luddy's English of Bernard I.7."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.13-45-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e0db25cd9fc07fe65021604b8d954d775cc24b63746b5e49ed22ff96f454ea9a"
+context = "Jerome on Isa 45:14-17 (PL 24): the hidden God is Christ, hidden by the assumed body. Carries reading 3."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f2ec61f0ab8f3f95702fd5238348298035b39f5e71c4f23993ffaab41ff1b79"
+context = "Cyril on Isa 45:14-15 (PG 70). Reading 3."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.8.col-3.12-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc54cec0d66481e123d651c77c6d5543d1d1fa3b9ce2b72fafe04b02eb7901f5"
+context = "Chrysostom on Col 3:12-15 (NPNF English): the easiness of virtue, compassion as of fathers towards children, love the bond. Cited for the Epistle element of reading 1; reading 4 cites Hom. 9 (binding 33), not this homily."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.9.col-3.16-17"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad0c39ca37e685c1408f9de18603ae2624a099e2d5c3d4c8ca838c8925221486"
+context = "Chrysostom on Col 3:16-17: the household. Supports the Epistle element of reading 4; not a witness to the psalms' house."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-marietti-1929-latin.3.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f948cefe3ef098f4603c24570e3f6bc3dc8a6c1e5b9349a0036ed20f287b62a3"
+context = "Aquinas, Super Col. 3 lect. 3 (Marietti 1929). Reading 1."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+loci = ["26.4", "26.7-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227915f134a1db44"
+context = "Augustine on Ps 26:4, the Gradual (Migne text): Enarratio I section 4 and Enarratio II sections 7-9. Carries reading 4. The source-registration stage cut both from these bytes as passages 26-enarratio-i-4 and 26-enarratio-ii-7-9 of this edition."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = ["83.5-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+context = "Augustine on Ps 83:2-3 and 83:5, the Introit verse and the Gradual verse (Migne text), sections 5-8 read. Carries reading 4. The source-registration stage cut sections 5, 6, 7 and 8 from these bytes as passages 83-5 to 83-8 of this edition."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.83.5-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8a1ed9abad17ff430726b4f6889673c635402952445d17772847b1284acece6e"
+context = "Oxford English of Augustine on Ps 83:2-3."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.83.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31f0a327f140a55e88d48779d50a13f034e3b66620172e18b21d3ed2a7c9c1a4"
+context = "Oxford English of Augustine on Ps 83:5."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.26.1-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:35ccf786eed501607dbcfcc499e11978ed53abe34dc930ae4a5bfc79b6549291"
+context = "English of Augustine's first exposition of Ps 26:1-4."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-26-explanation-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ccb84492b4c7b759053ee13aa1fbf01b0f6d813d36235a7e8d69f3868c3004ce"
+context = "Bellarmine on Ps 26:4, joining it to Ps 83:5 (the Gradual's two verses). Carries reading 4."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-1-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2a3f46e76d5e156f4a998917f2ea17cf3456300865358dd2dbb34d33ccaa346e"
+context = "Bellarmine on Ps 83:2-3. Reading 4."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e068fe6032f0e5609c8ca6207fd2f1c97394c4754aa4f73a5d956408062fb968"
+context = "Bellarmine on Ps 83:5. Reading 4."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:839dd613ea6cdea5e6cee7330f3e6fcc16fa18ccb6b38d41b5435c8d4dfc4230"
+context = "Cornelius on Prov 23:24 (Hebrew and Septuagint). Supports reading 2."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:101b857beaea820f181a949a59d7bb11dbcf83efda342ffc2b1aca417ecd33b7"
+context = "Cornelius on Prov 23:25, literal sense, citing Bede mystice; his citation differs slightly from the PL 91 page, which is the one quoted."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+loci = ["Lk 2:41-52"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+context = "The Catena on Lk 2:41-52, read in uncorrected OCR as a map of whom to read (scope 3.2); nothing is cited from it. Role context, not lead, because it was read (source registration)."
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-epiphany-holy-name-hymns-checked-b95ce590"
+loci = ["p. 266"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eab38872887f9a5b551ed6731a3648a578c4708329e5a80a11c5deb77ecc93bb"
+context = "Alphonsus on Lk 2:51: the Son made himself servant of Mary and Joseph. Reading 1."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["III.24, De sancto die Epiphaniae, PL 170 col. c. 86", "V.18, PL 170 col. c. 142"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Rupert in uncorrected OCR: III.24 on the Gospel of the first Sunday after the Epiphany; V.18 on Christ hidden when carried to the temple and subject to his parents. Quoted short. Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = ["III.22"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Honorius, Gemma animae III.22, Dominica post Epiphaniae festum, PL 172 col. c. 648: on the Gospel's place after the twelve days (uncorrected OCR). Scope 6."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["V.9, PL 213 col. c. 940", "V.10, De officiis post Dominicam primam Epiphaniae, PL 213 col. c. 940-941"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Sicard lists the elements of the Sunday within the Octave: In excelso, Obsecro, Cum esset, Vota (V.9); the reason he promises there follows in V.10, read at source registration: by the Gospel's Nesciebatis quia in his quae Patris mei sunt he declares himself God, and the Communion agrees with the Gospel (uncorrected OCR). Scope 6."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
+loci = ["VI.18, De prima dominica post Epiphaniam"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0743746c9c3b58e9410502e22024af6353831bc135a69f0530a4c7919a0a3b7e"
+context = "Durandus on the older Mass of this Sunday: humility taught by the subjection; humanity and divinity in the Communion's dialogue (uncorrected OCR). Readings 1 and 2; scope 6."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
+loci = ["vol-iii-p-159", "vol-iii-p-160", "vol-iii-p-161", "vol-iii-p-162"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
+context = "Guéranger, Sunday within the Octave of the Epiphany, on the Gospel of the Sunday within the Octave (machine text). Scope 6."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["Sunday within the Octave of the Epiphany, pp. 405-407"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Schuster on the Sunday within the Octave: Et erat subditus illis; Nazareth (machine text). Scope 6; reading 1."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e3adf3c5405a460c9e075991f8079d46c3908f008e0229705c3622da3729de1f"
+context = "Bellarmine on Ps 83:4 (not appointed): the altar as the pilgrim's nest. Read in research (scope 4, role C) and bound at source registration, which found it unbound."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-237"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dda3a470b76247d950c618eeb917aa777dbe43e6f573b9d07cbc940d1a1db3c9"
+context = "Rubricae generales Breviarii n. 237 c (AAS 52, 1960, p. 637): the Te Deum is said at Matins in omnibus festis. The Breviary rule behind RGMR 431 a, by which the Gloria is said in this feast's Mass (scope 14.4). Read in the registered verified passage; not re-read on the page image in this stage."
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+loci = ["Homilia XII (lib. I), In dominica prima post Epiphaniam, on Luke 2:42-52, PL 94 cols. 63-68"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+context = "Bede's homily on this very Gospel, read whole in this OCR and, for every phrase quoted, on the three page images of the same scan (leaves n37-n39), whose registration is pending (scope 16.2). Carries readings 1, 3 and 4 and supports reading 2; joins the Gospel to Ps 26:4 and to Prov 1:8-9; denies that Christ became wiser."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+context = "Augustine, Sermo LI.16-21 (PL 38 cols. 342-344) and LI.30 (cols. 350-351), printed in the volume this OCR covers: Augustine on Lk 2:48-51 and on Joseph's fatherhood, read in this OCR of the volume and, for every phrase quoted, on the page images of the same scan (leaves n177, n178, n181, n182), whose registration is pending (scope 16.2). Carries readings 1 and 2. The record belongs to Sermo 185, so no locus of Sermo 51 can be named on it and its role is context; the direct Latin witness is to be bound to the page images once they are registered."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+loci = ["Sermon I [LI. Ben.], 16-21 and 30"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+context = "MacMullen's English of Augustine, Sermo 51.16-21 and 30, read against the Latin of PL 38."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["Athanasius, Four Discourses against the Arians, III.51-53, printed pp. 421-422"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+context = "Athanasius on Lk 2:52 in the 1892 English, read in OCR: the Word did not advance; the manhood advanced in Wisdom, and with the body the manifestation of the Godhead. Used in reading 3's difficulty."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+loci = ["John of Damascus, Exposition of the Orthodox Faith, III.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+context = "Damascene on Lk 2:52 in Salmond's English: no addition of wisdom or grace, because of the union from the first origin of the flesh. Used in reading 3's difficulty. He has no row in the author-standing inventory and carries no reading."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cb2fe98c988139b99d13bfc92febf68c12919ad8fe88720d7fc3448610b60c78"
+context = "Bernard on Lk 2:52, Latin: to be understood secundum quod apparebat; nothing new accrued to him. Carries reading 3."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.2.10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:358549fa8912695d441621489334197d34ab347a74276c80d337d8f127f8a15f"
+context = "Luddy's English of the same passage, read against the Latin."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:261e6ae01f2d4868021fa88d09cf6e47bfa7cbd7ec03002a305b99902e85b4ed"
+context = "Aquinas on growth in Christ's knowledge, Latin: growth in effect, and growth in essence of acquired knowledge only; he records his earlier opinion."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-sed-contra"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b999a493a335772ab9106f673dba62d83c6aefea1b63a393d7be61f1101212ca"
+context = "The same article, sed contra, citing Lk 2:52 and Ambrose, Latin."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:810e18e4a7f7b1c1567d323e2ea493e20b51a9defa350ed44fb2773438b6e863"
+context = "The same article, reply 1, Latin: by acquired knowledge Christ knew all things paulatim et post aliquod tempus."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:13493dca8ee144117c9904f9d7bc666b0c1950a371c9d41b5381da7d6fab846e"
+context = "The same article, reply 2, Latin: always perfect for its time, not simply."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fa8787715e01436d829d237a757607db099a379f491f1bd025bc81a1e1c727f0"
+context = "Aquinas on Lk 2:22-24: the two precepts of the law concerning the child, both kept."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-reply-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7423a8ff66d83d6f0e8aaa37ac26ae0cd892a7d5aea547179a63f2f3a6f3873f"
+context = "Aquinas on Lk 2:22: he is presented for our sake, that we may learn to present ourselves to God. Supports the Offertory in readings 1 and 4."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
+context = "Cyril on Lk 2:21-24: the Word, seated with the Father, is brought into the Father's sight as man, lawgiver as God and under the law as man. Supports the Offertory in readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-03"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:08863677e6b68152eb3546d19d9142d15a53c1b6fdcc60797ecaa9243938074e"
+context = "Chrysostom on why the virgin birth was at first kept in shadow; cites Mary's words of Lk 2:48. Used in readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e7862a86b9bc497574a8b863b0b0def75790bff884932a52d23d7785fd13d2d1"
+context = "Harmony of the infancy narratives; gives the words of Lk 2:42-52 in sequence without expounding them. Read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-18-24"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e708d8500b648523dfcf307de3c328bfc8299fe6ef112a95abc869041e76ffc"
+context = "Opening of the section read: Lk 2:52 is only the point from which Luke passes to John's preaching. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6fa23ff9a93596cbc0f0ca3d48af4a0368abf2491c0b2c0946097d09db5f1c62"
+context = "Augustine, Tract. 3, on Ps 26:4 within John 1:16-17: the one thing asked is the sight of God, not earthly goods; ipse sit praemium tuum. Read at the sections that cite the psalm. Supports reading 4."
+
+[[bindings]]
+source_id = "passage.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin.1-30"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:03a41d3c2f9048ba0c89b286d730dfc847b982d8bc83fda54d7b31aec962998c"
+context = "Ambrose cites Ps 26:4 of the perfect man, who seeks only the one good. Supports reading 4."
+
+[[bindings]]
+source_id = "passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9917b85d1c2049cbebda400efaea89a1f2c6631e00d5b716a2afa6bc53d6d61f"
+context = "Ambrose on Ps 26:4 beside the psalmist's tears: the delight of the Lord is in the Church, the image of heavenly things. Carries reading 4's this-life side."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.26"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c60443b50616d614a1523480468f3d25caaee990394d3a814a951df57d970214"
+context = "The exposition printed under Athanasius's name on Ps 26: the request is worthy of God. Attribution not asserted; supports nothing alone."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.83"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b4d8e6f01ef0e984034baeb6843cec98bd05e1a0cfbd73b0bde5ed174db4f268"
+context = "The exposition printed under Athanasius's name on Ps 83: the tabernacles of 83:2 are the local churches, the house of 83:5 the heavenly one. Attribution not asserted; recorded in reading 4's difficulty."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:368dca6d4593b3bebc82228a5ae62cd9ddde1383a8a2a897456fa0543de4e372"
+context = "Bellarmine's Latin on Ps 83:2-3, read beside the English of binding 41."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4fe7e90dfce2e2baff910d23746f2f6002b6a460382f681e46a23751cedbbdf2"
+context = "Bellarmine's Latin on Ps 83:5, read beside the English of binding 42."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bb732378fcb737ad3c5fa9635ebbe85b845bd431a19f7b8c970f029a3aea2607"
+context = "Bellarmine cites Lk 2:49 as the first of Christ's words about his Father. Supporting citation for reading 2."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-8"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:57e049ffc318c6e6d03338370e2871cd73c9cd40a90a844caa219865fcf0e287"
+context = "Ambrosiaster on Col 3:8-13, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b96b6328187fbff171d314cb553cde5b8560de3b3b9a2ab1332685246de0303b"
+context = "Ambrosiaster on Col 3:14-15: charity makes all one body and always has peace with it. Supports the Epistle in reading 1."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-16"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c36d5e7ce8e7b1a1fda48259525e83f183d3ba083572d0ab7a173d6a56b60c"
+context = "Ambrosiaster on Col 3:16, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-17"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:334fd8a83c7f2a2e4919b75f0adbe837ca4ed69d859916018cb280b34ef5afef"
+context = "Ambrosiaster on Col 3:17-18, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f35d9414cd1cc2677f73a920b98dd0b9a39fc5b441ed28c06ab9aae63e7f733"
+context = "Cornelius on Isa 45:15: names commentators who read it of Cyrus, prefers Christ, and adds a mystical reading of the Eucharist. Supports reading 3."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e2d19ac6871a9aba745aa25ef46ae6263165cff2e311a69e82298e01fbc85be3"
+context = "Cornelius on Lk 2:22, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-42"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a34ab79347d5a64d10bf1b907864280f6493f0a948722a3050ebc69db5f2e899"
+context = "Cornelius on Lk 2:42, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-43"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:515bcbb37c315910049b714514a65cffc59db88a63c3401dca1af4f8039ce7b3"
+context = "Cornelius on Lk 2:43, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-46"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:96427c2109ac80279db66f535cece34b5ee88f4f518b960628dd47ec81c5446b"
+context = "Cornelius on Lk 2:46, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-48"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8be42219c62623cba097ba62856d5032df5509c497a030c120a836705ba5b1a9"
+context = "Cornelius on Lk 2:48, read; he cites the Augustine of binding 56. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-49"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ee219c30525a75cc351888c7cf54b905aee884ce64342ea656ac129b45e5410b"
+context = "Cornelius on Lk 2:49: the words are not of one who rebukes a fault but of one who teaches, consoles and excuses himself; against Ambrose's reading. Supports reading 2's difficulty."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-50"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:524a710149b0f73d1db1a03f8e99514088c51b492c5079f6c4272403375b6ab3"
+context = "Cornelius on Lk 2:50: what Mary and Joseph did not yet understand. Supports reading 2."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-51"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:39a27193752c5e700d3fdd5986051c6cfeb32b8f169871e3d81fb8479f3e69e8"
+context = "Cornelius on Lk 2:51: he obeyed of his own accord. Supports reading 1."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-52"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:284ceb6cc005dd536e7e8f7cff61d16a0801a58f2652232fb7a62e72c4f836c6"
+context = "Cornelius on Lk 2:52: surveys the Fathers and gives three senses of the growth. Lead map and support for reading 3's difficulty; his citations are not quoted as the Fathers' words."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-12"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a7949b032acecae54df5443c60d638e48019bb07c491d81d60f23cee8d96f870"
+context = "Cornelius on Col 3:12, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:822f4e0067848cfda7aace92579c07de5e3b36fadfb21c10e8b9211f4e77540e"
+context = "Cornelius on Col 3:14: charity binds the virtues and the household of them, as its bonds hold a house. Supports the Epistle in readings 1 and 4."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9dacdac38991d59f20f13db1938497089d6975921c7afff7a266345f872ad73d"
+context = "Cornelius on Col 3:15, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-16"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3d0ab39afce38ad0ea9b066b39d39e71e044bbcd263ec59f77197847d913a55f"
+context = "Cornelius on Col 3:16, read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-17"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d5915281f3365ac97155098ee14905c72860916f1bc3aec53e153ac2aabdfc4c"
+context = "Cornelius on Col 3:17: daily work referred to God's praise. Supports the Epistle in reading 2."
