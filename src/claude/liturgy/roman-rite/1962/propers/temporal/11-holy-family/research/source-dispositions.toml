@@ -1,8 +1,7 @@
 # What became of each bound source: admitted to the commentary library, deferred, a lead or not
-# commentary. Written on 2026-12-16 by the source-registration stage (iteration 0) of run
-# cc7705b5ed2c972f; research iteration 1 of the same run re-pinned binding 33 after its context changed
-# and added the not-commentary row for binding 54. Source registration (iteration 1) re-pinned
-# bindings 17 and 32 after restating which readings they serve; their dispositions are unchanged.
+# commentary. The rows for bindings 1-54 were written on 16 December 2026 (run cc7705b5ed2c972f). The
+# research stage of run a6bf0c92ed8c49e4, 23 December 2026, re-pinned binding 16 and added provisional
+# rows for bindings 55-98, which that run's source-registration stage confirms or changes.
 # binding_sha256 is from scripts/_proper_study.py binding-digests.
 
 schema = 1
@@ -179,12 +178,12 @@ reason = "Already admitted from this exact verified passage record (CSEL 32.4), 
 [[sources]]
 id = "ambrose-luke-2-55-57"
 binding_index = 16
-binding_sha256 = "4db888cd9db80bb5d19d83ce8863760e4c0f3374a8dd540854d2f438d144fc40"
+binding_sha256 = "ba8bc11206a3125aca378a6e93961788643571fa89f4f90bb9318f98a8570b11"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
 locus = "Expositio evangelii secundum Lucam II.55-57"
 relationship = "direct-exegesis"
 disposition = "admitted"
-source_fingerprint = "sha256:181e31a9ba7873dd519d014b2df2952e4229f67c6238beb7c3021c0553e15808"
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
 passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"]
 reason = "Already admitted from this exact verified passage record (CSEL 32.4), on Luke 2:21-24; the study uses it for the Offertory's Luke 2:22."
 
@@ -701,3 +700,536 @@ relationship = "not-commentary"
 disposition = "not-commentary"
 source_fingerprint = "sha256:dda3a470b76247d950c618eeb917aa777dbe43e6f573b9d07cbc940d1a1db3c9"
 reason = "The Breviary rubric on the Te Deum at Matins in every feast, which RGMR 431 a makes the ground of the Gloria. Rubrical text; added in research iteration 1."
+
+[[sources]]
+id = "bede-homiliae-1-12"
+binding_index = 55
+binding_sha256 = "355d66db7bd11a01e10fc55e8c1a7543d68c1b36f2fb4d79fc4a4494ef26ebcb"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+locus = "Homiliae evangelii I.12, In dominica prima post Epiphaniam, PL 94 cols. 63-68"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 42, last_chapter = 2, last_verse = 52 }]
+missing_criteria = ["checked-transcription", "passage-record"]
+reason = "Bede's homily on this Gospel, read whole in OCR and on three page images of the same scan whose registration is pending (scope 16.2). No checked transcription or passage exists."
+
+[[sources]]
+id = "augustine-sermo-51-pl38"
+binding_index = 56
+binding_sha256 = "5a37cf42c5f8566a5229a92e8251c4218afc570a6eb33af606ba6f19cbeafd81"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+locus = "Sermo 51.16-21 and 51.30, PL 38 cols. 342-344 and 350-351"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 48, last_chapter = 2, last_verse = 51 }]
+missing_criteria = ["checked-transcription", "passage-record"]
+reason = "Read in the OCR of PL 38, whose record belongs to Sermo 185, and on four page images whose registration under Sermo 51 is pending (scope 16.2). No checked transcription or passage exists."
+
+[[sources]]
+id = "augustine-sermo-51-npnf"
+binding_index = 57
+binding_sha256 = "21a367bebf28fa3e961b43c3cb8405b4202ce008e36e00e2a5ee4a9384823883"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+locus = "Sermon I [LI Ben.], 16-21 and 30 (MacMullen)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 48, last_chapter = 2, last_verse = 51 }]
+missing_criteria = ["checked-transcription", "passage-record"]
+reason = "The public-domain English of the same sections, in the CCEL text of NPNF I.6. No passage has been cut."
+
+[[sources]]
+id = "athanasius-contra-arianos-3-51-53"
+binding_index = 58
+binding_sha256 = "eb439bf4500d4f53f6f7b8047306ea257de0f8652a859fe561b2aa1c10ad5206"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+locus = "Four Discourses against the Arians III.51-53, printed pp. 421-422"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 52, last_chapter = 2, last_verse = 52 }]
+missing_criteria = ["checked-transcription", "passage-record"]
+reason = "Read in uncorrected OCR of the 1892 English. No checked transcription or passage exists."
+
+[[sources]]
+id = "damascene-de-fide-3-22"
+binding_index = 59
+binding_sha256 = "f6b1661a83fc8018fe13e26c558d7b3b624e44f8044839e7754ac76e2cb5e4fe"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+locus = "Exposition of the Orthodox Faith III.22"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 52, last_chapter = 2, last_verse = 52 }]
+missing_criteria = ["checked-transcription", "passage-record"]
+reason = "Read in the CCEL text of NPNF II.9. No passage has been cut. The author has no row in the author-standing inventory."
+
+[[sources]]
+id = "bernard-of-clairvaux-homiliae-super-missus-est-1854-paris-mig-2-10"
+binding_index = 60
+binding_sha256 = "3794527c6ff50cbd971bf7355051e5fc711c5796733b17634bb82ac62bda48e3"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.10"
+locus = "homiliae-super-missus-est 2.10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:cb2fe98c988139b99d13bfc92febf68c12919ad8fe88720d7fc3448610b60c78"
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.10"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "bernard-of-clairvaux-homiliae-super-missus-est-1921-dublin-lu-2-10"
+binding_index = 61
+binding_sha256 = "bf293d8e20463bef4b148d22386f52ea3c1ac6d271a5b46e2c777d46ed76757a"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.2.10"
+locus = "homiliae-super-missus-est 2.10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:358549fa8912695d441621489334197d34ab347a74276c80d337d8f127f8a15f"
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.2.10"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-2026-12-15-lat-iii-12-2-corpus"
+binding_index = 62
+binding_sha256 = "ee37efa79e11817207c8cd7d380df3660186295e0eb9e16e213680ff6a979539"
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-corpus"
+locus = "summa-theologiae III.12.2.corpus"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:261e6ae01f2d4868021fa88d09cf6e47bfa7cbd7ec03002a305b99902e85b4ed"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-corpus"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-2026-12-15-lat-iii-12-2-sed-contra"
+binding_index = 63
+binding_sha256 = "5330d05c3f90b5c64c48fe256927117ecf207b9c90c5d1ad6eced4a0c5f1225d"
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-sed-contra"
+locus = "summa-theologiae III.12.2.sed-contra"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:b999a493a335772ab9106f673dba62d83c6aefea1b63a393d7be61f1101212ca"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-sed-contra"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-2026-12-15-lat-iii-12-2-reply-1"
+binding_index = 64
+binding_sha256 = "681fb1637672f6f84755585322005e6468b92ec79e11c2547326ee19445343b9"
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-1"
+locus = "summa-theologiae III.12.2.reply-1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:810e18e4a7f7b1c1567d323e2ea493e20b51a9defa350ed44fb2773438b6e863"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-1"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-2026-12-15-lat-iii-12-2-reply-2"
+binding_index = 65
+binding_sha256 = "321af24fe9a4e4528e3a608f58139f818687c8f07a5f17dc188d95fce986f8ea"
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-2"
+locus = "summa-theologiae III.12.2.reply-2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:13493dca8ee144117c9904f9d7bc666b0c1950a371c9d41b5381da7d6fab846e"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-reply-2"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-latin-corpusth-iii-37-3-corpus"
+binding_index = 66
+binding_sha256 = "9e212f9d7e560447eabac0963d71ea6dc04cfe1375dff3c6a3b4603177b442de"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-corpus"
+locus = "summa-theologiae III.37.3.corpus"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:fa8787715e01436d829d237a757607db099a379f491f1bd025bc81a1e1c727f0"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-corpus"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-latin-corpusth-iii-37-3-reply-2"
+binding_index = 67
+binding_sha256 = "cd50a0adf86cf98bc9518ed0c7ad38b41fede7fd833da36c9fe03c188738952c"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-reply-2"
+locus = "summa-theologiae III.37.3.reply-2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:7423a8ff66d83d6f0e8aaa37ac26ae0cd892a7d5aea547179a63f2f3a6f3873f"
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-reply-2"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-luke-2026-sophia-sc-luke-02-10-24"
+binding_index = 68
+binding_sha256 = "38e65da10fcbff3a8e0b3d872c0456e09c45dfaf6f606536d76d246f38b55f42"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"
+locus = "commentary-on-luke 2.10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "john-chrysostom-homiliae-in-matthaeum-2026-sophia-sc-homily-03"
+binding_index = 69
+binding_sha256 = "c6daccb4d3581c203c1deee3851af4a183416f081ee48715ad5f0039501cc67b"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-03"
+locus = "homiliae-in-matthaeum 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:08863677e6b68152eb3546d19d9142d15a53c1b6fdcc60797ecaa9243938074e"
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-03"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "augustine-de-consensu-evangelistarum-2026-sophia-sc-2-14-17"
+binding_index = 70
+binding_sha256 = "2e86af2daebe7b032c15a429d75db645cd98a3dc8b93375857212cb9085621f8"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"
+locus = "de-consensu-evangelistarum 2.14-17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:e7862a86b9bc497574a8b863b0b0def75790bff884932a52d23d7785fd13d2d1"
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "augustine-de-consensu-evangelistarum-2026-sophia-sc-2-18-24"
+binding_index = 71
+binding_sha256 = "d93a5b4e10f9ccf876de281c8c2a4ec5639366da97f29efcac1bb47a2d46a260"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-18-24"
+locus = "de-consensu-evangelistarum 2.18-24"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:5e708d8500b648523dfcf307de3c328bfc8299fe6ef112a95abc869041e76ffc"
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-18-24"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-sc-tractate-003"
+binding_index = 72
+binding_sha256 = "268391c5f7a5c3be46d9e5f233f7b1f4df0592bfe77f049988d8e9e42dd1e2ca"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+locus = "in-iohannis-evangelium-tractatus 3.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:6fa23ff9a93596cbc0f0ca3d48af4a0368abf2491c0b2c0946097d09db5f1c62"
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrose-de-iacob-et-vita-beata-2026-sophia-sc-1-30"
+binding_index = 73
+binding_sha256 = "04a88caa9882dbb28318ee5b1f784b73e6c8d295e6e26b81382677950879915c"
+source_id = "passage.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin.1-30"
+locus = "de-iacob-et-vita-beata 1.30"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:03a41d3c2f9048ba0c89b286d730dfc847b982d8bc83fda54d7b31aec962998c"
+passage_ids = ["passage.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin.1-30"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrose-de-interpellatione-iob-et-david-2014-leipzig-s-4-9"
+binding_index = 74
+binding_sha256 = "a0f251ee3ba531f14f17b342e0ae682ca4492acb36775de3693c63b28d987e01"
+source_id = "passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.9"
+locus = "de-interpellatione-iob-et-david 4.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9917b85d1c2049cbebda400efaea89a1f2c6631e00d5b716a2afa6bc53d6d61f"
+passage_ids = ["passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.9"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-sc-26"
+binding_index = 75
+binding_sha256 = "a2cc0a51b7fc4f188f5ea651d1c6def5ea52c4be5ce2a203abbc0d5bb261622d"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.26"
+locus = "expositiones-in-psalmos 26"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:c60443b50616d614a1523480468f3d25caaee990394d3a814a951df57d970214"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.26"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-sc-83"
+binding_index = 76
+binding_sha256 = "79be2a986613ea279f32227e9271a2647c498d58355f4d826fb58c8d7a367b2a"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.83"
+locus = "expositiones-in-psalmos 83"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:b4d8e6f01ef0e984034baeb6843cec98bd05e1a0cfbd73b0bde5ed174db4f268"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.83"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-viv-psalm-83-explanation-1"
+binding_index = 77
+binding_sha256 = "2f93e7238d32b35f638943df2e879430bdb8aa6704585883d2797a6ce565263c"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-1"
+locus = "commentary-on-the-book-of-psalms Psalm 83, explicatio 1 (Vivès, II, 56–57, excerpt at 57a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:368dca6d4593b3bebc82228a5ae62cd9ddde1383a8a2a897456fa0543de4e372"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-1"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-viv-psalm-83-explanation-5"
+binding_index = 78
+binding_sha256 = "d5432061e91f628c7a10f9c6bda00b2f3bef3827ed030cd5c787668e62ceae1e"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-5"
+locus = "commentary-on-the-book-of-psalms Psalm 83, explicatio 5 (Vivès, II, 57b–58a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:4fe7e90dfce2e2baff910d23746f2f6002b6a460382f681e46a23751cedbbdf2"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-5"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "robert-bellarmine-commentary-on-the-book-of-psalms-2026-09-05-osu-psalm-88-explanation-26"
+binding_index = 79
+binding_sha256 = "95b7d8faf512dff0794a9fc5789c31a4d4738cab5ab2c89163a63060a265f902"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"
+locus = "commentary-on-the-book-of-psalms Psalm 88, explanation 26"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+source_fingerprint = "sha256:bb732378fcb737ad3c5fa9635ebbe85b845bd431a19f7b8c970f029a3aea2607"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrosiaster-commentarius-in-epistolam-ad-colossenses-2026-sophia-sc-3-8"
+binding_index = 80
+binding_sha256 = "b4d4f315f6a0d65163bceafa8423bc0e1524fc557268c5720eb8db38be95f125"
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-8"
+locus = "commentarius-in-epistolam-ad-colossenses Colossians 3:8-13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:57e049ffc318c6e6d03338370e2871cd73c9cd40a90a844caa219865fcf0e287"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-8"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrosiaster-commentarius-in-epistolam-ad-colossenses-2026-sophia-sc-3-14"
+binding_index = 81
+binding_sha256 = "57271b901d9b7045221a54290bd05aeaa123b74620b36c3590a942dec8cb47c2"
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-14"
+locus = "commentarius-in-epistolam-ad-colossenses Colossians 3:14-15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:b96b6328187fbff171d314cb553cde5b8560de3b3b9a2ab1332685246de0303b"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-14"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrosiaster-commentarius-in-epistolam-ad-colossenses-2026-sophia-sc-3-16"
+binding_index = 82
+binding_sha256 = "eecca6e7b3ad86b6050b3ad248838f0a730ea70ecce2757900eb24ec42072e35"
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-16"
+locus = "commentarius-in-epistolam-ad-colossenses Colossians 3:16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:71c36d5e7ce8e7b1a1fda48259525e83f183d3ba083572d0ab7a173d6a56b60c"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-16"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "ambrosiaster-commentarius-in-epistolam-ad-colossenses-2026-sophia-sc-3-17"
+binding_index = 83
+binding_sha256 = "fa9c3628f5e834902b6da2b2ba1a53dd524c94f1dda08ee7fdd0df8af61931ec"
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-17"
+locus = "commentarius-in-epistolam-ad-colossenses Colossians 3:17-18"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:334fd8a83c7f2a2e4919b75f0adbe837ca4ed69d859916018cb280b34ef5afef"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.3-17"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-isaiam-prophetam-lapide-org-lat-chapter-45-verse-15"
+binding_index = 84
+binding_sha256 = "6fe33f21a1aebd483e830f5f244bda77d6bb9a8132db84819bf59c0bfa29d5d7"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-15"
+locus = "commentarius-in-isaiam-prophetam Isaiah 45:15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:1f35d9414cd1cc2677f73a920b98dd0b9a39fc5b441ed28c06ab9aae63e7f733"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-15"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-22"
+binding_index = 85
+binding_sha256 = "6005fb6609414d582ee3fa646396b0f14eb463bd057fbcf1e9d4348fefe1722d"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-22"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:e2d19ac6871a9aba745aa25ef46ae6263165cff2e311a69e82298e01fbc85be3"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-22"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-42"
+binding_index = 86
+binding_sha256 = "6130255024e0494084b76f3efbb7600252827ea4ededc9b19fbc6d6a03f99968"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-42"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:42"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a34ab79347d5a64d10bf1b907864280f6493f0a948722a3050ebc69db5f2e899"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-42"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-43"
+binding_index = 87
+binding_sha256 = "7a325676e9335e0274eea557158b792c5fe0f257c43cffab8c3d45a070f79503"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-43"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:43"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:515bcbb37c315910049b714514a65cffc59db88a63c3401dca1af4f8039ce7b3"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-43"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-46"
+binding_index = 88
+binding_sha256 = "e9e682ca3baf78c2d0afa91264b337034011be8f3c8f7a13025a3982e06c9dd8"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-46"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:46"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:96427c2109ac80279db66f535cece34b5ee88f4f518b960628dd47ec81c5446b"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-46"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-48"
+binding_index = 89
+binding_sha256 = "3d9d27368b9a605477c0cadf94c9b211f65cf9293e104c0d075cd2cd16b59649"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-48"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:48"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:8be42219c62623cba097ba62856d5032df5509c497a030c120a836705ba5b1a9"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-48"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-49"
+binding_index = 90
+binding_sha256 = "85a452573ec72d1f9ba136c7e77d10072f0ce64a70574287f607ae89976f5cd0"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-49"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:49"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:ee219c30525a75cc351888c7cf54b905aee884ce64342ea656ac129b45e5410b"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-49"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-50"
+binding_index = 91
+binding_sha256 = "7bdfa78b995fe09dd05158cd046c278a15b6450573c752f519ff9f81a87fcf56"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-50"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:50"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:524a710149b0f73d1db1a03f8e99514088c51b492c5079f6c4272403375b6ab3"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-50"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-51"
+binding_index = 92
+binding_sha256 = "481c2dbdd82d500336f14b75a3099bfe0a288e42b9da504f6e40543ec86a162b"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-51"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:51"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:39a27193752c5e700d3fdd5986051c6cfeb32b8f169871e3d81fb8479f3e69e8"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-51"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-lucam-lapide-org-lat-chapter-2-verse-52"
+binding_index = 93
+binding_sha256 = "bdba64383212cc884d4368975d0bcf3084af7873c69e0074b2a3e0c33597ead8"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-52"
+locus = "commentarius-in-evangelium-secundum-lucam Luke 2:52"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:284ceb6cc005dd536e7e8f7cff61d16a0801a58f2652232fb7a62e72c4f836c6"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-52"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-colossenses-lapide-org-lat-chapter-3-verse-12"
+binding_index = 94
+binding_sha256 = "31a334a0c7891ebcc6dcc0b9aed100f9ec68aea1fa7ea8cd7efe7514c3bca78d"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-12"
+locus = "commentarius-in-epistolam-ad-colossenses Col 3:12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a7949b032acecae54df5443c60d638e48019bb07c491d81d60f23cee8d96f870"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-12"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-colossenses-lapide-org-lat-chapter-3-verse-14"
+binding_index = 95
+binding_sha256 = "64cde13584ae77eb52f8d7b234a3412e7e2770f50736cd787c276946cb0a543e"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-14"
+locus = "commentarius-in-epistolam-ad-colossenses Col 3:14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:822f4e0067848cfda7aace92579c07de5e3b36fadfb21c10e8b9211f4e77540e"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-14"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-colossenses-lapide-org-lat-chapter-3-verse-15"
+binding_index = 96
+binding_sha256 = "c4058ec28181e7cf3b8adec93acf2b0bc414c78afeeff5b7140639982664b230"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-15"
+locus = "commentarius-in-epistolam-ad-colossenses Col 3:15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:9dacdac38991d59f20f13db1938497089d6975921c7afff7a266345f872ad73d"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-15"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-colossenses-lapide-org-lat-chapter-3-verse-16"
+binding_index = 97
+binding_sha256 = "9fbb73e6c040ada71cb12ba43d535bb38a102357150af1698974507c15d2d63f"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-16"
+locus = "commentarius-in-epistolam-ad-colossenses Col 3:16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:3d0ab39afce38ad0ea9b066b39d39e71e044bbcd263ec59f77197847d913a55f"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-16"]
+reason = "Already admitted from this exact verified passage record."
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-colossenses-lapide-org-lat-chapter-3-verse-17"
+binding_index = 98
+binding_sha256 = "11f528e45a6dfdaf2700c43bcb5739d98773d0000aea9e11c225d36b7f190277"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-17"
+locus = "commentarius-in-epistolam-ad-colossenses Col 3:17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:d5915281f3365ac97155098ee14905c72860916f1bc3aec53e153ac2aabdfc4c"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-colossenses.lapide-org-latin.chapter-3-verse-17"]
+reason = "Already admitted from this exact verified passage record."
