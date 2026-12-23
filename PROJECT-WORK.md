@@ -1485,7 +1485,7 @@ produced identical diagnostics. Those extents remain unchanged.
 <!-- promised-deliverable: claude-es-pc-s06-holy-family-year-b-2026-12-27 -->
 <!-- promised-deliverable: claude-es-pc-s07-mary-mother-of-god-2027-01-01 -->
 
-**In progress: authorized; seeding.** On 2026-12-16 the maintainer asked for
+**In progress.** On 2026-12-16 the maintainer asked for
 Claude's proper studies of the Vigil of the Nativity, the Nativity, the Octave
 of the Nativity, Mary, the Holy Mother of God, and the Holy Family, in the
 1962 and the U.S. postconciliar Missals, in English and in U.S. Spanish, and
@@ -1506,8 +1506,11 @@ section architecture. Each run is driven on its own local branch and merged
 back into `feature/triptych/propers` after acceptance. The four `PC-S05`
 targets share one formulary owner record, so the Night, Dawn and Day runs
 start from the Vigil run's reviewed owner. These are independent Claude
-productions; GPT's `11` and Year B `pc-s06` leaves are not inputs. Publication
-to `main` is not yet authorized.
+productions; GPT's `11` and Year B `pc-s06` leaves are not inputs. On
+2026-12-23 the maintainer authorized publication to `main` as each set is
+accepted. A usage limit had stopped the first seven English runs in research on
+16 December. Their records were carried onto current `main` on 23 December and
+version 23 runs, which a version 22 run cannot become, verify them afresh.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 

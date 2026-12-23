@@ -1831,12 +1831,12 @@ def check_bindings_valid(leaf: Path, root: Path,
     named it on its first run, and re-reading what the leaf rested on the
     moved record for is what closed it.
 
-    The validator is the whole library or nothing, so this reports only the
-    lines naming this leaf's file. Another publication's error is that
-    publication's to review, and failing a production over one would stop it
-    for a defect it did not write and may not repair. Their number is still
-    reported, because a clean line here means nothing if the library never
-    got as far as this file.
+    The validator is asked for this leaf's file alone and reads only the
+    records that file reaches. Loading the whole library to keep these same
+    lines cost each asking minutes of CPU and over two gigabytes. A defect in
+    a cited record itself is still the record's to repair: it is counted here
+    and named by the unscoped `tools/source-library validate`, which source
+    registration and the repository's own checks run.
 
     A changed fingerprint is not a value to paste back. It says the bound
     record moved, so what the leaf rests on it for is re-read first; the
@@ -1854,7 +1854,7 @@ def check_bindings_valid(leaf: Path, root: Path,
     proc = subprocess.run(
         [sys.executable, str(Path(__file__).resolve().parent
                              / "source-library"),
-         "--root", str(root), "validate"],
+         "--root", str(root), "validate", "--bindings", str(path)],
         capture_output=True, text=True)
     prefix = f"{path.relative_to(root).as_posix()}: "
     problems, elsewhere = [], 0
@@ -1871,8 +1871,8 @@ def check_bindings_valid(leaf: Path, root: Path,
     others = ""
     if elsewhere:
         plural = "" if elsewhere == 1 else "s"
-        others = (f", and {elsewhere} error{plural} in other publications' "
-                  f"files, left to them")
+        others = (f", and {elsewhere} error{plural} in the source records "
+                  f"they reach, left to the library's own validation")
     return sorted(set(problems)), (
         f"{len(bound_sources(leaf))} bindings, every id registered and every "
         f"reviewed state fingerprinted as the library computes it{others}")
