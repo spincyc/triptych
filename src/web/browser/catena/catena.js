@@ -1733,7 +1733,7 @@
       const draft = verseInput.value;
       const address = currentHashText();
       const token = bookSelect.value, chapter = Number(chapterSelect.value);
-      const focus = M.parseVerses(draft.trim());
+      const focus = M.readVerseEntry(draft, chapter);
       verseError.hidden = !!focus;
       if (!focus) {
         verseError.textContent = 'Enter one verse or an ascending range within this chapter, such as 3 or 3-8.';
@@ -1768,6 +1768,15 @@
     window.addEventListener('hashchange', () => {
       if (window.location.hash === selfWrote) return void (selfWrote = null);
       selfWrote = null;
+      if (M.pageAnchor(window.location.hash) && document.getElementById(window.location.hash.slice(1))) {
+        // The layout's skip link, or any in-page link. It moves the reader within
+        // this chapter; reading it as an address opened Genesis 1 instead.
+        if (!showingError && window.history.replaceState) {
+          window.history.replaceState(null, '', currentHashText());
+        }
+        reading.focus();
+        return;
+      }
       if (!showingError && window.location.hash === currentHashText()) return;
       if (finderDisclosure && finderDisclosure.open) finderDisclosure.open = false;
       onArrival(T.readHash());

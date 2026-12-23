@@ -782,6 +782,27 @@
     return { first, last, key: first === last ? String(first) : first + '-' + last };
   }
 
+  /** What a reader may type for a verse: "vv. 3-8", "3–8", "3 - 8", "03", or
+   * "8:28" when 8 is the chapter being read. The address keeps parseVerses'
+   * strict form; this only brings a typed entry to it. */
+  function readVerseEntry(value, chapter) {
+    if (typeof value !== 'string') return null;
+    let text = value.trim().replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s*-\s*/g, '-')
+      .replace(/^(?:vv?|verses?)\.?\s*(?=[0-9])/i, '');
+    const prefixed = /^([0-9]+)\s*[:.]\s*(.+)$/.exec(text);
+    if (prefixed) {
+      if (Number(prefixed[1]) !== whole(chapter)) return null;
+      text = prefixed[2];
+    }
+    return parseVerses(text.replace(/\b0+(?=[0-9])/g, ''));
+  }
+
+  /** True when a hash names a place in the page rather than a chapter. Every
+   * address this page writes carries key=value pairs; an in-page link has none. */
+  function pageAnchor(hash) {
+    return typeof hash === 'string' && /^#[A-Za-z][A-Za-z0-9_-]*$/.test(hash);
+  }
+
   /** Inclusive intersection, never a clipping of the fragment's own extent.
    * This uses Vulgate addresses, independently of the displayed Bible. */
   function touchesPassage(extent, chapter, verses) {
@@ -2446,6 +2467,9 @@
       const as = a.span ? a.span.start : Infinity;
       const bs = b.span ? b.span.start : Infinity;
       if (as !== bs) return as - bs;
+      const carried = Number(!!(b.span && b.span.crossesBefore)) -
+        Number(!!(a.span && a.span.crossesBefore));
+      if (carried) return carried;
       const ae = a.span ? (a.span.end === null ? Infinity : a.span.end) : Infinity;
       const be = b.span ? (b.span.end === null ? Infinity : b.span.end) : Infinity;
       if (ae !== be) return ae - be;
@@ -3973,6 +3997,8 @@
     versionLabels: versionLabels,
     englishVersionLabels: versionLabels,
     parseVerses: parseVerses,
+    readVerseEntry: readVerseEntry,
+    pageAnchor: pageAnchor,
     touchesPassage: touchesPassage,
     passageSelection: passageSelection,
     passageProblem: passageProblem,
