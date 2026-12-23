@@ -23,7 +23,7 @@ law="$inventories/canon-law-acts-v1.toml"
 help="$(run_tool --help)"
 # The registry's usage line has gone stale on this tool before; the verbs the
 # tool actually accepts are the ones its own help names.
-for verb in check graph structure plate commonality emit catalogue corpus compare; do
+for verb in check graph structure plate commonality emit catalogue corpus compare mass publish-repo; do
 	case "$help" in
 	*"$verb"*) ;;
 	*) echo "--help does not name the $verb verb" >&2; exit 1 ;;

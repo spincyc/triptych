@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a slice's act-keyed history as a Git repository.
 
-Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,publish-repo} [--source PATH]
+Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,mass,publish-repo} [--source PATH]
 
 `structure` without `--source` owns the complete browser projection:
 it derives every `*-acts-v1.toml` slice into an empty tree, then replaces the
@@ -101,6 +101,7 @@ from _tooling import (
     with_examples,
 )
 import _eucharistic_history as eucharistic_history
+import _act_history_mass as mass_history
 import _parallel_mass_repo as parallel_mass_repo
 from _browser_data import (
     ProductError, assert_working_output, verified_products, working_data_root,
@@ -650,6 +651,19 @@ EXAMPLES = {
                 "one commit per act; disconnected heads receive separate branches"
                 " so no recorded station disappears"
             ),
+        ),
+    ),
+    "mass": (
+        Example(
+            "tools/act-history mass --out .scratch/history-engine-expansion/example-mass",
+            (
+                "wrote 35 commits on 29 branches and 35 tags to <repo>/.scratch/history-engine-expansion/example-mass",
+                "  mass/roman/1570 -> mass/roman/1604 (descent): 12 units changed, 1 added, 58 words added and 18 removed",
+                "  mass/roman/1604 -> mass/roman/1634 (descent): 1 unit changed, 3 words added and 0 removed",
+                "  mass/roman/1634 -> mass/roman/1962-joseph (descent): 1 unit changed, 0 words added and 0 removed, 1 withheld span",
+                "... 26 more lines",
+            ),
+            note="builds only the refs that show the words, rubrics and order of the Mass changing; needs the source library",
         ),
     ),
     "publish-repo": (
@@ -5997,6 +6011,13 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         if payload.get("version_branches"):
             branches += f" and {len(payload['version_branches'])} native text version branches"
         print(f"wrote {payload['units']} text units on {branches} to {payload['out']}")
+    elif verb == "mass":
+        print(f"wrote {payload['commits']} commits on {len(payload['branches'])} branches and "
+              f"{len(payload['tags'])} tags to {payload['out']}")
+        for step in payload["steps"]:
+            print(f"  {step['from']} -> {step['to']} ({step['edge']}): {step['summary']}")
+        if payload["awaited"]:
+            print("  no checked text yet: " + ", ".join(payload["awaited"]))
     elif verb == "publish-repo":
         parts = [
             f"wrote {payload['commits']} commits on {payload['branches']} branches and {payload['tags']} tags",
@@ -6133,11 +6154,13 @@ def main(argv: list[str] | None = None) -> int:
         ("catalogue", "project source-aware coverage without admitting historical stations"),
         ("corpus", "emit isolated, publication-checked text reconstruction branches"),
         ("compare", "compare explicitly aligned witness passages without asserting ancestry"),
+        ("mass", "write only the mass/* refs: how the words, rubrics and order of the Mass changed"),
         ("publish-repo", "emit, verify, and optionally publish the unified parallel Git repository for spincyc/acta-missalis"),
     ):
         sub = subparsers.add_parser(verb, help=help_text, parents=[shared])
         source_help = ("history routing inventory (default: src/sources/inventories/catholic-eucharistic-history-v1.toml)"
                        if verb in ("catalogue", "corpus", "compare", "publish-repo") else
+                       "Mass-text inventory (default: src/sources/inventories/mass-text-evolution-v1.toml)" if verb == "mass" else
                        "one act slice; omit for the complete tracked projection" if verb == "structure" else
                        "one act slice (default: the Roman Holy Week slice)")
         sub.add_argument("--source", type=Path, help=source_help)
@@ -6148,6 +6171,9 @@ def main(argv: list[str] | None = None) -> int:
             sub.add_argument("--check", action="store_true", help="regenerate and compare --out without writing")
         if verb == "corpus":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+        if verb == "mass":
+            sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+            sub.add_argument("--ordo-units", type=Path, help="checked Order of Mass units (JSON) to join to the states they name")
         if verb == "publish-repo":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
             sub.add_argument("--verify-determinism", action="store_true", help="run independent multi-environment builds and verify byte-identical ref-maps")
@@ -6177,6 +6203,9 @@ def main(argv: list[str] | None = None) -> int:
         with_examples(sub, EXAMPLES.get(verb, ()))
 
     def run(arguments: argparse.Namespace) -> object:
+        if arguments.command == "mass":
+            source = arguments.source or ROOT / mass_history.INVENTORY
+            return mass_history.publish(ROOT, arguments.out, source=source, ordo_units=arguments.ordo_units)
         if arguments.command == "publish-repo":
             source = arguments.source or ROOT / eucharistic_history.DEFAULT_SOURCE
             return parallel_mass_repo.publish_repo(
@@ -6262,7 +6291,7 @@ def main(argv: list[str] | None = None) -> int:
 
     return run_verb_cli(
         parser=parser,
-        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare", "publish-repo")},
+        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare", "mass", "publish-repo")},
         renderer=render,
         prefix="act-history",
         argv=argv,
@@ -6271,6 +6300,7 @@ def main(argv: list[str] | None = None) -> int:
             Problem: ("invalid-history", 1),
             eucharistic_history.HistoryError: ("invalid-history", 1),
             parallel_mass_repo.PublishRepoError: ("invalid-history", 1),
+            mass_history.MassHistoryError: ("invalid-history", 1),
             AdapterError: ("invalid-history", 1),
             PreviewError: ("preview-unavailable", 1),
             ProductError: ("invalid-products", 1),
