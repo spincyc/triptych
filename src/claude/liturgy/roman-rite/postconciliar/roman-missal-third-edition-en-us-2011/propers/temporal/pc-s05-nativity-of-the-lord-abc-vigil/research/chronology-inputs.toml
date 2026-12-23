@@ -1,0 +1,141 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Citations are those of instance/manifest.md and propers/verified.md; Missal
+# elements are owned by the Nativity of the Lord shared owner, Lectionary
+# elements by this leaf. Begun on 2026-12-16 by proper-study run
+# e3dd5bd7419f92ff; revised on 2026-12-23 by the research stage (iteration 0)
+# of proper-study run b770fda8da586ebf, which reworded the descriptions of the
+# Collect, the Alleluia verse, the Prefaces and the Communicantes. The
+# citations are unchanged.
+#
+# - Entrance antiphon: the Missal prints Cf. Ex 16, 6-7. The antiphon keeps
+#   scietis and et mane videbitis gloriam and changes the rest (owner
+#   finding 1), so it is an adaptation.
+# - Psalm: the United States witnesses print Psalm 89 (Hebrew numbering); the
+#   Ordo prints Ps 88. The verse numbers agree. The response is v. 2a word for
+#   word; the Ordo and the readings page both cite it as 2a.
+# - Alleluia verse: no scriptural citation in the Ordo, the readings page or
+#   the 1862 Missal; composed.
+# - Gospel: two appointed forms, Matthew 1:1-25 (longior) or 1:18-25
+#   (brevior), keyed separately as gospel-long and gospel-short so that each form is named in the generated rows.
+# - Communion antiphon: the Missal prints Cf. Is 40, 5. The antiphon keeps
+#   the verse's first clause and videbit omnis caro and ends with salutare Dei
+#   nostri from Isaiah 52:10 (owner finding 2). Isaiah 52:10 is entered as the
+#   identified basis of that ending, not as appointed wording: of the texts
+#   compared (Isaiah 40:5 in the Clementine and Nova Vulgata, the Septuagint
+#   reading Jerome reports, Luke 3:6), only 52:10 has Dei nostri
+#   (research/scope.md section 3.7).
+# - Orations, Prefaces, Communicantes and blessing: composed texts.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-VIGIL"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Cf. Exodus 16:6-7", citation = "Exodus 16:6-7", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. The Hadrianum gives it as the prayer of the Vigil of the Nativity and the Old Gelasian among its Advent prayers (owner finding 5); its petition, that those who receive the Only Begotten gladly as Redeemer may be unafraid at the sight of him when he comes as Judge, is not the wording of a verse."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Isaiah 62:1-5", citation = "Isaiah 62:1-5", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Psalm 89:4-5, 16-17, 27, 29", citation = "Psalm 89:4-5, 16-17, 27, 29", system = "hebrew", kind = "appointed" },
+  { ref = "Psalm 89:2a", citation = "Psalm 89:2a", system = "hebrew", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Acts 13:16-17, 22-25", citation = "Acts 13:16-17, 22-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia Verse"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Ordo lectionum Missae, the readings page and the 1862 Missal print the verse with no scriptural citation. It is a composed chant text that looks to the next day for two things, the end of the earth's iniquity and the reign of the world's Saviour; its verbal resemblance to Zechariah 3:9 is not an identified source (owner finding 8)."
+
+[[elements]]
+key = "gospel-long"
+name = "Gospel (longer form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 1:1-25", citation = "Matthew 1:1-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-short"
+name = "Gospel (shorter form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 1:18-25", citation = "Matthew 1:18-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; a Christmas prayer of the Verona collection (owner finding 5). Its petition to go ahead into the solemnity with readier service, since in it stands the beginning of redemption, is not the wording of a verse."
+
+[[elements]]
+key = "preface"
+name = "Preface of the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Three composed Prefaces, any one of which may be said, with no scriptural locator. Their subjects are Christ as light, the restoring of all things in the incarnation, and the exchange between God and man; none is the wording of a verse."
+
+[[elements]]
+key = "communicantes"
+name = "Proper Communicantes"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed insert of the Roman Canon with no scriptural locator; it recalls the night of the Virgin's childbearing."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 40:5", citation = "Isaiah 40:5", system = "vulgate", kind = "adaptation" },
+  { ref = "Isaiah 52:10", citation = "Isaiah 52:10", system = "vulgate", kind = "identified-basis" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; a Christmas prayer of the Verona collection and the Hadrianum's Vigil (owner finding 5). Its petition for fresh strength from the retelling of the Only Begotten's birth is not the wording of a verse."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Solemn Blessing for the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Optional composed blessing of three invocations and the Trinitarian blessing, with no scriptural locator; its shepherds and angel recall Luke 2:8-14 without quoting it."

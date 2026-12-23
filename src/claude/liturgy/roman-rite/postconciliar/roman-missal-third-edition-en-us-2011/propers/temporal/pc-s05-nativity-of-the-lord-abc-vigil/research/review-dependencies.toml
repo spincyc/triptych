@@ -1,0 +1,64 @@
+# Controlling evidence this leaf's research reads outside the leaf and outside
+# the ancestry of its registered source bindings. Begun on 2026-12-16 by
+# proper-study run e3dd5bd7419f92ff (v22); checked on 2026-12-23 by the
+# research stage (iteration 0) of proper-study run b770fda8da586ebf (v23),
+# which left the paths as they were. The engine separately seals the leaf's own research/,
+# propers/ and instance/ records, every bound source record with its ancestry
+# and available payloads, and every file and source the chronology record
+# opens or cites.
+#
+# - The Nativity of the Lord directory is this edition's canonical shared
+#   Missal owner for the four Christmas Masses. Context resolution opened it;
+#   the v22 run's research added findings 5-8 (early seats of the Vigil
+#   orations, the Hadrianum's chant incipits, the 1862 antiphons and the
+#   Alleluia verse).
+# - The edition registry directory holds the index and the formula
+#   dispositions that research/context.md resolves for PC-S05-ABC-VIGIL.
+# - The two postconciliar calendar files are the finding aids context
+#   resolution used for the day and precedence. The 1962 calendar's propers
+#   file, where the v22 research read a report of the older Missal's rubric for the
+#   Alleluia verse (owner finding 8), belongs to another calendar family and
+#   may not be declared here; the Tours 1922 Missal record that the finding
+#   also cites is bound in research/source-bindings.toml.
+# - The postconciliar proper inventories hold the nativity Vigil rows: the
+#   public-domain Latin routes for the two antiphons, the Alleluia verse and
+#   the Prayer over the Offerings, and the removed bodies of the Collect and
+#   the Prayer after Communion. The Latin and English rights records settle
+#   why neither the Latin typical text nor the approved English is
+#   reproduced.
+# - The author-standing registry decides which authors carry a reading. The
+#   formulary-loci file, the passage-commentary index and the held-passage
+#   review are the finding aids behind commentary-work-index discover and
+#   formulary (scope.md section 1). The Scripture edges of the
+#   admitted passages are sealed with their dispositions and are not declared.
+# - The six Scripture-chronology files are the corpus whose answer is
+#   research/chronology.toml, chronology-annotations.tex and
+#   chronology-table.tex. This stage changed none of them.
+# - The remaining paths are the Clementine canon data and the verse texts the
+#   chronology computation opens. The Douay directory is also where research
+#   read its study-text boundaries.
+paths = [
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord",
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",
+  "src/sources/calendars/postconciliar/propers.yaml",
+  "src/sources/calendars/postconciliar/rubrics.yaml",
+  "src/sources/inventories/postconciliar-proper-translations-v1.toml",
+  "src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/liturgical-english-rights-v1.toml",
+  "src/sources/inventories/postconciliar-latin-rights-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/commentary/held-passage-review.yaml",
+  "src/sources/chronology/profiles.yaml",
+  "src/sources/chronology/events.yaml",
+  "src/sources/chronology/composition.yaml",
+  "src/sources/chronology/bindings.yaml",
+  "src/sources/chronology/gaps.yaml",
+  "src/sources/chronology/orientation.yaml",
+  "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/book-index-fcad78c2",
+  "src/sources/bibles/clementine-vulgate/chapters",
+  "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581",
+  "src/sources/works/convocation-of-canterbury/revised-version/editions/ebible-eng-rv",
+  "src/sources/works/ebible-org/world-english-bible/editions/catholic-eng-web-c",
+]

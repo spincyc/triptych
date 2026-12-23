@@ -1,0 +1,1532 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). Each binding in
+# research/source-bindings.toml has one row here, pinned to the binding's
+# digest and to its source's reviewed fingerprint. Begun on 2026-12-16 by the
+# source-registration stage of proper-study run e3dd5bd7419f92ff (v22). Revised
+# on 2026-12-23 by the research stage (iteration 0) of proper-study run
+# b770fda8da586ebf (v23), which repinned row 76, moved row 72 to the passage
+# record that now holds Augustine's s. I.16-17, brought row 74 up to date (the
+# library now has a work record for Bede's Expositio), and added rows 89-115.
+# Each passage added was read at its locus, was found verified, and already
+# carries a canonical Scripture edge.
+# Revised again on 2026-12-23 by the source-registration stage (iteration 0) of
+# the same run: rows 75, 83 and 86 became admitted when their passages and edges
+# were made, rows 87, 88 and 113 were restated, and rows 116-126 were added.
+#
+# admitted        each passage named is verified and has a canonical Scripture
+#                 edge in src/sources/commentary/fragment-loci/
+# deferred        read here, but not itself admissible to the Catena;
+#                 missing_criteria says what is wanting. Rows 87, 88 and 121
+#                 are page images whose text is admitted through another row
+# not-commentary  Bible text, liturgical text or law, calendar, sacramentary,
+#                 or preaching that comments on no verse
+#
+# Missing criteria used below:
+#   passage-record            no passage record holds the excerpt
+#   tracked-text-controller   the text read is not kept in the repository, and a
+#                             passage text needs a tracked controller
+#   verified-transcription    read in OCR; no checked transcription exists
+#   scripture-extent          the text read expounds no appointed verse
+#
+# Scripture extents are in canonical Vulgate numbering.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-romanum-2002"
+binding_index = 1
+binding_sha256 = "b286bbb47e3574f693e5313c233ed83375438a1b2c5d83e1af633a96af8ad511"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "pp. 30, 37, 52, 64-67, 70, 81, 102-107 (with 103-104, Ad Missam in Vigilia), 312-315, 349, 370-371"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The typical edition's formulary, Prefaces, Communicantes and blessing, with the Institutio, the Normae universales and the General Calendar at the pages read. Liturgical text and law; it makes no comment on Scripture."
+
+[[sources]]
+id = "ordo-lectionum-missae-1981"
+binding_index = 2
+binding_sha256 = "868d3400010a1ee8220938ffdbec275a3db2427eba5552439943c9a9559672ee"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "nos. 11, 13, 173-174, 200; Praenotanda nos. 95, 123, 124"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Lectionary's order: the Vigil's readings, tituli, the Gospel's two forms and the second reading's incipit, with the neighbouring numbers and Praenotanda read for comparison. Liturgical law and appointment, not commentary."
+
+[[sources]]
+id = "notitiae-44-2008"
+binding_index = 3
+binding_sha256 = "ec805edefe5b4319771a8b543578ba7b6b10d0952b3c50abf6567bc66fca0b10"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "journal pp. 369-372"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "An official list of changes to the Missal, read for its silence on the Vigil formulary. Not commentary."
+
+[[sources]]
+id = "icel-antiphonary-2010"
+binding_index = 4
+binding_sha256 = "e2a424d356e7008c5343cbdb619dc61db5216abe9459bd55b7aa6034c92a894c"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "printed p. 12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The antiphons' locators with Cf. Liturgical text; no English wording retained."
+
+[[sources]]
+id = "usccb-calendar-2027"
+binding_index = 5
+binding_sha256 = "ddaac36aaecf156e6c2c1355009a26eb56e81b9f33992ac1940966d02b9336e7"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "24-25 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The national calendar's entry for the Vigil Mass and its Lectionary number. A calendar, not commentary."
+
+[[sources]]
+id = "girm-us-chapter-ii"
+binding_index = 6
+binding_sha256 = "aa8d76110bbdfb77794f0655478bb8af7c1b83e2bfa383f76235c690c2674381"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+locus = "nos. 48, 51, 53, 61-63, 66, 68, 74, 87"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on the parts of the Mass. Not commentary."
+
+[[sources]]
+id = "girm-us-chapter-vii"
+binding_index = 7
+binding_sha256 = "b81457acaf31dc46ba41112832b43270f1247d498fd8680f2a75bc11cbc133b6"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+locus = "no. 365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on the choice of Eucharistic Prayer and Preface. Not commentary."
+
+[[sources]]
+id = "girm-us-chapter-viii"
+binding_index = 8
+binding_sha256 = "a073bd3dd1f8661cd64cef50423b679bd2d43b930ce4cfaadb98c71e31fcd900"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+locus = "nos. 372, 374"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on Masses and readings. Not commentary."
+
+[[sources]]
+id = "nova-vulgata-isaiah"
+binding_index = 9
+binding_sha256 = "d353e57d5b7fece2e5ebb60d719be09f25d01e1136b17b1dc01bf5dd82e59d3a"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+locus = "Isaiah 40:5; 52:10; 62:1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-psalms"
+binding_index = 10
+binding_sha256 = "a0d8e04fdde72da52de518d9d14d1fa668b6ea94954826e902c0afa8783d3aac"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+locus = "Psalm 88 (89):2-5, 16-17, 27-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-exodus"
+binding_index = 11
+binding_sha256 = "60fe0dcb7e96dbe69c1247d24b6e5ef7f3babb8ad57011161e2036c9d47175d6"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+locus = "Exodus 16:6-8, 12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-1-kings"
+binding_index = 12
+binding_sha256 = "9cd861290d22f06c5132da764c201d0219b763ba21247c9a4167d946897b6070"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-09-1-kings-06dfaecc"
+source_fingerprint = "sha256:a67a0bf8329596a39b4aaad013ff1270c79bb095db3a6c696dd246440067ce52"
+locus = "1 Kings (1 Samuel) 13:14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 13
+binding_sha256 = "a5512c05ab4f63924ab4a95800f4ac4b760a515d58b9229f7c0812223b3a6ec4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalm 88:2-5, 16-17, 21, 27-29, 39-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-isaias"
+binding_index = 14
+binding_sha256 = "e6b7744497b2b2bfaeaa92b5043456c997d58d789ffd8e3d2d731383b787e9e3"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isaiah 40:3-5; 52:10; 62:1-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-zacharias"
+binding_index = 15
+binding_sha256 = "f71420f35fc8899cbe318b5465f396e2e95f17b09776798391aba49b1701a013"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-43-zacharias-3d50ff55"
+source_fingerprint = "sha256:317eacc0a3a14629a4c9306dd37708c6765d5679cae5cb1fd2769e0d867c30cc"
+locus = "Zechariah 3:9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 16
+binding_sha256 = "682befbf3306f79c6dceef72ed81493c9ff27528fa3b8fcfdba02cc5d055ad20"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matthew 1:1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-acts"
+binding_index = 17
+binding_sha256 = "70d5f12f90ec7250d40981cda6922d1898bae189caf5be675fdbbabc9e2e7c90"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+locus = "Acts 13:16-41"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-exodus"
+binding_index = 18
+binding_sha256 = "f0da61de7ae43df07e33de45bf77a6936c6665fffab94229487ce3a1029e2e3a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
+source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
+locus = "Exodus 16:6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 19
+binding_sha256 = "71e9b164ae01cf5fcf8631071024ed32d9c1edc1df7eeee4cb1467e17dceeb04"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Psalm 88:2-5, 16-17, 27-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-isaias"
+binding_index = 20
+binding_sha256 = "15b3e517f110c009f4a1315e222d27196b06c2ee7e9809bae58aad6c5a0da039"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Isaiah 40:5; 52:10; 62:1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 21
+binding_sha256 = "3f26e1afbc71f65967b2dea361ce6be564899c45257bb22083ff3b3d2b920b66"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matthew 1:1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-acts"
+binding_index = 22
+binding_sha256 = "c9d1de26d63ccf09d9be596ec4890c027ad16061972183bd65ae479e08f71ebb"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+locus = "Acts 13:16-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-exodus"
+binding_index = 23
+binding_sha256 = "2b7725f568489d3abfc48665a65fececca48c3007f0717e1bd0552c3f0cce86c"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-02-exodus-6384dfb0"
+source_fingerprint = "sha256:31bf03d1831c2de5c7faa760837c82a947800b57b1dea6f6480a5549436d9104"
+locus = "Exodus 16:6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-psalms"
+binding_index = 24
+binding_sha256 = "4bd3b094efa42777f3a28ff9430bce832ea4c693ac1dbfed2e4b32dec5085cff"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-19-psalms-3b3e8ba7"
+source_fingerprint = "sha256:37b4aaf4c0e3abdeda3ef5e8af1097cdc8e75be8220b7687ebcb214aa5eab1ed"
+locus = "Psalm 89:1-4, 15-16, 26, 28 (King James numbering; the appointed Hebrew 89:2a, 4-5, 16-17, 27, 29)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-isaiah"
+binding_index = 25
+binding_sha256 = "68c0d0eddf5b89054b9c8427f5775478a936c52090b4c4a01566dc04cd17401a"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+locus = "Isaiah 62:1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-matthew"
+binding_index = 26
+binding_sha256 = "e0f5ee96f3b8de0b91cbf7ea45b7c7acfef1127e7e3a2a2293fae81d4bd7fe92"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-54-matthew-831b52c1"
+source_fingerprint = "sha256:c25796aafdb5f08b9f44752a0babb55cc1a22ca8971aab25d21be34aa13b3d85"
+locus = "Matthew 1:1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-acts"
+binding_index = 27
+binding_sha256 = "e39bacd431339229bc9cbf18286a6abc55b401d8184a89e01a84f7b9fe307bc2"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-58-acts-b268dc53"
+source_fingerprint = "sha256:a8a62172c52ce970d1714385d40bbb6f3e5cd7453b32e53f3d5e95aaa0b3fbf5"
+locus = "Acts 13:16-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "hadrianum-wilson-1915"
+binding_index = 28
+binding_sha256 = "0db9996536995aa26cefc45ab1f54b9938cf468eb3cd0071020d0505b29dff4a"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "pp. 8-9, VIIII Kal. Ian., oratio in vigiliis Domini (optical lines 2629-2656)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary: the Collect, Prayer over the Offerings and Prayer after Communion of the Vigil and the chant incipits. Liturgical text, not commentary."
+
+[[sources]]
+id = "gelasianum-vetus-wilson-1894"
+binding_index = 29
+binding_sha256 = "7059e56007e0a5d49a496e4ee249c1a08189c97932f85ef1a7a92bd77b413619"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Book I, In Vigiliis Natalis Domini and In Natale Domini, In Die; Book II, Orationes de Adventum Domini"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary: early seats of the Vigil's orations. Liturgical text, not commentary."
+
+[[sources]]
+id = "veronense-feltoe-1896"
+binding_index = 30
+binding_sha256 = "36b4e01dba38c47bb17c9a08f69cf17f7e1c28e8dddd6f51f7849fdbbc3d7e34"
+source_id = "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-propers-checked-latin-b18f7ad3"
+source_fingerprint = "sha256:e77576dbe3d48a3f1d2a1a9f51b56f6e7f62fca08537cbcda2b2993a7b48fb98"
+locus = "Christmas section XL, sets V, VI and VIII"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary: early seats of the Prayer over the Offerings, a Preface phrase and the Prayer after Communion. Liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1862-pustet-vigil"
+binding_index = 31
+binding_sha256 = "935b8de265988c0c90ede75933d29abd3abd11242fa7e18bc626b9922faeaafb"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.gap-campaign-20261114-ordinary-christological-latin"
+source_fingerprint = "sha256:74e213dd1f38d9c036cfce88d1b6c246297079ba6a40cd2d69520438df912b30"
+locus = "printed pp. 14-15 (transcription lines 4-6)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Missal: the Vigil's Introit, Alleluia verse and Communion. Liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1862-vigil-introit"
+binding_index = 32
+binding_sha256 = "f3e5dfa737a00162fe84df5289c5230e29c3967f7f1e3589bcd406d1ec8ebd2d"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-primer-20261119-nativity-vigil-introit"
+source_fingerprint = "sha256:41ba05cdbd270ac59b55bb204dcf0aa3e66d7f564eff145818bdbd65aa8ed19a"
+locus = "Pustet 1862, printed p. 14, Introit Hodie scietis"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Missal: the Introit with its printed locator Exod. 16. Liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1862-vigil-communion"
+binding_index = 33
+binding_sha256 = "76d5a320d6ff0008621699800141924385f28abbb31a616c982af988dab15689"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.gap-campaign-20261114-ordinary-christological-nativity-vigil-communion-antiphon"
+source_fingerprint = "sha256:f2c98553de2dcb49b6d883ad7c76531a46ba9318fd5459263a12e3fa9d85c698"
+locus = "Pustet 1862, printed p. 15, Communion Revelabitur"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Missal: the Communion, ending salutare Dei nostri. Liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1862-vigil-alleluia"
+binding_index = 34
+binding_sha256 = "58cb05e38e262654909f4736c397653fd2b518b769843e9453f63822a69b47e0"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.gap-campaign-20261114-ordinary-christological-nativity-vigil-gospel-acclamation"
+source_fingerprint = "sha256:0bda1c7174b17f106eb0edd960fbaf96450628f10c53095af1b03187069bc4a9"
+locus = "Pustet 1862, printed p. 15, Alleluia verse Crastina die"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Missal: the Alleluia verse, without a locator. Liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1922-tours-vigil-alleluia"
+binding_index = 35
+binding_sha256 = "4291181ea37c894fdf707740d40a2c1a6ac9ccf4bb6027eeb88d38e5720a14f5"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-vigil-nativity-alleluia-la"
+source_fingerprint = "sha256:227c555a1585a136360e1fdbb8d1a465c139cf910605ad410f1fa1decee464f4"
+locus = "Tours 1922, printed p. 18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Missal: the Vigil's Alleluia Crastina die. Liturgical text, not commentary."
+
+[[sources]]
+id = "jerome-in-isaiam-17-62-1-4"
+binding_index = 36
+binding_sha256 = "7847f41817f1ef2d1038905cf24a98ad86dbd957c7a609d0a13a32b96a0dab88"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-62-4"
+source_fingerprint = "sha256:357ea81525712380428d28ada9931333b96bcd30a45fa35ec79d9b5b48e0a6cf"
+locus = "In Isaiam XVII, on Isaiah 62:1-4 (PL 24), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The just one and saviour of v. 1 is Christ, qui de tua stirpe generatus est; the new name is the Church's, Christianus; Hebrew custom names things from events. Its existing Catena edge is Isaiah 62:1-4."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-62-4"]
+
+[[sources]]
+id = "jerome-in-isaiam-17-62-5"
+binding_index = 37
+binding_sha256 = "f7b86bedcd11e236b161c71f5dd16e4cd598d1c620022b243726b42565b87cbc"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-62-5"
+source_fingerprint = "sha256:330d18b027b3f6025e276155a1978377b4f7faf9cb3581c52c1db3f19e5d59d6"
+locus = "In Isaiam XVII, on Isaiah 62:5 (PL 24), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The bridegroom of v. 5 read through Psalm 18:6, tanquam sponsus procedens de thalamo suo, and the bride without spot of Ephesians 5. Its existing Catena edge is Isaiah 62:5."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-62-5"]
+
+[[sources]]
+id = "jerome-in-isaiam-11-40-3-5"
+binding_index = 38
+binding_sha256 = "adf50c4ceb598c201ff28132389b30f9631d496da5b6b59349d610ac748ae678"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
+source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
+locus = "In Isaiam XI, on Isaiah 40:3-5 (PL 24), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Gives the Septuagint's salutare Dei; glory and salvation seen at the Lord's Baptism and preached in deserto gentilium. Used for the Communion antiphon's source. Its existing Catena edge is Isaiah 40:3-5."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"]
+
+[[sources]]
+id = "cyril-in-isaiam-5-5-11"
+binding_index = 39
+binding_sha256 = "33807e299cb0fce8255b052ee9eb641a2e2fccce889fff948fb360213c4547bd"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-11"
+source_fingerprint = "sha256:cf7bf8908efa6bf21389a0351718252e01702c9bcf48db7662bcaa5c10ba8a42"
+locus = "In Isaiam 5.5.11, on Isaiah 62:1-3, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Zion the Church; the righteousness and the glory of vv. 1-2 are nothing other than Christ. Its existing Catena edge is Isaiah 62:1-3."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-11"]
+
+[[sources]]
+id = "cyril-in-isaiam-5-5-12"
+binding_index = 40
+binding_sha256 = "9ac1aa35b54fedc1539ea758a943441528aa5a8649e63e2b79594c4b63197311"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-12"
+source_fingerprint = "sha256:5222081ebab6b116b3a94b45e44b458e76a27360f4225625314814b2e3803c37"
+locus = "In Isaiam 5.5.12, on Isaiah 62:2-4, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The renamed one is no longer synagogue but church, justified and enriched in Christ. Its existing Catena edge is Isaiah 62:2-4."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-12"]
+
+[[sources]]
+id = "cyril-in-isaiam-5-5-13"
+binding_index = 41
+binding_sha256 = "50481e3313831c0c800387eab339bc9ce0c839f46098cd0a40ae6891a3552c0a"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-13"
+source_fingerprint = "sha256:827c13cf41c077a92fb4df7cda2cc515e8d607fb8548beb3b20004a2299c06f7"
+locus = "In Isaiam 5.5.13, on Isaiah 62:5, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The church formed first from the Jewish ranks; her sons according to the flesh are the divine disciples; the only-begotten Word came down to make the church fruitful. Its existing Catena edge is Isaiah 62:5."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-5-13"]
+
+[[sources]]
+id = "cyril-in-isaiam-3-4-20"
+binding_index = 42
+binding_sha256 = "d01c7903e02dd44ebb8fd68c46184f48e0b11c92864b82757a620118cd4801e8"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.3-4-20"
+source_fingerprint = "sha256:0882585859c0988a1fa6bdc94f77e77153a4880218c3d33064e9532b811696a8"
+locus = "In Isaiam 3.4.20, on Isaiah 40:4-5, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The glory is seen in the only-begotten Word become man, or flesh. Used for the Communion antiphon's source. Its existing Catena edge is Isaiah 40:4-5."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.3-4-20"]
+
+[[sources]]
+id = "cyril-in-isaiam-5-1-8"
+binding_index = 43
+binding_sha256 = "ffab1055ffafb5fcd1fb8f8b5d4392a95fe0187dddc72fc28c33d153bbf2e721"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-1-8"
+source_fingerprint = "sha256:62d6c6c7f7335e5e05bcd2cf6f8de7a89657331d5f3223041f548eaf7cf9ceb9"
+locus = "In Isaiam 5.1.8, on Isaiah 52:9-10, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The holy arm revealed and the ends of the earth seeing salvation, read of Christ. Used for the Communion antiphon's ending. Its existing Catena edge is Isaiah 52:9-10."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.5-1-8"]
+
+[[sources]]
+id = "lapide-in-isaiam-62-1"
+binding_index = 44
+binding_sha256 = "d96692ce577cbf9993606991a04a9a379f3b155451c75c177f3deb891d2df2c7"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-1"
+source_fingerprint = "sha256:5ca420a46cd737147a00c5cfbd2cc6b51b580cb9e4259b3dd99cbc2c6142d3bb"
+locus = "Commentarius in Isaiam, on Isaiah 62:1, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Zion is the Church born in Zion; the prophet will not cease until he sees the just one himself, Christ, a torch rather than a lamp. Its existing Catena edge is Isaiah 62:1."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-1"]
+
+[[sources]]
+id = "augustine-en-ps-88-s1-2"
+binding_index = 45
+binding_sha256 = "2bd45c5542f34b38570da6f5729993174dfd763130036d9fb83885d9040426af"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-2"
+source_fingerprint = "sha256:51ce04996fc51e6b588518c486570dd4c4479d4dc8d5495a5360c8c46678775e"
+locus = "Enarrationes in Psalmos 88 s. I.2, on v. 2 (Migne Latin via Wikisource)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "veritas tua, os meum: the response verse. Its existing Catena edge is Psalm 88:2."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-2"]
+
+[[sources]]
+id = "augustine-en-ps-88-s1-4"
+binding_index = 46
+binding_sha256 = "5acfc2c9ab5060d7ea881178876af8050fbba9579d55804611e93e6d2bd87d9b"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-4"
+source_fingerprint = "sha256:2b4c839e7ad0f6c399f46b578ee498170c27c1818277233c6bcb057175173fa9"
+locus = "Enarrationes in Psalmos 88 s. I.4, on v. 4 (Migne Latin via Wikisource)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The covenant is the new one; God's oath is promissionis confirmatio. Its existing Catena edge is Psalm 88:4."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-4"]
+
+[[sources]]
+id = "augustine-en-ps-88-s1-5"
+binding_index = 47
+binding_sha256 = "90942f5f416b24276ad17fdd3facda9dcc2ca965d04e69b4eb99c8cc8bbaedd2"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-5"
+source_fingerprint = "sha256:77d2955634ad36615bf4cc5f314017db452a44d7fae56e6a2d48edb219f0d17f"
+locus = "Enarrationes in Psalmos 88 s. I.5, on v. 5 (Migne Latin via Wikisource)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The seed of David is Christ and nos omnes credentes in Christum; the throne built in us. Its existing Catena edge is Psalm 88:5."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-5"]
+
+[[sources]]
+id = "augustine-en-ps-88-s1-27"
+binding_index = 48
+binding_sha256 = "e7b25febf29531e9f7911ecf3484442f9dfdf4b923ec96554290f9e3c11664fd"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-27"
+source_fingerprint = "sha256:309f9b24dd071a46b84a9f1a93f07e8594fef881e888cdfce50269f2065ccf78"
+locus = "Enarrationes in Psalmos 88 s. I.27, lemma vv. 27-28, comment on v. 28 (Migne Latin via Wikisource)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jam ergo factus est Christus excelsus apud reges terrae: the comment expounds v. 28's excelsum apud reges terrae, which the Vigil does not sing, and says nothing of v. 27's own words. Used only as a comment on the omitted v. 28 (corrected at research iteration 1). Its existing Catena edge is Psalm 88:27-28, the printing's lemma, and is the library's."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-27"]
+
+[[sources]]
+id = "augustine-en-ps-88-s1-28"
+binding_index = 49
+binding_sha256 = "33e82c2e5a0877b9c83b456021a1038ceb7ceab80e1c08712b80e94d64fa0d98"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-28"
+source_fingerprint = "sha256:d9d3037b46e73bacde7ee50d4f3c45d838a3aa8e37e274f430c0db77c128c729"
+locus = "Enarrationes in Psalmos 88 s. I.28, on v. 29 (Migne Latin via Wikisource)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ipse mediator testamenti ... ipse haereditas testamenti. Its existing Catena edge is Psalm 88:29."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-28"]
+
+[[sources]]
+id = "chrysostom-hom-in-acta-29"
+binding_index = 50
+binding_sha256 = "3bb079020044f601111526eaaa140ebee20accc881239dc59671b898c106184c"
+source_id = "passage.john-chrysostom.homilies-on-acts.2026-sophia-scriptura-claude.29"
+source_fingerprint = "sha256:db70110720da2c894ef5c6ed5363acc92459ce1f07afa1145f1d23d635803669"
+locus = "Homiliae in Acta 29, on Acts 13:16-41, library English, read at 13:16-25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "It is no small thing that Christ is from David; John brought in as witness, refusing the honour pressed on him. Its existing Catena edge is Acts 13:16-41."
+passage_ids = ["passage.john-chrysostom.homilies-on-acts.2026-sophia-scriptura-claude.29"]
+
+[[sources]]
+id = "lapide-in-acta-13-22"
+binding_index = 51
+binding_sha256 = "508ad55f2b2c69bd8e6f5ec6701a336ed1cc6b63c12119c554d7867d038e01e0"
+source_id = "passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-22"
+source_fingerprint = "sha256:6c1afc7a1be52fb7c086dcbeeea8b01ee581280984ac241874b70a54dc7374c4"
+locus = "Commentarius in Acta, on Acts 13:22, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "All my will means all God's precepts except the matter of Uriah. Read for the verse's conflation of Psalm 88:21 and 1 Samuel 13:14, of which it says nothing; context only. Its existing Catena edge is Acts 13:22."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-22"]
+
+[[sources]]
+id = "lapide-in-acta-13-23"
+binding_index = 52
+binding_sha256 = "656140cc5eaf77759a00b50c99f7e3c7414960a94e53582348c9bbf31f09fa23"
+source_id = "passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-23"
+source_fingerprint = "sha256:f8a383fa95a26d4bb47c207a3f505f515a6e426e62bf5177b2b0fc0c68ca4f1b"
+locus = "Commentarius in Acta, on Acts 13:23, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "He raised up for Israel a Saviour, the Greek being dative. Its existing Catena edge is Acts 13:23."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-23"]
+
+[[sources]]
+id = "lapide-in-acta-13-25"
+binding_index = 53
+binding_sha256 = "bc64d11cc77824c6aaf328a800033caac4d211e0e2027dbf64e09c3065637bce"
+source_id = "passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-25"
+source_fingerprint = "sha256:148af4d0b994d6a66dca1db6f9a97c5c17e7fe811497d08507a5f322e45df52e"
+locus = "Commentarius in Acta, on Acts 13:25, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John's course and humility; paranymph and friend of the Bridegroom. Its existing Catena edge is Acts 13:25."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-acta-apostolorum.lapide-org-claude.chapter-13-verse-25"]
+
+[[sources]]
+id = "jerome-in-matthaeum-i-1-1-16"
+binding_index = 54
+binding_sha256 = "90d938f7dc2cc82a2cf4276ff40641777f6f5a6fa9472cb356bdb79ad488020e"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-1"
+source_fingerprint = "sha256:289aac98e6aa1b1ed4b76195e6e2cc9b1422766e1022a8571a553cabcfb07742"
+locus = "Commentarii in Matthaeum I, on Matthew 1:1-16, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why the genealogy is Joseph's; none of the holy women is named, only those Scripture censures, that he who came for sinners might blot out the sins of all. Its existing Catena edge is Matthew 1:1-16."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-1"]
+
+[[sources]]
+id = "jerome-in-matthaeum-i-1-17-25-english"
+binding_index = 55
+binding_sha256 = "5aa2beebe51fd565e85bd4e24fe9273a975b466281002de4b35a7ae0fe861b32"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-2"
+source_fingerprint = "sha256:0235580464a76bb43b8a1508bb9cede757a7d2b11915e8ce5f95389e8f55c188"
+locus = "Commentarii in Matthaeum I, on Matthew 1:17-25, library English, read beside the Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph and Mary of one tribe; Joseph's silence about a mystery he did not know; Jesus means Saviour; firstborn. Its existing Catena edge is Matthew 1:17-25."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-2"]
+
+[[sources]]
+id = "jerome-in-matthaeum-i-1-17-25-latin"
+binding_index = 56
+binding_sha256 = "cd3f28ae0a36efa70867e689bfced7582dd13d24529a2add3c092b27d8684a33"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-2"
+source_fingerprint = "sha256:b0021240c0310241b6930c6c7268ac3ba30fb1ec5c22b6c709e7072d3df2b62c"
+locus = "Commentarii in Matthaeum I, on Matthew 1:17-25 (PL 26), Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ex una tribu; hoc testimonium Mariae est ... celat silentio, cujus mysterium nesciebat; justitiam silentii; Jesus Hebraico sermone Salvator dicitur. Quoted in Latin. Its existing Catena edge is Matthew 1:17-25."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-2"]
+
+[[sources]]
+id = "chrysostom-hom-in-matth-2"
+binding_index = 57
+binding_sha256 = "3bde2178083153946b6881b638a18eb3901bebb82bb6c908d230f2fe9aa2ac28"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-02"
+source_fingerprint = "sha256:f72f32ac87b8f09c7ecab2ac79f6b81f455ff43e49853a23123e700c6db0e917"
+locus = "Homiliae in Matthaeum 2, on Matthew 1:1, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The betrothed's genealogy shows Mary's, by the law that kept marriage within the tribe. Its existing Catena edge is Matthew 1:1."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-02"]
+
+[[sources]]
+id = "chrysostom-hom-in-matth-3"
+binding_index = 58
+binding_sha256 = "f89f31b13392fb48d48708bdcfaead2b4276a6e5c851954540fc90bd62682961"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-03"
+source_fingerprint = "sha256:0eab80ce062d93ecf6d64ee90826e0e637957a4e3eeeac02535b200e7e4f8bfb"
+locus = "Homiliae in Matthaeum 3, on Matthew 1:1-16, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The women of the genealogy: he came not to flee our disgraces but to take them away. Its existing Catena edge is Matthew 1:1-16."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-03"]
+
+[[sources]]
+id = "chrysostom-hom-in-matth-4"
+binding_index = 59
+binding_sha256 = "e657708268e8f6243ec2fcfc6013477f802f9efe122dd3074b33ccd7e4defa15"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04"
+source_fingerprint = "sha256:5e3fd414010bf32555303b77523af59f0f49937d791ecd47c3e6fdf839a7adf7"
+locus = "Homiliae in Matthaeum 4, on Matthew 1:16-21, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph righteous; the swelling of the womb convicting her, he spares her and already lives above the law; son of David recalls the promise. Its existing Catena edge is Matthew 1:16-21."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04"]
+
+[[sources]]
+id = "augustine-de-consensu-2-2-7"
+binding_index = 60
+binding_sha256 = "24f9012ffc63da5c9bde6950fc5a7faa9c838dfcb88dd1c5a4b27e736f8d47f7"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-2-7"
+source_fingerprint = "sha256:326d6bea22eeaf3f0dd32d296760027eda99d3ae4530eb7b0a18e57fc2b8e15f"
+locus = "De consensu evangelistarum 2.2-7, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph father by marriage, more closely joined than an adoptive father; Christ son of David, Mary too of David's blood. Its existing Catena edge is Matthew 1:1-16."
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-2-7"]
+
+[[sources]]
+id = "augustine-de-consensu-2-8-13"
+binding_index = 61
+binding_sha256 = "11f18efcd5b4d84691864457f9933de68997938c8db2a74de07c55c092c0400f"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-8-13"
+source_fingerprint = "sha256:8821abeea424cd532f19fdfffec714157c6f10109a9855023c3d3e9fd4a3843a"
+locus = "De consensu evangelistarum 2.8-13, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Matthew's forty generations and Christ the king. Its existing Catena edge is Matthew 1:1-17."
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-8-13"]
+
+[[sources]]
+id = "bernard-missus-est-2-13"
+binding_index = 62
+binding_sha256 = "435e4a484ee34a58f25cf2cb46d69e3f72e1a817835eabdd41ee8cab0a92031a"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.13"
+source_fingerprint = "sha256:dfe12a0abe6e9d6194d7aab82f2905d0b429aadf00852083175510992c72c1c0"
+locus = "Homiliae super Missus est 2.13 (PL 183), Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why Mary was betrothed: the mystery hidden from the devil; Joseph's justice between consenting to guilt and condemning innocence, ending on Matthew 1:19. Its existing Catena edge is Luke 1:27, with Matthew 1:19."
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.13"]
+
+[[sources]]
+id = "bernard-missus-est-2-14"
+binding_index = 63
+binding_sha256 = "9a633bfa93e9d9be01ecf8b1e690e152b5f851007a178d987751a8388655abea"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.14"
+source_fingerprint = "sha256:9170ca30b55edd48480d6c8ed9768d07a447d5bf983655d24a37097910bdce86"
+locus = "Homiliae super Missus est 2.14 (PL 183), Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Non meam, sed Patrum sententiam: Joseph withdrew as Peter said Exi a me and the centurion non sum dignus; secretly, lest he be forced aut mentiri aut diffamare innoxiam. Its existing Catena edge is Matthew 1:19."
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.14"]
+
+[[sources]]
+id = "augustine-quaestiones-heptateuchum-2-60"
+binding_index = 64
+binding_sha256 = "9cbedbb34a9881898f3b5ceb3a68654ccad41e20cd63ed337dfe3bac4ea83bea"
+source_id = "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.2.60"
+source_fingerprint = "sha256:25a41e327bd0f78289706b920cf240ce2939db93530d32e08b52ccc1f600513c"
+locus = "Quaestiones in Heptateuchum 2.60 (CSEL 28.2), Latin"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Flesh at evening and bread in the morning may signify him who was handed over for our sins and rose for our justification. It expounds Exodus 16:12, not the antiphon's vv. 6-7; this study's join to the antiphon is the editor's. Its existing Catena edge is Exodus 16:12."
+passage_ids = ["passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.2.60"]
+
+[[sources]]
+id = "rabanus-in-exodum-2-6"
+binding_index = 65
+binding_sha256 = "a4e2067acb0d4a3cb11d056223d150b47e3741c4c059c4061c6c900a7a9fc01f"
+source_id = "passage.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108.2-6"
+source_fingerprint = "sha256:afc0f55950dd24cd202fbebaa1bc4eb138718a7ec8849eb55fbfecd49decfc64"
+locus = "Commentaria in Exodum II.6 (PL 108), Latin selection"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Repeats Augustine's question on the evening flesh and morning bread (Exodus 16:12). Supporting only. Admitted through its existing Catena edge, Exodus 15:27 with 16:1-6, 9-22 and 33-36, which follows the whole numbered unit rather than the two-line selection; that edge is the library's, and this leaf did not revise it."
+passage_ids = ["passage.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108.2-6"]
+
+[[sources]]
+id = "hilary-tractatus-mysteriorum-1-38"
+binding_index = 66
+binding_sha256 = "fd5633a3efae8626490b0adbe1e12d66b28e1d44e7004d3012df37d04190eac7"
+source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.1-38"
+source_fingerprint = "sha256:8ebeac4ee35e86991236f2ac5203cc85f30fa401ffd2a05f8700408d6036a301"
+locus = "Tractatus mysteriorum I.38, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The quails and the manna: how great a spiritual meaning lies in them. Its existing Catena edge is Exodus 16:2-34."
+passage_ids = ["passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.1-38"]
+
+[[sources]]
+id = "hilary-tractatus-mysteriorum-1-39"
+binding_index = 67
+binding_sha256 = "819579ef85f0a21765b7398cbdd7ee01eadf77480e653f554d9148fa0d7054ba"
+source_id = "passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.1-39"
+source_fingerprint = "sha256:ff713569a55f63159295355189f138644f893ebd577e5e4974b3af3b4f2961a8"
+locus = "Tractatus mysteriorum I.39, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The manna given for testing, whether the people will be worthy of the true bread from heaven. Its existing Catena edge is Exodus 16:4-12."
+passage_ids = ["passage.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.1-39"]
+
+[[sources]]
+id = "lapide-in-exodum-16-6"
+binding_index = 68
+binding_sha256 = "6a94d407ebb3f2d93fb32288c1e6eefb2e6e2778f374ab04112a11aa7f48b28f"
+source_id = "passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-claude.chapter-16-verse-6"
+source_fingerprint = "sha256:3c59fd971b925fef6f316ae175c9f02daba56470d19b0199f74038da2df837dc"
+locus = "Commentarius in Exodum, on Exodus 16:6, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The glory of the Lord is his power and providence in the quails and the manna. Context for the Entrance antiphon. Its existing Catena edge is Exodus 16:6."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-claude.chapter-16-verse-6"]
+
+[[sources]]
+id = "lapide-in-exodum-16-7"
+binding_index = 69
+binding_sha256 = "8eea2896b93390f999337e35d8deb0ffbb412de872997353606b71d03b63d60b"
+source_id = "passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-claude.chapter-16-verse-7"
+source_fingerprint = "sha256:f2161e6c587856e52cc9f7cc61a3aaf79faf9fd75291bb861e4bb0125d2c2b6c"
+locus = "Commentarius in Exodum, on Exodus 16:7, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Murmuring against rulers is murmuring against God. Context. Its existing Catena edge is Exodus 16:7."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-claude.chapter-16-verse-7"]
+
+[[sources]]
+id = "gregory-nyssa-vita-moysis-2-367"
+binding_index = 70
+binding_sha256 = "d36cb7172040e1127d4fcb34137645c4b87121fef7e3b573c827b9349f7c6543"
+source_id = "passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-claude.2-367"
+source_fingerprint = "sha256:f530b9320d344f70c45ae5caadd4d19c1bc72ec02da08133f3d7c92101a9ee6a"
+locus = "De vita Moysis 2.367, library English"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The manna as food from above once Egypt's provisions fail. Read for Exodus 16 and not used; it does not treat vv. 6-7. Its existing Catena edge is Exodus 16:4-18."
+passage_ids = ["passage.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-claude.2-367"]
+
+[[sources]]
+id = "augustine-in-ep-ioh-tr-1"
+binding_index = 71
+binding_sha256 = "f00a952d56d57e4ca4836b7ba7cee419a606d482152590a0aa74dd477d11e7ca"
+source_id = "passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-1"
+source_fingerprint = "sha256:4e23382f46ed0d517ca563cf34c00cdc36dd46543eed32d9afd98bf84a180e66"
+locus = "In epistulam Iohannis ad Parthos tractatus 1, Latin"
+relationship = "analogue"
+disposition = "admitted"
+reason = "On Psalm 18:6: illius sponsi thalamus fuit uterus Virginis ... sponsus Verbum et sponsa caro. An analogue for Reading 3; it is not on Isaiah 62. Its existing Catena edge is 1 John 1:1-2:11."
+passage_ids = ["passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-1"]
+
+[[sources]]
+id = "augustine-enarratio-88-i-16-17"
+binding_index = 72
+binding_sha256 = "fb72a8231e8e0cde1e00dc197b98df474cabc0c12c94726d2f2c735af8cf3e1d"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-16-17"
+source_fingerprint = "sha256:d4754a4ff44f8541c0dc9472b179576252a11e254039d30a708a96a8f134c59b"
+locus = "Enarrationes in Psalmos 88 s. I.16-17 (Migne Latin via Wikisource), on vv. 16-17, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Beatus populus sciens jubilationem: the people rejoices non de te but in God's grace and walks in the light of his face."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-16-17"]
+
+[[sources]]
+id = "bede-homiliae-i-5-vigil"
+binding_index = 73
+binding_sha256 = "01a4d354dd5b3eb4652aa3f73f6e8e99813af9cefd6267e824a0c9dc9d259d88"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "Homiliae evangelii I.5, In vigilia Nativitatis Domini, PL 94 (optical lines 1791-2049), read whole"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "On Matthew 1:18-25: Joseph knew she was untouched and had read in Isaiah that a virgin of David's house would conceive; he took her to guard her name; Jesus Salvator; donec and primogenitus against unnamed heretics; firstborn among many brethren. Read in uncorrected OCR; no checked transcription or passage record exists."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 25 }]
+
+[[sources]]
+id = "bede-expositio-actuum-13"
+binding_index = 74
+binding_sha256 = "44dd380854928fcc61eb35cad7b329b592af3cd0b25bb0bf4f62f567671db82d"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-92.paris-1862.ia-djvu-ocr-patrologiaecurs54unkngoog"
+source_fingerprint = "sha256:bf49a497b81e4d1a981a439566847a2a4b4ed3a5105eb423a1a3f892a563164c"
+locus = "Expositio Actuum Apostolorum, chapter 13, PL 92 cols. 973-976 (remote OCR, fetched whole and hash-matched)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Comments on Acts 13:2, 5, 6, 9, 11, 14, 19, 21, 33 (Psalm 2:7 referred to the incarnation), 34 (sancta David fidelia: Christ to be born of David's stock), 43, 47, 51 and 52. Read for vv. 22-25, on which it says nothing; this study reports that negative result and v. 34, which is outside the reading. The volume is a remote container; the work now has its own record in the library, and no passage record holds the comment on v. 34."
+missing_criteria = ["tracked-text-controller", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Acts", first_chapter = 13, first_verse = 33, last_chapter = 13, last_verse = 34 }]
+
+[[sources]]
+id = "gregory-hom-in-evangelia-38-3"
+binding_index = 75
+binding_sha256 = "d703f633098dd7c10e0cd5a408550a7958c24d621921445159f2dc6d0051d11d"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.38.3-matt-22"
+source_fingerprint = "sha256:9dd5531ea16c39eafbae08b4a2609a58daf0df4fff6c70c906f8cfa16d8830ed"
+locus = "Homiliae in Evangelia 38.3 (Wikisource Latin, artifact line 534), on Matthew 22:2-4, read whole"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Deus pater Deo Filio suo nuptias fecit, quando hunc in utero Virginis humanae naturae conjunxit. It expounds the wedding feast of Matthew 22, not Isaiah 62, and is an analogue for Reading 3. Passage and Catena edge (Matthew 22:2-4) made at source registration."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.38.3-matt-22"]
+
+[[sources]]
+id = "usccb-readings-page-vigil"
+binding_index = 76
+binding_sha256 = "eaa28960aa19a800568a18a876450be59c68c548810afb9a50525e49e17ba948"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-16-page-for-2026-12-25-vigil.lectionary-13-6007fedf"
+source_fingerprint = "sha256:2cfb22411871e7638168cb716cc793502c8cb4e77802fa49f9be285e2976b770"
+locus = "whole page: headings, Lectionary 13, citations, response locator, OR alternative"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official readings page. It gives the appointment and locators and makes no comment; compared for the Builder of Isaiah 62:5a and v. 22 of the second reading; restricted, no wording retained."
+
+[[sources]]
+id = "nova-vulgata-matthew"
+binding_index = 77
+binding_sha256 = "40a7e450eaf96888fbe29b66579b1bd7fabf3b596825cef5aee627a67220a290"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-matthaeum-f2dd3344"
+source_fingerprint = "sha256:3eaa5343c32c50770eeab0f566e9a9f47d01391d3365bc7df9780b5f973a4105"
+locus = "Matthew 1:1-2:14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-acts"
+binding_index = 78
+binding_sha256 = "5bc5601fbbefc63664925caac1e3c488665f1acd73106531bb4d4d27041f2caf"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.actus-apostolorum-e567b476"
+source_fingerprint = "sha256:9a414f833e752284cb8ff604d33daef7fcb65efe9cd5b30c1665873525d5b557"
+locus = "Acts 13:16-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-exodus"
+binding_index = 79
+binding_sha256 = "515b7ac197a8e729df3399142ae5a4a0d16c555da044aec6ea502d27817c41ec"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-exodus-e03e4702"
+source_fingerprint = "sha256:81f14330f783a282ad9462539c93fd24be0b3fcb8cf2235e3135f4273d4761d8"
+locus = "Exodus 16:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "code-of-canon-law-1246-1248"
+binding_index = 80
+binding_sha256 = "5f19e1955b5c3a84dfd0bdf85658ed8e629c91c54bf87bc4d3a04f08bd810db2"
+source_id = "artifact.catholic-church.codex-iuris-canonici-1983.english-vatican-web-codex-2026-07-25.vatican-cann1244-1253-html"
+source_fingerprint = "sha256:8075ae024bfa33ab3992e5fc232a03369e80c5a961d55169b4477657ce4a48fd"
+locus = "can. 1246 §1; can. 1248 §1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Canon law on the holy day and the evening Mass of the preceding day. Not commentary."
+
+[[sources]]
+id = "usccb-calendar-2026"
+binding_index = 81
+binding_sha256 = "99e73b14ccaa27aa047515c0f46ad1c21aa34997924c9a8a7c5f519409170f0d"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "printed pp. 13 and 47"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The national calendar's entries for 24-25 December 2025 and 2026: the Vigil Mass, Lectionary no. 13 and its citations. A calendar, not commentary; restricted, identity and hash only."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 82
+binding_sha256 = "3f10f7d4d919c992b3cac3dd2d326f328b5a827f8c4307bdfb0e62de34499b43"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke 3:4-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment; read as a boundary check for the Communion antiphon's ending."
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-13-vigil"
+binding_index = 83
+binding_sha256 = "d6ad0f8c1f07c3d62829d4dde96d2e36405f6b5caa0119d1285c523d0a2e346b"
+source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"
+source_fingerprint = "sha256:c87d2d0db729ab79bb699689eabdecfd943286941afc7728e236ad54f72208db"
+locus = "De divinis officiis III.13, De officio ejusdem diei, PL 170 cols. 68-71, read whole"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "A liturgical commentator on the Vigil Mass as his books gave it: the Introit from Exodus 16 with a small change, the manna a figure of the Word made flesh per Virginem, hodie the present life and mane the resurrection's glory. Checked transcription, passage and Catena edge (Exodus 16:4-7, with the other verses he expounds) made at source registration."
+passage_ids = ["passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"]
+
+[[sources]]
+id = "schuster-sacramentary-christmas-eve"
+binding_index = 84
+binding_sha256 = "7c8b0d1ad0746a8d5e1d0524e57fd9de145b0cd79584b0f6f9b9d1da17f970b2"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary I, Christmas Eve, printed pp. 356-360 (text-layer lines 19974-20190)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A liturgical commentator on the older Vigil Mass: the Introit's manna (Exodus 16) typifies the incarnate Word; on Matthew 1:18-21, Joseph convinced of Mary's purity and judging himself unworthy, and the name Jesus; the Communion's Isaiah 40:5. Read in uncorrected optical text and paraphrased; no checked transcription or passage record exists."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 4, last_chapter = 16, last_verse = 7 }, { token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }, { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-liturgical-year-christmas-eve-mass"
+binding_index = 85
+binding_sha256 = "4bbd1a833d274366e81080e6ad3c1545e688dc55336d79fee198475d53d4f28c"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "The Liturgical Year, Advent (Duffy 1870), Dec. 24, Christmas Eve, Mass, printed pp. 538-542 (text-layer lines 37102-37416)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A liturgical commentator on the older Vigil Mass: prints its Introit, Collect, Gospel (Matthew 1:18-21) and Communion; the Vigil is the right day for this Gospel because the angel gives the name Jesus, who saves his people from their sins (Matthew 1:21). Read in uncorrected optical text and paraphrased; no checked transcription or passage record exists."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 21 }]
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-13-leaf-n39"
+binding_index = 86
+binding_sha256 = "bf7cf3f1c2ec37aeabf11b39b2bcbf0e8d33b9eab20f7f76ec3c83e3e5e0e7fb"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n39-d84d6c27"
+source_fingerprint = "sha256:d7e6d64f17b7094d78485645193a6af634c4e0e0abe1abc0080ac7ebbfba0ba2"
+locus = "PL 170, page image of leaf n39: in col. 68, the heading and opening of De divinis officiis III.13"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "The first of the three page images from which the checked transcription of III.13 was made (binding 83); the record derives from it. The image is a remote artifact, identified by hash and route and not retained."
+passage_ids = ["passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.13"]
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-13-leaf-n40"
+binding_index = 87
+binding_sha256 = "ff98dc60e58bfb025a475986c5eaf6dcb03b1d7e47ed8b7dec1fc93b19f4c813"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n40-9eac1319"
+source_fingerprint = "sha256:afaa61347c85d5ff95366e5a10b5c80bd7c5eb45474c1037e19d47eee82135a8"
+locus = "PL 170, page image of leaf n40, cols. 69-70: De divinis officiis III.13, continued"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A page image used to check the transcription of III.13, which is admitted at binding 83. The image itself is remote and cannot carry a passage; the chapter needs nothing further."
+missing_criteria = ["tracked-text-controller"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+  { token = "Matt", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 21 },
+  { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 },
+]
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-13-leaf-n41"
+binding_index = 88
+binding_sha256 = "aad2d6dab4d1b82d7e24e14194ca59eaf12aa81c3182dbf21116e037c79667da"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n41-9b6d5403"
+source_fingerprint = "sha256:90dc1261250472488da5fc1937019e34e5b087b67e017acd295364e5feb60443"
+locus = "PL 170, page image of leaf n41, col. 71: the last two lines of De divinis officiis III.13"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "A page image used to check the transcription of III.13, which is admitted at binding 83. The image itself is remote and cannot carry a passage; the chapter needs nothing further."
+missing_criteria = ["tracked-text-controller"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+  { token = "Matt", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 21 },
+  { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 },
+]
+
+[[sources]]
+id = "united-states-altar-book-2011"
+binding_index = 89
+binding_sha256 = "2800d615becbed49cd8bafa79930f00e10fd4f30bfa30807d21d9be9740c28f9"
+source_id = "artifact.catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339"
+source_fingerprint = "sha256:1fce17d66bc7279e1958104188ea6616e3d626645800f998f910611d4c70343e"
+locus = "printed pp. 47, 56, 75, 110, 111, 113, 119, 132, 171, 538, 540, 542, 637, 674-675 and 1450"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The approved English formulary, its rubrics, the General Instruction, the norms and the calendar, in an unauthenticated third-party file. Liturgical text and law; restricted, no wording retained."
+
+[[sources]]
+id = "aquinas-super-isaiam-62"
+binding_index = 90
+binding_sha256 = "84af84bff7e2fad129d56a516c55bab6ca22222c9db174c4e94293bb6ff07e75"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Super Isaiam, chapter 62 (Corpus Thomisticum [85022]), read whole"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Mystice juvenis cum virgine, caste, sicut Maria cum Joseph; sponsus, Christus, sponsam, Ecclesiam (v. 5); Christ as splendor in four ways (v. 1). The artifact is restricted and hash-matched, not kept in the repository; no passage record holds the chapter."
+missing_criteria = ["tracked-text-controller", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 62, first_verse = 1, last_chapter = 62, last_verse = 5 }]
+
+[[sources]]
+id = "lapide-in-isaiam-62-4"
+binding_index = 91
+binding_sha256 = "e8795405d2d7c6172c3774d8a00b99230adb3c78ac2ffa02c41b6a0595964feb"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-4"
+source_fingerprint = "sha256:66715a8eda657f0f88c72afd56d62c8d0bf87368284b8fdd6d4bd56cf5e779a5"
+locus = "In Isaiam, on 62:4, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "God's good will toward the Church is that the angels sang of at Christ's birth."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-4"]
+
+[[sources]]
+id = "lapide-in-isaiam-62-5"
+binding_index = 92
+binding_sha256 = "4cba1a9b2a24b008b913cb3921fd444922949a02ff545aaa11bdcf19bb75ab8a"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-5"
+source_fingerprint = "sha256:b81fff757afec74dffe8b8c2f645dd3286c7b551632d46618ad02062ac8fa7dc"
+locus = "In Isaiam, on 62:5, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Marries; the Septuagint's as; Lyra and the Glossa on Joseph and the Virgin Mary, a sense Lapide calls accommodated; God the bridegroom."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-62-verse-5"]
+
+[[sources]]
+id = "eusebius-in-isaiam-62-1-7"
+binding_index = 93
+binding_sha256 = "c5eb05b1d220067c64a44db513e7108d00ef02d6946829949af64bd08558a6ae"
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.62-1"
+source_fingerprint = "sha256:81734f26d3373a3ca13fd29abcf1115a8fb24dcaf9d7dc3d817e5099097bf77e"
+locus = "In Isaiam, on 62:1-7, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Church the bride of the bridegroom, the Word; the young man living chastely with a virgin; the sons the disciples."
+passage_ids = ["passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.62-1"]
+
+[[sources]]
+id = "bellarmine-psalm-88-2"
+binding_index = 94
+binding_sha256 = "9a36a1aa42a2c700ff53c1fa6514a23f36a02cece02ca72bf96df2119fbb0ccb"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-1"
+source_fingerprint = "sha256:9d277879b2d91bae2511601d14a5b9aa8d25486d506d19d10e5a4c1bbb2b82b5"
+locus = "On Psalm 88:2 (explanation 1), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "David's faithful mercies, which are for ever."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-88-4-5"
+binding_index = 95
+binding_sha256 = "ca0fd5b57020f240834a952b4c684661a039e43c696a283a43ecc1cd25f4499f"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3"
+source_fingerprint = "sha256:70815b96002b9a9f4b4a5a535c0e413681b5eb8339a8ed5d5b7edb826702da80"
+locus = "On Psalm 88:4-5 (explanation 3), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Nathan's promise, fulfilled in Christ alone."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3"]
+
+[[sources]]
+id = "bellarmine-psalm-88-16-17"
+binding_index = 96
+binding_sha256 = "4ca0ed83ed36097d2eeb724530a46dd55732dc95b59f6b4ce29e0487cb448b37"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-15-16"
+source_fingerprint = "sha256:f28ba156528e790ea0c0d260f240a117baefa1d3f14da2703ecb0ada281ae2f5"
+locus = "On Psalm 88:16-17 (explanation 15-16), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The light of God's face as knowledge of his will and grace."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-15-16"]
+
+[[sources]]
+id = "bellarmine-psalm-88-27"
+binding_index = 97
+binding_sha256 = "40dde679eb7992f13f91e65bad430898e4db62d719737b40bbce64aa349183c4"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"
+source_fingerprint = "sha256:bb732378fcb737ad3c5fa9635ebbe85b845bd431a19f7b8c970f029a3aea2607"
+locus = "On Psalm 88:27 (explanation 26), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "David never calls God Father; the cry is Christ's."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"]
+
+[[sources]]
+id = "bellarmine-psalm-88-29"
+binding_index = 98
+binding_sha256 = "573b4d824caf8c457b617441b144ba48716e1602cabfc4ee275649eeb05de20c"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28"
+source_fingerprint = "sha256:6afd8fff5b56de015023f1ed0a511d38d0b2850c69160ff7af1470094cff69b0"
+locus = "On Psalm 88:29 (explanation 28), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The hypostatic union never dissolved, and a kingdom without end."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28"]
+
+[[sources]]
+id = "cassiodorus-psalm-88-5"
+binding_index = 99
+binding_sha256 = "2009f28f655ac28d5be51bc16077490eca219b1103a93332acb2dec9a3914b95"
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-9"
+source_fingerprint = "sha256:842100e6d8f47ae85be7d7f7b74eb3718eea3003cb779c9a0aedae59fb9d2fb2"
+locus = "Expositio Psalmorum on 88:5, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ descended from David's seed in the flesh; his throne in the saints."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-9"]
+
+[[sources]]
+id = "cassiodorus-psalm-88-27-28"
+binding_index = 100
+binding_sha256 = "0f5f46aaab4567951ff77f018e0e363ba9106f7358d6a59786d8c31d8ebe96a3"
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-31-32"
+source_fingerprint = "sha256:47b68d7eb3fb1ba75cdba54d9da61e9fa0ab4cc73b9d0ae2c79947ad20ba5769"
+locus = "Expositio Psalmorum on 88:27-28, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The one who calls on the Father is the Son; primogenitum compared with Matthew 1:25."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-31-32"]
+
+[[sources]]
+id = "cassiodorus-psalm-88-29"
+binding_index = 101
+binding_sha256 = "aa831113292336c850513d8aa82125d163e913cad347bb9d15d6215a1f316bef"
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-33"
+source_fingerprint = "sha256:33226d90fd0d58fcff10e6e5a17096e0e5d5582fd55421dc95ccb0d12ca006ec"
+locus = "Expositio Psalmorum on 88:29, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The covenant faithful in what the prophets foretold."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-33"]
+
+[[sources]]
+id = "athanasius-expositio-psalm-88"
+binding_index = 102
+binding_sha256 = "54d9a86c5ea2158ca7a0a53b180b1b676a3f6fe7001adbc63e9ad8ccf936c2b1"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.88"
+source_fingerprint = "sha256:c5bade485a7c107c143cf37a566d14ec36a7a62b3389ef7335c9796240499c41"
+locus = "Expositiones in Psalmos on Psalm 88 (printed under Athanasius's name), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The psalm prophesies Christ's birth from David's seed; vv. 16 and 27 of the Son made flesh."
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.88"]
+
+[[sources]]
+id = "augustine-civitas-dei-17-9"
+binding_index = 103
+binding_sha256 = "47d81a24e908fdc8e24c3dec3bcb47d140ad75c93ddf3da2307174805e0aceca"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.17.9"
+source_fingerprint = "sha256:0eb7097f7c7371ea43220996634f5a065bad1bcac77832bd1086391af3855410"
+locus = "De civitate Dei 17.9 (Dods), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The psalm's oath and promises are of Christ under the name of David."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.17.9"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-19"
+binding_index = 104
+binding_sha256 = "0acfeab04b152d65f51e3152070aa3a06de643f7375964c2eadc0b5c905b6330"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"
+source_fingerprint = "sha256:7a4db9c080e7b38a926a88300a8962e52b780b2f855616e2ed7f3d22ca2e4bce"
+locus = "Catena aurea on Matthew 1:19, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The views on Joseph's justice side by side. A chain: evidence for Aquinas's selection, and a lead for the works named."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-19-19"]
+
+[[sources]]
+id = "catena-aurea-matthew-1-24-25"
+binding_index = 105
+binding_sha256 = "5b9c55fcbeb19901125ac8b5c3a57d24849e9fc1943a072048465aee887df59e"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-24-25"
+source_fingerprint = "sha256:76cdd9a0edffe1140bbc3c5a5306ec2832f5d81b0eba49ce9aca2cdd17b9efb9"
+locus = "Catena aurea on Matthew 1:24-25, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Remigius on Joseph's obedience; until and first-born. A chain, as above."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.01-24-25"]
+
+[[sources]]
+id = "ambrose-in-lucam-2-1"
+binding_index = 106
+binding_sha256 = "ee8c0e059240191199fdec5cd1baa06ad4e1ab73989cc6ce22217455fee8ae9d"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"
+source_fingerprint = "sha256:1d4fb80cc6850ff9b4ccff3dcf13148a10c983f1d688adc0b366a5311b9bbece"
+locus = "Expositio in Lucam 2.1 and following, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph the just man and witness; the Lord's preference that his own origin rather than his mother's chastity be doubted. Its Catena edge is Matthew 1:18-25 with Luke."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-1"]
+
+[[sources]]
+id = "ambrose-in-lucam-3-30"
+binding_index = 107
+binding_sha256 = "eacd7f5fd58834123d4bebcb480ee5f4b6fe00d5620cd04efa59a287149e3010"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-30"
+source_fingerprint = "sha256:4f7097d20c3e79e04938d2188d6c860a4b5b9646cd2c8ae2cd0e62cd8f689e1e"
+locus = "Expositio in Lucam 3.30, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ruth in the Lord's line, a figure of the nations."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.3-30"]
+
+[[sources]]
+id = "hilary-in-matthaeum-1"
+binding_index = 108
+binding_sha256 = "1761034f453d5798ee9c414846e9ed7f9da5127d727e1786f694539e812675cb"
+source_id = "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-claude.1"
+source_fingerprint = "sha256:af898c0b919d5c19999fd1a6a478b9cb7de21908d5aaa369fe7c386b4e9d42ac"
+locus = "In Matthaeum 1, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph's descent and Mary's one tribe's; Joseph's justice and witness."
+passage_ids = ["passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-claude.1"]
+
+[[sources]]
+id = "eusebius-ad-stephanum-1"
+binding_index = 109
+binding_sha256 = "813b3a9b9963da67205676d53705bdd4cff3331187c70b19bdcc53ff5aa897f6"
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"
+source_fingerprint = "sha256:5c0d54c9ebefaa4cd8d9fec74e24acf8e150e93f83e3a364653cc6822ae40403"
+locus = "Quaestiones ad Stephanum 1, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "How Christ is David's son; Joseph struck with awe."
+passage_ids = ["passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.1"]
+
+[[sources]]
+id = "chrysostom-in-matthaeum-5"
+binding_index = 110
+binding_sha256 = "b2d2ea5f7c468651392ba79d0a5adbd568c64c3631ead4019e3889c69f3bcb7d"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-05"
+source_fingerprint = "sha256:c6644819adfeae45be43ff7b6d2ffda519e88e654bdb468048b983f495419d05"
+locus = "Hom. in Matthaeum 5, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joseph freed from suspicion; his obedience; until in v. 25; Emmanuel."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-05"]
+
+[[sources]]
+id = "bernard-missus-est-2-15"
+binding_index = 111
+binding_sha256 = "13dd2efb57a61eeb2fba1a32098f6a580d679c4e69f6e5fc43b020fe5819c671"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.15"
+source_fingerprint = "sha256:6e8749929c3d78ae9344d0e631847f69e9f2ebe2be0979836a07098f8938dfc2"
+locus = "Super Missus est 2.15, read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "If Joseph doubted, his doubt served the oracle's certainty."
+passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.15"]
+
+[[sources]]
+id = "leo-sermo-26-2"
+binding_index = 112
+binding_sha256 = "321495229dbedb4f5ffebf46e1eea0b7240276238f5b08d329fe3e3f08955711"
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.2"
+source_fingerprint = "sha256:c9718caec3c0bd1ee1444032827f6ee99cbfb32815f0358db18d5335c145aebd"
+locus = "Sermo 26.2, read whole"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Preaching on the yearly feast; it expounds no verse, so it makes no Scripture claim."
+
+[[sources]]
+id = "bernard-vigil-sermons-3"
+binding_index = 113
+binding_sha256 = "e014b54924d56c2dfc29af5a0da5cc2b75ca87c432aaac75d19b7573344c6ec5"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+locus = "In vigilia Nativitatis Domini, PL 183: s. II.6-8; s. III.4-6, the rest of III.7, and III.8-10; ss. IV and V (cols. 93-109)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "What this leaf read of the Vigil sermons beyond the passages of bindings 116-119. S. III.4-6 continues on the knowledge promised in the antiphon; III.10 names Joseph witness and guardian. Read in the tracked optical text, with only the quoted phrases checked against page images."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+]
+
+[[sources]]
+id = "honorius-gemma-animae-3-103"
+binding_index = 114
+binding_sha256 = "4dccf8aa552a99b7f683e936e47821b6cf9705dd854f695809db0344e9a41ee5"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Gemma animae III.103, De vigilia Nativitatis Domini (PL 172, optical lines 57541-57565)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Hodie this life, mane the life to come; the Collect's petition beside the Introit; the Communion of the second coming. Read in uncorrected OCR; no checked transcription or passage record exists."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }, { token = "Is", first_chapter = 40, first_verse = 5, last_chapter = 40, last_verse = 5 }]
+
+[[sources]]
+id = "sicard-mitrale-5-5-vigil"
+binding_index = 115
+binding_sha256 = "75bb1408eefc639a5692a6fc60d041956455fed30718e45d6cdebf2a405cd0b1"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale V.5, In vigilia Natalis Domini (PL 213, optical lines 15826-15960)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The same words as the Vigil's invitatory: quails and manna, the time of grace, the resurrection. Read in uncorrected OCR; no checked transcription or passage record exists."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 }]
+
+[[sources]]
+id = "bernard-vigil-3-1-3-latin"
+binding_index = 116
+binding_sha256 = "d9107b4cad97ae5cd5fee01c411bf015fc1d4cb2277fe5579220d4f041abc267"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.1-3"
+source_fingerprint = "sha256:3cee9f6f00811f6ff1d5f849a332eabef55287a45c2cb39c5a30d09b83f48030"
+locus = "In vigilia Nativitatis Domini, s. III.1-3 (PL 183 cols. 94-96), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Hodie scietis, drawn from Exodus 16:6-7 and fitted by the Church to the Vigil: the two days, and the knowledge that the Lord will come. Catena edge Exodus 16:6-7, made at source registration."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.1-3"]
+
+[[sources]]
+id = "bernard-vigil-3-7-latin"
+binding_index = 117
+binding_sha256 = "52a362ae334545f98b5f19dfe392b331b17de0c6e89c127194e38e21815cbfdf"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7-opening"
+source_fingerprint = "sha256:62319497a2addeb4047bf3dbf8fc323896fc61020b9e9b59c8f9a3b0c0bddc0b"
+locus = "In vigilia Nativitatis Domini, s. III.7, opening (PL 183 cols. 97-98)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Et mane videbitis gloriam eius: the day in the courts of the Lord. Catena edge Exodus 16:7, made at source registration."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7-opening"]
+
+[[sources]]
+id = "bernard-vigil-3-1-3-english"
+binding_index = 118
+binding_sha256 = "9529f79641c286a0ed82459a19a8df0a6c7e27ae4c8ab48607414419d01456d4"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.1-3"
+source_fingerprint = "sha256:aba96c6268804eaf39827604a075b08707c7d50f8b0e2f28d1443287f28a4be4"
+locus = "Third Sermon for Christmas Eve, first three paragraphs (Dublin 1921, pp. 328-332), read whole"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The published public-domain English of binding 116, with the same Catena edge."
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.1-3"]
+
+[[sources]]
+id = "bernard-vigil-3-7-english"
+binding_index = 119
+binding_sha256 = "2877d5043c7bf3f83827ec8982194c7b3ea8dd7a0f6a0c5cc521a4625f0ec6d6"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7-opening"
+source_fingerprint = "sha256:505857de86be100c6c7632fe2a42360a42007fa1088bfd237dcfdf52f173f60c"
+locus = "Third Sermon for Christmas Eve, the opening of the paragraph on the morning (Dublin 1921, pp. 336-337)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The published public-domain English of binding 117, with the same Catena edge."
+passage_ids = ["passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-3.7-opening"]
+
+[[sources]]
+id = "bernard-vigil-leaf-n52"
+binding_index = 120
+binding_sha256 = "df74c096eac0dfb35f0779b7e6e0f312b00e9430a850879ebd6445ed795e5cc6"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n52-36de5bf4"
+source_fingerprint = "sha256:2d8e4e80712dfdfb1137a8ebc85938c01bf6287c2e9a5626b5d70958287f10a8"
+locus = "PL 183, page image of leaf n52, cols. 93-94: s. II.5-8 and s. III.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The first of the two page images from which the checked transcription of s. III.1-3 was made (binding 116); the record derives from it. It also controls the words quoted from s. II.7, which are not admitted."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.1-3"]
+
+[[sources]]
+id = "bernard-vigil-leaf-n53"
+binding_index = 121
+binding_sha256 = "5360de925707a7ff19ca9387a7ae058fc8edb99619f672ac2525c01ccbaccbeb"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n53-7918c27c"
+source_fingerprint = "sha256:35960dda1cf7c2245839690f04a8410a58f18e9b5e7f5a73f2e66b2778c41871"
+locus = "PL 183, page image of leaf n53, cols. 95-96: s. III.1-5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "A page image used to check the transcription of s. III.1-3, admitted at binding 116, and the words quoted from III.5, which are deferred at binding 113. The image is remote and cannot carry a passage."
+missing_criteria = ["tracked-text-controller"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+]
+
+[[sources]]
+id = "bernard-vigil-leaf-n54"
+binding_index = 122
+binding_sha256 = "73d0d5087f84b1329d3ba8c2fad5be79868ebed3522c2aa22f10c17a43912826"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n54-9be4c4c0"
+source_fingerprint = "sha256:b9eab94329bc05ac8dd2d7f273afa57e3459432a1d90de7a8c3e22399fd21c16"
+locus = "PL 183, page image of leaf n54, cols. 97-98: s. III.7, opening"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The page image from which the checked transcription of the opening of s. III.7 was made (binding 117); the record derives from it."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-3.7-opening"]
+
+[[sources]]
+id = "bernard-vigil-leaf-n55"
+binding_index = 123
+binding_sha256 = "7a786f0cd9324c50df485f3a94924a0725898549f7aa60fdba08ec5017b72f32"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n55-c6ec927a"
+source_fingerprint = "sha256:a5a926ba523ac6a62ef3143eedec829d9e53f0f2c509dc14556c35dc71142f5a"
+locus = "PL 183, page image of leaf n55, cols. 99-100: s. III.8-10"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Controls the words quoted from s. III.10 on Joseph, whose sermon is deferred at binding 113. The image is remote and cannot carry a passage. A checked transcription of III.10 would be needed to admit it."
+missing_criteria = ["tracked-text-controller", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Ex", first_chapter = 16, first_verse = 6, last_chapter = 16, last_verse = 7 },
+]
+
+[[sources]]
+id = "bernard-vigil-leaf-n57"
+binding_index = 124
+binding_sha256 = "cea9afddd01af111edc94f92f38eb801daed0e999e6da01b3f6dd9586cf6c3c1"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n57-62dc3121"
+source_fingerprint = "sha256:41ceb9cc7f786a09913212b5dabf0fdbd615716d46ae8c974372225c0d4d59c8"
+locus = "PL 183, page image of leaf n57, cols. 103-104: s. IV.6-9"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Controls what this leaf reports of s. IV.7 on Emmanuel, deferred at binding 113. The image is remote and cannot carry a passage."
+missing_criteria = ["tracked-text-controller", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 1, first_verse = 23, last_chapter = 1, last_verse = 23 },
+]
+
+[[sources]]
+id = "bernard-vigil-leaf-n58"
+binding_index = 125
+binding_sha256 = "41b75d675cf365a0ac017ab567962cb73e7fc9d5af86c1d40903a3ed943d9cc2"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n58-2b790d9d"
+source_fingerprint = "sha256:bb076752fdd09dc712b6635cc2251e974b17283c0f856ed1ee24752e3d6dbbf6"
+locus = "PL 183, page image of leaf n58, cols. 105-106: s. IV.10 and s. V.1-2"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Controls the words quoted from s. V.1, preached on a responsory of the Vigil and not on an appointed verse; deferred at binding 113. The image is remote and cannot carry a passage."
+missing_criteria = ["tracked-text-controller", "verified-transcription", "passage-record", "scripture-extent"]
+
+[[sources]]
+id = "usccb-proclamation-2019"
+binding_index = 126
+binding_sha256 = "8cb3235469898ed75adf38f088f87671842b98de3e52db59cdcf2c61a11885dd"
+source_id = "artifact.united-states-conference-of-catholic-bishops.christmas-proclamation.2019-12-16-web.wayback-html-0b92d992"
+source_fingerprint = "sha256:a9919ea716f144c3fe79f1be6d8bbaf40ab00993634c84b04b2053af9263db02"
+locus = "Introduction to the Nativity proclamation, web state of 16 December 2019"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Directions for the use of the proclamation, read by context resolution. Not commentary."

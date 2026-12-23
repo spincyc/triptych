@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+provider = "claude"
+run_id = "e3dd5bd7419f92ff"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "e3dd5bd7419f92ff"
+workflow = "proper-study"
+workflow_version = 22
+standing = 4
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-inputs.toml [[elements]] key = \"gospel\" (lines 79-85); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/instance/manifest.md place 7 and the paragraph after the table (lines 54, 62-66); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 8; generated src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-table.tex and chronology-annotations.tex Gospel rows"
+problem = "The Gospel's two appointed forms (Matthew 1:1-25 longer, 1:18-25 shorter, both named by OLM no. 13 and the USCCB page) are keyed once as `gospel` with only Matthew 1:1-25 cited. The generated dossier prints 'Gospel: Matt. 1:1-15 / 1:16 / 1:17 / 1:18-25' with no longer/shorter labels. The 1:18-25 row is a chronology split for a different narrated event, not an identified shorter form. The manifest's reason, that separate keys 'would print the same dates twice', contradicts the contract. propers-three-documents.md (chronology presentation) requires 'name long and short forms and response roles explicitly' even when dates match. scripture-chronology.md requires identifying 'distinct appointed uses, including long/short alternatives' and keeping 'Separate element keys [to] retain separately appointed alternatives'. It also says 'Equal answers may share a row across appointed elements, including Gospel long/short forms', so separate keys do not duplicate dates."
+required_result = "Key the forms separately as `gospel-long` (Matthew 1:1-25, 'Gospel (longer form)') and `gospel-short` (Matthew 1:18-25, 'Gospel (shorter form)'), as the Claude pc-s54 leaf does. Apply this in chronology-inputs.toml and in every inventory record that names the element key (instance manifest, research/context.md inventory, propers/verified.md element table where it keys elements). Remove the contrary rationale from the manifest and scope section 8. Regenerate chronology.toml, chronology-table.tex and chronology-annotations.tex with --presentation orientation-v4 and confirm with --check that the shorter form is identified in the generated rows."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md Reading 1 Author evidence (lines 61-62, 'On v. 27, Christ is now excelsus apud reges terrae (s. I.27)') and its element table psalm row (line 106, 's. I.4-5, 15-17, 27-28'); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 3.2 Augustine row (line 117, 'v. 27: jam ergo factus est Christus excelsus apud reges terrae')"
+problem = "Augustine, En. in Ps. 88 s. I.27 (passage ...88-sermo-i-27) quotes vv. 27-28 together, but its whole comment expounds v. 28's 'excelsum apud reges terrae': the martyrs had not yet seen Christ 'excelsum apud reges terrae'; 'Jam ergo factus est Christus excelsus apud reges terrae'. V. 28 is not sung (the psalm is vv. 4-5, 16-17, 27, 29). The section says nothing of v. 27's content ('Pater meus es tu ... susceptor salutis meae'). The research nonetheless presents the sentence as Augustine's comment on sung v. 27, so the Father's exegesis is attached to the wrong appointed verse."
+required_result = "Correct the locus in scope section 3.2 and Reading 1: s. I.27's sentence is Augustine's comment on v. 28, a verse outside the response's sung verses. Either drop it as evidence for the sung psalm, or keep it explicitly as a comment on the omitted v. 28 beside sung v. 27. Show what, if anything, Augustine says of v. 27 itself, and adjust the Reading 1 psalm row's support (s. I.4-5, 15-17, 28 on v. 29) so that no sung verse is credited with a comment the Father made on another verse."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md inventory row 5 `second-reading` (line 139, 'Not read: ... and the clause on Saul's removal in v. 22'); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md finding 3 (lines 73-77)"
+problem = "The governing U.S. Lectionary text (USCCB Vigil readings page bible.usccb.org/bible/readings/122526-Vigil.cfm, the witness of context.md row 91 and binding 76) begins the second segment of Acts 13:22 with Saul's removal before David is raised up as king. This reviewer re-fetched the page on 16 Dec 2026, HTTP 200, 61,489 bytes, SHA-256 036621f0e108f34753b73e172254e301b677f0801cec7ce4a91b18b6b1e7e165. The byte count differs from the recorded capture because of dynamic markup, but the reading content agrees. The research says the reading omits that clause, inferring this from the Latin Ordo's joining incipit 'Et exinde suscitavit illis David'. For this en-US document the boundary claim is false, and verified.md repeats it."
+required_result = "State the second reading's v. 22 as the U.S. Lectionary reads it: the whole verse, including Saul's removal, is heard, so only vv. 18-21 and 26-41 are omitted. If the Latin Ordo's incipit is reported, verify it at its printed locus and present it as the Latin Ordo's form, explicitly distinguished from the governing U.S. text. Correct context.md row 5 and verified.md finding 3 accordingly, retaining no Lectionary wording beyond what the rights records permit."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml and src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml, against src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md lines 72, 90, 108, 112, 139, 157-161 and 252"
+problem = "Inspected witnesses are missing from the binding and disposition records. (a) The USCCB Liturgical Calendar 2026 (artifact ...liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0) was fetched, hash-matched and read at printed pp. 13 and 47 (context.md line 90) for the 24-25 December 2026 entries, but has no binding and no disposition row. (b) The Clementine Vulgate was read at Luke 3:6 (context.md line 159), which scope section 3.7 relies on for the Communion antiphon's ending, but no Luke binding exists (bindings 11-17 cover the other books only). (c) Loci are incomplete or misnumbered. Binding 1's loci omit p. 102 (Ad Missam matutinam) and the pp. 30, 37, 52, 64-67, 70 and 81 its own context names. Binding 2's loci omit OLM nos. 11, 173-174 and 200 and Praenotanda no. 124, all cited in context.md. Binding 24 (KJV) gives 'Ps.89.2-5, 16-17, 27-29', but the KJV was read at its own Psalm 89:1-4, 15-16, 26 and 28 (context.md line 160)."
+required_result = "Register the 2026 USCCB calendar as an official-control binding (restricted, metadata-only identity with hash and printed loci) and the Clementine Luke book as a boundary-check binding. Complete binding 1's and binding 2's native loci with every page and number actually read, and give binding 24 its loci in the KJV's own numbering. Add matching not-commentary disposition rows with current binding digests, and rerun the source-dispositions handoff check."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-005"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 1 'Liturgical commentators' (lines 50-52), sections 4 and 10 (lines 207-208, 302-304); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md Comparison 'No author read glosses the antiphon' (lines 373-378)"
+problem = "The library holds public-domain liturgical commentators on this Mass's shared elements, and the research did not read them. Rupert of Deutz, De divinis officiis III.13 'De officio ejusdem diei' (PL 170, artifact rupert-of-deutz ... ia-djvu-ocr-2e2ca850, about lines 4730-4770), expounds the Introit Hodie scietis (hodie = this life, in which 'scimus et credimus'; mane = the resurrection glory, when 'videbimus') and the Communion Revelabitur, joined to the manna of Exodus 16 and to Isaiah 40:5. This is close to Reading 2's knowledge-before-sight frame and Reading 3's antiphon contribution, both now marked [synthesis]. Schuster, The Sacramentary vol. 1, 'Christmas Eve' (artifact isidore-machine-text-e78f3515, about lines 19999-20150), treats Joseph's humility and the Offertory. The gap is honestly recorded as an unresolved lead."
+required_result = "Read Rupert III.13 and Schuster's Christmas Eve entry, and Guéranger if held for the Vigil. Record each commentator's element comparison and standing in scope.md under the profile's Liturgical commentators rules, and use him only for elements this formulary shares. Otherwise keep the lead with the specific reason it was not pursued, and qualify 'No author read glosses the antiphon' so that it cannot be read as a negative search result."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-006"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-inputs.toml communion-antiphon citations (lines 112-115); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 3.7 (lines 169-172) and section 7 (lines 266-267)"
+problem = "The inputs declare Isaiah 52:10 as the Communion antiphon's `identified-basis`, so the generated dossier prints a separate 'Communion Antiphon: Is. 52:10' row. Scope section 3.7 says the Septuagint of 40:5 as read in Luke 3:6 'explains the shape of the antiphon's ending better than 52:10 alone does', and section 7 calls the source of the ending undecided. The declared basis and the research's own judgment disagree."
+required_result = "Reconcile the two. Either record in scope the specific ground for treating 52:10 as the identified basis (for example, that 'Dei nostri' occurs only there, as owner finding 2 has it) while the rest of the clause follows LXX 40:5 and Luke 3:6, or withdraw the identified-basis citation. Then regenerate the chronology so the printed rows match the research's conclusion."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-007"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-annotations.tex orientation rows for 'Gospel: Matt. 1:1--15' and 'Gospel: Matt. 1:17'; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 8"
+problem = "Two generated reader rows print a bare relation, 'Narrated event', with no subject and 'Date unresolved', so the concise page will give the genealogy's main verses no orientation. Scope section 8 records this as a corpus limit. The repair lies in the shared chronology orientation corpus, not in the leaf."
+required_result = "Either obtain, under the driver's cross-provider authority, a sourced orientation subject for Matthew 1:1-15 and 1:17 in the shared chronology corpus and regenerate, or keep the limit recorded in scope section 8 and confirm that the study pages qualify the bare rows."
