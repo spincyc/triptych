@@ -208,7 +208,17 @@ class CatenaFixture(unittest.TestCase):
         )
 
     def errors(self) -> list[str]:
-        return _catena.validate(self.root)
+        """The whole register's errors, each also found by asking about its row alone."""
+        errors = _catena.validate(self.root)
+        rows = [row for row in _catena.load_edges(self.root).get("fragments") or ()
+                if isinstance(row, dict) and isinstance(row.get("passage_id"), str)]
+        names = {row["passage_id"] for row in rows}
+        for name in names:
+            def about(found):
+                return [one for one in found if name in one
+                        and not any(other in one for other in names if name in other and other != name)]
+            self.assertEqual(about(_catena.validate(self.root, passage_ids=[name])), about(errors))
+        return errors
 
 
 class EnglishVersionTests(unittest.TestCase):
@@ -2031,6 +2041,52 @@ class FragmentLociShardingTests(unittest.TestCase):
                     "src/sources/commentary/fragment-loci/Ex.yaml",
                 ],
             )
+
+    def test_rows_are_read_by_name_with_what_their_validation_consults(self) -> None:
+        import yaml
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cdir = root / "src/sources/commentary"
+            (cdir / "fragment-loci").mkdir(parents=True)
+            alias = {"author": "A", "work": "W"}
+            shared = {"token": "Ex", "first_chapter": 1}
+            shards = {
+                "Gen": [
+                    {"passage_id": "passage.a.w.la.1", "work_id": "work.a.w", "no_harvest_alias": "none",
+                     "english_versions": [{"passage_id": "passage.a.w.en.1"}]},
+                    {"passage_id": "passage.a.w.la.2", "work_id": "work.a.w", "basis": "- not a row\n- nor this"},
+                    {"passage_id": "passage.b.v.la.1", "work_id": "work.b.v"},
+                ],
+                "Ex": [
+                    {"passage_id": "passage.a.w.en.1", "work_id": "work.a.w"},
+                    {"passage_id": "passage.a.w.la.3", "work_id": "work.a.w", "work_alias": alias},
+                    {"passage_id": "passage.c.u.la.1", "work_id": "work.c.u", "extent": shared},
+                    {"passage_id": "passage.c.u.la.2", "work_id": "work.c.u", "extent": shared},
+                ],
+            }
+            for name, rows in shards.items():
+                (cdir / f"fragment-loci/{name}.yaml").write_text(
+                    yaml.safe_dump({"schema": _catena.SCHEMA, "fragments": rows}, sort_keys=False),
+                    encoding="utf-8")
+            (cdir / "fragment-loci.yaml").write_text(yaml.safe_dump({
+                "schema": _catena.SCHEMA, "numbering": "vulgate", "fragments": [],
+                "shards": ["fragment-loci/Gen.yaml", "fragment-loci/Ex.yaml"]}), encoding="utf-8")
+            whole = {row["passage_id"]: row for row in _catena.load_edges(root)["fragments"]}
+
+            def read(*names):
+                rows = _catena.edges_naming(root, names)["fragments"]
+                self.assertEqual([whole[row["passage_id"]] for row in rows], rows)
+                return [row["passage_id"] for row in rows]
+
+            # Its English version, and a row that disproves its alias claim.
+            self.assertEqual(read("passage.a.w.la.1"),
+                             ["passage.a.w.la.1", "passage.a.w.en.1", "passage.a.w.la.3"])
+            self.assertEqual(read("passage.b.v.la.1"), ["passage.b.v.la.1"])
+            self.assertEqual(read("passage.none.such"), [])
+            # A row that borrows another row's node cannot be parsed alone.
+            self.assertIn("*id001", (cdir / "fragment-loci/Ex.yaml").read_text(encoding="utf-8"))
+            self.assertEqual(read("passage.c.u.la.2"), [row["passage_id"] for row in shards["Ex"]])
 
     def test_sharded_fragment_loci_refuses_escape_duplicate_and_bad_schema(self) -> None:
         import yaml

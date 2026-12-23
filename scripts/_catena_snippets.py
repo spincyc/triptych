@@ -17,8 +17,12 @@ SCHEMA = "triptych-catena-passage-snippets/v1"
 SNIPPET_FIELDS = {"id", "start", "end", "extent", "locator", "basis"}
 
 
-def reviewed(root, sources, edges, *, passage_ids=None):
-    """Return validated code-point records and all errors, without partial use."""
+def reviewed(root, sources, edges, *, passage_ids=None, only_selected=False):
+    """Return validated code-point records and all errors, without partial use.
+
+    `only_selected` is for edges that hold only the selected parents' shards:
+    whether any other row's parent is admitted cannot be answered from them.
+    """
     import _catena
 
     path = root / PATH
@@ -52,6 +56,8 @@ def reviewed(root, sources, edges, *, passage_ids=None):
             errors.append(f"{label}: needs exactly passage_id, text_sha256, snippets")
             continue
         identifier = row["passage_id"]
+        if only_selected and (not isinstance(identifier, str) or identifier not in passage_ids):
+            continue
         if not isinstance(identifier, str) or identifier not in parents:
             errors.append(f"{label}: parent is not an admitted fragment")
             continue
