@@ -56449,11 +56449,39 @@ sections:
           option: bvm-i
           locus: "Missale Romanum 2002 digital PDF p. 111: Praefatio I de beata Maria Virgine (Et te in sollemnitate)."
       propers:
+      - name: Entrance Antiphon
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Entrance Antiphon
+      - name: Entrance Antiphon (alternative)
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Entrance Antiphon (alternative)
       - name: Collect
         incipit: Deus, qui salutis aeternae
         source: composed
         text: "Deus, qui salutis aeternae, beatae Mariae virginitate fecunda, humano generi praemia praestitisti, tribue, quaesumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere, Dominum nostrum Iesum Christum, Filium tuum. Qui tecum."
         notes: "Dated 2026-11-14 Latin admission (gap campaign p5-sanctoral-marian), superseding any statement above that no exact target Latin body is supplied: the complete body is word-identical with the public-domain Pustet 1862 unit at printed p. 30. Published in the calendar orthography with the target's pointing. Authentication of the complete 2008 altar Missal is not asserted."
+      - name: First Reading
+        takes_from:
+          mass: mary-mother-of-god
+          proper: First Reading
+      - name: Responsorial Psalm
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Responsorial Psalm
+      - name: Second Reading
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Second Reading
+      - name: Gospel Acclamation
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Gospel Acclamation
+      - name: Gospel
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Gospel
       - name: Prayer over the Offerings
         source: composed
         text_status:
@@ -56464,6 +56492,10 @@ sections:
           - kind: rights-withheld
             source_id: artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-glb-146b4963
         notes: "Biblia Clerus, https://www.clerus.org/bibliaclerusonline/en/glb.htm#fk (SOLLEMNITAS SANCTAE DEI GENETRICIS MARIAE); Prayer over the Offerings. The separately registered 2002 digital Missal confirms the prayer at artifact page 111. Correspondence with the 2008 reprint remains unverified."
+      - name: Communion Antiphon
+        takes_from:
+          mass: mary-mother-of-god
+          proper: Communion Antiphon
       - name: Prayer after Communion
         source: composed
         text_status:
@@ -56486,7 +56518,9 @@ sections:
         Circumcision of the Lord and the Octave of the Nativity, with the Marian Collect below; the
         postconciliar calendar keeps it as the Solemnity of Mary, the Holy Mother of God. The Collect
         survives the change of title; the two Prayers do not obviously belong to the same Mass. Their
-        former wording is no longer resident here.'
+        former wording is no longer resident here. Added 2026-12-23: this is the same celebration as
+        `mary-mother-of-god`, listed a second time by its fixed date. Its antiphons and readings are
+        taken from the Mass held there, and nothing is copied.'
     - key: our-lady-lourdes
       common_from:
         scope: missal-antiphons

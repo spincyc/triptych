@@ -130,6 +130,17 @@ class PostconciliarOlmPointerRecoveryTest(unittest.TestCase):
                     },
                 )
 
+    def test_the_dated_first_of_january_shows_the_whole_mass(self) -> None:
+        """The second listing keeps its own prayers and borrows everything else."""
+        dated = self.mass("mary-holy-mother-god")["propers"]
+        self.assertEqual([proper["name"] for proper in dated],
+                         [proper["name"] for proper in self.mass("mary-mother-of-god")["propers"]])
+        for proper in dated:
+            if proper["name"] not in {"Collect", "Prayer over the Offerings", "Prayer after Communion"}:
+                with self.subTest(proper=proper["name"]):
+                    self.assertEqual(proper["takes_from"],
+                                     {"mass": "mary-mother-of-god", "proper": proper["name"]})
+
     def test_the_dated_epiphany_shows_the_whole_day_mass(self) -> None:
         """The second listing keeps its own prayers and borrows everything else."""
         day = self.form("epiphany", "day")
