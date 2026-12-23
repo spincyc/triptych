@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.prayers-a5017341"
+edition_id = "edition.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text occur in the public-domain Tours Mame 1922 printing at the place its attestation row names, apart from the differences its row states."
+rights_jurisdiction = "United States"
+provenance = "Compared with both printings by the method each attestation row names. No text was taken from an uncorrected machine reading."
+retrieved = "2026-12-23"
+sha256 = "a501734140c4176d875da7b50804984949dc92df132a9928fe4248450377968a"
+byte_size = 45750
+path = "src/sources/works/triptych/pre-1955-commons-latin-projection/editions/2026-12-23-editorial-projection/artifacts/prayers-a5017341/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, regularize initials, and correct only the misprints each attestation row lists. Retain Bonn accents, pointing, orthography and the conclusion actually printed. No abbreviated conclusion is expanded. Scripture references and rubrics printed inside a chant are left out."
+indexable = true
+encoding = "utf-8"

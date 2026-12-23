@@ -35,12 +35,19 @@ masses = [
   "missa-de-s-maria-in-sabbato-4",
   "missa-de-s-maria-in-sabbato-5",
 ]
-evidence_sha256 = "4ee38a8ea80587361a0616e576465cf8f1030df3a3de7f0e28df4396bd051dbb"
-transformations = ["join printed line wraps", "regularize initials", "retain Bonn stress, ligatures, pointing and literal conclusion"]
+evidence_sha256 = "d90d6ba86f2dadb60021dd03e823bb7942d6fbd998e48767965949be2d6c4d9a"
+transformations = [
+  "join printed line wraps",
+  "regularize initials",
+  "retain Bonn stress, ligatures, pointing and literal conclusion",
+  "leave out scripture references and rubrics that the base text does not carry",
+  "write the versicle sign as the base text writes it",
+  "space the Paschal-time sign as «T. P.»",
+]
 
 [body]
 passage_id = "passage.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.prayers-69daca79"
+artifact_id = "artifact.triptych.pre-1955-commons-latin-projection.editorial-projection-2026-12-23.prayers-a5017341"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -64,7 +71,7 @@ text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-commons-review-v1.toml"
-sha256 = "03c44c69f006595e5396410bf3a9bee9a8d9428e7022f9845af5f597fd392ed0"
+sha256 = "150011e121a3a9737404b4e1c4847df5ee6deec70240c6ad2b6b88556496d73a"
 
 [[entries]]
 mass = "commune-unius-martyris-1"
@@ -1664,6 +1671,2960 @@ conclusion = "Per Dóminum."
 inherited_conclusion = "Per Dominum nostrum."
 spots_read = ["sumptis", "quaesumus"]
 
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5b8d34963dd1739949a0933d110cbefd33977b552741d89a66b3c5ec97cc70b2"
+text_sha256 = "6d2ab28e43d5fc98e5ddaaf3e8850738ced4a1d05ea606c538fc44df679c02b5"
+line = 92
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [5], PDF p. 971, right column"
+control_place = "printed p. [5], PDF p. 883, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0c087cf38c152a856f483a806d14c4a63056ca5e38cf040e08ffcacc885bfaf0"
+text_sha256 = "5ca9ed797d650b2d955cadbe9c8dcb69d251ed601a511970fd2f0cbf49b7dd98"
+line = 93
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [14], PDF p. 980, left column"
+control_place = "printed p. [14], PDF p. 892, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2559a4a8615ec155e161374509641a35a77725abad2bafebc0f323c61eed01d5"
+text_sha256 = "d91e039fdf69e1a1ec1014bd4da69b5a6c6c9e98490986ac2ee12890d854f2b1"
+line = 94
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [21], PDF p. 987, left column"
+control_place = "printed p. [22], PDF p. 900, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4cc633900b1daf81a812e1809d9a15e9f2f43b4297793e2ad12223a989d4f3ae"
+text_sha256 = "1e673db0ea6d15be6a2f46eb45f4555f550b8d73175322dc2cc740afbefd02e8"
+line = 95
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [38], PDF p. 1004, left column"
+control_place = "printed p. [40], PDF p. 918, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "80159a6116925c92337fdc5c9a2b4724245221c0fcb8e2276b099e66278e31bf"
+text_sha256 = "18ec1f6792dc6709b10c13608a333345d709fdd03b2da9f815cfc268e58135d8"
+line = 96
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [38], PDF p. 1004, right column"
+control_place = "printed p. [40], PDF p. 918, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Allelúja", "cum"]
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0880a742829a12fa7d70a13ca1132ff6dc0ac5cb90ddcf3766430a4bc47d6e0b"
+text_sha256 = "90a3e8be19478279496378df0e31e7ca0e917b33e0654fa0780d615fc39ef01b"
+line = 97
+evidence = "page-images-read"
+witness_place = "printed p. [40], PDF p. 1006, right column"
+control_place = "printed p. [42], PDF p. 920, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0880a742829a12fa7d70a13ca1132ff6dc0ac5cb90ddcf3766430a4bc47d6e0b"
+text_sha256 = "90a3e8be19478279496378df0e31e7ca0e917b33e0654fa0780d615fc39ef01b"
+line = 98
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [43], PDF p. 1009, left column"
+control_place = "printed p. [44], PDF p. 922, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Spécie"]
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fe06c9b07c3ae726576aadcb1bf67643f86e3f4d9cf16005ba1af6f1c23ba5b6"
+text_sha256 = "7016ae114cf8f9f51f9559be374ec169caf67a681a658687ebccf96b4aaba283"
+line = 99
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [45], PDF p. 1011, left column"
+control_place = "printed p. [46], PDF p. 924, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["inæstimábile"]
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "47f8f71de3136e030ee4e591abda6acbc042a30bd480e2dc2b21a75d0ca4487d"
+text_sha256 = "ea1cd3fdad778eb54f835e8feeedbd6796cbb7bd89e291454bd4870105ba4a92"
+line = 100
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [45], PDF p. 1011, left column"
+control_place = "printed p. [47], PDF p. 925, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d2fa9bc4414b267332986e65a093696c0e303e3ede4f9c51cc6fd727722ef6a1"
+text_sha256 = "b471fec2eabf87d99681acabcbfd20614d08cc776f5dada2e29e9dc9cdc1dad0"
+line = 101
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [47], PDF p. 1013, left column"
+control_place = "printed p. [49], PDF p. 927, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["eníxa", "sǽcula"]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "57141c8798dea2909608485d6c1188c58d570e62113006fe091a9527ee9c857d"
+text_sha256 = "d36c0b661f5712c967490e7bc81a306455b35e33aa8f6274c8035212a3df01d4"
+line = 102
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [47], PDF p. 1013, right column"
+control_place = "printed p. [49], PDF p. 927, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["invénta"]
+corrections = [{ printed = "invénia", read = "invénta", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7ec77678445d8ca2faddf02d10b16bcc99875e6d065e9980738116888154ba44"
+text_sha256 = "48d66e941e72192b2cea87a196ef2f85b3d383224f7c0331b4b43cc49caa6149"
+line = 103
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [47], PDF p. 1013, right column"
+control_place = "printed p. [49], PDF p. 927, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["permansísti"]
+corrections = [{ printed = "perí mansisti", read = "permansísti", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a3dfc27da4c353c5a7bb4fa3144b97696dc140e0d850f8034212c61bb66d44e8"
+text_sha256 = "1f34fe099bb386d3aff172a63633eaff98166d39952015cb699594671e766300"
+line = 104
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [48], PDF p. 1014, left column"
+control_place = "printed p. [49], PDF p. 927, right column, continuing on PDF p. 928"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "hǽreses",
+  "sola",
+  "et",
+  "hóminem",
+]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "50b7b5bc2f51bd449661eaa1630bad9781657067782b66544ff03ec7a61ba60d"
+text_sha256 = "710bdbda2929e0b90c273e8bf395c40f78a954a724f303f3fad32eae078ea2b3"
+line = 105
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [48], PDF p. 1014, left column"
+control_place = "printed p. [50], PDF p. 928, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Virga"]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b111855a2db7bae2bbae457e6c447a8c18a3d2226e8b07d5ce232ab3d4c2cd62"
+text_sha256 = "8a84535507dca217f3b880601fbb3066d00afd44536388cd3a5f781623e5665f"
+line = 106
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [48], PDF p. 1014, right column"
+control_place = "printed p. [50], PDF p. 928, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "734c9a736d71f8a3b4531cbf9605752ab568d9b0e221bf9e3634276c0e2aa6b4"
+text_sha256 = "c9b952db13a92d0dffc03ffb54d3b036d8d73807b6b5b2e76c6ec1d117c8c367"
+line = 107
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [52], PDF p. 1018, left column"
+control_place = "printed p. [54], PDF p. 932, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7083e0d7d8b0fcfa0708cfb40cfab85450b47d45cd1eb029bc930197e49ec979"
+text_sha256 = "9afa38008abb7ea3f93e274db15ff9c553e463f8b2b80065668914aa98f82d1f"
+line = 108
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [52], PDF p. 1018, left column"
+control_place = "printed p. [54], PDF p. 932, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-3"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6c394f85766647736e6d2295645895012310f5263d2f7b71d6d2e15994e40dce"
+text_sha256 = "2292ba6a2c69fc66868c5687371bbc93131bfe6658f8862b29180c61a022d934"
+line = 109
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [55], PDF p. 1021, right column"
+control_place = "printed p. [55], PDF p. 933, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽcula", "Eructávit"]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-3"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4640638e4e7b9321f1124c5bc76989fc1da15fd29c5b02368473583ecb0a9043"
+text_sha256 = "6d69242ca8d2ecacb07486aaf504e91409cd7a4b7e87b3bbdfb092980d206a22"
+line = 110
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [53], PDF p. 1019, left column"
+control_place = "printed p. [55], PDF p. 933, right column, continuing on PDF p. 934"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Allelúja", "allelúja"]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-4"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "453bdfb331b795e7445e62ee7214af18e292b1e35ea800295dee42770a329461"
+text_sha256 = "cbc6e553a1f920c9e4ed03f83651523d7115da571347c1f2ba41067dc308c741"
+line = 111
+evidence = "page-images-read"
+witness_place = "printed p. [54], PDF p. 1020, left column"
+control_place = "printed p. [56], PDF p. 934, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-4"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "65793b664459b223a64d1c7edba1ab848f967e6e14efa6d1963a94409df3bfd2"
+text_sha256 = "611b7007c6b8eb6f4f23edab6b22b5711e1c5f79f3ea6a9ddbed11b38dadca0d"
+line = 112
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [55], PDF p. 1021, left column"
+control_place = "printed p. [57], PDF p. 935, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Creatórem"]
+corrections = [{ printed = "Greatórem", read = "Creatórem", basis = "control-page-image" }]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-4"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c23ff184fe80655f5c6ad5dfce4da35ba62cd05776f4553079aab0d2766d04e4"
+text_sha256 = "6d440daa7609cd0a90bc8b94d521148a2af8ca1e7422268af8870f84be0b1e0d"
+line = 113
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [55], PDF p. 1021, left column"
+control_place = "printed p. [57], PDF p. 935, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-summorum-pontificum"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1093f90fc31d53259c59f270265b95128f08d60411698394028ec7f93cebc7eb"
+text_sha256 = "722073085d534df4557b868183b73373665caa0453fa443b006c0aa6056c9883"
+line = 114
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [57], PDF p. 1023, right column"
+control_place = "printed p. 507, PDF p. 621, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["misericórdiæ", "ejus"]
+printed_under = "the Chair of St Peter at Rome"
+
+[[entries]]
+mass = "commune-summorum-pontificum"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ca06f79e95e244c10b6ce8a1586572eab6475b241b19d50b88375d00d69efe71"
+text_sha256 = "98733dccf885f6b8f31a1a86570537e5fd4cc56bd900476f55d190d0ecefdfd3"
+line = 115
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [57], PDF p. 1023, right column"
+control_place = "printed p. 507, PDF p. 621, left column"
+conclusion = ""
+inherited_conclusion = ""
+printed_under = "the Chair of St Peter at Rome"
+
+[[entries]]
+mass = "commune-summorum-pontificum"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2f98540f34fd7c85cb57d57f29b67d67eb0425aae7186e1f8faa6c1db6325728"
+text_sha256 = "8ad3de12c0a6576f77a3fd68296c4643a198d5541c62aecb955bcf6994e774c6"
+line = 116
+evidence = "page-images-read"
+witness_place = "printed p. [58], PDF p. 1024, right column"
+control_place = "printed p. 639, PDF p. 753, left column"
+conclusion = ""
+inherited_conclusion = ""
+printed_under = "SS. Peter and Paul, 29 June"
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4ef4aee5b2e4b1e710550f2d77d607a3b2ad702b741238a409f518420e8658ab"
+text_sha256 = "62beeab62a77bfb7c482729dd6590fbebbb81b922e25ea2f29b2f16f4cfae9ec"
+line = 117
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [3], PDF p. 969, left column"
+control_place = "printed p. [3], PDF p. 881, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Státuit"]
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b63b8bd49a23fccdc45783d007cdd659dafca0e2d04e5ca116899a10d61999b1"
+text_sha256 = "886622c680fb580cfa0e0fcf2653d599bc3fd978de2c89466f73c98146667d70"
+line = 118
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [3], PDF p. 969, right column"
+control_place = "printed p. [3], PDF p. 881, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "98b94b3cfec29ea4a06f042c36c4d29066e756aeb4cc7b849fec3496a8f51965"
+text_sha256 = "7debaec56be32b0b4e88cbb3e1fd7faddf02b077985456703c153f203c675df6"
+line = 119
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [3], PDF p. 969, right column"
+control_place = "printed p. [3], PDF p. 881, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d"
+text_sha256 = "f646514a094e03a6d7fb246a85beca84849945adef33ef7bf93348e58baa1536"
+line = 120
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [3], PDF p. 969, right column, continuing on PDF p. 970"
+control_place = "printed p. [3], PDF p. 881, right column, continuing on PDF p. 882"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["eum", "Quóniam", "prævenísti"]
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3c143efa51360554bd434b2d3f1d78235f67c7928efb9403466d059ed0db65d2"
+text_sha256 = "4d8eebca7ad21478d8de7a3d25a586e0410aee1c73864304b52115fcdba1e2e3"
+line = 121
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [4], PDF p. 970, left column, continuing in the right column"
+control_place = "printed p. [4], PDF p. 882, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3848b0d998e587f9c4dac6b7d2788cff83afaee14066c319c118201e8c93d453"
+text_sha256 = "81f808112e271b07177f254319699061534c1890aba5b383e9f9d87f487955f6"
+line = 122
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [4], PDF p. 970, right column"
+control_place = "printed p. [4], PDF p. 882, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["ætérnum", "manébit"]
+
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "417db731e1a0176463e3f65f130c06b3f6d8411c017447c02e6116ddf9482ae0"
+text_sha256 = "3d5ce9b6dd56ab96c084537f0c733df2146f0c5d0e7160882bda0407a02c8535"
+line = 123
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [4], PDF p. 970, right column"
+control_place = "printed p. [4], PDF p. 882, right column, continuing on PDF p. 883"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Sacerdótes",
+  "benedícite",
+  "et",
+  "Benedícite",
+  "Dómini",
+  "Dómino",
+  "sǽcula",
+]
+
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ab1cbacaa3c909e5e17569f595fbbdb50115bac28b8fbf72f8d62b336897a7ae"
+text_sha256 = "9e630b1bbf81dd00bd01e6f77a97e543bf3c62f6d0a428345651d4ab8bdd7e42"
+line = 124
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [5], PDF p. 971, left column"
+control_place = "printed p. [5], PDF p. 883, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 125
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [21], PDF p. 987, left column"
+control_place = "printed p. [5], PDF p. 883, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "103db8047814bffd0f70e1dcf9ae8cc53eef51ff875d6b1bdd56d3ca3b62c6f3"
+text_sha256 = "9ba762d59eda8b1a660b25ab69838fa52fdd035a975fc890b8efb35e1b51afab"
+line = 126
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [5], PDF p. 971, right column, continuing on PDF p. 972"
+control_place = "printed p. [6], PDF p. 884, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "101d4b1ca59e2ac0137390eb2c260364e825080823a63d5fb598d95c38dabc50"
+text_sha256 = "cfdb9f619cef4cd3d0e8014dd578b233246cf04b2fa6c80b5a42b6834a8036ac"
+line = 127
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [6], PDF p. 972, left column"
+control_place = "printed p. [6], PDF p. 884, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fb44807fb97de9e6171ef19edfffa45cd0e10a0e70ea086c3a814d1ef56c7285"
+text_sha256 = "e397dc5312bd594ce5ff524ca86e0b189eef9360d0ec6fcdd711ef6544bb494e"
+line = 128
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [6], PDF p. 972, left column"
+control_place = "printed p. [6], PDF p. 884, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["lætábitur"]
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b0235b87e70a5281cc3190a04ad58daf85803c63ea33a0e75b22b4f8cfbaf86d"
+text_sha256 = "5101fb2b3d41726335a3a6e51dcad58906677da10b0cae81186d1ab2254569ac"
+line = 129
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [6], PDF p. 972, right column"
+control_place = "printed p. [6], PDF p. 884, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Dóminum",
+  "cupit",
+  "terra",
+  "generátio",
+]
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "19226a187408120740a864ca1cb1696303bc68801e0c75b42673f289532be08b"
+text_sha256 = "600324eb8b42d2c937915a6cbc06e60a78e93cb760ec808eb0367aa8782d6abb"
+line = 130
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [6], PDF p. 972, right column"
+control_place = "printed p. [7], PDF p. 885, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Posuísti", "super"]
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d"
+text_sha256 = "f646514a094e03a6d7fb246a85beca84849945adef33ef7bf93348e58baa1536"
+line = 131
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [7], PDF p. 973, left column"
+control_place = "printed p. [7], PDF p. 885, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["eum", "benedictiónibus"]
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "84f988f9bb1722b5c6e2c6447670a77e5b116844710c02a365724b946b8d879a"
+text_sha256 = "5b32a1bc172fb28f3ee0aabe98141e4fc6d8d07fa050a4fbe07dc595919ce657"
+line = 132
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [7], PDF p. 973, right column"
+control_place = "printed p. [7], PDF p. 885, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-3"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "69f64398f452254aec54a5a2723466228f03b338374af6677fd0b2fb617203e4"
+text_sha256 = "ad52ce5f6e6049f625d0b73cf6bdcddbc86f891d723f4afd2cf0cd0673eb5514"
+line = 133
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [7], PDF p. 973, right column"
+control_place = "printed p. [7], PDF p. 885, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8d5fbfccccd00353c323093e3d29e261f0fec97746d1f12bdbadc0b0d6b303ff"
+text_sha256 = "ff1607e6b1ded335b311f86ab44f3f34219f8b7c229282e59b66c4101f6c11ab"
+line = 134
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [7], PDF p. 973, right column, continuing on PDF p. 974"
+control_place = "printed p. [7], PDF p. 885, right column, continuing on PDF p. 886"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Lætábitur", "oratiónem", "meam"]
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "be1a5545a2aa42a8ffbbf6419308f4e5787ee75641c3407304eacf164121989a"
+text_sha256 = "930cff84c3adc41d49e4c463ea8d1bb7b90a2b9537fcab188ca291fcd80caf9b"
+line = 135
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [8], PDF p. 974, left column, continuing in the right column"
+control_place = "printed p. [8], PDF p. 886, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Dóminus", "suppónit"]
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "172b082e2891f27ed1760e8d21c1eb2ff1cd5e97facb82f77764ebb3086766f8"
+text_sha256 = "514a73afdfc25361879ef940a12c7883725ae613058e955cf9d5340c26fa34cc"
+line = 136
+evidence = "page-images-read"
+witness_place = "printed p. [8], PDF p. 974, right column"
+control_place = "printed p. [8], PDF p. 886, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 137
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [8], PDF p. 974, right column"
+control_place = "printed p. [8], PDF p. 886, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "divítiæ",
+  "domo",
+  "sǽculum",
+  "sǽculi",
+]
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fd44a5d3d63a814a072b8afafad5b19210d8d4aa53f2eb707ea67ae8f3c7d884"
+text_sha256 = "a26620c5113e3d29f74a4b560964d1b649e6a63c5c6ac372f01cb318cab0d8ce"
+line = 138
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [9], PDF p. 975, left column"
+control_place = "printed p. [9], PDF p. 887, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-unius-martyris-4"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "25f2252127984920a55084bbacd0c3618908aa46462bc5f36d1e742ad06874fe"
+text_sha256 = "08a24df83e5ddc2a3c45dccaa91e0e53809fe6fc38cb10ec19a63f7bc21b9b91"
+line = 139
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [9], PDF p. 975, left column"
+control_place = "printed p. [9], PDF p. 887, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5a003036f77d1f8a1eca2cfa42017a44293dfce436a488a219a95c69d015c460"
+text_sha256 = "f8c5a660e858e9be34cb597e40f102a27d160e2634f8e1db54f1587963ebdb39"
+line = 140
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [10], PDF p. 976, left column"
+control_place = "printed p. [10], PDF p. 888, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Intret", "Deus"]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f27100bac7c8846fe7fbc7412ee411c1a92ffacf2eefd1739ec289efd98e3ed7"
+text_sha256 = "a3ff85a723721e7a069fe9dfddc2e82d5565a8ea937c0fefac6de3fa2ca29644"
+line = 141
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [10], PDF p. 976, right column"
+control_place = "printed p. [10], PDF p. 888, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["majestáte", "Déxtera", "Dómine"]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "52dd2bfe6ce8d55b89f34c8f55bdaccfd637c79f74b772f027f4764e8829df79"
+text_sha256 = "99b9488b53c18f84fe54bb0f033afaa0f493a1063afe3e7dad34f51bbb4eed60"
+line = 142
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [10], PDF p. 976, right column"
+control_place = "printed p. [10], PDF p. 888, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Córpora", "generatiónem"]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
+text_sha256 = "5d10c0b82979e77e62f91305141d3dd174b971302184601f4875d5b4635d939a"
+line = 143
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [14], PDF p. 980, left column"
+control_place = "printed p. [10], PDF p. 888, right column, continuing on PDF p. 889"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Qui",
+  "séminant",
+  "in",
+  "lácrimis",
+  "mitténtes",
+  "sémina",
+  "exsultatióne",
+  "manípulos",
+  "suos",
+]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "767c3e2ff9190e86558572fbdc18642081c93dbb90196712079b84958927217e"
+text_sha256 = "7cb11b9e653f70cdba6486df357aff85c6471488429bacfabc48f63490b6d1b3"
+line = 144
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [11], PDF p. 977, left column, continuing in the right column"
+control_place = "printed p. [11], PDF p. 889, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0d49161665109e300455808122bcf3431c0fb6e35e0c134578f5e284549e2b87"
+text_sha256 = "948b9d0d8b4d0089d9c3e27c42b498c1a26f619e6d2ac1f6c1da4f396339b841"
+line = 145
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [11], PDF p. 977, right column"
+control_place = "printed p. [11], PDF p. 889, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0dd29e2bf9f3a70faa38ff231f37a4e7366ad07b5b1481edec9cc70bad9df832"
+text_sha256 = "ccc76bd0d2b3e67a365f545779dcb17cce09e2a1786cd5439bafbbabaa218066"
+line = 146
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [11], PDF p. 977, right column"
+control_place = "printed p. [11], PDF p. 889, right column, continuing on PDF p. 890"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Sapiéntiam",
+  "narrent",
+  "sǽculum",
+  "sǽculi",
+  "justi",
+  "in",
+]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c93ccffb09ed2cc79209ddee14a621c14f0c4dce76d2065595b999159f6ed902"
+text_sha256 = "06e59607d9a6eea1023bcbdcf3747d88c8669ffc7b4f709774502610d8493d47"
+line = 147
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [12], PDF p. 978, left column"
+control_place = "printed p. [12], PDF p. 890, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2dbcd2db9e205348d9f61431e1c7b483c874e5b290c3e5be74c6e7685fd2956e"
+text_sha256 = "b013f3489a9736a5a8ca179518017195a6ff73ccb905ee5af1cb55430331a23a"
+line = 148
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [12], PDF p. 978, left column"
+control_place = "printed p. [12], PDF p. 890, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Allelúja", "allelúja"]
+corrections = [{ printed = "alielúja", read = "allelúja", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
+text_sha256 = "5d10c0b82979e77e62f91305141d3dd174b971302184601f4875d5b4635d939a"
+line = 149
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [14], PDF p. 980, left column"
+control_place = "printed p. [12], PDF p. 890, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["autem", "exsultatióne"]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "58cae2c556b9d29b9ee87e6006110a7c1007e4e790d58ea6e3add997aece4564"
+text_sha256 = "7324b5672921c14da127dae8bd5cd6e657e8fd6ff2d36bf1a2a7e906acbda792"
+line = 150
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [13], PDF p. 979, left column"
+control_place = "printed p. [13], PDF p. 891, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9f3745d8a964bf92e37dc0d325bfd060912845900f4bba45f314576bb673359a"
+text_sha256 = "fcd25f5325f9da18da7f01b74cefc380be0079ac4e4140cb70688be7cc24e7db"
+line = 151
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [13], PDF p. 979, left column"
+control_place = "printed p. [13], PDF p. 891, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7dc24edb95430f64ca4a1dd13683c0b8fc48ffab1d63b36c8ee084c0e92292b1"
+text_sha256 = "d84f2204d4f99b8bfde558e1e6960aade8293693f8d9ec46e9670283f605fc5f"
+line = 152
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [13], PDF p. 979, left column"
+control_place = "printed p. [13], PDF p. 891, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d34feb0a34af0d9e3344a44c4d8d24d7ad6d3189e4168af9681eb5993b1c272b"
+text_sha256 = "085e8b19bdf76d603743df784d646490e3c476d761063e25b0bec61877c99473"
+line = 153
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [13], PDF p. 979, right column"
+control_place = "printed p. [13], PDF p. 891, right column, continuing on PDF p. 892"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Dóminus", "est"]
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
+text_sha256 = "5d10c0b82979e77e62f91305141d3dd174b971302184601f4875d5b4635d939a"
+line = 154
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [14], PDF p. 980, left column"
+control_place = "printed p. [14], PDF p. 892, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fdb3bf72badea2774c2fb03fa233f7553a94b0c926de5efcd9aafcd68796aaac"
+text_sha256 = "b9adea0091a38013eb8fc33db7bcd0f127be631fe3b92ff4ac1acb535f8ab011"
+line = 155
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [14], PDF p. 980, right column"
+control_place = "printed p. [14], PDF p. 892, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-plurimorum-martyrum-3"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "462e6b1761ee5ab820cf9c78ccf42dfbaa7ced60b3b75ef165a8d78aa7f082d3"
+text_sha256 = "1ed617b5919f3c2a37818fd63c5278ed8731318da75e58cd991a9c5b172b8e1e"
+line = 156
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [14], PDF p. 980, right column"
+control_place = "printed p. [14], PDF p. 892, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1847e515099102ab5b9f591e93e73db4c40ecf4f7515966569b109e2ffea570e"
+text_sha256 = "3c43cf3f90972e4c3928245c705ef66ab0ad12f7fd548fc178eef05d5925d5e8"
+line = 157
+evidence = "page-images-read"
+witness_place = "printed p. [15], PDF p. 981, right column"
+control_place = "printed p. [16], PDF p. 894, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing has \"℣. Glória.\" for the doxology."
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1911f2bce36c2d0ccbe618f83c555963bf7d49387135b735f24ac1009d7df8ec"
+text_sha256 = "f3d05239c9e41f6e06d3bdeb709ceaafc40fe411817b47b5089f867b45644b64"
+line = 158
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [16], PDF p. 982, right column"
+control_place = "printed p. [17], PDF p. 895, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Allelúja", "Posuísti"]
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d134cc0baa56ea65138fd977dcc5c3fb24e1d7028e1fc0619160c974d23ef4b0"
+text_sha256 = "bc39960684b91f61cfdb855b391b9ad4aa71c8f6a0f3e7bbee259f9f4616ea28"
+line = 159
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [17], PDF p. 983, left column"
+control_place = "printed p. [17], PDF p. 895, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1e5fe9889a604da58d307855d5fed115d4324a3c7ca4f868ecf69ab24fbfc180"
+text_sha256 = "556b8b92c917e14acf335f5fcd03903a1f9e70802e810e860f91011ad42052c3"
+line = 160
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [17], PDF p. 983, right column"
+control_place = "printed p. [17], PDF p. 895, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "99879a0571a9ba578b24095772cc2c135c4fb960faa95a453cc9fdaa69c21877"
+text_sha256 = "b2dee4bd1efedc83de381965fa4d718c6596a7f660e27f302d9524eaccf2cff2"
+line = 161
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [18], PDF p. 984, left column"
+control_place = "printed p. [18], PDF p. 896, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bdd7398d684db07b34dbfe06263ceb904aea48e9cd07084b37eaf479a39041df"
+text_sha256 = "85f33f8c262f5f551e60864c74df4d66b23867d0e9064ab8836d401a66a26803"
+line = 162
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [18], PDF p. 984, right column"
+control_place = "printed p. [19], PDF p. 897, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Pretiósa"]
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "36ff4b275141839df0eddd9c8d85a66d4d97ad289a511ff1c83b3871ecce566e"
+text_sha256 = "e163c6b6b5ef07cf59bfbb9df1fd96619bcdab60f9bb816fbcdaa6174d3a6e98"
+line = 163
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [19], PDF p. 985, left column"
+control_place = "printed p. [19], PDF p. 897, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-martyrum-tempore-paschali-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "335d032e1c8e3b3d5ba5fcf7ce0f804b66ff0a8e4ebd1a0276618cf879702df5"
+text_sha256 = "bd8247dd78a6874c8c0f2c910d306c3730bcc0267dee03ebceb678eaa2d8b256"
+line = 164
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [19], PDF p. 985, right column"
+control_place = "printed p. [20], PDF p. 898, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0739b04bf3ad663caa393cbbe878f02fedc86d6e3b7976c9f26907e9722fdd4f"
+text_sha256 = "47c59d6ca294921062a69bf8e543b301845a0f8e41399fa01eab05ca8354fa85"
+line = 165
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [20], PDF p. 986, left column"
+control_place = "printed p. [21], PDF p. 899, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Státuit", "testaméntum"]
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7ad32bedc3a07bb5f57fa4d609c5970664b86b46ccfa656d6b0f66b90262a0dd"
+text_sha256 = "cb46a8b040534a6c723c9a239006588846361ce632108aadd617112996c97e27"
+line = 166
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [20], PDF p. 986, right column, continuing on PDF p. 987"
+control_place = "printed p. [21], PDF p. 899, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "85a051055c5c4b3796d5259b7c8bbd1ea4fe2be78130f9683b00db5ca4f6bf47"
+text_sha256 = "7debaec56be32b0b4e88cbb3e1fd7faddf02b077985456703c153f203c675df6"
+line = 167
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [21], PDF p. 987, left column"
+control_place = "printed p. [22], PDF p. 900, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 168
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [21], PDF p. 987, left column"
+control_place = "printed p. [21], PDF p. 899, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fef868d9d413410bdf1c38742410c2c61cfd01855238cfdacb5d9a8a46c472b9"
+text_sha256 = "376bafb70d1b119d84172a82b1c365020b9a4bf6b5089518c9af150927e006da"
+line = 169
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [21], PDF p. 987, right column"
+control_place = "printed p. [22], PDF p. 900, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "P", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-pontificis-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
+text_sha256 = "ebbe7f3f0e8dd8be025e66d84bad0430a83446cd55aa99bb431bf9088d0922f7"
+line = 170
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [22], PDF p. 988, left column"
+control_place = "printed p. [22], PDF p. 900, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d2e43fff883195bbc5c2032442e2fe6f771663054249f46745b890ea8f59157c"
+text_sha256 = "135a420368cba7c67e9c3e44a3f86e913ade8be762ddd2983f837e475556b38a"
+line = 171
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [22], PDF p. 988, left column"
+control_place = "printed p. [23], PDF p. 901, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["índuant"]
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f5af55f10daa62af0ed1ad4153196d519f8ce20096367692f42e6105ca0de6a9"
+text_sha256 = "784d6c03f3a637f7e97b944b2d1b3ca2154b9703dff6840f9a81930ad1762ffc"
+line = 172
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [22], PDF p. 988, right column"
+control_place = "printed p. [23], PDF p. 901, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e0c992fc9e4ecc6fe9e5b4b9cca6c8c3830b1eeb4a9243e21b0de9401ca9b7aa"
+text_sha256 = "1b9ef851e9e28a356e9e153f96686ad0dec230cf8c5d9f14d10cec3b99e6e5db"
+line = 173
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [22], PDF p. 988, right column"
+control_place = "printed p. [23], PDF p. 901, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 174
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [22], PDF p. 988, right column, continuing on PDF p. 989"
+control_place = "printed p. [23], PDF p. 901, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "056d6df1e714082f4c466b30d41dc58899eac09ba4f6f515b555b08b5a2ac056"
+text_sha256 = "d23eaf094796f7d5f7d2af6e0c955e813e902905139c20f369e9a729c6a65a05"
+line = 175
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [23], PDF p. 989, left column"
+control_place = "printed p. [23], PDF p. 901, right column, continuing on PDF p. 902"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Amávit"]
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a672b8931775e3c26ac4948c5d98601b853ff9c7b42104b49785060e0e5cc6a"
+text_sha256 = "c6f85b9ed8e32a93a6779a08460780a9036dca63e63dc859081b6393339f5d7c"
+line = 176
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [23], PDF p. 989, right column"
+control_place = "printed p. [24], PDF p. 902, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "P", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-pontificis-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "80999ac661674d10ff83f29d6d1f05a864ae94987a30af690422da79dec101ba"
+text_sha256 = "3dcb91b42504e4e010967a1c2af6c400109e414fa0adc0e4a083f1d2b2412234"
+line = 177
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [23], PDF p. 989, right column"
+control_place = "printed p. [24], PDF p. 902, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "13a8f8cc4541b15694d8a1aaaadd8f99b1af5cea5c9efefa721d46f8b7c1f0ee"
+text_sha256 = "7e681a22856631fc02c6844bd94516f5475bc7079b2267ec4f91c611f88ba7d2"
+line = 178
+evidence = "page-images-read"
+witness_place = "printed p. [24], PDF p. 990, left column"
+control_place = "printed p. [25], PDF p. 903, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing has \"℣. Glória.\" for the doxology."
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
+text_sha256 = "d3ff4a32bc6259accf58b35e39791b5eba0915468dc77bd30f40b5e27361a625"
+line = 179
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [25], PDF p. 903, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d"
+text_sha256 = "e61b8d3c7ddeac77ebe70280e097fd9f52d143b9cc62103b0f5c673fd2273e5e"
+line = 180
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [26], PDF p. 904, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 181
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [25], PDF p. 903, right column, continuing on PDF p. 904"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["domo", "sǽculum"]
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f65cbb8350009f71125f9e5e4f867bda7fdd5d5a920f1e42bbe532c96e3dc37b"
+text_sha256 = "c975a2e0672008e25a354fddf9fa34e100f4b18c9b454ea8b1d7a293fe2eab2e"
+line = 182
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [24], PDF p. 990, right column, continuing on PDF p. 991"
+control_place = "printed p. [26], PDF p. 904, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Justus"]
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "14f213fe97fcef57021b2c9cf0d98de56142f0401378ded640204f1a4d69a147"
+text_sha256 = "cc5d1f0114c11502c74e128b30d3b5a981684ef86566c4c22be7f73b112a155a"
+line = 183
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [25], PDF p. 991, left column, continuing in the right column"
+control_place = "printed p. [26], PDF p. 904, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-doctorum-pontificis"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
+text_sha256 = "ebbe7f3f0e8dd8be025e66d84bad0430a83446cd55aa99bb431bf9088d0922f7"
+line = 184
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [25], PDF p. 991, right column"
+control_place = "printed p. [26], PDF p. 904, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "13a8f8cc4541b15694d8a1aaaadd8f99b1af5cea5c9efefa721d46f8b7c1f0ee"
+text_sha256 = "7e681a22856631fc02c6844bd94516f5475bc7079b2267ec4f91c611f88ba7d2"
+line = 185
+evidence = "page-images-read"
+witness_place = "printed p. [24], PDF p. 990, left column"
+control_place = "printed p. [25], PDF p. 903, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing has \"℣. Glória.\" for the doxology."
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
+text_sha256 = "d3ff4a32bc6259accf58b35e39791b5eba0915468dc77bd30f40b5e27361a625"
+line = 186
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [25], PDF p. 903, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d"
+text_sha256 = "e61b8d3c7ddeac77ebe70280e097fd9f52d143b9cc62103b0f5c673fd2273e5e"
+line = 187
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [26], PDF p. 904, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 188
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [24], PDF p. 990, right column"
+control_place = "printed p. [25], PDF p. 903, right column, continuing on PDF p. 904"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["domo", "sǽculum"]
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "14f213fe97fcef57021b2c9cf0d98de56142f0401378ded640204f1a4d69a147"
+text_sha256 = "cc5d1f0114c11502c74e128b30d3b5a981684ef86566c4c22be7f73b112a155a"
+line = 189
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [25], PDF p. 991, left column, continuing in the right column"
+control_place = "printed p. [26], PDF p. 904, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
+text_sha256 = "ebbe7f3f0e8dd8be025e66d84bad0430a83446cd55aa99bb431bf9088d0922f7"
+line = 190
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [25], PDF p. 991, right column"
+control_place = "printed p. [26], PDF p. 904, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb3ce1def3f46cb97ada3ae4996962b9e5f1b52d056a685bfc9bfa46b2802458"
+text_sha256 = "7cbc1185d17f662ecfe6fe668909e789dd3a84167758ed566b084d80a77b293d"
+line = 191
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [26], PDF p. 992, left column"
+control_place = "printed p. [27], PDF p. 905, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Os", "sapiéntiam"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d2911076c84eb45bb7f9c99c9db211ce4bc626c727ddac8aebce2c039b5ddd56"
+text_sha256 = "0684188e711a2ec454323b488ed9a7f7e475b5d37fea3b4905ac2324a8d03e58"
+line = 192
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [26], PDF p. 992, right column"
+control_place = "printed p. [28], PDF p. 906, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Ad"]
+corrections = [{ printed = "Annuntiándum", read = "Ad annuntiándum", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "04a6c3c71298e2a0a2c870d267e8f1adc5c0aeb4af116260ed250e362b43a79e"
+text_sha256 = "54771de6621b8e7060edfdd2329974e1bbc9f0bd86dada38f8a282be21288029"
+line = 193
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [26], PDF p. 992, right column, continuing on PDF p. 993"
+control_place = "printed p. [28], PDF p. 906, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "04483c33edb5f96b2a3023b738db5c4c9fefb6a8c392e12c8aec7b4c40529c3c"
+line = 194
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [27], PDF p. 993, left column"
+control_place = "printed p. [28], PDF p. 906, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f829f8fe762a61cf1cac76d6219aae0bda1e07fd144890ad0c1f51d386966ca9"
+text_sha256 = "d5dca1f577272e452176ced5646a5e17cb7dc72f73cdcdda74c12a4ecce83dfd"
+line = 195
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [27], PDF p. 993, left column"
+control_place = "printed p. [28], PDF p. 906, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Allelúja", "allelúja"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a672b8931775e3c26ac4948c5d98601b853ff9c7b42104b49785060e0e5cc6a"
+text_sha256 = "c6f85b9ed8e32a93a6779a08460780a9036dca63e63dc859081b6393339f5d7c"
+line = 196
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [27], PDF p. 993, right column"
+control_place = "printed p. [28], PDF p. 906, right column, continuing on PDF p. 907"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "P", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "80999ac661674d10ff83f29d6d1f05a864ae94987a30af690422da79dec101ba"
+text_sha256 = "3dcb91b42504e4e010967a1c2af6c400109e414fa0adc0e4a083f1d2b2412234"
+line = 197
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [27], PDF p. 993, right column"
+control_place = "printed p. [29], PDF p. 907, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7270189f89a0fa49dd0f69cc7e9335869723e12034eb844a943175569af578cb"
+text_sha256 = "4c80122c79ed09b3db63c1b609697c35576597a0937e438b8fe09b841098e813"
+line = 198
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [28], PDF p. 994, left column"
+control_place = "printed p. [29], PDF p. 907, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Justus", "Bonum"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
+text_sha256 = "d3ff4a32bc6259accf58b35e39791b5eba0915468dc77bd30f40b5e27361a625"
+line = 199
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [28], PDF p. 994, right column"
+control_place = "printed p. [29], PDF p. 907, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a2e0f5dd28b1aecfdc4553bf1275e614728e38b9043cbc8ff6d717eaf19029f5"
+text_sha256 = "dbe20c987a353d27e721a870ae932bd0eb0690b2d04364f8d74670beff275286"
+line = 200
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [28], PDF p. 994, right column"
+control_place = "printed p. [30], PDF p. 908, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 201
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [28], PDF p. 994, right column"
+control_place = "printed p. [30], PDF p. 908, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "18f68f7e7ed7453d927830b29edf1c6e07a3d32ee487ad270bba04fa4c05372a"
+text_sha256 = "d4f8787bd498dbe808e7edf89354e55feee71f6a67611d2bdf24a1670d91c29b"
+line = 202
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [28], PDF p. 994, right column"
+control_place = "printed p. [30], PDF p. 908, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Justus"]
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "676724cf179a39864b998614d67f98059178ce359a24b75ad62fb3038aec1749"
+text_sha256 = "ea4ec09b119cd9d0cbbc9631f0c194b9bf63e9cabd76140494e93a176eeb95e5"
+line = 203
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [29], PDF p. 995, left column"
+control_place = "printed p. [30], PDF p. 908, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "P", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-confessoris-non-pontificis-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "404aa84e9ac400315a54c881e98637391bbb9fb64526685451d911cf0ddef7e6"
+text_sha256 = "b04f9e2d3de0eadf3a14771bdd66110d34e5b317b92048d8e4ae4d195358d6c6"
+line = 204
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [29], PDF p. 995, right column"
+control_place = "printed p. [30], PDF p. 908, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb3ce1def3f46cb97ada3ae4996962b9e5f1b52d056a685bfc9bfa46b2802458"
+text_sha256 = "7452da9a0468d8e6e7fec8bb037687d972918b9be5977eb695cc3b60cef3a1de"
+line = 205
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [29], PDF p. 995, left column"
+control_place = "printed p. [31], PDF p. 909, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Os", "sapiéntiam"]
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e0a2f697538213e193fbdacb821467fb16a6049eafe6f450308491210bf87513"
+text_sha256 = "84ecde780626a59a6564309b8943e0843b7ce401d00c79955b3e0a5b4cc7099c"
+line = 206
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [30], PDF p. 996, left column"
+control_place = "printed p. [31], PDF p. 909, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "189aa11122c5cdffd6ccd90fdea548d52a76e0803f2752bd19afaf9fbd49b901"
+text_sha256 = "fe65abccb25c338ec1afe6053ad7387e1b44745a1ab8b87c5121acca2130132c"
+line = 207
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [30], PDF p. 996, left column"
+control_place = "printed p. [31], PDF p. 909, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
+text_sha256 = "9497b022f5efd497b6eeb257e3b3d27945cb7a8128a84c3158285d226311d6ec"
+line = 208
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [30], PDF p. 996, left column"
+control_place = "printed p. [31], PDF p. 909, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c9f8b987d71e5fa1a924d3aff9ccd4f4d38d71114e97f7f4820d2b48c2efa034"
+text_sha256 = "25e1ff4fa0d125833a6e321a0c5d9248961ed4312b5b795b6d46e8588449b9d8"
+line = 209
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [30], PDF p. 996, left column, continuing in the right column"
+control_place = "printed p. [31], PDF p. 909, right column, continuing on PDF p. 910"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Justus", "germinábit"]
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9b31537016dfda7840341ad5f35829799f43eea3e4849c956f2c3ce075124954"
+text_sha256 = "7fc16407aa4a380d73679ff598140e0b8119e788a24a26b771b5808d35e5d075"
+line = 210
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [30], PDF p. 996, right column"
+control_place = "printed p. [32], PDF p. 910, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "P", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-abbatum"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
+text_sha256 = "ebbe7f3f0e8dd8be025e66d84bad0430a83446cd55aa99bb431bf9088d0922f7"
+line = 211
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [30], PDF p. 996, right column, continuing on PDF p. 997"
+control_place = "printed p. [32], PDF p. 910, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["T", "Allelúja"]
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "197248b8319f188bf82580c306ca159b7d5b761e59e031a7789dcedfad01df3b"
+text_sha256 = "9e186cd075b57ff8f49441e611e83a451d0d7ee473ca3b43b506ae30e25f9b00"
+line = 212
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [31], PDF p. 997, left column"
+control_place = "printed p. [32], PDF p. 910, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Loquébar",
+  "Beáti",
+  "immaculáti",
+  "in",
+]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3e38448d4dc5c08c1100bdb2c25d47b060c4c1c3c459ea18f59c4467ffc87bdb"
+text_sha256 = "9ee4ba39469f811dd645fd827182075a61bb340f9be96442157805870f31e1a6"
+line = 213
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [31], PDF p. 997, right column"
+control_place = "printed p. [33], PDF p. 911, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["iniquitátem"]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8101b05d1068a2b01e530dd500638b06721489d40d03e23afdab4622f637acef"
+text_sha256 = "a0c3a2c74e7e251ec2a573c85d83796e53e43f6bd373036a475807667c73467e"
+line = 214
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [31], PDF p. 997, right column"
+control_place = "printed p. [33], PDF p. 911, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Adducéntur", "lætítia", "Allelúja"]
+corrections = [{ printed = "Adducántur", read = "Adducéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
+text_sha256 = "5273a2973dc0373bca94de13cdc9813cad0c19093dd6aebf621c341b39fc3f83"
+line = 215
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [31], PDF p. 997, right column, continuing on PDF p. 998"
+control_place = "printed p. [33], PDF p. 911, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Dilexísti", "justítiam"]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e4bdadb9f3c03f5dfe7a8e4afdbb076099731a52e7a8315a1557ed69c7670615"
+text_sha256 = "f0721d20247c10d6de0ea124cd0f66c38cb6c987fae645b5670d7142009d8d24"
+line = 216
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [32], PDF p. 998, left column"
+control_place = "printed p. [33], PDF p. 911, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["allelúja", "Adducéntur", "Regi"]
+corrections = [{ printed = "Adducántur", read = "Adducéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fcc1c1d4075127498a8230fd1e1d084b14554af972587deafc8b0f9120f746d8"
+text_sha256 = "aea91bf40344a0cba5320c7273590c550e5dddca619f815173280f2ed04b1189"
+line = 217
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [32], PDF p. 998, right column"
+control_place = "printed p. [34], PDF p. 912, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["lætítia", "adducéntur", "Dómino"]
+corrections = [{ printed = "adducántur", read = "adducéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d69b7bfc7c5df8527b11c7b03d0b02f3f4a5baf2c632c67faffdb4373dc3bcc5"
+text_sha256 = "430b44995cfb5a50478eeb30bcc67677e997c38b1fe68affbc4ce5e2b56abe5d"
+line = 218
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [32], PDF p. 998, right column"
+control_place = "printed p. [34], PDF p. 912, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["supérbi"]
+
+[[entries]]
+mass = "commune-virginum-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "914c03f2e819a499418e5fb2a5d496f63a3ab43f856573eb7603a3f349a006d0"
+text_sha256 = "2a9c36bdcb16f462c5e5f78df0404ead582d3c96368386adfeafd06a7feb9410"
+line = 219
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [33], PDF p. 999, left column"
+control_place = "printed p. [34], PDF p. 912, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Me",
+  "exspectavérunt",
+  "peccatóres",
+  "me",
+  "tua",
+  "Beáti",
+  "immaculáti",
+  "in",
+]
+corrections = [{ printed = "testimónia Jua", read = "testimónia tua", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "26e3d92093a97a168932d6f81a081c55b8028c5d05568cc1b78a3ef0fb541a90"
+text_sha256 = "d216de559e0f8e1a951059000fa061955190adfe5654142df81eaf4def2db873"
+line = 220
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [33], PDF p. 999, right column"
+control_place = "printed p. [35], PDF p. 913, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Flúminis", "lætíficat", "sanctificávit"]
+
+[[entries]]
+mass = "commune-virginum-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
+text_sha256 = "16d89387370a6888087c2372599d50ef03fa47c2b240fc08e0b662974d674af9"
+line = 221
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [33], PDF p. 999, right column"
+control_place = "printed p. [35], PDF p. 913, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Deus"]
+corrections = [{ printed = "Deui", read = "Deus", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
+text_sha256 = "7db9156187225b7b9004cc0bf0448faf424929889f712bbc8e5666f5bd10224a"
+line = 222
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [34], PDF p. 1000, left column"
+control_place = "printed p. [36], PDF p. 914, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum", "sǽculi"]
+
+[[entries]]
+mass = "commune-virginum-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f1033ca0c179a24fa0609da411339e4a8907264ce8485551cfaadd3d42e83efe"
+text_sha256 = "470081bac73f85410aaadf07bf463c2eb3ce258f46134f4a7db8f590452caa0b"
+line = 223
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [34], PDF p. 1000, right column"
+control_place = "printed p. [36], PDF p. 914, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0503cb2759b5ba9b60067e3183ffea93822267cd54540b49623c47a94046885b"
+text_sha256 = "16202db2699edca3d6f04b9f34d17464850fbef2d9013ea3057d996c90a6f66e"
+line = 224
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [35], PDF p. 1001, right column"
+control_place = "printed p. [37], PDF p. 915, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Dilexísti", "justítiam"]
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2af64d2fc42d5a7700c7c903e00b8da865319101ec46b2a427120c3befe2b5c2"
+text_sha256 = "0ee7b5b610a894aaed46074c5b6d0aa8aaa1bb7ca53b65989205ad445ddb5c09"
+line = 225
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [36], PDF p. 1002, left column"
+control_place = "printed p. [37], PDF p. 915, right column, continuing on PDF p. 916"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["et"]
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8101b05d1068a2b01e530dd500638b06721489d40d03e23afdab4622f637acef"
+text_sha256 = "ab88e1879fce4889b37ad11b8a1c70022a0423290e01713c998b67568b2c94a7"
+line = 226
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [36], PDF p. 1002, right column"
+control_place = "printed p. [38], PDF p. 916, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["lætítia", "Allelúja"]
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f5fdee22fbd5167b96d7f1c744f5287b92a60e011a4b4e52db56d335454f376f"
+text_sha256 = "526a31410b10f19b90095f465a1e99ff7c1ef2953d6f06d3129f0264ee6d2cac"
+line = 227
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [36], PDF p. 1002, left column"
+control_place = "printed p. [38], PDF p. 916, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["adducéntur"]
+corrections = [{ printed = "adducántur", read = "adducéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e4bdadb9f3c03f5dfe7a8e4afdbb076099731a52e7a8315a1557ed69c7670615"
+text_sha256 = "dfb58ce64727a916eb7b1026d08d46cd94163625936f1cad8ef1e53ac92f261b"
+line = 228
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [36], PDF p. 1002, right column"
+control_place = "printed p. [38], PDF p. 916, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a116ba39a64cbf1bcdfa635797a3609e328116f303ceee36fb16512f82cf58c"
+text_sha256 = "a32d7c999fda2a7b8184fd4e1838de970f3f4f680ebfd03b612062d4ea18ca6b"
+line = 229
+evidence = "page-images-read"
+witness_place = "printed p. [37], PDF p. 1003, left column"
+control_place = "printed p. [38], PDF p. 916, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-3"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "314289562a67a8891db745dcb30c9d1098f40a939a1a2d150b56acefb21deb31"
+text_sha256 = "ba859d2efe0349a09c0a4cd74ef07380f55738739e8c0ff3f0f775095e989156"
+line = 230
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [37], PDF p. 1003, left column"
+control_place = "printed p. [39], PDF p. 917, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "lampádibus",
+  "sponsus",
+  "óbviam",
+  "Allelúja",
+]
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a6e1a08a00b4967cb0b5485a3545747b63f0d9455f2fae237f6fbc4d08d6fbf5"
+text_sha256 = "dbc95f0fe998da66e88e8a13fcdd7a56a78cb24085d470d77c03f8a57f983635"
+line = 231
+evidence = "page-images-read"
+witness_place = "printed p. [37], PDF p. 1003, right column"
+control_place = "printed p. [39], PDF p. 917, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9009a20c465f51bb87016660da1f3034586ba47e5fd86f028dc72a8c50859ea3"
+text_sha256 = "5e3a8ba571e37745c57c9d441223dd12288e0a2fd2a4c0e541dd99a88880983f"
+line = 232
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [38], PDF p. 1004, left column"
+control_place = "printed p. [40], PDF p. 918, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "93658c059c836d633763dee2c77a4d2492887f0b75d533386dd96b357635ef62"
+text_sha256 = "c5aaba40eaccf65de7b1e925e3259a2265357aa6484cfbbf0751df61b20c0aab"
+line = 233
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [38], PDF p. 1004, left column, continuing in the right column"
+control_place = "printed p. [40], PDF p. 918, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["lætítia"]
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fcc1c1d4075127498a8230fd1e1d084b14554af972587deafc8b0f9120f746d8"
+text_sha256 = "aea91bf40344a0cba5320c7273590c550e5dddca619f815173280f2ed04b1189"
+line = 234
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [39], PDF p. 1005, left column"
+control_place = "printed p. [40], PDF p. 918, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["post", "afferéntur", "lætítia"]
+
+[[entries]]
+mass = "commune-virginum-4"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b08b675bac3947f021add13d3cf639da9274a84dd0ccd4bc73e8508a88635b95"
+text_sha256 = "add391fbe961251485a814b3e9fab667ef47bee49c053ec919f157527a8f610f"
+line = 235
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [39], PDF p. 1005, right column"
+control_place = "printed p. [40], PDF p. 918, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "914c03f2e819a499418e5fb2a5d496f63a3ab43f856573eb7603a3f349a006d0"
+text_sha256 = "99270779f53322abfebcd48e4c582a0329d103a67be19979c29bc6421d301e9d"
+line = 236
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [39], PDF p. 1005, left column"
+control_place = "printed p. [41], PDF p. 919, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Me",
+  "exspectavérunt",
+  "peccatóres",
+  "Beáti",
+  "immaculáti",
+  "in",
+]
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3e38448d4dc5c08c1100bdb2c25d47b060c4c1c3c459ea18f59c4467ffc87bdb"
+text_sha256 = "edac89fa812eb4c6146825c9aac77f30c99d40f392dcdd492c9bfa5ff955cd29"
+line = 237
+evidence = "page-images-read"
+witness_place = "printed p. [40], PDF p. 1006, left column"
+control_place = "printed p. [41], PDF p. 919, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dde076c2d6c795d10775367e19f715f90ba7878cdb14336fd6efdc21a0d03969"
+text_sha256 = "2b0eda6422d21960fda35dbca1d03c15f31c9e93ce93b7902ae493b4ab0e7652"
+line = 238
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [40], PDF p. 1006, left column"
+control_place = "printed p. [42], PDF p. 920, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Spécie"]
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
+text_sha256 = "6a4a9c474f9a4d9dfe1090f23d50b1428a296a38e5b48a794731be3371b46ec6"
+line = 239
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [40], PDF p. 1006, left column"
+control_place = "printed p. [41], PDF p. 919, right column, continuing on PDF p. 920"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["cujus", "lætítiae"]
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
+text_sha256 = "ba5ae663a1f3a033be877fde25c87aad8ab4addf1e622bc3a5e5b1c433424058"
+line = 240
+evidence = "page-images-read"
+witness_place = "printed p. [41], PDF p. 1007, left column"
+control_place = "printed p. [42], PDF p. 920, right column"
+conclusion = ""
+inherited_conclusion = ""
+variants = [{ inherited = "saeculi. (T. P. Alleluia.)", witness = "sǽculi, allelúja." }]
+
+[[entries]]
+mass = "commune-non-virginum-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "13973e143bab7a8fdf1f583b1944fde3f511c7ccd110b7a484caf6c03b1a453a"
+text_sha256 = "9c89b09d3146ac84558dec0028d100a8cc8c66b16b4c8ec6c7b148994cadf09c"
+line = 241
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [41], PDF p. 1007, left column"
+control_place = "printed p. [42], PDF p. 920, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sunt", "spólia"]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c4fa1c682764f797aaf232a2b989266f3c798169522c0ba12a452b7e8470ca3"
+text_sha256 = "e6fdd133d88a1ed0645fa3add126c0eb6c6a056989702b45086795403497c632"
+line = 242
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [41], PDF p. 1007, right column"
+control_place = "printed p. [43], PDF p. 921, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Cognóvi",
+  "quia",
+  "ǽquitas",
+  "tuo",
+  "Beáti",
+  "immaculáti",
+  "in",
+]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dbef65dfa78d7b6bbe9434b1faf4d461b9aac3fa2b88b8224c4cf4f6c573edfa"
+text_sha256 = "9c2e75c85d6f4a6d03612737263480c12184f51a93d54c7b209415940db34cec"
+line = 243
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [42], PDF p. 1008, right column"
+control_place = "printed p. [44], PDF p. 922, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["dedúcet"]
+corrections = [{ printed = "de ducet", read = "dedúcet", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dde076c2d6c795d10775367e19f715f90ba7878cdb14336fd6efdc21a0d03969"
+text_sha256 = "2b0eda6422d21960fda35dbca1d03c15f31c9e93ce93b7902ae493b4ab0e7652"
+line = 244
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [42], PDF p. 1008, right column"
+control_place = "printed p. [44], PDF p. 922, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Spécie"]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "188162ad6db71a25e09509b2f15062acb91b29bfbde6850537ff427ecefdf78a"
+text_sha256 = "e5ccebf3e4cfd0aa81d8ccddf5cb4efb19c24bf743ad53160bc065da7d96858a"
+line = 245
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [42], PDF p. 1008, right column"
+control_place = "printed p. [44], PDF p. 922, right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Christi", "præ"]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
+text_sha256 = "7db9156187225b7b9004cc0bf0448faf424929889f712bbc8e5666f5bd10224a"
+line = 246
+evidence = "page-images-read"
+witness_place = "printed p. [43], PDF p. 1009, right column"
+control_place = "printed p. [45], PDF p. 923, left column"
+conclusion = ""
+inherited_conclusion = ""
+corrections = [{ printed = "sǽculi, allelúja.", read = "sǽculi. (T. P. Allelúja.)", basis = "control-omits" }]
+
+[[entries]]
+mass = "commune-non-virginum-2"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "775fe478fd8804d474467235209cc227ec10c5a21947ba768400801d7241c496"
+text_sha256 = "ae1a07884087d4d2b498e525f027ccd6c76cd9c0e777c05751ab1b44df25e4c6"
+line = 247
+evidence = "page-images-read"
+witness_place = "printed p. [43], PDF p. 1009, right column"
+control_place = "printed p. [45], PDF p. 923, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "051ae1d6426c8308964fbe8245a484e0ae0790adb4aeba9116f1c96db59b7e39"
+text_sha256 = "45a133003d985806ce4695e439e30bd408f44126aa43cd02a4f499cc3972aba2"
+line = 248
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [44], PDF p. 1010, left column"
+control_place = "printed p. [46], PDF p. 924, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Terríbilis", "vocábitur"]
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f1c7e66fc4e71492b6de26a11b45a1d6b166bbba0c9c85827549a7162fd2a1c3"
+text_sha256 = "8955f1d780d94d3d1ecbdca50597fec029fa5b513cfcb8ee6c102582b66d1253"
+line = 249
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [45], PDF p. 1011, left column"
+control_place = "printed p. [47], PDF p. 925, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8647690a630437f1a58eb6fcff121e95b9b577c33286d53825980554b3948402"
+text_sha256 = "1af5186813380f5deb7750da9406af57671b7612a8fc4ed3bdf39c6a8b3986cf"
+line = 250
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [45], PDF p. 1011, left column"
+control_place = "printed p. [47], PDF p. 925, left column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["sǽculum"]
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9a7027013ee736753e14834f161b219deb19df7867e587a95193d14181387501"
+text_sha256 = "201b9aaaf9842566d3935433f17095e2dc78baa8ab039f6e6e14911364b41085"
+line = 251
+evidence = "page-images-read"
+witness_place = "printed p. [45], PDF p. 1011, right column"
+control_place = "printed p. [47], PDF p. 925, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-dedicationis-ecclesiae"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "63f639ed6fd82e2255a1178c9ccda8495d7b0e64b66de5c7532707d324ee1faf"
+text_sha256 = "d0f838abefd5fa3ba677c8b357a448311d5e13e8d3485c816eb96295c699c761"
+line = 252
+evidence = "page-images-read"
+witness_place = "printed p. [46], PDF p. 1012, left column"
+control_place = "printed p. [48], PDF p. 926, left column"
+conclusion = ""
+inherited_conclusion = ""
+corrections = [{ printed = "pétii", read = "petit", basis = "control-page-image" }]
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Alleluia (In Adventu)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eab80621f19d143cb54d83f9515b7c9077a3eddc79113e3949a52c84d6ff86c8"
+text_sha256 = "717cc329397c01bb4427243b3fe1f2505cbe880e881a88be89f3b9fdfbe30f0f"
+line = 253
+evidence = "page-images-read"
+witness_place = "printed p. [48], PDF p. 1014, left column"
+control_place = "printed p. [49], PDF p. 927, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "commune-festorum-bmv"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d8935e358c92164584da597f622436c71c9d89cf03f4c4e2166512e7a18e28f2"
+text_sha256 = "3dbdfd5ed7d68e5973d148aa3c5e1b10cf0d91a434104ca23bee32fd8a9ac62b"
+line = 254
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [48], PDF p. 1014, right column"
+control_place = "printed p. [50], PDF p. 928, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-1"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a36d145294da7d6796caac7e11f887b7a9c41797395534e3e051dbcd4becb5db"
+text_sha256 = "114b8b29215d5169c9740b7d1df33e1fa2f2d7272f9a4b983132a66e1ae00024"
+line = 255
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [49], PDF p. 1015, left column"
+control_place = "printed p. [50], PDF p. 928, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Roráte"]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-1"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8cb6fd3f52280c49783c05653d41a74e96f76fa9fb7acf8cc032b64993c8edae"
+text_sha256 = "afdf1d0a2a659a9b3b4df421c28c736c0aaedfb14d6c0e6732d70f645e0e1e9a"
+line = 256
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [49], PDF p. 1015, right column"
+control_place = "printed p. [51], PDF p. 929, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = ["Tóllite", "introíbit"]
+corrections = [{ printed = "introívit", read = "introíbit", basis = "control-page-image" }]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-1"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eab80621f19d143cb54d83f9515b7c9077a3eddc79113e3949a52c84d6ff86c8"
+text_sha256 = "717cc329397c01bb4427243b3fe1f2505cbe880e881a88be89f3b9fdfbe30f0f"
+line = 257
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [49], PDF p. 1015, right column"
+control_place = "printed p. [51], PDF p. 929, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-1"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dfdc8f1ffda4bcd525ddf699fd0abe81361243c61e6a4937fafc318e6dcef12b"
+text_sha256 = "906f444a255fc2cd7f0643c4410dac47fddc038ceda003790f184970b66940e7"
+line = 258
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [50], PDF p. 1016, left column"
+control_place = "printed p. [52], PDF p. 930, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-1"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b1252944f7b7cc2e9a8e328e71506be4ab28ad00d99f951e3a9bde72e3d96af3"
+text_sha256 = "94180433d9a7c11df824b9db74a22b748048c806747a7b59a045bc668b0a9925"
+line = 259
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [50], PDF p. 1016, right column"
+control_place = "printed p. [52], PDF p. 930, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-2"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "25d62eeba101f81b5757b4468eef1f2c6047933f28b82604c3e4f448234b637b"
+text_sha256 = "2aac74d349d6990db052f2a5eefdd107f1eadb7607585987abed16f9c62b4a5b"
+line = 260
+evidence = "typeset-and-scan-text-spots-read"
+witness_place = "printed p. [51], PDF p. 1017, left column"
+control_place = "printed p. [52], PDF p. 930, right column, continuing on PDF p. 931"
+conclusion = ""
+inherited_conclusion = ""
+spots_read = [
+  "Vultum",
+  "adducéntur",
+  "tibi",
+  "in",
+  "exsultatióne",
+  "Eructávit",
+]
+corrections = [{ printed = "adducántur", read = "adducéntur", basis = "control-page-image" }]
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-2"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "131bcece2d706811ce9ce1584953affa06e5d9e2adaf5142755a09f6adc7efd4"
+text_sha256 = "7f4f30f5c264db4ccb7effc08a975cc86cc5f1f9aab18c0670e5dcfa9ee425e3"
+line = 261
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [51], PDF p. 1017, right column"
+control_place = "printed p. [53], PDF p. 931, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "missa-de-s-maria-in-sabbato-5"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "dfdc8f1ffda4bcd525ddf699fd0abe81361243c61e6a4937fafc318e6dcef12b"
+text_sha256 = "906f444a255fc2cd7f0643c4410dac47fddc038ceda003790f184970b66940e7"
+line = 262
+evidence = "typeset-and-scan-text"
+witness_place = "printed p. [56], PDF p. 1022, left column"
+control_place = "printed p. [59], PDF p. 937, left column"
+conclusion = ""
+inherited_conclusion = ""
+
 [[unresolved]]
 mass = "commune-summorum-pontificum"
 form_id = "main"
@@ -1762,1884 +4723,3 @@ occurrence = 1
 base_text_sha256 = "b9e6e57fbe6ecca90b080632c6ce9e6060c9f5b17226818f5696a7a96632fbeb"
 reason = "not-in-public-domain-control"
 detail = "This Common was added in 1942; the 1922 missal has no such Mass."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5b8d34963dd1739949a0933d110cbefd33977b552741d89a66b3c5ec97cc70b2"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0c087cf38c152a856f483a806d14c4a63056ca5e38cf040e08ffcacc885bfaf0"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2559a4a8615ec155e161374509641a35a77725abad2bafebc0f323c61eed01d5"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "4cc633900b1daf81a812e1809d9a15e9f2f43b4297793e2ad12223a989d4f3ae"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "80159a6116925c92337fdc5c9a2b4724245221c0fcb8e2276b099e66278e31bf"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0880a742829a12fa7d70a13ca1132ff6dc0ac5cb90ddcf3766430a4bc47d6e0b"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0880a742829a12fa7d70a13ca1132ff6dc0ac5cb90ddcf3766430a4bc47d6e0b"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fe06c9b07c3ae726576aadcb1bf67643f86e3f4d9cf16005ba1af6f1c23ba5b6"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "47f8f71de3136e030ee4e591abda6acbc042a30bd480e2dc2b21a75d0ca4487d"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d2fa9bc4414b267332986e65a093696c0e303e3ede4f9c51cc6fd727722ef6a1"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "57141c8798dea2909608485d6c1188c58d570e62113006fe091a9527ee9c857d"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7ec77678445d8ca2faddf02d10b16bcc99875e6d065e9980738116888154ba44"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a3dfc27da4c353c5a7bb4fa3144b97696dc140e0d850f8034212c61bb66d44e8"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "50b7b5bc2f51bd449661eaa1630bad9781657067782b66544ff03ec7a61ba60d"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "b111855a2db7bae2bbae457e6c447a8c18a3d2226e8b07d5ce232ab3d4c2cd62"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "734c9a736d71f8a3b4531cbf9605752ab568d9b0e221bf9e3634276c0e2aa6b4"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7083e0d7d8b0fcfa0708cfb40cfab85450b47d45cd1eb029bc930197e49ec979"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-3"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "6c394f85766647736e6d2295645895012310f5263d2f7b71d6d2e15994e40dce"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-3"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "4640638e4e7b9321f1124c5bc76989fc1da15fd29c5b02368473583ecb0a9043"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-4"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "453bdfb331b795e7445e62ee7214af18e292b1e35ea800295dee42770a329461"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-4"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "65793b664459b223a64d1c7edba1ab848f967e6e14efa6d1963a94409df3bfd2"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-4"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c23ff184fe80655f5c6ad5dfce4da35ba62cd05776f4553079aab0d2766d04e4"
-reason = "not-collated"
-detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "commune-summorum-pontificum"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1093f90fc31d53259c59f270265b95128f08d60411698394028ec7f93cebc7eb"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-summorum-pontificum"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "ca06f79e95e244c10b6ce8a1586572eab6475b241b19d50b88375d00d69efe71"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-summorum-pontificum"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2f98540f34fd7c85cb57d57f29b67d67eb0425aae7186e1f8faa6c1db6325728"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "4ef4aee5b2e4b1e710550f2d77d607a3b2ad702b741238a409f518420e8658ab"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "b63b8bd49a23fccdc45783d007cdd659dafca0e2d04e5ca116899a10d61999b1"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "98b94b3cfec29ea4a06f042c36c4d29066e756aeb4cc7b849fec3496a8f51965"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "3c143efa51360554bd434b2d3f1d78235f67c7928efb9403466d059ed0db65d2"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "3848b0d998e587f9c4dac6b7d2788cff83afaee14066c319c118201e8c93d453"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "417db731e1a0176463e3f65f130c06b3f6d8411c017447c02e6116ddf9482ae0"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "ab1cbacaa3c909e5e17569f595fbbdb50115bac28b8fbf72f8d62b336897a7ae"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "103db8047814bffd0f70e1dcf9ae8cc53eef51ff875d6b1bdd56d3ca3b62c6f3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "101d4b1ca59e2ac0137390eb2c260364e825080823a63d5fb598d95c38dabc50"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fb44807fb97de9e6171ef19edfffa45cd0e10a0e70ea086c3a814d1ef56c7285"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "b0235b87e70a5281cc3190a04ad58daf85803c63ea33a0e75b22b4f8cfbaf86d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "19226a187408120740a864ca1cb1696303bc68801e0c75b42673f289532be08b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "84f988f9bb1722b5c6e2c6447670a77e5b116844710c02a365724b946b8d879a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-3"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "69f64398f452254aec54a5a2723466228f03b338374af6677fd0b2fb617203e4"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8d5fbfccccd00353c323093e3d29e261f0fec97746d1f12bdbadc0b0d6b303ff"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "be1a5545a2aa42a8ffbbf6419308f4e5787ee75641c3407304eacf164121989a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "172b082e2891f27ed1760e8d21c1eb2ff1cd5e97facb82f77764ebb3086766f8"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fd44a5d3d63a814a072b8afafad5b19210d8d4aa53f2eb707ea67ae8f3c7d884"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-unius-martyris-4"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "25f2252127984920a55084bbacd0c3618908aa46462bc5f36d1e742ad06874fe"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5a003036f77d1f8a1eca2cfa42017a44293dfce436a488a219a95c69d015c460"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f27100bac7c8846fe7fbc7412ee411c1a92ffacf2eefd1739ec289efd98e3ed7"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "52dd2bfe6ce8d55b89f34c8f55bdaccfd637c79f74b772f027f4764e8829df79"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "767c3e2ff9190e86558572fbdc18642081c93dbb90196712079b84958927217e"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0d49161665109e300455808122bcf3431c0fb6e35e0c134578f5e284549e2b87"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0dd29e2bf9f3a70faa38ff231f37a4e7366ad07b5b1481edec9cc70bad9df832"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c93ccffb09ed2cc79209ddee14a621c14f0c4dce76d2065595b999159f6ed902"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2dbcd2db9e205348d9f61431e1c7b483c874e5b290c3e5be74c6e7685fd2956e"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "58cae2c556b9d29b9ee87e6006110a7c1007e4e790d58ea6e3add997aece4564"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9f3745d8a964bf92e37dc0d325bfd060912845900f4bba45f314576bb673359a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7dc24edb95430f64ca4a1dd13683c0b8fc48ffab1d63b36c8ee084c0e92292b1"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d34feb0a34af0d9e3344a44c4d8d24d7ad6d3189e4168af9681eb5993b1c272b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0f58f896dc82d06a8c1ad0d719207e82168108fbb735c27c01a9d21fd15d47ca"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fdb3bf72badea2774c2fb03fa233f7553a94b0c926de5efcd9aafcd68796aaac"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-plurimorum-martyrum-3"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "462e6b1761ee5ab820cf9c78ccf42dfbaa7ced60b3b75ef165a8d78aa7f082d3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1847e515099102ab5b9f591e93e73db4c40ecf4f7515966569b109e2ffea570e"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1911f2bce36c2d0ccbe618f83c555963bf7d49387135b735f24ac1009d7df8ec"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d134cc0baa56ea65138fd977dcc5c3fb24e1d7028e1fc0619160c974d23ef4b0"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1e5fe9889a604da58d307855d5fed115d4324a3c7ca4f868ecf69ab24fbfc180"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "99879a0571a9ba578b24095772cc2c135c4fb960faa95a453cc9fdaa69c21877"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bdd7398d684db07b34dbfe06263ceb904aea48e9cd07084b37eaf479a39041df"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "36ff4b275141839df0eddd9c8d85a66d4d97ad289a511ff1c83b3871ecce566e"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-martyrum-tempore-paschali-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "335d032e1c8e3b3d5ba5fcf7ce0f804b66ff0a8e4ebd1a0276618cf879702df5"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0739b04bf3ad663caa393cbbe878f02fedc86d6e3b7976c9f26907e9722fdd4f"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7ad32bedc3a07bb5f57fa4d609c5970664b86b46ccfa656d6b0f66b90262a0dd"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "85a051055c5c4b3796d5259b7c8bbd1ea4fe2be78130f9683b00db5ca4f6bf47"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fef868d9d413410bdf1c38742410c2c61cfd01855238cfdacb5d9a8a46c472b9"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d2e43fff883195bbc5c2032442e2fe6f771663054249f46745b890ea8f59157c"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f5af55f10daa62af0ed1ad4153196d519f8ce20096367692f42e6105ca0de6a9"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "e0c992fc9e4ecc6fe9e5b4b9cca6c8c3830b1eeb4a9243e21b0de9401ca9b7aa"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "056d6df1e714082f4c466b30d41dc58899eac09ba4f6f515b555b08b5a2ac056"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2a672b8931775e3c26ac4948c5d98601b853ff9c7b42104b49785060e0e5cc6a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-pontificis-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "80999ac661674d10ff83f29d6d1f05a864ae94987a30af690422da79dec101ba"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "13a8f8cc4541b15694d8a1aaaadd8f99b1af5cea5c9efefa721d46f8b7c1f0ee"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f65cbb8350009f71125f9e5e4f867bda7fdd5d5a920f1e42bbe532c96e3dc37b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "14f213fe97fcef57021b2c9cf0d98de56142f0401378ded640204f1a4d69a147"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-pontificis"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "13a8f8cc4541b15694d8a1aaaadd8f99b1af5cea5c9efefa721d46f8b7c1f0ee"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "14f213fe97fcef57021b2c9cf0d98de56142f0401378ded640204f1a4d69a147"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-doctorum-non-pontificis"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "eb3ce1def3f46cb97ada3ae4996962b9e5f1b52d056a685bfc9bfa46b2802458"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d2911076c84eb45bb7f9c99c9db211ce4bc626c727ddac8aebce2c039b5ddd56"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "04a6c3c71298e2a0a2c870d267e8f1adc5c0aeb4af116260ed250e362b43a79e"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f829f8fe762a61cf1cac76d6219aae0bda1e07fd144890ad0c1f51d386966ca9"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2a672b8931775e3c26ac4948c5d98601b853ff9c7b42104b49785060e0e5cc6a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "80999ac661674d10ff83f29d6d1f05a864ae94987a30af690422da79dec101ba"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7270189f89a0fa49dd0f69cc7e9335869723e12034eb844a943175569af578cb"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a2e0f5dd28b1aecfdc4553bf1275e614728e38b9043cbc8ff6d717eaf19029f5"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "18f68f7e7ed7453d927830b29edf1c6e07a3d32ee487ad270bba04fa4c05372a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "676724cf179a39864b998614d67f98059178ce359a24b75ad62fb3038aec1749"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-confessoris-non-pontificis-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "404aa84e9ac400315a54c881e98637391bbb9fb64526685451d911cf0ddef7e6"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "eb3ce1def3f46cb97ada3ae4996962b9e5f1b52d056a685bfc9bfa46b2802458"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "e0a2f697538213e193fbdacb821467fb16a6049eafe6f450308491210bf87513"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "189aa11122c5cdffd6ccd90fdea548d52a76e0803f2752bd19afaf9fbd49b901"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c9f8b987d71e5fa1a924d3aff9ccd4f4d38d71114e97f7f4820d2b48c2efa034"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9b31537016dfda7840341ad5f35829799f43eea3e4849c956f2c3ce075124954"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-abbatum"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bc373a8c0d74fc9702a09cdd91ae54bac98e39862451372734e50a33b422f540"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "197248b8319f188bf82580c306ca159b7d5b761e59e031a7789dcedfad01df3b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "3e38448d4dc5c08c1100bdb2c25d47b060c4c1c3c459ea18f59c4467ffc87bdb"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8101b05d1068a2b01e530dd500638b06721489d40d03e23afdab4622f637acef"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "e4bdadb9f3c03f5dfe7a8e4afdbb076099731a52e7a8315a1557ed69c7670615"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fcc1c1d4075127498a8230fd1e1d084b14554af972587deafc8b0f9120f746d8"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d69b7bfc7c5df8527b11c7b03d0b02f3f4a5baf2c632c67faffdb4373dc3bcc5"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "914c03f2e819a499418e5fb2a5d496f63a3ab43f856573eb7603a3f349a006d0"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "26e3d92093a97a168932d6f81a081c55b8028c5d05568cc1b78a3ef0fb541a90"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f1033ca0c179a24fa0609da411339e4a8907264ce8485551cfaadd3d42e83efe"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0503cb2759b5ba9b60067e3183ffea93822267cd54540b49623c47a94046885b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2af64d2fc42d5a7700c7c903e00b8da865319101ec46b2a427120c3befe2b5c2"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8101b05d1068a2b01e530dd500638b06721489d40d03e23afdab4622f637acef"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f5fdee22fbd5167b96d7f1c744f5287b92a60e011a4b4e52db56d335454f376f"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "e4bdadb9f3c03f5dfe7a8e4afdbb076099731a52e7a8315a1557ed69c7670615"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2a116ba39a64cbf1bcdfa635797a3609e328116f303ceee36fb16512f82cf58c"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-3"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "314289562a67a8891db745dcb30c9d1098f40a939a1a2d150b56acefb21deb31"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a6e1a08a00b4967cb0b5485a3545747b63f0d9455f2fae237f6fbc4d08d6fbf5"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9009a20c465f51bb87016660da1f3034586ba47e5fd86f028dc72a8c50859ea3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "93658c059c836d633763dee2c77a4d2492887f0b75d533386dd96b357635ef62"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "fcc1c1d4075127498a8230fd1e1d084b14554af972587deafc8b0f9120f746d8"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-virginum-4"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "b08b675bac3947f021add13d3cf639da9274a84dd0ccd4bc73e8508a88635b95"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "914c03f2e819a499418e5fb2a5d496f63a3ab43f856573eb7603a3f349a006d0"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "3e38448d4dc5c08c1100bdb2c25d47b060c4c1c3c459ea18f59c4467ffc87bdb"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "dde076c2d6c795d10775367e19f715f90ba7878cdb14336fd6efdc21a0d03969"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8cbe9065f31222cd0b0c7dea285b1ab3bc1beb33cdd3e143bf624f23692bf082"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "13973e143bab7a8fdf1f583b1944fde3f511c7ccd110b7a484caf6c03b1a453a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9c4fa1c682764f797aaf232a2b989266f3c798169522c0ba12a452b7e8470ca3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "dbef65dfa78d7b6bbe9434b1faf4d461b9aac3fa2b88b8224c4cf4f6c573edfa"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "dde076c2d6c795d10775367e19f715f90ba7878cdb14336fd6efdc21a0d03969"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "188162ad6db71a25e09509b2f15062acb91b29bfbde6850537ff427ecefdf78a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0d24e5abd98c7a4a89d1fd4645b3e14ac94745b7240b8e84c757725ab677bee6"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-non-virginum-2"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "775fe478fd8804d474467235209cc227ec10c5a21947ba768400801d7241c496"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "051ae1d6426c8308964fbe8245a484e0ae0790adb4aeba9116f1c96db59b7e39"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "f1c7e66fc4e71492b6de26a11b45a1d6b166bbba0c9c85827549a7162fd2a1c3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8647690a630437f1a58eb6fcff121e95b9b577c33286d53825980554b3948402"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9a7027013ee736753e14834f161b219deb19df7867e587a95193d14181387501"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-dedicationis-ecclesiae"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "63f639ed6fd82e2255a1178c9ccda8495d7b0e64b66de5c7532707d324ee1faf"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Alleluia (In Adventu)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "eab80621f19d143cb54d83f9515b7c9077a3eddc79113e3949a52c84d6ff86c8"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "commune-festorum-bmv"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d8935e358c92164584da597f622436c71c9d89cf03f4c4e2166512e7a18e28f2"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-1"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a36d145294da7d6796caac7e11f887b7a9c41797395534e3e051dbcd4becb5db"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-1"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8cb6fd3f52280c49783c05653d41a74e96f76fa9fb7acf8cc032b64993c8edae"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-1"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "eab80621f19d143cb54d83f9515b7c9077a3eddc79113e3949a52c84d6ff86c8"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-1"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "dfdc8f1ffda4bcd525ddf699fd0abe81361243c61e6a4937fafc318e6dcef12b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-1"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "b1252944f7b7cc2e9a8e328e71506be4ab28ad00d99f951e3a9bde72e3d96af3"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-2"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "25d62eeba101f81b5757b4468eef1f2c6047933f28b82604c3e4f448234b637b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-2"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "131bcece2d706811ce9ce1584953affa06e5d9e2adaf5142755a09f6adc7efd4"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "missa-de-s-maria-in-sabbato-5"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "dfdc8f1ffda4bcd525ddf699fd0abe81361243c61e6a4937fafc318e6dcef12b"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
