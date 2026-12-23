@@ -334,8 +334,9 @@ window.Triptych = (function () {
     inlineNotice = text;
   }
 
-  // The built-in fallback stands in for a corpus that was never served. Over
-  // HTTP a failed request is a dropped connection, and must stay retryable.
+  // The built-in fallback stands in for a corpus that was never served. A page
+  // served over HTTP takes it only where a banner can say so; elsewhere a
+  // failed request is a dropped connection, and must stay retryable.
   const OPENED_FROM_DISK = window.location.protocol === 'file:';
   const RETRY_DELAY = 400;
 
@@ -349,6 +350,10 @@ window.Triptych = (function () {
       }
       return fetch(url, fetchOptions(url));
     }
+  }
+
+  function mayStandIn() {
+    return bootstrapping && (OPENED_FROM_DISK || !!document.getElementById('banner'));
   }
 
   function enterInlineMode() {
@@ -381,7 +386,7 @@ window.Triptych = (function () {
     try {
       response = await fetchWithRetry(url);
     } catch (error) {
-      if (!bootstrapping || !OPENED_FROM_DISK) {
+      if (!mayStandIn()) {
         throw new Error(url + ' could not be reached: ' + (error.message || error));
       }
       enterInlineMode();
@@ -428,7 +433,7 @@ window.Triptych = (function () {
       }));
       return response.status !== 404;
     } catch (error) {
-      if (bootstrapping && OPENED_FROM_DISK) {
+      if (mayStandIn()) {
         enterInlineMode();
         return hasInline(path);
       }

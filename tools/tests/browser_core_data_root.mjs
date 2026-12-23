@@ -5,13 +5,13 @@ import vm from 'node:vm';
 
 const source = await readFile(new URL('../../src/web/browser/shared/browser-core.js', import.meta.url), 'utf8');
 
-function load({ href, meta = '', respond }) {
+function load({ href, meta = '', respond, banner = null }) {
   const page = new URL(href);
   const fetched = [];
   const context = vm.createContext({
     window: { location: { search: page.search, hash: page.hash, pathname: page.pathname, href, protocol: page.protocol } },
     document: {
-      currentScript: null, getElementById: () => null,
+      currentScript: null, getElementById: id => id === 'banner' ? banner : null,
       querySelector: selector => meta && selector.includes('triptych-data-base') ? { getAttribute: () => meta } : null,
     },
     URL, URLSearchParams, TextEncoder, TextDecoder, Uint8Array, setTimeout,
@@ -71,4 +71,14 @@ test('a page opened from disk keeps its built-in fallback', async () => {
   const { T } = load({ href: 'file:///srv/liturgy/day.html', respond: () => { throw new TypeError('Failed to fetch'); } });
   await T.loadJSON('bibles.json').catch(() => {});
   assert.equal(T.isInline(), true);
+});
+
+test('a page that can announce its fallback says so when nothing can be reached', async () => {
+  const banner = { textContent: '', hidden: true };
+  const { T, fetched } = load({ href: page(), banner, respond: () => { throw new TypeError('Failed to fetch'); } });
+  T.setInlineNotice('This page has nothing to show.');
+  await T.loadJSON('structure/act-history/index.json').catch(() => {});
+  assert.equal(fetched.length, 2);
+  assert.equal(T.isInline(), true);
+  assert.deepEqual(banner, { textContent: 'This page has nothing to show.', hidden: false });
 });
