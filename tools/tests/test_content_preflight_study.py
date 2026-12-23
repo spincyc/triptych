@@ -207,7 +207,8 @@ class StudyPreflightTests(StudyLeaf, unittest.TestCase):
         self.assertTrue(self.check("unquoted-not-quoted", "homily")[0])
 
     def test_restricted_translation_control_stays_rejected(self):
-        library = self.root / "src/sources/works/probe"
+        library = (self.root / "src/sources/works/invented/protected/editions"
+                   / "edition/artifacts/text")
         library.mkdir(parents=True)
         source = "artifact.invented.protected-edition.text"
         (library / "artifact.toml").write_text(
