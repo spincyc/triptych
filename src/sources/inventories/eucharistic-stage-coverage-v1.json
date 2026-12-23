@@ -3,14 +3,14 @@
   "record_type": "eucharistic-book-stage-coverage-audit",
   "audit_id": "stage-coverage-v1",
   "title": "Coverage limits and next evidence for the Eucharistic book-stage chronology",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-23",
   "scope": "Coverage crosswalk of the canonical candidate inventories and stage dossiers at the input hashes below. This audit reconciles their declared evidence, witnesses and gaps; it creates no stages, transitions, local reception claims or text-completion claims.",
   "inputs": [
     {
       "id": "presentation",
       "path": "src/sources/inventories/catholic-eucharistic-history-v1.toml",
-      "sha256": "fe5dc755c13fdfeaa6d415fbf976297e7a4edaee3e437d7e286e3f8974efe4b5",
-      "byte_size": 348518
+      "sha256": "313d953d069aedda5a7805258a8c525bee1d9f1a780759c7f6efd0ddbdb55e52",
+      "byte_size": 394108
     },
     {
       "id": "eastern",
@@ -20,27 +20,27 @@
     },
     {
       "path": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
-      "sha256": "757e54cab42bfdac19c8dcf89c1d70ba2ad1879372110402ca6385a8a1f00a07",
-      "byte_size": 247282,
+      "sha256": "f68a791f5e2afd0d7035f45a805ed31976ccf956bae77d8d1c34f6819c5be3d1",
+      "byte_size": 299476,
       "id": "eastern-liturgies"
     },
     {
       "id": "dossier:alexandrian-stages",
       "path": "src/sources/inventories/eucharistic-stages/alexandrian.json",
-      "sha256": "6da0d2c8b06e7d696feee923c37583ed407ab949357d16d701ca8743ce54cdd4",
-      "byte_size": 144344
+      "sha256": "6bf61dac59a5298855926645b9e9247868686ffdf3681ae49fbd03f32e40e938",
+      "byte_size": 152428
     },
     {
       "id": "dossier:ambrosian",
       "path": "src/sources/inventories/eucharistic-stages/ambrosian.json",
-      "sha256": "5cd122d9c72a8260d33d614e798149e4b6c5decda027d6932eff6a80b513a7e4",
-      "byte_size": 101761
+      "sha256": "5fa8a3cc706c0fe8758e37ca7cfd2fa7f29d6e5c0581f4042ee23ce19c5af732",
+      "byte_size": 101528
     },
     {
       "id": "dossier:armenian-eucharistic-stages",
       "path": "src/sources/inventories/eucharistic-stages/armenian.json",
-      "sha256": "e88fe01a02e6c2d187d5bfe6860273be15aa988fad9e9e25f4104087e82af740",
-      "byte_size": 138741
+      "sha256": "ef566f5e3801cbc57138b01bd530e177f20c129ca930e8ea72c7f539fc639891",
+      "byte_size": 169129
     },
     {
       "id": "dossier:bursfelde",
@@ -51,14 +51,14 @@
     {
       "id": "dossier:byzantine-depth-2026-12",
       "path": "src/sources/inventories/eucharistic-stages/byzantine-depth-2026-12.json",
-      "sha256": "5bf98e5d55c8e52280364710db7bff72f1e9a3c2e453cd7606ede77f8556c7a4",
-      "byte_size": 175476
+      "sha256": "cc20d1348876c0d29c60c8d7fe984d0ad523241607e07d249bd492b61c857ab4",
+      "byte_size": 172333
     },
     {
       "id": "dossier:byzantine-stages",
       "path": "src/sources/inventories/eucharistic-stages/byzantine.json",
-      "sha256": "147e747966244a23c4e5b3e21a7aa72ff13c58f1e1b453fd4e9b874b665b7202",
-      "byte_size": 111916
+      "sha256": "e87d8485ba09e3878c6d3e101b5f351c830057b99e2e83c98b73dcc876368c11",
+      "byte_size": 113880
     },
     {
       "id": "dossier:canonical-orders",
@@ -69,14 +69,14 @@
     {
       "id": "dossier:central-europe-round3",
       "path": "src/sources/inventories/eucharistic-stages/central-europe-round3.json",
-      "sha256": "84520981ff81d6f0bf6d36adf29a3513da8b73e4f0aae48bc6df54eef2ef0efd",
-      "byte_size": 87878
+      "sha256": "d774ff40dfa39d0d023fa52101a31227e23fb497a229efd8f7ce6792d2d14fdd",
+      "byte_size": 89507
     },
     {
       "id": "dossier:chaldean-east-syriac",
       "path": "src/sources/inventories/eucharistic-stages/chaldean.json",
-      "sha256": "1aff460885080101afbb65394ef6ee862d0350ceef73400ae6e79be2e7bc1fd4",
-      "byte_size": 104274
+      "sha256": "4dd7912cc73c25337606656cc985b7da450a7e6a7fba97b754c6577709af4b37",
+      "byte_size": 108411
     },
     {
       "id": "dossier:cistercian-1606-1657",
@@ -87,14 +87,14 @@
     {
       "id": "dossier:early-western-round2",
       "path": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
-      "sha256": "fe572458626086d7e09b2ed1d7b4d744c05a26e745f6b926fcdae5a434cac907",
-      "byte_size": 89632
+      "sha256": "664b2ca00d571203b4951f44e0ffb06e26ae8a4287dfe1586f432953b9ed6036",
+      "byte_size": 91906
     },
     {
       "id": "dossier:eastern-expansion-2026-11",
       "path": "src/sources/inventories/eucharistic-stages/eastern-expansion-2026-11.json",
-      "sha256": "9582f423b1e2383e6710a002b34c5831e97e3cb20505bf0b91a985e52e9e2859",
-      "byte_size": 181640
+      "sha256": "7d7d6d5379c5b1d52f28b41f863085a6a4507a6e7c59ec2349edb300e974853d",
+      "byte_size": 181626
     },
     {
       "id": "dossier:eastern-local-round2",
@@ -123,8 +123,8 @@
     {
       "id": "dossier:french-local-round2",
       "path": "src/sources/inventories/eucharistic-stages/french-local-round2.json",
-      "sha256": "765b72c4d6026c82d69bdcd0c4c30981cac0fc148180cd6b0041494bda314055",
-      "byte_size": 86457
+      "sha256": "54f13d4a75cf31a78a6a70b853df7af2f236dee832537ee29050dc580b75940d",
+      "byte_size": 88145
     },
     {
       "id": "dossier:german-regional",
@@ -135,8 +135,8 @@
     {
       "id": "dossier:global-mission-regional-2026-11",
       "path": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
-      "sha256": "56dbba733cb807966bbbf7fe7f489294fa5acbb43bb10c8bb7608606dcecfd86",
-      "byte_size": 179972
+      "sha256": "0b1c45bea586f7f6afd4e1e9d90a7c7477bbff845902e0da1e16479ba5e23c68",
+      "byte_size": 177781
     },
     {
       "id": "dossier:greek-italo-local-reception",
@@ -159,26 +159,26 @@
     {
       "id": "dossier:italian-local-round2",
       "path": "src/sources/inventories/eucharistic-stages/italian-local-round2.json",
-      "sha256": "65b321c5d94d017161a7e08136984f3595db8d2aa19dc197addcff044eaf6688",
-      "byte_size": 56469
+      "sha256": "3a0c7ff9937d799dfa8631e171013c031790c2bb49118b3fd2184ac02669a607",
+      "byte_size": 54901
     },
     {
       "id": "dossier:latin-uses",
       "path": "src/sources/inventories/eucharistic-stages/latin-uses.json",
-      "sha256": "ea2d9f934a9c7d0338bf11e1f2ea30d37d9c21ee50cbf4218044d898c2925298",
-      "byte_size": 222697
+      "sha256": "2cd59b969476e9eaab87e7fe4eff36865f176bc7c93d669c4ede12cb87426005",
+      "byte_size": 228713
     },
     {
       "id": "dossier:stages-malabar",
       "path": "src/sources/inventories/eucharistic-stages/malabar.json",
-      "sha256": "85f262c12dcfd471f13959ac5dc7d7660b55de878d49fd44107ec5d699984221",
-      "byte_size": 108895
+      "sha256": "a7c829ae9a4780ee78a6a83c2bfbc0c4006217ff277e4d8a875b24b0dd4e23b1",
+      "byte_size": 138662
     },
     {
       "id": "dossier:maronite",
       "path": "src/sources/inventories/eucharistic-stages/maronite.json",
-      "sha256": "317f45170d8fba3d2b10f101f54d10ad9e6dd2a697a54294f498c0d042448864",
-      "byte_size": 115789
+      "sha256": "bef086b77b703341b38c5aa11e6f3dbaf8a7eaf40d91499c8a85dbfe1a48d655",
+      "byte_size": 117757
     },
     {
       "id": "dossier:monza-local-next",
@@ -189,20 +189,20 @@
     {
       "id": "dossier:hispano-mozarabic",
       "path": "src/sources/inventories/eucharistic-stages/mozarabic.json",
-      "sha256": "bfb09c9458fb5f82230f21ccb4365322f1555da6b8d66df4176b2ca97bfcc634",
-      "byte_size": 97055
+      "sha256": "e69bf3754e69df2e7a2527051db65b0704bff481b25fd8b1a4c50f1bf52eabe4",
+      "byte_size": 96885
     },
     {
       "id": "dossier:northern-central-regional",
       "path": "src/sources/inventories/eucharistic-stages/northern-central-regional.json",
-      "sha256": "1faaff2ed73a16ed8031a089895b04315b4aeb76b461fad582dd0cc174c840f6",
-      "byte_size": 49801
+      "sha256": "7f73a16e91861accd9ad8a7f4ffffc4e32b9e111348d9f7aa5e1fb59ec0e6edd",
+      "byte_size": 51831
     },
     {
       "id": "dossier:northwest-round2",
       "path": "src/sources/inventories/eucharistic-stages/northwest-round2.json",
-      "sha256": "8e90420e135a90aecbd9ba9e3d3a7fd3eb88fbc12c8877584f5e5733ff17c4d9",
-      "byte_size": 91531
+      "sha256": "ee0e6685ea3ec75e31a0f732145754852c7abb0d5adb30b5868d5fca9ac66370",
+      "byte_size": 90957
     },
     {
       "id": "dossier:ocso-next",
@@ -225,8 +225,8 @@
     {
       "id": "dossier:polish-historic-uses",
       "path": "src/sources/inventories/eucharistic-stages/polish-historic-uses.json",
-      "sha256": "d697a4862ff9c4c25c932fecac77214f5f32fd4ccb57d0248d94ccfecdbf2268",
-      "byte_size": 44371
+      "sha256": "fa33d28757a867274c6a5ff0918c890332c5d2890a5bc0acab5481652f94684c",
+      "byte_size": 51807
     },
     {
       "id": "dossier:ravenna-fragments",
@@ -237,8 +237,8 @@
     {
       "id": "dossier:regional-variants",
       "path": "src/sources/inventories/eucharistic-stages/regional-variants.json",
-      "sha256": "0f6d993f3dc5fdfe86ef081301d3b6b740b68c0ec9897e8cdd215d11d7170426",
-      "byte_size": 68849
+      "sha256": "ea0f2d628a81bbe46514b892f765473c17d71f0e785c82b94909ca8ae210b9b7",
+      "byte_size": 67635
     },
     {
       "id": "dossier:residual-orders-round3",
@@ -255,32 +255,32 @@
     {
       "id": "dossier:roman-stages",
       "path": "src/sources/inventories/eucharistic-stages/roman.json",
-      "sha256": "8a7d2e185d55ec220717fcba13dc3ebcff498debd497a69040947357e943f29e",
-      "byte_size": 196464
+      "sha256": "220b3ec7f19a5637a8c31a41805c19fe063f7a0bacb1e27844f3c0e97bb4f9bc",
+      "byte_size": 207070
     },
     {
       "id": "dossier:romanian-blaj",
       "path": "src/sources/inventories/eucharistic-stages/romanian-blaj.json",
-      "sha256": "ffc833585d60d80621df4698258f205d7a41482a29cc3296dbd9d8b7b5c679b5",
-      "byte_size": 39125
+      "sha256": "30f150a4ec72a94cdc40659555d96382e029c3fc90034086bf2b1fe1e1936ad1",
+      "byte_size": 40422
     },
     {
       "id": "dossier:slavonic-roman",
       "path": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
-      "sha256": "e9a1fe4b55e2012db03d638c7fdb500159efc580ed60f44c87e189cfab8a8508",
-      "byte_size": 57593
+      "sha256": "a7ef591bfc9a75838f5ac2fbb181c7aad5399df5dd1831012f1133a5941a73b1",
+      "byte_size": 58353
     },
     {
       "id": "dossier:west-syriac-stages",
       "path": "src/sources/inventories/eucharistic-stages/west-syriac.json",
-      "sha256": "30e23e1c4bcbe2ea51ae7cdcf4871a98719669eff86d39ee00ba8f638d6497f9",
-      "byte_size": 113153
+      "sha256": "2cde0d79a133f3b658aac9e198b2e0d3610989e498a2c2a38bd8a1797db81347",
+      "byte_size": 121929
     },
     {
       "id": "dossier:western-orders-2026-12",
       "path": "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json",
-      "sha256": "5f9261aef93befe4233cf89af2912085a0dc3a45b56e5617277b96506b0c9ed9",
-      "byte_size": 154887
+      "sha256": "8fbf281d7dfc1e3e8b59c6dd66ac7ee9810fa9e273e4ea272cef8b48de868297",
+      "byte_size": 149321
     },
     {
       "id": "dossier:western-originals-batch3",
@@ -291,27 +291,39 @@
     {
       "id": "dossier:western-uses-orders-2026-11",
       "path": "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json",
-      "sha256": "861ab1eb999718ab75acb001fc9cbe10c18f8abf31527f6d080876dc96238c8d",
-      "byte_size": 128901
+      "sha256": "123ea9f666cf62343332927d306f135db00e0274120b87242f44b896bf36d9b5",
+      "byte_size": 130281
     },
     {
       "id": "legacy_latin",
       "path": "src/sources/inventories/latin-missal-acts-v1.toml",
-      "sha256": "daf0fa8fd8378ce7e33d5d0723f120c6c5dd2cb7f0cb8033a81a1de3d0551ac9",
-      "byte_size": 438645
+      "sha256": "3e9a03b1848b1cd36ad0af17c018669862cf0af8e23846c6b234d3ec64c3a67a",
+      "byte_size": 581776
     },
     {
       "id": "western",
       "path": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
-      "sha256": "a239fef0fb613cb0e02d2b699145ddee0fea54e55bf167a4bf6cbf8532246f41",
-      "byte_size": 3046849
+      "sha256": "677242f407d819fc3d1d4a44bdfc0186cddbad6c5827596123b00a632addc417",
+      "byte_size": 3051119
+    },
+    {
+      "id": "dossier:byzantine-collations-2026-12",
+      "path": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+      "sha256": "6c211d376f33bc5ac2465e19b362efedffbe4a8ba10727b17c4bc6566997a8c2",
+      "byte_size": 116036
+    },
+    {
+      "id": "dossier:western-collations-2026-12",
+      "path": "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json",
+      "sha256": "ee99374202d23dbcf537b9056b40e290f0cbfb81cd638ea02285dbed827f7c03",
+      "byte_size": 96160
     }
   ],
   "count_semantics": {
     "eastern_census_slots": 23,
     "western_coverage_trajectories": 151,
     "eastern_candidates": 458,
-    "western_candidates": 1535,
+    "western_candidates": 1536,
     "presentation_groups": 233,
     "eastern_empty_candidate_slots_at_input": [
       "albanian"
@@ -8073,8 +8085,18 @@
       "dossier_id": "armenian-eucharistic-stages"
     },
     {
+      "id": "armenian-eucharistic-stages:latin-missals-in-armenian",
+      "label": "Latin-rite missals translated into Armenian (Fratres Unitores and their successors)",
+      "dossier_id": "armenian-eucharistic-stages"
+    },
+    {
       "id": "armenian-eucharistic-stages:lviv",
       "label": "Lviv Armenian manuscript reception",
+      "dossier_id": "armenian-eucharistic-stages"
+    },
+    {
+      "id": "armenian-eucharistic-stages:medieval-union",
+      "label": "Armenian acts of union with Rome before the printed books",
       "dossier_id": "armenian-eucharistic-stages"
     },
     {
@@ -8101,6 +8123,26 @@
       "id": "bursfelde-observance",
       "label": "Bursfelde Benedictine observance",
       "dossier_id": "bursfelde"
+    },
+    {
+      "id": "byzantine-collations-2026-12:czech-language",
+      "label": "Czech-language Byzantine Divine Liturgy",
+      "dossier_id": "byzantine-collations-2026-12"
+    },
+    {
+      "id": "byzantine-collations-2026-12:italo-greek-historic",
+      "label": "Italo-Greek churches and monasteries of southern Italy and Sicily, 13th–16th century",
+      "dossier_id": "byzantine-collations-2026-12"
+    },
+    {
+      "id": "byzantine-collations-2026-12:mukachevo-uzhhorod",
+      "label": "Eparchy of Mukachevo and the Union of Uzhhorod (Subcarpathian Ruthenians)",
+      "dossier_id": "byzantine-collations-2026-12"
+    },
+    {
+      "id": "byzantine-collations-2026-12:slavonic-printed-ancestry",
+      "label": "Slavonic printed sluzhebnyky before the Catholic printings, 1519–1604",
+      "dossier_id": "byzantine-collations-2026-12"
     },
     {
       "id": "byzantine-depth-2026-12:patristic-byzantine",
@@ -9458,6 +9500,36 @@
       "dossier_id": "west-syriac-stages"
     },
     {
+      "id": "western-collations-2026-12:bangor",
+      "label": "Use of Bangor",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
+      "id": "western-collations-2026-12:crosier",
+      "label": "Crosier use",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
+      "id": "western-collations-2026-12:lateran-basilica",
+      "label": "Lateran basilica use",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
+      "id": "western-collations-2026-12:lincoln",
+      "label": "Use of Lincoln",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
+      "id": "western-collations-2026-12:roman-first-plenary-missals",
+      "label": "First full missals",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
+      "id": "western-collations-2026-12:roman-orders-of-mass",
+      "label": "Roman orders of Mass before the curial missal",
+      "dossier_id": "western-collations-2026-12"
+    },
+    {
       "id": "westminster-local-missal",
       "label": "Westminster Abbey missal",
       "dossier_id": "northwest-round2"
@@ -9524,10 +9596,10 @@
           "label": "Ethiopian Orthodox Ge’ez Mäṣḥafä Qəddase manuscripts"
         }
       ],
-      "documented_stage_count": 26,
+      "documented_stage_count": 27,
       "provisional_stage_count": 1,
       "text_coverage_counts": {
-        "not-transcribed": 24,
+        "not-transcribed": 25,
         "partial": 3
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -9567,12 +9639,20 @@
         {
           "id": "armenian-eucharistic-stages:apostolic",
           "label": "Armenian Apostolic textual witnesses"
+        },
+        {
+          "id": "armenian-eucharistic-stages:medieval-union",
+          "label": "Armenian acts of union with Rome before the printed books"
+        },
+        {
+          "id": "armenian-eucharistic-stages:latin-missals-in-armenian",
+          "label": "Latin-rite missals translated into Armenian (Fratres Unitores and their successors)"
         }
       ],
-      "documented_stage_count": 27,
+      "documented_stage_count": 38,
       "provisional_stage_count": 2,
       "text_coverage_counts": {
-        "not-transcribed": 25,
+        "not-transcribed": 36,
         "partial": 4
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -9595,10 +9675,37 @@
       "title": "Bursfelde Benedictine missal: bounded 1498 and 1518 book states"
     },
     {
+      "dossier_id": "byzantine-collations-2026-12",
+      "title": "Byzantine Catholic liturgies: collated text changes, missing acts and declared gaps (December 2026 review)",
+      "documented_stage_count": 20,
+      "provisional_stage_count": 0,
+      "text_coverage_counts": {
+        "not-transcribed": 20
+      },
+      "traditions": [
+        {
+          "id": "byzantine-collations-2026-12:italo-greek-historic",
+          "label": "Italo-Greek churches and monasteries of southern Italy and Sicily, 13th–16th century"
+        },
+        {
+          "id": "byzantine-collations-2026-12:slavonic-printed-ancestry",
+          "label": "Slavonic printed sluzhebnyky before the Catholic printings, 1519–1604"
+        },
+        {
+          "id": "byzantine-collations-2026-12:mukachevo-uzhhorod",
+          "label": "Eparchy of Mukachevo and the Union of Uzhhorod (Subcarpathian Ruthenians)"
+        },
+        {
+          "id": "byzantine-collations-2026-12:czech-language",
+          "label": "Czech-language Byzantine Divine Liturgy"
+        }
+      ]
+    },
+    {
       "dossier_id": "byzantine-depth-2026-12",
       "title": "Byzantine Catholic depth & breadth dossier: Patristic–Renaissance strata and all 14 sui iuris Churches (2026-12)",
-      "documented_stage_count": 54,
-      "provisional_stage_count": 3,
+      "documented_stage_count": 52,
+      "provisional_stage_count": 5,
       "text_coverage_counts": {
         "not-transcribed": 57
       },
@@ -9752,10 +9859,10 @@
           "label": "Chaldean Catholic recension"
         }
       ],
-      "documented_stage_count": 17,
+      "documented_stage_count": 19,
       "provisional_stage_count": 0,
       "text_coverage_counts": {
-        "not-transcribed": 15,
+        "not-transcribed": 17,
         "partial": 2
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -9814,8 +9921,8 @@
           "label": "Insular Roman-type medieval missal controls (Drummond, Corpus, Rosslyn)"
         }
       ],
-      "documented_stage_count": 19,
-      "provisional_stage_count": 1,
+      "documented_stage_count": 18,
+      "provisional_stage_count": 2,
       "text_coverage_counts": {
         "not-transcribed": 17,
         "partial": 3
@@ -10389,8 +10496,8 @@
     },
     {
       "dossier_id": "global-mission-regional-2026-11",
-      "documented_stage_count": 24,
-      "provisional_stage_count": 10,
+      "documented_stage_count": 23,
+      "provisional_stage_count": 11,
       "text_coverage_counts": {
         "not-transcribed": 34
       },
@@ -10603,10 +10710,10 @@
           "label": "Pre-Diamper St. Thomas Christian East Syriac manuscript tradition"
         }
       ],
-      "documented_stage_count": 17,
+      "documented_stage_count": 26,
       "provisional_stage_count": 1,
       "text_coverage_counts": {
-        "not-transcribed": 16,
+        "not-transcribed": 25,
         "partial": 2
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -10620,10 +10727,10 @@
           "label": "Maronite Antiochene Qurbono"
         }
       ],
-      "documented_stage_count": 15,
+      "documented_stage_count": 17,
       "provisional_stage_count": 2,
       "text_coverage_counts": {
-        "not-transcribed": 15,
+        "not-transcribed": 17,
         "partial": 2
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -10877,8 +10984,8 @@
     {
       "dossier_id": "polish-historic-uses",
       "title": "Historic Polish Latin Diocesan Uses (Wrocław, Kraków, Gniezno, Poznań, Płock, Warmia)",
-      "documented_stage_count": 15,
-      "provisional_stage_count": 0,
+      "documented_stage_count": 13,
+      "provisional_stage_count": 2,
       "text_coverage_counts": {
         "not-transcribed": 15
       },
@@ -11046,11 +11153,11 @@
           "label": "Postconciliar Latin Roman Missal"
         }
       ],
-      "documented_stage_count": 36,
+      "documented_stage_count": 37,
       "provisional_stage_count": 2,
       "text_coverage_counts": {
         "not-transcribed": 35,
-        "partial": 3
+        "partial": 4
       },
       "status": "canonical-bounded-dossier-snapshot",
       "title": "Roman missal states: bounded book and component revisions"
@@ -11107,20 +11214,55 @@
           "label": "Shared West Syriac (Antiochene-Jerusalem) patristic, medieval, and pre-reunion witnesses"
         }
       ],
-      "documented_stage_count": 22,
-      "provisional_stage_count": 1,
+      "documented_stage_count": 24,
+      "provisional_stage_count": 3,
       "text_coverage_counts": {
-        "not-transcribed": 19,
+        "not-transcribed": 23,
         "partial": 4
       },
       "status": "canonical-bounded-dossier-snapshot",
       "title": "Syriac Catholic and Syro-Malankara Eucharistic book states"
     },
     {
+      "dossier_id": "western-collations-2026-12",
+      "title": "Western gaps and corrections found in the December 2026 cold review",
+      "documented_stage_count": 22,
+      "provisional_stage_count": 1,
+      "text_coverage_counts": {
+        "not-transcribed": 23
+      },
+      "traditions": [
+        {
+          "id": "western-collations-2026-12:roman-orders-of-mass",
+          "label": "Roman orders of Mass before the curial missal"
+        },
+        {
+          "id": "western-collations-2026-12:roman-first-plenary-missals",
+          "label": "First full missals"
+        },
+        {
+          "id": "western-collations-2026-12:lateran-basilica",
+          "label": "Lateran basilica use"
+        },
+        {
+          "id": "western-collations-2026-12:crosier",
+          "label": "Crosier use"
+        },
+        {
+          "id": "western-collations-2026-12:bangor",
+          "label": "Use of Bangor"
+        },
+        {
+          "id": "western-collations-2026-12:lincoln",
+          "label": "Use of Lincoln"
+        }
+      ]
+    },
+    {
       "dossier_id": "western-orders-2026-12",
       "title": "Western Religious Order Liturgical Rites — Promulgations, Editions, Revisions, and Transitions Expansion (2026-12-08)",
-      "documented_stage_count": 21,
-      "provisional_stage_count": 4,
+      "documented_stage_count": 20,
+      "provisional_stage_count": 5,
       "text_coverage_counts": {
         "not-transcribed": 25
       },
@@ -11169,8 +11311,8 @@
     },
     {
       "dossier_id": "western-uses-orders-2026-11",
-      "documented_stage_count": 27,
-      "provisional_stage_count": 6,
+      "documented_stage_count": 29,
+      "provisional_stage_count": 4,
       "text_coverage_counts": {
         "not-transcribed": 33
       },
@@ -11294,6 +11436,7 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
+          "byzantine-collations-2026-12",
           "byzantine-depth-2026-12",
           "byzantine-stages",
           "eastern-expansion-2026-11"
@@ -11319,7 +11462,14 @@
           "byzantine-depth-2026-12:ruthenian-ordo-1944",
           "byzantine-depth-2026-12:ugcc-service-book-2024",
           "byzantine-depth-2026-12:belarusian-polotsk-suppression-1839",
-          "byzantine-depth-2026-12:belarusian-apostolic-admin-2023"
+          "byzantine-depth-2026-12:belarusian-apostolic-admin-2023",
+          "byzantine-collations-2026-12:pochaiv-1734",
+          "byzantine-collations-2026-12:pochaiv-1778",
+          "byzantine-collations-2026-12:przemysl-1840",
+          "byzantine-collations-2026-12:ruthenian-chapters-1661-1667",
+          "byzantine-collations-2026-12:lviv-liturgikon-1929",
+          "byzantine-collations-2026-12:roman-principles-1938",
+          "byzantine-collations-2026-12:ukrainian-synodal-english-1988"
         ],
         "assigned_family": "Ruthenian Slavonic books and Roman revision",
         "scope": "selected source-book stages; not all Byzantine Churches",
@@ -11328,7 +11478,7 @@
           "eastern-expansion-2026-11:belarusian-nadson-2005"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 22
+          "not-transcribed": 29
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -11502,6 +11652,7 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
+          "byzantine-collations-2026-12",
           "byzantine-depth-2026-12",
           "byzantine-stages",
           "eastern-expansion-2026-11"
@@ -11531,14 +11682,21 @@
           "byzantine-depth-2026-12:krizevci-marca-union-1611",
           "byzantine-depth-2026-12:krizevci-charitas-illa-1777",
           "byzantine-depth-2026-12:krizevci-ljubljana-1933-booklet",
-          "byzantine-depth-2026-12:serbia-ruski-krstur-eparchy-2018"
+          "byzantine-depth-2026-12:serbia-ruski-krstur-eparchy-2018",
+          "byzantine-collations-2026-12:pochaiv-1734",
+          "byzantine-collations-2026-12:pochaiv-1778",
+          "byzantine-collations-2026-12:przemysl-1840",
+          "byzantine-collations-2026-12:ruthenian-chapters-1661-1667",
+          "byzantine-collations-2026-12:lviv-liturgikon-1929",
+          "byzantine-collations-2026-12:roman-principles-1938",
+          "byzantine-collations-2026-12:ukrainian-synodal-english-1988"
         ],
         "assigned_family": "Ruthenian Slavonic books and Roman revision",
         "scope": "selected source-book stages; not all Byzantine Churches",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 25
+          "not-transcribed": 32
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -11648,13 +11806,14 @@
           "byzantine-stages:greek1738",
           "byzantine-depth-2026-12:doucas-rome-1526",
           "byzantine-depth-2026-12:goar-paris-1647",
-          "byzantine-depth-2026-12:greek-constantinople-1911",
           "byzantine-depth-2026-12:greek-athens-exarchate-1932"
         ],
         "assigned_family": "Roman Greek Euchologion",
         "scope": "Selected Roman Greek source-book states and a bounded Athens service programme are documented; receiving celebrant editions remain unverified. Bounded local components and received-language evidence; full receiving celebrant books and earlier chronology remain open.",
         "reception_limit": "Book witness or permission scope is no broader than each cited source. A mapped stage does not establish use in every locality or first implementation.",
-        "provisional_stage_ids": [],
+        "provisional_stage_ids": [
+          "byzantine-depth-2026-12:greek-constantinople-1911"
+        ],
         "text_coverage_counts": {
           "not-transcribed": 7,
           "partial": 3
@@ -12365,6 +12524,7 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
+          "byzantine-collations-2026-12",
           "byzantine-depth-2026-12",
           "byzantine-stages",
           "regional-variants"
@@ -12387,14 +12547,21 @@
           "byzantine-stages:ugcc-ordo-obligation-2006",
           "byzantine-depth-2026-12:union-of-brest-1595-1596",
           "byzantine-depth-2026-12:synod-of-zamosc-1720-1724",
-          "byzantine-depth-2026-12:ugcc-service-book-2024"
+          "byzantine-depth-2026-12:ugcc-service-book-2024",
+          "byzantine-collations-2026-12:pochaiv-1734",
+          "byzantine-collations-2026-12:pochaiv-1778",
+          "byzantine-collations-2026-12:przemysl-1840",
+          "byzantine-collations-2026-12:ruthenian-chapters-1661-1667",
+          "byzantine-collations-2026-12:lviv-liturgikon-1929",
+          "byzantine-collations-2026-12:roman-principles-1938",
+          "byzantine-collations-2026-12:ukrainian-synodal-english-1988"
         ],
         "assigned_family": "Ruthenian Slavonic books and Roman revision",
         "scope": "Includes the approved Pittsburgh English regional books alongside selected Ruthenian source books; source-language parentage and individual parish uptake remain separate.",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 18
+          "not-transcribed": 25
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -12509,6 +12676,7 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
+          "byzantine-collations-2026-12",
           "byzantine-depth-2026-12",
           "byzantine-stages"
         ],
@@ -12534,14 +12702,22 @@
           "byzantine-depth-2026-12:slovak-restoration-1968-liturgikon-1976-1986",
           "byzantine-depth-2026-12:slovak-chrysostom-approval-1997",
           "byzantine-depth-2026-12:slovak-basil-presanctified-approval-2004",
-          "byzantine-depth-2026-12:slovak-metropolitan-2008"
+          "byzantine-depth-2026-12:slovak-metropolitan-2008",
+          "byzantine-collations-2026-12:pochaiv-1734",
+          "byzantine-collations-2026-12:pochaiv-1778",
+          "byzantine-collations-2026-12:przemysl-1840",
+          "byzantine-collations-2026-12:ruthenian-chapters-1661-1667",
+          "byzantine-collations-2026-12:lviv-liturgikon-1929",
+          "byzantine-collations-2026-12:roman-principles-1938",
+          "byzantine-collations-2026-12:slovak-liturgikon-1986",
+          "byzantine-collations-2026-12:ukrainian-synodal-english-1988"
         ],
         "assigned_family": "Ruthenian Slavonic books and Roman revision",
         "scope": "selected source-book stages; not all Byzantine Churches",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 22
+          "not-transcribed": 30
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -12643,6 +12819,7 @@
       "dossier_coverage": {
         "status": "selected-stages-available",
         "dossier_ids": [
+          "byzantine-collations-2026-12",
           "byzantine-depth-2026-12",
           "byzantine-stages"
         ],
@@ -12663,14 +12840,21 @@
           "byzantine-depth-2026-12:ruthenian-ordo-1944",
           "byzantine-depth-2026-12:ugcc-service-book-2024",
           "byzantine-depth-2026-12:union-of-brest-1595-1596",
-          "byzantine-depth-2026-12:synod-of-zamosc-1720-1724"
+          "byzantine-depth-2026-12:synod-of-zamosc-1720-1724",
+          "byzantine-collations-2026-12:pochaiv-1734",
+          "byzantine-collations-2026-12:pochaiv-1778",
+          "byzantine-collations-2026-12:przemysl-1840",
+          "byzantine-collations-2026-12:ruthenian-chapters-1661-1667",
+          "byzantine-collations-2026-12:lviv-liturgikon-1929",
+          "byzantine-collations-2026-12:roman-principles-1938",
+          "byzantine-collations-2026-12:ukrainian-synodal-english-1988"
         ],
         "assigned_family": "Ruthenian Slavonic books and Roman revision",
         "scope": "Selected shared Ruthenian source books, bounded Lviv extracts, seminary reception testimony in 1942 and UGCC obligation for the complementary 1953 Ordo affirmed in 2006. Local use and a Church-wide norm are separate claims.",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 17
+          "not-transcribed": 24
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -12989,7 +13173,8 @@
           "alexandrian-stages-coptic1898",
           "alexandrian-stages-coptic1971",
           "alexandrian-stages-coptic1990-basil-revision",
-          "alexandrian-stages-coptic1895-christi-domini"
+          "alexandrian-stages-coptic1895-christi-domini",
+          "alexandrian-stages-florence1442"
         ],
         "assigned_family": "Coptic Catholic Euchologion",
         "scope": "Selected Coptic Catholic printed states; collateral Coptic manuscripts and all Ge’ez books remain separately identified.",
@@ -12998,7 +13183,7 @@
           "alexandrian-stages-coptic1741-vicariate"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 5,
+          "not-transcribed": 6,
           "partial": 1
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -13330,7 +13515,10 @@
           "armenian-eucharistic-stages:mekhitar-sanlazzaro-1717",
           "armenian-eucharistic-stages:synod-rome-1911",
           "armenian-eucharistic-stages:lviv-torosowicz-1630-1635",
-          "armenian-eucharistic-stages:lviv-theatine-1664-1681"
+          "armenian-eucharistic-stages:lviv-theatine-1664-1681",
+          "armenian-eucharistic-stages:lviv-before-union",
+          "armenian-eucharistic-stages:lviv-synod1689",
+          "armenian-eucharistic-stages:lviv-1723"
         ],
         "assigned_family": "Armenian Catholic book states; Lviv Armenian manuscript reception",
         "scope": "selected Armenian source-book stages",
@@ -13339,7 +13527,7 @@
           "armenian-eucharistic-stages:ardzivian-1742"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 11,
+          "not-transcribed": 14,
           "partial": 4
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -13485,7 +13673,9 @@
           "maronite-jounieh1959",
           "maronite-qannubin1596",
           "maronite-sharar-pre1594",
-          "maronite-lebanon1736"
+          "maronite-lebanon1736",
+          "maronite-innocent1215",
+          "maronite-english2012"
         ],
         "assigned_family": "Maronite Antiochene Qurbono",
         "scope": "Selected manuscript and printed states, experimental books and the 2003–2006 synod’s book-use prescriptions; the latter are not a new whole-book textual edition.",
@@ -13495,7 +13685,7 @@
           "maronite-sharar2008-booklet"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 15,
+          "not-transcribed": 17,
           "partial": 2
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -13648,16 +13838,19 @@
           "west-syriac-stages-mosul1887-calendar",
           "west-syriac-stages-akhijian1662",
           "west-syriac-stages-jarweh1783",
-          "west-syriac-stages-sharfeh1888-synod"
+          "west-syriac-stages-sharfeh1888-synod",
+          "west-syriac-stages-florence1444"
         ],
         "assigned_family": "Syriac Catholic deacon and server books; Syriac Catholic celebrant missal",
         "scope": "selected Syriac and Malankara stages",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [
-          "west-syriac-stages-hayek1978-simplified"
+          "west-syriac-stages-hayek1978-simplified",
+          "west-syriac-stages-musa2003",
+          "west-syriac-stages-mosul2015"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 9,
+          "not-transcribed": 12,
           "partial": 4
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -13783,14 +13976,15 @@
           "eastern-expansion-2026-11:malankara-malayalam-1966",
           "eastern-expansion-2026-11:malankara-takso-1987",
           "eastern-expansion-2026-11:malankara-synod-2006-2007-taksa",
-          "west-syriac-stages-malankara2012-english"
+          "west-syriac-stages-malankara2012-english",
+          "west-syriac-stages-malankara2023-english"
         ],
         "assigned_family": "Syro-Malankara Catholic",
         "scope": "selected Syriac and Malankara stages",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 9
+          "not-transcribed": 10
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -13924,14 +14118,15 @@
           "chaldean-east-syriac:mosul1936-reset",
           "chaldean-east-syriac:baghdad1971",
           "chaldean-east-syriac:sulaqa1553",
-          "chaldean-east-syriac:pcpcu2001-guidelines"
+          "chaldean-east-syriac:pcpcu2001-guidelines",
+          "chaldean-east-syriac:cyprus1445"
         ],
         "assigned_family": "Chaldean Catholic recension",
         "scope": "selected Chaldean source-book stages",
         "reception_limit": "Mapped stages concern identified source books or relevant recensions. This crosswalk does not create a local adoption or continuous-use claim.",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 9,
+          "not-transcribed": 10,
           "partial": 2
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -14131,7 +14326,14 @@
           "stages-malabar-raza-1985-1986",
           "stages-malabar-short-1968",
           "stages-malabar-diamper-1599",
-          "stages-malabar-piusxii-1957"
+          "stages-malabar-piusxii-1957",
+          "stages-malabar-theodore-2013",
+          "stages-malabar-propria-2005",
+          "stages-malabar-feast-texts-2009",
+          "stages-malabar-lectionary-2013",
+          "stages-malabar-great-week-2025",
+          "stages-malabar-uniform-notice-2024",
+          "stages-malabar-settlement-2025"
         ],
         "assigned_family": "Syro-Malabar Eucharistic books",
         "scope": "selected Syro-Malabar source-book stages",
@@ -14140,7 +14342,7 @@
           "stages-malabar-typica-2003"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 15,
+          "not-transcribed": 22,
           "partial": 2
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -14431,12 +14633,13 @@
           "early-western-round2-trento",
           "early-western-round2-padua",
           "global-mission-regional-2026-11:carthage-patristic-253-419",
-          "early-western-round2-rheinau30",
           "early-western-round2-gregorian-ottob313",
           "early-western-round2-gregorian-reg337"
         ],
         "scope": "Selected bounded book states and earlier dossier stages; no continuous chronology or full regional adoption is established.",
-        "provisional_stage_ids": [],
+        "provisional_stage_ids": [
+          "early-western-round2-rheinau30"
+        ],
         "text_coverage_counts": {
           "not-transcribed": 9,
           "partial": 2
@@ -14866,6 +15069,7 @@
         "dossier_ids": [
           "global-mission-regional-2026-11",
           "roman-stages",
+          "western-collations-2026-12",
           "western-uses-orders-2026-11"
         ],
         "stage_ids": [
@@ -14880,7 +15084,8 @@
           "global-mission-regional-2026-11:mexico-espinosa-1561",
           "roman-stages-1570",
           "global-mission-regional-2026-11:mexico-guadalupe-1754",
-          "global-mission-regional-2026-11:mexico-council-1585"
+          "global-mission-regional-2026-11:mexico-council-1585",
+          "western-collations-2026-12:roman-printed-1481-1561"
         ],
         "assigned_family": "Roman-curial missal and ceremonial witnesses",
         "scope": "selected Roman source-book stages; earlier sacramentary corpus not presumed covered",
@@ -14888,7 +15093,7 @@
           "roman-stages-haymo"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 12,
+          "not-transcribed": 13,
           "partial": 1
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -15169,6 +15374,7 @@
         "roman-preces-1968-november-declaration",
         "roman-modern-1635-vatican-gb-xnc4a07qpqqc",
         "roman-1604-rome-vatican-bncr-aappauhry9ic",
+        "roman-1922-tours-mame-editio-quarta",
         "mexico-provincial-councils-1555-1565",
         "lima-third-council-1583",
         "new-spain-guadalupe-proper-1754",
@@ -15185,7 +15391,8 @@
         "status": "selected-stages-available",
         "dossier_ids": [
           "global-mission-regional-2026-11",
-          "roman-stages"
+          "roman-stages",
+          "western-collations-2026-12"
         ],
         "stage_ids": [
           "roman-stages-1570",
@@ -15229,7 +15436,21 @@
           "roman-stages-1883-chant-norm",
           "roman-stages-1957-holyweek-ordinationes",
           "global-mission-regional-2026-11:mexico-espinosa-1561",
-          "global-mission-regional-2026-11:mexico-council-1585"
+          "global-mission-regional-2026-11:mexico-council-1585",
+          "roman-stages-1922-tours-mame",
+          "western-collations-2026-12:ep-children-reconciliation-1974",
+          "western-collations-2026-12:ep-various-needs-1991",
+          "western-collations-2026-12:popes-2014",
+          "western-collations-2026-12:footwashing-2016",
+          "western-collations-2026-12:magdalene-2016",
+          "western-collations-2026-12:mater-ecclesiae-2018",
+          "western-collations-2026-12:paul-vi-2019",
+          "western-collations-2026-12:loreto-2019",
+          "western-collations-2026-12:faustina-2020",
+          "western-collations-2026-12:doctors-2021",
+          "western-collations-2026-12:bethany-2021",
+          "western-collations-2026-12:creation-mass-2025",
+          "western-collations-2026-12:newman-2025"
         ],
         "assigned_family": "Roman Missal: 1570–1962 editions and later supplements; Postconciliar Latin Roman Missal",
         "scope": "General Roman books, separately dated component books, corrigenda and optional supplementary rules; the 1965–1968 components are not complete typical missals.",
@@ -15237,8 +15458,8 @@
           "roman-stages-1759-trinity-preface"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 40,
-          "partial": 3
+          "not-transcribed": 53,
+          "partial": 4
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -16193,11 +16414,19 @@
           "end_year": 1968,
           "date_role": "date-of-act; publication-and-effectiveness-not-separately-established",
           "status": "inventory-witness-candidate-not-a-stage"
+        },
+        {
+          "candidate_id": "roman-1922-tours-mame-editio-quarta",
+          "label": "Missale Romanum, Tours: Alfred Mame 1922, editio quarta juxta typicam Vaticanam (Internet Archive missaleromanum0000unse)",
+          "start_year": 1922,
+          "end_year": 1922,
+          "date_role": "imprint-year",
+          "status": "inventory-witness-candidate-not-a-stage"
         }
       ],
       "component_profile": "western",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Review the bounded Roman modern research receipt for 117 book, component, witness and lead dispositions; its 107 new in-scope candidate IDs join the seven baseline IDs here. The Communion-outside-Mass adjacent ritual roman-modern-extra-035 remains outside this coverage row. Complete the packet-listed original acquisitions, rights review and before/after collation before treating any candidate as a substantive revision or adding a station. The exact 1884 typical-edition claim, 1900 original impression, 1975 altar book, 1965 Latin Order, 1965 concelebration, 1968 Preces and 2020 Supplementum still have the receipt-specific limitations. Batch 4 inspected an original Rome Vatican 1635 Urbanian printing (Google XNC4a07qPqQC: title, Si quid est, Congregation of Rites decree extract, register, colophon) and now witnesses roman-stages-1634; no 1634-dated imprint has been inspected and its body text is uncollated. Request reproductions of the surviving preliminaries and any colophon for UB Alma MMS 991002308499706708, whose probable Rome imprint is dated [1634?] and whose title page and Q1 are missing; seek an independently dated complete Rome copy. Obtain Rusca L-77 original images and resolve Asachiana pagination before comparing any 1635 text with 1634. The 1635 lead is a witness, not a new recension or station. Batch 5 text-roman 2026-10-22: the exact Rome Vatican 1604 copy (Internet Archive bub_gb_aaPpAuHRY9IC) now witnesses roman-stages-1604, and the complete strict Canon of it and of the Rome Vatican 1635 Urbanian printing is transcribed as two bounded native constituents, independently collated on 2026-10-22 and bound to roman-stages-1604 and roman-stages-1634; their image-checked Canon changes against Rome 1570 and each other are recorded on the 1570-1604 and 1604-1634 transitions. A further bounded search found no 1634-dated Rome issue.",
+      "missing_stage_chain": "Review the bounded Roman modern research receipt for 117 book, component, witness and lead dispositions; its 107 new in-scope candidate IDs join the seven baseline IDs here. The Communion-outside-Mass adjacent ritual roman-modern-extra-035 remains outside this coverage row. Complete the packet-listed original acquisitions, rights review and before/after collation before treating any candidate as a substantive revision or adding a station. The exact 1884 typical-edition claim, 1900 original impression, 1975 altar book, 1965 Latin Order, 1965 concelebration, 1968 Preces and 2020 Supplementum still have the receipt-specific limitations. Batch 4 inspected an original Rome Vatican 1635 Urbanian printing (Google XNC4a07qPqQC: title, Si quid est, Congregation of Rites decree extract, register, colophon) and now witnesses roman-stages-1634; no 1634-dated imprint has been inspected and its body text is uncollated. Request reproductions of the surviving preliminaries and any colophon for UB Alma MMS 991002308499706708, whose probable Rome imprint is dated [1634?] and whose title page and Q1 are missing; seek an independently dated complete Rome copy. Obtain Rusca L-77 original images and resolve Asachiana pagination before comparing any 1635 text with 1634. The 1635 lead is a witness, not a new recension or station. Batch 5 text-roman 2026-10-22: the exact Rome Vatican 1604 copy (Internet Archive bub_gb_aaPpAuHRY9IC) now witnesses roman-stages-1604, and the complete strict Canon of it and of the Rome Vatican 1635 Urbanian printing is transcribed as two bounded native constituents, independently collated on 2026-10-22 and bound to roman-stages-1604 and roman-stages-1634; their image-checked Canon changes against Rome 1570 and each other are recorded on the 1570-1604 and 1604-1634 transitions. A further bounded search found no 1634-dated Rome issue. Order of Mass 2026-12-23: the Order of Mass outside the Canon is transcribed from Rome 1570, Rome 1604, Rome 1635 and a licensed Tours printing of 1922 as four bounded native constituents; the Vatican edition of 1920, the editions between 1635 and 1920, the prefaces and the Canon of 1922 are not.",
       "next_sources": {
         "inventory_source_ids": [
           "notitiae-book-bibliography-1985",
@@ -20499,13 +20728,13 @@
           "western-uses-orders-2026-11:carthusian-medieval-charleville",
           "western-uses-orders-2026-11:carthusian-1679-chapter",
           "latin-uses:carthusian-1496",
-          "western-orders-2026-12:carthusian-1127-guigo"
+          "western-orders-2026-12:carthusian-1127-guigo",
+          "western-uses-orders-2026-11:carthusian-1883-montreuil"
         ],
         "assigned_family": "Carthusian use",
         "scope": "Selected bounded states in the named canonical tradition; source evidence and text coverage remain independent.",
         "provisional_stage_ids": [
           "western-uses-orders-2026-11:carthusian-1517-lyon",
-          "western-uses-orders-2026-11:carthusian-1883-montreuil",
           "western-uses-orders-2026-11:carthusian-1981"
         ],
         "text_coverage_counts": {
@@ -20800,6 +21029,7 @@
         "status": "selected-stages-available",
         "dossier_ids": [
           "latin-uses",
+          "western-collations-2026-12",
           "western-orders-2026-12",
           "western-uses-orders-2026-11"
         ],
@@ -20815,15 +21045,16 @@
           "western-uses-orders-2026-11:dominican-1965",
           "western-orders-2026-12:dominican-1968-1969-roman-adoption",
           "western-orders-2026-12:dominican-1267-consurgit",
-          "western-orders-2026-12:dominican-1596-castrucci"
+          "western-orders-2026-12:dominican-1596-castrucci",
+          "western-uses-orders-2026-11:dominican-1482-scotus",
+          "western-collations-2026-12:dominican-cloche-1687",
+          "western-collations-2026-12:dominican-preface-1921"
         ],
         "assigned_family": "Dominican use",
         "scope": "only identified uses and components; not other local uses",
-        "provisional_stage_ids": [
-          "western-uses-orders-2026-11:dominican-1482-scotus"
-        ],
+        "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 9,
+          "not-transcribed": 11,
           "partial": 4
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -25048,7 +25279,8 @@
         "status": "selected-stages-available",
         "dossier_ids": [
           "polish-historic-uses",
-          "regional-variants"
+          "regional-variants",
+          "western-collations-2026-12"
         ],
         "stage_ids": [
           "regional-variants:poland1986",
@@ -25065,16 +25297,17 @@
           "polish-historic-uses:poznan-1505",
           "polish-historic-uses:poznan-1524",
           "polish-historic-uses:wroclaw-medieval-mss",
-          "polish-historic-uses:krakow-1577-1607-piotrkow",
-          "polish-historic-uses:gniezno-1577-1607-piotrkow"
+          "western-collations-2026-12:krakow-1532-tomicki"
         ],
         "scope": "The 1986 approved Polish diocesan Roman missal and two provisional later printing states; no textual descent from earlier Polish diocesan uses is claimed.",
         "provisional_stage_ids": [
+          "polish-historic-uses:krakow-1577-1607-piotrkow",
+          "polish-historic-uses:gniezno-1577-1607-piotrkow",
           "regional-variants:poland2009-10",
           "regional-variants:poland2013"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 18
+          "not-transcribed": 19
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -25685,11 +25918,12 @@
           "western-uses-orders-2026-11:benedictine-1937-romano-monasticum",
           "western-orders-2026-12:benedictine-1896-montecorona",
           "western-orders-2026-12:benedictine-1506-cassinese",
-          "western-orders-2026-12:benedictine-1615-paul-v",
           "western-orders-2026-12:benedictine-1974-1975-confederation-proper"
         ],
         "scope": "The original 1498 Speyer and 1518 Hagenau Bursfelde missals are attested as distinct print witnesses, linked by a witness succession that the 1518 printing itself describes as re-emendation of copying faults; no chapter act, house-use date or comparison with 1534 is established.",
-        "provisional_stage_ids": [],
+        "provisional_stage_ids": [
+          "western-orders-2026-12:benedictine-1615-paul-v"
+        ],
         "text_coverage_counts": {
           "not-transcribed": 9
         },
@@ -36117,10 +36351,10 @@
           "northern-central-regional:halberstadt-1511",
           "western-uses-orders-2026-11:lubeck-c1505",
           "western-uses-orders-2026-11:merseburg-1502",
-          "western-uses-orders-2026-11:lubeck-1531-kirchenordnung"
+          "western-uses-orders-2026-11:lubeck-1486-brandis"
         ],
         "provisional_stage_ids": [
-          "western-uses-orders-2026-11:lubeck-1486-brandis"
+          "western-uses-orders-2026-11:lubeck-1531-kirchenordnung"
         ],
         "text_coverage_counts": {
           "not-transcribed": 6

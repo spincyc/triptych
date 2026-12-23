@@ -487,13 +487,17 @@
       "end_year": 1695,
       "scope": "Original title and terminal rubric state in the NBUV Кир. 5232 copy",
       "components": [
-        "rubrics"
+        "ordinary",
+        "anaphoras",
+        "propers",
+        "rubrics",
+        "lectionary"
       ],
       "witness_ids": [
         "eastern:byz-vilnius-suprasl1692-95"
       ],
       "witness_label": "Sluzhebnik, Vilnius 1692 and Suprasl 1695, NBUV Кир. 5232",
-      "summary": "The title identifies the 1692 Vilnius component; the book ends with a 1695 Suprasl colophon followed by blank end leaves.",
+      "summary": "Vilnius Liturgikon of Metropolitan Cyprian Zhokhovsky, with a Suprasl colophon of 1695. It prints the Filioque and the pope's name, leaves out the hot water, sets the words of institution in large type and gathers propers and readings into one volume. The Kyiv copy ends in blank leaves, without the later order of the read Liturgy.",
       "evidence": [
         {
           "source_id": "byzantine-stages:nbuv-vilnius-suprasl",
@@ -504,9 +508,19 @@
           "source_id": "byzantine-stages:circular-i",
           "locus": "§ 3",
           "claim": "Retrospectively identifies the 1692 codification of Eucharistic rubrics."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:vilnius-1692-chrysostom-images",
+          "locus": "CHR ff. 90r, 91v, 92r-94r and 96r-97r",
+          "claim": "Great Entrance, Creed, anaphora and communion read in a second copy."
+        },
+        {
+          "source_id": "byzantine-stages:raes-ocp1942",
+          "locus": "Printed pp. 100-102",
+          "claim": "Describes contents and rubrics of the 1692 book."
         }
       ],
-      "limitations": "The terminal absence is copy-specific; it does not exclude related rubrics elsewhere in the book or later additions in other copies. No full original text collation.",
+      "limitations": "Selected Chrysostom leaves read in a second copy, and end leaves in the Kyiv copy; the book as a whole is not collated. Whether the two copies are identical was not checked.",
       "reception": "No universal Ruthenian adoption is inferred from the imprint or this copy."
     },
     {
@@ -555,7 +569,8 @@
       "scope": "Private/read-Liturgy provisions, and proskomide and Liturgy rubric revisions applying the 1891 Lviv synod as described by Raes",
       "components": [
         "rubrics",
-        "ordinary"
+        "ordinary",
+        "anaphoras"
       ],
       "witness_ids": [
         "eastern:byz-lviv-1905"
@@ -588,6 +603,11 @@
           "source_id": "byzantine-stages:circulars-ocp1942",
           "locus": "Circular II, printed p. 141",
           "claim": "Original Italian names the eight points of the 'Messale pieno' of Lviv, 1905."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:lviv-1905-chrysostom-images",
+          "locus": "Printed pp. 288, 296, 299-300, 303-305 and 311-314",
+          "claim": "Gospel, Great Entrance, Creed, institution, epiclesis and communion read."
         }
       ],
       "limitations": "Original 1905 impression remains unacquired; the Internet Archive item labelled 1905 (sluzebnik-1905) is byte-identical to the acquired undated Canadian reprint, which lacks opening body pp. 1–272. Only its identified leaves and Raes's description establish readings. No direct descent from Univ 1733 or complete textual identity of every reprint is established.",
@@ -953,7 +973,9 @@
       "end_year": 1842,
       "scope": "Opening preparation and vesting, printed pages 1–2",
       "components": [
-        "rubrics"
+        "rubrics",
+        "ordinary",
+        "anaphoras"
       ],
       "witness_ids": [
         "eastern:byz-lviv1842-chrysostom-extract"
@@ -965,6 +987,11 @@
           "source_id": "byzantine-stages:lviv1842-book",
           "locus": "Title image 1; printed pages 1–2 = images 3–4",
           "claim": "Original imprint and preparation sequence inspected."
+        },
+        {
+          "source_id": "byzantine-stages:lviv1842-book",
+          "locus": "Printed pp. 21 and 23-24 = images 23 and 26-27",
+          "claim": "Creed with the Filioque, institution, memorial and epiclesis read."
         }
       ],
       "limitations": "An extracted booklet, not the entire great Liturgiarion. This dates the printed witness, not the first introduction of these practices.",
@@ -1078,7 +1105,8 @@
       "scope": "Front exhortation, preparation and vesting rubrics, and the close of the proskomide (images 8–9)",
       "components": [
         "rubrics",
-        "ordinary"
+        "ordinary",
+        "anaphoras"
       ],
       "witness_ids": [
         "eastern:byzantine-slavic-pochaiv1788"
@@ -1101,6 +1129,11 @@
           "source_id": "byzantine-stages:pochaiv1788-book",
           "locus": "Images 8–9",
           "claim": "The particle for the living is placed with the formula asking the Lord Jesus Christ to accept this sacrifice for the remission of the sins of the named servant, and at the incensing after the proskomide the troparion of the tomb is said."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1788-book",
+          "locus": "F. 10r and f. 12r-v = images 23 and 27-28",
+          "claim": "Creed, institution, memorial and epiclesis read."
         }
       ],
       "limitations": "Huculak's further notes on the phelonion (folios 1v–2r and 3r) were only partly seen. The handwashing and shouldercloth prayer also appear in the Lviv extracts of 1842 and 1899; no descent between these presses is asserted. Contrary secondary report: Huculak's note 50 (1788 Pochaiv, intro prayers f. 1) says the book prescribes kissing the Marian icon only, but f. 1r as inspected prints veneration of both the Christ and the Theotokos icons; the discrepancy (copy or reading) is unresolved and that note is not relied on.",
@@ -1886,8 +1919,8 @@
       "tradition_id": "byzantine-ruthenian",
       "period": "1733–1905",
       "missing": "Original ordinary Univ Sluzhebniks of 1740/1747 and the 1738/1745 supplements; Lviv 1759/1780/1866 and Przemyśl 1840 books read at the loci Raes describes; a direct comparison of read-Liturgy provisions between the 1733 appendix, Pochaiv 1744, Supraśl 1758 and the Lviv extracts; the original 1905 impression.",
-      "next_source": "Raes (OCP 8, 1942, pp. 104–115) gives page-located descriptions of Univ 1740, Pochaiv 1744 and 1778 and Lviv 1905, and brief characterizations of Pochaiv 1788 and 1791, Przemyśl 1840 and Lviv 1866; check them on the public Internet Archive mirrors of the UGCC commission scans (items sluzebnik_1734, sluzebnik_1778, sluzebnik_1842, sluzebnik_1866; sluzebnik_1798 is the Pochaiv 1788 scan already used, 1692_20250315 holds a Vilnius 1692 Liturgikon, and sluzebnik-1840 is a Chrysostom Liturgy not shown to be the full Przemyśl 1840 Liturgicon). The ordinary Univ 1740/1747 books need NBUV reading-room copies (Кир.5645п, 5646п, 1268) or other holders; Zabolotna's study (https://conference.nbuv.gov.ua/report/view/id/2038) remains the guide to the supplements. The archive.org item labelled 1905 is the known Canadian reprint.",
-      "consequence": "1733, 1740 (bishop's book), 1758, 1788, 1842 and 1899 have original-page evidence at bounded loci, and a scholarly-described 1788→1905 revision is drawn; no continuous descent, first promulgation or uniform reception connects them."
+      "next_source": "Raes (OCP 8, 1942, pp. 104–115) gives page-located descriptions of Univ 1740, Pochaiv 1744 and 1778 and Lviv 1905, and brief characterizations of Pochaiv 1788 and 1791, Przemyśl 1840 and Lviv 1866; check them on the public Internet Archive mirrors of the UGCC commission scans (items sluzebnik_1734, sluzebnik_1778, sluzebnik_1842, sluzebnik_1866; sluzebnik_1798 is the Pochaiv 1788 scan already used, 1692_20250315 holds a Vilnius 1692 Liturgikon, and sluzebnik-1840 is a Chrysostom Liturgy not shown to be the full Przemyśl 1840 Liturgicon). The ordinary Univ 1740/1747 books need NBUV reading-room copies (Кир.5645п, 5646п, 1268) or other holders; Zabolotna's study (https://conference.nbuv.gov.ua/report/view/id/2038) remains the guide to the supplements. The archive.org item labelled 1905 is the known Canadian reprint. Warning: the sluzebnik_1866 scan is a composite. Its images 317–408 are pp. 49–140 of the Lviv Liturgikon of 1929, so it holds no 1866 text of the Chrysostom liturgy; the 1866 leaves resume at p. 346 (image 410).",
+      "consequence": "1733, 1740 (bishop's book), 1758, 1788, 1842 and 1899 have original-page evidence at bounded loci, and a scholarly-described 1788→1905 revision is drawn; no continuous descent, first promulgation or uniform reception connects them. The anaphora has now been read in Pochaiv 1734, 1778 and 1788, Przemyśl 1840, and Lviv 1842 and 1899: a newer wording appears at Pochaiv between 1734 and 1778 and at Lviv between 1842 and 1899."
     },
     {
       "id": "byzantine-stages:ruth-original-acts",

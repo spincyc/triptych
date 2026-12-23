@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-reading-1b8f5921"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The identified book was published at Tours in 1922. Its 1922 printed contents have no remaining United States copyright term in 2026: even a 95-year maximum term would have ended before 2026, and any URAA restoration under 17 U.S.C. 104A(a)(1)(B) supplies only the remainder of the otherwise applicable United States term. This conclusion does not depend on asserting that every possible term had already expired on 1 January 1996. The PDF is a faithful mechanical page reproduction of that public-domain book; its machine-produced image and OCR layers add no new human authorship. The basis is publication date and mechanical reproduction, not Internet Archive availability, successful retrieval, or a host licence label."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf"
+provenance = "Bounded 82-unit reading of the Order of Mass outside the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read a third time, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/roman-1922-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "1b8f59212cf948e955aaacd48e0a01a1dc43ff0335a5549c57ed42fd924e796d"
+byte_size = 24744
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordo-reading-1b8f5921/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e"
+transformation = "Render the 82-unit reading into 287 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, a red rubric, or a display title. Letter forms follow the Rome 1604 Canon reading so that the states can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept (Psal., evang. S. Io.); accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Running heads, page numbers, signatures, catchwords, plates and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as heading, red-rubric or reading."

@@ -29,7 +29,7 @@
       "id": "polish-historic-uses:poznan",
       "label": "Poznań diocesan use",
       "family": "latin",
-      "scope": "Surviving printed Missale Posnaniense editions of 1505 (Leipzig: Lotter) and 1524 (Kraków: Haller), noting the WWII-lost 1491 Strasbourg edition.",
+      "scope": "Printed missals of Poznań of 1505 and 1524. An edition of about 1491, from Strasbourg, is known from one copy that is now lost.",
       "coverage_note": "Excludes the unverified 1481 claim (documented in negative findings)."
     },
     {
@@ -37,14 +37,14 @@
       "label": "Płock diocesan use",
       "family": "latin",
       "scope": "1520 printed Missale Plocense (Kraków: Jan Haller).",
-      "coverage_note": "Single verified printed stage pending investigation of manuscript precursors and Tridentine transition."
+      "coverage_note": "One printed missal has a row. A manuscript of about 1515 is catalogued and has none. The change to the Roman Missal is not dated here."
     },
     {
       "id": "polish-historic-uses:warmia",
       "label": "Warmia (Ermland) diocesan use",
       "family": "latin",
-      "scope": "1497 Strasbourg Missale Warmiense and Bishop Marcin Kromer's 1587 Kraków Missale Varmiense harmonizing Warmian propers with the 1570 Roman Missal.",
-      "coverage_note": "Illustrates distinctive post-Tridentine diocesan harmonization in northern Poland."
+      "scope": "The Warmian missal of 1497 and Bishop Marcin Kromer's of 1587, which took its Canon and arrangement from the Roman Missal and kept most of the Warmian Masses.",
+      "coverage_note": "The Roman Missal itself came to Warmia in 1606-1607. That step has no row yet."
     }
   ],
   "sources": [
@@ -53,120 +53,200 @@
       "title": "USTC 741321 — Missale Wratislaviense (Mainz: Peter Schöffer, 24 July 1483)",
       "url": "https://www.ustc.ac.uk/editions/741321",
       "kind": "institutional-catalogue",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-wroclaw1483: Mainz, Peter Schöffer, 24 July 1483 — earliest printed Polish/Silesian diocesan missal.",
-      "checked_on": "2026-12-08",
+      "inspection": "The record was opened: Mainz, Peter Schoeffer, 24 July 1483, folio, 234 leaves.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Bibliographic catalogue attestation; full text not collated."
+      "limitations": "A catalogue record. It names no bishop and makes no claim to be the first in Poland."
     },
     {
       "id": "polish-historic-uses:wroclaw-urus",
-      "title": "URUS University of Warsaw — Wrocław Diocesan Missal Tradition",
+      "title": "URUS, University of Warsaw, work 240: Missale Wratislaviense, printed editions of 1483, 1499 and 1505",
       "url": "https://urus.uw.edu.pl/work/240",
       "kind": "institutional-catalogue",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-wroclaw-urus indexing medieval Wrocław manuscripts and the 1483–1519 printed editions (1483, c. 1487, 1488/1491, 1499, 1505 variants A–C, 1519).",
-      "checked_on": "2026-12-08",
+      "inspection": "The page of work 240 was opened. It lists the editions of 1483, 1499 and 1505, the last in three variants, A, B and C. It lists no manuscripts and no edition of 1519.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Catalogue overview; individual variants rely on specialized Polish scholarship."
+      "limitations": "A catalogue page for three editions only."
     },
     {
       "id": "polish-historic-uses:wroclaw-1519-araszczuk",
-      "title": "Stanisław Araszczuk — Study of the 1519 Basel Missale Wratislaviense (Wrocławski Przegląd Teologiczny)",
+      "title": "Stanisław Araszczuk, Przedtrydenckie wrocławskie księgi liturgiczne, Wrocławski Przegląd Teologiczny 4 (1996), no. 1, p. 63 and following",
       "url": "https://dbc.wroc.pl/Content/2115/PDF/wpt04-1.pdf",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-wroclaw1519-araszczuk documenting the 5 September 1519 Basel edition (Thomas Wolff) as the culminating pre-Reformation Missale Wratislaviense.",
-      "checked_on": "2026-12-08",
+      "inspection": "The PDF was opened, and pp. 65-66 were read. Page 65 is about the manuscripts. Page 66 lists the printed missals: 24 July 1483, 1488/1491 and 28 September 1499 at Mainz, one probably by Prüss at Strasbourg about 1488/1491, 1505 at Kraków, and 5 September 1519 by Thomas Wolff at Basel.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Scholarly analysis; direct leaf-by-leaf collation against 1483 not performed here."
+      "limitations": "A survey of the service books of Wrocław before Trent. It lists the edition of 1519 but does not say that it was revised."
     },
     {
       "id": "polish-historic-uses:wroclaw-1738-jbc",
       "title": "Missale Romanum with Wrocław Proper Masses in extenso (Wrocław: Hilsen, 1738; JBC Jelenia Góra)",
       "url": "https://jbc.jelenia-gora.pl/dlibra/publication/10987/edition/10650",
       "kind": "primary-book",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:ce-wroclaw-wroclaw1738 / ce-src-wroclaw1738-jbc): 1738 Wrocław Roman Missal integrating diocesan proper Masses in full.",
-      "checked_on": "2026-12-08",
-      "status": "inspected",
-      "limitations": "Digitized surrogate verified; proper texts not transcribed."
+      "inspection": "Not opened: the library shows a browser check to automated access. The same edition was read in the copy of the Ossolineum.",
+      "checked_on": "2026-12-23",
+      "status": "lead",
+      "limitations": "Unread here. No row rests on it now."
     },
     {
       "id": "polish-historic-uses:polish-kloczek",
-      "title": "Polish Liturgical Printing Synthesis (Kłoczek / Theo-Logos) — Kraków, Gniezno, Poznań, Płock Missals",
+      "title": "Andrzej Klocek, Mszały w kościołach diecezji włocławskiej w początkowym okresie recepcji reformy trydenckiej, Liturgia Sacra 8 (2002), no. 2, pp. 251-259",
       "url": "https://theo-logos.pl/bitstreams/76fb48d6-65eb-44bb-9c82-ec159b221395/download",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-polish-kloczek covering 15th–16th century Polish diocesan missal printings (Kraków 1484–1545, Gniezno 1506–1555, Poznań 1505–1524, Płock 1520).",
-      "checked_on": "2026-12-08",
+      "inspection": "The PDF was opened, and pp. 256-257 were read as page images. The article is about the missals found in the churches of the diocese of Włocławek in 1576-1578. Notes 30, 32 and 33 list the printed missals of Gniezno, Kraków and Poznań from older bibliographies.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Scholarly survey rather than primary edition collation."
+      "limitations": "Its lists of editions are taken from Chodyński, Estreicher and Pietras. It names no manuscript."
     },
     {
       "id": "polish-historic-uses:polish-reception",
-      "title": "Post-Tridentine Liturgical Reception in Poland — Synods of Piotrków (1577, 1607) & 1606 Polish Propers",
+      "title": "Article on the reception of books from Braniewo at Uppsala (Biblioteka, article 28480)",
       "url": "https://pressto.amu.edu.pl/index.php/b/article/download/28480/25658/60163",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-polish-reception documenting the 1577 Provincial Synod of Piotrków reception of Trent, the 1606 Missae propriae Patronorum Regni Poloniae, and the 1607 Piotrków synod under Cardinal Bernard Maciejowski completing Roman Missal unification across the Gniezno province.",
+      "inspection": "PDF read on 2026-12-23: it is not about the Polish reception of the Roman Missal.",
       "checked_on": "2026-12-08",
-      "status": "inspected",
+      "status": "lead",
       "limitations": "Secondary scholarly synthesis; primary Piotrków synodal prints not independently read."
     },
     {
       "id": "polish-historic-uses:krakow-1484-istc",
-      "title": "ISTC im00658000 — Missale Cracoviense (Mainz: Peter Schöffer, 10 November 1484)",
-      "url": "https://data.cerl.org/istc/im00658000",
+      "title": "Gesamtkatalog der Wiegendrucke M24350: Missale Cracoviense (Mainz: Peter Schöffer, 10 November 1484)",
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M24350.htm",
       "kind": "institutional-catalogue",
-      "inspection": "Verified live CERL ISTC record im00658000: Mainz, Peter Schöffer, 10 November 1484, editio princeps of the Kraków Missal.",
-      "checked_on": "2026-12-08",
+      "inspection": "Opened: GW M24350. Mainz, Peter Schöffer, 10 November 1484, edited by Johannes Rzeszowski; nine copies or fragments; ISTC im00658000. The ISTC server did not answer.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Catalogue imprint verification only."
+      "limitations": "A catalogue record of the edition."
     },
     {
       "id": "polish-historic-uses:krakow-1532-mnk",
-      "title": "Missale Cracoviense noviter emendatum (1532; National Museum in Kraków Digital Library)",
+      "title": "Missale secundum ritum insignis ecclesie cathedralis Cracouiensis nouiter emendatum (Venice: Peter Liechtenstein, August 1532; Czartoryski Library 1240 III Cim.)",
       "url": "https://cyfrowe.mnk.pl/dlibra/publication/edition/23038/content",
       "kind": "primary-book",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:ce-krakow-krakow-1532 / ce-src-krakow1532): 1532 revised Kraków Missal digitization.",
-      "checked_on": "2026-12-08",
+      "inspection": "The library's record was opened: Missale secundum ritum insignis ecclesie cathedralis Cracouiensis nouiter emendatum, Venice, Peter Liechtenstein, August 1532, Czartoryski Library 1240 III Cim.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Digitized surrogate and noviter emendatum identity verified; whole-book text not collated."
+      "limitations": "The record was read, not the scan. 'Newly corrected' is the title's own claim."
     },
     {
       "id": "polish-historic-uses:poznan-study",
       "title": "Poznań Diocesan Missals Study (1491 lost Strasbourg, 1505 Leipzig Lotter, 1524 Kraków Haller; BazHum)",
       "url": "https://bazhum.muzhp.pl/media/files/Zeszyty_Naukowe_Uniwersytetu_im_Adama_Mickiewicza_w_Poznaniu_Biblioteka/Zeszyty_Naukowe_Uniwersytetu_im_Adama_Mickiewicza_w_Poznaniu_Biblioteka-r1964-t4-n54/Zeszyty_Naukowe_Uniwersytetu_im_Adama_Mickiewicza_w_Poznaniu_Biblioteka-r1964-t4-n54-s35-53/Zeszyty_Naukowe_Uniwersytetu_im_Adama_Mickiewicza_w_Poznaniu_Biblioteka-r1964-t4-n54-s35-53.pdf",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-poznan-study establishing the surviving 1505 Leipzig (Melchior Lotter) and 1524 Kraków (Jan Haller) editions and the WWII-destroyed 1491 Strasbourg edition (GW M2463210).",
-      "checked_on": "2026-12-08",
-      "status": "inspected",
-      "limitations": "Secondary bibliographic study."
+      "inspection": "Not opened: the address gives 'page not found' (404).",
+      "checked_on": "2026-12-23",
+      "status": "lead",
+      "limitations": "Unread here. The rows of Poznań now rest on other sources."
     },
     {
       "id": "polish-historic-uses:poznan-1524-ustc",
       "title": "USTC 240751 — Missale Posnaniense (Kraków: Jan Haller, 1524)",
       "url": "https://ustc.ac.uk/editions/240751",
       "kind": "institutional-catalogue",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-poznan1524: USTC 240751, Kraków, Jan Haller, 1524.",
-      "checked_on": "2026-12-08",
+      "inspection": "The record was opened: Missale Posnaniense, Kraków, Jan Haller, 1524, quarto, copies in Paris and Stockholm.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Catalogue imprint verification only."
+      "limitations": "A catalogue record."
     },
     {
       "id": "polish-historic-uses:plock-1520-bn",
-      "title": "National Library of Poland — Missale Plocense (Kraków: Jan Haller, 1520)",
+      "title": "Review of a Kyiv catalogue of early printed books, Rocznik Biblioteki Narodowej 33, p. 263 (Missale Plocense, Kraków: Jan Haller, 1520)",
       "url": "https://www.bn.org.pl/download/document/1245420497.pdf",
-      "kind": "institutional-catalogue",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:ce-plock-plock1520 / ce-src-plock-bn) documenting Jan Haller's 1520 Kraków printing of the Płock Missal.",
-      "checked_on": "2026-12-08",
+      "kind": "scholarship",
+      "inspection": "The PDF was opened. It is a review of a Kyiv library's catalogue of early printed books. Page 263 names a second, damaged copy of the Missale Plocense (Kraków, J. Haller, 1520), beside that of the National Library in Warsaw.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Institutional catalogue description only."
+      "limitations": "One mention in a review. It is not a catalogue record of the missal."
     },
     {
       "id": "polish-historic-uses:warmia-fides",
-      "title": "FIDES (2014) — Warmian Liturgical Books (1497 Strasbourg & 1587 Kraków Kromer Missale Varmiense)",
+      "title": "T. Garwoliński, Księgi liturgiczne z XV-XVIII wieku, Fides 2/2014, pp. 27-42",
       "url": "https://digital.fides.org.pl/Content/1698/fides_2014_2.pdf",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-warmia-fides documenting both the 1497 Strasbourg Missale Warmiense and Bishop Marcin Kromer's 1587 Kraków Missale Varmiense (Januszowski / Łazarz press), which conformed Warmia to the 1570 Tridentine Roman Missal while retaining Warmian and Polish patron-saint propers.",
-      "checked_on": "2026-12-08",
+      "inspection": "The PDF was opened. Page 29: Missale Warmiense, Strasbourg, Friedrich Ruch de Dumbach, 1497, made obligatory by Bishop Łukasz Watzenrode. Page 31: Missale Varmiense, Kraków, Łazarzowa Drukarnia, 1587, adapted for the diocese by Bishop Kromer. Page 38: Bishop Rudnicki replaced it with the Roman Missal.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Scholarly synthesis; full proper collation of 1497 vs. 1587 remains open."
+      "limitations": "A guide to an exhibition. It does not say how the book of 1587 stands to the Roman Missal of 1570."
+    },
+    {
+      "id": "polish-historic-uses:wroclaw-usuarium-origin449",
+      "title": "USUARIUM, origin 449: Wrocław, list of Mass books",
+      "url": "https://usuarium.elte.hu/origin/449/view",
+      "kind": "institutional-catalogue",
+      "inspection": "The page was opened. It lists the manuscripts B 1710 (1300-1400), B 1711 (1366), I F 357 (1350-1450), M 1131 (1364), M 1134 (1381) and M 1137 (1300-1400), with others, and the printed missals of 1483, about 1487, 1499, 1505, 1519 and 1738.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue list with short dates. The books were not seen."
+    },
+    {
+      "id": "polish-historic-uses:gniezno-usuarium-origin437",
+      "title": "USUARIUM, origin 437: Gniezno, list of Mass books",
+      "url": "https://usuarium.elte.hu/origin/437/view",
+      "kind": "institutional-catalogue",
+      "inspection": "The page was opened. It lists the manuscript Warsaw, National Library, Rps 03305 III, dated to about 1482 (book 2945), and the printed missals of 1506, 1523 and 1555.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue list with short dates. The books were not seen."
+    },
+    {
+      "id": "polish-historic-uses:krakow-usuarium-origin438",
+      "title": "USUARIUM, origin 438: Kraków, list of Mass books",
+      "url": "https://usuarium.elte.hu/origin/438/view",
+      "kind": "institutional-catalogue",
+      "inspection": "The page was opened. Among its printed missals are those of 1509, 1510, 1516, 1524, 1525, 1532 and 1545, and one of 1607. Two copies of the 1545 book were opened (books 2936 and 2968): their title is Missale pro itinerantibus, a missal for travellers.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue list with short dates. The books were not seen."
+    },
+    {
+      "id": "polish-historic-uses:poznan-usuarium-origin447",
+      "title": "USUARIUM, origin 447: Poznań, list of Mass books",
+      "url": "https://usuarium.elte.hu/origin/447/view",
+      "kind": "institutional-catalogue",
+      "inspection": "The page was opened. It lists the printed missals of 1505 (book 7410, Missale Posnaniensis diocesis) and 1524 (books 542 and 543; Kraków, Haller).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue list with short dates. The books were not seen."
+    },
+    {
+      "id": "polish-historic-uses:plock-usuarium-book8",
+      "title": "USUARIUM, book 8: Missale dioecesis Plocensis (Kraków: Jan Haller, 1520)",
+      "url": "https://usuarium.elte.hu/book/8/view",
+      "kind": "institutional-catalogue",
+      "inspection": "The record was opened: 1520, Jan Haller, copy Warsaw, National Library, XVI.F.0082. The list for Płock also has a manuscript missal of about 1515, Warsaw, National Library, Rps 03306 III (book 2946).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Catalogue records. The books were not seen."
+    },
+    {
+      "id": "polish-historic-uses:gw-m2463210",
+      "title": "Gesamtkatalog der Wiegendrucke M2463210: Missale Posnaniense (Strasbourg, about 1491?)",
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M2463210.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "The record was opened. It gives Strasbourg, about 1491, with a question mark, and one copy, at the National Library in Warsaw, marked as lost.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A catalogue record of a lost copy. It does not say how or when the copy was lost."
+    },
+    {
+      "id": "polish-historic-uses:wroclaw-1738-nifc",
+      "title": "Missale Romanum with the proper Masses of the diocese of Wrocław (Wrocław: Hilsen, 1738; Ossolineum XVIII-46929)",
+      "url": "https://repozytorium.nifc.pl/islandora/pl-wrzno-xviii-46929",
+      "kind": "primary-book",
+      "inspection": "The scan was opened, and the title leaf was read as an image. It is a Roman Missal, enlarged up to Clement XII, 'in quo missae dioecesi Wratislaviensi propriae' are printed in full. It was printed by Carl Friedrich Hilsen at the cost of the cathedral, with the Ordinary's permission, 1738.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The title leaf, the papal letters after it and p. 223 were seen. The proper Masses were not read."
+    },
+    {
+      "id": "polish-historic-uses:warmia-nowak2012",
+      "title": "Władysław Nowak, Biskup Marcin Kromer jako liturgista, Komunikaty Mazursko-Warmińskie 2012, no. 3 (277), pp. 571-584",
+      "url": "https://bazhum.muzhp.pl/media/texts/komunikaty-mazursko-warminskie/2012-tom-3-277/komunikaty_mazursko_warminskie-r2012-t3_277-s571-584.pdf",
+      "kind": "scholarship",
+      "inspection": "The PDF was opened, and p. 577 was read as an image. It says that Bishop Kromer took the Canon and the arrangement of his missal from the Roman book, and kept the Mass formularies, lessons, notes and rites of the year from the Warmian one, with small exceptions. Page 578 says that the Roman Missal came to Warmia in 1606 and was first used at New Year 1607.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "One scholar's account. The two missals were not compared here."
     }
   ],
   "stages": [
@@ -174,9 +254,9 @@
       "id": "polish-historic-uses:wroclaw-medieval-mss",
       "tradition_id": "polish-historic-uses:wroclaw",
       "label": "Medieval Wrocław manuscript missal corpus",
-      "date_label": "1350–1482",
-      "start_year": 1350,
-      "end_year": 1482,
+      "date_label": "1300–1450",
+      "start_year": 1300,
+      "end_year": 1450,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "Pre-print manuscript witnesses of the Diocese of Wrocław (B 1710, B 1711, I F 357, M 1131, M 1134, M 1137).",
@@ -190,22 +270,27 @@
         "western:ce-wroclaw-wroclaw-ms"
       ],
       "witness_label": "Wrocław medieval missals (B 1710, B 1711, I F 357, M 1131, M 1134, M 1137)",
-      "summary": "Surviving late medieval Silesian manuscript missals indexed in URUS attesting the distinct diocesan liturgy of Wrocław prior to Peter Schöffer's 1483 Mainz print.",
+      "summary": "Manuscript missals of the diocese of Wrocław from the 14th and early 15th centuries, before the first printed one of 1483. Three have a year: 1364, 1366 and 1381.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:wroclaw-urus",
-          "locus": "URUS Work 240",
-          "claim": "Indexes the medieval Wrocław manuscript missal corpus."
+          "source_id": "polish-historic-uses:wroclaw-usuarium-origin449",
+          "locus": "List of missals",
+          "claim": "Lists the six manuscripts with their dates."
+        },
+        {
+          "source_id": "polish-historic-uses:wroclaw-1519-araszczuk",
+          "locus": "p. 65",
+          "claim": "Dates the oldest manuscripts of the Wrocław missal to the first half of the 14th century."
         }
       ],
-      "limitations": "Grouped pre-print manuscript horizon; individual codices not transcribed.",
-      "reception": "Pre-print diocesan liturgy of Wrocław."
+      "limitations": "Known from a catalogue list and a survey. The parts of each book were not checked, and no text was transcribed.",
+      "reception": "The sources assign the books to Wrocław. Many came to the library from Silesian houses closed in 1810."
     },
     {
       "id": "polish-historic-uses:wroclaw-1483",
       "tradition_id": "polish-historic-uses:wroclaw",
-      "label": "Wrocław editio princeps (Mainz: Peter Schöffer, 24 July 1483)",
+      "label": "First printed Wrocław missal (Mainz: Peter Schöffer, 24 July 1483)",
       "date_label": "1483-07-24",
       "start_year": 1483,
       "end_year": 1483,
@@ -222,22 +307,27 @@
         "western:ce-wroclaw-wroclaw-1483-mainz-first"
       ],
       "witness_label": "Missale Wratislaviense, Mainz: Peter Schöffer, 24 July 1483 (USTC 741321)",
-      "summary": "First printed missal for any diocese in historic Poland/Silesia, completed at Mainz by Peter Schöffer on 24 July 1483 under Bishop Rudolf von Rüdesheim.",
+      "summary": "The first printed missal of Wrocław, finished at Mainz by Peter Schöffer on 24 July 1483.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:wroclaw-1483-ustc",
           "locus": "USTC 741321",
-          "claim": "Confirms Mainz Peter Schöffer imprint dated 24 July 1483."
+          "claim": "Gives Mainz, Peter Schoeffer, 24 July 1483."
+        },
+        {
+          "source_id": "polish-historic-uses:wroclaw-1519-araszczuk",
+          "locus": "p. 66",
+          "claim": "Lists it as the first of the printed missals of Wrocław."
         }
       ],
-      "limitations": "Catalogue attestation; text not directly collated.",
-      "reception": "Inaugurated printed liturgical standardization in Silesia."
+      "limitations": "Known from a catalogue and a survey. The text was not compared.",
+      "reception": "The sources record the printing. They do not show how widely the book was used."
     },
     {
       "id": "polish-historic-uses:wroclaw-1499-1519",
       "tradition_id": "polish-historic-uses:wroclaw",
-      "label": "Revised Wrocław printed sequence (1499 Mainz, 1505 Kraków, 1519 Basel)",
+      "label": "Later printed Wrocław missals (1499 Mainz, 1505 Kraków, 1519 Basel)",
       "date_label": "1499–1519",
       "start_year": 1499,
       "end_year": 1519,
@@ -256,22 +346,27 @@
         "western:ce-wroclaw-wroclaw-1519"
       ],
       "witness_label": "Missale Wratislaviense: 1499 Mainz (Schöffer); 1505 Kraków (variants A–C); 5 September 1519 Basel (Thomas Wolff)",
-      "summary": "Successive revised editions culminating in the 5 September 1519 Basel folio (noviter impressum, Thomas Wolff), representing the final pre-Tridentine form of the independent Wrocław Missal.",
+      "summary": "Three later printings of the Wrocław missal: Mainz 1499, Kraków 1505 and Basel 1519. The title of the last one says 'newly printed'. It is the latest edition before Trent in the lists read here.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:wroclaw-urus",
-          "locus": "URUS Work 240",
-          "claim": "Lists the 1499, 1505, and 1519 Wrocław editions."
+          "locus": "Work 240",
+          "claim": "Lists the editions of 1499 and of 1505 in three variants."
         },
         {
           "source_id": "polish-historic-uses:wroclaw-1519-araszczuk",
-          "locus": "Araszczuk study",
-          "claim": "Documents the 5 September 1519 Basel edition as the culminating pre-Tridentine Missale Wratislaviense."
+          "locus": "p. 66",
+          "claim": "Dates the Mainz edition to 28 September 1499 and the Basel edition of Thomas Wolff to 5 September 1519."
+        },
+        {
+          "source_id": "polish-historic-uses:wroclaw-usuarium-origin449",
+          "locus": "List of missals",
+          "claim": "Lists the printed missals of 1499, 1505 and 1519."
         }
       ],
-      "limitations": "Groups 1499–1519 editions; intervening c. 1487 Strasbourg and 1488/1491 erroneous-1483-colophon Mainz prints also exist in western-eucharistic-books-timeline-v1.toml.",
-      "reception": "Normative Wrocław diocesan missal prior to Tridentine Roman adoption."
+      "limitations": "Three editions are held in one row, and their texts were not compared. Two more printings fall between 1483 and 1499: one at Mainz and one probably at Strasbourg.",
+      "reception": "The titles name the diocese of Wrocław. How the editions were used is not shown here."
     },
     {
       "id": "polish-historic-uses:wroclaw-1738-roman-propers",
@@ -291,18 +386,18 @@
       "witness_ids": [
         "western:ce-wroclaw-wroclaw1738"
       ],
-      "witness_label": "Missale Romanum with Wratislaviense proper Masses in full (Wrocław: Hilsen, 1738)",
-      "summary": "Demonstrates Wrocław's post-Tridentine transition to the Tridentine Missale Romanum while maintaining local Silesian sanctoral identity through Wrocław proper Masses printed in extenso.",
+      "witness_label": "Missale Romanum with the proper Masses of the diocese of Wrocław, Wrocław: Hilsen, 1738 (Ossolineum XVIII-46929)",
+      "summary": "A Roman Missal printed at Wrocław in 1738, at the cost of the cathedral. Its title says that the proper Masses of the diocese are printed in it in full.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:wroclaw-1738-jbc",
-          "locus": "JBC Jelenia Góra digitized 1738 imprint",
-          "claim": "Attests the 1738 Wrocław Roman Missal with integrated diocesan propers."
+          "source_id": "polish-historic-uses:wroclaw-1738-nifc",
+          "locus": "Title leaf",
+          "claim": "Names the book a Roman Missal with the proper Masses of the diocese of Wrocław in full, printed by Hilsen in 1738 with the Ordinary's permission."
         }
       ],
-      "limitations": "Exact diocesan synodal decree date for Wrocław's initial post-Tridentine Roman adoption remains to be verified in primary acts.",
-      "reception": "Post-Tridentine Roman-Wrocław diocesan usage."
+      "limitations": "The proper Masses were not read. When Wrocław first took the Roman Missal is not known from this book.",
+      "reception": "Paid for by the cathedral and printed by the bishop's printer, with the Ordinary's permission."
     },
     {
       "id": "polish-historic-uses:krakow-1484",
@@ -313,7 +408,7 @@
       "end_year": 1484,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "First printed Missale Cracoviense (ISTC im00658000), Mainz: Peter Schöffer, 10 November 1484.",
+      "scope": "First printed Missale Cracoviense (GW M24350), Mainz: Peter Schöffer, 10 November 1484.",
       "components": [
         "ordinary",
         "propers",
@@ -324,13 +419,13 @@
         "western:ce-krakow-krakow-1484"
       ],
       "witness_label": "Missale Cracoviense, Mainz: Peter Schöffer, 10 November 1484 (ISTC im00658000)",
-      "summary": "Editio princeps of the Kraków diocesan missal, printed at Mainz by Peter Schöffer on 10 November 1484 under Bishop Jan Rzeszowski, initiating Poland's richest printed diocesan missal lineage.",
+      "summary": "The first printed missal of the diocese of Kraków, made at Mainz by Peter Schöffer under Bishop Jan Rzeszowski.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:krakow-1484-istc",
-          "locus": "ISTC im00658000",
-          "claim": "Confirms Mainz Peter Schöffer imprint dated 10 November 1484."
+          "locus": "GW M24350",
+          "claim": "Records the edition, its printer and its date."
         }
       ],
       "limitations": "Catalogue imprint attestation; text not transcribed.",
@@ -339,13 +434,13 @@
     {
       "id": "polish-historic-uses:krakow-1509-1545",
       "tradition_id": "polish-historic-uses:krakow",
-      "label": "16th-century Kraków Haller / 1532 noviter emendatum / 1545 printed series",
+      "label": "Printed missals of Kraków, 1509–1545 (Kraków and Venice)",
       "date_label": "1509–1545",
       "start_year": 1509,
       "end_year": 1545,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "16th-century Kraków printed editions (1509, 1516, 1532 noviter emendatum, 1545).",
+      "scope": "Printed missals of Kraków of 1509, 1516, 1532 and 1545, not all of them printed at Kraków.",
       "components": [
         "ordinary",
         "propers",
@@ -358,23 +453,28 @@
         "western:ce-krakow-krakow-1532",
         "western:ce-krakow-krakow-1545"
       ],
-      "witness_label": "Missale Cracoviense 1509–1545 sequence (including 1532 noviter emendatum, MNK digital edition)",
-      "summary": "Prolific 16th-century series of Kraków missals (including Jan Haller's Kraków printings, the 1532 noviter emendatum revision, and 1545 editions) sustaining the diocesan rite on the eve of Trent.",
+      "witness_label": "Missale Cracoviense: 1509 and 1516 (Kraków: Jan Haller); August 1532 (Venice: Peter Liechtenstein); 1545 (Kraków; two copies titled Missale pro itinerantibus)",
+      "summary": "Printed missals of Kraków from the first half of the 16th century. Jan Haller printed at Kraków. The missal of 1532, whose title says 'newly corrected', was printed at Venice by Peter Liechtenstein. The two copies of 1545 whose records were opened are titled as a missal for travellers, according to the use of Kraków Cathedral.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:krakow-1532-mnk",
-          "locus": "MNK digital library edition 23038",
-          "claim": "Attests the 1532 noviter emendatum Kraków Missal."
+          "locus": "Record 23038",
+          "claim": "Gives Venice, Peter Liechtenstein, August 1532, with the words 'nouiter emendatum' in the title."
         },
         {
           "source_id": "polish-historic-uses:polish-kloczek",
-          "locus": "Kłoczek Polish missal printing survey",
-          "claim": "Documents the 1509–1545 Kraków printing sequence."
+          "locus": "p. 256, note 32",
+          "claim": "Lists Haller's editions of 1509 and 1515/1516, the Venice edition of 1532 and two Kraków editions of 1545."
+        },
+        {
+          "source_id": "polish-historic-uses:krakow-usuarium-origin438",
+          "locus": "List of missals; books 2936 and 2968",
+          "claim": "Lists the editions of 1509, 1516, 1532 and 1545, and gives the title of two copies of 1545."
         }
       ],
-      "limitations": "Groups 16th-century prints; intervening 1487–1500 editions (including 1490/1492 shared Gniezno-Kraków titles) await separate collation.",
-      "reception": "Standard pre-Tridentine missal of Lesser Poland."
+      "limitations": "Several editions are held in one row. The lists have more: 1510, 1524 and 1525, and earlier ones from 1487 on.",
+      "reception": "In 1576-1578 a Kraków missal was found in 14 churches of the diocese of Włocławek (Klocek 2002, p. 256)."
     },
     {
       "id": "polish-historic-uses:krakow-1577-1607-piotrkow",
@@ -384,7 +484,7 @@
       "start_year": 1577,
       "end_year": 1607,
       "date_kind": "approval",
-      "status": "documented",
+      "status": "provisional",
       "scope": "Tridentine reception at Piotrków (1577), 1606 Missae propriae Patronorum Regni Poloniae, and Cardinal Maciejowski's 1607 Piotrków synod completing Roman Missal unification.",
       "components": [
         "ordinary",
@@ -405,7 +505,7 @@
           "claim": "Documents the 1577 and 1607 Synods of Piotrków and 1606 national proper supplement."
         }
       ],
-      "limitations": "Secondary scholarly synthesis; primary synodal decrees of 1577 and 1607 not yet directly inspected.",
+      "limitations": "Lead only: the cited article does not deal with these synods, and their decrees were not opened.",
       "reception": "Superseded the independent Missale Cracoviense in favour of the Roman Missal with Polish patron-saint propers."
     },
     {
@@ -427,16 +527,21 @@
         "western:ce-gniezno-gniezno-ms"
       ],
       "witness_label": "Missale Gnesnense manuscript, c. 1482 (BN Warszawa Rps 03305 III)",
-      "summary": "Late 15th-century manuscript witness of the metropolitan use of Gniezno prior to standalone printed Gniezno missals (1490/1492 shared titles with Kraków preceded the 1506 standalone print).",
+      "summary": "A manuscript missal of the use of Gniezno, dated to about 1482. The first printed books, of 1490 and 1492, share their title with Kraków. The first one for Gniezno alone is of 1506.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-kloczek",
-          "locus": "Gniezno missal corpus",
-          "claim": "Attests pre-print Gniezno manuscript witness BN Warszawa Rps 03305 III."
+          "source_id": "polish-historic-uses:gniezno-usuarium-origin437",
+          "locus": "Book 2945",
+          "claim": "Lists the manuscript Rps 03305 III under Gniezno, about 1482."
+        },
+        {
+          "source_id": "polish-historic-uses:krakow-usuarium-origin438",
+          "locus": "List of missals",
+          "claim": "Lists missals of 1490 and 1492 titled for Gniezno and Kraków together."
         }
       ],
-      "limitations": "Catalogue/scholarly attestation only.",
+      "limitations": "Known from a catalogue record. The manuscript was not seen.",
       "reception": "Pre-print metropolitan usage of Gniezno."
     },
     {
@@ -461,17 +566,22 @@
         "western:ce-gniezno-gniezno-1555"
       ],
       "witness_label": "Missale Gnesnense (1506, 1523, 1555)",
-      "summary": "Sixteenth-century standalone printings of the metropolitan Missale Gnesnense (following earlier 1490/1492 shared Gniezno-Kraków incunables and a 1502 listing), maintaining the primatial use until the post-Tridentine Piotrków synods.",
+      "summary": "Printed missals of Gniezno alone: 1506 and 1523, by Haller at Kraków, and 1555, by Behem at Mainz. Older bibliographies also have editions of 1514 and 1515.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:polish-kloczek",
-          "locus": "Gniezno printed sequence",
-          "claim": "Documents the 1506, 1523, and 1555 printed Missale Gnesnense editions."
+          "locus": "p. 256, note 30",
+          "claim": "Lists editions for Gniezno of 1506, 1514, 1515, 1523 and 1555 with their printers."
+        },
+        {
+          "source_id": "polish-historic-uses:gniezno-usuarium-origin437",
+          "locus": "List of missals",
+          "claim": "Lists the printed missals of 1506, 1523 and 1555."
         }
       ],
-      "limitations": "Grouped print horizon pending individual edition collation.",
-      "reception": "Normative printed liturgy of the Primatial Archdiocese of Gniezno."
+      "limitations": "Several editions are held in one row, and their texts were not compared. No copy of 1514 or 1515 is in the USUARIUM list.",
+      "reception": "In 1576-1578 a Gniezno missal was found in 17 churches of the diocese of Włocławek (Klocek 2002). No parish there had the Roman Missal of 1570 (pp. 257-258)."
     },
     {
       "id": "polish-historic-uses:gniezno-1577-1607-piotrkow",
@@ -481,7 +591,7 @@
       "start_year": 1577,
       "end_year": 1607,
       "date_kind": "approval",
-      "status": "documented",
+      "status": "provisional",
       "scope": "Adoption of the Tridentine Roman Missal across the metropolitan province of Gniezno (1577–1607).",
       "components": [
         "ordinary",
@@ -502,19 +612,19 @@
           "claim": "Documents metropolitan adoption of the Roman Missal for the Gniezno province."
         }
       ],
-      "limitations": "Secondary scholarly synthesis.",
+      "limitations": "Lead only: the cited article does not deal with these synods, and their decrees were not opened.",
       "reception": "Unified Polish metropolitan worship with the Tridentine Roman Missal."
     },
     {
       "id": "polish-historic-uses:poznan-1505",
       "tradition_id": "polish-historic-uses:poznan",
-      "label": "1505 Leipzig Missale Posnaniense (Melchior Lotter)",
+      "label": "Poznań missal of 1505 (Leipzig: Melchior Lotter)",
       "date_label": "1505",
       "start_year": 1505,
       "end_year": 1505,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Earliest surviving printed Poznań Missal (Leipzig: Melchior Lotter, 1505; preceded by WWII-lost 1491 Strasbourg GW M2463210).",
+      "scope": "The earliest printed missal of Poznań with a known copy, 1505.",
       "components": [
         "ordinary",
         "propers",
@@ -525,17 +635,27 @@
         "western:ce-poznan-poznan1505"
       ],
       "witness_label": "Missale Posnaniense, Leipzig: Melchior Lotter, 1505",
-      "summary": "Earliest surviving printed Missale Posnaniense (printed at Leipzig by Melchior Lotter in 1505; an earlier 1491 Strasbourg edition, GW M2463210, perished during WWII, while an alleged 1481 edition lacks verifiable bibliographic survival).",
+      "summary": "The earliest printed missal of Poznań of which a copy is known. Pietras gives Leipzig and Melchior Lotter as its place and printer; Estreicher had a printer named Piotr at Poznań. An older edition, printed at Strasbourg about 1491, was known from one copy in Warsaw that is now lost.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:poznan-study",
-          "locus": "BazHum Poznań missal study, pp. 35–53",
-          "claim": "Establishes the 1505 Leipzig Lotter edition and documents loss of the 1491 Strasbourg print."
+          "source_id": "polish-historic-uses:poznan-usuarium-origin447",
+          "locus": "Book 7410",
+          "claim": "Lists the Missale Posnaniensis diocesis of 1505."
+        },
+        {
+          "source_id": "polish-historic-uses:polish-kloczek",
+          "locus": "p. 257, note 33",
+          "claim": "Reports Leipzig, Lotter, 1505 from Pietras, and Poznań, Piotr, 1505 from Estreicher."
+        },
+        {
+          "source_id": "polish-historic-uses:gw-m2463210",
+          "locus": "Record M2463210",
+          "claim": "Gives Strasbourg, about 1491, with one copy marked as lost."
         }
       ],
-      "limitations": "Secondary bibliographic documentation; text not transcribed.",
-      "reception": "Normative printed missal of the Diocese of Poznań prior to 1524."
+      "limitations": "Place and printer rest on bibliographies that disagree. An edition of 1481 is also in one of them and is not confirmed.",
+      "reception": "In 1576-1578 a Poznań missal was found in four churches of the diocese of Włocławek (Klocek 2002)."
     },
     {
       "id": "polish-historic-uses:poznan-1524",
@@ -546,7 +666,7 @@
       "end_year": 1524,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Final pre-Tridentine Poznań Missal (Kraków: Jan Haller, 1524; USTC 240751).",
+      "scope": "Poznań missal printed at Kraków by Jan Haller, 1524 (USTC 240751).",
       "components": [
         "ordinary",
         "propers",
@@ -557,22 +677,22 @@
         "western:ce-poznan-poznan1524"
       ],
       "witness_label": "Missale Posnaniense, Kraków: Jan Haller, 1524 (USTC 240751)",
-      "summary": "1524 Kraków printing by Jan Haller (USTC 240751), serving Poznań until provincial Roman unification at the Synods of Piotrków (1577–1607).",
+      "summary": "The Poznań missal that Jan Haller printed at Kraków in 1524. It is the latest edition in the lists read here.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:poznan-1524-ustc",
           "locus": "USTC 240751",
-          "claim": "Confirms 1524 Kraków imprint by Jan Haller."
+          "claim": "Gives Kraków, Jan Haller, 1524."
         },
         {
-          "source_id": "polish-historic-uses:poznan-study",
-          "locus": "BazHum study, pp. 35–53",
-          "claim": "Places 1524 Haller edition as successor to 1505 Lotter."
+          "source_id": "polish-historic-uses:poznan-usuarium-origin447",
+          "locus": "Books 542 and 543",
+          "claim": "Lists two copies of the 1524 edition."
         }
       ],
-      "limitations": "Catalogue and scholarly attestation only.",
-      "reception": "Used in Greater Poland prior to Tridentine Roman adoption."
+      "limitations": "Known from catalogues. The text was not compared.",
+      "reception": "How long it was used is not shown here."
     },
     {
       "id": "polish-historic-uses:plock-1520",
@@ -594,17 +714,22 @@
         "western:ce-plock-plock1520"
       ],
       "witness_label": "Missale Plocense, Kraków: Jan Haller, 1520",
-      "summary": "Printed at Kraków by Jan Haller in 1520 for the Diocese of Płock, the chief surviving printed monument of the Mazovian diocesan use prior to post-Tridentine Polish Roman unification.",
+      "summary": "The missal of the diocese of Płock, printed at Kraków by Jan Haller in 1520.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
+          "source_id": "polish-historic-uses:plock-usuarium-book8",
+          "locus": "Book 8",
+          "claim": "Gives Jan Haller, 1520, and a copy in Warsaw."
+        },
+        {
           "source_id": "polish-historic-uses:plock-1520-bn",
-          "locus": "National Library of Poland catalogue record",
-          "claim": "Attests the 1520 Kraków Jan Haller Missale Plocense."
+          "locus": "p. 263",
+          "claim": "Names the 1520 edition and a second, damaged copy in Kyiv."
         }
       ],
-      "limitations": "Single printed stage verified; manuscript precursors remain to be catalogued.",
-      "reception": "Normative printed liturgy of Płock prior to the Synods of Piotrków."
+      "limitations": "Known from catalogues. A manuscript missal of Płock of about 1515, Warsaw, National Library, Rps 03306 III, has no row here.",
+      "reception": "The title names the diocese of Płock. How long the book was used is not shown."
     },
     {
       "id": "polish-historic-uses:warmia-1497",
@@ -615,7 +740,7 @@
       "end_year": 1497,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Pre-Tridentine incunable Missale Warmiense (Strasbourg, 1497).",
+      "scope": "The Warmian missal printed at Strasbourg by Friedrich Ruch de Dumbach in 1497.",
       "components": [
         "ordinary",
         "propers",
@@ -625,29 +750,29 @@
       "witness_ids": [
         "western:ce-warmia-warmia1497"
       ],
-      "witness_label": "Missale Warmiense, Strasbourg, 1497",
-      "summary": "Pre-Tridentine diocesan missal of Warmia (Ermland) printed at Strasbourg in 1497, codifying the northern Prussian/Baltic diocesan use before Bishop Marcin Kromer's Tridentine reform.",
+      "witness_label": "Missale Warmiense, Strasbourg: Friedrich Ruch de Dumbach, 1497",
+      "summary": "The missal of the diocese of Warmia, printed at Strasbourg in 1497. Bishop Łukasz Watzenrode made it obligatory in his diocese.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "polish-historic-uses:warmia-fides",
-          "locus": "FIDES 2014/2",
-          "claim": "Documents the 1497 Strasbourg Missale Warmiense."
+          "locus": "p. 29",
+          "claim": "Gives Strasbourg, Friedrich Ruch de Dumbach, 1497, and says that Bishop Watzenrode made the book obligatory."
         }
       ],
       "limitations": "Scholarly and catalogue verification; body text not transcribed.",
-      "reception": "Used in the Prince-Bishopric of Warmia until 1587."
+      "reception": "Obligatory in Warmia under Bishop Watzenrode. Bishop Kromer's missal of 1587 followed it."
     },
     {
       "id": "polish-historic-uses:warmia-1587-kromer",
       "tradition_id": "polish-historic-uses:warmia",
-      "label": "1587 Kraków Missale Varmiense (Bishop Marcin Kromer Roman harmonization)",
+      "label": "Warmian missal of Bishop Marcin Kromer (Kraków, 1587)",
       "date_label": "1587",
       "start_year": 1587,
       "end_year": 1587,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Post-Tridentine Missale Varmiense commissioned by Bishop Marcin Kromer (Kraków: Jan Januszowski / Łazarz Press, 1587).",
+      "scope": "The Warmian missal that Bishop Marcin Kromer had printed at Kraków in 1587.",
       "components": [
         "ordinary",
         "propers",
@@ -657,18 +782,23 @@
       "witness_ids": [
         "western:ce-warmia-warmia1587"
       ],
-      "witness_label": "Missale Varmiense, commissioned by Bishop Marcin Kromer, Kraków: Januszowski (Łazarz Press), 1587",
-      "summary": "Commissioned by humanist Prince-Bishop Marcin Kromer and printed at Kraków by Jan Januszowski in 1587, this landmark post-Tridentine volume harmonized Warmian liturgy with the 1570 Tridentine Missale Romanum while retaining diocesan Warmian and Polish patron-saint propers.",
+      "witness_label": "Missale Varmiense, Kraków: Łazarzowa Drukarnia, 1587",
+      "summary": "Bishop Marcin Kromer joined the use of Warmia with that of Rome. He took the Canon and the arrangement of the book from the Roman Missal. He kept the Warmian Mass formularies, lessons, notes and rites of the year, with small exceptions.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
+          "source_id": "polish-historic-uses:warmia-nowak2012",
+          "locus": "p. 577",
+          "claim": "Says what Kromer took from the Roman Missal and what he kept from the Warmian one."
+        },
+        {
           "source_id": "polish-historic-uses:warmia-fides",
-          "locus": "FIDES 2014/2",
-          "claim": "Documents Kromer's 1587 Kraków Missale Varmiense aligning Warmia with the 1570 Roman Missal while preserving Warmian propers."
+          "locus": "p. 31",
+          "claim": "Gives Kraków, Łazarzowa Drukarnia, 1587, and calls the book adapted for Warmia by Kromer."
         }
       ],
-      "limitations": "Scholarly synthesis; leaf-by-leaf comparison against 1497 and 1570 Roman Missal remains open.",
-      "reception": "Effected Warmia's post-Tridentine transition into the Roman Missal family."
+      "limitations": "This is Nowak's account. The book was not compared with the missal of 1497 or with the Roman Missal of 1570.",
+      "reception": "Used for about twenty years. Bishop Rudnicki brought in the Roman Missal in 1606, and the cathedral at Frombork first used it at New Year 1607 (Nowak 2012, p. 578)."
     }
   ],
   "transitions": [
@@ -679,7 +809,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "bibliographic-only",
-      "summary": "Transition from medieval Wrocław manuscript missals to Peter Schöffer's 24 July 1483 Mainz editio princeps.",
+      "summary": "Manuscript missals of Wrocław come before the first printed one, finished at Mainz on 24 July 1483.",
       "components": [
         "ordinary",
         "propers",
@@ -688,12 +818,12 @@
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:wroclaw-urus",
-          "locus": "URUS Work 240",
-          "claim": "Records transition from manuscript corpus to the 1483 Mainz print."
+          "source_id": "polish-historic-uses:wroclaw-usuarium-origin449",
+          "locus": "List of missals",
+          "claim": "Lists the manuscripts and the printed missal of 1483 under Wrocław."
         }
       ],
-      "limitations": "Printer's exemplar manuscript unestablished.",
+      "limitations": "The order is by date and diocese. The copy that the printer used is not known.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -706,7 +836,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Succession across the revised 1499 Mainz, 1505 Kraków, and 1519 Basel Wrocław editions.",
+      "summary": "Printed missals of Wrocław follow each other in 1483, 1499, 1505 and 1519.",
       "components": [
         "ordinary",
         "propers",
@@ -717,13 +847,13 @@
       "evidence": [
         {
           "source_id": "polish-historic-uses:wroclaw-1519-araszczuk",
-          "locus": "Araszczuk study",
-          "claim": "Traces the 1483–1519 Wrocław printed lineage."
+          "locus": "p. 66",
+          "claim": "Lists the printed missals of Wrocław from 1483 to 1519."
         }
       ],
-      "limitations": "Detailed formulary diffs across 1483, 1499, 1505, and 1519 remain open.",
+      "limitations": "The order is by date. The texts of the editions were not compared.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -734,7 +864,7 @@
       "kind": "reception",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "Post-Tridentine transition from the independent Missale Wratislaviense (1519) to the Missale Romanum with integrated Wrocław propers in extenso (1738 Hilsen).",
+      "summary": "The last printed missal of the old Wrocław use known here is of 1519. By 1738 the cathedral was paying for a Roman Missal with the diocese's own Masses in it.",
       "components": [
         "ordinary",
         "propers",
@@ -743,12 +873,12 @@
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:wroclaw-1738-jbc",
-          "locus": "1738 Hilsen imprint title and proper arrangement",
-          "claim": "Primary book demonstrates Roman Missal adoption with retained Silesian diocesan propers."
+          "source_id": "polish-historic-uses:wroclaw-1738-nifc",
+          "locus": "Title leaf",
+          "claim": "Shows a Roman Missal with the proper Masses of the diocese of Wrocław, printed at the cathedral's cost in 1738."
         }
       ],
-      "limitations": "Intervening 16th–17th century Wrocław synodal adoption decree not yet located.",
+      "limitations": "The two books are 219 years apart. The act by which Wrocław took the Roman Missal was not found.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -761,7 +891,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Succession from Schöffer's 1484 Mainz editio princeps through the 16th-century Kraków Haller, 1532 noviter emendatum, and 1545 editions.",
+      "summary": "Printed missals of Kraków follow the first one of 1484 up to 1545. They were printed at Mainz, Kraków, Strasbourg and Venice.",
       "components": [
         "ordinary",
         "propers",
@@ -772,13 +902,13 @@
       "evidence": [
         {
           "source_id": "polish-historic-uses:polish-kloczek",
-          "locus": "Kraków missal printing survey",
-          "claim": "Documents continuity of the Kraków printed missal tradition through 1545."
+          "locus": "p. 256, note 32",
+          "claim": "Lists the printed missals of Kraków from 1484 to 1545 with their places."
         }
       ],
-      "limitations": "Individual leaf-level changes in the 1532 noviter emendatum await direct collation.",
+      "limitations": "The 1532 book now has its own row and collation. The other editions still await one.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -787,7 +917,7 @@
       "from_stage": "polish-historic-uses:krakow-1509-1545",
       "to_stage": "polish-historic-uses:krakow-1577-1607-piotrkow",
       "kind": "reception",
-      "status": "documented",
+      "status": "provisional",
       "evidence_level": "scholarly-description",
       "summary": "Post-Tridentine replacement of the independent Missale Cracoviense by the 1570 Roman Missal with Polish patron-saint propers via the Synods of Piotrków (1577, 1607).",
       "components": [
@@ -826,9 +956,9 @@
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-kloczek",
-          "locus": "Gniezno missal corpus",
-          "claim": "Records transition from manuscript to standalone printed Gniezno editions."
+          "source_id": "polish-historic-uses:gniezno-usuarium-origin437",
+          "locus": "List of missals",
+          "claim": "Lists the manuscript of about 1482 and the printed missals of 1506, 1523 and 1555."
         }
       ],
       "limitations": "Direct textual parentage unestablished.",
@@ -842,7 +972,7 @@
       "from_stage": "polish-historic-uses:gniezno-1506-1555",
       "to_stage": "polish-historic-uses:gniezno-1577-1607-piotrkow",
       "kind": "reception",
-      "status": "documented",
+      "status": "provisional",
       "evidence_level": "scholarly-description",
       "summary": "Metropolitan adoption of the Tridentine Roman Missal at the Provincial Synods of Piotrków (1577, 1607), retiring the independent Missale Gnesnense.",
       "components": [
@@ -872,7 +1002,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Succession from Melchior Lotter's 1505 Leipzig Missale Posnaniense to Jan Haller's 1524 Kraków printing (USTC 240751).",
+      "summary": "The Poznań missal printed by Jan Haller at Kraków in 1524 follows the one of 1505 in date.",
       "components": [
         "ordinary",
         "propers",
@@ -882,14 +1012,14 @@
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:poznan-study",
-          "locus": "BazHum Poznań missal study",
-          "claim": "Documents succession of the two surviving pre-Tridentine printed Poznań editions."
+          "source_id": "polish-historic-uses:polish-kloczek",
+          "locus": "p. 257, note 33",
+          "claim": "Lists the Poznań editions of 1505 and 1524."
         }
       ],
-      "limitations": "Bibliographic succession only.",
+      "limitations": "The order is by date. The texts were not compared.",
       "comparison_ids": [],
-      "historical_parentage": "attributed",
+      "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
     },
@@ -900,7 +1030,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Bishop Marcin Kromer's 1587 Kraków Missale Varmiense harmonized the independent pre-Tridentine Warmian Missal (1497) with the 1570 Tridentine Roman Missal while retaining Warmian and Polish patron-saint propers.",
+      "summary": "In 1587 Bishop Marcin Kromer took the Canon and the arrangement of the Warmian missal from the Roman book and kept most of the Warmian Masses, lessons and rites.",
       "components": [
         "ordinary",
         "propers",
@@ -910,24 +1040,24 @@
       "changes": [
         {
           "component": "ordinary",
-          "before": "Pre-Tridentine diocesan Ordinary and rubrics of the 1497 Strasbourg Missale Warmiense.",
-          "after": "1570 Tridentine Roman Missal Ordinary and rubrical structure adopted in Bishop Marcin Kromer's 1587 Kraków Missale Varmiense alongside retained Warmian propers.",
-          "locus_before": "FIDES 2014/2 (1497 Strasbourg edition)",
-          "locus_after": "FIDES 2014/2 (1587 Kraków Kromer Missale Varmiense)",
+          "before": "The Canon and the arrangement of the older Warmian missal.",
+          "after": "The Canon and the arrangement of the Roman Missal.",
+          "locus_before": "Nowak 2012, p. 577, on the missal of Bishop Watzenrode",
+          "locus_after": "Nowak 2012, p. 577, on the missal of 1587",
           "evidence": [
             {
-              "source_id": "polish-historic-uses:warmia-fides",
-              "locus": "FIDES 2014/2",
-              "claim": "Documents Kromer's 1587 liturgical harmonization of Warmia with the 1570 Roman Missal."
+              "source_id": "polish-historic-uses:warmia-nowak2012",
+              "locus": "p. 577",
+              "claim": "Says that Kromer took the Canon and the arrangement from the Roman Missal."
             }
           ]
         }
       ],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:warmia-fides",
-          "locus": "FIDES 2014/2",
-          "claim": "Documents the substantive 1497-to-1587 Tridentine harmonization in Warmia."
+          "source_id": "polish-historic-uses:warmia-nowak2012",
+          "locus": "p. 577",
+          "claim": "Describes how Kromer joined the Warmian use with the Roman."
         }
       ],
       "limitations": "Scholarly synthesis; leaf-by-leaf comparison of 1497 vs. 1587 awaits direct inspection.",

@@ -3512,3 +3512,349 @@ unit_ids = ["syriac-1881-diaconicon-qurbono.01-nicene-creed", "syriac-1881-diaco
 text_set = "syriac-1905-diaconicon-qurbono"
 record_id = "eastern:syriac-malankara-syr-sharfeh-1905"
 unit_ids = ["syriac-1905-diaconicon-qurbono.01-nicene-creed", "syriac-1905-diaconicon-qurbono.02-peace-and-stomen-kalos", "syriac-1905-diaconicon-qurbono.03-anaphora-opening-dialogue-and-sanctus", "syriac-1905-diaconicon-qurbono.04-institution-and-anamnesis-responses", "syriac-1905-diaconicon-qurbono.05-epiclesis-call-and-responses", "syriac-1905-diaconicon-qurbono.06-diptych-1-living-fathers", "syriac-1905-diaconicon-qurbono.07-diptych-2-living-brethren", "syriac-1905-diaconicon-qurbono.08-diptych-3-kings", "syriac-1905-diaconicon-qurbono.09-diptych-4-mother-of-god-and-saints", "syriac-1905-diaconicon-qurbono.10-diptych-5-doctors-and-councils", "syriac-1905-diaconicon-qurbono.11-diptych-6-departed", "syriac-1905-diaconicon-qurbono.12-post-diptych-acclamations"]
+
+# The Order of Mass outside the Canon in four dated Roman printings (checked 2026-12-23).
+# The Canon of the same books is registered above; the whole books remain partial.
+# Tours 1922 has no parent: no source says from which earlier checked book it descends.
+
+[[text_sets]]
+id = "roman-1570-ordo-missae"
+adapter = "native-book:roman-1570-ordo-missae"
+
+[[text_versions]]
+id = "roman-1570-ordo-missae"
+text_set = "roman-1570-ordo-missae"
+parents = []
+
+[[text_sets]]
+id = "roman-1604-ordo-missae"
+adapter = "native-book:roman-1604-ordo-missae"
+
+[[text_versions]]
+id = "roman-1604-ordo-missae"
+text_set = "roman-1604-ordo-missae"
+parents = [{ version_id = "roman-1570-ordo-missae", evidence_path = "src/sources/inventories/eucharistic-books/support/roman-1570-1604-ordo-missae-parentage.json" }]
+
+[[text_sets]]
+id = "roman-1635-ordo-missae"
+adapter = "native-book:roman-1635-ordo-missae"
+
+[[text_versions]]
+id = "roman-1635-ordo-missae"
+text_set = "roman-1635-ordo-missae"
+parents = [{ version_id = "roman-1604-ordo-missae", evidence_path = "src/sources/inventories/eucharistic-books/support/roman-1604-1635-ordo-missae-parentage.json" }]
+
+[[text_sets]]
+id = "roman-1922-ordo-missae"
+adapter = "native-book:roman-1922-ordo-missae"
+
+[[text_versions]]
+id = "roman-1922-ordo-missae"
+text_set = "roman-1922-ordo-missae"
+parents = []
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-praeparatio"
+label = "Rome 1570 and Rome 1604: the Order of Mass, beginning of Mass to the readings"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 25 units in Rome 1570 and 26 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.rubrica-gloria-marianum", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.titulus", "ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.rubrica-gloria-marianum", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-evangelium"
+label = "Rome 1570 and Rome 1604: the Order of Mass, Gospel and Creed"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 8 units in Rome 1570 and 8 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-offertorium"
+label = "Rome 1570 and Rome 1604: the Order of Mass, Offertory"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 17 units in Rome 1570 and 17 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-praefatio"
+label = "Rome 1570 and Rome 1604: the Order of Mass, Preface dialogue and Sanctus"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 3 units in Rome 1570 and 3 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The 1604 leaf with the Sanctus is torn: words marked ⟨…⟩ are lost paper, not words left out by the book, and must not be read as a change. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-communio"
+label = "Rome 1570 and Rome 1604: the Order of Mass, Our Father to the last prayer after Communion"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 21 units in Rome 1570 and 21 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+
+[[comparisons]]
+id = "roman-1570-1604-ordo-missae-conclusio"
+label = "Rome 1570 and Rome 1604: the Order of Mass, dismissal, blessing and Last Gospel"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 7 units in Rome 1570 and 8 in Rome 1604. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it. Rome 1570 prints the thanksgiving prayers after Mass here; Rome 1604 refers the priest to the front of the book for them, and those pages were not read. They show as missing, but they were moved."
+source_refs = ["passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1570-ordo-missae"
+record_id = "western:roman-1570-rome-faletti-varisco"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-gratiarum-actio", "ordo.conclusio.gratiarum-actio", "ordo.conclusio.ite-missa-est-cantus"]
+[comparisons.right]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.ite-missa-est-cantus", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.rubrica-benedictio-pontificalis", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-conclusio-defunctorum", "ordo.conclusio.rubrica-gratiarum-actio"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-praeparatio"
+label = "Rome 1604 and Rome 1634: the Order of Mass, beginning of Mass to the readings"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 26 units in Rome 1604 and 26 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.titulus", "ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.rubrica-gloria-marianum", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.titulus", "ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.rubrica-gloria-marianum", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-evangelium"
+label = "Rome 1604 and Rome 1634: the Order of Mass, Gospel and Creed"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 8 units in Rome 1604 and 8 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-offertorium"
+label = "Rome 1604 and Rome 1634: the Order of Mass, Offertory"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 17 units in Rome 1604 and 17 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-praefatio"
+label = "Rome 1604 and Rome 1634: the Order of Mass, Preface dialogue and Sanctus"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 3 units in Rome 1604 and 3 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The 1604 leaf with the Sanctus is torn: words marked ⟨…⟩ are lost paper, not words left out by the book, and must not be read as a change. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-communio"
+label = "Rome 1604 and Rome 1634: the Order of Mass, Our Father to the last prayer after Communion"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 21 units in Rome 1604 and 21 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+
+[[comparisons]]
+id = "roman-1604-1635-ordo-missae-conclusio"
+label = "Rome 1604 and Rome 1634: the Order of Mass, dismissal, blessing and Last Gospel"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 8 units in Rome 1604 and 8 in Rome 1634. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. The descent of the later book from the earlier one rests on a separate receipt; this comparison does not establish it."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile", "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1604-ordo-missae"
+record_id = "western:roman-1604-rome-vatican-bncr-aappauhry9ic"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.ite-missa-est-cantus", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.rubrica-benedictio-pontificalis", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-conclusio-defunctorum", "ordo.conclusio.rubrica-gratiarum-actio"]
+[comparisons.right]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.ite-missa-est-cantus", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.rubrica-benedictio-pontificalis", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-conclusio-defunctorum", "ordo.conclusio.rubrica-gratiarum-actio"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-praeparatio"
+label = "Rome 1634 and Tours 1922: the Order of Mass, beginning of Mass to the readings"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 26 units in Rome 1634 and 25 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.titulus", "ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.rubrica-gloria-marianum", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.titulus", "ordo.praeparatio.rubrica-ingressus", "ordo.praeparatio.in-nomine-patris", "ordo.praeparatio.antiphona-introibo", "ordo.praeparatio.psalmus-iudica-me", "ordo.praeparatio.antiphona-introibo-repetita", "ordo.praeparatio.adiutorium-nostrum", "ordo.praeparatio.rubrica-psalmus-omittitur", "ordo.praeparatio.confiteor", "ordo.praeparatio.misereatur-tui", "ordo.praeparatio.rubrica-confiteor-ministrorum", "ordo.praeparatio.misereatur-vestri", "ordo.praeparatio.indulgentiam", "ordo.praeparatio.versiculi-deus-tu-conversus", "ordo.praeparatio.aufer-a-nobis", "ordo.praeparatio.oramus-te", "ordo.praeparatio.incensum-ab-illo-benedicaris", "ordo.praeparatio.incensatio-dirigatur", "ordo.praeparatio.rubrica-introitus", "ordo.praeparatio.kyrie", "ordo.praeparatio.rubrica-gloria", "ordo.praeparatio.gloria-intonationes", "ordo.praeparatio.gloria", "ordo.praeparatio.dominus-vobiscum-ad-collectam", "ordo.praeparatio.rubrica-lectiones"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-evangelium"
+label = "Rome 1634 and Tours 1922: the Order of Mass, Gospel and Creed"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 8 units in Rome 1634 and 8 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.evangelium.munda-cor-meum", "ordo.evangelium.iube-domne", "ordo.evangelium.rubrica-evangelium-sollemne", "ordo.evangelium.per-evangelica-dicta", "ordo.evangelium.rubrica-evangelium-sine-ministris", "ordo.evangelium.rubrica-evangelium-defunctorum", "ordo.evangelium.rubrica-credo", "ordo.evangelium.credo"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-offertorium"
+label = "Rome 1634 and Tours 1922: the Order of Mass, Offertory"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 17 units in Rome 1634 and 17 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.offertorium.dominus-vobiscum-ad-offertorium", "ordo.offertorium.suscipe-sancte-pater", "ordo.offertorium.deus-qui-humanae-substantiae", "ordo.offertorium.rubrica-aqua-defunctorum", "ordo.offertorium.offerimus-tibi-calicem", "ordo.offertorium.in-spiritu-humilitatis", "ordo.offertorium.veni-sanctificator", "ordo.offertorium.per-intercessionem", "ordo.offertorium.incensum-istud", "ordo.offertorium.dirigatur-domine", "ordo.offertorium.accendat-in-nobis", "ordo.offertorium.lavabo", "ordo.offertorium.rubrica-lavabo-gloria-omittitur", "ordo.offertorium.suscipe-sancta-trinitas", "ordo.offertorium.orate-fratres", "ordo.offertorium.suscipiat-dominus", "ordo.offertorium.rubrica-secretae"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-praefatio"
+label = "Rome 1634 and Tours 1922: the Order of Mass, Preface dialogue and Sanctus"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 3 units in Rome 1634 and 3 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.praefatio.rubrica-praefatio", "ordo.praefatio.dialogus", "ordo.praefatio.sanctus"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-communio"
+label = "Rome 1634 and Tours 1922: the Order of Mass, Our Father to the last prayer after Communion"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 21 units in Rome 1634 and 21 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed. The red words Iungit manus before Oremus are printed in both books; in the earlier book they are registered with the end of the Canon, so they show here as new although they are not."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.communio.praeceptis-salutaribus", "ordo.communio.pater-noster", "ordo.communio.rubrica-cantus-ferialis", "ordo.communio.libera-nos", "ordo.communio.pax-domini", "ordo.communio.haec-commixtio", "ordo.communio.agnus-dei", "ordo.communio.rubrica-agnus-defunctorum", "ordo.communio.domine-qui-dixisti", "ordo.communio.pax-tecum", "ordo.communio.rubrica-pax-defunctorum", "ordo.communio.domine-fili-dei-vivi", "ordo.communio.perceptio", "ordo.communio.panem-caelestem", "ordo.communio.domine-non-sum-dignus", "ordo.communio.corpus-domini", "ordo.communio.quid-retribuam", "ordo.communio.sanguis-domini", "ordo.communio.rubrica-communio-populi", "ordo.communio.quod-ore-sumpsimus", "ordo.communio.corpus-tuum"]
+
+[[comparisons]]
+id = "roman-1635-1922-ordo-missae-conclusio"
+label = "Rome 1634 and Tours 1922: the Order of Mass, dismissal, blessing and Last Gospel"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both books print this part of the Order of Mass, and all of it was read in both: 8 units in Rome 1634 and 8 in Tours 1922. Units that are the same prayer or rubric carry the same unit name in both books."
+apparatus_caveat = "The differences shown are computed from the two checked readings. Letter forms are normalized in both (long s, ligatures, u and v, i and j, contractions, accents); spelling, capitals and punctuation are as printed, so a difference of spelling or punctuation is not by itself a change in the prayer. These are the nearest checked books, not neighbours in time. Many editions stand between them and are not compared here. The 1922 book is a licensed Tours printing that says it agrees with the Vatican edition of Pius X and Benedict XV; that edition itself was not seen. No act is named here as the cause of a difference, and no descent is claimed. Rome 1634 prints only the first words of the Last Gospel and Tours 1922 prints it in full. The words are new on the page, not in the Mass."
+source_refs = ["passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-facsimile"]
+[comparisons.left]
+text_set = "roman-1635-ordo-missae"
+record_id = "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.ite-missa-est-cantus", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.rubrica-benedictio-pontificalis", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-conclusio-defunctorum", "ordo.conclusio.rubrica-gratiarum-actio"]
+[comparisons.right]
+text_set = "roman-1922-ordo-missae"
+record_id = "western:roman-1922-tours-mame-editio-quarta"
+unit_ids = ["ordo.conclusio.dimissio", "ordo.conclusio.ite-missa-est-cantus", "ordo.conclusio.placeat-tibi", "ordo.conclusio.benedictio", "ordo.conclusio.rubrica-benedictio-pontificalis", "ordo.conclusio.ultimum-evangelium", "ordo.conclusio.rubrica-conclusio-defunctorum", "ordo.conclusio.rubrica-gratiarum-actio"]

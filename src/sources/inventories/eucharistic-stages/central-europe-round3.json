@@ -71,8 +71,8 @@
       "id": "central-europe-round3:split",
       "label": "Split manuscript leads",
       "family": "latin",
-      "scope": "The Split cathedral missal, its older sacramentary fragments, and a disputed Dalmatian manuscript attribution.",
-      "coverage_note": "No secure single dated Split book-state row is promoted here; layers and origin need examination."
+      "scope": "The 12th-century Mass book kept at Split Cathedral, the older sacramentary leaves bound into it, and OSZK Clmae 334, once linked to Split.",
+      "coverage_note": "The Split book was made elsewhere, and Clmae 334 is now assigned to Zadar. No Mass book written for Split is shown here."
     },
     {
       "id": "central-europe-round3:utrecht",
@@ -392,23 +392,33 @@
     },
     {
       "id": "central-europe-round3:source-split-zadar-study",
-      "title": "Hrčak 310260 — Dalmatian Liturgical Manuscripts (Split Early 9th-Century Sacramentary Fragment & 12th-Century Cod. 624D)",
+      "title": "Simona Gavinelli, Pregare con i libri: committenze librarie e varietà grafiche presso il monastero di Santa Maria di Zara (secoli XI-XIII), Crkva u svijetu 58 (2023), suppl. 1, pp. 371-390",
       "url": "https://hrcak.srce.hr/en/310260",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:ce-split-split-sacramentary, western:ce-split-split624d / ce-src-split-zadar-study) confirming the early 9th-century Sacramentarium Spalatense fragments (ff. 217, 220 bound in Split Chapter Archive Cod. 624D) and the 12th-century Split Cathedral Missal Cod. 624D.",
-      "checked_on": "2026-12-08",
+      "inspection": "The PDF was opened. The article is about the books of the nuns of St Mary's in Zadar. Split appears only in note 41 on p. 386: a missal, Chapter Archive 624 D, 12th century, copied in central Italy, perhaps Perugia; and a sacramentary fragment on ff. 217 and 220 in Beneventan script of the beginning of the 9th century.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Secondary scholarly documentation; direct manuscript foliation inspection remains open."
+      "limitations": "A footnote, not a study of the Split book. It does not say that the book was made for Split or used there."
     },
     {
       "id": "central-europe-round3:source-dalmatian334",
-      "title": "De musica disserenda (ZRC SAZU) — Analysis of OSZK Clmae 334 (Disputed Dalmatian/Split Attribution)",
+      "title": "Hana Breko Kustura, Toward a Possible Origin of the 'Missale Romano-Spalatense': Budapest, National Széchényi Library, Codex Clmae 334, De musica disserenda IX/1-2 (2013)",
       "url": "https://ojs.zrc-sazu.si/dmd/article/download/2198/1958",
       "kind": "scholarship",
-      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-dalmatian334 establishing why the 14th-century Roman missal OSZK Clmae 334 is a disputed Dalmatian attribution that must NOT be conflated with proven Split Cathedral Archive codices without further paleographic proof.",
-      "checked_on": "2026-12-08",
+      "inspection": "The PDF was opened. Pages 86-87 reject an origin at Split, p. 89 names the feasts of Zadar, and p. 92 concludes that the book is a 14th-century diocesan missal of the Zadar jurisdiction, later used by Dominicans.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Documents non-attribution boundary rather than providing a Split Cathedral shelfmark."
+      "limitations": "One scholar's attribution. It is about another book and gives no Split shelfmark."
+    },
+    {
+      "id": "central-europe-round3:volarevic-2019-split-sacramentary",
+      "title": "Domagoj Volarević, Osobitosti i porijeklo splitskog sakramentara, Crkva u svijetu 54 (2019), no. 4, pp. 492-524",
+      "url": "https://hrcak.srce.hr/230483",
+      "kind": "scholarship",
+      "inspection": "The PDF was opened and read. It is a study of Split Chapter Archive Cod. 624: type of book (pp. 492, 514), date and neumes (p. 515), origin (pp. 494, 520), arrival at Split (pp. 521-522) and the two older leaves (p. 498, note 22).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "One scholar's account. Its origin in southern France disagrees with Novak (Ravenna) and Gavinelli (central Italy)."
     }
   ],
   "stages": [
@@ -1119,67 +1129,76 @@
     {
       "id": "central-europe-round3:split-sacramentary-early9c",
       "tradition_id": "central-europe-round3:split",
-      "label": "Sacramentarium Spalatense fragment (early 9th century, Cod. 624D ff. 217, 220)",
+      "label": "Two older sacramentary leaves in the Split sacramentary (early 9th century, Cod. 624 D, ff. 217 and 220)",
       "date_label": "801–850",
       "start_year": 801,
       "end_year": 850,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Early 9th-century sacramentary leaves preserved as ff. 217 and 220 within Split Cathedral Chapter Archive Cod. 624D.",
+      "scope": "Two leaves, ff. 217 and 220, bound into Split Chapter Archive Cod. 624 D.",
       "components": [
         "propers"
       ],
       "witness_ids": [
         "western:ce-split-split-sacramentary"
       ],
-      "witness_label": "Sacramentarium Spalatense, early 9th-century fragment (ff. 217, 220 in Split Chapter Archive Cod. 624D)",
-      "summary": "Populates central-europe-round3:split in place (confirmed NOT to be a shadow placeholder): early 9th-century Carolingian/Dalmatian sacramentary leaves surviving in Split Cathedral Chapter Archive Cod. 624D, attesting early Latin eucharistic book presence in Split.",
+      "witness_label": "Sacramentary fragment, beginning of the 9th century, Split, Chapter Archive, Cod. 624 D, ff. 217 and 220",
+      "summary": "Two leaves in Beneventan script from a sacramentary much older than the book that now holds them. Gavinelli dates them to the beginning of the 9th century. Volarević takes them for one double leaf in the Dalmatian form of the script, put into the later book to preserve it.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "central-europe-round3:source-split-zadar-study",
-          "locus": "Hrčak 310260",
-          "claim": "Documents the early 9th-century Sacramentarium Spalatense leaves ff. 217, 220 in Split Cod. 624D."
+          "locus": "p. 386, note 41",
+          "claim": "Dates the fragment on ff. 217 and 220 to the beginning of the 9th century and names its script as Beneventan."
+        },
+        {
+          "source_id": "central-europe-round3:volarevic-2019-split-sacramentary",
+          "locus": "p. 498 and note 22",
+          "claim": "Describes the two leaves as one double leaf from a much older sacramentary, in Dalmatian Beneventan, inserted to preserve it."
         }
       ],
-      "limitations": "Fragmentary two-leaf survival; complete liturgical repertory of early medieval Split cannot be reconstructed from ff. 217 and 220 alone.",
-      "reception": "Preserved within the liturgical archive of Split Cathedral."
+      "limitations": "Two leaves only. Where the older sacramentary was used is not known. The name Sacramentarium Spalatense is used for these leaves and also for the whole codex.",
+      "reception": "The leaves survive at Split. Their first place of use is not recorded."
     },
     {
       "id": "central-europe-round3:split-cathedral-624d-12c",
       "tradition_id": "central-europe-round3:split",
-      "label": "12th-century Split Cathedral Missal (Chapter Archive Cod. 624D)",
+      "label": "12th-century sacramentary kept at Split Cathedral (Chapter Archive Cod. 624 D)",
       "date_label": "1101–1200",
       "start_year": 1101,
       "end_year": 1200,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "12th-century Split Cathedral plenary missal (Chapter Archive Cod. 624D), kept distinct from disputed 14th-century Dalmatian codex OSZK Clmae 334.",
+      "scope": "The 12th-century book in the Split Chapter Archive, Cod. 624 D. It was made elsewhere. It is kept apart from OSZK Clmae 334.",
       "components": [
         "propers",
-        "ordinary",
-        "chant"
+        "ordinary"
       ],
       "witness_ids": [
         "western:ce-split-split624d"
       ],
-      "witness_label": "Split Cathedral Missal, Chapter Archive Cod. 624D (12th century)",
-      "summary": "Twelfth-century cathedral missal preserved at Split Chapter Archive (Cod. 624D), anchoring medieval Dalmatian metropolitan eucharistic worship in Split while honestly excluding OSZK Clmae 334 (whose Split provenance remains disputed in scholarship).",
+      "witness_label": "Split, Chapter Archive, Cod. 624 D (earlier no. 127), 12th century",
+      "summary": "A 12th-century Mass book kept at Split Cathedral. Gavinelli calls it a missal; Volarević, who studied it in detail, calls it a sacramentary and dates it to the middle of the century. It was not written at Split: Volarević proposes southern France, probably Béziers; Gavinelli central Italy; Novak Ravenna. It has no calendar, and its neumes were added later.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
+          "source_id": "central-europe-round3:volarevic-2019-split-sacramentary",
+          "locus": "pp. 492, 514-515, 520-522",
+          "claim": "Describes the codex as a sacramentary of the middle of the 12th century, without a calendar, with later neumes, and probably made at Béziers."
+        },
+        {
           "source_id": "central-europe-round3:source-split-zadar-study",
-          "locus": "Hrčak 310260",
-          "claim": "Attests 12th-century Split Cathedral Missal Cod. 624D."
+          "locus": "p. 386, note 41",
+          "claim": "Calls 624 D a 12th-century missal copied in central Italy, perhaps Perugia."
         },
         {
           "source_id": "central-europe-round3:source-dalmatian334",
-          "locus": "De musica disserenda analysis",
-          "claim": "Clarifies why OSZK Clmae 334 is withheld from proven Split Cathedral stages."
+          "locus": "pp. 86-92",
+          "claim": "Assigns another book, OSZK Clmae 334, to the Zadar jurisdiction and not to Split."
         }
       ],
-      "limitations": "Catalogued and studied via Croatian musicological/liturgical scholarship; digital facsimile not inspected leaf-by-leaf.",
-      "reception": "Metropolitan cathedral liturgical book of Split in the 12th century."
+      "limitations": "Where the book was made is disputed. The manuscript itself was not seen.",
+      "reception": "Not shown for the 12th century. Volarević supposes that Archbishop Bernard brought it to Split near the end of the century (p. 522), and says that no record proves it (p. 521)."
     }
   ],
   "transitions": [
@@ -1572,7 +1591,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Archival and local liturgical succession at Split Cathedral from the early 9th-century Sacramentarium Spalatense leaves (bound inside Cod. 624D) to the 12th-century Split Cathedral Missal Cod. 624D.",
+      "summary": "The two early leaves are bound into the 12th-century book. That is the only link between them: the later book was made elsewhere.",
       "components": [
         "propers"
       ],
@@ -1580,11 +1599,16 @@
       "evidence": [
         {
           "source_id": "central-europe-round3:source-split-zadar-study",
-          "locus": "Hrčak 310260",
-          "claim": "Documents both the early 9th-century leaves and the 12th-century codex housed together in Split Chapter Archive Cod. 624D."
+          "locus": "p. 386, note 41",
+          "claim": "Lists the 12th-century book and the older leaves under one shelfmark."
+        },
+        {
+          "source_id": "central-europe-round3:volarevic-2019-split-sacramentary",
+          "locus": "p. 498 and note 22; pp. 520-522",
+          "claim": "Says that the leaves were inserted into the later book, which was made abroad and brought to Split."
         }
       ],
-      "limitations": "Local institutional succession only; no textual descent claimed between the 9th-century fragments and 12th-century missal.",
+      "limitations": "The order is by date within one binding. No descent of text and no unbroken local use is shown.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -1660,8 +1684,8 @@
       "id": "central-europe-round3:gap-split-layers",
       "tradition_id": "central-europe-round3:split",
       "period": "ninth–fourteenth centuries",
-      "missing": "Separate the ninth-century Sacramentarium Spalatense fragments, twelfth-century Chapter Archive 624D missal and disputed Clmae 334 layers; establish copying and local use.",
-      "next_source": "Split Chapter Archive 624D fols. 217 and 220 and missal body; OSZK Clmae 334 original images; manuscript descriptions cited in Western inventory.",
+      "missing": "Proof of where the 12th-century book was made, and of its use at Split. The older leaves and the book are told apart in print.",
+      "next_source": "Split Chapter Archive 624 D, ff. 217 and 220 and the main body; the studies of Marović and Volarević.",
       "consequence": "No composite Split date, reception or relation to Zadar is manufactured."
     },
     {
@@ -1692,9 +1716,9 @@
       "id": "central-europe-round3:split-post12c-and-clmae334",
       "tradition_id": "central-europe-round3:split",
       "period": "1200–1570",
-      "missing": "Later medieval Split archival missals between Cod. 624D and Tridentine Roman adoption, plus definitive paleographic resolution of OSZK Clmae 334's Dalmatian provenance.",
-      "next_source": "Split Cathedral Chapter Archive catalogues and further collation of OSZK Clmae 334.",
-      "consequence": "central-europe-round3:split now has two solidly grounded stages without over-claiming OSZK Clmae 334."
+      "missing": "Mass books used at Split between Cod. 624 D and the Roman Missal of 1570. OSZK Clmae 334 is assigned to the Zadar jurisdiction (Breko Kustura 2013, p. 92).",
+      "next_source": "Catalogues of the Split Chapter Archive.",
+      "consequence": "The two Split rows rest on one binding. No Split missal after the 12th century is shown."
     }
   ]
 }

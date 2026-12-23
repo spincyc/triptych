@@ -1,0 +1,2060 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "roman-1635-ordo-missae",
+  "title": "Rome 1634 (printed 1635): the Order of Mass outside the Canon",
+  "scope": "The Order of Mass outside the strict Canon in the Missal printed at Rome, Typographia Vaticana, 1635: printed pp. 211-217, 243 and 249-255, from the title Ordo Missae at the head of p. 211 to the closing rubric on the thanksgiving, p. 255 col. 2. It has 83 units, with prayers and red rubrics on separate lines. The strict Canon of this printing is the separate checked book roman-1635-canon-missae. It stands between unit ordo.praefatio.sanctus and unit ordo.communio.praeceptis-salutaribus and is not repeated here. The brief of Urban VIII is dated 2 September 1634; this copy has the imprint 1635. Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (roman-ordo-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "roman-stages-1634"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-modern-1635-vatican-gb-xnc4a07qpqqc"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The strict Canon, from Te igitur to Per omnia saecula saeculorum, Amen, with its title and rubrics (separate checked book roman-1635-canon-missae)",
+    "The prefaces themselves, the rubrics that assign them, and the repetitions of the preface dialogue; the dialogue is read once, under the solemn tone of the Christmas preface",
+    "The second printing of Per omnia saecula, Oremus and Pater noster under the simple tone; its opening rubric is kept as a unit",
+    "All propers, calendar, lectionary, general rubrics, Ritus servandus, preparation and thanksgiving prayers printed outside these pages",
+    "Running heads, page numbers, signatures, catchwords, ornaments, plates and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1635 Rome, Typographia Vaticana printing (title and colophon MDCXXXV) of the Urbanian recension approved by Si quid est, 2 September 1634",
+    "start_year": 1635,
+    "end_year": 1635,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.title-page",
+        "locus": "Retained Canon artifact PDF page 1 (Google PP7), title imprint ROMAE, Ex Typographia Vaticana. MDCXXXV"
+      },
+      {
+        "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.colophon",
+        "locus": "Retained Canon artifact PDF page 10 (Google PT4), colophon ROMAE, Ex Typographia Vaticana. MDCXXXV"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/roman-1635-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/roman-1635-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "rome-1635-ordo-pages",
+      "edition_id": "edition.catholic-church.missale-romanum.vatican-urbanian-1635",
+      "artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "scope_pages": [
+        [
+          1,
+          15
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile",
+          "locus": "Page file pp. 1-15 = printed pp. 211-217, 243 and 249-255; from the title Ordo Missae at the head of p. 211 to the closing rubric on the thanksgiving, p. 255 col. 2"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.titulus",
+      "slot": "titulus-ordo-missae",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "titulus-ordo-missae"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "heading",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-titulus-ordo-missae",
+      "text_sha256": "931676c2df18d4f660a5f52e2d75cb8a7228fb82025b949d62ba393dadb6e2ca",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "4e2eb40ab15289fd221a6c28abf80a276f1b42d1e7a2c8175c04e3be5e609c62",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-in-nomine-patris",
+      "text_sha256": "c0e177d00cf42095d612a9051d5f131d7b0208f474bcc38f693ef364dae2998d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "429281364a32ff8db81d56961c4786fd55a1afa8f11e100834df6329a6d54941",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "e5c15c09246c1bff7c3ed9efe6b622dd08906262177243c46718b05d11e7bbcd",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "slot": "antiphona-introibo-repetita",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo-repetita"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-antiphona-introibo-repetita",
+      "text_sha256": "2910224de01d7f03e49d21f5f0ae07be3e1775e0c25cb23d0be6bf03ce190f87",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "5c132ac82a3a6fe98bb85cf2f2323afb3a443f142b5000ba3249cbde5c8ed1da",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-psalmus-omittitur",
+      "slot": "rubrica-psalmus-iudica-me-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-psalmus-iudica-me-omittitur"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-psalmus-iudica-me-omittitur",
+      "text_sha256": "9a4e97f13679461f17bc5d3e40a400090258137b3fc69621f79cfc8cce3ab1d1",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-confiteor",
+      "text_sha256": "bf2494fd645f320f0a2d36ee95503120c1d8fada564743d868647a39de6e6541",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-misereatur-tui",
+      "text_sha256": "6768ac12fb2334d91d7dff5d138d43592f4ebc85121c2cecbaaae42871bf2c99",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confiteor-ministrorum",
+      "slot": "rubrica-confiteor-ministrorum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confiteor-ministrorum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-confiteor-ministrorum",
+      "text_sha256": "ceb2f7f4b4a28d1263eb622792499c22b0881bb0d7c8cb4900829065fb9fcd6a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "12f7b661b2a6de9b94cf9f56a783a0b95e77ae1247f134859ecc2ea2cd9bfd1b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-indulgentiam",
+      "text_sha256": "4be5eec7043e7d8a7384074c178606e8b6f7a0000bc62fe72320f37253b1cb67",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "112af022e38b2de9f3a90235df6f396a0b9f102ef7a5c2860280c5b054a2dcff",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "2daa7a03ae883fab71ac56923de32011f390a0929ce43e129d6863b319f1a4ac",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "7bc5999a6ba270122b3275555d1d342af4dec55457409f1247451bdfe65a7538",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-illo-benedicaris",
+      "slot": "oratio-ab-illo-benedicaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-ab-illo-benedicaris"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-oratio-ab-illo-benedicaris",
+      "text_sha256": "a63719054433dfbac4e44b56630ef6548d7115101ce9600d8b6b252e884dd0a8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensatio-dirigatur",
+      "slot": "incensatio-ad-introitum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "incensatio-ad-introitum"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-incensatio-ad-introitum",
+      "text_sha256": "62e39555ab1b67a4cde3926371efad3a25fd46a1816420f7339493d50e1b6cb3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "bba6a4a579627d8d6a2223bc58e58031350034f4930d43882c7b9c0af8cee31f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "slot": "kyrie",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-kyrie",
+      "text_sha256": "f444b98a6c9c8b01f5a31a94c5cbdab7ebe1c79245cc648ade59ce536fa68178",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-gloria",
+      "text_sha256": "d39018ab8f500aa9f84bacb92e6d52a87356aa62942945982ab6ad635c0f6756",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "51ebf93d3dd18831174ae96c8ac6fe6512ee2162aad10c9ea8d2bb191d82affc",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-gloria",
+      "text_sha256": "97ca85e659151517fa0a54e50b7ea4241b18d198b8b2e320a9bc65c866409b1a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-marianum",
+      "slot": "rubrica-gloria-sine-tropis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-sine-tropis"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-gloria-sine-tropis",
+      "text_sha256": "d999130252f2fd2f90de0758d944a8e48ff0a6ee72482ffb613aa11a1fce488e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "7eb1d35131a3ccea32744e71a0764eac4090be0800cf41f6139e91b1d636d74a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "c6a8c5102f0daf84e6c60e254e9a9e2a28637492094bce0f56430407bc0f650a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "130cfe62c0e720de14c9188fe0f0a683f773a66295d1178c0a355e164cb0529e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "ed0d74f47681f93a6fb2799540db3685b3763f8504664444b5b14d798e43bf4a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sollemne",
+      "slot": "rubrica-evangelium-sollemne",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sollemne"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-rubrica-evangelium-sollemne",
+      "text_sha256": "79b2e24ad201f031054daa2bc5e6233f5a58b91d3080ac2af18a1c0c011b748f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.per-evangelica-dicta",
+      "slot": "per-evangelica-dicta",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "per-evangelica-dicta"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-per-evangelica-dicta",
+      "text_sha256": "37dc0a59ad35ce2b2a7ad47722eb894e0913cc63ab6128fd7cb21a24946df898",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sine-ministris",
+      "slot": "rubrica-evangelium-sine-ministris",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sine-ministris"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-rubrica-evangelium-sine-ministris",
+      "text_sha256": "bc2330049576206e0727587f5f8d8bd89d90f726a3bb9be348e08849c504a3e0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-defunctorum",
+      "slot": "rubrica-evangelium-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-defunctorum"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-rubrica-evangelium-defunctorum",
+      "text_sha256": "8b6b0d0c612ee014f409d93e2ea5077345394e1b577369bfcb3ed8f7982ea602",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-rubrica-credo",
+      "text_sha256": "ec9b879321f57d2f3db5f00a452fab2f923940c5bbb5ba3fb81ee2593e1e16d5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-evangelium-credo",
+      "text_sha256": "92d2f35a2372f41daea3a54ca9fb543f30e34e170a4056648ce0c402958f1f10",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+      "slot": "dominus-vobiscum-ad-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "dominus-vobiscum-ad-offertorium"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-dominus-vobiscum-ad-offertorium",
+      "text_sha256": "e9461384ada075db679640cc6d30b4741541838fa5fa30f93d9615f90ba30e00",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "slot": "oratio-suscipe-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-suscipe-sancte-pater",
+      "text_sha256": "d30b9a6ac463a4448a0e74ffef0c0752b95b4b9f1bc693e869c15984b28f2648",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "slot": "oratio-deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-deus-qui-humanae-substantiae",
+      "text_sha256": "91244f8ade21ba108330f308eb46e180c980a9780a75ce50f166ac933b14d7f7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-aqua-defunctorum",
+      "slot": "rubrica-aqua-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-aqua-defunctorum"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-rubrica-aqua-defunctorum",
+      "text_sha256": "8cc00b0acbf0a577aa856e1f3e2769947c0b6ad31edb57cd3bf2fed79fa77790",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "slot": "oratio-offerimus-tibi-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-offerimus-tibi-calicem",
+      "text_sha256": "1860606b92326217c51c660ccbf34f83626cc75fdc6db97e1be1801b3bfa31d5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "342346e30b83ecda52c1291fe01d800bd592f5a028ae4d0695b870c6c911fac7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "4740a647676c7769eb5cdd24c830602984adfedd3ef62354c8c686a69edf23c7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-per-intercessionem",
+      "text_sha256": "e40674df14a285ac2f6253e986f7a822419a2ca90b13f6331af64555a84f30ba",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-incensum-istud",
+      "text_sha256": "836ec6fdd8130816acd700ae8a90242d169e01976f9f2f3ebd39ca7489de52e7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-psalmus-dirigatur",
+      "text_sha256": "ddacb1e3780466d33459a17f8a234383a64583df244764b7ddb9f462a182b3f2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.accendat-in-nobis",
+      "slot": "oratio-accendat-in-nobis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-accendat-in-nobis"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-accendat-in-nobis",
+      "text_sha256": "442b42a29b79f383080171423423f955c5b91aca94a577bf6561f046caf3897f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "c6dc62801af98d35b5f6ce438b6c6677bb7841ce3c17a16a665dbd7db8fa47b5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-lavabo-gloria-omittitur",
+      "slot": "rubrica-lavabo-gloria-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-lavabo-gloria-omittitur"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-rubrica-lavabo-gloria-omittitur",
+      "text_sha256": "a3f43ccd0c4e9c69885dfa8bacebab6498574064a5d3de8d8b4ed9e2b5af597c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "e5a8e98d05d19694f03868f943a3002275abec3eb31f4ebeff5612301e11d24c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-orate-fratres",
+      "text_sha256": "cdd588fd5ca316c8154329d69c1a8bc13847ba7d2f6b8d1a082d431b2dbd9292",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "slot": "suscipiat-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-suscipiat-dominus",
+      "text_sha256": "8d00b1845fd718c30c1e97e38f032c55624ccf3c5ed1e3f7d3b4b8fa64c6dae2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "24e66585fbc1df8c400f26466e27ee8c6078538563002e15b6b31b49e1d48c22",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "c10348dbadd57b07876d0bd8b1943fa2c4f45d37bbae908f61bc59f81fac4d3c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "4dccf3cc5eda55abe9972599ea4c176c2435cc2329ce7377a040c0885fc205df",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-praefatio-sanctus",
+      "text_sha256": "3d8888a79f4c57e7eb3957f05a05627244d340d543a15c9a6842e1fab15a94af",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "bb3d579e88c3743773df8943dad1e4dc7e16ceca1f3c7b4ff89a3e5e5fed6967",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-pater-noster",
+      "text_sha256": "3bb207901153920b2f44233009e7ff72d6bd61af2dfb7ed5f69136694ffd9867",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "6539e2e22b0fe2dedeb0ebbb18268638c77e72e01102056dbbf039dd5c68406a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-libera-nos",
+      "text_sha256": "a618ad89b3f2cab411739113600ada197c0a4600f7ae826f2ea0bd0f7419ca01",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-pax-domini",
+      "text_sha256": "ca139dcdb0f8df132b45e2e58c6cbf7ec71993e1322d2190fc1c9eac8c93bba0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-haec-commixtio",
+      "text_sha256": "833bc2a857c0c38fd93300a3f36bb37383fb9055edf25276b07c5b35988cbc7b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-agnus-dei",
+      "text_sha256": "12279ae3e6b7855892c391bf658f0afd6416007d76ecde5b1c4a72dc7f4acc47",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-agnus-defunctorum",
+      "slot": "rubrica-agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-agnus-dei-defunctorum"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-rubrica-agnus-dei-defunctorum",
+      "text_sha256": "57ae0817a632b6fdc2f38729783c58e632ead50622e84f23bffb361652bc4dcd",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "2b0bf1ce8c378ed7de818bc2a7082b1ae9be2cf18a6e44329daeb30864805c81",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-pax-tecum",
+      "text_sha256": "ed7beeef2c33aac8e23b07c569b3a32a84a5c363915c1a7433c963a08928b8f1",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "slot": "rubrica-pax-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-defunctorum"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-rubrica-pax-defunctorum",
+      "text_sha256": "5b4e77326e73d463b1c6517d13400d73d94f876522efb133451b154e45e8173a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "bd08e54124dda1669469067a9e7f01ce107e77d0ce257724cc8a83890b83baed",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "452257c7cab389c843616839ff8451747f4c3e43ded0defb354edbf4aebd2668",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-panem-caelestem",
+      "text_sha256": "2ca42d21d9144e3aaecb61c5d75de55e5c923d4c07a38fdc717e311bf93ceea9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "ba74bcea0ec7bb39c6b6afd9f920a66a00db5047febb538f275cb16d25d22992",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-corpus-domini",
+      "text_sha256": "5aaf255ba7cdbaaeada4d5b80dfe6b182ba5efd4883d6d15908591f39434bbcd",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-quid-retribuam",
+      "text_sha256": "702874dc0588859d6e3e1efefaa6094ea6785a8ebd7e53524863e74653a51167",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-sanguis-domini",
+      "text_sha256": "e44494ef3682c6ed046c35933034d8c9c0cb48337cd740bb77c8af440b4c04b0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-rubrica-communio-populi",
+      "text_sha256": "5e7afaa80674052b3a65bebb97d3666fc3526380d0def2794e4daba8ee57e434",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "7f5c6fb59b033ef863f13515b4d7a9bf29b0d22d9dbf153282bae82bbf5dd7d4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "e3308936b860472a33ae3641842f4406d496d4d6921e9b890e5b4de070bd4703",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-dimissio",
+      "text_sha256": "0f5d75faf23397ee9f9f158b66dac6fd027cfabfdf30fb6d1bb9d7614a87c57a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          14,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "8c6385ccd862e48a9fc5b993e9b19c12460fc3cb47f803430292d155388b1938",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "3675a9b2363a51f476272cae1e9f7a2a0b3663a0fdc38724845faf6c127e9bd4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-benedictio-finalis",
+      "text_sha256": "5d93a91c5abff6180e7ab51ea0fa20f6634a6eed492e3444ec7b772afbcfba0e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-benedictio-pontificalis",
+      "slot": "rubrica-benedictio-pontificalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-benedictio-pontificalis"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-rubrica-benedictio-pontificalis",
+      "text_sha256": "efe0253525fe47d8057f699952759ac30fb2f8db59039f5683cb7b8d616623f8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-ultimum-evangelium",
+      "text_sha256": "f027d07937c3af2f473d6838edbe298e949844e6a8f76394ceac2ca7cee46731",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-conclusio-defunctorum",
+      "slot": "rubrica-conclusio-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-conclusio-defunctorum"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-rubrica-conclusio-defunctorum",
+      "text_sha256": "0abb3f8ab68121b6552d01fdf4e1aa1898fa54613bd45d6f1e557195d9cbd4cf",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-gratiarum-actio",
+      "slot": "rubrica-gratiarum-actio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-gratiarum-actio"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1635-ordo-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-conclusio-rubrica-gratiarum-actio",
+      "text_sha256": "37da02fe12a5783a0f2ce5d23de1e52697bb60b048699a4212c2396659e213e6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a",
+      "verified_against_artifact_sha256": "835e447acdf4f9c784a28a581ee6a0e55cd42d43ec9ba118a55bd34c84dc19cb"
+    }
+  ]
+}

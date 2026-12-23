@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "roman-1604-1635-ordo-missae",
+  "title": "Rome 1604 to Rome 1634 (printed 1635): the Order of Mass, revised by Urban VIII",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "roman-1604-ordo-missae",
+  "child_id": "roman-1635-ordo-missae",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/roman-1604-ordo-missae.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/roman-1635-ordo-missae.json",
+  "parent_binding_sha256": "abbf5368c6c03488c666e58f2923bb5dc17e030c421486d0ab0664ae1d6a8faf",
+  "child_binding_sha256": "b39a63e1d9fcc00ca941cfe4080f7a4f2a16ae8dc5d731f0579328158a3c8808",
+  "reviewer": "AI third reader (register-texts lane, 2026-12-23), distinct from the transcribing lane and from the coordinator",
+  "checked_on": "2026-12-23",
+  "basis": "Urban VIII's brief Si quid est, dated 2 September 1634 and printed in the Rome 1635 book after Quo primum and Cum sanctissimum, names Pius V and Clement VIII as the predecessors whose recognition of the Missal it revises. The Rome 1635 title says: Clementis VIII. primum, nunc denuo Urbani Papae Octavi auctoritate recognitum. This is the same act, and the same two books, for which the parentage of the strict Canon is already established (roman-1604-1635-canon-missae).",
+  "scope": "The Order of Mass outside the strict Canon in the two books. Each book keeps its own checked wording.",
+  "limitations": "The link is between the two official books, not between two copies. The witness of the 1634 revision has the imprint 1635; no copy dated 1634 has been seen. It is not claimed that a given change was first printed in 1635. No text is inherited and the whole Missal is not claimed.",
+  "evidence": [
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.title-page",
+      "locus": "Rome 1604 title page: Et Clementis VIII. auctoritate recognitum; MDCIIII"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile",
+      "locus": "Rome 1604, Order of Mass, printed pp. 215-221, 249 and 254-259"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.title-page",
+      "locus": "Rome 1635 title page: Clementis VIII. primum, nunc denuo Vrbani Papae Octavi auctoritate recognitum; MDCXXXV"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.si-quid-est",
+      "locus": "Si quid est, 2 September 1634, naming Pius V and Clement VIII"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.colophon",
+      "locus": "Rome 1635 colophon: ROMAE, Ex Typographia Vaticana. MDCXXXV"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile",
+      "locus": "Rome 1635, Order of Mass, printed pp. 211-217, 243 and 249-255"
+    }
+  ]
+}

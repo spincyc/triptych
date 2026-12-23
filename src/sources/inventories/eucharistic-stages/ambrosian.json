@@ -238,18 +238,18 @@
       "title": "USUARIUM 5961, Sacramentarium Ambrosianum (Biasca), Milan, Biblioteca Ambrosiana, A 24 bis inf.",
       "url": "https://usuarium.elte.hu/book/5961/view",
       "kind": "institutional-catalogue",
-      "inspection": "Verified shelfmark Ambrosiana Milano A 24 bis inf., Milanese origin, USUARIUM 901–955 dating (scholarship places it late 9th–early 10th c.), and identification with the Sacramentary of Biasca edited by Odilo Heiming (LQF 51, 1969).",
-      "checked_on": "2026-12-08",
+      "inspection": "The card was read: Milan, Ambrosiana, A 24 bis inf., dated 901–955, Gamber no. 515. It gives no place of origin.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Catalogue and edition metadata; direct manuscript folio images not inspected. Data attribution: Miklós István Földváry et al., Eötvös Loránd University, USUARIUM, 2015–."
     },
     {
       "id": "ambrosian-usuarium-5994",
-      "title": "USUARIUM 5994, Sacramentarium Bergomense, Bergamo, Biblioteca di S. Alessandro in Colonna, Ms. 242 (CLLA 558)",
+      "title": "USUARIUM 5994, Sacramentarium Bergomense, Bergamo, Biblioteca di S. Alessandro in Colonna, Ms. 242",
       "url": "https://usuarium.elte.hu/book/5994/view",
       "kind": "institutional-catalogue",
-      "inspection": "Verified shelfmark Bergamo, Biblioteca di S. Alessandro in Colonna Ms. 242, CLLA 558, USUARIUM 1000–1100 age entry alongside Angelo Paredi's 1962 critical edition dating the codex to the 9th century.",
-      "checked_on": "2026-12-08",
+      "inspection": "The card was read: Bergamo Ms. 242, origin Bergamo, dated 1000–1100. It cites Paredi's edition, whose title says 'of the 9th century'.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Catalogue and scholarly-edition dates diverge (9th c. in Paredi 1962 vs. 1000–1100 in USUARIUM 5994); direct manuscript images not inspected. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
     },
@@ -258,8 +258,8 @@
       "title": "USUARIUM 6039 (Amiet 0038), Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii (1560)",
       "url": "https://usuarium.elte.hu/book/6039/view",
       "kind": "institutional-catalogue",
-      "inspection": "Verified USUARIUM 6039 / Amiet 0038 card already registered in western-eucharistic-books-timeline-v1.toml (western:amiet-usuarium-6039): 1560 printed Ambrosian missal.",
-      "checked_on": "2026-12-08",
+      "inspection": "The card was read: printed at Milan in 1560, British Library copy C.35.k.2, Amiet no. 38. It names no printer.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Catalogue card only; original title leaf, colophon, and text not collated against 1475 or 1594. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
     },
@@ -268,20 +268,20 @@
       "title": "Missale Ambrosianum, Milan: Leonhard Pachel, 27 August 1499 (Internet Archive OEXV698)",
       "url": "https://archive.org/details/OEXV698",
       "kind": "primary-book",
-      "inspection": "Verified identity and imprint registered in latin-missal-acts-v1.toml (1499-missale-ambrosianum-pachel) and western-eucharistic-books-timeline-v1.toml (western:ambrosian-1499-print): Milan, Leonhard Pachel, 27 August 1499.",
-      "checked_on": "2026-12-08",
+      "inspection": "The scan of the Sainte-Geneviève copy was opened. It has no title leaf and begins with the calendar. The colophon on f. 173r (image n384) was read as a page image: Milan, Leonardus Pachel, 27 August 1499. Verses above it say that the Masses are corrected here from an amended copy, and name a priest Nicolaus.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Title and front metadata inspected in earlier repository pass; whole-book collation against Zarotto 1475 remains open."
+      "limitations": "Only the calendar, the end of the book and the colophon were seen. The text was not compared with the edition of 1475."
     },
     {
       "id": "ambrosian-catholic-enc-1907",
       "title": "Henry Jenner, Ambrosian Liturgy and Rite, The Catholic Encyclopedia, vol. 1 (New York, 1907)",
-      "url": "https://www.newadvent.org/cathen/01389a.htm",
+      "url": "https://www.newadvent.org/cathen/01394a.htm",
       "kind": "scholarship",
-      "inspection": "Verified historical survey of Ambrosian manuscript witnesses (Biasca, Bergamo), Borromean breviary reforms (1582/1588) distinct from the 1594 Visconti Missal, and post-Tridentine printed editions.",
-      "checked_on": "2026-12-08",
+      "inspection": "The article was opened at the right address: Henry Jenner, 'Ambrosian Liturgy and Rite', vol. 1, 1907. The address given before leads to 'Ambrosian Chant'.",
+      "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Early twentieth-century reference synthesis; used only for corroborated historical overview alongside primary decrees, institutional catalogues, and Calloni (2019)."
+      "limitations": "A reference article of 1907. No row rests on it."
     }
   ],
   "stages": [
@@ -758,8 +758,8 @@
       "id": "ambrosian-biasca-a24bis",
       "tradition_id": "ambrosian-milan",
       "label": "Sacramentary of Biasca",
-      "date_label": "late 9th–mid 10th century (USUARIUM 5961 bounds 901–955)",
-      "start_year": 901,
+      "date_label": "end of the 9th to mid-10th century (USUARIUM 901-955; Ebner: end of the 9th or beginning of the 10th)",
+      "start_year": 876,
       "end_year": 955,
       "date_kind": "attestation",
       "status": "documented",
@@ -777,7 +777,7 @@
         {
           "source_id": "ambrosian-usuarium-5961",
           "locus": "USUARIUM book 5961 card",
-          "claim": "Identifies Milan, Biblioteca Ambrosiana A 24 bis inf., origin Milan, date 901–955, as the Sacramentarium Ambrosianum of Biasca."
+          "claim": "Identifies Milan, Biblioteca Ambrosiana A 24 bis inf., dated 901-955, as the Ambrosian sacramentary of Biasca; the card gives no place of origin."
         },
         {
           "source_id": "ambrosian-calloni",
@@ -803,8 +803,8 @@
         "propers"
       ],
       "witness_ids": [],
-      "witness_label": "Bergamo, Biblioteca di S. Alessandro in Colonna, Ms. 242 (CLLA 558; USUARIUM 5994)",
-      "summary": "Key early Ambrosian sacramentary (CLLA 558) edited by Angelo Paredi (1962), attesting early Lombard Ambrosian Mass prayers alongside Biasca.",
+      "witness_label": "Bergamo, Biblioteca di S. Alessandro in Colonna, Ms. 242 (USUARIUM 5994)",
+      "summary": "An early Ambrosian sacramentary from Bergamo, edited by Angelo Paredi. It holds the priest's prayers of the Mass as said outside the city of Milan. The catalogue dates it to the 11th century, and the title of Paredi's edition to the 9th.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -848,8 +848,8 @@
       "id": "ambrosian-bedero-d87inf",
       "tradition_id": "ambrosian-milan",
       "label": "Missal of Bedero Val Travaglia (12th-century plenary Ambrosian missal)",
-      "date_label": "12th century (1101–1200)",
-      "start_year": 1101,
+      "date_label": "second half of the 12th century (Calloni)",
+      "start_year": 1151,
       "end_year": 1200,
       "date_kind": "attestation",
       "status": "documented",
@@ -860,17 +860,17 @@
         "chant"
       ],
       "witness_ids": [],
-      "witness_label": "Milan, Biblioteca Ambrosiana, MS D 87 inf. (Messale di Bedero; occasionally mis-cited in older notes as D 87 sup.)",
+      "witness_label": "Milan, Biblioteca Ambrosiana, MS D 87 sup. (Messale di Bedero)",
       "summary": "Key twelfth-century witness to the Ambrosian plenary missal originating from Milan and linked to Bedero Val Travaglia, preserving Temporal and Sanctoral propers (including St. Barnabas) together with readings and musical neumes.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "ambrosian-calloni",
-          "locus": "Calloni manuscript inventory (siglum Bed = Milano, Biblioteca Ambrosiana, D 87 inf.)",
-          "claim": "Identifies MS D 87 inf. as the 12th-century Missal of Bedero within the formation of the Ambrosian plenary missal."
+          "locus": "Catalogue no. 227, pp. 239-240; discussion pp. 140-141",
+          "claim": "Identifies MS D 87 sup. as the 12th-century Missal of Bedero within the formation of the Ambrosian plenary missal."
         }
       ],
-      "limitations": "Shelfmark verified as D 87 inf. (correcting occasional D 87 sup. mis-citations in secondary literature); original images and folio-level text collation remain open.",
+      "limitations": "Shelfmark and date follow Calloni (no. 227). The record id keeps an earlier, wrong reading of the shelfmark (D 87 inf.). Original images and folio-level text collation remain open.",
       "reception": "Attests twelfth-century Lombard plenary missal usage in the Ambrosian area; does not establish an exclusive archdiocesan archetype."
     },
     {
@@ -921,16 +921,16 @@
         "western:ambrosian-1499-print"
       ],
       "witness_label": "Missale Ambrosianum, Milan: Leonhard Pachel, 27 August 1499 (IA OEXV698)",
-      "summary": "Leonhard Pachel's Milan printing of 27 August 1499 attests continuing pre-Tridentine print transmission of the Ambrosian Missal; already carried as the earliest printed station on the ambrosianum line in latin-missal-acts-v1.toml.",
+      "summary": "Leonardus Pachel finished this missal at Milan on 27 August 1499. Verses at the end say that the Masses of Ambrose are corrected in it from an amended copy, and name a priest Nicolaus.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "ambrosian-1499-pachel",
-          "locus": "Title and imprint record (IA OEXV698)",
-          "claim": "Establishes Leonhard Pachel's 27 August 1499 Milan edition of the Missale Ambrosianum."
+          "locus": "Colophon, f. 173r (image n384)",
+          "claim": "Gives Milan, Leonardus Pachel and 27 August 1499. The verses above it claim a corrected text."
         }
       ],
-      "limitations": "Printing witness only; no substantive textual revision relative to Zarotto 1475 has been collated.",
+      "limitations": "What was corrected is not known: the text has not been compared with the edition of 1475.",
       "reception": "Pre-Tridentine Milanese printing; no archiepiscopal promulgating act claimed."
     },
     {
@@ -950,13 +950,13 @@
         "western:amiet-usuarium-6039"
       ],
       "witness_label": "Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii, 1560 (Amiet 0038 / USUARIUM 6039)",
-      "summary": "Catalogued 1560 edition printed during the opening year of Charles Borromeo's tenure as administrator/archbishop of Milan, prior to Trent's closing decrees and Visconti's 1594 post-Tridentine Missal revision.",
+      "summary": "An Ambrosian missal printed at Milan in 1560, before the revised missal of 1594. A copy is in the British Library (C.35.k.2). Its text has not been compared with the earlier or later books.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "ambrosian-usuarium-6039",
           "locus": "USUARIUM book 6039 / Amiet 0038",
-          "claim": "Identifies the 1560 printing titled Missale iuxta morem sanctissimi doctoris et pontificis Ambrosii."
+          "claim": "Lists the missal of 1560 with Milan as its place and the British Library copy C.35.k.2. It names no printer."
         }
       ],
       "limitations": "Catalogue attestation only; original copy not inspected and no archiepiscopal reform decree claimed. Note that St. Charles Borromeo's 1582 and 1588 liturgical editions were Ambrosian Breviaries, not Missals.",
@@ -1450,7 +1450,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "Codicological and liturgical transition from the 11th-century Ambrosian sacramentary format (celebrant prayers separated from lectionaries and chant books, as in Ariberto II.D.3.2) to the 12th-century plenary Ambrosian missal (Bedero D 87 inf., consolidating Mass prayers, epistles, gospels, and musical neumes in a single volume).",
+      "summary": "Codicological and liturgical transition from the 11th-century Ambrosian sacramentary format (celebrant prayers separated from lectionaries and chant books, as in Ariberto II.D.3.2) to the 12th-century plenary Ambrosian missal (Bedero D 87 sup., consolidating Mass prayers, epistles, gospels, and musical neumes in a single volume).",
       "components": [
         "propers"
       ],
@@ -1458,13 +1458,13 @@
         {
           "component": "propers",
           "before": "Eleventh-century Ambrosian sacramentaries (e.g., Ariberto II.D.3.2) contain priestly Mass prayers separately from epistolaries, evangeliaries, and antiphoners.",
-          "after": "Twelfth-century Ambrosian plenary missal (Bedero, Ambrosiana D 87 inf.) integrates Temporal and Sanctoral Mass propers together with epistles, gospels, and northern Italian musical neumes in one altar codex.",
+          "after": "Twelfth-century Ambrosian plenary missal (Bedero, Ambrosiana D 87 sup.) integrates Temporal and Sanctoral Mass propers together with epistles, gospels, and northern Italian musical neumes in one altar codex.",
           "locus_before": "Milan, Biblioteca del Capitolo Metropolitano, II.D.3.2 (Calloni census)",
-          "locus_after": "Milan, Biblioteca Ambrosiana, D 87 inf. (Calloni census)",
+          "locus_after": "Milan, Biblioteca Ambrosiana, D 87 sup. (Calloni census)",
           "evidence": [
             {
               "source_id": "ambrosian-calloni",
-              "locus": "Calloni 2019 dissertation (typological evolution from sacramentary to missale plenum; II.D.3.2 and D 87 inf.)",
+              "locus": "Calloni 2019 dissertation (typological evolution from sacramentary to missale plenum; II.D.3.2 and D 87 sup.)",
               "claim": "Documents the structural shift from separate Ambrosian sacramentaries to integrated plenary missals between the 11th and 12th centuries."
             }
           ]
@@ -1474,10 +1474,10 @@
         {
           "source_id": "ambrosian-calloni",
           "locus": "Calloni 2019 dissertation",
-          "claim": "Traces the book-typological evolution from 11th-century sacramentaries (Ariberto II.D.3.2) to 12th-century plenary missals (Bedero D 87 inf.)."
+          "claim": "Traces the book-typological evolution from 11th-century sacramentaries (Ariberto II.D.3.2) to 12th-century plenary missals (Bedero D 87 sup.)."
         }
       ],
-      "limitations": "Book-typological transition documented in Calloni's scholarship; does not assert that D 87 inf. was copied directly from II.D.3.2.",
+      "limitations": "Book-typological transition documented in Calloni's scholarship; does not assert that D 87 sup. was copied directly from II.D.3.2.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1502,7 +1502,7 @@
           "claim": "Attests continuous transmission of Ambrosian plenary missals from the 12th through the 15th century."
         }
       ],
-      "limitations": "No direct exemplar descent between D 87 inf. and later Milanese cathedral codices is asserted.",
+      "limitations": "No direct exemplar descent between D 87 sup. and later Milanese cathedral codices is asserted.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1555,8 +1555,8 @@
         },
         {
           "source_id": "ambrosian-1499-pachel",
-          "locus": "IA OEXV698",
-          "claim": "Attests Pachel's 27 August 1499 Milan printing."
+          "locus": "Colophon, f. 173r (image n384)",
+          "claim": "Gives the date 27 August 1499 and says that the Masses are corrected from an amended copy."
         }
       ],
       "limitations": "No whole-book collation between 1475 and 1499; direct setting dependence unestablished.",
@@ -1640,7 +1640,7 @@
       "id": "ambrosian-gap-medieval-collation",
       "tradition_id": "ambrosian-milan",
       "period": "9th–15th centuries (Biasca/Bergamo through late-medieval plenary missals)",
-      "missing": "Direct folio-image inspection and prayer-level collation across Biasca (A 24 bis inf.), Bergamo (Ms. 242), Ariberto (II.D.3.2), Bedero (D 87 inf.), 13th–15th century Milan Cathedral plenary missals, and Zarotto 1475.",
+      "missing": "Direct folio-image inspection and prayer-level collation across Biasca (A 24 bis inf.), Bergamo (Ms. 242), Ariberto (II.D.3.2), Bedero (D 87 sup.), 13th–15th century Milan Cathedral plenary missals, and Zarotto 1475.",
       "next_source": "Biblioteca Ambrosiana and Milan Cathedral Chapter digital facsimiles; Heiming 1969 (Biasca), Paredi 1962 (Bergamo) and 1958 (Ariberto); complete Calloni 2019 appendix tables.",
       "consequence": "The 1051–1470 medieval Ambrosian void is now structurally attested via Ariberto, Bedero, and Calloni's 13th–15th century plenary census, but exact prayer-by-prayer textual evolution awaits direct collation."
     }

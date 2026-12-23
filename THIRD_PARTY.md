@@ -2113,6 +2113,17 @@ Seventeen additional independently pixel-collated, bounded original-language lit
 
 Each normalized text artifact and passage manifest declares its exact source facsimile hash, bounded page scope, excluded book divisions, normalization policy (including omission of Syriac vocalization/cantillation marks for scan-safe cross-edition diffing), and independent collation receipt. All seventeen underlying historical printings are public domain in the United States by publication date. These historical liturgical texts are not offered under Triptych's CC BY 4.0 license, do not constitute whole-book transcriptions or glyph-diplomatic critical editions, and are not authorized for contemporary liturgical recitation. Holding-library and scan-provider notices recorded above for the parent facsimiles remain intact and separate; users remain responsible for confirming legal status outside the United States.
 
+### The Order of Mass in four Roman printings, 1570 to 1922 (23 December 2026)
+
+Four bounded Latin constituents give the Order of Mass outside the strict Canon as it stands in four printed Missals. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Rome, heirs of Bartolomeo Faletti, Joannes Variscus and associates, 1570** (`roman-1570-ordo-missae`, 81 units; printed pp. 233-239, 277, 286-287 and 289-292). Page images: Dominican Digital Library, edition 176, which labels its images public domain.
+- **Rome, Typographia Vaticana, 1604** (`roman-1604-ordo-missae`, 83 units; printed pp. 215-221, 249 and 254-259). Page images: National Central Library of Rome copy, digitized by Google, from the Internet Archive item `bub_gb_aaPpAuHRY9IC`.
+- **Rome, Typographia Vaticana, 1635** (`roman-1635-ordo-missae`, 83 units; printed pp. 211-217, 243 and 249-255). Page images: Google Books volume `XNC4a07qPqQC`; the holding library is not identified.
+- **Tours, Alfred Mame, 1922, fourth edition after the Vatican typical edition** (`roman-1922-ordo-missae`, 82 units; printed pp. 271-280, 339 and 345-356). Page images: Internet Archive item `missaleromanum0000unse`.
+
+All four books are public domain in the United States by publication date. The retained page images, page PDFs and normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal, do not record chant pitches, and are not authorized for liturgical use today. Each record names its page images by SHA-256, its page range, what it leaves out and how it was checked. The providers' notices recorded above stay in force; users remain responsible for the law outside the United States.
+
 ### Self-hosted web editorial fonts (3 December 2026)
 
 The public site ships self-hosted, `unicode-range`-subsetted WOFF2 webfonts under `release/public-alpha/assets/fonts/` alongside their verbatim SIL Open Font License 1.1 files, explicitly allowlisted by `tools/public-alpha` (no external CDN font requests, no Reserved Font Names):
