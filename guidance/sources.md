@@ -593,6 +593,11 @@ Hydration from public releases additionally requires explicit `--fetch`.
 `tools/source-library validate` checks the source graph and declared delivery
 metadata without acquiring absent binary witnesses. `--full-evidence` requires
 the exact source payloads; adding `--fetch` explicitly permits their hydration.
+`tools/source-library validate --bindings PATH` answers for one publication's
+`research/source-bindings.toml`, reading only the records it reaches. It finds
+every error the whole validation would report against that file and none
+elsewhere, so use it while binding, and the unscoped form after registering or
+changing a source record.
 Use it only for registered, affirmatively distributable payloads. A proposed
 archive route is not proof that an upload exists: do not claim a remote pack
 or historical download is available before the actual delivery is verified.
