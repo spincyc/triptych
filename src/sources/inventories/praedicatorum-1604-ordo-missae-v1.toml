@@ -1,0 +1,339 @@
+# The Canon of the 1604 Dominican Missal, read without a calendar.
+#
+# An ordinary-only edition: `calendar` is the registry key of the book, not a
+# calendar, and no Proper is seated here (guidance/web-data.md).
+schema = "triptych-ordo-missae/v1"
+calendar = "praedicatorum-1604"
+title = "The Canon of the Mass"
+extent = "Canon only, printed without rubrics"
+
+advisory = """
+For study, not for use at the altar. This is the Canon of the Mass alone, from \
+the 1604 Dominican Missal, in Latin. The book prints no directions for the \
+priest in it. The rest of the Order of Mass and everything that changes by day \
+are not included.
+"""
+
+derived_from = """
+The order and words are those of the Rome 1604 printing of the Dominican \
+Missal revised under Jerome Xavierre, printed pp. 181-185 (archive leaves \
+244-248 of bub_gb_lefoIUlq2sgC). The book prints a title over the Canon and no \
+rubric in it. The 1603 printing is not used. The words are taken from the \
+tracked Canon reading and divided at its own lines into prayers, headings and \
+rubrics. Prefaces and forms for feasts were not looked for in the book; they \
+are named as absent and not transcribed.
+"""
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The prayers, readings and chants of the day, such as the Introit, Collect, Epistle, Gospel, Secret and Communion"
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The Preface, and any special forms of the Communicantes and Hanc igitur for feasts"
+
+[[not_included]]
+kind = "not-prepared"
+label = "The words that end the Canon, “Per omnia saecula saeculorum” and its Amen, which the book prints with their notes just after it"
+
+[[not_included]]
+kind = "not-prepared"
+label = "The rest of the Order of Mass: everything before the Canon, and everything from the Our Father on"
+
+[[witnesses]]
+id = "edition.order-of-preachers.missale.1604-rome-xavierre"
+lang = "la"
+label = "Missale juxta ritum sacri ordinis Praedicatorum (Rome: Ciacconi, 1604), printed pp. 181-185"
+rights = "public-domain"
+caution = "Spelling follows a reading edition: u and v, i and j are regularized, contractions are written out and accents are left out. Words, capitals and stops are the book's. An AI reader transcribed it, and a second one read the same pages separately and compared; no check by a person is recorded."
+artifacts = [
+  "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a",
+]
+
+[[absences]]
+key = "no-english-of-this-edition"
+kind = "no-exemplar"
+label = "No English translation made from this edition is held"
+what = "The 1604 book was issued in Latin. No English translation registered here names it as its source."
+
+[[absences]]
+key = "spanish-study-unavailable"
+kind = "no-exemplar"
+label = "No Spanish study translation has been made for this edition"
+what = "The project's Spanish study of the Ordinary is bound to other editions."
+
+[spanish_absences]
+spanish-study-unavailable = [
+  "canon/titulus",
+  "canon/te-igitur",
+  "canon/memento-vivorum",
+  "canon/communicantes",
+  "canon/hanc-igitur",
+  "canon/quam-oblationem",
+  "canon/qui-pridie",
+  "canon/simili-modo",
+  "canon/unde-et-memores",
+  "canon/supra-quae",
+  "canon/supplices",
+  "canon/memento-defunctorum",
+  "canon/nobis-quoque",
+  "canon/per-quem",
+  "canon/per-ipsum",
+]
+
+[[sections]]
+key = "canon"
+name = "The Canon of the Mass"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 181"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "te-igitur"
+kind = "prayer"
+name = "Te igitur"
+speaker = "priest"
+latin_incipit = "Te igitur"
+latin_turns = [
+  { key = "text-1", seq = [20], speaker = "priest" },
+]
+missal_number = "p. 181"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "te-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-vivorum"
+kind = "prayer"
+name = "Memento Domine"
+speaker = "priest"
+latin_incipit = "Memento Domine"
+latin_turns = [
+  { key = "text-1", seq = [30], speaker = "priest" },
+]
+missal_number = "p. 181"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "memento-vivorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes"
+kind = "prayer"
+name = "Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [40], speaker = "priest" },
+]
+missal_number = "p. 181"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "communicantes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "hanc-igitur"
+kind = "prayer"
+name = "Hanc igitur"
+speaker = "priest"
+latin_incipit = "Hanc igitur"
+latin_turns = [
+  { key = "text-1", seq = [50], speaker = "priest" },
+]
+missal_number = "p. 182"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "hanc-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "quam-oblationem"
+kind = "prayer"
+name = "Quam oblationem"
+speaker = "priest"
+latin_incipit = "Quam oblationem"
+latin_turns = [
+  { key = "text-1", seq = [60], speaker = "priest" },
+]
+missal_number = "p. 182"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "quam-oblationem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "qui-pridie"
+kind = "prayer"
+name = "Qui pridie"
+speaker = "priest"
+latin_incipit = "Qui pridie"
+latin_turns = [
+  { key = "text-1", seq = [70], speaker = "priest" },
+  { key = "text-2", seq = [80], speaker = "priest" },
+]
+missal_number = "pp. 182-183"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "qui-pridie"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "simili-modo"
+kind = "prayer"
+name = "Simili modo"
+speaker = "priest"
+latin_incipit = "Simili modo"
+latin_turns = [
+  { key = "text-1", seq = [90], speaker = "priest" },
+  { key = "text-2", seq = [100], speaker = "priest" },
+  { key = "text-3", seq = [110], speaker = "priest" },
+]
+missal_number = "p. 183"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "simili-modo"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "unde-et-memores"
+kind = "prayer"
+name = "Unde et memores"
+speaker = "priest"
+latin_incipit = "Unde et memores"
+latin_turns = [
+  { key = "text-1", seq = [120], speaker = "priest" },
+]
+missal_number = "p. 183"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "unde-et-memores"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supra-quae"
+kind = "prayer"
+name = "Supra quae"
+speaker = "priest"
+latin_incipit = "Supra quae"
+latin_turns = [
+  { key = "text-1", seq = [130], speaker = "priest" },
+]
+missal_number = "p. 183"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "supra-quae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supplices"
+kind = "prayer"
+name = "Supplices te rogamus"
+speaker = "priest"
+latin_incipit = "Supplices te rogamus"
+latin_turns = [
+  { key = "text-1", seq = [140], speaker = "priest" },
+]
+missal_number = "p. 184"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "supplices"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-defunctorum"
+kind = "prayer"
+name = "Memento etiam"
+speaker = "priest"
+latin_incipit = "Memento etiam"
+latin_turns = [
+  { key = "text-1", seq = [150], speaker = "priest" },
+]
+missal_number = "p. 184"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "memento-defunctorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "nobis-quoque"
+kind = "prayer"
+name = "Nobis quoque peccatoribus"
+speaker = "priest"
+latin_incipit = "Nobis quoque peccatoribus"
+latin_turns = [
+  { key = "text-1", seq = [160], speaker = "priest" },
+]
+missal_number = "p. 184"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "nobis-quoque"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "per-quem"
+kind = "prayer"
+name = "Per quem haec omnia"
+speaker = "priest"
+latin_incipit = "Per quem haec omnia"
+latin_turns = [
+  { key = "text-1", seq = [170], speaker = "priest" },
+]
+missal_number = "p. 185"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "per-quem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "per-ipsum"
+kind = "prayer"
+name = "Per ipsum"
+speaker = "priest"
+latin_incipit = "Per ipsum"
+latin_turns = [
+  { key = "text-1", seq = [180], speaker = "priest" },
+]
+missal_number = "p. 185"
+[sections.elements.latin]
+witness = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+element = "per-ipsum"
+column = "latin"
+relation = "own"

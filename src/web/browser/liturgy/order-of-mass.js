@@ -18,13 +18,18 @@
 }(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   const EDITIONS = 'structure/ordinary/editions.json';
 
-  /** The editions this page reads, in the list's own order. */
+  /** The editions this page reads, in the list's own order, each with its rite's name. */
   function ordersIn(list) {
     return (list && list.rites || []).flatMap(function (rite) {
       return rite.editions.filter(function (row) {
         return row.capability === 'ordinary-only' && row.file;
-      });
+      }).map(function (row) { return Object.assign({}, row, { rite_name: rite.name }); });
     });
+  }
+
+  /** The chooser asks first which rite, then which of its books. */
+  function editionChoices(orders) {
+    return orders.map(function (row) { return { value: row.id, label: row.edition, group: row.rite_name }; });
   }
 
   /** What the reader may choose: each held language, and Latin with another. */
@@ -71,7 +76,7 @@
     if (element.name || element.kind !== 'heading') return element.name || '';
     const rows = element.translations || [];
     const row = rows.find(function (one) { return one.lang === lang; }) || rows[0];
-    return row ? row.text.split('\n')[0].replace(/\.$/, '') : '';
+    return row ? row.text.split('\n')[0].replace(/[.:]$/, '') : '';
   }
 
   /** One speaker going on after a rubric is cued once, where the words begin. */
@@ -160,7 +165,7 @@
 
     function drawControls() {
       const select = byId('order-select');
-      T.fillSelect(select, orders.map(function (row) { return { value: row.id, label: row.edition }; }));
+      T.fillSelect(select, editionChoices(orders));
       select.value = state.row.id;
       const languages = byId('order-languages');
       T.clear(languages);
@@ -179,7 +184,10 @@
       note.hidden = state.choices.length > 1;
       note.textContent = 'This edition can be read here only in ' + T.languageName(state.choices[0]) + '.';
       byId('order-layout').hidden = state.choices.indexOf('both') < 0;
-      byId('order-rubrics').checked = state.rubrics;
+      const rubrics = byId('order-rubrics');
+      rubrics.checked = state.rubrics;
+      // Some books print none in these pages.
+      rubrics.closest('.settings-row').hidden = !reading.querySelector('.is-rubric, .is-action');
     }
 
     function draw() {
@@ -189,7 +197,7 @@
       byId('order-extent').textContent = [file.extent, state.lang === 'both'
         ? state.choices.filter(function (code) { return code !== 'both'; }).slice(0, 2).map(T.languageName).join(' and ')
         : T.languageName(state.lang)].filter(Boolean).join(' · ');
-      document.title = file.title + ' · ' + (file.edition_short || file.edition);
+      document.title = file.title + ' · ' + file.edition;
       drawMissing();
       drawFrame();
       drawControls();
@@ -294,6 +302,6 @@
     render();
   }
 
-  return Object.freeze({ ordersIn: ordersIn, languageChoices: languageChoices, readState: readState,
+  return Object.freeze({ ordersIn: ordersIn, editionChoices: editionChoices, languageChoices: languageChoices, readState: readState,
     hashOf: hashOf, rendererLanguage: rendererLanguage, partName: partName, start: start });
 }));

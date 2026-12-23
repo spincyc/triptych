@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import re
 import shutil
@@ -25,7 +26,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import _missal_designators  # noqa: E402
 
 DATED = {"postconciliar", "roman-1962", "roman-pre-1955"}
-CANON_1604 = WORKS / "catholic-church/missale-romanum/editions/vatican-typica-1604/artifacts"
 ORDER_1712 = WORKS / "archdiocese-of-milan/missale-ambrosianum/editions/milan-de-sirturis-1712/artifacts"
 
 
@@ -131,27 +131,117 @@ class GeneratedDataTests(unittest.TestCase):
                         self.assertTrue(element["absent"]["english"], element["key"])
 
 
-class Canon1604Tests(unittest.TestCase):
-    """The reader rows are the held transcription, cut at its own lines."""
+class CanonTests(unittest.TestCase):
+    """The reader rows are a held, reviewed transcription, cut at its own lines."""
+
+    # Edition: (its record, printed crosses, red headings, red rubric lines)
+    CANONS = {
+        "roman-1570": ("roman-1570-canon-missae", 25, 3, 34),
+        "roman-1604": ("roman-1604-canon-missae", 25, 3, 37),
+        "roman-1634": ("roman-1635-canon-missae", 25, 3, 37),
+        "praedicatorum-1553": ("dominican-1553-canon", 26, 0, 0),
+        "praedicatorum-1604": ("dominican-1604-canon", 26, 0, 0),
+    }
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.held = {}
+        for key in cls.CANONS:
+            witness = inventory(key)["witnesses"][0]
+            house, work, edition = witness["id"].split(".")[1:]
+            folder = WORKS / house / work / "editions" / edition
+            (name,) = (one.rsplit(".", 1)[1] for one in witness["artifacts"])
+            record = tomllib.loads((folder / "artifacts" / name / "artifact.toml").read_text(encoding="utf-8"))
+            parent = record["derived_from"].rsplit(".", 1)[1]
+            cls.held[key] = {
+                "folder": folder, "rows": rows_of(folder / "artifacts", "canon-reader-rows"), "record": record,
+                "parent": tomllib.loads((folder / "artifacts" / parent / "artifact.toml").read_text(encoding="utf-8")),
+            }
+
+    def record(self, key: str, kind: str = "") -> dict:
+        name = self.CANONS[key][0]
+        path = f"support/{name}-{kind}.json" if kind else f"{name}.json"
+        return json.loads((INVENTORIES / "eucharistic-books" / path).read_text(encoding="utf-8"))
+
+    def test_every_canon_offered_is_held_to_these_rules(self) -> None:
+        canons = {row["key"] for row in ordinary_only_rows()
+                  if inventory(row["key"])["extent"].startswith("Canon only")}
+        self.assertEqual(canons, set(self.CANONS))
 
     def test_the_rows_rejoin_to_the_transcription(self) -> None:
-        rows = rows_of(CANON_1604, "canon-reader-rows")
-        (source,) = CANON_1604.glob("canon-reading-*/canon-reading.txt")
-        joined: dict[int, list[str]] = {}
-        for row in rows:
-            joined.setdefault(int(row["line"]), []).append(row["latin"])
-        lines = source.read_text(encoding="utf-8").splitlines()
-        self.assertEqual([" ".join(joined[number]) for number in sorted(joined)], lines)
+        for key, held in self.held.items():
+            with self.subTest(key=key):
+                data = (ROOT / held["record"]["path"]).read_bytes()
+                self.assertEqual(hashlib.sha256(data).hexdigest(), held["record"]["sha256"])
+                source = (ROOT / held["parent"]["path"]).read_bytes()
+                self.assertEqual(hashlib.sha256(source).hexdigest(), held["parent"]["sha256"])
+                joined: dict[int, list[str]] = {}
+                for row in held["rows"]:
+                    joined.setdefault(int(row["line"]), []).append(row["latin"])
+                self.assertEqual(list(joined), list(range(1, len(joined) + 1)))
+                self.assertEqual("".join(" ".join(parts) + "\n" for parts in joined.values()), source.decode("utf-8"))
 
-    def test_colour_and_crosses_agree_with_the_extent_record(self) -> None:
-        record = json.loads((INVENTORIES / "eucharistic-books/support/roman-1604-canon-missae-extent.json")
-                            .read_text(encoding="utf-8"))
-        audit = record["source_boundary_audit"]
-        classes = {line["line"]: line["type"] for unit in record["serialization_line_classes"]
-                   for line in unit["physical_lines"]}
-        rows = rows_of(CANON_1604, "canon-reader-rows")
-        self.assertEqual({int(row["line"]): row["ink"] for row in rows}, classes)
-        self.assertEqual(sum(row["latin"].count("✠") for row in rows), audit["printed_crosses"])
+    def test_the_transcription_is_public_domain_and_its_review_is_complete(self) -> None:
+        for key, held in self.held.items():
+            with self.subTest(key=key):
+                self.assertEqual(held["parent"]["rights_status"], "public-domain")
+                review = self.record(key, "review")
+                book = (INVENTORIES / "eucharistic-books" / f"{self.CANONS[key][0]}.json").read_bytes()
+                self.assertEqual(review["binding_sha256"], hashlib.sha256(book).hexdigest())
+                self.assertEqual((review["status"], review["independent"], review["complete_extent_verified"]),
+                                 ("verified", True, True))
+                self.assertFalse(review.get("unresolved"))
+                passages = [tomllib.loads(path.read_text(encoding="utf-8"))
+                            for path in (held["folder"] / "passages").glob("*.toml")]
+                read = {one["id"]: one.get("artifact_id") for one in passages}
+                self.assertEqual({read[unit["passage_id"]] for unit in json.loads(book)["units"]},
+                                 {held["parent"]["id"]})
+
+    def test_colour_and_crosses_agree_with_the_record(self) -> None:
+        for key, held in self.held.items():
+            with self.subTest(key=key):
+                _, crosses, headings, rubrics = self.CANONS[key]
+                ink = [row["ink"] for row in held["rows"]]
+                self.assertEqual(
+                    (sum(row["latin"].count("✠") for row in held["rows"]), ink.count("red-heading"),
+                     ink.count("red-rubric")), (crosses, headings, rubrics))
+                extent = self.record(key, "extent")
+                classes = {line["line"]: line["type"] for unit in extent.get("serialization_line_classes", [])
+                           for line in unit.get("physical_lines", [])}
+                if classes:
+                    self.assertEqual({int(row["line"]): row["ink"] for row in held["rows"]}, classes)
+                    self.assertEqual(crosses, extent["source_boundary_audit"]["printed_crosses"])
+                else:
+                    for words in (f"{headings} red headings", f"{rubrics} red rubric lines",
+                                  f"{crosses} printed crosses"):
+                        self.assertIn(words, self.record(key, "review")["scope"])
+
+    def test_every_row_is_shown_once_with_its_rubrics_marked(self) -> None:
+        for key, held in self.held.items():
+            with self.subTest(key=key):
+                elements = [one for section in inventory(key)["sections"] for one in section["elements"]]
+                self.assertEqual([one["latin"]["element"] for one in elements],
+                                 list(dict.fromkeys(row["element_key"] for row in held["rows"])))
+                ink = {int(row["seq"]): row["ink"] for row in held["rows"]}
+                for one in elements:
+                    for turn in one.get("latin_turns", []):
+                        for seq in turn["seq"]:
+                            self.assertEqual(ink[seq] == "red-rubric", turn.get("action", False), (one["key"], seq))
+
+    def test_a_canon_printed_without_rubrics_or_its_ending_says_so(self) -> None:
+        for key, held in self.held.items():
+            with self.subTest(key=key):
+                source = inventory(key)
+                missing = " ".join(one["label"] for one in source["not_included"])
+                self.assertEqual("without rubrics" in source["extent"], not self.CANONS[key][3])
+                ends = any(row["latin"].startswith("Per omnia s") for row in held["rows"])
+                self.assertEqual("“Per omnia s" in missing, not ends)
+                self.assertIn("Preface", missing)
+
+    def test_the_1634_text_names_the_printing_it_comes_from(self) -> None:
+        source = inventory("roman-1634")
+        for words in (source["extent"], source["advisory"], source["witnesses"][0]["label"]):
+            self.assertIn("1635", words)
 
 
 class Order1712Tests(unittest.TestCase):
@@ -233,6 +323,12 @@ process.stdout.write(JSON.stringify(['', '#missal=three', '#missal=three&lang=bo
             [None, None, True, None, None],
         ])
 
+    def test_the_chooser_groups_the_books_by_rite(self) -> None:
+        shown = self.run_node("order-of-mass.js", """
+process.stdout.write(JSON.stringify(M.editionChoices(M.ordersIn(JSON.parse(process.argv[2])))
+  .map((one) => [one.group, one.value])));""", self.LIST)
+        self.assertEqual(shown, [["A Rite", "two"], ["B Rite", "three"]])
+
     def test_both_needs_latin_and_another_language(self) -> None:
         shown = self.run_node("order-of-mass.js", """
 process.stdout.write(JSON.stringify([[['la'], ['la','en'], ['en'], ['en','es'], []].map(M.languageChoices),
@@ -247,8 +343,9 @@ process.stdout.write(JSON.stringify([[['la'], ['la','en'], ['en'], ['en','es'], 
         shown = self.run_node("order-of-mass.js", """
 const text = [{lang: 'la', text: 'CANON.\\nmore'}];
 process.stdout.write(JSON.stringify([M.partName({kind: 'heading', translations: text}, 'la'),
-  M.partName({kind: 'rubric', translations: text}, 'la'), M.partName({kind: 'prayer', name: 'Te igitur'}, 'la')]));""")
-        self.assertEqual(shown, ["CANON", "", "Te igitur"])
+  M.partName({kind: 'rubric', translations: text}, 'la'), M.partName({kind: 'prayer', name: 'Te igitur'}, 'la'),
+  M.partName({kind: 'heading', translations: [{lang: 'la', text: 'Commemor. pro vivis:'}]}, 'la')]));""")
+        self.assertEqual(shown, ["CANON", "", "Te igitur", "Commemor. pro vivis"])
 
     def test_every_registry_code_has_plain_words(self) -> None:
         shown = self.run_node("editions.js",

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reader-rows-bba9890a"
+edition_id = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The original 1604 printing is public domain in the United States by expiration of its publication term. The exact Internet Archive item bub_gb_lefoIUlq2sgC, contributed by National Central Library of Rome, explicitly records Public Domain Mark 1.0 (http://creativecommons.org/publicdomain/mark/1.0/) in https://archive.org/metadata/bub_gb_lefoIUlq2sgC; acquired metadata SHA-256 8a5dfc63e214d8f34d608816a8648a7d7196d986b980916edd7723cab9ebf0b9. This is a mechanical scan of historical pages, not a modern critical edition or translation. Visible scan marks and historical handwriting are preserved in image derivatives, but handwriting is excluded from printed-text claims. This third-party source is excluded from Triptych’s CC BY 4.0 license."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/bub_gb_lefoIUlq2sgC"
+provenance = "Mechanical row division of the tracked Canon reading, made so that the reader can set each prayer separately. No word, letter, cross or stop is added, removed or changed. The transcription and its independent collation of 2026-10-22 belong to the parent artifact. On 2026-12-23 an AI reader read the 18 parent lines once more against archive leaves 244-248, served by the provider's page viewer (printed pp. 181-185), and found no difference beyond the parent's declared letter-form rules. That reading was not blind, because the reader had already seen the parent text. This division has had no independent review."
+retrieved = "2026-12-23"
+sha256 = "bba9890a3a8542536befa6bd9502bdfa2372345e2ae68fd97322957431fd89a6"
+byte_size = 5441
+path = "src/sources/works/order-of-preachers/missale/editions/1604-rome-xavierre/artifacts/canon-reader-rows-bba9890a/canon-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reading-4676dff6"
+transformation = "One row per physical line of the parent, in order, with `line` giving its number and `seq` ten times that number. `element_key` groups the lines by the 15 units of the parent's passages. `ink` is taken from the parent's extent record. `printed_page` and `source_image` name the page each line begins on. The letter forms are the parent's normalization, not the printed glyphs."

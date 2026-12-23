@@ -1,0 +1,462 @@
+# The Canon of the 1634 Roman Missal, read without a calendar.
+#
+# An ordinary-only edition: `calendar` is the registry key of the book, not a
+# calendar, and no Proper is seated here (guidance/web-data.md).
+schema = "triptych-ordo-missae/v1"
+calendar = "roman-1634"
+title = "The Canon of the Mass"
+extent = "Canon only, from the 1635 Vatican printing"
+
+advisory = """
+For study, not for use at the altar. This is the Canon of the Mass alone, from \
+the Roman Missal as Urban VIII revised it in 1634, in Latin. It is read from a \
+Vatican printing of 1635, because no copy dated 1634 is held. The rest of the \
+Order of Mass and everything that changes by day are not included.
+"""
+
+derived_from = """
+The order and words are those of the Rome 1635 Vatican printing of the Missal \
+revised by Urban VIII under the brief Si quid est (2 September 1634), printed \
+pp. 245-249 (Google Books XNC4a07qPqQC). No printing dated 1634 is held, and \
+none has been compared. The words are taken from the tracked Canon reading and \
+divided at its own lines into prayers, headings and rubrics. Prefaces and \
+forms for feasts were not looked for in the book; they are named as absent and \
+not transcribed.
+"""
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The prayers, readings and chants of the day, such as the Introit, Collect, Epistle, Gospel, Secret and Communion"
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The Preface, and any special forms of the Communicantes and Hanc igitur for feasts"
+
+[[not_included]]
+kind = "not-prepared"
+label = "The rest of the Order of Mass: everything before the Canon, and everything from the Our Father on"
+
+[[witnesses]]
+id = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+lang = "la"
+label = "Missale Romanum (Rome: Vatican Press, 1635), printed pp. 245-249"
+rights = "public-domain"
+caution = "Spelling follows a reading edition: u and v, i and j are regularized, contractions are written out and accents are left out. Words, capitals and stops are the book's. An AI reader transcribed it and a second one checked it against the page images; no check by a person is recorded."
+artifacts = [
+  "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3",
+]
+
+[[absences]]
+key = "no-english-of-this-edition"
+kind = "no-exemplar"
+label = "No English translation made from this edition is held"
+what = "The book was issued in Latin. Older English translations of the Roman Canon in this library were made from other printings and are not joined to it."
+
+[[absences]]
+key = "spanish-study-unavailable"
+kind = "no-exemplar"
+label = "No Spanish study translation has been made for this edition"
+what = "The project's Spanish study of the Ordinary is bound to other editions."
+
+[spanish_absences]
+spanish-study-unavailable = [
+  "canon/titulus",
+  "canon/rubrica-initialis",
+  "canon/te-igitur",
+  "canon/commemoratio-pro-vivis",
+  "canon/memento-vivorum",
+  "canon/infra-actionem",
+  "canon/communicantes",
+  "canon/hanc-igitur",
+  "canon/quam-oblationem",
+  "canon/qui-pridie",
+  "canon/simili-modo",
+  "canon/unde-et-memores",
+  "canon/supra-quae",
+  "canon/supplices",
+  "canon/commemoratio-pro-defunctis",
+  "canon/memento-defunctorum",
+  "canon/nobis-quoque",
+  "canon/per-quem",
+  "canon/per-ipsum",
+  "canon/conclusio",
+]
+
+[[sections]]
+key = "canon"
+name = "The Canon of the Mass"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 245"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "rubrica-initialis"
+kind = "rubric"
+missal_number = "p. 245"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "rubrica-initialis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "te-igitur"
+kind = "prayer"
+name = "Te igitur"
+speaker = "priest"
+latin_incipit = "Te igitur"
+latin_turns = [
+  { key = "text-1", seq = [30], speaker = "priest" },
+  { key = "rubric-1", seq = [40], action = true },
+  { key = "text-2", seq = [50], speaker = "priest" },
+  { key = "rubric-2", seq = [60], action = true },
+  { key = "text-3", seq = [70], speaker = "priest" },
+  { key = "rubric-3", seq = [80], action = true },
+  { key = "text-4", seq = [90], speaker = "priest" },
+]
+missal_number = "p. 245"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "te-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commemoratio-pro-vivis"
+kind = "heading"
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "commemoratio-pro-vivis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-vivorum"
+kind = "prayer"
+name = "Memento Domine"
+speaker = "priest"
+latin_incipit = "Memento Domine"
+latin_turns = [
+  { key = "text-1", seq = [110], speaker = "priest" },
+  { key = "rubric-1", seq = [120], action = true },
+  { key = "text-2", seq = [130], speaker = "priest" },
+]
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "memento-vivorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "infra-actionem"
+kind = "heading"
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "infra-actionem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes"
+kind = "prayer"
+name = "Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [150], speaker = "priest" },
+  { key = "rubric-1", seq = [160], action = true },
+  { key = "text-2", seq = [170], speaker = "priest" },
+]
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "communicantes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "hanc-igitur"
+kind = "prayer"
+name = "Hanc igitur"
+speaker = "priest"
+latin_incipit = "Hanc igitur"
+latin_turns = [
+  { key = "rubric-1", seq = [180], action = true },
+  { key = "text-1", seq = [190], speaker = "priest" },
+  { key = "rubric-2", seq = [200], action = true },
+  { key = "text-2", seq = [210], speaker = "priest" },
+]
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "hanc-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "quam-oblationem"
+kind = "prayer"
+name = "Quam oblationem"
+speaker = "priest"
+latin_incipit = "Quam oblationem"
+latin_turns = [
+  { key = "text-1", seq = [220], speaker = "priest" },
+  { key = "rubric-1", seq = [230], action = true },
+  { key = "text-2", seq = [240], speaker = "priest" },
+  { key = "rubric-2", seq = [250], action = true },
+  { key = "text-3", seq = [260], speaker = "priest" },
+]
+missal_number = "p. 246"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "quam-oblationem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "qui-pridie"
+kind = "prayer"
+name = "Qui pridie"
+speaker = "priest"
+latin_incipit = "Qui pridie"
+latin_turns = [
+  { key = "text-1", seq = [270], speaker = "priest" },
+  { key = "rubric-1", seq = [280], action = true },
+  { key = "text-2", seq = [290], speaker = "priest" },
+  { key = "rubric-2", seq = [300], action = true },
+  { key = "text-3", seq = [310], speaker = "priest" },
+  { key = "rubric-3", seq = [320], action = true },
+  { key = "text-4", seq = [330], speaker = "priest" },
+  { key = "rubric-4", seq = [340], action = true },
+  { key = "text-5", seq = [350], speaker = "priest" },
+  { key = "rubric-5", seq = [360], action = true },
+]
+missal_number = "p. 247"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "qui-pridie"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "simili-modo"
+kind = "prayer"
+name = "Simili modo"
+speaker = "priest"
+latin_incipit = "Simili modo"
+latin_turns = [
+  { key = "text-1", seq = [370], speaker = "priest" },
+  { key = "rubric-1", seq = [380], action = true },
+  { key = "text-2", seq = [390], speaker = "priest" },
+  { key = "rubric-2", seq = [400], action = true },
+  { key = "text-3", seq = [410], speaker = "priest" },
+  { key = "rubric-3", seq = [420], action = true },
+  { key = "text-4", seq = [430], speaker = "priest" },
+  { key = "rubric-4", seq = [440], action = true },
+  { key = "text-5", seq = [450], speaker = "priest" },
+  { key = "rubric-5", seq = [460], action = true },
+]
+missal_number = "pp. 247-248"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "simili-modo"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "unde-et-memores"
+kind = "prayer"
+name = "Unde et memores"
+speaker = "priest"
+latin_incipit = "Unde et memores"
+latin_turns = [
+  { key = "text-1", seq = [470], speaker = "priest" },
+  { key = "rubric-1", seq = [480], action = true },
+  { key = "text-2", seq = [490], speaker = "priest" },
+  { key = "rubric-2", seq = [500], action = true },
+  { key = "text-3", seq = [510], speaker = "priest" },
+  { key = "rubric-3", seq = [520], action = true },
+]
+missal_number = "p. 248"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "unde-et-memores"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supra-quae"
+kind = "prayer"
+name = "Supra quae"
+speaker = "priest"
+latin_incipit = "Supra quae"
+latin_turns = [
+  { key = "text-1", seq = [530], speaker = "priest" },
+]
+missal_number = "p. 248"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "supra-quae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supplices"
+kind = "prayer"
+name = "Supplices te rogamus"
+speaker = "priest"
+latin_incipit = "Supplices te rogamus"
+latin_turns = [
+  { key = "rubric-1", seq = [540], action = true },
+  { key = "text-1", seq = [550], speaker = "priest" },
+  { key = "rubric-2", seq = [560], action = true },
+  { key = "text-2", seq = [570], speaker = "priest" },
+  { key = "rubric-3", seq = [580], action = true },
+  { key = "text-3", seq = [590], speaker = "priest" },
+  { key = "rubric-4", seq = [600], action = true },
+  { key = "text-4", seq = [610], speaker = "priest" },
+]
+missal_number = "p. 248"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "supplices"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commemoratio-pro-defunctis"
+kind = "heading"
+missal_number = "p. 248"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "commemoratio-pro-defunctis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-defunctorum"
+kind = "prayer"
+name = "Memento etiam"
+speaker = "priest"
+latin_incipit = "Memento etiam"
+latin_turns = [
+  { key = "text-1", seq = [630], speaker = "priest" },
+  { key = "rubric-1", seq = [640], action = true },
+  { key = "text-2", seq = [650], speaker = "priest" },
+  { key = "rubric-2", seq = [660], action = true },
+  { key = "text-3", seq = [670], speaker = "priest" },
+]
+missal_number = "pp. 248-249"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "memento-defunctorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "nobis-quoque"
+kind = "prayer"
+name = "Nobis quoque peccatoribus"
+speaker = "priest"
+latin_incipit = "Nobis quoque peccatoribus"
+latin_turns = [
+  { key = "rubric-1", seq = [680], action = true },
+  { key = "text-1", seq = [690], speaker = "priest" },
+  { key = "rubric-2", seq = [700], action = true },
+  { key = "text-2", seq = [710], speaker = "priest" },
+]
+missal_number = "p. 249"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "nobis-quoque"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "per-quem"
+kind = "prayer"
+name = "Per quem haec omnia"
+speaker = "priest"
+latin_incipit = "Per quem haec omnia"
+latin_turns = [
+  { key = "text-1", seq = [720], speaker = "priest" },
+  { key = "rubric-1", seq = [730], action = true },
+  { key = "text-2", seq = [740], speaker = "priest" },
+  { key = "rubric-2", seq = [750], action = true },
+]
+missal_number = "p. 249"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "per-quem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "per-ipsum"
+kind = "prayer"
+name = "Per ipsum"
+speaker = "priest"
+latin_incipit = "Per ipsum"
+latin_turns = [
+  { key = "text-1", seq = [760], speaker = "priest" },
+  { key = "rubric-1", seq = [770], action = true },
+  { key = "text-2", seq = [780], speaker = "priest" },
+  { key = "rubric-2", seq = [790], action = true },
+  { key = "text-3", seq = [800], speaker = "priest" },
+  { key = "rubric-3", seq = [810], action = true },
+]
+missal_number = "p. 249"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "per-ipsum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "conclusio"
+kind = "dialogue"
+name = "Per omnia saecula saeculorum"
+latin_incipit = "Per omnia saecula saeculorum"
+turns_basis = "Rome 1635, printed p. 249: the red rubric before these words has the priest say them, and the book prints the response sign before Amen."
+latin_turns = [
+  { key = "text-1", seq = [821], speaker = "priest" },
+  { key = "response-1", seq = [822], dialogue_role = "response", printed_marker = "R." },
+  { key = "rubric-1", seq = [830], action = true },
+]
+missal_number = "p. 249"
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reader-rows-781d45b3"
+element = "conclusio"
+column = "latin"
+relation = "own"
