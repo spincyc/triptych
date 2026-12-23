@@ -1,0 +1,112 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+provider = "claude"
+run_id = "d970b2ffa223b599"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 3
+accepted_count = 0
+advisory_count = 0
+observation_count = 3
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "d970b2ffa223b599"
+workflow = "proper-study"
+workflow_version = 22
+standing = 3
+accepted_count = 0
+advisory_count = 0
+observation_count = 3
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml; research/source-dispositions.toml; research/review-dependencies.toml (against research/context.md lines 338-349 and the shared owner's propers/verified.md rows '2008 emendation state' and 'Approved English antiphons')"
+problem = "Context resolution read Notitiae 44 (2008), nos. 503-504 (artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174, text layer pp. 52 and 54) and the ICEL Antiphonary (artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf, p. 21). The shared owner's controlling conclusions rest on them: that the 2008 variation list names no page of this formulary, and the approved English and locators of both antiphons. Neither source has a binding or a disposition row, neither record path is in review-dependencies.toml, and neither record is in the research seal. Every other source on context.md's 'read' list, including the 2002 Missal, the 1981 Ordo, the GIRM captures and both national calendars, is bound."
+required_result = "Bind both sources at the loci read, with honest states and an official/textual-control role, and give each a matching disposition row (not-commentary or the schema's equivalent); or declare their record paths in review-dependencies.toml as controlling external evidence. A new dispatch must then regenerate the seal so it covers them."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md section 8 and research/chronology-inputs.toml (responsorial-psalm-105); generated research/chronology.toml, chronology-annotations.tex and chronology-table.tex row 'Ps. 105 (Heb.; Vg. 104)'"
+problem = "The Psalm 105 (Vulgate 104) row is composition-only (Psalms before c. 165 B.C.) and its occasion is printed as unresolved, but no event evidence was inspected. In the tracked Clementine, 1 Paralipomenon 16:7-22 has David appoint Asaph and his brethren on the day the Ark was set in its tent, and they sing 16:8-22, which is Psalm 104:1-15 and contains every appointed verse (vv. 1-9). Verses 8-9 also recall the covenant with Abraham and the oath to Isaac, retrospective events of the Year B first reading. Nothing in scope.md, context.md or the chronology inputs names 1 Chronicles 16, and the corpus has no assertion for it. The research fragment requires a composition-only Psalm answer to be inspected for missing event evidence, with the occasion kept unresolved only when the sources give none."
+required_result = "Inspect 1 Chronicles (1 Paralipomenon) 16:7-36 and the commentators bound for Psalm 104 on the psalm's occasion and on the covenant events of vv. 8-9, and record the outcome in scope.md. Either add the sourced corpus assertion(s) the evidence supports under scripture-chronology section 15 (occasion or setting, and retrospective events) and regenerate the chronology record, annotations and table, or record with the sources why the occasion stays unresolved."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md, Reading 3 element table, row first-reading-sirach (line 358)"
+problem = "The row credits the first reading with 'kindness that stands for us in the day of tribulation (in die tribulationis, Vulgate 3:17)'. The Ordo appoints Vulgate 3:3-7, 14-17a (Greek 3:2-6, 12-14). In the tracked Clementine, 3:17 reads 'et in justitia aedificabitur tibi [17a], et in die tribulationis commemorabitur tui, et sicut in sereno glacies, solventur peccata tua'. In die tribulationis is 17b (Greek 3:15), outside the reading. The leaf's own context.md row 3a lists 'the close of v. 17 onward' as not read. Reading 3 joins the first reading on unproclaimed words, and composition would attribute them to the reading heard."
+required_result = "Rewrite the row's contribution from the appointed words only: patience with a father whose mind fails, and kindness to a father not forgotten but built up for you against your sins (Vulgate 3:14-17a; Greek 3:12-14). Or name v. 17b explicitly as outside the reading and give it no element contribution. Check Readings 1 and 2 and the synthesis for any other use of 3:17b."
+repair_target = "research"
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md row 'Lectionary Latin' (line 21) and section on outstanding work (line 223); research/context.md line 393"
+note = "These still say the Nova Vulgata states of Sirach (8b4dc581), Colossians (377d2812) and Hebrews (35c3de46) await registration. source-bindings.toml now binds all three as acquired and inspected textual-control records. The wording is stale; it belongs to the stage that owns those files."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex row 'Ecclus. 3:3-7, 14-17a'"
+note = "The row prints only Vulgate numbering. The reader-facing page should also give the Lectionary's Sirach 3:2-6, 12-14, as propers/verified.md row 3a already plans; the generator prints one system."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex row 'Gen. 15:1-6'"
+note = "The row is attestation-only (Clementine 1598) because gaps.yaml marks Genesis 15:1-12 undated-in-tradition. This is a documented corpus decision, not a research defect. It leaves the episode without an orientation label, while Genesis 21:1-3 has one."
