@@ -2418,6 +2418,62 @@ inspection_status = "inspected"
 inspection = "Pages 90–91 with note 2 read in the PDF."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-hit-novak"
+title = "University of Zagreb, They Wrote in Glagolitic Script: Prince Novak’s Missal"
+url = "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/prince-novaks-missal/"
+inspection_status = "inspected"
+inspection = "The whole page was read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-loenertz-1939"
+title = "Raymond Loenertz, Les dominicains byzantins Théodore et André Chrysobergès, Archivum Fratrum Praedicatorum 9 (1939)"
+url = "https://heyjoe.fbk.eu/index.php/afp/article/download/13743/13741/13747"
+inspection_status = "inspected"
+inspection = "Pages 7 and 16 were read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-lucca-2016"
+title = "Paolo Lucca, La traduzione armena del breviario domenicano (Venezia 1714), in Armenia, Caucaso e Asia Centrale: Ricerche 2016"
+url = "https://doi.org/10.14277/6969-093-8/EUR-6-5"
+inspection_status = "inspected"
+inspection = "Pages 137 and 142–144 were read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-mexico-1555-1565"
+title = "Concilios provinciales primero, y segundo … de México (Mexico City 1769)"
+url = "https://archive.org/details/conciliosprovinc00cath"
+inspection_status = "inspected"
+inspection = "First council, chapter 66, pp. 140–141 (p. 141 on the page image); second council, chapter 14, p. 196, in the text of the scan."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-notitiae-1991"
+title = "Notitiae 27 (1991), 374–376 and 388–389: Eucharistic Prayers and the decree of 6 August 1991"
+url = "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-27-(1991)/Notitiae-301-1991.pdf"
+inspection_status = "inspected"
+inspection = "The five pages were read on the page images."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-notitiae-2011-vernacular"
+title = "Anthony Ward, The Western Experience of the Vernacular before the Second Vatican Council, Notitiae 47 (2011), 548–569"
+url = "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf"
+inspection_status = "inspected"
+inspection = "The whole article was read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-zaire-1988"
+title = "Notitiae 24 (1988), 454–465: the Roman Missal for the dioceses of Zaire"
+url = "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-24-%281988%29/Notitiae-264-1988.pdf"
+inspection_status = "inspected"
+inspection = "The introduction to the Order of Mass, pp. 458–464, was read."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -3474,6 +3530,43 @@ basis = "Read on the page images."
 limitations = "Older books of Passau were not read."
 evidence = [
   { source_id = "central-orders-passau-1491", locus = "images 328–329" },
+]
+
+[[entities]]
+id = "lm-dominican-missal"
+label = "The Missal of the Dominican friars"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The Latin Mass book of the order, as the source of translations."
+basis = "The studies name it as the book that was translated."
+limitations = "No single manuscript is meant."
+evidence = [
+  { source_id = "rel-lucca-2016", locus = "pp. 137 and 142–144" },
+  { source_id = "rel-loenertz-1939", locus = "pp. 7 and 16" },
+]
+
+[[entities]]
+id = "lm-dominican-greek-1398"
+label = "The Dominican Mass in Greek"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The translation by Manuel Chrysoloras, about 1398."
+basis = "The study tells of the translation and of the pope’s leave."
+limitations = "The Greek text was not seen."
+evidence = [
+  { source_id = "rel-loenertz-1939", locus = "pp. 7 and 16" },
+]
+
+[[entities]]
+id = "lm-novak-1368"
+label = "The Missal of Prince Novak, 1368"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Vienna, Austrian National Library, Cod. slav. 8."
+basis = "Described by the University of Zagreb."
+limitations = "The manuscript was not seen."
+evidence = [
+  { source_id = "rel-hit-novak", locus = "whole page" },
 ]
 
 [[relationships]]
@@ -5703,6 +5796,109 @@ limitations = "The offering of the bread itself is worded differently."
 evidence = [
   { source_id = "central-orders-salzburg-1498", locus = "images 304–305" },
   { source_id = "central-orders-passau-1491", locus = "images 328–329" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-seville-to-mexico-1565"
+kind = "reception"
+label = "The churches of Mexico follow the Missal of Seville"
+from = "western:seville-1565"
+to = "western:mexico-provincial-councils-1555-1565"
+certainty = "sourced"
+scope = "The order of the council of 1565 for Mass and office."
+basis = "The council orders the new Missals and Breviaries of Seville until those of Trent arrive, and says that Mexico City had followed Seville from its foundation."
+limitations = "The council does not say which printing it meant. The Missal of 1565 stands here for the use of Seville. The link does not show that a church in Mexico owned this printing."
+evidence = [
+  { source_id = "rel-mexico-1555-1565", locus = "second council, chapter 14, p. 196" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-swiss-to-latin-1991"
+kind = "edition-succession"
+label = "The Swiss prayer becomes the Latin prayer for various needs"
+from = "western:roman-adaptations-swiss1974"
+to = "western:roman-modern-051"
+certainty = "sourced"
+scope = "One Eucharistic Prayer."
+basis = "The Roman decree of 6 August 1991 names the prayer approved in 1974 for the Swiss synod and issues its Latin text."
+limitations = "The versions were not compared word by word. The decree says that the older versions differed."
+evidence = [
+  { source_id = "rel-notitiae-1991", locus = "pp. 375 and 388–389" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-dominican-to-armenian"
+kind = "reception"
+label = "The Dominican Missal is put into Armenian"
+from = "eucharistic-books:entity:lm-dominican-missal"
+to = "western:mendicant-op-armenian1728"
+certainty = "attributed"
+scope = "The Missal used by the Armenian friars and printed in 1728."
+basis = "The studies say that the Missal was translated by 1337, used in handwriting for nearly four centuries and printed at Rome in 1728."
+limitations = "The printed text was not compared with a Latin book or with the manuscripts. It may have been revised before printing."
+evidence = [
+  { source_id = "rel-lucca-2016", locus = "pp. 137 and 142–144" },
+  { source_id = "rel-notitiae-2011-vernacular", locus = "p. 555" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-dominican-to-greek"
+kind = "reception"
+label = "The Dominican Missal is put into Greek"
+from = "eucharistic-books:entity:lm-dominican-missal"
+to = "eucharistic-books:entity:lm-dominican-greek-1398"
+certainty = "sourced"
+scope = "The prayers of the Missal."
+basis = "Loenertz tells of the leave of 25 February 1398 and names the translator."
+limitations = "Nothing shows how often this Mass was said."
+evidence = [
+  { source_id = "rel-loenertz-1939", locus = "pp. 7 and 16" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-novak-to-1483"
+kind = "reception"
+label = "Prince Novak’s Missal and the first printed Slavonic Missal"
+from = "eucharistic-books:entity:lm-novak-1368"
+to = "western:slavonic-roman-1483"
+certainty = "attributed"
+scope = "The Slavonic Missal of the Croats."
+basis = "The University of Zagreb calls the manuscript most likely the main model of the printed book."
+limitations = "It is called likely, not proven. The two books were not compared here."
+evidence = [
+  { source_id = "rel-hit-novak", locus = "whole page" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "lm-missal-1970-to-zaire"
+kind = "reception"
+label = "The Roman Missal is adapted for Zaire"
+from = "western:roman-modern-038"
+to = "western:roman-zaire-1988"
+certainty = "sourced"
+scope = "The Order of Mass."
+basis = "The book is called the Roman Missal for the dioceses of Zaire, and its introduction explains what is different."
+limitations = "The link does not say which parts come from African custom and which from other rites."
+evidence = [
+  { source_id = "rel-zaire-1988", locus = "pp. 454–464" },
 ]
 comparison_ids = []
 git_ancestry = false

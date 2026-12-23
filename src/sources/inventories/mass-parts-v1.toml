@@ -10201,7 +10201,7 @@ id = "glagolitic"
 title = "Glagolitic"
 called = "the Roman Mass in Church Slavonic"
 group = "Other Latin rites"
-about = "The Roman Mass in Church Slavonic, printed for the Croats in Glagolitic letters."
+about = "The Roman Mass in Church Slavonic among the Croats: who was allowed to use it, and its books, written and printed in Glagolitic letters."
 open = "1531.canon"
 traditions = ["slavonic-roman"]
 
@@ -10218,6 +10218,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "book"
 name = "The altar book"
+group = "The whole book"
+
+[[uses.parts]]
+id = "where"
+name = "Who may use it"
+group = "The whole book"
+
+[[uses.parts]]
+id = "answers"
+name = "What the people answer"
 group = "The whole book"
 
 # ---- Glagolitic, 1531
@@ -10317,6 +10327,134 @@ state = "replaced"
 says = "The Slavonic is printed in Latin letters. Only the Canon is given in both alphabets."
 pin = "48229fff06bd"
 transition = "slavonic-roman:1893-to-1927-vajs"
+change = 0
+
+# ---- Glagolitic, 1248
+
+[[events]]
+use = "glagolitic"
+id = "1248"
+title = "Pope Innocent IV and the bishop of Senj"
+stages = ["languages-missions:innocent-1248"]
+
+# ---- Glagolitic, 1252
+
+[[events]]
+use = "glagolitic"
+id = "1252"
+title = "Monks who could not learn Latin"
+stages = ["languages-missions:innocent-1252"]
+
+# ---- Glagolitic, 1368
+
+[[events]]
+use = "glagolitic"
+id = "1368"
+title = "A prince writes a Missal"
+stages = ["languages-missions:novak-1368"]
+
+# ---- Glagolitic, 1483
+
+[[events]]
+use = "glagolitic"
+id = "1483"
+title = "The Missal is printed"
+stages = ["slavonic-roman:1483-editio-princeps"]
+
+# ---- Glagolitic, 1887
+
+[[events]]
+use = "glagolitic"
+id = "1887"
+title = "The Slavonic Mass returns to Montenegro"
+stages = ["languages-missions:montenegro-1887"]
+
+# ---- Glagolitic, 1906
+
+[[events]]
+use = "glagolitic"
+id = "1906"
+title = "Pius X draws a narrow line"
+stages = ["slavonic-roman:1906-1909-de-usu-linguae-slavonicae"]
+
+# ---- Glagolitic, 1920
+
+[[events]]
+use = "glagolitic"
+id = "1920"
+title = "Bohemia and Moravia"
+stages = ["languages-missions:bohemia-1920"]
+
+[[changes]]
+use = "glagolitic"
+part = "where"
+state = "first"
+says = "The bishop of Senj may celebrate with Slavonic letters where this is already the custom. The clergy there believed that they had the letters from Saint Jerome."
+pin = "8900f87b15c8"
+transition = "languages-missions:split-to-1248"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "where"
+state = "rubric"
+says = "The bishop of Krk may let the monks of Omišalj keep the Roman Mass in Slavonic. They had told the pope that they could not learn Latin letters."
+pin = "f88e0eed12d8"
+transition = "languages-missions:1248-to-1252"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "book"
+state = "first"
+says = "Prince Novak writes a Missal by hand for the church where he wants to be buried. It is now in Vienna."
+pin = "d0bffa792136"
+transition = "languages-missions:1252-to-novak"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "book"
+state = "replaced"
+says = "Print takes the place of handwriting. The Missal was finished on 22 February 1483. Eleven copies are left, and nobody knows for certain where it was printed."
+pin = "0a660501c940"
+transition = "languages-missions:novak-to-1483"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "where"
+state = "rubric"
+says = "Pope Leo XIII gives the Slavonic Mass back to the Latin Catholics around Bar in Montenegro. It may be printed in Cyrillic letters."
+pin = "995a15631ac5"
+transition = "languages-missions:1741-to-montenegro"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "where"
+state = "rubric"
+says = "Only churches that have used Slavonic without a break since 1868 may keep it. A priest may not take it to another church."
+pin = "9d263610b080"
+transition = "languages-missions:montenegro-to-1906"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "answers"
+state = "rubric"
+says = "In churches with the Slavonic Mass the people must answer and sing in Old Slavonic too, not in their everyday Croatian."
+pin = "12c96238dcba"
+transition = "languages-missions:montenegro-to-1906"
+change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "where"
+state = "rubric"
+says = "In some churches of Bohemia and Moravia a Mass in Old Slavonic may be sung on the feasts of five patron saints of the land."
+pin = "c23e1bd3c1ce"
+transition = "languages-missions:1906-to-bohemia"
 change = 0
 
 # ============================================================================
@@ -11806,7 +11944,7 @@ id = "zaire"
 title = "Congo (Zaire)"
 called = "the Roman Mass in the dioceses of Zaire"
 group = "Roman"
-about = "The Roman Missal as adapted for the dioceses of what was then Zaire."
+about = "The Roman Missal as adapted for the dioceses of what was then Zaire, now the Democratic Republic of the Congo."
 open = "1988.penance"
 traditions = ["zaire-roman-adaptation"]
 
@@ -11816,14 +11954,44 @@ name = "Opening rites"
 group = "Opening"
 
 [[uses.parts]]
+id = "altar"
+name = "Greeting of the altar"
+group = "Opening"
+
+[[uses.parts]]
 id = "penance"
 name = "Act of penance"
 group = "Opening"
 
 [[uses.parts]]
+id = "gospel"
+name = "Gospel"
+group = "Word"
+
+[[uses.parts]]
 id = "peace"
 name = "Sign of peace"
 group = "Offering"
+
+[[uses.parts]]
+id = "gifts"
+name = "Bringing of the gifts"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "movement"
+name = "Movement and dance"
+group = "The whole book"
+
+[[uses.parts]]
+id = "where"
+name = "Where it is used"
+group = "The whole book"
 
 # ---- Congo (Zaire), 1988
 
@@ -11859,6 +12027,68 @@ says = "It comes before the prayer of the faithful and the gifts."
 pin = "f1ab1e748596"
 transition = "global-mission-regional-2026-11:roman1970-to-zaire1988"
 change = 2
+
+# ---- Congo (Zaire), 2019
+
+[[events]]
+use = "zaire"
+id = "2019"
+title = "A Congolese Mass in Saint Peter’s"
+stages = ["languages-missions:congo-rome-2019"]
+
+[[changes]]
+use = "zaire"
+part = "gospel"
+state = "rubric"
+says = "The Gospel book is shown to the people and carried in procession. They greet it standing and then sit to listen."
+pin = "61d9e2a6927c"
+transition = "languages-missions:1970-to-zaire-1988-more"
+change = 0
+
+[[changes]]
+use = "zaire"
+part = "movement"
+state = "rubric"
+says = "The people move in rhythm in their places as the ministers come in, as the gifts are brought and as all leave. During the Gloria the ministers dance around the altar with incense."
+pin = "439b28d93bc7"
+transition = "languages-missions:1970-to-zaire-1988-more"
+change = 1
+
+[[changes]]
+use = "zaire"
+part = "gifts"
+state = "rubric"
+says = "People bring the gifts to the altar in the rhythm of the song. They say where the gifts come from and what they are for."
+pin = "65560200bdeb"
+transition = "languages-missions:1970-to-zaire-1988-more"
+change = 2
+
+[[changes]]
+use = "zaire"
+part = "altar"
+state = "rubric"
+says = "The priest may stretch out his arms in the shape of a V and touch the altar with his forehead, on all four sides."
+pin = "b38a1eb2e63f"
+transition = "languages-missions:1970-to-zaire-1988-more"
+change = 3
+
+[[changes]]
+use = "zaire"
+part = "canon"
+state = "rubric"
+says = "The people answer the prayer with short calls. A gong may sound at the words of Jesus over the bread and wine."
+pin = "19c082d4825a"
+transition = "languages-missions:1970-to-zaire-1988-more"
+change = 4
+
+[[changes]]
+use = "zaire"
+part = "where"
+state = "added"
+says = "Pope Francis celebrates the Mass in its Congolese form in Saint Peter’s Basilica on 1 December."
+pin = "21525af431e7"
+transition = "languages-missions:zaire-1988-to-2019"
+change = 0
 
 [[set_aside]]
 transition = "global-mission-regional-2026-11:zaire1973-to-zaire1988"
@@ -11949,7 +12179,7 @@ id = "ordinariates"
 title = "Ordinariates (Anglican heritage)"
 called = "the Mass of the personal ordinariates"
 group = "Roman"
-about = "The Roman Mass in Prayer Book English, for communities that come from the Anglican tradition."
+about = "The Roman Mass for communities that come from the Anglican tradition: first in parishes of the United States, then in ordinariates, which are much like dioceses."
 open = "2015.canon"
 traditions = ["ordinariate-divine-worship"]
 
@@ -11966,6 +12196,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "book"
 name = "The Order of Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "who"
+name = "Who may use it"
 group = "The whole book"
 
 # ---- Ordinariates (Anglican heritage), 2015
@@ -12003,6 +12238,1119 @@ pin = "ae78ebe8558c"
 transition = "global-mission-regional-2026-11:bdw2003-to-dwm2015"
 change = 0
 
+# ---- Ordinariates (Anglican heritage), 1980
+
+[[events]]
+use = "ordinariates"
+id = "1980"
+title = "A home for former Episcopalians"
+stages = ["global-mission-regional-2026-11:pastoral-provision-1980"]
+
+# ---- Ordinariates (Anglican heritage), 1987
+
+[[events]]
+use = "ordinariates"
+id = "1987"
+title = "A book for the time being"
+stages = ["global-mission-regional-2026-11:bdw-1987-interim"]
+
+# ---- Ordinariates (Anglican heritage), 2003
+
+[[events]]
+use = "ordinariates"
+id = "2003"
+title = "The book is printed"
+stages = ["global-mission-regional-2026-11:bdw-2003"]
+
+# ---- Ordinariates (Anglican heritage), 2009
+
+[[events]]
+use = "ordinariates"
+id = "2009"
+title = "Benedict XVI opens the way for every country"
+stages = ["global-mission-regional-2026-11:anglicanorum-coetibus-2009"]
+
+# ---- Ordinariates (Anglican heritage), 2013
+
+[[events]]
+use = "ordinariates"
+id = "2013"
+title = "A first Order of Mass at London"
+stages = ["languages-missions:ordinariate-use-2013"]
+
+[[changes]]
+use = "ordinariates"
+part = "who"
+state = "added"
+says = "Rome agrees that former Episcopalians in the United States may keep some elements of their own heritage. Nothing is said yet about the Mass."
+pin = "03d0ac670900"
+transition = "languages-missions:1970-to-pastoral-provision"
+change = 0
+
+[[changes]]
+use = "ordinariates"
+part = "book"
+state = "added"
+says = "Rome approves the Book of Divine Worship for parishes of former Anglicans in the United States, for the time being. It adds that this is not a separate rite."
+pin = "98ef4c4d75be"
+transition = "languages-missions:pastoral-provision-to-1987"
+change = 0
+
+[[changes]]
+use = "ordinariates"
+part = "book"
+state = "first"
+says = "The Book of Divine Worship is printed. It has two orders of Mass: one in traditional English and one in present-day English."
+pin = "27188e830d98"
+transition = "languages-missions:1987-to-2003"
+change = 0
+
+[[changes]]
+use = "ordinariates"
+part = "who"
+state = "rubric"
+says = "Former Anglicans in any country may form an ordinariate, which is much like a diocese. It may use Anglican books that Rome has approved."
+pin = "9e4cb1cbd895"
+transition = "languages-missions:1987-to-2009"
+change = 0
+
+[[changes]]
+use = "ordinariates"
+part = "book"
+state = "added"
+says = "On 10 October an Order of Mass is used in public at London. It joins well-known prayers of the Church of England to the Roman Canon."
+pin = "fe265434e2c6"
+transition = "languages-missions:2009-to-2013"
+change = 0
+
+# ============================================================================
+# The language of the Mass
+# ============================================================================
+
+[[uses]]
+id = "language"
+title = "The language of the Mass"
+called = "the Roman Mass, seen by its language"
+group = "Roman"
+about = "In which language may Mass be said, sung and read? What popes, councils and bishops answered, from the Slavs of Moravia to our own day."
+open = "1562.whole"
+traditions = ["languages-missions:language", "global-mission-china-roman"]
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word"
+
+[[uses.parts]]
+id = "canon"
+name = "The great prayer (Canon)"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "answers"
+name = "What the people sing and answer"
+group = "The whole book"
+
+[[uses.parts]]
+id = "whole"
+name = "The whole Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "books"
+name = "Books for the people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "who"
+name = "Who decides"
+group = "The whole book"
+
+# ---- The language of the Mass, 868
+
+[[events]]
+use = "language"
+id = "868"
+title = "A letter under the name of Pope Hadrian II"
+stages = ["languages-missions:hadrian-868"]
+
+# ---- The language of the Mass, 879
+
+[[events]]
+use = "language"
+id = "879"
+title = "A pope says no to Slavonic"
+stages = ["languages-missions:john-viii-879"]
+
+# ---- The language of the Mass, 880
+
+[[events]]
+use = "language"
+id = "880"
+title = "The same pope says yes"
+stages = ["languages-missions:john-viii-880"]
+
+# ---- The language of the Mass, 885
+
+[[events]]
+use = "language"
+id = "885"
+title = "Pope Stephen V says no again"
+stages = ["languages-missions:stephen-v-885"]
+
+# ---- The language of the Mass, 925
+
+[[events]]
+use = "language"
+id = "925"
+title = "A council at Split"
+stages = ["languages-missions:split-925"]
+
+# ---- The language of the Mass, 1060
+
+[[events]]
+use = "language"
+id = "1060"
+title = "Only Latin and Greek"
+stages = ["languages-missions:split-1060"]
+
+# ---- The language of the Mass, 1305
+
+[[events]]
+use = "language"
+id = "1305"
+title = "A friar writes home from Beijing"
+stages = ["languages-missions:ongut-1305"]
+
+# ---- The language of the Mass, 1337
+
+[[events]]
+use = "language"
+id = "1337"
+title = "A Latin Missal in Armenian"
+stages = ["languages-missions:armenian-op-1337"]
+
+# ---- The language of the Mass, 1398
+
+[[events]]
+use = "language"
+id = "1398"
+title = "A Latin Mass in Greek"
+stages = ["languages-missions:greek-op-1398"]
+
+# ---- The language of the Mass, 1562
+
+[[events]]
+use = "language"
+id = "1562"
+title = "The Council of Trent"
+stages = ["languages-missions:trent-1562"]
+
+# ---- The language of the Mass, 1615
+
+[[events]]
+use = "language"
+id = "1615"
+title = "Leave for Mass in Chinese"
+stages = ["global-mission-regional-2026-11:china-faculty-1615"]
+
+# ---- The language of the Mass, 1661
+
+[[events]]
+use = "language"
+id = "1661"
+title = "A French Missal is to be burnt"
+stages = ["languages-missions:voisin-ban-1661"]
+
+# ---- The language of the Mass, 1670
+
+[[events]]
+use = "language"
+id = "1670"
+title = "A Chinese Missal is printed"
+stages = ["global-mission-regional-2026-11:china-buglio-1670"]
+
+# ---- The language of the Mass, 1685
+
+[[events]]
+use = "language"
+id = "1685"
+title = "The Mass in French for new Catholics"
+stages = ["languages-missions:french-mass-1685"]
+
+# ---- The language of the Mass, 1757
+
+[[events]]
+use = "language"
+id = "1757"
+title = "Readings in two languages in Georgia"
+stages = ["languages-missions:georgia-1757"]
+
+# ---- The language of the Mass, 1794
+
+[[events]]
+use = "language"
+id = "1794"
+title = "A pope condemns a synod in Tuscany"
+stages = ["languages-missions:auctorem-fidei-1794"]
+
+# ---- The language of the Mass, 1827
+
+[[events]]
+use = "language"
+id = "1827"
+title = "Readings in two languages in the Holy Land"
+stages = ["languages-missions:holy-land-1827"]
+
+# ---- The language of the Mass, 1877
+
+[[events]]
+use = "language"
+id = "1877"
+title = "A question from New York"
+stages = ["languages-missions:translations-1877"]
+
+# ---- The language of the Mass, 1897
+
+[[events]]
+use = "language"
+id = "1897"
+title = "A ban ends without a word"
+stages = ["languages-missions:index-1897"]
+
+# ---- The language of the Mass, 1903
+
+[[events]]
+use = "language"
+id = "1903"
+title = "Pius X on church music"
+stages = ["languages-missions:pius-x-1903"]
+
+# ---- The language of the Mass, 1920
+
+[[events]]
+use = "language"
+id = "1920"
+title = "Czech readings"
+stages = ["languages-missions:czech-1920"]
+
+# ---- The language of the Mass, 1939
+
+[[events]]
+use = "language"
+id = "1939"
+title = "The Missal in many hands"
+stages = ["languages-missions:schott-1939"]
+
+# ---- The language of the Mass, 1943
+
+[[events]]
+use = "language"
+id = "1943"
+title = "The German sung Mass"
+stages = ["languages-missions:german-sung-mass-1943"]
+
+# ---- The language of the Mass, 1947
+
+[[events]]
+use = "language"
+id = "1947"
+title = "Pius XII on the mother tongue"
+stages = ["languages-missions:mediator-dei-1947"]
+
+# ---- The language of the Mass, 1949
+
+[[events]]
+use = "language"
+id = "1949"
+title = "A second permission for China"
+stages = ["global-mission-regional-2026-11:china-indult-1949"]
+
+# ---- The language of the Mass, 1956
+
+[[events]]
+use = "language"
+id = "1956"
+title = "Readings in two languages in France"
+stages = ["languages-missions:france-1956"]
+
+# ---- The language of the Mass, 1963
+
+[[events]]
+use = "language"
+id = "1963"
+title = "The Second Vatican Council"
+stages = ["languages-missions:council-1963"]
+
+# ---- The language of the Mass, 1964
+
+[[events]]
+use = "language"
+id = "1964"
+title = "The first list of parts"
+stages = ["roman-stages-1964-inter-oecumenici"]
+
+# ---- The language of the Mass, 1965
+
+[[events]]
+use = "language"
+id = "1965"
+title = "The first Sunday of the new form"
+stages = ["languages-missions:new-form-1965"]
+
+# ---- The language of the Mass, 1967
+
+[[events]]
+use = "language"
+id = "1967"
+title = "The Canon too"
+stages = ["languages-missions:canon-vernacular-1967"]
+
+# ---- The language of the Mass, 1971
+
+[[events]]
+use = "language"
+id = "1971"
+title = "Every part of the Mass"
+stages = ["languages-missions:every-part-1971"]
+
+# ---- The language of the Mass, 2001
+
+[[events]]
+use = "language"
+id = "2001"
+title = "New rules for translators"
+stages = ["languages-missions:close-translation-2001"]
+
+# ---- The language of the Mass, 2011
+
+[[events]]
+use = "language"
+id = "2011"
+title = "New words in English"
+stages = ["languages-missions:english-2011"]
+
+# ---- The language of the Mass, 2012
+
+[[events]]
+use = "language"
+id = "2012"
+title = "“For many” or “for all”?"
+stages = ["languages-missions:for-many-2012"]
+
+# ---- The language of the Mass, 2017
+
+[[events]]
+use = "language"
+id = "2017"
+title = "The bishops answer for translations"
+stages = ["languages-missions:translations-2017"]
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "first"
+says = "A letter ascribed to Pope Hadrian II lets the Slavs of Moravia have Mass in their own language. It survives only in a Life of Saint Methodius, and scholars disagree whether it is real."
+pin = "6011bdf56ab5"
+transition = "languages-missions:latin-to-hadrian"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "first"
+says = "A letter ascribed to Pope Hadrian II wants the Epistle and the Gospel read in Latin first and then in Slavonic. Scholars disagree whether the letter is real."
+pin = "d884104ec994"
+transition = "languages-missions:latin-to-hadrian"
+change = 1
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Pope John VIII hears that Archbishop Methodius sings Mass in Slavonic. He forbids it: only Latin or Greek may be used. Preaching in Slavonic is allowed."
+pin = "0e1b739a3e6d"
+transition = "languages-missions:hadrian-to-879"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Pope John VIII allows Mass in Slavonic, which he had forbidden the year before. God, he writes, made the other languages too, for his own praise."
+pin = "c9a702176c77"
+transition = "languages-missions:879-to-880"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "In Moravia the Gospel is to be read in Latin first, then in Slavonic for people who do not understand Latin."
+pin = "7a458b132945"
+transition = "languages-missions:879-to-880"
+change = 1
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Pope Stephen V forbids Mass in Slavonic. Anyone who goes on is shut out of the Church. The readings may only be explained in Slavonic."
+pin = "f94e38dc04e0"
+transition = "languages-missions:880-to-885"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "On the coast of Dalmatia a priest may say Mass in Slavonic only if priests are lacking and the pope agrees. The acts that say so were reworked later."
+pin = "9811241ac2e0"
+transition = "languages-missions:885-to-split"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "A synod at Split under the pope’s envoy allows only Latin and Greek at Mass. We know this from a writer of the thirteenth century."
+pin = "fd9630234543"
+transition = "languages-missions:split-to-1060"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "first"
+says = "Brother John of Montecorvino tells of a church in Central Asia where the whole Latin Mass, with the Canon, was said in the language of the people. The language was probably a kind of Turkish."
+pin = "154c8baa0482"
+transition = "languages-missions:1060-to-ongut"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "added"
+says = "Friars in Armenia put the Missal of the Dominicans into Armenian. It was copied by hand for nearly four hundred years and printed at Rome in 1728."
+pin = "8fdf6db593b9"
+transition = "languages-missions:ongut-to-armenian"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "added"
+says = "Pope Boniface IX lets a Dominican of Constantinople say the Mass of his order in Greek, the language of his city."
+pin = "229ba40f21c7"
+transition = "languages-missions:armenian-to-greek"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "The council does not think it useful to say Mass everywhere in the language of the people. It condemns those who claim that Mass must be in that language only."
+pin = "86cbccf51f13"
+transition = "languages-missions:greek-to-trent"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "Priests are to explain part of what is read at Mass, often, and above all on Sundays and feasts."
+pin = "699db7959432"
+transition = "languages-missions:greek-to-trent"
+change = 1
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Pope Paul V allows a Missal in Chinese: in the language of scholars, not in that of the street."
+pin = "4d29c4a772ce"
+transition = "languages-missions:trent-to-china-1615"
+change = 0
+
+[[changes]]
+use = "language"
+part = "books"
+state = "rubric"
+says = "Joseph de Voisin had printed the Missal in Latin and French at Paris. Pope Alexander VII forbids anyone to print, read or keep it."
+pin = "16073295459c"
+transition = "languages-missions:trent-to-1661"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "added"
+says = "The Jesuit Ludovico Buglio prints the Roman Missal in Chinese at Beijing. Rome does not renew the permission in 1680 and rejects all use of Chinese in 1755. We found no sign that Mass was said from the book."
+pin = "4450ebd1ab27"
+transition = "languages-missions:china-1615-to-1670"
+change = 0
+
+[[changes]]
+use = "language"
+part = "books"
+state = "added"
+says = "Thousands of copies of the Mass in French are given to Protestants who have become Catholics. In France, writes Bishop Bossuet, nobody heeded the pope’s ban on such books."
+pin = "50f913038f07"
+transition = "languages-missions:1661-to-1685"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "At sung Mass in Georgia the priest may sing the Epistle and the Gospel in Latin, then again in Georgian or Armenian."
+pin = "8d5df4181aed"
+transition = "languages-missions:880-to-georgia"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "A synod at Pistoia had wished for a liturgy in the language of the people, said aloud. Pope Pius VI condemns the wish as rash."
+pin = "7e6469d3c04b"
+transition = "languages-missions:1685-to-pistoia"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "first"
+says = "In the Holy Land the friars read the Epistle and the Gospel in Latin, then in Arabic. Rome confirms the custom; nobody remembered its beginning."
+pin = "f9aea8dbbb2e"
+transition = "languages-missions:georgia-to-holy-land"
+change = 0
+
+[[changes]]
+use = "language"
+part = "books"
+state = "rubric"
+says = "May a prayer book print the Mass, even the Canon, in English beside the Latin? Rome answers that the bishop decides."
+pin = "402182604767"
+transition = "languages-missions:pistoia-to-1877"
+change = 0
+
+[[changes]]
+use = "language"
+part = "books"
+state = "rubric"
+says = "The French Missal condemned in 1661 is no longer on the list of forbidden books. In practice this ends the ban on translations."
+pin = "1cd3217b8474"
+transition = "languages-missions:1877-to-1897"
+change = 0
+
+[[changes]]
+use = "language"
+part = "answers"
+state = "rubric"
+says = "At a sung Mass nothing may be sung in the language of the people."
+pin = "259da936a8d9"
+transition = "languages-missions:1897-to-1903"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "In Bohemia and Moravia the Epistle and the Gospel may be read again in the language of the people after the Latin, at sung Mass."
+pin = "dbccf1a96ad4"
+transition = "languages-missions:1903-to-1920"
+change = 0
+
+[[changes]]
+use = "language"
+part = "books"
+state = "added"
+says = "By now one Missal for lay people, in Latin and German, has sold 1,650,000 copies. Its author was the monk Anselm Schott."
+pin = "3487508e898d"
+transition = "languages-missions:1897-to-schott"
+change = 0
+
+[[changes]]
+use = "language"
+part = "answers"
+state = "rubric"
+says = "In Germany the people have long sung in German while the priest sang a Latin Mass. Rome now says that this may go on."
+pin = "1e90120f8122"
+transition = "languages-missions:1903-to-1943"
+change = 0
+
+[[changes]]
+use = "language"
+part = "who"
+state = "rubric"
+says = "The pope writes that the mother tongue can help the people in several rites. Only Rome may allow it."
+pin = "c1ffac8d3e79"
+transition = "languages-missions:1943-to-1947"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Rome allows a Missal in the Chinese of scholars, but the Canon stays in Latin. We know this from a later report and have found neither the book nor a sign of its use."
+pin = "0c0651d08f38"
+transition = "languages-missions:china-1670-to-1949"
+change = 0
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "In France the Epistle and the Gospel may be read in Latin and then in the language of the people, at every Mass on Sundays and holy days."
+pin = "91ae2c99ae1a"
+transition = "languages-missions:1920-to-1956"
+change = 0
+
+[[changes]]
+use = "language"
+part = "who"
+state = "rubric"
+says = "Latin is to be kept, but the mother tongue may have more room. The bishops of each country decide how much, and Rome confirms."
+pin = "1e1bd0dcc7d4"
+transition = "languages-missions:1947-to-1963"
+change = 0
+
+[[changes]]
+use = "language"
+part = "answers"
+state = "rubric"
+says = "The bishops may let the people sing and answer in their own language: Kyrie, Gloria, Creed, “Holy, holy, holy”, “Lamb of God” and the Our Father."
+pin = "f4628c238ef3"
+transition = "languages-missions:1963-to-1964"
+change = 0
+
+[[changes]]
+use = "language"
+part = "canon"
+state = "rubric"
+says = "The Canon, like all that the priest says alone, stays in Latin unless Rome itself allows more."
+pin = "eae48353b82d"
+transition = "languages-missions:1963-to-1964"
+change = 1
+
+[[changes]]
+use = "language"
+part = "readings"
+state = "rubric"
+says = "The bishops may let the Epistle and the Gospel be read in the language of the people."
+pin = "ac79a7c0ee89"
+transition = "languages-missions:1963-to-1964"
+change = 2
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "On 7 March the rules that let people use their own language come into force. In a parish of Rome Pope Paul VI tells the people that from now on they are to pray and understand."
+pin = "b55606e07127"
+transition = "languages-missions:1964-to-1965"
+change = 0
+
+[[changes]]
+use = "language"
+part = "canon"
+state = "rubric"
+says = "The bishops of a country may now let the priest say the Canon in the language of the people."
+pin = "217eb47342d3"
+transition = "languages-missions:1965-to-1967"
+change = 0
+
+[[changes]]
+use = "language"
+part = "canon"
+state = "added"
+says = "The bishops of the English-speaking countries issue one official English text of the Canon. Critics find it too free."
+pin = "067960c5cf39"
+transition = "languages-missions:1965-to-1967"
+change = 1
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "The bishops of a country may allow the language of the people in every part of the Mass. They should think of keeping some Masses in Latin, above all sung ones."
+pin = "f5ab84834e70"
+transition = "languages-missions:1967-to-1971"
+change = 0
+
+[[changes]]
+use = "language"
+part = "whole"
+state = "rubric"
+says = "Translations must give the whole of the Latin exactly, with nothing added or left out. Older translations are to be revised."
+pin = "16c22e09ae1b"
+transition = "languages-missions:1971-to-2001"
+change = 0
+
+[[changes]]
+use = "language"
+part = "who"
+state = "rubric"
+says = "Rome says that its approval of a translation is no mere formality. It may change the text."
+pin = "555c57cbe91d"
+transition = "languages-missions:1971-to-2001"
+change = 1
+
+[[changes]]
+use = "language"
+part = "answers"
+state = "reworded"
+says = "English-speaking people change their answer to the priest. “And also with you” becomes “And with your spirit”, which is closer to the Latin."
+pin = "cd111640b88d"
+transition = "languages-missions:2001-to-2011"
+change = 0
+
+[[changes]]
+use = "language"
+part = "canon"
+state = "rubric"
+says = "Pope Benedict XVI explains to the German bishops why the words over the cup should be “for many”, as in the Latin, and not “for all”."
+pin = "e909b86e31c1"
+transition = "languages-missions:2011-to-2012"
+change = 0
+
+[[changes]]
+use = "language"
+part = "who"
+state = "rubric"
+says = "The bishops of each country prepare and approve a faithful translation, and Rome confirms it. A change in the rite itself needs a closer look by Rome."
+pin = "70a056f34ad0"
+transition = "languages-missions:2001-to-2017"
+change = 0
+
+# ============================================================================
+# Local forms
+# ============================================================================
+
+[[uses]]
+id = "local-forms"
+title = "Local forms"
+called = "the Roman Mass in its local forms"
+group = "Roman"
+about = "What bishops in Mexico, Peru, India, Brazil, Switzerland, Australia and the Amazon asked for, allowed or forbade in the Roman Mass. Congo and the ordinariates have their own pages."
+open = "1969.gestures"
+traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-india-adaptations", "global-mission-brazil-eucharistic-prayer", "global-mission-broome-australia", "global-mission-chiapas-adaptations", "languages-missions:country-prayers", "languages-missions:amazon"]
+
+[[uses.parts]]
+id = "offerings"
+name = "Offerings"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Sign of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "people"
+name = "Tasks of lay people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "gestures"
+name = "Gestures"
+group = "The whole book"
+
+[[uses.parts]]
+id = "music"
+name = "Music and movement"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The Missal"
+group = "The whole book"
+
+# ---- Local forms, 1555
+
+[[events]]
+use = "local-forms"
+id = "1555"
+title = "The first council of Mexico"
+stages = ["languages-missions:mexico-1555"]
+
+# ---- Local forms, 1565
+
+[[events]]
+use = "local-forms"
+id = "1565"
+title = "The second council of Mexico"
+stages = ["languages-missions:mexico-1565"]
+
+# ---- Local forms, 1583
+
+[[events]]
+use = "local-forms"
+id = "1583"
+title = "The council of Lima"
+stages = ["global-mission-regional-2026-11:lima-council-1583-enactment"]
+
+# ---- Local forms, 1585
+
+[[events]]
+use = "local-forms"
+id = "1585"
+title = "The third council of Mexico"
+stages = ["global-mission-regional-2026-11:mexico-council-1585"]
+
+# ---- Local forms, 1754
+
+[[events]]
+use = "local-forms"
+id = "1754"
+title = "Our Lady of Guadalupe"
+stages = ["global-mission-regional-2026-11:mexico-guadalupe-1754"]
+
+# ---- Local forms, 1969
+
+[[events]]
+use = "local-forms"
+id = "1969"
+title = "Twelve permissions for India"
+stages = ["global-mission-regional-2026-11:india-twelve-points-1969"]
+
+# ---- Local forms, 1972
+
+[[events]]
+use = "local-forms"
+id = "1972"
+title = "A prayer for India is not approved"
+stages = ["languages-missions:india-1972"]
+
+# ---- Local forms, 1974-switzerland
+
+[[events]]
+use = "local-forms"
+id = "1974-switzerland"
+title = "A prayer for a synod in Switzerland"
+stages = ["languages-missions:swiss-synod-1974"]
+
+# ---- Local forms, 1974
+
+[[events]]
+use = "local-forms"
+id = "1974"
+title = "A prayer from Brazil"
+stages = ["global-mission-regional-2026-11:brazil-ep5-1974"]
+
+# ---- Local forms, 1991
+
+[[events]]
+use = "local-forms"
+id = "1991"
+title = "The Swiss prayer in Latin"
+stages = ["western-collations-2026-12:ep-various-needs-1991"]
+
+# ---- Local forms, 2019
+
+[[events]]
+use = "local-forms"
+id = "2019"
+title = "A request from the Amazon"
+stages = ["languages-missions:amazon-2019"]
+
+# ---- Local forms, 2024
+
+[[events]]
+use = "local-forms"
+id = "2024"
+title = "A Mass in Aboriginal languages"
+stages = ["global-mission-regional-2026-11:broome-2024"]
+
+# ---- Local forms, 2024-chiapas
+
+[[events]]
+use = "local-forms"
+id = "2024-chiapas"
+title = "Five peoples of Chiapas"
+stages = ["global-mission-regional-2026-11:chiapas-2024"]
+
+[[changes]]
+use = "local-forms"
+part = "music"
+state = "rubric"
+says = "The bishops find that far too many Indians sing and play in church. Trumpets must be silent there, and every village is to get an organ."
+pin = "a1384b6728c4"
+transition = "languages-missions:rome-to-mexico-1555"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "people"
+state = "removed"
+says = "In some villages without a priest Indians had held a “dry Mass”, a Mass without the consecration. This is forbidden."
+pin = "4eca5e983814"
+transition = "languages-missions:rome-to-mexico-1555"
+change = 1
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "rubric"
+says = "Every church of the province is to follow the Missal of Seville until the new one promised at the Council of Trent arrives."
+pin = "43ee9da8016d"
+transition = "languages-missions:1555-to-1565"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "rubric"
+says = "In Peru nothing may be added to the pope’s Missal, taken out of it or changed."
+pin = "122070c5ee76"
+transition = "languages-missions:1570-to-lima-1583"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "peace"
+state = "rubric"
+says = "The kiss of peace may not be given to a lay man with the paten, the plate for the host, nor carried to a woman by a minister in holy orders."
+pin = "2663cd6de796"
+transition = "languages-missions:1570-to-lima-1583"
+change = 1
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "replaced"
+says = "Mexico is to say Mass by the Roman Missal of 1570."
+pin = "1e9eebb20294"
+transition = "global-mission-regional-2026-11:mexico1561-to-mexico1585"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "feasts"
+state = "added"
+says = "Our Lady of Guadalupe has her own Mass on 12 December in New Spain. One of its chants says that flowers have appeared in our land."
+pin = "7fd131df00a5"
+transition = "languages-missions:1585-to-guadalupe"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "gestures"
+state = "rubric"
+says = "In India people may sit on the floor and take off their shoes. A deep bow with joined hands may replace bending the knee."
+pin = "99fbcae1038e"
+transition = "languages-missions:1969-to-india"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "peace"
+state = "rubric"
+says = "In India the peace may be given with joined hands, the usual greeting of the country."
+pin = "3e45cf1a90e8"
+transition = "languages-missions:1969-to-india"
+change = 1
+
+[[changes]]
+use = "local-forms"
+part = "offerings"
+state = "rubric"
+says = "In India oil lamps may replace candles. At the offering and at the end of the great prayer flowers, incense and light may be waved in a circle, an Indian sign of honour called arati."
+pin = "be9151151add"
+transition = "languages-missions:1969-to-india"
+change = 2
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "first"
+says = "Sixty of the 81 bishops present vote for a Eucharistic Prayer written for India. Rome does not accept the vote: more bishops must agree, and it has not been sent the text."
+pin = "219a537b7831"
+transition = "languages-missions:india-1969-to-1972"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "added"
+says = "Rome approves a new Eucharistic Prayer for a synod of the Swiss dioceses. Later many other countries ask for it and receive it."
+pin = "1a34784f5438"
+transition = "languages-missions:1970-to-swiss"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "added"
+says = "Brazil gets a fifth Eucharistic Prayer, written in Portuguese."
+pin = "dd18dc0e62d0"
+transition = "global-mission-regional-2026-11:roman1970-to-brazil1974"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "reworded"
+says = "The prayer made for Switzerland gets one Latin text. Until then its German, French and Italian texts had differed."
+pin = "c241882fb252"
+transition = "languages-missions:swiss-to-1991"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "first"
+says = "A synod at Rome asks for a commission to study a rite for the peoples of the Amazon. The Roman Missal stays in use there, and we have found no approved text."
+pin = "b591ad44f884"
+transition = "languages-missions:2002-to-amazon"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "rubric"
+says = "The bishops of Australia approve a sung Mass in Aboriginal languages for the diocese of Broome, where it has been used since 1973. We have found no answer from Rome."
+pin = "f9067ef15208"
+transition = "languages-missions:broome-1973-to-2024"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "people"
+state = "rubric"
+says = "When the priest asks, a respected member of the community may invite the people to pray aloud, each in their own words."
+pin = "ed36568733f1"
+transition = "languages-missions:2002-to-chiapas"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "gestures"
+state = "rubric"
+says = "People of the community, named by the bishop, may bring the incense in their traditional way."
+pin = "c1488268f329"
+transition = "languages-missions:2002-to-chiapas"
+change = 1
+
+[[changes]]
+use = "local-forms"
+part = "music"
+state = "rubric"
+says = "After communion the people may sway gently to music as they give thanks. The bishops say that it is not a ritual dance."
+pin = "3aad8d296509"
+transition = "languages-missions:2002-to-chiapas"
+change = 2
 
 # --------------------------------------------------------------------------
 # Names people use for a Church or a book. They are search words, not claims.
@@ -13949,4 +15297,71 @@ certainty = "It rests on the Holy See’s own list of what the Missal changed in
 steps = [
   { at = "roman/1969.communion", says = "“Quod ore" },
   { at = "roman/1970.communion", says = "“Quod ore" },
+]
+
+[[stories]]
+id = "language-of-the-mass"
+title = "In what language may Mass be said?"
+one_sentence = "In the ninth century popes allowed and forbade Mass in Slavonic within a few years; for centuries Rome then made only exceptions to Latin, until the bishops of each country were allowed to choose in the 1960s."
+certainty = "Each step has its own source. The steps do not cause one another, and other permissions and refusals are left out."
+steps = [
+  { at = "roman/370.canon" },
+  { at = "language/879.whole" },
+  { at = "language/880.whole" },
+  { at = "language/885.whole" },
+  { at = "glagolitic/1248.where" },
+  { at = "language/1562.whole" },
+  { at = "language/1615.whole" },
+  { at = "language/1661.books" },
+  { at = "language/1903.answers" },
+  { at = "language/1943.answers" },
+  { at = "language/1963.who" },
+  { at = "language/1964.readings" },
+  { at = "language/1967.canon", says = "The bishops of a country may now" },
+  { at = "language/1971.whole" },
+  { at = "language/2001.who" },
+  { at = "language/2017.who" },
+]
+
+[[stories]]
+id = "readings-twice"
+title = "The Gospel in Latin, and then once more"
+one_sentence = "Again and again Rome found the same answer for people who knew no Latin: read the Gospel in Latin, then read it again in their own language."
+certainty = "Each step has its own source. No source shows that a later rule was taken from an earlier one."
+steps = [
+  { at = "language/880.readings" },
+  { at = "language/1757.readings" },
+  { at = "language/1827.readings" },
+  { at = "language/1920.readings" },
+  { at = "language/1956.readings" },
+  { at = "language/1964.readings" },
+]
+
+[[stories]]
+id = "east-language"
+title = "The Eastern Churches change their language too"
+one_sentence = "The first full Hungarian Liturgy was written in 1795, and only in 1965 did a bishop sing it in Saint Peter’s; English, Ukrainian, Slovak, and Blin in Eritrea came into use between 1965 and 2008."
+certainty = "Each step has its own source on the page of its Church. The Churches decided one by one."
+steps = [
+  { at = "hungarian/1795.language" },
+  { at = "hungarian/1896.language" },
+  { at = "hungarian/1912.language" },
+  { at = "hungarian/1965.language" },
+  { at = "pittsburgh/1965.language" },
+  { at = "ruthenian/1965.language" },
+  { at = "slovak/1986.language" },
+  { at = "geez/2008.language" },
+  { at = "ruthenian/2024.language" },
+]
+
+[[stories]]
+id = "music-and-movement"
+title = "May the people move and play at Mass?"
+one_sentence = "In 1555 the bishops of Mexico silenced the trumpets of Indian players in church; in 1988 Rome approved a Mass for Zaire in which the ministers dance, and in 2024 gentle swaying for five peoples of Mexico."
+certainty = "Each step has its own source. They belong to different countries, and nothing shows that one led to the next."
+steps = [
+  { at = "local-forms/1555.music" },
+  { at = "local-forms/1969.gestures" },
+  { at = "zaire/1988.movement" },
+  { at = "local-forms/2024-chiapas.music" },
 ]
