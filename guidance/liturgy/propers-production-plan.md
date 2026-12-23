@@ -758,8 +758,9 @@ The same decision covers four more Claude works under their own profiles:
 - the Guadalupe apparition study (`theology/es-us/mariology/guadalupe`).
 
 Each is written natively in Spanish with its English counterpart's section
-architecture. Publication to main is not part of this decision. It opens these
-identities for that one provider and nothing else.
+architecture. It opens these identities for that one provider and nothing else.
+On 23 December 2026 the maintainer asked for the wave to be completed and
+pushed to `main`, which the decision of 14 December had left out.
 
 - Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
 - Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.

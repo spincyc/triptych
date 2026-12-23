@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-22.
+Last reconciled: 2026-12-23.
 
 ## From the Epiphany Vigil to the First Sunday of Lent in 2027
 
@@ -2151,6 +2151,7 @@ The integration record above tracks the move to the public branch.
 
 ## Claude U.S. Spanish second wave, 14 December 2026
 
+<!-- promised-deliverable: claude-es-second-wave-main-2026-12-23 -->
 <!-- promised-deliverable: claude-es-pc-s04-advent-year-b-2026-12-20 -->
 <!-- promised-deliverable: claude-es-pc-s03-advent-year-b-2026-12-13 -->
 <!-- promised-deliverable: claude-es-pc-christmas-handbook-2026-12-14 -->
@@ -2158,7 +2159,8 @@ The integration record above tracks the move to the public branch.
 <!-- promised-deliverable: claude-es-1962-christmas-handbook-2026-12-14 -->
 <!-- promised-deliverable: claude-es-guadalupe-2026-12-14 -->
 
-**In progress on `feature/triptych/spanish`; nothing pushed.** On 2026-12-14
+**Four of the six works are installed on `feature/triptych/spanish`; the two
+Sunday studies are in production; nothing is pushed.** On 2026-12-14
 the maintainer asked for Claude's next wave of U.S. Spanish editions, chosen
 from the Spanish shelves' Claude cells that are still planned and whose
 English Claude counterpart is accepted:
@@ -2175,7 +2177,55 @@ The authorization and its terms are in
 `guidance/liturgy/propers-production-plan.md`. Each work is written natively in
 Spanish with its English counterpart's section architecture, reviewed cold by
 fresh readers, and installed with its reader and Claude catalog cell.
-Publication to `main` is not part of this request.
+On 23 December the maintainer asked for the wave to be rebased onto current
+`main`, completed and pushed there.
+
+### The four reviewed works
+
+| Work | Cold reviews | Print pages |
+| --- | --- | ---: |
+| 1962 Advent handbook | 3; the third passed | 54 |
+| 1962 Christmas handbook | 3; the third passed | 49 |
+| Postconciliar Christmas handbook | 5; the fifth, a check of the last repair, passed | 44 |
+| Guadalupe study | 6; the sixth, a check of the last repair, passed | 54 |
+
+Each leaf's `research/cold-review.md` records the findings and what was done.
+Two later commits changed reviewed text. `dd6f1a527b` sets one heading's century
+numeral in capitals in the 1962 Christmas handbook and in the Guadalupe study,
+because the print font has no bold small capitals. `bcec332000` fixes the last
+Guadalupe reviewer's two advisory findings in §80 and §90.
+
+On 23 December the branch was rebased from `4780cabf62` onto `fa82dc30d0`. The
+four leaves are byte for byte what they were before it. The review records cite
+the commits their reviewers read, which the rebase rewrote:
+
+| Cited | Now | | Cited | Now |
+| --- | --- | --- | --- | --- |
+| `08e3bc69ff` | `c0ddbc61fb` | | `b3ffb98b9d` | `14db5084bf` |
+| `147576267b` | `f6536b4c61` | | `3e2706d82d` | `25cdb1f93a` |
+| `593c994ff1` | `4b733af6ce` | | `2a904b6bea` | `44776ed3ad` |
+| `fbc7696aa0` | `02c1a1c8f8` | | `92b7c8aff2` | `2746d26a29` |
+| `a4e2f05ff0` | `4174ed3aea` | | `ccc48c2e40` | `425179d219` |
+| `429b0ce8a8` | `4076dd98b3` | | `b176e751d1` | `0dae1d44f9` |
+| `bf7967acd8` | `8a03e94302` | | `9a91feeed7` | `dd6f1a527b` |
+| `17c40782a5` | `0351e89043` | | | |
+
+`22151ae442`, `be7af33936` and `fc3458448d` are first drafts from before an
+earlier rebase. The records name the commit each one became.
+
+The four readers were converted and inspected again on `main`'s current
+converter and stylesheets at 390 and 1,440 pixels. Every fragment link resolved
+and no page overflowed. Three conversions match last week's bytes. Guadalupe's
+differs only because the converter now keeps the `[…]` that opens four of its
+block quotations. All four editions compiled through
+`tools/native-print-compile`. No print-layout review was part of the request.
+
+### The two Sunday studies
+
+Their version-22 runs stopped on 16 December, after two research reviews each
+had asked for changes. The engine is now at version 23 and cannot advance them.
+New version-23 runs start from the recovered research and source records, which
+count as evidence and not as acceptance.
 
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 
