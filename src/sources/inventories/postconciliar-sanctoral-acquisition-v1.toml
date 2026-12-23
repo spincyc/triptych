@@ -1906,6 +1906,29 @@ unsupported: the Ordo does not supply a one-text-per-slot Missal formulary, and
 the restricted 2002 Missal is not a publication source for one. The current
 identity records make that boundary explicit rather than treating Commons as an
 open acquisition deliverable.
+
+Added 2026-12-23. The seven Commons now show readings, and the plan above was
+turned round to do it. The pointer runs from the Common to a celebration, not
+from a day to a Common. Each of the sixty forms takes a few readings, by
+`takes_from`, from celebrations this calendar already carried. A reading
+qualifies only where the Ordo's own page for that celebration prints it with a
+number inside the same Common. Those numbers were read in the page images of
+artifact pages 328 to 371, and each `takes_from` citation records the
+celebration's number and the Common's.
+
+The result is 618 rows, which rest on 142 of the 289 Communia options. No
+citation was added to the calendar: every one was already held for its
+celebration. Which celebrations stand in which form is this project's own
+choice and the notes of each Common say so. The Ordo lets any reading of the
+Common be chosen (Praenotanda nn. 71 and 83, artifact pages 34, 37 and 38), so
+the page must not present the selection as the whole Common.
+
+Two gaps follow from the method. The Dedication has no first reading for Easter
+Time, because the one celebration that points into it, the Lateran Basilica,
+takes the Old Testament reading. The Virgins have one Gospel Acclamation, since
+the other option pointed at has no scriptural citation. Whether the remaining
+147 options may be carried is still the open question of
+`the_citation_question`, and it is the owner's to decide.
 """
 the_orations = """
 Not reachable by the ancient-source route for most of the sanctoral. That route
