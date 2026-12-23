@@ -320,6 +320,11 @@
     return warm(load, 'structure/propers/reader/roman-1962.json.gz');
   }
 
+  const HINTED_MISSALS = ['roman-1962', 'postconciliar', 'roman-pre-1955'];
+  // Keys that change how a selection is shown, never which files it opens first.
+  const PRESENTATION_KEYS = ['why', 'rubrics', 'text-display', 'scripture-companion',
+    'ordinary-lang', 'bible', 'orations', 'translation-witness', 'location', 'mode', 'ordinary'];
+
   // Hints only warm browser responses. The ordinary loaders remain responsible
   // for parsing, publication admission, selection validation and split fallback.
   function startupHints(input) {
@@ -328,27 +333,30 @@
         !['day', 'propers'].includes(input.entrance)) return [];
     const params = new URLSearchParams(input.rawHash.replace(/^#/, ''));
     const keys = Array.from(params.keys());
-    const allowed = input.entrance === 'day'
-      ? ['date', 'missal', 'bible', 'orations', 'mode', 'ordinary', 'location', 'translation-witness']
-      : ['missal', 'type', 'mass', 'form', 'bible', 'orations', 'mode', 'cycle', 'alternative', 'translation-witness', 'location'];
+    const missal = params.get('missal');
+    const mode = params.get('mode') || 'read';
+    const allowed = PRESENTATION_KEYS.concat(input.entrance === 'day'
+      ? ['date', 'missal'] : ['missal', 'type', 'mass', 'form', 'cycle', 'alternative']);
     if (keys.some(function (key) { return !allowed.includes(key); }) ||
-        new Set(keys).size !== keys.length || params.get('missal') !== 'roman-1962' ||
-        (params.has('mode') && params.get('mode') !== 'read') ||
-        (params.has('ordinary') && params.get('ordinary') !== '0')) return [];
+        new Set(keys).size !== keys.length || !HINTED_MISSALS.includes(missal) ||
+        !['read', 'missal'].includes(mode)) return [];
     const paths = ['bibles.json', 'structure/propers/index.json', 'structure/ordinary/index.json',
-      'structure/propers/reader/roman-1962.json.gz'];
+      'structure/propers/reader/' + missal + '.json.gz'];
+    if (mode === 'missal' || params.get('ordinary') === '1') {
+      paths.push('structure/ordinary/' + missal + '.json');
+    }
     if (input.entrance === 'day') {
       const date = params.get('date') || '';
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return [];
       const stamp = Date.parse(date + 'T00:00:00Z');
       if (Number.isNaN(stamp) || new Date(stamp).toISOString().slice(0, 10) !== date) return [];
-      paths.push('structure/rubrics/index.json', 'structure/rubrics/roman-1962.json',
-        'structure/calendar/roman-1962/' + date.slice(0, 4) + '.json');
+      paths.push('structure/rubrics/index.json', 'structure/rubrics/' + missal + '.json',
+        'structure/calendar/' + missal + '/' + date.slice(0, 4) + '.json');
     } else {
       const mass = params.get('mass') || '';
       if (!['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
           mass.length > 128 || !ID.test(mass)) return [];
-      paths.push('structure/propers/mass-packs/roman-1962/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
+      paths.push('structure/propers/mass-packs/' + missal + '/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
     }
     try {
       const urls = paths.map(function (path) { return new URL(input.dataPath(path), input.baseURI); });
