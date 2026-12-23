@@ -678,7 +678,7 @@
     }
     const translations = element.translations.map(side => {
       const turn = side.turns.find(row => row.key === 'priest-2');
-      const separator = side.lang === 'en' ? ', (or) ' : ' (vel) ';
+      const separator = {en: ', (or) ', es: ' (o bien) '}[side.lang] || ' (vel) ';
       const phrases = turn && turn.text.split(separator);
       if (!phrases || phrases.length !== 2 || !side.text.includes(turn.text)) {
         throw new Error('The appointed dismissal must select one of the two printed alternatives');

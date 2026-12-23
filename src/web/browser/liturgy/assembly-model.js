@@ -415,10 +415,6 @@
     for (const rule of rubrics.implied || []) {
       if (!windowHolds(rule, owner, isoDate, season, weekday)) continue;
 
-      const octave = rule.free_octave_mass;
-      if (octave && (present.length ||
-          !(((rubrics.precedence || {}).uninscribed_octave_weekdays || {}).month_days || []).includes(monthDay(isoDate)))) continue;
-
       let basis = basisOf(rubrics, rule.basis);
       let office = null;
       // RG 78: on a Saturday carrying a fourth-class feria the Office is of Our
@@ -426,7 +422,7 @@
       // every third-class feast, so naming it changes what the day is called
       // without changing what wins.
       const saturday = rubrics.saturday_office;
-      let ownMass = octave || null;
+      let ownMass = null;
       if (
         saturday && !saturday.stated_only && weekday === 'saturday' &&
         basis && saturday.when_implied_basis === basis.id
@@ -2002,8 +1998,8 @@
         key: held && held.key ? held.key : winner.key,
         label: held && held.kind === 'borrowed' ? held.name : winner.name,
         state: 'said',
-        locus: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).locus || candidateLocus(winner),
-        why: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).why || candidateWhy(winner)
+        locus: candidateLocus(winner),
+        why: candidateWhy(winner)
       });
     } else {
       // A rubrically authorized choice is settled precisely because it is not
