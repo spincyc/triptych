@@ -1,0 +1,166 @@
+# `PC-S05-ABC-VIGIL` — Target Composition Audit (Claude edition)
+
+**Formula:** `PC-S05-ABC-VIGIL`, The Nativity of the Lord, Vigil Mass, Years A, B and C
+**Canonical Missal owner:** [Nativity of the Lord](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md)
+**Identity record:** [`instance/manifest.md`](../instance/manifest.md)
+**Collated:** 2026-12-16, research stage (iteration 0) of the `proper-study` v22 production, run `e3dd5bd7419f92ff`; corrected at research iteration 1 (Gospel forms keyed separately; finding 3 restated from the United States text)
+**Provider:** Anthropic Claude
+
+This record verifies the composition of the target: which units make up this
+Mass, in what order, with what boundaries, branches and rights dispositions.
+The Missal formulary's witnesses belong to the owner, to which this stage added
+findings 5–8 on the early sources of the orations, the antiphons and the
+Alleluia verse. The Lectionary witnesses, with hashes and page locators, are in
+[`research/context.md`](../research/context.md).
+
+## What this stage checked, and what it relied on
+
+| Matter | Basis |
+| --- | --- |
+| Day, cycle coverage, occurrence, Lectionary no. 13 and every reading boundary | `research/context.md`, resolved earlier on 16 December 2026 in this run. Its boundary statements were checked again against the tracked Clementine Vulgate and Douay–Rheims at every appointed verse and found exact. The dated official witnesses were not fetched again |
+| Missal elements | The owner. Its analytical summaries were used as the description of each oration; nothing in `research/interpretations.md` goes beyond them |
+| Lectionary Latin | The *Nova Vulgata* states read by context resolution: Isaiah (`9c9c78c4…`) and the Psalms (`e508ed1c…`) are registered; Exodus (`e03e4702…`), Acts (`e567b476…`) and Matthew (`f2dd3344…`) await registration |
+| Study text | The tracked Douay–Rheims (Challoner) and Clementine Vulgate, read for the complete contexts listed in `research/scope.md` §2 |
+| Branch rubrics | `research/context.md`; not read again |
+
+## Ordered textual units
+
+| Order | Key | Unit and boundary | Status | Rights disposition |
+| --- | --- | --- | --- | --- |
+| 1 | `entrance-antiphon` | *Hodie scietis, quia veniet Dominus*. Cf. Exodus 16:6–7, adapted (owner finding 1) | required | Latin from the public-domain route the provenance inventory records (Pustet 1862, p. 14), or incipit and original description. Douay–Rheims Exodus 16:6–7 may stand beside it as the identified source, with the differences stated; no English is composed for the antiphon |
+| 2 | `collect` | *Deus, qui nos redemptionis nostrae annua exspectatione laetificas*; long conclusion | required | Latin incipit and original description; the provenance inventory records the body as removed. Owner finding 5 gives the prayer's older seats, which are public-domain witnesses |
+| 3 | `first-reading` | Isaiah 62:1–5; one form | required | Douay–Rheims (Challoner), labelled as study text; vv. 1–2 "her just one", "her saviour" and vv. 4–5 "inhabited", "dwell" noted against the *Nova Vulgata* and the proclaimed sense |
+| 4 | `responsorial-psalm` | Psalm 89 (88):4–5, 16–17, 27, 29; response v. 2a (finding 2) | required | Douay–Rheims; vv. 6–15, 18–26 and 28 marked as not sung; v. 4 "my elect" noted; no English is composed for the response |
+| 5 | `second-reading` | Acts 13:16–17, 22–25; one form, two segments (finding 3) | required | Douay–Rheims; vv. 18–21 marked as not read; v. 25 noted |
+| 6 | `acclamation` | Alleluia verse *Crastina die delebitur iniquitas terrae: et regnabit super nos Salvator mundi*; no scriptural citation (finding 4; owner finding 8) | required | Latin from the public-domain route the provenance inventory records (Pustet 1862, p. 15). No English is composed for the verse; it is described |
+| 7a | `gospel-long` | Matthew 1:1–25, longer form (finding 5) | appointed alternative | Douay–Rheims, shown as its own form; v. 18 "the generation of Christ" and v. 25 "her first born son" noted at the verse |
+| 7b | `gospel-short` | Matthew 1:18–25, shorter form (finding 5) | appointed alternative | Douay–Rheims, shown as its own form and never merged with 7a; the same notes at vv. 18 and 25 |
+| 8 | `prayer-over-offerings` | *Tanto nos, Domine, quaesumus, promptiore servitio*; short conclusion | required | Latin from the public-domain route the provenance inventory records (Feltoe 1896, *Sacramentarium Leonianum*, p. 162), or incipit and original description |
+| 9 | `preface` | Preface of the Nativity I, II or III | required; appointed alternatives | Latin incipit and original description |
+| 10 | `communicantes` | Proper *Communicantes*, *In Nativitate Domini et per octavam*, night form | conditional | Latin incipit and original description |
+| 11 | `communion-antiphon` | *Revelabitur gloria Domini*. Cf. Isaiah 40:5, adapted, ending with Isaiah 52:10's *salutare Dei nostri* (owner finding 2) | required | Latin from the public-domain route the provenance inventory records (Pustet 1862, p. 15), or incipit and original description. Douay–Rheims Isaiah 40:5 and 52:10 may stand beside it as identified sources, with the differences stated |
+| 12 | `prayer-after-communion` | *Da nobis, quaesumus, Domine, Unigeniti Filii tui recensita nativitate vegetari*; conclusion *Qui vivit et regnat* | required | Latin incipit and original description; the provenance inventory records the body as removed |
+| 13 | `solemn-blessing` | Solemn blessing *In Nativitate Domini*, *Deus infinitae bonitatis* | optional | Latin incipit and original description |
+
+No Offertory antiphon, Sequence, proper *Hanc igitur*, prayer over the people,
+second Communion antiphon or second form of the first or second reading is
+appointed. The approved United States English of the Missal and of the
+Lectionary is reproduced nowhere in this leaf.
+
+## Findings of this stage
+
+1. **Isaiah 62:1–5 as read.** The reading stops before the watchmen on the
+   walls (vv. 6–7), the oath on the grain and the wine (vv. 8–9) and the call
+   to prepare the way (v. 10); vv. 11–12 ("Behold thy Saviour cometh", "a city
+   sought after, and not forsaken") are the Dawn Mass's first reading. The
+   Clementine's persons in vv. 1–2 (*justus ejus*, *salvator ejus*, *justum
+   tuum*, *inclytum tuum*) are the reading Jerome's commentary expounds of
+   Christ (`research/scope.md` §3.1); the *Nova Vulgata*'s *iustitia*, *salus*,
+   *iustitiam*, *gloriam* are things. The marriage of v. 5 is complete in the
+   *Nova Vulgata* (*ut iuvenis uxorem ducit virginem, ita ducent te filii
+   tui*) and only in its second half in the Clementine (*Habitabit enim juvenis
+   cum virgine … et gaudebit sponsus super sponsam*).
+2. **The psalm and its response.** The strophes take vv. 4–5, 16–17, 27 and
+   29 of Psalm 89 (88). They leave out the oath's ground in God's power over
+   sea and sky (vv. 6–15), the vision, the anointing and the promised help
+   (vv. 20–26), the firstborn set high above the kings of the earth (v. 28)
+   and everything from v. 30: the sons who forsake the law, the oath that
+   God will not lie to David (v. 36), and the lament over the rejected
+   anointed (vv. 39–52). The response is v. 2a word for word, *Misericordias
+   Domini in aeternum cantabo*. The morning Mass of 24 December and the
+   Fourth Sunday of Advent in Year B sing vv. 2–3, 4–5, 27, 29 with the
+   altered response *Misericordias tuas, Domine* (`research/context.md`);
+   the Vigil keeps the psalm's own wording and adds vv. 16–17.
+3. **Acts 13:16–17, 22–25.** Paul's sermon in the synagogue at Antioch of
+   Pisidia runs to v. 41. The reading leaves out the forty years in the
+   desert, the seven nations, the judges and Saul's forty years (vv. 18–21),
+   and stops before the word of this salvation sent to the sons of Abraham
+   (v. 26), the death, the resurrection and the citation of Psalm 2:7 and
+   Isaiah 55:3 (vv. 27–37), and the forgiveness of sins proclaimed through
+   him (vv. 38–39). Verse 22 is heard whole. The governing United States
+   text, as the USCCB readings page gives it (`research/context.md`, row 5;
+   read again at research iteration 1), opens the second segment with v. 22's
+   clause on God's removal of Saul, naming him, and then David raised up as
+   king. The Latin *Ordo* (no. 13, artifact p. 65, page image read again at
+   research iteration 1) opens the same segment *Et exinde suscitavit illis
+   David*, joining v. 21's *Et exinde* to v. 22 and passing over *et amoto
+   illo*; that is the Latin *Ordo*'s incipit, not the text proclaimed in the
+   United States. V. 22 conflates Psalm 88 (89):21 (*Inveni David servum
+   meum*) with 1 Samuel 13:14 (a man after his heart); the clause *qui faciet
+   omnes voluntates meas* has no exact counterpart in either. That is this
+   stage's observation: no commentator read remarks on the conflation. Bede's
+   *Expositio* on Acts passes from v. 21 to v. 33, Chrysostom (Hom. 29) says
+   only that the point is that Christ is from David, and Lapide on v. 22
+   expounds *all my will* (`research/scope.md` §§3.3 and 6).
+4. **The Alleluia verse** has no citation in the *Ordo*, the readings page or
+   the 1862 Missal. Its words *iniquitatem terrae* stand in Zechariah 3:9
+   (*auferam iniquitatem terrae illius in die una*); that is a verbal
+   resemblance noted by this stage, not an identified source. The verse is
+   treated as composed. In the older Missal it was, by the 1962 finding
+   aid's report of the rubric, said only when the Vigil fell on a Sunday
+   (owner finding 8).
+5. **The Gospel.** The longer form begins with the book of the genealogy
+   (v. 1) and its three fourteens (v. 17); the shorter begins at v. 18. Both
+   end at v. 25 with Joseph naming the child, and neither reaches the Magi
+   (2:1–12). V. 16 breaks the chain of *genuit*: Jacob begot Joseph, the
+   husband of Mary, of whom (*de qua*, feminine) Jesus was born. The
+   Clementine reads *Christi autem generatio* in v. 18 and *filium suum
+   primogenitum* in v. 25; the *Nova Vulgata* reads *Iesu Christi* and
+   *filium*. The two forms are keyed separately (`gospel-long`,
+   `gospel-short`), and one of them is proclaimed. Every interpretation must
+   stand with the shorter form heard.
+6. **The two antiphons and the Gospel in the older books.** In the
+   Hadrianum's Vigil (Wilson 1915, *VIIII Kalendas Ianuarias … in vigiliis
+   Domini*) the apparatus records *Hodie scietis* and *Revelabitur* as the
+   Vigil's chants beside the Collect of this Mass (owner finding 6). That is a
+   finding about the books' history; no witness read says it was the reason
+   for the 1969–1970 assignment.
+
+## Relationship classes
+
+| Join | Class | Basis |
+| --- | --- | --- |
+| The three readings to the day | seasonal or ritual | *Praenotanda* no. 95: the readings of the Vigil and the three Masses of the Nativity are chosen from the Roman tradition (`research/context.md`) |
+| Psalm to first reading | responsorial; textual observation | GIRM 61. The psalm's covenant with David's seed and throne (vv. 4–5) and Isaiah's crown and diadem in God's hand (62:3) both concern a royal sign; no witness read joins the two passages |
+| Alleluia verse to Gospel | acclamatory | GIRM 62. The verse names a Saviour who will reign; the Gospel's v. 21 says the child will save his people from their sins |
+| Psalm 89 (88) and Acts 13:22–23 | textual observation | Acts 13:22 cites the psalm's v. 21, which the Lectionary does not sing (finding 3). Chrysostom (Hom. in Acta 29) reads vv. 22–23 as proving that Christ is from David, without naming the psalm |
+| Acts 13:23 and Matthew 1:1, 16, 20 | textual observation | The *Ordo*'s tituli for both end *Filii David*; Paul's "of this man's seed according to his promise" and Matthew's "son of David" |
+| Isaiah 62:2 and Matthew 1:21–23 | textual observation | Both concern a name given by God; no witness read joins the two passages |
+| Isaiah 62:4–5 and the incarnation | documented reception | Jerome, *In Isaiam* XVII on 62:1–5, reads the just one and saviour of v. 1 as Christ and the bridegroom of v. 5 as Christ with the Church; Cyril of Alexandria reads the passage of the Church called from the nations |
+| Entrance antiphon to the readings and the Collect | source-grounded synthesis | The antiphon's *hodie … mane* and the Collect's *annua exspectatione*; no witness read comments on the antiphon in this Mass |
+| Communion antiphon to the readings | textual observation; documented reception of the source verse | Isaiah 40:5 with Isaiah 52:10's ending (owner finding 2); Luke 3:6 reads Isaiah 40:5 with *salutare Dei* |
+| Collect to the Gospel and the Prayer after Communion | source-grounded synthesis | The Collect's Redeemer welcomed and Judge awaited; no witness read comments on the prayer |
+| Every other join among the Missal texts and the readings | source-grounded synthesis or editorial or AI proposal | `research/interpretations.md` labels each |
+
+## Branches
+
+The branch IDs and resolutions of `research/context.md` stand unchanged:
+
+| Branch ID | Status | Places affected | Resolution |
+| --- | --- | --- | --- |
+| `gospel-longer-or-shorter` | appointed alternative | 7 | Unselected. No argument may assume the genealogy is heard |
+| `nativity-preface-choice` | appointed alternative | 9 | Unselected among I, II and III |
+| `eucharistic-prayer-with-appointed-preface` | permitted | 9, 10 and the Eucharistic Prayer | Unselected |
+| `eucharistic-prayer-iv-with-preface` | not applicable | 9 and the Eucharistic Prayer | GIRM 365 d's conditions are not met |
+| `roman-canon-communicantes` | conditional | 10 | Said in the night form if and only if Eucharistic Prayer I is chosen |
+| `entrance-or-communion-chant-substitution` | permitted | 1, 11 | Unselected. Where another chant is sung, no claim resting on the antiphon holds |
+| `psalm-or-acclamation-chant-substitution` | permitted | 4, 6 | Unselected. Where the common psalm of Christmas Time is sung, Psalm 89 is not heard |
+| `offertory-chant` | permitted | preparation of the gifts | Unselected. The Missal prints none |
+| `sprinkling-rite` | not applicable | Introductory Rites | 24 December 2026 is a Thursday |
+| `nativity-readings-faculty` | not applicable | 3–7 | Not extended to the Vigil Mass |
+| `morning-mass-of-24-december` | not applicable | whole Mass | A different formulary |
+| `vigil-before-or-after-first-vespers` | permitted | whole Mass | Changes no text |
+| `three-masses-faculty` | not applicable | whole Mass | Adds or changes no text of this Mass |
+| `ritual-or-various-needs-mass` | not applicable | whole Mass | Excluded on solemnities |
+| `concluding-blessing-form` | permitted | 13 | Unselected; *noctem* or *diem* unsettled by any rubric read |
+| `local-proper-calendar` | not applicable | whole Mass | Nothing displaces the Nativity |
+
+## Outstanding
+
+The printed United States Lectionary volume and a named altar-book printing were
+not collated. The *Nova Vulgata* states of Exodus, Acts and Matthew await
+registration. No *Graduale Romanum* or early antiphoner was read for the
+antiphons' chant sources; the Hadrianum apparatus is the earliest witness
+read that sets them at the Vigil, and the 1862 Missal has them there in their
+present wording (owner findings 6 and 7). The older Missal's rubric for the
+Alleluia verse was read only as reported by a finding aid (owner finding 8).
