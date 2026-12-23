@@ -341,10 +341,7 @@ FAMILIES: tuple[dict[str, Any], ...] = (
             "structure",
             "--root",
             "{root}/src/sources/calendars",
-            "--first",
-            "2020",
-            "--last",
-            "2120",
+            # Each calendar's own years: `civil_years` in its rubrics.yaml.
         ],
         _CALENDAR,
         _DESIGNATORS,

@@ -844,7 +844,8 @@ verse text.
 One file per civil year per calendar is additive in both directions: a year
 adds one file per calendar and a calendar adds one file per year. A file per
 date would be neither, and it is the trap the propers browser already avoids.
-`structure/calendar/index.json` names the calendars, the span, and the path
+`structure/calendar/index.json` names the calendars, the `civil_years` of each,
+the `span` that all of them have, and the path
 template, so a page discovers the set with one fetch and then fetches the year
 it wants.
 
@@ -886,6 +887,14 @@ separate kind of claim. A day file says *this date carries these masses*, which
 is arithmetic. A rubrics file says *this one takes the day, under this numbered
 rubric*, which is a reading of a code — and a reading has to be citable,
 arguable, and correctable in one place.
+
+`keys[<Mass key>].colour` gives the liturgical colour of a celebration, and
+`colours.days[<implied day>]` that of a day with no Mass of its own. Each is
+`{uses: [{colour, part?, optional?, when?}], rule}`. Two entries in `uses` mean a
+day of two colours, or a permitted alternative where `optional` is true. A
+`before` block applies to dates earlier than its month and day. `civil_years`
+states the first and last year offered, here and on the calendar's row in
+`structure/rubrics/index.json`.
 
 The layer is **one file per calendar and none per year**. That is the whole of
 its storage design and it is not an optimisation: an assembly precomputed per

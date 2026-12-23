@@ -61,7 +61,8 @@ class DiscoveryTests(unittest.TestCase):
         self.assertTrue(all(path.name == "propers.yaml" for path in indexes))
         self.assertEqual(
             sorted(row["path"].rsplit("/", 2)[-2] for row in companions),
-            ["postconciliar", "roman-1962", "roman-pre-1955"],
+            # The pre-1955 calendar has two: its rubrics and its Kalendarium record.
+            ["postconciliar", "roman-1962", "roman-pre-1955", "roman-pre-1955"],
         )
         self.assertTrue(all(row["owner"] == "calendar-rubrics" for row in companions))
 
@@ -469,8 +470,8 @@ class LiturgicalYearUnresolvedScopeTests(unittest.TestCase):
 class ActiveCalendarRefusalTests(unittest.TestCase):
     """A live calendar refusal outranks every rubrical occurrence override."""
 
-    # RG 18 now settles the 1962 nominal short year. The separate pre-1955
-    # source hold remains a live control for refusing an invented tie-break.
+    # No calendar now holds a dated refusal, so the fixture states one for a
+    # year of twenty-three Sundays after Pentecost.
     CALENDARS = ("roman-pre-1955",)
     DATE = "2038-11-21"
     EXPECTED = [
@@ -501,11 +502,20 @@ class ActiveCalendarRefusalTests(unittest.TestCase):
             year_path = DATA.parent / "calendar" / calendar / "2038.json"
             if not year_path.is_file():
                 raise unittest.SkipTest(f"no calendar year file at {year_path}")
+            year = json.loads(year_path.read_text(encoding="utf-8"))
+            owner, = (row for row in year["liturgical_years"] if row["begins"] <= cls.DATE <= row["ends"])
+            assert owner["unresolved"] == []
+            owner["unresolved"] = [{
+                "what": "the last Sunday after Pentecost", "from": cls.DATE, "to": cls.DATE,
+                "why": "fixture: a year with 23 Sundays after Pentecost",
+            }]
+            row, = (row for row in year["days"][cls.DATE] if row["key"] == "last-sunday-after-pentecost")
+            year["days"][cls.DATE].insert(1, {**row, "key": "pentecost-23"})
             cases.append(
                 {
                     "id": calendar,
                     "date": cls.DATE,
-                    "year": json.loads(year_path.read_text(encoding="utf-8")),
+                    "year": year,
                     "rubrics": built[0],
                 }
             )
@@ -516,7 +526,7 @@ class ActiveCalendarRefusalTests(unittest.TestCase):
                 raise AssertionError(row.get("error"))
             cls.results[row["id"]] = row["result"]
 
-    def test_the_real_p23_refusal_is_scoped_to_its_date(self) -> None:
+    def test_the_refusal_is_scoped_to_its_date(self) -> None:
         for calendar, result in self.results.items():
             with self.subTest(calendar=calendar):
                 refusal, = result["liturgicalYear"]["unresolved"]
@@ -564,7 +574,7 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
             "litanies-win": "2026-04-25",
         },
         "roman-pre-1955": {
-            "linearization-can-decide": "2021-11-14",
+            "sunday-over-a-double": "2021-11-14",
             "easter-deterministic": "2026-04-05",
         },
     }
@@ -711,9 +721,15 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
                 self.assertEqual(branch["orations"][kind][1]["source_key"], "rogation-mass")
                 self.assertEqual(branch["orations"][kind][1]["kind"], "privileged commemoration")
 
-    def test_pre1955_linearization_refuses_only_the_material_range(self) -> None:
-        uncertain = self.assert_refused("linearization-can-decide", "occurrence")
-        self.assertIn("1962 class III", uncertain["unsettled"][0]["what"])
+    def test_pre1955_ordinary_sunday_is_settled_over_a_double(self) -> None:
+        # Divino afflatu, Titulus III.2: only doubles of the first and second
+        # class, feasts of the Lord and their octave days displace the Sunday.
+        _, sunday = self.results["sunday-over-a-double"]
+        self.assertTrue(sunday["settled"])
+        self.assertEqual(sunday["winner"]["id"], "resumed-epiphany-6")
+        self.assertEqual(sunday["unsettled"], [])
+        self.assertEqual({row["id"]: row["disposition"] for row in sunday["losers"]},
+                         {"s-iosaphat-episcopi-martyris": "commemorated"})
         _, deterministic = self.results["easter-deterministic"]
         self.assertTrue(deterministic["settled"])
         self.assertEqual(deterministic["winner"]["id"], "easter-sunday")

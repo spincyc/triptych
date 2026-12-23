@@ -69,6 +69,7 @@ MASS_INDEX = "propers.yaml"
 COMPANION_SCHEMAS = {
     "triptych-calendar-rubrics/v1": "calendar-rubrics",
     "triptych-calendar-titles/v1": "mass-propers",
+    "triptych-kalendarium/v1": "calendar-rubrics",
 }
 
 # The identity of the book a calendar's masses are printed in. Since
@@ -1198,6 +1199,29 @@ def _read(path: Path) -> dict:
     if not isinstance(document, dict):
         raise ValueError(f"{path}: top level must be a mapping")
     return document
+
+
+DEFAULT_CIVIL_YEARS = (2020, 2120)
+
+
+def civil_years(root: Path, calendar: str) -> tuple[int, int]:
+    """The first and last civil year the reader offers for a calendar.
+
+    The calendar's own rubrics.yaml states them, with the reason. `calendar-days`
+    writes these years and `calendar-rubrics` publishes them, so both read them
+    here. A tree without that file or field keeps the default range.
+    """
+    path = root / calendar / "rubrics.yaml"
+    stated = (_read(path) if path.is_file() else {}).get("civil_years")
+    if stated is None:
+        return DEFAULT_CIVIL_YEARS
+    if not isinstance(stated, dict) or set(stated) != {"first", "last", "why"}:
+        raise ValueError(f"{path}: civil_years must state exactly first, last and why")
+    first, last = stated["first"], stated["last"]
+    if (type(first) is not int or type(last) is not int or not 1583 <= first <= last <= 9998
+            or not isinstance(stated["why"], str) or not stated["why"].strip()):
+        raise ValueError(f"{path}: civil_years is not a range of civil years with its reason")
+    return first, last
 
 
 def base_of(root: Path, calendar: str) -> str | None:

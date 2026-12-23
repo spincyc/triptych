@@ -16,12 +16,30 @@ src/sources/calendars/
     propers.yaml        # every mass of the calendar: seasonal, marian,
   postconciliar/        # christological and sanctoral alike
     propers.yaml
+  roman-pre-1955/
+    propers.yaml        # departures from roman-1962
+    kalendarium.yaml    # the printed Kalendarium, day by day, with grades
 ```
 
 Beside each index stands `titles.yaml`: the Latin and English title of every
 Mass, each with its source and place, and the titles that could not be
 established. Change a displayed title there, not in `name`, which other files
 use as an identity. `check-calendar-masses` checks the table.
+
+Each directory also has a `rubrics.yaml`: the precedence rows, the bases and the
+rules of transfer and commemoration. Two of its blocks apply to every calendar.
+
+- `civil_years: {first, last, why}` states the years the reader offers.
+- `colours` gives each celebration its liturgical colour. `rules` is an ordered
+  list; the first rule that matches wins, and a celebration with no rule is an
+  error. A rule selects by `keys`, `key_matches`, `name_matches`, `kind` or `basis`,
+  states the colours in `uses`, and cites the book in `rule`. A use may carry
+  `part`, `optional` and `when`. `days` gives the colour of the days that have no Mass of
+  their own.
+
+`kalendarium.yaml` is one record per date: feast, grade and rank of person,
+octave, vigil and commemorations, with the pages read. `calendar-rubrics` takes
+the grade of each feast from it and refuses a dated Mass that it omits.
 
 ## Recension capability catalog
 
@@ -1114,9 +1132,9 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Calendar | Section | Masses | Propers | Masses holding only placeholders |
 | --- | --- | ---: | ---: | ---: |
-| Roman Missal, 1920 typical edition | seasonal | 10 | 69 | 0 |
-| Roman Missal, 1920 typical edition | marian | 1 | 0 | 0 |
-| Roman Missal, 1920 typical edition | sanctoral | 18 | 39 | 0 |
+| Roman Missal, 1920 typical edition | seasonal | 19 | 69 | 0 |
+| Roman Missal, 1920 typical edition | marian | 5 | 9 | 0 |
+| Roman Missal, 1920 typical edition | sanctoral | 87 | 146 | 0 |
 | Roman Missal, 1962 typical edition | seasonal | 128 | 1440 | 0 |
 | Roman Missal, 1962 typical edition | christological | 8 | 103 | 0 |
 | Roman Missal, 1962 typical edition | marian | 18 | 169 | 0 |
@@ -1132,15 +1150,16 @@ owns the canon. Both run inside `make check` and need PyYAML
 | Calendar | Rank | Entries | Celebrations |
 | --- | --- | ---: | ---: |
 | Roman Missal, 1920 typical edition | (no rank) | 7 | 7 |
-| Roman Missal, 1920 typical edition | Comm. | 4 | 4 |
-| Roman Missal, 1920 typical edition | Duplex | 3 | 3 |
-| Roman Missal, 1920 typical edition | Duplex II classis | 2 | 2 |
-| Roman Missal, 1920 typical edition | Duplex majus | 1 | 1 |
+| Roman Missal, 1920 typical edition | Comm. | 6 | 6 |
+| Roman Missal, 1920 typical edition | Duplex | 8 | 8 |
+| Roman Missal, 1920 typical edition | Duplex I classis | 1 | 1 |
+| Roman Missal, 1920 typical edition | Duplex II classis | 7 | 7 |
+| Roman Missal, 1920 typical edition | Duplex majus | 16 | 16 |
 | Roman Missal, 1920 typical edition | I | 1 | 1 |
 | Roman Missal, 1920 typical edition | II | 1 | 1 |
-| Roman Missal, 1920 typical edition | III | 3 | 3 |
-| Roman Missal, 1920 typical edition | Semiduplex | 2 | 2 |
-| Roman Missal, 1920 typical edition | Simplex | 5 | 5 |
+| Roman Missal, 1920 typical edition | III | 4 | 4 |
+| Roman Missal, 1920 typical edition | Semiduplex | 19 | 19 |
+| Roman Missal, 1920 typical edition | Simplex | 41 | 41 |
 | Roman Missal, 1962 typical edition | (no rank) | 93 | 93 |
 | Roman Missal, 1962 typical edition | Comm. | 104 | 104 |
 | Roman Missal, 1962 typical edition | I | 37 | 37 |
@@ -1155,19 +1174,19 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Measure | Roman Missal, 1920 typical edition | Roman Missal, 1962 typical edition | Roman Missal, 2002 third typical edition, 2008 emended reprint |
 | --- | ---: | ---: | ---: |
-| Masses | 29 | 491 | 621 |
-| Propers | 108 | 3815 | 4712 |
+| Masses | 111 | 491 | 621 |
+| Propers | 224 | 3815 | 4712 |
 | — named `Placeholder` | 0 | 0 | 0 |
 | — inside a `forms` block | 0 | 214 | 639 |
 | — carrying a `cycles` mapping | 0 | 0 | 306 |
 | — carrying a `weekday_cycles` mapping | 0 | 0 | 410 |
 | Masses holding only placeholders | 0 | 0 | 0 |
-| Masses taking a formulary from another entry | 3 | 166 | 0 |
-| Propers taking their text from another entry | 37 | 109 | 51 |
-| Propers that are not placeholders | 108 | 3815 | 4712 |
-| — of those, scripture-bearing | 46 | 2296 | 3061 |
-| Encoded passages | 55 | 2789 | 4040 |
-| Distinct books cited | 20 | 58 | 73 |
+| Masses taking a formulary from another entry | 29 | 166 | 0 |
+| Propers taking their text from another entry | 46 | 109 | 51 |
+| Propers that are not placeholders | 224 | 3815 | 4712 |
+| — of those, scripture-bearing | 113 | 2296 | 3061 |
+| Encoded passages | 143 | 2789 | 4040 |
+| Distinct books cited | 25 | 58 | 73 |
 | Distinct slot names | 33 | 143 | 117 |
 
 Counted from `src/sources/calendars/*/propers.yaml` and written here by

@@ -10,6 +10,15 @@ citation_forms:
   RGMR: Rubricae generales Missalis Romani, nn. 269-530, in the same front matter
   RGBR: Rubricae generales Breviarii Romani, nn. 138-268, which the Missal omits
     and which are cited only from the Acta
+# The civil years that the reader offers for this calendar. `calendar-days`
+# writes one file for each, and `calendar-rubrics` publishes the two limits.
+civil_years:
+  first: 1962
+  last: 2120
+  why: >-
+    The edition was declared typical on 23 June 1962. Its rubrics, the code of
+    1960, bind from 1 January 1961. The calendar opens with the civil year of the
+    edition.
 advisory: >-
   This file states which rubric governs a decision. It does not state what was
   celebrated anywhere. Precedence is only one of five decisions, and a day
@@ -1419,6 +1428,57 @@ appointed_across:
     already one group in `assignment` at row 10, which is a statement about
     precedence and says nothing about what is sung; the two facts agree here by
     coincidence of extent, not by derivation.
+
+# ---------------------------------------------------------------------------
+# Liturgical colours. Ordered; the first rule that matches a celebration wins.
+# `tools/calendar-rubrics` refuses a celebration that no rule reaches, and puts
+# the result on each celebration as `colour`. `part` names the part of the rite
+# a colour serves, `optional: true` a colour the book allows beside the ordinary
+# one, and `when` its condition. `days` covers days with no Mass key.
+# Martyrs are read from the title the book itself prints.
+# ---------------------------------------------------------------------------
+colours:
+  locus: Rubricae generales (1960) nn. 117-132, De coloribus paramentorum, AAS 52 (1960) 617-620
+  rules:
+  - {keys: [palm-sunday], uses: [{colour: red, part: 'Blessing and procession of palms'}, {colour: violet, part: Mass}], rule: 'RG 126; RG 128 b'}
+  - {keys: [good-friday], uses: [{colour: black, part: 'Until Communion'}, {colour: violet, part: Communion}], rule: 'RG 132 a; RG 130 c'}
+  - {keys: [easter-vigil], uses: [{colour: violet, part: 'Blessing of the fire, lessons and litany'}, {colour: white, part: 'Easter Proclamation, renewal of baptismal promises and Mass'}], rule: 'RG 128 b; RG 122; RG 119 b'}
+  - {keys: [commemoratione-omnium-fidelium-defunctorum], uses: [{colour: black}, {colour: violet, optional: true, when: 'During the Forty Hours, with the Blessed Sacrament exposed'}], rule: 'RG 132 b; RG 130 d'}
+  - {keys: [advent-3, lent-4], uses: [{colour: violet}, {colour: rose, optional: true}], rule: 'RG 128 a-b; RG 131'}
+  - {keys: [chrism-mass, mass-of-the-lords-supper], uses: [{colour: white}], rule: 'RG 122'}
+  - {keys: [rogation-mass], uses: [{colour: violet}], rule: 'RG 130 a'}
+  - {keys: [purificatione-beatae-mariae-virginis], uses: [{colour: white, part: 'Blessing and procession of candles, and Mass'}], rule: 'RG 120 b'}
+  - {key_matches: '^(vigil-of-pentecost|pentecost|pentecost-(ember-)?(monday|tuesday|wednesday|thursday|friday|saturday))$', uses: [{colour: red}], rule: 'RG 123'}
+  - {key_matches: '^(advent-|septuagesima$|sexagesima$|quinquagesima$|ash-wednesday$|(thursday|friday|saturday)-after-ash-wednesday$|lent-|passion-|holy-(monday|tuesday|wednesday)$|vigil-nativity-lord$)', uses: [{colour: violet}], rule: 'RG 128 a-b'}
+  - {key_matches: '^september-ember-', uses: [{colour: violet}], rule: 'RG 128 c'}
+  - {keys: [vigil-of-the-ascension], uses: [{colour: white}], rule: 'RG 119 b; RG 127'}
+  - {key_matches: '^vigil-', uses: [{colour: violet}], rule: 'RG 128 d'}
+  - {keys: [exaltatione-s-crucis, pretiosissimi-sanguinis-domini-nostri-iesu-christi], uses: [{colour: red}], rule: 'RG 124 a'}
+  - {keys: [third-day-within-octave-s-ioannis, cathedrae-s-petri-apostoli, conversione-s-pauli-apostoli, nativitate-s-ioannis-baptistae], uses: [{colour: white}], rule: 'RG 120 f'}
+  - {keys: [commemoratione-s-pauli-apostoli], uses: [{colour: red}], rule: 'RG 124 c'}
+  - {keys: [comm-s-petri-apostoli, comm-s-petri-apostoli-2, comm-s-pauli-apostoli], uses: [{colour: red}], rule: 'RG 124 b; RG 125 c', note: 'The three commemorations of Peter and Paul never have the day. Red is the colour of a Mass of either Apostle.'}
+  - {keys: [dedicatione-basilicarum-ss-petri-pauli-apostolorum], uses: [{colour: white}], rule: 'RG 120 a-b', note: 'The anniversary of a dedication is a feast of the Lord.'}
+  - {name_matches: '(Apostoli|Apostolorum|Evangelistae)', uses: [{colour: red}], rule: 'RG 124 b'}
+  - {name_matches: '([Mm]artyr|Innocentium|Decollatione)', uses: [{colour: red}], rule: 'RG 124 e'}
+  - {key_matches: '^(epiphany|resumed-epiphany|pentecost)-\d+$|^last-sunday-after-pentecost$|^mass-of-the-first-sunday-after-pentecost$', uses: [{colour: green}], rule: 'RG 127'}
+  - {key_matches: '^(sunday-within-octave-of-nativity|(fifth|sixth|seventh)-day-within-octave|low-sunday|easter-.*|sunday-after-ascension|mass-of-the-first-sunday-after-epiphany)$', uses: [{colour: white}], rule: 'RG 119 a-b'}
+  - {key_matches: '^(octava-nativitatis-domini|epiphania-domini|commemoratione-baptismatis-.*|transfiguratione-.*|nativitate-domini-octave|ascension|trinity|corpus-christi|sacred-heart|christ-the-king|holy-family|most-holy-name-of-jesus|dedicatione-archibasilicae-mi-salvatoris)$', uses: [{colour: white}], rule: 'RG 120 a'}
+  - {kind: 'marian', uses: [{colour: white}], rule: 'RG 120 b'}
+  - {kind: 'sanctoral', uses: [{colour: white}], rule: 'RG 120 c-e', note: 'Angels, All Saints, and saints who are not martyrs.'}
+  days:
+    advent-feria-late: {uses: [{colour: violet}], rule: 'RG 128 a'}
+    advent-feria-early: {uses: [{colour: violet}], rule: 'RG 128 a'}
+    christmas-octave-day: {uses: [{colour: white}], rule: 'RG 119 a'}
+    christmastide-feria: {uses: [{colour: white}], rule: 'RG 119 a'}
+    epiphanytide-feria:
+      uses: [{colour: green}]
+      rule: 'RG 127 a'
+      before: {date: '01-14', uses: [{colour: white}], rule: 'RG 119 a'}
+    septuagesima-feria: {uses: [{colour: violet}], rule: 'RG 128 b'}
+    paschaltide-feria: {uses: [{colour: white}], rule: 'RG 119 b'}
+    september-feria: {uses: [{colour: green}], rule: 'RG 127 b'}
+    after-pentecost-feria: {uses: [{colour: green}], rule: 'RG 127 b'}
+    saturday_office: {uses: [{colour: white}], rule: 'RG 120 b'}
 
 # ---------------------------------------------------------------------------
 # Decision four is not taken here at all, and saying which rubrics would take it

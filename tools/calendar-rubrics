@@ -73,8 +73,8 @@ EXAMPLES = {
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
                 "Roman Missal, 1962 typical edition: 461 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
-                "Roman Missal, 1920 typical edition: 463 masses classified over 35 bases and 25 rows, 11 implied-day rules, 6 questions left open",
-                "solved cases: 70 of 70 verified against the browser's model",
+                "Roman Missal, 1920 typical edition: 501 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
+                "solved cases: 90 of 90 verified against the browser's model",
                 "  asserting 6 of 22 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, week, winnerRule",
             ),
             "check compares --out's already-written browser files against the sources, so it reports a stale --out as a failure; this one was pointed at a freshly written untracked copy. A missing node or model is a failure here, never a skip",
@@ -82,7 +82,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics check --out .scratch/example-web --json",
             (
-                "{\"calendars\":[{\"bases\":13,\"calendar\":\"postconciliar\",\"implied_rules\":11,\"masses_classified\":612,... [+578 chars]",
+                "{\"calendars\":[{\"bases\":13,\"calendar\":\"postconciliar\",\"implied_rules\":11,\"masses_classified\":612,... [+577 chars]",
             ),
         ),
     ),
@@ -101,7 +101,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics assign --calendar postconciliar --json",
             (
-                "{\"assignments\":[{\"calendar\":\"postconciliar\",\"masses\":[{\"basis\":\"place-2-great-day\",\"key\":\"advent... [+78496 chars]",
+                "{\"assignments\":[{\"calendar\":\"postconciliar\",\"masses\":[{\"basis\":\"place-2-great-day\",\"key\":\"advent... [+78508 chars]",
             ),
         ),
     ),
@@ -129,8 +129,8 @@ EXAMPLES = {
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
                 "Roman Missal, 1962 typical edition: 461 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
-                "Roman Missal, 1920 typical edition: 463 masses classified over 35 bases and 25 rows, 11 implied-day rules, 6 questions left open",
-                "solved cases: 70 of 70 verified against the browser's model",
+                "Roman Missal, 1920 typical edition: 501 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
+                "solved cases: 90 of 90 verified against the browser's model",
                 "  asserting 6 of 22 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, week, winnerRule",
             ),
             "read-only first: `check` validates the sources and reports whether --out is already current",
@@ -195,7 +195,9 @@ EMITTED = (
     "bases",
     "calendar",
     "citation_forms",
+    "civil_years",
     "code",
+    "colours",
     "commemoration",
     "dedication_anniversary_context",
     "divergences",
@@ -225,6 +227,19 @@ LATIN_TEXT_STATUS = {
 }
 LATIN_TEXT_STATUS_FIELDS = frozenset((*LATIN_TEXT_STATUS, "paths"))
 LATIN_PATH_PART = re.compile(r"^(?P<key>[A-Za-z_][A-Za-z0-9_-]*)(?:\[(?P<index>[0-9]+)\])?$")
+KALENDARIUM_NAME = "kalendarium.yaml"
+KALENDARIUM_SCHEMA = "triptych-kalendarium/v1"
+KALENDARIUM_PERSONS = ("lord", "blessed-virgin", "angels-and-apostles", "saints")
+KALENDARIUM_RANKS = {
+    "duplex-i-classis": "Duplex I classis",
+    "duplex-ii-classis": "Duplex II classis",
+    "duplex-majus": "Duplex majus",
+    "duplex": "Duplex",
+    "semiduplex": "Semiduplex",
+    "simplex": "Simplex",
+}
+COLOURS = ("white", "red", "green", "violet", "black", "rose")
+COLOUR_PREDICATES = ("keys", "key_matches", "name_matches", "basis", "kind")
 PREDICATE_FIELDS = ("keys", "key_matches", "dated", "kind", "rank", "season")
 REDUCTION_OVERRIDE_FIELDS = frozenset(
     ("id", "key", "when_with_basis", "reduce_with_to_basis", "locus", "why")
@@ -339,6 +354,7 @@ def load_masses(root: Path, name: str, weekday_formularies: dict | None = None) 
                 "rank": mass.get("rank"),
                 "season": mass.get("season"),
                 "dated": bool(mass.get("date")),
+                "date": mass.get("date"),
                 "forms": forms,
                 "proper_names": [proper.get("name") for proper in mass.get("propers") or []],
             }
@@ -569,6 +585,172 @@ def matches(rule: dict, mass: dict) -> bool:
         if field in rule and str(rule[field]) != str(mass.get(field)):
             return False
     return True
+
+
+def kalendarium_rules(root: Path, name: str, document: dict, masses: dict[str, dict],
+                      where: str) -> tuple[list[dict], list[str]]:
+    """Assignment rules built from the calendar's own Kalendarium record.
+
+    Where a calendar directory keeps `kalendarium.yaml`, that record and not an
+    inherited rank grades each feast. The check runs both ways: the record may
+    name only Masses the calendar holds on that date, and every dated Mass must
+    be named on its date.
+    """
+    path = root / name / KALENDARIUM_NAME
+    table = document.get("kalendarium_bases")
+    if not path.is_file():
+        return [], [f"{where}: kalendarium_bases without {KALENDARIUM_NAME}"] if table else []
+    where = f"{name}/{KALENDARIUM_NAME}"
+    record = _calendars.read_yaml(path)
+    if record.get("schema") != KALENDARIUM_SCHEMA or record.get("calendar") != name:
+        return [], [f"{where}: not the Kalendarium record of {name}"]
+    if not isinstance(table, dict) or set(table) != {"feasts", "secondary", "commemorations", "companions"}:
+        return [], [f"{where}: {SOURCE_NAME} states no complete kalendarium_bases"]
+    problems: list[str] = []
+    grouped: dict[str, list[str]] = {}
+    notes: dict[str, set[int]] = {}
+    named: dict[str, str | None] = {}
+
+    def take(key: str, basis: str | None, row: dict, day: str | None) -> None:
+        if key not in masses:
+            problems.append(f"{where}: {day or row.get('when')} names {key!r}, which the calendar does not hold")
+            return
+        if key in named:
+            problems.append(f"{where}: {key!r} is recorded twice")
+            return
+        named[key] = day
+        if basis:
+            grouped.setdefault(basis, []).append(key)
+            notes.setdefault(basis, set()).add(row["bonn"]["kalendarium"])
+
+    seen: str = ""
+    for row in [*record["days"], *record["movable"]]:
+        day = row.get("date")
+        if day is not None:
+            if day <= seen:
+                problems.append(f"{where}: {day} is out of order or repeated")
+            seen = day
+        feast = row.get("feast")
+        if feast:
+            grade, person = feast.get("grade"), feast.get("of")
+            if grade not in KALENDARIUM_RANKS or person not in KALENDARIUM_PERSONS:
+                problems.append(f"{where}: {feast.get('key')!r} has no known grade and rank of person")
+                continue
+            basis = (table["secondary" if feast.get("secondary") else "feasts"].get(grade) or {}).get(person)
+            if not basis:
+                problems.append(f"{where}: kalendarium_bases gives {grade}, {person} no basis")
+                continue
+            take(feast["key"], basis, row, day)
+            stated = (masses.get(feast["key"]) or {}).get("rank")
+            if stated in KALENDARIUM_RANKS.values() and stated != KALENDARIUM_RANKS[grade]:
+                problems.append(f"{where}: {feast['key']} is {grade} here and {stated} in the mass index")
+        for key in row.get("commemorations") or []:
+            companion = key in table["companions"]["keys"]
+            take(key, table["companions"]["basis"] if companion else table["commemorations"], row, day)
+        if row.get("octave_day"):
+            take(row["octave_day"]["key"], None, row, day)
+        if row.get("vigil"):
+            take(row["vigil"], None, row, day)
+        within = row.get("within_octave")
+        if within and (masses.get(within) or {}).get("date"):
+            take(within, None, row, day)
+        elif within and within not in masses:
+            problems.append(f"{where}: {day} names absent octave {within!r}")
+    for key, mass in masses.items():
+        held = str(mass["date"]) if mass.get("date") else None
+        if held and key not in named:
+            problems.append(f"{where}: {key} is dated {held} and the record does not name it")
+        elif held and named[key] is not None and named[key] != held:
+            problems.append(f"{where}: {key} is dated {held} and recorded on {named[key]}")
+        elif not held and named.get(key) is not None:
+            problems.append(f"{where}: {key} is recorded on {named[key]} and carries no date")
+    rules = [
+        {
+            "basis": basis,
+            # A companion Apostle has no grade of its own.
+            **({} if basis == table["companions"]["basis"] else {"native_grade": True}),
+            "keys": sorted(keys),
+            "note": "Bonn universal Kalendarium, PDF " + ", ".join(str(page) for page in sorted(notes[basis])) + ".",
+        }
+        for basis, keys in grouped.items()
+    ]
+    return rules, problems
+
+
+def assign_colours(document: dict, masses: dict[str, dict], assigned: dict[str, dict],
+                   where: str) -> tuple[dict[str, dict], list[str]]:
+    """Give every celebration its liturgical colour, with the rule that states it.
+
+    Ordered like the assignment: the first rule that matches wins, every rule
+    must match something, and a celebration that no rule reaches is an error.
+    """
+    block = document.get("colours")
+    if block is None:
+        return {}, [f"{where}: states no colours"]
+    problems: list[str] = []
+    rules = block.get("rules") or []
+
+    def checked(uses: object, label: str) -> None:
+        if not isinstance(uses, list) or not uses:
+            problems.append(f"{where}: {label} names no colour")
+            return
+        for use in uses:
+            if (not isinstance(use, dict) or use.get("colour") not in COLOURS
+                    or set(use) - {"colour", "part", "optional", "when"}
+                    or not isinstance(use.get("optional", False), bool)):
+                problems.append(f"{where}: {label} has an unreadable colour {use!r}")
+        if all(isinstance(use, dict) and use.get("optional") for use in uses):
+            problems.append(f"{where}: {label} has no ordinary colour")
+
+    for position, rule in enumerate(rules):
+        checked(rule.get("uses"), f"colour rule {position}")
+        if not rule.get("rule"):
+            problems.append(f"{where}: colour rule {position} cites no rubric")
+        if not any(field in rule for field in COLOUR_PREDICATES):
+            problems.append(f"{where}: colour rule {position} has no predicate and would take everything")
+        if set(rule) - {*COLOUR_PREDICATES, "uses", "rule", "note"}:
+            problems.append(f"{where}: colour rule {position} has unknown fields")
+        for key in rule.get("keys") or []:
+            if key not in masses:
+                problems.append(f"{where}: colour rule {position} names absent {key!r}")
+    used = [0] * len(rules)
+    out: dict[str, dict] = {}
+    for key, mass in sorted(masses.items()):
+        if key not in assigned:
+            continue
+        for position, rule in enumerate(rules):
+            if "basis" in rule and assigned[key]["basis"] not in rule["basis"]:
+                continue
+            if "name_matches" in rule and not re.search(rule["name_matches"], str(mass["name"])):
+                continue
+            if not matches({k: rule[k] for k in ("keys", "key_matches", "kind") if k in rule}, mass):
+                continue
+            used[position] += 1
+            out[key] = {"uses": rule["uses"], "rule": rule["rule"]}
+            break
+        else:
+            problems.append(f"{where}: no colour rule reaches {key} ({mass['name']})")
+    for position, count in enumerate(used):
+        if not count:
+            problems.append(f"{where}: colour rule {position} ({rules[position].get('rule')}) matches nothing")
+    days = block.get("days") or {}
+    for entry in document.get("implied") or []:
+        if entry["id"] not in days:
+            problems.append(f"{where}: colours.days gives the implied day {entry['id']!r} no colour")
+    if document.get("saturday_office") and "saturday_office" not in days:
+        problems.append(f"{where}: colours.days gives the Saturday Office no colour")
+    known = {entry["id"] for entry in document.get("implied") or []} | {"saturday_office"}
+    for identifier, entry in days.items():
+        if identifier not in known:
+            problems.append(f"{where}: colours.days names unknown day {identifier!r}")
+        spans = [entry, *([entry["before"]] if "before" in entry else [])]
+        for span in spans:
+            checked(span.get("uses"), f"colours.days {identifier!r}")
+            if not span.get("rule"):
+                problems.append(f"{where}: colours.days {identifier!r} cites no rubric")
+        if len(spans) > 1 and not re.fullmatch(r"\d\d-\d\d", str(spans[1].get("date"))):
+            problems.append(f"{where}: colours.days {identifier!r} changes colour on no month-day")
+    return out, problems
 
 
 def assign(document: dict, masses: dict[str, dict], where: str) -> tuple[dict[str, dict], list[str]]:
@@ -1029,29 +1211,6 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
     if office and not office.get("locus"):
         problems.append(f"{where}: the Saturday Office's Mass carries no locus")
 
-    free_days = document["precedence"].get("uninscribed_octave_weekdays")
-    octaves = [rule for rule in document.get("implied") or [] if "free_octave_mass" in rule]
-    if free_days is not None or octaves:
-        days = ["05-21", "05-22", "05-23", "05-24", "06-01", "06-03", "06-07", "06-08", "06-16", "06-17"]
-        if (document.get("calendar") != "roman-pre-1955" or not isinstance(free_days, dict)
-                or set(free_days) != {"month_days", "locus"} or free_days["month_days"] != days
-                or not isinstance(free_days["locus"], str) or not free_days["locus"].strip()):
-            problems.append(f"{where}: unsupported calendar evidence for uninscribed octave weekdays")
-        offsets = {"corpus-christi": (1, 6), "sacred-heart": (9, 14)}
-        for rule in octaves:
-            mass = rule["free_octave_mass"]
-            key = mass.get("key") if isinstance(mass, dict) else None
-            interval = offsets.pop(key, None) if isinstance(key, str) else None
-            if (not interval or key not in masses or set(mass) != {"key", "locus", "why"}
-                    or not all(isinstance(mass[k], str) and mass[k].strip() for k in ("locus", "why"))
-                    or rule.get("season") != "after-pentecost" or rule.get("weekday_only") is not True
-                    or rule.get("certain") is not True or rule.get("basis") != "row-21-free-weekday-within-privileged-octave"
-                    or any(rule.get(field) != {"anchor": "body_and_blood_thursday_form", "offset_days": offset}
-                           for field, offset in zip(("from_anchor", "to_anchor"), interval))):
-                problems.append(f"{where}: invalid weekday octave Mass {key!r}")
-        if offsets:
-            problems.append(f"{where}: missing weekday octave Mass appointments {sorted(offsets)}")
-
     rosary = (document.get("commemoration") or {}).get("rosary_private_mass")
     if rosary is not None:
         expected = {"principal", "month_day", "ordered", "locus", "why"}
@@ -1135,7 +1294,7 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                         "Saturday Office's Mass, and no such Mass is declared"
                     )
             elif takes in {"principal_mass", "occurring_feria"}:
-                if not held or held not in masses:
+                if not basis and (not held or held not in masses):
                     problems.append(f"{where}: {takes} in {identifier!r} needs an inscribed candidate")
             elif takes == "mass":
                 if option.get("mass") not in masses:
@@ -1415,11 +1574,19 @@ def document_for(document: dict, assigned: dict[str, dict], basis_index: dict[st
                 key: {
                     "basis": basis_index[row["basis"]],
                     **({"native_grade": True} if row.get("native_grade") else {}),
+                    **({"colour": row["colour"]} if row.get("colour") else {}),
                     "forms": row["forms"],
                     "name": row["name"],
                 }
                 for key, row in sorted(assigned.items())
             }
+            continue
+        if field == "colours":
+            # The rules stay in the source. The browser needs the colour of each
+            # celebration, which is on `keys`, and of each day without a Mass key.
+            block = document.get("colours")
+            if block:
+                out["colours"] = {k: v for k, v in block.items() if k != "rules"}
             continue
         if field == "implied":
             out["implied"] = [
@@ -1478,6 +1645,11 @@ def index_document(built: list[dict]) -> dict:
                 "path": f"structure/rubrics/{row['calendar']}.json",
                 "precedence_stated": True,
                 "commemorates": bool((row.get("commemoration") or {}).get("exists", True)),
+                **(
+                    {"civil_years": {side: row["civil_years"][side] for side in ("first", "last")}}
+                    if row.get("civil_years")
+                    else {}
+                ),
             }
             for row in built
         ],
@@ -1850,8 +2022,15 @@ def build(root: Path, only: str | None) -> tuple[list[dict], list[str], dict[str
         problems.extend(check_precedence(document, where))
         basis_index, found = check_bases(document, where)
         problems.extend(found)
+        native, found = kalendarium_rules(root, name, document, masses, where)
+        problems.extend(found)
+        document["assignment"] = [*native, *document["assignment"]]
         assigned, found = assign(document, masses, where)
         problems.extend(found)
+        colours, found = assign_colours(document, masses, assigned, where)
+        problems.extend(found)
+        for key, colour in colours.items():
+            assigned[key]["colour"] = colour
         problems.extend(check_date_observances(document, assigned, where))
         problems.extend(check_implied(document, basis_index, where))
         if any("orations" in (entry.get("appointed_mass") or {})

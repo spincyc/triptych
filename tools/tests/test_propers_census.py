@@ -1505,19 +1505,40 @@ class FindingAidCoverageTests(unittest.TestCase):
             "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
             "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
             "vigil-saint-matthias", "blessing-of-palms",
+            # The octaves, vigils and feasts of the Bonn Kalendarium and Proprium.
+            "cathedrae-s-petri-apostoli-romae", "comm-s-pauli-apostoli-ad-vincula",
+            "comm-s-pauli-apostoli-romae", "comm-s-vitalis-martyris",
+            "friday-after-octave-ascension", "inventio-s-stephani-protomartyris",
+            "octave-day-all-saints", "octave-day-ascension", "octave-day-corpus-christi",
+            "octave-day-immaculate-conception", "octave-day-sacred-heart",
+            "octave-day-saint-john-baptist", "octave-day-saint-lawrence",
+            "octave-day-saints-peter-paul", "octave-day-solemnity-saint-joseph",
+            "s-anacleti-papae-martyris", "s-ioannis-apostoli-ante-portam-latinam",
+            "s-leonis-ii-papae-confessoris", "s-petri-apostoli-ad-vincula",
+            "solemnity-saint-joseph", "vigil-all-saints", "vigil-immaculate-conception",
+            "vigil-saint-andrew", "vigil-saint-bartholomew", "vigil-saint-james",
+            "vigil-saint-matthew", "vigil-saint-thomas", "vigil-saints-simon-jude",
+            "within-octave-all-saints", "within-octave-ascension", "within-octave-assumption",
+            "within-octave-corpus-christi", "within-octave-epiphany",
+            "within-octave-immaculate-conception", "within-octave-nativity",
+            "within-octave-sacred-heart", "within-octave-saint-john-baptist",
+            "within-octave-saints-peter-paul", "within-octave-solemnity-saint-joseph",
         }
         absent = {
             "chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae", "beatae-mariae-virginis-reginae",
             "s-gregorii-barbadici-episcopi-confessoris", "s-laurentii-brundusio-confessoris-ecclesiae-doctoris",
-            "s-antonii-mariae-claret-episcopi-confessoris",
+            "s-antonii-mariae-claret-episcopi-confessoris", "s-pii-x-papae-confessoris",
         }
         raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
         departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
         self.assertEqual({key for key, kind in departures.items() if kind == "added"}, restored)
         self.assertEqual({key for key, kind in departures.items() if kind == "absent"}, absent)
         self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
+        # The 1962 entry for 25 April joins the Greater Litanies to Mark. The earlier
+        # entry names Mark alone; the Litanies are the separate Rogation Mass.
+        self.assertEqual(departures["litania-maior"], "renamed")
         self.assertEqual(recension["effective_celebrations"],
-                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent))
+                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent) - 1)
         self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
         self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
         self.assertLess(

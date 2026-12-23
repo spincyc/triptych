@@ -143,7 +143,7 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         manifests = {
             "bibles.json": bible.manifest_document(servable),
             "structure/propers/index.json": {"default": propers.LANDING_MISSAL, "missals": offers},
-            "structure/calendar/index.json": days.index_document(indexes, 2020, 2120),
+            "structure/calendar/index.json": days.index_document(indexes),
             "structure/rubrics/index.json": rubrics.index_document(built_rubrics),
             "structure/ordinary/index.json": ordinary.index_file(built_ordinary),
             "structure/ordinary/editions.json": ordinary.editions_file(built_ordinary),
@@ -232,8 +232,9 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
                           "generation": header["generation"], "mass": selected["masses"][0]})
         if year:
             owner, civil_year = _tool("calendar-days"), int(year[2])
-            span = json.loads(index.read(MANIFESTS))["structure/calendar/index.json"]["span"]
-            if not span["first"] <= civil_year <= span["last"]:
+            rows = json.loads(index.read(MANIFESTS))["structure/calendar/index.json"]["calendars"]
+            years = {row["calendar"]: row["civil_years"] for row in rows}.get(year[1])
+            if years is None or not years["first"] <= civil_year <= years["last"]:
                 raise ValueError("civil year is outside the indexed calendar span")
             payloads, _ = owner.structure_projection({year[1]: owner.load_calendar(calendars, year[1])},
                                                      civil_year, civil_year)

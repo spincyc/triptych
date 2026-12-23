@@ -1,0 +1,1071 @@
+schema: triptych-kalendarium/v1
+calendar: roman-pre-1955
+# ---------------------------------------------------------------------------
+# The universal Kalendarium of the accepted pre-1955 witness, day by day.
+#
+# This is the record that drives the earlier calendar. `tools/calendar-rubrics`
+# takes the native grade and personal dignity of every feast from it, and
+# `tools/calendar-days` places the days within the fixed octaves and moves the
+# Sunday vigils from it. Both refuse a dated Mass that this record omits, and a
+# record that names a Mass the calendar does not hold on that date.
+#
+# Read month by month on page images of the Bonn 2004 reimpression of the
+# conformed 28th edition (about 1954), PDF 26-36, against each dated entry in
+# its Proprium. The accepted-witness decision is recorded in
+# guidance/recensions.md. Tours Mame 1922 (PDF 40-49) is the control: where its
+# Kalendarium differs, `mame_1922` says how. The available scan of that book
+# lacks the calendar page for 7 May to 10 July, so no comparison was made there.
+# Dates with no entry are blank in the Bonn Kalendarium.
+#
+# feast          the feast whose Office the day names: its Mass, grade and rank
+#                of person under Divino afflatu II.1 a-c. `secondary: true` is
+#                the class of secondary feasts in the 1942 breviary tables.
+# octave_day     an octave day, whether it holds the day or is commemorated.
+# within_octave  the octave whose day this is, whether it holds the day or is
+#                commemorated. Where the Kalendarium names no octave under a
+#                feast of the first or second class, nothing is done of it.
+# vigil          the vigil on this date before any Sunday anticipation.
+# commemorations further Offices the Kalendarium commemorates, in its order.
+# bonn           PDF pages of the Kalendarium entry and of the Proprium entry.
+# grade_note     how a disagreement inside the witness was settled.
+# ---------------------------------------------------------------------------
+sources:
+  witness: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c
+  control: https://archive.org/details/missaleromanum0000unse
+  classes_of_feast: https://librinostri.catholica.cz/download/BrevRom1942Verna-textOCRtri.pdf#page=9
+  ordo: https://www.scottishcatholicarchives.org.uk/Portals/0/Scottish-Catholic-Directory/1950-1959/1951.pdf
+
+movable:
+- when: the Sunday between the Circumcision and the Epiphany, otherwise 2 January
+  feast: {key: most-holy-name-of-jesus, grade: duplex-ii-classis, of: lord, secondary: true}
+  bonn: {kalendarium: 26, proprium: 148}
+- when: the Sunday within the octave of the Epiphany, or Saturday 12 January when 13 January is a Sunday
+  feast: {key: holy-family, grade: duplex-majus, of: lord}
+  bonn: {kalendarium: 26, proprium: 161}
+- when: the Friday after Passion Sunday
+  feast: {key: comm-septem-dolorum-beatae-mariae-virginis, grade: duplex-majus, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 28}
+- when: the Wednesday of the second week after the octave of Easter
+  feast: {key: solemnity-saint-joseph, grade: duplex-i-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 29, proprium: 700}
+- when: the last Sunday of October
+  feast: {key: christ-the-king, grade: duplex-i-classis, of: lord}
+  bonn: {kalendarium: 34}
+  mame_1922: No feast is printed.
+
+# A common vigil that falls on a Sunday is kept on the Saturday before it. The
+# Vigil of Lawrence has its own entry in propers.yaml.
+anticipated_vigils:
+  keys: [vigil-nativity-saint-john-baptist, vigil-saints-peter-paul, vigil-saint-james, vigil-assumption, vigil-saint-bartholomew, vigil-saint-matthew, vigil-saints-simon-jude, vigil-all-saints, vigil-saint-andrew, vigil-immaculate-conception, vigil-saint-thomas]
+  rule: >-
+    Bonn General Rubrics III.3 (PDF 37): when the feast that has a vigil falls
+    on Monday, the Mass and Office of the vigil are on Saturday. The Vigils of
+    the Nativity and of the Epiphany are excepted.
+
+days:
+- date: '01-01'
+  feast: {key: octava-nativitatis-domini, grade: duplex-ii-classis, of: lord}
+  bonn: {kalendarium: 26}
+- date: '01-02'
+  octave_day: {key: octave-saint-stephen, grade: simplex}
+  bonn: {kalendarium: 26}
+- date: '01-03'
+  octave_day: {key: octave-saint-john, grade: simplex}
+  bonn: {kalendarium: 26}
+- date: '01-04'
+  octave_day: {key: octave-holy-innocents, grade: simplex}
+  bonn: {kalendarium: 26}
+- date: '01-05'
+  vigil: vigil-epiphany
+  commemorations: [comm-s-telesphori-papae-martyris]
+  bonn: {kalendarium: 26}
+- date: '01-06'
+  feast: {key: epiphania-domini, grade: duplex-i-classis, of: lord}
+  bonn: {kalendarium: 26}
+- date: '01-07'
+  within_octave: within-octave-epiphany
+  bonn: {kalendarium: 26}
+- date: '01-08'
+  within_octave: within-octave-epiphany
+  bonn: {kalendarium: 26}
+- date: '01-09'
+  within_octave: within-octave-epiphany
+  bonn: {kalendarium: 26}
+- date: '01-10'
+  within_octave: within-octave-epiphany
+  bonn: {kalendarium: 26}
+- date: '01-11'
+  within_octave: within-octave-epiphany
+  commemorations: [comm-s-hygini-papae-martyris]
+  bonn: {kalendarium: 26}
+- date: '01-12'
+  within_octave: within-octave-epiphany
+  bonn: {kalendarium: 26}
+- date: '01-13'
+  octave_day: {key: commemoratione-baptismatis-domini-nostri-iesu-christi, grade: duplex-majus}
+  bonn: {kalendarium: 26}
+- date: '01-14'
+  feast: {key: s-hilarii-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  commemorations: [comm-s-felicis-presbyteri-martyris]
+  bonn: {kalendarium: 26}
+- date: '01-15'
+  feast: {key: s-pauli-primi-eremitae-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-mauri-abbatis]
+  bonn: {kalendarium: 26, proprium: 608}
+- date: '01-16'
+  feast: {key: s-marcelli-i-papae-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 609}
+- date: '01-17'
+  feast: {key: s-antonii-abbatis, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 611}
+- date: '01-18'
+  feast: {key: cathedrae-s-petri-apostoli-romae, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  commemorations: [comm-s-pauli-apostoli-romae, comm-s-priscae-virginis-martyris]
+  bonn: {kalendarium: 26, proprium: 611}
+- date: '01-19'
+  feast: {key: comm-ss-marii-marthae-audifacis-abachum, grade: simplex, of: saints}
+  commemorations: [comm-s-canuti-regis-martyris]
+  bonn: {kalendarium: 26, proprium: 614}
+- date: '01-20'
+  feast: {key: ss-fabiani-papae-sebastiani-martyrum, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 616}
+- date: '01-21'
+  feast: {key: s-agnetis-virginis-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 617}
+- date: '01-22'
+  feast: {key: ss-vincentii-anastasii-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 619}
+- date: '01-23'
+  feast: {key: s-raymundi-penafort-confessoris, grade: semiduplex, of: saints}
+  commemorations: [comm-s-emerentianae-virginis-martyris]
+  bonn: {kalendarium: 26, proprium: 620}
+- date: '01-24'
+  feast: {key: s-timothei-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 621}
+- date: '01-25'
+  feast: {key: conversione-s-pauli-apostoli, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  commemorations: [comm-s-petri-apostoli]
+  bonn: {kalendarium: 26, proprium: 621}
+- date: '01-26'
+  feast: {key: s-polycarpi-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 624}
+- date: '01-27'
+  feast: {key: s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 625}
+- date: '01-28'
+  feast: {key: s-petri-nolasci-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-agnetis-virginis-martyris-secundo]
+  bonn: {kalendarium: 26, proprium: 627}
+  mame_1922: 'Agnes a second time, simplex, holds the day.'
+- date: '01-29'
+  feast: {key: s-francisci-salesii-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 26, proprium: 629}
+- date: '01-30'
+  feast: {key: s-martinae-virginis-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 630}
+- date: '01-31'
+  feast: {key: s-ioannis-bosco-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 630}
+  mame_1922: 'Peter Nolasco, duplex, is on this day.'
+- date: '02-01'
+  feast: {key: s-ignatii-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 631}
+- date: '02-02'
+  feast: {key: purificatione-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin}
+  bonn: {kalendarium: 27, proprium: 635}
+- date: '02-03'
+  feast: {key: comm-s-blasii-episcopi-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 640}
+- date: '02-04'
+  feast: {key: s-andreae-corsini-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 640}
+- date: '02-05'
+  feast: {key: s-agathae-virginis-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 640}
+- date: '02-06'
+  feast: {key: s-titi-episcopi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-dorotheae-virginis-martyris]
+  bonn: {kalendarium: 27, proprium: 642}
+- date: '02-07'
+  feast: {key: s-romualdi-abbatis, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 645}
+- date: '02-08'
+  feast: {key: s-ioannis-matha-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 645}
+- date: '02-09'
+  feast: {key: s-cyrilli-episcopi-alexandrini-confessoris-ecclesiae, grade: duplex, of: saints}
+  commemorations: [comm-s-apolloniae-virginis-martyris]
+  bonn: {kalendarium: 27, proprium: 645}
+- date: '02-10'
+  feast: {key: s-scholasticae-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 646}
+- date: '02-11'
+  feast: {key: apparitione-beatae-mariae-virginis-immaculatae, grade: duplex-majus, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 27, proprium: 647}
+- date: '02-12'
+  feast: {key: ss-septem-fundatorum-ordinis-servorum-beatae, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 648}
+- date: '02-14'
+  feast: {key: comm-s-valentini-presbyteri-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 651}
+- date: '02-15'
+  feast: {key: comm-ss-faustini-iovitae-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 651}
+- date: '02-18'
+  feast: {key: comm-s-simeonis-episcopi-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 651}
+- date: '02-22'
+  feast: {key: cathedrae-s-petri-apostoli, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  commemorations: [comm-s-pauli-apostoli]
+  bonn: {kalendarium: 27, proprium: 651}
+- date: '02-23'
+  feast: {key: s-petri-damiani-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  vigil: vigil-saint-matthias
+  bonn: {kalendarium: 27, proprium: 652}
+- date: '02-24'
+  feast: {key: s-matthiae-apostoli, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 27}
+- date: '02-27'
+  feast: {key: s-gabrielis-a-virgine-perdolente-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 27, proprium: 655}
+  mame_1922: 'No feast is printed.'
+- date: '03-04'
+  feast: {key: s-casimiri-confessoris, grade: semiduplex, of: saints}
+  commemorations: [comm-s-lucii-i-papae-martyris]
+  bonn: {kalendarium: 28, proprium: 657}
+- date: '03-06'
+  feast: {key: ss-perpetuae-felicitatis-martyrum, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 658}
+- date: '03-07'
+  feast: {key: s-thomae-aquino-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 659}
+- date: '03-08'
+  feast: {key: s-ioannis-a-deo-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 660}
+- date: '03-09'
+  feast: {key: s-franciscae-romanae-viduae, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 662}
+- date: '03-10'
+  feast: {key: ss-quadraginta-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 663}
+- date: '03-12'
+  feast: {key: s-gregorii-i-papae-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 664}
+- date: '03-17'
+  feast: {key: s-patricii-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 665}
+- date: '03-18'
+  feast: {key: s-cyrilli-episcopi-hierosolymitani-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 665}
+- date: '03-19'
+  feast: {key: s-ioseph-sponsi-beatae-mariae-virginis, grade: duplex-i-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 28, proprium: 669}
+- date: '03-21'
+  feast: {key: s-benedicti-abbatis, grade: duplex-majus, of: saints}
+  bonn: {kalendarium: 28, proprium: 670}
+- date: '03-24'
+  feast: {key: s-gabrielis-archangeli, grade: duplex-majus, of: angels-and-apostles}
+  bonn: {kalendarium: 28, proprium: 670}
+- date: '03-25'
+  feast: {key: annuntiatio-beatae-mariae-virginis, grade: duplex-i-classis, of: blessed-virgin}
+  bonn: {kalendarium: 28, proprium: 675}
+- date: '03-27'
+  feast: {key: s-ioannis-damasceni-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 677}
+- date: '03-28'
+  feast: {key: s-ioannis-capistrano-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 679}
+- date: '04-02'
+  feast: {key: s-francisci-paula-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 683}
+- date: '04-04'
+  feast: {key: s-isidori-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 685}
+- date: '04-05'
+  feast: {key: s-vincentii-ferrerii-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 28, proprium: 685}
+- date: '04-11'
+  feast: {key: s-leonis-i-papae-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 686}
+- date: '04-13'
+  feast: {key: s-hermenegildi-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 686}
+  grade_note: 'Kalendarium semiduplex; the Proprium heading (PDF 686) prints duplex.'
+- date: '04-14'
+  feast: {key: s-iustini-martyris, grade: duplex, of: saints}
+  commemorations: [comm-ss-tiburtii-valeriani-maximi-martyrum]
+  bonn: {kalendarium: 29, proprium: 687}
+  grade_note: 'Kalendarium semiduplex; Proprium (PDF 687), Mame 1922 and the 1951 Ordo duplex.'
+- date: '04-17'
+  feast: {key: comm-s-aniceti-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 689}
+- date: '04-21'
+  feast: {key: s-anselmi-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 689}
+- date: '04-22'
+  feast: {key: ss-soteris-caii-paparum-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 690}
+- date: '04-23'
+  feast: {key: comm-s-georgii-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 690}
+- date: '04-24'
+  feast: {key: s-fidelis-sigmaringa-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 691}
+- date: '04-25'
+  feast: {key: litania-maior, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 29, proprium: 692}
+- date: '04-26'
+  feast: {key: ss-cleti-marcellini-paparum-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 694}
+- date: '04-27'
+  feast: {key: s-petri-canisii-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 694}
+  mame_1922: 'No feast is printed.'
+- date: '04-28'
+  feast: {key: s-pauli-a-cruce-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-vitalis-martyris]
+  bonn: {kalendarium: 29, proprium: 695}
+- date: '04-29'
+  feast: {key: s-petri-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 697}
+- date: '04-30'
+  feast: {key: s-catharinae-senensis-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 699}
+- date: '05-01'
+  feast: {key: ss-philippi-iacobi-apostolorum, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 29, proprium: 701}
+- date: '05-02'
+  feast: {key: s-athanasii-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 704}
+- date: '05-03'
+  feast: {key: invention-holy-cross, grade: duplex-ii-classis, of: lord, secondary: true}
+  commemorations: [comm-ss-alexandri-eventii-theoduli-martyrum]
+  bonn: {kalendarium: 29, proprium: 706}
+- date: '05-04'
+  feast: {key: s-monicae-viduae, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 708}
+- date: '05-05'
+  feast: {key: s-pii-v-papae-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 710}
+- date: '05-06'
+  feast: {key: s-ioannis-apostoli-ante-portam-latinam, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  bonn: {kalendarium: 29, proprium: 710}
+- date: '05-07'
+  feast: {key: s-stanislai-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 712}
+- date: '05-08'
+  feast: {key: apparition-saint-michael, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  bonn: {kalendarium: 29, proprium: 712}
+- date: '05-09'
+  feast: {key: s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 29, proprium: 714}
+- date: '05-10'
+  feast: {key: s-antonini-episcopi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-gordiani-epimachi-martyrum]
+  bonn: {kalendarium: 29, proprium: 714}
+- date: '05-12'
+  feast: {key: ss-nerei-achillei-domitillae-virginis-atque, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 715}
+- date: '05-13'
+  feast: {key: s-roberti-bellarmino-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 718}
+- date: '05-14'
+  feast: {key: comm-s-bonifatii-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 720}
+- date: '05-15'
+  feast: {key: s-ioannis-baptistae-la-salle-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 720}
+- date: '05-16'
+  feast: {key: s-ubaldi-episcopi-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 721}
+- date: '05-17'
+  feast: {key: s-paschalis-baylon-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 722}
+- date: '05-18'
+  feast: {key: s-venantii-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 722}
+- date: '05-19'
+  feast: {key: s-petri-caelestini-papae-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-pudentianae-virginis]
+  bonn: {kalendarium: 30, proprium: 723}
+  grade_note: 'Pudentiana is commemorated by the Proprium (PDF 723) and the 1951 Ordo; the Kalendarium omits her.'
+- date: '05-20'
+  feast: {key: s-bernardini-senensis-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 725}
+- date: '05-25'
+  feast: {key: s-gregorii-vii-papae-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-urbani-i-papae-martyris]
+  bonn: {kalendarium: 30, proprium: 726}
+- date: '05-26'
+  feast: {key: s-philippi-nerii-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-eleutherii-papae-martyris]
+  bonn: {kalendarium: 30, proprium: 727}
+- date: '05-27'
+  feast: {key: s-bedae-venerabilis-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  commemorations: [comm-s-ioannis-i-papae-martyris]
+  bonn: {kalendarium: 30, proprium: 729}
+- date: '05-28'
+  feast: {key: s-augustini-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 730}
+- date: '05-29'
+  feast: {key: s-mariae-magdalenae-pazzis-virginis, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 732}
+- date: '05-30'
+  feast: {key: comm-s-felicis-i-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 732}
+- date: '05-31'
+  feast: {key: s-angelae-mericiae-virginis, grade: duplex, of: saints}
+  commemorations: [comm-s-petronillae-virginis]
+  bonn: {kalendarium: 30, proprium: 732}
+- date: '06-02'
+  feast: {key: comm-ss-marcellini-petri-atque-erasmi, grade: simplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 733}
+  grade_note: 'Kalendarium simplex; the Proprium heading (PDF 733) prints duplex.'
+- date: '06-04'
+  feast: {key: s-francisci-caracciolo-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 735}
+- date: '06-05'
+  feast: {key: s-bonifatii-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 736}
+- date: '06-06'
+  feast: {key: s-norberti-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 738}
+- date: '06-09'
+  feast: {key: comm-ss-primi-feliciani-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 739}
+- date: '06-10'
+  feast: {key: s-margaritae-reginae-viduae, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 740}
+- date: '06-11'
+  feast: {key: s-barnabae-apostoli, grade: duplex-majus, of: angels-and-apostles}
+  bonn: {kalendarium: 30, proprium: 740}
+- date: '06-12'
+  feast: {key: s-ioannis-s-facundo-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-basilidis-cyrini-naboris-nazarii]
+  bonn: {kalendarium: 30, proprium: 742}
+- date: '06-13'
+  feast: {key: s-antonii-padua-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 744}
+- date: '06-14'
+  feast: {key: s-basilii-magni-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 746}
+- date: '06-15'
+  feast: {key: comm-ss-viti-modesti-atque-crescentiae, grade: simplex, of: saints}
+  bonn: {kalendarium: 30, proprium: 747}
+- date: '06-18'
+  feast: {key: s-ephraem-syri-diaconi-confessoris-ecclesiae, grade: duplex, of: saints}
+  commemorations: [comm-ss-marci-marcelliani-martyrum]
+  bonn: {kalendarium: 30, proprium: 749}
+- date: '06-19'
+  feast: {key: s-iulianae-falconeriis-virginis, grade: duplex, of: saints}
+  commemorations: [comm-ss-gervasii-protasii-martyrum]
+  bonn: {kalendarium: 30, proprium: 751}
+- date: '06-20'
+  feast: {key: comm-s-silverii-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 753}
+- date: '06-21'
+  feast: {key: s-aloisii-gonzagae-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 753}
+- date: '06-22'
+  feast: {key: s-paulini-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 755}
+- date: '06-23'
+  vigil: vigil-nativity-saint-john-baptist
+  bonn: {kalendarium: 31, proprium: 756}
+- date: '06-24'
+  feast: {key: nativitate-s-ioannis-baptistae, grade: duplex-i-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 31, proprium: 758}
+- date: '06-25'
+  feast: {key: s-gulielmi-abbatis, grade: duplex, of: saints}
+  within_octave: within-octave-saint-john-baptist
+  bonn: {kalendarium: 31, proprium: 760}
+- date: '06-26'
+  feast: {key: ss-ioannis-pauli-martyrum, grade: duplex, of: saints}
+  within_octave: within-octave-saint-john-baptist
+  bonn: {kalendarium: 31, proprium: 761}
+- date: '06-27'
+  within_octave: within-octave-saint-john-baptist
+  bonn: {kalendarium: 31, proprium: 762}
+- date: '06-28'
+  feast: {key: s-irenaei-episcopi-martyris, grade: duplex, of: saints}
+  within_octave: within-octave-saint-john-baptist
+  vigil: vigil-saints-peter-paul
+  bonn: {kalendarium: 31, proprium: 762}
+- date: '06-29'
+  feast: {key: ss-petri-pauli-apostolorum, grade: duplex-i-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 31, proprium: 769}
+- date: '06-30'
+  feast: {key: commemoratione-s-pauli-apostoli, grade: duplex-majus, of: angels-and-apostles, secondary: true}
+  within_octave: within-octave-saint-john-baptist
+  commemorations: [comm-s-petri-apostoli-2]
+  bonn: {kalendarium: 31, proprium: 772}
+- date: '07-01'
+  feast: {key: pretiosissimi-sanguinis-domini-nostri-iesu-christi, grade: duplex-i-classis, of: lord, secondary: true}
+  octave_day: {key: octave-day-saint-john-baptist, grade: duplex-majus}
+  bonn: {kalendarium: 31, proprium: 775}
+- date: '07-02'
+  feast: {key: visitatione-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin}
+  commemorations: [comm-ss-processi-martiniani-martyrum]
+  bonn: {kalendarium: 31, proprium: 779}
+- date: '07-03'
+  feast: {key: s-leonis-ii-papae-confessoris, grade: semiduplex, of: saints}
+  within_octave: within-octave-saints-peter-paul
+  bonn: {kalendarium: 31, proprium: 782}
+- date: '07-04'
+  within_octave: within-octave-saints-peter-paul
+  bonn: {kalendarium: 31, proprium: 782}
+- date: '07-05'
+  feast: {key: s-antonii-mariae-zaccaria-confessoris, grade: duplex, of: saints}
+  within_octave: within-octave-saints-peter-paul
+  bonn: {kalendarium: 31, proprium: 783}
+- date: '07-06'
+  octave_day: {key: octave-day-saints-peter-paul, grade: duplex-majus}
+  bonn: {kalendarium: 31, proprium: 785}
+- date: '07-07'
+  feast: {key: ss-cyrilli-methodii-episcoporum-confessorum, grade: duplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 787}
+- date: '07-08'
+  feast: {key: s-elisabeth-reginae-viduae, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 789}
+- date: '07-10'
+  feast: {key: ss-septem-fratrum-martyrum-ac-ss, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 789}
+- date: '07-11'
+  feast: {key: comm-s-pii-i-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 791}
+  grade_note: 'Kalendarium semiduplex; Proprium (PDF 791), Mame 1922 and the 1951 Ordo simplex.'
+- date: '07-12'
+  feast: {key: s-ioannis-gualberti-abbatis, grade: duplex, of: saints}
+  commemorations: [comm-ss-naboris-felicis-martyrum]
+  bonn: {kalendarium: 31, proprium: 791}
+- date: '07-13'
+  feast: {key: s-anacleti-papae-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 793}
+- date: '07-14'
+  feast: {key: s-bonaventurae-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 793}
+- date: '07-15'
+  feast: {key: s-henrici-imperatoris-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 794}
+- date: '07-16'
+  feast: {key: comm-beatae-mariae-virginis-monte-carmelo, grade: duplex-majus, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 31, proprium: 795}
+- date: '07-17'
+  feast: {key: comm-s-alexii-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 796}
+- date: '07-18'
+  feast: {key: s-camilli-lellis-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-symphorosae-septem-eius-filiorum]
+  bonn: {kalendarium: 31, proprium: 798}
+- date: '07-19'
+  feast: {key: s-vincentii-a-paulo-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 31, proprium: 801}
+- date: '07-20'
+  feast: {key: s-hieronymi-aemiliani-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-margaritae-virginis-martyris]
+  bonn: {kalendarium: 31, proprium: 802}
+- date: '07-21'
+  feast: {key: comm-s-praxedis-virginis, grade: simplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 804}
+- date: '07-22'
+  feast: {key: s-mariae-magdalenae-paenitentis, grade: duplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 806}
+- date: '07-23'
+  feast: {key: s-apollinaris-episcopi-martyris, grade: duplex, of: saints}
+  commemorations: [comm-s-liborii-episcopi-confessoris]
+  bonn: {kalendarium: 32, proprium: 808}
+- date: '07-24'
+  vigil: vigil-saint-james
+  commemorations: [comm-s-christinae-virginis-martyris]
+  bonn: {kalendarium: 32, proprium: 810}
+- date: '07-25'
+  feast: {key: s-iacobi-apostoli, grade: duplex-ii-classis, of: angels-and-apostles}
+  commemorations: [comm-s-christophori-martyris]
+  bonn: {kalendarium: 32, proprium: 811}
+- date: '07-26'
+  feast: {key: s-annae-matris-beatae-mariae-virginis, grade: duplex-ii-classis, of: saints}
+  bonn: {kalendarium: 32, proprium: 813}
+- date: '07-27'
+  feast: {key: comm-s-pantaleonis-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 815}
+- date: '07-28'
+  feast: {key: ss-nazarii-celsi-martyrum-victoris-i, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 815}
+- date: '07-29'
+  feast: {key: s-marthae-virginis, grade: semiduplex, of: saints}
+  commemorations: [comm-ss-felicis-simplicii-faustini-beatricis]
+  bonn: {kalendarium: 32, proprium: 817}
+- date: '07-30'
+  feast: {key: comm-ss-abdon-sennen-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 818}
+- date: '07-31'
+  feast: {key: s-ignatii-confessoris, grade: duplex-majus, of: saints}
+  bonn: {kalendarium: 32, proprium: 820}
+  mame_1922: 'Ignatius is duplex.'
+- date: '08-01'
+  feast: {key: s-petri-apostoli-ad-vincula, grade: duplex-majus, of: angels-and-apostles}
+  commemorations: [comm-s-pauli-apostoli-ad-vincula, comm-ss-machabaeorum-martyrum]
+  bonn: {kalendarium: 32, proprium: 822}
+- date: '08-02'
+  feast: {key: s-alfonsi-mariae-ligorio-episcopi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-stephani-i-papae-martyris]
+  bonn: {kalendarium: 32, proprium: 824}
+- date: '08-03'
+  feast: {key: inventio-s-stephani-protomartyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 826}
+- date: '08-04'
+  feast: {key: s-dominici-confessoris, grade: duplex-majus, of: saints}
+  bonn: {kalendarium: 32, proprium: 828}
+- date: '08-05'
+  feast: {key: dedicatione-s-mariae-ad-nives, grade: duplex-majus, of: blessed-virgin}
+  bonn: {kalendarium: 32, proprium: 829}
+- date: '08-06'
+  feast: {key: transfiguratione-domini-nostri-iesu-christi, grade: duplex-ii-classis, of: lord}
+  commemorations: [comm-ss-xysti-ii-papae-felicissimi]
+  bonn: {kalendarium: 32, proprium: 831}
+  grade_note: 'Kalendarium second class; the Proprium heading (PDF 831) prints duplex majus.'
+- date: '08-07'
+  feast: {key: s-caietani-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-donati-episcopi-martyris]
+  bonn: {kalendarium: 32, proprium: 833}
+- date: '08-08'
+  feast: {key: comm-ss-cyriaci-largi-smaragdi-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 836}
+- date: '08-09'
+  feast: {key: s-ioannis-mariae-vianney-confessoris, grade: duplex, of: saints}
+  vigil: vigil-saint-lawrence
+  commemorations: [comm-s-romani-martyris]
+  bonn: {kalendarium: 32, proprium: 837}
+  mame_1922: 'The Vigil and Romanus only.'
+- date: '08-10'
+  feast: {key: s-laurentii-martyris, grade: duplex-ii-classis, of: saints}
+  bonn: {kalendarium: 32, proprium: 840}
+- date: '08-11'
+  feast: {key: comm-ss-tiburtii-susannae-virginis-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 841}
+- date: '08-12'
+  feast: {key: s-clarae-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 842}
+- date: '08-13'
+  feast: {key: comm-ss-hippolyti-cassiani-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 32, proprium: 842}
+- date: '08-14'
+  vigil: vigil-assumption
+  commemorations: [comm-s-eusebii-confessoris]
+  bonn: {kalendarium: 32, proprium: 842}
+- date: '08-15'
+  feast: {key: assumptione-beatae-mariae-virginis, grade: duplex-i-classis, of: blessed-virgin}
+  bonn: {kalendarium: 32, proprium: 847}
+- date: '08-16'
+  feast: {key: s-ioachim-patris-beatae-mariae-virginis, grade: duplex-ii-classis, of: saints}
+  bonn: {kalendarium: 32, proprium: 848}
+- date: '08-17'
+  feast: {key: s-hyacinthi-confessoris, grade: duplex, of: saints}
+  octave_day: {key: octave-day-saint-lawrence, grade: simplex}
+  within_octave: within-octave-assumption
+  bonn: {kalendarium: 32, proprium: 850}
+- date: '08-18'
+  within_octave: within-octave-assumption
+  commemorations: [comm-s-agapiti-martyris]
+  bonn: {kalendarium: 32, proprium: 852}
+- date: '08-19'
+  feast: {key: s-ioannis-eudes-confessoris, grade: duplex, of: saints}
+  within_octave: within-octave-assumption
+  bonn: {kalendarium: 32, proprium: 852}
+  mame_1922: 'The day within the octave of the Assumption.'
+- date: '08-20'
+  feast: {key: s-bernardi-abbatis-ecclesiae-doctoris, grade: duplex, of: saints}
+  within_octave: within-octave-assumption
+  bonn: {kalendarium: 32, proprium: 853}
+- date: '08-21'
+  feast: {key: s-ioannae-franciscae-fremiot-chantal-viduae, grade: duplex, of: saints}
+  within_octave: within-octave-assumption
+  bonn: {kalendarium: 32, proprium: 855}
+- date: '08-22'
+  feast: {key: immaculati-cordis-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin, secondary: true}
+  commemorations: [comm-ss-timothei-sociorum-martyrum]
+  bonn: {kalendarium: 32, proprium: 856}
+  mame_1922: 'The octave day of the Assumption, duplex majus.'
+- date: '08-23'
+  feast: {key: s-philippi-benitii-confessoris, grade: duplex, of: saints}
+  vigil: vigil-saint-bartholomew
+  bonn: {kalendarium: 33, proprium: 858}
+- date: '08-24'
+  feast: {key: s-bartholomaei-apostoli, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 33, proprium: 859}
+- date: '08-25'
+  feast: {key: s-ludovici-regis-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 860}
+- date: '08-26'
+  feast: {key: comm-s-zephyrini-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 862}
+  grade_note: 'Kalendarium simplex; the Proprium heading (PDF 862) prints semiduplex.'
+- date: '08-27'
+  feast: {key: s-iosephi-calasanctii-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 862}
+- date: '08-28'
+  feast: {key: s-augustini-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  commemorations: [comm-s-hermetis-martyris]
+  bonn: {kalendarium: 33, proprium: 863}
+- date: '08-29'
+  feast: {key: decollatione-s-ioannis-baptistae, grade: duplex-majus, of: angels-and-apostles}
+  commemorations: [comm-s-sabinae-martyris]
+  bonn: {kalendarium: 33, proprium: 865}
+- date: '08-30'
+  feast: {key: s-rosae-limanae-virginis, grade: duplex, of: saints}
+  commemorations: [comm-ss-felicis-adaucti-martyrum]
+  bonn: {kalendarium: 33, proprium: 867}
+- date: '08-31'
+  feast: {key: s-raymundi-nonnati-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 869}
+- date: '09-01'
+  feast: {key: comm-s-aegidii-abbatis, grade: simplex, of: saints}
+  commemorations: [comm-ss-duodecim-fratrum-martyrum]
+  bonn: {kalendarium: 33, proprium: 870}
+- date: '09-02'
+  feast: {key: s-stephani-regis-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 870}
+- date: '09-05'
+  feast: {key: s-laurentii-iustiniani-episcopi-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 872}
+- date: '09-08'
+  feast: {key: nativitate-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin}
+  commemorations: [comm-s-hadriani-martyris]
+  bonn: {kalendarium: 33, proprium: 875}
+- date: '09-09'
+  feast: {key: comm-s-gorgonii-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 877}
+- date: '09-10'
+  feast: {key: s-nicolai-tolentino-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 877}
+- date: '09-11'
+  feast: {key: comm-ss-proti-hyacinthi-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 877}
+- date: '09-12'
+  feast: {key: sanctissimi-nominis-beatae-mariae-virginis, grade: duplex-majus, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 33, proprium: 878}
+- date: '09-14'
+  feast: {key: exaltatione-s-crucis, grade: duplex-majus, of: lord, secondary: true}
+  bonn: {kalendarium: 33, proprium: 879}
+- date: '09-15'
+  feast: {key: septem-dolorum-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin, secondary: true}
+  commemorations: [comm-s-nicomedis-martyris]
+  bonn: {kalendarium: 33, proprium: 881}
+- date: '09-16'
+  feast: {key: ss-cornelii-papae-cypriani-episcopi-martyrum, grade: semiduplex, of: saints}
+  commemorations: [comm-ss-euphemiae-virginis-luciae-geminiani]
+  bonn: {kalendarium: 33, proprium: 884}
+- date: '09-17'
+  feast: {key: comm-impressionis-sacrorum-stigmatum-s-francisci, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 885}
+- date: '09-18'
+  feast: {key: s-iosephi-cupertino-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 886}
+- date: '09-19'
+  feast: {key: ss-ianuarii-episcopi-sociorum-martyrum, grade: duplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 888}
+- date: '09-20'
+  feast: {key: comm-ss-eustachii-sociorum-martyrum, grade: duplex, of: saints}
+  vigil: vigil-saint-matthew
+  bonn: {kalendarium: 33, proprium: 888}
+- date: '09-21'
+  feast: {key: s-matthaei-apostoli-evangelistae, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 33, proprium: 890}
+- date: '09-22'
+  feast: {key: s-thomae-villanova-episcopi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-mauritii-sociorum-martyrum]
+  bonn: {kalendarium: 33, proprium: 891}
+- date: '09-23'
+  feast: {key: s-lini-papae-martyris, grade: semiduplex, of: saints}
+  commemorations: [comm-s-theclae-virginis-martyris]
+  bonn: {kalendarium: 33, proprium: 892}
+- date: '09-24'
+  feast: {key: comm-beatae-mariae-virginis-a-mercede, grade: duplex-majus, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 33, proprium: 893}
+- date: '09-26'
+  feast: {key: comm-ss-cypriani-iustinae-virginis-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 33, proprium: 893}
+- date: '09-27'
+  feast: {key: ss-cosmae-damiani-martyrum, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 894}
+- date: '09-28'
+  feast: {key: s-wenceslai-ducis-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 895}
+- date: '09-29'
+  feast: {key: dedicatione-s-michaelis-archangeli, grade: duplex-i-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 34, proprium: 896}
+  grade_note: 'Kalendarium second class; Proprium (PDF 896) and the 1951 Ordo first class.'
+- date: '09-30'
+  feast: {key: s-hieronymi-presbyteri-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 898}
+- date: '10-01'
+  feast: {key: comm-s-remigii-episcopi-confessoris, grade: simplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 898}
+- date: '10-02'
+  feast: {key: ss-angelorum-custodum, grade: duplex-majus, of: angels-and-apostles}
+  bonn: {kalendarium: 34, proprium: 898}
+- date: '10-03'
+  feast: {key: s-teresiae-a-iesu-infante-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 900}
+  mame_1922: 'No feast is printed.'
+- date: '10-04'
+  feast: {key: s-francisci-confessoris, grade: duplex-majus, of: saints}
+  bonn: {kalendarium: 34, proprium: 902}
+- date: '10-05'
+  feast: {key: comm-ss-placidi-sociorum-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 903}
+- date: '10-06'
+  feast: {key: s-brunonis-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 904}
+- date: '10-07'
+  feast: {key: beatae-mariae-virginis-a-rosario, grade: duplex-ii-classis, of: blessed-virgin, secondary: true}
+  commemorations: [comm-s-marci-papae-confessoris, comm-ss-sergii-bacchi-marcelli-apuleii]
+  bonn: {kalendarium: 34, proprium: 905}
+- date: '10-08'
+  feast: {key: s-birgittae-viduae, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 908}
+- date: '10-09'
+  feast: {key: s-ioannis-leonardi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-dionysii-episcopi-rustici-eleutherii]
+  bonn: {kalendarium: 34, proprium: 908}
+  grade_note: 'The Kalendarium still prints Denis and his companions, semiduplex. The Proprium (PDF 908) and the 1951 Ordo give John Leonardi, duplex, with their commemoration.'
+  mame_1922: 'Denis and his companions, semiduplex, hold the day.'
+- date: '10-10'
+  feast: {key: s-francisci-borgiae-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 912}
+- date: '10-11'
+  feast: {key: maternitatis-beatae-mariae-virginis, grade: duplex-ii-classis, of: blessed-virgin, secondary: true}
+  bonn: {kalendarium: 34, proprium: 913}
+  mame_1922: 'No feast is printed.'
+- date: '10-13'
+  feast: {key: s-eduardi-regis-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 914}
+- date: '10-14'
+  feast: {key: s-callisti-i-papae-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 915}
+- date: '10-15'
+  feast: {key: s-teresiae-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 915}
+- date: '10-16'
+  feast: {key: s-hedwigis-viduae, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 916}
+  mame_1922: 'No feast is printed.'
+- date: '10-17'
+  feast: {key: s-margaritae-mariae-alacoque-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 916}
+  mame_1922: 'Hedwig, semiduplex, is on this day.'
+- date: '10-18'
+  feast: {key: s-lucae-evangelistae, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 34, proprium: 918}
+- date: '10-19'
+  feast: {key: s-petri-alcantara-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 919}
+- date: '10-20'
+  feast: {key: s-ioannis-cantii-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 921}
+- date: '10-21'
+  feast: {key: comm-s-hilarionis-abbatis, grade: simplex, of: saints}
+  commemorations: [comm-ss-ursulae-ac-sociarum-virginum]
+  bonn: {kalendarium: 34, proprium: 922}
+- date: '10-24'
+  feast: {key: s-raphaelis-archangeli, grade: duplex-majus, of: angels-and-apostles}
+  bonn: {kalendarium: 34, proprium: 923}
+- date: '10-25'
+  feast: {key: comm-ss-chrysanthi-dariae-martyrum, grade: simplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 927}
+- date: '10-26'
+  feast: {key: comm-s-evaristi-papae-martyris, grade: simplex, of: saints}
+  bonn: {kalendarium: 34, proprium: 928}
+- date: '10-27'
+  vigil: vigil-saints-simon-jude
+  bonn: {kalendarium: 34, proprium: 928}
+- date: '10-28'
+  feast: {key: ss-simonis-iudae-apostolorum, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 34, proprium: 930}
+- date: '10-31'
+  vigil: vigil-all-saints
+  bonn: {kalendarium: 34, proprium: 932}
+- date: '11-01'
+  feast: {key: omnium-sanctorum, grade: duplex-i-classis, of: saints}
+  bonn: {kalendarium: 34, proprium: 935}
+- date: '11-02'
+  feast: {key: commemoratione-omnium-fidelium-defunctorum, grade: duplex-i-classis, of: saints}
+  bonn: {kalendarium: 35, proprium: 938}
+  grade_note: 'Printed duplex. Divino afflatu III.6 gives the day precedence over any feast that would be transferred to it.'
+- date: '11-03'
+  within_octave: within-octave-all-saints
+  bonn: {kalendarium: 35}
+- date: '11-04'
+  feast: {key: s-caroli-episcopi-confessoris, grade: duplex, of: saints}
+  within_octave: within-octave-all-saints
+  commemorations: [comm-ss-vitalis-agricolae-martyrum]
+  bonn: {kalendarium: 35, proprium: 945}
+- date: '11-05'
+  within_octave: within-octave-all-saints
+  bonn: {kalendarium: 35}
+- date: '11-06'
+  within_octave: within-octave-all-saints
+  bonn: {kalendarium: 35}
+- date: '11-07'
+  within_octave: within-octave-all-saints
+  bonn: {kalendarium: 35}
+- date: '11-08'
+  octave_day: {key: octave-day-all-saints, grade: duplex-majus}
+  commemorations: [comm-ss-quatuor-coronatorum-martyrum]
+  bonn: {kalendarium: 35, proprium: 948}
+- date: '11-09'
+  feast: {key: dedicatione-archibasilicae-mi-salvatoris, grade: duplex-ii-classis, of: lord}
+  commemorations: [comm-s-theodori-martyris]
+  bonn: {kalendarium: 35, proprium: 950}
+- date: '11-10'
+  feast: {key: s-andreae-avellini-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-ss-tryphonis-respicii-nymphae-virginis]
+  bonn: {kalendarium: 35, proprium: 950}
+- date: '11-11'
+  feast: {key: s-martini-episcopi-confessoris, grade: duplex, of: saints}
+  commemorations: [comm-s-mennae-martyris]
+  bonn: {kalendarium: 35, proprium: 952}
+- date: '11-12'
+  feast: {key: s-martini-i-papae-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 954}
+- date: '11-13'
+  feast: {key: s-didaci-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 954}
+- date: '11-14'
+  feast: {key: s-iosaphat-episcopi-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 955}
+- date: '11-15'
+  feast: {key: s-alberti-magni-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 957}
+  mame_1922: 'Gertrude, duplex, is on this day.'
+- date: '11-16'
+  feast: {key: s-gertrudis-virginis, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 957}
+- date: '11-17'
+  feast: {key: s-gregorii-thaumaturgi-episcopi-confessoris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 957}
+- date: '11-18'
+  feast: {key: dedicatione-basilicarum-ss-petri-pauli-apostolorum, grade: duplex-majus, of: lord}
+  bonn: {kalendarium: 35, proprium: 958}
+- date: '11-19'
+  feast: {key: s-elisabeth-viduae, grade: duplex, of: saints}
+  commemorations: [comm-s-pontiani-papae-martyris]
+  bonn: {kalendarium: 35, proprium: 958}
+- date: '11-20'
+  feast: {key: s-felicis-valois-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 958}
+- date: '11-21'
+  feast: {key: praesentatione-beatae-mariae-virginis, grade: duplex-majus, of: blessed-virgin}
+  bonn: {kalendarium: 35, proprium: 959}
+- date: '11-22'
+  feast: {key: s-caeciliae-virginis-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 959}
+- date: '11-23'
+  feast: {key: s-clementis-i-papae-martyris, grade: duplex, of: saints}
+  commemorations: [comm-s-felicitatis-martyris]
+  bonn: {kalendarium: 35, proprium: 961}
+- date: '11-24'
+  feast: {key: s-ioannis-a-cruce-confessoris-ecclesiae, grade: duplex, of: saints}
+  commemorations: [comm-s-chrysogoni-martyris]
+  bonn: {kalendarium: 35, proprium: 963}
+- date: '11-25'
+  feast: {key: s-catharinae-virginis-martyris, grade: duplex, of: saints}
+  bonn: {kalendarium: 35, proprium: 964}
+- date: '11-26'
+  feast: {key: s-silvestri-abbatis, grade: duplex, of: saints}
+  commemorations: [comm-s-petri-alexandrini-episcopi-martyris]
+  bonn: {kalendarium: 35, proprium: 964}
+- date: '11-29'
+  vigil: vigil-saint-andrew
+  commemorations: [comm-s-saturnini-martyris]
+  bonn: {kalendarium: 35}
+- date: '11-30'
+  feast: {key: s-andreae-apostoli, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 35}
+- date: '12-02'
+  feast: {key: s-bibianae-virginis-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 35}
+- date: '12-03'
+  feast: {key: s-francisci-xaverii-confessoris, grade: duplex-majus, of: saints}
+  bonn: {kalendarium: 35}
+- date: '12-04'
+  feast: {key: s-petri-chrysologi-episcopi-confessoris-ecclesiae, grade: duplex, of: saints}
+  commemorations: [comm-s-barbarae-virginis-martyris]
+  bonn: {kalendarium: 36}
+- date: '12-05'
+  commemorations: [comm-s-sabbae-abbatis]
+  bonn: {kalendarium: 36, proprium: 591}
+- date: '12-06'
+  feast: {key: s-nicolai-episcopi-confessoris, grade: duplex, of: saints}
+  bonn: {kalendarium: 36, proprium: 592}
+- date: '12-07'
+  feast: {key: s-ambrosii-episcopi-confessoris-ecclesiae-doctoris, grade: duplex, of: saints}
+  vigil: vigil-immaculate-conception
+  bonn: {kalendarium: 36, proprium: 594}
+  grade_note: 'The Vigil is printed in the Proprium (PDF 596), not in the Kalendarium.'
+  mame_1922: 'The Vigil of the Immaculate Conception is also printed.'
+- date: '12-08'
+  feast: {key: conceptione-immaculata-beatae-mariae-virginis, grade: duplex-i-classis, of: blessed-virgin}
+  bonn: {kalendarium: 36, proprium: 599}
+- date: '12-09'
+  within_octave: within-octave-immaculate-conception
+  bonn: {kalendarium: 36}
+- date: '12-10'
+  within_octave: within-octave-immaculate-conception
+  commemorations: [comm-s-melchiadis-papae-martyris]
+  bonn: {kalendarium: 36, proprium: 601}
+- date: '12-11'
+  feast: {key: s-damasi-i-papae-confessoris, grade: semiduplex, of: saints}
+  within_octave: within-octave-immaculate-conception
+  bonn: {kalendarium: 36, proprium: 601}
+- date: '12-12'
+  within_octave: within-octave-immaculate-conception
+  bonn: {kalendarium: 36}
+- date: '12-13'
+  feast: {key: s-luciae-virginis-martyris, grade: duplex, of: saints}
+  within_octave: within-octave-immaculate-conception
+  bonn: {kalendarium: 36, proprium: 603}
+- date: '12-14'
+  within_octave: within-octave-immaculate-conception
+  bonn: {kalendarium: 36, proprium: 605}
+- date: '12-15'
+  octave_day: {key: octave-day-immaculate-conception, grade: duplex-majus}
+  bonn: {kalendarium: 36, proprium: 605}
+- date: '12-16'
+  feast: {key: s-eusebii-episcopi-martyris, grade: semiduplex, of: saints}
+  bonn: {kalendarium: 36, proprium: 605}
+- date: '12-20'
+  vigil: vigil-saint-thomas
+  bonn: {kalendarium: 36, proprium: 605}
+- date: '12-21'
+  feast: {key: s-thomae-apostoli, grade: duplex-ii-classis, of: angels-and-apostles}
+  bonn: {kalendarium: 36, proprium: 605}
+- date: '12-24'
+  vigil: vigil-nativity-lord
+  bonn: {kalendarium: 36}
+- date: '12-25'
+  feast: {key: nativitate-domini-octave, grade: duplex-i-classis, of: lord}
+  bonn: {kalendarium: 36}
+- date: '12-26'
+  feast: {key: second-day-within-octave-s-stephani, grade: duplex-ii-classis, of: saints}
+  within_octave: within-octave-nativity
+  bonn: {kalendarium: 36}
+- date: '12-27'
+  feast: {key: third-day-within-octave-s-ioannis, grade: duplex-ii-classis, of: angels-and-apostles}
+  within_octave: within-octave-nativity
+  bonn: {kalendarium: 36}
+- date: '12-28'
+  feast: {key: fourth-day-within-octave-ss-innocentium, grade: duplex-ii-classis, of: saints}
+  within_octave: within-octave-nativity
+  bonn: {kalendarium: 36}
+- date: '12-29'
+  feast: {key: comm-s-thomae-episcopi-martyris, grade: duplex, of: saints}
+  within_octave: fifth-day-within-octave
+  bonn: {kalendarium: 36}
+- date: '12-30'
+  within_octave: sixth-day-within-octave
+  bonn: {kalendarium: 36}
+- date: '12-31'
+  feast: {key: comm-s-silvestri-i-papae-confessoris, grade: duplex, of: saints}
+  within_octave: seventh-day-within-octave
+  bonn: {kalendarium: 36}

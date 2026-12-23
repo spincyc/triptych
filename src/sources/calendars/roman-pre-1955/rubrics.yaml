@@ -20,25 +20,28 @@ citation_forms:
   ADA: >-
     Abhinc duos annos, Decretum generale, Titulus IV (De occurrentia et
     translatione Festorum, eorumque concurrentia), AAS 5 (1913) 461-463
+# The civil years that the reader offers for this calendar. `calendar-days`
+# writes one file for each, and `calendar-rubrics` publishes the two limits.
+civil_years:
+  first: 1920
+  last: 2120
+  why: >-
+    The calendar follows the 1920 typical edition, with the Kalendarium of its
+    later printing. Feasts and octaves entered between 1920 and 1954 stand in
+    every year offered, the years before their entry included. From 1956 the
+    calendar shows what the older books would give.
 advisory: >-
-  This file is a LINEARIZATION and not the rule itself. The pre-1955 order of
-  precedence is five ordered criteria stated in Divino afflatu (1911) Titulus
-  II — higher rite, primary or secondary, personal dignity, external
-  solemnity, and propriety of the feast — taken in order until one separates
-  two days. It is not a numbered table. This repository's rubrics schema
-  records numbered rows and separately identifies the privileged Offices that
-  take precedence over an occurring feast. Flattening five criteria into rows produces a file
-  that validates, resolves every day, and decides some of them wrongly: the
-  fifth criterion applies in occurrence and translation but NOT in concurrence,
-  so the same two days can be ordered differently under two questions, and a
-  single row number cannot express that. Every divergence from the rule is
-  recorded in the `divergences` section below. This file states which rubric
-  governs a decision. It does not state what was celebrated anywhere.
-  Precedence is only one of five decisions, and a day resolved here is still
-  subject to the particular calendar of the church, the place, the diocese and
-  the religious institute, to a legitimate indult, and to the competent annual
-  Ordo, which controls. Nothing here is an occurrence witness and nothing here
-  authorises the use of any book.
+  The older rule of precedence is five ordered criteria in Divino afflatu
+  (1911), Titulus II, with separate rules for Sundays, vigils, ferias and
+  octaves. This file is a linearization of them and not the rule itself: it
+  puts the offices of the universal calendar in one numbered order and names
+  the rule behind each row. The grade of every feast comes from the Kalendarium of
+  the accepted witness, a reimpression of the Missal conformed about 1954, so
+  this calendar includes feasts added between 1920 and that date. The
+  Kalendarium record names the places where a 1922 printing differs. A
+  particular calendar of the church, the place, the diocese or the religious
+  institute, a legitimate indult, and the annual Ordo take precedence over
+  anything here. Nothing here authorises the use of any book.
 latin_text_status:
   state: unavailable
   scope: rubric-wording
@@ -65,12 +68,9 @@ latin_text_status:
 # with rights, the repositories searched, and the aliases each was searched
 # under — is at `src/sources/inventories/pre-1955-rubrics-sources-v1.toml`.
 #
-# This file is an APPROXIMATION produced by linearizing the five criteria into
-# numbered rows, because this repository's tooling requires it. The sourcing
-# record's own finding `the-rule-is-criteria-not-rows` states the blocker
-# plainly: the rule is five ordered criteria and `tools/calendar-rubrics` can
-# only express a table of numbered rows. This file is written with that
-# limitation acknowledged in every section that departs from the rule.
+# The rows apply five criteria to one calendar. The sourcing record's finding
+# `the-rule-is-criteria-not-rows` still holds for any other calendar: a proper
+# feast needs criteria (d) and (e), which these rows do not carry.
 # ---------------------------------------------------------------------------
 derived_from:
   publication: src/sources/inventories/pre-1955-rubrics-sources-v1.toml
@@ -80,6 +80,9 @@ derived_from:
   - Titulus III, De occurrentia et translatione Festorum
   - Abhinc duos annos and implementing decree, AAS 5 (1913) 450 and 459, section 3 (Lent II-IV)
   - Lefebvre, The Daily Missal with Vespers (1925), artifact pp. 7-8 (named first-class Sundays and privileged ferias)
+  - Titulus X, De Missis in Dominicis et Feriis, AAS 3 (1911) 647-648
+  - Desclée, Breviarium Romanum, Pars Verna (approved 1942), tables of feasts, octaves, vigils and occurrence, PDF 9-12
+  - Catholic Directory for the Clergy and Laity in Scotland, Ordo for 1943, 1946, 1951 and 1952 (dated results, used as a check)
   - Titulus V, De concurrentia
   - Titulus VI, De Commemorationibus
   worked_cases: composed for this file from the 1962 worked-case ledger, adapted to the pre-1955 grade system
@@ -117,18 +120,11 @@ derived_from:
 #   e) Proprietas Festorum — proper > common, in occurrence and reposition/
 #      translation ONLY, not in concurrence
 #
-# The linearization flattens (a)-(d) into numbered rows. Criterion (e) is
-# handled through `overrides` for known occurrence cases and marked
-# `unsettled` where a proper and common feast of the same grade would tie in
-# concurrence. The grade system is: duplex I classis > duplex II classis >
-# duplex majus > duplex minus > semiduplex > simplex.
-#
-# DIVERGENCE: Primary and secondary first-class are MERGED. The rule
-# distinguishes them by criterion (b); this file cannot read that distinction
-# off a mass key, so all duplex I classis feasts of the same personal dignity
-# share one row. Where a primary and a secondary first-class feast of the same
-# dignity occur, the table cannot separate them and the day is marked
-# unsettled. See `divergences`.
+# The rows apply (a), (b) and (c), and Titulus III on Sundays. The grade and
+# rank of person of every feast come from `kalendarium.yaml`, the record of the
+# printed calendar pages, and primary or secondary standing from the tables of
+# the 1942 breviary. No two feasts of the universal calendar meet with (a), (b)
+# and (c) all equal in 1920-2160, so (d) and (e) are never needed here.
 # ---------------------------------------------------------------------------
 precedence:
   stated: true
@@ -140,15 +136,11 @@ precedence:
     sunt: a) Ritus altior; b) Ratio Primarii aut Secundarii; c) Dignitas
     Personalis; d) Sollemnitas externa; e) Proprietas Festorum.
   gloss: >-
-    Five ordered criteria, not a table. This file flattens criteria (a)-(d)
-    into twenty-five numbered rows by grade and personal dignity. Criterion
-    (e) is handled separately. Within this table a lower row number wins.
-    The named privileged Offices below take precedence over an occurring feast.
-  # Inspected across the full possible civil span of the two movable octaves.
-  # June 23–July 8 also carry the Baptist's Vigil/octave or other dated Offices.
-  uninscribed_octave_weekdays:
-    month_days: ['05-21', '05-22', '05-23', '05-24', '06-01', '06-03', '06-07', '06-08', '06-16', '06-17']
-    locus: Bonn universal Kalendarium, PDF 30–31, May 21 through July 8
+    Five ordered criteria, not a table. The rows below apply them, with
+    Titulus III on Sundays, to the offices of the universal calendar. A lower
+    row number wins. The row decides the Mass of the day. Where the Office is
+    of an octave and the Mass is of a vigil or a feria, the row follows the
+    Mass (Bonn General Rubrics III.2, PDF 37).
   privileged_observances:
   - keys: [advent-1, lent-1, lent-2, lent-3, lent-4, passion-sunday, palm-sunday, easter-sunday, low-sunday, pentecost]
     locus: Divino afflatu, Titulus III.1 (AAS 3, 1911, pp. 642-643); Abhinc duos annos and implementing decree (AAS 5, 1913, pp. 450, 459, section 3); Lefebvre, The Daily Missal with Vespers (1925), artifact p. 7
@@ -160,59 +152,89 @@ precedence:
       locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), privileged ferias and occurrence table, PDF 9 and 11; Bonn 2004, General Rubrics VI–VII.1 and Additions V.1, PDF 39 and 54–55; Tours Mame 1922, PDF 52 and 67–68.
       breviary_url: https://librinostri.catholica.cz/download/BrevRom1942Verna-textOCRtri.pdf#page=11
       missal_url: https://archive.org/download/MissaleRomanum1920/MissaleRomanum1920.pdf#page=39
-      transfer_rows: [2, 3, 4, 5, 7, 8, 9, 10]
-      commemorate_rows: [11, 12, 13, 14, 15, 16, 17, 18, 21, 22]
-      simple_rows: [23]
+      transfer_rows: [3, 4, 5, 6, 9, 10, 11, 12, 13, 14]
+      commemorate_rows: [15, 18, 19, 20, 21, 22, 23, 24]
+      simple_rows: [28, 29, 31]
       dependent: {companion: comm-s-pauli-apostoli, host: cathedrae-s-petri-apostoli, locus: 'Bonn Additions V.2, PDF 55. Paul is named with the Mass of Peter; an independent appointment for Paul at the ferial Mass is unverified.'}
   rows:
-  - {row: 1, class: I, label: 'The Sacred Triduum: Maundy Thursday, Good Friday, Holy Saturday'}
-  - {row: 2, class: I, label: 'Duplex I classis of the Lord (Nativity, Easter, Pentecost, Epiphany, Ascension, Trinity, Corpus Christi, Sacred Heart, Christ the King, Precious Blood, and their privileged vigils and octave days)'}
-  - {row: 3, class: I, label: 'Duplex I classis of the Blessed Virgin Mary'}
-  - {row: 4, class: I, label: 'Duplex I classis of the Angels, St John Baptist, St Joseph, the Apostles and Evangelists'}
-  - {row: 5, class: I, label: 'Duplex I classis of other saints'}
-  - {row: 6, class: I, label: 'Major Sundays: the Sundays of Advent, Lent and Passiontide', note: 'Second-class major Sundays yield to duplex I classis. The first-class Sundays are named separately under privileged_observances.'}
-  - {row: 7, class: II, label: 'Duplex II classis of the Lord'}
-  - {row: 8, class: II, label: 'Duplex II classis of the Blessed Virgin Mary'}
-  - {row: 9, class: II, label: 'Duplex II classis of the Angels, St John Baptist, St Joseph, the Apostles and Evangelists'}
-  - {row: 10, class: II, label: 'Duplex II classis of other saints'}
-  - {row: 11, class: II, label: 'Duplex majus of the Lord'}
-  - {row: 12, class: II, label: 'Duplex majus of the Blessed Virgin Mary'}
-  - {row: 13, class: II, label: 'Duplex majus of the Angels, St John Baptist, St Joseph, the Apostles and Evangelists'}
-  - {row: 14, class: II, label: 'Duplex majus of other saints'}
-  - {row: 15, class: III, label: 'Duplex minus of the Lord'}
-  - {row: 16, class: III, label: 'Duplex minus of the Blessed Virgin Mary'}
-  - {row: 17, class: III, label: 'Duplex minus of the Angels, St John Baptist, St Joseph, the Apostles and Evangelists'}
-  - {row: 18, class: III, label: 'Duplex minus of other saints'}
-  - {row: 19, class: III, label: 'Minor Sundays (all Sundays not of Advent, Lent or Passiontide)'}
-  - {row: 20, class: III, label: 'Privileged ferias and greater vigils: the ferias of Lent, Ash Wednesday, the ferias of Advent from 17 to 23 December, the Ember Days, and the greater vigils'}
-  - {row: 21, class: III, label: 'Semiduplex feasts of the Lord, the Blessed Virgin Mary, the Angels, St John Baptist, St Joseph, the Apostles and Evangelists'}
-  - {row: 22, class: III, label: 'Semiduplex feasts of other saints'}
-  - {row: 23, class: IV, label: 'Simplex feasts and common vigils'}
-  - {row: 24, class: IV, label: 'Simplex ferias'}
-  - {row: 25, class: IV, label: 'The Office of Our Lady on Saturday'}
+  - {row: 1, class: I-solemn, label: 'The Sacred Triduum'}
+  - {row: 2, class: I-solemn, label: 'First-class Sundays, privileged ferias, the Vigils of the Nativity and of Pentecost, and the octaves of Easter and Pentecost'}
+  - {row: 3, class: I-domini, label: 'Primary doubles of the first class: feasts of the Lord'}
+  - {row: 4, class: I, label: 'Doubles of the first class: feasts of the Blessed Virgin Mary'}
+  - {row: 5, class: I, label: 'Doubles of the first class: the Angels, John the Baptist, Joseph, the Apostles'}
+  - {row: 6, class: I, label: 'Doubles of the first class: other feasts, and All Souls'}
+  - {row: 7, class: II, label: 'Second-class Sundays: Advent II-IV, Septuagesima, Sexagesima, Quinquagesima'}
+  - {row: 8, class: II, label: 'The octave days of the Epiphany and of Corpus Christi'}
+  - {row: 9, class: I, label: 'Secondary doubles of the first class: the Precious Blood'}
+  - {row: 10, class: I, label: 'Doubles of the second class: feasts of the Lord'}
+  - {row: 11, class: I, label: 'Doubles of the second class: feasts of the Blessed Virgin Mary'}
+  - {row: 12, class: I, label: 'Doubles of the second class: the Angels, John the Baptist, Joseph, the Apostles and Evangelists'}
+  - {row: 13, class: I, label: 'Doubles of the second class: other feasts'}
+  - {row: 14, class: I, label: 'Secondary doubles of the second class'}
+  - {row: 15, class: III, label: 'Greater doubles of the Lord, and the octave days of the Ascension and of the Sacred Heart'}
+  - {row: 16, class: III, label: 'Lesser Sundays, anticipated Sundays, and the Vigil of the Epiphany'}
+  - {row: 17, class: III, label: 'Days within the octaves of the Epiphany and of Corpus Christi'}
+  - {row: 18, class: III, label: 'Octave days of common octaves'}
+  - {row: 19, class: III, label: 'Greater doubles of the Blessed Virgin Mary'}
+  - {row: 20, class: III, label: 'Greater doubles of the Angels, John the Baptist, Joseph, the Apostles and Evangelists'}
+  - {row: 21, class: III, label: 'Greater doubles of other saints'}
+  - {row: 22, class: III, label: 'Secondary greater doubles'}
+  - {row: 23, class: III, label: 'Doubles'}
+  - {row: 24, class: III, label: 'Semidoubles'}
+  - {row: 25, class: IV, label: 'Ferias of Lent and Passion week, Ember Days and Rogation Monday'}
+  - {row: 26, class: IV, label: 'Days within the octaves of the Nativity, the Ascension and the Sacred Heart, and the Friday after the octave of the Ascension'}
+  - {row: 27, class: IV, label: 'Days within common octaves'}
+  - {row: 28, class: IV, label: 'Common vigils'}
+  - {row: 29, class: IV, label: 'Simple octave days'}
+  - {row: 30, class: IV, label: 'The Office of Our Lady on Saturday'}
+  - {row: 31, class: IV, label: 'Simple feasts'}
+  - {row: 32, class: IV, label: 'Ferias of Advent'}
+  - {row: 33, class: IV, label: 'Simple ferias'}
+  # `class` on a row is this file's own handle, not a word of the older books,
+  # which have no classes of liturgical day. It selects a commemoration rule
+  # below, and `I` also marks the feasts that Titulus III.3 transfers: doubles
+  # of the first and of the second class.
   occurrence:
     locus: DA, Titulus III; ADA, Titulus IV
     gloss: >-
-      Occurrence is the meeting of two or more Offices on the same day.
-      Accidental occurrence may lead to transfer; perpetual occurrence may lead
-      to reposition. Criterion (e) — propriety of feasts — applies in
-      occurrence but NOT in concurrence.
+      A lesser Sunday keeps its Office unless a feast of the Lord, a double of
+      the first or second class, or the octave day of a feast of the Lord
+      occurs (III.2). A second-class Sunday yields only to a double of the
+      first class, and a first-class Sunday to nothing (III.1).
   effect:
-    locus: DA, Titulus III
+    locus: DA, Titulus III.3-5; ADA, Titulus IV.1-2 (AAS 5, 1913, pp. 461-462)
     gloss: >-
-      The Office of lower rank yields: by omission, commemoration, transfer, or
-      reposition. Divino afflatu III.3 and the 1913 decree IV.1 prescribe
-      transfer for impeded first- and second-class doubles. This model
-      identifies transfers of first-class feasts; second-class transfers
-      require an independent check against the applicable Ordo.
+      An impeded double of the first or second class goes to the next day not
+      held by a Sunday, the Vigil of the Epiphany, another double of the first
+      or second class, or an Office that excludes it. Every lesser feast is
+      commemorated and is never transferred. Under a primary first-class double
+      of the Lord nothing is done of it.
   concurrence:
     locus: DA, Titulus V
     gloss: >-
       Concurrence is the meeting of one evening's Vespers, not of two days. It
-      never decides which Mass is said the next morning. Criterion (e) does NOT
-      apply in concurrence, so a proper feast and a common feast of the same
-      grade tie rather than being separated by propriety.
+      never decides which Mass is said the next morning.
     decides_the_mass: false
+
+# ---------------------------------------------------------------------------
+# The Kalendarium record. `kalendarium.yaml` states the grade of every feast
+# from the printed calendar pages. Each grade and rank of person below names the
+# basis it takes, so that no feast is graded from its 1962 class.
+# ---------------------------------------------------------------------------
+kalendarium_bases:
+  feasts:
+    duplex-i-classis: {lord: duplex-i-lord, blessed-virgin: duplex-i-bvm, angels-and-apostles: duplex-i-apostles, saints: duplex-i-other}
+    duplex-ii-classis: {lord: duplex-ii-lord, blessed-virgin: duplex-ii-bvm, angels-and-apostles: duplex-ii-apostles, saints: duplex-ii-other}
+    duplex-majus: {lord: duplex-majus-lord, blessed-virgin: duplex-majus-bvm, angels-and-apostles: duplex-majus-apostles, saints: duplex-majus-other}
+    duplex: {lord: duplex, blessed-virgin: duplex, angels-and-apostles: duplex, saints: duplex}
+    semiduplex: {lord: semiduplex, blessed-virgin: semiduplex, angels-and-apostles: semiduplex, saints: semiduplex}
+    simplex: {lord: simplex, blessed-virgin: simplex, angels-and-apostles: simplex, saints: simplex}
+  secondary:
+    duplex-i-classis: {lord: duplex-i-secondary}
+    duplex-ii-classis: {lord: duplex-ii-secondary, blessed-virgin: duplex-ii-secondary}
+    duplex-majus: {lord: duplex-majus-lord, blessed-virgin: duplex-majus-secondary, angels-and-apostles: duplex-majus-secondary}
+  commemorations: calendar-commemoration
+  companions: {basis: apostle-companion, keys: [comm-s-pauli-apostoli-romae, comm-s-petri-apostoli, comm-s-pauli-apostoli, comm-s-petri-apostoli-2, comm-s-pauli-apostoli-ad-vincula]}
 
 # ---------------------------------------------------------------------------
 # Overrides. Rules that defeat a straight comparison of row numbers.
@@ -221,40 +243,43 @@ overrides:
 - id: all-souls-yields-to-a-sunday
   key: commemoratione-omnium-fidelium-defunctorum
   yields_to: sunday
-  locus: DA, Titulus III; the pre-1955 Breviary rubrics
+  locus: Bonn PDF 34, 2 November; Divino afflatu, Titulus III.6 (AAS 3, 1911, p. 644)
   why: >-
     The Commemoration of All the Faithful Departed yields to an occurring
-    Sunday. The 1962 code states this in the table row itself; the pre-1955
-    rule states it in the occurrence rubrics of the Breviary, to which the
-    Missal defers.
-- id: birgitta-yields-to-a-sunday
-  key: s-birgittae-viduae
-  yields_to: sunday
-  locus: Bonn PDF 34 and 908 (October 8); Divino afflatu, Titulus III.2 and III.5, AAS 3 (1911), pp. 642–643
-  why: >-
-    Birgitta is a lesser double. When October 8 falls on a minor Sunday,
-    the Office and Mass of the Sunday are kept with commemoration of the saint.
-- id: praxedes-yields-to-saturday-office
-  key: comm-s-praxedis-virginis
-  yields_to: office
-  locus: Bonn PDF 32 and 37, General Rubrics IV.1; Catholic Directory for Scotland 1951, printed p. 33 (PDF 55), July 21
-  why: >-
-    Praxedes is a simple feast. When the Office is of Our Lady on
-    Saturday, its seasonal Mass commemorates the saint.
-- id: valentine-yields-to-saturday-office
-  key: comm-s-valentini-presbyteri-martyris
-  yields_to: office
-  locus: Bonn PDF 27 and 37, General Rubrics IV.1
-  why: >-
-    Valentine is a simple feast. When the Office is of Our Lady on
-    Saturday, its seasonal Mass commemorates the saint.
-- id: anicetus-yields-to-saturday-office
+    Sunday and is kept on Monday.
+- id: comm-ss-tiburtii-valeriani-maximi-martyrum-under-the-solemnity-of-joseph
+  key: comm-ss-tiburtii-valeriani-maximi-martyrum
+  omitted_when_with: solemnity-saint-joseph
+  locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), occurrence table, PDF 11
+  why: A simple feast that meets a double of the first class is omitted, so nothing is done of Tiburtius, Valerian and Maximus.
+- id: comm-s-aniceti-papae-martyris-under-the-solemnity-of-joseph
   key: comm-s-aniceti-papae-martyris
-  yields_to: office
-  locus: Bonn PDF 29 and 37, General Rubrics IV.1
+  omitted_when_with: solemnity-saint-joseph
+  locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), occurrence table, PDF 11
+  why: A simple feast that meets a double of the first class is omitted, so nothing is done of Anicetus.
+- id: comm-s-vitalis-martyris-under-the-solemnity-of-joseph
+  key: comm-s-vitalis-martyris
+  omitted_when_with: solemnity-saint-joseph
+  locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), occurrence table, PDF 11
+  why: A simple feast that meets a double of the first class is omitted, so nothing is done of Vitalis.
+- id: comm-ss-alexandri-eventii-theoduli-martyrum-under-the-solemnity-of-joseph
+  key: comm-ss-alexandri-eventii-theoduli-martyrum
+  omitted_when_with: solemnity-saint-joseph
+  locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), occurrence table, PDF 11
+  why: A simple feast that meets a double of the first class is omitted, so nothing is done of Alexander, Eventius and Theodulus.
+- id: comm-ss-gordiani-epimachi-martyrum-under-the-solemnity-of-joseph
+  key: comm-ss-gordiani-epimachi-martyrum
+  omitted_when_with: solemnity-saint-joseph
+  locus: Desclée, Breviarium Romanum, Pars Verna (approved 1942), occurrence table, PDF 11
+  why: A simple feast that meets a double of the first class is omitted, so nothing is done of Gordian and Epimachus.
+- id: vigil-of-peter-and-paul-within-the-octave-of-john
+  key: vigil-saints-peter-paul
+  over_key_matches: ^within-octave-saint-john-baptist$
+  when_same_row: false
+  locus: Bonn PDF 762, 27 June; General Rubrics III.2, PDF 37
   why: >-
-    Anicetus is a simple feast. When the Office is of Our Lady on
-    Saturday, its seasonal Mass commemorates the saint.
+    When 27 June is a Saturday, the Mass is of the anticipated Vigil with a
+    commemoration of the octave.
 - id: same-divine-person-or-same-saint
   locus: DA, Titulus III
   stated_only: true
@@ -268,368 +293,569 @@ overrides:
 # The bases. Each is one reason a day carries the row it carries.
 # ---------------------------------------------------------------------------
 bases:
-- id: row-1-triduum
+- id: triduum
   grade: Sacred Triduum
   constitutes_the_day: true
   label: a day of the Sacred Triduum
-  de_tempore: true
   row: 1
   nature: sacred-triduum
-  class: I
+  class: I-solemn
   commemoration: privileged
-  commemoration_locus: DA, Titulus VI
-  why: a day of the Sacred Triduum, the highest liturgical days
-  locus: DA, Titulus II
-- id: row-2-duplex-i-lord
-  grade: Double of the first class
-  label: a duplex I classis feast of the Lord
-  of_the_lord: true
-  row: 2
-  nature: feast
-  class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
   why: >-
-    a duplex I classis feast of the Lord, including the Nativity, Easter,
-    Pentecost, Epiphany, Ascension, Trinity, Corpus Christi, Sacred Heart,
-    Christ the King and the Precious Blood, with their privileged vigils and
-    octave days
-  locus: DA, Titulus II
-- id: row-3-duplex-i-bvm
+    The three days exclude every feast and every commemoration.
+  locus: >-
+    Bonn PDF 28 and 331-428; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: first-class-sunday
+  grade: Semidouble Sunday of the first class
+  constitutes_the_day: true
+  label: a first-class Sunday
+  row: 2
+  nature: sunday
+  class: II
+  commemoration: privileged
+  why: >-
+    A Sunday of the first class yields to no feast.
+  locus: >-
+    DA, Titulus III.1; ADA, section 3; Desclée, Breviarium Romanum, Pars Verna
+    (approved 1942), PDF 9-12
+- id: palm-sunday
+  grade: Semidouble Sunday of the first class
+  constitutes_the_day: true
+  label: Palm Sunday
+  row: 2
+  nature: sunday
+  class: I-solemn
+  commemoration: privileged
+  why: >-
+    Palm Sunday yields to no feast, and nothing is commemorated in it.
+  locus: >-
+    DA, Titulus III.1; Bonn Additions V.1, PDF 54-55
+- id: easter-pentecost
   grade: Double of the first class
-  label: a duplex I classis feast of the Blessed Virgin Mary
+  constitutes_the_day: true
+  label: Easter or Pentecost, with its Monday and Tuesday
+  row: 2
+  nature: day-within-an-octave
+  class: I-solemn
+  commemoration: privileged
+  why: >-
+    Easter Sunday and Pentecost, with the two days that follow each, are
+    doubles of the first class and exclude every other Office.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12
+- id: easter-pentecost-octave
+  grade: Semidouble, within an octave of the first order
+  constitutes_the_day: true
+  label: a day within the octave of Easter or Pentecost
+  row: 2
+  nature: day-within-an-octave
+  class: II
+  commemoration: privileged
+  why: >-
+    These octaves exclude every feast. From Wednesday to Saturday an occurring
+    feast is commemorated.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12;
+    Catholic Directory for Scotland 1951, 28 March and 16-19 May
+- id: low-sunday
+  grade: Greater double, Sunday of the first class
+  constitutes_the_day: true
+  label: the octave day of Easter
+  row: 2
+  nature: sunday
+  class: II
+  commemoration: privileged
+  why: >-
+    Low Sunday is the octave day of Easter and a Sunday of the first class.
+  locus: >-
+    DA, Titulus III.1; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: privileged-feria
+  grade: Privileged feria
+  constitutes_the_day: true
+  label: a privileged feria
+  row: 2
+  nature: feria
+  class: II
+  commemoration: privileged
+  why: >-
+    Ash Wednesday and Monday to Wednesday of Holy Week exclude every feast.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12
+- id: vigil-nativity
+  grade: Privileged vigil of the first class
+  constitutes_the_day: true
+  label: the Vigil of the Nativity
+  row: 2
+  nature: vigil
+  class: I-solemn
+  commemoration: privileged
+  why: >-
+    The Vigil of the Nativity excludes every feast and the Fourth Sunday of
+    Advent.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    PDF 120-121
+- id: vigil-pentecost
+  grade: Privileged vigil of the first class
+  constitutes_the_day: true
+  label: the Vigil of Pentecost
+  row: 2
+  nature: vigil
+  class: I-solemn
+  commemoration: privileged
+  why: >-
+    The Vigil of Pentecost excludes every feast, and nothing is commemorated
+    in it.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    Additions V.1, PDF 54-55
+- id: duplex-i-lord
+  grade: Double of the first class
+  label: a double of the first class of the Lord
+  of_the_lord: true
   row: 3
   nature: feast
-  class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
-  why: a duplex I classis feast of the Blessed Virgin Mary
-  locus: DA, Titulus II
-- id: row-4-duplex-i-angels-apostles
+  class: I-domini
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex I classis. The rank of
+    person places it among double of the first classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-i-bvm
   grade: Double of the first class
-  label: >-
-    a duplex I classis feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
+  label: a double of the first class of the Blessed Virgin Mary
   row: 4
   nature: feast
   class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
+  commemoration: ordinary
   why: >-
-    a duplex I classis feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists, ranked by personal dignity under criterion (c)
-  locus: DA, Titulus II
-- id: row-5-duplex-i-other
+    The Kalendarium gives this feast the grade duplex I classis. The rank of
+    person places it among double of the first classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-i-apostles
   grade: Double of the first class
-  label: a duplex I classis feast of other saints
+  label: a double of the first class of the Angels, John the Baptist, Joseph or the Apostles
   row: 5
   nature: feast
   class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
-  why: a duplex I classis feast not of the Lord, BVM, Angels, Apostles or Evangelists
-  locus: DA, Titulus II
-- id: row-6-major-sunday
-  grade: Major Sunday
-  constitutes_the_day: true
-  label: a major Sunday of Advent, Lent or Passiontide
-  de_tempore: true
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex I classis. The rank of
+    person places it among double of the first classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-i-other
+  grade: Double of the first class
+  label: a double of the first class of other saints
   row: 6
-  nature: sunday
+  nature: feast
   class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
+  commemoration: ordinary
   why: >-
-    a major Sunday of Advent, Lent or Passiontide; the occurrence rule gives
-    the named first-class Sundays precedence over every feast
-  locus: DA, Titulus II
-- id: row-7-duplex-ii-lord
+    The Kalendarium gives this feast the grade duplex I classis. The rank of
+    person places it among double of the first classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-ii-lord
   grade: Double of the second class
-  label: a duplex II classis feast of the Lord
+  label: a double of the second class of the Lord
   of_the_lord: true
-  row: 7
-  nature: feast
-  class: II
-  commemoration: ordinary
-  why: a duplex II classis feast of the Lord
-  locus: DA, Titulus II
-- id: row-8-duplex-ii-bvm
-  grade: Double of the second class
-  label: a duplex II classis feast of the Blessed Virgin Mary
-  row: 8
-  nature: feast
-  class: II
-  commemoration: ordinary
-  why: a duplex II classis feast of the Blessed Virgin Mary
-  locus: DA, Titulus II
-- id: row-9-duplex-ii-angels-apostles
-  grade: Double of the second class
-  label: >-
-    a duplex II classis feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  row: 9
-  nature: feast
-  class: II
-  commemoration: ordinary
-  why: >-
-    a duplex II classis feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  locus: DA, Titulus II
-- id: row-10-duplex-ii-other
-  grade: Double of the second class
-  label: a duplex II classis feast of other saints
   row: 10
   nature: feast
-  class: II
-  commemoration: ordinary
-  why: a duplex II classis feast not of the Lord, BVM, Angels, Apostles or Evangelists
-  locus: DA, Titulus II
-- id: row-11-duplex-majus-lord
-  grade: Greater double
-  label: a duplex majus feast of the Lord
-  of_the_lord: true
-  row: 11
-  nature: feast
-  class: II
-  commemoration: ordinary
-  why: a duplex majus feast of the Lord
-  locus: DA, Titulus II
-- id: row-12-duplex-majus-bvm
-  grade: Greater double
-  label: a duplex majus feast of the Blessed Virgin Mary
-  row: 12
-  nature: feast
-  class: II
-  commemoration: ordinary
-  why: a duplex majus feast of the Blessed Virgin Mary
-  locus: DA, Titulus II
-- id: row-13-duplex-majus-angels-apostles
-  grade: Greater double
-  label: >-
-    a duplex majus feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  row: 13
-  nature: feast
-  class: II
+  class: I
   commemoration: ordinary
   why: >-
-    a duplex majus feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  locus: DA, Titulus II
-- id: row-14-duplex-majus-other
-  grade: Greater double
-  label: a duplex majus feast of other saints
-  row: 14
+    The Kalendarium gives this feast the grade duplex II classis. The rank of
+    person places it among double of the second classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-ii-bvm
+  grade: Double of the second class
+  label: a double of the second class of the Blessed Virgin Mary
+  row: 11
   nature: feast
-  class: II
+  class: I
   commemoration: ordinary
-  why: a duplex majus feast not of the Lord, BVM, Angels, Apostles or Evangelists
-  locus: DA, Titulus II
-- id: row-15-duplex-minus-lord
-  grade: Lesser double
-  label: a duplex minus feast of the Lord
+  why: >-
+    The Kalendarium gives this feast the grade duplex II classis. The rank of
+    person places it among double of the second classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-ii-apostles
+  grade: Double of the second class
+  label: a double of the second class of the Angels, John the Baptist, Joseph or the Apostles
+  row: 12
+  nature: feast
+  class: I
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex II classis. The rank of
+    person places it among double of the second classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-ii-other
+  grade: Double of the second class
+  label: a double of the second class of other saints
+  row: 13
+  nature: feast
+  class: I
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex II classis. The rank of
+    person places it among double of the second classs.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-majus-lord
+  grade: Greater double
+  label: a greater double of the Lord
   of_the_lord: true
   row: 15
   nature: feast
   class: III
   commemoration: ordinary
-  why: a duplex minus feast of the Lord
-  locus: DA, Titulus II
-- id: row-16-duplex-minus-bvm
-  grade: Lesser double
-  label: a duplex minus feast of the Blessed Virgin Mary
-  row: 16
-  nature: feast
-  class: III
-  commemoration: ordinary
-  why: a duplex minus feast of the Blessed Virgin Mary
-  locus: DA, Titulus II
-- id: row-17-duplex-minus-angels-apostles
-  grade: Lesser double
-  label: >-
-    a duplex minus feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  row: 17
-  nature: feast
-  class: III
-  commemoration: ordinary
   why: >-
-    a duplex minus feast of the Angels, St John Baptist, St Joseph, or the
-    Apostles and Evangelists
-  locus: DA, Titulus II
-- id: row-18-duplex-minus-other
-  grade: Lesser double
-  label: a duplex minus feast of other saints
-  row: 18
-  nature: feast
-  class: III
-  commemoration: ordinary
-  why: a duplex minus feast not of the Lord, BVM, Angels, Apostles or Evangelists
-  locus: DA, Titulus II
-- id: row-19-minor-sunday
-  grade: Minor Sunday
-  constitutes_the_day: true
-  label: a minor Sunday
-  de_tempore: true
+    The Kalendarium gives this feast the grade duplex majus. The rank of
+    person places it among greater doubles.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-majus-bvm
+  grade: Greater double
+  label: a greater double of the Blessed Virgin Mary
   row: 19
-  nature: sunday
+  nature: feast
   class: III
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
+  commemoration: ordinary
   why: >-
-    a Sunday not of Advent, Lent or Passiontide, semiduplex in grade. Its
-    commemoration is privileged under criterion (a)
-  locus: DA, Titulus II
-- id: row-20-privileged-feria
-  grade: Privileged feria
-  constitutes_the_day: true
-  label: a privileged feria or greater vigil
-  de_tempore: true
+    The Kalendarium gives this feast the grade duplex majus. The rank of
+    person places it among greater doubles.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-majus-apostles
+  grade: Greater double
+  label: a greater double of the Angels, John the Baptist, Joseph or the Apostles
   row: 20
-  nature: feria
+  nature: feast
   class: III
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
+  commemoration: ordinary
   why: >-
-    a semiduplex privileged feria of Lent or Advent (17-23 December), an Ember
-    Day, Ash Wednesday, or a greater vigil
-  locus: DA, Titulus II
-- id: row-21-semiduplex-lord-bvm
-  grade: Semidouble
-  label: >-
-    a semiduplex feast of the Lord, the Blessed Virgin Mary, the Angels, St
-    John Baptist, St Joseph, or the Apostles and Evangelists
+    The Kalendarium gives this feast the grade duplex majus. The rank of
+    person places it among greater doubles.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-majus-other
+  grade: Greater double
+  label: a greater double of other saints
   row: 21
   nature: feast
   class: III
   commemoration: ordinary
   why: >-
-    a semiduplex feast of the Lord, BVM, Angels, St John Baptist, St Joseph, or
-    the Apostles and Evangelists, ranked by personal dignity under criterion
-    (c)
-  locus: DA, Titulus II
-- id: row-22-semiduplex-other
-  grade: Semidouble
-  label: a semiduplex feast of other saints
+    The Kalendarium gives this feast the grade duplex majus. The rank of
+    person places it among greater doubles.
+  locus: >-
+    DA, Titulus II.1 a-c; the Kalendarium record
+- id: duplex-i-secondary
+  grade: Double of the first class
+  label: a secondary double of the first class
+  row: 9
+  nature: feast
+  class: I
+  commemoration: ordinary
+  why: >-
+    The Precious Blood is the one secondary feast of this grade. It yields to
+    the octave day of Corpus Christi.
+  locus: >-
+    DA, Titulus II.1 b; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12; Catholic Directory for Scotland 1943, 1-3 July
+- id: duplex-ii-secondary
+  grade: Double of the second class
+  label: a secondary double of the second class
+  row: 14
+  nature: feast
+  class: I
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex II classis, and the 1942
+    tables list it among the secondary feasts.
+  locus: >-
+    DA, Titulus II.1 b; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: duplex-majus-secondary
+  grade: Greater double
+  label: a secondary greater double
   row: 22
   nature: feast
   class: III
   commemoration: ordinary
-  why: a semiduplex feast not of the Lord, BVM, Angels, Apostles or Evangelists
-  locus: DA, Titulus II
-- id: row-21-free-weekday-within-privileged-octave
-  grade: Semidouble
-  label: weekday within a privileged octave of the Lord
+  why: >-
+    The Kalendarium gives this feast the grade duplex majus, and the 1942
+    tables list it among the secondary feasts.
+  locus: >-
+    DA, Titulus II.1 b; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: second-class-sunday
+  grade: Semidouble Sunday of the second class
   constitutes_the_day: true
-  de_tempore: true
+  label: a second-class Sunday
+  row: 7
+  nature: sunday
+  class: II
+  commemoration: privileged
+  why: >-
+    A Sunday of the second class yields only to a double of the first class.
+  locus: >-
+    DA, Titulus III.1; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: octave-day-second-order
+  grade: Greater double, octave day of the second order
+  constitutes_the_day: true
+  label: the octave day of the Epiphany or of Corpus Christi
+  of_the_lord: true
+  row: 8
   nature: day-within-an-octave
-  row: 21
-  class: III
-  commemoration: privileged
-  why: The weekday within this octave is semidouble and takes the feast Mass. This rule applies on days free of another Office.
-  locus: Bonn PDF 519–522, 527–529, Proprium de Tempore
-- id: row-23-simplex-feast
-  grade: Simple
-  label: a simplex feast or common vigil
-  row: 23
-  nature: feast
-  class: IV
-  commemoration: ordinary
-  why: a simplex feast or common vigil
-  locus: DA, Titulus II
-- id: row-23-common-vigil
-  grade: Simple vigil
-  constitutes_the_day: true
-  label: the common vigil of an Apostle
-  row: 23
-  nature: vigil
-  class: IV
-  commemoration: ordinary
-  locus: Bonn PDF 652–653, 967–968
-  why: >-
-    The Vigil has its own Mass. When it falls in Lent, the conventual Mass is
-    of the feria or an occurring feast; the private Vigil Mass is permitted
-    except on Ash Wednesday.
-- id: row-24-simplex-feria
-  grade: Simple feria
-  constitutes_the_day: true
-  label: a simplex feria
-  de_tempore: true
-  row: 24
-  nature: feria
-  class: IV
-  commemoration: none
-  commemoration_locus: DA, Titulus VI
-  why: a simplex feria, every feria not named above
-  locus: DA, Titulus II
-- id: row-25-our-lady-on-saturday
-  grade: Office of Our Lady on Saturday
-  constitutes_the_day: true
-  label: the Office of Our Lady on Saturday
-  row: 25
-  nature: office
-  class: IV
+  class: II
   commemoration: ordinary
   why: >-
-    the Office of Our Lady on Saturday, kept on a Saturday that carries a
-    simplex feria. An occurring double or semidouble, octave, vigil, Lenten
-    or Ember feria, or anticipated Sunday displaces the Saturday Office.
-  locus: DA, Titulus II; the pre-1955 Breviary rubrics
-- id: row-2-vigil
-  grade: Privileged vigil
+    The octave day of a feast of the Lord keeps its Office on a lesser Sunday.
+    In the second order it also excludes every feast below a primary double of
+    the first class.
+  locus: >-
+    DA, Titulus III.2; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12; Catholic Directory for Scotland 1943, 1 July
+- id: octave-day-third-order
+  grade: Greater double, octave day of the third order
   constitutes_the_day: true
-  label: a privileged vigil of a duplex I classis feast of the Lord
-  de_tempore: true
-  row: 2
-  nature: vigil
-  class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
-  why: >-
-    the vigil of the Nativity or of Pentecost, a privileged vigil at duplex I
-    classis
-  locus: DA, Titulus II
-- id: row-2-octave-day
-  grade: Day of a privileged octave
-  constitutes_the_day: true
-  label: a day within the privileged octave of Easter or Pentecost, or an octave day
-  de_tempore: true
-  row: 2
-  nature: day-within-an-octave
-  class: I
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
-  why: >-
-    a day within the privileged octave of Easter or Pentecost, or the octave
-    day of Easter (Low Sunday), which share the grade of the feast
-  locus: DA, Titulus II
-- id: row-20-vigil
-  grade: Semidouble vigil
-  constitutes_the_day: true
-  label: a greater vigil
-  de_tempore: true
-  row: 20
-  nature: vigil
-  class: III
-  commemoration: ordinary
-  why: >-
-    a greater vigil — the Ascension, the Assumption, St John Baptist, or Ss
-    Peter and Paul — semiduplex in grade
-  locus: DA, Titulus II
-- id: row-15-christmas-octave
-  grade: Within the octave of Christmas
-  constitutes_the_day: true
-  label: a day within the octave of the Nativity
-  de_tempore: true
+  label: the octave day of the Ascension or of the Sacred Heart
+  of_the_lord: true
   row: 15
   nature: day-within-an-octave
   class: III
-  commemoration: privileged
-  commemoration_locus: DA, Titulus VI
+  commemoration: ordinary
   why: >-
-    a day within the octave of the Nativity that carries no feast of its own,
-    duplex in grade
-  locus: DA, Titulus II
+    The octave day of a feast of the Lord yields to a double of the first or
+    second class.
+  locus: >-
+    DA, Titulus III.2; Desclée, Breviarium Romanum, Pars Verna (approved
+    1942), PDF 9-12
+- id: lesser-sunday
+  grade: Semidouble Sunday
+  constitutes_the_day: true
+  label: a lesser Sunday
+  row: 16
+  nature: sunday
+  class: III
+  commemoration: privileged
+  why: >-
+    A lesser Sunday yields to a feast of the Lord, a double of the first or
+    second class, and the octave day of a feast of the Lord. It yields to
+    nothing else.
+  locus: >-
+    DA, Titulus III.2 and X.1 (AAS 3, 1911, pp. 643 and 647)
+- id: vigil-epiphany
+  grade: Semidouble vigil
+  constitutes_the_day: true
+  label: the Vigil of the Epiphany
+  row: 16
+  nature: vigil
+  class: III
+  commemoration: ordinary
+  why: >-
+    The Vigil of the Epiphany has the rank of a lesser Sunday.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    PDF 26 and 150; ADA, Titulus IV.1
+- id: within-octave-second-order
+  grade: Semidouble, within an octave of the second order
+  constitutes_the_day: true
+  label: a day within the octave of the Epiphany or of Corpus Christi
+  row: 17
+  nature: day-within-an-octave
+  class: III
+  commemoration: ordinary
+  why: >-
+    These days yield only to a double of the first or second class, and to a
+    Sunday.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    General Rubrics III.2, PDF 37
+- id: octave-day-common
+  grade: Greater double, octave day
+  label: the octave day of a common octave
+  row: 18
+  nature: day-within-an-octave
+  class: III
+  commemoration: ordinary
+  why: >-
+    The octave day is a greater double. It keeps its Mass on an Ember Day.
+  locus: >-
+    DA, Titulus II; Bonn PDF 605 (15 December), 785-787 and 948
+- id: duplex
+  grade: Double
+  label: a double
+  row: 23
+  nature: feast
+  class: III
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade duplex.
+  locus: >-
+    DA, Titulus II.1 a; the Kalendarium record
+- id: semiduplex
+  grade: Semidouble
+  label: a semidouble
+  row: 24
+  nature: feast
+  class: III
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade semiduplex.
+  locus: >-
+    DA, Titulus II.1 a; the Kalendarium record
+- id: greater-feria
+  grade: Greater feria
+  constitutes_the_day: true
+  label: a feria of Lent or Passion week, an Ember Day, or Rogation Monday
+  row: 25
+  nature: feria
+  class: IV
+  commemoration: ordinary
+  why: >-
+    A greater feria has its own Mass. It yields to a double or a semidouble
+    and is always commemorated. Private Masses may then be of the feast or of
+    the feria.
+  locus: >-
+    DA, Titulus X.2 (AAS 3, 1911, pp. 647-648); Desclée, Breviarium Romanum,
+    Pars Verna (approved 1942), PDF 9-12
+- id: within-octave-third-order
+  grade: Semidouble, within an octave of the third order
+  constitutes_the_day: true
+  label: a day within the octave of the Nativity, the Ascension or the Sacred Heart
+  row: 26
+  nature: day-within-an-octave
+  class: IV
+  commemoration: ordinary
+  why: >-
+    These days yield to every double and semidouble and are commemorated.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12;
+    Catholic Directory for Scotland 1951, May and June
+- id: common-vigil
+  grade: Simple vigil
+  label: a common vigil
+  row: 28
+  nature: vigil
+  class: IV
+  commemoration: ordinary
+  why: >-
+    A common vigil yields to a double or a semidouble. Private Masses may then
+    be of the feast or of the vigil. Within a common octave the Mass is of the
+    vigil.
+  locus: >-
+    DA, Titulus X.2; Bonn General Rubrics III.2-3, PDF 37
+- id: within-octave-common
+  grade: Semidouble, within a common octave
+  label: a day within a common octave
+  row: 27
+  nature: day-within-an-octave
+  class: IV
+  commemoration: ordinary
+  why: >-
+    These days yield to every double and semidouble and are commemorated.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    General Rubrics III.2, PDF 37
+- id: octave-day-simple
+  grade: Simple
+  constitutes_the_day: true
+  label: a simple octave day
+  row: 29
+  nature: day-within-an-octave
+  class: IV
+  commemoration: ordinary
+  why: >-
+    A simple octave day has only its own day.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12; Bonn
+    PDF 26, 32 and 150
+- id: our-lady-on-saturday
+  grade: Office of Our Lady on Saturday
+  constitutes_the_day: true
+  label: the Office of Our Lady on Saturday
+  row: 30
+  nature: office
+  class: IV
+  commemoration: none
+  why: >-
+    The Office is of Our Lady on a Saturday with no double, semidouble,
+    octave, vigil, Lenten or Ember feria, or anticipated Sunday. A simple
+    feast is commemorated.
+  locus: >-
+    Bonn General Rubrics IV.1, PDF 37
+- id: simplex
+  grade: Simple
+  label: a simple feast
+  row: 31
+  nature: feast
+  class: IV
+  commemoration: ordinary
+  why: >-
+    The Kalendarium gives this feast the grade simplex.
+  locus: >-
+    DA, Titulus II.1 a; the Kalendarium record
+- id: advent-feria
+  grade: Greater feria
+  constitutes_the_day: true
+  label: a feria of Advent
+  row: 32
+  nature: feria
+  class: IV
+  commemoration: ordinary
+  why: >-
+    A feria of Advent yields to every feast and is always commemorated.
+  locus: >-
+    Desclée, Breviarium Romanum, Pars Verna (approved 1942), PDF 9-12
+- id: simple-feria
+  grade: Simple feria
+  constitutes_the_day: true
+  label: a feria
+  row: 33
+  nature: feria
+  class: IV
+  commemoration: none
+  why: >-
+    A feria outside Advent and Lent yields to everything and is not
+    commemorated.
+  locus: >-
+    DA, Titulus II; Bonn General Rubrics III, PDF 37
+- id: apostle-companion
+  grade: Commemoration
+  label: the commemoration of the other Apostle
+  row: 22
+  nature: commemoration
+  class: III
+  commemoration: ordinary
+  competes: false
+  why: >-
+    Peter is commemorated in the feasts of Paul, and Paul in those of Peter,
+    before every other commemoration.
+  locus: >-
+    Bonn PDF 611-613, 623-625, 651, 770 and 822-824
+- id: displaced-sunday
+  grade: Semidouble Sunday
+  label: the Sunday whose place a feast of the Lord takes
+  row: 16
+  nature: sunday
+  class: III
+  commemoration: privileged
+  competes: false
+  why: >-
+    The Holy Family or the Trinity has the Office and Mass of this Sunday. The
+    Sunday is commemorated. Its Mass is said on ferias of the week.
+  locus: Bonn PDF 161, 165 and 513-516; Catholic Directory for Scotland 1951, 7 and 8 January, 20 May
 - id: calendar-commemoration
   label: a commemoration inscribed in the calendar
   row: null
@@ -672,92 +898,38 @@ bases:
 
 # ---------------------------------------------------------------------------
 # Assignment. Ordered; the first rule whose predicate matches a mass wins.
-# The pre-1955 calendar has 484 unstated base masses among the 489 masses its
-# effective projection serves. Their source is the 1962 typical
-# edition via the recension projection. The 1962 rank (I, II, III, Comm.) is
-# the only grade information the mass index carries, and it is an
-# APPROXIMATION of the pre-1955 grade:
-#   1962 I   -> duplex I classis (rows 2-5)
-#   1962 II  -> duplex II classis (rows 7-10)
-#   1962 III -> semiduplex (rows 21-22) or simplex (row 23)
-#   1962 Comm. -> commemoration
-# The personal dignity sub-row is read from the `kind` field where the mass
-# index carries one: christological -> of the Lord, marian -> of the BVM,
-# sanctoral -> of other saints (with Apostles etc. not distinguished).
+# The feasts and commemorations of the Kalendarium record come first and are
+# built from it by `tools/calendar-rubrics`. The rules here place the temporal
+# cycle, the vigils and the octaves. A dated Mass that neither names is an
+# error, so a 1962 class can never stand in for an older grade.
 # ---------------------------------------------------------------------------
 assignment:
-- {basis: row-18-duplex-minus-other, native_grade: true, keys: [s-birgittae-viduae], note: 'Bonn PDF 34 and 908, October 8, Birgitta, duplex.'}
-- {basis: row-23-simplex-feast, native_grade: true, keys: [comm-s-praxedis-virginis], note: 'Bonn PDF 32 and 804, July 21, Praxedes, simplex.'}
-- {basis: row-23-common-vigil, native_grade: true, keys: [vigil-saint-matthias], note: 'Bonn PDF 27 and 652–653. The common Vigil of Matthias is inscribed February 23 or 24, with anticipation and seasonal execution rules.'}
-- {basis: row-18-duplex-minus-other, native_grade: true, keys: [s-petri-damiani-episcopi-confessoris-ecclesiae], note: 'Bonn PDF 27 and 652, February 23, Peter Damian, duplex.'}
-- {basis: row-18-duplex-minus-other, native_grade: true, keys: [s-romualdi-abbatis, s-scholasticae-virginis, s-gabrielis-a-virgine-perdolente-confessoris], note: 'Bonn PDF 27, February 7, 10 and 27, duplex.'}
-- {basis: row-12-duplex-majus-bvm, native_grade: true, keys: [apparitione-beatae-mariae-virginis-immaculatae], note: 'Bonn PDF 27, February 11, the Apparition of the Immaculate Virgin, duplex majus.'}
-- {basis: row-13-duplex-majus-angels-apostles, native_grade: true, keys: [cathedrae-s-petri-apostoli, s-gabrielis-archangeli], note: 'Bonn PDF 27–28, the Chair of St Peter at Antioch on February 22 and the Archangel Gabriel on March 24, duplex majus.'}
-- {basis: row-14-duplex-majus-other, native_grade: true, keys: [s-benedicti-abbatis], note: 'Bonn PDF 28, March 21, Benedict, duplex majus.'}
-- {basis: row-18-duplex-minus-other, native_grade: true, keys: [ss-perpetuae-felicitatis-martyrum, s-ioannis-damasceni-confessoris-ecclesiae-doctoris, s-isidori-episcopi-confessoris-ecclesiae-doctoris, s-vincentii-ferrerii-confessoris, s-leonis-i-papae-confessoris-ecclesiae], note: 'Bonn PDF 28–29, March 6 and 27 and April 4, 5 and 11, duplex.'}
-- {basis: row-22-semiduplex-other, native_grade: true, keys: [s-ioannis-capistrano-confessoris, s-hermenegildi-martyris], note: 'Bonn PDF 28–29, March 28 and April 13, semiduplex.'}
-- {basis: row-23-simplex-feast, native_grade: true, keys: [comm-s-valentini-presbyteri-martyris, comm-s-aniceti-papae-martyris], note: 'Bonn PDF 27 and 29, February 14 and April 17, simplex.'}
-- {basis: row-4-duplex-i-angels-apostles, native_grade: true, keys: [s-ioseph-sponsi-beatae-mariae-virginis], note: 'Bonn PDF 28 and 669, March 19, St Joseph, duplex I classis.'}
-- {basis: row-3-duplex-i-bvm, native_grade: true, keys: [annuntiatio-beatae-mariae-virginis], note: 'Bonn PDF 28 and 675, March 25, Annunciation, duplex I classis.'}
-- {basis: row-9-duplex-ii-angels-apostles, native_grade: true, keys: [s-matthiae-apostoli], note: 'Bonn PDF 27 and 653, February 24 (25 in a leap year), Matthias, duplex II classis.'}
-- {basis: row-18-duplex-minus-other, keys: [s-angelae-mericiae-virginis, s-ioannis-mariae-vianney-confessoris], note: 'Bonn c. 1954, PDF 732 and 837, prints Duplex on Angela Merici (31 May) and John Mary Vianney (9 August). Their placement and grade belong to this witness.'}
-- {basis: row-22-semiduplex-other, keys: [comm-ss-cyriaci-largi-smaragdi-martyrum], note: 'Bonn c. 1954, PDF 836, prints Semiduplex for the three martyrs on 8 August. The same opening describes the separate Saturday conditions for the Vigil of Lawrence.'}
-# --- the five masses the pre-1955 calendar states explicitly ---
-- {basis: row-1-triduum, keys: [mass-of-the-lords-supper, good-friday, easter-vigil], note: 'the pre-1955 Triduum services, the highest liturgical days'}
-- {basis: alternative-formulary, keys: [blessing-of-palms], note: 'the pre-1955 blessing of palms is a service of fourteen units the 1962 book does not print; it precedes the Palm Sunday Mass and is not a competitor for the day'}
-- {basis: alternative-formulary, keys: [mass-of-the-first-sunday-after-pentecost], note: 'the Missal''s own formulary for the first Sunday after Pentecost, whose slot Trinity Sunday occupies'}
-- {basis: alternative-formulary, keys: [mass-of-the-first-sunday-after-epiphany], note: 'the Missal''s own formulary for the first Sunday after the Epiphany, whose slot the Holy Family occupies'}
-- {basis: additional-mass, keys: [rogation-mass], note: 'the Rogation Mass is a further Mass appointed on the day, not a competitor for it'}
-# --- temporal masses: duplex I classis of the Lord ---
-- {basis: row-2-duplex-i-lord, keys: [easter-sunday, pentecost], note: 'Easter and Pentecost, duplex I classis with privileged octaves'}
-- {basis: row-2-duplex-i-lord, keys: [nativitate-domini-octave], note: 'the Nativity of the Lord, duplex I classis with a privileged octave'}
-- {basis: row-2-duplex-i-lord, keys: [epiphania-domini, ascension, trinity, corpus-christi, sacred-heart, christ-the-king], note: 'duplex I classis feasts of the Lord named in the calendar'}
-- {basis: row-2-duplex-i-lord, keys: [pretiosissimi-sanguinis-domini-nostri-iesu-christi], note: 'the Precious Blood, duplex I classis of the Lord'}
-- {basis: row-2-vigil, keys: [vigil-nativity-lord, vigil-of-pentecost], note: 'the privileged vigils of the Nativity and Pentecost'}
-- {basis: row-2-octave-day, keys: [low-sunday], note: 'Low Sunday, the octave day of Easter, duplex I classis'}
-- {basis: row-2-octave-day, keys: [easter-monday, easter-tuesday, easter-wednesday, easter-thursday, easter-friday, easter-saturday, pentecost-monday, pentecost-tuesday, pentecost-ember-wednesday, pentecost-thursday, pentecost-ember-friday, pentecost-ember-saturday], note: 'days within the privileged octaves of Easter and Pentecost'}
-# --- temporal masses: duplex I classis of other saints ---
-- {basis: row-5-duplex-i-other, keys: [omnium-sanctorum, commemoratione-omnium-fidelium-defunctorum], note: 'All Saints and All Souls, duplex I classis feasts not of the Lord, BVM, Angels or Apostles'}
-# --- temporal masses: major Sundays ---
-- {basis: row-6-major-sunday, keys: [advent-1, advent-2, advent-3, advent-4, lent-1, lent-2, lent-3, lent-4, passion-sunday, palm-sunday], note: 'the Sundays of Advent, Lent and Passiontide, semiduplex privileged'}
-# --- temporal masses: privileged ferias ---
-- {basis: row-20-privileged-feria, keys: [ash-wednesday, holy-monday, holy-tuesday, holy-wednesday], note: 'Ash Wednesday and the ferias of Holy Week (Monday to Wednesday), semiduplex privileged ferias'}
-- {basis: row-20-privileged-feria, key_matches: '(^advent-ember-|^september-ember-|^lent-\d+-ember-)'}
-- {basis: row-20-privileged-feria, key_matches: '^(thursday|friday|saturday)-after-ash-wednesday$'}
-- {basis: row-20-privileged-feria, key_matches: '^(lent-\d+|passion)-(monday|tuesday|wednesday|thursday|friday|saturday)$'}
-# --- temporal masses: greater vigils ---
-- {basis: row-20-vigil, keys: [vigil-of-the-ascension, vigil-assumption, vigil-nativity-saint-john-baptist, vigil-saints-peter-paul], note: 'the greater vigils, semiduplex in grade'}
-# --- temporal masses: duplex II classis ---
-- {basis: row-7-duplex-ii-lord, keys: [holy-family, most-holy-name-of-jesus], note: 'duplex II classis feasts of the Lord, assigned to the Sunday they occupy'}
-- {basis: row-8-duplex-ii-bvm, keys: [purificatione-beatae-mariae-virginis], note: 'the Purification, treated as a feast of the Lord in the Missal''s own rubric, here classified as duplex II classis of the BVM; the pre-1955 book heads it with the Purification of the BVM'}
-# --- temporal masses: minor Sundays ---
-- {basis: row-19-minor-sunday, keys: [sunday-within-octave-of-nativity, last-sunday-after-pentecost]}
-- {basis: row-19-minor-sunday, key_matches: '^(epiphany|easter|pentecost|resumed-epiphany)-\d+$'}
-- {basis: row-19-minor-sunday, keys: [septuagesima, sexagesima, quinquagesima, sunday-after-ascension]}
-# --- temporal masses: days within the Christmas octave ---
-- {basis: row-15-christmas-octave, keys: [fifth-day-within-octave, sixth-day-within-octave, seventh-day-within-octave], note: 'days within the octave of the Nativity that carry no feast of their own'}
-# --- temporal masses: simplex vigil ---
-- {basis: row-23-simplex-feast, keys: [vigil-saint-lawrence], note: 'the common vigil of St Lawrence, simplex in grade'}
-- {basis: row-23-simplex-feast, keys: [octave-saint-stephen, octave-saint-john, octave-holy-innocents], note: 'Bonn PDF 26 and 150: the three January octave days are simplex and yield to the Holy Name.'}
-- {basis: row-20-vigil, keys: [vigil-epiphany], note: 'Bonn PDF 26 and 150: the semidouble Vigil of Epiphany, with the commemoration of Telesphorus.'}
-- {basis: row-7-duplex-ii-lord, keys: [invention-holy-cross], note: 'Bonn PDF 706. Finding of the Cross, duplex II classis on May 3.'}
-- {basis: row-9-duplex-ii-angels-apostles, keys: [ss-philippi-iacobi-apostolorum], note: 'Bonn PDF 701. Philip and James, duplex II classis on May 1.'}
-- {basis: row-13-duplex-majus-angels-apostles, keys: [apparition-saint-michael], note: 'Bonn PDF 712. Apparition of Michael, duplex majus on May 8.'}
-# --- the one movable commemoration this calendar inscribes ---
-- {basis: calendar-commemoration, keys: [comm-septem-dolorum-beatae-mariae-virginis], note: 'the Commemoration of the Seven Sorrows, inscribed as a commemoration on the Friday after Passion Sunday'}
-# --- dated sanctorale: commemoration ---
-- {basis: calendar-commemoration, dated: true, rank: Comm.}
-# --- dated sanctorale: duplex I classis ---
-- {basis: row-2-duplex-i-lord, dated: true, rank: I, kind: christological, note: 'duplex I classis feasts of the Lord, mapped from 1962 class I'}
-- {basis: row-3-duplex-i-bvm, dated: true, rank: I, kind: marian, note: 'duplex I classis feasts of the BVM, mapped from 1962 class I'}
-- {basis: row-4-duplex-i-angels-apostles, dated: true, rank: I, kind: sanctoral, note: 'duplex I classis feasts of Apostles etc., mapped from 1962 class I; the mass index does not distinguish Apostles from other saints, so all sanctoral class I feasts are placed at row 4 as an approximation'}
-# --- dated sanctorale: duplex II classis ---
-- {basis: row-7-duplex-ii-lord, dated: true, rank: II, kind: christological, note: 'duplex II classis feasts of the Lord, mapped from 1962 class II'}
-- {basis: row-8-duplex-ii-bvm, dated: true, rank: II, kind: marian, note: 'duplex II classis feasts of the BVM, mapped from 1962 class II'}
-- {basis: row-10-duplex-ii-other, dated: true, rank: II, note: 'duplex II classis feasts of other saints, mapped from 1962 class II'}
-# --- dated sanctorale: semiduplex (from 1962 class III) ---
-- {basis: row-21-semiduplex-lord-bvm, dated: true, rank: III, kind: marian, note: 'semiduplex feasts of the BVM, mapped from 1962 class III'}
-- {basis: row-22-semiduplex-other, dated: true, rank: III, note: 'semiduplex feasts of other saints, mapped from 1962 class III; some may be simplex in the pre-1955 system, but the mass index does not distinguish them'}
+- {basis: triduum, keys: [mass-of-the-lords-supper, good-friday, easter-vigil]}
+- {basis: first-class-sunday, keys: [advent-1, lent-1, lent-2, lent-3, lent-4, passion-sunday]}
+- {basis: palm-sunday, keys: [palm-sunday]}
+- {basis: easter-pentecost, keys: [easter-sunday, easter-monday, easter-tuesday, pentecost, pentecost-monday, pentecost-tuesday]}
+- {basis: easter-pentecost-octave, keys: [easter-wednesday, easter-thursday, easter-friday, easter-saturday, pentecost-ember-wednesday, pentecost-thursday, pentecost-ember-friday, pentecost-ember-saturday]}
+- {basis: low-sunday, keys: [low-sunday]}
+- {basis: privileged-feria, keys: [ash-wednesday, holy-monday, holy-tuesday, holy-wednesday]}
+- {basis: vigil-nativity, keys: [vigil-nativity-lord]}
+- {basis: vigil-pentecost, keys: [vigil-of-pentecost]}
+- {basis: duplex-i-lord, keys: [epiphania-domini, ascension, trinity, corpus-christi, sacred-heart]}
+- {basis: second-class-sunday, keys: [advent-2, advent-3, advent-4, septuagesima, sexagesima, quinquagesima]}
+- {basis: octave-day-second-order, keys: [commemoratione-baptismatis-domini-nostri-iesu-christi, octave-day-corpus-christi], note: 'The octave day of the Epiphany keeps its inherited key; its name and grade are set in propers.yaml.'}
+- {basis: octave-day-third-order, keys: [octave-day-ascension, octave-day-sacred-heart]}
+- {basis: lesser-sunday, keys: [sunday-within-octave-of-nativity, sunday-after-ascension, last-sunday-after-pentecost]}
+- {basis: lesser-sunday, key_matches: '^(epiphany|easter|pentecost|resumed-epiphany)-\d+$'}
+- {basis: vigil-epiphany, keys: [vigil-epiphany]}
+- {basis: within-octave-second-order, keys: [within-octave-epiphany, within-octave-corpus-christi]}
+- {basis: octave-day-common, keys: [octave-day-solemnity-saint-joseph, octave-day-saint-john-baptist, octave-day-saints-peter-paul, octave-day-all-saints, octave-day-immaculate-conception]}
+- {basis: greater-feria, key_matches: '(^advent-ember-|^september-ember-|^lent-[1-4]-|^passion-(monday|tuesday|wednesday|thursday|friday|saturday)$|^(thursday|friday|saturday)-after-ash-wednesday$)'}
+- {basis: within-octave-third-order, keys: [within-octave-nativity, fifth-day-within-octave, sixth-day-within-octave, seventh-day-within-octave, within-octave-ascension, friday-after-octave-ascension, within-octave-sacred-heart]}
+- {basis: common-vigil, key_matches: '^vigil-(of-the-ascension|assumption|nativity-saint-john-baptist|saints-peter-paul|saint-matthias|saint-james|saint-lawrence|saint-bartholomew|saint-matthew|saints-simon-jude|all-saints|saint-andrew|immaculate-conception|saint-thomas)$'}
+- {basis: within-octave-common, keys: [within-octave-solemnity-saint-joseph, within-octave-saint-john-baptist, within-octave-saints-peter-paul, within-octave-assumption, within-octave-all-saints, within-octave-immaculate-conception]}
+- {basis: octave-day-simple, keys: [octave-saint-stephen, octave-saint-john, octave-holy-innocents, octave-day-saint-lawrence]}
+- {basis: displaced-sunday, keys: [mass-of-the-first-sunday-after-pentecost, mass-of-the-first-sunday-after-epiphany]}
+- {basis: alternative-formulary, keys: [blessing-of-palms], note: 'The blessing precedes the Palm Sunday Mass and does not compete for the day.'}
+- {basis: additional-mass, keys: [rogation-mass], note: 'The Rogation Mass is a further Mass appointed on the day, not a competitor for it.'}
 
 # ---------------------------------------------------------------------------
 # Implied days. The calendar index holds a formulary only where the Missal
@@ -765,119 +937,76 @@ assignment:
 # no mass key at all. These rules constitute that day from the season.
 # ---------------------------------------------------------------------------
 implied:
-- id: advent-feria-late
-  label: a feria of Advent from 17 to 23 December
+- id: advent-saturday-5-december
+  label: a Saturday of Advent with no other Office
   season: advent
-  from: 12-17
-  to: 12-23
-  weekday_only: true
-  basis: row-20-privileged-feria
+  from: 12-05
+  to: 12-05
+  weekday: saturday
+  basis: simple-feria
   certain: true
   note: >-
-    A semiduplex privileged feria of Advent. An Advent Ember Day falling in
-    this window is also a privileged feria, so the row holds either way.
-- id: advent-feria-early
-  label: a feria of Advent before 17 December
+    5 December is the only Saturday of Advent that the universal calendar
+    leaves without a double, a semidouble, an octave, a vigil or an Ember Day.
+    Bonn General Rubrics IV.2 (PDF 37) gives the principal Mass to Our Lady
+    there, with a commemoration of Advent. The feria is not commemorated by
+    this file on that day.
+- id: advent-feria
+  label: a feria of Advent
   season: advent
-  to: 12-16
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: advent-feria
   certain: true
   note: >-
-    A simplex feria of Advent before 17 December, which yields to any feast
-    and is commemorated if impeded.
-- id: christmas-octave-day
-  label: a day within the octave of the Nativity
-  season: christmastide
-  from: 12-26
-  to: 12-31
-  weekday_only: true
-  basis: row-15-christmas-octave
-  certain: true
+    A feria of Advent takes the Mass of the preceding Sunday and is always
+    commemorated when a feast occurs.
 - id: christmastide-feria
   label: a feria of Christmastide
   season: christmastide
   from: 01-02
   to: 01-05
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: simple-feria
   certain: true
 - id: epiphanytide-feria
   label: a feria after the Epiphany
   season: epiphanytide
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: simple-feria
   certain: true
-  note: >-
-    This ferial fallback does not yet reconstruct the privileged octave of
-    the Epiphany in the earlier book.
 - id: septuagesima-feria
   label: a feria of Septuagesima
   season: septuagesima
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: simple-feria
   certain: true
+- id: rogation-monday
+  label: Rogation Monday
+  season: paschaltide
+  weekday: monday
+  from_anchor: {anchor: easter, offset_days: 36}
+  to_anchor: {anchor: easter, offset_days: 36}
+  basis: greater-feria
+  certain: true
+  note: >-
+    Bonn PDF 37 and 477-478 keep Rogation Monday as a greater feria with the
+    Mass of the Litanies. The 1942 breviary tables, PDF 9, list it among the
+    greater ferias, so it is commemorated when a feast has the day.
 - id: paschaltide-feria
   label: a feria of Paschaltide
   season: paschaltide
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: simple-feria
   certain: true
-- id: september-feria
-  label: a feria after Pentecost, in September
-  season: after-pentecost
-  from: 09-01
-  to: 09-30
-  weekday_only: true
-  basis: row-24-simplex-feria
-  certain: true
-  note: >-
-    A September Ember Day is a privileged feria at row 20, but an implied rule
-    fires only where no candidate constitutes the day and none is temporal, so
-    a weekday this rule reaches is one the year file has already shown carries
-    no Ember Day.
-- id: free-weekday-within-corpus-christi-octave
-  label: a weekday within the octave of Corpus Christi
-  season: after-pentecost
-  weekday_only: true
-  from_anchor: {anchor: body_and_blood_thursday_form, offset_days: 1}
-  to_anchor: {anchor: body_and_blood_thursday_form, offset_days: 6}
-  basis: row-21-free-weekday-within-privileged-octave
-  certain: true
-  free_octave_mass:
-    key: corpus-christi
-    locus: Bonn PDF 519–522 (printed pp. 415–418)
-    why: >-
-      The Office is of the weekday within the octave of Corpus Christi.
-      The Mass is that of the feast, with the Creed and the Nativity Preface.
-      Lauda Sion may be omitted at the celebrant's discretion in a private
-      read Mass. The second orations are of Our Lady, and the third are
-      against persecutors of the Church or for the Pope, as printed on PDF 521–522.
-- id: free-weekday-within-sacred-heart-octave
-  label: a weekday within the octave of the Sacred Heart
-  season: after-pentecost
-  weekday_only: true
-  from_anchor: {anchor: body_and_blood_thursday_form, offset_days: 9}
-  to_anchor: {anchor: body_and_blood_thursday_form, offset_days: 14}
-  basis: row-21-free-weekday-within-privileged-octave
-  certain: true
-  free_octave_mass:
-    key: sacred-heart
-    locus: Bonn PDF 527–529 (printed pp. 423–425)
-    why: >-
-      The Office is of the weekday within the octave of the Sacred Heart.
-      The Mass is that of the feast, with the Creed and the proper Preface
-      of the Sacred Heart. The second orations are of Our Lady, and the third
-      are against persecutors of the Church or for the Pope, as directed on PDF 529.
 - id: after-pentecost-feria
   label: a feria after Pentecost
   season: after-pentecost
   weekday_only: true
-  basis: row-24-simplex-feria
+  basis: simple-feria
   certain: true
 saturday_office:
-  basis: row-25-our-lady-on-saturday
-  when_implied_basis: row-24-simplex-feria
+  basis: our-lady-on-saturday
+  when_implied_basis: simple-feria
   locus: the pre-1955 Breviary rubrics, De Sabbato
   latin: >-
     In sabbatis, in quibus occurrit Officium de feria simplici, fit de sancta
@@ -891,8 +1020,7 @@ saturday_office:
     locus: 1920 typical edition, Commune Sanctorum, Missae de S. Maria in sabbato
     why: >-
       The Mass agrees with the Office of the day, and the Office is of Our
-      Lady. This Saturday is not a simplex feria but the Office of Our Lady on
-      Saturday, one row above it.
+      Lady.
     printed: Commune Sanctorum, Missae de S. Maria in sabbato
     heading: >-
       Missae de S. Maria in sabbato, quae dici etiam possunt aliis diebus ut
@@ -902,8 +1030,8 @@ saturday_office:
       printed: Tempore Adventus
       season: advent
       note: >-
-        Never reached as the Mass of the day. Every Saturday of Advent is a
-        feria of row 24 or row 20, never of row 25.
+        Reached on Saturday 5 December. Every other Saturday of Advent has an
+        Office that impedes the Office of Our Lady.
     - mass: missa-de-s-maria-in-sabbato-2
       printed: A Nativitate Domini usque ad Purificationem
       from: 12-25
@@ -941,6 +1069,234 @@ mass_choices:
   - {id: feria, label: Private Mass of the Lenten feria, takes: occurring_feria, locus: 'Bonn PDF 652–653', why: 'When the Lenten feria has its own Mass, it may be chosen privately.'}
   - {id: vigil, label: Vigil of St Matthias, takes: mass, mass: vigil-saint-matthias, locus: 'Bonn PDF 652–653', why: 'A private Vigil Mass may be said. Outside Lent, when there is a feast, the Vigil is also sung in choir after None.'}
 
+- id: private-mass-feria-duplex-majus-bvm
+  what: A private Mass of the greater double of Our Lady or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: duplex-majus-bvm}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-feria-duplex-majus-apostles
+  what: A private Mass of the greater double or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: duplex-majus-apostles}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-feria-duplex-majus-other
+  what: A private Mass of the greater double or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: duplex-majus-other}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-feria-duplex-majus-secondary
+  what: A private Mass of the greater double or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: duplex-majus-secondary}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-feria-duplex
+  what: A private Mass of the double or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: duplex}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-feria-semiduplex
+  what: A private Mass of the semidouble or of the feria
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)
+  why: >-
+    On a feria of Lent or Passion week, an Ember Day or Rogation Monday that a
+    greater double, double or semidouble occupies, private Masses may be of
+    either. A collegiate church says both.
+  when: {winner_basis: semiduplex}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+- id: private-mass-vigil-saint-lawrence
+  what: A private Mass on the Vigil of Lawrence
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-saint-lawrence}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-lawrence, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-saint-bartholomew
+  what: A private Mass on the Vigil of Bartholomew
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-saint-bartholomew}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-bartholomew, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-saint-matthew
+  what: A private Mass on the Vigil of Matthew
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-saint-matthew}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-matthew, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-saints-peter-paul
+  what: A private Mass on the Vigil of Peter and Paul
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-saints-peter-paul, except_winners: [corpus-christi, sacred-heart, trinity, christ-the-king, octave-day-corpus-christi, within-octave-corpus-christi, within-octave-sacred-heart, octave-day-sacred-heart]}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saints-peter-paul, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-nativity-saint-john-baptist
+  what: A private Mass on the Vigil of the Nativity of John the Baptist
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-nativity-saint-john-baptist, except_winners: [corpus-christi, sacred-heart, trinity, christ-the-king, octave-day-corpus-christi, within-octave-corpus-christi, within-octave-sacred-heart, octave-day-sacred-heart]}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-nativity-saint-john-baptist, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-immaculate-conception
+  what: A private Mass on the Vigil of the Immaculate Conception
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-immaculate-conception}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-immaculate-conception, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-saint-thomas
+  what: A private Mass on the Vigil of Thomas
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-saint-thomas}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-thomas, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: private-mass-vigil-of-the-ascension
+  what: A private Mass on the Vigil of the Ascension
+  locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480
+  why: >-
+    When a greater double, double or semidouble occupies the vigil, private
+    Masses may be of the feast or of the vigil. On an Ember Day they may also
+    be of the vigil.
+  when: {with_candidate: vigil-of-the-ascension, except_winners: [ss-philippi-iacobi-apostolorum, invention-holy-cross]}
+  default: null
+  open_because: "The act leaves the choice to the priest, ad libitum."
+  among:
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-of-the-ascension, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+- id: ember-day-within-the-octave-of-the-immaculate-conception
+  what: A private Mass of the Ember Day or of the octave
+  locus: Bonn PDF 605 (14 December)
+  why: >-
+    When an Ember Day falls within the octave the conventual Mass is of the
+    feria with a commemoration of the octave. Private Masses may be of the
+    octave.
+  when: {winner_basis: greater-feria, with_candidate: within-octave-immaculate-conception}
+  default: null
+  open_because: The Missal allows both and orders neither for a private Mass.
+  among:
+  - {id: principal, label: Mass of the Ember Day, takes: principal_mass, locus: 'Bonn PDF 605', why: 'The one conventual Mass is of the feria.'}
+  - {id: octave, label: Mass of the octave, takes: mass, mass: within-octave-immaculate-conception, locus: 'Bonn PDF 605', why: 'A private Mass may be of the octave, with a commemoration of the feria.'}
+- id: first-sunday-after-epiphany-resumed
+  what: The Mass of the octave or of the displaced Sunday
+  locus: Bonn PDF 161; Catholic Directory for Scotland 1951, 8 January
+  why: >-
+    The Holy Family takes the Mass of the Sunday within the octave. The Missal
+    places the Sunday Mass on the next feria whose Office is of the octave.
+  when: {winner_basis: within-octave-second-order, with_candidate: mass-of-the-first-sunday-after-epiphany}
+  default: null
+  open_because: The Directory prints both Masses for this day.
+  among:
+  - {id: octave, label: Mass of the octave of the Epiphany, takes: principal_mass, locus: 'Catholic Directory for Scotland 1951, 8 January', why: 'The Office is of the octave. The Sunday is commemorated.'}
+  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The displaced Sunday Mass is resumed on this feria.'}
+- id: first-sunday-after-epiphany-on-19-january
+  what: The Mass of Our Lady on Saturday or of the displaced Sunday
+  locus: Bonn PDF 161; Catholic Directory for Scotland 1952, 19 January
+  why: >-
+    When 13 January is a Sunday, the octave day of the Epiphany takes it and
+    the Missal resumes the Sunday Mass on 19 January.
+  when: {winner_basis: our-lady-on-saturday, with_candidate: mass-of-the-first-sunday-after-epiphany}
+  default: null
+  open_because: The Directory prints both Masses for this day.
+  among:
+  - {id: saturday, label: Mass of Our Lady on Saturday, takes: principal_mass, locus: 'Catholic Directory for Scotland 1952, 19 January', why: 'The Office is of Our Lady. The Sunday is commemorated.'}
+  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The displaced Sunday Mass is resumed on 19 January.'}
+
 # ---------------------------------------------------------------------------
 # Decision three. What becomes of the day that lost.
 # ---------------------------------------------------------------------------
@@ -950,18 +1306,19 @@ impediment:
   outcomes: [omission, commemoration, transfer, reposition]
   outcomes_locus: DA, Titulus III
   transfer:
-    locus: DA, Titulus III
-    applies_to: first-class feasts in this model
+    locus: DA, Titulus III.3 (AAS 3, 1911, p. 643); ADA, Titulus IV.1 (AAS 5, 1913, pp. 461-462)
+    applies_to: doubles of the first and of the second class
     destination:
-      locus: DA, Titulus III
-      rule: the next following day free of a Sunday, the Epiphany Vigil, a first- or second-class double or another Office excluding the feast
-      computed_here: false
-      why_not: >-
-        The destination depends on the grade of every following day and on the
-        order in which several transferred feasts are placed. This repository
-        does not compute it, and a page that guessed it would be asserting an
-        Ordo result it has not checked. The entries below specify bounded
-        transfers in the universal calendar.
+      locus: ADA, Titulus IV.1 (AAS 5, 1913, pp. 461-462)
+      rule: >-
+        the next following day not held by a Sunday, the Vigil of the Epiphany,
+        a double of the first or second class, or an Office that excludes such a
+        feast
+      computed_here: true
+      # Rows 1 to 16: the Offices above, with the octave days of the Ascension
+      # and of the Sacred Heart and the greater doubles of the Lord.
+      blocked_rows_max: 16
+      max_search_days: 40
     proper_seats:
     - key: annuntiatio-beatae-mariae-virginis
       locus: DA, Titulus III
@@ -1004,7 +1361,7 @@ impediment:
         Bonn p. 669 substitutes its two Alleluias for the Gradual and Tract.
       witness_url: https://www.scottishcatholicarchives.org.uk/Portals/0/Scottish-Catholic-Directory/1950-1959/1951.pdf#page=34
     keeps_its_class:
-      locus: DA, Titulus III
+      locus: DA, Titulus III.3
   reposition:
     locus: DA, Titulus IV
     stated_only: true
@@ -1023,11 +1380,11 @@ impediment:
       An impeded Sunday is gone for that year. It is not moved forward, back,
       or into the following week.
   vigil_dropped:
-    locus: DA, Titulus III
+    locus: Bonn General Rubrics III.3, PDF 37
     gloss: >-
-      A vigil is dropped altogether if it falls on a Sunday or on a duplex I
-      classis feast, or if the feast it precedes is itself transferred or
-      reduced to a commemoration.
+      A common vigil never falls on a Sunday: it is kept on the Saturday before.
+      The calendar year files make that change. Under a primary first-class
+      double of the Lord nothing is done of a common vigil.
 
 # ---------------------------------------------------------------------------
 # Commemoration. The pre-1955 system has a richer commemoration apparatus
@@ -1043,34 +1400,26 @@ commemoration:
       conventual Mass, and at no other sung Mass. A sung parish Mass that is
       not a conventual Mass drops every ordinary commemoration.
   privileged:
-    locus: DA, Titulus VI
+    locus: ADA, Titulus IV.2; Bonn Additions V.1, PDF 54-55
     list:
     - {clause: a, what: of the Sunday}
-    - {clause: b, what: of a duplex I classis liturgical day}
-    - {clause: c, what: of the days within a privileged octave}
-    - {clause: d, what: of the privileged ferias of Advent, Lent and Passiontide}
-    - {clause: e, what: of the greater Litanies, in the Mass}
   ceilings:
-    locus: Legacy linearization's unverified count limits; not a transcription of Bonn Additions V
-    limitation: >-
-      These retained finding-aid limits do not implement the older Office-based
-      commemoration rules. The accepted Bonn witness's Additions V.1 admits the
-      Lauds commemorations with its own exceptions, requiring historical grade,
-      Office, octave and Mass-execution facts not supplied by inherited 1962
-      class labels. Removing the false absolute cap below does not establish
-      those missing facts or complete this admission approximation.
+    locus: Bonn Additions V.1, PDF 54-55; ADA, Titulus IV.2 (AAS 5, 1913, p. 462)
+    what: >-
+      The older books set no number. The Mass takes every commemoration made at
+      Lauds. Three exceptions follow, and the first two are applied here.
     rules:
-    - {clause: a, when_class: I, max: 1, privileged_only: true, what: 'On a duplex I classis day, one commemoration only and it must be privileged.'}
-    - {clause: b, when_class: II, when_nature: sunday, max: 1, privileged_only: false, second_class_feasts_only: true, displaced_by_privileged: true, what: 'On a duplex II classis Sunday, one commemoration only, of a duplex II classis feast; omitted if a privileged commemoration is due.'}
-    - {clause: c, when_class: II, max: 1, privileged_only: false, what: 'On any other duplex II classis day, exactly one commemoration, privileged or ordinary.'}
-    - {clause: d, when_class: [III, IV], max: 2, privileged_only: false, what: 'On a lower-grade day, two commemorations.'}
-    sung_non_conventual:
-      locus: DA, Titulus VI
-      max: 1
-      privileged_only: true
+    - {clause: a, when_class: I-solemn, max: 0, privileged_only: true, what: 'The Triduum, Palm Sunday, the Vigils of the Nativity and of Pentecost, and Sunday to Tuesday of Easter and Pentecost admit no commemoration.'}
+    - {clause: b, when_class: I-domini, max: 9, privileged_only: true, what: 'Under a primary first-class double of the Lord nothing is done of an occurring feast, vigil or common octave. The Sunday is commemorated.'}
+    - {clause: c, when_class: [I, II, III, IV], max: 9, privileged_only: false, what: 'On every other day each occurring Office is commemorated.'}
+    private_masses_only:
+      locus: Bonn Additions V.1, PDF 54-55
+      applied: false
       what: >-
-        A sung Mass that is not the conventual Mass admits one privileged
-        commemoration and no more.
+        On another double of the first class, a double, a semidouble or a common
+        octave day is commemorated only in private Masses. So is a simple feast
+        on a double of the second class. The commemoration is listed on those
+        days without this limit.
   rosary_private_mass:
     principal: beatae-mariae-virginis-a-rosario
     month_day: '10-07'
@@ -1116,13 +1465,14 @@ commemoration:
     locus: DA, Titulus VI
     list:
     - {clause: a, what: 'A feast or mystery of one divine Person excludes a commemoration of another feast or mystery of the same Person.', applied: false}
-    - {clause: b, what: 'The Sunday excludes a commemoration of a feast or mystery of the Lord, and conversely.', applied: true}
-    - {clause: c, what: 'A commemoration de Tempore excludes another de Tempore.', applied: true}
+    - {clause: b, what: 'The Sunday excludes a commemoration of a feast or mystery of the Lord, and conversely.', applied: false}
+    - {clause: c, what: 'A commemoration de Tempore excludes another de Tempore.', applied: false}
     - {clause: d, what: 'A feast of Our Lady or of a saint excludes another commemoration asking the same intercession.', applied: false}
     not_applied_note: >-
-      Clauses a and d turn on the identity of a divine Person or of a saint,
-      which this file cannot read off a mass key. They are stated at the step
-      where they would apply and are never applied.
+      Clauses b and c belong to the 1960 code. The older calendar commemorates
+      the Sunday in a feast of the Lord and an octave in a Sunday Mass. Clauses
+      a and d turn on the identity of a divine Person or of a saint, which this
+      file cannot read off a mass key.
   inseparable:
     locus: DA, Titulus VI
     what: >-
@@ -1195,7 +1545,7 @@ orations:
       Added after the last postcommunion in Masses of the ferias of Lent and
       Passiontide, the Sacred Triduum excepted; under its own conclusion; said
       even when three postcommunions have preceded.
-    applies_when_winner_basis: [row-20-privileged-feria]
+    applies_when_winner_basis: [privileged-feria, greater-feria]
   imposed_prayer:
     locus: 1920 typical edition, Rubricae generales, De Orationibus
     applied: false
@@ -1209,6 +1559,50 @@ orations:
       The scoped optional additions described in additional_orations_limit
       are permitted by the older witness. Their number, eligibility and order
       are not inferred from an inherited 1962 class or reduced to one addition.
+
+# ---------------------------------------------------------------------------
+# Liturgical colours. Ordered; the first rule that matches a celebration wins.
+# `tools/calendar-rubrics` refuses a celebration that no rule reaches, and puts
+# the result on each celebration as `colour`. `part` names the part of the rite
+# a colour serves, `optional: true` a colour the book allows beside the ordinary
+# one, and `when` its condition. `days` covers days with no Mass key.
+# Martyrs are read from the title the book itself prints.
+# ---------------------------------------------------------------------------
+colours:
+  locus: Rubricae generales XVIII, De coloribus paramentorum, Bonn PDF 45-46
+  rules:
+  - {keys: [palm-sunday, blessing-of-palms], uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)', note: 'The blessing, the procession and the Mass.'}
+  - {keys: [good-friday, commemoratione-omnium-fidelium-defunctorum], uses: [{colour: black}], rule: 'Rubricae generales XVIII, 6 (Bonn PDF 45-46)'}
+  - {keys: [easter-vigil], uses: [{colour: violet, part: 'Blessing of the fire, prophecies and blessing of the font'}, {colour: white, part: 'The deacon at the blessing of the candle'}, {colour: white, part: Mass}], rule: 'Rubricae generales XVIII, 2 and 5 (Bonn PDF 45-46)'}
+  - {keys: [vigil-of-pentecost], uses: [{colour: violet, part: 'Prophecies and blessing of the font'}, {colour: red, part: Mass}], rule: 'Rubricae generales XVIII, 3 and 5 (Bonn PDF 45-46)'}
+  - {keys: [purificatione-beatae-mariae-virginis], uses: [{colour: violet, part: 'Blessing and procession of candles'}, {colour: white, part: Mass}], rule: 'Rubricae generales XVIII, 2 and 5 (Bonn PDF 45-46)'}
+  - {keys: [fourth-day-within-octave-ss-innocentium], uses: [{colour: violet}, {colour: red, when: 'On a Sunday'}], rule: 'Rubricae generales XVIII, 3 and 5 (Bonn PDF 45-46)'}
+  - {keys: [octave-holy-innocents], uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)'}
+  - {keys: [advent-3, lent-4], uses: [{colour: violet}, {colour: rose, optional: true}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46); Catholic Directory for Scotland 1951, Purple or Rose'}
+  - {keys: [mass-of-the-lords-supper], uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
+  - {keys: [rogation-mass], uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+  - {key_matches: '^(pentecost|pentecost-(ember-)?(monday|tuesday|wednesday|thursday|friday|saturday))$', uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)'}
+  - {key_matches: '^(advent-|septuagesima$|sexagesima$|quinquagesima$|ash-wednesday$|(thursday|friday|saturday)-after-ash-wednesday$|lent-|passion-|holy-(monday|tuesday|wednesday)$|september-ember-|vigil-nativity-lord$)', uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+  - {keys: [vigil-of-the-ascension, vigil-epiphany], uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46); Bonn PDF 26 and 150'}
+  - {key_matches: '^vigil-', uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+  - {keys: [exaltatione-s-crucis, invention-holy-cross, pretiosissimi-sanguinis-domini-nostri-iesu-christi, s-ioannis-apostoli-ante-portam-latinam, within-octave-saints-peter-paul, octave-day-saints-peter-paul, octave-day-saint-lawrence, octave-saint-stephen, commemoratione-s-pauli-apostoli], uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)'}
+  - {keys: [comm-s-petri-apostoli, comm-s-petri-apostoli-2, comm-s-pauli-apostoli, comm-s-pauli-apostoli-romae, comm-s-pauli-apostoli-ad-vincula], uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)', note: 'These commemorations never have the day. Red is the colour of a Mass of either Apostle.'}
+  - {keys: [third-day-within-octave-s-ioannis, octave-saint-john, cathedrae-s-petri-apostoli, cathedrae-s-petri-apostoli-romae, s-petri-apostoli-ad-vincula, conversione-s-pauli-apostoli, nativitate-s-ioannis-baptistae, dedicatione-basilicarum-ss-petri-pauli-apostolorum], uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
+  - {name_matches: '(Apostoli|Apostolorum|Evangelistae)', uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)'}
+  - {name_matches: '([Mm]artyr|Decollatione)', uses: [{colour: red}], rule: 'Rubricae generales XVIII, 3 (Bonn PDF 45-46)'}
+  - {keys: [pentecost-2, pentecost-3], uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 and 4 (Bonn PDF 45-46); Catholic Directory for Scotland 1951, 27 May and 3 June', note: 'These Sundays always fall within the octaves of Corpus Christi and of the Sacred Heart, and take the colour of the octave.'}
+  - {key_matches: '^(epiphany|resumed-epiphany|pentecost)-\d+$|^last-sunday-after-pentecost$|^mass-of-the-first-sunday-after-pentecost$', uses: [{colour: green}], rule: 'Rubricae generales XVIII, 4 (Bonn PDF 45-46)'}
+  - {key_matches: '.', uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)', note: 'Paschaltide, Christmas to the octave of the Epiphany, feasts and octaves of the Lord and of Our Lady, Angels, and saints who are not martyrs.'}
+  days:
+    advent-saturday-5-december: {uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
+    advent-feria: {uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+    christmastide-feria: {uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
+    epiphanytide-feria: {uses: [{colour: green}], rule: 'Rubricae generales XVIII, 4 (Bonn PDF 45-46)'}
+    septuagesima-feria: {uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+    rogation-monday: {uses: [{colour: violet}], rule: 'Rubricae generales XVIII, 5 (Bonn PDF 45-46)'}
+    paschaltide-feria: {uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
+    after-pentecost-feria: {uses: [{colour: green}], rule: 'Rubricae generales XVIII, 4 (Bonn PDF 45-46)'}
+    saturday_office: {uses: [{colour: white}], rule: 'Rubricae generales XVIII, 2 (Bonn PDF 45-46)'}
 
 # ---------------------------------------------------------------------------
 # Decision four is not taken here at all.
@@ -1231,9 +1625,7 @@ not_decided_here:
   patronal, titular and dedication feast that calendar carries. This file
   carries only the universal calendar.
 - The Gloria, which depends on whether the Te Deum was said at Matins.
-- The Creed, the Preface, the colour, the Last Gospel and the tone.
-- Whether a duplex I classis feast transferred from an earlier date occupies
-  this one, except for the source-supported transfers specified above.
+- The Creed, the Preface, the Last Gospel and the tone.
 - Concurrence, which disposes of Vespers and never of the next morning's Mass.
 - The full commemoration apparatus of the pre-1955 rite, including the
   Suffragium de omnibus Sanctis, the commemoratio de Cruce, and the seasonal
@@ -1241,136 +1633,69 @@ not_decided_here:
   models and must be checked against the particular calendar.
 
 # ---------------------------------------------------------------------------
-# Divergences from the rule. This file is a linearization, and every place it
-# departs from the five criteria is recorded here.
+# Divergences: every place where this file departs from the rule.
 # ---------------------------------------------------------------------------
 divergences:
-- what: primary and secondary first-class are merged
+- what: one order for the Office and for the Mass
   rule_states: >-
-    Criterion (b) of Divino afflatu distinguishes primary first-class feasts
-    from secondary. A primary first-class feast outranks a secondary one of the
-    same personal dignity.
+    On a vigil or an Ember Day within a common octave the Office is of the
+    octave and the Mass is of the vigil or feria (Bonn General Rubrics III.2).
   this_file_reads: >-
-    All duplex I classis feasts of the same personal dignity share one row
-    (rows 2-5). The mass index carries no field that distinguishes primary
-    from secondary, so the table cannot separate them.
+    The row follows the Mass.
   consequence: >-
-    Where a primary and a secondary first-class feast of the same dignity
-    occur on the same day, the table reports a tie and the day is marked
-    unsettled. In practice this is rare and usually involves feasts that do
-    not collide in the universal calendar.
+    The Mass is right. The day is named from the vigil or feria.
   reported: true
-- what: the numbered row for major Sundays includes two classes
+- what: external solemnity and propriety are not expressed
   rule_states: >-
-    Divino afflatu III.1 gives a first-class Sunday its Office even against a
-    first-class double. A second-class major Sunday yields to a first-class
-    double. The 1913 decree gives Lent II, III and IV first-class precedence.
+    Criteria (d) and (e) separate feasts equal in grade, standing and person.
   this_file_reads: >-
-    The named first-class Sundays in privileged_observances control occurrence.
-    Row 6 supplies the relative rank of the other major Sundays.
+    One row for such feasts.
   consequence: >-
-    The rank row by itself cannot distinguish the two classes of major Sunday.
-    Use the named rule when determining the Office on an actual date.
+    No two feasts of the universal calendar need them. A particular calendar
+    would, and this file must not be extended to one without them.
   reported: true
-- what: criterion (e) propriety of feasts is not expressed in the table
+- what: the Mass of an impeded Sunday during the following week
   rule_states: >-
-    Criterion (e) says a proper feast outranks a common feast of the same
-    grade, in occurrence and in reposition/translation, but NOT in concurrence.
-    So the same two days can be ordered differently depending on the question
-    being asked.
+    A Sunday Mass that a feast has displaced is said on the next feria whose
+    Office is of an octave (Bonn PDF 161). The 1951 Directory prints the
+    Sunday Mass as an alternative on 4 July and its prayer on 27 June.
   this_file_reads: >-
-    A single row number is one order for all questions. This file cannot
-    express criterion (e). Where a proper and common feast of the same grade
-    occur, the table reports a tie and the day is marked unsettled.
+    The choice is given for the First Sunday after the Epiphany. A free feria outside an octave takes the Sunday Mass by its
+    own rule.
   consequence: >-
-    Occurrence cases where propriety would separate two same-grade feasts are
-    not resolved here. Concurrence cases where propriety does NOT apply are
-    correctly left as ties, which is the right answer for the wrong reason.
+    Within the octaves of John the Baptist and of Peter and Paul an optional
+    Sunday Mass and its commemoration are missing.
   reported: true
-- what: 1962 class III maps to semiduplex only
+- what: private Masses of an impeded feast
   rule_states: >-
-    The pre-1955 system distinguishes duplex minus, semiduplex, and simplex
-    below duplex majus. The 1962 system collapsed all three into class III.
+    The 1913 decree IV.2 allows private Masses of a commemorated double or
+    semidouble when the impeding Office is below a double of the second class
+    and is not a Sunday, a privileged octave or a privileged feria or vigil.
   this_file_reads: >-
-    All 1962 rank III masses are mapped to semiduplex (rows 21-22). Some were
-    duplex minus or simplex in the pre-1955 system, but the mass index does
-    not distinguish them.
+    The feast is listed as commemorated and its Mass can be opened. It is not
+    offered as a choice.
   consequence: >-
-    A 1962 class III feast that was simplex in the pre-1955 system is placed
-    one row too high, and a class III feast that was duplex minus is placed
-    too low. Both are approximations.
-  reported: true
-- what: personal dignity is approximated from the kind field
-  rule_states: >-
-    Criterion (c) orders feasts by personal dignity: Lord > BVM > Angels >
-    John Baptist > Joseph > Apostles/Evangelists > other saints.
-  this_file_reads: >-
-    The mass index carries a `kind` field with values christological, marian,
-    and sanctoral. It does not distinguish Angels, John Baptist, Joseph, or
-    Apostles from other saints. All sanctoral feasts of a given grade are
-    placed at the same row (the "other saints" row), regardless of whether
-    they are Apostles or non-Apostles.
-  consequence: >-
-    An Apostle and a non-Apostle saint of the same grade share a row. Where
-    they occur on the same day, the table reports a tie.
+    One permission is not shown.
   reported: true
 
 # ---------------------------------------------------------------------------
 # Unsettled cases. Questions this file does not answer.
 # ---------------------------------------------------------------------------
 unsettled:
-- what: the twenty-three-Sunday shortfall after Pentecost
-  why: >-
-    This structural recension retains its unresolved projection of both the
-    numbered Sunday and the last Sunday in the shared slot and refuses to
-    choose between them. The source-reviewed 1962 RG 18 interpretation does
-    not establish the disposition in this earlier recension. The former
-    citation to "the pre-1955
-    Breviary rubrics, De Dominica" did not identify a precise, collated locus in
-    a target-edition witness and cannot override that date-scoped refusal. A
-    competent dated Ordo is required.
 - what: two candidates that land on the same row
   why: >-
-    The table orders within several rows by properties — primary before
-    secondary, proper before common, Apostles before other saints — that a
-    mass key does not carry. Where two candidates tie, the derivation stops
-    and says the day is not settled here.
-- what: 'a fixed-date feast inherited as 1962 class III colliding with a day in rows 15 through 23'
-  scope: 'occurrence'
-  when:
-    candidate_basis:
-    - 'row-21-semiduplex-lord-bvm'
-    - 'row-22-semiduplex-other'
-    candidate_origin: 'fixed-date'
-    unless_ferial_office_prescribed: true
-    with_precedence_place:
-      min: 15
-      max: 23
-  why: 'The inherited mass index says only that the feast was class III in
-    1962. In the pre-1955 system it may instead have been duplex minus,
-    semiduplex, or simplex, occupying rows 15 through 23 according to personal
-    dignity. Against another day in that same range, the missing historical
-    grade can change the winner, tie, or commemoration disposition. No target
-    edition source held here identifies that grade, so this occurrence must
-    remain unresolved. A competitor above row 15 defeats every possible grade,
-    and one below row 23 loses to every possible grade; those deterministic
-    cases remain settled.'
-- what: criterion (e) propriety in occurrence
+    The derivation stops and says the day is not settled here. No date of the
+    universal calendar from 1920 to 2120 reaches this case.
+- what: feasts of the same divine Person or of the same saint
   why: >-
-    Where a proper feast and a common feast of the same grade occur on the
-    same day, criterion (e) would separate them in occurrence. This file
-    cannot express that, so the day is marked unsettled.
-- what: DA Titulus III second paragraph and Titulus VI clauses a and d
-  why: >-
-    All turn on the identity of a divine Person or of a saint, which cannot be
-    read off a mass key. They are stated where they would apply and never
-    applied.
-- what: the full pre-1955 commemoration apparatus
+    Whether one excludes a commemoration of the other turns on an identity
+    that a mass key does not carry.
+- what: the seasonal second and third orations
   why: >-
     The Suffragium de omnibus Sanctis, the commemoratio de Cruce, and the
     seasonal orations of Advent, Lent and the Sundays are not modelled here.
-    A page serving the 1920 typical edition from this file shows fewer orations than a
-    pre-1955 hand missal prints.
+    A page serving this calendar shows fewer orations than a hand missal of
+    the period prints.
 
 # ---------------------------------------------------------------------------
 # Solved cases. Each is checked by running the browser's own derivation
@@ -1379,102 +1704,277 @@ unsettled:
 # ---------------------------------------------------------------------------
 worked_cases:
 - id: case-easter-sunday-displaces-a-saint
-  source: composed for this file from the 1962 worked-case ledger, adapted to the pre-1955 grade system
+  source: 'composed for this file'
   date: '2026-04-05'
   why: >-
-    Easter Sunday, a duplex I classis feast of the Lord at row 2, displaces
-    St Vincent Ferrer, a semiduplex feast at row 22. The saint is omitted,
-    not transferred because he is below a first- or second-class double,
-    and he is not commemorated because Easter is a
-    first-class day that admits one privileged commemoration only.
+    Easter Sunday displaces Vincent Ferrer, a double. Nothing is done of him.
   expect:
     winner: easter-sunday
     winner_row: 2
+    commemorated: []
     orations_low_mass: 1
+    readable: {said: [easter-sunday], displaced: [s-vincentii-ferrerii-confessoris]}
     settled: true
-    readable:
-      said: [easter-sunday]
-      displaced: [s-vincentii-ferrerii-confessoris]
 - id: case-all-saints-on-a-sunday
-  source: composed for this file, adapted from the 1962 Case at 2026-11-01
+  source: 'composed for this file'
   date: '2026-11-01'
   why: >-
-    All Saints, a duplex I classis feast of other saints at row 5, displaces
-    a minor Sunday at row 19. The Sunday's commemoration is privileged, so
-    it survives even at a sung Mass.
+    All Saints, a double of the first class, displaces a lesser Sunday, which
+    is commemorated.
   expect:
     winner: omnium-sanctorum
-    winner_row: 5
+    winner_row: 6
     commemorated: [pentecost-23]
     orations_low_mass: 2
-    orations_sung_non_conventual: 2
     settled: true
 - id: case-palm-sunday
-  source: composed for this file
+  source: 'composed for this file'
   date: '2026-03-29'
   why: >-
-    Palm Sunday, a major Sunday of Passiontide at row 6. Nothing on the date
-    competes with it.
+    Palm Sunday is a first-class Sunday and admits no commemoration.
   expect:
     winner: palm-sunday
-    winner_row: 6
+    winner_row: 2
+    commemorated: []
     settled: true
 - id: case-holy-thursday
-  source: composed for this file
+  source: 'composed for this file'
   date: '2026-04-02'
   why: >-
-    The Mass of the Lord's Supper, a day of the Sacred Triduum at row 1,
-    displaces St Francis of Paola. The Chrism Mass is absent from the
-    1920 typical edition, so it is not offered.
+    The Mass of the Lord''s Supper displaces Francis of Paola. The 1920
+    typical edition has no Chrism Mass, so none is offered.
   expect:
     winner: mass-of-the-lords-supper
     winner_row: 1
+    readable: {said: [mass-of-the-lords-supper], displaced: [s-francisci-paula-confessoris]}
     settled: true
-    readable:
-      said: [mass-of-the-lords-supper]
-      displaced: [s-francisci-paula-confessoris]
 - id: case-good-friday
-  source: composed for this file
+  source: 'composed for this file'
   date: '2026-04-03'
-  why: Good Friday, a day of the Sacred Triduum at row 1, with no competitor.
+  why: >-
+    Good Friday has no competitor.
   expect:
     winner: good-friday
     winner_row: 1
-    settled: true
     readable: {said: [good-friday]}
+    settled: true
 - id: case-holy-saturday
-  source: composed for this file
+  source: 'composed for this file'
   date: '2026-04-04'
   why: >-
-    The Easter Vigil, a day of the Sacred Triduum at row 1, displaces
-    St Isidore.
+    Holy Saturday displaces Isidore.
   expect:
     winner: easter-vigil
     winner_row: 1
+    readable: {said: [easter-vigil], displaced: [s-isidori-episcopi-confessoris-ecclesiae-doctoris]}
     settled: true
-    readable:
-      said: [easter-vigil]
-      displaced: [s-isidori-episcopi-confessoris-ecclesiae-doctoris]
 - id: case-all-souls-yields-to-a-sunday
-  source: composed for this file, adapted from the 1962 Case 3
+  source: 'composed for this file'
   date: '2036-11-02'
   why: >-
-    All Souls, a duplex I classis feast at row 5, yields to an occurring
-    Sunday at row 19 through the override. The Sunday takes the day and
-    All Souls is transferred to its proper seat on the following Monday.
+    All Souls yields to a Sunday. The octave of All Saints begins its
+    commemorations on Monday.
   expect:
     winner: pentecost-22
-    winner_row: 19
+    winner_row: 16
     transferred: [commemoratione-omnium-fidelium-defunctorum]
-    orations_low_mass: 1
     settled: true
 - id: case-all-souls-at-its-proper-seat
-  source: composed for this file, adapted from the 1962 Case 3b
+  source: 'composed for this file'
   date: '2036-11-03'
   why: >-
-    All Souls at its proper seat, the Monday following the Sunday that
-    impeded it.
+    All Souls is kept on the Monday after the Sunday that impeded it.
   expect:
     winner: commemoratione-omnium-fidelium-defunctorum
+    winner_row: 6
     arrived: true
+    settled: true
+- id: case-holy-family-on-the-saturday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1946'
+  date: '1946-01-12'
+  why: >-
+    13 January is a Sunday and the octave day of the Epiphany, so the Holy
+    Family is kept on the Saturday.
+  expect:
+    winner: holy-family
+    winner_row: 15
+    settled: true
+- id: case-octave-day-of-the-epiphany-on-a-sunday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1946'
+  date: '1946-01-13'
+  why: >-
+    The octave day of a feast of the Lord displaces a lesser Sunday.
+  expect:
+    winner: commemoratione-baptismatis-domini-nostri-iesu-christi
+    winner_row: 8
+    settled: true
+- id: case-octave-day-of-corpus-christi-and-the-precious-blood
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1943'
+  date: '1943-07-01'
+  why: >-
+    The octave day of Corpus Christi falls on 1 July. The Precious Blood waits
+    for 3 July, because the Sacred Heart holds 2 July.
+  expect:
+    winner: octave-day-corpus-christi
+    winner_row: 8
+    transferred: [pretiosissimi-sanguinis-domini-nostri-iesu-christi]
+    settled: true
+- id: case-precious-blood-transferred
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1943'
+  date: '1943-07-03'
+  why: >-
+    The first free day after the octave day of Corpus Christi and the Sacred
+    Heart.
+  expect:
+    winner: pretiosissimi-sanguinis-domini-nostri-iesu-christi
+    winner_row: 9
+    arrived: true
+    settled: true
+- id: case-visitation-transferred
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1943'
+  date: '1943-07-05'
+  why: >-
+    The Visitation, a double of the second class, is impeded by the Sacred
+    Heart on 2 July. The Precious Blood holds 3 July and a Sunday 4 July.
+  expect:
+    winner: visitatione-beatae-mariae-virginis
+    winner_row: 11
+    arrived: true
+    settled: true
+- id: case-john-the-baptist-under-corpus-christi
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1943'
+  date: '1943-06-25'
+  why: >-
+    Corpus Christi falls on 24 June, so John the Baptist is kept the next day.
+  expect:
+    winner: nativitate-s-ioannis-baptistae
+    winner_row: 5
+    arrived: true
+    settled: true
+- id: case-ordinary-sunday-over-a-double
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-08-05'
+  why: >-
+    A lesser Sunday keeps its Mass when a greater double occurs. The feast is
+    commemorated.
+  expect:
+    winner: pentecost-12
+    winner_row: 16
+    commemorated: [dedicatione-s-mariae-ad-nives]
+    settled: true
+- id: case-dedication-of-the-basilicas-over-a-sunday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-11-18'
+  why: >-
+    The anniversary of a dedication is a feast of the Lord and displaces a
+    lesser Sunday.
+  expect:
+    winner: dedicatione-basilicarum-ss-petri-pauli-apostolorum
+    winner_row: 15
+    commemorated: [resumed-epiphany-6]
+    settled: true
+- id: case-anticipated-epiphany-sunday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1952'
+  date: '1952-02-09'
+  why: >-
+    The Fifth Sunday after the Epiphany has no place in this year. It is kept
+    on the Saturday before Septuagesima, over Cyril of Alexandria.
+  expect:
+    winner: epiphany-5
+    winner_row: 16
+    settled: true
+- id: case-anticipated-twenty-third-sunday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1943'
+  date: '1943-11-20'
+  why: >-
+    There are only 23 Sundays after Pentecost. The Sunday before Advent takes
+    the last formulary, and the Twenty-third is kept on the Saturday.
+  expect:
+    winner: pentecost-23
+    winner_row: 16
+    commemorated: [s-felicis-valois-confessoris]
+    settled: true
+- id: case-sunday-within-the-nativity-octave-on-30-december
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1952'
+  date: '1952-12-30'
+  why: >-
+    28 December is a Sunday and the Holy Innocents keep it, so the Mass of the
+    Sunday is said on 30 December.
+  expect:
+    winner: sunday-within-octave-of-nativity
+    winner_row: 16
+    settled: true
+- id: case-double-within-the-octave-of-corpus-christi
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1952'
+  date: '1952-06-14'
+  why: >-
+    A double yields to a day within the octave of Corpus Christi.
+  expect:
+    winner: within-octave-corpus-christi
+    winner_row: 17
+    commemorated: [s-basilii-magni-episcopi-confessoris-ecclesiae]
+    settled: true
+- id: case-double-within-the-octave-of-the-sacred-heart
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-06-04'
+  why: >-
+    A double takes a day within the octave of the Sacred Heart.
+  expect:
+    winner: s-francisci-caracciolo-confessoris
+    winner_row: 23
+    commemorated: [within-octave-sacred-heart]
+    settled: true
+- id: case-two-octaves-commemorated
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1952'
+  date: '1952-06-26'
+  why: >-
+    John and Paul, with the octave of the Sacred Heart and then that of John
+    the Baptist.
+  expect:
+    winner: ss-ioannis-pauli-martyrum
+    winner_row: 23
+    commemorated: [within-octave-sacred-heart, within-octave-saint-john-baptist]
+    settled: true
+- id: case-vigil-of-lawrence-and-a-double
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-08-09'
+  why: >-
+    John Mary Vianney is a double. The Vigil and Romanus are commemorated, and
+    a private Mass may be of the Vigil.
+  expect:
+    winner: s-ioannis-mariae-vianney-confessoris
+    winner_row: 23
+    commemorated: [vigil-saint-lawrence, comm-s-romani-martyris]
+    settled: true
+- id: case-september-ember-wednesday
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-09-19'
+  why: >-
+    Januarius is a double on Ember Wednesday, the Wednesday after 14
+    September. The feria is commemorated, and a private Mass may be of the
+    feria.
+  expect:
+    winner: ss-ianuarii-episcopi-sociorum-martyrum
+    winner_row: 23
+    commemorated: [september-ember-wednesday]
+    settled: true
+- id: case-feria-of-the-easter-octave
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-03-28'
+  why: >-
+    A semidouble yields to Easter Wednesday and is commemorated.
+  expect:
+    winner: easter-wednesday
+    winner_row: 2
+    commemorated: [s-ioannis-capistrano-confessoris]
+    settled: true
+- id: case-commemorations-of-the-lateran-dedication
+  source: 'Catholic Directory for the Clergy and Laity in Scotland 1951'
+  date: '1951-11-09'
+  why: >-
+    The Lateran basilica is a double of the second class of the Lord.
+  expect:
+    winner: dedicatione-archibasilicae-mi-salvatoris
+    winner_row: 10
+    commemorated: [comm-s-theodori-martyris]
     settled: true

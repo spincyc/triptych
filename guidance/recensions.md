@@ -344,6 +344,11 @@ is item 3's second option — placements are the base's — made explicit rather
 than assumed. This is correct for the date and says nothing about the hour, and
 the pre-1955 Easter Vigil is a difference of hour.
 
+Since 23 December 2026 the pre-1955 calendar also departs in dates. The shared
+builder takes an `earlier` branch for it, and `kalendarium.yaml` beside its
+`propers.yaml` supplies the fixed octaves, vigils and grades.
+`guidance/liturgy/calendar-computation.md` lists each departure.
+
 **One departure kind per row was not enough.** The Triduum is where one liturgy
 departs several ways at once: the pre-1955 Holy Saturday service is `moved` to
 another hour, `renamed`, `replaced` in most of its lessons and `reslotted` in
@@ -747,6 +752,14 @@ is running; source-shaped criteria evaluation remains open. Rule 6's safety
 purpose still controls: this surface may identify itself only as an approximate
 finding aid and may not represent a resolved day as the unqualified pre-1955
 answer.
+
+Since 23 December 2026 the rows follow *Divino afflatu* (AAS 3, 1911, pp.
+641-648) and its implementing decree (AAS 5, 1913, pp. 457-464) on the native
+grades recorded in `kalendarium.yaml`. An ordinary Sunday yields only to doubles
+of the first or second class, feasts of the Lord and their octave days. The
+1922 Tours printing is the control: where its Kalendarium differs from the
+accepted witness, the record says how. Solved cases drawn from the Catholic
+Directory for Scotland of 1943 to 1952 check the result.
 
 ### 10.3 What the 1920 typical edition coverage record establishes
 

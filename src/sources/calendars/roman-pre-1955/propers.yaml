@@ -2239,6 +2239,135 @@ sections:
         - kind: witness-gap
           source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
 
+# --- the octaves of the temporal cycle ---
+    - key: within-octave-nativity
+      name: Infra Octavam Nativitatis Domini
+      registry: '1920-within-octave-nativity'
+      season: christmastide
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 36 commemorates the octave of the Nativity on 26, 27 and 28 December. The
+        prayers are those of the third Mass of the feast, printed again for the octave on
+        PDF 144–145.
+      takes_from:
+        mass: nativitate-domini-octave
+        form: Ad tertiam Missam in die
+        citation: 'Bonn PDF 36 and 144–145, the octave prayers of the third Mass.'
+
+    - key: within-octave-epiphany
+      name: Infra Octavam Epiphaniae Domini
+      registry: '1920-within-octave-epiphany'
+      season: epiphanytide
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 26 names the second to the seventh day of the privileged octave of the
+        Epiphany, 7 to 12 January, each a semidouble. The Mass is that of the feast.
+      takes_from:
+        mass: epiphania-domini
+        citation: 'Bonn PDF 26 and General Rubrics II, PDF 37: Infra Octavam dicitur Missa sicut in die Festi.'
+
+    - key: within-octave-ascension
+      name: Infra Octavam Ascensionis Domini
+      registry: '1920-within-octave-ascension'
+      season: paschaltide
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 483–486 keep a privileged octave of the third order. The Mass is that of
+        the feast.
+      takes_from:
+        mass: ascension
+        citation: 'Bonn PDF 484, the days within the octave.'
+
+    - key: octave-day-ascension
+      name: In Octava Ascensionis Domini
+      registry: '1920-octave-day-ascension'
+      season: paschaltide
+      rank: Duplex majus
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 486 keeps the octave day of the Ascension, a greater double, with the Mass
+        of the feast.
+      takes_from:
+        mass: ascension
+        citation: 'Bonn PDF 486, the octave day.'
+
+    - key: friday-after-octave-ascension
+      name: Feria VI post Octavam Ascensionis
+      registry: '1920-friday-after-octave-ascension'
+      season: paschaltide
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 486 (printed p. 382) keeps the Friday between the octave of the Ascension
+        and the Vigil of Pentecost as a semidouble with the Mass of the preceding Sunday.
+      takes_from:
+        mass: sunday-after-ascension
+        citation: 'Bonn PDF 486: the Mass of the preceding Sunday.'
+
+    - key: within-octave-corpus-christi
+      name: Infra Octavam Corporis Christi
+      registry: '1920-within-octave-corpus-christi'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 519–522 keep a privileged octave of the second order. The Mass is that of
+        the feast.
+      takes_from:
+        mass: corpus-christi
+        citation: 'Bonn PDF 521: Infra Octavam dicitur Missa ut in Festo.'
+
+    - key: octave-day-corpus-christi
+      name: In Octava Corporis Christi
+      registry: '1920-octave-day-corpus-christi'
+      season: after-pentecost
+      rank: Duplex majus
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 519–522 keep the octave day of Corpus Christi, a greater double, with the
+        Mass of the feast.
+      takes_from:
+        mass: corpus-christi
+        citation: 'Bonn PDF 521: in die Octava dicitur Missa ut in Festo.'
+
+    - key: within-octave-sacred-heart
+      name: Infra Octavam Sacratissimi Cordis Iesu
+      registry: '1920-within-octave-sacred-heart'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 527–530 keep a privileged octave of the third order. The Mass is that of
+        the feast.
+      takes_from:
+        mass: sacred-heart
+        citation: 'Bonn PDF 529, the days within the octave.'
+
+    - key: octave-day-sacred-heart
+      name: In Octava Sacratissimi Cordis Iesu
+      registry: '1920-octave-day-sacred-heart'
+      season: after-pentecost
+      rank: Duplex majus
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 527–530 keep the octave day of the Sacred Heart, a greater double, with the
+        Mass of the feast.
+      takes_from:
+        mass: sacred-heart
+        citation: 'Bonn PDF 527–530, the feast and its octave.'
+
   marian:
     kind: marian
     masses:
@@ -2266,6 +2395,148 @@ sections:
         the separately retained Queenship result and makes no inference about
         St Pius X. No institution act is established in the acts inventory, so
         `act` is intentionally unset.
+
+# --- octaves and vigils of Our Lady ---
+    - key: within-octave-assumption
+      name: Infra Octavam Assumptionis Beatae Mariae Virginis
+      registry: '1920-within-octave-assumption'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: marian
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 848 give the Assumption a common octave. The Mass is that of the
+        feast, by the direction printed there. Bonn PDF 856 directs that nothing is done of
+        the octave day on 22 August.
+      takes_from:
+        mass: assumptione-beatae-mariae-virginis
+        citation: 'Bonn PDF 848: Infra Octavam Missa dicitur ut in Festo.'
+
+    - key: vigil-immaculate-conception
+      name: In Vigilia Conceptionis Immaculatae Beatae Mariae Virginis
+      registry: '1920-12-07-vigil-immaculate-conception'
+      date: '12-07'
+      rank: Simplex
+      kind: marian
+      departure: added
+      basis: >-
+        Bonn PDF 596–597 print this Vigil and its own Mass, Venite audite, on 7 December.
+        Tours 1922 also has it. The Bonn Kalendarium (PDF 36) does not repeat it. Bonn PDF
+        595 anticipates a Sunday Vigil on Saturday 6 December.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 65, verse: 16}
+            end: {chapter: 65, verse: 16}
+          ref: Psalm 65:16
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 65, verse: 1}
+            end: {chapter: 65, verse: 2}
+          ref: Psalm 65:1-2
+      - name: Collect
+        source: composed
+        consultation_page: 596
+        notes: 'The Collect of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 24, verse: 23}
+            end: {chapter: 24, verse: 31}
+          ref: Sirach 24:23-31
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Proverbs
+          ranges:
+          - begin: {chapter: 9, verse: 1}
+            end: {chapter: 9, verse: 1}
+          ref: Proverbs 9:1
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 86, verse: 1}
+            end: {chapter: 86, verse: 2}
+          ref: Psalm 86:1-2
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 1, verse: 1}
+            end: {chapter: 1, verse: 16}
+          ref: Matthew 1:1-16
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Song of Songs
+          ranges:
+          - begin: {chapter: 6, verse: 2}
+            end: {chapter: 6, verse: 2}
+          ref: Song of Songs 6:2
+      - name: Secret
+        source: composed
+        consultation_page: 597
+        notes: 'The Secret of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Song of Songs
+          ranges:
+          - begin: {chapter: 6, verse: 9}
+            end: {chapter: 6, verse: 9}
+          ref: Song of Songs 6:9
+      - name: Postcommunion
+        source: composed
+        consultation_page: 597
+        notes: 'The Postcommunion of Vigilia Conceptionis Immaculatae Beatae Mariae Virginis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: within-octave-immaculate-conception
+      name: Infra Octavam Conceptionis Immaculatae Beatae Mariae Virginis
+      registry: '1920-within-octave-immaculate-conception'
+      season: advent
+      rank: Semiduplex
+      kind: marian
+      departure: added
+      basis: >-
+        Bonn PDF 36 and 601 give the Immaculate Conception a common octave. The Mass is that
+        of the feast, by the direction printed there.
+      takes_from:
+        mass: conceptione-immaculata-beatae-mariae-virginis
+        citation: 'Bonn PDF 601: Infra Octavam Missa dicitur ut in Festo.'
+
+    - key: octave-day-immaculate-conception
+      name: In Octava Conceptionis Immaculatae Beatae Mariae Virginis
+      registry: '1920-12-15-octave-day-immaculate-conception'
+      date: '12-15'
+      rank: Duplex majus
+      kind: marian
+      departure: added
+      basis: >-
+        Bonn PDF 36 and 605 keep the octave day on 15 December, a greater double. The Mass
+        is that of the feast, by the direction printed there.
+      takes_from:
+        mass: conceptione-immaculata-beatae-mariae-virginis
+        citation: 'Bonn PDF 605: Missa ut in Festo.'
 
   sanctoral:
     kind: sanctoral
@@ -2747,20 +3018,22 @@ sections:
         citation: Bonn, PDF 163 and 969–970, printed p. 59 and [3]–[4].
 
     - key: comm-s-pii-i-papae-martyris
-      name: Sancti Pii I Papae et Martyris
-      registry: '1962-07-11'
-      date: 07-11
-      rank: Comm.
-      kind: sanctoral
-      departure: unrecorded
+      name: S. Pii I Papae et Martyris
+      rank: Simplex
+      departure: renamed
       basis: >-
-        Two altar missals conformed to the 1920 typical edition give different
-        Masses for 11 July. Tours 1922 (PDF 768) appoints Statuit, first Mass of
-        one martyr. The Benziger printing with its December 1942 approval
-        (PDF 724) appoints Si diligis me of one Supreme Pontiff. Lasance’s 1946
-        hand missal (PDF 1114) also gives Si diligis me. The Bonn reprint
-        (PDF 791) combines the later opening with the earlier Common title and
-        an unresolved page number. Its intended reference remains uncertain.
+        Bonn PDF 791, Tours 1922 and the Catholic Directory for Scotland 1951 make 11 July a
+        simple feast of Pius I. The Bonn Kalendarium (PDF 31) prints semidouble.
+      also:
+      - departure: unrecorded
+        basis: >-
+          Two altar missals conformed to the 1920 typical edition give different
+          Masses for 11 July. Tours 1922 (PDF 768) appoints Statuit, first Mass of
+          one martyr. The Benziger printing with its December 1942 approval
+          (PDF 724) appoints Si diligis me of one Supreme Pontiff. Lasance’s 1946
+          hand missal (PDF 1114) also gives Si diligis me. The Bonn reprint
+          (PDF 791) combines the later opening with the earlier Common title and
+          an unresolved page number. Its intended reference remains uncertain.
 
     - key: s-gregorii-barbadici-episcopi-confessoris
       name: S. Gregorii Barbadici Episcopi et Confessoris
@@ -2909,3 +3182,1693 @@ sections:
         separately retained St Joseph result and makes no inference about St
         Pius X. No institution act is established in the acts inventory, so
         `act` is intentionally unset.
+
+# --- the universal Kalendarium: feasts, octaves and vigils, in date order ---
+    - key: octava-nativitatis-domini
+      departure: renamed
+      name: 'In Circumcisione Domini et Octava Nativitatis'
+      rank: Duplex II classis
+      basis: >-
+        Bonn universal Kalendarium (PDF 26) print this title on 1 January, a double of the
+        second class. The 1962 edition retitled the day. The formulary is carried from that
+        edition and keeps its attribution.
+
+    - key: commemoratione-baptismatis-domini-nostri-iesu-christi
+      departure: renamed
+      name: In Octava Epiphaniae
+      rank: Duplex majus
+      basis: >-
+        Bonn PDF 26 and 163–165 print 13 January as the octave day of the Epiphany, a
+        greater double. Its chants, Isaiah 60:1–6, John 1:29–34 and three orations are the
+        ones the 1962 edition prints for the Commemoration of the Baptism of the Lord. The
+        formulary is carried from that edition and keeps its attribution.
+
+    - key: cathedrae-s-petri-apostoli-romae
+      name: In Cathedra S. Petri Apostoli Romae
+      registry: '1920-01-18-cathedrae-s-petri-apostoli-romae'
+      date: '01-18'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 611–613 keep the Chair of Peter at Rome on 18 January, a greater
+        double, and print its Mass in full. On 22 February Bonn PDF 651 sends the Chair at
+        Antioch to this Mass. The 1962 edition kept only the February day and printed the
+        Mass there, so the words are held once under that key.
+      takes_from:
+        mass: cathedrae-s-petri-apostoli
+        citation: 'Bonn PDF 651 appoints the Mass of 18 January, PDF 611–613, for 22 February.'
+
+    - key: comm-s-pauli-apostoli-romae
+      name: Pro S. Paulo Apostolo
+      registry: '1920-01-18-comm-s-pauli-apostoli-romae'
+      date: '01-18'
+      rank: Comm.
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 611–613 commemorate Paul before every other commemoration in the
+        Mass of the Chair of Peter at Rome, with the three prayers also printed on 22
+        February.
+      takes_from:
+        mass: comm-s-pauli-apostoli
+        citation: 'Bonn PDF 611 and 613, the Collect, Secret and Postcommunion for Paul.'
+
+    - key: comm-ss-marii-marthae-audifacis-abachum
+      departure: renamed
+      name: 'Ss. Marii, Marthae, Audifacis et Abachum Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 26) and the dated entry (PDF 614) give this day its
+        own feast on 19 January, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-blasii-episcopi-martyris
+      departure: renamed
+      name: 'S. Blasii Episcopi et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 27) and the dated entry (PDF 640) give this day its
+        own feast on 3 February, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-valentini-presbyteri-martyris
+      departure: renamed
+      name: 'S. Valentini Presbyteri et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 27) and the dated entry (PDF 651) give this day its
+        own feast on 14 February, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-faustini-iovitae-martyrum
+      departure: renamed
+      name: 'Ss. Faustini et Iovitae Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 27) and the dated entry (PDF 651) give this day its
+        own feast on 15 February, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-simeonis-episcopi-martyris
+      departure: renamed
+      name: 'S. Simeonis Episcopi et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 27) and the dated entry (PDF 651) give this day its
+        own feast on 18 February, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-septem-dolorum-beatae-mariae-virginis
+      departure: renamed
+      name: Septem Dolorum Beatae Mariae Virginis
+      rank: Duplex majus
+      basis: >-
+        Bonn universal Kalendarium (PDF 28) places the Seven Sorrows on the Friday after
+        Passion Sunday as a greater double with a commemoration of the feria. The 1962
+        edition reduced it to a commemoration. The formulary is carried from that edition
+        and keeps its attribution.
+
+    - key: comm-s-aniceti-papae-martyris
+      departure: renamed
+      name: 'S. Aniceti Papae et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 29) and the dated entry (PDF 689) give this day its
+        own feast on 17 April, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-georgii-martyris
+      departure: renamed
+      name: 'S. Georgii Martyris'
+      rank: Semiduplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 29) and the dated entry (PDF 690) give this day its
+        own feast on 23 April, a semidouble. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: litania-maior
+      departure: renamed
+      name: 'S. Marci Evangelistae'
+      rank: Duplex II classis
+      basis: >-
+        Bonn universal Kalendarium (PDF 29) and the dated entry (PDF 692) name the feast of
+        Mark on 25 April, a double of the second class. The Greater Litanies on the same day
+        have their own Mass.
+
+    - key: comm-s-vitalis-martyris
+      name: Pro S. Vitale Martyre
+      registry: '1920-04-28-comm-s-vitalis-martyris'
+      date: '04-28'
+      rank: Comm.
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 29 and 695–697 commemorate Vitalis on 28 April in the Mass of Paul of the
+        Cross and print three prayers for him. His own Mass is Protexisti, the first Common
+        of Martyrs in Paschaltide.
+      propers:
+      - name: Collect
+        source: composed
+        consultation_page: 695
+        notes: 'The Collect for Vitalis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Secret
+        source: composed
+        consultation_page: 697
+        notes: 'The Secret for Vitalis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Postcommunion
+        source: composed
+        consultation_page: 697
+        notes: 'The Postcommunion for Vitalis in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: solemnity-saint-joseph
+      name: Sollemnitas S. Ioseph, Sponsi Beatae Mariae Virginis, Confessoris et Ecclesiae universalis Patroni
+      registry: '1920-solemnity-saint-joseph'
+      season: paschaltide
+      rank: Duplex I classis
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 29 and 700–701 keep this solemnity on the Wednesday of the second week
+        after the octave of Easter, a double of the first class with a common octave. The
+        1962 edition does not hold it.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 32, verse: 20}
+            end: {chapter: 32, verse: 21}
+          ref: Psalm 32:20-21
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 79, verse: 2}
+            end: {chapter: 79, verse: 2}
+          ref: Psalm 79:2
+      - name: Collect
+        source: composed
+        consultation_page: 700
+        notes: 'The Collect of the Solemnity of Joseph in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Genesis
+          ranges:
+          - begin: {chapter: 49, verse: 22}
+            end: {chapter: 49, verse: 26}
+          ref: Genesis 49:22-26
+      - name: Alleluia
+        source: composed
+        consultation_page: 701
+        notes: 'De quacumque tribulatione and Fac nos innocuam, Ioseph: two versicles that are not Scripture passages.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 3, verse: 21}
+            end: {chapter: 3, verse: 23}
+          ref: Luke 3:21-23
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 147, verse: 12}
+            end: {chapter: 147, verse: 13}
+          ref: Psalm 147:12-13
+      - name: Secret
+        source: composed
+        consultation_page: 701
+        notes: 'The Secret of the Solemnity of Joseph in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 1, verse: 16}
+            end: {chapter: 1, verse: 16}
+          ref: Matthew 1:16
+      - name: Postcommunion
+        source: composed
+        consultation_page: 701
+        notes: 'The Postcommunion of the Solemnity of Joseph in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: within-octave-solemnity-saint-joseph
+      name: Infra Octavam Sollemnitatis S. Ioseph
+      registry: '1920-within-octave-solemnity-saint-joseph'
+      season: paschaltide
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 29 and 701 give the Solemnity of Joseph a common octave. The Mass is that
+        of the feast, by the direction printed there.
+      takes_from:
+        mass: solemnity-saint-joseph
+        citation: 'Bonn PDF 701: Infra Octavam Missa dicitur ut in Festo.'
+
+    - key: octave-day-solemnity-saint-joseph
+      name: In Octava Sollemnitatis S. Ioseph
+      registry: '1920-octave-day-solemnity-saint-joseph'
+      season: paschaltide
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 29 and 701 keep the octave day on the Wednesday of the third week after the
+        octave of Easter, a greater double. The Mass is that of the feast, by the direction
+        printed there.
+      takes_from:
+        mass: solemnity-saint-joseph
+        citation: 'Bonn PDF 701: In die autem Octava Missa ut in Festo.'
+
+    - key: s-ioannis-apostoli-ante-portam-latinam
+      name: S. Ioannis Apostoli et Evangelistae ante Portam Latinam
+      registry: '1920-05-06-s-ioannis-apostoli-ante-portam-latinam'
+      date: '05-06'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 29 and 710–711 keep this feast on 6 May, a greater double, with the Mass
+        Protexisti me. The 1962 edition does not hold it. The Gospel heading prints Matthew
+        20:20–28, and the text printed under it stops at verse 23.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 63, verse: 3}
+            end: {chapter: 63, verse: 3}
+          ref: Psalm 63:3
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 63, verse: 2}
+            end: {chapter: 63, verse: 2}
+          ref: Psalm 63:2
+      - name: Collect
+        source: composed
+        consultation_page: 710
+        notes: 'The Collect of John before the Latin Gate in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 5, verse: 1}
+            end: {chapter: 5, verse: 5}
+          ref: Wisdom 5:1-5
+      - name: Alleluia
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 91, verse: 13}
+            end: {chapter: 91, verse: 13}
+          ref: Psalm 91:13
+        - book: Hosea
+          ranges:
+          - begin: {chapter: 14, verse: 6}
+            end: {chapter: 14, verse: 6}
+          ref: Hosea 14:6
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 20, verse: 20}
+            end: {chapter: 20, verse: 23}
+          ref: Matthew 20:20-23
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 88, verse: 6}
+            end: {chapter: 88, verse: 6}
+          ref: Psalm 88:6
+      - name: Secret
+        source: composed
+        consultation_page: 711
+        notes: 'The Secret of John before the Latin Gate in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 63, verse: 11}
+            end: {chapter: 63, verse: 11}
+          ref: Psalm 63:11
+      - name: Postcommunion
+        source: composed
+        consultation_page: 711
+        notes: 'The Postcommunion of John before the Latin Gate in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: comm-s-bonifatii-martyris
+      departure: renamed
+      name: 'S. Bonifatii Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 30) and the dated entry (PDF 720) give this day its
+        own feast on 14 May, a simple feast. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-felicis-i-papae-martyris
+      departure: renamed
+      name: 'S. Felicis I Papae et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 30) and the dated entry (PDF 732) give this day its
+        own feast on 30 May, a simple feast. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-marcellini-petri-atque-erasmi
+      departure: renamed
+      name: 'Ss. Marcellini, Petri atque Erasmi Episcopi, Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 30) and the dated entry (PDF 733) give this day its
+        own feast on 2 June, a simple feast. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution. Kalendarium
+        simplex; the Proprium heading (PDF 733) prints duplex.
+
+    - key: comm-ss-primi-feliciani-martyrum
+      departure: renamed
+      name: 'Ss. Primi et Feliciani Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 30) and the dated entry (PDF 739) give this day its
+        own feast on 9 June, a simple feast. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-viti-modesti-atque-crescentiae
+      departure: renamed
+      name: 'Ss. Viti, Modesti atque Crescentiae Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 30) and the dated entry (PDF 747) give this day its
+        own feast on 15 June, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-silverii-papae-martyris
+      departure: renamed
+      name: 'S. Silverii Papae et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 31) and the dated entry (PDF 753) give this day its
+        own feast on 20 June, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: within-octave-saint-john-baptist
+      name: Infra Octavam Nativitatis S. Ioannis Baptistae
+      registry: '1920-within-octave-saint-john-baptist'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 and 760 give the Nativity of John the Baptist a common octave. The Mass
+        is that of the feast, by the direction printed there.
+      takes_from:
+        mass: nativitate-s-ioannis-baptistae
+        citation: 'Bonn PDF 760: Infra Octavam Missa dicitur ut in Festo.'
+
+    - key: s-irenaei-episcopi-martyris
+      departure: moved
+      date: '06-28'
+      rank: Duplex
+      basis: >-
+        Bonn PDF 31 and 762 inscribe Irenaeus on 28 June, a double, with commemorations of
+        the octave of John the Baptist and of the Vigil of Peter and Paul. The 1962 edition
+        keeps him on 3 July.
+
+    - key: octave-day-saint-john-baptist
+      name: In Octava Nativitatis S. Ioannis Baptistae
+      registry: '1920-07-01-octave-day-saint-john-baptist'
+      date: '07-01'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 commemorates the octave day of John the Baptist on 1 July, under the
+        Precious Blood. The prayer is that of the feast.
+      takes_from:
+        mass: nativitate-s-ioannis-baptistae
+        citation: 'Bonn PDF 31 and 760, the feast and its octave.'
+
+    - key: s-leonis-ii-papae-confessoris
+      name: S. Leonis II Papae et Confessoris
+      registry: '1920-07-03-s-leonis-ii-papae-confessoris'
+      date: '07-03'
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 and 782 keep this feast on 3 July, a semidouble with a commemoration of
+        the octave of the Apostles, and appoint Si diligis from the Common of Supreme
+        Pontiffs. The 1962 edition does not hold it.
+      takes_from:
+        mass: commune-summorum-pontificum
+        citation: 'Bonn PDF 782: Missa Si diligis, de Communi Summorum Pontificum.'
+        common_sets:
+          orations: {state: selected, option: c1-singular}
+
+    - key: within-octave-saints-peter-paul
+      name: Infra Octavam Ss. Petri et Pauli Apostolorum
+      registry: '1920-within-octave-saints-peter-paul'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 and 782–783 give Peter and Paul a common octave, and print a separate
+        Mass, Mihi autem, for the days within it.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 138, verse: 17}
+            end: {chapter: 138, verse: 17}
+          ref: Psalm 138:17
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 138, verse: 1}
+            end: {chapter: 138, verse: 2}
+          ref: Psalm 138:1-2
+      - name: Collect
+        source: composed
+        consultation_page: 782
+        notes: 'The Collect of the days within the octave of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 5, verse: 12}
+            end: {chapter: 5, verse: 16}
+          ref: Acts 5:12-16
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 44, verse: 17}
+            end: {chapter: 44, verse: 18}
+          ref: Psalm 44:17-18
+      - name: Alleluia
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 22, verse: 32}
+            end: {chapter: 22, verse: 32}
+          ref: Luke 22:32
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 27}
+            end: {chapter: 19, verse: 29}
+          ref: Matthew 19:27-29
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 18, verse: 5}
+            end: {chapter: 18, verse: 5}
+          ref: Psalm 18:5
+      - name: Secret
+        source: composed
+        consultation_page: 783
+        notes: 'The Secret of the days within the octave of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 19, verse: 28}
+            end: {chapter: 19, verse: 28}
+          ref: Matthew 19:28
+      - name: Postcommunion
+        source: composed
+        consultation_page: 783
+        notes: 'The Postcommunion of the days within the octave of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: octave-day-saints-peter-paul
+      name: In Octava Ss. Petri et Pauli Apostolorum
+      registry: '1920-07-06-octave-day-saints-peter-paul'
+      date: '07-06'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 and 785–787 keep the octave day on 6 July, a greater double, with its
+        own Mass, Sapientiam Sanctorum.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 15}
+            end: {chapter: 44, verse: 15}
+          ref: Sirach 44:15
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 14}
+            end: {chapter: 44, verse: 14}
+          ref: Sirach 44:14
+        notes: 'The psalm verse is on Bonn PDF 785–786.'
+      - name: Collect
+        source: composed
+        consultation_page: 785
+        notes: 'The Collect of the octave day of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 10}
+            end: {chapter: 44, verse: 15}
+          ref: Sirach 44:10-15
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 3, verse: 1}
+            end: {chapter: 3, verse: 3}
+          ref: Wisdom 3:1-3
+      - name: Alleluia
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 22, verse: 28}
+            end: {chapter: 22, verse: 30}
+          ref: Luke 22:28-30
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 14, verse: 22}
+            end: {chapter: 14, verse: 33}
+          ref: Matthew 14:22-33
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 149, verse: 5}
+            end: {chapter: 149, verse: 6}
+          ref: Psalm 149:5-6
+      - name: Secret
+        source: composed
+        consultation_page: 787
+        notes: 'The Secret of the octave day of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 3, verse: 1}
+            end: {chapter: 3, verse: 3}
+          ref: Wisdom 3:1-3
+      - name: Postcommunion
+        source: composed
+        consultation_page: 787
+        notes: 'The Postcommunion of the octave day of the Apostles in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: s-anacleti-papae-martyris
+      name: S. Anacleti Papae et Martyris
+      registry: '1920-07-13-s-anacleti-papae-martyris'
+      date: '07-13'
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 31 and 793 keep this feast on 13 July, a semidouble, and appoint Si diligis
+        from the Common of Supreme Pontiffs. The 1962 edition does not hold it.
+      takes_from:
+        mass: commune-summorum-pontificum
+        citation: 'Bonn PDF 793: Missa Si diligis, de Communi Summorum Pontificum.'
+        common_sets:
+          orations: {state: selected, option: c1-singular}
+
+    - key: comm-beatae-mariae-virginis-monte-carmelo
+      departure: renamed
+      name: 'Beatae Mariae Virginis de Monte Carmelo'
+      rank: Duplex majus
+      basis: >-
+        Bonn universal Kalendarium (PDF 31) and the dated entry (PDF 795) give this day its
+        own feast on 16 July, a greater double. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-alexii-confessoris
+      departure: renamed
+      name: 'S. Alexii Confessoris'
+      rank: Semiduplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 31) and the dated entry (PDF 796) give this day its
+        own feast on 17 July, a semidouble. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: vigil-saint-james
+      name: In Vigilia S. Iacobi Apostoli
+      registry: '1920-07-24-vigil-saint-james'
+      date: '07-24'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 810 appoint Ego autem from the Common of Apostles’ Vigils for 24
+        July. A Sunday Vigil is anticipated on Saturday. Christina is commemorated.
+      takes_from:
+        mass: vigil-saint-matthias
+        citation: 'Bonn PDF 810 refers to the Common of Apostles’ Vigils, PDF 967–968, the Mass that the Vigil of Matthias takes.'
+
+    - key: comm-s-pantaleonis-martyris
+      departure: renamed
+      name: 'S. Pantaleonis Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 32) and the dated entry (PDF 815) give this day its
+        own feast on 27 July, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-abdon-sennen-martyrum
+      departure: renamed
+      name: 'Ss. Abdon et Sennen Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 32) and the dated entry (PDF 818) give this day its
+        own feast on 30 July, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: s-petri-apostoli-ad-vincula
+      name: S. Petri Apostoli ad Vincula
+      registry: '1920-08-01-s-petri-apostoli-ad-vincula'
+      date: '08-01'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 822–824 keep Peter's Chains on 1 August, a greater double, with its
+        own Mass. The 1962 edition does not hold it.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 12, verse: 11}
+            end: {chapter: 12, verse: 11}
+          ref: Acts 12:11
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 138, verse: 1}
+            end: {chapter: 138, verse: 2}
+          ref: Psalm 138:1-2
+      - name: Collect
+        source: composed
+        consultation_page: 822
+        notes: 'The Collect of Peter''s Chains in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Acts
+          ranges:
+          - begin: {chapter: 12, verse: 1}
+            end: {chapter: 12, verse: 11}
+          ref: Acts 12:1-11
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 44, verse: 17}
+            end: {chapter: 44, verse: 18}
+          ref: Psalm 44:17-18
+      - name: Alleluia
+        source: composed
+        consultation_page: 823
+        notes: 'Solve, iubente Deo, terrarum, Petre, catenas: a versicle that is not a Scripture passage.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 16, verse: 13}
+            end: {chapter: 16, verse: 19}
+          ref: Matthew 16:13-19
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 44, verse: 17}
+            end: {chapter: 44, verse: 18}
+          ref: Psalm 44:17-18
+      - name: Secret
+        source: composed
+        consultation_page: 823
+        notes: 'The Secret of Peter''s Chains in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 16, verse: 18}
+            end: {chapter: 16, verse: 18}
+          ref: Matthew 16:18
+      - name: Postcommunion
+        source: composed
+        consultation_page: 823
+        notes: 'The Postcommunion of Peter''s Chains in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: comm-s-pauli-apostoli-ad-vincula
+      name: Pro S. Paulo Apostolo
+      registry: '1920-08-01-comm-s-pauli-apostoli-ad-vincula'
+      date: '08-01'
+      rank: Comm.
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 822–824 commemorate Paul before every other commemoration in the
+        Mass of Peter's Chains, with the three prayers also printed on 25 January and 22
+        February.
+      takes_from:
+        mass: comm-s-pauli-apostoli
+        citation: 'Bonn PDF 822–824, the Collect, Secret and Postcommunion for Paul.'
+
+    - key: inventio-s-stephani-protomartyris
+      name: Inventio S. Stephani Protomartyris
+      registry: '1920-08-03-inventio-s-stephani-protomartyris'
+      date: '08-03'
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 826–828 keep the Finding of Stephen on 3 August, a semidouble. The
+        Mass has the chants and readings of the December feast. Its Collect names the
+        Finding. The 1962 edition does not hold the feast.
+      propers:
+      - name: Introit
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Collect
+        source: composed
+        consultation_page: 826
+        notes: 'The Collect names the Finding of Stephen.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Gradual
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Alleluia
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Gospel
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Offertory
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Secret
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Communion
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+      - name: Postcommunion
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: 'Bonn PDF 826–828 prints this position as in the December feast, PDF 131–133.'}
+
+    - key: comm-ss-tiburtii-susannae-virginis-martyrum
+      departure: renamed
+      name: 'Ss. Tiburtii et Susannae Virginis, Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 32) and the dated entry (PDF 841) give this day its
+        own feast on 11 August, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-hippolyti-cassiani-martyrum
+      departure: renamed
+      name: 'Ss. Hippolyti et Cassiani Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 32) and the dated entry (PDF 842) give this day its
+        own feast on 13 August, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: octave-day-saint-lawrence
+      name: In Octava S. Laurentii Martyris
+      registry: '1920-08-17-octave-day-saint-lawrence'
+      date: '08-17'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 32 and 850–852 commemorate the simple octave day of Lawrence on 17 August
+        and print its own Mass, Probasti.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 16, verse: 3}
+            end: {chapter: 16, verse: 3}
+          ref: Psalm 16:3
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 16, verse: 1}
+            end: {chapter: 16, verse: 1}
+          ref: Psalm 16:1
+      - name: Collect
+        source: composed
+        consultation_page: 850
+        notes: 'The Collect of the octave day of Lawrence in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: 2 Corinthians
+          ranges:
+          - begin: {chapter: 9, verse: 6}
+            end: {chapter: 9, verse: 10}
+          ref: 2 Corinthians 9:6-10
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 8, verse: 6}
+            end: {chapter: 8, verse: 7}
+          ref: Psalm 8:6-7
+      - name: Alleluia
+        source: composed
+        consultation_page: 851
+        notes: 'Levita Laurentius bonum opus operatus est: a versicle that is not a Scripture passage.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 12, verse: 24}
+            end: {chapter: 12, verse: 26}
+          ref: John 12:24-26
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 20, verse: 2}
+            end: {chapter: 20, verse: 3}
+          ref: Psalm 20:2-3
+      - name: Secret
+        source: composed
+        consultation_page: 851
+        notes: 'The Secret of the octave day of Lawrence in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 16, verse: 24}
+            end: {chapter: 16, verse: 24}
+          ref: Matthew 16:24
+      - name: Postcommunion
+        source: composed
+        consultation_page: 851
+        notes: 'The Postcommunion of the octave day of Lawrence in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: vigil-saint-bartholomew
+      name: In Vigilia S. Bartholomaei Apostoli
+      registry: '1920-08-23-vigil-saint-bartholomew'
+      date: '08-23'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 33 and 859 appoint Ego autem from the Common of Apostles’ Vigils for 23
+        August. A Sunday Vigil is anticipated on Saturday.
+      takes_from:
+        mass: vigil-saint-matthias
+        citation: 'Bonn PDF 859 refers to the Common of Apostles’ Vigils, PDF 967–968, the Mass that the Vigil of Matthias takes.'
+
+    - key: comm-s-zephyrini-papae-martyris
+      departure: renamed
+      name: 'S. Zephyrini Papae et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 862) give this day its
+        own feast on 26 August, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+        Kalendarium simplex; the Proprium heading (PDF 862) prints semiduplex.
+
+    - key: comm-s-aegidii-abbatis
+      departure: renamed
+      name: 'S. Aegidii Abbatis'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 870) give this day its
+        own feast on 1 September, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: s-pii-x-papae-confessoris
+      name: S. Pii X Papae et Confessoris
+      registry: '1962-09-03'
+      date: '09-03'
+      rank: III
+      kind: sanctoral
+      departure: absent
+      basis: >-
+        The Bonn universal Kalendarium (PDF 33) leaves 3 September blank, and the Proprium
+        has no entry for that day. The volume prints Pius X only in its supplement of
+        particular Masses. The feast entered the general calendar after the witness's own
+        calendar was set.
+
+    - key: comm-s-gorgonii-martyris
+      departure: renamed
+      name: 'S. Gorgonii Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 877) give this day its
+        own feast on 9 September, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-proti-hyacinthi-martyrum
+      departure: renamed
+      name: 'Ss. Proti et Hyacinthi Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 877) give this day its
+        own feast on 11 September, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-impressionis-sacrorum-stigmatum-s-francisci
+      departure: renamed
+      name: 'Impressionis Sacrorum Stigmatum S. Francisci Confessoris'
+      rank: Duplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 885) give this day its
+        own feast on 17 September, a double. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-eustachii-sociorum-martyrum
+      departure: renamed
+      name: 'Ss. Eustachii et Sociorum Martyrum'
+      rank: Duplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 888) give this day its
+        own feast on 20 September, a double. The 1962 edition reduced it to a commemoration.
+        The formulary is carried from that edition and keeps its attribution.
+
+    - key: vigil-saint-matthew
+      name: In Vigilia S. Matthaei Apostoli et Evangelistae
+      registry: '1920-09-20-vigil-saint-matthew'
+      date: '09-20'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 33 and 888–890 keep the Vigil on 20 September with its own Mass. When
+        Eustace occurs, the conventual Mass of the Vigil follows None and private Masses may
+        be of the Vigil. On an Ember Day the Vigil is commemorated at the ferial Mass.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 51, verse: 10}
+            end: {chapter: 51, verse: 11}
+          ref: Psalm 51:10-11
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 51, verse: 3}
+            end: {chapter: 51, verse: 3}
+          ref: Psalm 51:3
+      - name: Collect
+        source: composed
+        consultation_page: 889
+        notes: 'The Collect of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 25}
+            end: {chapter: 44, verse: 27}
+          ref: Sirach 44:25-27
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 2}
+            end: {chapter: 45, verse: 4}
+          ref: Sirach 45:2-4
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 6}
+            end: {chapter: 45, verse: 9}
+          ref: Sirach 45:6-9
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 91, verse: 13}
+            end: {chapter: 91, verse: 14}
+          ref: Psalm 91:13-14
+        notes: 'A further verse follows on Bonn PDF 889.'
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 5, verse: 27}
+            end: {chapter: 5, verse: 32}
+          ref: Luke 5:27-32
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 8, verse: 6}
+            end: {chapter: 8, verse: 7}
+          ref: Psalm 8:6-7
+      - name: Secret
+        source: composed
+        consultation_page: 889
+        notes: 'The Secret of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 20, verse: 6}
+            end: {chapter: 20, verse: 6}
+          ref: Psalm 20:6
+      - name: Postcommunion
+        source: composed
+        consultation_page: 890
+        notes: 'The Postcommunion of Vigilia S. Matthaei Apostoli et Evangelistae in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: comm-beatae-mariae-virginis-a-mercede
+      departure: renamed
+      name: 'Beatae Mariae Virginis a Mercede'
+      rank: Duplex majus
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 893) give this day its
+        own feast on 24 September, a greater double. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-cypriani-iustinae-virginis-martyrum
+      departure: renamed
+      name: 'Ss. Cypriani et Iustinae Virginis, Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 33) and the dated entry (PDF 893) give this day its
+        own feast on 26 September, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-remigii-episcopi-confessoris
+      departure: renamed
+      name: 'S. Remigii Episcopi et Confessoris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 34) and the dated entry (PDF 898) give this day its
+        own feast on 1 October, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-placidi-sociorum-martyrum
+      departure: renamed
+      name: 'Ss. Placidi et Sociorum Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 34) and the dated entry (PDF 903) give this day its
+        own feast on 5 October, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-hilarionis-abbatis
+      departure: renamed
+      name: 'S. Hilarionis Abbatis'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 34) and the dated entry (PDF 922) give this day its
+        own feast on 21 October, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-ss-chrysanthi-dariae-martyrum
+      departure: renamed
+      name: 'Ss. Chrysanthi et Dariae Martyrum'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 34) and the dated entry (PDF 927) give this day its
+        own feast on 25 October, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: comm-s-evaristi-papae-martyris
+      departure: renamed
+      name: 'S. Evaristi Papae et Martyris'
+      rank: Simplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 34) and the dated entry (PDF 928) give this day its
+        own feast on 26 October, a simple feast. The 1962 edition reduced it to a
+        commemoration. The formulary is carried from that edition and keeps its attribution.
+
+    - key: vigil-saints-simon-jude
+      name: In Vigilia Ss. Simonis et Iudae Apostolorum
+      registry: '1920-10-27-vigil-saints-simon-jude'
+      date: '10-27'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 34 and 928–930 keep the Vigil on 27 October with its own Mass, Intret in
+        conspectu tuo. A Sunday Vigil is anticipated on Saturday.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 11}
+            end: {chapter: 78, verse: 12}
+          ref: Psalm 78:11-12
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 10}
+            end: {chapter: 78, verse: 10}
+          ref: Psalm 78:10
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 1}
+            end: {chapter: 78, verse: 1}
+          ref: Psalm 78:1
+      - name: Collect
+        source: composed
+        consultation_page: 929
+        notes: 'The Collect of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: 1 Corinthians
+          ranges:
+          - begin: {chapter: 4, verse: 9}
+            end: {chapter: 4, verse: 14}
+          ref: 1 Corinthians 4:9-14
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 10}
+            end: {chapter: 78, verse: 10}
+          ref: Psalm 78:10
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 2}
+            end: {chapter: 78, verse: 2}
+          ref: Psalm 78:2
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 1}
+            end: {chapter: 15, verse: 7}
+          ref: John 15:1-7
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 149, verse: 5}
+            end: {chapter: 149, verse: 6}
+          ref: Psalm 149:5-6
+      - name: Secret
+        source: composed
+        consultation_page: 930
+        notes: 'The Secret of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 2}
+            end: {chapter: 78, verse: 2}
+          ref: Psalm 78:2
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 78, verse: 11}
+            end: {chapter: 78, verse: 11}
+          ref: Psalm 78:11
+      - name: Postcommunion
+        source: composed
+        consultation_page: 930
+        notes: 'The Postcommunion of Vigilia Ss. Simonis et Iudae Apostolorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: vigil-all-saints
+      name: In Vigilia Omnium Sanctorum
+      registry: '1920-10-31-vigil-all-saints'
+      date: '10-31'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 34 and 932–933 keep the Vigil on 31 October with its own Mass, Iudicant
+        Sancti. A Sunday Vigil is anticipated on Saturday.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 3, verse: 8}
+            end: {chapter: 3, verse: 8}
+          ref: Wisdom 3:8
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 32, verse: 1}
+            end: {chapter: 32, verse: 1}
+          ref: Psalm 32:1
+      - name: Collect
+        source: composed
+        consultation_page: 932
+        notes: 'The Collect of Vigilia Omnium Sanctorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Revelation
+          ranges:
+          - begin: {chapter: 5, verse: 6}
+            end: {chapter: 5, verse: 12}
+          ref: Revelation 5:6-12
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 149, verse: 5}
+            end: {chapter: 149, verse: 5}
+          ref: Psalm 149:5
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 149, verse: 1}
+            end: {chapter: 149, verse: 1}
+          ref: Psalm 149:1
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 6, verse: 17}
+            end: {chapter: 6, verse: 23}
+          ref: Luke 6:17-23
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 149, verse: 5}
+            end: {chapter: 149, verse: 6}
+          ref: Psalm 149:5-6
+      - name: Secret
+        source: composed
+        consultation_page: 933
+        notes: 'The Secret of Vigilia Omnium Sanctorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 3, verse: 1}
+            end: {chapter: 3, verse: 3}
+          ref: Wisdom 3:1-3
+      - name: Postcommunion
+        source: composed
+        consultation_page: 933
+        notes: 'The Postcommunion of Vigilia Omnium Sanctorum in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: within-octave-all-saints
+      name: Infra Octavam Omnium Sanctorum
+      registry: '1920-within-octave-all-saints'
+      season: after-pentecost
+      rank: Semiduplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 34–35 and 937 give All Saints a common octave. The Mass is that of the
+        feast, by the direction printed there.
+      takes_from:
+        mass: omnium-sanctorum
+        citation: 'Bonn PDF 937: Infra Octavam Missa ut in Festo.'
+
+    - key: octave-day-all-saints
+      name: In Octava Omnium Sanctorum
+      registry: '1920-11-08-octave-day-all-saints'
+      date: '11-08'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 35 and 948 keep the octave day on 8 November, a greater double. The Mass is
+        that of the feast, by the direction printed there.
+      takes_from:
+        mass: omnium-sanctorum
+        citation: 'Bonn PDF 948: Missa ut in Festo.'
+
+    - key: vigil-saint-andrew
+      name: In Vigilia S. Andreae Apostoli
+      registry: '1920-11-29-vigil-saint-andrew'
+      date: '11-29'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 35 and 583–585 keep the Vigil on 29 November with its own Mass, Dominus
+        secus mare. In Advent the feria is commemorated, then Saturninus. A Sunday Vigil is
+        anticipated on Saturday.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 4, verse: 18}
+            end: {chapter: 4, verse: 19}
+          ref: Matthew 4:18-19
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 18, verse: 2}
+            end: {chapter: 18, verse: 2}
+          ref: Psalm 18:2
+      - name: Collect
+        source: composed
+        consultation_page: 584
+        notes: 'The Collect of Vigilia S. Andreae Apostoli in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 25}
+            end: {chapter: 44, verse: 27}
+          ref: Sirach 44:25-27
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 2}
+            end: {chapter: 45, verse: 4}
+          ref: Sirach 45:2-4
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 6}
+            end: {chapter: 45, verse: 9}
+          ref: Sirach 45:6-9
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 138, verse: 17}
+            end: {chapter: 138, verse: 18}
+          ref: Psalm 138:17-18
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 1, verse: 35}
+            end: {chapter: 1, verse: 51}
+          ref: John 1:35-51
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 8, verse: 6}
+            end: {chapter: 8, verse: 7}
+          ref: Psalm 8:6-7
+      - name: Secret
+        source: composed
+        consultation_page: 585
+        notes: 'The Secret of Vigilia S. Andreae Apostoli in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 1, verse: 41}
+            end: {chapter: 1, verse: 42}
+          ref: John 1:41-42
+      - name: Postcommunion
+        source: composed
+        consultation_page: 585
+        notes: 'The Postcommunion of Vigilia S. Andreae Apostoli in Bonn.'
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: vigil-saint-thomas
+      name: In Vigilia S. Thomae Apostoli
+      registry: '1920-12-20-vigil-saint-thomas'
+      date: '12-20'
+      rank: Simplex
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 36 and 605 appoint Ego autem from the Common of Apostles’ Vigils for 20
+        December. A Sunday Vigil is anticipated on Saturday. On an Ember Day the conventual
+        Mass is of the feria with a commemoration of the Vigil, and private Masses may be of
+        either.
+      takes_from:
+        mass: vigil-saint-matthias
+        citation: 'Bonn PDF 605 refers to the Common of Apostles’ Vigils, PDF 967–968, the Mass that the Vigil of Matthias takes.'
+
+    - key: second-day-within-octave-s-stephani
+      departure: renamed
+      name: 'S. Stephani Protomartyris'
+      rank: Duplex II classis
+      basis: >-
+        Bonn universal Kalendarium (PDF 36) print this title on 26 December, a double of the
+        second class. The 1962 edition retitled the day. The formulary is carried from that
+        edition and keeps its attribution.
+
+    - key: third-day-within-octave-s-ioannis
+      departure: renamed
+      name: 'S. Ioannis Apostoli et Evangelistae'
+      rank: Duplex II classis
+      basis: >-
+        Bonn universal Kalendarium (PDF 36) print this title on 27 December, a double of the
+        second class. The 1962 edition retitled the day. The formulary is carried from that
+        edition and keeps its attribution.
+
+    - key: fourth-day-within-octave-ss-innocentium
+      departure: renamed
+      name: 'Ss. Innocentium Martyrum'
+      rank: Duplex II classis
+      basis: >-
+        Bonn universal Kalendarium (PDF 36) print this title on 28 December, a double of the
+        second class. The 1962 edition retitled the day. The formulary is carried from that
+        edition and keeps its attribution.
+
+    - key: comm-s-thomae-episcopi-martyris
+      departure: renamed
+      name: 'S. Thomae Episcopi et Martyris'
+      rank: Duplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 36) give this day its own feast on 29 December, a
+        double. The 1962 edition reduced it to a commemoration. The formulary is carried
+        from that edition and keeps its attribution.
+
+    - key: comm-s-silvestri-i-papae-confessoris
+      departure: renamed
+      name: 'S. Silvestri I Papae et Confessoris'
+      rank: Duplex
+      basis: >-
+        Bonn universal Kalendarium (PDF 36) give this day its own feast on 31 December, a
+        double. The 1962 edition reduced it to a commemoration. The formulary is carried
+        from that edition and keeps its attribution.

@@ -45,8 +45,7 @@ prints a generic Paschal table at artifact p. 23 / printed p. 23*; all 35 possib
 Easter-date rows place the Ascension at Easter +39 and Corpus Christi at +60.
 The temporal headings retain a Sunday within each corresponding octave. These
 witness-based usual assignments do not establish a local transfer, external
-solemnity, an authenticated 1920 typical calendar, or the rest of the older
-projection's uncollated octaves and historical grades.
+solemnity or an authenticated 1920 typical calendar.
 
 That same witness distinguishes the Friday after the Ascension octave: artifact
 p. 486 / printed p. 382 appoints the preceding Sunday's Mass there. Its Ascension
@@ -66,6 +65,33 @@ registered SHA-256 `b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738
 | 2026 | April 5 | February 18 | February 1 | May 24 | May 31 | November 29 | November 22 |
 | 2027 | March 28 | February 10 | January 24 | May 16 | May 23 | November 28 | November 21 |
 | 2028 | April 16 | March 1 | February 13 | June 4 | June 11 | December 3 | November 26 |
+
+## Placements of the pre-1955 calendar
+
+The pre-1955 calendar takes the 1962 arithmetic and departs from it at these
+points. Page numbers are PDF pages of the accepted Bonn witness. Its fixed
+octaves, vigils and grades are in
+`src/sources/calendars/roman-pre-1955/kalendarium.yaml`.
+
+| Day | Rule | Locus |
+|---|---|---|
+| Days within the Octaves of the Epiphany, Ascension, Corpus Christi, Sacred Heart and Solemnity of Joseph | The seven days after the feast, the last being the octave day | Kalendarium, 26-36; *Divino afflatu*, Titulus X |
+| Holy Family | The Sunday within the Octave of the Epiphany; Saturday 12 January when 13 January is a Sunday | 161 |
+| First Sunday after the Epiphany | Its Mass is resumed on the next feria of the octave; on 19 January when 13 January is a Sunday | 161; Catholic Directory for Scotland 1951 and 1952 |
+| Sunday within the Octave of the Nativity | 29, 30 or 31 December when a Sunday; otherwise 30 December | Proprium de Tempore |
+| September Ember Days | Wednesday, Friday and Saturday after the Exaltation of the Holy Cross | *De anno et eius partibus* |
+| Common vigil on a Sunday | The Saturday before it; the Vigils of the Nativity and of the Epiphany excepted | General Rubrics III.3, 37 |
+| Twenty-third Sunday after Pentecost, in a year of 23 | The Saturday before the last Sunday | *De anno et eius partibus* |
+| Surplus Sunday after the Epiphany | The Saturday before Septuagesima | *De anno et eius partibus* |
+| Solemnity of Joseph | The Wednesday of the second week after the Octave of Easter | 29, 700 |
+
+## Years written
+
+`civil_years` in each calendar's `rubrics.yaml` states the first and last civil
+year offered, with the reason. `calendar-days structure` writes those years when
+no span is given. `structure/calendar/index.json` and
+`structure/rubrics/index.json` publish them on each calendar's row. The `span` of
+the calendar index is the range that every calendar has.
 
 ## Ember Days, Litanies and the Sacred Heart
 
@@ -92,7 +118,7 @@ Two of the four anchors are Easter-based, so for those two the row reduces to of
 
 Computed across 2020–2120: Advent Ember Wednesday falls December 14–20, Friday December 16–22, Saturday December 17–23; September Ember Wednesday falls September 18–24, Friday September 20–26, Saturday September 21–27.
 
-**The September divergence, recorded and not resolved by preference.** `40-temporale.tex` line 66 dates the September Ember week from September 14. That is the pre-1955 wording, *post Festum Exaltationis sanctae Crucis*, and the 1962 wording *post dominicam tertiam septembris* is not equivalent to it: the older rule keys the week to a fixed date and puts the Ember Wednesday as early as September 15, the newer keys it to a Sunday. The two disagree in 44 of the 101 years from 2020 to 2120. The rules above follow the 1962 wording because that is the wording of the typical edition this calendar is of, quoted in Latin from the Missal's own front matter with the pre-1955 comparison witness named — a resolution by the governing text, not a choice between two equal readings. The limit is real and is recorded at `src/claude/liturgy/roman-rite/1962/reference/liturgical-calendar/research/calendar-inventory.md` lines 145–147: the change is corroborated as a change by two independent 1960-code books, but the act that made it is not identified and the *Variationes in Calendario* do not mention the Ember Days. `40-temporale.tex` line 66 states the superseded rule and is to be corrected there, under the standing rule that a published calendar reference which disagrees is corrected here or there and never left divergent.
+**The September divergence, recorded and not resolved by preference.** `40-temporale.tex` line 66 dates the September Ember week from September 14. That is the pre-1955 wording, *post Festum Exaltationis sanctae Crucis*, and the 1962 wording *post dominicam tertiam septembris* is not equivalent to it: the older rule keys the week to a fixed date and puts the Ember Wednesday as early as September 15, the newer keys it to a Sunday. The two disagree in 44 of the 101 years from 2020 to 2120. The rules above follow the 1962 wording because that is the wording of the typical edition this calendar is of, quoted in Latin from the Missal's own front matter with the pre-1955 comparison witness named — a resolution by the governing text, not a choice between two equal readings. The limit is real and is recorded at `src/claude/liturgy/roman-rite/1962/reference/liturgical-calendar/research/calendar-inventory.md` lines 145–147: the change is corroborated as a change by two independent 1960-code books, but the act that made it is not identified and the *Variationes in Calendario* do not mention the Ember Days. The pre-1955 calendar follows the older rule. `40-temporale.tex` line 66 states the superseded rule and is to be corrected there, under the standing rule that a published calendar reference which disagrees is corrected here or there and never left divergent.
 
 ### The Litanies and the Sacred Heart
 
