@@ -42,7 +42,7 @@ function request(mode = 'read', witness = caswall) {
 }
 
 test('All Souls selected Mass and source witness metadata agree between split and monolith', () => {
-  const packPath = 'src/web/data/structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+  const packPath = 'src/web/data/structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   let envelope;
   try { envelope = json(packPath)[key]; }
   catch (_error) { envelope = json('src/web/data/structure/propers/mass/roman-1962/' + key + '.json'); }

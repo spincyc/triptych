@@ -52,7 +52,7 @@ def read_proper_structure(calendar: str) -> dict:
 
 
 def read_proper_mass(calendar: str, key: str) -> dict:
-    packed = PROPERS / "mass-packs" / calendar / f"{_gzip_packs.bucket_name(key, 16)}.json.gz"
+    packed = PROPERS / "mass-packs" / calendar / f"{_gzip_packs.bucket_name(key, _gzip_packs.MASS_PACKS_BUCKETS)}.json.gz"
     if packed.is_file():
         return _gzip_packs.read_json_or_gz(packed)[key]["mass"]
     return json.loads((PROPERS / "mass" / calendar / f"{key}.json").read_text(encoding="utf-8"))["mass"]
@@ -1391,7 +1391,7 @@ const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
 const mass = fs.existsSync(packed)
   ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
   : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;
@@ -1453,7 +1453,7 @@ const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
 function assemble(key, choices) {
-  const packed = path.join(propersDir, 'mass-packs', 'postconciliar', P.bucketName(key, 16) + '.json.gz');
+  const packed = path.join(propersDir, 'mass-packs', 'postconciliar', P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
   const mass = fs.existsSync(packed)
     ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
     : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', 'postconciliar', key + '.json'))).mass;
@@ -1511,7 +1511,7 @@ const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
 const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, P.DEFAULT_PACK_BUCKETS) + '.json.gz');
 const mass = fs.existsSync(packed)
   ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
   : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;

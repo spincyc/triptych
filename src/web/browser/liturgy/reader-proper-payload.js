@@ -9,7 +9,7 @@
   const CATALOG_SCHEMA = 'triptych-propers-read-catalog/v1';
   const MASS_SCHEMA = 'triptych-propers-read-mass/v1';
   const MASS_PACKS_SCHEMA = 'triptych-hash-packs/v1';
-  const DEFAULT_PACK_BUCKETS = 16;
+  const DEFAULT_PACK_BUCKETS = 128;
   const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   const SHA = /^[a-f0-9]{64}$/;
   const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'coverage', 'forms'];
@@ -471,7 +471,7 @@
     loadIndexed: loadIndexed, indexPath: indexPath, structurePath: structurePath, searchPath: searchPath,
     bucketName: bucketName, dayRoots: dayRoots, references: references,
     warmDay: warmDay, warmPropers: warmPropers,
-    startupHints: startupHints, selfContainedMass: selfContainedMass, framedRequest: framedRequest, framedMass: framedMass,
+    DEFAULT_PACK_BUCKETS: DEFAULT_PACK_BUCKETS, startupHints: startupHints, selfContainedMass: selfContainedMass, framedRequest: framedRequest, framedMass: framedMass,
     CATALOG_SCHEMA: CATALOG_SCHEMA, MASS_SCHEMA: MASS_SCHEMA, MASS_PACKS_SCHEMA: MASS_PACKS_SCHEMA });
 }));
 

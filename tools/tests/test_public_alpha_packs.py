@@ -17,7 +17,7 @@ REPOSITORY = Path(__file__).resolve().parents[2]
 if str(REPOSITORY / "scripts") not in sys.path:
     sys.path.insert(0, str(REPOSITORY / "scripts"))
 
-from _gzip_packs import bucket_name, canonical_json_bytes, gzip_bytes, write_gzip_json
+from _gzip_packs import MASS_PACKS_BUCKETS, bucket_name, canonical_json_bytes, gzip_bytes, write_gzip_json
 
 try:
     from .test_public_alpha_quarantine import install_test_quarantine
@@ -110,7 +110,7 @@ class PublicAlphaPacksTest(unittest.TestCase):
         source_sha256 = hashlib.sha256(structure_body.encode("utf-8")).hexdigest()
         mass_packs = {
             "schema": "triptych-hash-packs/v1",
-            "buckets": 16,
+            "buckets": MASS_PACKS_BUCKETS,
             "prefix": f"structure/propers/mass-packs/{calendar}/",
             "suffix": ".json.gz",
         }
@@ -148,7 +148,7 @@ class PublicAlphaPacksTest(unittest.TestCase):
             "generation": generation,
             "mass": mass,
         }
-        bucket = bucket_name(mass["key"], 16)
+        bucket = bucket_name(mass["key"], MASS_PACKS_BUCKETS)
         pack = {mass["key"]: envelope}
         if extra_mass_in_pack:
             pack["rogue-mass"] = envelope
@@ -176,7 +176,7 @@ class PublicAlphaPacksTest(unittest.TestCase):
     def test_packed_propers_passes_validation_and_rejects_extra_or_restricted_entries(self) -> None:
         self.make_packed_propers()
         copied = self.tool.web_data_files()
-        bucket = bucket_name("pentecost-sunday", 16)
+        bucket = bucket_name("pentecost-sunday", MASS_PACKS_BUCKETS)
         self.assertIn(f"browse/structure/propers/mass-packs/roman-1962/{bucket}.json.gz", copied)
 
         self.make_packed_propers(extra_mass_in_pack=True)

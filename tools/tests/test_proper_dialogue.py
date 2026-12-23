@@ -67,7 +67,7 @@ def render(*cases: dict) -> list[dict]:
 
 def proper(key: str, name: str) -> dict:
     propers_dir = browser_data_root(ROOT) / "structure/propers"
-    pack_path = propers_dir / "mass-packs/roman-1962" / f"{_gzip_packs.bucket_name(key, 16)}.json.gz"
+    pack_path = propers_dir / "mass-packs/roman-1962" / f"{_gzip_packs.bucket_name(key, _gzip_packs.MASS_PACKS_BUCKETS)}.json.gz"
     if pack_path.is_file():
         payload = _gzip_packs.read_json_or_gz(pack_path)[key]
     else:

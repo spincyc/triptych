@@ -62,7 +62,7 @@ if (check === 'study') {
 
 if (check === 'source_link') {
   const key = 'comm-s-marci-papae-confessoris';
-  const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, 16) + '.json.gz';
+  const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   let earlier;
   try { earlier = readProductJSON(root, packRel)[key]; }
   catch (_error) {

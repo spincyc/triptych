@@ -179,7 +179,7 @@ try {
     assert.ok(value.collectAbsences.includes('en:absent-in-witness'), JSON.stringify({ absences: value.collectAbsences, collect: value.collect }));
   }
   await visit(); const read = await capture(); partial(read);
-  const allSoulsPack = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+  const allSoulsPack = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   assert.equal(read.loads['structure/propers/reader/roman-1962.json.gz'], 1);
   assert.equal(read.loads[allSoulsPack], 1);
   assert.equal(read.loads['structure/propers/roman-1962.json.gz'] || 0, 0);

@@ -15,9 +15,9 @@ const require = createRequire(import.meta.url);
 const ROOT = resolve(import.meta.dirname, '../..');
 const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
 const lastSundayPack = 'structure/propers/mass-packs/roman-1962/' +
-  Payload.bucketName('last-sunday-after-pentecost', 16) + '.json.gz';
+  Payload.bucketName('last-sunday-after-pentecost', Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const pentecost10Pack = 'structure/propers/mass-packs/roman-1962/' +
-  Payload.bucketName('pentecost-10', 16) + '.json.gz';
+  Payload.bucketName('pentecost-10', Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const CHROME = process.env.TRIPTYCH_CHROME || '/usr/bin/chromium';
 const SCRATCH = resolve(process.env.TRIPTYCH_BROWSER_SCRATCH ||
   resolve(ROOT, '.scratch/day-read-payload-browser'));

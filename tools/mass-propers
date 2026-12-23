@@ -4903,7 +4903,7 @@ def _serialise_structure(payload: dict) -> str:
 READ_CATALOG_SCHEMA = "triptych-propers-read-catalog/v1"
 READ_MASS_SCHEMA = "triptych-propers-read-mass/v1"
 MASS_PACKS_SCHEMA = "triptych-hash-packs/v1"
-MASS_PACKS_BUCKETS = 16
+MASS_PACKS_BUCKETS = _gzip_packs.MASS_PACKS_BUCKETS
 READ_MASS_KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 
 
@@ -5205,10 +5205,14 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             written.append(str(catalog_path))
             calendar_packs_dir = mass_packs_dir / name
             refuse_symlink_output(out, calendar_packs_dir)
-            buckets: dict[str, dict[str, dict]] = {}
+            # Every bucket is written, so an unknown Mass is never a missing file.
+            buckets: dict[str, dict[str, dict]] = {
+                _gzip_packs.bucket_name_at(index, MASS_PACKS_BUCKETS): {}
+                for index in range(MASS_PACKS_BUCKETS)
+            }
             for key, payload in mass_payloads.items():
                 bucket = _gzip_packs.bucket_name(key, MASS_PACKS_BUCKETS)
-                buckets.setdefault(bucket, {})[key] = payload
+                buckets[bucket][key] = payload
             for bucket in sorted(buckets):
                 pack_path = calendar_packs_dir / f"{bucket}.json.gz"
                 refuse_symlink_output(out, pack_path)

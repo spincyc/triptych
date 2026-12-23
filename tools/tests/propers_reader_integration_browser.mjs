@@ -17,7 +17,7 @@ import { refreshCoverage, readerTools, fixtureRequest, verifyRealWitnesses, allS
 const require = createRequire(import.meta.url);
 const ROOT = resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname, '../..'));
 const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
-const romanPack = (mass) => 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(mass, 16) + '.json.gz';
+const romanPack = (mass) => 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(mass, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
 const CANDIDATE = '/src/web/browser/liturgy/propers-reader.html';
 const CURRENT = '/src/web/browser/liturgy/index.html';
 const SOURCE_ONLY = process.env.TRIPTYCH_SOURCE_ONLY === '1';

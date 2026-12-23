@@ -4101,9 +4101,11 @@ def _validate_proper_read_calendar(
         "catalog": f"structure/propers/catalog/{calendar}.json",
         "mass_prefix": mass_prefix,
     }
+    from _gzip_packs import MASS_PACKS_BUCKETS
+
     packed_mass_descriptor = {
         "schema": "triptych-hash-packs/v1",
-        "buckets": 16,
+        "buckets": MASS_PACKS_BUCKETS,
         "prefix": f"structure/propers/mass-packs/{calendar}/",
         "suffix": ".json.gz",
     }

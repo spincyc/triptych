@@ -256,7 +256,8 @@ assert.equal(new Set(one.requests).size, one.requests.length, 'each needed bucke
       checked++;
     }
     assert.deepEqual(structure.masses, full.masses);
-    assert.equal(requests.length, row.read_payload.mass_packs.buckets + 1, 'each pack bucket is fetched once');
+    assert.equal(new Set(requests).size, requests.length, 'no pack is fetched twice');
+    assert.ok(requests.length > row.read_payload.mass_packs.buckets * 0.9, 'Masses are spread over the packs');
   }
   assert.equal(index.missals.length, 3);
   assert.ok(checked > 1500, `${checked} source Masses`);

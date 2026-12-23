@@ -1271,7 +1271,7 @@ static-hosting limits:
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
     `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
     `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
-  - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
+  - `propers`: 128-bucket `structure/propers/mass-packs/<cal>/<000..127>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.
   - **Bible chapters:** Canonical chapters remain untouched under
