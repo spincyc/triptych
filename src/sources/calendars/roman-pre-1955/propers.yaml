@@ -191,7 +191,7 @@ attested_proper_conditions:
       only in its Sunday use. Bonn PDF 121 right, Mame PDF 132 left.
 
 - appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Gradual, occurrence: 1}
-  verses: ['Psalms 20:4-5']
+  verses: {refs: ['Psalms 20:4-5'], text_sha256: e0a2f697538213e193fbdacb821467fb16a6049eafe6f450308491210bf87513}
   source_when: {fact: roman-1962-common-chant-regime, in: [advent, regular, tract]}
   disposition:
     kind: conditional
@@ -199,7 +199,7 @@ attested_proper_conditions:
     when: {fact: roman-pre-1955-march-joseph-chant-regime, in: [outside-paschal]}
     basis: Bonn PDF 669 (printed 565), March 19. The Paschal Alleluia replaces both the Gradual and the Tract.
 - appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Tract, occurrence: 1}
-  verses: ['Psalms 111:1-3']
+  verses: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
   source_when: {fact: roman-1962-common-chant-regime, in: [advent, regular, tract]}
   disposition:
     kind: alternative
@@ -209,7 +209,7 @@ attested_proper_conditions:
     when: {fact: roman-pre-1955-march-joseph-chant-regime, in: [outside-paschal]}
     basis: Bonn PDF 669 (printed 565), March 19. The Paschal Alleluia replaces both the Gradual and the Tract.
 - appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Alleluia (Tempore paschali), occurrence: 1}
-  verses: ['Sirach 45:9', 'Hosea 14:6']
+  verses: {refs: ['Sirach 45:9', 'Hosea 14:6'], text_sha256: f65cbb8350009f71125f9e5e4f867bda7fdd5d5a920f1e42bbe532c96e3dc37b}
   source_when: {fact: roman-1962-common-chant-regime, in: [paschal]}
   disposition:
     kind: alternative
@@ -249,9 +249,9 @@ attested_common_chants:
         are identified on the Common page. Seasonal execution here covers
         the normal January date of this formulary.
       verses:
-        Gradual: ['Psalms 88:21-23']
-        Alleluia: ['Psalms 109:4']
-        Tract: ['Psalms 20:3-4']
+        Gradual: {refs: ['Psalms 88:21-23'], text_sha256: b63b8bd49a23fccdc45783d007cdd659dafca0e2d04e5ca116899a10d61999b1}
+        Alleluia: {refs: ['Psalms 109:4'], text_sha256: 98b94b3cfec29ea4a06f042c36c4d29066e756aeb4cc7b849fec3496a8f51965}
+        Tract: {refs: ['Psalms 20:3-4'], text_sha256: 10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d}
       referrals:
         comm-s-hygini-papae-martyris: {date: "01-11", page: 163}
     commune-unius-martyris-2:
@@ -264,9 +264,9 @@ attested_common_chants:
         page. The guard checks the composed Alleluia's resident wording;
         the appointment grants no new text publication.
       verses:
-        Gradual: ['Psalms 8:6-7']
+        Gradual: {refs: ['Psalms 8:6-7'], text_sha256: ab1cbacaa3c909e5e17569f595fbbdb50115bac28b8fbf72f8d62b336897a7ae}
         Alleluia: {refs: [], text_sha256: 5b8d34963dd1739949a0933d110cbefd33977b552741d89a66b3c5ec97cc70b2}
-        Tract: ['Psalms 111:1-3']
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
       referrals:
         comm-s-telesphori-papae-martyris: {date: "01-05", page: 152}
     commune-summorum-pontificum:
@@ -278,8 +278,8 @@ attested_common_chants:
         The separate dated orations and any Creed or commemoration retain
         their own appointments.
       verses:
-        Gradual: ['Psalms 106:32', 'Psalms 106:31']
-        Alleluia: ['Matthew 16:18']
+        Gradual: {refs: ['Psalms 106:32', 'Psalms 106:31'], text_sha256: 1093f90fc31d53259c59f270265b95128f08d60411698394028ec7f93cebc7eb}
+        Alleluia: {refs: ['Matthew 16:18'], text_sha256: ca06f79e95e244c10b6ce8a1586572eab6475b241b19d50b88375d00d69efe71}
         Tract: ['Psalms 39:10-11']
         Alleluia (Tempore paschali): ['Matthew 16:18', 'Psalm 44:17-18']
       referrals:
@@ -314,9 +314,9 @@ attested_common_chants:
         complete resident mixed chant was compared with the two printed
         versicles. The hash guards its identity without granting new wording.
       verses:
-        Gradual: ['Sirach 44:16', 'Sirach 44:20']
-        Alleluia: ['Psalm 109:4']
-        Tract: ['Psalms 111:1-3']
+        Gradual: {refs: ['Sirach 44:16', 'Sirach 44:20'], text_sha256: 7ad32bedc3a07bb5f57fa4d609c5970664b86b46ccfa656d6b0f66b90262a0dd}
+        Alleluia: {refs: ['Psalm 109:4'], text_sha256: 85a051055c5c4b3796d5259b7c8bbd1ea4fe2be78130f9683b00db5ca4f6bf47}
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
         Alleluia (Tempore paschali): {refs: ['Psalm 109:4'], text_sha256: 2559a4a8615ec155e161374509641a35a77725abad2bafebc0f323c61eed01d5}
       referrals:
         s-andreae-corsini-episcopi-confessoris: {date: "02-04", page: 640}
@@ -335,10 +335,10 @@ attested_common_chants:
         Beatus vir qui timet and the Eastertide pair Beatus vir qui suffert /
         Amavit eum Dominus. Dated exceptions concern other portions of the Mass.
       verses:
-        Gradual: ['Psalms 91:13-14', 'Psalms 91:3']
-        Alleluia: ['James 1:12']
-        Tract: ['Psalms 111:1-3']
-        Alleluia (Tempore paschali): ['James 1:12', 'Sirach 45:9']
+        Gradual: {refs: ['Psalms 91:13-14', 'Psalms 91:3'], text_sha256: d2911076c84eb45bb7f9c99c9db211ce4bc626c727ddac8aebce2c039b5ddd56}
+        Alleluia: {refs: ['James 1:12'], text_sha256: 04a6c3c71298e2a0a2c870d267e8f1adc5c0aeb4af116260ed250e362b43a79e}
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
+        Alleluia (Tempore paschali): {refs: ['James 1:12', 'Sirach 45:9'], text_sha256: f829f8fe762a61cf1cac76d6219aae0bda1e07fd144890ad0c1f51d386966ca9}
       referrals:
         s-raymundi-penafort-confessoris: {date: "01-23", page: 620}
         s-ioannis-matha-confessoris: {date: "02-08", page: 645}
@@ -363,10 +363,10 @@ attested_common_chants:
         Septuagesima Tract Beatus vir and the Eastertide pair Beatus vir / Justus
         germinabit.
       verses:
-        Gradual: ['Psalms 36:30-31']
-        Alleluia: ['Psalm 111:1']
-        Tract: ['Psalms 111:1-3']
-        Alleluia (Tempore paschali): ['Psalm 111:1', 'Hosea 14:6']
+        Gradual: {refs: ['Psalms 36:30-31'], text_sha256: c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b}
+        Alleluia: {refs: ['Psalm 111:1'], text_sha256: a2e0f5dd28b1aecfdc4553bf1275e614728e38b9043cbc8ff6d717eaf19029f5}
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
+        Alleluia (Tempore paschali): {refs: ['Psalm 111:1', 'Hosea 14:6'], text_sha256: 18f68f7e7ed7453d927830b29edf1c6e07a3d32ee487ad270bba04fa4c05372a}
       referrals:
         s-petri-nolasci-confessoris: {date: "01-28", page: 627}
         s-philippi-benitii-confessoris: {date: "08-23", page: 858}
@@ -381,10 +381,10 @@ attested_common_chants:
         Septuagesima Tract Beatus vir and the Eastertide pair Justus ut palma /
         Justus germinabit.
       verses:
-        Gradual: ['Psalms 20:4-5']
-        Alleluia: ['Psalm 91:13']
-        Tract: ['Psalms 111:1-3']
-        Alleluia (Tempore paschali): ['Psalm 91:13', 'Hosea 14:6']
+        Gradual: {refs: ['Psalms 20:4-5'], text_sha256: e0a2f697538213e193fbdacb821467fb16a6049eafe6f450308491210bf87513}
+        Alleluia: {refs: ['Psalm 91:13'], text_sha256: 189aa11122c5cdffd6ccd90fdea548d52a76e0803f2752bd19afaf9fbd49b901}
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
+        Alleluia (Tempore paschali): {refs: ['Psalm 91:13', 'Hosea 14:6'], text_sha256: c9f8b987d71e5fa1a924d3aff9ccd4f4d38d71114e97f7f4820d2b48c2efa034}
       referrals:
         comm-s-mauri-abbatis: {date: "01-15", page: 609}
         s-romualdi-abbatis: {date: "02-07", page: 645}
@@ -403,10 +403,10 @@ attested_common_chants:
         Septuagesima Tract Audi filia and the Eastertide pair Adducentur / Specie
         tua.
       verses:
-        Gradual: ['Psalms 44:5']
-        Alleluia: ['Psalm 44:15-16']
-        Tract: ['Psalms 44:11-12', 'Psalms 44:13', 'Psalms 44:10', 'Psalms 44:15-16']
-        Alleluia (Tempore paschali): ['Psalm 44:15-16', 'Psalm 44:5']
+        Gradual: {refs: ['Psalms 44:5'], text_sha256: 2af64d2fc42d5a7700c7c903e00b8da865319101ec46b2a427120c3befe2b5c2}
+        Alleluia: {refs: ['Psalm 44:15-16'], text_sha256: 8101b05d1068a2b01e530dd500638b06721489d40d03e23afdab4622f637acef}
+        Tract: {refs: ['Psalms 44:11-12', 'Psalms 44:13', 'Psalms 44:10', 'Psalms 44:15-16'], text_sha256: f5fdee22fbd5167b96d7f1c744f5287b92a60e011a4b4e52db56d335454f376f}
+        Alleluia (Tempore paschali): {refs: ['Psalm 44:15-16', 'Psalm 44:5'], text_sha256: e4bdadb9f3c03f5dfe7a8e4afdbb076099731a52e7a8315a1557ed69c7670615}
       referrals:
         s-scholasticae-virginis: {date: "02-10", page: 646}
         s-catharinae-senensis-virginis: {date: "04-30", page: 699}
@@ -428,10 +428,10 @@ attested_common_chants:
         Justus germinabit. The distinct texts for Doctors who are or are not
         bishops on [25] concern the orations, outside this chant appointment.
       verses:
-        Gradual: ['Psalm 36:30-31']
-        Alleluia: ['Sirach 45:9']
-        Tract: ['Psalm 111:1-3']
-        Alleluia (Tempore paschali): ['Sirach 45:9', 'Hosea 14:6']
+        Gradual: {refs: ['Psalm 36:30-31'], text_sha256: c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b}
+        Alleluia: {refs: ['Sirach 45:9'], text_sha256: af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d}
+        Tract: {refs: ['Psalm 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
+        Alleluia (Tempore paschali): {refs: ['Sirach 45:9', 'Hosea 14:6'], text_sha256: f65cbb8350009f71125f9e5e4f867bda7fdd5d5a920f1e42bbe532c96e3dc37b}
       referrals:
         s-hilarii-episcopi-confessoris-ecclesiae-doctoris: {date: "01-14", page: 607}
         s-francisci-salesii-episcopi-confessoris-ecclesiae: {date: "01-29", page: 629}
@@ -449,10 +449,10 @@ attested_common_chants:
         Paschal pair borrows its words from the parallel bishop-Doctor entry.
       wording_owners: {Alleluia (Tempore paschali): commune-doctorum-pontificis}
       verses:
-        Gradual: ['Psalms 36:30-31']
-        Alleluia: ['Sirach 45:9']
-        Tract: ['Psalms 111:1-3']
-        Alleluia (Tempore paschali): ['Sirach 45:9', 'Hosea 14:6']
+        Gradual: {refs: ['Psalms 36:30-31'], text_sha256: c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b}
+        Alleluia: {refs: ['Sirach 45:9'], text_sha256: af2fe89a1f512658ab3c56babf6eb5adadd20066340dde8d3559f78d4ddd3f8d}
+        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
+        Alleluia (Tempore paschali): {refs: ['Sirach 45:9', 'Hosea 14:6'], text_sha256: f65cbb8350009f71125f9e5e4f867bda7fdd5d5a920f1e42bbe532c96e3dc37b}
       referrals:
         s-petri-canisii-confessoris-ecclesiae-doctoris: {date: "04-27", page: 694}
         s-bedae-venerabilis-confessoris-ecclesiae-doctoris: {date: "05-27", page: 729}

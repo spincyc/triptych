@@ -1606,7 +1606,7 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
                               and marker["basis"] == source_rule.get("basis") and source_rule.get("when") == when
                               and all(source_rule.get(k) == rule.get(k) for k in ("kind", "group", "anchor", "option")))
         if "verses" in row:
-            matches_entry = (isinstance(row["verses"], list) and _common_chant_evidence(source, row["verses"])
+            matches_entry = (_common_chant_evidence(source, row["verses"])
                              and _common_chant_evidence(proper, row["verses"]))
         else:
             matches_entry = (isinstance(row["incipit"], str) and row["incipit"]
