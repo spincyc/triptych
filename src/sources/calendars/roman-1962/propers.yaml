@@ -35572,29 +35572,22 @@ sections:
       - name: Alleluia
         source: mixed
         verses:
-        - book: Revelation
+        - book: 1 John
           ranges:
-          - begin: {chapter: 5, verse: 9}
-            end: {chapter: 5, verse: 9}
-          ref: Revelation 5:9
-        - book: Exodus
-          ranges:
-          - begin: {chapter: 12, verse: 13}
-            end: {chapter: 12, verse: 13}
-          ref: Exodus 12:13
+          - begin:
+              chapter: 5
+              verse: 9
+            end:
+              chapter: 5
+              verse: 9
+          ref: 1 John 5:9
         notes: >-
-          Printed p. 574; artifact PDF p. 655. Preexisting material under 17 U.S.C.
+          Printed p. 573; artifact PDF p. 654. Preexisting material under 17 U.S.C.
           103(b), corroborated in the public-domain Pustet Ratisbon 1862, text-layer
-          line 66864; Mame Tours 1922, artifact PDF p. 757; Desclee Tournai 1889,
-          text-layer line 65394; Lasance/Walsh, revised 1945, text-layer line 116026.
-          The references above name the verses whose words are sung, in the Clementine
-          numbering; the Missal's printed citation is shorter or numbers them
-          otherwise.
+          line 66817; Mame Tours 1922, artifact PDF p. 757.
         text: |
-          Alleluia, alleluia. ℣. Dignus es, Domine, accipere librum et aperire
-          signacula ejus: quoniam occisus es, et redemisti nos Deo in Sanguine tuo.
-          Alleluia. ℣. Erit autem sanguis vobis in signum: et videbo sanguinem, et
-          transibo vos: nec erit in vobis plaga disperdens. Alleluia.
+          Alleluia, alleluia. ℣. Si testimonium hominum accipimus, testimonium Dei
+          majus est. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -40881,25 +40874,21 @@ sections:
         verses:
         - book: Sirach
           ranges:
-          - begin: {chapter: 44, verse: 15}
-            end: {chapter: 44, verse: 15}
+          - begin:
+              chapter: 44
+              verse: 15
+            end:
+              chapter: 44
+              verse: 15
           ref: Sirach 44:15
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 36, verse: 28}
-            end: {chapter: 36, verse: 28}
-          ref: Psalms 36:28
         notes: >-
-          Printed p. 476; artifact PDF p. 557. Preexisting material under 17 U.S.C.
+          Printed p. 475; artifact PDF p. 556. Preexisting material under 17 U.S.C.
           103(b), corroborated in the public-domain Mame Tours 1922, artifact PDF p.
           649; Desclee Tournai 1889, text-layer line 54969; Lasance/Walsh, revised
-          1945, text-layer line 98154. The references above name the verses whose
-          words are sung, in the Clementine numbering; the Missal's printed citation
-          is shorter or numbers them otherwise.
+          1945, text-layer line 98154.
         text: |
           Alleluia, alleluia. ℣. Sapientiam ipsorum narrent populi, et laudem eorum
-          nuntiet Ecclesia. Alleluia. ℣. Non derelinquet Dominus Sanctos suos: in
-          aeternum conservabuntur. Alleluia.
+          nuntiet Ecclesia. Alleluia.
         ordinary_disposition:
           kind: alternative
           group: seven-founders-post-epistle
@@ -55575,18 +55564,16 @@ sections:
         verses:
         - book: Psalms
           ranges:
-          - begin: {chapter: 111, verse: 1}
-            end: {chapter: 111, verse: 1}
+          - begin:
+              chapter: 111
+              verse: 1
+            end:
+              chapter: 111
+              verse: 1
           ref: Psalms 111:1
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 111, verse: 9}
-            end: {chapter: 111, verse: 9}
-          ref: Psalms 111:9
         text: |
-          Alleluia, alleluia. ℣. Beatus vir, qui timet Dominum, in mandatis ejus cupit
-          nimis. Alleluia. ℣. Dispersit, dedit pauperibus: justitia ejus manet in
-          saeculum saeculi. Alleluia.
+          Alleluia, alleluia. ℣. Beatus vir, qui timet Dominum: in mandatis ejus cupit
+          nimis. Alleluia.
         notes: 'Source-established own appointment: Missale Romanum 1962, printed p. 590, marginal no. 3082. Exact body
           wording is not supplied here.'
       - name: Gospel
@@ -55837,19 +55824,11 @@ sections:
         notes: "Missale Romanum 1962, printed p. 592 (PDF p. 673), no. 3097. The references are printed for this chant; the Bible text supplies its cited verses."
         verses:
         - book: Psalms
-          ranges:
-          - begin: {chapter: 111, verse: 1}
-            end: {chapter: 111, verse: 1}
+          ranges: [{begin: {chapter: 111, verse: 1}, end: {chapter: 111, verse: 1}}]
           ref: Psalms 111:1
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 111, verse: 9}
-            end: {chapter: 111, verse: 9}
-          ref: Psalms 111:9
         text: |
-          Alleluia, alleluia. ℣. Beatus vir, qui timet Dominum, in mandatis ejus cupit
-          nimis. Alleluia. ℣. Dispersit, dedit pauperibus: justitia ejus manet in
-          saeculum saeculi. Alleluia.
+          Alleluia, alleluia. ℣. Beatus vir, qui timet Dominum: in mandatis ejus cupit
+          nimis. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -57026,24 +57005,20 @@ sections:
         verses:
         - book: Psalms
           ranges:
-          - begin: {chapter: 44, verse: 3}
-            end: {chapter: 44, verse: 3}
+          - begin:
+              chapter: 44
+              verse: 3
+            end:
+              chapter: 44
+              verse: 3
           ref: Psalms 44:3
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 44, verse: 5}
-            end: {chapter: 44, verse: 5}
-          ref: Psalms 44:5
         notes: >-
-          Printed p. 603; artifact PDF p. 684. Preexisting material under 17 U.S.C.
+          Printed p. 602; artifact PDF p. 683. Preexisting material under 17 U.S.C.
           103(b), corroborated in the public-domain Mame Tours 1922, artifact PDF p.
-          784. The references above name the verses whose words are sung, in the
-          Clementine numbering; the Missal's printed citation is shorter or numbers
-          them otherwise.
+          784.
         text: |
           Alleluia, alleluia. ℣. Diffusa est gratia in labiis tuis: propterea
-          benedixit te Deus in aeternum. Alleluia. ℣. Specie tua, et pulchritudine tua
-          intende, prospere procede, et regna. Alleluia.
+          benedixit te Deus in aeternum. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -64659,31 +64634,22 @@ sections:
         verses:
         - book: Sirach
           ranges:
-          - begin: {chapter: 39, verse: 17}
-            end: {chapter: 39, verse: 19}
+          - begin:
+              chapter: 39
+              verse: 17
+            end:
+              chapter: 39
+              verse: 19
           ref: Sirach 39:17-19
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 33, verse: 9}
-            end: {chapter: 33, verse: 9}
-          ref: Psalms 33:9
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 99, verse: 5}
-            end: {chapter: 99, verse: 5}
-          ref: Psalms 99:5
         notes: >-
-          Printed p. 675; artifact PDF p. 756. Preexisting material under 17 U.S.C.
+          Printed p. 674; artifact PDF p. 755. Preexisting material under 17 U.S.C.
           103(b), corroborated in the public-domain Lasance/Walsh, revised 1945,
-          text-layer line 131870. The references above name the verses whose words are
-          sung, in the Clementine numbering; the Missal's printed citation is shorter
-          or numbers them otherwise.
+          text-layer line 131870.
         text: |
-          Alleluia, alleluia. ℣. Quasi rosa plantata super rivos aquarum fructificate:
+          Alleluia, alleluia. Quasi rosa plantata super rivos aquarum fructificate:
           quasi Libanus odorem suavitatis habete: florete, flores, quasi lilium, et
           date odorem, et frondete in gratiam, et collaudate canticum, et benedicite
-          Dominum in operibus suis. Alleluia. ℣. Gustate, et videte quoniam suavis est
-          Dominus: in aeternum misericordia ejus. Alleluia.
+          Dominum in operibus suis. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -72521,24 +72487,20 @@ sections:
         verses:
         - book: John
           ranges:
-          - begin: {chapter: 21, verse: 24}
-            end: {chapter: 21, verse: 24}
+          - begin:
+              chapter: 21
+              verse: 24
+            end:
+              chapter: 21
+              verse: 24
           ref: John 21:24
-        - book: Psalms
-          ranges:
-          - begin: {chapter: 91, verse: 13}
-            end: {chapter: 91, verse: 13}
-          ref: Psalms 91:13
         notes: >-
           Printed p. 26; artifact PDF p. 107. Preexisting material under 17 U.S.C.
           103(b), corroborated in the public-domain Mame Tours 1922, artifact PDF p.
-          143; Lasance/Walsh, revised 1945, text-layer line 12659. The references
-          above name the verses whose words are sung, in the Clementine numbering; the
-          Missal's printed citation is shorter or numbers them otherwise.
+          143; Lasance/Walsh, revised 1945, text-layer line 12659.
         text: |
           Alleluia, alleluia. ℣. Hic est discipulus ille, qui testimonium perhibet de
-          his: et scimus, quia verum est testimonium ejus. Alleluia. ℣. Justus ut
-          palma florebit: sicut cedrus Libani multiplicabitur. Alleluia.
+          his: et scimus, quia verum est testimonium ejus. Alleluia.
       - name: Tract
         source: mixed
         verses:

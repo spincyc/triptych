@@ -59,6 +59,9 @@ What the collation step may not decide:
     pages, so its page number alone proves nothing;
   * a Mass prints some chants under conditional rubrics. The draft must come from
     the page of the Mass that owns the slot, not from the best-matching copy.
+    Seven July-to-February Alleluias were first landed with the pair printed for
+    votive Masses in Paschal time. When a text does not fit the slot's citation,
+    doubt the text before the citation.
 
 The slots left open, each with its reason, and the citations corrected on the
 way are in `src/sources/inventories/roman-1962-chant-text-collation-v1.toml`.
