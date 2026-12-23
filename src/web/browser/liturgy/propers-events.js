@@ -365,7 +365,10 @@
       if (!target) {
         throw new Error('the production Ordinary has no semantic seat for option ' + group.group);
       }
-      target.before(ordinaryChoice(group, selection[group.group]));
+      const choice = ordinaryChoice(group, selection[group.group]);
+      // Before the text it governs; under the heading where none is printed.
+      if (target.dataset.semanticEventId.startsWith('ordinary-section/')) target.after(choice);
+      else target.before(choice);
     });
     fragment.appendChild(frame);
     fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary));

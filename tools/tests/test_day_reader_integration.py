@@ -461,12 +461,12 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("Available source identities", source)
         self.assertNotIn("hook.kind + ': '", source)
         self.assertNotIn("source-identifier', hook", source)
-        self.assertIn("function detailsLinkSection(heading, links)", source)
-        self.assertIn("detailsLinkSection('Related reader'", source)
         self.assertIn("{ label: 'Browse the Propers', href: 'index.html' }", source)
-        self.assertIn("detailsLinkSection('Elsewhere in Triptych'", source)
-        self.assertIn("{ label: 'The Code, Canon by Canon', href: '../law/' }", source)
-        self.assertIn("{ label: 'Every Document', href: '../texts/' }", source)
+        self.assertIn("detailsElsewhere(T,", source)
+        shared = text(DATE_CONTROLS_JS)
+        self.assertIn("detailsLinkSection(T, 'Elsewhere in Triptych'", shared)
+        self.assertIn("{ label: 'The Code, Canon by Canon', href: '../law/' }", shared)
+        self.assertIn("{ label: 'Every Document', href: '../texts/' }", shared)
 
     def test_held_weekday_readings_have_a_scoped_heading_without_settling_orations(self) -> None:
         script = r"""

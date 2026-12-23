@@ -1291,8 +1291,12 @@ static-hosting limits:
     and `search/<cal>.json.gz`.
   - **Bible chapters:** Canonical chapters remain untouched under
     `src/sources/bibles/<edition>/chapters/` in Git; `tools/public-alpha` packs
-    offered editions per book into `browse/<edition>/books/<Book>.json.gz` and
-    advertises `"chapter_pack_mode": "book-gzip"` in the served `browse/bibles.json`.
+    offered editions by ten chapters into
+    `browse/<edition>/books/<Book>/<first chapter>.json.gz` and advertises
+    `"chapter_pack_mode": "chapter-group-gzip"` and `"chapter_pack_size": 10` in the
+    served `browse/bibles.json`. A Mass reads a few verses from three or four books, so
+    whole-book packs (`"book-gzip"`, which the browser still reads) cost it several
+    times the bytes. Ten chapters a pack adds about a hundred files an edition.
 - **Data-origin seam:** `browser-core.js` resolves `window.TRIPTYCH_DATA_BASE_URL`
   or `<meta name="triptych-data-base">` (overridden by `?data=`, which accepts
   only a root on the page's own origin: a link must not print another site's

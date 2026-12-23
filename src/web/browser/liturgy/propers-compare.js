@@ -156,10 +156,10 @@
         label: comparison.dimension === 'bible-edition' ? sideBibles[index].label : comparison.dimension === 'translation-witness' ? chosen[index].label : comparison.dimension === 'reading-alternative'
           ? input.T.missalLabel(input.structure) + ' · ' + input.T.titleCase(side.id) + ' reading'
           : comparison.dimension === 'lectionary-cycle'
-          ? input.T.missalLabel(input.structure) + ' · Cycle ' + side.id
+          ? input.T.missalLabel(input.structure) + ' · ' + input.T.cycleLabel(side.id)
           : input.T.languageName(side.id) + ' prayers',
         shortLabel: comparison.dimension === 'reading-alternative' ? input.T.titleCase(side.id) + ' reading'
-          : comparison.dimension === 'lectionary-cycle' ? 'Cycle ' + side.id : null,
+          : comparison.dimension === 'lectionary-cycle' ? input.T.cycleLabel(side.id) : null,
         structure: input.structure, mass: mass, bible: sideBibles[index],
         fragments: loaded[index].fragments, companion: loaded[index].companion
       };
@@ -217,7 +217,7 @@
     input.metaLine.textContent = root.Triptych.missalLabel(input.structure) + ' · ' +
       built.view.sides.map(function (side) {
         return bibles || witnesses ? side.id : alternatives ? root.Triptych.titleCase(side.id) + ' reading' :
-          cycles ? 'Cycle ' + side.id : root.Triptych.languageName(side.id);
+          cycles ? root.Triptych.cycleLabel(side.id) : root.Triptych.languageName(side.id);
       }).join(' / ') + (bibles || witnesses || cycles || alternatives ? ' · Compare' : ' orations · Compare');
     const incomplete = built.view.units.some(function (unit) {
       return unit.sides.some(function (cell) { return cell.status !== 'text-held' ||
@@ -236,6 +236,23 @@
     input.coverageNotice.hidden = !notices.length;
     root.document.title = (built.mass.name || built.mass.key) + ' — Compare — Triptych';
     return { view: built.view, semantic: summary(built.view), semanticIds: built.rendered.semanticIds };
+  }
+
+  /** A comparison that needs a choice first sends the reader back to make it. */
+  function offerResolution(input) {
+    const box = input.reading.querySelector('.candidate-failure');
+    if (!box) return;
+    const heading = box.querySelector('h2');
+    if (heading) heading.textContent = 'Resolve choices before comparing';
+    const T = root.Triptych;
+    const actions = T.el('div', 'compare-recovery-actions');
+    const back = T.el('button', 'candidate-choice-apply', 'Return to Read to resolve choices');
+    back.type = 'button';
+    back.addEventListener('click', function () {
+      input.navigate({ mode: 'read' }, URL_KEYS, { location: { kind: 'top', id: null }, focus: 'title' });
+    });
+    actions.appendChild(back);
+    box.appendChild(actions);
   }
 
   function populateDetails(input) {
@@ -355,7 +372,7 @@
       cycleOption.disabled = cycles.length < 2;
       [primary, peer].forEach(function (control) {
         control.replaceChildren(new Option('Choose a held cycle', ''));
-        cycles.forEach(function (cycle) { control.appendChild(new Option('Cycle ' + cycle, cycle)); });
+        cycles.forEach(function (cycle) { control.appendChild(new Option(input.T.cycleLabel(cycle), cycle)); });
       });
       const alternatives = heldAlternatives(input.runtime.result);
       dimension.querySelector('[value="reading-alternative"]').disabled = alternatives.length < 2;
@@ -441,7 +458,7 @@
   return Object.freeze({
     URL_KEYS: URL_KEYS, sideRequest: sideRequest, preflight: preflight, build: build, heldCycles: heldCycles, heldAlternatives: heldAlternatives, heldWitnesses: heldWitnesses,
     compareLocation: compareLocation, fromCompareLocation: fromCompareLocation,
-    summary: summary, present: present, populateDetails: populateDetails,
+    summary: summary, present: present, offerResolution: offerResolution, populateDetails: populateDetails,
     bindControls: bindControls
   });
 }));

@@ -6,9 +6,11 @@
   const Contract = window.LiturgyReaderState;
   const Adapters = window.LiturgyReaderStateAdapters;
   const Shell = window.TriptychReaderShell;
+  const Choices = window.TriptychSourceChoiceControls;
   const SearchController = window.TriptychProperSearchController;
   const ListPresentation = window.TriptychProperSearch || null;
-  const Compare = window.TriptychPropersCompare;
+  // Arrives with its first use; see reader-optional-runtime.js.
+  let Compare = window.TriptychPropersCompare;
   const Study = window.TriptychPropersStudy;
   let ReadPayload = window.TriptychPropersReadPayload;
 
@@ -45,6 +47,7 @@
     seasonal: 'Seasonal', christological: 'Christological',
     marian: 'Marian', sanctoral: 'Sanctoral', 'weekday-orations': 'Weekday prayer formularies'
   };
+  const MODE_LABELS = { read: 'Read', missal: 'Missal', study: 'Study', compare: 'Compare' };
   const MONTHS = [
     'January', 'February', 'March', 'April', 'May', 'June',
     'July', 'August', 'September', 'October', 'November', 'December'
@@ -78,7 +81,7 @@
   const witnessSelect = document.getElementById('reader-witness');
   const browseSelects = [missalSelect, typeSelect, formularySelect, massFormSelect,
     bibleSelect, orationsSelect, witnessSelect].filter(Boolean);
-  const ordinaryControls = window.TriptychSourceChoiceControls.createPropersOrdinaryControls({ T: T });
+  const ordinaryControls = Choices.createPropersOrdinaryControls({ T: T });
 
   let place = null;
   const cache = new Map();
@@ -189,6 +192,12 @@
     return runtime.manifests;
   }
 
+  /** Every Ordinary choice any missal declares. */
+  function variantKeys() {
+    return Array.from(new Set((runtime.manifests?.ordinaryIndex?.calendars || [])
+      .flatMap(row => row.variants || [])));
+  }
+
   function massDate(mass) {
     const found = /^(\d{2})-(\d{2})$/.exec(String(mass?.date || ''));
     if (!found) return null;
@@ -250,6 +259,20 @@
     return T.recensionContext(structure, mass, editionName);
   }
 
+  /** One missal's place in the book's history, a fact to a line. */
+  function recensionLines(recension) {
+    if (!recension) return [];
+    const station = act => act ? ' · Act-history station: ' + act : '';
+    return [
+      recension.boundaryLabel && 'Historical boundary — stands before: ' + recension.boundaryLabel,
+      recension.coverage && 'Recension coverage: ' + recension.coverage,
+      recension.textSource && 'Proper text source: ' + recension.textSource,
+      recension.departure && 'Departure: ' + rightsLabel(recension.departure) + station(recension.departureAct),
+      recension.additional.length && 'Also: ' +
+        recension.additional.map(row => rightsLabel(row.kind) + station(row.act)).join(', ')
+    ];
+  }
+
   function setSourceContext(parts) {
     const rows = (parts || []).filter(Boolean);
     sourceLine.textContent = rows.join(' · ');
@@ -257,8 +280,7 @@
   }
 
   function setModePresentation(mode) {
-    const label = mode === 'missal' ? 'Missal' : (mode === 'compare' ? 'Compare' :
-      (mode === 'study' ? 'Study' : 'Read'));
+    const label = MODE_LABELS[mode] || 'Read';
     const coverageDetails = coverageNotice.closest('.reader-coverage');
     if (coverageDetails && coverageDetails.dataset.coverageMode !== mode) {
       coverageDetails.open = false;
@@ -332,6 +354,8 @@
     return defaults[key] && valid(defaults[key]) ? defaults[key] : null;
   }
 
+  function refused(code, path, message) { return { ok: false, errors: [{ code, path, message }] }; }
+
   async function prepare(parsed, manifests, serial) {
     const errors = [];
     if ((parsed.duplicates || []).length) {
@@ -381,28 +405,27 @@
         index: manifests.properIndexRaw, load: load, monolith: structurePath(missal) })
         : await load(structurePath(missal));
     } catch (error) {
-      return { ok: false, errors: [{ code: 'candidate-load', path: 'missal', message: String(error.message || error) }] };
+      return refused('candidate-load', 'missal', String(error.message || error));
     }
     if (serial !== runtime.serial) return { superseded: true };
     if (!structure || structure.calendar !== missal || !(structure.masses || []).length) {
-      return { ok: false, errors: [{ code: 'unsupported-edition', path: 'missal',
-        message: 'the requested edition has no matching production Proper structure' }] };
+      return refused('unsupported-edition', 'missal',
+        'the requested edition has no matching production Proper structure');
     }
     let ordinary = null;
     if (loadsOrdinary) {
       if (!ordEntry) {
-        return { ok: false, errors: [{ code: 'ordinary-missing', path: 'missal',
-          message: 'the selected edition has no production Ordinary' }] };
+        return refused('ordinary-missing', 'missal', 'the selected edition has no production Ordinary');
       }
       const res = await ordPending;
       if (!res.ok) {
-        return { ok: false, errors: [{ code: 'candidate-load', path: 'ordinary', message: String(res.error.message || res.error) }] };
+        return refused('candidate-load', 'ordinary', String(res.error.message || res.error));
       }
       ordinary = res.value;
       if (serial !== runtime.serial) return { superseded: true };
       if (!ordinary || ordinary.calendar !== missal) {
-        return { ok: false, errors: [{ code: 'unsupported-edition', path: 'ordinary',
-          message: 'the requested edition has no matching production Ordinary structure' }] };
+        return refused('unsupported-edition', 'ordinary',
+          'the requested edition has no matching production Ordinary structure');
       }
     }
     if (ordinary && requestedMode === 'missal') parsed = withSavedSetup(parsed, ordinary);
@@ -444,23 +467,13 @@
         });
       }
     }
-    if (hasMass && !hasType) {
-      errors.push({
-        code: 'incomplete-explicit-identity', path: 'mass',
-        message: 'the current Propers identity requires both type and mass'
-      });
-    }
+    const incomplete = (path, message) => errors.push({ code: 'incomplete-explicit-identity', path, message });
+    if (hasMass && !hasType) incomplete('mass', 'the current Propers identity requires both type and mass');
     if (hasForm && (!hasMass || !hasType)) {
-      errors.push({
-        code: 'incomplete-explicit-identity', path: 'form',
-        message: 'an explicit source-appointed form requires an exact formulary type and mass'
-      });
+      incomplete('form', 'an explicit source-appointed form requires an exact formulary type and mass');
     }
     if (hasLocation && (!hasMass || !hasType)) {
-      errors.push({
-        code: 'incomplete-explicit-identity', path: 'location',
-        message: 'an explicit semantic location requires an exact formulary type and mass'
-      });
+      incomplete('location', 'an explicit semantic location requires an exact formulary type and mass');
     }
     if (errors.length || !orations) return { ok: false, errors: errors, structure: structure, groups: groups };
     return {
@@ -532,10 +545,6 @@
     return normalized;
   }
 
-  function semanticProjection(result) {
-    return window.TriptychSourceChoiceControls.projectSemanticResult(result);
-  }
-
   function clearSelectionState(outcome) {
     runtime.normalized = null;
     runtime.result = null;
@@ -559,7 +568,7 @@
 
   function replaceReading(node) {
     place.beforeSwap();
-    window.TriptychSourceChoiceControls.replaceReading(reading, node, runtime);
+    Choices.replaceReading(reading, node, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents([]);
   }
@@ -586,6 +595,8 @@
     if (!load && runtime.manifests && missalSelect.value) draftMissal(missalSelect.value);
   }
 
+  function refuse(code, path, message, heading) { renderFailure([{ code, path, message }], heading); }
+
   function renderBrowseEntry() {
     const section = T.el('section', 'candidate-entry');
     if (properSearch) section.appendChild(properSearch.landing(runtime.normalized.state.edition.id));
@@ -600,10 +611,7 @@
       T.languageName(state.languages.orations) + ' orations'
     ].filter(Boolean).join(' · ');
     const recension = recensionContext(runtime.structure, null);
-    setSourceContext(recension ? [
-      recension.boundaryLabel && 'Historical boundary — stands before: ' + recension.boundaryLabel,
-      recension.coverage && 'Recension coverage: ' + recension.coverage
-    ] : []);
+    setSourceContext(recensionLines(recension));
     coverageNotice.textContent = recension && recension.notice || '';
     coverageNotice.hidden = !(recension && recension.notice);
     document.title = 'Choose a Mass — Propers — Triptych';
@@ -778,12 +786,7 @@
       (runtime.normalized.state.requestedMode === 'missal' ? 'Missal' : 'Read') +
       ' · choice unresolved';
     const recension = recensionContext(runtime.structure, mass);
-    setSourceContext(recension ? [
-      recension.boundaryLabel && 'Historical boundary — stands before: ' + recension.boundaryLabel,
-      'Recension coverage: ' + recension.coverage,
-      recension.textSource && 'Proper text source: ' + recension.textSource,
-      recension.departureAct && 'Act-history station: ' + recension.departureAct
-    ] : []);
+    setSourceContext(recensionLines(recension));
     coverageNotice.textContent = [
       'No form was selected automatically.',
       recension && recension.notice
@@ -874,13 +877,13 @@
       });
     });
     }
-    window.TriptychSourceChoiceControls.attachPartialReading(T, fragment, contents, result, mass, editionName);
-    const votiveChooser = window.TriptychSourceChoiceControls.votiveChantChooser({T: T, mass: mass,
+    Choices.attachPartialReading(T, fragment, contents, result, mass, editionName);
+    const votiveChooser = Choices.votiveChantChooser({T: T, mass: mass,
       state: state, bible: bible, structure: runtime.structure, load: load, bibles: runtime.bibles});
     if (votiveChooser) fragment.appendChild(votiveChooser);
-    const januaryChooser = window.TriptychSourceChoiceControls.januaryPrayerChooser({T: T, mass: mass, state: state});
+    const januaryChooser = Choices.januaryPrayerChooser({T: T, mass: mass, state: state});
     if (januaryChooser) fragment.prepend(januaryChooser);
-    window.TriptychSourceChoiceControls.attachMemorialPrayers({T: T, root: fragment, mass: mass,
+    Choices.attachMemorialPrayers({T: T, root: fragment, mass: mass,
       structure: runtime.structure, state: state, bible: bible, fragments: held, load: load, bibles: runtime.bibles});
     Shell.attachSourcePathChoices({ T: T, root: fragment, result: result,
       state: state, navigate: navigate,
@@ -899,12 +902,17 @@
       contents = window.TriptychReaderPlace.withLandmarks(contents, fragment, state.edition.id, state.languages.ordinary);
     }
     place.beforeSwap();
-    window.TriptychSourceChoiceControls.replaceReading(reading, fragment, runtime);
+    Choices.replaceReading(reading, fragment, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
 
     setResultHeading(result, mass, bible, uncompiled);
     return { semanticIds: semanticIds };
+  }
+
+  /** As Settings names it: "English version". */
+  function versionLabel(state) {
+    return T.languageName(state.languages.orations) + ' version';
   }
 
   function setResultHeading(result, mass, bible, uncompiled) {
@@ -924,21 +932,13 @@
       T.languageName(state.languages.orations) + ' orations',
       state.requestedMode === 'missal' && state.languages.ordinary &&
         T.languageName(state.languages.ordinary) + ' Ordinary',
-      selectedForm && 'Form: ' + window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
+      selectedForm && 'Form: ' + Choices.dayFormLabel(selectedForm),
       cycle
     ].filter(Boolean).join(' · ');
     setSourceContext([
-      witnessId && 'Translation witness: ' + (witness && witness.label || witnessId),
+      witnessId && versionLabel(state) + ': ' + (witness && witness.label || witnessId),
       witness && witness.rights && 'Rights: ' + rightsLabel(witness.rights),
-      recension && recension.boundaryLabel &&
-        'Historical boundary — stands before: ' + recension.boundaryLabel,
-      recension && recension.coverage && 'Recension coverage: ' + recension.coverage,
-      recension && recension.textSource && 'Proper text source: ' + recension.textSource,
-      recension && recension.departure && 'Departure: ' + rightsLabel(recension.departure) +
-        (recension.departureAct ? ' · Act-history station: ' + recension.departureAct : ''),
-      recension && recension.additional.length && 'Also: ' + recension.additional.map(function (row) {
-        return rightsLabel(row.kind) + (row.act ? ' · Act-history station: ' + row.act : '');
-      }).join(', ')
+      ...recensionLines(recension)
     ]);
     const notice = result.partialReading ? null : coverageMessage(result, mass, runtime.structure);
     if (uncompiled) {
@@ -951,9 +951,8 @@
     }
     document.title = [
       mass.name || mass.key,
-      selectedForm && window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
-      state.requestedMode === 'missal' ? 'Missal' :
-        (state.requestedMode === 'study' ? 'Study' : 'Propers'), 'Triptych'
+      selectedForm && Choices.dayFormLabel(selectedForm),
+      state.requestedMode === 'read' ? 'Propers' : MODE_LABELS[state.requestedMode], 'Triptych'
     ].filter(Boolean).join(' — ');
   }
 
@@ -992,7 +991,7 @@
     T.fillSelect(formularySelect, masses.map(function (mass) {
       const mark = ListPresentation ? ListPresentation.listMark(mass, notes) : '';
       return { value: mass.key,
-        label: window.TriptychSourceChoiceControls.formularyOptionLabel(T, mass, language, mark),
+        label: Choices.formularyOptionLabel(T, mass, language, mark),
         group: massGroup(mass) };
     }));
     showFormularyNotes(notes);
@@ -1044,7 +1043,7 @@
         state && state.requestedMode === 'compare' || forms.length < 2 ||
         !forms.some(function (row) { return row.id === selected; })) return;
     T.fillSelect(massFormSelect, forms.map(function (row) {
-      return { value: row.id, label: window.TriptychSourceChoiceControls.dayFormLabel(row) };
+      return { value: row.id, label: Choices.dayFormLabel(row) };
     }));
     massFormSelect.value = selected;
     massFormField.hidden = false;
@@ -1073,7 +1072,7 @@
     const witnessState = formularyWitnessState(structure, mass, orationsSelect.value, state);
     if (witnessState.choices.length > 1) {
       T.fillSelect(witnessSelect, witnessState.choices.map(function (row) {
-        return { value: row.id, label: window.TriptychSourceChoiceControls.compactWitnessOptionLabel(row.label, row.id), title: row.label };
+        return { value: row.id, label: Choices.compactWitnessOptionLabel(row.label, row.id), title: row.label };
       }));
       placeholder(witnessSelect, 'Choose a translation witness…');
       const selectedWitness = witness && witnessState.choices.find(function (row) {
@@ -1164,36 +1163,11 @@
     setBrowseEnabled(true);
   }
 
-  function definitionList(rows) {
-    return window.TriptychSourceChoiceControls.definitionList(T, rows);
-  }
-
   function actStationLink(actId) {
     if (!actId) return null;
     const stationLink = T.el('a', null, actId);
     stationLink.href = '../history/?view=map&slice=roman-holy-week#station=' + encodeURIComponent(actId);
     return stationLink;
-  }
-
-  function editionTimelineHref(editionId) {
-    if (editionId === 'roman-1962') return '../history/?view=timeline#tradition=roman-stages-pian&stage=roman-stages-1962-june';
-    if (editionId === 'postconciliar') return '../history/?view=timeline#tradition=roman-stages-postconciliar&stage=roman-stages-2008';
-    return '../history/?view=timeline';
-  }
-
-  function detailsLinkSection(heading, links) {
-    const section = T.el('section', 'details-section');
-    section.appendChild(T.el('h3', null, heading));
-    const list = T.el('ul');
-    links.forEach(link => {
-      const item = T.el('li');
-      const anchor = T.el('a', null, link.label);
-      anchor.href = link.href;
-      item.appendChild(anchor);
-      list.appendChild(item);
-    });
-    section.appendChild(list);
-    return section;
   }
 
   function cycleSummary(result, state) {
@@ -1249,16 +1223,16 @@
     ).join(' | ');
     const selection = T.el('section', 'details-section');
     selection.appendChild(T.el('h3', null, 'Selection'));
-    selection.appendChild(definitionList([
+    selection.appendChild(Choices.definitionList(T, [
       ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal?.qualification],
-      ['Formulary type', state.formulary && groupRow(state.formulary.type)?.label],
-      ['Formulary', runtime.mass?.name || runtime.mass?.key],
-      ['Form', selectedForm ? window.TriptychSourceChoiceControls.dayFormLabel(selectedForm) :
+      ['Kind of Mass', state.formulary && groupRow(state.formulary.type)?.label],
+      ['Mass', runtime.mass?.name || runtime.mass?.key],
+      ['Mass form', selectedForm ? Choices.dayFormLabel(selectedForm) :
         ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
-      ['Bible', bible?.label || state.bible.id],
-      ['Orations', T.languageName(state.languages.orations)],
-      ['Translation witness', witnessId && (witness?.label || witnessId)],
+      ['Scripture', bible?.label || state.bible.id],
+      ['Prayers', T.languageName(state.languages.orations)],
+      [versionLabel(state), witnessId && (witness?.label || witnessId)],
       ['Translation rights', witness && rightsLabel(witness.rights)],
       ['Translation caution', witness?.caution],
       ['Cycle', runtime.result ? cycleSummary(runtime.result, state) : 'Not selected'],
@@ -1273,23 +1247,15 @@
       ['Additional departures', additionalDepartures],
       ['Coverage', runtime.result
         ? coverageSummary(runtime.result, runtime.mass, runtime.structure)
-        : (recension?.notice || 'No formulary selected')]
+        : (recension?.notice || 'No Mass selected')]
     ]));
     detailsBody.appendChild(selection);
 
-    const related = detailsLinkSection('Related reader', [
+    const related = Choices.detailsLinkSection(T, 'Related reader', [
       { label: 'Open the Day reader', href: 'day.html' }
     ]);
     detailsBody.appendChild(Preferences ? Preferences.carrySetup(related, window, state) : related);
-    detailsBody.appendChild(detailsLinkSection('Elsewhere in Triptych', [
-      { label: 'The Story of Salvation', href: '../scripture/' },
-      { label: 'Catena Commentary', href: '../catena/' },
-      { label: 'How the Missal Changed', href: '../history/' },
-      { label: 'This edition on the Missal Timeline', href: editionTimelineHref(state.edition.id) },
-      { label: 'Every Document', href: '../texts/' },
-      { label: 'The Source Library', href: '../sources/' },
-      { label: 'The Code, Canon by Canon', href: '../law/' }
-    ]));
+    detailsBody.appendChild(Choices.detailsElsewhere(T, state.edition.id));
     runtime.detailsLoaded = true;
     window.propersReaderDebug.detailsBuilds += 1;
   }
@@ -1299,7 +1265,7 @@
     const links = T.missalWitnessLinks(runtime.mass, resolved?.form)
       .concat(T.ordinaryWitnessLinks(runtime.ordinary, runtime.result?.events));
     T.displayMissalWitnessLinks(shellRoot, links);
-    window.TriptychSourceChoiceControls.syncPropers?.(T, runtime);
+    Choices.syncPropers?.(T, runtime);
     runtime.detailsLoaded = false;
     place.refill(detailsBody, function () {
       detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
@@ -1337,13 +1303,8 @@
     load: load, internalHash: internalHash, readerShell: readerShell,
     navigate: navigate });
 
-  if (Compare) Compare.bindControls({ runtime: runtime, readerShell: readerShell, T: T,
-    navigate: navigate, variantKeys: function () {
-      return ((runtime.manifests && runtime.manifests.ordinaryIndex.calendars) || [])
-        .flatMap(function (row) { return row.variants || []; });
-    } });
-  if (Study) Study.bindControls({ runtime: runtime, readerShell: readerShell,
-    navigate: navigate, Compare: Compare, ProperEvents: ProperEvents });
+  window.TriptychReaderOptionalRuntime?.bindCompare({ runtime, readerShell, T, navigate, variantKeys });
+  Study?.bindControls({ runtime, readerShell, navigate, ProperEvents, get Compare() { return Compare; } });
 
   async function renderCandidate() {
     const serial = ++runtime.serial;
@@ -1391,12 +1352,8 @@
       window.LiturgyReaderProperPayload?.warmPropers(load, window.location.hash);
       const manifests = await loadManifests();
       if (serial !== runtime.serial) return;
-      const variantKeys = Array.from(new Set(
-        ((manifests.ordinaryIndex && manifests.ordinaryIndex.calendars) || [])
-          .flatMap(function (row) { return row.variants || []; })
-      ));
       const parsed = place.withoutFragments(Contract.parseLegacy('propers', window.location.hash,
-        { variantKeys: variantKeys }));
+        { variantKeys: variantKeys() }));
       const prepared = await prepare(parsed, manifests, serial);
       if (prepared.superseded || serial !== runtime.serial) return;
       if (!prepared.ok) {
@@ -1436,35 +1393,30 @@
         renderFailure(normalized.errors);
         return;
       }
-      if (normalized.state.requestedMode === 'compare' && Compare) {
-        const errors = Compare.preflight(parsed);
-        if (errors.length) { renderFailure(errors); return; }
-      }
       let location = pendingLocationSet ? pendingLocation : (normalized.state.semanticLocation && {
         kind: 'event', id: normalized.state.semanticLocation.eventId
       }) || null;
       await window.TriptychReaderOptionalRuntime?.forState(normalized.state);
       if (serial !== runtime.serial) return;
+      Compare = window.TriptychPropersCompare;
+      if (normalized.state.requestedMode === 'compare' && Compare) {
+        const errors = Compare.preflight(parsed);
+        if (errors.length) { renderFailure(errors); return; }
+      }
       runtime.result = null;
       runtime.mass = null;
       runtime.compareView = null;
       runtime.normalized = normalized;
       window.propersReaderDebug.state = normalized.state;
       window.propersReaderDebug.legacy = normalized.legacy;
-      if ((Compare && Study ? ['read', 'missal', 'compare', 'study'] :
-          ['read', 'missal']).indexOf(normalized.state.requestedMode) < 0) {
+      if (!{ read: true, missal: true, compare: Compare, study: Study }[normalized.state.requestedMode]) {
         if (eventLocation(location)) {
-          renderFailure([{
-            code: 'invalid-semantic-location', path: 'location',
-            message: 'the requested mode has no rendered semantic event inventory for this location'
-          }]);
+          refuse('invalid-semantic-location', 'location',
+            'the requested mode has no rendered semantic event inventory for this location');
           return;
         }
         canonicalize(normalized, location, pendingLocationSet);
-        renderFailure([{
-          code: 'unsupported-mode', path: 'mode',
-          message: 'this Propers surface does not render the requested mode'
-        }]);
+        refuse('unsupported-mode', 'mode', 'this Propers surface does not render the requested mode');
         return;
       }
       if (prepared.browse) {
@@ -1494,29 +1446,14 @@
           });
         } catch (error) {
           const msg = String(error.message || error);
-          const unresolved = /unresolved/i.test(msg);
-          renderFailure([{ code: 'unsupported-comparison', path: 'compare', message: msg }]);
-          if (unresolved) {
-            const box = reading.querySelector('.candidate-failure');
-            if (box) {
-              const h2 = box.querySelector('h2');
-              if (h2) h2.textContent = 'Resolve choices before comparing';
-              const actions = T.el('div', 'compare-recovery-actions');
-              const back = T.el('button', 'candidate-choice-apply', 'Return to Read to resolve choices');
-              back.type = 'button';
-              back.addEventListener('click', function () {
-                navigate({ mode: 'read' }, Compare?.URL_KEYS, { location: { kind: 'top', id: null }, focus: 'title' });
-              });
-              actions.appendChild(back);
-              box.appendChild(actions);
-            }
-          }
+          refuse('unsupported-comparison', 'compare', msg);
+          if (/unresolved/i.test(msg)) Compare.offerResolution({ reading, navigate });
           return;
         }
         if (!compared || serial !== runtime.serial) return;
         if (compared.invalidLocation) {
-          renderFailure([{ code: 'invalid-semantic-location', path: 'location',
-            message: 'the explicit Compare location is absent from these paired units' }]);
+          refuse('invalid-semantic-location', 'location',
+            'the explicit Compare location is absent from these paired units');
           return;
         }
         runtime.outcome = 'ready';
@@ -1524,8 +1461,7 @@
         window.propersReaderDebug.semantic = compared.semantic;
         canonicalize(normalized, location, pendingLocationSet);
         if (!settle(location) && location && !readerShell.restoreSemanticLocation(location)) {
-          renderFailure([{ code: 'semantic-location-render', path: 'location',
-            message: 'the Compare location could not be restored' }]);
+          refuse('semantic-location-render', 'location', 'the Compare location could not be restored');
           return;
         }
         focusCommittedResult(pendingFocus, location);
@@ -1541,9 +1477,7 @@
           ordinary: prepared.ordinary
         });
       } catch (error) {
-        renderFailure([{
-          code: 'unsupported-selection', path: '', message: String(error.message || error)
-        }]);
+        refuse('unsupported-selection', '', String(error.message || error));
         return;
       }
       if (serial !== runtime.serial) return;
@@ -1558,16 +1492,14 @@
       });
       if (hasUnresolvedForm || result.formularyGap) {
         if (eventLocation(location)) {
-          renderFailure([{
-            code: 'invalid-semantic-location', path: 'location',
-            message: 'the explicit location is absent from this unresolved formulary'
-          }]);
+          refuse('invalid-semantic-location', 'location',
+            'the explicit location is absent from this unresolved formulary');
           return;
         }
         canonicalize(normalized, location, pendingLocationSet);
         setModePresentation(normalized.state.requestedMode);
         if (result.formularyGap) {
-          const section = window.TriptychSourceChoiceControls.formularyGapSection(T, result, mass, 'formulary-gap');
+          const section = Choices.formularyGapSection(T, result, mass, 'formulary-gap');
           replaceReading(section);
           setResultHeading(result, mass, bibleRow(normalized.state.bible.id), null);
         } else if (!unresolvedFormChoice(result, mass)) {
@@ -1575,7 +1507,7 @@
         }
         runtime.outcome = 'unresolved';
         window.propersReaderDebug.outcome = 'unresolved';
-        window.propersReaderDebug.semantic = semanticProjection(result);
+        window.propersReaderDebug.semantic = Choices.projectSemanticResult(result);
         populateBrowseSurface();
         refreshDetailsAfterOutcome();
         settle(location);
@@ -1589,30 +1521,26 @@
       );
       if (!rendered || serial !== runtime.serial) return;
       setModePresentation(normalized.state.requestedMode);
-      window.propersReaderDebug.semantic = semanticProjection(result);
+      window.propersReaderDebug.semantic = Choices.projectSemanticResult(result);
       if (rendered.invalidLocation) {
-        renderFailure([{
-          code: 'invalid-semantic-location', path: 'location',
-          message: 'the explicit location is not present in the rendered semantic event inventory'
-        }]);
+        refuse('invalid-semantic-location', 'location',
+          'the explicit location is not present in the rendered semantic event inventory');
         return;
       }
       if (eventLocation(location) && rendered.semanticIds.indexOf(eventLocation(location)) < 0) location = null;
       canonicalize(normalized, location, pendingLocationSet);
       refreshDetailsAfterOutcome();
       if (!settle(location) && location && !readerShell.restoreSemanticLocation(location)) {
-        renderFailure([{
-          code: 'semantic-location-render', path: 'location',
-          message: 'the validated semantic location could not be restored in the rendered document'
-        }], 'The Propers reader could not restore this semantic location');
+        refuse('semantic-location-render', 'location',
+          'the validated semantic location could not be restored in the rendered document',
+          'The Propers reader could not restore this semantic location');
         return;
       }
       focusCommittedResult(pendingFocus, location);
     } catch (error) {
       if (serial !== runtime.serial) return;
-      renderFailure([{
-        code: 'candidate-load', path: '', message: String(error.message || error)
-      }], 'The Propers reader could not load this selection');
+      refuse('candidate-load', '', String(error.message || error),
+        'The Propers reader could not load this selection');
     } finally {
       if (serial === runtime.serial) {
         window.propersReaderDebug.renders += 1;
@@ -1622,21 +1550,23 @@
     }
   }
 
+  /** What Browse lists from: the missal being drafted, else the one being read. */
+  function browseSource() {
+    return runtime.draftStructure?.calendar === missalSelect.value
+      ? { structure: runtime.draftStructure, groups: runtime.draftGroups }
+      : { structure: runtime.structure, groups: runtime.groups };
+  }
+
   missalSelect.addEventListener('change', function () { draftMissal(missalSelect.value); });
   typeSelect.addEventListener('change', function () {
-    const available = runtime.draftStructure && runtime.draftStructure.calendar === missalSelect.value
-      ? runtime.draftGroups : runtime.groups;
-    fillFormularies(available, typeSelect.value, null);
+    const { structure, groups } = browseSource();
+    fillFormularies(groups, typeSelect.value, null);
     fillMassForms(null, null);
-    const structure = runtime.draftStructure && runtime.draftStructure.calendar === missalSelect.value
-      ? runtime.draftStructure : runtime.structure;
     if (structure) fillOrations(structure, null, orationsSelect.value, null);
     browseStatus.textContent = 'Choose a formulary of this type; none was selected automatically.';
   });
   formularySelect.addEventListener('change', () => {
-    const draft = runtime.draftStructure?.calendar === missalSelect.value;
-    const structure = draft ? runtime.draftStructure : runtime.structure;
-    const groups = draft ? runtime.draftGroups : runtime.groups;
+    const { structure, groups } = browseSource();
     if (structure) {
       const mass = selectedBrowseMass(groups);
       fillMassForms(mass, browseKeepsCurrentFormulary() && runtime.normalized?.state?.form);
@@ -1653,11 +1583,8 @@
     fillOrations(runtime.structure, runtime.mass, orationsSelect.value, null, draft);
   });
   orationsSelect.addEventListener('change', () => {
-    const draft = runtime.draftStructure?.calendar === missalSelect.value;
-    const structure = draft ? runtime.draftStructure
-      : (runtime.structure?.calendar === missalSelect.value ? runtime.structure : null);
-    const groups = draft ? runtime.draftGroups : runtime.groups;
-    if (structure) {
+    const { structure, groups } = browseSource();
+    if (structure?.calendar === missalSelect.value) {
       fillFormularies(groups, typeSelect.value, formularySelect.value);
       fillOrations(structure, selectedBrowseMass(groups), orationsSelect.value, null);
     }
@@ -1695,10 +1622,7 @@
     if (!browseKeepsCurrentFormulary()) removals.push('form', PUBLIC_KEYS.cycle, PUBLIC_KEYS.alternative);
     else if (formChanged) removals.push(PUBLIC_KEYS.cycle, PUBLIC_KEYS.alternative);
     if (!sameEdition) {
-      removals.push('ordinary-lang');
-      (runtime.manifests?.ordinaryIndex?.calendars || []).forEach(row => {
-        (row.variants || []).forEach(key => { removals.push(key); });
-      });
+      removals.push('ordinary-lang', ...variantKeys());
     }
     readerShell.close({ restoreFocus: false });
     navigate(updates, removals, {
@@ -1766,8 +1690,7 @@
       T, Contract, entrance: 'propers', shell: readerShell, shellRoot, reading, runtime,
       debug: window.propersReaderDebug, render: renderCandidate, homeLabel: 'Choose a Mass with my settings',
       extraKeys: Object.values(LEGACY_KEYS),
-      variantKeys: () => Array.from(new Set((runtime.manifests?.ordinaryIndex?.calendars || [])
-        .flatMap(row => row.variants || []))),
+      variantKeys,
       title: () => title.textContent,
       announcement: () => [title.textContent, typeLine.textContent,
         shellRoot.querySelector('.reader-context')?.textContent].filter(Boolean).join('. ') + '.',

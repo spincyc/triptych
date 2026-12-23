@@ -2546,7 +2546,7 @@ async function assertions(cdp, base) {
       `${JSON.stringify(MULTIPLE_TRANSLATION_WITNESS)}`,
       'translation witness navigation');
     const source = await evaluate(cdp, `document.querySelector('#formulary-source').textContent`);
-    assert.match(source, /Translation witness: Lyra Catholica/);
+    assert.match(source, /version: Lyra Catholica/);
     assert.match(source, /Rights: Public Domain/);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.notEqual(await evaluate(cdp,

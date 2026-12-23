@@ -58,18 +58,10 @@ def read_proper_mass(calendar: str, key: str) -> dict:
     return json.loads((PROPERS / "mass" / calendar / f"{key}.json").read_text(encoding="utf-8"))["mass"]
 DAY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "day.js"
 DAY_HTML = ROOT / "src" / "web" / "browser" / "liturgy" / "day.html"
-FORMULARY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "liturgy.js"
 FORMULARY_HTML = ROOT / "src" / "web" / "browser" / "liturgy" / "index.html"
 FORMULARY_READER_JS = (
     ROOT / "src" / "web" / "browser" / "liturgy" / "propers-reader.js"
 )
-READING_CONTENTS_JS = (
-    ROOT / "src" / "web" / "browser" / "liturgy" / "reading-contents.js"
-)
-PLACEMENT_NOTES_JS = (
-    ROOT / "src" / "web" / "browser" / "liturgy" / "proper-placement-notes.js"
-)
-DAY_MISSAL_CSS = ROOT / "src" / "web" / "browser" / "liturgy" / "day-missal.css"
 TOOL = ROOT / "tools" / "mass-ordinary"
 POST_INVENTORY = (
     ROOT / "src" / "sources" / "inventories" / "postconciliar-ordo-missae-v1.toml"
@@ -3128,7 +3120,7 @@ class OrdinaryPage(unittest.TestCase):
         )
         loader = (DAY_HTML.parent / "reader-optional-runtime.js").read_text(encoding="utf-8")
         self.assertIn("new URL('day.js', doc.currentScript.src)", loader)
-        self.assertIn("return state.options.ordinary ? loadOrdinary() : Promise.resolve(null);", loader)
+        self.assertIn("const ordinary = state.options.ordinary ? loadOrdinary() : Promise.resolve(null);", loader)
         self.assertIn("if (root.TriptychOrdinaryRenderer) resolve(root.TriptychOrdinaryRenderer);", loader)
         self.assertLess(loader.index("script.onload = function ()"),
                         loader.index("doc.head.appendChild(script)"))
@@ -4240,9 +4232,8 @@ class FormularyPage(unittest.TestCase):
         ]
         positions = [page.index(script) for script in scripts]
         self.assertEqual(positions, sorted(positions))
-        self.assertNotIn('<script src="liturgy.js"></script>', page)
 
-    def test_renderer_keeps_each_missals_propers_in_source_order(self) -> None:
+    def test_each_missals_propers_stay_in_source_order(self) -> None:
         expected = {
             "roman-1962": (
                 "advent-1",
@@ -4264,12 +4255,6 @@ class FormularyPage(unittest.TestCase):
             ).hexdigest()
             self.assertEqual(len(names), count, missal)
             self.assertEqual(digest, wanted_digest, missal)
-
-        source = FORMULARY_JS.read_text(encoding="utf-8")
-        traversal = source.index("for (const proper of propers)")
-        self.assertLess(source.index("formularyTitle.textContent"), traversal)
-        self.assertLess(source.index("formularyMeta.textContent"), traversal)
-        self.assertIn("reading.appendChild(T.renderProper(proper", source[traversal:])
 
     def test_text_bearing_proper_structures_remain_fixed(self) -> None:
         """Full Proper records retain their qualified English and provenance."""
@@ -4412,77 +4397,13 @@ class ReadingContentsPage(unittest.TestCase):
             self.assertIn("data-reader-contents", nav_opening, path.name)
             self.assertIn(f'aria-label="{accessible_name}"', nav_opening, path.name)
             self.assertEqual(page[nav_open_end + 1:nav_close].strip(), "", path.name)
-            self.assertNotIn(
-                '<script src="reading-contents.js"></script>', page, path.name
-            )
-
-    def test_each_page_supplies_only_its_rendered_semantic_landmarks(self) -> None:
-        day = DAY_JS.read_text(encoding="utf-8")
-        self.assertIn("ReadingContents.rebuild({", day)
-        self.assertIn(".ordinary-division", day)
-        call = self._contents_call(day)
-        self.assertIn(
-            ".ordinary-frame > .annotated > .annotated-text > .proper > .proper-name",
-            call,
-        )
-        self.assertNotIn(".ordinary-head", call)
-
-        formulary = FORMULARY_JS.read_text(encoding="utf-8")
-        call = self._contents_call(formulary)
-        self.assertIn(".proper > .proper-name", call)
-        self.assertNotIn(".ordinary-division", call)
-        rendered = formulary.index("renderMass(mass, bible")
-        self.assertLess(rendered, formulary.index("rebuildContents();", rendered))
-
-    def test_rebuild_follows_dom_order_and_is_idempotent_without_hash_links(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", CONTENTS_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-        self.assertEqual(report["first_labels"], ["Beginning", "The Canon", "Gospel"])
-        self.assertEqual(
-            report["first_ids"],
-            ["celebration-title", "reading-destination-02", "reading-destination-03"],
-        )
-        self.assertEqual(report["first_tabindexes"], ["-1", "-1", "-1"])
-        self.assertEqual(report["hash_before"], report["hash_after"])
-        self.assertTrue(report["scrolled"])
-        self.assertTrue(report["focused"])
-
-        self.assertEqual(report["second_labels"], ["Beginning", "Collect"])
-        self.assertEqual(report["second_count"], 2)
-        self.assertEqual(report["second_ids"], ["celebration-title", "reading-destination-02"])
-        self.assertEqual(report["obsolete_id"], "")
-        self.assertIsNone(report["obsolete_tabindex"])
-        self.assertFalse(report["hidden_after_rebuild"])
-        self.assertTrue(report["hidden_after_clear"])
-        self.assertEqual(report["count_after_clear"], 0)
-
-        source = READING_CONTENTS_JS.read_text(encoding="utf-8")
-        self.assertNotIn("location.hash", source)
-        self.assertNotIn("href", source)
-
-    @staticmethod
-    def _contents_call(source: str) -> str:
-        start = source.index("ReadingContents.rebuild({")
-        return source[start:source.index("});", start) + 3]
 
 
-class ProperPlacementNotesPage(unittest.TestCase):
-    """Placement notes report only facts carried by seated Proper events."""
+class ReaderPageScripts(unittest.TestCase):
+    """Each entrance loads its own controller after the modules it needs."""
 
-    def setUp(self) -> None:
-        if shutil.which("node") is None:
-            self.skipTest("node is not installed")
-
-    def test_day_alone_loads_placement_notes_before_its_renderer(self) -> None:
+    def test_day_explains_seats_from_seated_proper_events(self) -> None:
         day = DAY_HTML.read_text(encoding="utf-8")
-        self.assertNotIn('proper-placement-notes.js', day)
         self.assertNotIn('<script src="day.js"></script>', day)
         self.assertLess(
             day.index('<script src="reader-optional-runtime.js"></script>'),
@@ -4497,7 +4418,6 @@ class ProperPlacementNotesPage(unittest.TestCase):
         self.assertIn("'Seated here by ' + event.seat.locus", reasoning)
 
         formulary = FORMULARY_HTML.read_text(encoding="utf-8")
-        self.assertNotIn("proper-placement-notes", formulary)
         scripts = [
             '<script src="../shared/browser-core.js"></script>',
             '<script src="ordinary-seating.js"></script>',
@@ -4510,7 +4430,6 @@ class ProperPlacementNotesPage(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         for script in scripts:
             self.assertEqual(formulary.count(script), 1, script)
-        self.assertNotIn('<script src="liturgy.js"></script>', formulary)
 
         # Bind the page to the controller it actually loads. This guards the
         # dependency contract and load order without pinning unrelated bytes in
@@ -4524,77 +4443,6 @@ class ProperPlacementNotesPage(unittest.TestCase):
         ]
         binding_positions = [controller.index(binding) for binding in bindings]
         self.assertEqual(binding_positions, sorted(binding_positions))
-
-    def test_real_seats_supply_exact_factual_notes_and_no_placeholder(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", PLACEMENT_NOTES_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-
-        self.assertEqual(
-            report["roman_note"],
-            "Within the Ordinary, this Proper is seated after its declared anchor. "
-            "Seat citation: Ritus servandus IV, 2.",
-        )
-        self.assertEqual(
-            report["postconciliar_note"],
-            "Within the Ordinary, this Proper is seated after its declared anchor. "
-            "Seat citation: Ordo Missae nn. 14-16.",
-        )
-        self.assertIsNone(report["unseated"])
-        self.assertIsNone(report["missing_locus"])
-        self.assertTrue(report["events_unchanged"])
-        self.assertNotIn("Annotation placeholder.", report["all_text"])
-
-    def test_controls_are_idempotent_independent_and_keyboard_accessible(self) -> None:
-        run = subprocess.run(
-            ["node", "-e", PLACEMENT_NOTES_DOM_HARNESS],
-            capture_output=True,
-            text=True,
-            cwd=ROOT,
-            check=False,
-        )
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        report = json.loads(run.stdout)
-
-        self.assertEqual(report["control_count"], 2)
-        self.assertEqual(report["note_ids"], [
-            "proper-placement-note-01", "proper-placement-note-02"
-        ])
-        self.assertEqual(report["controls"], report["note_ids"])
-        self.assertTrue(report["both_open"])
-        self.assertFalse(report["first_open_after_escape"])
-        self.assertTrue(report["second_still_open"])
-        self.assertTrue(report["focus_restored"])
-        self.assertEqual(report["hash_before"], report["hash_after"])
-        self.assertEqual(report["heading_text"], "Introit")
-        self.assertTrue(report["notes_are_siblings"])
-        self.assertEqual(report["first_role"], "note")
-        self.assertEqual(report["first_label"], "Show placement note for Introit")
-
-    def test_notes_are_url_free_and_hidden_in_print(self) -> None:
-        source = PLACEMENT_NOTES_JS.read_text(encoding="utf-8")
-        self.assertNotIn("location", source)
-        self.assertNotIn("history", source)
-        self.assertNotIn("Annotation placeholder.", source)
-
-        css = DAY_MISSAL_CSS.read_text(encoding="utf-8")
-        self.assertIn('content: "Why here?"', css)
-        print_at = css.index("@media print")
-        print_css = css[print_at:]
-        self.assertIn(".proper-placement-toggle", print_css)
-        self.assertIn(".proper-placement-note", print_css)
-        self.assertIn("display: none !important", print_css)
-
-        self.assertEqual(
-            hashlib.sha256(READING_CONTENTS_JS.read_bytes()).hexdigest(),
-            "01067b1208dc6468aecd278328043acc83d3c2de31bd149b66f1ac0383340f3d",
-        )
 
 
 # A DOM small enough to write here and faithful enough to prove the join.
@@ -4667,9 +4515,9 @@ global.window.Triptych = Object.assign({}, global.window.Triptych, {
   setInlineNotice() {}, fail() {}, statusLine() {} });
 
 let src = fs.readFileSync('src/web/browser/liturgy/day.js', 'utf8');
-src = src.replace('  start();',
-  '  global.__probe = { renderElement, elementShows, state, ordinaryPreamble, ' +
-  'seats, seatPropers, shownElements, massEvents };');
+src = src.replace('  window.TriptychOrdinaryRenderer =',
+  '  global.__probe = { renderElement, state, ordinaryPreamble, ' +
+  'seats, seatPropers, shownElements, massEvents };\n  window.TriptychOrdinaryRenderer =');
 eval(src);
 const P = global.__probe;
 const read = (p) => readProductJSON(p);
@@ -5139,327 +4987,6 @@ process.stdout.write(JSON.stringify({
     rendered_turns: dialogueReport(orateRendered),
     dialogue_count: descendants(orateRendered, 'ordinary-dialogue').length
   }
-}));
-"""
-
-
-CONTENTS_HARNESS = r"""
-const fs = require('fs');
-
-class Element {
-  constructor(tag, text) {
-    this.tagName = tag;
-    this._text = text || '';
-    this.children = [];
-    this.attrs = {};
-    this.listeners = {};
-    this.hidden = false;
-    this.ownerDocument = null;
-    this.parent = null;
-    this.removed = false;
-    this.candidates = [];
-  }
-  get id() { return this.attrs.id || ''; }
-  set id(value) { if (value) this.attrs.id = value; else delete this.attrs.id; }
-  get textContent() {
-    return this._text + this.children.filter((one) => !one.removed)
-      .map((one) => one.textContent).join('');
-  }
-  set textContent(value) { this._text = value; this.children = []; }
-  appendChild(child) {
-    child.parent = this;
-    child.ownerDocument = this.ownerDocument;
-    this.children.push(child);
-    return child;
-  }
-  replaceChildren(...children) {
-    this.children = [];
-    for (const child of children) this.appendChild(child);
-  }
-  setAttribute(name, value) { this.attrs[name] = String(value); }
-  getAttribute(name) { return Object.hasOwn(this.attrs, name) ? this.attrs[name] : null; }
-  hasAttribute(name) { return Object.hasOwn(this.attrs, name); }
-  removeAttribute(name) { delete this.attrs[name]; }
-  addEventListener(kind, listener) { this.listeners[kind] = listener; }
-  click() { this.listeners.click(); }
-  scrollIntoView() { this.scrolled = true; }
-  focus() { this.focused = true; }
-  remove() { this.removed = true; }
-  querySelectorAll(selector) {
-    if (selector === '.proper-ref') {
-      return this.children.filter((one) => one.attrs.class === 'proper-ref' && !one.removed);
-    }
-    return this.candidates;
-  }
-  cloneNode(deep) {
-    const copy = new Element(this.tagName, this._text);
-    copy.attrs = Object.assign({}, this.attrs);
-    if (deep) for (const child of this.children) copy.appendChild(child.cloneNode(true));
-    return copy;
-  }
-}
-
-const all = [];
-const doc = {
-  createElement(tag) { return register(new Element(tag)); },
-  querySelectorAll(selector) {
-    if (selector === '[id]') return all.filter((one) => one.id);
-    const match = selector.match(/^\[([^\]]+)\]$/);
-    return match ? all.filter((one) => one.hasAttribute(match[1])) : [];
-  }
-};
-function register(node) { node.ownerDocument = doc; all.push(node); return node; }
-function heading(label, reference) {
-  const node = register(new Element('h2', label));
-  if (reference) {
-    const ref = register(new Element('span', reference));
-    ref.setAttribute('class', 'proper-ref');
-    node.appendChild(ref);
-  }
-  return node;
-}
-
-global.document = doc;
-global.window = { location: { hash: '#date=2026-08-02&missal=roman-1962' } };
-eval(fs.readFileSync('src/web/browser/liturgy/reading-contents.js', 'utf8'));
-
-const beginning = heading('Tenth Sunday after Pentecost');
-beginning.id = 'celebration-title';
-const division = heading('The Canon');
-const gospel = heading('Gospel', 'Matthew 1:1');
-const collect = heading('Collect');
-const reading = register(new Element('main'));
-reading.candidates = [division, gospel];
-const disclosure = register(new Element('details'));
-disclosure.hidden = true;
-const nav = register(new Element('nav'));
-const options = { beginning, reading, disclosure, nav, selector: '.semantic-landmark' };
-
-const first = window.ReadingContents.rebuild(options);
-const hashBefore = window.location.hash;
-nav.children[2].click();
-const hashAfter = window.location.hash;
-const report = {
-  first_labels: nav.children.map((one) => one.textContent),
-  first_ids: first.map((one) => one.id),
-  first_tabindexes: first.map((one) => one.getAttribute('tabindex')),
-  hash_before: hashBefore,
-  hash_after: hashAfter,
-  scrolled: gospel.scrolled === true,
-  focused: gospel.focused === true
-};
-
-reading.candidates = [collect];
-const second = window.ReadingContents.rebuild(options);
-Object.assign(report, {
-  second_labels: nav.children.map((one) => one.textContent),
-  second_count: nav.children.length,
-  second_ids: second.map((one) => one.id),
-  obsolete_id: gospel.id,
-  obsolete_tabindex: gospel.getAttribute('tabindex'),
-  hidden_after_rebuild: disclosure.hidden
-});
-window.ReadingContents.clear(options);
-report.hidden_after_clear = disclosure.hidden;
-report.count_after_clear = nav.children.length;
-process.stdout.write(JSON.stringify(report));
-"""
-
-
-PLACEMENT_NOTES_HARNESS = r"""
-const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
-
-const fs = require('fs');
-const Seating = require('./src/web/browser/liturgy/ordinary-seating.js');
-global.window = {};
-eval(fs.readFileSync(
-  'src/web/browser/liturgy/proper-placement-notes.js', 'utf8'));
-
-function events(calendar, massKey) {
-  const ordinary = readProductJSON(
-    'src/web/data/structure/ordinary/' + calendar + '.json');
-  const structure = readProductJSON(
-    'src/web/data/structure/propers/' + calendar + '.json');
-  const mass = structure.masses.find((one) => one.key === massKey);
-  const shown = Seating.shownElements(ordinary);
-  const placed = Seating.seatPropers(mass.propers, Seating.seats(ordinary, shown));
-  return Seating.massEvents(shown, placed);
-}
-
-const roman = events('roman-1962', 'pentecost-10');
-const postconciliar = events('postconciliar', 'ot-18');
-const romanIntroit = roman.find(
-  (event) => event.kind === 'proper' && event.proper.name === 'Introit');
-const postconciliarGospel = postconciliar.find(
-  (event) => event.kind === 'proper' && event.proper.name === 'Gospel');
-const before = JSON.stringify({romanIntroit, postconciliarGospel});
-
-const romanFacts = window.ProperPlacementNotes.facts(romanIntroit);
-const postconciliarFacts = window.ProperPlacementNotes.facts(postconciliarGospel);
-const unseated = window.ProperPlacementNotes.facts({
-  kind: 'proper', proper: {name: 'Unseated'}, placement: 'before', seat: null
-});
-const missingLocus = window.ProperPlacementNotes.facts({
-  kind: 'proper', proper: {name: 'Uncited'}, placement: 'seated',
-  seat: {where: 'after', locus: ''}
-});
-
-process.stdout.write(JSON.stringify({
-  roman_note: romanFacts && romanFacts.text,
-  postconciliar_note: postconciliarFacts && postconciliarFacts.text,
-  unseated,
-  missing_locus: missingLocus,
-  events_unchanged: before === JSON.stringify({romanIntroit, postconciliarGospel}),
-  all_text: [romanFacts && romanFacts.text, postconciliarFacts && postconciliarFacts.text]
-    .filter(Boolean).join('\n')
-}));
-"""
-
-
-PLACEMENT_NOTES_DOM_HARNESS = r"""
-const fs = require('fs');
-
-class Element {
-  constructor(tag, text) {
-    this.tagName = tag.toUpperCase();
-    this._text = text || '';
-    this.children = [];
-    this.attrs = {};
-    this.listeners = {};
-    this.className = '';
-    this.hidden = false;
-    this.ownerDocument = null;
-    this.parentElement = null;
-  }
-  get textContent() {
-    return this._text + this.children.map((child) => child.textContent || '').join('');
-  }
-  set textContent(value) { this._text = String(value); this.children = []; }
-  get id() { return this.getAttribute('id') || ''; }
-  set id(value) { this.setAttribute('id', value); }
-  get nextSibling() {
-    if (!this.parentElement) return null;
-    const at = this.parentElement.children.indexOf(this);
-    return this.parentElement.children[at + 1] || null;
-  }
-  appendChild(child) {
-    child.parentElement = this;
-    child.ownerDocument = this.ownerDocument;
-    this.children.push(child);
-    return child;
-  }
-  insertBefore(child, before) {
-    child.parentElement = this;
-    child.ownerDocument = this.ownerDocument;
-    const at = before ? this.children.indexOf(before) : -1;
-    if (at < 0) this.children.push(child); else this.children.splice(at, 0, child);
-    return child;
-  }
-  setAttribute(name, value) { this.attrs[name] = String(value); }
-  getAttribute(name) {
-    return Object.hasOwn(this.attrs, name) ? this.attrs[name] : null;
-  }
-  hasAttribute(name) { return Object.hasOwn(this.attrs, name); }
-  addEventListener(kind, listener) { this.listeners[kind] = listener; }
-  click() { this.listeners.click({currentTarget: this}); }
-  keydown(key) {
-    let prevented = false;
-    this.listeners.keydown({
-      key,
-      currentTarget: this,
-      preventDefault() { prevented = true; }
-    });
-    return prevented;
-  }
-  focus() { this.focused = true; this.ownerDocument.activeElement = this; }
-  matches(selector) {
-    const classMatch = selector.match(/^\.([a-z0-9-]+)$/);
-    return Boolean(classMatch && this.className.split(/\s+/).includes(classMatch[1]));
-  }
-  querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
-  querySelectorAll(selector) {
-    const selectors = selector.split(',').map((one) => one.trim());
-    const found = [];
-    function visit(node) {
-      for (const child of node.children) {
-        if (selectors.some((one) => child.matches && child.matches(one))) found.push(child);
-        visit(child);
-      }
-    }
-    visit(this);
-    return found;
-  }
-}
-
-const all = [];
-const document = {
-  activeElement: null,
-  createElement(tag) {
-    const node = new Element(tag);
-    node.ownerDocument = document;
-    all.push(node);
-    return node;
-  }
-};
-global.document = document;
-global.window = {location: {hash: '#date=2026-08-02&missal=roman-1962'}};
-eval(fs.readFileSync(
-  'src/web/browser/liturgy/proper-placement-notes.js', 'utf8'));
-
-function proper(name) {
-  const body = document.createElement('section');
-  body.className = 'proper';
-  const heading = document.createElement('h5');
-  heading.className = 'proper-name';
-  heading.textContent = name;
-  body.appendChild(heading);
-  return {body, heading};
-}
-
-const introit = proper('Introit');
-const gospel = proper('Gospel');
-const introitEvent = {
-  kind: 'proper', proper: {name: 'Introit'}, placement: 'seated',
-  seat: {where: 'after', locus: 'Ritus servandus IV, 2'}
-};
-const gospelEvent = {
-  kind: 'proper', proper: {name: 'Gospel'}, placement: 'seated',
-  seat: {where: 'after', locus: 'Ritus servandus VI, 2'}
-};
-
-window.ProperPlacementNotes.add({
-  body: introit.body, event: introitEvent, noteId: 'proper-placement-note-01'
-});
-window.ProperPlacementNotes.add({
-  body: introit.body, event: introitEvent, noteId: 'proper-placement-note-01'
-});
-window.ProperPlacementNotes.add({
-  body: gospel.body, event: gospelEvent, noteId: 'proper-placement-note-02'
-});
-
-const controls = all.filter((node) => node.className === 'proper-placement-toggle');
-const notes = all.filter((node) => node.className === 'proper-placement-note');
-const hashBefore = window.location.hash;
-controls[0].click();
-controls[1].click();
-const bothOpen = controls.every((one) => one.getAttribute('aria-expanded') === 'true');
-controls[0].keydown('Escape');
-
-process.stdout.write(JSON.stringify({
-  control_count: controls.length,
-  note_ids: notes.map((one) => one.id),
-  controls: controls.map((one) => one.getAttribute('aria-controls')),
-  both_open: bothOpen,
-  first_open_after_escape: controls[0].getAttribute('aria-expanded') === 'true',
-  second_still_open: controls[1].getAttribute('aria-expanded') === 'true',
-  focus_restored: controls[0].focused === true && document.activeElement === controls[0],
-  hash_before: hashBefore,
-  hash_after: window.location.hash,
-  heading_text: introit.heading.textContent,
-  notes_are_siblings: notes[0].parentElement === introit.body &&
-    notes[1].parentElement === gospel.body,
-  first_role: notes[0].getAttribute('role'),
-  first_label: controls[0].getAttribute('aria-label')
 }));
 """
 

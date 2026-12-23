@@ -361,6 +361,19 @@ is built by `linkTo` in `reader-preferences.js`. It carries the setup keys and
 the identity its caller names. Compare crosses as the last reading mode. The
 link to today names no date, Mass, form or location.
 
+## What a page loads, and when
+
+A reader page loads what Read needs. `reader-optional-runtime.js` adds the
+Ordinary presenter, the Compare modules or the Study view, with that mode's
+stylesheet, once validated state asks for it. The Compare form loads its code
+the first time Compare is chosen. A module that fails to load is an error the
+page shows; it never changes what is printed.
+
+The oration conclusions carry no checksums into the browser.
+`scripts/_oration_display_readings.py` and `scripts/_oration_endings.py` prove
+at the release gate that the published bodies and descriptors are the approved
+ones, and the tests prove that the browser composes the same words from them.
+
 ## Adding a fixture
 
 Fixtures live only under

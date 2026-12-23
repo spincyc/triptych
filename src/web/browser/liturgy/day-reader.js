@@ -8,7 +8,8 @@
   const Adapters = window.LiturgyReaderStateAdapters;
   const Shell = window.TriptychReaderShell;
   let OrdinaryRenderer = window.TriptychOrdinaryRenderer;
-  const DayCompare = window.TriptychDayCompare;
+  // Arrives with its first use; see reader-optional-runtime.js.
+  let DayCompare = window.TriptychDayCompare;
   const DayStudy = window.TriptychDayStudy;
   let DayReadPayload = window.TriptychDayReadPayload;
 
@@ -572,21 +573,6 @@
     return window.TriptychSourceChoiceControls.definitionList(T, rows);
   }
 
-  function detailsLinkSection(heading, links) {
-    const section = T.el('section', 'details-section');
-    section.appendChild(T.el('h3', null, heading));
-    const list = T.el('ul');
-    links.forEach(function (link) {
-      const item = T.el('li');
-      const anchor = T.el('a', null, link.label);
-      anchor.href = link.href;
-      item.appendChild(anchor);
-      list.appendChild(item);
-    });
-    section.appendChild(list);
-    return section;
-  }
-
   function populateDetails() {
     if (runtime.detailsLoaded) return;
     detailsBody.replaceChildren();
@@ -631,15 +617,15 @@
       ['Territorial result', runtime.branches.length > 1
         ? runtime.branches.map(function (row) { return row.branch.option; }).join('; ')
         : (runtime.branch && runtime.branch.option || 'Universal')],
-      ['Bible', bible && bible.label || state.bible.id],
-      ['Orations', humanLanguage(state.languages.orations)],
+      ['Scripture', bible && bible.label || state.bible.id],
+      ['Prayers', humanLanguage(state.languages.orations)],
       ['Mode', modeLabel(runtime.mode)],
-      ['Ordinary language', state.options.ordinary
+      ['Ordinary', state.options.ordinary
         ? humanLanguage(state.languages.ordinary || 'en') : null],
-      ['Ordinary option', state.options.ordinary
+      ['Chosen in the Ordinary', state.options.ordinary
         ? selectedOrdinaryOptionLabel(state, runtime.ordinary,
           runtime.branches.map(function (row) { return row.result; })) : null],
-      ['Formulary', runtime.branches.length > 1
+      ['Mass', runtime.branches.length > 1
         ? runtime.branches.map(function (row) {
           return row.result && row.result.resolved && row.result.resolved.formulary;
         }).filter(Boolean).join('; ')
@@ -709,16 +695,9 @@
       propersLinks.push({ label: 'Open this formulary in Propers', href: 'index.html#' + pParams.toString() });
     }
     propersLinks.push({ label: 'Browse the Propers', href: 'index.html' });
-    const related = detailsLinkSection('Related reader', propersLinks);
+    const related = window.TriptychSourceChoiceControls.detailsLinkSection(T, 'Related reader', propersLinks);
     detailsBody.appendChild(Preferences ? Preferences.carrySetup(related, window, state) : related);
-    detailsBody.appendChild(detailsLinkSection('Elsewhere in Triptych', [
-      { label: 'The Story of Salvation', href: '../scripture/' },
-      { label: 'Catena Commentary', href: '../catena/' },
-      { label: 'How the Missal Changed', href: '../history/' },
-      { label: 'The Source Library', href: '../sources/' },
-      { label: 'The Code, Canon by Canon', href: '../law/' },
-      { label: 'Every Document', href: '../texts/' }
-    ]));
+    detailsBody.appendChild(window.TriptychSourceChoiceControls.detailsElsewhere(T, state.edition.id));
     runtime.detailsLoaded = true;
     window.dayReaderDebug.detailsBuilds += 1;
   }
@@ -1591,8 +1570,7 @@
       const service = result.precedingService;
       const link = T.el('a', null, 'Open the preceding ' + service.label);
       link.dataset.precedingService = service.mass;
-      link.href = 'index.html' + window.location.search + '#' +
-        window.TriptychSourceChoiceControls.precedingServiceHash(service, state);
+      link.href = window.TriptychSourceChoiceControls.precedingServiceHref(service, state);
       const line = T.el('p', 'missal-rite-source');
       line.appendChild(link);
       documentFragment.prepend(line);
@@ -2407,6 +2385,11 @@
       const keys = variantKeys(manifests.ordinaryIndex);
       const parsed = place.withoutFragments(parseAddress(keys));
       const remembered = rememberedPreferences();
+      if (requestedMode === 'compare') {
+        await window.TriptychReaderOptionalRuntime?.compare();
+        if (serial !== runtime.serial) return;
+        DayCompare = window.TriptychDayCompare;
+      }
       const preliminary = preflightSelection(parsed, manifests, remembered);
       if (!preliminary.ok) {
         renderFailure(preliminary.errors, { mode: requestedMode });
@@ -2879,7 +2862,7 @@
       window.dayReaderDebug.modeSwitches += 1;
       runtime.modeStartedAt = performance.now();
     } });
-  if (DayCompare) DayCompare.bindControls({
+  window.TriptychReaderOptionalRuntime?.bindCompare({
     runtime: runtime, T: T, Model: Model, load: load,
     readerShell: readerShell, navigate: navigate, variantKeys: variantKeys,
     onModeSwitch: function () {

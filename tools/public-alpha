@@ -414,6 +414,10 @@ SITE_FONT_ASSETS = {
 BIBLE_FRAGMENT_DIRECTORY = "chapters"
 BIBLE_BOOK_PACK_DIRECTORY = "books"
 BIBLE_BOOK_PACK_SCHEMA = "triptych-bible-book-pack/v1"
+# A Mass reads a few verses from three or four books; a whole Psalter for one
+# Introit is eight times the bytes. Ten chapters a pack keeps the file count low.
+BIBLE_PACK_MODE = "chapter-group-gzip"
+BIBLE_PACK_CHAPTERS = 10
 BIBLE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 BOOK_TOKEN_RE = re.compile(r"^[0-9A-Za-z]+$")
 
@@ -2614,14 +2618,15 @@ def projected_encyclicals_catalogue(
 
 
 def projected_bible_manifest(relative: str, source: Path) -> str | None:
-    """Advertise packed per-book Bible transport in the served bibles.json."""
+    """Advertise packed Bible transport in the served bibles.json."""
     if relative != (SITE_DATA_ROOT / "bibles.json").as_posix():
         return None
     manifest = load_json_file(source, relative)
     if not isinstance(manifest, dict) or not isinstance(manifest.get("bibles"), list):
         raise ReleaseError(f"{relative} must hold a 'bibles' list")
     projected = dict(manifest)
-    projected["chapter_pack_mode"] = "book-gzip"
+    projected["chapter_pack_mode"] = BIBLE_PACK_MODE
+    projected["chapter_pack_size"] = BIBLE_PACK_CHAPTERS
     return json.dumps(projected, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
 
 
@@ -3455,6 +3460,7 @@ def _validate_liturgical_public_data(
                 if key == "conclusion_execution":
                     try:
                         import _oration_endings
+                        import _oration_display_readings
                         import _missal_coverage
                         if not isinstance(item, list) or len(item) != 1:
                             raise ValueError("one finite conclusion descriptor required")
@@ -3510,6 +3516,7 @@ def _validate_liturgical_public_data(
                             english = [row for row in value.get("translations") or [] if row.get("lang") == "en" and row.get("source_id") == source["source_id"]]
                             if len(english) != 1 or _oration_endings.sha(english[0].get("text") or "") != source["source_text_sha256"]:
                                 raise ValueError("conclusion current English witness differs")
+                            _oration_display_readings.check_public(ROOT, source, english[0]["text"])
                     except (ValueError, KeyError, TypeError, OSError) as error:
                         raise ReleaseError(f"{label} {_address(trail)}: {error}") from error
                 if key == "name_execution_source_coverage":
@@ -4672,8 +4679,16 @@ def _scan_web_data_files() -> dict[str, Path]:
     return files
 
 
+def bible_pack_path(bible_id: str, book_token: str, chapter: int) -> str:
+    """The pack that carries one chapter, named for the first chapter it may hold."""
+    first = (chapter - 1) // BIBLE_PACK_CHAPTERS * BIBLE_PACK_CHAPTERS + 1
+    return (
+        SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / book_token / f"{first}.json.gz"
+    ).as_posix()
+
+
 def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
-    """Group each offered Bible edition's chapter JSONs by book for gzipped packs."""
+    """Group each offered Bible edition's chapter JSONs by book and chapter group."""
     if not web_data_manifest_path().is_file():
         return {}
     packs: dict[str, tuple[tuple[str, Path], ...]] = {}
@@ -4684,7 +4699,7 @@ def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
                 f"offered edition {bible_id} has no fragments at "
                 f"{(BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY).as_posix()}"
             )
-        by_book: dict[str, list[tuple[str, Path]]] = {}
+        grouped: dict[str, list[tuple[str, Path]]] = {}
         for path in sorted(chapters_root.rglob("*.json")):
             if path.is_symlink() or not path.is_file():
                 continue
@@ -4696,18 +4711,17 @@ def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
             book_token = rel.parts[0]
             if not BOOK_TOKEN_RE.fullmatch(book_token):
                 raise ReleaseError(f"unsafe Bible book token under {bible_id}: {book_token!r}")
-            by_book.setdefault(book_token, []).append((path.stem, path))
-        for book_token, entries in sorted(by_book.items()):
-            entries.sort(key=lambda item: (int(item[0]) if item[0].isdigit() else 10**9, item[0]))
-            destination = (
-                SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{book_token}.json.gz"
-            ).as_posix()
-            packs[destination] = tuple(entries)
+            if not re.fullmatch(r"[1-9][0-9]*", path.stem):
+                raise ReleaseError(f"unsafe Bible chapter name under {bible_id}: {rel.as_posix()}")
+            destination = bible_pack_path(bible_id, book_token, int(path.stem))
+            grouped.setdefault(destination, []).append((path.stem, path))
+        for destination, entries in sorted(grouped.items()):
+            packs[destination] = tuple(sorted(entries, key=lambda item: int(item[0])))
     return packs
 
 
 def _bible_book_pack_payload(chapter_sources: tuple[tuple[str, Path], ...]) -> tuple[bytes, bytes]:
-    """Serialize one offered Bible book's chapters into (plain_json_bytes, gzipped_bytes)."""
+    """Serialize one group of a Bible book's chapters into (plain_json_bytes, gzipped_bytes)."""
     from _gzip_packs import canonical_json_bytes, gzip_bytes
     chapters = {}
     for stem, path in chapter_sources:
@@ -4717,7 +4731,7 @@ def _bible_book_pack_payload(chapter_sources: tuple[tuple[str, Path], ...]) -> t
 
 
 def bible_book_pack_bytes(chapter_sources: tuple[tuple[str, Path], ...]) -> bytes:
-    """Serialize one offered Bible book's chapters into a deterministic .json.gz pack."""
+    """Serialize one group of a Bible book's chapters into a deterministic .json.gz pack."""
     return _bible_book_pack_payload(chapter_sources)[1]
 
 
@@ -9581,7 +9595,7 @@ def verify_web_data(
         plain_bytes, packed_bytes = _bible_book_pack_payload(chapters)
         expected_hash = hashlib.sha256(packed_bytes).hexdigest()
         if sha256(artifact) != expected_hash:
-            return relative, f"{relative}: packed Bible book does not match its canonical chapter sources", None
+            return relative, f"{relative}: packed Bible chapters do not match their canonical sources", None
         return relative, None, plain_bytes.decode("utf-8") if inspect_bible_pack is not None else None
 
     pack_workers = _parallel_workers(len(pack_items), minimum=8)
@@ -9604,7 +9618,9 @@ def verify_web_data(
         offered = parse_bible_manifest(output / manifest_relative, manifest_relative)
     except ReleaseError as exc:
         return errors + [str(exc)]
-    book_pack_mode = isinstance(manifest_payload, dict) and manifest_payload.get("chapter_pack_mode") == "book-gzip"
+    packed_mode = isinstance(manifest_payload, dict) and manifest_payload.get("chapter_pack_mode") == BIBLE_PACK_MODE
+    if packed_mode and manifest_payload.get("chapter_pack_size") != BIBLE_PACK_CHAPTERS:
+        errors.append("served bibles.json names another chapter pack size than its packs hold")
 
     # Read back from the artifact rather than from the repository: what the
     # site serves is the only thing a reader can reach, and an edition that is
@@ -9647,7 +9663,7 @@ def verify_web_data(
             read_structure(path, path.relative_to(output).as_posix())
         except ReleaseError as exc:
             errors.append(str(exc))
-    pack_chapters_cache: dict[tuple[str, str], set[str]] = {}
+    pack_chapters_cache: dict[str, set[str]] = {}
     for bible_id in sorted(offered):
         # An edition may legitimately not hold a book at all: the King James
         # and the World English print the Greek additions to Esther and Daniel
@@ -9661,11 +9677,10 @@ def verify_web_data(
         for token, chapter in sorted(loci.get(bible_id, set())):
             if not (source_chapters / token / f"{chapter}.json").is_file():
                 continue
-            if book_pack_mode:
-                cache_key = (bible_id, token)
-                present = pack_chapters_cache.get(cache_key)
+            if packed_mode:
+                pack_rel = bible_pack_path(bible_id, token, chapter)
+                present = pack_chapters_cache.get(pack_rel)
                 if present is None:
-                    pack_rel = (SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{token}.json.gz").as_posix()
                     pack_path = output / pack_rel
                     if not pack_path.is_file():
                         present = set()
@@ -9677,7 +9692,7 @@ def verify_web_data(
                         except ReleaseError as exc:
                             errors.append(str(exc))
                             present = set()
-                    pack_chapters_cache[cache_key] = present
+                    pack_chapters_cache[pack_rel] = present
                 if str(chapter) not in present:
                     missing.append(f"{token} {chapter}")
             else:

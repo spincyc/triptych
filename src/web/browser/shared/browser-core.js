@@ -450,32 +450,36 @@ window.Triptych = (function () {
 
   const chapterCache = new Map();
   const bibleBookPacks = createPackLoader(16);
-  let biblePackMode = null;
-  let biblePackModePromise = null;
+  // Chapters to a pack, Infinity for whole books, 0 for single chapter files.
+  let biblePackSize = null;
+  let biblePackSizePromise = null;
 
-  function recordBiblePackMode(file) {
-    biblePackMode = (file && file.chapter_pack_mode === 'book-gzip') ? 'book-gzip' : 'chapters';
-    return biblePackMode;
+  function recordBiblePackSize(file) {
+    const mode = file && file.chapter_pack_mode;
+    const size = file && file.chapter_pack_size;
+    biblePackSize = mode === 'book-gzip' ? Infinity
+      : mode === 'chapter-group-gzip' && Number.isInteger(size) && size > 0 ? size : 0;
+    return biblePackSize;
   }
 
-  function ensureBiblePackMode() {
-    if (inlineMode) return Promise.resolve('chapters');
-    if (biblePackMode !== null) return Promise.resolve(biblePackMode);
-    if (biblePackModePromise) return biblePackModePromise;
+  function ensureBiblePackSize() {
+    if (inlineMode) return Promise.resolve(0);
+    if (biblePackSize !== null) return Promise.resolve(biblePackSize);
+    if (biblePackSizePromise) return biblePackSizePromise;
     const url = dataPath('bibles.json');
-    biblePackModePromise = Promise.resolve().then(function () {
+    biblePackSizePromise = Promise.resolve().then(function () {
       return fetchWithRetry(url);
     }).then(function (response) {
-      if (!response || !response.ok) return recordBiblePackMode(null);
+      if (!response || !response.ok) return recordBiblePackSize(null);
       return response.text().then(function (text) {
-        return recordBiblePackMode(handedOn(JSON.parse(text), url));
+        return recordBiblePackSize(handedOn(JSON.parse(text), url));
       });
     }).catch(function () {
-      return recordBiblePackMode(null);
+      return recordBiblePackSize(null);
     }).finally(function () {
-      biblePackModePromise = null;
+      biblePackSizePromise = null;
     });
-    return biblePackModePromise;
+    return biblePackSizePromise;
   }
 
   function loadChapter(bibleId, book, chapter) {
@@ -484,7 +488,7 @@ window.Triptych = (function () {
     if (held) return held;
 
     const directPath = bibleId + '/chapters/' + book + '/' + chapter + '.json';
-    const packPath = bibleId + '/books/' + book + '.json.gz';
+    let packPath = null;
     function missing(path) {
       return {
         ok: false,
@@ -492,8 +496,10 @@ window.Triptych = (function () {
           'This edition has no fragment for ') + book + ' ' + chapter + ' (' + path + ').'
       };
     }
-    const pending = ensureBiblePackMode().then(function (mode) {
-      if (mode === 'book-gzip') {
+    const pending = ensureBiblePackSize().then(function (size) {
+      if (size) {
+        packPath = bibleId + '/books/' + book + (size === Infinity ? ''
+          : '/' + (Math.floor((chapter - 1) / size) * size + 1)) + '.json.gz';
         return bibleBookPacks.load(packPath).then(function (pack) {
           const chapters = pack && pack.chapters;
           const chapterKey = String(chapter);
@@ -518,7 +524,7 @@ window.Triptych = (function () {
       });
     }).catch(function (error) {
       if (error instanceof NotFound) {
-        return missing(biblePackMode === 'book-gzip' ? packPath : directPath);
+        return missing(packPath || directPath);
       }
       // Evict transient network / HTTP 5xx / parse failures so a later retry
       // can recover without forcing a full page reload.
@@ -902,7 +908,7 @@ window.Triptych = (function () {
       };
     }
     doneBootstrapping();
-    recordBiblePackMode(file);
+    recordBiblePackSize(file);
     const bibles = (file && file.bibles) || [];
     if (!bibles.length) {
       return { ok: false, message: SPANISH ? 'La lista de traducciones está vacía.'
@@ -1931,9 +1937,9 @@ window.Triptych = (function () {
     return sundayCycleKeysOf(proper).concat(weekdayCycleKeysOf(proper));
   }
 
-  /** A cycle's readable name: "Year A" for the Sunday cycles, else the key. */
+  /** A cycle as people say it: "Year A" for Sundays, "Year II" for weekdays. */
   function cycleLabel(key) {
-    return /^[A-C]$/.test(key) ? 'Year ' + key : 'Cycle ' + key;
+    return 'Year ' + key;
   }
 
   /** Every citation a Mass carries, including each cycle's. */
@@ -2344,12 +2350,31 @@ window.Triptych = (function () {
     return (form && form.missal_witness_links || []).concat(sections);
   }
 
+  /**
+   * An address held in data, if a link may carry it: https, or a path within
+   * this site. Anything else (another scheme, another host without one, or a
+   * control character a browser would drop) is null and stays plain words.
+   */
+  function safeHref(url) {
+    const value = String(url === null || url === undefined ? '' : url).trim();
+    if (!value || /[\u0000-\u001f\u007f]/.test(value)) return null;
+    if (/^https:\/\/[^/\\]/i.test(value)) return value;
+    return /^[a-z][a-z0-9+.-]*:/i.test(value) || /^[/\\]{2}/.test(value) ? null : value;
+  }
+
+  /** Give an anchor its address from data; without a safe one it is no link. */
+  function pointTo(anchor, url) {
+    const href = safeHref(url);
+    if (href) anchor.href = href;
+    return anchor;
+  }
+
   function publishedPrayerLink(witness, passage) {
     const inPublisher = witness.url.startsWith('https://rmhealey.com/docs/RMU/#');
     const label = inPublisher ? 'Read in the U.S. English Missal'
       : passage && witness.edition_label ? witness.edition_label : 'Read the published English prayer';
     const link = el('a', 'published-prayer-link', label);
-    link.href = witness.url;
+    pointTo(link, witness.url);
     link.title = [witness.edition_label, witness.locus].filter(Boolean).join(' · ');
     // Keep a normal link for other editions, modified clicks and readers without dialogs.
     if (!inPublisher) return link;
@@ -2361,7 +2386,7 @@ window.Triptych = (function () {
       dialog.setAttribute('aria-label', 'U.S. English Roman Missal');
       const header = el('header');
       const publisher = el('a', null, 'Open publisher’s page');
-      publisher.href = witness.url;
+      pointTo(publisher, witness.url);
       publisher.target = '_blank';
       publisher.rel = 'noopener noreferrer';
       const close = el('button', null, 'Close');
@@ -2401,7 +2426,7 @@ window.Triptych = (function () {
       seen.add(link.url);
       const languages = (link.languages || [link.language]).map(languageName).join(' and ');
       const anchor = el('a', null, languages + ' · ' + link.edition_label + ' · ' + link.locus);
-      anchor.href = link.url;
+      pointTo(anchor, link.url);
       host.appendChild(anchor);
     }
   }
@@ -2440,7 +2465,7 @@ window.Triptych = (function () {
     if (paired) section.appendChild(container);
     const link = el('a', 'january-missal-source', source.label + ' ' +
       (source.phase === 'before-epiphany' ? 'before' : 'after') + ' Epiphany · Latin Missal (2002)');
-    link.href = source.latin_url;
+    pointTo(link, source.latin_url);
     link.title = prayer.latin_locus;
     section.appendChild(link);
     if (languages.includes('en') && (source.english_prayer_roles || []).includes(prayer.role)) {
@@ -2495,7 +2520,7 @@ window.Triptych = (function () {
     const opening = missalWitnessLinks(mass, form).find(link => link.rite_opening);
     if (!opening) return null;
     const link = el('a', 'missal-rite-source', 'Read the complete rite in the ' + opening.edition_label);
-    link.href = opening.url;
+    pointTo(link, opening.url);
     link.title = opening.locus;
     return link;
   }
@@ -4266,7 +4291,7 @@ window.Triptych = (function () {
       if (frameNote.url) {
         note.appendChild(document.createTextNode(' '));
         const link = el('a', 'missal-rite-source', 'View the printed page');
-        link.href = frameNote.url;
+        pointTo(link, frameNote.url);
         if (consultation) link.title = consultation.edition_label + ' · ' + consultation.locus;
         note.appendChild(link);
       }
@@ -4361,7 +4386,7 @@ window.Triptych = (function () {
         const text = el('a', null, 'Read the Latin · ' + witness.edition_label);
         text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);
         const scan = el('a', null, 'View the printed page');
-        scan.href = witness.url;
+        pointTo(scan, witness.url);
         scan.title = witness.locus;
         paragraph.append(text, document.createTextNode(' · '), scan);
         note.appendChild(paragraph);
@@ -4384,7 +4409,7 @@ window.Triptych = (function () {
       proper.witness_readings.forEach(function (witness) {
         const item = el('li');
         const link = el('a', null, witness.edition_label);
-        link.href = witness.url;
+        pointTo(link, witness.url);
         link.title = witness.locus;
         const reading = el('span', null, witness.reading);
         reading.lang = 'la';
@@ -4397,7 +4422,7 @@ window.Triptych = (function () {
     if (proper.published_latin_source && (held.orations === 'la' || held.textDisplay === 'latin-and-selected')) {
       const witness = proper.published_latin_source;
       const link = el('a', 'published-latin-link', 'Read the published Latin text');
-      link.href = witness.url;
+      pointTo(link, witness.url);
       link.title = [witness.edition_label, witness.locus].filter(Boolean).join(' · ');
       link.dataset.publishedLatinProper = proper.name;
       section.appendChild(link);
@@ -4412,7 +4437,7 @@ window.Triptych = (function () {
           const latin = missalWitnessLinks(mass, form).find(link => link.scope === 'form' && link.language === 'la');
           if (latin) {
             const link = el('a', 'published-latin-link', 'Read the Latin formulary');
-            link.href = latin.url;
+            pointTo(link, latin.url);
             link.title = latin.edition_label + ' · ' + latin.locus;
             section.appendChild(link);
           }
@@ -4793,8 +4818,8 @@ window.Triptych = (function () {
         if (claim.lang === 'es') language = 'es';
         marked += 1;
       });
-    const old = root.querySelector(':scope > .scripture-basis');
-    if (old) old.remove();
+    root.querySelectorAll(':scope > .scripture-basis, :scope > .scripture-basis-more')
+      .forEach(function (old) { old.remove(); });
     if (!marked) return;
     const called = names.map(function (name) {
       return language === 'es' || /^the /i.test(name) ? name : 'the ' + name;
@@ -4811,6 +4836,45 @@ window.Triptych = (function () {
       ? ' El texto bíblico se toma de ' + listed + '; puede diferir del Misal y del Leccionario.'
       : ' Scripture is set from ' + listed + '; the Missal’s own wording may differ.'));
     root.insertBefore(note, root.firstChild);
+    const more = scriptureEditions(root, language, called.length);
+    if (more) note.after(more);
+  }
+
+  /**
+   * How each Bible on the page numbers, and where its number for a passage is
+   * not the Missal's: gathered once here, and marked where it stands so that
+   * the reading need not repeat it on screen.
+   */
+  function scriptureEditions(root, language, bibles) {
+    const editions = new Set();
+    const passages = new Set();
+    root.querySelectorAll('.text-side > .scripture-edition').forEach(function (line) {
+      line.setAttribute('data-said-above', '');
+      editions.add(line.textContent);
+    });
+    root.querySelectorAll('.citation-ref-recast-only').forEach(function (line) {
+      line.setAttribute('data-said-above', '');
+      const owner = line.closest('.proper');
+      const ref = owner && owner.querySelector('.proper-name > .proper-ref');
+      const written = ref && ref.querySelector('.citation-numbering');
+      passages.add((ref ? ref.firstChild.textContent + (written ? ' (' + written.textContent + ')' : '') + ': ' : '') +
+        line.textContent);
+    });
+    if (!editions.size && !passages.size) return null;
+    const spanish = language === 'es';
+    const more = el('details', 'text-note scripture-basis-more');
+    more.lang = language;
+    more.setAttribute('data-copy', 'skip');
+    more.appendChild(el('summary', null, passages.size
+      ? (bibles > 1
+        ? (spanish ? 'Estas Biblias numeran de otro modo algunos pasajes' : 'These Bibles number some passages differently')
+        : (spanish ? 'Esta Biblia numera de otro modo algunos pasajes' : 'This Bible numbers some passages differently'))
+      : (spanish ? 'Sobre estas Biblias' : 'About these Bibles')));
+    const list = el('ul');
+    editions.forEach(function (text) { list.appendChild(el('li', null, text)); });
+    passages.forEach(function (text) { list.appendChild(el('li', null, text)); });
+    more.appendChild(list);
+    return more;
   }
 
   /** Ordinary headings that only repeat the line under them, and named parts. */
@@ -5076,6 +5140,8 @@ window.Triptych = (function () {
     riteOpeningLink: riteOpeningLink,
     riteReadingNote: riteReadingNote,
     recensionContext: recensionContext,
+    safeHref: safeHref,
+    pointTo: pointTo,
     absenceReasons: ABSENCE_REASONS,
     orationFor: orationFor,
     versicled: versicled,

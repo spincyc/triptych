@@ -134,6 +134,8 @@
       const where = node.dataset.semanticLocation || node.dataset.semanticEventId;
       const prefix = where.slice(0, where.length - node.dataset.semanticEventId.length);
       if (!elements.has(prefix)) elements.set(prefix, new Map());
+      // The Proper that stands here is listed in its place.
+      if (node.hasAttribute('data-seated-proper')) return;
       elements.get(prefix).set(node.dataset.semanticEventId.slice(ELEMENT.length), { id: where, element: node });
     });
     if (!elements.size) return rows;

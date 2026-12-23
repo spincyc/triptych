@@ -328,7 +328,7 @@ module.exports = function liturgy(realm) {
     if (!element) return [];
     realm.script('liturgy/ordinary-seating.js');
     globalThis.LiturgyReaderStateAdapters = A;
-    // day.js exports its production presenter before its absent-control guard.
+    // day.js is the production Ordinary presenter.
     realm.script('liturgy/day.js');
     const renderer = globalThis.TriptychOrdinaryRenderer;
     renderer.configure({ ordinaryLang: selected.language || state.ordinaryLang || state.orations,
@@ -768,7 +768,7 @@ module.exports = function liturgy(realm) {
       resolved: adapted.resolved || null,
       calendarResult: adapted.calendarResult || null,
       ...(adapted.precedingService ? {precedingService: Object.assign({}, adapted.precedingService,
-        {readerUrl: 'index.html#' + ChoiceControls.precedingServiceHash(adapted.precedingService, adapted.request)})} : {}),
+        {readerUrl: ChoiceControls.precedingServiceHref(adapted.precedingService, adapted.request)})} : {}),
       ...(adapted.partialReading ? {partialReading: Object.assign({}, adapted.partialReading, {
         description: ChoiceControls.partialReadingDescription(adapted.partialReading, editionName),
         positions: ChoiceControls.withheldPositions(adapted.partialReading).map(group => Object.assign({}, group, {

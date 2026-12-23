@@ -1093,11 +1093,14 @@
       forward('mode', witnessChip);
       const cmpBtn = doc.querySelector('#mode-surface [data-mode="compare"]');
       if (cmpBtn) cmpBtn.click();
-      const dim = doc.getElementById('reader-compare-dimension');
-      if (dim) {
+      const optional = win.TriptychReaderOptionalRuntime;
+      // The form may still be loading; its own opening click comes first.
+      (optional ? optional.compare() : Promise.resolve()).then(function () {
+        const dim = doc.getElementById('reader-compare-dimension');
+        if (!dim) return;
         dim.value = 'translation-witness';
         dim.dispatchEvent(new Event('change', { bubbles: true }));
-      }
+      }, function () { /* The form says that it did not load. */ });
     }
 
     function versionName(lang) {

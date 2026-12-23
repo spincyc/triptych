@@ -2,10 +2,11 @@
 'use strict';
 
 (function (root, factory) {
-  const api = factory(root);
-  if (typeof module === 'object' && module && module.exports) module.exports = api;
+  const node = typeof module === 'object' && module && module.exports;
+  const api = factory(root, node ? require('./reader-preferences.js') : root.TriptychReaderPreferences);
+  if (node) module.exports = api;
   else root.TriptychSourceChoiceControls = api;
-}(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
+}(typeof globalThis !== 'undefined' ? globalThis : this, function (root, Preferences) {
   // Preserve independent source choices and retire the input-only scalar alias.
   // The owning adapter validates group identities and source applicability.
   function properChoiceRequest(state, group, option) {
@@ -289,7 +290,7 @@
     content.setAttribute('aria-live', 'polite');
     control.appendChild(content);
     const source = T.el('a', 'composed-note', 'Memorial in the 2002 Missal');
-    source.href = sources.url;
+    T.pointTo(source, sources.url);
     control.appendChild(source);
 
     const options = new Map();
@@ -373,7 +374,7 @@
         for (const witness of T.missalWitnessLinks(mass, choice.form)) {
           if (witness.language !== 'la' || witness.scope !== 'form') continue;
           const anchor = T.el('a', null, witness.edition_label + ' · ' + witness.locus);
-          anchor.href = witness.url;
+          T.pointTo(anchor, witness.url);
           content.appendChild(anchor);
         }
         if (!rows.length) return;
@@ -452,7 +453,7 @@
       preview.replaceChildren();
       if (!chant) return;
       const witness = T.el('a', null, chant.source.edition_label + ' · ' + chant.source.locus);
-      witness.href = chant.source.url;
+      T.pointTo(witness, chant.source.url);
       preview.appendChild(witness);
       const common = chant.common;
       if (!common) {
@@ -516,14 +517,14 @@
         if (!selection) return;
         preview.replaceChildren(...selection.prayers.map(prayer => T.renderJanuaryPrayer(prayer, selection, input.state, 'h3')));
         const antiphons = T.el('a', null, selection.label + ' · English Entrance and Communion antiphons');
-        antiphons.href = selection.english_url;
+        T.pointTo(antiphons, selection.english_url);
         preview.appendChild(antiphons);
       } catch (_error) {
         preview.textContent = 'The weekday prayers could not be loaded.';
       }
     });
     const link = T.el('a', 'composed-note', 'Weekday rubric in the 2002 Missal');
-    link.href = source.rule_url;
+    T.pointTo(link, source.rule_url);
     chooser.appendChild(link);
     return chooser;
   }
@@ -1308,8 +1309,8 @@
       const lectionary = result && result.calendarResult && result.calendarResult.lectionary;
       if (lectionary && (lectionary.sunday || lectionary.weekday)) {
         const parts = [
-          lectionary.sunday && 'Year ' + lectionary.sunday,
-          lectionary.weekday && 'Weekday ' + lectionary.weekday
+          lectionary.sunday && T.cycleLabel(lectionary.sunday),
+          lectionary.weekday && T.cycleLabel(lectionary.weekday) + ' on weekdays'
         ].filter(Boolean);
         if (parts.length) chips.push(T.el('span', 'identity-chip', parts.join(' · ')));
       }
@@ -1423,13 +1424,18 @@
       populate: populate, collectUpdates: collectUpdates });
   }
 
-  function precedingServiceHash(service, state) {
-    const query = new URLSearchParams({missal: service.calendar, type: service.kind, mass: service.mass,
-      bible: state.bible.id, orations: state.languages.orations, mode: 'read', ordinary: '0'});
-    if (service.form) query.set('form', service.form);
-    if (state.textDisplay) query.set('text-display', state.textDisplay);
-    if (state.scriptureCompanion) query.set('scripture-companion', state.scriptureCompanion.id);
-    return query.toString();
+  /** Another formulary in Propers, opened with the reader's whole setup. */
+  function propersLink(identity, state) {
+    const search = root.location && root.location.search || '';
+    // The retained prototype pages alone have no saved setup.
+    if (!Preferences) return 'index.html' + search + '#' + new URLSearchParams(identity).toString();
+    return Preferences.linkTo('propers', { identity: identity, state: state,
+      saved: root.document ? Preferences.read(root) : {}, search: search });
+  }
+
+  function precedingServiceHref(service, state) {
+    return propersLink(Object.assign({ missal: service.calendar, type: service.kind, mass: service.mass },
+      service.form ? { form: service.form } : {}), state);
   }
 
   function partialReadingDescription(reading, editionName) {
@@ -1466,7 +1472,7 @@
     sources.appendChild(T.el('p', null, reading.basis));
     for (const witness of T.missalWitnessLinks(mass, result.resolved.form)) {
       const link = T.el('a', null, witness.edition_label + ' · ' + witness.locus);
-      link.href = witness.url;
+      T.pointTo(link, witness.url);
       const paragraph = T.el('p');
       paragraph.appendChild(link);
       sources.appendChild(paragraph);
@@ -1488,7 +1494,7 @@
         for (const witness of row.historicalSources || []) {
           const passage = T.el('a', null, row.label + ' · ' + witness.edition_label);
           passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);
-          const scan = T.el('a', null, witness.locus); scan.href = witness.url;
+          const scan = T.el('a', null, witness.locus); T.pointTo(scan, witness.url);
           const paragraph = T.el('p'); paragraph.append(passage, ' · ', scan); note.appendChild(paragraph);
         }
       }
@@ -1527,7 +1533,7 @@
       }
       const entry = T.el('li');
       const link = T.el('a', null, witness.locus);
-      link.href = witness.url;
+      T.pointTo(link, witness.url);
       entry.appendChild(link);
       editions.get(witness.edition_label).appendChild(entry);
     }
@@ -1621,6 +1627,39 @@
       list.appendChild(dd);
     });
     return list;
+  }
+
+  /** One heading over a list of links, for Details. */
+  function detailsLinkSection(T, heading, links) {
+    const section = T.el('section', 'details-section');
+    section.appendChild(T.el('h3', null, heading));
+    const list = T.el('ul');
+    links.forEach(function (link) {
+      const item = T.el('li');
+      const anchor = T.el('a', null, link.label);
+      T.pointTo(anchor, link.href);
+      item.appendChild(anchor);
+      list.appendChild(item);
+    });
+    section.appendChild(list);
+    return section;
+  }
+
+  /** The rest of the site, with this Missal's own place on its timeline. */
+  function detailsElsewhere(T, editionId) {
+    const stage = {
+      'roman-1962': '#tradition=roman-stages-pian&stage=roman-stages-1962-june',
+      postconciliar: '#tradition=roman-stages-postconciliar&stage=roman-stages-2008'
+    }[editionId] || '';
+    return detailsLinkSection(T, 'Elsewhere in Triptych', [
+      { label: 'The Story of Salvation', href: '../scripture/' },
+      { label: 'Catena Commentary', href: '../catena/' },
+      { label: 'How the Missal Changed', href: '../history/' },
+      { label: 'This edition on the Missal Timeline', href: '../history/?view=timeline' + stage },
+      { label: 'Every Document', href: '../texts/' },
+      { label: 'The Source Library', href: '../sources/' },
+      { label: 'The Code, Canon by Canon', href: '../law/' }
+    ]);
   }
 
   /** Shared debug/semantic projection over a resolved adapter result. */
@@ -1725,20 +1764,7 @@
   }
 
   function propersMassHref(structure, mass, state) {
-    const params = new URLSearchParams({
-      missal: structure.calendar,
-      type: mass.kind || 'seasonal',
-      mass: mass.key,
-      bible: (state && state.bible && state.bible.id) || 'douay-rheims',
-      orations: (state && state.languages && state.languages.orations) || 'la',
-      mode: 'read'
-    });
-    if (state && state.languages && state.languages.translationWitness) {
-      params.set('translation-witness', state.languages.translationWitness);
-    }
-    if (state && state.textDisplay) params.set('text-display', state.textDisplay);
-    if (state && state.scriptureCompanion) params.set('scripture-companion', state.scriptureCompanion.id);
-    return 'index.html' + (root.location && root.location.search || '') + '#' + params.toString();
+    return propersLink({ missal: structure.calendar, type: mass.kind || 'seasonal', mass: mass.key }, state);
   }
 
   function extractMassCitations(T, mass, structure, bible) {
@@ -2001,7 +2027,7 @@
   return Object.freeze({ replaceReading, adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
-    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHash,
+    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHref,
     formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
     renderTranslationWitnessChoice: renderTranslationWitnessChoice,
@@ -2010,5 +2036,6 @@
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList });
+    dayChoiceOptions: dayChoiceOptions, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

@@ -60,7 +60,7 @@ test('descriptive titles name the Day date and Compare territory, without invent
       { edition: { id: 'postconciliar' }, cycle: 'B' }
     ] }
   });
-  assert.match(cycle, /Compare lectionary-cycle with Cycle B/);
+  assert.match(cycle, /Compare lectionary-cycle with Year B/);
   assert.doesNotMatch(cycle, /with postconciliar/);
   const alternative = actions.shareTitle('propers', shell, {
     edition: { id: 'postconciliar' }, requestedMode: 'compare',

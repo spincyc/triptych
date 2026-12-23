@@ -267,7 +267,6 @@
     input.populateDateSurface();
     root.dayReaderDebug.semantic = summary(built.view);
     input.restorePendingNavigation(input.pendingNavigation);
-    if (input.pendingPreferences) input.savePreferences(input.state);
     if (input.modeStartedAt !== null) {
       root.dayReaderDebug.lastModeSwitchMs = performance.now() - input.modeStartedAt;
     }

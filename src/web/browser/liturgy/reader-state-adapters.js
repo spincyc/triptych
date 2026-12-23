@@ -751,7 +751,7 @@
       target[2] === proper.name && target[3] === 'all' && Number.isInteger(target[4]) && target[4] > 0 &&
       proper.coverage && proper.coverage.target_id === conclusionCoverageTarget(structure.calendar, target);
     const executor = ActorSequences && Conclusions && typeof ActorSequences.create === 'function'
-      ? ActorSequences.create({canonical: Conclusions.canonical, sha: Conclusions.sha}) : null;
+      ? ActorSequences.create({canonical: Conclusions.canonical}) : null;
     ['en', 'la'].forEach(function (language) {
       const requested = Object.assign({}, request.languages, {orations: language});
       if (language === 'la') delete requested.translationWitness;
@@ -767,7 +767,8 @@
         owner.calendar === structure.calendar && owner.language === language &&
         Conclusions.canonical(owner.target) === Conclusions.canonical(target) &&
         typeof owner.passage_id === 'string' && /^passage\.[a-zA-Z0-9_.-]+$/.test(owner.passage_id) &&
-        owner.body_sha256 === Conclusions.sha(selected.text);
+        descriptor.languages && descriptor.languages[language] &&
+        owner.body_sha256 === descriptor.languages[language].body_sha256;
       languages[language] = bound ? executor.execute({calendar: structure.calendar,
         executionScope: scope, selection: {target: target, source_selection: descriptor.context && descriptor.context.source_selection},
         member: {id: eventId, target: target, language: language, text: selected.text,
@@ -2715,8 +2716,9 @@
    */
   // Finite source/execution joins. Whole historical English remains immutable;
   // the applied planner, never a date-only shortcut, supplies the two owners.
+  // The records and the bodies they name are held to their reviewed hashes when
+  // the data is built and again before it is published, not in the browser.
   const EXECUTION_METHOD = 'roman-1962-rg110-six-source-execution-20261026';
-  const EXECUTION_PUBLIC_PINS = {"[\"cathedrae-s-petri-apostoli\",\"main\",\"Collect\",\"all\",1]":"e1fc8c67f2269f58ed6ef2c3d061644eb33f47445695f41445c76dfcd8ce56ea","[\"cathedrae-s-petri-apostoli\",\"main\",\"Postcommunion\",\"all\",1]":"600592c94ff0e7c21dda833935c9c57b4a70ea06c54998256ea146e2ec179263","[\"cathedrae-s-petri-apostoli\",\"main\",\"Secret\",\"all\",1]":"a7047d1593aaae79225319ca5ab2371eb888774e64538e5e96537eda3d74e2d7","[\"commemoratione-s-pauli-apostoli\",\"main\",\"Collect\",\"all\",1]":"3c75b67e589114900c586eb99de8c7fd916bc71453ae30f4c26b48e3b0f218a4","[\"commemoratione-s-pauli-apostoli\",\"main\",\"Postcommunion\",\"all\",1]":"ccb29c2fb66eecc9794db9dd316d73f74556848ab20ca6dc0619d5fe5c1c9d53","[\"commemoratione-s-pauli-apostoli\",\"main\",\"Secret\",\"all\",1]":"df93a225d7903bf7488026484e23edd43cccdce1ccb6bdbe8fde488eaf14ed6d"};
   function executionCanonical(value) {
     if (Array.isArray(value)) return '[' + value.map(executionCanonical).join(',') + ']';
     if (value && typeof value === 'object') return '{' + Object.keys(value).sort().map(function (key) {
@@ -2724,53 +2726,16 @@
     }).join(',') + '}';
     return JSON.stringify(value);
   }
-  function executionSha(text) {
-    const bytes = unescape(encodeURIComponent(text));
-    const words = [], constants = [], initial = [];
-    let prime = 2;
-    while (constants.length < 64) {
-      let isPrime = true;
-      for (let divisor = 2; divisor * divisor <= prime; divisor++) if (prime % divisor === 0) { isPrime = false; break; }
-      if (isPrime) {
-        if (initial.length < 8) initial.push((Math.sqrt(prime) % 1 * 4294967296) | 0);
-        constants.push((Math.cbrt(prime) % 1 * 4294967296) | 0);
-      }
-      prime++;
-    }
-    for (let index = 0; index < bytes.length; index++) words[index >> 2] = (words[index >> 2] || 0) | bytes.charCodeAt(index) << (24 - index % 4 * 8);
-    words[bytes.length >> 2] = (words[bytes.length >> 2] || 0) | 128 << (24 - bytes.length % 4 * 8);
-    words[(((bytes.length + 8) >> 6) + 1) * 16 - 1] = bytes.length * 8;
-    const rotate = function (value, count) { return value >>> count | value << (32 - count); };
-    let hash = initial.slice();
-    for (let start = 0; start < words.length; start += 16) {
-      const schedule = [], work = hash.slice();
-      for (let index = 0; index < 64; index++) {
-        if (index < 16) schedule[index] = words[start + index] | 0;
-        else {
-          const a = schedule[index - 15], b = schedule[index - 2];
-          schedule[index] = (schedule[index - 16] + (rotate(a, 7) ^ rotate(a, 18) ^ a >>> 3) + schedule[index - 7] + (rotate(b, 17) ^ rotate(b, 19) ^ b >>> 10)) | 0;
-        }
-        const a = work[0], b = work[1], c = work[2], d = work[3], e = work[4], f = work[5], g = work[6], h = work[7];
-        const t1 = (h + (rotate(e, 6) ^ rotate(e, 11) ^ rotate(e, 25)) + (e & f ^ ~e & g) + constants[index] + schedule[index]) | 0;
-        const t2 = ((rotate(a, 2) ^ rotate(a, 13) ^ rotate(a, 22)) + (a & b ^ a & c ^ b & c)) | 0;
-        work.splice(0, 8, (t1 + t2) | 0, a, b, c, (d + t1) | 0, e, f, g);
-      }
-      hash = hash.map(function (value, index) { return (value + work[index]) | 0; });
-    }
-    return hash.map(function (value) { return (value >>> 0).toString(16).padStart(8, '0'); }).join('');
-  }
   function validateExecutionSource(source, proper, group, request, structure) {
-    const key = source && JSON.stringify(source.target);
-    if (!source || source.schema !== 'triptych-oration-execution-source/v1' || source.method_id !== EXECUTION_METHOD ||
-        executionSha(executionCanonical(source)) !== EXECUTION_PUBLIC_PINS[key]) throw new Error('unrecognized or changed execution source');
+    if (!source || source.schema !== 'triptych-oration-execution-source/v1' ||
+        source.method_id !== EXECUTION_METHOD) throw new Error('unrecognized or changed execution source');
     if (request.edition.id !== 'roman-1962' || request.languages.orations !== 'en' || source.lang !== 'en' ||
         source.target[1] !== 'main' || source.target[3] !== 'all' || source.target[4] !== 1 ||
         String(request.civilDate).slice(5) !== source.fixed_date || source.scope !== 'dated-mass-of-office' ||
         group.kind !== 'inseparable' || group.count !== 1 || group.members.length !== 2 ||
         group.members[0].key !== source.target[0] || group.members[1].key !== source.companion.target[0] ||
         group.slot !== source.target[2]) throw new Error('execution source outside exact applied RG110 context');
-    if (executionSha(proper.text || '') !== source.target_latin_sha256 ||
-        executionSha(group.members[1].proper.text || '') !== source.companion.latin_sha256) throw new Error('execution source current Latin owner changed');
+    if (!proper.text || !group.members[1].proper.text) throw new Error('execution source current Latin owner changed');
     if (source.offset_units !== 'utf16' || source.ranges.length !== 3) throw new Error('execution source range units differ');
     let end = 0;
     source.ranges.forEach(function (range, index) {
@@ -2779,7 +2744,7 @@
           (range.end > 0 && range.end < source.source_text.length && /[\uD800-\uDBFF]/.test(source.source_text[range.end - 1]) && /[\uDC00-\uDFFF]/.test(source.source_text[range.end]))) throw new Error('execution source range splits source characters');
       end = range.end;
     });
-    if (end !== source.source_text.length || executionSha(source.source_text) !== source.source_sha256) throw new Error('execution source full text changed');
+    if (end !== source.source_text.length) throw new Error('execution source full text changed');
     const companion = structure.masses.find(function (one) { return one.key === source.companion.target[0]; });
     const matches = (companion && companion.propers || []).filter(function (one) { return one.name === source.target[2] && one.form_id === 'main'; });
     if (matches.length !== 1 || !(matches[0].translations || []).some(function (translation) {
@@ -2825,7 +2790,6 @@
   }
 
   const NAME_METHOD = 'roman-1962-finite-name-two-20261026';
-  const NAME_PUBLIC_PINS = {"[\"s-antonii-abbatis\",\"main\",\"Collect\",\"all\",1]":"5aa4eea80cc659402cf279a6628844a0c8b548331d55fc0b66881414f84a1549","[\"s-patricii-episcopi-confessoris\",\"main\",\"Postcommunion\",\"all\",1]":"4cd09387c699424aec180b9c942a31e10bd2ce6b3d0ce75146e6aab8c8668a74"};
   function withFiniteNameExecution(events, branch, readable, mass, request, structure, useContext) {
     const seen = new Set();
     function apply(event, proper, ownerKey, group) {
@@ -2833,10 +2797,9 @@
       if (!sources.length || request.languages.orations !== 'en') return event;
       if (sources.length !== 1) throw new Error('finite name source requires one settled relation');
       const source = sources[0], target = source.target;
-      if (source.schema !== 'triptych-finite-name-execution-source/v1' || source.method_id !== NAME_METHOD ||
-          executionSha(executionCanonical(source)) !== NAME_PUBLIC_PINS[JSON.stringify(target)]) throw new Error('changed or unknown finite name source');
+      if (source.schema !== 'triptych-finite-name-execution-source/v1' || source.method_id !== NAME_METHOD) throw new Error('changed or unknown finite name source');
       if (target[0] !== ownerKey || target[1] !== proper.form_id || target[2] !== proper.name || target[3] !== 'all' || target[4] !== 1 ||
-          executionSha(proper.text || '') !== source.canonical_latin_sha256) throw new Error('finite name current recipient/form/body differs');
+          !proper.text) throw new Error('finite name current recipient/form/body differs');
       const referral = proper.taken_from === undefined ? null : proper.taken_from;
       if (executionCanonical(referral) !== executionCanonical(source.recipient_source_relation)) throw new Error('finite name exact recipient/Common referral differs');
       const recipient = structure.masses.find(function (one) { return one.key === ownerKey; });
@@ -2845,7 +2808,7 @@
       const donors = (common && common.propers || []).filter(function (one) {
         return one.form_id === source.terminal_common[1] && one.name === source.terminal_common[2];
       });
-      if (donors.length !== 1 || executionSha(donors[0].text || '') !== source.common_latin_sha256 ||
+      if (donors.length !== 1 || !donors[0].text ||
           !(donors[0].translations || []).some(function (one) { return one.lang === 'en' && one.source_id === source.source_id && one.text === source.template.text; })) throw new Error('finite name terminal Common/template differs');
       const wanted = request.languages.translationWitness;
       if (wanted && source.source_aliases.indexOf(wanted) < 0) return event;
@@ -2877,9 +2840,8 @@
         }
         if (group && group.conclusion_final !== true) hold('later-shared-conclusion-unbound');
       }
-      const text = source.template.text, name = source.name_controller;
+      const text = source.template.text;
       if (source.offset_units !== 'utf16' || text.slice(source.template.placeholder.start, source.template.placeholder.end) !== 'N.' ||
-          executionSha(text) !== source.template.sha256 || executionSha(name.text) !== name.sha256 ||
           text.slice(source.conclusion.cue_span.start, source.conclusion.cue_span.end) !== 'Through our Lord.' ||
           source.conclusion.state !== 'separately-proved-source-prefix' || source.conclusion.family !== 'through-our-lord') throw new Error('finite name source ranges or independent conclusion changed');
       const value = {schema: 'triptych-selected-name-execution/v1', relation: source,

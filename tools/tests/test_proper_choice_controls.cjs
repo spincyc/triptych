@@ -428,8 +428,9 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
     'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayFormLabel', 'dayFormTitle',
     'dayReadingSelector', 'dayWitnessLinks', 'dedicationLocationControl', 'definitionList',
+    'detailsElsewhere', 'detailsLinkSection',
     'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
-    'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHash', 'projectSemanticResult',
+    'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',
     'properChoiceRemovals', 'readableLabel', 'renderProperChoice', 'renderTranslationWitnessChoice',
     'replaceReading', 'shortWitnessTitle', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
     'withheldPositions'
@@ -704,6 +705,42 @@ if (actualSourceFixture) test('canonical Lent III source paths bridge adapters t
     assert.equal(JSON.stringify(structure), raw);
     assert.deepEqual(node.querySelectorAll('[data-semantic-event-id]').map((row) => row.dataset.semanticEventId), unresolved.events.map((event) => event.id));
   }
+});
+test('a link to another formulary keeps the whole setup and the mode', () => {
+  const controls = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
+  const state = {edition: {id: 'roman-pre-1955'}, bible: {id: 'douay-rheims'}, requestedMode: 'missal',
+    languages: {orations: 'en', ordinary: 'la', translationWitness: 'project-created'}, options: {ordinary: true},
+    textDisplay: 'latin-and-selected', scriptureCompanion: {id: 'clementine-vulgate'}, apparatus: {rubrics: false}};
+  const [page, hash] = controls.precedingServiceHref(
+    {calendar: 'roman-pre-1955', kind: 'seasonal', mass: 'blessing-of-palms', form: null}, state).split('#');
+  assert.equal(page, 'index.html');
+  assert.deepEqual(Object.fromEntries(new URLSearchParams(hash)), {missal: 'roman-pre-1955', type: 'seasonal',
+    mass: 'blessing-of-palms', bible: 'douay-rheims', orations: 'en', mode: 'missal', 'ordinary-lang': 'la',
+    'text-display': 'latin-and-selected', 'scripture-companion': 'clementine-vulgate', rubrics: '0'});
+  // The version chosen for one Mass may not be held for another.
+  assert(!hash.includes('translation-witness'));
+  assert.match(controls.precedingServiceHref({calendar: 'x', kind: 'y', mass: 'z', form: 'solemn'}, state), /&form=solemn&/);
+});
+
+test('an Ordinary part answered by its Proper is not listed beside it in Contents', () => {
+  const Place = require(path.join(moduleRoot, 'reader-place.js'));
+  const nodes = [];
+  const node = (id, seated) => {
+    const one = {order: nodes.length, dataset: {semanticEventId: id},
+      hasAttribute: (name) => name === 'data-seated-proper' && Boolean(seated),
+      compareDocumentPosition: (other) => other.order > one.order ? 4 : 2};
+    nodes.push(one); return one;
+  };
+  const list = (seated) => {
+    nodes.length = 0;
+    const gloria = node('ordinary-element/praeparatio/gloria-in-excelsis', seated);
+    const proper = node('proper/roman-1962/x/001');
+    const contents = [{id: 'ordinary-element/praeparatio/gloria-in-excelsis', label: 'Gloria', element: gloria, group: 'Mass'},
+      {id: 'proper/roman-1962/x/001', label: 'Gloria', element: proper, group: 'Mass'}];
+    return Place.withLandmarks(contents, {querySelectorAll: () => nodes}, 'roman-1962', 'en').map((row) => row.id);
+  };
+  assert.deepEqual(list(true), ['proper/roman-1962/x/001']);
+  assert.deepEqual(list(false), ['ordinary-element/praeparatio/gloria-in-excelsis', 'proper/roman-1962/x/001']);
 });
 process.stdout.write(JSON.stringify({status: 'pass', groups: results.length, checks: results,
   bytes: Object.fromEntries(['source-choice-controls.js', 'reader-shell.js', 'propers-events.js', 'day-reader.js', 'propers-reader.js']

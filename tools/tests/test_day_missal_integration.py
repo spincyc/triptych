@@ -27,15 +27,14 @@ def text(path: Path) -> str:
 
 
 class DayMissalIntegrationTests(unittest.TestCase):
-    def test_public_renderer_keeps_recension_boundaries_and_act_stations_visible(self) -> None:
-        source = text(PUBLIC_RENDERER)
+    def test_day_details_keep_recension_boundaries_and_sources_visible(self) -> None:
+        source = text(JS)
         for token in (
-            "function recensionRows(head, mass, structure)",
-            "structure.stands_before",
-            "row.act",
-            "Historical boundary — stands before:",
-            "Act-history station:",
-            "recensionRows(head, mass, structure)",
+            "return runtime.structure && T.recensionContext(",
+            "['Historical boundary — stands before', recension && recension.boundaryLabel]",
+            "['Proper recension basis', recension && recension.coverageBasis]",
+            "['Proper text source', recension && recension.textSource]",
+            "['Inheritance basis', recension && recension.inheritanceBasis]",
         ):
             self.assertIn(token, source)
 

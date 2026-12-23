@@ -69,11 +69,6 @@ RECOGNISED_HASH_KEYS = {
   "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
   "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
-  "liturgy/day.js": [
-    "bible", "date", "form", "mass", "missal", "orations", "ordinary", "ordinary-lang",
-    "rubrics", "why",
-  ],
-  "liturgy/liturgy.js": ["bible", "mass", "missal", "orations", "type"],
   "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics"],
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
@@ -92,20 +87,17 @@ WRITTEN_HASH_KEYS = {
   "history/history.js": [["station", "unit"], ["station", "unit"],
                          ["family", "q", "record"], ["family", "q"]],
   "law/law.js": [],
-  "liturgy/liturgy.js": [["missal", "type", "mass", "bible", "orations"]],
   "sources/sources.js": [
     ["edition", "passage", "native"],
     ["author", "category", "language", "period", "rights", "readable", "find", "sort"],
   ],
   "texts/texts.js": [],
-  "liturgy/day.js": [],
   "scripture/track.js": [],
 }
 
 COMPUTED_HASH_WRITERS = {
   "history/history.js": ["timelinePairs(current)", "timelinePairs(state)"],
   "law/law.js": ["pairs"],
-  "liturgy/day.js": ["pairs"],
   "scripture/track.js": ["hashPairs()"],
   # texts.js moved its literal into `const pairs` when the mainline
   # fragment-hygiene fix made the write conditional (an unnarrowed corpus
@@ -147,7 +139,7 @@ FROZEN_PROPERS_KEYS = [
   "translation-witness", "mode", "location",
 ]
 # The reader-state module extends the retained page hashes with explicit
-# comparison state; these keys are not read by the old day.js/liturgy.js pages.
+# comparison state.
 READER_DAY_ADDITIONS = ["text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices"]
 # 2026-11-13: the missal-reader branch (2927f34b6e) adds the explicit weekday
 # prayer-source choice on the Day entrance only; `reader-state.js` validates
@@ -670,11 +662,6 @@ class RecognisedHashKeysTest(unittest.TestCase):
     """
     self.assertNotIn("language", hash_keys_read_by("catena/catena.js"))
 
-  def test_the_day_page_also_reads_the_variant_group_keys_its_manifest_declares(self):
-    # WEAK: the key is the group's own id, so there is no literal to pin. What
-    # is pinned is that the lookup is still driven by the manifest.
-    self.assertIn("const wanted = hash.get(group);", text_of("liturgy/day.js"))
-
 
 @needs_node
 class WrittenHashKeysTest(unittest.TestCase):
@@ -806,51 +793,6 @@ class CanonicalHashFormTest(unittest.TestCase):
       "q": "Mitis Iudex", "line": "latin", "act": "act-1983", "lang": "latin",
       "canon": "", "unit": "",
     })
-
-  def test_the_propers_page_drops_the_orations_key_at_its_default(self):
-    base = {
-      "missalId": "roman-1962", "kind": "seasonal", "massKey": "adv-1", "bibleId": "dr",
-    }
-    default = probe(
-      probe="replay", file="liturgy/liturgy.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": dict(base, orations="la")},
-    )
-    self.assertEqual(default["hash"], "#missal=roman-1962&type=seasonal&mass=adv-1&bible=dr")
-    chosen = probe(
-      probe="replay", file="liturgy/liturgy.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": dict(base, orations="en")},
-    )
-    self.assertEqual(
-      chosen["hash"],
-      "#missal=roman-1962&type=seasonal&mass=adv-1&bible=dr&orations=en",
-    )
-
-  def test_the_day_page_writes_its_ten_keys_then_its_variants_in_key_order(self):
-    answer = probe(
-      probe="replay", file="liturgy/day.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": {
-        "date": "2026-08-08", "missalId": "roman-1962", "bibleId": "dr", "orations": "en",
-        "why": True, "ordinary": True, "ordinaryLang": "la", "showRubrics": False,
-        "shownMass": "vigil", "shownForm": "longer",
-        "variants": {"eucharistic-prayer": "ep2", "a-group": "x"},
-      }},
-    )
-    self.assertEqual(answer["hash"], (
-      "#date=2026-08-08&missal=roman-1962&bible=dr&orations=en&why=1&ordinary=1"
-      "&ordinary-lang=la&rubrics=0&mass=vigil&form=longer"
-      "&a-group=x&eucharistic-prayer=ep2"
-    ))
-
-  def test_the_day_page_omits_every_departure_it_has_not_taken(self):
-    answer = probe(
-      probe="replay", file="liturgy/day.js", extract=["writeHash"], call="writeHash",
-      bindings={"state": {
-        "date": "2026-08-08", "missalId": "roman-1962", "bibleId": "dr", "orations": "la",
-        "why": False, "ordinary": False, "ordinaryLang": None, "showRubrics": True,
-        "shownMass": None, "shownForm": None, "variants": {},
-      }},
-    )
-    self.assertEqual(answer["hash"], "#date=2026-08-08&missal=roman-1962&bible=dr")
 
 
 @needs_node
@@ -1213,7 +1155,6 @@ class CrossInstrumentLinkTest(unittest.TestCase):
 
   def test_liturgy_readers_link_act_stations_to_the_history_map(self):
     for relative, bindings in (
-      ("liturgy/day.js", {"row": {"act": "maxima-redemptionis-1955"}}),
       ("liturgy/propers-reader.js", {"actId": "editio-typica-1962"}),
     ):
       with self.subTest(instrument=relative):
@@ -1377,7 +1318,6 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     expected_files = [
       "catena/catena.js",
       "history/history.js",
-      "liturgy/day.js",
       "liturgy/propers-reader.js",
       "liturgy/reader-compare-view.js",
       "liturgy/reader-workspace.js",
@@ -1415,10 +1355,8 @@ class QueryParameterTest(unittest.TestCase):
         self.assertIn("new URLSearchParams(window.location.search).get('slice')",
                       text_of(relative))
 
-  def test_the_missals_parameter_is_read_by_both_propers_instruments(self):
-    for relative in ("liturgy/liturgy.js", "liturgy/propers-reader.js"):
-      with self.subTest(instrument=relative):
-        self.assertIn("T.params.get('missals')", text_of(relative))
+  def test_the_missals_parameter_is_read_by_the_propers_reader(self):
+    self.assertIn("T.params.get('missals')", text_of("liturgy/propers-reader.js"))
 
   def test_the_query_survives_the_crossing_from_the_plan_to_a_track(self):
     answer = probe(
@@ -1500,14 +1438,15 @@ class FrozenInventoryTest(unittest.TestCase):
                      READER_PROPERS_DISCLOSURE_KEYS + READER_PROPERS_VARIANT_KEYS)
     self.assertEqual(inventory["propers"]["query"], ["data", "missals"])
 
-  def test_the_deployed_day_page_reads_the_frozen_day_keys(self):
-    # `day.js` owns the retained Day vocabulary. Mode, semantic location, and
-    # the formulary-scoped witness are owned by the reader-state controller.
-    controller_keys = {"mode", "location", "translation-witness"}
-    self.assertEqual(
-      hash_keys_read_by("liturgy/day.js"),
-      sorted(set(FROZEN_DAY_KEYS) - controller_keys),
-    )
+  def test_every_published_liturgy_script_is_loaded_by_a_page_or_a_module(self):
+    # Every .js beside the pages is published, so an unused one is dead weight.
+    scripts = sorted((BROWSER / "liturgy").glob("*.js"))
+    sources = {path: path.read_text(encoding="utf-8") for path in
+               scripts + sorted((BROWSER / "liturgy").glob("*.html"))}
+    for script in scripts:
+      with self.subTest(script=script.name):
+        loads = re.compile(r"""['"](?:\./)?%s['"]""" % re.escape(script.name))
+        self.assertTrue(any(loads.search(source) for path, source in sources.items() if path != script))
 
   def test_both_canonical_pages_load_the_contract_and_their_reader_controller(self):
     for page, controller in (("day.html", "day-reader.js"), ("index.html", "propers-reader.js")):
@@ -1593,20 +1532,6 @@ class KnownDefectsTest(unittest.TestCase):
       },
     )
     self.assertEqual(filtered["hash"], "#author=augustinus")
-
-  def test_day_history_navigation_still_does_not_restore_the_why_apparatus(self):
-    """CONFIRMED, and already recorded in `guidance/liturgy-reader-state.md`.
-
-    `liturgy/day.js` reads `why` at start-up and writes it, but its `hashchange`
-    handler does not read it back, so a Back that returns to a hash carrying
-    `why=1` leaves the apparatus as it was.
-
-    WEAK: the handler is top-level wiring. The assertion is that `why` is read
-    exactly once in the file, which is the start-up read.
-    """
-    source = text_of("liturgy/day.js")
-    self.assertEqual(source.count("hash.get('why')"), 1)
-    self.assertEqual(source.count("['why', state.why ? '1' : null]"), 1)
 
 
 if __name__ == "__main__":

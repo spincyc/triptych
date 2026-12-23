@@ -90,13 +90,16 @@ class OrationExecutionSources(unittest.TestCase):
             def read(path,*args,**kwargs):return json.dumps(value,ensure_ascii=False).encode()if path==virtual else original_read(path,*args,**kwargs)
             with patch.object(Path,'read_bytes',read):gate.validate_liturgical_public_data(virtual)
         check(payload)
-        for change in ['private','wrong-owner','wrong-calendar','duplicate','source-text','coverage','private-coverage']:
+        for change in ['private','wrong-owner','wrong-calendar','duplicate','source-text','owner-latin','record-hash','companion','coverage','private-coverage']:
             bad=copy.deepcopy(payload);mass=next(m for m in bad['masses']if any(p.get('execution_sources')for p in m['propers']));proper=next(p for p in mass['propers']if p.get('execution_sources'))
             if change=='private':proper['execution_sources'][0]['private_locator']='PRIVATE'
             elif change=='wrong-owner':mass['key']='unrelated-mass'
             elif change=='wrong-calendar':bad['calendar']='roman-pre-1955'
             elif change=='duplicate':mass['propers'].append(copy.deepcopy(proper))
             elif change=='source-text':proper['execution_sources'][0]['source_text']='CHANGED'
+            elif change=='owner-latin':proper['text']+=' CHANGED'
+            elif change=='record-hash':proper['execution_sources'][0]['record_sha256']='0'*64
+            elif change=='companion':proper['execution_sources'][0]['companion']['cue']='CHANGED'
             elif change=='coverage':bad['execution_source_coverage']['whole_body_translations_added']=6
             elif change=='private-coverage':bad['execution_source_coverage']['private_field']='PRIVATE'
             with self.subTest(change=change),self.assertRaises(gate.ReleaseError):check(bad)

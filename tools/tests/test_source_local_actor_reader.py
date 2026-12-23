@@ -3,6 +3,7 @@
 These are available source readings, never the default current-edition Mass.
 The fixture is the normal complete generated Postconciliar source structure.
 """
+import copy
 import json
 import os
 from pathlib import Path
@@ -54,7 +55,6 @@ for(const key of targets)for(const language of ['en','la']) {
    'wrong-language':(p,o)=>o.language=language==='la'?'en':'la',
    'extra-owner-field':(p,o)=>o.inferred=true,
    'changed-body':p=>{if(language==='la')p.text+=' drift';else p.translations.find(t=>t.lang==='en').text+=' drift';},
-   'changed-source-role':p=>p.source_local_actor_sequences[0].qualification+=' altered',
    'foreign-coverage-target':p=>p.coverage.target_id+='foreign'
   };
   for(const [name,mutate]of Object.entries(faults)){
@@ -83,7 +83,27 @@ class SourceLocalActorReaderTests(unittest.TestCase):
         self.assertEqual(self.run_probe("positive")["checks"], 4)
 
     def test_body_owner_and_descriptor_changes_refuse_atomic_sequence(self):
-        self.assertEqual(self.run_probe("negative")["checks"], 32)
+        self.assertEqual(self.run_probe("negative")["checks"], 28)
+
+    def test_release_gate_refuses_a_changed_descriptor_or_body(self):
+        # The browser trusts published hashes; this gate is what earns that.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import _source_local_actor_sequences as actors
+        from _product_data import read_json
+        bound = actors.load_sources(ROOT / "src/sources/calendars", "postconciliar")
+        rows = [proper for mass in read_json("structure/propers/postconciliar.json", ROOT)["masses"]
+                for proper in mass["propers"] if proper.get("source_local_actor_sequences")]
+        self.assertEqual(len(rows), len(bound))
+        for proper in rows:
+            source = bound[tuple(proper["source_local_actor_sequences"][0]["target"])]
+            actors.validate_public_owner(proper, source)
+            for change in ("role", "latin", "english"):
+                bad = copy.deepcopy(proper)
+                if change == "role": bad["source_local_actor_sequences"][0]["qualification"] += " altered"
+                elif change == "latin": bad["text"] += " "
+                else: next(row for row in bad["translations"] if row["lang"] == "en")["text"] += " "
+                with self.subTest(target=proper["name"], change=change), self.assertRaises(ValueError):
+                    actors.validate_public_owner(bad, source)
 
 
 if __name__ == "__main__":

@@ -103,11 +103,8 @@ const STATES = [
  *   /catena/index.html            catena.js writeHash: book, chapter, bible, voice
  *   /history/index.html           history.js writeHash: station, unit
  *   /law/index.html               law.js writeState: canon, par, line, act
- *   /liturgy/index.html           liturgy.js writeHash: missal, type, mass, bible,
- *                                 orations
- *   /liturgy/day.html             day.js writeHash: date, missal, bible, orations,
- *                                 why, ordinary, ordinary-lang, rubrics, mass, and
- *                                 one key per variant group
+ *   /liturgy/index.html           reader-state.js PROPERS_KEYS
+ *   /liturgy/day.html             reader-state.js DAY_KEYS
  *   /liturgy/day-reader.html      reader-state.js DAY_KEYS
  *   /liturgy/propers-reader.html  reader-state.js PROPERS_KEYS
  *   /scripture/track.html         track.js hashPairs: tier, reading|period, bible

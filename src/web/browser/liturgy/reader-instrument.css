@@ -280,9 +280,6 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-faint);
   margin-left: 0.35rem;
 }
-html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrument .identity-chip::after {
-  display: none;
-}
 @media screen and (max-width: 30rem) {
   .reader-instrument .reader-identity-bar { gap: 0.25rem 0.9rem; }
   .reader-instrument .identity-chip::after { display: none; }
@@ -486,6 +483,22 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   font: italic 0.94rem/1.45 var(--instrument-serif);
 }
 .reader-instrument:not(:is([data-reader-mode="read"],[data-reader-mode="missal"])) .scripture-basis { display: none; }
+.reader-instrument .reader-document .scripture-basis:has(+ .scripture-basis-more) { margin-bottom: 0; }
+.reader-instrument .reader-document .text-note.scripture-basis-more { max-width: var(--instrument-measure); margin-bottom: 1.35rem; }
+.reader-instrument .scripture-basis-more ul { margin: 0.2rem 0 0; padding-left: 1.1rem; color: var(--instrument-soft); font: 0.76rem/1.5 var(--instrument-sans); }
+.reader-instrument:not(:is([data-reader-mode="read"],[data-reader-mode="missal"])) .scripture-basis-more { display: none; }
+/* Said once at the head; clipped here on screen alone, so it is still spoken and printed. */
+@media screen {
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-said-above] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
 .reader-instrument .scripture-basis-mark { color: var(--instrument-accent); font-style: normal; }
 .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-claim-mark]::after {
   content: "\2009†";

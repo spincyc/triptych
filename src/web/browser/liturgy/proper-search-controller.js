@@ -34,7 +34,7 @@
         mode: 'read', location: null, 'ordinary-lang': null
       };
       const removals = [
-        'cycle', 'alternative', 'translation-witness', 'compare', 'peer-orations', 'peer-cycle', 'peer-alternative', 'peer-witness',
+        'cycle', 'alternative', 'translation-witness', 'compare', 'peer-orations', 'peer-cycle', 'peer-alternative', 'peer-witness', 'peer-bible',
         aliases.cycle, aliases.alternative, aliases.translationWitness
       ];
       ((runtime.manifests && runtime.manifests.ordinaryIndex.calendars) || [])
@@ -70,7 +70,7 @@
         const selected = target(id, row);
         input.readerShell.close({ restoreFocus: false });
         input.navigate(selected.updates, selected.removals, {
-          location: null, focus: 'title', rememberPreferences: true
+          location: null, focus: 'title'
         });
       }
     };

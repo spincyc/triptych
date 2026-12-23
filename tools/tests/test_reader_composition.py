@@ -25,6 +25,9 @@ CHROME = os.environ.get("TRIPTYCH_CHROME") or shutil.which("chromium") or shutil
 
 FULL_CLAIM = "Bible reconstruction · Missal wording not established"
 NOTICE = "Published on a qualified basis (publication policy priority 6). Not adjudicated."
+EDITION = "Clementine Vulgate (Latin) — vulgate numbering · Gallican psalter"
+RECASTS = (("Gradual", "Psalm 25:1-3", "Ps 24:1-3 in this edition's Vulgate numbering"),
+           ("Offertory", "Psalm 85:8", "Ps 84:8 in this edition's Vulgate numbering"))
 GRANT = "Copyright of the publisher. Required acknowledgement."
 
 
@@ -66,6 +69,13 @@ def page(mode: str) -> str:
         f'{FULL_CLAIM}</p><p class="passage" lang="en">To thee, O Lord.</p>'
         f'<p class="composed-note" id="notice" data-publication-basis="qualified-public-domain">{NOTICE}</p>'
         f'<p class="composed-note" id="grant" data-publication-basis="licensed">{GRANT}</p></section>',
+        *(f'<section class="proper"><h3 class="proper-name">{name}<span class="proper-ref">{ref}'
+          f'<span class="citation-numbering">Hebrew numbering</span></span></h3>'
+          f'<div class="text-pair scripture-pair"><section class="text-side scripture-side" '
+          f'data-text-language="la" data-bible-edition="clementine-vulgate"><p class="text-side-label">Latin</p>'
+          f'<p class="text-side-label scripture-edition">{EDITION}</p><div class="citation">'
+          f'<p class="citation-ref citation-ref-recast-only">{recast}</p><p class="passage" lang="la">Ad te.</p>'
+          f'</div></section></div></section>' for name, ref, recast in RECASTS),
     ])
     sheets = "".join(f'<link rel="stylesheet" href="{(BROWSER / name).as_uri()}">' for name in (
         "shared/browser-core.css", "liturgy/reader-instrument.css", "liturgy/reader-share-print.css"))
@@ -85,7 +95,10 @@ addEventListener('load', () => {
   const all = (selector, take) => Array.from(root.querySelectorAll(selector), take);
   const out = {
     stable: root.innerHTML === once,
-    labels: all('.text-side-label', n => [n.textContent, seen(n)]),
+    numbering: all('.scripture-edition, .citation-ref-recast-only', n => [n.textContent, seen(n), getComputedStyle(n).display]),
+    editions: all('.scripture-basis-more', n => [n.open, getComputedStyle(n).display, Array.from(n.children, one => one.localName),
+      n.querySelector('summary').textContent, Array.from(n.querySelectorAll('li'), one => one.textContent)]),
+    labels: all('.text-side:not(.scripture-side) > .text-side-label', n => [n.textContent, seen(n)]),
     relation: all('.text-side-relation', n => seen(n)),
     claim: all('.unit-claim', n => [n.textContent, n.dataset.unitClaim, seen(n), getComputedStyle(n).display]),
     marks: all('[data-claim-mark]', n => n.title),
@@ -157,6 +170,19 @@ class ReaderComposition(unittest.TestCase):
         self.assertEqual((text, kind, seen), (FULL_CLAIM, "bible-reconstruction", False))
         self.assertNotEqual(display, "none")  # clipped, so still in the accessibility tree
         self.assertEqual(self.missal["marks"], [FULL_CLAIM])
+
+    def test_numbering_is_said_once_and_every_fact_stays_reachable(self) -> None:
+        self.assertEqual(self.missal["editions"], [[
+            False, "block", ["summary", "ul"], "This Bible numbers some passages differently",
+            [EDITION, "Psalm 25:1-3 (Hebrew numbering): Ps 24:1-3 in this edition's Vulgate numbering",
+             "Psalm 85:8 (Hebrew numbering): Ps 84:8 in this edition's Vulgate numbering"]]])
+        lines = [line for _name, _ref, recast in RECASTS for line in (EDITION, recast)]
+        self.assertEqual([[text, seen] for text, seen, _display in self.missal["numbering"]],
+                         [[line, False] for line in lines])
+        self.assertNotIn("none", [display for *_rest, display in self.missal["numbering"]])  # still spoken
+        # Study repeats them at each passage and needs no summary.
+        self.assertEqual(self.study["editions"], [])
+        self.assertTrue(all(seen for _text, seen, _display in self.study["numbering"]))
 
     def test_rights_notice_stays_beside_its_words_behind_one_press(self) -> None:
         self.assertEqual(self.missal["notice"], [[NOTICE, False, "proper"]])

@@ -42,7 +42,7 @@
         : state.comparison.dimension === 'reading-alternative'
         ? peer && peer.alternative && 'Option ' + peer.alternative.id.split('/').pop()
         : state.comparison.dimension === 'lectionary-cycle'
-        ? peer && peer.cycle && 'Cycle ' + peer.cycle
+        ? peer && peer.cycle && 'Year ' + peer.cycle
         : state.comparison.dimension === 'oration-language'
           ? peerLanguage : peerEdition || peerLanguage;
       parts.push('Compare ' + state.comparison.dimension +
@@ -246,7 +246,7 @@
             const leadHeight = children.slice(i, j).reduce(function (height, node) {
               return height + node.getBoundingClientRect().height;
             }, 0);
-            if (bodyHeight && bodyHeight <= 320 && leadHeight + bodyHeight <= 560) {
+            if (bodyHeight && bodyHeight <= 200 && leadHeight + bodyHeight <= 320) {
               wrap(frame, first, body, 'ordinary-print-tie');
             }
             i = j + 1;

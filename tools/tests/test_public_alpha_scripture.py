@@ -121,7 +121,7 @@ class PublicAlphaScriptureTest(unittest.TestCase):
 
     def drop_packed_chapter(self, output: Path, edition: str, token: str, chapter: int) -> None:
         import gzip
-        pack_path = output / self.tool.SITE_DATA_ROOT / f"{edition}/books/{token}.json.gz"
+        pack_path = output / self.tool.bible_pack_path(edition, token, chapter)
         payload = json.loads(gzip.decompress(pack_path.read_bytes()).decode("utf-8"))
         payload["chapters"].pop(str(chapter), None)
         if not payload["chapters"]:
@@ -129,16 +129,39 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         else:
             pack_path.write_bytes(gzip.compress(json.dumps(payload).encode("utf-8"), mtime=0))
 
+    def test_a_pack_holds_ten_chapters_and_the_manifest_says_so(self) -> None:
+        self.assertEqual(
+            [self.tool.bible_pack_path("x", "Ps", chapter).rsplit("/", 1)[1] for chapter in (1, 10, 11, 150)],
+            ["1.json.gz", "1.json.gz", "11.json.gz", "141.json.gz"],
+        )
+        output = self.assemble()
+        manifest = output / self.tool.SITE_DATA_ROOT / "bibles.json"
+        served = json.loads(manifest.read_text(encoding="utf-8"))
+        self.assertEqual((served["chapter_pack_mode"], served["chapter_pack_size"]), ("chapter-group-gzip", 10))
+        manifest.write_text(json.dumps({**served, "chapter_pack_size": 5}), encoding="utf-8")
+        errors = self.tool.verify_web_data(output)
+        self.assertTrue(any("another chapter pack size" in error for error in errors), errors)
+
+    def test_a_changed_pack_is_refused(self) -> None:
+        import gzip
+        output = self.assemble()
+        pack = output / self.tool.bible_pack_path("king-james-version", "Ps", 50)
+        payload = json.loads(gzip.decompress(pack.read_bytes()))
+        payload["chapters"]["50"]["verses"] = {"1": "changed"}
+        pack.write_bytes(gzip.compress(json.dumps(payload).encode("utf-8"), mtime=0))
+        errors = self.tool.verify_web_data(output)
+        self.assertTrue(any("Ps/41.json.gz" in error and "do not match" in error for error in errors), errors)
+
     def test_missing_cross_book_native_chapters_are_rejected(self) -> None:
         output = self.assemble()
         for token in ("Sus", "Bel"):
-            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/books/{token}.json.gz").unlink()
+            (output / self.tool.bible_pack_path("king-james-version", token, 1)).unlink()
         errors = self.tool.verify_web_data(output)
         self.assertTrue(any("Sus 1" in error and "Bel 1" in error for error in errors), errors)
 
     def test_an_edition_departure_does_not_require_its_unused_base_chapter(self) -> None:
         output = self.assemble()
-        (output / self.tool.SITE_DATA_ROOT / "king-james-version/books/Dan.json.gz").unlink()
+        (output / self.tool.bible_pack_path("king-james-version", "Dan", 13)).unlink()
         self.assertEqual(self.tool.verify_web_data(output), [])
 
     def test_manifest_addressing_selects_the_untitled_hebrew_chapter(self) -> None:
@@ -146,7 +169,6 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         self.drop_packed_chapter(output, "king-james-version", "Ps", 50)
         errors = self.tool.verify_web_data(output)
         self.assertFalse(any("Ps 50" in error for error in errors), errors)
-        self.assertTrue(any("Ps.json.gz" in error and "does not match" in error for error in errors), errors)
         self.drop_packed_chapter(output, "king-james-version", "Ps", 51)
         errors = self.tool.verify_web_data(output)
         self.assertTrue(any("Ps 51" in error for error in errors), errors)
@@ -157,8 +179,8 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         }
         self.write_json(self.prefix + "scripture/32-dan.json", self.daniel)
         output = self.assemble()
-        for token in ("Dan", "Sus", "Bel"):
-            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/books/{token}.json.gz").unlink()
+        for token, chapter in (("Dan", 13), ("Sus", 1), ("Bel", 1)):
+            (output / self.tool.bible_pack_path("king-james-version", token, chapter)).unlink()
         self.assertEqual(self.tool.verify_web_data(output), [])
 
     def test_native_book_tokens_remain_safe(self) -> None:

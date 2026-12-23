@@ -61,16 +61,16 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "reader-shell.js", "reader-shell.css", "reader-state.js",
             "reader-state-adapters.js", "propers-reader.js", "propers-reader.css",
             "reader-instrument.css", "reader-optional-runtime.js",
-            "reader-compare-view.css", "propers-compare.js", "proper-search-controller.js",
-            "reader-study-view.css", "propers-study.js",
+            "proper-search-controller.js", "propers-study.js",
             "reader-proper-payload.js", "propers-read-payload.js",
             "reader-text-size.js", "reader-text-size.css",
             "reader-preferences.js", "reader-settings.js", "reader-settings.css",
         ):
             self.assertIn(asset, html)
 
-        for asset in ("reader-comparison.js", "reader-compare-view.js", "reader-study-view.js"):
-            self.assertNotIn(f'<script src="{asset}"></script>', html)
+        for asset in ("propers-compare.js", "reader-comparison.js", "reader-compare-view.js",
+                      "reader-study-view.js", "reader-compare-view.css", "reader-study-view.css"):
+            self.assertNotIn(asset, html)
 
         linked_from = []
         for page in LITURGY.glob("*.html"):
@@ -95,23 +95,15 @@ class PropersReaderIntegrationTests(unittest.TestCase):
 
         Opened modally on load it made the document inert and Tab never reached
         the site's skip link (27 `skip-link-targets-existing-element` failures
-        in the artifact gate). The shell keeps its non-modal presentation; the
-        reader's own Browse action stays modal.
+        in the artifact gate). No route opens a sheet by itself any more, so
+        the shell has only the modal presentation.
         """
         source = text(JS)
         self.assertNotIn("readerShell.open(", source)
-        self.assertNotIn("{ modal: false }", source)
         shell = text(SHELL_JS)
         self.assertEqual(shell.count("showModal()"), 1)
-        for token in (
-            "surface.showModal();",
-            "surface.setAttribute('open', '');",
-            "const NON_MODAL_GEOMETRY = Object.freeze({ position: 'fixed', inset: '0', 'z-index': '90' });",
-            "const first = modal && focusable(surface);",
-            "document.addEventListener('focusin'",
-            "event.key !== 'Escape' || !openName || openModal",
-        ):
-            self.assertIn(token, shell)
+        self.assertNotIn("setAttribute('open'", shell)
+        self.assertIn("surface.addEventListener('cancel'", shell)
 
     def test_shared_shell_remains_one_entrance_neutral_implementation(self) -> None:
         source = text(SHELL_JS)
@@ -177,7 +169,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             source.index("if (!prepared.ok)"),
             source.index("canonicalize(normalized, location, pendingLocationSet)"),
         )
-        self.assertIn("code: 'invalid-semantic-location'", source)
+        self.assertIn("refuse('invalid-semantic-location', 'location',", source)
         self.assertIn(
             "the explicit location is not present in the rendered semantic event inventory",
             source,
@@ -285,12 +277,12 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             self.assertIn(f"<strong>{name}</strong><span>{description}</span>", source)
 
     def test_details_offer_counterpart_and_context_links(self) -> None:
-        source = text(JS)
-        self.assertIn("function detailsLinkSection(heading, links)", source)
+        source = text(JS) + text(LITURGY / "source-choice-controls.js")
+        self.assertIn("function detailsLinkSection(T, heading, links)", source)
         for token in (
-            "detailsLinkSection('Related reader'",
+            "detailsLinkSection(T, 'Related reader'",
             "{ label: 'Open the Day reader', href: 'day.html' }",
-            "detailsLinkSection('Elsewhere in Triptych'",
+            "detailsLinkSection(T, 'Elsewhere in Triptych'",
             "{ label: 'The Story of Salvation', href: '../scripture/' }",
             "{ label: 'How the Missal Changed', href: '../history/' }",
             "{ label: 'Every Document', href: '../texts/' }",
@@ -333,16 +325,22 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertIn("updates[PUBLIC_KEYS.translationWitness] = witnessField.hidden ? null", source)
         self.assertIn(".surface-field[hidden] { display: none; }", text(CSS))
 
+    def test_an_ordinary_choice_never_stands_above_the_heading_of_its_division(self) -> None:
+        events = text(EVENTS_JS)
+        self.assertIn(
+            "if (target.dataset.semanticEventId.startsWith('ordinary-section/')) target.after(choice);\n"
+            "      else target.before(choice);", events)
+
     def test_form_witness_and_rights_identity_survive_into_visible_print_context(self) -> None:
         source = text(JS)
         for token in (
             "function formRow(mass, id)",
             "selectedForm && 'Form: '",
             "function translationWitnessRow(structure, id)",
-            "'Translation witness: '",
+            "versionLabel(state) + ': '",
             "'Rights: ' + rightsLabel(witness.rights)",
-            "['Form', selectedForm",
-            "['Translation witness', witnessId",
+            "['Mass form', selectedForm",
+            "[versionLabel(state), witnessId",
             "['Translation rights', witness",
         ):
             self.assertIn(token, source)
@@ -380,7 +378,8 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "stamp.also",
             "row.act",
             "'Historical boundary — stands before: ' + recension.boundaryLabel",
-            "'Act-history station: ' + recension.departureAct",
+            "act ? ' · Act-history station: ' + act : ''",
+            "station(recension.departureAct)",
             "'Recension coverage: ' + recension.coverage",
             "'Proper text source: ' + recension.textSource",
             "['Recension coverage', recension",
@@ -457,9 +456,6 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         core = text(ROOT / "src/web/browser/shared/browser-core.js")
         self.assertIn("function orationFor(proper, wanted, witness)", core)
         self.assertIn("held.translationWitness || null", core)
-        public = text(LITURGY / "liturgy.js")
-        self.assertNotIn("translationWitness", public)
-        self.assertNotIn("_candidate-", public)
 
     def test_candidate_and_contract_fixtures_do_not_leak_into_generated_data(self) -> None:
         sentinels = ("synthetic-cycle-order", "candidate-contract-only")

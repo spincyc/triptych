@@ -22,14 +22,15 @@ const cummiskey=structure.masses.find(m=>m.key==='comm-s-petri-apostoli-2').prop
 assert.equal(bounded(adapt('2026-06-30','read','en',cummiskey)).length,0);negative++;
 const explicit=bounded(adapt('2026-06-30','read','en',lasance));assert.equal(explicit.length,3);assert.ok(explicit.every(e=>e.executionSource.unresolved.includes('companion-English-unavailable-in-selected-witness')));checks++;
 const sourceKey='commemoratione-s-pauli-apostoli';
+// A record or body whose hash alone would betray it is refused before
+// publication: see the release-gate controls in test_oration_execution_source.py.
 const mutations=[
  s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources.push(clone(s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0]));},
- ...['source_text','source_id','source_sha256','target_latin_sha256','target_proof_sha256','method_id','lang','fixed_date','record_sha256','scope'].map(k=>s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0][k]='CORRUPTED';}),
- s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0].private_locator='PRIVATE';},
+ ...['source_text','method_id','lang','fixed_date','scope'].map(k=>s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0][k]='CORRUPTED';}),
  s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0].ranges[0].end--;},
- ...['cue','family','proof_sha256','source_text'].map(k=>s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0].companion[k]='CORRUPTED';}),
- s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).text+=' CHANGED';},
- s=>{s.masses.find(m=>m.key==='comm-s-petri-apostoli-2').propers[0].text+=' CHANGED';},
+ s=>{s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).execution_sources[0].companion.source_text='CORRUPTED';},
+ s=>{delete s.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources).text;},
+ s=>{delete s.masses.find(m=>m.key==='comm-s-petri-apostoli-2').propers[0].text;},
  s=>{s.masses.find(m=>m.key==='comm-s-petri-apostoli-2').propers[0].translations[0].text+=' CHANGED';}
 ];
 for(const mutation of mutations){const s=clone(structure);mutation(s);assert.throws(()=>adapt('2026-06-30','read','en',null,s));negative++;}
@@ -58,15 +59,12 @@ for(const date of ['2026-06-30','2027-02-22','2060-02-22']){
  const principal=changed.events.find(e=>e.executionSource)||changed.events.find(e=>e.orationGroups).orationGroups[0].members[0];delete changed.executionSourceCoverage.private_field;principal.executionSource.private_field='PRIVATE';assert.throws(()=>Study.project(changed),/closed execution source/);negative++;
 }
 const choices=Triptych.executionWitnesses(adapt('2027-02-22'),[],'en');assert.equal(choices.length,1);assert.equal(choices[0].execution_sources,3);assert.equal(choices[0].whole_body_translations_added,0);checks++;
-// Reach the range validator with a synthetic source-authority fixture, without widening production authority.
-const instrumented=fs.readFileSync(root+'/src/web/browser/liturgy/reader-state-adapters.js','utf8').replace('    properEventId: properEventId,','    testSha: executionSha, testPins: EXECUTION_PUBLIC_PINS, testValidate: validateExecutionSource, properEventId: properEventId,');
+// Reach the range validator with a synthetic source fixture.
+const instrumented=fs.readFileSync(root+'/src/web/browser/liturgy/reader-state-adapters.js','utf8').replace('    properEventId: properEventId,','    testValidate: validateExecutionSource, properEventId: properEventId,');
 const moduleFixture={exports:{}};vm.runInNewContext(instrumented,{module:moduleFixture,require:name=>require(path.resolve(root+'/src/web/browser/liturgy',name)),globalThis:{}});
-const privateApi=moduleFixture.exports;assert.equal(privateApi.testSha('abc'),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');checks++;
+const privateApi=moduleFixture.exports;
 const hostProper=structure.masses.find(m=>m.key===sourceKey).propers.find(p=>p.execution_sources),toy=clone(hostProper.execution_sources[0]);
-toy.source_text='😀'+toy.source_text;toy.source_sha256=privateApi.testSha(toy.source_text);toy.ranges.forEach((range,index)=>{range.start+=index?2:0;range.end+=2;});toy.ranges[0].end=1;toy.ranges[1].start=1;
-// Canonicalization includes nested keys; obtain it from a JSON source-only test closure.
-function canonical(value){return Array.isArray(value)?'['+value.map(canonical).join(',')+']':value&&typeof value==='object'?'{'+Object.keys(value).sort().map(k=>JSON.stringify(k)+':'+canonical(value[k])).join(',')+'}':JSON.stringify(value);}
-privateApi.testPins[JSON.stringify(toy.target)]=privateApi.testSha(canonical(toy));
+toy.source_text='😀'+toy.source_text;toy.ranges.forEach((range,index)=>{range.start+=index?2:0;range.end+=2;});toy.ranges[0].end=1;toy.ranges[1].start=1;
 const companionProper=structure.masses.find(m=>m.key===toy.companion.target[0]).propers.find(p=>p.name===toy.target[2]);
 const group={kind:'inseparable',count:1,slot:toy.target[2],members:[{key:toy.target[0],proper:hostProper},{key:toy.companion.target[0],proper:companionProper}]};
 assert.throws(()=>privateApi.testValidate(toy,hostProper,group,requestFor('2026-06-30'),structure),/source characters/);negative++;

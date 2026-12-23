@@ -44,9 +44,9 @@ class BrowserDataExportTest(unittest.TestCase):
         records = json.loads(raw)["files"]
         served = {p.as_posix() for p in before if p.parts[0] == "browse"}
         self.assertEqual(records.keys(), served)
-        self.assertIn("browse/offered/books/Ps.json.gz", served)
+        self.assertIn("browse/offered/books/Ps/1.json.gz", served)
         self.assertEqual(result["projected_offload_files"], 1)
-        self.assertIn("book-gzip", (mirror / "browse/bibles.json").read_text())
+        self.assertIn("chapter-group-gzip", (mirror / "browse/bibles.json").read_text())
         self.assertEqual(set(mirror.iterdir()), {mirror / "browser-data.json", mirror / "browse"})
         for path in served:
             self.assertEqual((mirror / path).read_bytes(), before[Path(path)])
@@ -57,7 +57,7 @@ class BrowserDataExportTest(unittest.TestCase):
 
     def test_archive_projection_keeps_html_preloads(self):
         # A boot-time preload bypasses browser-core's configured data origin.
-        path = "browse/offered/books/Ps.json.gz"
+        path = "browse/offered/books/Ps/1.json.gz"
         preloads = {"sources/index.html": (path,)}
         with mock.patch.dict(self.tool.BROWSER_PAGE_PRELOADS, preloads):
             _, self.site = self.fixture.build()
