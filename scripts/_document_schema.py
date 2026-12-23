@@ -1481,6 +1481,18 @@ def _canonical_source_path(root: Path, source_id: str) -> Path | None:
         hit = _search_edition_dirs(work_editions, kind, tail_parts, source_id)
         if hit is not None:
             return hit
+    # The id names its edition directory exactly but not the file, as where
+    # `…2.82` is kept in `2-082.toml`. That one directory is worth reading
+    # whatever its size; the alternative is every manifest in the library.
+    if kind in {"segment", "passage"} and len(parts) >= 5:
+        try:
+            with os.scandir(os.path.join(work_editions, parts[3], kind + "s")) as listing:
+                for entry in listing:
+                    if (entry.name.endswith(".toml") and entry.is_file(follow_symlinks=False)
+                            and _extract_toml_id(entry.path) == source_id):
+                        return Path(entry.path)
+        except OSError:
+            pass
     # Anonymous works omit "anonymous" from their id (e.g. passage.book-of-jubilees.<ed>.<slug>).
     anon_editions = os.path.join(works, "anonymous", parts[1], "editions")
     if os.path.isdir(anon_editions):
