@@ -1643,6 +1643,23 @@ def preceding_services(masses: dict, calendar: str) -> dict:
                        for member in (mass, target))):
             raise ValueError(f"{key}: preceding_service must name a separate, native non-Mass service")
         relations[key] = dict(row)
+    # An inherited Mass cannot carry the field, so the native service names it.
+    for key, service in masses.items():
+        if "precedes" not in service:
+            continue
+        row = service["precedes"]
+        if (not isinstance(row, dict) or set(row) != {"mass", "label", "basis"}
+                or not all(isinstance(v, str) and v.strip() for v in row.values()) or row["mass"] == key):
+            raise ValueError(f"{key}: invalid precedes")
+        mass = masses.get(row["mass"], {})
+        native = (service.get(RECENSION) or {}).get("calendar") == calendar
+        inherited = (mass.get(RECENSION) or {}).get("stated") is False
+        if (not mass or not native or not inherited or service.get("forms") or "preceding_service" in service
+                or row["mass"] in relations or mass.get("season") != service.get("season")
+                or (mass.get("ordinary_frame") or {}).get("applicability") == "none"
+                or (service.get("ordinary_frame") or {}).get("applicability") != "none"):
+            raise ValueError(f"{key}: precedes must join a native non-Mass service to an inherited Mass")
+        relations[row["mass"]] = {"mass": key, "form_id": "main", "label": row["label"], "basis": row["basis"]}
     return relations
 
 

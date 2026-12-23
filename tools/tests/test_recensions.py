@@ -879,6 +879,29 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(_calendars.preceding_services(
             _calendars.mass_index(_calendars.load_document(self.root, "roman-1962")), "roman-1962"), {})
 
+    def test_a_native_service_names_the_inherited_mass_it_precedes(self):
+        """The Mass has no row in this calendar, so the relation stands on the service."""
+        edition = "roman-pre-1955"
+        own = {_calendars.RECENSION: {"calendar": edition, "stated": True}}
+        held = {_calendars.RECENSION: {"calendar": "roman-1962", "stated": False}}
+        row = {"mass": "candlemas", "label": "Blessing of Candles", "basis": "Bonn PDF 635"}
+        service = {**own, "key": "candles", "precedes": row, "ordinary_frame": {"applicability": "none", "basis": "x"}}
+        mass = {**held, "key": "candlemas"}
+        self.assertEqual(
+            _calendars.preceding_services({"candles": service, "candlemas": mass}, edition),
+            {"candlemas": {"mass": "candles", "form_id": "main", "label": "Blessing of Candles", "basis": "Bonn PDF 635"}})
+        for name, first, second in (
+            ("a stated Mass", service, {**mass, **own}),
+            ("an inherited service", {**service, **held}, mass),
+            ("a service with an Ordinary", {k: v for k, v in service.items() if k != "ordinary_frame"}, mass),
+            ("a rite without an Ordinary", service, {**mass, "ordinary_frame": {"applicability": "none", "basis": "x"}}),
+            ("another season", service, {**mass, "season": "lent"}),
+            ("an unknown Mass", {**service, "precedes": {**row, "mass": "nowhere"}}, mass),
+            ("a missing basis", {**service, "precedes": {"mass": "candlemas", "label": "Candles"}}, mass),
+        ):
+            with self.subTest(name), self.assertRaisesRegex(ValueError, "precedes"):
+                _calendars.preceding_services({"candles": first, "candlemas": second}, edition)
+
     def test_holy_week_departure_stations_are_exact(self):
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
         rows = {mass["key"]: mass for _, _, mass in _calendars.departures_of(document)}

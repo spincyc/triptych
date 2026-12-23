@@ -4221,8 +4221,9 @@ def _validate_proper_read_calendar(
         sources = ROOT / "src/sources/calendars"
         if (sources / calendar / "propers.yaml").is_file():
             try:
-                native = _calendars.load_document(sources, calendar, effective=False)
-                expected_preceding = _calendars.preceding_services(_calendars.mass_index(native), calendar)
+                # A service may precede an inherited Mass, which only the effective book holds.
+                effective = _calendars.load_document(sources, calendar)
+                expected_preceding = _calendars.preceding_services(_calendars.mass_index(effective), calendar)
             except ValueError as error:
                 fail(f"invalid preceding-service source: {error}")
     # The conditional relation is source-owned metadata, never an open-ended
