@@ -148,6 +148,69 @@ class SourceLibraryTests(unittest.TestCase):
             with self.assertRaises(SOURCE_LIBRARY.WholeLibraryRequired):
                 enumerate_it(library.records)
 
+    def test_remembered_parses_answer_as_a_fresh_parse_does(self) -> None:
+        """A whole load may skip parsing what it has parsed; it may not answer differently."""
+        import pickle
+        from unittest.mock import patch
+
+        works = self.root / "src/sources/works"
+        for number in range(520):
+            self.write(f"src/sources/works/author-{number % 4}/work-{number}/work.toml", f"""
+                schema = 1
+                record_type = "work"
+                id = "work.author-{number % 4}.work-{number}"
+                title = "Work {number}"
+                responsible = "Author {number % 4}"
+                work_type = "patristic-treatise"
+                languages = ["la"]
+                """)
+        (works / "author-1/work-1/work.toml").write_text("not = = toml", encoding="utf-8")
+        (works / "author-2/work-2/work.toml").write_bytes(b"\xff")
+        store = self.root / "parsed"
+
+        def answer(**environment):
+            with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_PARSED_DIR": str(store), **environment}):
+                library = SOURCE_LIBRARY.load_library(self.root)
+            return {key: one.data for key, one in library.records.items()}, library.errors
+
+        def fresh():
+            return answer(TRIPTYCH_LIBRARY_CACHE="0")
+
+        expected = fresh()
+        self.assertFalse(store.exists(), "the cache switch turns this off too")
+        self.assertEqual(len(expected[0]), 518)
+        self.assertEqual(sum("cannot parse TOML" in one for one in expected[1]), 2)
+        self.assertEqual(answer(), expected)
+        self.assertEqual(len(list(store.glob("*.pickle"))), 4)
+
+        with patch.object(SOURCE_LIBRARY, "_parse_manifest", side_effect=AssertionError("parsed again")):
+            self.assertEqual(answer(), expected, "a file just written is read again, not parsed again")
+        with patch.object(SOURCE_LIBRARY._ParsedRecords, "SETTLED_SECONDS", 0.0):
+            self.assertEqual(answer(), expected)
+        with patch.object(SOURCE_LIBRARY, "_read_manifest", side_effect=AssertionError("read again")):
+            self.assertEqual(answer(), expected, "nothing moved, so nothing is read")
+
+        edited = works / "author-3/work-3/work.toml"
+        stamp = edited.stat()
+        edited.write_text(edited.read_text(encoding="utf-8").replace("Work 3", "Opus 3"), encoding="utf-8")
+        os.utime(edited, ns=(stamp.st_atime_ns, stamp.st_mtime_ns))
+        with patch.object(SOURCE_LIBRARY, "_parse_manifest", wraps=SOURCE_LIBRARY._parse_manifest) as parse:
+            after = answer()
+        self.assertEqual(after[0]["work.author-3.work-3"]["title"], "Opus 3")
+        self.assertEqual(parse.call_count, 130, "one author's records, not the library's")
+        self.assertEqual(after, fresh())
+
+        class Hostile:
+            def __reduce__(self):
+                return os.mkdir, (str(self_root / "ran"),)
+
+        self_root = self.root
+        for damage in (b"", b"\x80\x05garbage", pickle.dumps([1]), pickle.dumps([Hostile()] * 130)):
+            for one in store.glob("*.pickle"):
+                one.write_bytes(damage)
+            self.assertEqual(answer(), after)
+        self.assertFalse((self.root / "ran").exists())
+
     def add_valid_vertical_fixture(self, passage_text: str = "The City offers Sacrifice.") -> bytes:
         artifact_bytes = (
             "No match here.\n"
