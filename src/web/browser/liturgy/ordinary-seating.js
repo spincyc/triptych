@@ -322,6 +322,7 @@
     'praeparatio/gloria-in-excelsis-heading': 'gloria',
     'praeparatio/gloria-in-excelsis': 'gloria',
     'oblatio/credo-heading': 'creed',
+    'oblatio/rubrica-credo': 'creed',
     'oblatio/credo-in-unum-deum': 'creed',
     'oblatio/et-in-unum-dominum': 'creed',
     'oblatio/et-in-spiritum-sanctum': 'creed'

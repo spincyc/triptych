@@ -225,7 +225,7 @@ lang = "la"
 label = "Missale Romanum, editio quarta juxta typicam (Tours: Alfred Mame, 1922), Gospel-adjacent prayers, proper Canon, historical Joseph and Dead Prefaces, final blessing Latin, and the Missal's own headings and rubrics of the Ordo Missae and Canon"
 rights = "public-domain"
 caution = "Checked Gospel-adjacent prayer bodies and Accendat from a 1922 altar missal, retained in that printing's own spelling and pointing. This is an antecedent witness, not the 1962 typical edition, and the reader is never a book to celebrate from. Its Ordo Missae and Canon headings and rubrics are the Missal's own words at the places this frame names, each word-exact with the 1962 typical edition; where the 1861 English beside one is the lay book's paraphrase, the element says that the Latin is not its source. The Munda cor meum priest cue is limited to the source's express reuse at Mass without deacon and subdeacon; its fully printed solemn-Mass occurrence belongs to the deacon. Cummiskey's English source and actor assignments remain separate. The complete historical Joseph body retains unselected alternatives under March 19 applicability only; the final blessing retains its own priest formula and unassigned response cue."
-artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"]
+artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"]
 
 [[witnesses]]
 id = "edition.triptych.english-completion-20261029-ordinary-joseph.study-english-20261029"
@@ -308,6 +308,12 @@ key = "lay-apparatus-no-missal-counterpart"
 label = "The 1861 lay missal's own apparatus; the Missal prints no Latin here"
 kind = "not-applicable"
 what = "Thirteen 1861 English blocks are the lay book's own apparatus, read on 2026-11-14 against the 1962 Ordo Missae page images: headings the Missal does not print (the Nicene Creed, Oblation of the Host, Oblation of the Chalice, The Preface, the prayer Munda cor meum), cross-references to texts in their proper places (the Gospel, the Offertory, the Communion), its typographic notes on the asterisk, the dagger and the Marian festival name, and two directions describing practice the 1962 book does not prescribe: the second and third Collects of the pre-1960 oration regime, and the assistants saying Per evangelica dicta with the priest. No Latin applies to them, and none is inferred from the nearest Missal rubric."
+
+[[absences]]
+key = "missal-rubric-not-in-the-1861-book"
+label = "The 1861 lay missal does not print this rubric"
+kind = "witness-gap"
+what = "Four rubrics of the 1962 Ordo Missae have no counterpart in the 1861 book and stand here in the Latin of the 1922 Tours Missal, which prints the same words: those for the Creed, the Chalice, the Secret and the Preface. The rubric for the Host is not shown, because the 1962 book words it differently from the 1922 printing (Qua dicta and secus, where 1922 has Quo dicto and si privata). No English is composed for them."
 
 [[absences]]
 key = "not-in-the-1962-ordo"
@@ -3014,6 +3020,82 @@ note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book has a di
 
 
 
+
+[[sections.inserted]]
+key = "rubrica-credo"
+after = "credo-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1962, Ordo Missae, printed pp. 219-220, artifact PDF pp. 300-301, rubric before n. 1029. The Ordo Missae prints this rubric before the Creed for every Mass; its own words, si dicendum est, leave the Creed to the day, and the reader shows it only with the Creed."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-credo"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-credo; 1962 printed pp. 219-220, artifact PDF pp. 300-301, rubric before n. 1029; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-credo"
+target_wording = "word-exact"
+reading_note = "The Missal's own rubric for the Creed (1922 Mame, word for word as in the 1962 typical edition)."
+note = "COLLATED WORD-EXACT. The complete rubric from the 1922 Tours Mame, printed p. 275, PDF p. 389, compared on the page images on 2026-12-23 with the 1962 typical edition, printed pp. 219-220, artifact PDF pp. 300-301, rubric before n. 1029: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-oblatio-calicis"
+after = "oblatio-calicis-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1962, Ordo Missae, printed p. 221, artifact PDF p. 302, rubric before n. 1032. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-oblatio-calicis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; 1962 printed p. 221, artifact PDF p. 302, rubric before n. 1032; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-oblatio-calicis"
+target_wording = "word-exact"
+reading_note = "The Missal's own rubric for the offering of the Chalice (1922 Mame, word for word as in the 1962 typical edition)."
+note = "COLLATED WORD-EXACT. The complete rubric from the 1922 Tours Mame, printed p. 277, PDF p. 391, compared on the page images on 2026-12-23 with the 1962 typical edition, printed p. 221, artifact PDF p. 302, rubric before n. 1032: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-orationes-secretae"
+after = "suscipiat-dominus"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1962, Ordo Missae, printed p. 222, artifact PDF p. 303, rubric after n. 1042. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-orationes-secretae"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; 1962 printed p. 222, artifact PDF p. 303, rubric after n. 1042; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-orationes-secretae"
+target_wording = "word-exact"
+reading_note = "The Missal's own rubric for the Secret (1922 Mame, word for word as in the 1962 typical edition)."
+note = "COLLATED WORD-EXACT. The complete rubric from the 1922 Tours Mame, printed p. 278, PDF p. 392, compared on the page images on 2026-12-23 with the 1962 typical edition, printed p. 222, artifact PDF p. 303, rubric after n. 1042: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The 1861 book prints no general rubric here. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-praefatio"
+after = "praefatio-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1962, Ordo Missae, printed p. 222, artifact PDF p. 303, last two rubrics of the page. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-praefatio"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium; 1962 printed p. 222, artifact PDF p. 303, last two rubrics of the page; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-praefatio"
+target_wording = "word-exact"
+reading_note = "The Missal's own rubric for the Preface (1922 Mame, word for word as in the 1962 typical edition)."
+note = "COLLATED WORD-EXACT. The complete rubric from the 1922 Tours Mame, printed p. 278, PDF p. 392, compared on the page images on 2026-12-23 with the 1962 typical edition, printed p. 222, artifact PDF p. 303, last two rubrics of the page: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
 
 [[sections]]
 key = "praefatio"
@@ -7089,7 +7171,7 @@ note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Page-
 mass = "mass-of-the-lords-supper"
 form_id = "main"
 locus = "Missale Romanum 1962, Feria V in Cena Domini, rubrics 13–17 and 20–22 (printed pp. 155–158, PDF pp. 236–239). The washing of feet follows the homily where a pastoral reason recommends it. As the washing ends, start antiphon 8, omitting any remaining earlier antiphons as necessary. Missale Romanum 1962, Feria V in Cena Domini, rubrics 34–36 (printed p. 160, PDF p. 241). At the solemn Mass say Benedicamus Domino, then Placeat; omit the blessing and Last Gospel. A Low Mass permitted by the local Ordinary ends in the usual way."
-exclude = ["conclusio/dominus-vobiscum-ite-missa-est", "oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
+exclude = ["conclusio/dominus-vobiscum-ite-missa-est", "oblatio/credo-heading", "oblatio/rubrica-credo", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
 exclude_ranges = [{first = "canon/communicantes-nativitate", last = "canon/forma-corporis"}]
 
 [[special_mass_frames.seats]]
@@ -7245,11 +7327,15 @@ spanish-study-unavailable = [
   "oblatio/rubrica-munda-cor-meum",
   "oblatio/rubrica-cum-sacerdote",
   "oblatio/credo-heading",
+  "oblatio/rubrica-credo",
   "oblatio/oblatio-hostiae-heading",
   "oblatio/rubrica-vinum-et-aqua",
   "oblatio/oblatio-calicis-heading",
+  "oblatio/rubrica-oblatio-calicis",
   "oblatio/rubrica-incensatio-oblatorum",
+  "oblatio/rubrica-orationes-secretae",
   "oblatio/praefatio-heading",
+  "oblatio/rubrica-praefatio",
   "praefatio/praefatio-communis-heading",
   "praefatio/praefatio-de-ss-trinitate-heading",
   "praefatio/praefatio-de-nativitate-heading",
@@ -7494,7 +7580,7 @@ predicate = "1962-ordinary-outside-requiem"
 text = "Left out in Masses of the Dead."
 
 [[undated.rules]]
-elements = ["oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
+elements = ["oblatio/credo-heading", "oblatio/rubrica-credo", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
 text = "Said on Sundays, in the octaves of Christmas, Easter and Pentecost, and on the feasts the Missal names."
 basis = "[hymn_rules] and its locus: the Creed state of each principal Mass, creed_octave_spans, and RGMR 475 for every Sunday."
 

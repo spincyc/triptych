@@ -107,6 +107,39 @@ class RubricCounterpart(unittest.TestCase):
                                 self.library, "section/rubric", "synthetic")
 
 
+    def insert(self, **change):
+        entry = {"key": "missal-rubric", "after": "rubric", "kind": "rubric",
+                 "every_mass_basis": "Synthetic Missal, page 1.", "absent_english": "lay-rubric",
+                 "latin": {k: v for k, v in self.entry["latin"].items() if k != "counterpart"}} | change
+        section = {"key": "section", "inserted": [{k: v for k, v in entry.items() if v is not None}]}
+        _, after = self.tool.artifact_inserted(
+            section, {"rubric"}, {}, self.absences, {}, {"preface": {}}, "synthetic",
+            self.witnesses, {}, self.library)
+        return after["rubric"][0]
+
+    def test_a_missal_rubric_may_stand_in_every_mass_on_a_stated_basis(self):
+        element = self.insert()
+        self.assertEqual((element["kind"], element["name"], element["conditions"]), ("rubric", None, []))
+        self.assertEqual([row["text"] for row in element["translations"]], ["Deinde osculatur altare."])
+        self.assertEqual(element["absent"], {"english": "lay-rubric", "latin": None})
+
+    def test_nothing_else_stands_without_an_appointment(self):
+        appointed = [{"kind": "unappointed", "variable": "preface", "basis": "Synthetic."}]
+        for change, words in (
+            ({"every_mass_basis": None}, "carries no appointment condition"),
+            ({"every_mass_basis": " "}, "only a rubric with its own source text"),
+            ({"kind": "prayer"}, "only a rubric with its own source text"),
+            ({"kind": "heading"}, "only a rubric with its own source text"),
+            ({"kind": "prayer", "every_mass_basis": None}, "carries no appointment condition"),
+            ({"latin": None, "absent_latin": "lay-rubric", "name": "x"}, "only a rubric with its own source text"),
+            ({"latin": None, "absent_english": None, "text_of": "rubric", "name": "x"},
+             "only a rubric with its own source text"),
+            ({"conditions": appointed}, "only a rubric with its own source text"),
+        ):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.insert(**change)
+
+
 class UnspokenEnglishReplacement(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -283,19 +316,19 @@ class InstalledOrdinary(unittest.TestCase):
         ending = held.pop("canon-communicantes-continuatio")
         for key in ("canon-communicantes-ascensione", "canon-communicantes-pentecoste"):
             held[key] = held[key] + ending
-        # The Missal's rubrics at the four places where the lay book has a title
-        # of its own, and its rubric for the Secrets of every Mass, wait unjoined.
-        waiting = {"oblatio-rubrica-" + one for one in (
+        # Rubrics the lay book lacks are parts of their own, beside no English.
+        own = {"oblatio-rubrica-" + one for one in (
             "credo", "oblatio-hostiae", "oblatio-calicis", "praefatio", "orationes-secretae")}
-        self.assertLessEqual(waiting, set(held))
+        self.assertLessEqual(own, set(held))
         for key, texts in held.items():
-            if key in waiting:
-                continue
             element = self.element(self.older, key.replace("-", "/", 1))
             latin = self.side(element, "la")
             with self.subTest(key=key):
                 self.assertEqual(latin["text"], "\n".join(texts))
-                self.assertEqual("counterpart" in latin, element["kind"] in ("rubric", "heading"))
+                self.assertEqual("counterpart" in latin, element["kind"] in ("rubric", "heading") and key not in own)
+                if key in own:
+                    self.assertEqual((element["kind"], element["name"], element["conditions"]), ("rubric", None, []))
+                    self.assertEqual(element["absent"]["english"], "missal-rubric-not-in-the-1861-book")
         without = {element["key"]: element["absent"]["latin"]
                    for section in self.older["sections"] for element in section["elements"]
                    if (element["absent"] or {}).get("latin")}
@@ -309,6 +342,26 @@ class InstalledOrdinary(unittest.TestCase):
             "conclusio/rubrica-oratio-addita": added, "conclusio/oratio-et-famulos-heading": added,
             "conclusio/et-famulos": added,
             "praefatio/praefatio-diei": day, "canon/communicantes-diei": day, "canon/hanc-igitur-diei": day})
+
+    def test_the_missals_own_rubrics_stand_beside_the_lay_titles(self):
+        """No long rubric is a title, and the Secret's stands before the Secret on every day."""
+        beside = {"rubrica-credo": "credo-heading", "rubrica-oblatio-hostiae": "oblatio-hostiae-heading",
+                  "rubrica-oblatio-calicis": "oblatio-calicis-heading",
+                  "rubrica-orationes-secretae": "suscipiat-dominus", "rubrica-praefatio": "praefatio-heading"}
+        for structure in (self.older, self.roman):
+            order = [element["key"] for section in structure["sections"] for element in section["elements"]]
+            secret = next(slot for slot in structure["slots"] if slot["key"] == "secreta")
+            before = order.index(secret["anchor"]) - (secret["where"] == "before")
+            self.assertEqual(order[before], "oblatio/rubrica-orationes-secretae")
+            for key, neighbour in beside.items():
+                if structure is self.roman and key == "rubrica-oblatio-hostiae":
+                    # The 1962 book words this rubric differently from 1922.
+                    self.assertNotIn("oblatio/" + key, order)
+                    continue
+                with self.subTest(calendar=structure["calendar"], key=key):
+                    self.assertEqual(order.index("oblatio/" + key), order.index("oblatio/" + neighbour) + 1)
+                    latin = self.side(self.element(structure, "oblatio/" + key), "la")
+                    self.assertEqual(latin.get("target_wording"), "word-exact" if structure is self.roman else None)
 
     def test_1920_preface_titles_do_not_claim_the_later_bonn_rubrics(self):
         headings = [element for section in self.older["sections"] if section["key"] == "praefatio"

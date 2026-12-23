@@ -875,7 +875,10 @@ class OrdinaryStructure(unittest.TestCase):
                 # 2026-12-23: seven rows that only point to pages of the 1861
                 # book are excluded; six rows of its apparatus remain.
                 "lay-apparatus-no-missal-counterpart": 6,
-                "spanish-study-unavailable": 22,
+                # 2026-12-23: the Missal's own rubrics for the Creed, the
+                # Chalice, the Secret and the Preface, which have no English.
+                "missal-rubric-not-in-the-1861-book": 4,
+                "spanish-study-unavailable": 26,
                 "no-facing-latin": 0,
                 "not-in-the-1962-ordo": 0,
                 "preface-not-in-witness": 0,
@@ -884,7 +887,7 @@ class OrdinaryStructure(unittest.TestCase):
                 "witness-own-english": 0,
             },
         )
-        self.assertEqual(sum(row["count"] for row in roman["absences"]), 37)
+        self.assertEqual(sum(row["count"] for row in roman["absences"]), 45)
         by_key = {element["key"]: element for element in elements(roman)}
         self.assertEqual(
             by_key["oblatio/accendat-in-nobis"]["absent"]["latin"],
@@ -905,10 +908,12 @@ class OrdinaryStructure(unittest.TestCase):
                 # 2026-12-23: the 1922 Missal and Schott 1929 supply the Latin
                 # of 68 parts. The rest have none in the Missal.
                 "no-facing-latin": 0,
-                "spanish-study-unavailable": 84,
+                "spanish-study-unavailable": 89,
                 "preface-not-in-witness": 0,
                 "proper-canon-form-not-held": 0,
                 "lay-apparatus-no-missal-counterpart": 7,
+                # The rubrics the 1861 book lacks, shown as parts of their own.
+                "missal-rubric-not-in-the-1861-book": 5,
                 "et-famulos-not-in-the-missal": 3,
             },
         )
@@ -2146,8 +2151,9 @@ process.stdin.on('end', () => {
             # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
             # (qualified basis) give 52 more elements Latin; 13 of the 16 left
             # are the lay missal's apparatus, which no Missal prints.
-            # 2026-12-23: seven page-reference rows of the 1861 book are excluded.
-            [("en", 194, 3), ("la", 188, 9), ("es", 172, 25)],
+            # 2026-12-23: seven page-reference rows of the 1861 book are excluded,
+            # and four rubrics of the Missal stand in Latin only.
+            [("en", 194, 7), ("la", 192, 9), ("es", 172, 29)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],
@@ -3350,10 +3356,16 @@ process.stdout.write(JSON.stringify({
         # Re-pinned 2026-12-23: the Collect is seated after the greeting that
         # introduces it (Ritus servandus V, 1), so the heading of the lessons
         # follows it. Nothing else moves.
-        self.assertEqual(len(sequence), 175)
+        # Re-pinned 2026-12-23, diffed against that sequence: five directions of
+        # the 1861 book that only point elsewhere left with their exclusions
+        # (oblatio/rubrica-post-collectam, -evangelium-proprium, -offertorium,
+        # praefatio/rubrica-nota-asterisci, conclusio/rubrica-communio), and the
+        # Missal's rubrics for the Creed, the Chalice, the Secret and the Preface
+        # entered. Every other event keeps its order.
+        self.assertEqual(len(sequence), 174)
         self.assertEqual(
             digest,
-            "ddc00343652668e67674a4ad20ef4ec24c91bb6dc74dd8ec921a156d236bf44b",
+            "a89190dd45b28fc6111703c1384d8813c5768d6b7fe86605756e860c8661ffc0",
         )
 
         sequence = report["ot_18_sequence"]
@@ -3710,13 +3722,13 @@ process.stdout.write(JSON.stringify({
         # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
         # (qualified basis) give 52 more elements Latin.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["roman-1962"]], [194, 188, 172])
+            [one["held"] for one in report["languages"]["roman-1962"]], [194, 192, 172])
         self.assertEqual([one["elements"] for one in
                           report["languages"]["postconciliar"]], [83, 83, 83])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
-        self.assertEqual(elements - 188, 9)
+        self.assertEqual(elements - 192, 9)
 
         pater = report["kyrie_in_each"]
         self.assertIn("Padre nuestro, que estás en los cielos", pater["es"])
@@ -3781,23 +3793,24 @@ process.stdout.write(JSON.stringify({
         Since 2026-11-14 the 1962 Missal's own rubrics and Preface headings
         (qualified basis) give Latin to the three English-only blocks and all
         but one own-English row. Since 2026-12-23 the seven rows that only point
-        to pages of the 1861 book are excluded, so 197 elements are shown and
-        six rows of its apparatus remain.
+        to pages of the 1861 book are excluded and six rows of its apparatus
+        remain; four rubrics that only the Missal prints make 201 elements.
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 witness prints this block only in English — 0 of 197 elements", preamble)
-        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 197 elements", preamble)
-        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 197 elements",
+        self.assertIn("The 1861 witness prints this block only in English — 0 of 201 elements", preamble)
+        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 201 elements", preamble)
+        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 201 elements",
                       preamble)
         self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
-                      "6 of 197 elements", preamble)
-        self.assertIn("This day’s Ordinary appointment is not established — 6 of 197 elements", preamble)
-        self.assertIn("The appointed proper Canon form is not held here — 0 of 197 elements", preamble)
-        self.assertIn("Held English differs from this proper Communicantes — 0 of 197 elements", preamble)
+                      "6 of 201 elements", preamble)
+        self.assertIn("This day’s Ordinary appointment is not established — 6 of 201 elements", preamble)
+        self.assertIn("The appointed proper Canon form is not held here — 0 of 201 elements", preamble)
+        self.assertIn("Held English differs from this proper Communicantes — 0 of 201 elements", preamble)
         self.assertIn(
-            "The historical English lacks the 1962 Saint Joseph clause — 0 of 197 elements", preamble)
-        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 197 elements", preamble)
+            "The historical English lacks the 1962 Saint Joseph clause — 0 of 201 elements", preamble)
+        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 201 elements", preamble)
+        self.assertIn("The 1861 lay missal does not print this rubric — 4 of 201 elements", preamble)
         self.assertNotIn("of 200 elements", preamble)
         self.assertNotIn("undefined", preamble)
         self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])

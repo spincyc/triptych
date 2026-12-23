@@ -226,7 +226,13 @@ what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and
 key = "lay-apparatus-no-missal-counterpart"
 label = "The 1861 lay missal's own apparatus; the Missal prints no Latin here"
 kind = "not-applicable"
-what = "Seven 1861 English blocks are the lay book's own apparatus, read on 2026-12-23 against the page images of the 1922 Tours Missal. Four are titles (the Nicene Creed, Oblation of the Host, Oblation of the Chalice, The Preface): the Missal prints no title at these places, only rubrics, which are transcribed in ordinary-1920-latin-20261223 and are not shown as if they were titles. Two send the reader to other pages for the Paschal Secret and Postcommunion; the Missal states that rule once, before the Collect (printed p. 373). One tells the assistants to say Per evangelica dicta with the priest; the Missal gives the words to the priest alone. No Latin is inferred for them."
+what = "Seven 1861 English blocks are the lay book's own apparatus, read on 2026-12-23 against the page images of the 1922 Tours Missal. Four are titles (the Nicene Creed, Oblation of the Host, Oblation of the Chalice, The Preface): the Missal prints no title at these places, only rubrics, which stand beside the titles as parts of their own. Two send the reader to other pages for the Paschal Secret and Postcommunion; the Missal states that rule once, before the Collect (printed p. 373). One tells the assistants to say Per evangelica dicta with the priest; the Missal gives the words to the priest alone. No Latin is inferred for them."
+
+[[absences]]
+key = "missal-rubric-not-in-the-1861-book"
+label = "The 1861 lay missal does not print this rubric"
+kind = "witness-gap"
+what = "Five rubrics of the Ordo Missae have no counterpart in the 1861 book: those for the Creed, the Host, the Chalice, the Secret and the Preface. The 1861 book prints only titles of its own at four of these places, and before the Secret only its directions for a second prayer. The Latin is the 1922 Tours Missal's. No English is composed for it."
 
 [[absences]]
 key = "et-famulos-not-in-the-missal"
@@ -1444,7 +1450,7 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-secreta; Bonn printed p. 411, PDF p. 515."
 counterpart = "rubric-at-place"
 reading_note = "Latin: only the Missal's title over this second prayer (1922 Mame). Its rules for the days stand with the second Collect. The English is the 1861 lay missal's own direction."
-note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. The Missal's rubric for the Secrets of every Mass (printed p. 278) is held in the same artifact and is not joined here, because this part stands only on some days."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. The Missal's rubric for the Secrets of every Mass (printed p. 278) is a part of its own, because this part stands only on some days."
 
 [[sections.additional_texts]]
 element = "secreta-ii"
@@ -1463,6 +1469,96 @@ reading_note = "The 1922 Missal's own Latin at this place."
 note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. No independent review has been made. Its short ending is kept as printed; the 1861 English prints none."
 
 
+
+[[sections.inserted]]
+key = "rubrica-credo"
+after = "credo-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1922 (Tours: Mame), printed p. 275, PDF p. 389; Bonn printed p. 274, PDF p. 378. The Ordo Missae prints this rubric before the Creed for every Mass; its own words, si dicendum est, leave the Creed to the day, and the reader shows it only with the Creed."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-credo"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-credo; Bonn printed p. 274, PDF p. 378."
+reading_note = "The Missal's own rubric for the Creed (1922 Mame)."
+note = "THE MISSAL'S OWN RUBRIC, A PART OF ITS OWN. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-oblatio-hostiae"
+after = "oblatio-hostiae-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1922 (Tours: Mame), printed p. 276, PDF p. 390; Bonn printed p. 275, PDF p. 379. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-oblatio-hostiae"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-oblatio-hostiae; Bonn printed p. 275, PDF p. 379."
+reading_note = "The Missal's own rubric for the offering of the Host (1922 Mame)."
+note = "THE MISSAL'S OWN RUBRIC, A PART OF ITS OWN. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-oblatio-calicis"
+after = "oblatio-calicis-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1922 (Tours: Mame), printed p. 277, PDF p. 391; Bonn printed p. 276, PDF p. 380. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-oblatio-calicis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-oblatio-calicis; Bonn printed p. 276, PDF p. 380."
+reading_note = "The Missal's own rubric for the offering of the Chalice (1922 Mame)."
+note = "THE MISSAL'S OWN RUBRIC, A PART OF ITS OWN. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-orationes-secretae"
+after = "suscipiat-dominus"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1922 (Tours: Mame), printed p. 278, PDF p. 392; Bonn printed p. 277, PDF p. 381. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-orationes-secretae"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-orationes-secretae; Bonn printed p. 277, PDF p. 381."
+reading_note = "The Missal's own rubric for the Secret (1922 Mame)."
+note = "THE MISSAL'S OWN RUBRIC, A PART OF ITS OWN. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no general rubric here. No independent review has been made."
+
+[[sections.inserted]]
+key = "rubrica-praefatio"
+after = "praefatio-heading"
+kind = "rubric"
+every_mass_basis = "Missale Romanum 1922 (Tours: Mame), printed p. 278, PDF p. 392; Bonn printed p. 277, PDF p. 381. The Ordo Missae prints this rubric here for every Mass."
+absent_english = "missal-rubric-not-in-the-1861-book"
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-praefatio"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-praefatio; Bonn printed p. 277, PDF p. 381."
+reading_note = "The Missal's own rubric for the Preface (1922 Mame)."
+note = "THE MISSAL'S OWN RUBRIC, A PART OF ITS OWN. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints only a title of its own here, and it is not a translation of this rubric. No independent review has been made."
 
 [[sections]]
 key = "praefatio"
@@ -3410,7 +3506,7 @@ locus = "Ritus servandus VII, 1"
 
 [[slots]]
 key = "secreta"
-after = "oblatio/suscipiat-dominus"
+after = "oblatio/rubrica-orationes-secretae"
 propers = ["Secret"]
 qualified = true
 locus = "Ritus servandus VII, 7, which names `orationem, vel orationes secretas` and locates the first and the last at the one place"
@@ -3457,9 +3553,12 @@ spanish-study-unavailable = [
   "oblatio/rubrica-cum-sacerdote",
   "oblatio/per-evangelica-dicta",
   "oblatio/credo-heading",
+  "oblatio/rubrica-credo",
   "oblatio/oblatio-hostiae-heading",
+  "oblatio/rubrica-oblatio-hostiae",
   "oblatio/rubrica-vinum-et-aqua",
   "oblatio/oblatio-calicis-heading",
+  "oblatio/rubrica-oblatio-calicis",
   "oblatio/rubrica-inclinatus-ante-altare",
   "oblatio/rubrica-benedictio-panis-et-vini",
   "oblatio/rubrica-benedictio-incensi",
@@ -3470,10 +3569,12 @@ spanish-study-unavailable = [
   "oblatio/rubrica-lavabo",
   "oblatio/rubrica-inclinatus-ante-medium-altaris",
   "oblatio/rubrica-conversus-ad-populum",
+  "oblatio/rubrica-orationes-secretae",
   "oblatio/rubrica-secreta",
   "oblatio/secreta-ii",
   "oblatio/rubrica-secreta-concede",
   "oblatio/praefatio-heading",
+  "oblatio/rubrica-praefatio",
   "praefatio/praefatio-communis-heading",
   "praefatio/praefatio-de-ss-trinitate-heading",
   "praefatio/praefatio-de-nativitate-heading",
@@ -3698,7 +3799,7 @@ predicate = "concede-season"
 text = "In Eastertide after Low Sunday, when the rank of the day allows it. The books differ on the exact days."
 
 [[undated.rules]]
-elements = ["oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
+elements = ["oblatio/credo-heading", "oblatio/rubrica-credo", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
 text = "Not said in every Mass. The records of this edition do not give a general rule yet."
 basis = "[formulary_ordinary] and [nativity_vigil_ordinary]: some Masses appoint the Creed and others omit it."
 

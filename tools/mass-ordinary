@@ -602,6 +602,9 @@ INSERTED_FIELDS = {
     # publishable witness, exactly as an inline element does (`side_text`):
     # the 1962 Canon's proper forms are printed by no row of the 1861 book.
     "english", "latin", "english_turns", "latin_turns", "english_alternatives",
+    # Why a rubric with its own text needs no appointment: the Missal prints it
+    # at this place in every Mass.
+    "every_mass_basis",
 }
 
 # A printed junction: where a target edition continues a witness's row with
@@ -2571,7 +2574,9 @@ def artifact_inserted(
     text is appointed (the Preface), the frame still owes the reader the
     appointed text or a typed statement IN THE APPOINTED PLACE.  Each must be
     conditioned on an appointment, so it can never stand on a day it does not
-    describe.  It is one of three things: a text-free stand-in naming both
+    describe.  One case needs none: a rubric with its own text from a source
+    row, whose `every_mass_basis` says where the Missal prints it for every
+    Mass.  An inserted element is one of three things: a text-free stand-in naming both
     absences; a second occurrence of a row (`text_of`, optionally cut
     `through` a printed junction); or a text from another declared witness
     (`latin`/`english` blocks, resolved by `side_text` under that witness's
@@ -2629,7 +2634,16 @@ def artifact_inserted(
                       for one in conditions)
         outside_requiem = any(one["kind"] == "include-when-any" and
                               one["predicates"] == ["1962-ordinary-outside-requiem"] for one in conditions)
-        if not (appointed or (proper_rite_cue or outside_requiem) and own_text or requiem and (own_text or text_of)):
+        every_mass = entry.get("every_mass_basis")
+        if "every_mass_basis" in entry and (
+                kind != "rubric" or not own_text or conditions
+                or not isinstance(every_mass, str) or not every_mass.strip()):
+            raise SourceError(
+                f"{name}: inserted {key} declares every_mass_basis; only a rubric with "
+                "its own source text, no condition and a stated basis stands in every Mass"
+            )
+        if not (every_mass or appointed or (proper_rite_cue or outside_requiem) and own_text
+                or requiem and (own_text or text_of)):
             raise SourceError(
                 f"{name}: inserted {key} carries no appointment condition; a text-free "
                 "stand-in must be tied to an appointment, and a proper-rite cue "
