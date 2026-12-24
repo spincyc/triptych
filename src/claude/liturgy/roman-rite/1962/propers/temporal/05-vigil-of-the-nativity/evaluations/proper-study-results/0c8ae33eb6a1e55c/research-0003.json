@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-201",
+      "note": "Read on the page image of PL 213:216 (n113, hash matches): 'ad eos, qui in Salvatoris ortu fuerunt, et verum manna suscipere meruerunt'. Ortus is the birth. Corrected in interpretations reading 1, scope 4 and 8.4, and binding 133. The record now says that this application comes nearest, among witnesses to the chant itself, to a morning that is the Nativity; that Sicard does not spell out what their morning was; and that he ranks the third application truer. Support only.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-202",
+      "note": "Read on the page image of PL 52:591 (n297, hash matches): 'Quare Jesum?', Phil 2:10, 'Quis potest peccata dimittere, nisi solus Deus?'. The closed list in reading 2 is replaced by an open statement. Chrysologus on the name is added to his entry, to the anagogical sense, to scope 4 and to binding 167; the record says that he does not gloss the name as Salvator.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-203",
+      "note": "Read in the bound text (binding 42, line 117). At v. 9 the King goes up to plead at the Father's right hand, but the gates are those the heavenly princes hold 'in animis hominum qui adorant militiam coeli'. Augustine is removed from those who take the gates for heaven's in reading 3 (Offertory, difficulty, anagogical sense), scope 4 and scope 8.5; disposition row 42 now says so.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "ADVISORIES, all cleared. RES-204: the sermon under Basil's name names suspicion and argues that a just man does not hide offences in silence (scope 4, 8.2; reading 2; binding 168); the false sentence in scope 13 is gone. RES-205: Aquinas on Matthew, re-fetched, hash matches: he announces Ambrose and Augustine, never returns to Ambrose, and adds a view of others (scope 4, 8.2; binding 148). RES-206: Bernard's 'quia revera pauci sunt qui salventur' (scope 4; reading 1). RES-207: Bede's secret dismissal is quietly giving up the marriage and leaving her betrothed (scope 4, 8.2; reading 2; binding 166). RES-208: Augustine's 'Qui pascis ... velut oves' against the chant's 'Qui regis ... velut ovem' (scope 4, 7; reading 1; verified.md; row 40). FURTHER CORRECTIONS from the comparison with the originals: Jerome on Isa 40 (not 'first' seen among the Gentiles; at the first appearing the glory itself made the way ready); Cyril on Isa 40 (the glory known by Christ's works, not said of the birth; 'did away with sin in the flesh'); Gregory, De vita Moysis II.367 (the bread teaches the mystery of the Virgin, it is not that mystery); Chrysostom Hom. 4 ('his people' as well as forgiveness shows the child to be God's); Durandus (the lessons show that Christ was born; 'de quo' is Sicard's); Chrysologus on 'noli timere' (a kind man's fear for her life); scope 8.6 (Augustine extended to Rom 1:5 now marked Editorial). Closed lists, counts and 'none/only' claims that carried a reading were opened. BINDINGS changed, context wording only: 59, 133, 148, 150, 166, 167, 168. DISPOSITIONS: digests renewed for those same rows; reasons changed in 40, 42, 59 and 148. No binding added, moved or removed. context.md: 128 bindings corrected to 170, and its account of the earlier runs shortened. LIMITS: page images read in this pass are PL 213 n113 and PL 52 n297 only; Aquinas on Matthew 1, Romans 1, Psalm 23 and Isaiah 40 were re-fetched with matching hashes and read at the points used. Other witnesses were read in the bound texts. CHECKS after the last edit: source-library validate --bindings, exit 0 (170 bindings); source-dispositions, exit 0; proper-study check research, exit 0; content preflight, exit 1 with three errors about the unwritten study (no orientation table; no References section, twice). SHARED RECORD, already in scope 11: Bede's homily has no edge because of work-aliases.yaml.",
+  "stage": "research",
+  "summary": "The three blocking findings are borne out by their witnesses and repaired throughout the leaf's records, with the five advisories. A comparison of the carrying claims with the original texts led to further corrections, and scope 13-16 are reduced to forms of reading, registration and open items."
+}

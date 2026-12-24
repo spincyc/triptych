@@ -1,0 +1,295 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-ATT-001",
+      "location": "sections/homily/10-homily.tex, lines 33-36: 'But in all three accounts Joseph's own justice had brought him to the point of leaving ...'; with the opening question, lines 1-4, and Bernard's account, lines 17-22 and 54-55",
+      "problem": "The sentence reports an agreement of Augustine, Jerome and Bernard that only Augustine's account supports. Augustine does derive the dismissal from justice (Sermon 51.9: he would neither keep an adulteress nor punish her). Jerome, on Matt 1:19, gives no reason for the leaving. What he calls just is the silence ('celat silentio, cujus mysterium nesciebat'), and he says the angel spoke to approve it ('ut justitiam silentii comprobaret'). Bernard gives a different cause for the leaving: Joseph judged himself unworthy and a sinner and shrank from the presence of God ('indignum et peccatorem se reputans ... et quia mysterium penetrare non poterat, volebat dimittere eam', Super Missus est 2.14). He brings in the just man to explain why the dismissal was to be secret: 'Merito ergo vir justus, ne aut mentiri aut diffamare cogeretur innoxiam, voluit occulte dimittere eam.' The accepted research says that the second and third positions 'part over why he then meant to withdraw' (research/scope.md, line 395). The studies say that his justice was taking him away, but in their own voice and not as the three Fathers' common account. The homily also contradicts itself: lines 21-22 and 54-55 say that Bernard's Joseph withdrew because he thought himself a sinner. This is the hinge of the speech. It opens by asking why a just man would leave Mary, chooses Bernard's answer, never says how that answer is the act of a just man, and then asserts at line 34 that justice was the cause in every account.",
+      "repair_target": "homily",
+      "required_result": "The speech credits each saint only with what his passage supports, and the claim that Joseph's justice was taking him away is either limited to the accounts that make it or spoken as the preacher's own statement about St Matthew's Joseph, without 'in all three accounts'. On the account the homily follows, a listener can hear how the decision to leave, and to leave quietly, belongs to a just man, using what Bernard says in 2.13-14 (he would not condemn the innocent, and would neither lie nor expose her to slander). Lines 17-22, 32-36 and 54-57 then give one consistent reason for the withdrawal of Bernard's Joseph. The step 'He needed to be told what God had done' may stand where it follows from this.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-SRC-002",
+      "location": "sections/homily/10-homily.tex, lines 24-33; sections/homily/90-note.tex, lines 16-19 and 28-32",
+      "problem": "The homily's central inference, that what frightened Joseph is the reason he is given for taking Mary home, is presented as something St Bernard's answer brings out. Bernard does not make it in 2.14-15. Chrysostom does, in the same section of Homily 4 that the note cites for the naming, and he makes it on the view that Joseph suspected Mary: the angel shows 'that the very thing which had made him afraid, and for which he would have cast her out,--this very thing, I say, was a just cause why he should take her and retain her in his house' (Homily 4.12, Prevost-Riddle; the Greek has 'dikaios', he would be just in taking her). So the point does not depend on Bernard's account, as lines 24 and 32 suggest. The note lists what the homily adds and does not mention this inference or Chrysostom's part in it.",
+      "required_result": "The terminal note names Chrysostom, Homilies on St Matthew 4.12, as making this argument on his own view of what Joseph thought, and records its application to the fear that Bernard describes as the homily's own. The speech does not imply that the point is available only if Bernard is right. Naming Chrysostom for it aloud is optional.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-NOTE-003",
+      "location": "sections/homily/90-note.tex, lines 11-14, 25-26 and 34-36, and the Bernard entry in References",
+      "problem": "Two things in the speech have no exact locus in the note. (1) The soul 'that is sorry for her sins, amends her life, and keeps watch' (10-homily.tex, line 69) is Bernard's third Vigil sermon, section 4, his three degrees of knowledge; the note and the References cite section 5 only, which has the quoted sentence. The studies cite both sections. (2) The Postcommunion's 'respirare', its rendering 'to breathe again' and the paraphrase that follows (lines 83-85) are not identified. The note says only that the Introit and the Collect are in Lasance's English, and Lasance has 'begin a new life' here, so a reader who looks there will not find what the homily says.",
+      "required_result": "The note and the References give sections 4 and 5 of the sermon, and the note identifies the Postcommunion and says that its wording in the homily is explained from the Missal's Latin and is not Lasance's English.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-ORAL-004",
+      "location": "sections/homily/10-homily.tex, lines 72-74: 'It may be that you too are keeping your distance ... There is a grave sin that you have not confessed. You come to Mass at Christmas ...'",
+      "problem": "Only the first sentence is conditional. The next two are flat statements in the second person, spoken to a whole congregation, so at one hearing 'There is a grave sin that you have not confessed' can sound like an accusation of everyone present and not like the case the preacher has begun to suppose. The person for whom the paragraph is meant is then harder to pick out.",
+      "required_result": "A listener who hears the paragraph once knows, through the sentences about the unconfessed sin and staying in one's place, that they describe someone who may be present and not the whole assembly. The direct address, the teaching on Communion and the call to confession are kept.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-ORAL-005",
+      "location": "sections/homily/10-homily.tex, lines 7-9: 'He could not simply let the matter drop. If he was to part from her, he had to dismiss her.'",
+      "problem": "'The matter' follows directly on Mary's being with child, so a listener takes it to mean that Joseph could not overlook what had happened, and the next sentence then does not follow. The study's point is that the betrothal was a tie he could not let lapse, so that parting required a formal dismissal (sections/10-each-element.tex, The Gospel).",
+      "required_result": "It is clear when heard that the betrothal is what could not simply be let go, and that this is why parting from Mary meant dismissing her.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Gregory of Nyssa",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Ambrose of Milan",
+            "Sicard of Cremona",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/homily.tex": "e56876bea1443022440bcabdbd6cf79a28cf31c659399ca2ba467a1d26179254",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "0d1b5d7f50c39360ac767175063de0525d18ca3c4d8a9656c9795f6e5769bba6",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "2060cfaaa4c12261be7bbad6f5c3e102ceaadccc55a0474f5be94be85c43cede",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "7c7d1aad2850407c8e14993d640dd558eee3cde0b8391551764b5369b78fba04",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-homily.tex": "960edaeeec565f3509fb1c48093ea76d6b6447bb9ad808a05210c495e76f189d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-note.tex": "07dad2d201a523f522caa0c9ec1faf485609c19509fa5f143e6188623971aad9",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "0c8ae33eb6a1e55c",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Artifact: sections/homily/10-homily.tex and 90-note.tex of the 1962 Vigil of the Nativity, sealed hashes matched. I read the spoken body through once before its note, the two studies or the sources, then checked it against propers/verified.md, interpretations.md, the relevant parts of scope.md, both studies and the library transcriptions of Bernard Super Missus est 2.13-16 and his third Vigil sermon 4-5, Augustine Sermon 51.9-10, Jerome on Matt 1:18-21, Chrysostom Homily 4.7 and 4.11-13 on Matthew, and the Douay text. The argument can be followed at one hearing, and it belongs to this Mass, since it would not survive a change of readings: the angel's 'for' gives Joseph, as the reason to stay, the very nearness of God he drew back from, and the name says why. The Scripture and Collect quotations and the single accounts of Augustine, Jerome, Bernard and Chrysostom are accurate. The call to confession follows from the name and the Collect. It repeats no invitation of the four 1962 Advent homilies; the Third Sunday also used the centurion's words near its close, but here Bernard himself supplies them. The body has 1,354 words, an estimated 10 to 11 minutes at 120-130 words a minute; no delivery was timed. One blocking defect: the sentence on which the argument turns gives all three saints a claim that two of them do not make, and so leaves the homily's opening question unanswered on the account it follows. Four advisories concern the note and oral clarity. Limits: the patristic texts were read in the library's transcriptions, not on page images; the Missal and Lasance pages were not reopened; nothing was fetched; no PDF was made."
+}
