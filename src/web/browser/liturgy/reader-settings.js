@@ -381,7 +381,7 @@
     function observe(key, value) {
       // Only a day that turns on the choice opens anew; another keeps its address.
       const turns = ((debug().observances || {}).today || []).indexOf(key) >= 0;
-      navigate(turns ? { [key]: own ? null : value } : {}, { saved: { [key]: value }, place: turns ? false : undefined,
+      navigate(turns ? { [key]: value } : {}, { saved: { [key]: value }, place: turns ? false : undefined,
         removals: turns ? ['mass', 'form', 'territory', 'location', 'proper-choices', 'translation-witness',
           'oration-mass', 'oration-territory'] : [] });
     }
@@ -488,7 +488,7 @@
     const Share = win.TriptychReaderSharePrint;
     action(actions, 'settings-copy-today', 'Copy a link to today with my settings', async function (event) {
       const share = Share || win.TriptychReaderSharePrint;
-      const url = Preferences.todayLink(win, currentState());
+      const url = Preferences.todayLink(win, currentState(), (debug().observances || {}).offered);
       const copied = share && await share.copyUrl(url, win.navigator, doc, event.currentTarget || doc.activeElement);
       sayStatus(copied ? 'Link copied. It opens the current day with these settings.'
         : 'The link could not be copied: ' + url);

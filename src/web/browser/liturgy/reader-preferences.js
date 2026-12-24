@@ -28,6 +28,11 @@
   function code(value) { return typeof value === 'string' && /^[a-z0-9][a-z0-9._-]{0,127}$/i.test(value); }
   function oneOf(values) { return function (value) { return values.indexOf(value) >= 0; }; }
   const binary = oneOf(['0', '1']);
+  // The calendar's own value stands first.
+  const OBSERVANCES = Object.freeze({
+    epiphany: ['january-6', 'sunday'], ascension: ['thursday', 'sunday'],
+    'corpus-christi': ['thursday', 'sunday'], memorials: ['weekday', 'memorial', 'ask']
+  });
   // All but the last two are URL keys. Those are the translation to return to
   // from an all-Latin page; no address carries them.
   const FIELDS = Object.freeze({
@@ -36,8 +41,8 @@
     'text-display': oneOf(['selected', 'latin-and-selected']), 'scripture-companion': code,
     rubrics: binary, why: binary, 'source-notes': binary,
     sprinkling: binary, 'low-mass-prayers': binary,
-    epiphany: oneOf(['january-6', 'sunday']), ascension: oneOf(['thursday', 'sunday']),
-    'corpus-christi': oneOf(['thursday', 'sunday']), memorials: oneOf(['weekday', 'memorial', 'ask']),
+    epiphany: oneOf(OBSERVANCES.epiphany), ascension: oneOf(OBSERVANCES.ascension),
+    'corpus-christi': oneOf(OBSERVANCES['corpus-christi']), memorials: oneOf(OBSERVANCES.memorials),
     'translation-language': code, 'translation-bible': code
   });
   const URL_FIELDS = Object.freeze(Object.keys(FIELDS).slice(0, -2));
@@ -285,6 +290,10 @@
       if (shown[key] === '1') put(key, '1');
     });
     if (shown['source-notes'] === '1') put('source-notes', '1');
+    // The date is not yet known, so each is named; a day drops what it does not turn on.
+    (held.observances || []).forEach(function (key) {
+      put(key, saved[key] || OBSERVANCES[key][0]);
+    });
     // Ordinary options belong to one edition and, in Propers, to one formulary.
     const options = state && state.options && state.options.legitimate || {};
     if (exact && mode === 'missal' && params.get('missal') === shown.missal) {
@@ -293,10 +302,13 @@
     return TARGETS[target] + (held.search || '') + '#' + params.toString();
   }
 
-  /** Today, with this setup. It names no date, Mass, form, or place. */
-  function todayLink(window, state) {
-    const relative = linkTo('day', { state: state, saved: read(window),
-      search: window.location.search || '', setupOnly: true });
+  /**
+   * Today, with this setup. It names no date, Mass, form, or place.
+   * `observances` are those the missal on the page leaves open, where known.
+   */
+  function todayLink(window, state, observances) {
+    const relative = linkTo('day', { state: state, saved: read(window), search: window.location.search || '',
+      setupOnly: true, observances: observances || Object.keys(OBSERVANCES) });
     return new URL(relative, window.location.href).href;
   }
 

@@ -230,7 +230,14 @@ test('a link to today names no date, Mass, form or place', () => {
   const win = browser({}, 'https://example.test/liturgy/index.html#mass=pentecost&form=vigil&location=x&date=2026-05-24');
   const link = new URL(Preferences.todayLink(win, page({ orations: 'en', rubrics: false, variants: { creed: 'apostles' } })));
   assert.equal(link.pathname, '/liturgy/day.html');
-  assert.deepEqual(hashOf(link.href), { missal: 'roman-1962', bible: 'douay-rheims', orations: 'en', mode: 'read', rubrics: '0' });
+  const setup = { missal: 'roman-1962', bible: 'douay-rheims', orations: 'en', mode: 'read', rubrics: '0' };
+  assert.deepEqual(hashOf(link.href), { ...setup, epiphany: 'january-6', ascension: 'thursday',
+    'corpus-christi': 'thursday', memorials: 'weekday' });
+  // The calendar's own value is named too, so that another reader's settings do not fill it.
+  Preferences.rememberChange(win, { ascension: 'sunday' }, page());
+  const today = offered => hashOf(Preferences.todayLink(win, page({ orations: 'en', rubrics: false }), offered));
+  assert.deepEqual(today(['epiphany', 'ascension']), { ...setup, epiphany: 'january-6', ascension: 'sunday' });
+  assert.deepEqual(today([]), setup);
 });
 
 test('page choices hold only known values and never enter an address', () => {
