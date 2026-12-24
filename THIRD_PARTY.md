@@ -2113,6 +2113,67 @@ Seventeen additional independently pixel-collated, bounded original-language lit
 
 Each normalized text artifact and passage manifest declares its exact source facsimile hash, bounded page scope, excluded book divisions, normalization policy (including omission of Syriac vocalization/cantillation marks for scan-safe cross-edition diffing), and independent collation receipt. All seventeen underlying historical printings are public domain in the United States by publication date. These historical liturgical texts are not offered under Triptych's CC BY 4.0 license, do not constitute whole-book transcriptions or glyph-diplomatic critical editions, and are not authorized for contemporary liturgical recitation. Holding-library and scan-provider notices recorded above for the parent facsimiles remain intact and separate; users remain responsible for confirming legal status outside the United States.
 
+### The Order of Mass in four Roman printings, 1570 to 1922 (23 December 2026)
+
+Four bounded Latin constituents give the Order of Mass outside the strict Canon as it stands in four printed Missals. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Rome, heirs of Bartolomeo Faletti, Joannes Variscus and associates, 1570** (`roman-1570-ordo-missae`, 81 units; printed pp. 233-239, 277, 286-287 and 289-292). Page images: Dominican Digital Library, edition 176, which labels its images public domain.
+- **Rome, Typographia Vaticana, 1604** (`roman-1604-ordo-missae`, 83 units; printed pp. 215-221, 249 and 254-259). Page images: National Central Library of Rome copy, digitized by Google, from the Internet Archive item `bub_gb_aaPpAuHRY9IC`.
+- **Rome, Typographia Vaticana, 1635** (`roman-1635-ordo-missae`, 83 units; printed pp. 211-217, 243 and 249-255). Page images: Google Books volume `XNC4a07qPqQC`; the holding library is not identified.
+- **Tours, Alfred Mame, 1922, fourth edition after the Vatican typical edition** (`roman-1922-ordo-missae`, 82 units; printed pp. 271-280, 339 and 345-356). Page images: Internet Archive item `missaleromanum0000unse`.
+
+All four books are public domain in the United States by publication date. The retained page images, page PDFs and normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal, do not record chant pitches, and are not authorized for liturgical use today. Each record names its page images by SHA-256, its page range, what it leaves out and how it was checked. The providers' notices recorded above stay in force; users remain responsible for the law outside the United States.
+
+### The Order of Mass in six printed Missals of Milan, the Dominicans and Kraków, 1474 to 1604 (23 December 2026)
+
+Six bounded Latin constituents give the Order of Mass as it stands in six printed Missals. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Milan, Antonio Zarotto, 6 December 1474, as edited by Robert Lippe (Henry Bradshaw Society XVII, London 1899)** (`roman-1474-ordo-missae`, 66 units; pp. 198-202 and 205-211 of the edition of 1899). Page images: Internet Archive item `missaleromanumme01cath`, the copy of the Pontifical Institute of Mediaeval Studies, University of Toronto; no licence is stated.
+- **Venice, Nicolaus de Frankfordia, 1484** (`dominican-1484-ordo-missae`, 44 units; ff. 106r-107v, 113r-114r and 115r-118r). Page images: Boston Public Library, Q.406.1, Internet Archive item `incipitmissalese00cath`, Public Domain Mark 1.0.
+- **Venice, Peter Liechtenstein, August 1532, at the expense of Michael Wechter, bookseller of Kraków** (`krakow-1532-ordo-missae`, 63 units; ff. 164r-166v and 187r-192r). Page images: Wrocław, Zakład Narodowy im. Ossolińskich, XVI.F.4100, through the Dolnośląska Biblioteka Cyfrowa (object 8143, public domain) and the Internet Archive; and Kraków, Princes Czartoryski Library, 1240 III Cim, digitized by the National Museum in Kraków ("Domena Publiczna").
+- **Venice, Giunta, 1553** (`dominican-1553-ordo-missae`, 29 units; ff. 82v-83v, 87v-88r, 90r-90v and the leaf after f. 90 (numbered 92)). Page images: München, Bayerische Staatsbibliothek, Res/2 Liturg. 232, bsb10869682, No Copyright - Non-Commercial Use Only 1.0.
+- **Rome, Alfonso Ciacconi at the press of Carlo Vullietti, 1603** (`dominican-1603-ordo-missae`, 30 units; pp. 179-181, 191-192 and 198-203). Page images: München, Bayerische Staatsbibliothek, Res/2 Liturg. 234, bsb10164238, No Copyright - Non-Commercial Use Only 1.0.
+- **Rome, Alfonso Ciacconi at the press of Carlo Vullietti, 1604** (`dominican-1604-ordo-missae`, 30 units; pp. 160-162, 177-179, 185-186 and 188-192). Page images: National Central Library of Rome, digitized by Google, Internet Archive item `bub_gb_lefoIUlq2sgC`, Public Domain Mark 1.0.
+
+All the printed texts are public domain in the United States by publication date. The page images of the Bayerische Staatsbibliothek keep their non-commercial condition and their credit line. The retained page images, page PDFs and normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal, do not record chant pitches, and are not authorized for liturgical use today. Each record names its page images by SHA-256, its pages, what it leaves out and how it was checked. Users remain responsible for the law outside the United States.
+
+### The Church Slavonic Liturgy of St John Chrysostom in four printings, 1617 to 1930 (23 December 2026)
+
+Four bounded Church Slavonic constituents give parts of the Liturgy of St John Chrysostom as Ruthenian Greek Catholic books print them. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Vilnius, press of Leon Mamonych, 1617** (`byzantine-slavonic-1617-chrysostom`, 30 units; p. 32 to p. 116, not continuous). Page images: the scan linked by the liturgical commission of the Ukrainian Greek Catholic Church; its modern leaves (images 3 and 582-588) are not used.
+- **Vilnius, 1692** (`byzantine-slavonic-1692-chrysostom`, 13 units; f. 92r to f. 97r, not continuous). Page images: Internet Archive item `1692_20250315`; the holding library is not identified. Nothing is taken from the restricted scan of the National Library of Ukraine.
+- **Lviv, Stauropegion Institute, 1929** (`byzantine-slavonic-1929-chrysostom`, 34 units; p. 68 to p. 101, not continuous). Page images: Internet Archive item `sluzebnik-1929`.
+- **Lviv, Малый Служебникъ, 1930** (`byzantine-slavonic-1930-chrysostom`, 34 units; p. 20 to p. 53, not continuous). Page images: Internet Archive item `sluzebnik-1930`.
+
+All four books are public domain in the United States by publication date. The scans are plain reproductions; the pages that offer them state no licence, and none is claimed for them here. The retained page images, page PDFs and normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole book and are not authorized for liturgical use today. Each record names its page images by SHA-256, its pages, what it leaves out and how it was checked. The notices recorded above for other scans of Slavonic books stay in force; users remain responsible for the law outside the United States.
+
+### The Canon printed at Mainz about 1458 and the Kraków Missal of 1484 (23 December 2026)
+
+Two bounded Latin constituents give the Order of Mass as it stands in two early printed books. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Mainz by Johann Fust and Peter Schöffer, about 1458** (`mainz-1458-canon-missae`, 42 units; ff. 92r-93v and 96r-100r). Page images: Columbia University, Rare Book and Manuscript Library, Internet Archive item `ldpd_in00034280288_000`; no licence is stated.
+- **Mainz by Peter Schöffer, 10 November 1484** (`krakow-1484-ordo-missae`, 74 units; ff. 87r-88v and 91r-96v). Page images: Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, 2° Inc 1541, PPN890785864, Public Domain Mark 1.0.
+
+The study that dates the first of them is kept with them: *Der Canon Missae vom Jahre 1458 der Bibliotheca Bodleiana zu Oxford* (Mainz: Gutenberg-Gesellschaft, 1904), Internet Archive item `dasmainzerfragm00wallgoog`, Harvard University copy digitized by Google.
+
+All these printed texts are public domain in the United States by publication date. The retained page images, page PDFs, the study and the normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal and do not record chant.
+
+### The Order of Mass in books of Milan and England, and Burchard (23 December 2026)
+
+Eight bounded Latin constituents give the Order of Mass with the Canon. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Sacramentary of Biasca**, read in *Missale Ambrosianum duplex* (Milan: Ghirlanda, 1913) (`ambrosian-biasca-ordo-missae`, 57 units; pp. 413-418 of the edition of 1913). Page images: Internet Archive item `missaleambrosian0000antm`; no licence is stated.
+- **Missale Ambrosianum**, Milan: Sirturi, 1640 (`ambrosian-1640-ordo-missae`, 110 units; pp. 191-199, 201-203 and 205-211). Page images: Rome, Biblioteca Nazionale Centrale, digitized by Google; Internet Archive item `bub_gb_6ApfhlfCMksC`, Public Domain Mark 1.0.
+- **Missale Ambrosianum**, Milan: de Sirturis, 1712 (`ambrosian-1712-ordo-missae`, 115 units; pp. 141-147 and 149-159). Page images: München, Bayerische Staatsbibliothek, Res/2 Liturg. 182, bsb10869665; No Copyright - Non-Commercial Use Only 1.0. That condition stays with the page images.
+- **Missale Ambrosianum** of 1902, read in the same edition of 1913 (`ambrosian-1902-ordo-missae`, 114 units; pp. 233-248 of the edition of 1913, right column). Page images: Internet Archive item `missaleambrosian0000antm`; no licence is stated.
+- **The Sarum Missal**, edited by J. Wickham Legg (Oxford: Clarendon Press, 1916) (`sarum-crawford-ordo-missae`, 66 units; pp. 216-230 of the edition of 1916). Page images: University of California Libraries; Internet Archive item `sarummissaledite00cathrich`, marked NOT_IN_COPYRIGHT.
+- **Missale ad usum Ecclesiae Eboracensis**, edited by W. G. Henderson (Surtees Society, 1874) (`york-printed-ordo-missae`, 135 units; pp. 165-172 and 182-211 of the edition of 1874). Page images: University of Michigan, digitized by Google; Internet Archive item `missaleadusumin00churgoog`, marked NOT_IN_COPYRIGHT.
+- **Missale ad usum Ecclesiae Herfordensis**, edited by W. G. Henderson (Leeds, 1874) (`hereford-1502-ordo-missae`, 116 units; pp. 114-140 of the edition of 1874). Page images: Harvard University, digitized by Google; Internet Archive item `missaleadusumpe00churgoog`, marked NOT_IN_COPYRIGHT.
+- **John Burchard, Ordo Missae** (Rome, 1502), read in J. Wickham Legg, *Tracts on the Mass* (London: Henry Bradshaw Society, 1904) (`burchard-1502-ordo-missae`, 132 units; pp. 126-174 of the edition of 1904). Page images: University of California Libraries; Internet Archive item `tractsonmass00leggrich`, marked NOT_IN_COPYRIGHT.
+
+All these printed texts are public domain in the United States by publication date. The page images, page PDFs and normalized readings kept here are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal and do not record chant.
+
 ### Self-hosted web editorial fonts (3 December 2026)
 
 The public site ships self-hosted, `unicode-range`-subsetted WOFF2 webfonts under `release/public-alpha/assets/fonts/` alongside their verbatim SIL Open Font License 1.1 files, explicitly allowlisted by `tools/public-alpha` (no external CDN font requests, no Reserved Font Names):

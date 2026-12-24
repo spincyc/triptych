@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-reading-31a5d5d0"
+edition_id = "edition.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Mainz printing of 10 November 1484 is public domain in the United States by expiration of its publication term. The Staatsbibliothek zu Berlin marks its scan of 2° Inc 1541 (PPN890785864) Public Domain Mark 1.0. Credit: Staatsbibliothek zu Berlin - Preußischer Kulturbesitz. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN890785864"
+provenance = "Bounded 74-unit reading of the Order of Mass from the Offertory to the thanksgiving, with the prefaces and the Canon, read from the page images by an AI transcriber on 2026-12-23 and, separately, by a different AI reader; each wrote the reading down before opening the text of the other. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/krakow-1484-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "31a5d5d065976e24f4cabc1ba6450b4e9a64ce61134a1ea866b7f3c2cae3e56f"
+byte_size = 17598
+path = "src/sources/works/diocese-of-krakow/missale-cracoviense/editions/1484-mainz-schoeffer/artifacts/ordo-reading-31a5d5d0/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-pages-4a756ede"
+transformation = "Render the 74-unit reading into 147 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. Points and small ticks used as a pause are both given as a point, and a point with a tick above it as a colon. The sign of x and p with a stroke is given as christ-; the one place where the name is printed in full, cristum, is kept. A stroke for n or m follows a full form of the same word where the book has one. A painted O or E that stands for the opening words of a preface is not given as a word. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as direction or reading."

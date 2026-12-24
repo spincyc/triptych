@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1604-rome-xavierre.ordo-reading-e957f5b8"
+edition_id = "edition.order-of-preachers.missale.1604-rome-xavierre"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rome 1604 printing is public domain in the United States by expiration of its publication term. The Internet Archive item bub_gb_lefoIUlq2sgC, contributed by the National Central Library of Rome and digitized by Google, carries the Public Domain Mark 1.0 (http://creativecommons.org/publicdomain/mark/1.0/). These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/bub_gb_lefoIUlq2sgC"
+provenance = "Bounded 30-unit reading of the Order of Mass outside the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read again, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/dominican-1604-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "e957f5b875e408249443cacaab23dfe805596e58686c7cc50c4631c6df2dbd98"
+byte_size = 7907
+path = "src/sources/works/order-of-preachers/missale/editions/1604-rome-xavierre/artifacts/ordo-reading-e957f5b8/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.order-of-preachers.missale.1604-rome-xavierre.ordo-pages-1a741ebb"
+transformation = "Render the 30-unit reading into 101 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as direction or reading."

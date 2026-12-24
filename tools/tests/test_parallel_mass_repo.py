@@ -624,6 +624,99 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
         ).decode()
         self.assertIn("Visual Git Diffing", browse_readme)
 
+    def _mass_inventory(self):
+        inventory = self.root / parallel.mass_history.INVENTORY
+        inventory.write_text('''schema_version = 1
+record_type = "mass-text-evolution"
+default_use = "mozarabic"
+
+[comparison_form]
+id = "mass-comparison-form/v1"
+
+[[uses]]
+id = "mozarabic"
+title = "The Mozarabic Mass"
+about = "A fixture."
+section = "blessing-of-bread"
+
+[[uses.states]]
+id = "1500"
+date = "1500"
+texts = ["mozarabic-1500-benedictio-panis"]
+change = "The first printing"
+
+[[uses.states]]
+id = "1755"
+date = "1755"
+parent = "1500"
+texts = ["mozarabic-1755-benedictio-panis"]
+change = "One word gives way to another"
+shows = ["-prior", "+secunda"]
+''', encoding="utf-8")
+
+    def test_mass_refs_stand_beside_the_act_graph_on_main(self):
+        self._mass_inventory()
+        result = self._publish()
+        read = lambda *args: parallel._git(self.root / "acta.git", *args).decode()
+        self.assertEqual("refs/heads/main", result["head"])
+        self.assertEqual(["mass/mozarabic"], result["mass_branches"])
+        self.assertEqual(read("rev-parse", "main"), read("rev-parse", "acts/latin-missal/typica"))
+        self.assertEqual(["1755: One word gives way to another", "1500: The first printing"],
+                         read("log", "--format=%s", "mass/mozarabic").splitlines())
+        readme = read("show", "main:README.md")
+        self.assertLess(readme.index("## See the Mass Change"), readme.index("## At a Glance"))
+        self.assertIn("git log -p mass/mozarabic -- ORDO-MISSAE.txt", readme)
+        self.assertIn("git log --oneline --graph main acts/latin-missal/usus-antiquior", readme)
+        self.assertNotIn("The same commits as `mass/roman`", readme)
+
+    def test_the_act_commits_on_main_may_carry_the_checked_text(self):
+        self._mass_inventory()
+        inventory = self.root / parallel.mass_history.INVENTORY
+        before = self._publish("plain.git")
+        inventory.write_text(inventory.read_text(encoding="utf-8")
+                             .replace('about = "A fixture."', 'about = "A fixture."\non_act_commits = true')
+                             .replace('id = "1500"\ndate = "1500"', 'id = "1500"\ndate = "1500"\nprinted_under = "latin-missal/quo-primum-1570"')
+                             .replace('id = "1755"\ndate = "1755"', 'id = "1755"\ndate = "1755"\nprinted_under = "latin-missal/editio-typica-1962"'),
+                             encoding="utf-8")
+        result = self._publish(verify_determinism=True)
+        read = lambda *args, repo="acta.git": parallel._git(self.root / repo, *args).decode()
+        self.assertEqual(4, result["leak_scan"]["mass_text"]["act_commits_with_text"])
+        self.assertEqual(before["main_commits"], result["main_commits"])
+        # The graph is the same graph: subjects, dates and shape.
+        shape = ("log", "--topo-order", "--format=%s %at", "main")
+        self.assertEqual(read(*shape, repo="plain.git"), read(*shape))
+        self.assertEqual("", read("log", "--format=%s", "main", "--", "ORDO-MISSAE.txt", repo="plain.git"))
+        self.assertEqual(["1962-06-23  The 1962 typical edition", "1570-07-14  Quo primum"],
+                         [line.split(" promulgates")[0] for line in read("log", "--format=%s", "main", "--", "ORDO-MISSAE.txt").splitlines()])
+        self.assertEqual(read("show", "mass/mozarabic:ORDO-MISSAE.txt"), read("show", "main:ORDO-MISSAE.txt"))
+        self.assertIn("does not mean that nothing changed", read("log", "-1", "--format=%B", "main"))
+
+    @mock.patch.dict(history.PUBLISHED_ACT_BRANCHES, {"latin-missal": "acts/latin-missal/typica"})
+    def test_main_is_the_text_of_the_mass_when_the_act_graph_is_published_elsewhere(self):
+        self._mass_inventory()
+        result = self._publish(verify_determinism=True, verify_gc=True)
+        repo = self.root / "acta.git"
+        read = lambda *args: parallel._git(repo, *args).decode()
+        self.assertEqual("refs/heads/main", result["head"])
+        self.assertEqual(["mass/mozarabic"], result["mass_branches"])
+        self.assertEqual("clean", result["leak_scan"]["mass_text"]["status"])
+        # `main` is the Mass text; the act graph is whole on its own ref.
+        self.assertEqual(read("rev-parse", "main"), read("rev-parse", "mass/mozarabic"))
+        self.assertEqual(["1755: One word gives way to another", "1500: The first printing"],
+                         read("log", "--format=%s", "main").splitlines())
+        self.assertIn("1970-03-26  The 1970 typical edition", read("log", "--format=%s", "acts/latin-missal/typica"))
+        # `git log -p main` shows the word that changed and no apparatus.
+        self.assertNotIn("README.md", read("diff", "--name-only", "main~1", "main"))
+        changed = [line for line in read("diff", "-U0", "main~1", "main", "--", "ORDO-MISSAE.txt").splitlines()
+                   if line[:1] in "+-" and line[:3] not in ("+++", "---")]
+        self.assertEqual(["-    benedictio panis prior", "+    benedictio panis secunda"], changed)
+        readme = read("show", "main:README.md")
+        self.assertIn("## See the Mass Change", readme)
+        self.assertIn("git log --oneline --graph acts/latin-missal/typica acts/latin-missal/usus-antiquior", readme)
+        manifest = json.loads(read("show", "atlas:atlas/manifest.json"))
+        self.assertEqual((1, 2), (manifest["counts"]["mass_branches"], manifest["counts"]["mass_states"]))
+        self.assertEqual(read("rev-parse", "main").strip(), manifest["refs"]["refs/heads/main"])
+
     def test_canon_law_slice_is_unconditionally_refused(self):
         law_path = self.root / "src/sources/inventories/canon-law-acts-v1.toml"
         law_path.write_text(

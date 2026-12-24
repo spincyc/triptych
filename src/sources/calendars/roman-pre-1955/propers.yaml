@@ -831,10 +831,10 @@ conventions:
 - >-
   `stands_before` names the acts explicitly used to bound this recension.
   An optional `act` on a primary or `also` departure names its act-history
-  station or attribution record. That station is not necessarily a proved
-  causal instrument: `editio-typica-1962` holds the Good Friday `unrecorded`
-  differences precisely because no promulgating act was found. An unset `act`
-  means no honest station has been established
+  station or attribution record. That station is not necessarily an act whose
+  text was read: the order of 1959 on the Good Friday prayer for the Jews
+  (`pro-iudaeis-1959`) is known from a study. An unset `act` means no honest
+  station has been established
 - unit-level detail — which prophecy, which oration, which antiphon — lives once,
   in `src/sources/inventories/roman-holy-week-acts-v1.toml`, and is referenced
   here rather than copied. That file holds 38 units of these same four liturgies
@@ -858,16 +858,14 @@ open_collation_items:
   by `de-rubricis-simpliciorem-1955` of 23 March 1955, which owns the octaves,
   the vigils and the `semiduplex` vocabulary and is answerable for ZERO of the
   rows below; `maxima-redemptionis-1955` of 16 November 1955, which owns the
-  Holy Week order and 36 of the departures the act history records;
-  `codex-rubricarum-1960`, which owns 2; and `editio-typica-1962`, which owns 4.
+  Holy Week order and most of the departures the act history records;
+  `pro-iudaeis-1959`, which owns 2; and `codex-rubricarum-1960`, which owns 2.
   `stands_before` now records both 1955 acts as a validated list. The primary
   and additional claims below name `maxima-redemptionis-1955` only where its
-  attribution is established. The Good Friday replacement and `unrecorded`
-  claims name `editio-typica-1962`, the inventory station that explicitly
-  records that no promulgating act was found; that id must not be read as a
-  causal claim. The Chrism absence intentionally carries no `act`. No rows
+  attribution is established. The Good Friday replacement names
+  `pro-iudaeis-1959`. The Chrism absence intentionally carries no `act`. No rows
   yet express the March simplification's octave, vigil, or grade changes, or
-  the two 1960-code and four 1962-edition unit changes; the apportionment above
+  the two 1960-code unit changes; the apportionment above
   remains the explicit blocker against reading this as the 1962 book minus one
   reform.
 - The 1955 simplification of the rubrics (de-rubricis-simpliciorem, 23 March
@@ -1881,12 +1879,19 @@ sections:
           unit-level differences are recorded at roman-holy-week-acts-v1.toml
           under `parasceve.*`.
       departure: replaced
-      act: editio-typica-1962
+      act: pro-iudaeis-1959
       basis: >-
         The solemn prayer for the Jews differs in its invitatory, rubric and
         oration between the pre-1955 witnesses and the inherited 1962 entry
         [roman-holy-week-acts-v1.toml, units
-        parasceve.orationes.pro-iudaeis-*]. The correspondence of the complete
+        parasceve.orationes.pro-iudaeis-*]. Two acts made the difference. The
+        Holy Week of 1955 brings in the kneeling, which the older books forbid,
+        and gives each solemn prayer a title [departures
+        maxima-redemptionis-1955, units parasceve.orationes.pro-iudaeis-rubrica
+        and parasceve.orationes.titulus-pro-conversione]. In 1959 the words
+        `perfidis` and `perfidiam` were taken out of the invitatory and the
+        oration [departures pro-iudaeis-1959/replaced]; that order was not read,
+        and the study that reports it is named at that act. The correspondence of the complete
         service has not been established. Serving the inherited formulary would
         therefore present known-different words under the pre-1955 heading, so
         only the lessons and Passion identified on Bonn PDF 315–320 are served.
@@ -1909,17 +1914,6 @@ sections:
           Parasceve; the reformed books head it Feria VI in Passione et Morte
           Domini and print that title in their running heads
           [roman-holy-week-acts-v1.toml, departure maxima-redemptionis-1955/renamed].
-      - departure: unrecorded
-        act: editio-typica-1962
-        basis: >-
-          The solemn prayer for the Jews differs between the witnesses in its
-          invitatory, its rubric and its oration, and NO ACT FOR THE CHANGE WAS
-          FOUND. The act history records all three as `unrecorded` and refuses to
-          attach them to the 1962 edition merely because that is the first witness
-          in which the words are gone [roman-holy-week-acts-v1.toml, departures
-          editio-typica-1962/unrecorded, units parasceve.orationes.pro-iudaeis-*].
-          It is carried here rather than dropped so that a page serving pre-1955
-          Good Friday cannot claim the base's text was checked for these units.
       propers:
       - name: First Lesson
         source: scripture

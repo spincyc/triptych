@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a slice's act-keyed history as a Git repository.
 
-Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,publish-repo} [--source PATH]
+Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,mass,publish-repo} [--source PATH]
 
 `structure` without `--source` owns the complete browser projection:
 it derives every `*-acts-v1.toml` slice into an empty tree, then replaces the
@@ -101,6 +101,8 @@ from _tooling import (
     with_examples,
 )
 import _eucharistic_history as eucharistic_history
+import _act_history_mass as mass_history
+import _mass_parts as mass_parts
 import _parallel_mass_repo as parallel_mass_repo
 from _browser_data import (
     ProductError, assert_working_output, verified_products, working_data_root,
@@ -447,7 +449,7 @@ EXAMPLES = {
         Example(
             "tools/act-history compare --comparison roman-canon-memento-wilson-r-and-cummiskey-1861",
             (
-                "{\"apparatus_caveat\":\"Wilson page 2 note 6 already reports pro quibus tibi offerimus vel in O (Ottobonianus 313). Its presence in Cummiskey and absence from Wilson's main text do not establish a nineteenth-century introduction. Printed editi... [+265511 chars]",
+                "{\"apparatus_caveat\":\"Wilson page 2 note 6 already reports pro quibus tibi offerimus vel in O (Ottobonianus 313). Its presence in Cummiskey and absence from Wilson's main text do not establish a nineteenth-century introduction. Printed editi... [+871757 chars]",
             ),
             note="Omitting --out prints the complete comparison, including its source members, diff and apparatus caveat.",
         ),
@@ -456,7 +458,7 @@ EXAMPLES = {
         Example(
             "tools/act-history catalogue --out .scratch/history-engine-expansion/example-catalogue.json",
             (
-                "wrote: 2031 catalogue records",
+                "wrote: 2450 catalogue records",
                 "  -> .scratch/history-engine-expansion/example-catalogue.json",
             ),
             note="Derived discovery records; no new normative station or ancestry is admitted.",
@@ -464,7 +466,7 @@ EXAMPLES = {
         Example(
             "tools/act-history catalogue --out .scratch/history-engine-expansion/example-catalogue.json --check",
             (
-                "current: 2031 catalogue records",
+                "current: 2450 catalogue records",
                 "  -> .scratch/history-engine-expansion/example-catalogue.json",
             ),
             note="Checks the preceding projection against its current sources without writing.",
@@ -490,17 +492,17 @@ EXAMPLES = {
         Example(
             "tools/act-history structure --out .scratch/history-engine-expansion/example-browser-data",
             (
-                "wrote: 557 files for 3 slices, 118 stations on 23 lines",
+                "wrote: 1522 files for 4 slices, 526 stations on 51 lines",
                 "  -> <repo>/.scratch/history-engine-expansion/example-browser-data/structure/act-history",
-                "  updated: 557",
+                "  updated: 1522",
             ),
             note="writes the complete projection into a disposable data root before the read-only check below",
         ),
         Example(
             "tools/act-history structure --check --out .scratch/history-engine-expansion/example-browser-data",
             (
-                "current: 557 files for 3 slices, 118 stations on 23 lines",
-                "  -> .scratch/history-engine-expansion/example-browser-data/structure/act-history",
+                "current: 1522 files for 4 slices, 526 stations on 51 lines",
+                "  -> <repo>/.scratch/history-engine-expansion/example-browser-data/structure/act-history",
             ),
             note=(
                 "writes nothing; derives every tracked act-history slice and refuses"
@@ -512,7 +514,7 @@ EXAMPLES = {
             " --source src/sources/inventories/latin-missal-acts-v1.toml"
             " --out .scratch/history-engine-expansion/example-structure-latin-missal",
             (
-                "59 stations on 17 lines",
+                "219 stations on 20 lines",
                 "  -> <repo>/.scratch/history-engine-expansion/example-structure-latin-missal/structure/act-history/latin-missal.json",
                 "  -> <repo>/.scratch/history-engine-expansion/example-structure-latin-missal/structure/act-history/index.json",
                 "  slices there: latin-missal; opens on latin-missal",
@@ -527,7 +529,7 @@ EXAMPLES = {
                 "exempt-uses / typica",
                 "  shared base : quo-primum-1570",
                 "  tips        : quo-primum-exemption-1570 / editio-typica-1962",
-                "  units       : 0 identical, 0 differing, 0 only in exempt-uses, 16 only in typica",
+                "  units       : 0 identical, 0 differing, 0 only in exempt-uses, 18 only in typica",
                 "  structure   : 0 identical, 0 differing, 0 only in exempt-uses, 8 only in typica",
             ),
             note=(
@@ -539,7 +541,7 @@ EXAMPLES = {
             "tools/act-history commonality typica exempt-uses"
             " --repo .scratch/history-engine-expansion/example-roman-holy-week --json",
             (
-                "{\"pairs\":[{\"a\":\"exempt-uses\",\"a_head\":\"quo-primum-exemption-1570\",\"b\":\"typica\",\"b_head\":\"editio-typi... [+2725 chars]",
+                "{\"pairs\":[{\"a\":\"exempt-uses\",\"a_head\":\"quo-primum-exemption-1570\",\"b\":\"typica\",\"b_head\":\"editio-typi... [+2975 chars]",
             ),
             note=(
                 "two ids select one pair, and --json carries the unit lists the table"
@@ -552,9 +554,9 @@ EXAMPLES = {
             "tools/act-history plate --source src/sources/inventories/latin-missal-acts-v1.toml"
             " --out .scratch/history-engine-expansion/example-plate",
             (
-                "59 stations on 17 lines, 44 edges",
-                "  roots 16, termini 18, interchanges 1, single-station lines 5",
-                "  monochrome: 6 textures x 3 greys separates 18 lines",
+                "219 stations on 20 lines, 195 edges",
+                "  roots 25, termini 35, interchanges 1, single-station lines 1",
+                "  monochrome: 6 textures x 3 greys separates 18 lines; drawn alike here: exempt-uses = cartusiense, usus-antiquior = praedicatorum",
                 "  apparatus: edition, provenance, exceptions, epistemic, legend, grammar, url, cite, unmarked",
                 "  -> .scratch/history-engine-expansion/example-plate/latin-missal.dot",
                 "  octilinearise: octi < .scratch/history-engine-expansion/example-plate/latin-missal.dot | transitmap > latin-missal.svg",
@@ -567,7 +569,7 @@ EXAMPLES = {
         Example(
             "tools/act-history plate --out .scratch/history-engine-expansion/example-plate",
             (
-                "12 stations on 2 lines, 12 edges",
+                "13 stations on 2 lines, 13 edges",
                 "  roots 1, termini 2, interchanges 1, single-station lines 1",
                 "  monochrome: 6 textures x 3 greys separates 18 lines",
                 "  apparatus: edition, provenance, exceptions, epistemic, legend, grammar, url, cite, unmarked",
@@ -581,20 +583,20 @@ EXAMPLES = {
         Example(
             "tools/act-history check",
             (
-                "ok: 12 acts, 2 lines, 9 witnesses, 4 masses, 38 base units, 42 departures",
-                "stations: promulgated 12; 1 roots",
-                "edges rest on: act-states-it 9, line-order 3",
-                "departure kinds used: absent 20, added 1, moved 3, renamed 5, replaced 2, reslotted 8, unrecorded 3",
+                "ok: 13 acts, 2 lines, 9 witnesses, 4 masses, 39 base units, 44 departures",
+                "stations: promulgated 13; 1 roots",
+                "edges rest on: act-states-it 9, line-order 4",
+                "departure kinds used: absent 22, added 1, moved 3, renamed 5, replaced 5, reslotted 8",
             ),
         ),
         Example(
             "tools/act-history check"
             " --source src/sources/inventories/latin-missal-acts-v1.toml",
             (
-                "ok: 59 acts, 17 lines, 43 witnesses, 5 masses, 53 base units, 55 departures",
-                "stations: printed 25, promulgated 34; 16 roots",
-                "edges rest on: act-states-it 23, book-states-it 2, line-order 8, use-continuity 11",
-                "departure kinds used: absent 30, added 1, moved 3, renamed 5, replaced 4, reslotted 8, unrecorded 4",
+                "ok: 219 acts, 20 lines, 133 witnesses, 5 masses, 123 base units, 174 departures",
+                "stations: printed 67, promulgated 152; 25 roots",
+                "edges rest on: act-states-it 41, attributed 16, book-states-it 8, line-order 95, use-continuity 35",
+                "departure kinds used: absent 54, added 17, moved 3, renamed 5, replaced 82, reslotted 11, unrecorded 2",
             ),
             note=(
                 "the larger slice is where the printed station and the book's own"
@@ -614,16 +616,17 @@ EXAMPLES = {
                 "  typica            abhinc-duos-annos-1913                 1913-10-23  <- divino-afflatu-1911",
                 "  typica            editio-typica-1920                     1920-07-25  <- abhinc-duos-annos-1913 ... [+44 chars]",
                 "  typica            de-rubricis-simpliciorem-1955          1955-03-23  <- editio-typica-1920",
-                "  typica            maxima-redemptionis-1955               1955-11-16  <- editio-typica-1920 [abse... [+36 chars]",
+                "  typica            maxima-redemptionis-1955               1955-11-16  <- editio-typica-1920 [abse... [+42 chars]",
+                "  typica            pro-iudaeis-1959                       1959-05  <- maxima-redemptionis-1955 [replaced]",
                 "  typica            rubricarum-instructum-1960             1960-07-25  <- de-rubricis-simpliciorem-1955",
-                "  typica            codex-rubricarum-1960                  1960-07-26  <- rubricarum-instructum-1960 [renamed]",
-                "  typica            editio-typica-1962                     1962-06-23  <- maxima-redemptionis-1955... [+42 chars]",
+                "  typica            codex-rubricarum-1960                  1960-07-26  <- rubricarum-instructum-19... [+12 chars]",
+                "  typica            editio-typica-1962                     1962-06-23  <- pro-iudaeis-1959, codex-rubricarum-1960",
             ),
         ),
         Example(
             "tools/act-history graph --json",
             (
-                "{\"rows\":[{\"act\":\"quo-primum-1570\",\"date\":\"1570-07-14\",\"departures\":[],\"line\":\"typica\",\"parent_kind\":... [+2605 chars]",
+                "{\"rows\":[{\"act\":\"quo-primum-1570\",\"date\":\"1570-07-14\",\"departures\":[],\"line\":\"typica\",\"parent_kind\":... [+2803 chars]",
             ),
             note=(
                 "the same order, with the departure kinds and the editions a station"
@@ -635,7 +638,7 @@ EXAMPLES = {
         Example(
             "tools/act-history emit --out .scratch/history-engine-expansion/example-roman-holy-week",
             (
-                "wrote 12 commits on 2 branches to .scratch/history-engine-expansion/example-roman-holy-week",
+                "wrote 13 commits on 2 branches to .scratch/history-engine-expansion/example-roman-holy-week",
             ),
             note="writes an untracked Git repository under .scratch/; rerunning replaces it",
         ),
@@ -644,7 +647,7 @@ EXAMPLES = {
             " --source src/sources/inventories/latin-missal-acts-v1.toml"
             " --out .scratch/history-engine-expansion/example-latin-missal",
             (
-                "wrote 59 commits on 18 branches to .scratch/history-engine-expansion/example-latin-missal",
+                "wrote 219 commits on 35 branches to .scratch/history-engine-expansion/example-latin-missal",
             ),
             note=(
                 "one commit per act; disconnected heads receive separate branches"
@@ -652,12 +655,25 @@ EXAMPLES = {
             ),
         ),
     ),
+    "mass": (
+        Example(
+            "tools/act-history mass --out .scratch/history-engine-expansion/example-mass",
+            (
+                "wrote 66 commits on 51 branches and 66 tags to <repo>/.scratch/history-engine-expansion/example-mass",
+                "  mass/roman/1570 -> mass/roman/1604 (descent): 70 units changed, 4 added, 2 moved, 594 words added and 188 removed",
+                "  mass/roman/1604 -> mass/roman/1634 (descent): 6 units changed, 10 words added and 3 removed",
+                "  mass/roman/1634 -> mass/roman/1922 (descent): 27 units changed, 1 removed, 248 words added and 87 removed",
+                "... 60 more lines",
+            ),
+            note="builds only the refs that show the words, rubrics and order of the Mass changing; needs the source library",
+        ),
+    ),
     "publish-repo": (
         Example(
             "tools/act-history publish-repo --out .scratch/history-engine-expansion/example-acta-missalis",
             (
-                "wrote 180 commits on 137 branches and 118 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis",
-                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, syriac-anaphora",
+                "wrote 690 commits on 320 branches and 604 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis",
+                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, roman-ordo-missae, syriac-anaphora",
             ),
             note=(
                 "writes the unified bare repository for spincyc/acta-missalis under .scratch/;"
@@ -669,8 +685,8 @@ EXAMPLES = {
             " --source src/sources/inventories/catholic-eucharistic-history-v1.toml"
             " --out .scratch/history-engine-expansion/example-acta-missalis-explicit",
             (
-                "wrote 180 commits on 137 branches and 118 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis-explicit",
-                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, syriac-anaphora",
+                "wrote 690 commits on 320 branches and 604 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis-explicit",
+                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, roman-ordo-missae, syriac-anaphora",
             ),
             note="names the routing inventory explicitly and writes a separate disposable bare copy",
         ),
@@ -4538,6 +4554,10 @@ def write_manifest(root: Path) -> tuple[Path, list[dict]]:
         manifest["catalogue_path"] = "catalogue.json.gz"
     if (root / "stage-history.json.gz").is_file():
         manifest["stage_history_path"] = "stage-history.json.gz"
+    # The pages about the parts of the Mass: a build without them opens the year line.
+    for key, name in mass_parts.PRODUCTS.items():
+        if (root / name).is_file():
+            manifest[key] = name
     target.write_text(
         json.dumps(
             manifest,
@@ -4851,6 +4871,10 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
             eucharistic_history.write_edition_cross_references(
                 catalogue, root / "edition-cross-references.json", ROOT
             )
+            # Last, because it joins the catalogue, the native texts and the comparisons
+            # just written, and adds to each comparison the words that differ.
+            if (ROOT / mass_parts.INVENTORY).is_file():
+                mass_parts.write_products(root, ROOT)
             write_manifest(root)
     with _open_directory_path(root, create=False) as (root_fd, safe_root):
         files = structure_files(root_fd, safe_root)
@@ -5997,6 +6021,13 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         if payload.get("version_branches"):
             branches += f" and {len(payload['version_branches'])} native text version branches"
         print(f"wrote {payload['units']} text units on {branches} to {payload['out']}")
+    elif verb == "mass":
+        print(f"wrote {payload['commits']} commits on {len(payload['branches'])} branches and "
+              f"{len(payload['tags'])} tags to {payload['out']}")
+        for step in payload["steps"]:
+            print(f"  {step['from']} -> {step['to']} ({step['edge']}): {step['summary']}")
+        if payload["awaited"]:
+            print("  no checked text yet: " + ", ".join(payload["awaited"]))
     elif verb == "publish-repo":
         parts = [
             f"wrote {payload['commits']} commits on {payload['branches']} branches and {payload['tags']} tags",
@@ -6133,11 +6164,13 @@ def main(argv: list[str] | None = None) -> int:
         ("catalogue", "project source-aware coverage without admitting historical stations"),
         ("corpus", "emit isolated, publication-checked text reconstruction branches"),
         ("compare", "compare explicitly aligned witness passages without asserting ancestry"),
+        ("mass", "write only the mass/* refs: how the words, rubrics and order of the Mass changed"),
         ("publish-repo", "emit, verify, and optionally publish the unified parallel Git repository for spincyc/acta-missalis"),
     ):
         sub = subparsers.add_parser(verb, help=help_text, parents=[shared])
         source_help = ("history routing inventory (default: src/sources/inventories/catholic-eucharistic-history-v1.toml)"
                        if verb in ("catalogue", "corpus", "compare", "publish-repo") else
+                       "Mass-text inventory (default: src/sources/inventories/mass-text-evolution-v1.toml)" if verb == "mass" else
                        "one act slice; omit for the complete tracked projection" if verb == "structure" else
                        "one act slice (default: the Roman Holy Week slice)")
         sub.add_argument("--source", type=Path, help=source_help)
@@ -6148,6 +6181,9 @@ def main(argv: list[str] | None = None) -> int:
             sub.add_argument("--check", action="store_true", help="regenerate and compare --out without writing")
         if verb == "corpus":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+        if verb == "mass":
+            sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+            sub.add_argument("--ordo-units", type=Path, help="checked Order of Mass units (JSON) to join to the states they name")
         if verb == "publish-repo":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
             sub.add_argument("--verify-determinism", action="store_true", help="run independent multi-environment builds and verify byte-identical ref-maps")
@@ -6177,6 +6213,9 @@ def main(argv: list[str] | None = None) -> int:
         with_examples(sub, EXAMPLES.get(verb, ()))
 
     def run(arguments: argparse.Namespace) -> object:
+        if arguments.command == "mass":
+            source = arguments.source or ROOT / mass_history.INVENTORY
+            return mass_history.publish(ROOT, arguments.out, source=source, ordo_units=arguments.ordo_units)
         if arguments.command == "publish-repo":
             source = arguments.source or ROOT / eucharistic_history.DEFAULT_SOURCE
             return parallel_mass_repo.publish_repo(
@@ -6262,7 +6301,7 @@ def main(argv: list[str] | None = None) -> int:
 
     return run_verb_cli(
         parser=parser,
-        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare", "publish-repo")},
+        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare", "mass", "publish-repo")},
         renderer=render,
         prefix="act-history",
         argv=argv,
@@ -6271,6 +6310,8 @@ def main(argv: list[str] | None = None) -> int:
             Problem: ("invalid-history", 1),
             eucharistic_history.HistoryError: ("invalid-history", 1),
             parallel_mass_repo.PublishRepoError: ("invalid-history", 1),
+            mass_history.MassHistoryError: ("invalid-history", 1),
+            mass_parts.MassPartsError: ("invalid-history", 1),
             AdapterError: ("invalid-history", 1),
             PreviewError: ("preview-unavailable", 1),
             ProductError: ("invalid-products", 1),

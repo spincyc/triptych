@@ -2099,7 +2099,7 @@ kind = "early-printed-witness"
 status = "recorded-existing-acquisition-audit"
 existing_record = "missale-romanum-mediolani-1474-lippe"
 route = "https://archive.org/details/missaleromanumme01cath"
-qualification = "Lippe 1899/1907 critical edition witnesses 1474; do not date liturgical recension to critical-edition publication. Not yet a station in latin-missal-acts-v1. Inspected critical edition identifies Roman-curial use, not Ambrosian use; its supplied lacunae are not original1474 surviving readings."
+qualification = "Lippe 1899/1907 critical edition witnesses 1474; do not date liturgical recension to critical-edition publication. Inspected critical edition identifies Roman-curial use, not Ambrosian use; its supplied lacunae are not original1474 surviving readings. The Order of Mass with the Canon (pp. 198-202 and 205-211 of the edition of 1899) is a bounded constituent of 66 units, read twice from the page images of the edition of 1899; words that rest on Lippe's expansions are not claimed for 1474."
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "printed-witness-publication"
 version_status = "witness-or-revision-candidate-see-qualification"
@@ -2110,6 +2110,9 @@ chronology_end = 1474
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "critical-edition-identification"
 source_locus = "Lippe1899 title, prefatory identification and edited opening rubric"
+transcription_status = "order-of-mass-with-canon-pp198-211-of-the-edition-of-1899; whole-book-not-transcribed"
+source_library_edition_id = "edition.catholic-church.missale-romanum.milan-1474-lippe-1899"
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597", "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-reading-0dbbd1a1"]
 
 [[candidates]]
 id = "roman-1884"
@@ -2337,13 +2340,16 @@ date = "1751/1902"
 kind = "two-recension-candidates"
 status = "recorded-existing-audit"
 route = "https://gallica.bnf.fr/ark:/12148/bpt6k15031331"
-qualification = "1913 Ratti/Magistretti Duplex critically collates separate 1751 and 1902 source states for Proprium de tempore. 1913 is a critical-publication date, not a third liturgical recension. Each original book/front matter and precise changes need examination."
+qualification = "1913 Ratti/Magistretti Duplex critically collates separate 1751 and 1902 source states for Proprium de tempore. 1913 is a critical-publication date, not a third liturgical recension. Each original book/front matter and precise changes need examination. Later work: the Order of Mass with the prefaces and the Canon of 1902, right column of pp. 233-248 of the edition of 1913, is a bounded constituent of 114 units, read by two readers on 2026-12-23. The column of 1751 is not registered."
 existing_record = "missale-ambrosianum"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
 chronology_layout = "unpositioned-pending-date-evidence-or-dispute-resolution"
+transcription_status = "order-of-mass-with-canon-of-1902-from-the-edition-of-1913; 1751-not-transcribed"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-reading-fde7ad18"]
 
 [[candidates]]
 id = "ambrosian-1976"
@@ -2794,7 +2800,7 @@ date = "1502"
 kind = "historic-local-use-witness"
 status = "checked-research-catalogue"
 sources = ["hereford-usuarium"]
-qualification = "Historical ancestry/context, not current independent Catholic rite. Two same-year database records not evidence for two recensions."
+qualification = "Historical ancestry/context, not current independent Catholic rite. Two same-year database records not evidence for two recensions. Later work: the Order of Mass with the prefaces and the Canon (pp. 114-140 of the edition of 1874) is a bounded constituent of 116 units, read by two readers on 2026-12-23. The original of 1502 was not seen."
 date_role = "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date"
 chronology_start = 1502
 chronology_end = 1502
@@ -2802,6 +2808,9 @@ chronology_kind = "publication"
 chronology_certainty = "reported-in-inspected-source"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
+transcription_status = "order-of-mass-with-canon-pp114-140-of-the-edition-of-1874; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson"
+source_library_artifact_ids = ["artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6", "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-reading-fd908960"]
 
 [[candidates]]
 id = "old-gelasian-reg-lat-316"
@@ -3167,7 +3176,7 @@ title = "York missal printed witnesses"
 kind = "printed-witness-cluster"
 status = "checked-catalogue-metadata"
 sources = ["york-usuarium"]
-qualification = "Series IDs7120-7123/6357. Comparison needed to distinguish editions and reprints;1100-1516 editorial assemblage ID90 is excluded as a single copying date. Henderson p. xiii compares all five printed editions; the earliest is undated and c.1509 is attributed, not printed. Keep substantive differences separate from five catalogue years."
+qualification = "Series IDs7120-7123/6357. Comparison needed to distinguish editions and reprints;1100-1516 editorial assemblage ID90 is excluded as a single copying date. Henderson p. xiii compares all five printed editions; the earliest is undated and c.1509 is attributed, not printed. Keep substantive differences separate from five catalogue years. Later work: the Order of Mass with the Canon (pp. 165-172 and 182-211 of the edition of 1874) is a bounded constituent of 135 units, read by two readers on 2026-12-23. The edition does not say which printing gives each word."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date = "1509/1516/1517/1530/1533"
@@ -3179,6 +3188,9 @@ chronology_certainty = "catalogue-reported-years"
 existing_inventory = "src/sources/inventories/latin-missal-acts-v1.toml"
 existing_record = "eboracensis-1517"
 overlap_note = "1517 is already represented. Other printed dates extend witness discovery without claiming new recensions."
+transcription_status = "order-of-mass-with-canon-pp165-172-and-182-211-of-the-edition-of-1874; no-single-printing-transcribed"
+source_library_edition_id = "edition.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson"
+source_library_artifact_ids = ["artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de", "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-reading-c6003bb6"]
 
 [[candidates]]
 id = "hereford-medieval"
@@ -3578,7 +3590,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://www.digitale-sammlungen.de/en/view/bsb10869682"
 sources = ["western-dominican1553-bsb"]
-qualification = "Title (BSB canvas 5) states reform according to the general chapter held at Salamanca in 1551 and apostolic approval; imprint Venetiis apud Iuntas MDLIII. The Suscepimus Deus formulary (canvases 276-277) is directly checked; no whole-book collation."
+qualification = "Title (BSB canvas 5) states reform according to the general chapter held at Salamanca in 1551 and apostolic approval; imprint Venetiis apud Iuntas MDLIII. The Suscepimus Deus formulary (canvases 276-277) is directly checked; no whole-book collation. The Order of Mass outside the Canon (ff. 82v-83v, 87v-88r, 90r-90v and the leaf after f. 90 (numbered 92)) is a second constituent of 29 units, read on the page images by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
 date_role = "publication year printed on the title page"
@@ -3588,6 +3600,7 @@ chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
 source_locus = "Title canvas 5; Dominica septima (post octavam Trinitatis), canvases 276-277; renumbering rubric fol. 114r, canvas 269."
 source_library_edition_id = "edition.order-of-preachers.missale.1553-venice-giunta"
+transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
 [[candidates]]
 id = "dominican-1603-rome-ciacconi"
@@ -3598,7 +3611,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://www.digitale-sammlungen.de/en/view/bsb10164238"
 sources = ["western-dominican1603-bsb"]
-qualification = "Title (BSB canvas 7) dated MDCIII, Rome, Ciacconi officina apud Vulliettum; Clement VIII brief and Xavierre letter follow (canvases 9-11). A different setting from the 1604 printing already in the dossier: Suscepimus Deus falls on pp. 263-264 (canvases 333-334) rather than pp. 238-239. A second BSB copy dated 1603 (bsb11057591) was not inspected."
+qualification = "Title (BSB canvas 7) dated MDCIII, Rome, Ciacconi officina apud Vulliettum; Clement VIII brief and Xavierre letter follow (canvases 9-11). A different setting from the 1604 printing already in the dossier: Suscepimus Deus falls on pp. 263-264 (canvases 333-334) rather than pp. 238-239. A second BSB copy dated 1603 (bsb11057591) was not inspected. The Order of Mass outside the Canon (pp. 179-181, 191-192 and 198-203) is a second constituent of 30 units, read on the page images by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
 date_role = "publication year printed on the title page"
@@ -3608,6 +3621,7 @@ chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
 source_locus = "Title canvas 7; Dominica sexta post octavas Trinitatis pp. 263-264, canvases 333-334."
 source_library_edition_id = "edition.order-of-preachers.missale.1603-rome-ciacconi"
+transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
 [[candidates]]
 id = "premonstratensian-medieval"
@@ -3844,7 +3858,7 @@ chronology_certainty = "reported-in-inspected-source"
 [[candidates]]
 id = "ambrosian-2026-latin"
 family = "ambrosian"
-title = "Missale Ambrosianum, editio altera: Latin publication"
+title = "Missale Ambrosianum, editio typica altera: Latin publication"
 date = "2026"
 kind = "source-recension-publication-witness"
 status = "checked-official-publisher-record"
@@ -3932,7 +3946,7 @@ kind = "revised-partial-mass-ordo"
 status = "checked-critical-edition-or-original-research"
 sources = ["legg-tracts-1904", "burchard-badw-repertory"]
 source_locus = "pp.xxvi–xxvii,121–174; BL/BM C.52.d.14"
-qualification = "Expanded ceremonial compared with1501 V. Papal preliminary letter concerns a printing privilege; no universal mandatory-use act inferred."
+qualification = "Expanded ceremonial compared with1501 V. Papal preliminary letter concerns a printing privilege; no universal mandatory-use act inferred. Later work: the text (pp. 126-174 of the edition of 1904) is a bounded constituent of 132 units, read by two readers on 2026-12-23. The printer’s note gives the day, 29 August 1502."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "substantive-revision-established-for-ceremonial-component"
 date_role = "publication-witness-date"
@@ -3940,9 +3954,11 @@ chronology_start = 1502
 chronology_end = 1502
 chronology_kind = "publication-witness-date"
 chronology_certainty = "reported-by-inspected-critical-edition"
-acquisition_status = "not-acquired-in-this-pass"
-transcription_status = "no-verified-transcription"
-collation_status = "relies-on-cited-scholarly-comparison-not-new-full-collation"
+acquisition_status = "edition-of-1904-acquired; original-not-seen"
+transcription_status = "order-of-mass-pp126-174-of-the-edition-of-1904; front-matter-not-registered"
+collation_status = "compared-by-program-with-the-order-of-mass-of-1570"
+source_library_edition_id = "edition.johannes-burchard.ordo-missae.1904-london-legg"
+source_library_artifact_ids = ["artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa", "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-reading-18e04db8"]
 
 [[candidates]]
 id = "roman-1541-liechtenstein-burchard"
@@ -4438,7 +4454,7 @@ kind = "identified-printed-missal-comparison-witness"
 status = "whole-original-provider-archive-acquired; bounded-loci-inspected"
 sources = ["palecki-carthusian-2015", "roman-1570-rome-original"]
 source_locus = "Title opening 004; colophon 332; Ritus opening 014, signature **2; Ordo opening 174, printed pp. 290–291; strict Canon openings 169 right–172 left, printed pp. 281–286."
-qualification = "The original title and colophon identify Rome, Faletti/Varisco and associates, MDLXX. The complete 339-opening provider archive was acquired; four earlier evidence openings and four exact original Canon DjVu openings are retained, with a four-page Canon PDF derivative. The full archive remains remote under its recorded size rationale. Bounded comparison uses this Rome 1570 Ritus and Ordo witness, distinct from the Venice printing and from Quo primum legislation. The strict Canon on printed pp. 281–286 is independently collated as a complete selective-reading constituent of 16 units. No whole-book transcription, exhaustive whole-book collation or uniform reception is claimed."
+qualification = "The original title and colophon identify Rome, Faletti/Varisco and associates, MDLXX. The complete 339-opening provider archive was acquired; four earlier evidence openings and four exact original Canon DjVu openings are retained, with a four-page Canon PDF derivative. The full archive remains remote under its recorded size rationale. Bounded comparison uses this Rome 1570 Ritus and Ordo witness, distinct from the Venice printing and from Quo primum legislation. The strict Canon on printed pp. 281–286 is independently collated as a complete selective-reading constituent of 16 units. The Order of Mass outside the Canon (printed pp. 233-239, 277, 286-287 and 289-292) is a second constituent of 81 units, compared with a separate image reading on 2026-12-23. No whole-book transcription, exhaustive whole-book collation or uniform reception is claimed."
 date_role = "printed-witness-publication"
 chronology_start = 1570
 chronology_end = 1570
@@ -4446,11 +4462,11 @@ chronology_kind = "printed-witness-publication"
 chronology_certainty = "original-title-and-colophon-inspection"
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "comparison-witness-not-separately-established-new-recension"
-acquisition_status = "complete-provider-archive-acquired; four-evidence-openings-and-four-original-canon-openings-retained; archive-remote-for-size"
-transcription_status = "complete-strict-canon-p281-286-selective-reading-constituent; whole-book-not-transcribed"
-collation_status = "independently-image-collated-strict-canon-p281-286; bounded-original-Ritus-and-Ordo-image-comparison"
+acquisition_status = "complete-provider-archive-acquired; four-evidence-openings-four-original-canon-openings-and-nine-order-of-mass-openings-retained; archive-remote-for-size"
+transcription_status = "strict-canon-p281-286-and-order-of-mass-p233-292-selective-reading-constituents; whole-book-not-transcribed"
+collation_status = "independently-image-collated-strict-canon-p281-286; order-of-mass-compared-with-separate-image-reading-2026-12-23; bounded-original-Ritus-image-comparison"
 source_library_edition_id = "edition.catholic-church.missale-romanum.rome-faletti-varisco-1570"
-source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.dlibra-djvu-archive-5c284229", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-004-png-6e07c82a", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-014-png-eeb5415d", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-174-png-db429ac5", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-332-png-98cf8f3f", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-djvu-four-5d5366c2", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-facsimile-8755a363", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-reading-0c33d78a", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-missae-checked-latin-67cc0088"]
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.dlibra-djvu-archive-5c284229", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-004-png-6e07c82a", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-014-png-eeb5415d", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-174-png-db429ac5", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.scan-332-png-98cf8f3f", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-djvu-four-5d5366c2", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-facsimile-8755a363", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-reading-0c33d78a", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-missae-checked-latin-67cc0088", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.dlibra-djvu-archive-531e742b", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-djvu-nine-c0830540", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53", "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-reading-87fb7acd"]
 
 [[candidates]]
 id = "german-swiss-salzburg-witness-cluster"
@@ -6020,7 +6036,7 @@ title = "Missale Cracoviense 1484"
 date = "1484"
 kind = "printed-edition-candidate"
 status = "checked-bounded-research-candidate"
-qualification = "Independent bibliographic witness; substantive version not established by publication date alone."
+qualification = "Independent bibliographic witness; substantive version not established by publication date alone. Printed colophon on the last page: Mainz, Peter Schöffer, 10 November 1484, by authority and order of Bishop Jan Rzeszowski. The Order of Mass with the prefaces and the Canon (ff. 87r-88v and 91r-96v) is a bounded constituent of 74 units, read by two readers on 2026-12-23 in the Berlin copy (2° Inc 1541)."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date_role = "printed-witness-publication"
@@ -6030,6 +6046,9 @@ chronology_end = 1484
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "bibliographic-or-catalogue-year; see qualification"
 source_locus = "Per-ID source refs and inspected loci in pinned Central Europe research packet and cold addenda; no full-text collation"
+transcription_status = "order-of-mass-with-prefaces-and-canon-ff87-88-and-91-96; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer"
+source_library_artifact_ids = ["artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1", "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-reading-31a5d5d0"]
 
 [[candidates]]
 id = "ce-krakow-krakow-1487"
@@ -6230,7 +6249,7 @@ title = "Missale Cracoviense 1532"
 date = "1532"
 kind = "printed-edition-candidate"
 status = "checked-bounded-research-candidate"
-qualification = "Independent bibliographic witness; substantive version not established by publication date alone."
+qualification = "Independent bibliographic witness; substantive version not established by publication date alone. Printed colophon, f. 388r: Venice, Peter Liechtenstein, August 1532. The Order of Mass with the Canon (ff. 164r-166v and 187r-192r) is a bounded constituent of 63 units, read by two readers on 2026-12-23 in the copies of the Ossolineum (XVI.F.4100) and of the Princes Czartoryski Library (1240 III Cim)."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date_role = "printed-witness-publication"
@@ -6240,6 +6259,9 @@ chronology_end = 1532
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "bibliographic-or-catalogue-year; see qualification"
 source_locus = "Per-ID source refs and inspected loci in pinned Central Europe research packet and cold addenda; no full-text collation"
+transcription_status = "order-of-mass-with-canon-ff164-166-and-187-192; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein"
+source_library_artifact_ids = ["artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-facsimile-ab356831", "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-czartoryski-pages-ef917d13", "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-reading-accff1e5"]
 
 [[candidates]]
 id = "ce-krakow-krakow-1545"
@@ -7077,6 +7099,7 @@ candidate_ids = [
   "roman-preces-1968-november-declaration",
   "roman-modern-1635-vatican-gb-xnc4a07qpqqc",
   "roman-1604-rome-vatican-bncr-aappauhry9ic",
+  "roman-1922-tours-mame-editio-quarta",
   "mexico-provincial-councils-1555-1565",
   "lima-third-council-1583",
   "new-spain-guadalupe-proper-1754",
@@ -7085,7 +7108,7 @@ candidate_ids = [
   "japan-nagasaki-manuale-1605-control",
   "goa-diamper-1599-qurbana-acts",
 ]
-remaining_work = "Review the bounded Roman modern research receipt for 117 book, component, witness and lead dispositions; its 107 new in-scope candidate IDs join the seven baseline IDs here. The Communion-outside-Mass adjacent ritual roman-modern-extra-035 remains outside this coverage row. Complete the packet-listed original acquisitions, rights review and before/after collation before treating any candidate as a substantive revision or adding a station. The exact 1884 typical-edition claim, 1900 original impression, 1975 altar book, 1965 Latin Order, 1965 concelebration, 1968 Preces and 2020 Supplementum still have the receipt-specific limitations. Request reproductions of the surviving preliminaries and any colophon for UB Alma MMS 991002308499706708, whose probable Rome imprint is dated [1634?] and whose title page and Q1 are missing; seek an independently dated complete Rome copy. Obtain Rusca L-77 original images and resolve Asachiana pagination before comparing any 1635 text with 1634. The 1635 lead is a witness, not a new recension or station.\n\nBatch 4 originals 2026-10-21: an original Rome Typographia Vaticana 1635 Urbanian printing (Google XNC4a07qPqQC) was inspected at title, Si quid est, the Congregation of Rites decree extract, register and colophon and now witnesses roman-stages-1634; no 1634-dated imprint was located. The 1951 and 1952 experimental Vigil rubrics are documented as stages with a six-locus revision from AAS 43/44.\n\nBatch 5 text-roman 2026-10-22: the exact Rome Vatican 1604 copy (Internet Archive bub_gb_aaPpAuHRY9IC) is added as candidate roman-1604-rome-vatican-bncr-aappauhry9ic and witnesses roman-stages-1604. The complete strict Canon of it and of the Rome Vatican 1635 Urbanian printing is transcribed as two bounded native constituents, independently collated on 2026-10-22 and bound to roman-stages-1604 and roman-stages-1634. A further bounded search found no 1634-dated Rome issue."
+remaining_work = "Review the bounded Roman modern research receipt for 117 book, component, witness and lead dispositions; its 107 new in-scope candidate IDs join the seven baseline IDs here. The Communion-outside-Mass adjacent ritual roman-modern-extra-035 remains outside this coverage row. Complete the packet-listed original acquisitions, rights review and before/after collation before treating any candidate as a substantive revision or adding a station. The exact 1884 typical-edition claim, 1900 original impression, 1975 altar book, 1965 Latin Order, 1965 concelebration, 1968 Preces and 2020 Supplementum still have the receipt-specific limitations. Request reproductions of the surviving preliminaries and any colophon for UB Alma MMS 991002308499706708, whose probable Rome imprint is dated [1634?] and whose title page and Q1 are missing; seek an independently dated complete Rome copy. Obtain Rusca L-77 original images and resolve Asachiana pagination before comparing any 1635 text with 1634. The 1635 lead is a witness, not a new recension or station.\n\nBatch 4 originals 2026-10-21: an original Rome Typographia Vaticana 1635 Urbanian printing (Google XNC4a07qPqQC) was inspected at title, Si quid est, the Congregation of Rites decree extract, register and colophon and now witnesses roman-stages-1634; no 1634-dated imprint was located. The 1951 and 1952 experimental Vigil rubrics are documented as stages with a six-locus revision from AAS 43/44.\n\nBatch 5 text-roman 2026-10-22: the exact Rome Vatican 1604 copy (Internet Archive bub_gb_aaPpAuHRY9IC) is added as candidate roman-1604-rome-vatican-bncr-aappauhry9ic and witnesses roman-stages-1604. The complete strict Canon of it and of the Rome Vatican 1635 Urbanian printing is transcribed as two bounded native constituents, independently collated on 2026-10-22 and bound to roman-stages-1604 and roman-stages-1634. A further bounded search found no 1634-dated Rome issue.\n\nOrder of Mass 2026-12-23: the Order of Mass outside the Canon is transcribed from Rome 1570, Rome 1604, Rome 1635 and a licensed Tours printing of 1922 (candidate roman-1922-tours-mame-editio-quarta) as four bounded native constituents. Still to do: an original of the Vatican edition of 1920, the editions between 1635 and 1920, the prefaces, and the Canon of 1922."
 scope = "western-original-source-trajectory"
 existing_inventories = ["src/sources/inventories/latin-missal-acts-v1.toml", "src/sources/inventories/roman-holy-week-acts-v1.toml", "src/sources/inventories/missal-acquisition-audit-v1.toml"]
 
@@ -7138,8 +7161,8 @@ research_review = "src/sources/inventories/eucharistic-research-reviews/roman-ad
 id = "ambrosian"
 title = "Ambrosian sacramentaries, missals and reform stages"
 status = "bounded-repertoire-and-selected-primary-acts-reviewed; full-recension-census-open"
-sources = ["milan-publisher-2024", "ambrosian-latin-approval-1974", "ambrosian-second-approval-2023", "ambrosian-promulgation-excerpt-2024", "ambrosian-latin-publisher-2026", "ambrosian-src-amiet-1960", "ambrosian-src-amiet-1995", "ambrosian-src-usuarium-404", "ambrosian-src-notitiae-1965", "ambrosian-src-1981", "ambrosian-frontmatter-route-2024", "amiet-census-usuarium-6032", "amiet-census-usuarium-6033", "amiet-census-usuarium-6035", "amiet-census-usuarium-6036", "amiet-census-usuarium-6037", "amiet-census-usuarium-6038", "amiet-census-usuarium-6039", "amiet-census-usuarium-6042", "amiet-census-usuarium-6044", "amiet-census-usuarium-6045", "amiet-census-usuarium-6048", "amiet-census-usuarium-6497", "ambrosian-src-1609-prague", "ambrosian-src-1712-bsb"]
-candidate_ids = ["ambrosian-1475", "ambrosian-1751-1902", "ambrosian-1976", "ambrosian-1981-latin", "ambrosian-1990", "ambrosian-2008-lectionary", "ambrosian-2020-ordo", "ambrosian-2024", "ambrosian-1974-latin-reform", "ambrosian-2026-latin", "ambrosian-1499-print", "ambrosian-1640-print", "ambrosian-1954-fifth", "ambrosian-1965-latin-italian", "ambrosian-1975-prayers", "ambrosian-2010-sanctoral", "ambrosian-2011-evangeliario", "ambrosian-2016-short-readings", "ambrosian-1986-update", "amiet-usuarium-6032", "amiet-usuarium-6033", "amiet-usuarium-6035", "amiet-usuarium-6036", "amiet-usuarium-6037", "amiet-usuarium-6038", "amiet-usuarium-6039", "amiet-usuarium-6042", "amiet-usuarium-6044", "amiet-usuarium-6045", "amiet-usuarium-6048", "amiet-usuarium-6497", "ambrosian-1609-prague-33b22", "ambrosian-1712-bsb-liturg-182"]
+sources = ["milan-publisher-2024", "ambrosian-latin-approval-1974", "ambrosian-second-approval-2023", "ambrosian-promulgation-excerpt-2024", "ambrosian-latin-publisher-2026", "ambrosian-src-amiet-1960", "ambrosian-src-amiet-1995", "ambrosian-src-usuarium-404", "ambrosian-src-notitiae-1965", "ambrosian-src-1981", "ambrosian-frontmatter-route-2024", "amiet-census-usuarium-6032", "amiet-census-usuarium-6033", "amiet-census-usuarium-6035", "amiet-census-usuarium-6036", "amiet-census-usuarium-6037", "amiet-census-usuarium-6038", "amiet-census-usuarium-6039", "amiet-census-usuarium-6042", "amiet-census-usuarium-6044", "amiet-census-usuarium-6045", "amiet-census-usuarium-6048", "amiet-census-usuarium-6497", "ambrosian-src-1609-prague", "ambrosian-src-1712-bsb", "wr-ambrosian-duplex-1913"]
+candidate_ids = ["ambrosian-1475", "ambrosian-1751-1902", "ambrosian-1976", "ambrosian-1981-latin", "ambrosian-1990", "ambrosian-2008-lectionary", "ambrosian-2020-ordo", "ambrosian-2024", "ambrosian-1974-latin-reform", "ambrosian-2026-latin", "ambrosian-1499-print", "ambrosian-1640-print", "ambrosian-1954-fifth", "ambrosian-1965-latin-italian", "ambrosian-1975-prayers", "ambrosian-2010-sanctoral", "ambrosian-2011-evangeliario", "ambrosian-2016-short-readings", "ambrosian-1986-update", "amiet-usuarium-6032", "amiet-usuarium-6033", "amiet-usuarium-6035", "amiet-usuarium-6036", "amiet-usuarium-6037", "amiet-usuarium-6038", "amiet-usuarium-6039", "amiet-usuarium-6042", "amiet-usuarium-6044", "amiet-usuarium-6045", "amiet-usuarium-6048", "amiet-usuarium-6497", "ambrosian-1609-prague-33b22", "ambrosian-1712-bsb-liturg-182", "ambrosian-biasca-ceriani-1913"]
 remaining_work = "2026-10-21 batch4: 1640 Monti letter, 1954 decree and selected pages, and 1981 front matter, Prex V-VI and reformed Sanctoral units inspected; 1712 Archinto letter describes an emended reprint. Remaining: 1594, 1609 and 1902 originals; pre-1902 and post-typical front matter; 1965 book/fascicles and possible 1966 printing; 1972 experiment; 1975 prayers; 1981 changed passages; original 1986 update and 1990 updated reprint; 2008–2016 lectionary parts; 2020 order; Latin 1981/2026 collation. 2024 Italian files are consultation only."
 scope = "western-original-source-trajectory"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
@@ -7247,8 +7270,8 @@ scope = "western-original-source-trajectory"
 id = "mainz"
 title = "Mainz trajectory"
 status = "selected-catalogue-witness-census-documented"
-sources = ["mainz-usuarium", "german-swiss-weale1886", "german-swiss-weale1928", "mainz-usuarium-book-28", "wr-mdz-bsb00032958", "wr-mdz-bsb00002033"]
-candidate_ids = ["mainz-medieval", "mainz-printed-series", "mainz-usuarium-28", "ce-mainz-c1503-pruess-bsb00002033"]
+sources = ["mainz-usuarium", "german-swiss-weale1886", "german-swiss-weale1928", "mainz-usuarium-book-28", "wr-mdz-bsb00032958", "wr-mdz-bsb00002033", "wr-columbia-canon-1458", "wr-gw-m23863"]
+candidate_ids = ["mainz-medieval", "mainz-printed-series", "mainz-usuarium-28", "ce-mainz-c1503-pruess-bsb00002033", "mainz-canon-missae-1458"]
 remaining_work = "Resolve duplicate and disputed catalogue entries; acquire/inspect whole witnesses, compare prayers, readings, chants, Ordinary, calendar and rubrics; read approval and local reception evidence."
 scope = "western-original-source-trajectory"
 
@@ -8283,7 +8306,7 @@ title = "Sarum Missal, John Rylands Library Latin MS 24 (Crawford)"
 kind = "identified-manuscript-witness"
 status = "checked-critical-edition-description"
 sources = ["medieval-legg1916", "medieval-crawford-catalogue"]
-qualification = "Exact manuscript, Legg C; modern holding catalogue dates it to the mid-thirteenth century. Numeric century bounds are approximate, not use-duration dates. Critical-edition Ordinary/calendar description inspected; original manuscript not newly collated."
+qualification = "Exact manuscript, Legg C; modern holding catalogue dates it to the mid-thirteenth century. Numeric century bounds are approximate, not use-duration dates. Critical-edition Ordinary/calendar description inspected; original manuscript not newly collated. Later work: the Order of Mass with the Canon (pp. 216-230 of the edition of 1916) is a bounded constituent of 66 units, read by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "bounded-historical-book-state-not-newly-established-universal-recension"
 date = "1200–1299"
@@ -8293,6 +8316,9 @@ chronology_end = 1299
 chronology_kind = "manuscript-copying"
 chronology_certainty = "source-reported-approximate"
 source_locus = "Legg 1916 pp. vi, xvi (PDF 10, 20); Rylands catalogue opening description."
+transcription_status = "order-of-mass-with-canon-pp216-230-of-the-edition-of-1916; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg"
+source_library_artifact_ids = ["artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac", "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-reading-db62f3f4"]
 
 [[candidates]]
 id = "sarum-bologna2565"
@@ -13301,8 +13327,8 @@ id = "roman-1604-rome-vatican-bncr-copy"
 url = "https://archive.org/details/bub_gb_aaPpAuHRY9IC"
 type = "original-book-digitization"
 inspection = "Viewed 2026-10-22 (original JPEG2000 page images from the Internet Archive jp2 package of the Google digitization of the National Central Library of Rome copy, Google id aaPpAuHRY9IC): leaf 0004 title MISSALE ROMANVM ... Et Clementis VIII. auctoritate recognitum, ROMAE, Ex Typographia Vaticana. MDCIIII, De licentia Superiorum; leaf 0008 Clement VIII Cum sanctissimum, dated at S. Marco 7 July 1604, signed M. Vestrius Barbianus, sig. cross-iij; leaves 0347 Crucifixion plate and 0348-0351 printed pp. 251-254, the complete Canon Missae from its display title through Per omnia saecula saeculorum, R. Amen and Iungit manus before Oremus. Earlier batches viewed the title, Quo primum, Cum sanctissimum and printed p. 259 (final blessing) in the same digitization."
-limitations = "One identified copy. The Canon pages and the identity and bull pages are retained in the source library; the remaining 696 page images and the whole-book OCR stay with the provider. Only the Canon is transcribed, under a normalized reading, and it was independently collated against these page images on 2026-10-22. No whole-book collation with 1570 or 1635."
-inspected_on = "2026-10-22"
+limitations = "One identified copy. The Canon pages and the identity and bull pages are retained in the source library; since 2026-12-23 the fourteen pages of the Order of Mass are retained too, and the other page images and the whole-book OCR stay with the provider. The Canon and the Order of Mass are transcribed, under a normalized reading, and were compared with separate image readings on 2026-10-22 and 2026-12-23. No whole-book collation with 1570 or 1635."
+inspected_on = "2026-12-23"
 
 [[candidates]]
 id = "roman-1604-rome-vatican-bncr-aappauhry9ic"
@@ -13311,13 +13337,13 @@ title = "Missale Romanum, Rome: Ex Typographia Vaticana 1604, Clementine recogni
 date = "1604"
 kind = "whole-book-edition"
 status = "inspected-original-title-bull-and-canon"
-qualification = "Exact digitized original copy of the Rome Vatican 1604 printing that Cum sanctissimum orders: the title reads Et Clementis VIII. auctoritate recognitum, ROMAE, Ex Typographia Vaticana. MDCIIII, and the book prints Quo primum and Cum sanctissimum (7 July 1604), which names the missal of Pius V as the book being revised. It witnesses the Clementine recension stage roman-stages-1604; it is a witness of that documented state, not a separate version. The complete Canon on printed pp. 251-254 is transcribed as a bounded constituent, independently collated on 2026-10-22 and bound to roman-stages-1604."
+qualification = "Exact digitized original copy of the Rome Vatican 1604 printing that Cum sanctissimum orders: the title reads Et Clementis VIII. auctoritate recognitum, ROMAE, Ex Typographia Vaticana. MDCIIII, and the book prints Quo primum and Cum sanctissimum (7 July 1604), which names the missal of Pius V as the book being revised. It witnesses the Clementine recension stage roman-stages-1604; it is a witness of that documented state, not a separate version. The complete Canon on printed pp. 251-254 is transcribed as a bounded constituent, independently collated on 2026-10-22 and bound to roman-stages-1604. The Order of Mass outside the Canon (printed pp. 215-221, 249 and 254-259) is a second constituent of 83 units, compared with a separate image reading on 2026-12-23; the leaf with the Sanctus is torn and its lost words are not supplied."
 date_role = "imprint-year; witness to the 1604 recension"
 version_status = "witness-of-documented-recension-not-new-version"
 scope_disposition = "in-scope-original-book-or-historical-witness"
-transcription_status = "canon-pp251-254-selective-reading-constituent-independently-collated; whole-book-not-transcribed"
-collation_status = "canon-word-compared-with-rome-1570-and-rome-1635; whole-book-not-collated"
-acquisition_status = "title-bull-and-canon-page-images-retained; whole-scan-remote"
+transcription_status = "canon-pp251-254-and-order-of-mass-pp215-259-selective-reading-constituents; whole-book-not-transcribed"
+collation_status = "canon-and-order-of-mass-word-compared-with-rome-1570-and-rome-1635; whole-book-not-collated"
+acquisition_status = "title-bull-canon-and-order-of-mass-page-images-retained; whole-scan-remote"
 source_locus = "Archive leaves 0004 title, 0008 Cum sanctissimum, 0348-0351 Canon (printed pp. 251-254)"
 sources = ["roman-1604-rome-vatican-bncr-copy"]
 existing_inventory = "src/sources/inventories/eucharistic-research-reviews/text-roman-batch5-2026-10-22.json"
@@ -13326,7 +13352,38 @@ chronology_end = 1604
 chronology_kind = "publication"
 chronology_certainty = "title-imprint-inspected"
 source_library_edition_id = "edition.catholic-church.missale-romanum.vatican-typica-1604"
-source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.vatican-typica-1604.missale-romanum-1604-text-6d12feef", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-pages-6d3538f8", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-facsimile-68d68bc2", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-reading-38b1f81b"]
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.vatican-typica-1604.missale-romanum-1604-text-6d12feef", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-pages-6d3538f8", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-facsimile-68d68bc2", "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-reading-38b1f81b", "artifact.catholic-church.missale-romanum.vatican-typica-1604.ordo-pages-85fe8771", "artifact.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile-044457b5", "artifact.catholic-church.missale-romanum.vatican-typica-1604.ordo-reading-19828fe2"]
+
+[[sources]]
+id = "roman-1922-tours-mame-ia-copy"
+url = "https://archive.org/details/missaleromanum0000unse"
+type = "original-book-digitization"
+inspection = "Page images of the exact whole scan viewed 2026-12-23: PDF p. 13 title (Turonibus, typis Alfredi Mame et Filiorum, MCMXXII; Editio quarta juxta typicam Vaticanam); p. 15 Licentia Ordinarii, Tours, 17 May 1922; pp. 385-394, 453 and 459-470 (printed pp. 271-280, 339 and 345-356), the Order of Mass outside the Canon."
+limitations = "One identified copy. The 23 pages of the Order of Mass are retained; the whole scan stays with the provider. The Canon (pp. 340-345) and the prefaces are not transcribed."
+inspected_on = "2026-12-23"
+
+[[candidates]]
+id = "roman-1922-tours-mame-editio-quarta"
+family = "roman"
+title = "Missale Romanum, Tours: Alfred Mame 1922, editio quarta juxta typicam Vaticanam (Internet Archive missaleromanum0000unse)"
+date = "1922"
+kind = "whole-book-edition"
+status = "inspected-original-title-licence-and-order-of-mass"
+qualification = "A licensed altar Missal, not the Vatican typical edition of 1920. Its licence of 17 May 1922 says that it agrees with the Vatican edition issued by authority of Pius X and Benedict XV. The Order of Mass outside the Canon (printed pp. 271-280, 339 and 345-356) is a bounded constituent of 82 units, compared with a separate image reading on 2026-12-23 and bound to roman-stages-1922-tours-mame. It is a witness of the state of the book in 1922, not of an act."
+date_role = "imprint-year"
+version_status = "licensed-printing-after-a-typical-edition; not-a-separate-version"
+scope_disposition = "in-scope-original-book-or-historical-witness"
+transcription_status = "order-of-mass-pp271-356-selective-reading-constituent; canon-and-whole-book-not-transcribed"
+collation_status = "order-of-mass-compared-with-separate-image-reading-2026-12-23-and-word-compared-with-rome-1635; whole-book-not-collated"
+acquisition_status = "order-of-mass-pages-retained; whole-scan-remote"
+source_locus = "Whole scan PDF p. 13 title, p. 15 licence, pp. 385-394, 453 and 459-470 Order of Mass"
+sources = ["roman-1922-tours-mame-ia-copy"]
+chronology_start = 1922
+chronology_end = 1922
+chronology_kind = "publication"
+chronology_certainty = "title-imprint-inspected"
+source_library_edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-pages-8a990e2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-reading-1b8f5921"]
 
 [[candidates]]
 id = "roman-modern-004"
@@ -19707,13 +19764,15 @@ kind = "printing-witness"
 status = "bounded-source-inspection-or-qualified-catalogue"
 sources = ["ambrosian-src-1640"]
 source_locus = "engraved title; text not collated"
-qualification = "Milan 1640 engraved title inspected. Prior audit flags an archiepiscopal revision letter in OCR; inspect it and collate before calling this a reprint or distinct recension. 2026-10-21 (batch 4, confirmed by cold review): the undated Monti letter is inspected and states its revision programme (stage ambrosian-1640); the book remains uncollated."
+qualification = "Milan 1640 engraved title inspected. Prior audit flags an archiepiscopal revision letter in OCR; inspect it and collate before calling this a reprint or distinct recension. 2026-10-21 (batch 4, confirmed by cold review): the undated Monti letter is inspected and states its revision programme (stage ambrosian-1640); the book remains uncollated. Later work: the Order of Mass, the prefaces and the Canon (pp. 191-199, 201-203 and 205-211) are a bounded constituent of 110 units, read by two readers on 2026-12-23; p. 204 is missing in the scan."
 scope_disposition = "in-scope-witness-or-component; source-language-review-where-Italian"
 version_status = "witness-or-component; distinct-whole-book-recension-unestablished"
 chronology_start = 1640
 chronology_end = 1640
 chronology_kind = "publication-or-component-year"
 chronology_certainty = "source-qualified"
+transcription_status = "order-of-mass-with-canon-pp191-211-without-p204; whole-book-not-transcribed"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-reading-78046866"]
 
 [[sources]]
 id = "ambrosian-src-1609-prague"
@@ -19766,18 +19825,20 @@ kind = "printing-witness"
 status = "original-title-and-letter-inspected"
 sources = ["ambrosian-src-1712-bsb"]
 route = "https://www.digitale-sammlungen.de/en/view/bsb10869665"
-qualification = "Exact copy of the 1712 Archinto edition. Archinto's letter describes a new printing needed because copies were worn, emended to the latest exemplar; no revision programme is stated, so it is a reprint witness without a stage. Other copies: BNE (Europeana bdh0000214667) and archive.org missale-ambrosianum-1712 (holding unstated)."
+qualification = "Exact copy of the 1712 Archinto edition. Archinto's letter describes a new printing needed because copies were worn, emended to the latest exemplar; no revision programme is stated. Its directions are more exact than those of 1640 (stage ambrosian-italy-2026-12:milan-1712). Other copies: BNE (Europeana bdh0000214667) and archive.org missale-ambrosianum-1712 (holding unstated). The Order of Mass with the prefaces and the Canon (pp. 141-147 and 149-159) is a bounded constituent of 115 units, read by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
-version_status = "reprint-witness; substantive-difference-not-established"
+version_status = "documented-book-state; bounded text compared"
 date_role = "publication-year-on-title"
 acquisition_status = "whole-digitization-acquired-by-prior-lane-scratch-only"
-transcription_status = "not-transcribed"
-collation_status = "not-collated"
+transcription_status = "order-of-mass-with-canon-pp141-159; whole-book-not-transcribed"
+collation_status = "order-of-mass-compared-by-program-with-1640-and-1902"
 holding = "München, Bayerische Staatsbibliothek, Res/2 Liturg. 182"
 chronology_start = 1712
 chronology_end = 1712
 chronology_kind = "publication"
 chronology_certainty = "original-title-inspected"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-facsimile-6281f73e", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-reading-b10fab00"]
 
 [[candidates]]
 id = "ambrosian-1954-fifth"
@@ -20298,8 +20359,8 @@ id = "roman-batch4-1635-vatican-gb-xnc4a07qpqqc"
 url = "https://books.google.com/books?id=XNC4a07qPqQC"
 type = "original-book-digitization"
 inspection = "Viewed 2026-10-21 (page images): PP7 title Romae, Ex Typographia Vaticana, MDCXXXV, De licentia superiorum, no edition statement, manuscript 'Balth. Moreti'; PP9 Quo primum; PP10 Cum sanctissimum (7 July 1604); PP11-PP12 Si quid est (sig. †3; Andrea Brogiotto named; dated 2 September 1634); PP12 Congregation of Rites decree extract ordered for the new Missal printing; PP13 De anno (sig. †4); PT3 saints' index; PT4 Regestum (†-††††, A-Z, Aa-Zz, Aaa-Bbb, a-h) and colophon MDCXXXV. Google page sequence: 62 preliminary, 572 arabic, 96 roman, 8 terminal images."
-limitations = "1635 printing, not a 1634-dated imprint. Holding library unidentified. Extent matches SBN UM1E008100 ([56], 572, XCVII, [3]) but item identity is unverified. Re-viewed 2026-10-22: Canon PA245-PA249 (printed pp. 245-249, preceded by the Crucifixion plate PA244) read word by word and transcribed as a bounded constituent; the title, Cum sanctissimum (PP10), Si quid est (PP11-PP12), Canon pages and colophon (PT4) are now retained in the source library as page images under a recorded public-domain basis. The rest of the body is not collated."
-inspected_on = "2026-10-22"
+limitations = "1635 printing, not a 1634-dated imprint. Holding library unidentified. Extent matches SBN UM1E008100 ([56], 572, XCVII, [3]) but item identity is unverified. Re-viewed 2026-10-22: Canon PA245-PA249 (printed pp. 245-249, preceded by the Crucifixion plate PA244) read word by word and transcribed as a bounded constituent; the title, Cum sanctissimum (PP10), Si quid est (PP11-PP12), Canon pages and colophon (PT4) are now retained in the source library as page images under a recorded public-domain basis. The fifteen pages of the Order of Mass were read and retained on 2026-12-23. The rest of the body is not collated."
+inspected_on = "2026-12-23"
 
 [[candidates]]
 id = "roman-modern-1635-vatican-gb-xnc4a07qpqqc"
@@ -20308,16 +20369,16 @@ title = "Missale Romanum, Rome: Ex Typographia Vaticana 1635, Urbanian recogniti
 date = "1635"
 kind = "whole-book-edition"
 status = "inspected-original-preliminaries"
-qualification = "Exact digitized original copy of a Rome Vatican 1635 printing whose title states recognition 'nunc denuo' by Urban VIII and carries no edition statement. Title and colophon both read MDCXXXV. The book prints Quo primum, Cum sanctissimum, Si quid est (dated 2 September 1634) and a Congregation of Rites decree extract that Urban VIII ordered placed in the Missal then to be printed. Register: †-†††† (56 pp.), A-Z, Aa-Zz, Aaa-Bbb, a-h; page sequence consistent with SBN UM1E008100 ([56], 572, XCVII, [3]), not with the Secunda editio [40], 444, LXXVI settings. It witnesses the Urbanian recension stage roman-stages-1634; it is not a 1634-dated imprint, and its relation to UB's defective [1634?] copy, to any 1634 issue and to the 1635 Secunda editio is unresolved. No body-text collation outside the strict Canon (printed pp. 245-249), which is transcribed and independently collated as a bounded constituent bound to roman-stages-1634."
+qualification = "Exact digitized original copy of a Rome Vatican 1635 printing whose title states recognition 'nunc denuo' by Urban VIII and carries no edition statement. Title and colophon both read MDCXXXV. The book prints Quo primum, Cum sanctissimum, Si quid est (dated 2 September 1634) and a Congregation of Rites decree extract that Urban VIII ordered placed in the Missal then to be printed. Register: †-†††† (56 pp.), A-Z, Aa-Zz, Aaa-Bbb, a-h; page sequence consistent with SBN UM1E008100 ([56], 572, XCVII, [3]), not with the Secunda editio [40], 444, LXXVI settings. It witnesses the Urbanian recension stage roman-stages-1634; it is not a 1634-dated imprint, and its relation to UB's defective [1634?] copy, to any 1634 issue and to the 1635 Secunda editio is unresolved. The strict Canon (printed pp. 245-249) and the Order of Mass outside it (printed pp. 211-217, 243 and 249-255, 83 units) are transcribed as two bounded constituents bound to roman-stages-1634; no body text outside them is collated."
 date_role = "imprint-and-colophon-year; witness to the 1634 approval-stage recension"
 version_status = "witness-of-documented-recension-not-new-version"
 scope_disposition = "in-scope-original-book-or-historical-witness"
-transcription_status = "canon-pp245-249-selective-reading-constituent-independently-collated; whole-book-not-transcribed"
-collation_status = "preliminary-sequence-compared-with-rome-1604; canon-word-compared-with-rome-1604; rest-of-body-not-collated"
-acquisition_status = "title-bulls-canon-and-colophon-page-images-retained; whole-scan-remote"
+transcription_status = "canon-pp245-249-and-order-of-mass-pp211-255-selective-reading-constituents; whole-book-not-transcribed"
+collation_status = "preliminary-sequence-compared-with-rome-1604; canon-and-order-of-mass-word-compared-with-rome-1604; rest-of-body-not-collated"
+acquisition_status = "title-bulls-order-of-mass-canon-and-colophon-page-images-retained; whole-scan-remote"
 source_locus = "Google Books XNC4a07qPqQC PP7, PP9-PP13, PT3-PT4; Canon PA245-PA249 (printed pp. 245-249)"
 source_library_edition_id = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
-source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-pages-5822dfde", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-facsimile-81503a85", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reading-4c671eae"]
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-pages-5822dfde", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-facsimile-81503a85", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reading-4c671eae", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-pages-6884b73e", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-facsimile-835e447a", "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-reading-7f424ccc"]
 sources = ["roman-batch4-1635-vatican-gb-xnc4a07qpqqc"]
 existing_inventory = "src/sources/inventories/eucharistic-research-reviews/originals-batch4-2026-10-21.json"
 chronology_start = 1635
@@ -44418,13 +44479,13 @@ limitations = "Bibliographic discovery lead only; original copy collation requir
 
 [[sources]]
 id = "r3-king1955-archive"
-url = "https://archive.org/details/liturgiesofrelig00king"
+url = "https://archive.org/details/liturgies-of-the-catholic-religious-orders-king-archdale-a.-1955"
 type = "scholarship"
-title = "Archdale A. King, Liturgies of the Religious Orders (London: Longmans, Green, 1955), Internet Archive copy"
-checked_on = "2026-11-25"
-inspection_status = "not-inspected"
-inspection = "Web-verified Internet Archive public route for Archdale A. King's 1955 comparative study of Carthusian, Cistercian, Premonstratensian, Carmelite, and Dominican rites (complementing the repository's already-inspected Premonstratensian pages pp. 176-177 and 217-218 in canonical-orders:king1955-canonical). Carthusian 1517/1883 and Premonstratensian 1890/1900 edition lists not yet individually page-image verified locally."
-limitations = "Secondary scholarly synthesis; specific Carthusian and late-19th-century Premonstratensian edition details require direct title-page and colophon verification."
+title = "Archdale A. King, Liturgies of the Religious Orders (London: Longmans, Green, 1955)"
+checked_on = "2026-12-23"
+inspection_status = "inspected"
+inspection = "Opened: p. 37 (the Carthusian missals of 1713 and 1883), p. 60 (bibliography) and p. 181 (Premonstratensian breviary of 1892 and missal of 1900). The whole text was searched: it names no Carthusian missal of 1517 and no Premonstratensian missal of 1890."
+limitations = "A survey. The missals it names were not seen."
 
 [[candidates]]
 id = "mexico-espinosa-1561"
@@ -44722,13 +44783,13 @@ id = "carthusian-1517-lyon"
 family = "carthusian"
 title = "Missale secundum ordinem Carthusiensium (Lyon: Simon Bevilacqua, 1517)"
 date = "1517"
-date_role = "publication year reported in bibliographic and scholarly literature"
+date_role = "year reported; not confirmed"
 kind = "religious-order-printed-witness"
 status = "researched-witness-proposal"
-route = "https://archive.org/details/liturgiesofrelig00king"
+route = "https://archive.org/details/liturgies-of-the-catholic-religious-orders-king-archdale-a.-1955"
 sources = ["r3-king1955-archive"]
-catalogue_id = "Weale-Bohatta Carthusian 1517 (Lyon: Simon Bevilacqua)"
-qualification = "Early 16th-century folio Carthusian missal printed at Lyon by Simon Bevilacqua (1517), bridging the 1496 Speyer incunable and the post-Tridentine 1582 Ordinarium / 1603 Missal. Bibliographic lead only; direct title-page and textual inspection remain open."
+catalogue_id = "none found"
+qualification = "A Carthusian missal printed at Lyon in 1517 by Simon Bevilacqua is reported. King's survey, which was named as the source, does not mention it. No catalogue record and no copy has been opened."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "catalogue-lead-only; substantive-difference-not-established"
 acquisition_status = "bibliographic-lead-only; original-book-not-acquired"
@@ -44737,20 +44798,20 @@ collation_status = "not-collated"
 chronology_start = 1517
 chronology_end = 1517
 chronology_kind = "publication-witness-date"
-chronology_certainty = "scholarly-and-catalogue-reported; original-imprint-uninspected"
+chronology_certainty = "reported; no source opened confirms it"
 
 [[candidates]]
 id = "carthusian-1883-montreuil"
 family = "carthusian"
 title = "Missale sacri ordinis Cartusiensis (Montreuil-sur-Mer: Typis Cartusiae S. Mariae de Pratis, 1883)"
 date = "1883"
-date_role = "publication year reported in bibliographic and scholarly literature"
+date_role = "publication year in King's survey"
 kind = "religious-order-printed-witness"
 status = "researched-witness-proposal"
-route = "https://archive.org/details/liturgiesofrelig00king"
+route = "https://archive.org/details/liturgies-of-the-catholic-religious-orders-king-archdale-a.-1955"
 sources = ["r3-king1955-archive"]
-catalogue_id = "Martin 1913 / King 1955: Cartusia S. Mariae de Pratis, 1883"
-qualification = "Late-19th-century apostolically approved Carthusian missal printed at Notre-Dame-des-Prés (Montreuil-sur-Mer) under Prior General Dom Anselme-Marie Bruniaux. Bibliographic lead only; original copy and delta from 1679/1713 and to 1981 remain uncollated."
+catalogue_id = "King 1955, p. 37 and p. 60, no. 17"
+qualification = "The Carthusians printed their missal in 1883 at their own press of Notre-Dame-des-Prés. Like the missal of 1713 it gives the Roman vesting prayers, for churches where they are to be said (King, p. 37). No copy was seen, and it was not compared with the editions of 1679 and 1981."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "catalogue-lead-only; substantive-difference-not-established"
 acquisition_status = "bibliographic-lead-only; original-book-not-acquired"
@@ -44764,21 +44825,79 @@ chronology_certainty = "scholarly-and-catalogue-reported; original-imprint-unins
 [[candidates]]
 id = "premon-1890-westmalle"
 family = "premonstratensian"
-title = "Missale canonicorum Praemonstratensis ordinis (Westmalle: Typographia Abbatiae Westmallensis, 1890)"
-date = "1890"
-date_role = "publication year (following 1889 General Chapter mandate) reported in bibliographic and scholarly literature"
+title = "Premonstratensian missal printed at Westmalle (1900; 1890 also reported)"
+date = "1900; 1890 reported, not confirmed"
+date_role = "1900 in King's survey; 1890 reported without a source"
 kind = "religious-order-printed-witness"
 status = "researched-witness-proposal"
-route = "https://archive.org/details/liturgiesofrelig00king"
+route = "https://archive.org/details/liturgies-of-the-catholic-religious-orders-king-archdale-a.-1955"
 sources = ["r3-king1955-archive"]
-catalogue_id = "Premonstratensian General Chapter 1889 / Westmalle 1890 (with 1900 successor noted)"
-qualification = "Late-19th-century Premonstratensian missal authorized by the 1889 General Chapter under Abbot General Sigismund Stary and printed by the Cistercian monks of Westmalle Abbey (1890; followed by a 1900 printing). Bibliographic lead only; direct inspection and comparison with 1900 and 1936 remain open."
+catalogue_id = "King 1955, p. 181"
+qualification = "The Cistercian press at Westmalle printed a Premonstratensian breviary in 1892 and a missal in 1900 (King, p. 181). A missal of 1890 is also reported, but no source opened confirms it."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "catalogue-lead-only; substantive-difference-not-established"
 acquisition_status = "bibliographic-lead-only; original-book-not-acquired"
 transcription_status = "not-transcribed"
 collation_status = "not-collated"
 chronology_start = 1890
-chronology_end = 1890
+chronology_end = 1900
 chronology_kind = "publication-witness-date"
-chronology_certainty = "scholarly-and-catalogue-reported; original-imprint-uninspected"
+chronology_certainty = "1900 from a survey; 1890 not confirmed"
+
+[[sources]]
+id = "wr-columbia-canon-1458"
+url = "https://archive.org/details/ldpd_in00034280288_000"
+type = "acquired-original-facsimile"
+inspection = "Internet Archive images n184-n201 (nine vellum leaves of the Canon Missae of about 1458 at Columbia University), read in full on 2026-12-23."
+
+[[sources]]
+id = "wr-gw-m23863"
+url = "https://www.gesamtkatalogderwiegendrucke.de/docs/M23863.htm"
+type = "bibliographic-catalogue"
+inspection = "GW M23863 opened on 2026-12-23: Canon Missae, Mainz, Fust and Schöffer, about 1458; copies and fragments listed, among them nine leaves in the Butler Library, New York."
+
+[[candidates]]
+id = "mainz-canon-missae-1458"
+family = "historic-mainz-use"
+title = "Canon Missae ([Mainz: Johann Fust and Peter Schöffer, about 1458]), nine leaves at Columbia University"
+kind = "printed-missal"
+status = "original-images-inspected-bounded"
+sources = ["wr-columbia-canon-1458", "wr-gw-m23863"]
+qualification = "A Canon with the Order of Mass from the Gloria, printed by itself so that it could be bound into a Missal. It names no diocese. It stands with the books of Mainz because it was printed there and because its Offertory and communion prayers are those of the Mainz Missal of 1482. Undated; Wallau (1904) places it between August 1457 and August 1459. The parts of the Order of Mass on the nine leaves are a bounded constituent of 42 units, read by two readers on 2026-12-23; the leaves with the Sanctus and the Canon before Quam oblationem are lost."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "documented-book-state; bounded text compared"
+date = "about 1458"
+date_role = "printing range from the state of the initials"
+chronology_start = 1457
+chronology_end = 1459
+chronology_kind = "printed-witness-publication"
+chronology_certainty = "undated print; range of Wallau 1904"
+transcription_status = "order-of-mass-and-canon-from-quam-oblationem-on-nine-leaves; whole-book-not-transcribed"
+source_library_edition_id = "edition.catholic-church.canon-missae.1458-mainz-fust-schoeffer"
+source_library_artifact_ids = ["artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-facsimile-f11630ea", "artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-reading-e158c099"]
+
+[[sources]]
+id = "wr-ambrosian-duplex-1913"
+url = "https://archive.org/details/missaleambrosian0000antm"
+type = "critical-edition"
+inspection = "Page images read on 2026-12-23: title page, list of the manuscripts, pp. 233-248 (Order of Mass and Canon of 1751 and 1902 side by side; the column of 1902 in full by two readers) and pp. 413-418 (Ceriani’s text of the Order of Mass from old Milanese manuscripts, in full by two readers)."
+
+[[candidates]]
+id = "ambrosian-biasca-ceriani-1913"
+family = "ambrosian"
+title = "Sacramentary of Biasca (Milan, Biblioteca Ambrosiana, A 24 bis inf.), as printed in the edition of 1913"
+kind = "manuscript-witness"
+status = "checked-critical-edition-text"
+sources = ["wr-ambrosian-duplex-1913"]
+qualification = "The Order of Mass with the Canon as A. M. Ceriani printed it from this manuscript, with additions from other old Milanese manuscripts that he marks. A bounded constituent of 57 units was read by two readers on 2026-12-23; the extent record says for each unit which manuscript it is from. The manuscript itself was not seen. The edition gives it to the ninth century; the USUARIUM catalogue gives 901-955."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "documented-book-state; bounded text compared"
+date = "9th or 10th century"
+date_role = "manuscript-copying"
+chronology_start = 801
+chronology_end = 955
+chronology_kind = "manuscript-copying"
+chronology_certainty = "source-reported-approximate"
+transcription_status = "order-of-mass-with-canon-pp413-418-of-the-edition-of-1913; manuscript-not-seen"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.biasca-facsimile-29a58b20", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.biasca-reading-bee34795"]

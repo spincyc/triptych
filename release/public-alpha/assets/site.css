@@ -355,7 +355,7 @@ body {
   font-size: var(--text-prose);
   line-height: 1.62;
   font-kerning: normal;
-  font-feature-settings: "kern" 1, "liga" 1, "pnum" 1;
+  font-feature-settings: "kern" 1, "liga" 1, "pnum" 1, "locl" 0;
 }
 @media (min-resolution: 2dppx) {
   body { -webkit-font-smoothing: antialiased; }
@@ -585,7 +585,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   font-family: var(--font-display);
   font-weight: 400;
   font-variant-caps: small-caps;
-  font-feature-settings: "smcp" 1;
+  font-feature-settings: "smcp" 1, "locl" 0;
   letter-spacing: 0.04em;
 }
 
@@ -989,7 +989,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 
 .smallcaps {
   font-variant-caps: small-caps;
-  font-feature-settings: "smcp" 1;
+  font-feature-settings: "smcp" 1, "locl" 0;
 }
 .nodecor { font-style: normal; }
 

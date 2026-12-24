@@ -1109,3 +1109,8 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   .browser-print-blocked .page-footer { display: none !important; }
   .browser-print-blocked .browser-print-refusal { display: block; color: #000; }
 }
+
+/* EB Garamond's Latin forms (`locl`) draw every small u as v: "vt", "svscipe". The books are
+   quoted as they are spelled, so the feature stays off for Latin. `:where` gives the rule no
+   weight, so a heading that asks for small capitals still gets them. */
+:where([lang|="la"]) { font-feature-settings: "locl" 0; }

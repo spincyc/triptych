@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-reading-fd908960"
+edition_id = "edition.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "W. G. Henderson’s edition of 1874, with the older text that it prints, is public domain in the United States by expiration of its publication term. The Internet Archive item missaleadusumpe00churgoog (Harvard University, digitized by Google) is marked NOT_IN_COPYRIGHT. The copy is a photographic reprint of 1969, which adds no words to these pages. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/missaleadusumpe00churgoog"
+provenance = "Bounded 116-unit reading of the Order of Mass with the prefaces and the Canon in the Missal of Hereford printed at Rouen in 1502, as W. G. Henderson printed it in 1874. Two AI readers read the page images, each without sight of the other’s reading; the two readings were compared word by word and every place where they differed was looked at again on the enlarged image. The review receipt is src/sources/inventories/eucharistic-books/support/hereford-1502-ordo-missae-review.json. No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "fd908960cf46a0ea6fb065d921472f0cc7a7f6de8057ecaeb0a086ba08fee4f4"
+byte_size = 44043
+path = "src/sources/works/diocese-of-hereford/missale-ad-usum-herfordensis/editions/1874-henderson/artifacts/ordo-reading-fd908960/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-pages-98e625c1"
+transformation = "Render the 116-unit reading into 406 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. Spelling, capitals and stops are those of the edition of 1874; words that the editor supplies in brackets are left out. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as reading, direction or heading."

@@ -1,0 +1,1840 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "krakow-1484-ordo-missae",
+  "title": "Kraków Missal, Mainz 1484: the Order of Mass with the prefaces and the Canon",
+  "scope": "The Order of Mass from the Offertory to the thanksgiving, with the prefaces and the Canon in the Missal printed at Mainz by Peter Schöffer, 10 November 1484: ff. 87r-88v and 91r-96v, from the direction \"Cum calix stat paratus dic\", f. 87r col. 2 to the antiphon \"Salve regina\", f. 96v. It has 74 units, with prayers and directions on separate lines. The Canon is part of this book, between the Sanctus and the introduction to the Lord’s Prayer. Folio numbers are those written in ink on the leaves; the labels of the library’s viewer are one higher. In this book the Order of Mass stands between Holy Saturday and Easter Day. No prayers before the Offertory were found on ff. 86v-96v, and the rest of the book was not searched for them, so it is not said that the book has none. The prefaces, with the seasonal forms of Communicantes and Hanc igitur, form a section of their own here, because the other registered books leave them out. Words added by hand are left out. Where the book prints only first words, or cuts a conclusion short, only the printed words are given (31 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (register-western lane, 2026-12-23): one reading of the page images, with every open place looked at again",
+  "stage_ids": [
+    "polish-historic-uses:krakow-1484"
+  ],
+  "catalogue_witness_ids": [
+    "western:ce-krakow-krakow-1484"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The Mass of Holy Saturday with its own preface, Communicantes and Hanc igitur (f. 87r)",
+    "The blessings of food at Easter and the procession (ff. 88v-90r); f. 90v is blank",
+    "The Gloria, the Creed and prayers before the Offertory, which do not stand on these pages",
+    "All propers, calendar, lectionary and other matter outside these pages",
+    "Handwriting, painted letters that stand for words, and folio numbers"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Mainz, 10 November 1484",
+    "start_year": 1484,
+    "end_year": 1484,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-colophon",
+        "locus": "Colophon on the last page: ... presens opus missalium secundum rubricam ecclesie Cracoviensis castigatum atque emendatum prius Impressum per petrum schoiffer de gernssheym. in nobili civitate Mogutina ... Anno incarnationis dominice millesimoquadringentesimooctoagesimoquarto. decima die novembris feliciter est consummatum."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/krakow-1484-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/krakow-1484-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "krakow-1484-berlin-pages",
+      "edition_id": "edition.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer",
+      "artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "scope_pages": [
+        [
+          1,
+          16
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile",
+          "locus": "Page file pp. 1-16: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.offertorium.iube-domine",
+      "slot": "iube-domine",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "iube-domine"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-iube-domine",
+      "text_sha256": "19cc7079428ab4219eb5d0ddd4129dfe5cd8ef35850791b7b62e35478a02cedf",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "51f549e849c99d3ba6e68486361993b41f4c0abddcde263580ddfb8d796d82f7",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "quid-retribuam"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-quid-retribuam",
+      "text_sha256": "87ce130ea09483c5f7d45f461db10b8f6809093b2aafaf655fb48a4b1add0034",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "9ce73060b7570a2c3c12b2918fc8dd3d3d5342e64b6712e0a70c7938b914b8b0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sancte-spiritus",
+      "slot": "veni-sancte-spiritus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "veni-sancte-spiritus"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-veni-sancte-spiritus",
+      "text_sha256": "3b173f09b97b9da4f21ea3b13f0d4d3d16d0533e178eda6ba7976be6a9f00c74",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.sanctifica-quaesumus",
+      "slot": "sanctifica-quaesumus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "sanctifica-quaesumus"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-sanctifica-quaesumus",
+      "text_sha256": "143e8926135c78df3f196338bdd3443725fbe41100200a2fc68bf7bb5ee3281c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "3953c9f9ed931ecdf2ebdfb60e217225649b0b10df056611846fd3103aeb996c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-offertorium-orate-fratres",
+      "text_sha256": "0e2bb3ea8fac226be467d54e714678d36bd9af26cb5fd9aa215355f4ea5d821d",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "9415553be7481365b33d0cbadee9285fd50df28320bf4fa041f40212fbdd1402",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communis",
+      "slot": "communis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communis"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communis",
+      "text_sha256": "9cd694908ecbb0161979a0578cccda6c52235e6d9bd8daa411f8b072f67fdad0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.nativitatis-nocte",
+      "slot": "nativitatis-nocte",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "nativitatis-nocte"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-nativitatis-nocte",
+      "text_sha256": "fa98ae3e9f4137bf40b989d1a808bc5b57bee48cae1910562e3c2dc250897613",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.nativitatis-aurora",
+      "slot": "nativitatis-aurora",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "nativitatis-aurora"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-nativitatis-aurora",
+      "text_sha256": "fff717874cef28c4ab5a623212c737e9d71c084b05a402a6da90217ba238c71e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis-nocte",
+      "slot": "communicantes-nativitatis-nocte",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis-nocte"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-nativitatis-nocte",
+      "text_sha256": "a2b7c11bb145d0b7eaebc90e5230580317ad6568e026a82bbaebe5acc2abc505",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.nativitatis-die",
+      "slot": "nativitatis-die",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "nativitatis-die"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-nativitatis-die",
+      "text_sha256": "af10f9c754de38de66dd63c8c3919c8a4fd0108d28726ec60231af74e8724f3e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis-die",
+      "slot": "communicantes-nativitatis-die",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis-die"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-nativitatis-die",
+      "text_sha256": "a7ee3ee3ad08c818b2a8be290cf82a266d771f280978f712050ef6ddd4e88565",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.epiphaniae",
+      "slot": "epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "epiphaniae"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-epiphaniae",
+      "text_sha256": "06370a60dd2f5463bc3a8e23cdde7d64af6e2271f8ec548b74b7b1529e154588",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-epiphaniae",
+      "slot": "communicantes-epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-epiphaniae"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-epiphaniae",
+      "text_sha256": "c0afd8df45f931d8476e65932fd86fff5a5f20d513bd6c0735f7e0a17304bcbe",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.quadragesimae",
+      "slot": "quadragesimae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "quadragesimae"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-quadragesimae",
+      "text_sha256": "288d09b445f486ada7b340090f95876fbbd5263c9b75708c2b2fdd7a43b96ef9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.crucis",
+      "slot": "crucis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "crucis"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-crucis",
+      "text_sha256": "33f2d935d180b09e1d318ce30027c95652850c007b62d7c5fc3ba3fe69760323",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-cenae-domini",
+      "slot": "communicantes-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-cenae-domini"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-cenae-domini",
+      "text_sha256": "4f6ed5086d6cf4e25e94e8e71e6a28a3f03ce2b526b22c496f4196653232028b",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-cenae-domini",
+      "slot": "hanc-igitur-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-cenae-domini"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-hanc-igitur-cenae-domini",
+      "text_sha256": "b7896511eca7101a39ea8576b4adb46719752a78572fcac6387b7ad514996fa3",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.qui-pridie-cenae-domini",
+      "slot": "qui-pridie-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "qui-pridie-cenae-domini"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-qui-pridie-cenae-domini",
+      "text_sha256": "5ea71ddebb70170452345e826f088341576e77716041c084244e31120a089edc",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.paschae",
+      "slot": "paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "paschae"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-paschae",
+      "text_sha256": "07621ae40f80bb250c3d2a85eb36d4b31c8683ac40c0af5ba268838044009fe0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-paschae",
+      "slot": "communicantes-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-paschae"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-paschae",
+      "text_sha256": "be596a16b912ba99ef77c70e763d97106b87be4909ef7671d36cd7b471af1600",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-paschae",
+      "slot": "hanc-igitur-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-paschae"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-hanc-igitur-paschae",
+      "text_sha256": "fb8c6a7a76b5e9ba1f3f86a0117fe5ff492a8af15240ccd4039e0504aabe09d6",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.ascensionis",
+      "slot": "ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "ascensionis"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-ascensionis",
+      "text_sha256": "cfef79c00165f907c08d4715c0eca947a10be58362bb5923ca938cf0bbb66f53",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-ascensionis",
+      "slot": "communicantes-ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-ascensionis"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-ascensionis",
+      "text_sha256": "b505f35e5a5ae888fa931f6430f7231ee6bac99d07b5b3da26f13771a3a6d202",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.pentecostes",
+      "slot": "pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "pentecostes"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-pentecostes",
+      "text_sha256": "7b92a6b19c61c6acbaff70b706fd0011eaeef3111ddea5b31d9c2a201e99be6e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-pentecostes",
+      "slot": "communicantes-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-pentecostes"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-communicantes-pentecostes",
+      "text_sha256": "e40ac3ac3af5a6eb6ecf2edde90c2831291fbef196f380a5a1897b0fb800c7d9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-pentecostes",
+      "slot": "hanc-igitur-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-pentecostes"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-hanc-igitur-pentecostes",
+      "text_sha256": "b31cd7a3fb9e438c5b188a41544c0a842c98779be09b9209edf24e2cdd4530cb",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.trinitatis",
+      "slot": "trinitatis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "trinitatis"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-trinitatis",
+      "text_sha256": "731a2b8fdd03d1ea5903c9c1751185d4bbf9fcf8ca466ae9d709aa63e1309034",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.beatae-virginis",
+      "slot": "beatae-virginis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "beatae-virginis"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-beatae-virginis",
+      "text_sha256": "243e291f1666522d858224e6b6b5e135c05f9c03dfa4a798e43cb9be1850e12c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefationes.apostolorum",
+      "slot": "apostolorum",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "apostolorum"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefationes-apostolorum",
+      "text_sha256": "8411eb33db04808f62d7b1567cd1680b4fa53ea88efefe846862d8844c48ea22",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-praefatio-sanctus",
+      "text_sha256": "f3590a59a896db0581673b1ae698bdf2924e29f483591d70e2e04925f9539320",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-te-igitur",
+      "text_sha256": "876d4b2391476f984a976e33186ea690a89d829631ab55f279e772c9f7bfb307",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-memento-vivorum",
+      "text_sha256": "6d06f6a50b39d335ecc8e6b74fa63ccb0280e1c53099adab96a883657383a857",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-communicantes",
+      "text_sha256": "4a92f20b72c2e410cf36d2cbb7de7e4806b212a4f190978f572e07da0a670fd9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-hanc-igitur",
+      "text_sha256": "08172a956cd33ba217b7731f5c7427ac10e67bb6af09da2d4e8f93572ab3dfdc",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-quam-oblationem",
+      "text_sha256": "20f5983a803f6a3704cf45d1d62f77ceecd24eaeeabd87ffaedd08010bea08d6",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-qui-pridie",
+      "text_sha256": "76aa40f51de487a2e51a9ef3aa0032ae69c711398b649e86988b6a86ccda9b18",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-simili-modo",
+      "text_sha256": "3c20dd56705777049e7747ef49745eb237b2a1296b865f09a3cad4d5b816ca71",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-unde-et-memores",
+      "text_sha256": "7994e293446b5d5a38b9ba8046c3d51c11e70a5f6bc37bf9b493f85a25e3b75f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          8,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-supra-quae",
+      "text_sha256": "4cf3d98c45fdc12e70e803729ae36790c9a5b530d0bced082d67d6db7ad3227f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-supplices",
+      "text_sha256": "b8bbf2630aac96ddfe50a72b9a74b377b90807b45115dd730585bb005e2291d2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-memento-defunctorum",
+      "text_sha256": "fcab6f87f1066962dca9e210d462f201d5b3ef6cfb811aeaa25d2ca3a51dc88b",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-nobis-quoque",
+      "text_sha256": "9348a73dbead72c5659692ff416bb91820d8e9e34171e7933204b5e2a856fd39",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-per-quem",
+      "text_sha256": "e50055cc89f06ebcc6cbec275b956b35b0e906565bbba0d96e595c2eeb693f66",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-per-ipsum",
+      "text_sha256": "55222cad57ee034b2d3a5e8b99200579386bb015c0a1341019a63bc88d441c4a",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-canon-concluding-response",
+      "text_sha256": "22296344440c00b011544d269e7af15a810680658940437c8d02eb65bc6f4b1f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "04db1379fec3056ceb9fc343ab1b3a5c515183639d9acda82ae8251327c3685f",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-pater-noster",
+      "text_sha256": "c25520b874661b2638da15bc326867fb0f64906e33b30b909a291802d7de3e13",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-libera-nos",
+      "text_sha256": "53445a7fdd42636cf5f505ce27285c08711df47a09a12dc4a3ed4a78ad074781",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-pax-domini",
+      "text_sha256": "2cb1d69189955e08bd2d302a381309e57c717b545222b596061ccb71586f6e21",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-agnus-dei",
+      "text_sha256": "2056f0c6e095149c4b29fcd29876e27bf9b9ba0d8d973702cb87919b4bc10de0",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-haec-commixtio",
+      "text_sha256": "b9f32e5263f0dfa6362d3d012de948a288b442840411fe7fcc54e8fe52b50eca",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "1175b025386a460ad157a5cfb6d869adfedd34d8ca32a18a7f2df4fbf9f4a806",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-pax-tecum",
+      "text_sha256": "fd022f703ef20fe3453d2d3c11d4e1afba44c8dd188fd4afa50bbc98d5034c21",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "fc4737011371282fd779cdcc2153b080ac9483ccc6c1f897be2bfc22f0947f43",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-panem-caelestem",
+      "text_sha256": "948dc56c062f0d879a99409a3a378c0883f2418440b1e18238a90e63df51c918",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "fbc2b30f1ec7f99037059378e80490b7dddf99dcd082dfdccec155ac7ff2f0ee",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-corpus-domini",
+      "text_sha256": "657f792ca16e9b2a10145975ff0c6387777e2093382d7eec0b73e90de3839d82",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-quid-retribuam",
+      "text_sha256": "abc02c82c35a1793933735ac9b58e06432e97de3852a4801642848bd58bfee9c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.communicatio",
+      "slot": "communicatio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "communicatio"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-communicatio",
+      "text_sha256": "eb5e1bbf5951480b48c640a3894418ccf2b93303645b968e5835ed1add3e6850",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-et-sanguis",
+      "slot": "corpus-et-sanguis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-et-sanguis"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-corpus-et-sanguis",
+      "text_sha256": "c2cf3725893de6ec8985ba06bf438d8f46adb034d3900651e524f85f4273f7d2",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "3fa4e3ed51b4531012e62af05b055bab36ed97eb289ce6e040cab1b8640213b1",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "deca85fb59fdfd590ace8621086a046a797f224182f5e4f490456d09d5c95658",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "206113e0719d47295e26b546aa4089456035c9e5aeb9cc431340c08f7cafa6ba",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "slot": "psalmi-et-antiphona",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "psalmi-et-antiphona"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-psalmi-et-antiphona",
+      "text_sha256": "aee21d07a4fa7be4c28e5ae398f114583926d87c34d22a1e75c79e276381966e",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "slot": "preces",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "preces"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-preces",
+      "text_sha256": "898983da3ade9965ad4f40933b9f770040a7bf4549d59e57f887c643b0af38f9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "slot": "deus-qui-tribus-pueris",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-qui-tribus-pueris"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-deus-qui-tribus-pueris",
+      "text_sha256": "bdb09ce4e4519bd8a314d53badd669d6ebdf315644323ce1f4a2cecf91947779",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.da-nobis-quaesumus",
+      "slot": "da-nobis-quaesumus",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "da-nobis-quaesumus"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-da-nobis-quaesumus",
+      "text_sha256": "a00eff6d92662f9dc94cab201399453890985fcb73f6aa027331317b0d9abb13",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.actiones-nostras",
+      "slot": "actiones-nostras",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "actiones-nostras"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-actiones-nostras",
+      "text_sha256": "6c810bc94937e4a3dcd56e477060e60735af06681645c0970cecf4f284914d9c",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.gratias-ago",
+      "slot": "gratias-ago",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "gratias-ago"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-gratias-ago",
+      "text_sha256": "f20f92b4560eaa7fe34707e560b998861a0b7acfa2a940b6a3efd2d8a2771f96",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.salve-regina",
+      "slot": "salve-regina",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "salve-regina"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "krakow-1484-berlin-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-gratiarum-actio-salve-regina",
+      "text_sha256": "bf1d9a9f71af54751bee2deb17b29a0958e73e4f8583124c62ce427c6284a9b9",
+      "verified_against_artifact_id": "artifact.diocese-of-krakow.missale-cracoviense.1484-mainz-schoeffer.ordo-facsimile-43d5a2c1",
+      "verified_against_artifact_sha256": "43d5a2c15139348bce80f6346482442094908b71ce6e71b60b1e25525e5d320c"
+    }
+  ]
+}

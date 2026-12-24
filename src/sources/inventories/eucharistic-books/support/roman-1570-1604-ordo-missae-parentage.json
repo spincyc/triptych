@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "roman-1570-1604-ordo-missae",
+  "title": "Rome 1570 to Rome 1604: the Order of Mass, revised by Clement VIII",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "roman-1570-ordo-missae",
+  "child_id": "roman-1604-ordo-missae",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/roman-1570-ordo-missae.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/roman-1604-ordo-missae.json",
+  "parent_binding_sha256": "efb3a56e4343c77465f4974acb7c016141f35296a05e374a3019f8d32d3e213f",
+  "child_binding_sha256": "abbf5368c6c03488c666e58f2923bb5dc17e030c421486d0ab0664ae1d6a8faf",
+  "reviewer": "AI third reader (register-texts lane, 2026-12-23), distinct from the transcribing lane and from the coordinator",
+  "checked_on": "2026-12-23",
+  "basis": "Clement VIII's brief Cum sanctissimum, dated 7 July 1604 and printed in the Rome 1604 book, names the Missal of Pius V as the book that it corrects and orders the corrected Missal to be printed at the Vatican press. The Rome 1604 title says the same: Pii V iussu editum, et Clementis VIII auctoritate recognitum. This is the same act, and the same two books, for which the parentage of the strict Canon is already established (roman-1570-1604-canon-missae).",
+  "scope": "The Order of Mass outside the strict Canon in the two books. Each book keeps its own checked wording.",
+  "limitations": "The link is between the two official books, not between two copies: it does not say that the 1570 copy read here was the copy used at the press, or which printing between 1570 and 1604 first had a given change. No text is inherited and the whole Missal is not claimed.",
+  "evidence": [
+    {
+      "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.colophon-1570",
+      "locus": "Rome 1570 colophon (archive opening 332): ROMAE, MDLXX"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile",
+      "locus": "Rome 1570, Order of Mass, printed pp. 233-239, 277, 286-287 and 289-292"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.title-page",
+      "locus": "Rome 1604 title page: Et Clementis VIII. auctoritate recognitum; MDCIIII"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.cum-sanctissimum",
+      "locus": "Cum sanctissimum, 7 July 1604, naming the Missal of Pius V"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.ordo-facsimile",
+      "locus": "Rome 1604, Order of Mass, printed pp. 215-221, 249 and 254-259"
+    }
+  ]
+}

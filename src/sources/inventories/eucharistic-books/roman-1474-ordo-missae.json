@@ -1,0 +1,1685 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "roman-1474-ordo-missae",
+  "title": "Milan 1474, read in the edition of Robert Lippe (London 1899): the Order of Mass with the Canon",
+  "scope": "The Order of Mass with the Canon in the Missal printed at Milan, Antonio Zarotto, 6 December 1474, as edited by Robert Lippe (Henry Bradshaw Society XVII, London 1899): pp. 198-202 and 205-211 of the edition of 1899, from the direction before \"Introibo ad altare dei\" on p. 198 to the prayer \"Placeat tibi\" on p. 211. It has 66 units, with prayers and directions on separate lines. The Canon is part of this book, between the Sanctus and the introduction to the Lord’s Prayer. The book of 1474 itself was not seen, except folio 83 recto in a photograph. The text is Lippe’s: he expands contractions without marking them, adds words in square brackets (left out here), and marks misprints with an obelus. A word that rests on his expansion is not evidence for 1474; this holds above all for \"sacrificium corpus\" (p. 210). On the one page that can be tested, his words are right but two spellings are not. Where the book prints only first words, or cuts a conclusion short, only the printed words are given (4 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (western-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "roman-stages-1474"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-1474"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The prefaces themselves, with the seasonal forms of Communicantes and Hanc igitur (pp. 202-206), and the repetitions of the preface dialogue; the dialogue is read once, under the solemn tone of the common preface, and the Sanctus once",
+    "The second printing of Per omnia secula, Oremus and Pater noster under the simple tone; its heading is kept as a unit",
+    "Words that Lippe adds in square brackets, and his notes",
+    "All propers, calendar, lectionary and other matter outside these pages",
+    "Page numbers, line numbers, running heads and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Milan, 6 December 1474; read here in the edition of 1899",
+    "start_year": 1474,
+    "end_year": 1474,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-colophon",
+        "locus": "P. 502 of the edition of 1899, the colophon: Mediolani. Mcccclxxiiii. die vi decembris finitum."
+      },
+      {
+        "source_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-title-page",
+        "locus": "Title page: Missale Romanum Mediolani, 1474, edited by Robert Lippe, vol. I, Text, London 1899"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/roman-1474-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/roman-1474-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "milan-1474-lippe-pages",
+      "edition_id": "edition.catholic-church.missale-romanum.milan-1474-lippe-1899",
+      "artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "scope_pages": [
+        [
+          2,
+          13
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile",
+          "locus": "Page file pp. 2-13, 16: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "449a7ece400d0d9cd863b51516727bfb3c78e5c2591afb24d7ba68a073cbb692",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "8e0f4f32230ced3fe7792ff56e6b0684d26a52e9f8cabfb38d03d9b8ac2d9d2c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "b244970a0089cf443b0324c5a5891255a8f53afc2c9857e6ac7190a7d2e34c46",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "slot": "antiphona-introibo-repetita",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo-repetita"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-antiphona-introibo-repetita",
+      "text_sha256": "bc56601ee753bd53b2c711744be226eb08d6f2cfb669cd880909834bec4cfa3e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "8bda98d08105a020930f68b54bd866a2705f33de7f9b89b16713b6cb978dabd3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confessio",
+      "slot": "rubrica-confessio",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confessio"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-rubrica-confessio",
+      "text_sha256": "574116491f38eecc6e5ff879233dfebd227c74b9e39d35c2fd331920f7f184b2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "577d639729786c05ab9a51c93586f306996e54224f974c3cadbc8306c193a768",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "fe6bbf5e70ec7ab986d1cfffafe90a33417485649b016b54a1d81dc0327ec7c4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "51928259d6c6c944b620e9d8245c416c8826198c47e62b80cb90426ef579398d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "9d523ea7efcb445152619a2de8df2df6820175f3bc9fc3ef352d31cd29751a38",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-gloria",
+      "text_sha256": "83312f26bf4ceb26c2d3375fc57c722e383b96823b1f2234ae94024ae25ba340",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "17cf3cc50be50d189ac21dcbc8233ba647709b6a6fc60e3e8ea79bdfa905e292",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "e01c490159d47a45e7128dbd6dc676d52c2c85825054ec32d8bfbc8bda709b84",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "66966b97936f25e413bec4027be13344a4c3c5a1fe0aa3f9961ced8dc5a8f1e4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-evangelium-rubrica-credo",
+      "text_sha256": "e364a734b8ea2d4f6c7800c34abd382923edfff5d77d8eaf8c146ab38bb63abe",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-evangelium-credo",
+      "text_sha256": "a5ce4ef0b7a4a1a17fc44828b3decf4c873b060b86ef5d158c717fe496b32eee",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "slot": "oratio-suscipe-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-suscipe-sancte-pater",
+      "text_sha256": "da1a283fa90e3355e8da26d7b13ed96914d214815ed6711b84b22e7052ce40f0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "slot": "oratio-deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-deus-qui-humanae-substantiae",
+      "text_sha256": "3353fddd64ac1451ccce093f5499d56172a221108d329ee21e95584408df35c2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "slot": "oratio-offerimus-tibi-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-offerimus-tibi-calicem",
+      "text_sha256": "8f13870eb6c22b60f5731ced4030a2adb300ca23efbab72363b9ca866fa5d263",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "9cc109a0559c5675370c734c4d817c335342e5a91f72c973563c3a3e7a93b325",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "a8796b7592fe69d524129d2239a83d2b2da62821bdb19354b61bfb74f42a87c7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-per-intercessionem",
+      "text_sha256": "4ecf0d33af44d6b53265b2fb818646cd69e22e7837b9bda76d94211ebbf2a762",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-incensum-istud",
+      "text_sha256": "c8d2c6e2689f93206af56890df3043e564d47adf6659a20ffcce8d2a5eed05a1",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-psalmus-dirigatur",
+      "text_sha256": "df7566de95a52db654192fed4b3a79a1d9a016b6f4f3b08b77ea81d935827259",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.accendat-in-nobis",
+      "slot": "oratio-accendat-in-nobis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-accendat-in-nobis"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-accendat-in-nobis",
+      "text_sha256": "a14572359ba44ea6c07e0b6463a8e98b27dbefb2c9c932375b8f454a49426164",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "ff8b5b890653dff7b40eb6c41f30cbb8eeb89fc5ab0661d57d35f52167aa5a4c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "89c996c93c5563ebcca98d1a2a1d33f41d0e286c5b486ce6629e292a466ab1d3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-orate-fratres",
+      "text_sha256": "ae83358d7c081592782a1925216f547d9071a92e89a73cb7545a1eaa8040cad4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "slot": "suscipiat-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-offertorium-suscipiat-dominus",
+      "text_sha256": "5eee1e4a81ecad22324582505600886805e8da161757f189f7d9c26d7437eedb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "a7417a06cee94e7137ab6d21044d5524dbb6ff37f4b2cbed70e73478f2b8436d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-praefatio-sanctus",
+      "text_sha256": "c3820a40b8fcdae80b2c0cd8304219f64ec49a40cca6c836161235abd7497bf7",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-te-igitur",
+      "text_sha256": "f5e9e1834b08183c3796da75a45204a39645adcce5060491625e0aa1d22651c9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-memento-vivorum",
+      "text_sha256": "8eeaff205637467e1b2ee32fd42a4ace9e7cdd646b9888d9f36602525ee1a977",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          8,
+          9
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-communicantes",
+      "text_sha256": "202d184aaeb15cf22d83d670b8ede1430b73769931e2d87b7b623ac17c189642",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-hanc-igitur",
+      "text_sha256": "0bd7054cc0a61fda9fd1649d6402b2a394f9f93d02fe3290f986805c0e49ab6a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-quam-oblationem",
+      "text_sha256": "6d45fdf7f6e06ab60d797b4092f67ab9caf25a3dd098edcd47ddd8316e5b4799",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-qui-pridie",
+      "text_sha256": "7d512cf68c1e12e8542cd3b8c36286d4b450c9664831a69ca36f4036e8fd5e51",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-simili-modo",
+      "text_sha256": "4a54b7595c1434a077bb57dcaaa49a31dc871a4538b0c4bfcecfc8a2b0684c97",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-unde-et-memores",
+      "text_sha256": "10e59db5ddc1810339f1930ad31acc46da3985070df8b2e8adaab95fd603a1e0",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-supra-quae",
+      "text_sha256": "01cb7ce30276f4411ec997186f266b8d1d14302abed642c2723172d26400b02e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-supplices",
+      "text_sha256": "86170984a3e6920cbef09d38c4cb2fa3814bd0e862cc3eb278f343680b185674",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-memento-defunctorum",
+      "text_sha256": "f6baa48371cfa2fc7cb313a46bb7d324388c7349cd3107800eea567fcddd8993",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-nobis-quoque",
+      "text_sha256": "83af4abc66e0685c55237d65e5e436d8ce216698d0974cf4b00e9552398f7bed",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-per-quem",
+      "text_sha256": "5c19d813e805679c6874b1c0576540c473704082c7bba5c5a11b64d751d44c5f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-per-ipsum",
+      "text_sha256": "391862f87c6cad0e4d0f7611ba51671058616b9c98d1f1fbe742dc156f99554d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-canon-concluding-response",
+      "text_sha256": "7205ab43fab8a8f0fadc5364cb9bf9313e9839611f475b99fa831b8f9c5d5a92",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-sollemnis",
+      "slot": "rubrica-cantus-sollemnis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-sollemnis"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-rubrica-cantus-sollemnis",
+      "text_sha256": "16cb8092295e3d8e6878b3b9b7584223cb23add922faef504fe78e677f2c640f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f8e62a5fa335a4204042b019f602e0672708c95d61b17adafd14d4deffb88af3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-pater-noster",
+      "text_sha256": "4f96d846adb984c35a49311faf270abdf5c6334e1ff492be732438050f75f745",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "8007398329816cf17fc5a0f25e5b96dc49aa05f22e9b0b6b174d967c2b41d18c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-libera-nos",
+      "text_sha256": "68dacf3930d870e417e911cf964c0f17476e367cb5cd036bda6d08a9a62cf29c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-pax-domini",
+      "text_sha256": "49ab99d2ea263fcc5f9af1de005ededa158b52e0e59424469f1be5206f2a1747",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-haec-commixtio",
+      "text_sha256": "12db4949195c7db853d230b2ba4bcb4a48814f8bda5fe069a0df5cb6aca5a205",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-agnus-dei",
+      "text_sha256": "51415252970cdc08ae003b8502da658cd9573054855b3fd5287a11bb281f4ab3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "36cf1fcc90a046d9fcfaa44f5e6b470e93d96ac7c53cc685af92536fed386604",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-pax-tecum",
+      "text_sha256": "c21b1fd0ad63ba057b0b4586272deee68dd6800c3b9476a8d4962ea4d72d7d92",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "6cebc51b208243a2d32618f9f7b4f4d1fe4c73c1962eeffd5c33cd17975c70ff",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "29f43640b63876b8b95e14788bee079469f5415db6b5472497a653cfa1097dec",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-panem-caelestem",
+      "text_sha256": "4f9ec97076131378a888e23f6691e3f59164d4775fdca973d2fb16b58f641796",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "5deb30888c20a2900b795c52189f041aa0a821fe8990b23263caa10e0113712e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-corpus-domini",
+      "text_sha256": "5c07a1b95ffd2c353d8d101bd4899b532d07f7f8fa2258b4c5fbbfb64954d619",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-quid-retribuam",
+      "text_sha256": "6c968b6c413eb7ba5a42589cb8c68ea3e983ee16b6fad14a2849978a9896d3be",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-sanguis-domini",
+      "text_sha256": "1f3c101bdc592a5ded71a78568136a33c6e23a75135efd8b2347dd0a80e4ad53",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "42618d9f9ea00ac312ed012d5a9134ec18e35c9f114802f8441996a2de827f7f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "1410ccbb78dc95d993a3847969a4c2ba26405c9e4577186c0bfdfce280d48408",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1474-lippe-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "2999dd38004f3eab3fd751ba1ba08ce784ae534d021232cdf8b97e6116d17e58",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.milan-1474-lippe-1899.ordo-facsimile-26eee597",
+      "verified_against_artifact_sha256": "26eee597a903cecb39bbf88323a5285c3935d2e49cb192eceb5060532363bc84"
+    }
+  ]
+}
