@@ -63,7 +63,9 @@ check('s-polycarpi-episcopi-martyris', '2035-01-26', 'tract', true);
 const palm = structure.masses.find(mass => mass.key === 'palm-sunday');
 const blessing = structure.masses.find(mass => mass.key === palm.preceding_service.mass);
 assert.equal(blessing.ordinary_frame.applicability, 'none');
-assert.deepEqual(blessing.propers.map(row => row.name), ['Lesson', 'Gospel']);
+assert.deepEqual(blessing.propers.filter(row => row.source === 'scripture').map(row => row.name), ['Lesson', 'Gospel']);
+assert.equal(blessing.propers[0].name, 'Antiphon');
+assert.equal(blessing.propers.at(-1).name, 'Responsory at the Entry');
 for (let year = 2027; year <= 2036; year += 1) {
   const days = Object.values(data('calendar/' + calendar + '/' + year + '.json').days);
   assert.equal(days.filter(rows => rows.some(row => row.key === palm.key)).length, 1);

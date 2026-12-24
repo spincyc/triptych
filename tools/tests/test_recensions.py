@@ -832,17 +832,23 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(seasonal[at:at + 3], ["palm-sunday", "blessing-of-palms", "holy-monday"])
         self.assertEqual(seasonal.count("blessing-of-palms"), 1)
 
-    def test_holy_week_departures_separate_partial_rites_from_the_absent_chrism_mass(self):
+    def test_holy_week_departures_separate_whole_and_partial_rites_from_the_absent_chrism_mass(self):
         """Structural departures never manufacture an appointed Proper slot."""
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
         holy_week = {
             "palm-sunday", "blessing-of-palms", "chrism-mass",
             "mass-of-the-lords-supper", "good-friday", "easter-vigil",
         }
+        whole = {"palm-sunday", "blessing-of-palms", "good-friday"}
         for _, _, mass in _calendars.departures_of(document):
             if mass.get("key") not in holy_week:
                 continue
             absent = mass["key"] == "chrism-mass"
+            if mass["key"] in whole:
+                self.assertNotIn("text_status", mass)
+                self.assertTrue(all(p["verses"] if p["source"] == "scripture" else p["text"].strip()
+                                    for p in mass["propers"]), mass["key"])
+                continue
             if absent:
                 self.assertNotIn("propers", mass)
             else:
@@ -869,7 +875,10 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-palms", "main"))
         self.assertIn("275-282", relation["basis"])
         service = masses[relation["mass"]]
-        self.assertEqual([r["verses"][0]["book"] for r in service["propers"]], ["Exodus", "Matthew"])
+        self.assertEqual([r["verses"][0]["book"] for r in service["propers"] if r["source"] == "scripture"],
+                         ["Exodus", "Matthew"])
+        names = [r["name"] for r in service["propers"]]
+        self.assertEqual((names[0], names[-1]), ("Antiphon", "Responsory at the Entry"))
         self.assertFalse(service.get("date"))
         for change in ({"mass": "palm-sunday"}, {"mass": "holy-monday"}, {"form_id": "day"}):
             bad = dict(masses, **{"palm-sunday": dict(masses["palm-sunday"],

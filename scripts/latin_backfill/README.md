@@ -140,4 +140,6 @@ And the rights position they rest on is
 Where the 1962 book has another rite, `roman-pre-1955` states the older Latin in
 its own `propers.yaml`. This script writes the records for those texts: the 1922
 transcription, the page passages of both printings, the provenance rows and any
-English. It refuses a text whose words differ between the calendar and 1922.
+English, from Lefebvre 1925 or Lasance 1946. It refuses a text whose words differ
+between the calendar and 1922. A place that gets its own English here no longer
+takes the 1962 English.

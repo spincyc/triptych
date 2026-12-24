@@ -355,7 +355,8 @@ async function testPrecedingPalmService(cdp, base) {
     assert.equal(url.searchParams.get('data'), DATA);
     assert.deepEqual([fields.get('missal'), fields.get('type'), fields.get('mass'), fields.get('mode')],
       ['roman-pre-1955', 'seasonal', service, mode], 'the reader keeps the mode');
-    assert.deepEqual(destination.readings, ['proper/roman-pre-1955/blessing-of-palms/001', 'proper/roman-pre-1955/blessing-of-palms/002']);
+    assert.deepEqual(destination.readings, Array.from({length: 27},
+      (_, index) => 'proper/roman-pre-1955/blessing-of-palms/' + String(index + 1).padStart(3, '0')));
     await evaluate(cdp, 'history.back(); true');
     await waitFor(cdp, `location.href === ${JSON.stringify(host.href)} && window.dayReaderDebug?.ready &&
       document.querySelectorAll('${control}').length === 1`, 'return to Palm Sunday Mass');

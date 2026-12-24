@@ -33,7 +33,6 @@ ORDINARY_FRAME_APPLICABILITY = {"full", "none", "unavailable"}
 PRE_1955_EXCEPTIONAL_ORDINARY_FRAMES = {
     "blessing-of-palms": "none",
     "good-friday": "none",
-    "palm-sunday": "unavailable",
     "easter-vigil": "unavailable",
 }
 PRE_1955_GENERATED_NONFULL_ORDINARY_FRAMES = {
@@ -76,6 +75,8 @@ HOLY_WEEK_READINGS = {
         )
     ] + ["Epistle", "Gospel"],
 }
+# These services are stated whole, with their chants and prayers.
+HOLY_WEEK_WHOLE = {"palm-sunday", "blessing-of-palms", "good-friday"}
 PRE_1955_WITNESS_GAP = (
     "artifact.catholic-church.missale-romanum.vatican-typica-1920."
     "missale-romanum-1920-text-aa646196"
@@ -268,15 +269,22 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
         for key, roles in HOLY_WEEK_READINGS.items():
             with self.subTest(mass=key):
                 mass = effective[key]
+                readings = [proper for proper in mass["propers"] if proper["source"] == "scripture"]
+                self.assertEqual([proper["name"] for proper in readings], roles)
+                self.assertTrue(all(proper["verses"] for proper in readings))
+                if key in HOLY_WEEK_WHOLE:
+                    self.assertNotIn("text_status", source[key])
+                    self.assertTrue(all(proper["text"].strip() for proper in mass["propers"]
+                                        if proper not in readings))
+                    continue
                 self.assertEqual(source[key]["text_status"], {
                     "state": "partial", "scope": "missal-formulary",
                     "reasons": [{"kind": "witness-gap", "source_id": PRE_1955_WITNESS_GAP}],
                 })
-                self.assertEqual([proper["name"] for proper in mass["propers"]], roles)
-                self.assertTrue(all(proper["source"] == "scripture" and proper["verses"]
-                                    for proper in mass["propers"]))
+                self.assertEqual(mass["propers"], readings)
                 self.assertIn(mass["ordinary_frame"]["applicability"], {"none", "unavailable"})
-        passion = effective["palm-sunday"]["propers"][-1]["verses"][0]
+        passion = next(proper for proper in effective["palm-sunday"]["propers"]
+                       if proper["name"] == "Passion according to Matthew")["verses"][0]
         self.assertEqual(passion["ranges"], [
             {"begin": {"chapter": 26, "verse": 1, "part": "b"},
              "end": {"chapter": 27, "verse": 66}}

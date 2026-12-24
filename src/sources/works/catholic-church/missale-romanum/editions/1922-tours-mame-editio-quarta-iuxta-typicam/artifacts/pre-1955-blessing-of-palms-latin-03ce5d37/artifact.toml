@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-blessing-of-palms-latin-03ce5d37"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics. V. stands for the versicle sign and R. for the response sign. A misprint is kept."
+retrieved = "2026-12-23"
+notes = "One agent read every text in full on the page images of both printings. No second reading is recorded here."
+sha256 = "03ce5d37ccb4ed9b70b2cb2ec02430268366d47a2a2892b3e865a1e5fb29cb08"
+byte_size = 10063
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/pre-1955-blessing-of-palms-latin-03ce5d37/text.tsv"
+encoding = "utf-8"
+indexable = true

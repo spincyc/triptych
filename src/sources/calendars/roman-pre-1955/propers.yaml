@@ -1463,8 +1463,9 @@ recension_coverage:
         Apparition of Michael and Pope Mark. All of these were read on the page
         images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
-        The Mass of Palm Sunday is stated whole, read on the page images of both
-        printings. Four other Holy Week rites carry the Scripture readings
+        The blessing of palms, the Mass of Palm Sunday and the service of Good
+        Friday are stated whole, read on the page images of both printings.
+        Holy Thursday and Holy Saturday carry the Scripture readings
         appointed in the Bonn printing. Their remaining Missal text and
         ceremonial keep a partial status.
     commons:
@@ -2888,9 +2889,9 @@ sections:
         applicability: none
         basis: >-
           This is the blessing and distribution of palms which precedes the
-          Mass, not a Mass formulary to be seated in the Ordo Missae. Its
-          fourteen units, including its own Preface and Sanctus, are recorded
-          from the 1862 witness and the later composite's 1951-1954 body at
+          Mass, not a Mass formulary to be seated in the Ordo Missae. It has its
+          own Preface and Sanctus. Its units are also recorded from the 1862
+          witness and the later composite's 1951-1954 body at
           roman-holy-week-acts-v1.toml under `palmis.benedictio.*` and
           `palmis.distributio.*`.
       departure: added
@@ -2904,8 +2905,42 @@ sections:
         palmis.distributio.*, each attested by pustet-1862 and
         missale-romanum-later-composite-pre-1955-body with loci]. Among them are a Lectio from Exodus, a
         Graduale, a full Preface and Sanctus, and six orations; the 1962 blessing
-        runs from the antiphon straight to a single blessing prayer.
+        runs from the antiphon straight to a single blessing prayer. The whole
+        service stands here in its printed order, with its procession, from Bonn
+        PDF 275–282 and Tours 1922, PDF 281–289.
       propers:
+      - name: Antiphon
+        incipit: Hosanna filio David
+        source: mixed
+        consultation_page: 275
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 21, verse: 9}
+            end: {chapter: 21, verse: 9}
+          ref: Matthew 21:9
+        notes: >-
+          The choir sings this first. The branches lie before the altar, or at its
+          Epistle side.
+        text: |
+          Hosanna filio David: benedictus, qui venit in nomine Domini. O Rex Israel:
+          Hosanna in excelsis.
+      - name: Collect
+        incipit: Deus, quem diligere et amare
+        source: composed
+        consultation_page: 275
+        notes: >-
+          The priest says this at the Epistle side, without turning to the people.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Deus, quem diligere et amare justitia est, ineffabilis gratiae tuae in nobis dona multiplica: et qui fecisti nos in morte Filii tui sperare quae credimus; fac nos eodem resurgente pervenire quo tendimus: Qui tecum.
+        text_structure:
+          text_sha256: f553656b6a90a2d0f51a804163927e78f25e4e3be3899dcdfae74b88fcb603bf
+          checked: Tours 1922 PDF p. 281 and Bonn PDF p. 275, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Deus, quem"}
       - name: Lesson
         source: scripture
         verses:
@@ -2915,8 +2950,56 @@ sections:
             end: {chapter: 16, verse: 7, part: a}
           ref: Exodus 15:27-16:7a
         notes: >-
-          Bonn conformed missal, PDF 275. Before the blessing prayers. The reading ends with
-          the promise that Israel will see the glory of the Lord in the morning.
+          Bonn conformed missal, PDF 275. Before the blessing prayers. The reading ends
+          with the promise that Israel will see the glory of the Lord in the morning.
+      - name: Responsory
+        incipit: Collegerunt pontifices
+        source: mixed
+        consultation_page: 275
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 11, verse: 47}
+            end: {chapter: 11, verse: 50}
+          - begin: {chapter: 11, verse: 53}
+            end: {chapter: 11, verse: 53}
+          ref: John 11:47-50, 53
+        notes: >-
+          Sung in the place of a Gradual.
+        text: |-
+          ℟. Collegerunt pontifices et pharisaei concilium, et dixerunt: Quid facimus, quia hic homo multa signa facit? Si dimittimus eum sic, omnes credent in eum: * Et venient Romani, et tollent nostrum locum et gentem.
+
+          ℣. Unus autem ex illis, Caiphas nomine, cum esset pontifex anni illius, prophetavit dicens: Expedit vobis, ut unus moriatur homo pro populo, et non tota gens pereat. Ab illo ergo die cogitaverunt interficere eum, dicentes. Et venient.
+        text_structure:
+          text_sha256: 5a939d64032e8cdc009347fcd5307b8f909cc2088cbf7bd0f96e27d2c8073591
+          checked: Tours 1922 PDF p. 282 and Bonn PDF p. 275-276, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℟. Collegerunt pontifices"}
+          - {offset: 213, opens: "℣. Unus autem"}
+      - name: Alternative Responsory
+        incipit: In monte Oliveti
+        source: mixed
+        consultation_page: 276
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 26, verse: 39}
+            end: {chapter: 26, verse: 39}
+          - begin: {chapter: 26, verse: 41}
+            end: {chapter: 26, verse: 41}
+          ref: Matthew 26:39, 41
+        notes: >-
+          May be sung instead of Collegerunt.
+        text: |-
+          ℟. In monte Oliveti oravit ad Patrem: Pater, si fieri potest, transeat a me calix iste. * Spiritus quidem promptus est, caro autem infirma: fiat voluntas tua.
+
+          ℣. Vigilate et orate, ut non intretis in tentationem. Spiritus quidem.
+        text_structure:
+          text_sha256: 33cbf3bf1dcf74f8c9bbe7f3cc9b6f44f3f076ae1873abd3bed6e722bb847d55
+          checked: Tours 1922 PDF p. 282 and Bonn PDF p. 276, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℟. In monte"}
+          - {offset: 160, opens: "℣. Vigilate et"}
       - name: Gospel
         source: scripture
         verses:
@@ -2926,14 +3009,303 @@ sections:
             end: {chapter: 21, verse: 9}
           ref: Matthew 21:1-9
         notes: >-
-          Bonn conformed missal, PDF 276–277. The entry into Jerusalem is read before the
-          blessing prayers.
-      text_status:
-        state: partial
-        scope: missal-formulary
-        reasons:
-        - kind: witness-gap
-          source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
+          Bonn conformed missal, PDF 276–277. The entry into Jerusalem is read before
+          the blessing prayers.
+      - name: First Blessing Prayer
+        incipit: Auge fidem in te sperantium
+        source: composed
+        consultation_page: 276
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Auge fidem in te sperantium, Deus, et supplicum preces clementer exaudi: veniat super nos multiplex misericordia tua: bene ✠ dicantur et hi palmites palmarum seu olivarum: et sicut in figura Ecclesiae multiplicasti Noe egredientem de arca, et Moysen exeuntem de Aegypto cum filiis Israel: ita nos, portantes palmas et ramos olivarum, bonis actibus occurramus obviam Christo: et per ipsum in gaudium introeamus aeternum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus.
+        text_structure:
+          text_sha256: 28f1fa817484958ab3d2d9465831df2cc3ed98b788816616ce0b93a50d901a54
+          checked: Tours 1922 PDF p. 283 and Bonn PDF p. 276-277, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Auge fidem"}
+      - name: Preface
+        incipit: Vere dignum et justum est
+        source: composed
+        consultation_page: 277
+        notes: >-
+          Sung in the ferial tone, with its notes in the book. The first line ends the
+          prayer before it.
+        text: |-
+          Per omnia saecula saeculorum. ℟. Amen. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo. ℣. Sursum corda. ℟. Habemus ad Dominum. ℣. Gratias agamus Domino Deo nostro. ℟. Dignum et justum est.
+
+          Vere dignum et justum est, aequum et salutare, nos tibi semper et ubique gratias agere: Domine sancte, Pater omnipotens, aeterne Deus: Qui gloriaris in consilio sanctorum tuorum. Tibi enim serviunt creaturae tuae: quia te solum auctorem et Deum cognoscunt, et omnis factura tua te collaudat, et benedicunt te sancti tui. Quia illud magnum Unigeniti tui nomen coram regibus et potestatibus hujus saeculi libera voce confitentur. Cui assistunt Angeli et Archangeli, Throni et Dominationes: cumque omni militia caelestis exercitus hymnum gloriae tuae concinunt, sine fine dicentes.
+        text_structure:
+          text_sha256: eeefd83eaff08267cef4c272d882bc04c4c55b75f51d0debed8f342b051a981f
+          checked: Tours 1922 PDF p. 283-285 and Bonn PDF p. 277-278, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Per omnia saecula"}
+          - {offset: 186, opens: "Vere dignum et"}
+      - name: Sanctus
+        incipit: Sanctus, Sanctus, Sanctus
+        source: composed
+        consultation_page: 278
+        notes: >-
+          The choir sings it.
+        text: |
+          Sanctus, Sanctus, Sanctus Dominus, Deus Sabaoth. Pleni sunt caeli et terra
+          gloria tua. Hosanna in excelsis. Benedictus, qui venit in nomine Domini.
+          Hosanna in excelsis.
+      - name: Second Blessing Prayer
+        incipit: Petimus, Domine sancte
+        source: composed
+        consultation_page: 278
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Petimus, Domine sancte, Pater omnipotens, aeterne Deus: ut hanc creaturam olivae, quam ex ligni materia prodire jussisti, quamque columba rediens ad arcam proprio pertulit ore, bene ✠ dicere et sancti ✠ ficare digneris: ut, quicumque ex ea receperint, accipiant sibi protectionem animae et corporis: fiatque, Domine, nostrae salutis remedium tuae gratiae sacramentum. Per Dominum nostrum.
+        text_structure:
+          text_sha256: 5934f4116c32480c6dd73670c08ef4b59074d47cab88f19da9378e4c1267f1bb
+          checked: Tours 1922 PDF p. 285-286 and Bonn PDF p. 278-279, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Petimus, Domine"}
+      - name: Third Blessing Prayer
+        incipit: Deus, qui dispersa congregas
+        source: composed
+        consultation_page: 279
+        text: |
+          Oremus. Deus, qui dispersa congregas, et congregata conservas: qui populis,
+          obviam Jesu ramos portantibus, benedixisti: bene ✠ dic etiam hos ramos palmae
+          et olivae, quos tui famuli ad honorem nominis tui fideliter suscipiunt; ut, in
+          quemcumque locum introducti fuerint, tuam benedictionem habitatores loci
+          illius consequantur: et, omni adversitate effugata, dextera tua protegat, quos
+          redemit Jesus Christus, Filius tuus, Dominus noster: Qui tecum.
+      - name: Fourth Blessing Prayer
+        incipit: Deus, qui miro dispositionis ordine
+        source: composed
+        consultation_page: 279
+        text: |
+          Oremus. Deus, qui miro dispositionis ordine, ex rebus etiam insensibilibus,
+          dispensationem nostrae salutis ostendere voluisti: da, quaesumus; ut devota
+          tuorum corda fidelium salubriter intellegant, quid mystice designet in facto,
+          quod hodie, caelesti lumine afflata, Redemptori obviam procedens, palmarum
+          atque olivarum ramos vestigiis ejus turba substravit. Palmarum igitur rami de
+          mortis principe triumphos exspectant; surculi vero olivarum spiritualem
+          unctionem advenisse quodammodo clamant. Intellexit enim jam tunc illa hominum
+          beata multitudo praefigurari: quia Redemptor noster, humanis condolens
+          miseriis, pro totius mundi vita cum mortis principe esset pugnaturus ac
+          moriendo triumphaturus. Et ideo talia obsequens administravit, quae in illo et
+          triumphos victoriae et misericordiae pinguedinem declararent. Quod nos quoque
+          plena fide, et factum et significatum retinentes, te, Domine sancte, Pater
+          omnipotens, aeterne Deus, per eundem Dominum nostrum Jesum Christum
+          suppliciter exoramus: ut in ipso atque per ipsum, cujus nos membra fieri
+          voluisti, de mortis imperio victoriam reportantes, ipsius gloriosae
+          resurrectionis participes esse mereamur: Qui tecum.
+      - name: Fifth Blessing Prayer
+        incipit: Deus, qui, per olivae ramum
+        source: composed
+        consultation_page: 279
+        text: |
+          Oremus. Deus, qui, per olivae ramum, pacem terris columbam nuntiare jussisti:
+          praesta, quaesumus; ut hos olivae ceterarumque arborum ramos caelesti bene ✠
+          dictione sanctifices: ut cuncto populo tuo proficiant ad salutem. Per
+          Christum, Dominum nostrum. ℟. Amen.
+      - name: Sixth Blessing Prayer
+        incipit: Benedic, quaesumus, Domine, hos palmarum
+        source: composed
+        consultation_page: 279
+        text: |
+          Oremus. Bene ✠ dic, quaesumus, Domine, hos palmarum seu olivarum ramos: et
+          praesta; ut, quod populus tuus in tui venerationem hodierna die corporaliter
+          agit, hoc spiritualiter summa devotione perficiat, de hoste victoriam
+          reportando et opus misericordiae summopere diligendo. Per Dominum.
+      - name: Prayer after the Sprinkling
+        incipit: Deus, qui Filium tuum Jesum Christum
+        source: composed
+        consultation_page: 280
+        notes: >-
+          The priest has sprinkled the branches three times with holy water, saying the
+          antiphon Asperges me without its psalm, and has incensed them three times.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Deus, qui Filium tuum Jesum Christum, Dominum nostrum, pro salute nostra in hunc mundum misisti, ut se humiliaret ad nos et nos revocaret ad te: cui etiam, dum Jerusalem veniret, ut adimpleret Scripturas, credentium populorum turba, fidelissima devotione, vestimenta sua cum ramis palmarum in via sternebant: praesta, quaesumus; ut illi fidei viam praeparemus, de qua, remoto lapide offensionis et petra scandali, frondeant apud te opera nostra justitiae ramis: ut ejus vestigia sequi mereamur: Qui tecum.
+        text_structure:
+          text_sha256: a63b1dfd9247b56ec5fb65f399865d8419d615a0873955e05f1b95167d0e2bb6
+          checked: Tours 1922 PDF p. 287 and Bonn PDF p. 280, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Deus, qui"}
+      - name: First Antiphon at the Distribution
+        incipit: Pueri Hebraeorum, portantes
+        source: mixed
+        consultation_page: 280
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 12, verse: 13}
+            end: {chapter: 12, verse: 13}
+          ref: John 12:13
+        notes: >-
+          The choir sings this and the next antiphon while the branches are given out,
+          and repeats them until all have received.
+        text: |
+          Pueri Hebraeorum, portantes ramos olivarum, obviaverunt Domino, clamantes et
+          dicentes: Hosanna in excelsis.
+      - name: Second Antiphon at the Distribution
+        incipit: Pueri Hebraeorum vestimenta
+        source: mixed
+        consultation_page: 280
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 21, verse: 8}
+            end: {chapter: 21, verse: 9}
+          ref: Matthew 21:8-9
+        text: |
+          Pueri Hebraeorum vestimenta prosternebant in via et clamabant, dicentes:
+          Hosanna filio David: benedictus, qui venit in nomine Domini.
+      - name: Prayer after the Distribution
+        incipit: Omnipotens sempiterne Deus, qui Dominum
+        source: composed
+        consultation_page: 280
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Omnipotens sempiterne Deus, qui Dominum nostrum Jesum Christum super pullum asinae sedere fecisti, et turbas populorum vestimenta vel ramos arborum in via sternere et Hosanna decantare in laudem ipsius docuisti: da, quaesumus; ut illorum innocentiam imitari possimus, et eorum meritum consequi mereamur. Per eundem Christum, Dominum nostrum. ℟. Amen.
+        text_structure:
+          text_sha256: 224b0d9ea4bc907fd16487e4c68e0ea02807b3d898700ee3c034daa5e16f8fee
+          checked: Tours 1922 PDF p. 287-288 and Bonn PDF p. 280, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Omnipotens sempiterne"}
+      - name: Dismissal for the Procession
+        incipit: Procedamus in pace
+        source: composed
+        consultation_page: 280
+        notes: >-
+          The deacon turns to the people and sings this; the choir answers. The
+          procession then sets out behind the incense and the Cross, all with branches
+          in their hands.
+        text: |
+          Procedamus in pace. ℟. In nomine Christi. Amen.
+      - name: First Processional Antiphon
+        incipit: Cum appropinquaret Dominus
+        source: mixed
+        consultation_page: 281
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 21, verse: 1}
+            end: {chapter: 21, verse: 3}
+          - begin: {chapter: 21, verse: 7}
+            end: {chapter: 21, verse: 9}
+          ref: Matthew 21:1-3, 7-9
+        notes: >-
+          All or some of the six antiphons are sung, as long as the procession lasts.
+        text: |
+          Cum appropinquaret Dominus Jerosolymam, misit duos ex discipulis suis, dicens:
+          Ite in castellum, quod contra vos est: et invenietis pullum asinae alligatum,
+          super quem nullus hominum sedit: solvite et adducite mihi. Si quis vos
+          interrogaverit, dicite: Opus Domino est. Solventes adduxerunt ad Jesum: et
+          imposuerunt illi vestimenta sua, et sedit super eum: alii expandebant
+          vestimenta sua in via: alii ramos de arboribus sternebant: et qui sequebantur,
+          clamabant: Hosanna, benedictus, qui venit in nomine Domini: benedictum regnum
+          patris nostri David: Hosanna in excelsis: miserere nobis, fili David.
+      - name: Second Processional Antiphon
+        incipit: Cum audisset populus
+        source: mixed
+        consultation_page: 281
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 12, verse: 12}
+            end: {chapter: 12, verse: 13}
+          ref: John 12:12-13
+        text: |
+          Cum audisset populus, quia Jesus venit Jerosolymam, acceperunt ramos palmarum:
+          et exierunt ei obviam, et clamabant pueri, dicentes: Hic est, qui venturus est
+          in salutem populi. Hic est salus nostra et redemptio Israel. Quantus est iste,
+          cui Throni et Dominationes occurrunt! Noli timere, filia Sion: ecce, Rex tuus
+          venit tibi, sedens super pullum asinae, sicut scriptum est, Salve, Rex,
+          fabricator mundi, qui venisti redimere nos.
+      - name: Third Processional Antiphon
+        incipit: Ante sex dies sollemnis Paschae
+        source: composed
+        consultation_page: 281
+        text: |
+          Ante sex dies sollemnis Paschae, quando venit Dominus in civitatem Jerusalem,
+          occurrerunt ei pueri: et in manibus portabant ramos palmarum, et clamabant
+          voce magna, dicentes: Hosanna in excelsis: benedictus, qui venisti in
+          multitudine misericordiae tuae: Hosanna in excelsis.
+      - name: Fourth Processional Antiphon
+        incipit: Occurrunt turbae cum floribus
+        source: composed
+        consultation_page: 281
+        text: |
+          Occurrunt turbae cum floribus et palmis Redemptori obviam: et victori
+          triumphanti digna dant obsequia: Filium Dei ore gentes praedicant: et in
+          laudem Christi voces tonant per nubila: Hosanna in excelsis.
+      - name: Fifth Processional Antiphon
+        incipit: Cum Angelis et pueris
+        source: composed
+        consultation_page: 281
+        text: |
+          Cum Angelis et pueris fideles inveniamur, triumphatori mortis clamantes:
+          Hosanna in excelsis.
+      - name: Sixth Processional Antiphon
+        incipit: Turba multa
+        source: composed
+        consultation_page: 281
+        text: |
+          Turba multa, quae convenerat ad diem festum, clamabat Domino: Benedictus, qui
+          venit in nomine Domini: Hosanna in excelsis.
+      - name: Hymn at the Church Door
+        incipit: Gloria, laus et honor
+        source: composed
+        consultation_page: 281
+        notes: >-
+          When the procession comes back, two or four singers go into the church and
+          shut the door. They sing the first two verses, and the priest and the others
+          repeat them outside. Those within then sing all or some of the other verses,
+          and those outside answer Gloria, laus after each pair.
+        text: |-
+          Gloria, laus et honor tibi sit, Rex Christe, Redemptor: Cui puerile decus prompsit Hosanna pium. ℟. Gloria, laus.
+
+          Israel es tu Rex, Davidis et inclita proles: Nomine qui in Domini, Rex benedicte, venis. ℟. Gloria, laus.
+
+          Coetus in excelsis te laudat caelicus omnis, Et mortalis homo, et cuncta creata simul. ℟. Gloria, laus.
+
+          Plebs Hebraea tibi cum palmis obvia venit: Cum prece, voto, hymnis, adsumus ecce tibi. ℟. Gloria, laus.
+
+          Hi tibi passuro solvebant munia laudis: Nos tibi regnanti pangimus ecce melos. ℟. Gloria, laus.
+
+          Hi placuere tibi, placeat devotio nostra: Rex bone, Rex clemens, cui bona cuncta placent. ℟. Gloria, laus.
+        text_structure:
+          text_sha256: 38432c8ebf96bcb7222146a0d7601344a2fe93b74946326f264103fd6e6e38d6
+          checked: Tours 1922 PDF p. 289 and Bonn PDF p. 281-282, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Gloria, laus et"}
+          - {offset: 115, opens: "Israel es tu"}
+          - {offset: 222, opens: "Coetus in excelsis"}
+          - {offset: 327, opens: "Plebs Hebraea tibi"}
+          - {offset: 432, opens: "Hi tibi passuro"}
+          - {offset: 529, opens: "Hi placuere tibi,"}
+      - name: Responsory at the Entry
+        incipit: Ingrediente Domino
+        source: composed
+        consultation_page: 282
+        notes: >-
+          The door is struck with the foot of the Cross and opened at once, and the
+          procession goes in. Bonn has the subdeacon strike it, Tours the deacon. The
+          Gloria Patri is not said. The Mass follows.
+        text: |-
+          ℟. Ingrediente Domino in sanctam civitatem, Hebraeorum pueri resurrectionem vitae pronuntiantes, * Cum ramis palmarum: Hosanna, clamabant, in excelsis.
+
+          ℣. Cum audisset populus, quod Jesus veniret Jerosolymam, exierunt obviam ei. Cum ramis.
+        text_structure:
+          text_sha256: 34b61100a805a6f83495ec334b5de9792cff2d0702868578bc4781f4544a1d0e
+          checked: Tours 1922 PDF p. 289 and Bonn PDF p. 282, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℟. Ingrediente Domino"}
+          - {offset: 153, opens: "℣. Cum audisset"}
 
     - key: chrism-mass
       name: Missa Chrismatis
