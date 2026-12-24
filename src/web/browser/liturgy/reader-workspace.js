@@ -1118,6 +1118,7 @@
       const orations = snap.state.languages && snap.state.languages.orations || 'la';
 
       const missals = entrance === 'day' && doc.getElementById('reader-missal');
+      const editionId = snap.state.edition && snap.state.edition.id;
       const heading = doc.createElement('h3');
       heading.className = 'ws-pop-title';
       heading.textContent = 'Missal';
