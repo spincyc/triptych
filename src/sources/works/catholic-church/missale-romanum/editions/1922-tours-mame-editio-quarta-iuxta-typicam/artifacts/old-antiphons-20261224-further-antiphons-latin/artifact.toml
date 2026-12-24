@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.old-antiphons-20261224-further-antiphons-latin"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin antiphons from a book first published before 1931 (1922), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed and ae and oe ligatures opened. Words, order, spelling and pointing are kept as printed, with the asterisk and the versicle signs. Headings, notation and references are left out."
+retrieved = "2026-12-24"
+notes = "One row for each piece, with as much of it as the use needs. Each row has its own passage record."
+sha256 = "420999fb24e6f1b7d972ff59b6c0b85f1399bdefffe979efd1730aea9df0c514"
+byte_size = 192
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/old-antiphons-20261224-further-antiphons-latin/text.tsv"
+encoding = "utf-8"
+indexable = true
