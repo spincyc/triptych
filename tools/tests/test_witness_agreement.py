@@ -382,7 +382,7 @@ class PageImageProvenanceGate(unittest.TestCase):
                 row["proper"],
                 row["reason"]["kind"],
             )
-            for row in self.document["untranslated"]
+            for row in self.document.get("untranslated", [])
         }
         for proper in (
             "Collect (Altera oratio)",
@@ -753,7 +753,7 @@ class TheCorpusItself(unittest.TestCase):
             )
         unavailable = [
             row
-            for row in document["untranslated"]
+            for row in document.get("untranslated", [])
             if row.get("reason") == {"kind": "no-exemplar"}
             and EDITION in row.get("note", "")
         ]

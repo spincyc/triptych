@@ -14,6 +14,8 @@ calendar = "roman-1962"
 target = "src/sources/calendars/roman-1962/propers.yaml"
 recorded_on = "2026-08-02"
 merge = """
+Dated 2026-12-24: every text of this calendar now has English. The last 135 gaps are filled. Lefebvre (1925) prints 43 of them, which earlier notes denied; those are entered from its page images. The other 92 are study translations by Triptych: 47 follow the English of Lasance or Lefebvre for a prayer that differs only in number, in the persons named, in the ending or in a like detail, and say so; 45 are new. An AI agent made them and a second AI agent read every one against the Latin; no person has reviewed them. workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json gives the finding and its settlement for each text, and the note of each gap that was replaced.
+
 Dated 2026-10-29: 141 independently reviewed original English study translations now render the actual held public-domain Latin, with exact source-body hashes, registered passage and publication-artifact bindings. They preserve each actual conclusion extent and any rubric-only cue, and do not claim approved or historical English. The earlier historical-witness refusals are preserved in workflows/reviews/missal-english-completion-2026-10-29/roman-1962/replaced-absences.json; remaining whole-body gaps retain their original dictionaries.
 
 Dated2026-10-26 closed eighteen-context source composition:17 own-source receiving owners and one separately approved one-semicolon Jan1 donor relation. Literal source English/cues and complete target proofs remain unchanged. This batch adds16 distinct physical historical prayer bodies,17 receiving source-verification records and18 recipient publication proofs. Two receiving associations reuse a historical body: the second Saturday form shares a newly recovered printed prayer, and Jan1 retains one already-admitted donor body. Global legacy source-body counters continue to count distinct source-verification IDs. No general conclusion, punctuation or donor rule is introduced.
@@ -75980,17 +75982,22 @@ publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.sain
 witness_note = "Lasance (1945, printing of 1946) leaves out in English “and iniquity hath lied to itself”, which its facing Latin has."
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Deliver me not over, O Lord, to the will of them that trouble me: for unjust witnesses have risen up against me, and iniquity hath lied to itself." }]
 
-[[untranslated]]
+[[entries]]
 mass = "immaculati-cordis-beatae-mariae-virginis"
 form_id = "main"
 proper = "Alleluia"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "5b34a218851640f54d2aeb93b6a0c5a39d73d560605495b407a0b817bd1158cd"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book prints this Alleluia only on the lettered insert page 1168a, which is outside the pages cleared for use. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "Alleluia, alleluia. ℣. My soul doth magnify the Lord: and my spirit hath rejoiced in God my Saviour. Alleluia."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
 
 [[entries]]
 mass = "s-agathae-virginis-martyris"
@@ -76012,101 +76019,142 @@ publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.sain
 witness_note = "The page ends the Offertory where the 1962 Missal ends it. Lasance (1945) prints a longer one."
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "After her shall virgins be brought to the King; her neighbours shall be brought to Thee." }]
 
-[[untranslated]]
+[[entries]]
 mass = "comm-ss-gervasii-protasii-martyrum"
 form_id = "main"
 proper = "Introit"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book does not print this Introit anywhere; its Introits with the psalm verse \"Benedixisti\" open with other words. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "b08f56cf4fd9507f81291ab50ee73172673c3534f834b697ff43a0ac34707e97"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "The Lord will speak peace unto His people: and unto His saints, and unto them that are converted to Him. Lord, Thou hast blessed Thy land: Thou hast turned away the captivity of Jacob. ℣. Glory be to the Father."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-irenaei-episcopi-martyris"
 form_id = "main"
 proper = "Introit"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The English psalm verse translates Psalm 119:7 (\"With them that hated peace\"), not the Latin verse \"Attendite, popule meus\" (Psalm 77:1). The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "2ccbab02c69848eb90817e7c400badc088554733a43810bf7ddb87c21cf3d349"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "The antiphon is the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1069-1070, in this Mass; the psalm verse is its English on printed p. 355, because the page of this Mass prints the English of another psalm."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "The law of truth was in his mouth, and iniquity was not found in his lips: he walked with Me in peace and in equity, and turned many away from iniquity. Attend, O My people, to My law: incline your ears to the words of My mouth. ℣. Glory be to the Father."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "s-antonii-mariae-zaccaria-confessoris"
 form_id = "main"
 proper = "Tract"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book does not print this Tract; the words stand only in an Epistle reading (printed page 1370), not as a chant. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "743772af44da47e3b9f7c74f6f35774cb6fe1aadc7a7acb2eea2fb6a94d681bd"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "He that glorieth, let him glory in the Lord: for not he who commendeth himself is approved: but he whom God commendeth. ℣. But God forbid that I should glory, save in the cross of our Lord Jesus Christ: by Whom the world is crucified to me, and I to the world. ℣. To me, to live is Christ, and to die is gain."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-pii-x-papae-confessoris"
 form_id = "main"
 proper = "Communion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The 1946 printing has no Mass of St. Pius X, who was canonized in 1954; it prints these words only inside a Gospel, not as a chant. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "4f1c6a466d2c7d7f4cdd1942304eb2cc8d7101ca4178357bfda9e6265c9fc43d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "My flesh is meat indeed, and My blood is drink indeed. He that eateth My flesh, and drinketh My blood, abideth in Me, and I in him."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-ioannis-leonardi-confessoris"
 form_id = "main"
 proper = "Gradual"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book prints this chant only on a lettered insert page (1230b to 1230e), which is outside the pages cleared for use. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "b30457279249a9610818797d35951e67c0d34acc092ee21cabb995227faa729a"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "My heart hath been inflamed, and my reins have been changed: the zeal of Thy house hath eaten me up. ℣. He hath made my mouth like a sharp sword: in the shadow of His hand He hath protected me, and hath made me as a chosen arrow."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-ioannis-leonardi-confessoris"
 form_id = "main"
 proper = "Alleluia"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book prints this chant only on a lettered insert page (1230b to 1230e), which is outside the pages cleared for use. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "0033e257dcdfea851289967b8d9078cfd1387e06103c867d4d02da9eeb2bbc44"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Alleluia, alleluia. ℣. I am become unto many as a wonder: but Thou art a strong helper. Alleluia."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-ioannis-leonardi-confessoris"
 form_id = "main"
 proper = "Offertory"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book prints this chant only on a lettered insert page (1230b to 1230e), which is outside the pages cleared for use. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "052c938b709e1c55c947e5b75b9de97451110e495e0381d350be916208136990"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "I am made a minister of Christ, according to the dispensation of God, which is given me, that I may fulfil the word of the Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "s-ioannis-leonardi-confessoris"
 form_id = "main"
 proper = "Communion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "5a2e102bd03dab8f5d3357a79a41ac5ed5910a8aa872c782cbcb8307a2af20b0"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sanctoral-8da6698b", "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "The book prints this chant only on a lettered insert page (1230b to 1230e), which is outside the pages cleared for use. The reader still shows a Bible's English of the cited verses, under that name."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "The things that were gain to me, the same I have counted loss for Christ."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
 
 [[entries]]
 mass = "comm-ss-tryphonis-respicii-nymphae-virginis"
@@ -76128,329 +76176,491 @@ publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.sain
 witness_note = "The English of the page has neither the versicle sign nor the last Alleluia, which stand in the facing Latin."
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Alleluia, alleluia. Precious in the sight of the Lord is the death of His saints." }]
 
-[[untranslated]]
+[[entries]]
 mass = "requiem-anniversary"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1531) prints this prayer for several persons and says only that for one “the words of the prayers are put into the singular number”. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "90b69a35db532c9bcbcdcab453afabfaf5f442cd4ec17d21aeeabf754d665542"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1532, changed only where this Latin differs: one person is named instead of many."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, the Lord of mercies, grant to the soul of Thy servant N. (Thy handmaid N.), the anniversary of whose burial we commemorate, an abode of refreshment, the beatitude of rest, and the brightness of light. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-anniversary"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1531) prints this prayer for several persons and says only that for one “the words of the prayers are put into the singular number”. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "557c2f52a6883a63d572cbb67b57f17e9d611715e7667e4cbacc94c8a9bcf9c6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1534, changed only where this Latin differs: one person is named instead of many."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Be propitiated, O Lord, by our supplications for the soul of Thy servant N. (Thy handmaid N.), whose anniversary is kept to-day, for whom we offer Thee the sacrifice of praise, that Thou vouchsafe to join it to the company of Thy saints. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-anniversary"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1531) prints this prayer for several persons and says only that for one “the words of the prayers are put into the singular number”. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "be280b96fe937ae01ce5f5feb0e8f4c9a7414ca18fee1f2b8757f1f558c0c92e"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1534, changed only where this Latin differs: one person is named instead of many."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, that the soul of Thy servant N. (Thy handmaid N.), the anniversary of whose burial we commemorate, may be purged by this sacrifice and obtain alike forgiveness and everlasting rest. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-cardinal"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "a047cde3fbfa44e8144a8c1b1d22d9efde3b9599b0de0d1413248cd8645893a5"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1510-1511, changed only where this Latin differs: the cardinal's rank is named."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who in the apostolic priesthood didst cause Thy servant N., Cardinal Bishop (or Priest or Deacon), to be honored with the pontifical dignity, grant, we beseech Thee, that he may be joined forevermore to the fellowship of Thine apostles. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-cardinal"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "c9bf83075f5b4d73f5c5177a67b10af4a987f21d8bdfcc69501f8db7e85cae7f"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1510, changed only where this Latin differs: the cardinal's rank is named."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, the sacrifice which we offer for the soul of Thy servant N., Cardinal Bishop (or Priest or Deacon), that Thou mayst command him, whom on earth Thou didst invest with the pontifical dignity, to be joined to the fellowship of Thy saints in the kingdom of heaven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-cardinal"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1510) says only that a cardinal has the prayers of a bishop, priest or deacon with his rank named, and prints no English for them. Lefebvre (1925) does the same."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "7bdb9a9ac4f6dd3569e0d35823dfc27c0029d9ee21b65437c047daa1385599be"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: the cardinal's rank is named."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May Thy clemency, which we implore, O Lord, benefit the soul of Thy servant N., Cardinal Bishop (or Priest or Deacon), that, by Thy mercy, he may attain to everlasting fellowship with Him in Whom he hoped and believed. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1510-1511) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "5c0929150d7e83f091c9139a35aaca638888a0179927225794637c4afe2f99f9"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1510-1511, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who in the apostolic priesthood didst cause Thy servants N. and N. to be honored with the pontifical dignity, grant, we beseech Thee, that they may be joined forevermore to the fellowship of Thine apostles. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1511) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "965170569de53e2336d3feee4ba6a9e549121e51282f1859f8cc2884bb269763"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, the sacrifice which we offer for the souls of Thy servants N. and N., bishops, that Thou mayst command those whom on earth Thou didst invest with the episcopal dignity to be joined to the fellowship of Thy saints in the kingdom of heaven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1511) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "ab5188af757a6c512466aa90f5f62a500c6b4533a4affe9ffde694d635a4ad71"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May Thy clemency, which we implore, O Lord, benefit the souls of Thy servants, the pontiffs N. and N., that, by Thy mercy, they may attain to everlasting fellowship with Him in Whom they hoped and believed. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops-other"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1511) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "7ab3fa0ef5307546f07010074fbb14eb0a58abfb19248ae3ec6da637474c846f"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant us, O Lord, that Thou give to be companions of Thy saints the souls of Thy servants N. and N., bishops, whom Thou hast taken out of the toilsome struggle of this world. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops-other"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1511) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "eafce35a3e551516a3f5d5896d3d6f9ab4ce84d768cc546743f6068ec255cde6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1511, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant us, we beseech Thee, O Lord, that this oblation may benefit the souls of Thy servants N. and N., bishops, as by its offering Thou hast granted the sins of the whole world to be forgiven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-bishops-other"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1512) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "72be7392bdab6cf4e42689ae3ba143e0e695b30cb3e6257801cb325e0ee48cd6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: several bishops are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Purged by this sacrifice, we beseech Thee, O almighty God, may the souls of Thy servants N. and N., bishops, be worthy to be pardoned and enter into everlasting rest. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1512) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "7b1f2e58ff57b4a5c7a996436e7ff97484a5810046e593348ce4d9f3a47fe499"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: several priests are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who didst will that Thy servants N. and N. should flourish with the sacerdotal dignity in the apostolic priesthood, grant, we beseech Thee, that they may be joined forevermore to the fellowship of Thine apostles. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1512) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "e6dfad75d7cf002b88c3ca4b679521e41f2c42a90873778bd04eb0c350447fe0"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1512, changed only where this Latin differs: several priests are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, the sacrifices which we offer for the souls of Thy servants N. and N., Thy priests, that Thou mayst command those, whom on earth Thou didst invest with the sacerdotal dignity, to be joined to the fellowship of Thy saints in the kingdom of heaven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1512) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "3e8f1653d5f9f36603403827fdbe271d8a78e127eca7cc7e3ec8cb42cccea9bb"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1507 and 1512, changed only where this Latin differs: the priests are named."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May Thy clemency, which we implore, O Lord, benefit the souls of Thy servants N. and N., Thy priests, that by Thy mercy they may attain to everlasting fellowship with Him in Whom they hoped and believed. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests-other"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1512-1513) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "763bba1f4d2f5b1a4202906c5124d42b1b13a9fc4d737eea2564a66e43858e91"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1512-1513, changed only where this Latin differs: several priests are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, that the souls of Thy servants N. and N., Thy priests, whom, while they dwelt on earth, Thou didst adorn with sacred gifts, may ever rejoice in the glory of heaven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests-other"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1513) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "665dc9a2368313d84a9abca2759a047e65b24ba74877a68c94638d856d3ee940"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: several priests are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, the sacrifice we offer for the souls of Thy servants N. and N., Thy priests, that as Thou didst grant them the dignity of the priesthood Thou wilt also grant them its reward. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-priests-other"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1513) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "5fa5f648abd6b9415c74ae7e9965be65bfc7575c651a67b956c7b2db94cc27a6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: several priests are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O almighty God, that, by Thy command, the souls of Thy servants N. and N., Thy priests, may be sharers of everlasting beatitude in the company of the just. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-several-named"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1513) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "16c658ecc22fbe331a2eeecbedfd88a6a38623e46d89df2215a1df2dc1c020b6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: several persons are named instead of one, and “Thy saints” answers Sanctorum tuorum."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Incline Thine ear, O Lord, to our prayers, with which we supplicate Thy mercy that Thou set the souls of Thy servants N. and N., which Thou hast commanded to pass from this world, in a region of peace and light, and order that they be of the fellowship of Thy saints. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-several-named"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1513) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "0f0d2185385bdd01189a5c5d77bfe6cecf0dcdf8120787e043a880e85f4a8f17"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1513, changed only where this Latin differs: several persons are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Consent, we beseech Thee, O Lord, that the souls of Thy servants N. and N. may be benefitted by this oblation, by the offering of which Thou hast granted the sins of the whole world to be forgiven. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-several-named"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1514) prints this prayer for one person only. Lefebvre (1925) says the words are put into the plural and does not print them. The English for one person is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "a02020d2238559466fa80edb13b87566a0fb7bf58dde5c206451d72e5a34c02d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1514, changed only where this Latin differs: several persons are named instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Absolve, we beseech Thee, O Lord, the souls of Thy servants N. and N. from every bond of sin, that, in the glory of the resurrection, they may rise to a new and better life with Thy saints and elect. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-father"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "d631af672fe72e0b9f4d77f356f87f770412994f4da79e69bdbe214c394ef1bb"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1514-1515, changed only where this Latin differs: the father alone is named instead of both parents, and the plural forms in brackets are given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who hast commanded us to honor our father and mother, in Thy clemency have mercy upon the soul of my (our) father, and pardon his sins; and make me (us) to see him in the joy of the eternal brightness. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-father"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "867bca9672085334b525017a1bac7a4255983edeb202e454d03086a216117ecc"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the father alone is named instead of both parents, and the plural forms in brackets are given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, O Lord, the sacrifice which I offer Thee for the soul of my (our) father, and grant him everlasting joy in the land of the living; and make me (us) to share with him in the happiness of the saints. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-father"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "3d9253001ea2ea7047773af91cada625e27198b1b9c544436fe7fc957757a5ac"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the father alone is named instead of both parents, and the plural forms in brackets are given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and light everlasting for the soul of my (our) father; and may Thy eternal grace crown me (us) with him. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-mother"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "5efe20c8b2aafa4978375572ae07a0c98344d0b35f5ba9a0433752a041e35c77"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1514-1515, changed only where this Latin differs: the mother alone is named instead of both parents, and the plural forms in brackets are given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who hast commanded us to honor our father and mother, in Thy clemency have mercy upon the soul of my (our) mother, and pardon her sins; and make me (us) to see her in the joy of the eternal brightness. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-mother"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "14e0341f42ae43583bcfd343921dd26acdf5e3310e4dde53f67fea16311f5078"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the mother alone is named instead of both parents, and the plural forms in brackets are given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, O Lord, the sacrifice which I offer Thee for the soul of my (our) mother, and grant her everlasting joy in the land of the living; and make me (us) to share with her in the happiness of the saints. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "requiem-mother"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "d06bb625c4fff4bea17def609d5a901bb455f0158b63cc5d931b1b1bbb043f30"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1515, changed only where this Latin differs: the mother alone is named instead of both parents, and the plural forms in brackets are given."
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1515) prints this prayer for both parents and says only that for his father only, or for his mother only, the prayers “are worded in the singular number”. The English for both is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and light everlasting for the soul of my (our) mother; and may Thy eternal grace crown me (us) with her. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
 
 [[entries]]
 mass = "votive-spouses"
@@ -79763,281 +79973,403 @@ publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.be
 witness_note = "The page prints this prayer for the same use."
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946", text = "Grant, we beseech Thee, O Lord, that, being purified of earthly affections, we may proceed to the fulness of the supernal sacrament of whose holiness we have partaken. Through our Lord." }]
 
-[[untranslated]]
+[[entries]]
 mass = "votive-pope-coronation"
 form_id = "main"
 proper = "Alleluia (Tempore paschali)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1442) does not print this Mass. It sends the reader to the Mass of the Chair of St. Peter, which has no Alleluia for Eastertide with these verses."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "ba99142518db66934fe6ab2ea837ef4d83162f3393c29979a174eb9d537f2775"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Both verses are the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 187 and 978, where the same verses stand in other Masses."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Alleluia, alleluia. ℣. Let the mercies of the Lord give glory to Him; and His wonderful works to the children of men. Alleluia. ℣. Thou art Peter, and upon this rock I will build My Church. Alleluia."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-one"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1483-1486) prints this prayer for several sick persons only. Lefebvre (1925) does the same and says that for one person the prayer is said in the singular. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "96d79ba1d9fcb3eb93c18bf3f2f21260a2f88ec859e97824c9b9b68a9a33a34d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1483, changed only where this Latin differs: one sick person is meant instead of several, with the feminine forms in brackets, and auxilium, which the book passes over, is given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O almighty and everlasting God, the eternal salvation of them that believe, hear our prayers for Thy sick servant (handmaid), for whom we implore the help of Thy mercy, that with restored health he (she) may render thanks to Thee in Thy Church. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-one"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1483-1486) prints this prayer for several sick persons only. Lefebvre (1925) does the same and says that for one person the prayer is said in the singular. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "110e9cd5cebcd14ab5065ed029aade76d8e7302d5d416b094a85a81746ead360"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1485, changed only where this Latin differs: one sick person is meant instead of several, with the feminine forms in brackets."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Thou at Whose will the moments of our life run on, receive, O God, the prayers and sacrifices of Thy servant (handmaid), for whom we beseech Thy mercy in his (her) sickness, that, as we have feared for his (her) peril, we may rejoice for his (her) safety. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-one"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1483-1486) prints this prayer for several sick persons only. Lefebvre (1925) does the same and says that for one person the prayer is said in the singular. The English for several is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "c91068bf621337e5b52e90f188077aa0e4bd7f0dcd29c188ac227090b5b062da"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1485-1486, changed only where this Latin differs: one sick person is meant instead of several, with the feminine forms in brackets, and auxilii, which the book passes over, is given."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, the sole defense of human infirmity, show forth the power of Thy help upon Thy sick servant (handmaid), that, being assisted by the help of Thy mercy, he (she) may be found worthy to be brought back in health to Thy holy Church. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-dying-several"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1486-1487) prints this prayer for one dying man only. The English for one is not altered to fit several."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "13772a7e65531076e5ee8d287e1bb9d842f8ff99755e83e51245d391bc613c71"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1486, changed only where this Latin differs: several dying persons are meant instead of one, and munera is “gifts”, where the book has “rewards”."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Almighty and merciful God, Who hast given to mankind both the remedies of salvation and the gifts of everlasting life, mercifully look upon Thy servants who are suffering from bodily infirmity, and cherish the souls Thou hast created, that in the hour of their going forth they may deserve to be presented without stain of sin to Thee, their Creator, by the hands of the holy angels. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-dying-several"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1486-1487) prints this prayer for one dying man only. The English for one is not altered to fit several."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "e103893b237b8b1359563dfb61cc628353814adf46156bdf6003ec7e9584482e"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1486, changed only where this Latin differs: several dying persons are meant instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, the sacrifice which we offer Thee for Thy servants, who are now at the end of their lives, and grant that through it all their sins may be purged away, so that they, who in this life are bruised by the stripes of Thy ordering, may in the life to come obtain everlasting repose. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-sick-dying-several"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed pp. 1486-1487) prints this prayer for one dying man only. The English for one is not altered to fit several."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "0bef263a8f185c2eb10a935068821b98a8dc70921711156e551d5997280b24be"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs.votive-masses-for-needs-e508e141", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 1486-1487, changed only where this Latin differs: several dying persons are meant instead of one, and “Thine angels” answers Angelis tuis."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "We beseech Thy clemency, O almighty God, that by the virtue of this sacrament Thou vouchsafe to confirm Thy servants with Thy grace, that in the hour of their death the adversary may not prevail against them, but that they may be found worthy to have Thine angels with them in their passage to life. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-men"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of men religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "178402ad4c95db505727467ddd177803f2cfaedd83dd0f6b5032dfbcdfc68d61"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-collect-178402ad"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Almighty and everlasting God, Who hast vouchsafed to call Thy servants, rescued from the dangers of the world, to follow more fully in the footsteps of Thy Son: grant, we beseech Thee, that they may attain the evangelical perfection set before them. Through the same."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-men"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of men religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "b034c2ccb84deeb0a1098a71a4f6fdd9540b4493d9cc1b86fc3f6b34003ff64d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-secret-b034c2cc"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Graciously receive, O Lord, the sacrifice of Thy servants; and strengthen with Thy charity those who vow to Thee poverty, chastity and obedience. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-men"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of men religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "3793619c333897123cca1fefb2a52c60df60f1d0245de7850ac03d85a8791007"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-men-postcommunion-3793619c"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Refreshed by the precious Body and Blood of Thy Son, we beseech Thee, O Lord, that they who by Thine inspiration have made their sacred vows may by Thy help keep the same. Through the same."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-women"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of women religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "33333a55a2b825329d87f7800db402dd8b9ccf2df8ec87fe8d7c3c41dc26c67c"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-collect-33333a55"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who dost inflame these Thy handmaids, converted from the vanity of the world, unto the prize of the heavenly vocation: pour Thy grace into them; that, mindful of their profession, they may by Thine aid accomplish what by Thine inspiration they promise. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-women"
 form_id = "main"
 proper = "Gradual"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of women religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "bbd7d9067d354140160100b2a58e15b47aa0026c11402eb1645740b9671bbd29"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-gradual"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-gradual-bbd7d906"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "The kingdom of the world and all the adornment of this life have I despised, for love of my Lord Jesus Christ: Whom I have seen, Whom I have loved, in Whom I have believed, Whom I have cherished. ℣. My heart hath uttered a good word: I speak my works to the King."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-women"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of women religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "653861615a6d96b5cc1b7ae37d5ee40b86d085e1ceef6067ed4f3b32e266cec4"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-secret-65386161"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, we beseech Thee, O Lord, our offering: and graciously look upon these Thy handmaids, who devote themselves to Thy majesty in poverty, chastity and obedience, and make them ready for the rewards to come. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-profession-women"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for the profession of women religious, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "0d870b441681e8579f9016f51dcc6464a5c80b6639b6eac27dd3275698be192a"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-profession-women-postcommunion-0d870b44"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who preparest an eternal dwelling in heaven for those who leave all things in this world for Thee: strengthen the hearts of Thy handmaids, and grant that they may deserve to come to the heavenly nuptials of the Lamb. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-vocations"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to ask for vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "f85f3d74e952d9768cc56edfd9d67869580e23185518513b10a486aa1ffbcd7d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-collect-f85f3d74"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Send, we beseech Thee, O Lord, laborers into Thy harvest: that the commandments of Thine only-begotten Son may ever be kept, and His sacrifice everywhere be renewed. Who with Thee liveth."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-vocations"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to ask for vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "78db93f4e8b20410ed22db3dd1d04f5ae3df50e7cb8ef01bf847541d4ec671a7"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-secret-78db93f4"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Make the gift which we offer, O Lord, a life-giving sacrament for Thy people: that ministers, multiplied in number, may offer up to Thee prayers and sacrifices round about Thy table. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-vocations"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to ask for vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "3383ee7b6d03fc69cc9d4ac0ebd3904e3641437e3ce2422954c7881a59cf42b2"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-vocations-postcommunion-3383ee7b"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Filled with the heavenly mysteries, we beseech Thee, O almighty God: that Thou wouldst both increase Thy ministers in number and sanctify them with charity. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-perseverance"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to keep vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "2201cd8d3d7a7473ba716796e26d5532924c6fb0b385edc4f5f4068298917d2b"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-collect-2201cd8d"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Stir up, O Lord, in Thy Church the spirit of piety and fortitude: that it may make ministers worthy of Thine altars, and valiant champions of Thy word. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-perseverance"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to keep vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "66595aa0116fed384f1251e36e96755c687705cd4ce1ec5712e3ca94b0483ac5"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-secret-66595aa0"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Graciously look, we beseech Thee, O Lord, upon the prayers and gifts of Thy people: that the dispensers of Thy mysteries may be multiplied, and may ever persevere in Thy love. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-ecclesiastical-perseverance"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass to keep vocations to the priesthood, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "73c9af9a75160d97debd68fa58b942d2a1df8eb5141692674e79df96332bcae7"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-ecclesiastical-perseverance-postcommunion-73c9af9a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant us, we beseech Thee, O Lord, to be refreshed by the mysteries we have celebrated: and grant that those whom Thou shalt have chosen as ministers of the Redemption may serve Thy boundless charity with a pure mind. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-vocations"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for vocations to the religious life, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "db1a68bf3762660c43a17563ce324f2ff07b4f10fb7ca1a2ff7a9966ea5590a0"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-collect-db1a68bf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Mercifully look upon Thy family, we beseech Thee, O Lord, and ever enlarge it with new offspring: that it may be able both to lead its own children to the holiness set before them, and effectually to procure the salvation of others. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-vocations"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for vocations to the religious life, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "387495fb62e7e4ce2e31e07f57cc3e184154ec448e7743efe4e2ea8ecf9ec432"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-secret-387495fb"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Graciously accept, O Lord, the sacrifice of our devotion which we offer to Thee: that Thy family may deserve to serve Thee faithfully, and may ever receive new increase. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "votive-religious-vocations"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "6ccd20bd689dc691fdce7ab6d2f75a5882fc883dfb26b93d6844bfd26927cfaf"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-votive-masses-for-needs-holy-see-qualified.votive-religious-vocations-postcommunion-6ccd20bd"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945) does not print the votive Mass for vocations to the religious life, and neither does Lefebvre (1925). No English of this prayer is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "By the virtue of this sacrament, O Lord, grant us, we beseech Thee, persevering service in Thy will: that in our days the family that serves Thee may increase both in merit and in number. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
 
 [[entries]]
 mass = "prayers-bishop-consecration"
@@ -81299,281 +81631,401 @@ publication_passage_id = "passage.eugene-cummiskey.roman-missal-english-laity.ph
 witness_note = "The page prints this prayer for the same use."
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", text = "O God, who enlightenest every man coming into this world; illuminate, we beseech thee, our hearts with the light of thy grace, that always entertaining such thoughts as are worthy and well pleasing to thy divine Majesty, we may sincerely love thee. Thro'." }]
 
-[[untranslated]]
+[[entries]]
 mass = "prayers-bishop-consecration"
 form_id = "main"
 proper = "Secret (Consecratus dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1443) prints the English for the consecrating bishop, and only says that the new bishop puts me for this. The English is not altered to fit."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "3ff2293d9548814a8f86b1f641dcf3e3d7689721e16e8fc2929d4aabe745064e"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1443, changed only where this Latin differs: the new bishop speaks of himself."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receive, O Lord, the gifts which we offer to Thee in behalf of me Thy servant, that Thou mayest mercifully keep in me Thy gifts. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-bishop-consecration-several"
 form_id = "main"
 proper = "Hanc igitur (Consecrator dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1443) prints the English for one new bishop only."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "f583d5fd0ce34b365a96e53a9913f6ce819727a775677ed40ad830c081693dce"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1443, for the consecration of one bishop; changed only where this Latin names several bishops, and with the ending Per Christum given in full."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "We therefore beseech Thee, O Lord, to be appeased, and to receive this offering which we Thy servants, and likewise Thy whole household, do make unto Thee. We make it also on behalf of these Thy servants whom Thou hast vouchsafed to advance to the order of bishops. In Thy mercy keep in them Thy gifts, so that by divine grace they may accomplish what by divine grace they have received. Order our days in Thy peace, and command that we be rescued from eternal damnation and received into the fold of Thine elect. Through Christ our Lord. Amen."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Collect (Pontifex dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "f3a133db67af0643d77c006e759fde29cfc55e658cb29393a55a598626628945"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, to this Thy servant: that, by preaching and practising the things that are right, he may by the example of good works instruct the minds of his subjects; and may receive from Thee, the most loving Shepherd, the reward of an eternal recompense. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Collect (Electus dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "6cae77b5f8aa4d33ef2ec5b6de7398dd2fa04e7f2e178c66941e6dd1785ff8bd"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, to me Thy servant: that, by preaching and practising the things that are right, I may by the example of good works instruct the minds of my subjects; and may receive from Thee, the most loving Shepherd, the reward of an eternal recompense. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Secret (Pontifex dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "38842c80b3b6b9f70d58469a0c6fb126f458713b752301d2f7bc9aad1e50d7e6"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Be appeased, we beseech Thee, O Lord, and receive our gifts: and always and everywhere mercifully protect this Thy servant. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Secret (Abbas dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "1bd29486f177ed979b7a6200a11e45123472aa200605403efb6d88f8e0d42cdd"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Be appeased, we beseech Thee, O Lord, and receive our gifts: and always and everywhere mercifully protect me Thy servant. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Postcommunion (Pontifex dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "29e95e437c2e9ab926c8fc9ca0dd9e279eb4bddf80334c99a2ab4dfb025fad5f"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May this communion, O Lord, cleanse us from guilt: and may it with gracious goodness preserve this Thy servant. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbot-blessing"
 form_id = "main"
 proper = "Postcommunion (Abbas dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "ba7b6f57caa77a93960ed714a121ec5eb00bf2bea26fe71defcaf7cc376be580"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May this communion, O Lord, cleanse us from guilt: and may it with gracious goodness preserve me Thy servant. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbess-blessing"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "0a417244047120026a9909670bedaea690be1ab738b8360240a33e30ec808c37"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, to this Thy handmaid, whom Thou hast vouchsafed to adorn with the honor of virginity, the full accomplishment of the work she has begun: and, that she may offer Thee a perfect fulness, may she deserve to bring her beginnings to their end. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbess-blessing"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "51895feafc5b9c768cba211b6a6305cca8193d501e6b40c4fb25d721e17e94dc"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Through the offering of these sacrifices, we beseech Thee, O Lord, grant to Thy handmaid here present perseverance in perpetual virginity: that, when the doors are opened at the coming of the sovereign King, she may deserve to enter with joy into the heavenly kingdom. Through the same."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-abbess-blessing"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "d3b42cb710ab20c4af04de083e4dfb61fe000c2c0e5b9be0435df1b3b11b45fd"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Look, O Lord, upon the service which Thy handmaid owes to Thee: that, amid the uncertainties of human frailty, she who trusts in Thy protection may be overwhelmed by no adversities. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-virgins-blessing"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "14fd3b5ee3de9212facf8a914b5936fee4b30444dfa2d478508e5fd137369bf9"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Grant, we beseech Thee, O Lord, to these Thy handmaids, whom Thou hast vouchsafed to adorn with the honor of virginity, the full accomplishment of the work they have begun: and, that they may offer Thee a perfect fulness, may they deserve to bring their beginnings to their end. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-virgins-blessing"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "577b341f3da37cc629320fca362c74947eb1ad404caa8e1a593592a80ec264cc"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Through the offering of these sacrifices, we beseech Thee, O Lord, grant to Thy handmaids here present perseverance in perpetual virginity: that, when the doors are opened at the coming of the sovereign King, they may deserve to enter with joy into the heavenly kingdom. Through the same."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-virgins-blessing"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "fafefdf84789c176955c775caa5a2805d902de22d06d90941a082e3f83e7aabf"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who hast established Thy dwelling in the chaste heart, look upon these Thy handmaids; and what they implore with constant mortifications, may they receive by Thy consolation. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-virgin-blessing"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "398179353ac39865dd6e96a103df722bbe4f31fc3637cbbd725fba9b45a41040"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who hast established Thy dwelling in the chaste heart, look upon this Thy handmaid; and what she implores with constant mortifications, may she receive by Thy consolation. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-cemetery-blessing"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "8bc2f07b5f3abd93e10e1d0a7310c9f5728984abc75b63279a2d7edcefb669ea"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946): the first clause as in its Collect for those buried in a cemetery, printed p. 1515, the rest as in its blessing of a grave, printed p. 1525; changed only where this Latin differs."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, by Whose mercy the souls of the faithful find rest, assign to this cemetery, we beseech Thee, O Lord, Thy holy angel as its keeper; and absolve from all the bonds of sin the souls of those whose bodies are here buried, that with Thy saints they may ever rejoice in Thee to all eternity. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-cemetery-blessing"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "10b6be600b063a8de10e0867e0ac83a9a913d923231c933008c02fddb1190e3d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Hallow, O Lord, the gifts we offer: and do Thou, Who didst will that Thou Thyself shouldst be laid in the sepulchre, and hast vouchsafed to bestow on Thy faithful the pattern of rising again, grant, we beseech Thee, to the souls of Thy faithful who here rest in Thee the pardon of their sins; that this saving sacrifice may be the remedy and the repose of their souls and bodies. Who livest."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-cemetery-blessing"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "347873136eef5895d112ad43721a86097cf36a7ed25d7aca0826d02cc4a4e842"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Filled with Thy sacred gifts, we beseech Thee, O Lord our God: that Thy people, who, as we believe, shall hereafter rise again from the death of the body, may by Thy mercy deserve to rise again from the death of the soul. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-reconciliation"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "97772856d01fbf7663f73cbc9f7a8ef051faeaec650996ca89920ef244cd748a"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who hast said: My house shall be called the house of prayer: vouchsafe to cleanse and sanctify this house, polluted by the filthiness of unbelievers; and mercifully hear, and graciously receive, the prayers and vows of all who cry to Thee in this place. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-reconciliation"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "ab53035bc27620a085cf1010b4c22563eca466b9b909212955bd326e91e00c46"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May this sacrifice, we beseech Thee, O Lord, cleanse this place from all uncleanness: and always and everywhere render our supplications acceptable to Thee. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-reconciliation"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "e48757a8510c25eb742a6a3d173f81ddd27595a02ebf3e0e12ecfc1462465ba7"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.pontificale-romanum.latin-leo-xiii-1895.documenta-catholica-pdf"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Receiving, O Lord, the gifts of eternal salvation, we humbly beseech Thee: that this temple and cemetery, cleansed from the defilements of unbelievers, may remain sanctified by Thy blessing; and that our hearts may ever be estranged from all the filth of vice and devoted to Thee. Through our Lord."
+notice = "Original study translation by Triptych; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-saints-intercession-our-lady"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 827) prints this prayer only with the name of the Blessed Virgin, which the prayer for a Mass of Our Lady leaves out."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "a6d8b4248052287c0368faf48189f22f81b112a47da91abb340eb5240d2e41d2"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed pp. 827-828, changed only where this Latin differs: the Blessed Virgin is not named, and no gloss is added to “N.”."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Defend us, we beseech Thee, O Lord, from all dangers of mind and body: and through the intercession of St. Joseph, of Thy holy apostles Peter and Paul, of blessed N. and of all the saints, in Thy loving-kindness grant us safety and peace; that, all adversities and errors being overcome, Thy Church may serve Thee in security and freedom. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-saints-intercession-our-lady"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "4be06e0a22aab453e8f4136e274dd7b31c2ea8b30ce431cfdabd00dc3da21010"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 828, changed only where this Latin differs: the Blessed Virgin is not named, no gloss is added to “N.”, and the prayer ends Per Dominum."
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 828) prints this prayer only with the name of the Blessed Virgin, which the prayer for a Mass of Our Lady leaves out."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "May the gift of this Divine Sacrament which we have offered, cleanse us and defend us, we beseech Thee, O Lord; and through the intercession of St. Joseph, of Thy holy apostles Peter and Paul, of blessed N. and of all the saints, free us from all iniquity and deliver us from all adversity. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lasance, The New Roman Missal (1945); not an approved liturgical translation."
 
 [[entries]]
 mass = "prayers-prelates"
@@ -81689,17 +82141,23 @@ publication_artifact_sha256 = "fd38ea57e39b06f53c5ed48361e113e1c92fc65a7e37a66d5
 publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-prayers-and-chants-1962-english-prayers-priest-himself-postcommunion-publish"
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O almighty and everlasting God, Who hast willed that I, a sinner, should minister at Thy holy altar and give praise to the power of Thy holy name: grant in Thy mercy, through the mystery of this sacrifice, the pardon of my sins, that I may be made worthy to render fit service to Thy Majesty. Through our Lord." }]
 
-[[untranslated]]
+[[entries]]
 mass = "prayers-king"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "6c45bcdfa75d50f7b13a23ce0fe73818075e8c46fdac3b93a422fcc1bf03dd34"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 165, changed only where this Latin differs: the prayer ends Qui vivis instead of Per Dominum, and gratiosus, which the book passes over, is given as “pleasing in Thy sight”."
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "We beseech Thee, O almighty God, that Thy servant N. our King, who by Thy mercy has undertaken the government of this realm, may advance in all virtues; that, being meetly adorned therewith, he may be able to avoid the enormity of sin and to come, pleasing in Thy sight, to Thee, Who art the way, the truth and the life. Who livest."
+notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."
 
 [[entries]]
 mass = "prayers-king"
@@ -82139,41 +82597,59 @@ publication_artifact_sha256 = "fd38ea57e39b06f53c5ed48361e113e1c92fc65a7e37a66d5
 publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-prayers-and-chants-1962-english-prayers-charity-postcommunion-publish"
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the grace of the Holy Ghost, we beseech Thee, O Lord, enlighten our hearts, and refresh them abundantly with the sweetness of perfect charity. Through our Lord . . . in the unity of the same Holy Ghost." }]
 
-[[untranslated]]
+[[entries]]
 mass = "prayers-captives"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "6bc8652977e13407271643845ddc299dff356dd0c20125249f7de61908775dd3"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 183, changed only where this Latin differs: several captives are meant instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "O God, Who didst deliver from his chains the blessed Apostle Peter and didst restore him unscathed to liberty, break the chains of Thy servants now in captivity, and by the merits of the same Apostle grant that they too may go forth unscathed. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-captives"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "7d618211079a243d45a3e4431013e9f3df1ac208e9abc24aded4cea364c2caed"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 183, changed only where this Latin differs: several captives are meant instead of one."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "May Thine abundant blessing, O Lord, we beseech Thee, come down on these oblations; may it loosen the bonds of these captives and speedily gladden us with their deliverance. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-captives"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "29d2277c80724233358acce814cac3e4e2988c35ca72e97b076bf1673eebf776"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers.occasional-prayers-c92932c1", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lefebvre, Daily Missal with Vespers (1925), printed p. 183, changed only where this Latin differs: several captives are meant instead of one."
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "Graciously hear our prayers, we beseech Thee, O Lord, in Thy mercy; and through these sacraments which we have received be pleased to deliver Thy servants from their chains and captivity. Through our Lord."
+notice = "Study translation by Triptych, after the English of Lefebvre, Daily Missal with Vespers (1925); not an approved liturgical translation."
 
 [[entries]]
 mass = "prayers-captive"
@@ -82327,74 +82803,107 @@ publication_artifact_sha256 = "fd38ea57e39b06f53c5ed48361e113e1c92fc65a7e37a66d5
 publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-prayers-and-chants-1962-english-prayers-living-postcommunion-publish"
 translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant unto Thy faithful people, we beseech Thee, O Lord, constancy in Thy faith and truth: that, confirmed in the Divine charity, they may preserve it in its integrity in spite of all temptations. Through our Lord." }]
 
-[[untranslated]]
+[[entries]]
 mass = "prayers-bishop-consecration-easter-pentecost"
 form_id = "main"
 proper = "Hanc igitur (Consecrator dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1443) does not print the form for Easter and Pentecost."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "630fb122ec8cd07db39f8bd3898ed839890969ad20cb0ab93c23700b227e8c6c"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-hanc-igitur-consecrator-dicit"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-hanc-igitur-consecrator-dicit-630fb122"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1443, for the consecration of one bishop, with the words for the newly baptized from its Hanc igitur of Easter, printed pp. 806-807; the ending Per Christum is given in full."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "We therefore beseech Thee, O Lord, to be appeased, and to receive this offering which we Thy servants, and likewise Thy whole household, do make unto Thee. We make it also on behalf of those whom Thou hast been pleased to make to be born again of water and the Holy Ghost, granting them the forgiveness of all their sins; and likewise on behalf of this Thy servant whom Thou hast vouchsafed to advance to the order of bishops. In Thy mercy keep in him Thy gifts, so that by divine grace he may accomplish what by divine grace he has received. Order our days in Thy peace, and command that we be rescued from eternal damnation and received into the fold of Thine elect. Through Christ our Lord. Amen."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-bishop-consecration-easter-pentecost"
 form_id = "main"
 proper = "Hanc igitur (Consecratus dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1443) does not print the form for Easter and Pentecost."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "2ab392f6e5e70c75f65a42472be71bf9210470f4d68feae424cf9e8a7489ea47"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-hanc-igitur-consecratus-dicit"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-hanc-igitur-consecratus-dicit-2ab392f6"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1443, for the consecration of one bishop, with the words for the newly baptized from its Hanc igitur of Easter, printed pp. 806-807; the new bishop speaks of himself, and the ending Per Christum is given in full."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "We therefore beseech Thee, O Lord, to be appeased, and to receive this offering which we Thy servants, and likewise Thy whole household, do make unto Thee. We make it also on behalf of those whom Thou hast been pleased to make to be born again of water and the Holy Ghost, granting them the forgiveness of all their sins; and likewise on behalf of me Thy servant whom Thou hast vouchsafed to advance to the order of bishops. In Thy mercy keep in me Thy gifts, so that by divine grace I may accomplish what by divine grace I have received. Order our days in Thy peace, and command that we be rescued from eternal damnation and received into the fold of Thine elect. Through Christ our Lord. Amen."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-bishop-consecration-easter-pentecost-several"
 form_id = "main"
 proper = "Hanc igitur (Consecrator dicit)"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (printed p. 1443) does not print the form for Easter and Pentecost."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "4938e8736d42022b5272bdeaf332aedcc10f0dede614bacc1c769b42a22c9067"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-several-hanc-igitur-consecrator-dicit"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-bishop-consecration-easter-pentecost-several-hanc-igitur-consecrator-dicit-4938e873"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+translation_note = "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), printed p. 1443, for the consecration of one bishop, with the words for the newly baptized from its Hanc igitur of Easter, printed pp. 806-807; changed only where this Latin names several bishops, and with the ending Per Christum given in full."
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "We therefore beseech Thee, O Lord, to be appeased, and to receive this offering which we Thy servants, and likewise Thy whole household, do make unto Thee. We make it also on behalf of those whom Thou hast been pleased to make to be born again of water and the Holy Ghost, granting them the forgiveness of all their sins; and likewise on behalf of these Thy servants whom Thou hast vouchsafed to advance to the order of bishops. In Thy mercy keep in them Thy gifts, so that by divine grace they may accomplish what by divine grace they have received. Order our days in Thy peace, and command that we be rescued from eternal damnation and received into the fold of Thine elect. Through Christ our Lord. Amen."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-rulers"
 form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "843d861269d35deaa2431d45d6ba984e3e3db1f9cfcbf2abd74c5e789d41840e"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-collect"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-collect-843d8612"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Almighty and everlasting God, in Whose hand are the powers of all men and the rights of all peoples: look graciously upon those who rule over us in authority; that everywhere on earth, under the protection of Thy right hand, both the integrity of religion and the security of our country may endure without ceasing. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-rulers"
 form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+source_latin_sha256 = "53f4ef17da77ccf6daa705903d935f952ddbd3cc6d927d7fe594f6a4bbf6629e"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-secret"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-secret-53f4ef17"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
 
-[[untranslated]]
+[[entries.translations]]
+lang = "en"
+rights = "project-created"
+text = "Be propitious, O Lord, to the prayers and sacrifices of Thy servants, and for Thy name's sake defend the rulers of our country; that the welfare of the princes who serve Thee may be the peace of Thy peoples. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
 mass = "prayers-rulers"
 form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "24b66b7fad068ff4045835517e29630c25fd9da74c670a57a69b9a080d7e1f3d"
+source_latin_passage_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-postcommunion"
+source_latin_publication_source_ids = ["artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-occasional-prayers-holy-see-qualified.prayers-rulers-postcommunion-24b66b7f"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/roman-1962/translation-review.json"
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-note = "Lasance (1945), Lefebvre (1925) and Cummiskey (1861) do not print this prayer. No English of it is held."
-reason = { kind = "witness-gap", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946" }
+rights = "project-created"
+text = "Protect Thy servants, O Lord, with the aids of peace; and, feeding them with the nourishment of body and of spirit, make them safe from all enemies. Through our Lord."
+notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
