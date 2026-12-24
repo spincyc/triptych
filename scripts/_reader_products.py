@@ -17,6 +17,7 @@ from pathlib import Path, PurePosixPath
 import re
 import sys
 
+import _everyday_names
 from _indexed_source_library import indexed_records
 from _proper_latin import reading_records
 from _calendars import verified_parse_cache
@@ -116,7 +117,8 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
         for name in names:
             structure = propers.calendar_structure(calendars, name, tokens)
             files[f"src/index/propers/{name}.json"] = _json(_skeleton(structure))
-            files[f"src/index/propers/search/{name}.json"] = _json(propers.search_structure(structure))
+            files[f"src/index/propers/search/{name}.json"] = _json(propers.search_structure(
+                structure, _everyday_names.names_of(calendars, structure, names)))
             if propers.contributed_bodies(structure) <= 0:
                 continue  # placeholder or inherited-only: data, never an offered missal
             offers.append({"id": name, "edition": structure["edition"],

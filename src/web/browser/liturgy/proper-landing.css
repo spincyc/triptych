@@ -20,6 +20,21 @@
   color: var(--instrument-ink, inherit);
   font: 400 1rem/1.3 var(--instrument-sans, var(--sans));
 }
+/* A Mass this missal has and the library does not: the answer, not a footnote. */
+.reader-instrument p.proper-not-here,
+.reader-instrument .surface-note.proper-not-here {
+  margin: 0.8rem 0 0;
+  color: var(--instrument-ink, inherit);
+  font: 400 0.92rem/1.5 var(--instrument-sans, var(--sans));
+}
+.reader-instrument .proper-landing-group > .proper-not-here { margin: 0.2rem 0 0; }
+.reader-instrument .reader-document .proper-search-elsewhere,
+.reader-instrument .proper-search-elsewhere {
+  margin: 1.4rem 0 0;
+  color: var(--instrument-soft, inherit);
+  font: 600 0.84rem/1.4 var(--instrument-sans, var(--sans));
+}
+.reader-instrument .proper-search-elsewhere + .proper-search-results { margin-top: 0; }
 .reader-instrument .proper-landing-index {
   margin-top: 1.5rem;
   border-top: 1px solid var(--instrument-line, currentColor);

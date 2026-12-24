@@ -24,10 +24,11 @@
       const mass = held && (held.masses || []).find(function (one) {
         return one.key === row.key && one.kind === row.kind;
       });
-      if (!mass) throw new Error('the search result is absent from this missal');
-      const form = (mass.forms || []).some(function (one) {
+      if (held && !mass) throw new Error('the search result is absent from this missal');
+      // Another missal's list is not loaded here; its index names the form.
+      const form = (held ? (mass.forms || []).some(function (one) {
         return one.id === row.form_id;
-      }) ? row.form_id : null;
+      }) : row.form_id !== 'main') ? row.form_id : null;
       const updates = {
         missal: edition, type: row.kind, mass: row.key, form: form,
         bible: bible.value, orations: orations.value,
@@ -48,6 +49,10 @@
         const row = input.missalRow(id); return root.Triptych.missalLabel(row, true);
       },
       structure: structure,
+      others: function (id) {
+        const raw = runtime.manifests && runtime.manifests.properIndexRaw;
+        return (raw && raw.missals || []).map(function (one) { return one.id; }).filter(function (one) { return one !== id; });
+      },
       recension: function (id) {
         const context = T.recensionContext(structure(id), null, input.editionName);
         return context && context.notice || null;

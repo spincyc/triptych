@@ -51,6 +51,13 @@ assert.match(extent, /^Prayers in Latin/);
 for (const [index, asked, key] of [
   [roman, 'Requiem', 'commemoratione-omnium-fidelium-defunctorum'],
   [roman, 'All Souls', 'commemoratione-omnium-fidelium-defunctorum'],
+  [roman, 'Wedding', 'votive-spouses'], [earlier, 'marriage', 'votive-spouses'],
+  [roman, 'funeral', 'requiem-burial'], [earlier, 'burial', 'requiem-burial'],
+  [roman, 'dead', 'requiem-burial'], [roman, 'Holy Orders', 'prayers-ordination'],
+  [roman, 'St Joseph', 's-ioseph-sponsi-beatae-mariae-virginis'],
+  [post, 'St Joseph', 'saint-joseph-spouse-blessed-virgin-mary'],
+  [roman, 'Little Flower', 's-teresiae-a-iesu-infante-virginis'],
+  [post, 'Thérèse', 'saint-therese-child-jesus-virgin-doctor'],
   [roman, 'Rorate', 'advent-4'], [roman, 'Gaudete', 'advent-3'],
   [roman, 'Corpus Christi', 'corpus-christi'],
   [post, 'Requiem', 'commemoration-all-faithful-departed-all-souls'],

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Common names, plain result lines and the seasonal index, without product data. */
+/* Everyday names, plain result lines and the seasonal index, without product data. */
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
@@ -22,10 +22,27 @@ const rows = [
   row('gospel', 'A Mass read from Luke', { kind: 'common', citations: [{ slot: 'Gospel', cycle: null, ref: 'Luke 10:1-9' }] }),
   row('witness', 'S. Hilarii', { fixed_date: '01-14', witnesses: [{ id: 'made-2026-11-14', label: 'Caswall', lang: 'en' }] }),
 ];
-const found = (query) => search.find({ rows }, query).map((hit) => hit.row.key);
+const absent = 'The weddings are not here yet.';
+const names = [
+  { words: ['requiem', 'All Souls'], masses: ['souls', 'departed'], not_here: null },
+  { words: ['Rorate'], masses: ['advent-4'], not_here: null },
+  { words: ['Corpus Christi'], masses: ['body'], not_here: null },
+  { words: ['St Joseph', 'foster father'], masses: ['ioseph'], not_here: null },
+  { words: ['wedding', 'pro sponsis'], masses: [], not_here: absent },
+];
+const index = { rows, names };
+const found = (query) => search.find(index, query).map((hit) => hit.row.key);
 
-for (const name of ['Requiem', 'All Souls', 'all souls’ day', '2 November', 'November 2'])
-  assert.deepEqual(found(name).sort(), ['departed', 'souls'], name);
+for (const name of ['Requiem', 'Requiem Mass', 'All Souls', 'all souls’ day', '2 November', 'November 2'])
+  assert.deepEqual(found(name), ['souls', 'departed'], name);
+assert.deepEqual(found('a foster father’s Mass'), ['ioseph'], 'a name inside a longer question');
+for (const asked of ['wedding', 'Weddings', 'the Wedding Mass', 'wedding readings', 'Missa pro sponsis']) {
+  assert.deepEqual(found(asked), [], asked);
+  assert.equal(search.notHere(index, asked), absent, asked);
+}
+assert.equal(search.notHere(index, 'All Souls'), null);
+assert.equal(search.notHere(index, 'nonsense'), null);
+assert.deepEqual(search.find({ rows }, 'Rorate'), [], 'an index without names still answers');
 assert.deepEqual(found('Rorate'), ['advent-4']);
 assert.deepEqual(found('Corpus Christi'), ['body']);
 assert.deepEqual(found('Saint Joseph'), ['ioseph']);
@@ -67,7 +84,7 @@ const held = (id) => groups.find((group) => group.id === id).sections
   .map((section) => [section.label, section.entries.map((mass) => mass.key)]);
 assert.deepEqual(held('saints'), [['March', ['s1', 's2']], ['December', ['n']]]);
 assert.deepEqual(held('christmas'), [[null, ['n']]], 'Christmas also points to the dated feast');
-assert.equal(groups.find((group) => group.id === 'other').label, 'Requiem, wedding and votive Masses');
+assert.equal(groups.find((group) => group.id === 'other').label, 'Wedding, funeral and votive Masses');
 assert.deepEqual(held('other'), [
   ['Masses for the dead', ['q']], ['Wedding and votive Masses', ['v']], ['Occasional prayers', ['o']],
 ]);

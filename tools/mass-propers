@@ -26,6 +26,7 @@ from _browser_data import ProductError, assert_working_output, committed_data_ro
 
 import _calendars  # noqa: E402
 import _calendar_titles  # noqa: E402
+import _everyday_names  # noqa: E402
 import _said_words  # noqa: E402
 import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
@@ -5250,12 +5251,13 @@ def read_payloads(structure: dict, generation: str) -> tuple[dict, dict[str, dic
     return catalog, mass_payloads
 
 
-def search_structure(structure: dict) -> dict:
+def search_structure(structure: dict, names: list[dict] | None = None) -> dict:
     """Project public, form-qualified discovery facts from the served structure.
 
     The index carries no Proper body, rights audit, page locus, or inferred
     civil date.  A cycle citation remains marked as a cycle citation, and a
-    multi-form Mass becomes one row per source-declared form.
+    multi-form Mass becomes one row per source-declared form.  `names` are this
+    missal's everyday words (`_everyday_names`).
     """
     rows = []
     for mass in structure["masses"]:
@@ -5327,6 +5329,7 @@ def search_structure(structure: dict) -> dict:
         "calendar": structure["calendar"],
         "edition": structure["edition"],
         "edition_short": structure["edition_short"],
+        "names": names or [],
         "rows": rows,
     }
 
@@ -5458,7 +5461,8 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             search_path = search_dir / f"{name}.json.gz"
             refuse_symlink_output(out, search_path)
             files[search_path] = _gzip_packs.gzip_bytes(
-                _gzip_packs.canonical_json_bytes(search_structure(built))
+                _gzip_packs.canonical_json_bytes(search_structure(
+                    built, _everyday_names.names_of(root, built, calendars(root))))
             )
             written.append(str(search_path))
             cited = [

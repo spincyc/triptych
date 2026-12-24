@@ -1039,6 +1039,20 @@ A Mass that leaves the group `unresolved` shows the prayer of `shown`, with the
 words that `without` lacks in brackets, under the direction.
 `check-calendar-masses` stops if the two differ in more than one group of words.
 
+## What people call a Mass
+
+A reader looks for "wedding", and the Missal prints "Missa votiva pro sponsis".
+`everyday-names.yaml` gives the everyday words and, for each missal, the Masses
+they mean: Mass keys, or `kind` for every Mass of one kind, the most likely
+first. `scripts/_everyday_names.py` reads it for the search of the Missals and
+stops at a Mass, a missal or a sentence that does not exist. The words help to
+find a Mass; they never rename it or give it to a day.
+
+`not_here` is for a Mass that the missal has and this library does not hold yet,
+such as the wedding Mass of the present Missal. The search and the list of
+Masses then show that sentence and offer the older missals' Masses under their
+own names. When the Mass comes, give its key and take the sentence away.
+
 ## A form may be celebrated on the evening before
 
 ```yaml
