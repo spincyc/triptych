@@ -287,6 +287,60 @@ stages = ["roman-stages-1502"]
 use = "roman"
 part = "rubrics"
 state = "rubric"
+says = "Johann Burchard, the pope’s master of ceremonies, has seen many priests with bad habits and gestures that do not fit. He writes one way of saying Mass for all of them, 68 years before Pius V."
+pin = "808666e37f82"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 0
+
+[[changes]]
+use = "roman"
+part = "offertory"
+state = "first"
+says = "People who wish may bring gifts to the altar. The priest says to each: “May your sacrifice please almighty God”, or “May you receive a hundredfold, and have eternal life”."
+pin = "f22bd47f0fa9"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "first"
+says = "At a read Mass the people kneel to the end and stand only for the Gospel. Even those who know no Latin should not say other prayers, but follow the priest and offer with him in their hearts."
+pin = "f12003602d3a"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "first"
+says = "The server brings the kiss of peace to the people on a small plate or picture that each one kisses: people of rank first, then the others, women last."
+pin = "966f2f46fcc3"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 3
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "first"
+says = "Where an altar faces the people, the priest does not turn round when he speaks to them or blesses them."
+pin = "b9f864089990"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 4
+
+[[changes]]
+use = "roman"
+part = "canon"
+state = "first"
+says = "On ships, where the cup might spill, no one may consecrate. A Mass without the consecration is said for the people instead, called a “dry Mass”. It may also be read to a sick person."
+pin = "ec1047d71909"
+transition = "roman-stages-1474-to-burchard-1502"
+change = 5
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "rubric"
 says = "The short directions of 1501 become long ones, and some are new."
 pin = "401336c24b98"
 transition = "roman-stages-expand-burchard"
@@ -296,7 +350,7 @@ change = 0
 use = "roman"
 part = "rubrics"
 state = "rubric"
-says = "The minister is now called “celebrans”; the book of 1501 said “sacerdos”."
+says = "The priest is now mostly called “celebrans”; the book of 1501 said “sacerdos”."
 pin = "25574a9dc671"
 transition = "roman-stages-expand-burchard"
 change = 1
@@ -310,6 +364,33 @@ title = "Pius V issues one Roman Missal"
 acts = ["latin-missal/quo-primum-1570"]
 stages = ["roman-stages-1570"]
 texts = ["roman/1570"]
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "rubric"
+says = "The long directions at the front of the Missal lean on Burchard’s book of 1502. In four chapters that we compared, about half of the words are his."
+pin = "81e072e45374"
+transition = "roman-stages-burchard-1502-to-1570"
+change = 1
+
+[[changes]]
+use = "roman"
+part = "rubrics"
+state = "added"
+says = "What deacon and subdeacon do is now described too, and the prayers for incense are printed. Burchard had written for a priest with one server."
+pin = "c62af223cce7"
+transition = "roman-stages-burchard-1502-to-1570"
+change = 2
+
+[[changes]]
+use = "roman"
+part = "communion"
+state = "removed"
+says = "The directions we compared no longer say how the kiss of peace reaches the people. In Burchard’s book of 1502 the server carried it to them."
+pin = "67de7f347465"
+transition = "roman-stages-burchard-1502-to-1570"
+change = 3
 
 [[changes]]
 use = "roman"
@@ -3320,6 +3401,11 @@ says = "Three of the seven prefaces added in 2020 come word for word from the Pa
 pin = "2e9132f8b4a2"
 transition = "sources-of-1970:paris-1738-to-roman-2020"
 change = 0
+
+[[set_aside]]
+transition = "roman-stages-burchard-1502-to-1570"
+change = 0
+why = "The two texts will stand side by side on this page and show it."
 
 [[set_aside]]
 transition = "roman-stages-revise-1951-vigil"
