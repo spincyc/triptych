@@ -343,7 +343,7 @@ class AllYearsRemediationTests(unittest.TestCase):
             self.assertEqual(len(tr), 1, y)
             self.assertEqual(tr[0]["disposition"], "transferred", y)
             self.assertEqual(tr[0]["destination"], seat, y)
-            self.assertIn("anticipated", tr[0]["why"], y)
+            self.assertIn("kept earlier, on ", tr[0]["why"], y)
             self.assertTrue(db["settled"], y)
             self.assertEqual(db["winner"]["id"], "saint-joseph-spouse-blessed-virgin-mary", y)
             self.assertEqual(db["winner"]["source"], "arrived", y)
@@ -446,7 +446,7 @@ class AllYearsRemediationTests(unittest.TestCase):
         result = self._branch(self.derive_batch([("chair", edition, "2034-02-22")])["chair"])
         paul = "comm-s-pauli-apostoli"
         self.assertEqual(next(r for r in result["readable"] if r["key"] == paul)["state"], "unresolved")
-        self.assertTrue(any("independent commemoration" in r["what"] for r in result["remarks"]))
+        self.assertTrue(any("commemorated without it is not known here" in r["what"] for r in result["remarks"]))
         self.assertNotIn(paul, [r["source_key"] for r in result["orations"]["low_mass"]])
 
     def test_uncertain_feast_grade_limits_the_secondary_disposition_only(self) -> None:
@@ -459,8 +459,10 @@ class AllYearsRemediationTests(unittest.TestCase):
         self.assertTrue(branch["settled"])
         self.assertEqual(branch["winner"]["key"], "ash-wednesday")
         self.assertEqual(next(r for r in branch["readable"] if r["key"] == feast)["state"], "unresolved")
-        self.assertTrue(any("feast grade is unverified" in r["what"] for r in branch["remarks"]))
-        self.assertEqual([r["source_key"] for r in branch["orations"]["low_mass"]], ["ash-wednesday"])
+        self.assertTrue(any("rank in this Missal is not known here" in r["what"] for r in branch["remarks"]))
+        # The second and third prayers are the season's own; the feast is not among them.
+        self.assertEqual([r["source_key"] for r in branch["orations"]["low_mass"]],
+                         ["ash-wednesday", "prayers-saints-intercession-other", "prayers-living-dead"])
 
     def test_palm_sunday_keeps_its_mass_when_the_annunciation_has_a_named_transfer(self) -> None:
         edition = "roman-pre-1955"

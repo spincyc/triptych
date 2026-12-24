@@ -1225,7 +1225,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving_cat, {"record": "western:roman-1570"})
     self.assertLessEqual(set(arriving_cat), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
 
-  def test_liturgy_study_and_compare_link_typed_source_records_to_the_source_library(self):
+  def test_liturgy_study_links_typed_source_records_to_the_source_library(self):
     sources_read = set(hash_keys_read_by("sources/sources.js"))
     sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
     for record_id, expected_key in (
@@ -1234,21 +1234,9 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     ):
       with self.subTest(study_record=record_id):
         url = probe(
-          probe="replay", file="liturgy/reader-study-view.js",
-          extract=["sourceHref"], call="sourceHref", args=[record_id],
-        )["returned"]
-        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
-        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
-        self.assertEqual(arriving, {expected_key: record_id})
-        self.assertLessEqual(set(arriving), sources_read)
-        self.assertLessEqual(set(arriving), sources_written)
-      with self.subTest(compare_record=record_id):
-        written = probe(
-          probe="assigned", file="liturgy/reader-compare-view.js",
-          anchor="link.href =",
-          bindings={"sourceKey": expected_key + "=", "witnessMatch": ["", "", record_id]},
-        )
-        url = written["value"]
+          probe="replay", file="liturgy/reader-study-view.js", extract=["libraryLink"],
+          call="libraryLink", args=[{"selected": {"language": "en", "sourceId": record_id}}],
+        )["returned"]["href"]
         self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
         arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
         self.assertEqual(arriving, {expected_key: record_id})
@@ -1257,8 +1245,8 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     # Artifacts are not Source Library hash targets; Study declines to emit a broken link.
     self.assertIsNone(
       probe(
-        probe="replay", file="liturgy/reader-study-view.js",
-        extract=["sourceHref"], call="sourceHref", args=["artifact.example.scan"],
+        probe="replay", file="liturgy/reader-study-view.js", extract=["libraryLink"],
+        call="libraryLink", args=[{"selected": {"language": "en", "sourceId": "artifact.example.scan"}}],
       )["returned"]
     )
 
@@ -1363,7 +1351,6 @@ class CrossInstrumentLinkTest(unittest.TestCase):
       "catena/catena.js",
       "history/history.js",
       "liturgy/propers-reader.js",
-      "liturgy/reader-compare-view.js",
       "liturgy/reader-workspace.js",
       "liturgy/reader-workspace.js",
       "liturgy/source-choice-controls.js",
