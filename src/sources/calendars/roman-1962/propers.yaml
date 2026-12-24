@@ -30969,6 +30969,18 @@ sections:
             - Secret (Extra ecclesiam ipsam dedicatam)
             dedication-day:
             - Secret (In ipso die Dedicationis)
+          # This edition (PDF 848) and Bonn (PDF 1011-1012) print the anniversary
+          # Secret twice, for the dedicated church itself and for other churches.
+          # Tours 1922 prints it once, "(ut quicumque ... placeamus;) - ut, dum",
+          # under the direction given here; both read on the page image.
+          place_words:
+            shown: anniversary-in-church
+            without: anniversary-outside-church
+            locus: Missale Romanum, Tours 1922, registered facsimile, PDF 925
+            direction:
+              la: In sequenti Secreta, extra Ecclesiam ipsam dedicatam omittitur tota parenthesis.
+              en: The words in brackets are said only in the church whose dedication is kept.
+              es: Las palabras entre paréntesis se dicen solo en la iglesia cuya dedicación se celebra.
       notes: 'The Commune Sanctorum of the 1962 typica, printed pp. [39]-[41]. The
 
         orations at marginal nos. 4461, 4462, 4470-4472, 4474 and 4475 were

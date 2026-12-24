@@ -1022,6 +1022,21 @@ is not in the title of its Mass. Add a form only from a printed page. Where the
 form is not held, or the name is open, as for the Pope or in a Common, `N.`
 stays and the page says what it stands for.
 
+Two options of a Common set may be one prayer, with and without the words said
+only in one place. The group then has `place_words`:
+
+```yaml
+place_words:
+  shown: anniversary-in-church
+  without: anniversary-outside-church
+  locus: "the book that prints the direction"
+  direction: {la: "in the book's words", en: "...", es: "..."}
+```
+
+A Mass that leaves the group `unresolved` shows the prayer of `shown`, with the
+words that `without` lacks in brackets, under the direction.
+`check-calendar-masses` stops if the two differ in more than one group of words.
+
 ## A form may be celebrated on the evening before
 
 ```yaml

@@ -97,8 +97,7 @@
     pendingModeFocus: false,
     pendingFocus: null,
     modeStartedAt: null,
-    compareView: null,
-    dedicationAttestation: null
+    compareView: null
   };
 
   // Absent on the retained prototype pages alone.
@@ -487,29 +486,12 @@
     }
     const selectedStructures = await Promise.all([primaryStructure, peerStructure]);
     let structure = selectedStructures[0];
-    if (runtime.dedicationAttestation && requestedMode !== 'compare') {
-      const attestation = runtime.dedicationAttestation;
-      if (attestation.calendar !== missal || attestation.civilDate !== preliminary.date ||
-          parsed.recognized.mass && parsed.recognized.mass !== attestation.mass ||
-          (parsed.recognized.form || 'main') !== attestation.formId) {
-        runtime.dedicationAttestation = null;
-      }
-    }
     const orationOwner = parsed.present.indexOf('oration-mass') >= 0;
-    const dedication = requestedMode !== 'compare' ? runtime.dedicationAttestation : null;
-    if (dedication) structure = await load(structurePath(missal));
     if (orationOwner) {
       derived = Model.selectWeekdayOrations({
         derived: derived, rubrics: rows[0], year: rows[1], structure: structure,
         territory: parsed.recognized['oration-territory'] || null,
         mass: parsed.recognized.mass || null, owner: parsed.recognized['oration-mass']
-      }).derived;
-    }
-    if (dedication) {
-      derived = Model.selectDedicationAnniversary({
-        derived: derived, rubrics: rows[0], structure: structure,
-        mass: parsed.recognized.mass || null, formId: parsed.recognized.form || 'main',
-        territory: dedication.territory, attestation: dedication
       }).derived;
     }
     // A memorial takes the weekday's readings unless it has proper ones.
@@ -1453,13 +1435,6 @@
     });
   }
 
-  function dedicationLocationControl(result, structure, state, prefix) {
-    return window.TriptychSourceChoiceControls.dedicationLocationControl({
-      T: T, Model: Model, runtime: runtime, result: result,
-      structure: structure, state: state, prefix: prefix, renderCandidate: renderCandidate
-    });
-  }
-
   async function buildResultDocument(result, structure, branch, renderContext, isCurrent) {
     const state = renderContext.state;
     const ordinary = renderContext.ordinary;
@@ -1475,8 +1450,6 @@
       T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, runtime.bibles);
     if (!isCurrent()) return false;
     const documentFragment = document.createDocumentFragment();
-    const dedicationControl = dedicationLocationControl(result, structure, state, prefix);
-    if (dedicationControl) documentFragment.appendChild(dedicationControl);
     const orationChoice = weekdayOrationControl(result, structure, state, prefix);
     if (orationChoice) documentFragment.appendChild(orationChoice);
     const contents = [];
@@ -2663,7 +2636,6 @@
       if (key === 'form' && !scope.form && next === 'main') return false;
       return next !== scope[key];
     });
-    if (scopeChanged) runtime.dedicationAttestation = null;
     if (!Object.prototype.hasOwnProperty.call(updates, 'oration-mass') &&
         scopeChanged) removals = (removals || []).concat(['oration-mass', 'oration-territory']);
     const navigation = arguments.length > 2 && arguments[2] || {};

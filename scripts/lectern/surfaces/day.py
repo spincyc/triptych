@@ -927,7 +927,7 @@ class Day(MissalSurface):
                     self.load()
 
                 self.app.push_screen(Pick("Confirm Celebration Location", [
-                    ("confirmed", "I confirm: " + label), ("unknown", "Location unknown; leave unresolved")],
+                    ("confirmed", "I confirm: " + label), ("unknown", "Location unknown; show the words in brackets")],
                     "Confirm the actual location of this celebration. This applies only to this date, Mass, form and branch; a shared link does not carry the confirmation."), confirmed)
                 return
             elif kind == "proper-choice":

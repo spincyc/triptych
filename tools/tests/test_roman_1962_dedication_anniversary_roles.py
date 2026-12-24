@@ -1,4 +1,4 @@
-"""Four existing anniversary appointments; context-dependent Secrets stay unknown."""
+"""The anniversary prayers of a Dedication, and its Secret printed for two places."""
 from pathlib import Path
 import copy
 import hashlib
@@ -33,7 +33,11 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
             raise AssertionError(errors)
 
     def test_two_axes_and_exact_anniversary_dispositions_have_no_invented_context(self):
-        self.assertEqual(DEFINITIONS,self.index[COMMON]["common_sets"])
+        groups = copy.deepcopy(self.index[COMMON]["common_sets"])
+        place = groups["contextual-secret"].pop("place_words")
+        self.assertEqual(DEFINITIONS,groups)
+        self.assertEqual(("anniversary-in-church","anniversary-outside-church"),(place["shown"],place["without"]))
+        self.assertEqual({"la","en","es"},set(place["direction"]))
         for mass in FEASTS:
             ref = self.index[mass]["takes_from"]
             self.assertEqual(DISPOSITIONS,ref["common_sets"])
@@ -44,15 +48,18 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
             self.assertEqual({"anniversary-in-church","anniversary-outside-church"},
                              set(ref["common_sets"]["contextual-secret"]["candidates"]))
 
-    def test_four_existing_common_appointments_and_two_secrets_fail_closed(self):
+    def test_the_common_prayers_and_the_fuller_secret_are_appointed(self):
         count = 0
         for mass in FEASTS:
             entries,errors = C.resolve_propers(self.document,self.index[mass])
             self.assertEqual([],errors)
             prayers = orations(entries)
-            self.assertEqual(["Collect","Postcommunion"],[family for family,_,_ in prayers])
+            self.assertEqual(["Collect","Secret","Postcommunion"],[family for family,_,_ in prayers])
+            self.assertEqual("Secret (In ecclesia ipsa dedicata)",prayers[1][1]["name"])
             for family,p,origin in prayers:
                 self.assertEqual(COMMON,origin["mass"])
+                if family=="Secret":
+                    continue
                 self.assertEqual(family,p["name"])
                 self.assertEqual(PERMISSIONS[family],digest(p["text"]))
                 key = LatinKey(COMMON,"",family,"","",1)
@@ -75,7 +82,7 @@ class DedicationAnniversaryRolesTests(unittest.TestCase):
                 "state":"unresolved","candidates":["anniversary","dedication-day"]}
             entries,errors = C.resolve_propers(doc,m)
             self.assertEqual([],errors)
-            self.assertEqual([],orations(entries))
+            self.assertEqual(["Secret"],[f for f,_,_ in orations(entries)])
 
     def test_missing_secret_disposition_fails_closed_without_losing_known_roles(self):
         doc = copy.deepcopy(self.document)

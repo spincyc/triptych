@@ -3108,10 +3108,16 @@
     const appointed = common.propers.map(function (proper, index) { return {proper: proper, index: index}; })
       .filter(function (row) { return !grouped.has(row.proper.name) || included.has(row.proper.name); });
     const existing = appointed.filter(function (row) { return row.proper.name !== selection.proper; });
-    if (!Array.isArray(rows) || rows.length !== existing.length || rows.length !== mass.propers.length ||
-        rows.some(function (row, index) {
+    // The Mass has the prayer with the words of the place in brackets. The one
+    // for the stated place takes its seat.
+    const place = Object.values(common.common_sets[selection.target.group].options).flat();
+    const held = Array.isArray(rows) ? rows.filter(function (row) { return !place.includes(row.proper.name); }) : [];
+    if (held.length !== existing.length || rows.length !== mass.propers.length ||
+        rows.some(function (row) {
           return !Number.isInteger(row.sourceIndex) || row.sourceIndex < 0 ||
-            !same(row.proper, mass.propers[row.sourceIndex]) || row.proper.name !== existing[index].proper.name ||
+            !same(row.proper, mass.propers[row.sourceIndex]);
+        }) || held.some(function (row, index) {
+          return row.proper.name !== existing[index].proper.name ||
             (row.sourceMass && row.sourceMass !== mass.key) ||
             (row.sourceProperIndex !== undefined && row.sourceProperIndex !== row.sourceIndex);
         })) throw new Error('Dedication projection must preserve the exact source-ordered annual formulary');
@@ -3120,9 +3126,9 @@
       if (row.proper.name === selection.proper) return {
         proper: row.proper, sourceIndex: index, sourceMass: common.key, sourceProperIndex: row.index
       };
-      const held = rows[current++];
-      return {proper: held.proper, sourceIndex: index, sourceMass: held.sourceMass || mass.key,
-        sourceProperIndex: held.sourceProperIndex === undefined ? held.sourceIndex : held.sourceProperIndex};
+      const own = held[current++];
+      return {proper: own.proper, sourceIndex: index, sourceMass: own.sourceMass || mass.key,
+        sourceProperIndex: own.sourceProperIndex === undefined ? own.sourceIndex : own.sourceProperIndex};
     });
     return {mass: Object.assign({}, mass, {takes_from: reference,
       propers: projected.map(function (row) { return row.proper; })}), rows: projected};

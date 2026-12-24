@@ -31,6 +31,7 @@ from _calendars import (
     DEPARTURE_OVERLAYS,
     OVERLAY_FIELDS,
     PART_TITLES,
+    PLACE_WORDS,
     RECENSION,
     ORDINARY_DISPOSITION,
     REFERENCE_EXCLUDES,
@@ -67,6 +68,7 @@ from _calendars import (
 )
 from _recensions import catalog_problems
 import _calendar_titles
+import _said_words
 from _source_records import RecordData
 from _tooling import (
     Example,
@@ -427,7 +429,7 @@ COMMON_FROM_OPTION_FIELDS = frozenset({"mass", "selection"})
 # establish.  The current source is the ICEL Antiphonary, whose own scope is
 # Entrance and Communion Antiphons; it is not evidence for any oration.
 COMMON_FROM_SCOPES = frozenset({"missal-antiphons"})
-COMMON_SET_GROUP_FIELDS = frozenset({"families", "options"})
+COMMON_SET_GROUP_FIELDS = frozenset({"families", "options", PLACE_WORDS})
 COMMON_SET_SELECTION_FIELDS = frozenset({"state", "option", "candidates"})
 COMMON_SET_SELECTION_STATES = frozenset({"selected", "unresolved"})
 TEXT_STATUS = "text_status"
@@ -583,6 +585,32 @@ def check_common_set_selection(
                 problems.append(f"{group_where} unresolved state must omit option")
 
 
+def check_place_words(
+    where: str, value: object, options: dict, propers: list, problems: list[str]
+) -> None:
+    """Two options that are one prayer, with and without the words said in one place."""
+    if (
+        not isinstance(value, dict)
+        or set(value) != {"shown", "without", "locus", "direction"}
+        or not isinstance(value["direction"], dict)
+        or set(value["direction"]) != {"la", "en", "es"}
+        or any(not isinstance(text, str) or not text.strip()
+               for text in (value["shown"], value["without"], value["locus"], *value["direction"].values()))
+    ):
+        problems.append(f"{where} requires shown, without, locus and a direction in la, en and es")
+        return
+    texts = {str(proper.get("name")): str(proper.get("text") or "") for proper in propers if isinstance(proper, dict)}
+    pairs = [options.get(value[side]) for side in ("shown", "without")]
+    if any(not isinstance(members, list) for members in pairs) or len(pairs[0]) != len(pairs[1]):
+        problems.append(f"{where} must name two options of its group")
+        return
+    for shown, without in zip(*pairs):
+        try:
+            _said_words.words_of_place(texts.get(shown, ""), texts.get(without, ""))
+        except ValueError as error:
+            problems.append(f"{where}: {shown!r} and {without!r}: {error}")
+
+
 def check_common_set_definitions(
     where: str,
     value: object,
@@ -679,6 +707,8 @@ def check_common_set_definitions(
                 + ", ".join(repr(member) for member in overlap)
             )
         all_members.update(group_members)
+        if PLACE_WORDS in group:
+            check_place_words(f"{group_where}.{PLACE_WORDS}", group[PLACE_WORDS], options, propers, problems)
         ungrouped = [
             name
             for name in proper_names
@@ -3054,6 +3084,10 @@ def _run(root: Path, calendar: str | None) -> dict[str, object]:
     for path in paths:
         name = path.parent.name
         problems.extend(_calendar_titles.problems(root, name, set(mass_index(load_document(root, name)))))
+        try:
+            _said_words.read_names(root, _calendar_titles.titles_of(root, name))
+        except ValueError as error:
+            problems.append(str(error))
     # Reported here and once: the cache is populated only if some translation
     # actually asked for it, so a calendar with none never raises it at all.
     unreadable = (_SOURCE_RECORDS or (None, None))[1]

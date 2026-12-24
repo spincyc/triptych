@@ -1284,69 +1284,6 @@
     return section;
   }
 
-  function dedicationLocationControl(input) {
-    const { T, Model, runtime, result, structure, state, prefix, renderCandidate } = input;
-    const choices = Model.dedicationAnniversaryChoices({derived: runtime.derived,
-      rubrics: runtime.rubrics, structure: structure,
-      mass: state.selectedReadableFormulary && state.selectedReadableFormulary.id || null,
-      formId: state.form || 'main', territory: state.calendar.territory && state.calendar.territory.id || null});
-    if (!choices) return null;
-    const section = T.el(result.dedicationSelection ? 'details' : 'section', 'candidate-choice dedication-location-choice');
-    if (result.dedicationSelection) section.appendChild(T.el('summary', null,
-      'Confirmed location: ' + result.dedicationSelection.label));
-    const heading = T.el('h2', null, 'Where is this Mass being celebrated?');
-    heading.id = (prefix || '').replace(/\//g, '-') + 'dedication-location-heading';
-    if (!result.dedicationSelection) section.setAttribute('aria-labelledby', heading.id);
-    section.appendChild(heading);
-    section.appendChild(T.el('p', 'candidate-choice-reason',
-      'The Secret depends on whether this Mass is celebrated in the church whose dedication is commemorated. If the location is unknown, leave it unresolved.'));
-    const form = T.el('form', 'candidate-choice-form');
-    const label = T.el('label', null, 'Celebration location');
-    const select = T.el('select');
-    select.name = 'dedication-location';
-    select.appendChild(new Option('Location unknown', ''));
-    choices.options.forEach(function (option) { select.appendChild(new Option(option.label, option.id)); });
-    select.value = result.dedicationSelection && result.dedicationSelection.relation || '';
-    label.appendChild(select);
-    form.appendChild(label);
-    const confirmation = T.el('label', 'candidate-choice-option');
-    const checkbox = T.el('input');
-    checkbox.type = 'checkbox';
-    checkbox.name = 'confirm-dedication-location';
-    confirmation.appendChild(checkbox);
-    confirmation.appendChild(root.document.createTextNode('I confirm that this is the actual location of this celebration.'));
-    form.appendChild(confirmation);
-    const apply = T.el('button', 'candidate-choice-apply', 'Apply confirmed location');
-    apply.type = 'submit';
-    apply.disabled = true;
-    form.addEventListener('change', function () { apply.disabled = !select.value || !checkbox.checked; });
-    function applyLocation(attestation) {
-      runtime.dedicationAttestation = attestation;
-      runtime.pendingLocation = {kind: 'top', id: null};
-      runtime.pendingFocus = {kind: 'day-choice-result'};
-      renderCandidate();
-    }
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (!select.value || !checkbox.checked) return;
-      applyLocation({schema: 'triptych-dedication-location/v1', calendar: choices.calendar,
-        civilDate: choices.civilDate, mass: choices.mass, formId: choices.formId,
-        territory: choices.territory, relation: select.value});
-    });
-    form.appendChild(apply);
-    section.appendChild(form);
-    if (result.dedicationSelection) {
-      section.appendChild(T.el('p', 'candidate-choice-locus', result.dedicationSelection.label + ' · ' + choices.locus));
-      const reset = T.el('button', 'candidate-choice-apply', 'Leave location unresolved');
-      reset.type = 'button';
-      reset.addEventListener('click', function () { applyLocation(null); });
-      section.appendChild(reset);
-    }
-    section.appendChild(T.el('p', 'surface-note',
-      'This confirmation applies only to this celebration while this page is open. A shared link or reload asks for confirmation again.'));
-    return section;
-  }
-
   /** Calm liturgical identity strip and inline Prev/Next day buttons for Day. */
   function createDayIdentityBar(input) {
     const T = input.T;
@@ -2150,7 +2087,7 @@
     renderTranslationWitnessChoice: renderTranslationWitnessChoice,
     shortWitnessTitle: shortWitnessTitle, compactWitnessOptionLabel: compactWitnessOptionLabel,
     parseWitnessOptionLabel: parseWitnessOptionLabel, syncPropers: syncPropers,
-    weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
+    weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
     dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,

@@ -1,4 +1,4 @@
-"""Annual Dedication Secrets require a location fact, never a default prayer."""
+"""The annual Dedication Secret depends on the place, which no calendar knows."""
 from pathlib import Path
 import copy
 import importlib.machinery
@@ -32,14 +32,14 @@ class DedicationContextSourceTests(unittest.TestCase):
         self.assertNotIn("derived_from", built[0])
         self.assertNotIn("artifact_sha256", str(built[0]["dedication_anniversary_context"]))
 
-    def test_missing_location_does_not_appoint_either_secret(self):
+    def test_without_a_place_the_fuller_printing_stands(self):
         for key in self.rule["keys"]:
             with self.subTest(mass=key):
                 rows, errors = C.resolve_propers(self.document, C.mass_index(self.document)[key])
                 self.assertEqual([], errors)
                 prayers = [proper["name"] for _, proper, _ in rows
                            if C.proper_family(proper["name"]) in {"Collect", "Secret", "Postcommunion"}]
-                self.assertEqual(["Collect", "Postcommunion"], prayers)
+                self.assertEqual(["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"], prayers)
 
     def test_each_legitimate_context_resolves_one_exact_secret_and_anniversary_prayers(self):
         for key in self.rule["keys"]:

@@ -1745,7 +1745,6 @@ def run_show(arguments: argparse.Namespace) -> dict:
                     "orations": source_branch.get("orations") or {},
                     **({"orationSelection": source_branch["orationSelection"]} if source_branch.get("orationSelection") else {}),
                     **({"dedicationSelection": source_branch["dedicationSelection"]} if source_branch.get("dedicationSelection") else {}),
-                    **({"unresolvedDedicationContext": source_branch["unresolvedDedicationContext"]} if source_branch.get("unresolvedDedicationContext") else {}),
                     **({"oration_execution": source_branch["oration_execution"]} if "oration_execution" in source_branch else {}),
                     "masses": masses,
                 })
@@ -2250,8 +2249,6 @@ def oration_context_for(day: dict, mass: dict, date: str | None = None) -> dict:
         "calendar": day.get("calendar"), "mainKey": mass.get("key"),
         "date": date, "season": day.get("season"), "facts": mass.get("proper_appointment_facts") or {},
         "execution": branch.get("oration_execution"),
-        "principalCommonReference": mass.get("takes_from"),
-        "unresolvedDedicationContext": branch.get("unresolvedDedicationContext") if not branch.get("dedicationSelection") else None,
         "series": (branch.get("orations") or {}).get("all") or (branch.get("orations") or {}).get("low_mass") or [],
         "owners": [{"key": owner.get("key"), "sourcePaths": owner.get("proper_source_paths") or [], "rows": getattr(owner, "_oration_source_rows", [])} for owner in day.get("masses") or []]
             + getattr(mass, "_oration_source_owners", []),

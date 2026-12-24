@@ -428,7 +428,7 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
     'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachPartialReading', 'attachSourcePathChoices',
     'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayChoiceSection', 'dayFormLabel', 'dayFormTitle',
-    'dayReadingSelector', 'dayWitnessLinks', 'dedicationLocationControl', 'definitionList',
+    'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
     'detailsElsewhere', 'detailsLinkSection',
     'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
     'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',

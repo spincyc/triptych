@@ -120,7 +120,7 @@ class DedicationContextTests(unittest.TestCase):
             attestation:attest(first,'in-dedicated-church')}));
         """)
 
-    def test_projection_preserves_each_source_row_and_inserts_only_the_appointed_secret(self):
+    def test_projection_preserves_each_source_row_and_seats_the_secret_of_the_place(self):
         self.model("""
           for(const [key,date] of [[rule.keys[0],'2026-11-09'],[rule.keys[1],'2026-11-18']]) {
             const derived=m.derive({...i,date}),choices=m.dedicationAnniversaryChoices({...i,derived});
@@ -132,9 +132,11 @@ class DedicationContextTests(unittest.TestCase):
             for(const condition of choices.options) {
               const selected=m.selectDedicationAnniversary({...i,derived,attestation:attest(choices,condition.id)});
               const projected=m.projectDedicationAnniversary({...i,derived:selected.derived,mass,properRows,selection:selected.selection});
-              assert.equal(projected.rows.length,properRows.length+1);
-              assert.deepEqual(projected.rows.filter(row=>row.sourceMass===key).map(row=>row.proper),mass.propers);
-              assert.deepEqual(projected.rows.filter(row=>row.sourceMass===key).map(row=>row.sourceProperIndex),properRows.map(row=>row.sourceIndex));
+              assert.equal(projected.rows.length,properRows.length);
+              const others=properRows.filter(row=>!row.proper.name.startsWith('Secret'));
+              assert.equal(others.length,properRows.length-1);
+              assert.deepEqual(projected.rows.filter(row=>row.sourceMass===key).map(row=>row.proper),others.map(row=>row.proper));
+              assert.deepEqual(projected.rows.filter(row=>row.sourceMass===key).map(row=>row.sourceProperIndex),others.map(row=>row.sourceIndex));
               const secret=projected.rows.filter(row=>row.sourceMass===common.key);
               assert.equal(secret.length,1);
               assert.equal(secret[0].proper.name,condition.proper);
@@ -151,7 +153,7 @@ class DedicationContextTests(unittest.TestCase):
         """)
 
 
-    def test_live_reader_projection_keeps_commemoration_and_unresolved_location_honest(self):
+    def test_live_reader_shows_one_secret_with_the_words_of_the_place_in_brackets(self):
         data = browser_data_root(ROOT)
         structure = read_json("structure/propers/roman-1962.json", ROOT)
         ordinary = read_json("structure/ordinary/roman-1962.json", ROOT)
@@ -166,10 +168,16 @@ class DedicationContextTests(unittest.TestCase):
                 languages:{orations:language,ordinary:language},requestedMode:missal?'missal':'read',
                 options:{ordinary:missal,legitimate:{}}};
               const input={...i,request,derived};
-              const unresolved=a.adaptDay(input);
-              assert(unresolved.unresolvedChoices.some(row=>row.id.includes('contextual-secret')));
-              assert(!unresolved.events.some(row=>row.editionSlotLabel&&row.editionSlotLabel.startsWith('Secret')));
-              const originals=unresolved.events.filter(row=>row.kind==='proper').map(row=>row.id);
+              const printed=a.adaptDay(input);
+              assert(!printed.unresolvedChoices.some(row=>row.id.includes('contextual-secret')));
+              const both=printed.events.filter(row=>row.editionSlotLabel&&row.editionSlotLabel.startsWith('Secret'));
+              assert.equal(both.length,1);assert.equal(both[0].semanticSlot.identity.id,'prayer-over-offerings');
+              const held=i.structure.masses.find(row=>row.key===choices.mass).propers.find(row=>row.name.startsWith('Secret'));
+              assert.equal(held.heading.text,'Secret');assert(held.direction.en&&held.direction.la&&held.direction.es);
+              assert.deepEqual(held.said_words.map(row=>row.said),['(',')']);
+              assert(held.text.slice(held.said_words[0].start).startsWith('ut, quicumque intra templi'));
+              assert(held.text.slice(0,held.said_words[1].start).endsWith('placeamus;'));
+              const originals=printed.events.filter(row=>row.kind==='proper'&&row!==both[0]).map(row=>row.id);
               for(const condition of choices.options) {
                 const selected=m.selectDedicationAnniversary({...i,derived,attestation:attest(choices,condition.id)});
                 const adapted=a.adaptDay({...input,derived:selected.derived});
@@ -186,33 +194,21 @@ class DedicationContextTests(unittest.TestCase):
                     assert(member.id.includes('/comm-s-theodori-martyris/'));
                     assert.equal(member.semanticSlot.identity.id,row.semanticSlot.identity.id);
                   }
-                  assert.equal(unresolved.events.filter(row=>(row.orationGroups||[]).length).length,2);
+                  assert.equal(printed.events.filter(row=>(row.orationGroups||[]).length).length,3);
                 }
                 assert.throws(()=>a.adaptDay({...input,derived:selected.derived,rubrics:{calendar:'roman-1962'}}));
               }
-              // A plain source mismatch still fails; only the validated Common
-              // descriptor permits this known unresolved Secret anchor.
-              if(date==='2026-11-09') assert.throws(()=>a.adaptDay({...input,rubrics:{calendar:'roman-1962'}}),/unique principal source seat for Secret/);
             }
             if(date==='2026-11-09') {
               const mass=i.structure.masses.find(row=>row.key===choices.mass),branch=derived.options[0];
               const context={active:true,calendar:'roman-1962',mainKey:mass.key,date,season:derived.season,
                 facts:i.structure.proper_appointment_facts,
-                execution:branch.oration_execution,series:branch.orations.all||branch.orations.low_mass,principalCommonReference:mass.takes_from,
+                execution:branch.oration_execution,series:branch.orations.all||branch.orations.low_mass,
                 owners:i.structure.masses.map(owner=>({key:owner.key,sourcePaths:owner.proper_source_paths||[],rows:owner.propers.map((proper,sourceIndex)=>({proper,sourceIndex}))}))};
               const rows=mass.propers.map((proper,sourceIndex)=>({proper,sourceIndex}));
-              assert.equal(s.orationPlan(rows,{...context,unresolvedDedicationContext:choices}).length,2);
-              assert.throws(()=>s.orationPlan(rows,{...context,unresolvedPrincipalSlots:['Secret']}));
-              const other=i.structure.masses.find(row=>row.key==='advent-1');
-              assert.throws(()=>s.orationPlan(other.propers.filter(row=>row.name!=='Secret'),{
-                ...context,mainKey:other.key,principalCommonReference:other.takes_from,
-                series:[{...context.series[0],source_key:other.key},...context.series.slice(1)],
-                unresolvedDedicationContext:{...choices,mass:other.key}
-              }),/principal source Common reference/);
-              for(const bad of [{...choices,mass:'another-mass'},{...choices,civilDate:'2026-11-18'},
-                  {id:choices.id},['Secret']]) {
-                assert.throws(()=>s.orationPlan(rows,{...context,unresolvedDedicationContext:bad}));
-              }
+              assert.equal(s.orationPlan(rows,context).length,3);
+              assert.throws(()=>s.orationPlan(rows.filter(row=>!row.proper.name.startsWith('Secret')),context),
+                /unique principal source seat for Secret/);
             }
           }
         """, {"structure": structure, "ordinary": ordinary, "request": request})
@@ -280,7 +276,7 @@ class DedicationContextTests(unittest.TestCase):
                 self.assertEqual(len(row["dedicationChoices"]["options"]), 2)
                 if request["id"].endswith("/default"):
                     self.assertIsNone(row["dedicationSelection"])
-                    self.assertTrue(any("contextual-secret" in choice["id"] for choice in row["unresolvedChoices"]))
+                    self.assertFalse(any("contextual-secret" in choice["id"] for choice in row["unresolvedChoices"]))
                 else:
                     expected = request["args"][2]["dedicationAttestation"]
                     self.assertEqual(row["dedicationSelection"]["attestation"], expected)

@@ -3226,16 +3226,12 @@ class ParityTests(unittest.TestCase):
             "op": "source-claim-coverage", "id": "roman-1962",
             "mass": "dedicatione-archibasilicae-mi-salvatoris",
         })
-        common_choice = next(
-            row for row in lateran["unresolvedChoices"]
-            if row["id"].startswith("common-set:")
-        )
-        self.assertEqual([option["id"] for option in common_choice["options"]],
-                         ["anniversary-in-church", "anniversary-outside-church"])
-        self.assertEqual(lateran["coverage"][0]["completeness"], "partial")
-        self.assertIn("unresolved-choice", {
-            reason["kind"] for reason in lateran["coverage"][0]["reasons"]
-        })
+        # Its Secret is shown with the words of the dedicated church in brackets.
+        self.assertFalse(any(row["id"].startswith("common-set:")
+                             for row in lateran["unresolvedChoices"]))
+        self.assertEqual(["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"], [
+            event["editionSlotLabel"] for event in lateran["events"]
+            if (event.get("editionSlotLabel") or "").split(" (")[0] in {"Collect", "Secret", "Postcommunion"}])
 
     def test_source_claim_statuses_and_common_set_dispositions_fail_closed(self) -> None:
         malformed = (

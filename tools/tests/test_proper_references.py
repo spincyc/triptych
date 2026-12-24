@@ -1730,7 +1730,7 @@ class ResolveCommonSets(unittest.TestCase):
                     appointed,
                 )
 
-    def test_real_dedication_choices_fail_closed_and_supreme_refs_are_complete(self):
+    def test_real_dedications_show_the_fuller_secret_and_supreme_refs_are_complete(self):
         calendar = _calendars.load_document(
             ROOT / "src/sources/calendars", "roman-1962"
         )
@@ -1743,12 +1743,12 @@ class ResolveCommonSets(unittest.TestCase):
             self.assertEqual(problems, [], key)
             self.assertEqual(
                 [
-                    _calendars.proper_family(name)
+                    name
                     for name in names(entries)
                     if _calendars.proper_family(name)
                     in {"Collect", "Secret", "Postcommunion"}
                 ],
-                ["Collect", "Postcommunion"],
+                ["Collect", "Secret (In ecclesia ipsa dedicata)", "Postcommunion"],
                 key,
             )
         supreme = [

@@ -1757,8 +1757,12 @@
           }) || new Set(disposition.candidates).size !== disposition.candidates.length) {
         throw new Error('unresolved Common set must name at least two unique held candidates');
       }
+      // One prayer printed for two places: it is shown with the words of the
+      // place in brackets, and nothing is left open.
+      const place = definition.place_words;
       return {
-        group: group, state: 'unresolved', candidates: disposition.candidates.slice(),
+        group: group, state: place && disposition.candidates.includes(place.shown) ? 'shown-with-place-words' : 'unresolved',
+        candidates: disposition.candidates.slice(),
         target: reference.mass, citation: reference.citation || null
       };
     });
@@ -2771,11 +2775,7 @@
     const preceding = presentSourceGap && precedingDayService(mass, input.structure, branch, readable);
     let events = riteReading ? seated.events : withOrationGroups(
       seated.events, branch, readable, mass, adaptedRequest, input.structure, null, {
-        season: branchSeason(branch, derived), properRows: dedicationSelection ? properRows : null,
-        unresolvedDedicationContext: !dedicationSelection && Model && Model.dedicationAnniversaryChoices({
-          derived: derived, rubrics: input.rubrics, structure: input.structure,
-          territory: branch.option, mass: mass.key, formId: formSelection.id || 'main'
-        })
+        season: branchSeason(branch, derived), properRows: dedicationSelection ? properRows : null
       }
     );
     events = withFiniteNameExecution(events, branch, readable, mass, adaptedRequest, input.structure, input.nameExecutionUse || null);
@@ -3061,8 +3061,6 @@
     const plan = Seating.orationPlan(rows, {
       active: true, calendar: request.edition.id, mainKey: mass.key, execution: branch.oration_execution,
       date: request.civilDate, season: dayContext && dayContext.season || null,
-      unresolvedDedicationContext: dayContext && dayContext.unresolvedDedicationContext || null,
-      principalCommonReference: mass.takes_from || null,
       facts: structure.proper_appointment_facts || {},
       series: branch.orations.all || branch.orations.low_mass || [],
       owners: (structure.masses || []).map(function (owner) {
@@ -4037,11 +4035,7 @@
           seat: anchor.seat || null,
           sourceHooks: sourceHooks(proper, selected, request.edition.id, member.key, member.sourceIndex)
         };
-      }, {season: branchSeason(branch, input.derived), properRows: dedicationSelection ? generatedRows : null,
-        unresolvedDedicationContext: !dedicationSelection && Model && Model.dedicationAnniversaryChoices({
-          derived: input.derived, rubrics: input.rubrics, structure: input.structure,
-          territory: branch.option, mass: generatedMass.key, formId: formSelection.id || 'main'
-        })});
+      }, {season: branchSeason(branch, input.derived), properRows: dedicationSelection ? generatedRows : null});
     if (usedPrivateRows.size !== privateRows.length) {
       throw new Error('mass-today includes a prayer-only source row outside the appointed groups');
     }
