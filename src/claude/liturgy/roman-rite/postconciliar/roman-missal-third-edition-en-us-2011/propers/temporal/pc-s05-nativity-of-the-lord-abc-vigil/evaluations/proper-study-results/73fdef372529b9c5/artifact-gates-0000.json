@@ -1,0 +1,15 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-strict",
+      "id": "GATE-SOURCE-PROJECTION-STRICT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/sources/works/augustine/de-praedestinatione-sanctorum/editions/1845-migne-pl44/artifacts/ia-leaf-n490-69f0a5f0/artifact.toml: tracked artifact file does not exist: src/sources/works/augustine/de-praedestinatione-sanctorum/editions/1845-migne-pl44/artifacts/ia-leaf-n490-69f0a5f0/page-n490.jpg",
+      "repair_target": "research",
+      "required_result": "Every registered record must build into the strict working source projection. It runs once, after the homily is accepted: it reads the whole library and judges its records, not this guide's writing.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "artifact-gates"
+}

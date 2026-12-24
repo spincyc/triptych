@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 73fdef372529b9c5
+COMMIT: 3e73679d11e48be8cf0720b93dc8f890823ca5c9
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/s05v.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-104","location":"src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 3.1, Jerome row","problem":"Jerome's examples of renaming are given as '(Abram, Isaiah's son, Boanerges)'. His text has the name imposed on the Lord Saviour: 'Domino Salvatori supra nomen imponitur: Cito spolia detrahe'. He applies Isaiah 8:3 to Christ and does not name Isaiah's son.","required_result":"Give the example as Jerome does, the Lord Saviour named from Isaiah 8:3.","severity":"advisory"},{"id":"RES-105","location":"src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 3.6, Durandus row; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml binding 145 context","problem":"The row reports 'mane ... vel mane ad literam' and 'the first words are from no book, the last from Exodus' as said of the invitatory. In the checked transcription both stand after the responsory Sanctificamini, on its verse ('Sequitur in versu: Et mane vi. glo. eius'). Of the invitatory Durandus says that it is 'transumptum de Exod. 16' and that the clause belongs 'ex una parte ad nativitatem, ex alia ... ad resurrectionem'. The record's conclusion, that he gives both senses of mane, still holds.","required_result":"Assign the two remarks to the responsory's verse, and rest the double sense of mane on the words about the invitatory.","severity":"advisory"},{"id":"RES-106","location":"src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md section 3.11, Durandus VI.13 no. 20","problem":"The record quotes 'una de Propheta, alia de Apostolo' and says the passage was checked on the page image. The image (leaf n57, fol. 276v, fetched again and matched to the recorded SHA-256 eb147f5f...65a3) prints 'vna de Prophetia : alia de Apostolo'.","required_result":"Quote 'una de Prophetia, alia de Apostolo'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

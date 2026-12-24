@@ -1,0 +1,336 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex, second section, first paragraph ('Earlier in the book she says it herself ... Isaiah does not hide the reason'), with the fourth section ('You may have come here tonight believing that God has left you')",
+      "problem": "Isaiah 49:14 is quoted without the answer that follows it. In the Douay-Rheims, v. 15 replies at once: 'Can a woman forget her infant ... yet will not I forget thee.' The speech quotes 'the Lord hath forgotten me' and goes straight to 'Isaiah does not hide the reason', so that a listener hears both halves of the complaint explained as true. 'Forsaken' is sound in Isaiah (54:7, 60:15, 62:4), and 59:2 does give the sins as the reason; 'forgotten' is what God denies. The words come back when the speech turns to people who think that God has left them because of something done to them, and the only reason it has given does not fit them. Neither study nor the research records cite 49:14 or 59:2, so this context had not been checked before.",
+      "required_result": "The listener learns, in a clause at the quotation or at the address to the assembly, that God answers Jerusalem that he has not forgotten her; or the speech uses words of hers that God does not deny. If v. 15 is used, the note gives it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex, sixth section, first sentence ('this Mass speaks of an evening and a morning')",
+      "problem": "The sentence is not true of the Mass's words, and the paragraph itself shows it: Exodus has evening and morning, and 'Where they said evening, she says today'. No appointed text of this Mass names an evening. The Entrance Antiphon has hodie and mane, the Alleluia verse has the next day, and the Roman Canon's insert has a night. A listener is told one thing and then its correction.",
+      "required_result": "The opening sentence says what the Mass has, today and a morning, or gives the evening to Exodus, so that the change from evening to today is heard as a change and not as a contradiction.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homily.tex, first section, first and third paragraphs ('has already made up his mind'; 'While he is still thinking it over')",
+      "problem": "Two things in the telling can trip someone who has just heard the Gospel. Joseph 'has already made up his mind', and two paragraphs later he is 'still thinking it over'; the text proclaimed in the United States says only that this was his intention when the angel appeared. And that text, in both forms, says that Joseph decided to 'divorce' her, though the couple are only betrothed. That is the word most likely to puzzle the assembly. The speech explains the binding betrothal and the formal dismissal well, but does not say that this is the divorce they have just heard of.",
+      "required_result": "Joseph's state of mind is told consistently (decided, and turning it over), and one ordinary clause links the 'formal dismissal' to the word the assembly has heard.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex, second section, last paragraph ('When he reaches the verse about the bridegroom, he says how the bridegroom came to her')",
+      "problem": "This is the one place where the speech turns into a report on a commentary. After Jerome twice and Cyril twice, it follows Cyril from verse to verse and then quotes four words, 'came down from heaven', which the listener does not need from him, because the assembly says nearly the same in the Creed and tonight will kneel at the words that follow. The attribution is accurate (Cyril, In Isaiam V.5, on 62:5, English and Greek).",
+      "required_result": "The point is made in the preacher's own sentence, that the bridegroom came to her by coming down from heaven, with Cyril named once at most; for example, 'Saint Cyril says that the bridegroom is the Son of God, who came down from heaven to make her his own.' A link to the Creed is open to the author and not required.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homily.tex, second section, second paragraph ('and he will be glad of her')",
+      "problem": "Isaiah 62:5 is the verse on which The Bride and the Morning rests, and its point is God's joy: he rejoices over Zion as a bridegroom over his bride. The speech gives it six words, and 'glad of her' is an idiom that in American speech means little more than grateful for her. The most striking thing the first reading says to people who feel left is nearly lost.",
+      "required_result": "The speech says plainly, in its own words, that God's joy in her is like a bridegroom's in his bride. One sentence is enough.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/90-note.tex, items 'Joseph's decision' and 'Joseph awake'",
+      "problem": "Two statements lack a place to check. The note reports Bede (Joseph already believed Isaiah's prophecy) and Eusebius (he already knew whose child it was) with no work or locus, and neither is in the References; the study has them as Homilies I.5 and Quaestiones ad Stephanum 1. And the spoken statement that by the law a betrothal was binding and only a formal dismissal could end it has no source in the note, in the study, which also states it without one, or in the research records.",
+      "required_result": "The note gives the two loci, or refers for both to the study's Joseph the Just by name; and it gives a basis for the betrothal law, such as Deuteronomy 22:23-24 with 24:1, checked by the author, or the Gospel's own words.",
+      "severity": "advisory"
+    },
+    {
+      "accepted_because": "The sentence before the quotation names the glory of the Lord, which is what the verse, the antiphon and the proclaimed text speak of, so the listener is not misled; the study prints the verse whole; and mending it would load the last lines of the speech.",
+      "id": "HOM-007",
+      "location": "sections/homily/10-homily.tex, last paragraph ('all flesh together shall see')",
+      "problem": "The quotation stops before the verb's object. In the Douay-Rheims, Isaiah 40:5 continues 'that the mouth of the Lord hath spoken'; the antiphon ends instead with the salvation of our God. The note says that Isaiah 40:5 is quoted and does not say that it is cut.",
+      "required_result": "If anyone chose to act: say what all flesh will see, as the antiphon does, or note the cut.",
+      "severity": "accepted"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Jerome",
+            "John Chrysostom",
+            "Ambrose of Milan",
+            "Athanasius of Alexandria",
+            "Hilary of Poitiers",
+            "Leo the Great",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Jerome",
+            "John Chrysostom",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "joseph-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "joseph-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Irenaeus of Lyons",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Gregory of Nyssa",
+            "Athanasius of Alexandria"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "bride-and-dawn"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "bride-and-dawn",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/format.tex": "fc08666b6036ff74c0555e23c3f8f2eddbad9caabf3e1a71e48b25b4de1c3098",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/homily.tex": "ac0efb821024c576a2abe83b9dff7d63ca2b030ab25d35f6b6d19e425ccdaf8c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md": "6b83befa20865174ca73f1f4d901c49b97e7feea4bce760435f6ac25f19114b4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "040835c57332ae32a6334a8b57175d6fd7e53a34a59ab2000ee524fad4d9e7af",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md": "dcc651fa3462cae81aa5c624bb7b8848b9e10820d1ab94c0add00942fbf48852",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily/10-homily.tex": "c625b4caac7b729e18646aeaa903ce6b9c7caaecc3d6a5722814061db8397391",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily/90-note.tex": "8248fc3c208d47d1a64e3590446c983684f9b15c24c2f3a788abe36c22fbcf4c",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "73fdef372529b9c5",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS. Reviewed: the homily 'Joseph Takes Mary Home' and its note (sections/homily/10-homily.tex, 90-note.tex), read once as a listener before anything else, then checked against both accepted studies, the interpretation record and the sources. The speech makes one exegetical claim that depends on this Mass's texts (the city called Forsaken loses the name because God comes to her in the child called God with us, and Joseph takes them in), and its one practical request follows from it. It stands after either form of the Gospel. Checked at the locus and found accurate: Augustine, Sermon 51.9 (English and Latin); Jerome on Matthew 1:19-21 and on Isaiah 62:1-5 (Latin); Cyril on Isaiah V.5 (English and Greek at the words quoted); Chrysostom, Homilies on Matthew 4 and 5 (Greek at the words quoted); Bernard's third Vigil sermon 1-6 and 10 (Latin); the Scripture quoted or cited in the Douay-Rheims; the descriptions of the Collect and the Prayer after Communion against the shared record's summaries of the Latin, not against the Missal itself. The open point on Matthew 1:19 is settled: the bishops' readings page answered on 24 December 2026 and has 'righteous' in both forms, so the note's statement is true. The spoken text has 1,369 words, as stated; the pace is an estimate and no delivery was timed. Six advisories and one accepted point; none is blocking. The studies were read for the points the homily rests on, not reviewed again, and no defect in them was found there. Printed extent was not checked."
+}
