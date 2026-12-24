@@ -2,7 +2,7 @@
 
 **Full publication slug:** `pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`
 **Provider:** Anthropic Claude
-**As of:** 2026-12-23 (research stage of the `proper-study` v23 production, run `58f4a59d93749888`); first written on 2026-12-16 in the unfinished v22 run `d970b2ffa223b599`
+**As of:** 2026-12-23 (research stage of the `proper-study` v24 production, run `87e69df1bbc191a8`, which checked it against the corrected context and changed no resolution); revised the same day in the v23 run `58f4a59d93749888`; first written on 2026-12-16 in the unfinished v22 run `d970b2ffa223b599`
 
 This is the authoritative identity and resolution record of the leaf. The
 witnesses behind each resolution, with their hashes and page locators, are in

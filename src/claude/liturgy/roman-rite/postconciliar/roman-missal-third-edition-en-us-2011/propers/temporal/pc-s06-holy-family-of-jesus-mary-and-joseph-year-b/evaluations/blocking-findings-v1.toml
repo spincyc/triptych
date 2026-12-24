@@ -46,67 +46,205 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
 provider = "claude"
-run_id = "d970b2ffa223b599"
+run_id = "87e69df1bbc191a8"
 workflow = "proper-study"
-workflow_version = 22
-stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 3
+workflow_version = 24
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 0
-observation_count = 3
+advisory_count = 18
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "87e69df1bbc191a8"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-run_id = "d970b2ffa223b599"
+iteration = 6
+disposition = "PASS"
+run_id = "87e69df1bbc191a8"
 workflow = "proper-study"
-workflow_version = 22
-standing = 3
+workflow_version = 24
+standing = 0
 accepted_count = 0
-advisory_count = 0
-observation_count = 3
+advisory_count = 3
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml; research/source-dispositions.toml; research/review-dependencies.toml (against research/context.md lines 338-349 and the shared owner's propers/verified.md rows '2008 emendation state' and 'Approved English antiphons')"
-problem = "Context resolution read Notitiae 44 (2008), nos. 503-504 (artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174, text layer pp. 52 and 54) and the ICEL Antiphonary (artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf, p. 21). The shared owner's controlling conclusions rest on them: that the 2008 variation list names no page of this formulary, and the approved English and locators of both antiphons. Neither source has a binding or a disposition row, neither record path is in review-dependencies.toml, and neither record is in the research seal. Every other source on context.md's 'read' list, including the 2002 Missal, the 1981 Ordo, the GIRM captures and both national calendars, is bound."
-required_result = "Bind both sources at the loci read, with honest states and an official/textual-control role, and give each a matching disposition row (not-commentary or the schema's equivalent); or declare their record paths in review-dependencies.toml as controlling external evidence. A new dispatch must then regenerate the seal so it covers them."
-repair_target = "research"
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "87e69df1bbc191a8"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md section 8 and research/chronology-inputs.toml (responsorial-psalm-105); generated research/chronology.toml, chronology-annotations.tex and chronology-table.tex row 'Ps. 105 (Heb.; Vg. 104)'"
-problem = "The Psalm 105 (Vulgate 104) row is composition-only (Psalms before c. 165 B.C.) and its occasion is printed as unresolved, but no event evidence was inspected. In the tracked Clementine, 1 Paralipomenon 16:7-22 has David appoint Asaph and his brethren on the day the Ark was set in its tent, and they sing 16:8-22, which is Psalm 104:1-15 and contains every appointed verse (vv. 1-9). Verses 8-9 also recall the covenant with Abraham and the oath to Isaac, retrospective events of the Year B first reading. Nothing in scope.md, context.md or the chronology inputs names 1 Chronicles 16, and the corpus has no assertion for it. The research fragment requires a composition-only Psalm answer to be inspected for missing event evidence, with the occasion kept unresolved only when the sources give none."
-required_result = "Inspect 1 Chronicles (1 Paralipomenon) 16:7-36 and the commentators bound for Psalm 104 on the psalm's occasion and on the covenant events of vv. 8-9, and record the outcome in scope.md. Either add the sourced corpus assertion(s) the evidence supports under scripture-chronology section 15 (occasion or setting, and retrospective events) and regenerate the chronology record, annotations and table, or record with the sources why the occasion stays unresolved."
-repair_target = "research"
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "87e69df1bbc191a8"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md, Reading 3 element table, row first-reading-sirach (line 358)"
-problem = "The row credits the first reading with 'kindness that stands for us in the day of tribulation (in die tribulationis, Vulgate 3:17)'. The Ordo appoints Vulgate 3:3-7, 14-17a (Greek 3:2-6, 12-14). In the tracked Clementine, 3:17 reads 'et in justitia aedificabitur tibi [17a], et in die tribulationis commemorabitur tui, et sicut in sereno glacies, solventur peccata tua'. In die tribulationis is 17b (Greek 3:15), outside the reading. The leaf's own context.md row 3a lists 'the close of v. 17 onward' as not read. Reading 3 joins the first reading on unproclaimed words, and composition would attribute them to the reading heard."
-required_result = "Rewrite the row's contribution from the appointed words only: patience with a father whose mind fails, and kindness to a father not forgotten but built up for you against your sins (Vulgate 3:14-17a; Greek 3:12-14). Or name v. 17b explicitly as outside the reading and give it no element contribution. Check Readings 1 and 2 and the synthesis for any other use of 3:17b."
-repair_target = "research"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-006"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, the paragraph beginning \"The reading says that Abraham was being tested\""
+problem = "The speech says that Abraham received Isaac back as a symbol \"and the Fathers of the Church saw in it the offering of Christ\", and never says what they saw. The next words are a difference (\"Isaac went home alive\"), so someone hearing it once is told that a son's safe return stands for an offering and is left to work out why. Elsewhere the speech gives each Father's reason. The likeness the three authors share is easy to say: a father offered his only son, and another victim died in the boy's place."
+required_result = "One plain clause gives the likeness before the difference, without choosing among the three mappings the note records. For example: \"It also says that Abraham received Isaac back as a symbol. A father had been ready to offer his only son, and the Fathers of the Church saw there the offering of Christ.\" The count in the note is then taken again."
 
-[[observations]]
-stage = "research-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md row 'Lectionary Latin' (line 21) and section on outstanding work (line 223); research/context.md line 393"
-note = "These still say the Nova Vulgata states of Sirach (8b4dc581), Colossians (377d2812) and Hebrews (35c3de46) await registration. source-bindings.toml now binds all three as acquired and inspected textual-control records. The wording is stale; it belongs to the stage that owns those files."
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, the paragraph beginning \"We did not come into this family by being born\", last sentence"
+problem = "\"Ambrose says that a virgin had already prophesied, and a married woman, and that a widow had to do so too\" does not say who the first two are. A reader can stop and think of Mary and Elizabeth; a listener cannot, and neither prophecy is in this Mass. The sentence has to be understood at once, since it supports the point that no way of life is left out."
+required_result = "The speech names them, for example: \"Mary, a virgin, had already prophesied, Ambrose says, and Elizabeth, a married woman, and a widow had to do so too, so that no way of life should be missing.\" The note adds that II.62 gives only the states of life, and that Ambrose names Elizabeth as prophesying at II.58 (Elizabeth prophetat)."
 
-[[observations]]
-stage = "research-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex row 'Ecclus. 3:3-7, 14-17a'"
-note = "The row prints only Vulgate numbering. The reader-facing page should also give the Lectionary's Sirach 3:2-6, 12-14, as propers/verified.md row 3a already plans; the generator prints one system."
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "research/scope.md, the row for Bede, In Luc. I (2:35), and research/source-bindings.toml, the bindings of Bede on Luke and of PL 94; used in sections/homily/90-note.tex, the item \"The sword\""
+problem = "The research record belongs to research, and it does not hold what the homily's note prints. Its rows and the binding of In Lucam report Bede on 2:35 as saying that Mary did not doubt that Christ \"would overcome death\", while Migne's page of that work prints devitaturum, that he would escape it. Homily 32 of the subdititiae, which has devicturum and which the note cites, is recorded nowhere in scope.md or the bindings; only production-review.md mentions it. I read both sentences on the printed pages and the note is right about both. The PL 94 volume is already bound as a tracked text, which has the sentence at lines 25713-25724, so nothing new has to be acquired. This does not block: no reader is misled, the speech's sentence is supported, and the note states both forms with their columns."
+required_result = "When research is next opened, scope.md gives the two printed forms of the sentence with their columns (PL 92, col. 346; PL 94, col. 340) and says that Migne prints the homily among those not Bede's own, and the PL 94 binding lists the locus of Homily 32."
 
-[[observations]]
+[[advisories]]
+stage = "homily-review"
+id = "HOM-009"
+severity = "advisory"
+location = "sections/homily/90-note.tex, items \"Abram's complaint and his faith\" and \"The offering of Isaac\", with the two Chrysostom entries in the References"
+problem = "The note cites Chrysostom by whole homilies, while Ambrose, Augustine, Basil and Aquinas have a section, chapter or article, and Bede a verse. (Cyril's Sermon IV is cited whole too, but beside the verses it explains.) Homily 36 on Genesis is long, and a preacher who wants to see where Chrysostom says that Abram looked neither to himself nor to Sarah has to read through it."
+required_result = "The note gives the sections: Homilies on Genesis 36, section 5, for Abram's faith; Homilies on Hebrews 25, sections 1-3, for the command against the promise, the trial that showed others, and the figure."
+
+[[advisories]]
 stage = "research-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex row 'Gen. 15:1-6'"
-note = "The row is attestation-only (Clementine 1598) because gaps.yaml marks Genesis 15:1-12 undated-in-tradition. This is a documented corpus decision, not a research defect. It leaves the episode without an orientation label, while Genesis 21:1-3 has one."
+id = "RES-032"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md, last section, 'Source bindings' (line 602)"
+problem = "The entry says that the bindings added since the merge are described in research/scope.md, sections 1, 11 and 14-19. Section 20 now records the source registration of iteration 6, which reviewed six bindings and re-pinned one row, and the pointer leaves it out."
+required_result = "The pointer includes section 20, or names the source-registration sections without a closing number."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-033"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml, bindings 17, 19, 20, 23 and 132; research/scope.md, section 4, last bullet"
+problem = "Statements of who read what were not brought up to date after iteration 6. scope.md sections 1 and 5 and propers/verified.md say that research then read the 2002 Missal's formulary, Prefaces and Communicantes, the altar book's English of them, Ordo no. 17, the readings text and the Nova Vulgata of Baruch. Binding 17 still says 'Not read again by research', 19 that research 'did not open the pages again', 23 'Not opened by research', and 132 that research read 'the Collect and the Prayer after Communion only'; 20 names context resolution alone; and scope.md section 4 says that research opened the altar book in iteration 3 for those two prayers only. The older statements claim too little, not too much, so no inspection is overstated and no conclusion changes, but the records contradict each other."
+required_result = "The five contexts and the bullet in section 4 agree with sections 1 and 5 on what iteration 6 read, with the disposition rows re-pinned where a context changes."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-034"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md, row 4b and Boundary checks (Psalm 105); propers/verified.md, finding 3"
+problem = "Row 4b gives the response of Psalm 105 only in the Ordo's Latin, 'Ipse Dominus Deus noster, memor fuit in saeculum testamenti sui' (vv. 7a, 8a), and verified.md finding 3 says of the Ordo's verses that v. 7 is heard only in the response. The response on the United States readings page says only that the Lord remembers his covenant for ever: it has nothing of 'our God'. Neither record notes the difference, though both set out to list such differences. No reading rests on it, and in the United States v. 7 is sung whole in the third strophe, so nothing is lost to the assembly."
+required_result = "Row 4b or the Boundary checks, and finding 3, say that the United States response is shorter than the Ordo's and does not carry 'our God', which the assembly hears in the strophe instead."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-018"
+severity = "advisory"
+location = "sections/30-heir-of-the-promise.tex, lines 96-99 (What Simeon received)"
+problem = "The sentence says that it is natural to set Abraham's offering beside the Presentation 'since' Ambrose names Christ as the heir Abraham believed in, and he and Bede count Simeon among the witnesses. Those reasons support a different step, that the child Simeon holds is the promised heir. They say nothing of the offering of Isaac, and no author read sets that offering beside Luke 2:22-40, as the leaf's own record says. The likeness that does support the comparison is in the sentence before: a firstborn is brought to God and goes home again. As it stands, a reader may think that the Fathers' words warrant the parallel. The appendix does say that the link is the study's own, so nobody is finally misled."
+required_result = "Rest the comparison of the two offerings on the likeness the study itself sees, in its own voice, and use Ambrose and Bede for what they support: that the heir Abraham believed in is Christ, that Simeon was waiting for Christ, and so that the child in Simeon's arms is that heir."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-019"
+severity = "advisory"
+location = "sections/40-sign-and-sword.tex, lines 21-24 (Bede, Homilies I.15)"
+problem = "The study reports Bede as saying that 'The most unhappy fall is that of someone who has seen the light of the truth and goes back into the dark'. Bede's Latin has no superlative and ranks no falls: 'infelix namque satis est, qui agnita resurrectionis gloria deterius cadit, qui visa luce veritatis gravioribus peccatorum nebulis obcaecatur'. He says that such a person is unhappy enough, and falls the worse for having known the glory of the resurrection."
+required_result = "Report what Bede says: unhappy indeed is the one who has known the glory of the resurrection and falls the worse, who has seen the light of the truth and is blinded by heavier clouds of sin. Leave out 'most unhappy fall'."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-020"
+severity = "advisory"
+location = "sections/05-appointed-texts.tex, lines 324-325 (note on Luke 2:22)"
+problem = "The note says that the older Latin has 'her purification'. The Clementine has 'purgationis ejus', and 'ejus' does not show gender: it can be his or her. The leaf's own text record states the point correctly, that the Douay-Rheims takes the word as 'her'. The note gives the translator's choice as the reading of the Latin."
+required_result = "Say that the older Latin has 'purgationis ejus', which may be 'his' or 'her', and that the Douay-Rheims takes it as 'her', against the plural of the Nova Vulgata and the proclaimed text."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-021"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex, lines 9-12 (the decree of 1981)"
+problem = "The study says that the optional sets were added so that the biblical texts read on these feasts over the three years 'should be more complete'. The decree, item 5, says 'prorsus complerentur': that they might be made fully complete. The comparative weakens the one reason the decree gives, and the study goes on to call it the only reason."
+required_result = "Give the decree's reason at its own strength, for example 'so that the biblical texts read there over the three years should be fully complete'."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-022"
+severity = "advisory"
+location = "sections/40-sign-and-sword.tex, lines 90-91 (Aquinas and Basil's letter)"
+problem = "'Aquinas had Basil's letter before him' says more than the cited place shows. In III, q. 27, a. 4, ad 2 he names the letter to Optimus and gives some words of it ('Dicit enim Basilius, in epistola ad Optimum'). Whether he had the letter itself or an extract is not shown there, and the study cites nothing for it."
+required_result = "Say only what the article shows: that Aquinas quotes Basil's letter, and answers the passage from Ambrosiaster that then went under Augustine's name."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, line 71 ('In the Temple Simeon is waiting'), and line 15 ('two old people')"
+problem = "Luke does not have Simeon waiting in the Temple. He is a man in Jerusalem who is waiting for the consolation of Israel, and he 'came by the Spirit into the temple' (2:25-27) when the parents brought the child in. The expansive study says so in its opening ('led there by the Spirit'). It is Anna who never left the Temple (2:37). Line 15 also calls both of them old; Luke gives Anna's age and says nothing of Simeon's."
+required_result = "The sentence follows Luke, for example: 'Simeon, who has been waiting for the consolation of Israel, is led to the Temple by the Holy Spirit, who has told him that he will not die before he has seen \"the Christ of the Lord\".' Line 15 may say 'what Simeon and Anna said about the child'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, line 59 ('leaps over six chapters')"
+problem = "Between Genesis 15:6 and 21:1 the reading passes over the rest of chapter 15 and five whole chapters, 16 to 20. The count of six is only true if the remainder of chapter 15 is counted as a chapter. The note in the expansive study (sections/05-appointed-texts.tex, 'Six chapters lie between the promise and the birth') has the same count."
+required_result = "A count that a reader with a Bible can confirm, for example: 'The reading then leaves out the rest of that chapter and the next five', or 'goes straight from chapter 15 to chapter 21'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 159-161 and 268-272"
+problem = "Two sentences make the reader stop to find what a word refers to. In lines 159-161, 'and set beside Paul's words that leaves nobody in a Christian household free' reads at first as if 'that' belonged to 'words'; the expansive study has a full stop and a comma there. In line 271, '\\emph{The Sign and the Sword} sees Mary there' has no place for 'there' to point to: the sentences before it are about seeking God's face and about faith and hope. The short sentence at lines 268-269, 'Faith may be whole and still not see everything', is a general saying where the point about Mary is wanted."
+required_result = "Plain references. For example: 'In this Gospel the Lord is carried to the Temple to keep a law he gave. Set beside Paul's words, that leaves nobody ...'; and '\\emph{The Sign and the Sword} takes Augustine's words of Mary: she had found her Son by faith, and she still had to wait to see what Simeon's words meant', said as the study's own application, with the general saying dropped."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-012"
+severity = "advisory"
+location = "sections/concise/04-themes.tex and sections/concise/10-commentary.tex, extent; instance at 10-commentary.tex lines 165-166 beside 04-themes.tex lines 48-50"
+problem = "Themes and commentary together have about 5,700 words, and the profile gives roughly 3,200-4,500. The pages are within the 10-12 allowed, and the extra words are argument and not padding, so this does not count against acceptance. At one place the commentary only repeats the opening: Chrysostom's remark that Paul means the word to dwell in people with wife and children is reported in Themes and again, without anything new, in the commentary."
+required_result = "The document does not grow in any later revision. If it is opened again, the repeated remark at lines 165-166 goes first, or says something that the opening did not."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-013"
+severity = "advisory"
+location = "generated/scriptural-date-location-page.tex and research/chronology-table.tex (generated), as they place sections/concise/04-themes.tex and 10-commentary.tex"
+problem = "By the driver's measurement the generated date table fills page 2 and about a third of page 3, so Themes and Movement stands on pages 4-5 and the commentary begins on page 6. The profile fixes the table alone on page 2, Themes on 3-4 and the commentary on 5, and says that the print-export gates require it. The cause is the table's twenty rows for two sets of readings. No change to the authored text would mend it, so it is not a defect of this synthesis and does not block its text."
+required_result = "The owner of the shared projection or of the profile settles, before the print export, either a table that fits on page 2 for a Mass with two reading sets or a stated rule for such a Mass. The authored text is not cut or padded to hide the shift."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-014"
+severity = "advisory"
+location = "research/chronology-table.tex (generated), rows for Genesis 15:1-6 and Ecclesiasticus 3:3-7, 14-17a"
+problem = "Two lookups on the generated table serve the reader poorly. Someone who looks up Genesis 15:1-6 finds only that the text is attested in the 1598 Clementine Vulgate, 'A.D. 1598', and nothing about the promise to Abram or a statement that its date is unresolved. Someone who comes from page 1 with 'Sir 3:2-6, 12-14' finds 'Ecclus. 3:3-7, 14-17a'; the note under the table explains the double numbering of the Psalms only. The label 'First Reading (principal set)' still leads to the right row."
+required_result = "The shared projection gives Genesis 15:1-6 its episode, with a date or 'date unresolved', and explains the Vulgate numbering of Ecclesiasticus as it does that of the Psalms. No author of this document edits the table."

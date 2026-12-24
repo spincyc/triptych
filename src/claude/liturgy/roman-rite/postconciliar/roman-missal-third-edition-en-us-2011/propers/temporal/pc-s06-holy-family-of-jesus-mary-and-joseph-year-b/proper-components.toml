@@ -1,0 +1,233 @@
+schema = 2
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+# The twenty keys of instance/manifest.md and propers/verified.md, in liturgical
+# order. The readings, psalms and Alleluia verses of the two alternative sets,
+# the shorter forms, and the three Prefaces each have a key; the Communicantes
+# is said in Eucharistic Prayer I only.
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+
+# Physical-page roles of the concise companion's fixed opening
+# (guidance/liturgy/propers-three-documents.md), written at the derive-synthesis
+# stage. The chronology role is the generated page; the study's reviewed home
+# for the same chronology is its terminal Scriptural Date and Location
+# appendix (component scriptural-date-location).
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-date-location"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+# --- Research study (main.tex) ------------------------------------------------
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-opening.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/05-appointed-texts.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/context.md"]
+
+[[components]]
+key = "each-element"
+kind = "proper-treatment"
+path = "sections/10-texts-in-setting.tex"
+modes = ["research"]
+depends_on = ["appointed-texts"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+
+[[components]]
+key = "under-the-law-in-the-house"
+kind = "interpretive-lane"
+path = "sections/20-under-the-law-in-the-house.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "heir-of-the-promise"
+kind = "interpretive-lane"
+path = "sections/30-heir-of-the-promise.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "sign-and-sword"
+kind = "interpretive-lane"
+path = "sections/40-sign-and-sword.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/50-comparison.tex"
+modes = ["research"]
+depends_on = ["under-the-law-in-the-house", "heir-of-the-promise", "sign-and-sword"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md"]
+
+# The study's terminal historical appendix, generated from the chronology
+# record. The orations, Prefaces and Communicantes carry no biblical date and no key
+# here.
+[[components]]
+key = "scriptural-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "communion-antiphon"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml", "research/scope.md"]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/85-liturgical-resolution.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "instance/manifest.md", "research/context.md", "propers/verified.md"]
+
+[[components]]
+key = "study-apparatus"
+kind = "terminal-apparatus"
+path = "sections/90-apparatus.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/source-bindings.toml"]
+
+# --- Concise study (synthesis.tex), written at the derive-synthesis stage ------
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/concise/01-inventory.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md"]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/concise/02-overview.tex"
+modes = ["synthesis"]
+depends_on = ["concise-inventory"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "communion-antiphon"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml"]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/concise/04-themes.tex"
+modes = ["synthesis"]
+depends_on = ["concise-overview"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/concise/10-commentary.tex"
+modes = ["synthesis"]
+depends_on = ["concise-themes"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/concise/90-apparatus.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/scope.md", "research/interpretations.md"]
+
+# --- Homily (homily.tex), written at the derive-homily stage -------------------
+
+[[components]]
+key = "homily-body"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md"]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+depends_on = ["homily-body"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/scope.md"]
+
+# --- Interpretations of the whole Mass ----------------------------------------
+#
+# Lane keys are those of research/interpretations.md. `authors` names every
+# Father, Doctor or saint whose own exegesis the lane's section develops, as
+# src/sources/inventories/author-standing-v1.toml names them; `carrying_authors`
+# names those whose checked reasoning carries the reading. Cornelius a Lapide
+# (first lane), Richard Challoner and Ambrosiaster (third lane) support without
+# carrying any lane and are not listed as authors. Bellarmine supplies the second
+# lane with one sentence on Psalm 104, and Augustine the third with one point on the
+# same psalm; neither carries that lane. The popes, the Council and the Catechism are
+# cited for Church teaching and are not listed. Origen and Theodoret are not used.
+
+[[lanes]]
+key = "under-the-law-in-the-house"
+authors = ["Bede", "Ambrose of Milan", "Cyril of Alexandria", "Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Hilary of Poitiers", "Robert Bellarmine"]
+carrying_authors = ["Bede", "Ambrose of Milan", "Cyril of Alexandria", "Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Hilary of Poitiers", "Robert Bellarmine"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+component_keys = ["under-the-law-in-the-house"]
+
+[[lanes]]
+key = "heir-of-the-promise"
+authors = ["Ambrose of Milan", "Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Robert Bellarmine", "Bede", "Hilary of Poitiers", "Cyril of Alexandria"]
+carrying_authors = ["Ambrose of Milan", "Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Bede"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+component_keys = ["heir-of-the-promise"]
+
+[[lanes]]
+key = "sign-and-sword"
+authors = ["Ambrose of Milan", "Bede", "Cyril of Alexandria", "Basil of Caesarea", "John Chrysostom", "Thomas Aquinas", "Augustine of Hippo"]
+carrying_authors = ["Ambrose of Milan", "Bede", "Cyril of Alexandria", "Basil of Caesarea", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading-sirach", "first-reading-genesis", "responsorial-psalm-128", "responsorial-psalm-105", "second-reading-colossians", "second-reading-colossians-short", "second-reading-hebrews", "acclamation-colossians", "acclamation-hebrews", "gospel-long", "gospel-short", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion"]
+component_keys = ["sign-and-sword"]
