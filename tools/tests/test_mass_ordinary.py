@@ -615,8 +615,10 @@ class OrdinaryStructure(unittest.TestCase):
         # Missal's own rubric. They are read, not spoken.
         rubrics = [(section, row) for section, row in replacements if row["element"] in (
             "rubrica-benedictio-incensi-et-introitus", "rubrica-epistola",
-            "rubrica-agnus-dei-in-missis-defunctorum")]
-        self.assertEqual(len(rubrics), 3)
+            "rubrica-agnus-dei-in-missis-defunctorum",
+            # 2026-12-24: the first ablution in the 1945 hand missal's words.
+            "rubrica-ablutio-prima")]
+        self.assertEqual(len(rubrics), 4)
         replacements = [one for one in replacements if one not in headings and one not in rubrics]
         self.assertEqual(len(replacements), 119)
         replacement_keys = {("roman-1962", section + "/" + row["element"], "en")
@@ -669,6 +671,12 @@ class OrdinaryStructure(unittest.TestCase):
                         "praefatio-sancto-ioseph", "praefatio-defunctis")
         } | {("roman-1962", "conclusio/benedicat-vos-omnipotens-deus", "la")} | {
             ("roman-1962", "conclusio/oratio-super-populum-cues", lang) for lang in ("en", "la")
+        } | {
+            # 2026-12-24: the older book's own cues, and the answer after the Epistle.
+            (calendar, key, lang) for lang in ("en", "la", "es")
+            for calendar, key in (("roman-pre-1955", "conclusio/oratio-super-populum-cues"),
+                                  ("roman-pre-1955", "oblatio/deo-gratias-post-epistolam"),
+                                  ("roman-1962", "oblatio/deo-gratias-post-epistolam"))
         }
         # Independently image-reviewed complete historical Prefaces also have
         # their own single source-body turn in the pre-1955 frame.  Bind the
@@ -2195,7 +2203,8 @@ process.stdin.on('end', () => {
             # and five rubrics of the Missal enter with study English. Then the
             # sprinkling, the Communion of the faithful and the prayers after Low
             # Mass add 29 elements, all without Spanish.
-            [("en", 228, 3), ("la", 222, 9), ("es", 172, 59)],
+            # 2026-12-24: the answer after the Epistle, in all three languages.
+            [("en", 229, 3), ("la", 223, 9), ("es", 173, 59)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],

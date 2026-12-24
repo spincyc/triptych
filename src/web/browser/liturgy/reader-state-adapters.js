@@ -1385,6 +1385,7 @@
           speaker: event.element.speaker || null,
           action: event.element.kind === 'rubric',
           locus: event.element.locus || null,
+          ...(event.element.said ? {said: event.element.said} : {}),
           selected: selected,
           sourceHooks: [{
             kind: 'ordinary-structure',

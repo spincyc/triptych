@@ -164,6 +164,41 @@ class OlderUsageRules(unittest.TestCase):
             with self.subTest(part=part, key=key, value=value), self.assertRaisesRegex(self.tool.SourceError, words):
                 self.day(lambda rule: rule[part].__setitem__(key, value))
 
+    def test_the_dismissal_names_its_masses_and_both_answers(self) -> None:
+        turns = [{"key": key, "text": key} for key in ("priest-1", "server-1", "priest-2", "server-2")]
+        frame = [{"elements": [{"key": self.source["dismissal"]["element"],
+                                "translations": [{"lang": "la", "turns": turns}]}]}]
+        def table(sections: list = frame, **change: object) -> dict:
+            source = {"calendar": "roman-pre-1955", "dismissal": self.source["dismissal"] | change}
+            return self.tool.dismissal_table(source, SOURCES, sections, "demo")
+        self.assertEqual(table()["dismissal"]["rule"], "gloria")
+        self.assertIn("easter-sunday", table()["dismissal"]["alleluia"])
+        self.assertEqual(self.tool.dismissal_table({"calendar": "roman-pre-1955"}, SOURCES, frame, "demo"), {})
+        silent = deepcopy(frame)
+        silent[0]["elements"][0]["translations"][0]["turns"].pop()
+        for change, words in (
+            ({"rule": "custom"}, "needs its element, rule"),
+            ({"locus": " "}, "needs its element, rule"),
+            ({"element": "conclusio/none"}, "names no element"),
+            ({"alleluia": ["no-such-mass"]}, "must list Masses of this calendar"),
+            ({"sections": silent}, "the answer apart in la"),
+        ):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                table(**change)
+
+    def test_a_rubric_stands_where_the_missal_has_it(self) -> None:
+        frame = [{"key": "one", "elements": [{"key": "one/a"}, {"key": "one/b"}]},
+                 {"key": "two", "elements": [{"key": "two/c"}, {"key": "two/d"}]}]
+        def move(**change: str) -> list:
+            sections = deepcopy(frame)
+            self.tool.move_elements({"moved": [{"element": "two/c", "after": "one/a", "basis": "Synthetic."} | change]},
+                                    sections, "demo")
+            return [[row["key"] for row in section["elements"]] for section in sections]
+        self.assertEqual(move(), [["one/a", "two/c", "one/b"], ["two/d"]])
+        for change in ({"element": "two/x"}, {"after": "one/x"}, {"after": "two/c"}, {"basis": " "}):
+            with self.subTest(change=change), self.assertRaises(self.tool.SourceError):
+                move(**change)
+
     def test_each_rule_shows_and_leaves_out_its_parts(self) -> None:
         with tempfile.TemporaryDirectory() as held:
             subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],

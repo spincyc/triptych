@@ -2007,7 +2007,7 @@
         }, {
           date: runtime.derived.date,
           anchors: runtime.derived.liturgicalYear && runtime.derived.liturgicalYear.anchors || null
-        });
+        }, event.said || null);
         const node = exposeReaderLocus(
           semanticNode(
             composeInstrumentAbsences(OrdinaryRenderer.renderElement(element, ordinary, undefined,
@@ -2083,7 +2083,9 @@
           throw new Error('semantic Proper event has no production Proper at ' + event.id);
         }
         const anchor = event.seat && event.seat.anchor || '';
-        const seatedSection = sections.get(anchor.split('/')[0]);
+        const seatedSection = (ordinary.sections || []).find(function (section) {
+          return (section.elements || []).some(function (element) { return element.key === anchor; });
+        });
         const unplaced = T.typedUnplacedSeat(event);
         const unplacedDivision = unplaced && event.seat.region === 'before-frame'
           ? 'Before Mass' : (unplaced ? 'After Mass' : null);

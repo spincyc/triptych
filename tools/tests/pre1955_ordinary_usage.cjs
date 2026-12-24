@@ -147,6 +147,34 @@ for (const [mass, form, text] of [['advent-ember-saturday', 'longer', 'Benedicá
   const turn = end.translations.find(row => row.lang === 'la').turns.find(row => row.key === 'priest-2').text;
   assert(plain(turn).startsWith(plain(text)) && !/\bvel\b/.test(turn), mass + ': ' + turn);
 }
+// Where the Order has no such direction, the Gloria of the day decides; a Mass
+// opened by its name has no day, and keeps both.
+const ending = (mass, day, form) => {
+  const row = resolve(mass, form, day).shown.map(one => one.element).find(one => one.key === ITE[0]);
+  return row.translations.find(side => side.lang === 'en').turns.find(turn => turn.key === 'priest-2').text;
+};
+const office = (key, basis, nature, weekday, formulary) => ({season: null, office: {settled: true, standing: 'said', weekday,
+  commemorated: [], winner: {key, basis, nature, formulary: formulary || null}}});
+const on = (date, easter, ...winner) => ({date, anchors: {easter}, appointments: {}, ...office(...winner)});
+const borrowed = key => ({kind: 'borrowed', key});
+for (const [expected, mass, day] of [
+  ['Go, you are dismissed.', 'pentecost-20', on('2026-10-11', '2026-04-05', 'pentecost-20', 'lesser-sunday', 'sunday', 'sunday')],
+  ['Let us bless the Lord.', 'pentecost-20', on('2026-10-12', '2026-04-05', 'pentecost-20', 'simple-feria', 'feria', 'monday', borrowed('pentecost-20'))],
+  ['Go, you are dismissed.', 'easter-2', on('2026-04-20', '2026-04-05', 'easter-2', 'simple-feria', 'feria', 'monday', borrowed('easter-2'))],
+  ['Go, you are dismissed, (or) let us bless the Lord.', 'pentecost-20', {}],
+  ['Go, you are dismissed, alleluia, alleluia.', 'easter-monday', {}]
+]) assert.equal(ending(mass, day), expected, mass + ' ' + (day.date || 'by name'));
+
+// The evangelist is named, and his first words are a beginning.
+const title = (book, chapter, first, lang = 'en') => seating.appointedFormularyElement(
+  [].concat(...ordinary.sections.map(section => section.elements)).find(row => row.key === 'oblatio/dominus-vobiscum-ante-evangelium'),
+  ordinary, {calendar: edition, mass: 'pentecost-10', formId: 'main', properRows: [
+    {name: 'Gospel', citations: [{book, loci: {vulgate: [{chapter, first, last: first + 3}]}}]}]}, {})
+  .translations.find(side => side.lang === lang).turns.find(turn => turn.key === 'priest-2').text;
+assert.match(title('Matthew', 22, 1), /The following .*St\. Matthew\.$/);
+assert.match(title('John', 1, 1), /The beginning .*St\. John\.$/);
+assert.match(title('Luke', 1, 5, 'la'), /Initium .* Lucam\.$/);
+assert.match(title('Luke', 1, 26, 'la'), /Sequentia .* Lucam\.$/);
 
 // Whose Gospel stands in St John's place, and where the book leaves it open.
 const source = (mass, office, form = 'main') => {

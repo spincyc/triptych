@@ -285,7 +285,7 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
           calendar: state.edition.id, mass: result.resolved.formulary,
           formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        });
+        }, null, event.said || null);
         const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));
