@@ -123,6 +123,10 @@ class RubricCounterpart(unittest.TestCase):
         self.assertEqual([row["text"] for row in element["translations"]], ["Deinde osculatur altare."])
         self.assertEqual(element["absent"], {"english": "lay-rubric", "latin": None})
 
+    def test_the_servers_answer_may_stand_in_every_mass_too(self):
+        element = self.insert(kind="dialogue", speaker="server", name="x")
+        self.assertEqual((element["kind"], element["speaker"], element["conditions"]), ("dialogue", "server", []))
+
     def test_nothing_else_stands_without_an_appointment(self):
         appointed = [{"kind": "unappointed", "variable": "preface", "basis": "Synthetic."}]
         for change, words in (
@@ -130,6 +134,7 @@ class RubricCounterpart(unittest.TestCase):
             ({"every_mass_basis": " "}, "only a rubric with its own source text"),
             ({"kind": "prayer"}, "only a rubric with its own source text"),
             ({"kind": "heading"}, "only a rubric with its own source text"),
+            ({"kind": "dialogue", "speaker": "priest", "name": "x"}, "only a rubric with its own source text"),
             ({"kind": "prayer", "every_mass_basis": None}, "carries no appointment condition"),
             ({"latin": None, "absent_latin": "lay-rubric", "name": "x"}, "only a rubric with its own source text"),
             ({"latin": None, "absent_english": None, "text_of": "rubric", "name": "x"},

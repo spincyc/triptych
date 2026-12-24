@@ -434,7 +434,7 @@ test('changing the appointed prayer retires a witness only when its last text is
 test('dedicated CommonJS controls retain browser DOM, legacy migration, and disabled Day negatives', () => {
   const commonJS = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
   assert.deepEqual(Object.keys(commonJS).sort(), [
-    'ANY_VERSION', 'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachSourcePathChoices',
+    'ANY_VERSION', 'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachServiceLinks', 'attachSourcePathChoices',
     'choiceOptionName', 'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayChoiceSection', 'dayFormLabel', 'dayFormTitle',
     'dayRank', 'dayReadingSelector', 'dayWitnessLinks', 'definitionList',

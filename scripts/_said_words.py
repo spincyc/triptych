@@ -10,7 +10,8 @@ for `mass-propers structure`, and a reader says them:
     `said` or `unsaid` names the days, counted from Easter. On a day the piece is
     said, `as` stands in its place, or the piece itself where there is no `as`;
     on the others `close`, the stop the words before it then need, or nothing. A
-    piece that names no days is always read `as` stated.
+    piece that names no days is always read `as` stated. `cue` says that the book
+    prints only the first words of what is said there.
 `heading` is the plain name of a part whose printed name tells it from others.
 `said_words`, on a prayer, are replacements by UTF-16 offset. `said` stands in
     place of the marked words. A row with `commemorated` depends on whether the
@@ -79,6 +80,25 @@ def _closes(text: str) -> bool:
     return True
 
 
+# The books print the Gloria Patri of an Introit by its first words only. These
+# are the held words: the Introit of the First Sunday of Advent in the English
+# hand missal, and the Latin of the Order of Mass (`oblatio/gloria-patri`).
+GLORIA_PATRI = {
+    "en": "Glory be to the Father, and to the Son, and to the Holy Ghost. "
+          "As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+    "la": "Gloria Patri, et Filio, et Spiritui Sancto. "
+          "Sicut erat in principio, et nunc, et semper: et in saecula saeculorum. Amen.",
+}
+_GLORIA_PATRI_CUE = re.compile(r"(?P<sign>[℣V]\.)\s+(?:Glory(?:\s+be)?(?:\s+to\s+[Tt]he\s+Father)?|Gl[oó]ria\s+Patri)\.\s*$")
+
+
+def _gloria_patri_span(text: str, lang: str) -> list[dict]:
+    """An Introit's closing "V. Glory.", with the whole of what is said there."""
+    cue = _GLORIA_PATRI_CUE.search(text)
+    said = GLORIA_PATRI.get(lang)
+    return [{"text": cue.group().rstrip(), "as": f"{cue['sign']} {said}", "cue": "gloria-patri"}] if cue and said else []
+
+
 def _following_spans(text: str, latin: str | None, days: dict) -> list[dict]:
     """A translation's Alleluias, said on the days the Latin beside it says them.
 
@@ -108,14 +128,18 @@ def _psalm_spans(text: str) -> list[dict]:
 
 
 def state_chant_words(proper: dict, calendar: str) -> dict:
-    """Mark the seasonal Alleluias and printed psalm labels of a chant, in every language."""
+    """Mark a chant's seasonal Alleluias, printed psalm labels and Gloria Patri, in every language."""
     days, latin = EASTERTIDE.get(calendar), proper.get("text") or None
     if not days:
         return proper
 
+    introit = re.match(r"Introit\b", str(proper.get("name") or ""))
+
     def marked(side: dict, rows: list[dict]) -> dict:
         held = side.get(SPANS) or []
         text = side.get("text") or ""
+        if introit and not side.get("text_structure"):
+            rows = rows + _gloria_patri_span(text, "la" if side is proper else str(side.get("lang") or ""))
         # A book's own direction for this text already states its days.
         rows = [row for row in rows if not any(one["text"] == row["text"] for one in held)] + _psalm_spans(text)
         if not rows:

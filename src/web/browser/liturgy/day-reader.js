@@ -1417,15 +1417,7 @@
 
     window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
       id => T.missalLabel(missalRow(id)), prefix);
-    if (result.precedingService) {
-      const service = result.precedingService;
-      const link = T.el('a', null, 'Open the preceding ' + service.label);
-      link.dataset.precedingService = service.mass;
-      link.href = window.TriptychSourceChoiceControls.precedingServiceHref(service, state);
-      const line = T.el('p', 'missal-rite-source');
-      line.appendChild(link);
-      documentFragment.prepend(line);
-    }
+    window.TriptychSourceChoiceControls.attachServiceLinks(T, documentFragment, mass, structure, state, result.precedingService);
 
     const notice = result.partialReading ? null : coverageMessage(result);
     return {
@@ -1879,6 +1871,11 @@
     const ordinals = new Map((result.events || []).map(function (event, ordinal) {
       return [event.id, ordinal];
     }));
+    // This Mass may have another name for a section than the Order of Mass.
+    const sectionName = function (section) {
+      const event = (result.events || []).find(function (one) { return one.id === 'ordinary-section/' + section.key; });
+      return event && event.name || section.name;
+    };
     let currentDivision = null;
     const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(function (event) {
       if (event.kind === 'january-prayer') return Object.assign({}, event, {kind: 'proper', januaryEvent: event});
@@ -1891,7 +1888,7 @@
         const ordinal = ordinals.get(event.id);
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        currentDivision = T.massPartName(raw.name, state.languages.ordinary);
+        currentDivision = T.massPartName(sectionName(raw), state.languages.ordinary);
         const node = exposeReaderLocus(
           semanticNode(T.el('h2', 'mass-subheading ordinary-division', currentDivision), event, ordinal, prefix),
           currentDivision, null
@@ -1907,7 +1904,7 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, rite, {
           date: runtime.derived.date,
           anchors: runtime.derived.liturgicalYear && runtime.derived.liturgicalYear.anchors || null
-        });
+        }, event.said || null);
         const node = exposeReaderLocus(
           semanticNode(
             composeInstrumentAbsences(OrdinaryRenderer.renderElement(element, ordinary, undefined,
@@ -1983,14 +1980,17 @@
           throw new Error('semantic Proper event has no production Proper at ' + event.id);
         }
         const anchor = event.seat && event.seat.anchor || '';
-        const seatedSection = !ownDivisions && sections.get(anchor.split('/')[0]);
+        const seatedSection = !ownDivisions && (ordinary.sections || []).find(function (section) {
+          return (section.elements || []).some(function (element) { return element.key === anchor; });
+        });
         const unplaced = T.typedUnplacedSeat(event);
-        const unplacedDivision = unplaced && event.seat.region === 'before-frame'
+        // The rites of a Vigil stand before the first heading of the Mass, though they are seated in it.
+        const unplacedDivision = unplaced && event.seat.region === 'before-frame' || currentDivision === null
           ? 'Before Mass' : (unplaced ? 'After Mass' : null);
         const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
-          unplacedDivision || seatedSection && T.massPartName(seatedSection.name, state.languages.ordinary) ||
+          unplacedDivision || seatedSection && T.massPartName(sectionName(seatedSection), state.languages.ordinary) ||
             currentDivision || 'Appointed propers',
           label
         );

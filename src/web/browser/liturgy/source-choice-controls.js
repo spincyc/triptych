@@ -1837,6 +1837,33 @@
       service.form ? { form: service.form } : {}), state);
   }
 
+  /**
+   * The lines that join a Mass and the blessing or procession printed before it.
+   * Each stands where the reader goes on: before the first text, after the last.
+   */
+  function attachServiceLinks(T, fragment, mass, structure, state, preceding) {
+    const line = function (words, label, service) {
+      const link = T.el('a', null, label);
+      link.href = precedingServiceHref(service, state);
+      const node = T.el('p', 'missal-rite-source', words + ' ');
+      node.appendChild(link);
+      return { line: node, link: link };
+    };
+    if (preceding) {
+      const before = line('Before the Mass:', preceding.label, preceding);
+      before.link.dataset.precedingService = preceding.mass;
+      fragment.prepend(before.line);
+    }
+    (structure.masses || []).filter(function (one) {
+      return one.preceding_service && one.preceding_service.mass === mass.key;
+    }).forEach(function (one) {
+      const after = line('The Mass follows:', T.titleText(one.name),
+        { calendar: structure.calendar, kind: one.kind, mass: one.key });
+      after.link.dataset.followingMass = one.key;
+      fragment.appendChild(after.line);
+    });
+  }
+
   function partialReadingDescription(reading, editionName) {
     if (reading.kind === 'rite-scripture') {
       return 'These Scripture passages follow the appointments in this rite and use the selected Bible.' +
@@ -2429,7 +2456,7 @@
   return Object.freeze({ replaceReading, adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachOtherReadings: attachOtherReadings, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
-    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHref,
+    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHref, attachServiceLinks,
     formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
     renderTranslationWitnessChoice: renderTranslationWitnessChoice,

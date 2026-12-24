@@ -13674,7 +13674,109 @@ sections:
         "source": "composed"
         "text": "Adoramus te, Christe, et benedicimus tibi, quia per Crucem tuam redemisti mundum.\n\nPer lignum servi facti sumus, et per sanctam Crucem liberati sumus: fructus arboris seduxit nos, Filius Dei redemit nos.\n\nSalvator mundi, salva nos: qui per Crucem et Sanguinem tuum redemisti nos, auxiliare nobis, te deprecamur, Deus noster.\n"
         "notes": "Three antiphons at the transfer of the Blessed Sacrament."
+      - name: "Lord's Prayer"
+        consultation_page: 261
+        incipit: 'Oremus. Praeceptis salutaribus moniti'
+        source: composed
+        notes: >-
+          The priest says the introduction alone. He does not sing it. Then all, clergy
+          and people, say the whole Our Father with him in Latin, and all add Amen.
+        text: |-
+          Oremus. Praeceptis salutaribus moniti et divina institutione formati, audemus dicere:
+
+          Pater noster, qui es in caelis: Sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in caelo, et in terra. Panem nostrum cotidianum da nobis hodie: Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem; sed libera nos a malo. Amen.
+        text_structure:
+          text_sha256: f80069069dc348b1afec9ab5f5fe0383a4dcf483f717da6467377a65928f431f
+          checked: "1962 typical edition, printed p. 180, PDF p. 261, read on the page image on 2026-12-24; one paragraph for each prayer."
+          stanzas:
+          - {offset: 0, opens: "Oremus. Praeceptis salutaribus"}
+          - {offset: 87, opens: "Pater noster, qui"}
+      - name: Libera Nos
+        consultation_page: 261
+        incipit: Libera nos, quaesumus, Domine
+        source: composed
+        notes: >-
+          The priest says this alone and aloud, with his hands extended. He does not sign
+          himself here. All answer Amen.
+        text: |-
+          Libera nos, quaesumus, Domine, ab omnibus malis, praeteritis, praesentibus et futuris: et intercedente beata et gloriosa semper Virgine Dei Genetrice Maria, cum beatis Apostolis tuis Petro et Paulo, atque Andrea, et omnibus Sanctis, non signat se da propitius pacem in diebus nostris; ut, ope misericordiae tuae adjuti, et a peccato simus semper liberi et ab omni perturbatione securi. Per eundem Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saecula saeculorum. ℟. Amen.
+        text_structure:
+          text_sha256: 261543a5d43ab4f0bab1a52b1e3b13f42047a79c47708a26b80a4f5eef329397
+          checked: "1962 typical edition, printed p. 180, PDF p. 261, read on the page image on 2026-12-24; one paragraph for each prayer."
+          actions:
+          - {kind: rubric, offset: 233, text: "non signat se"}
+      - name: Prayer before Communion
+        consultation_page: 261
+        incipit: Perceptio Corporis tui
+        source: composed
+        notes: >-
+          The priest says this in a low voice, bowed, with his hands joined on the altar.
+        text: |-
+          Perceptio Corporis tui, Domine Jesu Christe, quod ego indignus sumere praesumo, non mihi proveniat in judicium et condemnationem: sed pro tua pietate prosit mihi ad tutamentum mentis et corporis, et ad medelam percipiendam: Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti Deus, per omnia saecula saeculorum. Amen.
+      - name: Communion of the Priest
+        consultation_page: 262
+        incipit: Domine, non sum dignus
+        source: composed
+        notes: >-
+          The priest uncovers the pyx, genuflects and takes a host. He strikes his breast
+          and says the first prayer three times. Then he signs himself with the Sacrament,
+          says the second in a low voice, and receives.
+        text: |-
+          Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea.
+
+          Corpus Domini nostri Jesu Christi custodiat animam meam in vitam aeternam. Amen.
+        text_structure:
+          text_sha256: 0c000659de80285310a647f55204bd4ffa6ee3a0b67a21477b278446c77c66ed
+          checked: "1962 typical edition, printed p. 181, PDF p. 262, read on the page image on 2026-12-24; one paragraph for each prayer."
+          stanzas:
+          - {offset: 0, opens: "Domine, non sum"}
+          - {offset: 98, opens: "Corpus Domini nostri"}
+      - name: Confession and Absolution
+        consultation_page: 262
+        incipit: Confiteor Deo omnipotenti
+        source: composed
+        notes: >-
+          The deacon says the confession. The priest genuflects, turns to the people and
+          says the two prayers after it aloud. All answer Amen to each. The Missal orders
+          the confession here without its words; they stand here as the ministers say them
+          at the beginning of Mass.
+        text: |-
+          Confiteor Deo omnipotenti, beatae Mariae semper Virgini, beato Michaeli Archangelo, beato Joanni Baptistae, sanctis Apostolis Petro et Paulo, omnibus Sanctis, et tibi, pater: quia peccavi nimis cogitatione, verbo et opere: mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper Virginem, beatum Michaelem Archangelum, beatum Joannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos, et te, pater, orare pro me ad Dominum Deum nostrum.
+
+          Misereatur vestri omnipotens Deus, et, dimissis peccatis vestris, perducat vos ad vitam aeternam. ℟. Amen.
+
+          Indulgentiam, absolutionem ✠ et remissionem peccatorum vestrorum tribuat vobis omnipotens et misericors Dominus. ℟. Amen.
+        text_structure:
+          text_sha256: 72e06d34c6c20e2559681a551d0a09083524bf3ac5e9ae9f7b85d88f4369c92b
+          checked: "1962 typical edition, printed p. 181, PDF p. 262, read on the page image on 2026-12-24; one paragraph for each prayer."
+          stanzas:
+          - {offset: 0, opens: "Confiteor Deo omnipotenti,"}
+          - {offset: 466, opens: "Misereatur vestri omnipotens"}
+          - {offset: 574, opens: "Indulgentiam, absolutionem ✠"}
+      - name: Communion of the People
+        consultation_page: 262
+        incipit: Ecce Agnus Dei
+        source: composed
+        notes: >-
+          The priest genuflects, takes the pyx and turns to the people. He says Lord, I am
+          not worthy three times. Then Communion is given as on Holy Thursday, with the
+          last words here, said to each one who receives. Priests who receive wear a
+          violet stole. The Missal does not print those last words on this page.
+        text: |-
+          Ecce Agnus Dei, ecce qui tollit peccata mundi.
+
+          Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea.
+
+          Corpus Domini nostri Jesu Christi custodiat animam tuam in vitam aeternam. Amen.
+        text_structure:
+          text_sha256: 546783beb260bdeb5694b9778c6ece4e01c717ebfbc3aaa2c278eb1a44b47bb2
+          checked: "1962 typical edition, printed p. 181, PDF p. 262, read on the page image on 2026-12-24; one paragraph for each prayer."
+          stanzas:
+          - {offset: 0, opens: "Ecce Agnus Dei,"}
+          - {offset: 48, opens: "Domine, non sum"}
+          - {offset: 146, opens: "Corpus Domini nostri"}
       - name: Psalm at the Communion
+        consultation_page: 262
         incipit: Deus, Deus meus, respice in me
         source: scripture
         verses:
@@ -13686,8 +13788,12 @@ sections:
         notes: This psalm, or one of the responsories of this day's Matins, may be sung while
           Communion is distributed.
       - name: First Prayer after Communion
+        consultation_page: 262
         incipit: Super populum tuum, quaesumus, Domine
         source: composed
+        notes: >-
+          After Communion the priest washes his fingers in silence. He then says three prayers of
+          thanksgiving. All stand, and answer Amen to each.
         text: |
           Super populum tuum, quaesumus, Domine, qui passionem et mortem Filii tui devota mente recoluit, benedictio copiosa descendat, indulgentia veniat, consolatio tribuatur, fides sancta succrescat, redemptio sempiterna firmetur. Per eundem Christum Dominum nostrum. R. Amen.
         text_structure:
@@ -14135,6 +14241,27 @@ sections:
         text_structure:
           text_sha256: "1aa9de20d8abdce79ab00d0ae8adb3729bccb1b59ca5eb0d960dce4d15bcd803"
           checked: "CMAA 1962 facsimile artifact p. 290 (printed 209) read on the page images on 2026-11-14 (integrate-1962 lane); role labels and response markers are nonspoken rubrics."
+          stanzas:
+          - {offset: 0, opens: "Hac sacratissima nocte,"}
+          - {offset: 215, opens: "Quoniam vero, ut"}
+          - {offset: 591, opens: "Quapropter, fratres carissimi,"}
+          - {offset: 864, opens: "Itaque: Celebrans: Abrenuntiatis"}
+          - {offset: 872, opens: "Celebrans: Abrenuntiatis satanae?"}
+          - {offset: 906, opens: "Omnes: Abrenuntiamus. Celebrans:"}
+          - {offset: 928, opens: "Celebrans: Et omnibus"}
+          - {offset: 965, opens: "Omnes: Abrenuntiamus. Celebrans:"}
+          - {offset: 987, opens: "Celebrans: Et omnibus"}
+          - {offset: 1022, opens: "Omnes: Abrenuntiamus. Celebrans:"}
+          - {offset: 1044, opens: "Celebrans: Creditis in"}
+          - {offset: 1121, opens: "Omnes: Credimus. Celebrans:"}
+          - {offset: 1138, opens: "Celebrans: Creditis in"}
+          - {offset: 1232, opens: "Omnes: Credimus. Celebrans:"}
+          - {offset: 1249, opens: "Celebrans: Creditis et"}
+          - {offset: 1412, opens: "Omnes: Credimus. Celebrans:"}
+          - {offset: 1429, opens: "Celebrans: Nunc autem"}
+          - {offset: 1530, opens: "Omnes: Pater noster..."}
+          - {offset: 1553, opens: "Celebrans: Et Deus"}
+          - {offset: 1794, opens: "Omnes: Amen."}
           actions:
           - kind: rubric
             offset: 872

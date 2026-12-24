@@ -1034,6 +1034,8 @@ structure is built, and a reader says what the day or the Mass settles:
   Vigil to the end of Eastertide, with no label and no brackets. On other days
   it is not there.
 - "Ps. 64, 2-3." inside a chant: a printed label, never part of the words.
+- "V. Glory." or "℣. Gloria Patri." at the end of an Introit: the whole Gloria
+  Patri. An Introit without it, as in Passiontide, gets none.
 - `N.` in a prayer: the saint of the Mass, in the case the sentence asks for.
 - `(Martyrem tuum atque)` and "bishop (or confessor)": settled by the Latin
   title of the Mass.

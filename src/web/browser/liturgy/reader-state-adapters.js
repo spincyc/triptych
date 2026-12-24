@@ -1367,6 +1367,7 @@
         return {
           id: 'ordinary-section/' + event.section.key,
           kind: 'ordinary-section',
+          name: event.section.name,
           sourceHooks: [{
             kind: 'ordinary-structure', id: request.edition.id + '/' + event.section.key
           }]
@@ -1385,6 +1386,7 @@
           speaker: event.element.speaker || null,
           action: event.element.kind === 'rubric',
           locus: event.element.locus || null,
+          ...(event.element.said ? {said: event.element.said} : {}),
           selected: selected,
           sourceHooks: [{
             kind: 'ordinary-structure',
@@ -2707,8 +2709,15 @@
       id: event.id.replace(/^proper\//, 'last-gospel/'), editionSlotLabel: 'Last Gospel',
       of_name: source.proper === 'Gospel' ? owner.name : source.proper
     });
+    // The heading may name the last Gospel again: here it is another one.
+    const section = ordinary.sections.find(function (one) {
+      return one.elements.some(function (element) { return 'ordinary-element/' + element.key === place[0]; });
+    });
+    const named = events.map(function (one) {
+      return one.id === 'ordinary-section/' + section.key ? Object.assign({}, one, {name: section.name}) : one;
+    });
     return {
-      events: events.slice(0, at + 1).concat(event, events.slice(at + 1)),
+      events: named.slice(0, at + 1).concat(event, named.slice(at + 1)),
       // A Gospel for only some of the day's Masses does not settle the others.
       unresolved: source.conditional ? unresolved : unresolved.filter(function (row) {
         return !place.includes('ordinary-element/' + row.element);
@@ -4010,6 +4019,7 @@
           return {
             id: 'ordinary-section/' + event.section.key,
             kind: 'ordinary-section',
+            name: event.section.name,
             sourceHooks: [{
               kind: 'ordinary-structure', id: request.edition.id + '/' + event.section.key
             }]

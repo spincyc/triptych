@@ -2160,7 +2160,10 @@ async function runAssertions(cdp, base) {
     // Preface is appointed, so no typed "appointment not established" stands.
     assert.doesNotMatch(unavailableLatin, /It is not settled whether this part is used on this day/);
     assert.match(unavailableLatin, /Qui cum unigenito Filio tuo/);
-    assert.match(unavailableLatin, /A note of the 1861 hand missal/);
+    // What the Missal does not print is said once, in the notes on the book.
+    assert.doesNotMatch(unavailableLatin, /A note of the 1861 hand missal/);
+    assert.equal(await evaluate(cdp,
+      'document.querySelector("#reader-document").textContent.match(/A note of the 1861 hand missal/g).length'), 1);
     assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
     await navigateCandidate(cdp, base, STATES.partial);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');

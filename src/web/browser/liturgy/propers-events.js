@@ -269,7 +269,7 @@
       section: function (event) {
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        division = T.massPartName(raw.name, state.languages.ordinary);
+        division = T.massPartName(event.name || raw.name, state.languages.ordinary);
         const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', division),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;
@@ -282,7 +282,7 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
           calendar: state.edition.id, mass: result.resolved.formulary,
           formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        });
+        }, null, event.said || null);
         const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));

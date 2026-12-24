@@ -225,7 +225,7 @@ public_label = "The New Roman Missal (Lasance and Walsh, 1945, printed 1946)"
 public_note = "A hand missal for the laity, not approved for liturgical use and never an altar book. Not for recitation."
 rights = "public-domain"
 caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies page-image-verified ordinary-page historical English (printed pp. 84, 95, 753-755, 769, 775, 778, 793, 809-810, 813-814, 816-817, outside excluded lettered inserts) under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
-artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"]
+artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-ablution-rubric-en-20261224", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"]
 
 [[witnesses]]
 id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
@@ -986,6 +986,7 @@ locus = '"Tempore Passionis non dicitur Glória Patri post psalmum Miserére" (p
 [[sections]]
 key = "praeparatio"
 name = "The Priest at the Foot of the Altar"
+name_without = { element = "in-nomine-patris", name = "The Beginning of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-en-turn-divided-complete-2026-10-20"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-la-turn-divided-complete-2026-10-20"
@@ -3250,6 +3251,33 @@ relation = "antecedent"
 collation = "uncollated"
 reading_note = "A direction of 1861, not of the 1962 Missal: the 1962 Missal gives Per evangelica dicta to the priest alone as he kisses the book, and prints no direction for the assistants here."
 note = "ANTECEDENT, NOT THE TARGET EDITION. This English is the anonymous translation printed by the 1861 Cummiskey lay hand missal, not an approved translation of the 1962 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted. Read against the 1962 Ordo Missae page images on 2026-11-14: the direction states practice the 1962 book does not prescribe, so it carries a caution at the element and no Latin."
+
+[[sections.inserted]]
+key = "deo-gratias-post-epistolam"
+after = "rubrica-epistola"
+kind = "dialogue"
+speaker = "server"
+every_mass_basis = "Missale Romanum 1962, General Rubrics n. 466 (artifact PDF p. 31), \"qua finita, respondetur Deo gratias\", and Ritus servandus VI n. 1 (PDF p. 59), \"respondetur a ministro: Deo gratias\"."
+english_turns = [{ key = "server-1", seq = [8201], speaker = "server", printed_marker = "R." }]
+latin_turns = [{ key = "server-1", seq = [23], speaker = "server", printed_marker = "R." }]
+
+[sections.inserted.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-conclusio-checked-english-v1"
+element = "deo-gratias"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. The row of the same answer at the end of the Mass."
+
+[sections.inserted.latin]
+witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
+artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-la-turn-divided-complete-2026-10-20"
+element = "deo-gratias"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+note = "The row of the same answer at the end of the Mass (Cummiskey 1861). The words are those that the rubric orders here, and it gives them to the minister."
 
 [[sections.inserted]]
 key = "iube-domine-benedicere"
@@ -5835,6 +5863,18 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT (C2 gap G19). The 1861 Cummiskey
 
 
 [[sections.english_replacements]]
+element = "rubrica-ablutio-prima"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided-complete-2026-10-20", text_sha256 = "6cd3cb71f760b88ea66eea75810b36a37d5ea115253631b7dbd0b84d122e896b" }
+[sections.english_replacements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-ablution-rubric-en-20261224"
+element = "rubrica-ablutio-prima"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image, printed p. 791, artifact PDF p. 801, on 2026-12-24. Here, as in the Missal, the Communion of the faithful comes before the first ablution. The 1861 lay missal names only the ablution at this place. Not an approved liturgical translation."
+
+[[sections.english_replacements]]
 element = "oremus-ante-pater-noster"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided-complete-2026-10-20", text_sha256 = "5788e6d65d17a1c9ec5ae3c40f535736840ac79cfeee6329692fc256f44b5f54" }
 english_turns = [{ key = "priest-1", seq = [3001], speaker = "priest" }]
@@ -6190,8 +6230,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio; 1962 printed p. 321, artifact PDF p. 402, rubric before n. 1130; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-ablutio-prima"
 target_wording = "word-exact"
-counterpart = "rubric-at-place"
-reading_note = "Latin: the Missal's own rubric at this place (1922 Mame, word for word as in the 1962 typical edition). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame, word for word as in the 1962 typical edition). The English beside it is a direction of Lasance's hand missal, not a translation of this Latin."
 note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The complete rubric the Missal prints here, from the 1922 Tours Mame, printed p. 351, original PDF p. 465, compared word for word on page images on 2026-11-14 (200 dpi, doubtful letters at 400 dpi) with the 1962 typical edition, printed p. 321, artifact PDF p. 402, rubric before n. 1130: the words agree under the declared capitalization, j/i, ligature, accent and pointing transformations. The English beside it is the 1861 Cummiskey lay missal's own paraphrase of the direction at this place, not a translation of this Latin, and this Latin is not its source. The 1861 book prints no Latin here; that absence remains its own."
 
 [[sections.additional_texts]]
@@ -6508,6 +6547,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 [[sections]]
 key = "conclusio"
 name = "The Ablutions and the Last Gospel"
+name_without = { element = "in-principio-erat-verbum", name = "The Ablutions and the End of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en-turn-divided-complete-2026-10-20"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-la-turn-divided-complete-2026-10-20"
@@ -6916,6 +6956,13 @@ relation = "own"
 counterpart = "rubric-at-place"
 reading_note = "Latin: the 1962 Missal's own rubric at this place (1960-1962 wording), published on a qualified basis. The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
 
+# The 1861 lay missal prints this rubric under its heading for the lessons. In the
+# Missal it stands before the Collects, which it orders.
+[[moved]]
+element = "oblatio/rubrica-epistola"
+after = "praeparatio/dominus-vobiscum-post-gloriam"
+basis = "Missale Romanum 1962, Ordo Missae, printed p. 219, artifact PDF p. 300: the rubric follows the greeting after the Gloria at once."
+
 [[slots]]
 key = "introitus"
 after = "praeparatio/rubrica-benedictio-incensi-et-introitus"
@@ -6925,7 +6972,7 @@ locus = "Ritus servandus IV, 2; the form that a votive Mass prints for Eastertid
 
 [[slots]]
 key = "collecta"
-after = "praeparatio/dominus-vobiscum-post-gloriam"
+after = "oblatio/rubrica-epistola"
 propers = ["Collect"]
 qualified = true
 locus = "Ritus servandus V, 1; V, 2 for the further orations, which are said in the same place and manner as the first"
@@ -6937,7 +6984,7 @@ locus = "Ritus servandus V, 1; V, 2 for the further orations, which are said in 
 # lessons and chants ride with the chant that precedes them.
 [[slots]]
 key = "epistola"
-after = "oblatio/rubrica-epistola"
+before = "oblatio/deo-gratias-post-epistolam"
 propers = ["Epistle", "Lesson", "First Lesson"]
 qualified = true
 locus = "Ritus servandus VI, 1; V, 4 for the Lectio"
@@ -7667,6 +7714,15 @@ locus = "Missale Romanum 1962, printed p. 143 (PDF p. 224), no. 5, expressly ref
 # own Office. The shared reader supplies dated Sunday, octave and actual feria
 # facts. A Common, additional commemoration, or an optional votive use cannot
 # establish the principal Office or the votive class or vestment color.
+# Which of the two printed dismissals a Mass has. A procession may follow the Mass
+# of Corpus Christi, and nothing here says whether it does: both words stay there.
+[dismissal]
+element = "conclusio/dominus-vobiscum-ite-missa-est"
+rule = "ite"
+open = ["corpus-christi"]
+alleluia = ["easter-sunday", "easter-monday", "easter-tuesday", "easter-wednesday", "easter-thursday", "easter-friday", "easter-saturday"]
+locus = "Missale Romanum 1962, General Rubrics n. 507 (artifact PDF p. 33): Ite, missa est, except where a procession follows; through the octave of Easter with a double Alleluia, in Masses of the season (also printed p. 330, PDF p. 411)."
+
 [hymn_rules]
 locus = "Missale Romanum 1962, Rubricae generales Missalis romani 302–303, 341, 346, 431–432, 475–476; Rubricae generales 63–68, 72, 76; Rubricae generales Breviarii romani 237–238, AAS 52 (1960), pp. 606–608, 637. The 1962 Chrism and Supper Masses, Easter Vigil and Pentecost Vigil have their own directions. The Rogation Mass omits the Gloria (p. 348) and follows the II-class votive Creed rules. November 9 prints the Creed (p. 713), November 18 omits it (p. 721)."
 ferial_gloria_spans = [{from = "12-25", to = "01-13"}, {anchor = "easter", from = 0, to = 55}]
@@ -8314,6 +8370,7 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "conclusio/in-principio-erat-verbum" = { element = "conclusio-in-principio-erat-verbum", basis_sha256 = "dfe1892df0461a822ebc4839f539dc811523f3f094a4e4d7ce387151895c7fb1", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/fuit-homo-missus-a-deo" = { element = "conclusio-fuit-homo-missus-a-deo", basis_sha256 = "203c7889eaa2827d536c38f5aa1710ddba1786f0869f0dcadbbb5fbe37bc7ba4", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/in-mundo-erat" = { element = "conclusio-in-mundo-erat", basis_sha256 = "c99da1af6dd1172387be72dbd6117ff431fe6e6277fad750e43b155dab5b0499", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/deo-gratias-post-epistolam" = { element = "conclusio-deo-gratias", basis_sha256 = "8b2e3008f04eda9c6ac76a9bcc9d9baf0feaca7aea6ff303e744d7e9353ca14b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [204], key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "conclusio/deo-gratias" = { element = "conclusio-deo-gratias", basis_sha256 = "447a868ec6d35507967f81bc0bda03d3a9dc6616f54149877ac82da91baf01dd", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [204], dialogue_role = "response", key = "deo-gratias", printed_marker = "R.", speaker = "server" }] }
 "praefatio/praefatio-missa-chrismatis" = { element = "praefatio-praefatio-missa-chrismatis", basis_sha256 = "50886ebd86fa65d6a8e108cc2b9a00993e6a5087a92005d6e1139f8aa200a7e7", reading_note = "Traducción de estudio de Triptych del latín del prefacio crismal según los textos históricos reunidos por Triptych. Sin aprobación litúrgica." }
 "canon/communicantes-nativitate" = { element = "canon-communicantes-nativitate", basis_sha256 = "13c51897dc3887412c269f141ffd6c79e581c721319fc4eec86222891f5315d7", reading_note = "Traducción de estudio de Triptych del latín del Canon según los textos históricos reunidos por Triptych. Sin aprobación litúrgica." }
@@ -8614,6 +8671,12 @@ christo-rege = "In Masses that appoint the Preface of Christ the King."
 sancto-ioseph = "In Masses that appoint the Preface of St Joseph. Its wording depends on the feast, so the words appear only in Mass by date."
 defunctis = "In Masses that appoint the Preface of the Dead."
 
+# On the page of a Mass that is opened by its name, in the place of the text.
+[undated.choices.preface.mass_by_name]
+text = "This Mass names no Preface of its own. That of the season is said, if there is one; if not, the common Preface."
+common = "Common Preface"
+others = "Prefaces for certain days"
+
 [undated.choices.communicantes]
 open = "common"
 folded = "Communicantes for certain days"
@@ -8626,12 +8689,20 @@ ascensione = "On the Ascension only."
 pentecoste = "From the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
 
+[undated.choices.communicantes.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Communicantes for certain days"
+
 [undated.choices.hanc_igitur]
 open = "common"
 
 [undated.choices.hanc_igitur.when]
 pascha-pentecoste = "From the Easter Vigil to the Saturday after Easter, and from the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
+
+[undated.choices.hanc_igitur.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Hanc igitur for certain days"
 
 # What stands at each seat. The notes put [[lesson_frames]] and its Passion
 # into words.

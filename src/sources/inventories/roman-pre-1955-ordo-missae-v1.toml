@@ -224,7 +224,7 @@ public_label = "The New Roman Missal (Lasance and Walsh, 1945, printed 1946)"
 public_note = "A hand missal for the laity, not approved for liturgical use and never an altar book. Not for recitation."
 rights = "public-domain"
 caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies historical English read on the page images, under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
-artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"]
+artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-ablution-rubric-en-20261224", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"]
 
 [[witnesses]]
 id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -314,6 +314,14 @@ what = "The 1861 book adds the prayer Et famulos after the last Postcommunion, w
 #
 # "In Missis de Tempore" means the season's own Masses: a feast in Passiontide
 # keeps the Psalm and the Gloria Patri, so each Mass is named by its key.
+# Which of the two printed dismissals a Mass has, where its own row below does not say.
+[dismissal]
+element = "conclusio/dominus-vobiscum-ite-missa-est"
+rule = "gloria"
+open = []
+alleluia = ["easter-sunday", "easter-monday", "easter-tuesday", "easter-wednesday", "easter-thursday", "easter-friday", "easter-saturday"]
+locus = "General Rubrics XIII (Bonn PDF 43, printed p. 43*): \"Ite, Missa est, dicitur quandocumque dictum est Gloria in excelsis. Cum non dicitur, ejus loco dicitur Benedicamus Domino.\" The double Alleluia through the octave of Easter: PDF 456, printed p. 352."
+
 [ordinary_usage.requiem]
 masses = ["commemoratione-omnium-fidelium-defunctorum"]
 locus = "Ritus servandus XIII, De his quæ omittuntur in Missa pro Defunctis (Bonn PDF 76, printed p. 76*; Tours 1922 PDF 87, printed p. lxxvii). No Psalm, Gloria, Creed, Jube Domine, Dominus sit in corde meo, Gloria Patri at the Lavabo, prayer for peace or blessing; the Agnus Dei and the ending have their own words. A Mass whose kind in the calendar is requiem is added to this list."
@@ -360,6 +368,12 @@ open_sundays = ["12-26", "12-27", "12-28"]
 # are commemorated in it. Where the General Rubrics and the Additions differ, the
 # Additions prevail. The bases and Mass keys are those of the calendar. A direction
 # in `formulary_ordinary` below, printed in the Mass itself, stands before these.
+[day_ordinary.gloria]
+locus = "General Rubrics VIII n. 3 (Bonn PDF 40, printed p. 40*): \"Gloria in excelsis dicitur quandocumque in Matutino dictus est Hymnus Te Deum\"; XII (PDF 43, printed p. 43*): a feria that takes the Mass of the Sunday before omits it, except in Eastertide. The vigils print \"Non dicitur\" (PDF 584, 596, 757, 765, 838, 843, 889, 929, 932 and the Common, 967), that of the Ascension \"Et dicitur\" (PDF 479). Holy Innocents: PDF 135, only on a Sunday."
+eastertide = { anchor = "easter", from = -1, to = 55 }
+eastertide_only = ["common-vigil"]
+sundays_only = ["fourth-day-within-octave-ss-innocentium"]
+
 [day_ordinary.creed]
 locus = "General Rubrics XI (Bonn PDF 42, printed p. 42*) and Additiones et Variationes VII n. 3 (Bonn PDF 58-59, printed pp. 58*-59*): \"In Missis festivis ritus duplicis vel semiduplicis Credo dicitur quoties conveniat aut Missæ quæ celebratur, aut alicui ex Commemorationibus occurrentibus\"; it is not said in other Masses of simple rite, whatever they commemorate."
 # Masses of these kinds never have it. A Sunday always has it, also when it is only
@@ -531,7 +545,8 @@ easter-vigil = {gloria = true, creed = false, preface = "paschalis", dismissal =
 [nativity_vigil_ordinary]
 mass = "vigil-nativity-lord"
 form_id = "main"
-locus = "Bonn, 28th edition conformed to the 1920 typical edition, 2004 reprint, PDF 121–122 (printed 17–18), and Tours Mame 1922, PDF 132. The Vigil on Sunday takes the Creed and Preface of the Trinity. On a weekday it omits the Creed and takes the Common Preface."
+gloria = false
+locus = "Bonn, 28th edition conformed to the 1920 typical edition, 2004 reprint, PDF 121–122 (printed 17–18), and Tours Mame 1922, PDF 132. The Vigil on Sunday takes the Creed and Preface of the Trinity. On a weekday it omits the Creed and takes the Common Preface. The Gloria is left out in the Masses of the season from the First Sunday of Advent to this Vigil (Bonn PDF 105, printed p. 1)."
 sunday-nativity-vigil = { creed = true, preface = "trinitate" }
 weekday-nativity-vigil = { creed = false, preface = "communis" }
 
@@ -563,7 +578,7 @@ exclude_ranges = [
 [[special_mass_frames.seats]]
 id = "holy-saturday-rites"
 before_section = true
-anchor = "praeparatio/in-nomine-patris"
+anchor = "praeparatio/ordinarium-missae-heading"
 where = "before"
 propers = [
   "Blessing of the New Fire",
@@ -1030,6 +1045,7 @@ locus = '"excepta Dominica de Passione, et Dominica Palmarum, in quibus non dici
 [[sections]]
 key = "praeparatio"
 name = "The Priest at the Foot of the Altar"
+name_without = { element = "in-nomine-patris", name = "The Beginning of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-en-turn-divided"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-la-turn-divided"
@@ -1433,6 +1449,33 @@ conditions = [{ kind = "include-when-any", predicates = ["pre-1955-outside-requi
 [[sections.element_conditions]]
 element = "gloria-patri"
 conditions = [{ kind = "include-when-any", predicates = ["pre-1955-lavabo-doxology"], basis = "Ritus servandus VII n. 6 (Bonn PDF 67, printed p. 67*; Tours 1922 PDF 78, printed p. lxviii) and the Ordo Missae after the Psalm (Bonn PDF 381, printed p. 277; Tours PDF 392, printed p. 278): left out in Masses of the Dead, and in Passiontide in the season's own Masses. Holy Saturday has it again (Bonn PDF 371; Tours PDF 383)." }]
+
+[[sections.inserted]]
+key = "deo-gratias-post-epistolam"
+after = "rubrica-epistola"
+kind = "dialogue"
+speaker = "server"
+every_mass_basis = "Ritus servandus VI n. 1 (Bonn PDF 65, printed p. 65*), \"respondetur a ministro: Deo gratias\"; after several lessons the answer follows each, except the fifth of the Ember Saturdays (General Rubrics, Bonn PDF 41, printed p. 41*)."
+english_turns = [{ key = "server-1", seq = [8201], speaker = "server", printed_marker = "R." }]
+latin_turns = [{ key = "server-1", seq = [23], speaker = "server", printed_marker = "R." }]
+
+[sections.inserted.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-conclusio-checked-english-v1"
+element = "deo-gratias"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH. The row of the same answer at the end of the Mass."
+
+[sections.inserted.latin]
+witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
+artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-la-turn-divided"
+element = "deo-gratias"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+note = "The row of the same answer at the end of the Mass (Cummiskey 1861). The words are those that the rubric orders here, and it gives them to the minister."
 
 [[sections.inserted]]
 key = "iube-domine-benedicere"
@@ -3776,6 +3819,18 @@ collation = "uncollated"
 note = "HISTORICAL LATIN. Mame 1922, printed p. 350, artifact PDF p. 464, : a printing of the edition after the 1920 typical edition, the book this calendar follows. It replaces the facing Latin of the 1861 lay missal at this place, which is shortened there, or misprinted, or without the crosses; the 1861 row stays in its artifact. Read on the page image for the 1962 Ordinary. No word-by-word collation with the 1920 typical edition is asserted."
 
 [[sections.english_replacements]]
+element = "rubrica-ablutio-prima"
+replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided", text_sha256 = "6cd3cb71f760b88ea66eea75810b36a37d5ea115253631b7dbd0b84d122e896b" }
+[sections.english_replacements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-ablution-rubric-en-20261224"
+element = "rubrica-ablutio-prima"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image, printed p. 791, artifact PDF p. 801, on 2026-12-24. Here, as in the Missal, the Communion of the faithful comes before the first ablution. The 1861 lay missal names only the ablution at this place. Not an approved liturgical translation."
+
+[[sections.english_replacements]]
 element = "pax-domini"
 replaces = { witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided", text_sha256 = "0461fd60879a61bac7609b3a264f4ff1d62088a3a610540fff4476649ec93b36" }
 english_turns = [{ key = "priest-1", seq = [3], speaker = "priest", printed_marker = "P." }, { key = "server-1", seq = [4], speaker = "server", printed_marker = "R." }]
@@ -3948,8 +4003,7 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-ablutio-prima; Bonn printed p. 345, PDF p. 449."
-counterpart = "rubric-at-place"
-reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is a direction of Lasance's hand missal, not a translation of this Latin."
 note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
 
 [[sections.additional_texts]]
@@ -4292,6 +4346,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. lxxiv, PDF p. 84. Compared with the Bo
 [[sections]]
 key = "conclusio"
 name = "The Ablutions and the Last Gospel"
+name_without = { element = "in-principio-erat-verbum", name = "The Ablutions and the End of Mass" }
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en-turn-divided"
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact_latin = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-la-turn-divided"
@@ -4662,6 +4717,13 @@ appointments = [
   { mass = "holy-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 305, printed p. 201; Tours 1922 PDF 314, printed p. 200" },
 ]
 
+# The 1861 lay missal prints this rubric under its heading for the lessons. In the
+# Missal it stands before the Collects, which it orders.
+[[moved]]
+element = "oblatio/rubrica-epistola"
+after = "praeparatio/dominus-vobiscum-post-gloriam"
+basis = "Ordo Missae, Bonn PDF 378, printed p. 274: the rubric follows the greeting after the Gloria at once."
+
 [[slots]]
 key = "introitus"
 after = "praeparatio/rubrica-benedictio-incensi-et-introitus"
@@ -4671,7 +4733,7 @@ locus = "Ritus servandus IV, 2; the form that a votive Mass prints for Eastertid
 
 [[slots]]
 key = "collecta"
-after = "praeparatio/dominus-vobiscum-post-gloriam"
+after = "oblatio/rubrica-epistola"
 propers = ["Collect"]
 qualified = true
 locus = "Ritus servandus V, 1; V, 2 for the further orations, which are said in the same place and manner as the first"
@@ -4682,7 +4744,7 @@ locus = "Ritus servandus V, 1; V, 2 for the further orations, which are said in 
 # the Epistle is. A Mass with several lessons takes its order from `lesson_frames`.
 [[slots]]
 key = "epistola"
-after = "oblatio/rubrica-epistola"
+before = "oblatio/deo-gratias-post-epistolam"
 propers = ["Epistle", "Lesson", "First Lesson"]
 qualified = true
 locus = "Ritus servandus VI, 1; V, 4 for the Lectio"
@@ -5227,6 +5289,7 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "conclusio/in-principio-erat-verbum" = { element = "conclusio-in-principio-erat-verbum", basis_sha256 = "9fca249e146be1d49ca6650e4d2805ed834d98b6db2229969800d4ca7462e7e9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/fuit-homo-missus-a-deo" = { element = "conclusio-fuit-homo-missus-a-deo", basis_sha256 = "81f932b1f3c39b69958fed957dec8f5104289f6d43c074040b8c56ec1cbd69d0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/in-mundo-erat" = { element = "conclusio-in-mundo-erat", basis_sha256 = "16f3edc908fb506c9d71d6226fb86d02de208aa97dd4357cbdca77292a9d88ca", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/deo-gratias-post-epistolam" = { element = "conclusio-deo-gratias", basis_sha256 = "6d3922610500f181436ff91110f7dbae1fd230254d7e7556254e7aca64f70192", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [204], key = "server-1", printed_marker = "R.", speaker = "server" }] }
 "conclusio/deo-gratias" = { element = "conclusio-deo-gratias", basis_sha256 = "dff2afa1f56c3d063d5c4dff5bd630b0dd2782340f9dfeddad44c728d2ff0068", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [204], key = "deo-gratias", printed_marker = "R.", speaker = "server" }] }
 "praeparatio/adjutorium-nostrum" = { element = "pre-1955-praeparatio-adjutorium-nostrum", basis_sha256 = "3cfeef4bccbd09dd17a7383636cc744e8e2c2f66321c73cbc8cb3320199c4ae6", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "praeparatio/confiteor-sacerdotis" = { element = "praeparatio-confiteor-sacerdotis", basis_sha256 = "9595242fba642b57dce7b4fba88c6179d2a0c4e50f8f9dc05307c44e9b3d796f", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [18], key = "priest-1", speaker = "priest" }] }
@@ -5561,6 +5624,12 @@ christo-rege = "In Masses that appoint the Preface of Christ the King."
 sancto-ioseph = "In Masses that appoint the Preface of St Joseph. Our English is for his feast on 19 March, so it appears only in Mass by date."
 defunctis = "In Masses that appoint the Preface of the Dead."
 
+# On the page of a Mass that is opened by its name, in the place of the text.
+[undated.choices.preface.mass_by_name]
+text = "This Mass names no Preface of its own. That of a feast or octave kept on the day, or of the season, is said, if there is one; if not, the common Preface."
+common = "Common Preface"
+others = "Prefaces for certain days"
+
 [undated.choices.communicantes]
 open = "common"
 folded = "Communicantes for certain days"
@@ -5573,12 +5642,20 @@ ascensione = "On the Ascension and through its octave."
 pentecoste = "From the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
 
+[undated.choices.communicantes.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Communicantes for certain days"
+
 [undated.choices.hanc_igitur]
 open = "common"
 
 [undated.choices.hanc_igitur.when]
 pascha-pentecoste = "From Holy Saturday to the Saturday after Easter, and from the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
+
+[undated.choices.hanc_igitur.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Hanc igitur for certain days"
 
 [[undated.places]]
 slot = "introitus"
