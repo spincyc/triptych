@@ -59698,14 +59698,13 @@ sections:
       date: 08-08
       rank: Comm.
       kind: sanctoral
-      notes: 'The scripture-bearing propers are recorded by their printed citations, and the orations the Missal
-        prints for this day, the Collect, the Secret and the Postcommunion, carry published Latin
-        bodies collated to the controlling 1962 edition, each on the public-domain witness its row in
-        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml names. Identity, rank and
-        the printed citations were read on 2026-08-01 from the embedded text layer of
-        the CMAA facsimile of the controlling edition at printed p. 619 (digital p.
-        700), not from the facsimile images, and that reading was not visually
-        collated.'
+      notes: >-
+        The Missal prints the whole Mass of this day, nos. 3311-3320. Read on 2026-12-23 on the page
+        image of the CMAA facsimile of the controlling edition, printed pp. 619-620 (PDF pp.
+        700-701). Until that date the entry also held the Lesson of the Vigil of St Lawrence, Sirach
+        51:1-8 and 12, whose Mass follows on printed p. 620; it is withdrawn. The Bonn printing of
+        the older Missal has the same single Epistle (PDF p. 836). Each prayer's public-domain
+        witness is in its row of src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml.
       propers:
       - name: Introit
         source: mixed
@@ -59761,24 +59760,6 @@ sections:
               chapter: 2
               verse: 16
           ref: 1 Thessalonians 2:13-16
-      - name: Lesson
-        source: scripture
-        verses:
-        - book: Sirach
-          ranges:
-          - begin:
-              chapter: 51
-              verse: 1
-            end:
-              chapter: 51
-              verse: 8
-          - begin:
-              chapter: 51
-              verse: 12
-            end:
-              chapter: 51
-              verse: 12
-          ref: Sirach 51:1-8, 12
       - name: Gradual
         source: mixed
         verses:
