@@ -533,6 +533,19 @@
       if (foundAbsence && foundAbsence.kind) notice.setAttribute('data-absence-kind', foundAbsence.kind);
       section.appendChild(notice);
     }
+    // Where the shown language has no words to miss, another's record may still
+    // say what stands here: a text of the day, or words the priest chooses.
+    if (!options && !held && language && !section.querySelector('.notice') &&
+        hasNoOrdinaryWords(element, file, language.lang)) {
+      const absent = Object.values(element.absent || {});
+      const said = ['proper-text-outside-ordinary', 'no-fixed-text'].find((key) => absent.indexOf(key) >= 0);
+      const known = said && (file.absences || []).find((row) => row.key === said);
+      if (known) {
+        const notice = ordinaryAbsence(file, language.lang, said);
+        notice.setAttribute('data-absence-kind', known.kind);
+        section.appendChild(notice);
+      }
+    }
     // The note is the transcriber's apparatus — which capital is a drop, where
     // the Latin column prints a cross, which leaf a reading came from. It is
     // 48,000 characters across this Ordinary and none of it is the Mass, so it

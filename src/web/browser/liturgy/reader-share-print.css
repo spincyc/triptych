@@ -200,7 +200,7 @@
   .reader-instrument .reader-document .text-side .ordinary-turn { column-gap: 0.45rem; }
 }
 /* One under the other, the two languages part by ink: the source is black. */
-@media screen and (max-width: 59.999rem) {
+@media screen and (max-width: 47.999rem) {
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document .text-side + .text-side :is(.composed, .passage) { color: var(--instrument-soft); }
 }
 /* Share and Print inside Mode */
@@ -239,13 +239,16 @@
 @media (pointer: coarse) {
   .reader-instrument .mode-quick-actions button { min-height: 44px; }
 }
-@media (min-width: 60rem) {
+@media (min-width: 52.001rem) {
   .reader-instrument:not([data-reader-mode="compare"]):has(.text-pair) .reader-identity,
   .reader-instrument:not([data-reader-mode="compare"]) .reader-document:has(.text-pair) {
     width: min(calc(100% - 2.5rem), 70rem);
     max-width: 70rem;
     margin-inline: auto;
   }
+}
+/* From a tablet held upright, two columns have room for a line of prayer each. */
+@media (min-width: 48rem) {
   /* Among facing columns a text in one language stands in the middle of the
      page, under the same full rule as the rest, and not beside an empty column. */
   .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) { max-width: none; margin-left: 0; }
@@ -282,7 +285,7 @@
   .reader-instrument .reader-document .proper:has(> .text-pair) > .citation { max-width: var(--instrument-measure); }
   .reader-instrument .text-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 3rem;
+    column-gap: clamp(1.75rem, 4vw, 3rem);
     align-items: start;
   }
   .reader-instrument:not([data-reader-mode="compare"]) .text-pair.in-step { --stacked: 0; }

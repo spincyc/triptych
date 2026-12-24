@@ -1914,6 +1914,9 @@ window.Triptych = (function () {
     'De S. Maria': 'of Our Lady', 'S. Telesphori': 'of Saint Telesphorus'
   });
 
+  /* The only names of parts that the older Missals' records keep in Latin. */
+  const ENGLISH_MASS_PARTS = Object.freeze({ 'Oratio super populum': 'Prayer over the People', 'Oratio': 'Prayer' });
+
   function massPartName(label, language) {
     // The sentence under such a heading says that the text is open.
     label = label && label.replace(/ — appointment not established$/, '');
@@ -1921,6 +1924,7 @@ window.Triptych = (function () {
     if (told && Object.hasOwn(PART_QUALIFIERS, told[1])) {
       return label.slice(0, told.index) + ' (' + PART_QUALIFIERS[told[1]] + ')';
     }
+    if (language === 'en' && Object.hasOwn(ENGLISH_MASS_PARTS, label || '')) return ENGLISH_MASS_PARTS[label];
     if (language !== 'es' || !label) return label;
     if (/^Eucharistic Prayer [IV]+\b/.test(label)) return label.replace('Eucharistic Prayer', 'Plegaria eucarística');
     if (label.startsWith('Private preparation — ')) return label.replace('Private preparation', 'Preparación privada');
@@ -3228,10 +3232,24 @@ window.Triptych = (function () {
     node.setAttribute('data-inline-action', action.kind);
     // Assistive technology is told what the italic and the red say; the
     // label is English interface text inside a paragraph of the text's own
-    // language, so it carries its own `lang`.
-    const label = el('span', 'visually-hidden', 'Rubric: ');
-    label.lang = 'en';
-    node.appendChild(label);
+    // language, so it carries its own `lang`. A mark that says who speaks, or
+    // counts the singers, speaks for itself: only a lone V. or R. is a cipher.
+    const words = source.slice(action.start, action.end).trim();
+    const reply = /^(Omnes |All )?([RV])\.$/.exec(words);
+    const marked = reply && marks.some(function (one) { return one.start >= action.start && one.end <= action.end; });
+    const cue = marked || /^(?:\d+\.?|[IVX]+|\d+ (?:et|and) \d+|\p{Lu}\p{L}+:)$/u.test(words);
+    if (!cue) {
+      const label = el('span', 'visually-hidden', reply
+        ? (reply[2] === 'R' ? 'Response' : 'Versicle') + (reply[1] ? ', all: ' : ': ') : 'Rubric: ');
+      label.lang = 'en';
+      node.appendChild(label);
+    }
+    if (reply && !marked) {
+      const printed = el('span', null, words);
+      printed.setAttribute('aria-hidden', 'true');
+      node.appendChild(printed);
+      return node;
+    }
     appendVersicled(node, source, action.start, action.end, marks);
     return node;
   }
