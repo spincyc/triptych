@@ -520,11 +520,25 @@
       derived: derived,
       peerDerived: peerDerived,
       rubrics: rows[0],
+      year: rows[1],
       structure: structure,
       structures: structures,
       ordinary: loadsOrdinary ? rows[2] : null,
       context: context
     };
+  }
+
+  /** The Vigil Masses the book has for the evening of this day (`celebrated.when`). */
+  function eveningMass(assembled, state) {
+    const date = Model.shift(assembled.derived.date, 1);
+    const early = function (form) { return form.celebrated && form.celebrated.when === 'evening-before'; };
+    if (date.slice(0, 4) !== assembled.derived.date.slice(0, 4) ||
+        !(assembled.structure.masses || []).some(function (mass) { return (mass.forms || []).some(early); })) return null;
+    const next = Model.derive({ date: date, rubrics: assembled.rubrics, year: assembled.year });
+    const branch = Adapters.regionalBranch({ observance: state.observance }, next.options);
+    const mass = branch && branch.winner && assembled.structure.masses.find(function (one) { return one.key === branch.winner.key; });
+    const forms = (mass && mass.forms || []).filter(early);
+    return forms.length ? { date: date, mass: mass, forms: forms } : null;
   }
 
   const dateControls = window.TriptychSourceChoiceControls.createDayDateControls({
@@ -1377,7 +1391,7 @@
     const named = T.showTitle(title, resolvedMass || kept || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result,
-      structure: assembled.structure, state: state });
+      structure: assembled.structure, state: state, evening: eveningMass(assembled, state) });
     commitOutcomePresentation({
       mode: runtime.mode,
       outcome: 'unresolved',
@@ -1584,7 +1598,7 @@
     runtime.colour = colour || null;
     dayIdentity.update({
       canStep: true, derived: assembled.derived, colour: colour, branch: row.branch, result: result,
-      structure: assembled.structure, state: state
+      structure: assembled.structure, state: state, evening: eveningMass(assembled, state)
     });
     const metadata = [
       missal && (missal.edition || missal.label),

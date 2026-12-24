@@ -950,6 +950,21 @@
     return note;
   }
 
+  /** The Vigil Mass of tomorrow's feast, which is said on this day's evening. */
+  function eveningNote(T, held) {
+    const evening = held.evening;
+    if (!evening) return null;
+    const note = T.el('p', null, 'This evening: ');
+    evening.forms.forEach(function (form, index) {
+      const words = T.el('span');
+      if (!index) words.append(T.nameNode(evening.mass.name, held.state && held.state.languages.orations), ', ');
+      words.append(form.name);
+      note.append(index ? ' or ' : '', sameDay({ date: evening.date, mass: evening.mass.key, form: form.id }, words));
+    });
+    note.append('.');
+    return note;
+  }
+
   /** Keep each territorial branch’s readable Masses and the current Mass’s forms together. */
   function dayReadingSelector(T, branch, mass, resolved, choose) {
     const readable = branch.readable || [];
@@ -1621,7 +1636,7 @@
       chips.forEach(function (chip) { bar.appendChild(chip); });
       bar.hidden = !chips.length;
       notes.replaceChildren();
-      [regionNote(T, held), memorialNote(T, held)].forEach(function (note) { if (note) notes.appendChild(note); });
+      [regionNote(T, held), memorialNote(T, held), eveningNote(T, held)].forEach(function (note) { if (note) notes.appendChild(note); });
       notes.hidden = !notes.firstChild;
     }
 

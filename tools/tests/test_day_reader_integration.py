@@ -304,7 +304,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "runtime.branch = Adapters.regionalBranch(normalized.state, assembled.derived.options)",
             "Adapters.dayPageRequest(normalized.state, branch, derived.options)",
             "runtime.branches = [{ branch: branch, result: result, prefix: prefix }]",
-            "T.showTitle(title, resultHeading(row, assembled.structure))",
+            "const heading = resultHeading(row, assembled.structure)",
         ):
             self.assertIn(token, source)
         self.assertNotIn("Regional Observances", source)
