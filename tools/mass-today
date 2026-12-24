@@ -2454,6 +2454,22 @@ def proper_appointment_context_for(calendar: str, mass: dict, predicate_context:
     return context
 
 
+def commemorated_days(branch: dict) -> list[dict]:
+    """The days commemorated, in the order of their prayers, with the Mass each prays from."""
+    orations = branch.get("orations") or {}
+    prayers = [row for unit in orations.get("all") or orations.get("low_mass") or []
+               for row in unit.get("members") or [unit] if row.get("of")]
+    source = {row["of"]: row.get("source_key") for row in prayers}
+    place = {row["of"]: index for index, row in enumerate(prayers)}
+    lost = {one.get("id") for one in branch.get("losers") or [] if one.get("disposition") == "commemorated"}
+    days = [one for one in branch.get("candidates") or [] if one.get("id") in lost]
+    return [
+        {"key": one.get("key") or source.get(one["id"]), "basis": one.get("basis"),
+         # An Advent feria has its Sunday's prayers and no Mass of its own.
+         "nature": "advent-feria" if one.get("basis") == "advent-feria" else one.get("nature")}
+        for one in sorted(days, key=lambda one: place.get(one["id"], len(place)))]
+
+
 def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
     """The same date and appointment facts for text and machine readings."""
     branch = next(
@@ -2468,13 +2484,7 @@ def ordinary_predicate_context_for(day: dict, mass: dict, date: str) -> dict:
         office = {"settled": branch.get("settled"), "winner": winner,
                   "formulary": readable.get("key"), "standing": readable.get("state"),
                   "weekday": day.get("weekday"),
-                  # The days commemorated that have a Mass of their own.
-                  "commemorated": [
-                      {"key": one["key"], "nature": one.get("nature")}
-                      for one in branch.get("candidates") or []
-                      if one.get("key") and any(
-                          lost.get("id") == one.get("id") and lost.get("disposition") == "commemorated"
-                          for lost in branch.get("losers") or [])]}
+                  "commemorated": commemorated_days(branch)}
     return {
         "office": office,
         "settled": branch.get("settled") if isinstance(branch, dict) else False,

@@ -540,8 +540,9 @@ regression before the next begins:
      - A recension no longer inherits its base's directions. Pre-1955 applies
        its own Bonn-attested `attested_appointments` (161 masses).
      - The pre-1955 rule that brings in a commemorated feast's or an octave's
-       Preface (Bonn tit. VIII) needs a commemoration model, so 206 pre-1955
-       days still show the typed stand-in.
+       Preface (Bonn tit. VIII) is modelled since 2026-12-24, with the Creed
+       (tit. VII n. 3), as `day_ordinary` in the pre-1955 Ordo file. It does not
+       know whether another sung or conventual Mass is said that day.
      - The 1962 Cena Domini proper Communicantes and Hanc igitur need an
        Ordinary option.
      - Postconciliar Preface appointments are not yet recorded.

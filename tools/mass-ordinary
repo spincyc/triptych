@@ -1747,6 +1747,63 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     return {"ordinary_usage": result}
 
 
+def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: str) -> dict:
+    """The older book's Creed and Preface by the day's rite and its commemorations."""
+    rule = source.get("day_ordinary")
+    if rule is None:
+        return {}
+    fields = {
+        "creed": {"locus", "simple", "masses"},
+        "preface": {"locus", "default", "octaves", "by_octave", "common", "sunday", "of_the_lord", "feasts_of_the_lord", "nativity", "not_in_advent", "running"},
+    }
+    if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict) or set(rule) != set(fields)
+            or any(not isinstance(rule[part], dict) or set(rule[part]) != named or not str(rule[part]["locus"]).strip()
+                   for part, named in fields.items())):
+        raise SourceError(f"{name}: day_ordinary needs the Creed and the Preface, each with its place in the book")
+    creed, preface = rule["creed"], rule["preface"]
+    calendar = sources / "calendars" / source["calendar"]
+    bases = {row["id"] for row in _calendars.read_yaml(calendar / "rubrics.yaml")["bases"]}
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    options = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
+    nativity, spans = preface["nativity"], preface["running"]
+    for what, named, known in (
+            ("kind of day", [*creed["simple"], *preface["feasts_of_the_lord"]], bases),
+            ("Mass", creed["masses"], masses), ("Mass", [preface["common"], *preface["by_octave"]], masses),
+            ("Mass", [*preface["octaves"], *nativity["days"]], masses),
+            ("Preface", [preface["default"], preface["sunday"], preface["not_in_advent"], nativity["option"], *preface["of_the_lord"],
+                         *preface["octaves"].values(), *(span["option"] for span in spans)], options)):
+        if set(named) - set(known):
+            raise SourceError(f"{name}: day_ordinary names an unknown {what} {sorted(set(named) - set(known))}")
+    if len(set(creed["masses"])) != len(creed["masses"]):
+        raise SourceError(f"{name}: day_ordinary repeats a Mass with the Creed")
+    for span in [nativity, *spans]:
+        dated = all(re.fullmatch(r"\d{2}-\d{2}", str(span.get(end))) for end in ("from", "to"))
+        anchored = span.get("anchor") in {"easter", "ascension_thursday_form"} and type(span.get("from")) is type(span.get("to")) is int
+        if set(span) - {"anchor", "days"} != {"from", "to", "option"} or not (dated and "anchor" not in span or anchored):
+            raise SourceError(f"{name}: day_ordinary has an invalid span {span}")
+    # An inherited Mass has only the directions this book's own witness gives.
+    attested = _calendars.read_yaml(calendar / "propers.yaml").get("attested_appointments") or {}
+
+    def directions(key: str) -> set[str]:
+        mass = masses[key]
+        if (mass.get("recension") or {}).get("stated"):
+            rows = [mass.get("ordinary_appointments"), *(form.get("ordinary_appointments") for form in mass.get("forms") or [])]
+        else:
+            rows = [attested.get(key), *((attested.get(key) or {}).get("forms") or {}).values()]
+        return {row["preface"]["option"] for row in rows if row and "preface" in row}
+
+    # A commemorated day lends its own printed Preface, never that of an octave.
+    lent, popes = {}, {}
+    for key, mass in sorted(masses.items()):
+        prefaces = directions(key)
+        origin = mass.get("takes_from")
+        if (origin.get("mass") if isinstance(origin, dict) else origin) == preface["common"]:
+            popes[key] = next(iter(directions(preface["common"])))
+        elif len(prefaces) == 1 and key not in preface["by_octave"] and mass.get("kind") != "requiem":
+            lent[key] = prefaces.pop()
+    return {"day_ordinary": {"creed": creed, "preface": {**preface, "masses": lent, "popes": popes}}}
+
+
 def lesson_cues(source: dict, library: dict, name: str) -> dict:
     """Read the invitations from the cited facing Latin/English transcription."""
     if "lesson_frames" not in source and "lesson_frame_cues" not in source:
@@ -4665,6 +4722,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **lesson_cues(source, library, name),
         **hymn_rule_table(source, sources, name),
         **pre_1955_usage_table(source, sources, name),
+        **day_ordinary_table(source, appointments, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
         **formulary_ordinary(source, appointments, name),
         **undated_table(source, sections, slots, appointments, name),

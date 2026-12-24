@@ -162,6 +162,54 @@ assert(roots('trinity').includes('mass-of-the-first-sunday-after-pentecost'));
 assert(roots('christ-the-king', [{key: 'pentecost-22', nature: 'sunday'}]).includes('pentecost-22'));
 assert(!roots('pentecost-10', [{key: 'pentecost-10', nature: 'sunday'}]).includes('epiphania-domini'));
 
+// The Creed and the Preface follow the rite of the day and what it commemorates.
+const appointed = (date, easter, mass, basis, commemorated = [], more = {}) => {
+  const weekday = new Date(date + 'T00:00:00Z').getUTCDay() ? 'monday' : 'sunday';
+  const {shown} = resolve(mass, null, {date, anchors: {easter}, season: more.season || null, appointments: more.own ? {preface: more.own} : {},
+    office: {settled: true, standing: more.standing || 'said', weekday, commemorated,
+      winner: {key: mass, basis, nature: more.nature || 'feast', formulary: more.formulary || null}}});
+  const keys = shown.map(row => row.element.key);
+  return [keys.includes('oblatio/credo-in-unum-deum') ? 'Creed' : 'no Creed',
+    ...keys.filter(key => /^praefatio\/praefatio-/.test(key) && !/heading|initium/.test(key))
+      .map(key => key.replace(/^praefatio\/praefatio-(de-)?(ss-)?/, ''))].join(', ');
+};
+const octave = (key, basis) => ({key, basis, nature: 'day-within-an-octave'});
+const sundayFormulary = mass => ({nature: 'feria', formulary: {kind: 'borrowed', key: mass}});
+for (const [expected, ...input] of [
+  ['no Creed, communis', '1951-07-31', '1951-03-25', 's-ignatii-confessoris', 'duplex-majus-other'],
+  ['Creed, communis', '1951-07-14', '1951-03-25', 's-bonaventurae-episcopi-confessoris-ecclesiae-doctoris', 'duplex'],
+  // A commemorated octave brings both, unless the octave has neither.
+  ['Creed, beata-maria-virgine', '1951-08-17', '1951-03-25', 's-hyacinthi-confessoris', 'duplex', [octave('within-octave-assumption', 'within-octave-common')]],
+  ['no Creed, communis', '1951-06-25', '1951-03-25', 's-gulielmi-abbatis', 'duplex', [octave('within-octave-saint-john-baptist', 'within-octave-common')]],
+  // A Pope keeps the Preface of his Common; the octave still brings the Creed.
+  ['Creed, apostolis', '1951-12-11', '1951-03-25', 's-damasi-i-papae-confessoris', 'semiduplex',
+    [octave('within-octave-immaculate-conception', 'within-octave-common')]],
+  // A Mass of simple rite has no Creed, whatever it commemorates.
+  ['no Creed, quadragesima', '1951-02-24', '1951-03-25', 'lent-2-saturday', 'greater-feria',
+    [{key: 's-matthiae-apostoli', basis: 'duplex-ii-apostles', nature: 'feast'}], {own: 'quadragesima', nature: 'feria'}],
+  // A feria takes neither the Creed nor the Preface of its Sunday.
+  ['no Creed, communis', '1951-07-09', '1951-03-25', 'pentecost-8', 'simple-feria', [], sundayFormulary('pentecost-8')],
+  ['no Creed, communis', '1951-01-30', '1951-03-25', 'septuagesima', 'simple-feria', [], sundayFormulary('septuagesima')],
+  ['no Creed, paschalis', '1951-04-10', '1951-03-25', 'easter-2', 'simple-feria', [], sundayFormulary('easter-2')],
+  // Lent needs a commemoration; Eastertide does not.
+  ['no Creed, quadragesima', '1951-03-08', '1951-03-25', 's-ioannis-a-deo-confessoris', 'duplex',
+    [{key: 'lent-4-thursday', basis: 'greater-feria', nature: 'feria'}]],
+  ['no Creed, paschalis', '1951-04-05', '1951-03-25', 's-vincentii-ferrerii-confessoris', 'duplex'],
+  // The octave of the Nativity takes the place of any Preface not of the Lord.
+  ['Creed, nativitate', '1951-12-27', '1951-03-25', 'third-day-within-octave-s-ioannis', 'duplex-ii-apostles',
+    [octave('within-octave-nativity', 'within-octave-third-order')], {own: 'apostolis'}],
+  // Sundays in the octaves of Corpus Christi and the Sacred Heart.
+  ['Creed, nativitate', '1951-05-27', '1951-03-25', 'pentecost-2', 'lesser-sunday', [octave('within-octave-corpus-christi', 'within-octave-second-order')], {nature: 'sunday'}],
+  ['Creed, trinitate', '1951-05-27', '1951-03-25', 'pentecost-2', 'lesser-sunday', [], {nature: 'sunday'}],
+  // A Dedication takes only a Preface of the Lord; an Advent Mass never that of Our Lady.
+  ['Creed, trinitate', '1951-11-18', '1951-03-25', 'dedicatione-basilicarum-ss-petri-pauli-apostolorum', 'duplex-majus-lord',
+    [{key: 'pentecost-23', basis: 'lesser-sunday', nature: 'sunday'}]],
+  ['no Creed, communis', '1950-12-13', '1951-03-25', 'advent-ember-wednesday', 'greater-feria',
+    [octave('within-octave-immaculate-conception', 'within-octave-common')], {nature: 'feria', season: 'advent'}]
+]) assert.equal(appointed(...input), expected, input.slice(0, 3).join(' '));
+// A Mass that is neither the day's nor one it commemorates keeps its own Preface alone.
+assert.equal(appointed('1951-07-31', '1951-03-25', 'votive-joseph', 'duplex-majus-other', [], {standing: 'option', own: 'sancto-ioseph'}), 'Creed, sancto-ioseph');
+
 // These rules never act on another edition's file or Mass.
 const foreign = seating.resolveElements(ordinary, {}, {'proper-rite-context':
   {calendar: 'roman-1962', mass: 'pentecost-10', formId: 'main', properRows: []}});
@@ -224,9 +272,23 @@ if (days) {
   const slots = owners => ['Collect', 'Secret', 'Postcommunion'].map(slot => slot + ' ' + owners);
   assert.deepEqual(placed('2026-10-25', 'christ-the-king'), slots('pentecost-22'));
   assert.deepEqual(placed('2027-04-25', 'litania-maior'), slots('easter-4 rogation-mass'));
-  assert.deepEqual(placed('2028-05-24', 'vigil-of-the-ascension'), slots('rogation-mass'));
+  assert.deepEqual(placed('2028-05-24', 'vigil-of-the-ascension'), slots('rogation-mass commune-festorum-bmv'));
   assert.deepEqual(placed('2028-12-24', 'vigil-nativity-lord'), slots('advent-4'));
   assert.deepEqual(placed('2027-11-30', 's-andreae-apostoli'), slots('advent-1'));
+  // The same days as the Scottish Directory of 1951 gives them.
+  const variable = (date, key) => {
+    const shown = day(date, key);
+    return [shown('oblatio/credo-in-unum-deum') ? 'Creed' : 'no Creed', ordinary.appointments.find(one => one.variable === 'preface').options
+      .map(one => one.id || one).filter(id => shown('praefatio/praefatio-' + id) || shown('praefatio/praefatio-de-' + id) ||
+        shown('praefatio/praefatio-de-ss-' + id)).join()].join(', ');
+  };
+  for (const [date, key, expected] of [
+    ['1951-01-18', 'cathedrae-s-petri-apostoli-romae', 'Creed, apostolis'], ['1951-05-08', 'apparition-saint-michael', 'Creed, ascensione'],
+    ['1951-05-11', 'friday-after-octave-ascension', 'no Creed, ascensione'], ['1951-06-03', 'pentecost-3', 'Creed, sacro-corde'],
+    ['1951-06-13', 's-antonii-padua-confessoris-ecclesiae-doctoris', 'Creed, communis'], ['1951-07-04', 'within-octave-saints-peter-paul', 'Creed, apostolis'],
+    ['1951-07-09', 'pentecost-8', 'no Creed, communis'], ['1951-08-10', 's-laurentii-martyris', 'no Creed, communis'],
+    ['1951-11-05', 'within-octave-all-saints', 'Creed, communis'], ['1951-12-13', 's-luciae-virginis-martyris', 'Creed, beata-maria-virgine']
+  ]) assert.equal(variable(date, key), expected, date);
   // Palm Sunday: the note tells the private Mass from the one after the procession.
   const palms = read('2027-03-21', 'palm-sunday');
   const palmGospel = palms.events.find(event => event.id.startsWith('last-gospel/'));

@@ -2566,7 +2566,7 @@
       return ids.includes(one.id);
     }).map(function (one) {
       const prayer = one.key ? null : orationSeries(branch).find(function (row) { return row.of === one.id; });
-      return {key: one.key || prayer && prayer.source_key || null,
+      return {key: one.key || prayer && prayer.source_key || null, basis: one.basis,
         nature: one.basis === 'advent-feria' ? one.basis : one.nature};
     });
   }
@@ -2733,7 +2733,7 @@
           season: branchSeason(branch, derived), nature: branch.winner && branch.winner.nature,
           date: derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday,
-            commemorated: commemoratedDays(branch)},
+            commemorated: commemorationOrder(branch) || commemoratedDays(branch)},
           occasions: request.apparatus || {},
           anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(mass, formSelection.form, branch.winner)
@@ -3912,7 +3912,7 @@
           nature: branch.winner && branch.winner.nature,
           date: input.derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: input.derived.weekday,
-            commemorated: commemoratedDays(branch)},
+            commemorated: commemorationOrder(branch) || commemoratedDays(branch)},
           occasions: request.apparatus || {},
           anchors: input.derived.liturgicalYear &&
             input.derived.liturgicalYear.anchors || null,

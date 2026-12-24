@@ -84,6 +84,39 @@ class OlderUsageRules(unittest.TestCase):
             with self.subTest(path=path, words=words), self.assertRaisesRegex(self.tool.SourceError, words):
                 self.table(change(path, value))
 
+    def day(self, change=None) -> dict:
+        source = deepcopy(self.source)
+        if change:
+            change(source["day_ordinary"])
+        options = [{"id": one} for one in (
+            "communis", "trinitate", "nativitate", "epiphania", "quadragesima", "sancta-cruce", "paschalis", "ascensione",
+            "spiritu-sancto", "beata-maria-virgine", "apostolis", "sacro-corde", "christo-rege", "sancto-ioseph", "defunctis")]
+        return self.tool.day_ordinary_table(source, {"preface": {"options": options}}, SOURCES, "demo")["day_ordinary"]
+
+    def test_the_creed_and_preface_come_from_this_books_directions(self) -> None:
+        preface = self.day()["preface"]
+        self.assertEqual(preface["masses"]["s-barnabae-apostoli"], "apostolis")
+        self.assertEqual(preface["masses"]["solemnity-saint-joseph"], "sancto-ioseph")
+        # Bonn makes these depend on the octave, and lends no Pope's Preface.
+        self.assertTrue({"pentecost-2", "pentecost-3", "s-ioachim-patris-beatae-mariae-virginis", "s-damasi-i-papae-confessoris",
+                         "requiem-daily"}.isdisjoint(preface["masses"]))
+        self.assertEqual(preface["popes"]["s-damasi-i-papae-confessoris"], "apostolis")
+        self.assertEqual(self.tool.day_ordinary_table(inventory("roman-1962"), {}, SOURCES, "demo"), {})
+
+    def test_a_faulty_creed_or_preface_rule_is_refused(self) -> None:
+        for part, key, value, words in (
+            ("creed", "locus", " ", "its place in the book"),
+            ("creed", "masses", ["trinity", "trinity"], "repeats a Mass"),
+            ("creed", "masses", ["no-such-mass"], "unknown Mass"),
+            ("creed", "simple", ["no-such-basis"], "unknown kind of day"),
+            ("preface", "sunday", "no-such-preface", "unknown Preface"),
+            ("preface", "octaves", {"no-such-mass": "communis"}, "unknown Mass"),
+            ("preface", "running", [{"anchor": "advent", "from": 1, "to": 2, "option": "communis"}], "invalid span"),
+            ("preface", "running", [{"from": "12-08", "option": "communis"}], "invalid span"),
+        ):
+            with self.subTest(part=part, key=key, value=value), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.day(lambda rule: rule[part].__setitem__(key, value))
+
     def test_each_rule_shows_and_leaves_out_its_parts(self) -> None:
         with tempfile.TemporaryDirectory() as held:
             subprocess.run([sys.executable, str(ROOT / "tools/mass-ordinary"), "structure", "--out", held],

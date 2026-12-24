@@ -2471,6 +2471,8 @@ attested_appointments:
     preface: {option: beata-maria-virgine, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 780 / printed p. 676, raw page-local line 36; expected-target row roman-pre-1955:sanctoral-form:p779-l69:preface:p780-l36"}
   comm-beatae-mariae-virginis-monte-carmelo:
     preface: {option: beata-maria-virgine, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 796 / printed p. 692, raw page-local line 34; expected-target row roman-pre-1955:sanctoral-form:p795-l28:preface:p796-l34"}
+  cathedrae-s-petri-apostoli:
+    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 651, printed p. 547, which appoints everything as on the Chair at Rome; that Mass has the Preface of the Apostles, artifact p. 613, printed p. 509"}
   s-iacobi-apostoli:
     preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 813 / printed p. 709, raw page-local line 5; expected-target row roman-pre-1955:sanctoral-form:p811-l46:preface:p813-l5"}
   dedicatione-s-mariae-ad-nives:
@@ -7392,6 +7394,8 @@ sections:
         double, and print its Mass in full. On 22 February Bonn PDF 651 sends the Chair at
         Antioch to this Mass. The 1962 edition kept only the February day and printed the
         Mass there, so the words are held once under that key.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 613, printed p. 509"}
       takes_from:
         mass: cathedrae-s-petri-apostoli
         citation: 'Bonn PDF 651 appoints the Mass of 18 January, PDF 611–613, for 22 February.'
@@ -7543,6 +7547,8 @@ sections:
         Bonn PDF 29 and 700–701 keep this solemnity on the Wednesday of the second week
         after the octave of Easter, a double of the first class with a common octave. The
         1962 edition does not hold it.
+      ordinary_appointments:
+        preface: {option: sancto-ioseph, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 701, printed p. 597"}
       propers:
       - name: Introit
         source: scripture
@@ -7662,6 +7668,8 @@ sections:
         Bonn PDF 29 and 710–711 keep this feast on 6 May, a greater double, with the Mass
         Protexisti me. The 1962 edition does not hold it. The Gospel heading prints Matthew
         20:20–28, and the text printed under it stops at verse 23.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 711, printed p. 607"}
       propers:
       - name: Introit
         source: scripture
@@ -8121,6 +8129,8 @@ sections:
       basis: >-
         Bonn PDF 32 and 822–824 keep Peter's Chains on 1 August, a greater double, with its
         own Mass. The 1962 edition does not hold it.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 823, printed p. 719"}
       propers:
       - name: Introit
         source: scripture

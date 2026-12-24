@@ -333,6 +333,99 @@ note = "This day is commemorated in the Mass, so its Gospel is read here in plac
 # nothing of it. The place stays open when one of them is a Sunday.
 open_sundays = ["12-26", "12-27", "12-28"]
 
+# The Creed and the Preface once the calendar says whose Mass it is and which days
+# are commemorated in it. Where the General Rubrics and the Additions differ, the
+# Additions prevail. The bases and Mass keys are those of the calendar. A direction
+# in `formulary_ordinary` below, printed in the Mass itself, stands before these.
+[day_ordinary.creed]
+locus = "General Rubrics XI (Bonn PDF 42, printed p. 42*) and Additiones et Variationes VII n. 3 (Bonn PDF 58-59, printed pp. 58*-59*): \"In Missis festivis ritus duplicis vel semiduplicis Credo dicitur quoties conveniat aut Missæ quæ celebratur, aut alicui ex Commemorationibus occurrentibus\"; it is not said in other Masses of simple rite, whatever they commemorate."
+# Masses of these kinds never have it. A Sunday always has it, also when it is only
+# commemorated.
+simple = ["common-vigil", "vigil-nativity", "vigil-pentecost", "octave-day-simple", "our-lady-on-saturday", "simplex", "privileged-feria", "greater-feria", "advent-feria", "simple-feria"]
+# The days and feasts named in General Rubrics XI. The Friday after the octave of
+# the Ascension has none (Bonn PDF 486), nor the days within the octaves of St John
+# the Baptist and St Lawrence, whose octave days have it.
+masses = [
+  "nativitate-domini-octave", "second-day-within-octave-s-stephani", "third-day-within-octave-s-ioannis",
+  "fourth-day-within-octave-ss-innocentium", "within-octave-nativity", "fifth-day-within-octave",
+  "sixth-day-within-octave", "seventh-day-within-octave", "octava-nativitatis-domini", "most-holy-name-of-jesus",
+  "vigil-epiphany", "epiphania-domini", "within-octave-epiphany", "commemoratione-baptismatis-domini-nostri-iesu-christi", "holy-family",
+  "easter-sunday", "easter-monday", "easter-tuesday", "easter-wednesday", "easter-thursday", "easter-friday", "easter-saturday",
+  "ascension", "within-octave-ascension", "octave-day-ascension",
+  "pentecost", "pentecost-monday", "pentecost-tuesday", "pentecost-ember-wednesday", "pentecost-thursday", "pentecost-ember-friday", "pentecost-ember-saturday",
+  "trinity", "corpus-christi", "within-octave-corpus-christi", "octave-day-corpus-christi",
+  "sacred-heart", "within-octave-sacred-heart", "octave-day-sacred-heart", "christ-the-king",
+  "purificatione-beatae-mariae-virginis", "apparitione-beatae-mariae-virginis-immaculatae", "annuntiatio-beatae-mariae-virginis",
+  "comm-septem-dolorum-beatae-mariae-virginis", "visitatione-beatae-mariae-virginis", "comm-beatae-mariae-virginis-monte-carmelo",
+  "dedicatione-s-mariae-ad-nives", "assumptione-beatae-mariae-virginis", "within-octave-assumption",
+  "immaculati-cordis-beatae-mariae-virginis", "nativitate-beatae-mariae-virginis", "sanctissimi-nominis-beatae-mariae-virginis",
+  "septem-dolorum-beatae-mariae-virginis", "comm-beatae-mariae-virginis-a-mercede", "beatae-mariae-virginis-a-rosario",
+  "maternitatis-beatae-mariae-virginis", "praesentatione-beatae-mariae-virginis", "conceptione-immaculata-beatae-mariae-virginis",
+  "within-octave-immaculate-conception", "octave-day-immaculate-conception",
+  "s-andreae-apostoli", "s-thomae-apostoli", "s-matthiae-apostoli", "litania-maior", "ss-philippi-iacobi-apostolorum",
+  "ss-petri-pauli-apostolorum", "within-octave-saints-peter-paul", "octave-day-saints-peter-paul", "s-iacobi-apostoli",
+  "s-bartholomaei-apostoli", "s-matthaei-apostoli-evangelistae", "s-lucae-evangelistae", "ss-simonis-iudae-apostolorum",
+  "cathedrae-s-petri-apostoli-romae", "cathedrae-s-petri-apostoli", "s-petri-apostoli-ad-vincula", "conversione-s-pauli-apostoli",
+  "commemoratione-s-pauli-apostoli", "s-ioannis-apostoli-ante-portam-latinam", "s-barnabae-apostoli",
+  "invention-holy-cross", "exaltatione-s-crucis", "pretiosissimi-sanguinis-domini-nostri-iesu-christi", "transfiguratione-domini-nostri-iesu-christi",
+  "s-gabrielis-archangeli", "apparition-saint-michael", "dedicatione-s-michaelis-archangeli", "ss-angelorum-custodum", "s-raphaelis-archangeli",
+  "s-ioseph-sponsi-beatae-mariae-virginis", "solemnity-saint-joseph", "within-octave-solemnity-saint-joseph", "octave-day-solemnity-saint-joseph",
+  "s-mariae-magdalenae-paenitentis", "octave-day-saint-john-baptist", "octave-day-saint-lawrence",
+  "omnium-sanctorum", "within-octave-all-saints", "octave-day-all-saints",
+  "dedicatione-archibasilicae-mi-salvatoris", "dedicatione-basilicarum-ss-petri-pauli-apostolorum",
+  # The Doctors. Bonn prints no Credo for St Anthony of Padua, whom it does not call
+  # a Doctor yet; Additions VII n. 3 gives it to every Doctor, and the Scottish
+  # Directory of 1951 has it on 13 June.
+  "s-hilarii-episcopi-confessoris-ecclesiae-doctoris", "s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae", "s-francisci-salesii-episcopi-confessoris-ecclesiae",
+  "s-cyrilli-episcopi-alexandrini-confessoris-ecclesiae", "s-petri-damiani-episcopi-confessoris-ecclesiae", "s-thomae-aquino-confessoris-ecclesiae-doctoris",
+  "s-gregorii-i-papae-confessoris-ecclesiae", "s-cyrilli-episcopi-hierosolymitani-confessoris-ecclesiae", "s-ioannis-damasceni-confessoris-ecclesiae-doctoris",
+  "s-isidori-episcopi-confessoris-ecclesiae-doctoris", "s-leonis-i-papae-confessoris-ecclesiae", "s-anselmi-episcopi-confessoris-ecclesiae-doctoris",
+  "s-petri-canisii-confessoris-ecclesiae-doctoris", "s-athanasii-episcopi-confessoris-ecclesiae-doctoris", "s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae",
+  "s-roberti-bellarmino-episcopi-confessoris-ecclesiae", "s-bedae-venerabilis-confessoris-ecclesiae-doctoris", "s-antonii-padua-confessoris-ecclesiae-doctoris",
+  "s-basilii-magni-episcopi-confessoris-ecclesiae", "s-ephraem-syri-diaconi-confessoris-ecclesiae", "s-bonaventurae-episcopi-confessoris-ecclesiae-doctoris",
+  "s-alfonsi-mariae-ligorio-episcopi-confessoris", "s-bernardi-abbatis-ecclesiae-doctoris", "s-augustini-episcopi-confessoris-ecclesiae-doctoris",
+  "s-hieronymi-presbyteri-confessoris-ecclesiae-doctoris", "s-alberti-magni-episcopi-confessoris-ecclesiae", "s-ioannis-a-cruce-confessoris-ecclesiae",
+  "s-petri-chrysologi-episcopi-confessoris-ecclesiae", "s-ambrosii-episcopi-confessoris-ecclesiae-doctoris",
+]
+
+[day_ordinary.preface]
+locus = "Additiones et Variationes VIII nn. 1-2 (Bonn PDF 59, printed p. 59*) and the rubric over each Preface (Bonn PDF 426-437, printed pp. 322-333): the Mass's own Preface; else that of the first commemorated day that has one; else that of a common octave or of the season; else the common Preface."
+default = "communis"
+# The days within an octave take the Preface of the feast.
+octaves = { within-octave-nativity = "nativitate", second-day-within-octave-s-stephani = "nativitate", fourth-day-within-octave-ss-innocentium = "nativitate", fifth-day-within-octave = "nativitate", sixth-day-within-octave = "nativitate", seventh-day-within-octave = "nativitate", octava-nativitatis-domini = "nativitate", within-octave-epiphany = "epiphania", commemoratione-baptismatis-domini-nostri-iesu-christi = "epiphania", within-octave-solemnity-saint-joseph = "sancto-ioseph", octave-day-solemnity-saint-joseph = "sancto-ioseph", within-octave-ascension = "ascensione", octave-day-ascension = "ascensione", friday-after-octave-ascension = "ascensione", within-octave-corpus-christi = "nativitate", octave-day-corpus-christi = "nativitate", within-octave-sacred-heart = "sacro-corde", octave-day-sacred-heart = "sacro-corde", within-octave-saints-peter-paul = "apostolis", octave-day-saints-peter-paul = "apostolis", within-octave-assumption = "beata-maria-virgine", within-octave-immaculate-conception = "beata-maria-virgine", octave-day-immaculate-conception = "beata-maria-virgine" }
+# These print the Preface of the octave they fall in, which is not their own.
+by_octave = ["s-ioachim-patris-beatae-mariae-virginis", "s-hyacinthi-confessoris"]
+# The Mass of a Pope is taken from this Common with its Preface of the Apostles. A
+# Pope who is only commemorated lends none: the rubric over that Preface names the
+# Apostles, the Evangelists and the Mass for the Pope (Bonn PDF 435).
+# The Scottish Directory of 1951 gives it for St Pontian on 19 November, and not for
+# St Stephen on 2 August.
+common = "commune-summorum-pontificum"
+# A Sunday with no other Preface, such as those in the octaves of Corpus Christi and
+# of the Sacred Heart when the octave is not commemorated.
+sunday = "trinitate"
+# The Prefaces of the Lord. A feast of the Lord without a Preface, such as a
+# Dedication, takes no other. In the octave of the Nativity any other gives way to
+# the Preface of the Nativity when that octave or its Sunday is commemorated.
+of_the_lord = ["trinitate", "nativitate", "epiphania", "sancta-cruce", "paschalis", "ascensione", "spiritu-sancto", "sacro-corde", "christo-rege"]
+feasts_of_the_lord = ["duplex-i-lord", "duplex-ii-lord", "duplex-majus-lord"]
+nativity = { from = "12-25", to = "01-01", option = "nativitate", days = ["nativitate-domini-octave", "within-octave-nativity", "sunday-within-octave-of-nativity", "second-day-within-octave-s-stephani", "third-day-within-octave-s-ioannis", "fourth-day-within-octave-ss-innocentium", "fifth-day-within-octave", "sixth-day-within-octave", "seventh-day-within-octave"] }
+# "In Missis de Tempore Adventus numquam dicitur Præfatio de beata Maria Virgine"
+# (Bonn PDF 107, printed p. 3).
+not_in_advent = "beata-maria-virgine"
+# Said also when the octave or the season is not commemorated. For a sung or
+# conventual Mass the book adds that no other such Mass of the season is said that
+# day; this file does not know that. First the octaves, then the season.
+running = [
+  { from = "12-08", to = "12-15", option = "beata-maria-virgine" },
+  { anchor = "easter", from = 17, to = 24, option = "sancto-ioseph" },
+  { from = "06-29", to = "07-06", option = "apostolis" },
+  { from = "08-15", to = "08-22", option = "beata-maria-virgine" },
+  { from = "01-02", to = "01-04", option = "nativitate" },
+  { anchor = "easter", from = -1, to = 38, option = "paschalis" },
+  { anchor = "ascension_thursday_form", from = 8, to = 8, option = "ascensione" },
+]
+
 # Explicit directions from the earlier book for the formularies recovered here.
 # General Rubrics XIII (Bonn PDF 43) appoints Ite when the Gloria is said and
 # Benedicamus when it is omitted, subject to the exceptions printed there.
@@ -1358,6 +1451,11 @@ parts = [{ key = "laus-tibi-christe", seq = [11], speaker = "server", printed_ma
 element = "suscipiat-dominus"
 lang = "en"
 parts = [{ key = "suscipiat-dominus", seq = [53], speaker = "server", printed_marker = "R." }]
+
+# The direction over the 1861 book's own set of second prayers stands and falls with it.
+[[sections.element_conditions]]
+element = "rubrica-post-collectam"
+conditions = [{ kind = "include-when-any", predicates = ["a-cunctis-season"], basis = "The direction before the seasonal second Collect of the 1861 witness (ordinarium-oblatio-en seq 1). On a settled day the prayers of the season stand in their own places (rubrics.yaml, orations.seasonal), and the set it introduces is not printed." }]
 
 [[sections.element_conditions]]
 element = "a-cunctis"

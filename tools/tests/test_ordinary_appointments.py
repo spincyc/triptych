@@ -540,10 +540,12 @@ class OrdinaryAppointments(unittest.TestCase):
         self.assertEqual(day["frame"]["applicability"], "unavailable")
         self.assertEqual(day["ordinary"], [])
         self.assertIn(["Oratio super populum", None], day["propers"])
-        # A saint's day the Bonn formulary gives no direction for: its general
-        # rubrics turn on commemorations and octaves, which are not modelled,
-        # so the typed stand-in remains, never a de Tempore or common Preface.
-        self.assertEqual(self.prefaces("saintPre1955"), ["praefatio/praefatio-diei"])
+        # A saint's day the Bonn formulary gives no direction for. Its general
+        # rubrics find no Preface in the day it commemorates, in an octave or
+        # in the season, so the common one is said, and no Creed.
+        self.assertEqual(self.prefaces("saintPre1955"), [
+            "praefatio/praefatio-communis-heading", "praefatio/praefatio-communis"])
+        self.assertNotIn("oblatio/credo-in-unum-deum", self.report["saintPre1955"]["ordinary"])
 
     def test_feast_only_canon_forms_do_not_follow_a_borrowed_formulary(self) -> None:
         feast = self.report["epiphany1962"]
@@ -571,6 +573,7 @@ class OrdinaryAppointments(unittest.TestCase):
     def test_pre_1955_seasonal_orations_are_not_said_on_pentecost(self) -> None:
         ordinary = self.report["pentecostPre1955"]["ordinary"]
         for key in (
+            "oblatio/rubrica-post-collectam",
             "oblatio/a-cunctis", "oblatio/secreta-ii", "conclusio/postcommunio-mundet",
             "oblatio/rubrica-secreta", "conclusio/rubrica-postcommunio-secunda",
             "oblatio/rubrica-collecta-concede", "oblatio/rubrica-secreta-concede",

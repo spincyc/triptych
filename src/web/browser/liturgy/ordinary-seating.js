@@ -189,6 +189,7 @@
         appointments: context.appointments || null,
         date: typeof context.date === 'string' ? context.date : null,
         anchors: context.anchors || null,
+        season: context.season || null,
         office: context.office || null
       };
     }
@@ -277,6 +278,12 @@
     const facts = {};
     const anchors = context && context.anchors;
     const date = context && context.date;
+    // The Mass said on a settled day already has the season's prayers in their
+    // own places, so the Order does not print its set again.
+    const office = context && context.office;
+    if (office && office.settled === true && office.standing === 'said' && Array.isArray(office.commemorated)) {
+      return {'a-cunctis-season': false, 'concede-season': false};
+    }
     const easter = offsetFrom(anchors, 'easter', date);
     const pentecost = offsetFrom(anchors, 'pentecost', date);
     const trinity = offsetFrom(anchors, 'trinity', date);
@@ -738,6 +745,50 @@
     return conditionsResolve(element, selected, predicates, appointed);
   }
 
+  /**
+   * The older book's Creed and Preface for the Mass said on a settled day, from
+   * its rite and the days commemorated in the order of their prayers. Null where
+   * the calendar does not say that this Mass is the one said.
+   */
+  function dayOrdinary(file, predicates) {
+    const rule = file.day_ordinary;
+    const context = predicates && predicates['appointment-context'];
+    const rite = predicates && predicates['proper-rite-context'];
+    const office = context && context.office;
+    if (!rule || !rite || rite.calendar !== file.calendar || !office || office.settled !== true ||
+        !office.winner || !Array.isArray(office.commemorated) || typeof context.date !== 'string') return null;
+    const winner = Object.assign({}, office.winner, office.standing === 'said' ? {key: rite.mass} : {});
+    // A priest may take the Mass of a commemorated feria or vigil.
+    const taken = office.standing === 'option' && office.commemorated.find(day => day.key === rite.mass);
+    if (office.standing !== 'said' && !taken) return null;
+    const day = taken || winner;
+    const others = taken ? [winner].concat(office.commemorated.filter(one => one !== taken)) : office.commemorated;
+    const borrowed = !taken && winner.nature === 'feria' && Boolean(winner.formulary) &&
+      winner.formulary.kind === 'borrowed' && winner.formulary.key === rite.mass;
+
+    const creed = rule.creed, rubric = rule.preface;
+    const hasCreed = one => one.nature === 'sunday' || creed.masses.includes(one.key);
+    const said = !creed.simple.includes(day.basis) &&
+      (office.weekday === 'sunday' || [day].concat(others).some(hasCreed));
+
+    const prefaceOf = one => one.nature === 'advent-feria' ? null
+      : rubric.octaves[one.key] || rubric.masses[one.key] || null;
+    const own = borrowed ? null : (context.appointments || {}).preface || prefaceOf(day) || rubric.popes[day.key] || null;
+    const nativity = spanCovers(rubric.nativity, context) && !rubric.of_the_lord.includes(own) &&
+      [day].concat(others).some(one => rubric.nativity.days.includes(one.key));
+    const advent = context.season === 'advent' && day.nature === 'feria' || day.basis === 'advent-feria';
+    const admitted = option => option &&
+      !(rubric.feasts_of_the_lord.includes(day.basis) && !rubric.of_the_lord.includes(option)) &&
+      !(advent && option === rubric.not_in_advent);
+    const running = rubric.running.map(span => spanCovers(span, context) ? span.option : null);
+    return {
+      borrowed: borrowed, creed: said,
+      preface: nativity ? rubric.nativity.option : own ||
+        others.map(prefaceOf).concat(running).find(admitted) ||
+        (day.nature === 'sunday' ? rubric.sunday : rubric.default)
+    };
+  }
+
   function formularyOrdinary(file, rite) {
     const directions = file.formulary_ordinary;
     if (!directions || !rite || file.calendar !== 'roman-pre-1955' ||
@@ -771,9 +822,15 @@
       hymns = {creed: use ? use.creed : null};
       held.preface = use ? use.preface : null;
     }
+    const day = hymns ? null : dayOrdinary(file, predicates);
+    if (day) {
+      hymns = {creed: day.creed};
+      held.preface = day.preface;
+    }
     const use = formularyOrdinary(file, rite);
     if (use) {
-      hymns = Object.assign({}, hymns, {creed: use.creed});
+      // A feria that takes a Sunday's Mass does not take its Creed.
+      hymns = Object.assign({}, hymns, {creed: day && day.borrowed ? day.creed : use.creed});
       if (Object.hasOwn(use, 'gloria')) hymns.gloria = use.gloria;
       if (use.preface) held.preface = use.preface;
     }
