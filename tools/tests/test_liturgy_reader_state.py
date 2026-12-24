@@ -998,6 +998,7 @@ class ContractTests(unittest.TestCase):
         for apparatus in (
             {"why": "yes", "rubrics": 9},
             {"why": False, "rubrics": True, "invented": False},
+            {"why": False, "rubrics": True, "sprinkling": "1"},
         ):
             state = copy.deepcopy(day)
             state["apparatus"] = apparatus
@@ -1100,7 +1101,8 @@ class ContractTests(unittest.TestCase):
             ["date", "missal", "bible", "orations", "why", "ordinary",
              "ordinary-lang", "rubrics", "mass", "form", "translation-witness",
              "mode", "location", "text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices",
-             "oration-mass", "oration-territory", "source-notes", "eucharistic-prayer"],
+             "oration-mass", "oration-territory", "source-notes", "sprinkling", "low-mass-prayers",
+             "eucharistic-prayer"],
         )
         self.assertEqual(
             propers["hash"],

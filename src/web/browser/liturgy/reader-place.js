@@ -17,7 +17,8 @@
   const RUNTIME_KEYS = ['normalized', 'result', 'mass', 'derived', 'structure', 'ordinary',
     'compareView', 'branch', 'branches', 'rubrics', 'deferred', 'groups', 'preferredType',
     'outcome', 'mode', 'detailsLoaded'];
-  const DEBUG_KEYS = ['state', 'semantic', 'deferred', 'legacy', 'outcome', 'outcomeClass', 'mode'];
+  const DEBUG_KEYS = ['state', 'semantic', 'deferred', 'legacy', 'outcome', 'outcomeClass', 'mode',
+    'occasions'];
 
   function params(hash) { return new URLSearchParams(String(hash || '').replace(/^#/, '')); }
 
@@ -173,6 +174,7 @@
     type: 'kind of Mass', mass: 'Mass', form: 'form of the Mass', location: 'place in the Mass',
     'translation-witness': 'translation', 'oration-mass': 'weekday prayer', cycle: 'cycle of readings',
     alternative: 'choice of text', rubrics: 'rubrics setting', why: 'explanation setting',
+    sprinkling: 'sprinkling setting', 'low-mass-prayers': 'prayers after Low Mass setting',
     'text-display': 'Latin setting', 'scripture-companion': 'Latin Bible setting',
     compare: 'comparison', 'peer-missal': 'second missal', 'peer-bible': 'second Bible',
     territory: 'region', 'oration-territory': 'region'

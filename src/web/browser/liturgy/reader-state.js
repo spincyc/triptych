@@ -68,8 +68,10 @@
     'date', 'missal', 'bible', 'orations', 'why', 'ordinary',
     'ordinary-lang', 'rubrics', 'mass', 'form', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
     'compare', 'peer-missal', 'territory', 'proper-choices', 'oration-mass', 'oration-territory',
-    'source-notes'
+    'source-notes', 'sprinkling', 'low-mass-prayers'
   ]);
+  // Two parts that only some Masses have, shown when the reader asks.
+  const OCCASIONS = Object.freeze([['sprinkling', 'sprinkling'], ['low-mass-prayers', 'lowMassPrayers']]);
   const PROPERS_KEYS = Object.freeze([
     'missal', 'type', 'mass', 'bible', 'orations',
     'form', 'cycle', 'alternative', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
@@ -808,7 +810,7 @@
         errors.push(issue('apparatus-object', 'apparatus', 'apparatus must be an object'));
       } else {
         Object.keys(value.apparatus).forEach(function (key) {
-          if (['why', 'rubrics', 'sourceNotes'].indexOf(key) < 0) {
+          if (['why', 'rubrics', 'sourceNotes', 'sprinkling', 'lowMassPrayers'].indexOf(key) < 0) {
             errors.push(issue(
               'apparatus-field', 'apparatus.' + key,
               'unknown v1 apparatus field'
@@ -1195,6 +1197,9 @@
     if (saved.rubrics === '0') fill('rubrics', '0');
     if (saved['source-notes'] === '1') fill('source-notes', '1');
     if (parsed.entrance === 'day' && saved.why === '1') fill('why', '1');
+    if (parsed.entrance === 'day') OCCASIONS.forEach(function (pair) {
+      if (saved[pair[0]] === '1') fill(pair[0], '1');
+    });
     return filled;
   }
 
@@ -1345,6 +1350,10 @@
       const rubrics = validOrDefault('rubrics', binary, false);
       state.apparatus = { why: why === '1', rubrics: rubrics !== '0' };
       if (sourceNotes !== null) state.apparatus.sourceNotes = sourceNotes === '1';
+      OCCASIONS.forEach(function (pair) {
+        const asked = validOrDefault(pair[0], binary, false);
+        if (asked !== null) state.apparatus[pair[1]] = asked === '1';
+      });
       const legacyMode = ordinary === '1' ? 'missal' : 'read';
       if (mode !== null && (mode === 'read' || mode === 'missal') &&
           has(parsed.recognized, 'ordinary') && mode !== legacyMode) {
@@ -1772,6 +1781,9 @@
     if (state.apparatus && has(state.apparatus, 'sourceNotes')) {
       pairs.push(['source-notes', state.apparatus.sourceNotes ? '1' : '0']);
     }
+    if (state.entrance === 'day') OCCASIONS.forEach(function (pair) {
+      if (has(state.apparatus, pair[1])) pairs.push([pair[0], state.apparatus[pair[1]] ? '1' : '0']);
+    });
     for (const row of normalized.legacy.unknown || []) pairs.push([row.key, row.value]);
     return '#' + pairs.filter(function (one) {
       return one[1] !== null && one[1] !== undefined;

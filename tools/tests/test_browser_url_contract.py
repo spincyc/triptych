@@ -147,8 +147,8 @@ READER_DAY_ADDITIONS = ["text-display", "scripture-companion", "compare", "peer-
 READER_DAY_ORATION_KEYS = ["oration-mass", "oration-territory"]
 READER_PROPERS_ADDITIONS = ["text-display", "scripture-companion", "ordinary-lang", "compare", "peer-orations", "peer-cycle", "peer-alternative", "peer-witness", "peer-bible", "proper-choices"]
 # 2026-12-23: the one Settings sheet makes rubrics and source notes work and
-# travel on both entrances.
-READER_DAY_DISCLOSURE_KEYS = ["source-notes"]
+# travel on both entrances. The two parts that only some Masses have are the day's.
+READER_DAY_DISCLOSURE_KEYS = ["source-notes", "sprinkling", "low-mass-prayers"]
 READER_PROPERS_DISCLOSURE_KEYS = ["rubrics", "source-notes"]
 READER_PROPERS_VARIANT_KEYS = ["penitential-act", "creed", "eucharistic-prayer"]
 

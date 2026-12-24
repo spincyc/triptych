@@ -650,7 +650,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 150*, PDF p. 1028. Compared with the B
 key = "asperges-me"
 kind = "prayer"
 latin_incipit = "Asperges me, Domine"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not in Paschal time, by the same rubric." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -674,7 +674,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 150*, PDF p. 1028. Compared with the B
 [[sections.elements]]
 key = "rubrica-repetitur-asperges"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not in Paschal time, by the same rubric." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -698,7 +698,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 150*, PDF p. 1028. Compared with the B
 [[sections.elements]]
 key = "rubrica-dominicis"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not in Paschal time, by the same rubric." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -723,7 +723,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 150*, PDF p. 1028. Compared with the B
 key = "vidi-aquam"
 kind = "prayer"
 latin_incipit = "Vidi aquam egredientem"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same rubric: 'Tempore Paschali, scilicet a Dominica Paschæ usque ad Pentecosten inclusive, quo tempore cantatur sequens'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same rubric: 'Tempore Paschali, scilicet a Dominica Paschæ usque ad Pentecosten inclusive, quo tempore cantatur sequens'." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -747,7 +747,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 151*, PDF p. 1029. Compared with the B
 [[sections.elements]]
 key = "rubrica-repetitur-vidi-aquam"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same rubric: 'Tempore Paschali, scilicet a Dominica Paschæ usque ad Pentecosten inclusive, quo tempore cantatur sequens'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same rubric: 'Tempore Paschali, scilicet a Dominica Paschæ usque ad Pentecosten inclusive, quo tempore cantatur sequens'." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -771,7 +771,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 151*, PDF p. 1029. Compared with the B
 [[sections.elements]]
 key = "rubrica-trinitatis"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", days = [{ anchor = "easter", from = 56, to = 56 }], basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. This rubric is of Trinity Sunday alone." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -795,7 +795,7 @@ note = "THE MISSAL'S OWN TEXT. Printed p. 151*, PDF p. 1029. Compared with the B
 [[sections.elements]]
 key = "rubrica-paschae-et-pentecostes"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", days = [{ anchor = "easter", from = 0, to = 0 }, { anchor = "easter", from = 49, to = 49 }], basis = "Missale Romanum 1922 (Tours: Mame), Ordo ad faciendam et aspergendam aquam benedictam, printed p. 150*, PDF p. 1028; Bonn printed p. [146], PDF p. 1112: 'dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum'. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. This rubric is of Easter Sunday and Pentecost Sunday alone." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -891,6 +891,21 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-exaudi-nos; Bonn printed p. [147], PDF p. 1113."
 note = "THE MISSAL'S OWN TEXT. Printed p. 151*, PDF p. 1029. Compared with the Bonn printing: the words agree under the declared spellings. This join has had no independent review."
+
+# Left out on Passion Sunday and Palm Sunday, as the rubric after the antiphon says.
+[[sections.conditional_spans]]
+element = "asperges-me"
+lang = "la"
+text = "℣. Glória Patri."
+unsaid = { anchor = "easter", from = -14, to = -7 }
+locus = '"excepta Dominica de Passione, et Dominica Palmarum, in quibus non dicitur Glória Patri" (Bonn printed p. [146], PDF p. 1112)'
+
+[[sections.conditional_spans]]
+element = "asperges-me"
+lang = "en"
+text = "℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen."
+unsaid = { anchor = "easter", from = -14, to = -7 }
+locus = '"excepta Dominica de Passione, et Dominica Palmarum, in quibus non dicitur Glória Patri" (Bonn printed p. [146], PDF p. 1112)'
 
 
 [[sections]]
@@ -4805,7 +4820,7 @@ key = "ave-maria"
 kind = "prayer"
 name = "Three times — Ave Maria"
 latin_incipit = "Ave Maria"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -4830,7 +4845,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "salve-regina"
 kind = "prayer"
 latin_incipit = "Salve Regina"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -4855,7 +4870,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "ora-pro-nobis"
 kind = "dialogue"
 latin_incipit = "Ora pro nobis, sancta Dei Genitrix"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -4881,7 +4896,7 @@ key = "deus-refugium"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Deus refugium nostrum"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -4906,7 +4921,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "sancte-michael"
 kind = "prayer"
 latin_incipit = "Sancte Michael Archangele"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -4932,7 +4947,7 @@ key = "cor-jesu"
 kind = "dialogue"
 name = "Three times — Cor Jesu sacratissimum"
 latin_incipit = "Cor Jesu sacratissimum"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). No Low Mass from Maundy Thursday to Holy Saturday: 'Triduo sequenti prohibentur omnes Missæ privatæ', Bonn printed p. 201, PDF p. 305." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"

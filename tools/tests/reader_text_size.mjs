@@ -77,7 +77,7 @@ function reflowFixture(options = {}) {
     }; },
     location: { href: 'https://example.invalid/liturgy/day.html#mode=read&location=proper-3' }
   };
-  const semantic = { dataset: { semanticLocation: 'proper-3' },
+  const semantic = { dataset: { semanticLocation: 'proper-3' }, closest: () => null,
     getBoundingClientRect: () => ({ top: 400 * factor() - win.scrollY, height: 1000 * factor() }) };
   const reading = { ownerDocument: doc, querySelectorAll: () => [semantic] };
   const installed = preference.install({ document: doc, window: win });

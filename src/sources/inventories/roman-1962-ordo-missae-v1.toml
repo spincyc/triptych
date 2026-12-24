@@ -539,7 +539,7 @@ name = "Sprinkling with Holy Water"
 [[sections.elements]]
 key = "heading-extra-tempus-paschale"
 kind = "heading"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -562,7 +562,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 [[sections.elements]]
 key = "rubrica-aspersio"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -586,7 +586,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 key = "asperges-me"
 kind = "prayer"
 latin_incipit = "Asperges me, Domine"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -611,7 +611,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "rubrica-repetitur-asperges"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -636,7 +636,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "rubrica-tempore-passionis"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", days = [{ anchor = "easter", from = -14, to = -7 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. This rubric is of Passiontide alone. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -659,7 +659,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 [[sections.elements]]
 key = "rubrica-finita-antiphona"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -685,7 +685,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 key = "ostende-nobis"
 kind = "dialogue"
 latin_incipit = "Ostende nobis, Domine"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -712,7 +712,7 @@ key = "exaudi-nos"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Exaudi nos, Domine sancte"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", except_days = [{ anchor = "easter", from = 0, to = 49 }], except_masses = ["palm-sunday"], basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62. Not on Palm Sunday: 'omissa aspersione aquæ, proceditur ad benedicendum ramos', printed p. 130, artifact PDF p. 211." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -737,7 +737,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "heading-tempore-paschali"
 kind = "heading"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -760,7 +760,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 [[sections.elements]]
 key = "rubrica-tempore-paschali"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -784,7 +784,7 @@ note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-tran
 key = "vidi-aquam"
 kind = "prayer"
 latin_incipit = "Vidi aquam egredientem"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -809,7 +809,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "rubrica-repetitur-vidi-aquam"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -834,7 +834,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "rubrica-finita-antiphona-tempore-paschali"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -860,7 +860,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 key = "ostende-nobis-tempore-paschali"
 kind = "dialogue"
 latin_incipit = "Ostende nobis, Domine"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -887,7 +887,7 @@ key = "exaudi-nos-tempore-paschali"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Exaudi nos, Domine sancte"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 49 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
 
 [sections.elements.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -912,7 +912,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 [[sections.elements]]
 key = "rubrica-dominica-resurrectionis"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", days = [{ anchor = "easter", from = 0, to = 0 }], basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'. This rubric is of Easter Sunday alone." }]
 
 [sections.elements.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -931,6 +931,21 @@ column = "latin"
 relation = "own"
 reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
 note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-rubrica-dominica-resurrectionis; printed p. [233], PDF p. 1041. The 1922 printing words it differently. This join has had no independent review."
+
+# Left out on Passion Sunday, as the rubric after the antiphon says.
+[[sections.conditional_spans]]
+element = "asperges-me"
+lang = "la"
+text = "℣. Glória Patri."
+unsaid = { anchor = "easter", from = -14, to = -7 }
+locus = '"Tempore Passionis non dicitur Glória Patri post psalmum Miserére" (printed p. [232], artifact PDF p. 1040)'
+
+[[sections.conditional_spans]]
+element = "asperges-me"
+lang = "en"
+text = "℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen."
+unsaid = { anchor = "easter", from = -14, to = -7 }
+locus = '"Tempore Passionis non dicitur Glória Patri post psalmum Miserére" (printed p. [232], artifact PDF p. 1040)'
 
 
 [[sections]]
@@ -6270,7 +6285,7 @@ note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book's versio
 key = "communio-fidelium-rubrica-initium"
 after = "rubrica-ablutio-prima"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -6296,7 +6311,7 @@ after = "rubrica-ablutio-prima"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Ecce Agnus Dei"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -6322,7 +6337,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 key = "communio-fidelium-rubrica-domine"
 after = "rubrica-ablutio-prima"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -6350,7 +6365,7 @@ after = "rubrica-ablutio-prima"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Domine, non sum dignus"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -6376,7 +6391,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 key = "communio-fidelium-rubrica-distributio"
 after = "rubrica-ablutio-prima"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
@@ -6404,7 +6419,7 @@ after = "rubrica-ablutio-prima"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Corpus Domini nostri Jesu Christi"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -6430,7 +6445,7 @@ note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale
 key = "communio-fidelium-rubrica-reditus"
 after = "rubrica-ablutio-prima"
 kind = "rubric"
-conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", except_masses = ["chrism-mass"], basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'. Not at the Chrism Mass: 'In hac Missa sacram Communionem distribuere non licet', printed p. 153, artifact PDF p. 234." }]
 
 [sections.inserted.english]
 witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
@@ -8295,7 +8310,7 @@ key = "ave-maria"
 kind = "prayer"
 name = "Three times — Ave Maria"
 latin_incipit = "Ave Maria"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -8320,7 +8335,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "salve-regina"
 kind = "prayer"
 latin_incipit = "Salve Regina"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -8345,7 +8360,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "ora-pro-nobis"
 kind = "dialogue"
 latin_incipit = "Ora pro nobis, sancta Dei Genitrix"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -8371,7 +8386,7 @@ key = "deus-refugium"
 kind = "prayer"
 speaker = "priest"
 latin_incipit = "Deus refugium nostrum"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -8396,7 +8411,7 @@ note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-
 key = "sancte-michael"
 kind = "prayer"
 latin_incipit = "Sancte Michael Archangele"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
@@ -8422,7 +8437,7 @@ key = "cor-jesu"
 kind = "dialogue"
 name = "Three times — Cor Jesu sacratissimum"
 latin_incipit = "Cor Jesu sacratissimum"
-conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", except_masses = ["chrism-mass", "mass-of-the-lords-supper", "easter-vigil"], basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile). Not on Maundy Thursday, where 'Aliarum Missarum in Cena Domini celebratio interdicitur' (printed p. 153, artifact PDF p. 234; a Low Mass allowed there by the Ordinary is left aside), nor at the Easter Vigil." }]
 
 [sections.elements.english]
 witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"

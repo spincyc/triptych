@@ -98,27 +98,6 @@
     return { ordinaryLang: shown[shown.length - 1], textDisplay: shown.length > 1 ? 'latin-and-selected' : null };
   }
 
-  /** Consecutive parts under one statement, and any statement inside it. Outer groups come first. */
-  function nest(events, groups) {
-    const tree = [];
-    const open = [];
-    const inside = function () { return open.length ? open[open.length - 1].items : tree; };
-    events.forEach(function (event) {
-      const key = event.element && event.element.key;
-      const path = groups.filter(function (group) { return group.elements.indexOf(key) >= 0; });
-      let depth = 0;
-      while (depth < open.length && open[depth].group === path[depth]) depth += 1;
-      open.length = depth;
-      path.slice(depth).forEach(function (group) {
-        const node = { kind: 'proper', group: group, items: [] };
-        inside().push(node);
-        open.push(node);
-      });
-      inside().push(event);
-    });
-    return tree;
-  }
-
   /**
    * Every part of the file, with a place for each text of the day, in the
    * book's order. A place is seated beside a part, so parts are left out only
@@ -134,7 +113,7 @@
       return Object.assign({ name: slot.propers[0] }, row);
     });
     const events = renderer.massEvents(all, renderer.seatPropers(places, renderer.seats(file, all)));
-    return nest(events.filter(function (event) {
+    return renderer.nestGroups(events.filter(function (event) {
       return !event.element || undated.not_shown.indexOf(event.element.key) < 0 && !leftOut(event.element);
     }), undated.groups);
   }
@@ -297,22 +276,8 @@
         return part(node, 'ordinary-place/' + row.slot, name);
       }
       function groupNode(event) {
-        const folded = event.group.folded;
-        const node = T.el(folded ? 'details' : 'div', folded ? 'order-fold' : 'order-when');
-        const words = T.el(folded ? 'summary' : 'p', folded ? null : 'order-when-text', event.group.text);
-        node.append(words, drawItems(event.items));
-        if (folded) {
-          node.open = unfolded.has(event.group.text);
-          node.addEventListener('toggle', function () {
-            unfolded[node.open ? 'add' : 'delete'](event.group.text);
-            shell.refreshLocation();
-          });
-        } else {
-          words.id = 'order-when-' + items.length;
-          node.setAttribute('role', 'group');
-          node.setAttribute('aria-labelledby', words.id);
-        }
-        return node;
+        return renderer.renderStatement(event.group, drawItems(event.items), 'order-when-' + items.length,
+          unfolded, function () { shell.refreshLocation(); });
       }
       function drawItems(events) {
         return renderer.renderSemanticFrame(events, {
@@ -503,6 +468,6 @@
   }
 
   return Object.freeze({ ordersIn: ordersIn, editionChoices: editionChoices, languageChoices: languageChoices, readState: readState,
-    preferredLanguage: preferredLanguage, hashOf: hashOf, rendererLanguage: rendererLanguage, nest: nest, eventsOf: eventsOf,
+    preferredLanguage: preferredLanguage, hashOf: hashOf, rendererLanguage: rendererLanguage, eventsOf: eventsOf,
     partName: partName, start: start });
 }));

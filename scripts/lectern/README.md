@@ -93,7 +93,7 @@ return to the calendar appointment.
 | Key | Reading action |
 | --- | --- |
 | `c`, `o`, `b` | Next missal, oration language, or Bible edition |
-| `,` | Open reading settings grouped by celebration, prayers and Scripture |
+| `,` | Open reading settings grouped by celebration, prayers and Scripture; on Day in Missal mode, also the sprinkling and the prayers after Low Mass |
 | `↑`, `↓`, `PgUp`, `PgDn` | Scroll the focused reading by one line or one page, with a line of overlap |
 | `m`, `r` | Toggle Missal mode; show or hide Ordinary rubrics |
 | `L` | Choose the Ordinary language independently, in Missal mode |

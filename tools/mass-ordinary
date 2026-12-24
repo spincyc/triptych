@@ -541,9 +541,9 @@ CONDITION_FIELDS = {
     "unappointed": {"kind", "variable", "basis"},
     # A part that belongs to an occasion at some Masses and is no part of the
     # rest. No date establishes the occasion: a Sunday does not say which Mass
-    # is the principal one, or whether anybody comes to Communion. The day page
-    # therefore leaves these parts out, and the undated page states when each is
-    # used.
+    # is the principal one, or whether anybody comes to Communion. Both pages
+    # therefore state when each is used. The day page shows the people's
+    # Communion under its statement, and the others when the reader asks.
     "occasional": {"kind", "occasion", "basis"},
 }
 CONDITION_OCCASIONS = (
@@ -556,7 +556,12 @@ CONDITION_OCCASIONS = (
 # appoints the variable: the Sanctus printed after the common Preface stands on
 # a day whose Preface is not established, because whatever Preface is said the
 # Sanctus follows it.
-CONDITION_OPTIONAL_FIELDS = {"appointed": {"or_unappointed"}}
+CONDITION_OPTIONAL_FIELDS = {
+    "appointed": {"or_unappointed"},
+    # What a date does settle of an occasion's part: the only days it is used,
+    # the days it is not, and the Masses that never have it.
+    "occasional": {"days", "except_days", "except_masses"},
+}
 CONDITION_PREDICATES = (
     "sunday-outside-advent-and-lent",
     "solemnity-or-feast",
@@ -693,7 +698,10 @@ LATIN_REPLACES_FIELDS = {"witness", "artifact", "text_sha256"}
 # through the following Saturday.  The span is declared, never inferred, with
 # a structured window (counted from a movable anchor, as appointment spans are)
 # and a project-written rubric sentence; the words themselves stay in the row.
+# Words left out on some days are declared with `unsaid` instead. They close the
+# row, and the day page drops them there; the book's own rubric says so beside them.
 CONDITIONAL_SPAN_FIELDS = {"element", "lang", "text", "said", "rubric", "locus"}
+UNSAID_SPAN_FIELDS = {"element", "lang", "text", "unsaid", "locus"}
 CONDITIONAL_SAID_FIELDS = {"anchor", "from", "to"}
 
 # A collated text whose finding establishes that its WORDS are the controlling
@@ -1375,6 +1383,17 @@ def appointment_coverage(appointments: dict, sections: list[dict], name: str) ->
             )
 
 
+def anchored_days(value: object) -> bool:
+    """A run of days counted from a movable feast: {anchor, from, to}."""
+    return (
+        isinstance(value, dict)
+        and set(value) == CONDITIONAL_SAID_FIELDS
+        and value["anchor"] in APPOINTMENT_ANCHORS
+        and all(type(value[one]) is int for one in ("from", "to"))
+        and value["from"] <= value["to"]
+    )
+
+
 def element_conditions(entry: dict, options: dict[str, str], key: str,
                        name: str, appointments: dict | None = None) -> list[dict]:
     """Closed positive/context conditions; never executable inventory prose."""
@@ -1440,6 +1459,15 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
                     f"{name}: element {key} names occasion {condition['occasion']!r}; "
                     f"one of {', '.join(CONDITION_OCCASIONS)} is required"
                 )
+            for field in ("days", "except_days"):
+                runs = condition.get(field)
+                if runs is not None and (
+                    not isinstance(runs, list) or not runs or not all(map(anchored_days, runs))
+                ):
+                    raise SourceError(
+                        f"{name}: element {key} {field} must list runs of "
+                        "{anchor, from, to} with a declared anchor and from <= to"
+                    )
         elif kind == "include-when-proper-rite":
             rite = condition["rite"]
             if not isinstance(rite, str) or not APPOINTMENT_OPTION_RE.fullmatch(rite):
@@ -1475,6 +1503,30 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
                 )
         held.append(dict(condition) | {"unknown": "unresolved"})
     return held
+
+
+def occasions_of(sections: list[dict]) -> dict[str, list[dict]]:
+    """The conditions of the parts that only some Masses have, by occasion."""
+    held: dict[str, list[dict]] = {}
+    for section in sections:
+        for element in section["elements"]:
+            for row in element["conditions"] or []:
+                if row["kind"] == "occasional":
+                    held.setdefault(row["occasion"], []).append(row)
+    return held
+
+
+def occasion_masses(source: dict, sections: list[dict], sources: Path, name: str) -> None:
+    """A Mass that never has an occasion's part is one of the calendar's own."""
+    named = [row["except_masses"] for rows in occasions_of(sections).values()
+             for row in rows if "except_masses" in row]
+    if not named:
+        return
+    masses = _calendars.mass_index(
+        _calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    for keys in named:
+        if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
+            raise SourceError(f"{name}: except_masses names an unknown or repeated Mass")
 
 
 PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus", "appointments"}
@@ -2615,7 +2667,7 @@ def artifact_element_provenance(section: dict, keys: set[str], name: str) -> dic
     return held
 
 
-def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict:
+def conditional_words(section: dict, keys: set[str], name: str) -> dict:
     """Declared conditional words by (element, lang)."""
     declared = section.get("conditional_spans")
     if declared is None:
@@ -2626,10 +2678,11 @@ def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict
         )
     held: dict[tuple[str, str], list[dict]] = {}
     for entry in declared:
-        if not isinstance(entry, dict) or set(entry) != CONDITIONAL_SPAN_FIELDS:
+        if not isinstance(entry, dict) or set(entry) not in (CONDITIONAL_SPAN_FIELDS, UNSAID_SPAN_FIELDS):
             raise SourceError(
                 f"{name}: section {section['key']} conditional_spans rows carry exactly "
-                f"{', '.join(sorted(CONDITIONAL_SPAN_FIELDS))}"
+                f"{', '.join(sorted(CONDITIONAL_SPAN_FIELDS))}, or unsaid in place of "
+                "said and rubric"
             )
         element, lang = entry["element"], entry["lang"]
         language_row(lang)
@@ -2638,30 +2691,45 @@ def artifact_conditional_spans(section: dict, keys: set[str], name: str) -> dict
                 f"{name}: section {section['key']} conditions words of {element!r}, "
                 "which it does not emit"
             )
-        said = entry["said"]
-        if (
-            not isinstance(said, dict)
-            or set(said) != CONDITIONAL_SAID_FIELDS
-            or said["anchor"] not in APPOINTMENT_ANCHORS
-            or any(not isinstance(said[one], int) or isinstance(said[one], bool)
-                   for one in ("from", "to"))
-            or said["from"] > said["to"]
-        ):
+        window = "said" if "said" in entry else "unsaid"
+        if not anchored_days(entry[window]):
             raise SourceError(
                 f"{name}: section {section['key']} conditional span on {element} needs "
-                "said = {anchor, from, to} with a declared anchor and from <= to"
+                f"{window} = {{anchor, from, to}} with a declared anchor and from <= to"
             )
-        for field in ("text", "rubric", "locus"):
+        words = [one for one in ("text", "rubric", "locus") if one in entry]
+        for field in words:
             if not isinstance(entry[field], str) or not entry[field].strip():
                 raise SourceError(
                     f"{name}: section {section['key']} conditional span on {element} "
                     f"has no {field}"
                 )
         held.setdefault((element, lang), []).append(
-            {"text": entry["text"], "said": dict(said), "rubric": entry["rubric"],
-             "locus": entry["locus"]}
+            {window: dict(entry[window])} | {one: entry[one] for one in words}
         )
     return held
+
+
+def apply_conditional_spans(translations: list[dict] | None, held: dict, element: str, where: str) -> None:
+    """Move one element's declared words from `held` onto the texts that print them."""
+    for lang in ("en", "la"):
+        spans = held.pop((element, lang), None)
+        if spans is None:
+            continue
+        rows = [row for row in translations or [] if row["lang"] == lang]
+        if len(rows) != 1:
+            raise SourceError(f"{where} conditions {lang} words but holds no {lang} text")
+        text = rows[0]["text"]
+        for span in spans:
+            if text.count(span["text"]) != 1:
+                raise SourceError(
+                    f"{where} conditional words for {lang} must occur exactly once in its text"
+                )
+            if "unsaid" in span and (rows[0].get("turns") or not text.endswith("\n" + span["text"])):
+                raise SourceError(
+                    f"{where} words left out for {lang} must be the last lines of a text without turns"
+                )
+        rows[0]["conditional_spans"] = spans
 
 
 def artifact_inserted(
@@ -3172,7 +3240,7 @@ def from_artifact(
     emitted_keys = (set(source_groups) - set(excluded)) | inserted_keys
     junctions = artifact_junction_table(section, set(source_groups), excluded, name)
     element_provenance = artifact_element_provenance(section, emitted_keys, name)
-    conditional_spans = artifact_conditional_spans(section, emitted_keys, name)
+    conditional_spans = conditional_words(section, emitted_keys, name)
 
     elements = []
     exclusions = []
@@ -3380,22 +3448,7 @@ def from_artifact(
                           "target_wording", "coverage_relationship"):
                 row.pop(field, None)
             row.update(relation_of(block, element["key"], lang, name))
-        for lang in ("en", "la"):
-            spans = conditional_spans.pop((local, lang), None)
-            if spans is None:
-                continue
-            rows = [row for row in element["translations"] or [] if row["lang"] == lang]
-            if len(rows) != 1:
-                raise SourceError(
-                    f"{name}: {where} conditions {lang} words but holds no {lang} text"
-                )
-            for span in spans:
-                if rows[0]["text"].count(span["text"]) != 1:
-                    raise SourceError(
-                        f"{name}: {where} conditional words for {lang} must occur "
-                        "exactly once in its text"
-                    )
-            rows[0]["conditional_spans"] = spans
+        apply_conditional_spans(element["translations"], conditional_spans, local, f"{name}: {where}")
     if replacements:
         raise SourceError(f"{name}: section {section['key']} leaves English replacements unapplied")
     if latin_replacements:
@@ -3931,6 +3984,8 @@ def from_inventory(
     a named reason for the absence.
     """
     elements = []
+    conditional_spans = conditional_words(
+        section, {entry.get("key") for entry in section.get("elements") or []}, name)
     for entry in section.get("elements") or []:
         key = entry.get("key")
         if not isinstance(key, str) or not key:
@@ -3956,6 +4011,7 @@ def from_inventory(
 
         held = element_texts(entry, witnesses, restricted, library, key, name)
         translations = held or None
+        apply_conditional_spans(translations, conditional_spans, key, f"{name}: element {key}")
 
         absent = absent_pair(entry, section, absences, key, name)
         # Per language, not per element. The refusal below used to be checked
@@ -4371,7 +4427,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
             for field in (
                 "exclusions", "turn_partitions", "absent_latin_by_element",
                 "element_conditions", "inserted", "junctions", "incipit_markers",
-                "element_provenance", "conditional_spans", "additional_texts", "english_replacements",
+                "element_provenance", "additional_texts", "english_replacements",
                 "latin_replacements",
             ):
                 if field in section:
@@ -4404,6 +4460,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
     slots = slot_table(source, sections, name, proper_rites)
     proper_rite_coverage(proper_rites, slots, sections, name)
     appointment_coverage(appointments, sections, name)
+    occasion_masses(source, sections, sources, name)
 
     offered = {
         (entry["group"], option["id"])
@@ -4669,6 +4726,8 @@ def index_file(built: list[dict]) -> dict:
                 "elements": sum(len(section["elements"]) for section in one["sections"]),
                 "variants": [entry["group"] for entry in one["variants"]],
                 "slots": len(one["slots"]),
+                # The parts of some Masses only, which the reader may ask for.
+                **({"occasions": occasions} if (occasions := sorted(occasions_of(one["sections"]))) else {}),
                 **(
                     {"proper_rites_file": f"structure/ordinary/{one['calendar']}-rites.json"}
                     if one.get("proper_rites")

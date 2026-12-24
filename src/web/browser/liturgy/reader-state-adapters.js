@@ -2721,6 +2721,7 @@
           date: derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday,
             commemorated: commemoratedDays(branch)},
+          occasions: request.apparatus || {},
           anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(mass, formSelection.form, branch.winner)
         }), {date: derived.date, season: branchSeason(branch, derived), formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
@@ -3894,6 +3895,7 @@
           date: input.derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: input.derived.weekday,
             commemorated: commemoratedDays(branch)},
+          occasions: request.apparatus || {},
           anchors: input.derived.liturgicalYear &&
             input.derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(

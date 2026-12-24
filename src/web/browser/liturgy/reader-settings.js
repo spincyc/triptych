@@ -265,10 +265,13 @@
       const state = currentState();
       if (held.saved) Preferences.remember(win, held.saved);
       else Preferences.rememberChange(win, updates, state);
-      const wanted = held.place === false ? null : capture();
+      let wanted = held.place === false ? null : capture();
       // Back returns to the place left, not only to the setting left.
       if (state && wanted) win.history.replaceState(win.history.state, '',
         Preferences.addressWith(win.location, {}, [], wanted));
+      // A part that is taken away cannot keep the reader's place.
+      if (held.without && wanted && wanted.kind === 'event' &&
+          wanted.id.split('/').indexOf(held.without.section) >= 0) wanted = { kind: held.without.to, id: null };
       const next = Preferences.addressWith(win.location, updates, held.removals, wanted);
       if (next === win.location.href) { sync(); return; }
       const mine = ++turn;
@@ -329,7 +332,7 @@
       const params = new URLSearchParams(win.location.hash.slice(1));
       // A formulary, an option and a place all belong to the missal being left.
       const kept = ['date', 'missal', 'bible', 'orations', 'mode', 'ordinary', 'ordinary-lang',
-        'text-display', 'scripture-companion', 'rubrics', 'why', 'source-notes'];
+        'text-display', 'scripture-companion', 'rubrics', 'why', 'source-notes', 'sprinkling', 'low-mass-prayers'];
       const removals = Array.from(params.keys()).filter(function (key) { return kept.indexOf(key) < 0; });
       const updates = { missal: id };
       if (state && state.requestedMode === 'compare') updates.mode = 'read';
@@ -343,6 +346,19 @@
       });
     missal.appendChild(el('p', 'surface-note',
       'Read gives the texts proper to the Mass. Missal sets them in the Ordinary.'));
+    // Two parts that only some Masses have. A book without them does not offer them.
+    const occasions = entrance === 'day' ? [
+      occasionRow('sprinkling', 'Sprinkling with holy water', 'On Sundays, before the Mass. Shown in Missal.',
+        'sprinkling', 'sunday-sprinkling', { section: 'aspersio', to: 'top' }),
+      occasionRow('low-mass-prayers', 'Prayers after Low Mass', 'At the end of the Mass. Shown in Missal.',
+        'lowMassPrayers', 'prayers-after-low-mass', { section: 'preces-post-missam', to: 'end' })
+    ] : [];
+    function occasionRow(key, name, note, field, occasion, without) {
+      const held = checkRow(missal, 'settings-' + key, name, function (on) {
+        navigate({ [key]: on ? '1' : '0' }, on ? {} : { without: without });
+      }, note);
+      return Object.assign(held, { field: field, occasion: occasion });
+    }
 
     // --- Languages ----------------------------------------------------------
     const languages = section('Languages');
@@ -581,6 +597,11 @@
       rubrics.input.disabled = !state;
       sources.input.checked = apparatus.sourceNotes === true;
       sources.input.disabled = !state;
+      occasions.forEach(function (one) {
+        one.input.checked = apparatus[one.field] === true;
+        one.input.disabled = !state || comparing;
+        one.row.hidden = !state || (debug().occasions || []).indexOf(one.occasion) < 0;
+      });
       if (why) {
         why.input.checked = apparatus.why === true;
         why.input.disabled = !state;

@@ -1,7 +1,8 @@
 """The sprinkling, the Communion of the faithful and the prayers after Low Mass.
 
 None of them is a part of every Mass, and no date says when they are used. The
-Order of Mass page states it; the day page leaves them out.
+Order of Mass page states it. The day page shows the people's Communion under its
+statement, and the other two folded, when the reader asks.
 """
 from __future__ import annotations
 
@@ -113,7 +114,7 @@ class OccasionalParts(unittest.TestCase):
                 self.assertEqual("1960" in leo, book == "roman-1962")
 
     @unittest.skipUnless(NODE, "node is not installed")
-    def test_no_dated_mass_shows_them_or_reports_them_missing(self) -> None:
+    def test_a_mass_without_a_date_neither_shows_them_nor_reports_them_missing(self) -> None:
         script = """
 const seating = require(process.argv[1]), file = require(process.argv[2]);
 const out = ['pentecost-10', 'easter-sunday', 'commemoratione-omnium-fidelium-defunctorum'].map((mass) => {
@@ -128,6 +129,111 @@ process.stdout.write(JSON.stringify(out));"""
             self.assertEqual(ran.returncode, 0, ran.stderr)
             for keys in json.loads(ran.stdout):
                 self.assertFalse([key for key in keys if key.startswith(tuple(SAID.values()))], book)
+
+    def dated(self, book: str, rows: list[tuple]) -> list[dict]:
+        """What stands at each (date, Easter, Mass, occasions asked for)."""
+        script = """
+const seating = require(process.argv[1]), file = require(process.argv[2]);
+const groups = seating.occasionGroups(file);
+const shown = JSON.parse(process.argv[3]).map(([date, easter, mass, asked]) => {
+  const rows = seating.resolveElements(file, {}, {occasions: asked,
+    'appointment-context': {date, anchors: {easter}, appointments: null, office: null},
+    'proper-rite-context': {calendar: file.calendar, mass, formId: 'main', properRows: []}}).shown
+    .filter((row) => row.element.conditions.some((one) => one.kind === 'occasional'));
+  const flat = (tree, depth) => tree.flatMap((one) => one.items ? [[depth, Boolean(one.group.folded)],
+    ...flat(one.items, depth + 1)] : []);
+  const asperges = rows.find((row) => row.element.key === 'aspersio/asperges-me');
+  return {keys: rows.map((row) => row.element.key),
+    statements: flat(seating.nestGroups(rows.map((row) => ({id: 'ordinary-element/' + row.element.key})), groups), 0),
+    asperges: asperges ? Object.fromEntries(asperges.element.translations.map((side) => [side.lang, side.text])) : null};
+});
+process.stdout.write(JSON.stringify(shown));"""
+        ran = subprocess.run([NODE, "-e", script, str(LITURGY / "ordinary-seating.js"), str(self.paths[book]),
+                              json.dumps(rows)], capture_output=True, text=True, check=False)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        return json.loads(ran.stdout)
+
+    @unittest.skipUnless(NODE, "node is not installed")
+    def test_a_dated_mass_shows_the_peoples_communion_and_the_rest_when_asked(self) -> None:
+        easter, both = "2027-03-28", {"sprinkling": True, "lowMassPrayers": True}
+        for book in BOOKS:
+            with self.subTest(book=book):
+                plain, asked, weekday, supper = self.dated(book, [
+                    ("2027-01-17", easter, "epiphany-2", {}), ("2027-01-17", easter, "epiphany-2", both),
+                    ("2027-01-19", easter, "epiphany-2", both),
+                    ("2027-03-25", easter, "mass-of-the-lords-supper", both)])
+                communion = [key for key in self.parts[book] if key.startswith(FAITHFUL)]
+                self.assertEqual(plain["keys"], communion)
+                self.assertEqual(plain["statements"], [[0, False]])
+                # The sprinkling is before the Mass and the prayers are after it, each in its fold.
+                self.assertEqual(asked["keys"][0].split("/")[0], "aspersio")
+                self.assertEqual(asked["keys"][-6:], [key for key in self.parts[book] if key.startswith("preces-post")])
+                self.assertEqual(asked["statements"], [[0, True], [1, False], [0, False], [0, True], [1, False]])
+                self.assertFalse([key for key in weekday["keys"] if key.startswith("aspersio/")])
+                self.assertIn("preces-post-missam/cor-jesu", weekday["keys"])
+                self.assertEqual(supper["keys"], communion)
+
+    @unittest.skipUnless(NODE, "node is not installed")
+    def test_the_season_chooses_the_antiphon_of_the_sprinkling(self) -> None:
+        easter, on = "2027-03-28", {"sprinkling": True}
+        for book in BOOKS:
+            with self.subTest(book=book):
+                usual, passion, palms, paschal, later, trinity = (
+                    {**row, "keys": [key.split("/")[1] for key in row["keys"] if key.startswith("aspersio/")]}
+                    for row in self.dated(book, [
+                        ("2027-02-28", easter, "lent-3", on), ("2027-03-14", easter, "passion-sunday", on),
+                        ("2027-03-21", easter, "palm-sunday", on), ("2027-03-28", easter, "easter-sunday", on),
+                        ("2027-05-02", easter, "easter-5", on), ("2027-05-23", easter, "trinity", on)]))
+                for row in (usual, passion, trinity):
+                    self.assertIn("asperges-me", row["keys"])
+                    self.assertNotIn("vidi-aquam", row["keys"])
+                for row in (paschal, later):
+                    self.assertIn("vidi-aquam", row["keys"])
+                    self.assertNotIn("asperges-me", row["keys"])
+                    self.assertTrue(any(key.startswith("exaudi-nos") for key in row["keys"]))
+                for row in (usual, trinity):
+                    self.assertTrue(row["asperges"]["la"].endswith("℣. Glória Patri."))
+                    self.assertIn("Glory be to the Father", row["asperges"]["en"])
+                self.assertTrue(passion["asperges"]["la"].endswith("misericórdiam tuam."))
+                self.assertNotIn("Glory be", passion["asperges"]["en"])
+                if book == "roman-1962":
+                    # "Omissa aspersione aquæ", Dominica II Passionis, n. 1.
+                    self.assertEqual(palms["keys"], [])
+                    self.assertIn("rubrica-tempore-passionis", passion["keys"])
+                    self.assertNotIn("rubrica-tempore-passionis", usual["keys"])
+                else:
+                    # "Fit aspersio aquæ more solito", Dominica in Palmis.
+                    self.assertEqual(palms["asperges"], passion["asperges"])
+                    self.assertIn("rubrica-trinitatis", trinity["keys"])
+                    self.assertIn("rubrica-paschae-et-pentecostes", paschal["keys"])
+                    self.assertNotIn("rubrica-paschae-et-pentecostes", later["keys"])
+
+    @unittest.skipUnless(NODE, "node is not installed")
+    def test_nobody_receives_communion_at_the_chrism_mass_of_1962(self) -> None:
+        self.assertEqual(self.dated("roman-1962", [("2027-03-25", "2027-03-28", "chrism-mass", {})])[0]["keys"], [])
+
+    def test_the_index_says_which_books_have_them(self) -> None:
+        index = json.loads(self.paths["roman-1962"].with_name("index.json").read_text(encoding="utf-8"))
+        self.assertEqual({one["calendar"]: one.get("occasions") for one in index["calendars"]},
+                         {**dict.fromkeys(BOOKS, sorted(SAID)), "postconciliar": None})
+
+    def test_a_malformed_day_mass_or_omission_is_refused(self) -> None:
+        run = {"anchor": "easter", "from": 0, "to": 49}
+        entry = lambda **more: {"key": "x", "conditions": [  # noqa: E731
+            {"kind": "occasional", "occasion": "sunday-sprinkling", "basis": "n. 1", **more}]}
+        self.assertTrue(self.tool.element_conditions(entry(days=[run], except_days=[run]), {}, "x", "demo"))
+        for more in ({"days": []}, {"days": run}, {"except_days": [run | {"to": -1}]},
+                     {"days": [run | {"anchor": "nowhere"}]}):
+            with self.subTest(more=more), self.assertRaisesRegex(self.tool.SourceError, "must list runs"):
+                self.tool.element_conditions(entry(**more), {}, "x", "demo")
+        sections = [{"elements": [{"conditions": entry(except_masses=["no-such-mass"])["conditions"]}]}]
+        with self.assertRaisesRegex(self.tool.SourceError, "unknown or repeated Mass"):
+            self.tool.occasion_masses({"calendar": "roman-1962"}, sections, ROOT / "src/sources", "demo")
+        span = {"text": "℣. End.", "unsaid": run, "locus": "n. 1"}
+        for text, turns in (("℣. End.\nMore.", None), ("Words.\n℣. End.", [{"key": "a"}])):
+            with self.subTest(text=text), self.assertRaisesRegex(self.tool.SourceError, "last lines"):
+                self.tool.apply_conditional_spans([{"lang": "la", "text": text, "turns": turns}],
+                                                  {("x", "la"): [span]}, "x", "demo")
 
     def test_an_unknown_occasion_or_a_bare_insertion_is_refused(self) -> None:
         entry = {"key": "x", "kind": "rubric",

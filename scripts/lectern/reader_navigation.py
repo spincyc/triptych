@@ -430,6 +430,9 @@ class MissalSurface(Surface):
                 ("rubrics", _setting_row("Ordinary rubrics", "shown" if self.rubrics else "hidden", "r",
                                          accent=accent, muted_value=not self.rubrics)),
             ])
+            if self.surface_id() == "day":
+                options.extend((action, _setting_row(name, "shown" if on else "hidden", accent=accent, muted_value=not on))
+                               for action, name, on in self.occasion_settings())
         for row in self.source_rows():
             if service := row.get("precedingService"):
                 options.append(("preceding_service", _setting_row("Preceding " + service["label"], "", "P", accent=accent)))

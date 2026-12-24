@@ -44,6 +44,40 @@ class LiturgyParityTests(unittest.TestCase):
             self.assertEqual(row["resolved"]["standing"], "displaced")
             self.assertNotEqual(row["title"], row["branch"]["winner"]["name"])
 
+    def test_parts_only_some_masses_have_stand_under_their_statement(self) -> None:
+        from lectern.missal import events
+        from lectern.widgets import Ink
+
+        reading = {"ordinary": True, "orations": "en", "ordinaryLang": "en"}
+        parts = ("aspersio/", "communio/communio-fidelium-", "preces-post-missam/")
+        def drawn(selection: dict) -> tuple[list, list, str]:
+            (row,) = bridge.call("liturgy", "day", "roman-1962", "2027-03-14", selection)["rows"]
+            held = [event for event in row["events"] if (event.get("element") or {}).get("key", "").startswith(parts)]
+            ink = Ink()
+            # The surfaces draw one event at a time on the same page.
+            for event in row["events"]:
+                events(ink, {**row, "state": selection, "events": [event]}, rubrics=False)
+            return held, [event for event in row["events"] if event not in held], ink.content().plain
+        plain, rest, page = drawn(reading)
+        self.assertTrue(plain and all(event["element"]["key"].startswith(parts[1]) for event in plain))
+        self.assertEqual(page.count("Only when some of the faithful receive Communion"), 1)
+        asked = reading | {"sprinkling": True, "lowMassPrayers": True}
+        held, others, page = drawn(asked)
+        self.assertEqual([event["id"] for event in others if event["kind"] != "ordinary-section"],
+                         [event["id"] for event in rest if event["kind"] != "ordinary-section"])
+        self.assertEqual({part: any(event["element"]["key"].startswith(part) for event in held) for part in parts},
+                         dict.fromkeys(parts, True))
+        for statement in ("Only on Sundays", "Only after Low Mass", "Only when some of the faithful"):
+            self.assertEqual(page.count(statement), 1, statement)
+        # Passion Sunday: "In Passiontide Glory be to the Father is not said".
+        asperges = next(event for event in held if event["element"]["key"] == "aspersio/asperges-me")
+        self.assertNotIn("Glory be", words(asperges["blocks"]))
+        route = bridge.call("liturgy", "readerUrl", "day", "roman-1962", "2027-03-14", asked)
+        self.assertIn("sprinkling=1&low-mass-prayers=1", route)
+        intent = bridge.call("liturgy", "openReaderLink", "https://mystago.gy/" + route, "day")["intent"]
+        self.assertEqual((intent["sprinkling"], intent["lowMassPrayers"]), (True, True))
+        self.assertNotIn("sprinkling", bridge.call("liturgy", "readerUrl", "day", "roman-1962", "2027-03-14", reading))
+
     def test_first_and_last_weekday_prayer_owners_keep_their_own_official_sources(self) -> None:
         for owner, fragment in (("ot-1", "#Y01"), ("ot-34", "#Y34")):
             day = bridge.call("liturgy", "day", "postconciliar", "2027-01-12",
@@ -883,6 +917,26 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
                         await pilot.press("f")
                         await _settle(app, pilot)
                         self.assertIs(app.focused, pane)
+
+    async def test_day_settings_offer_the_parts_only_some_masses_have(self) -> None:
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _settle
+        from lectern.surfaces.day import Day
+
+        for calendar, offered in (("roman-1962", ["sprinkling", "low_mass_prayers"]), ("postconciliar", [])):
+            with self.subTest(calendar=calendar):
+                app = TriptychApp(start="day", intent={"calendar": calendar, "ordinary": True, "date": "2027-01-17"})
+                async with app.run_test(size=(140, 40)) as pilot:
+                    await _settle(app, pilot)
+                    reader = app.query_one(Day)
+                    self.assertEqual([row[0] for row in reader.occasion_settings()], offered)
+                    if not offered:
+                        continue
+                    reader.action_sprinkling()
+                    await _settle(app, pilot)
+                    ids = [event["id"] for event in reader.views[calendar]["rows"][0]["events"]]
+                    self.assertIn("ordinary-element/aspersio/asperges-me", ids)
+                    self.assertNotIn("ordinary-element/preces-post-missam/ave-maria", ids)
 
     def test_declared_versicle_response_and_priest_cues_share_spacing_and_ink(self) -> None:
         from lectern.missal import blocks

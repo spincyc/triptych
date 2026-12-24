@@ -145,6 +145,8 @@ class Day(MissalSurface):
         ("p", "open this formulary in the Propers surface"),
         ("f", "show or hide navigation panes; narrow screens start with the reading"),
     )
+    # Reader-state name and attribute of each part that only some Masses have.
+    OCCASIONS = (("sprinkling", "sprinkling"), ("lowMassPrayers", "low_mass_prayers"))
     BINDINGS = [
         Binding("comma", "settings", "settings"),
         Binding("left,h", "step(-1)", "previous day", show=False),
@@ -236,6 +238,8 @@ class Day(MissalSurface):
         self.url_legacy: dict = {}
         self.ordinary = False
         self.rubrics = True
+        self.sprinkling = False
+        self.low_mass_prayers = False
         self.comparing = False
         self.compare_territory = ""
         self.compared: dict | None = None
@@ -311,6 +315,9 @@ class Day(MissalSurface):
             self.text_display = saved["text_display"]
         if "rubrics" not in self._explicit_prefs and isinstance(saved.get("rubrics"), bool):
             self.rubrics = saved["rubrics"]
+        for key, attribute in self.OCCASIONS:
+            if key not in self._explicit_prefs and isinstance(saved.get(attribute), bool):
+                setattr(self, attribute, saved[attribute])
         if "companion" not in self._explicit_prefs and saved.get("companion") in la_bibles:
             self.companion = saved["companion"]
         if self.calendar not in cal_ids:
@@ -339,7 +346,8 @@ class Day(MissalSurface):
             self.pending_mass = mass
         for key, attribute in (("bible", "bible"), ("orations", "orations"), ("ordinary", "ordinary"),
                                ("ordinaryLang", "ordinary_language"), ("textDisplay", "text_display"),
-                               ("companion", "companion"), ("rubrics", "rubrics"), ("comparing", "comparing")):
+                               ("companion", "companion"), ("rubrics", "rubrics"), ("comparing", "comparing"),
+                               *self.OCCASIONS):
             if key in options:
                 setattr(self, attribute, options[key])
                 self._explicit_prefs.add(key)
@@ -478,6 +486,25 @@ class Day(MissalSurface):
         self.rubrics = not self.rubrics
         self.app.remember_pref("rubrics", self.rubrics)
         self.redraw()
+
+    def occasion_settings(self) -> list[tuple[str, str, bool]]:
+        """The parts this missal has for some Masses only, and whether each is asked for."""
+        held = next((one.get("occasions") or [] for one in self.calendars if one["id"] == self.calendar), [])
+        return [row for occasion, row in (
+            ("sunday-sprinkling", ("sprinkling", "Sprinkling with holy water", self.sprinkling)),
+            ("prayers-after-low-mass", ("low_mass_prayers", "Prayers after Low Mass", self.low_mass_prayers)),
+        ) if occasion in held]
+
+    def toggle_occasion(self, attribute: str) -> None:
+        setattr(self, attribute, not getattr(self, attribute))
+        self.app.remember_pref(attribute, getattr(self, attribute))
+        self.load()
+
+    def action_sprinkling(self) -> None:
+        self.toggle_occasion("sprinkling")
+
+    def action_low_mass_prayers(self) -> None:
+        self.toggle_occasion("low_mass_prayers")
 
     def action_orations(self) -> None:
         self.orations = missal.next_language(self.orations)
@@ -964,6 +991,7 @@ class Day(MissalSurface):
         options = {"orations": self.orations, "bible": self.bible, "ordinary": self.ordinary,
                    "ordinaryLang": self.ordinary_language or self.orations, "textDisplay": self.text_display,
                    "companion": self.companion, "rubrics": self.rubrics, "urlLegacy": self.url_legacy}
+        options.update({key: True for key, attribute in self.OCCASIONS if getattr(self, attribute)})
         options.update({key: value for key, value in chosen.items() if value})
         return options
 

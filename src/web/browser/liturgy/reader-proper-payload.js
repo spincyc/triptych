@@ -338,7 +338,7 @@
 
   const HINTED_MISSALS = ['roman-1962', 'postconciliar', 'roman-pre-1955'];
   // Keys that change how a selection is shown, never which files it opens first.
-  const PRESENTATION_KEYS = ['why', 'rubrics', 'text-display', 'scripture-companion',
+  const PRESENTATION_KEYS = ['why', 'rubrics', 'sprinkling', 'low-mass-prayers', 'text-display', 'scripture-companion',
     'ordinary-lang', 'bible', 'orations', 'translation-witness', 'location', 'mode', 'ordinary'];
 
   // Hints only warm browser responses. The ordinary loaders remain responsible

@@ -131,6 +131,7 @@
     modeSwitches: 0,
     lastModeSwitchMs: null,
     ordinaryPresentations: 0,
+    occasions: [],
     pendingNavigation: null,
     documentToken: documentToken,
     committedRender: null
@@ -750,8 +751,11 @@
       if (name === 'details') populateDetails();
       if (name === 'date') populateDateSurface();
     },
-    onContentsJump: writeContentsLocation
+    onContentsJump: writeContentsLocation,
+    isHidden: function (node) { return Boolean(node.closest('.order-fold:not([open])')); }
   });
+  // The folded parts the reader has opened, for as long as the page stays.
+  const openFolds = new Set();
 
   function ordinaryVariantGroups(ordinary, results) {
     return ordinary ? window.OrdinarySeating.availableVariantGroups(ordinary, results) : [];
@@ -2118,12 +2122,13 @@
     function namedDivision(name) {
       return branchLocus ? branchLocus + ' · ' + name : name;
     }
-    const frameEvents = (result.events || []).map(function (event) {
+    const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(function (event) {
       if (event.kind === 'january-prayer') return Object.assign({}, event, {kind: 'proper', januaryEvent: event});
       return event.kind === 'proper-choice'
         ? Object.assign({}, event, { kind: 'proper', properChoiceEvent: event }) : event;
-    });
-    const frame = OrdinaryRenderer.renderSemanticFrame(frameEvents, {
+    }), window.OrdinarySeating.occasionGroups(ordinary));
+    let statements = 0;
+    const presenters = {
       section: function (event) {
         const ordinal = ordinals.get(event.id);
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
@@ -2144,6 +2149,9 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
           calendar: state.edition.id, mass: result.resolved.formulary,
           formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+        }, {
+          date: runtime.derived.date,
+          anchors: runtime.derived.liturgicalYear && runtime.derived.liturgicalYear.anchors || null
         });
         const node = exposeReaderLocus(
           semanticNode(
@@ -2188,6 +2196,12 @@
         return node;
       },
       proper: function (event) {
+        if (event.items) {
+          return OrdinaryRenderer.renderStatement(event.group,
+            OrdinaryRenderer.renderSemanticFrame(event.items, presenters),
+            (prefix || '').replace(/\W+/g, '-') + 'order-when-' + (statements += 1), openFolds,
+            function () { readerShell.refreshLocation(); });
+        }
         const ordinal = ordinals.get(event.id);
         if (event.januaryEvent) return januaryPrayerNode(event.januaryEvent, state, ordinal, prefix, contents,
           namedDivision(currentDivision || 'Proper of the Mass'), 'h3');
@@ -2233,7 +2247,8 @@
         });
         return node;
       }
-    });
+    };
+    const frame = OrdinaryRenderer.renderSemanticFrame(frameEvents, presenters);
 
     const tails = new Map();
     groups.filter(function (group) {
@@ -2468,6 +2483,9 @@
       await window.TriptychReaderOptionalRuntime?.forState(normalized.state);
       if (serial !== runtime.serial) return;
       OrdinaryRenderer = window.TriptychOrdinaryRenderer;
+      window.dayReaderDebug.occasions = (manifests.ordinaryIndex.calendars || [])
+        .filter(function (row) { return row.calendar === normalized.state.edition.id; })
+        .flatMap(function (row) { return row.occasions || []; });
       runtime.result = null;
       runtime.compareView = null;
       runtime.normalized = normalized;
@@ -2773,6 +2791,11 @@
           input.value === held.focus.option && input.checked;
       }) || null;
     }
+    // A part asked for inside a closed fold opens it.
+    const asked = (held.location || held.linked || {}).id;
+    const folded = asked && Array.from(reading.querySelectorAll('.order-fold [data-semantic-location]'))
+      .find(function (node) { return node.dataset.semanticLocation === asked; });
+    if (folded) folded.closest('.order-fold').open = true;
     const settled = place.settle({ asked: held.location, back: held.recalled, linked: held.linked });
     if (!held.location) held.location = held.linked;
     if (!settled && held.location) {

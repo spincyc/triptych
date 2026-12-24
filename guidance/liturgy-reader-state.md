@@ -268,7 +268,7 @@ The v1 inventory is:
 
 | Route | Hash keys | Query keys |
 | --- | --- | --- |
-| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, and manifest-declared Ordinary variant keys | `data` |
+| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, and manifest-declared Ordinary variant keys | `data` |
 | Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The Order of Mass page (`order-of-mass.html`) names no date and no Mass, so it is
@@ -321,13 +321,23 @@ already in the document: neither changes the selection, the events or Contents.
 Day always spells `rubrics`; elsewhere an absent key means the default (rubrics
 shown, notes hidden) and stays absent.
 
+On Day, `sprinkling=1` and `low-mass-prayers=1` add two parts that only some
+Masses have to Missal mode: the sprinkling with holy water before a Sunday Mass,
+and the prayers after Low Mass at its end. Each stands closed under its label.
+These do change the events and Contents. An absent key means that the reader has
+not asked, and stays absent. The people's Communion needs no key: it stands at its
+place under the statement of when it is given. The Ordinary's own conditions say
+on which days and in which Masses a part is never used (`days`, `except_days`,
+`except_masses` in the inventory), and the index's `occasions` say which books
+hold these parts.
+
 ## Remembered setup
 
 A reader's setup is remembered in this browser by `reader-preferences.js` under
-`triptych:liturgy:preferences:v1`. The record holds the ten setup keys in URL
+`triptych:liturgy:preferences:v1`. The record holds the twelve setup keys in URL
 spelling: `missal`, `bible`, `orations`, `mode` (`read` or `missal` only),
-`ordinary-lang`, `text-display`, `scripture-companion`, `rubrics`, `why` and
-`source-notes`. It also holds `translation-language` and `translation-bible`,
+`ordinary-lang`, `text-display`, `scripture-companion`, `rubrics`, `why`,
+`source-notes`, `sprinkling` and `low-mass-prayers`. It also holds `translation-language` and `translation-bible`,
 the translation to return to from an all-Latin page; no URL carries those two.
 The former record `triptych:liturgy:propers` is still read when the new one is
 absent. Dates, Masses, forms, choices, territory, locations, witnesses,

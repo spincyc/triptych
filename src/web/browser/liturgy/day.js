@@ -297,7 +297,10 @@
    * Nothing is omitted or added on the strength of the date.
    */
   function markConditionalWords(section, body, held) {
-    const spans = Array.isArray(held.conditional_spans) ? held.conditional_spans : [];
+    // Words left out on some days are dropped on those days, and the book's own
+    // rubric beside them says so.
+    const spans = (Array.isArray(held.conditional_spans) ? held.conditional_spans : [])
+      .filter((span) => span && !span.unsaid);
     for (const span of spans) {
       if (!span || typeof span.text !== 'string' || !span.text) continue;
       // SHOW_TEXT is 4; a document without tree walkers (the fake DOM the
@@ -698,6 +701,29 @@
     return wrapper;
   }
 
+  /**
+   * The statement of when some parts are said, over those parts. A `folded`
+   * statement is a label that closes them; `folds` holds the labels the reader
+   * has opened, so that drawing the page again keeps them open.
+   */
+  function renderStatement(group, body, id, folds, onToggle) {
+    const node = T.el(group.folded ? 'details' : 'div', group.folded ? 'order-fold' : 'order-when');
+    const words = T.el(group.folded ? 'summary' : 'p', group.folded ? null : 'order-when-text', group.text);
+    node.append(words, body);
+    if (group.folded) {
+      node.open = folds.has(group.text);
+      node.addEventListener('toggle', function () {
+        folds[node.open ? 'add' : 'delete'](group.text);
+        if (onToggle) onToggle();
+      });
+    } else {
+      words.id = id;
+      node.setAttribute('role', 'group');
+      node.setAttribute('aria-labelledby', words.id);
+    }
+    return node;
+  }
+
   /** The frame, with the day's propers set into it. */
   function renderFrame(file, propers, renderMassProper, decorateEvent, context) {
     const shown = shownElements(file);
@@ -758,10 +784,12 @@
     renderElement: renderElement,
     renderFrame: renderFrame,
     renderSemanticFrame: renderSemanticFrame,
+    renderStatement: renderStatement,
     ordinaryPreamble: ordinaryPreamble,
     shownElements: shownElements,
     seats: seats,
     seatPropers: seatPropers,
-    massEvents: massEvents
+    massEvents: massEvents,
+    nestGroups: Seating.nestGroups
   });
 }());

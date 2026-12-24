@@ -192,6 +192,7 @@
         office: context.office || null
       };
     }
+    if (context && context.occasions) facts.occasions = context.occasions;
     if (context) Object.assign(facts, seasonalOrationFacts(context));
     if (!context || context.settled !== true ||
         typeof context.nature !== 'string' || !context.nature) return facts;
@@ -579,6 +580,67 @@
     return {states, bindings};
   }
 
+  /**
+   * Whether a part that only some Masses have stands on this page. No date says
+   * that its occasion arises, so an undated reading leaves it out. The day page
+   * shows the people's Communion under its statement, and the sprinkling and the
+   * prayers after Low Mass when the reader asks. What the date does settle, the
+   * condition states: its days, the days without it, and the Masses without it.
+   */
+  function occasionStands(condition, predicates) {
+    const asked = predicates && predicates.occasions;
+    const context = predicates && predicates['appointment-context'];
+    const day = asked && context && context.date ? isoDay(context.date) : null;
+    if (day === null) return false;
+    if (/^sunday-sprinkling/.test(condition.occasion)) {
+      if (!asked.sprinkling || WEEKDAYS[new Date(day).getUTCDay()] !== 'sunday') return false;
+    } else if (condition.occasion === 'prayers-after-low-mass') {
+      if (!asked.lowMassPrayers) return false;
+    } else if (condition.occasion !== 'communion-of-the-faithful') return false;
+    const rite = predicates['proper-rite-context'];
+    if ((condition.except_masses || []).includes(rite && rite.mass)) return false;
+    const within = (spans) => spans.map((span) => spanCovers(span, context));
+    return !within(condition.except_days || []).some((state) => state !== false) &&
+      (!condition.days || within(condition.days).includes(true));
+  }
+
+  /** The statements over those parts, outermost first, as the undated page puts them. */
+  function occasionGroups(file) {
+    const parts = new Set();
+    for (const section of (file && file.sections) || []) {
+      for (const element of section.elements || []) {
+        if ((element.conditions || []).some((row) => row.kind === 'occasional')) parts.add(element.key);
+      }
+    }
+    const groups = ((file && file.undated && file.undated.groups) || [])
+      .filter((group) => group.elements.every((key) => parts.has(key)));
+    // A statement about one season inside another says what the date has settled.
+    return groups.filter((group) => !groups.some((other) =>
+      other.elements.length > group.elements.length && other.elements.includes(group.elements[0])));
+  }
+
+  /** Consecutive parts under one statement, and any statement inside it. Outer groups come first. */
+  function nestGroups(events, groups) {
+    const tree = [];
+    const open = [];
+    const inside = () => open.length ? open[open.length - 1].items : tree;
+    events.forEach((event) => {
+      const found = /^ordinary-element\/(.*)$/.exec(event.id || '');
+      const key = event.element ? event.element.key : found && found[1];
+      const path = groups.filter((group) => group.elements.indexOf(key) >= 0);
+      let depth = 0;
+      while (depth < open.length && open[depth].group === path[depth]) depth += 1;
+      open.length = depth;
+      path.slice(depth).forEach((group) => {
+        const node = { kind: 'proper', group: group, items: [] };
+        inside().push(node);
+        open.push(node);
+      });
+      inside().push(event);
+    });
+    return tree;
+  }
+
   function conditionsResolve(element, selected, predicates, appointed) {
     let unresolved = null;
     const appointments = appointed || {};
@@ -626,9 +688,7 @@
           return { show: false, unresolved: null };
         }
       } else if (condition.kind === 'occasional') {
-        // No date says that the occasion arises: the principal Sunday Mass, a
-        // Communion of the faithful or a Low Mass. Leave the part out quietly.
-        return { show: false, unresolved: null };
+        if (!occasionStands(condition, predicates)) return { show: false, unresolved: null };
       } else {
         // Unknown applicability is never permission to print the element.
         unresolved = unresolved || condition;
@@ -740,7 +800,18 @@
       frame.form_id === context.formId) || null;
   }
 
-  function appointedFormularyElement(element, file, rite) {
+  /** The element without the words a rubric leaves out on this date. */
+  function withoutUnsaidWords(element, day) {
+    const cut = (side) => (side.conditional_spans || []).find((span) =>
+      span.unsaid && day && spanCovers(span.unsaid, day) === true);
+    if (!(element.translations || []).some(cut)) return element;
+    return {...element, translations: element.translations.map((side) => cut(side)
+      ? {...side, text: side.text.slice(0, -cut(side).text.length).trimEnd()} : side)};
+  }
+
+  /** One element as this Mass has it on this day; `day` holds the date and the year's anchors. */
+  function appointedFormularyElement(element, file, rite, day) {
+    element = withoutUnsaidWords(element, day);
     if (element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
     const direction = formularyOrdinary(file, rite);
     if (!direction || !direction.dismissal) return element;
@@ -778,7 +849,8 @@
           if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
             shown.push({section, element: appointed.__passion.request});
           }
-          shown.push({ section: section, element: appointedFormularyElement(element, file, rite) });
+          shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
+            predicates && predicates['appointment-context']) });
         } else if (resolution.unresolved) {
           unresolved.push({
             section: section.key,
@@ -2488,6 +2560,8 @@
     conditionsShow: conditionsShow,
     resolveElements: resolveElements,
     appointedFormularyElement: appointedFormularyElement,
+    occasionGroups: occasionGroups,
+    nestGroups: nestGroups,
     elementShows: elementShows,
     shownElements: shownElements,
     seats: seats,

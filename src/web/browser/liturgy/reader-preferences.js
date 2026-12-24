@@ -2,7 +2,8 @@
  *
  * One record in this browser holds the choices a reader has made: missal,
  * Bible, prayer language, Read or Missal, Ordinary language, Latin beside the
- * translation, rubrics, "Why this Mass" and source notes. The contract in
+ * translation, rubrics, "Why this Mass", source notes, the sprinkling and the
+ * prayers after Low Mass. The contract in
  * reader-state.js decides how a saved value yields to an explicit address.
  *
  * A change is saved when the reader makes it, one key at a time, and only the
@@ -26,16 +27,17 @@
   function code(value) { return typeof value === 'string' && /^[a-z0-9][a-z0-9._-]{0,127}$/i.test(value); }
   function oneOf(values) { return function (value) { return values.indexOf(value) >= 0; }; }
   const binary = oneOf(['0', '1']);
-  // The first ten are URL keys. The last two are the translation to return to
+  // The first twelve are URL keys. The last two are the translation to return to
   // from an all-Latin page; no address carries them.
   const FIELDS = Object.freeze({
     missal: code, bible: code, orations: code,
     mode: oneOf(['read', 'missal']), 'ordinary-lang': code,
     'text-display': oneOf(['selected', 'latin-and-selected']), 'scripture-companion': code,
     rubrics: binary, why: binary, 'source-notes': binary,
+    sprinkling: binary, 'low-mass-prayers': binary,
     'translation-language': code, 'translation-bible': code
   });
-  const URL_FIELDS = Object.freeze(Object.keys(FIELDS).slice(0, 10));
+  const URL_FIELDS = Object.freeze(Object.keys(FIELDS).slice(0, 12));
 
   function clean(value) {
     const held = {};
@@ -115,7 +117,9 @@
       'scripture-companion': state.scriptureCompanion && state.scriptureCompanion.id || null,
       rubrics: apparatus.rubrics === false ? '0' : '1',
       why: apparatus.why ? '1' : '0',
-      'source-notes': apparatus.sourceNotes ? '1' : '0'
+      'source-notes': apparatus.sourceNotes ? '1' : '0',
+      sprinkling: apparatus.sprinkling ? '1' : '0',
+      'low-mass-prayers': apparatus.lowMassPrayers ? '1' : '0'
     };
   }
 
@@ -272,8 +276,11 @@
     if (shown['text-display'] === 'latin-and-selected') put('text-display', shown['text-display']);
     put('scripture-companion', shown['scripture-companion']);
     if (shown.rubrics === '0') put('rubrics', '0');
-    // Propers has no calendar account to open; the saved choice returns on Day.
-    if (target === 'day' && shown.why === '1') put('why', '1');
+    // Propers has no calendar account to open and no date for the parts that only
+    // some Masses have; the saved choices return on Day.
+    if (target === 'day') ['why', 'sprinkling', 'low-mass-prayers'].forEach(function (key) {
+      if (shown[key] === '1') put(key, '1');
+    });
     if (shown['source-notes'] === '1') put('source-notes', '1');
     // Ordinary options belong to one edition and, in Propers, to one formulary.
     const options = state && state.options && state.options.legitimate || {};

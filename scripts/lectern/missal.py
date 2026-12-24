@@ -488,6 +488,7 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
     seen_notes = getattr(ink, "_seen_notes", None)
     leading_blank = getattr(ink, "_leading_blank", True)
     rule_width = min(pair_width or 72, getattr(ink, "_rule_width", 72) or 72)
+    over = getattr(ink, "_statements", ())
     for index, event in enumerate(view.get("events") or []):
         kind = event.get("kind")
         if kind == "ordinary-section":
@@ -502,6 +503,13 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
                 continue
             if leading_blank or index > 0:
                 ink.line()
+            # A part that not every Mass has stands under the statement of when it is said.
+            statements = tuple(event.get("statements") or ())
+            for statement in statements:
+                if statement not in over:
+                    ink.line(statement, "italic $text-muted").line()
+            over = statements
+            setattr(ink, "_statements", over)
             ordinary_element(ink, event, ordinary, rubrics=rubrics, accent=accent,
                              pair_width=pair_width, seen_notes=seen_notes)
             continue

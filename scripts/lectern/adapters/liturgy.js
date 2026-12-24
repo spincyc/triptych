@@ -123,10 +123,12 @@ module.exports = function liturgy(realm) {
     // Offered missals are the Propers manifest's: it lists only a missal that
     // contributes text of its own, as the page's Day control does.
     const offered = new Map((propers.missals || []).map((one) => [one.id, one]));
+    const ordinaries = (optional('structure/ordinary/index.json') || {}).calendars || [];
     return {
       calendars: (rubrics.calendars || []).filter((one) => offered.has(one.id || one.calendar)).map((one) => ({
         id: one.id || one.calendar, edition: T.missalLabel(one), short: T.missalLabel(one, true), code: one.code,
         qualification: offered.get(one.id || one.calendar).edition_qualification || null,
+        occasions: (ordinaries.find((row) => row.calendar === (one.id || one.calendar)) || {}).occasions || [],
       })),
       propersCalendars: (propers.missals || []).map((one) => ({
         id: one.id, edition: T.missalLabel(one), short: T.missalLabel(one, true),
@@ -370,7 +372,7 @@ module.exports = function liturgy(realm) {
     };
   }
 
-  async function events(result, calendar, mass, bible, state, ordinary, probe) {
+  async function events(result, calendar, mass, bible, state, ordinary, probe, day) {
     if (state.sourceLocal1970) {
       const offered = [];
       function visit(event) {
@@ -396,6 +398,7 @@ module.exports = function liturgy(realm) {
     const elements = T.ordinaryElementIndex(ordinary || {});
     const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
     const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
+    const groups = Seating.occasionGroups(ordinary);
     const out = [];
     for (const event of result.events || []) {
       const base = { id: event.id, kind: event.kind, slot: event.editionSlotLabel || null, seat: seat(event),
@@ -423,9 +426,11 @@ module.exports = function liturgy(realm) {
       } else if (event.kind === 'ordinary-element') {
         const key = String(event.id).replace(/^ordinary-element\//, '');
         const source = elements.get(key);
-        const element = source ? Seating.appointedFormularyElement(source, ordinary, rite) : null;
+        const element = source ? Seating.appointedFormularyElement(source, ordinary, rite, day) : null;
         const selected = event.selected || {};
+        const statements = groups.filter((group) => group.elements.includes(key)).map((group) => group.text);
         out.push(Object.assign(base, {
+          ...(statements.length ? {statements} : {}),
           blocks: renderedOrdinary(element, selected, ordinary, state, { calendar: calendar, formulary: mass && mass.key }),
           ...(element && element.missal_witness_links ? {sourceLinks: element.missal_witness_links} : {}),
           element: element ? { key: element.key, kind: element.kind, name: element.name || null,
@@ -697,9 +702,14 @@ module.exports = function liturgy(realm) {
     return realm.dom.read(fragment);
   }
 
+  /* The parts only some Masses have, as asked for here or in a pasted address. */
+  function occasions(state) {
+    return Object.fromEntries(['sprinkling', 'lowMassPrayers'].filter((key) => state[key] === true).map((key) => [key, true]));
+  }
+
   function branchRequest(calendar, iso, state, bible, branch, branches) {
     const asked = Object.assign(request('day', calendar, state, bible), {
-      civilDate: iso, calendar: { id: calendar }, apparatus: { why: false, rubrics: true },
+      civilDate: iso, calendar: { id: calendar }, apparatus: { why: false, rubrics: true, ...occasions(state) },
     });
     if (state.mass) asked.selectedReadableFormulary = { id: state.mass };
     if (state.form) asked.form = state.form;
@@ -990,7 +1000,8 @@ module.exports = function liturgy(realm) {
         request: next, derived, structure: owner, ordinary, rubrics,
       }));
       const probe = choiceProbe(asked, request => A.adaptDayReading({request, derived, structure: owner, ordinary, rubrics}));
-      row.events = await events(adapted, calendar, mass, bible, branchState, ordinary, probe);
+      row.events = await events(adapted, calendar, mass, bible, branchState, ordinary, probe,
+        { date: derived.date, anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null });
       row.ordinaryWitnessLinks = T.ordinaryWitnessLinks(ordinary, adapted.events);
       const framed = adapted.events.some(event => event.kind === 'ordinary-section' || event.kind === 'ordinary-element');
       if (state.ordinary && ordinary && framed) {
@@ -1250,7 +1261,7 @@ module.exports = function liturgy(realm) {
         if (state.territory) throw new Error('the browser Read route shows all territorial branches; this narrowed view has no equivalent URL');
         asked.civilDate = anchor;
         asked.calendar = { id: calendar };
-        asked.apparatus = { why: false, rubrics: state.rubrics !== false };
+        asked.apparatus = { why: false, rubrics: state.rubrics !== false, ...occasions(state) };
         if (state.mass) asked.selectedReadableFormulary = { id: state.mass };
         if (state.form) asked.form = state.form;
         // Validation follows the same independent territorial adaptations as Day.
@@ -1353,6 +1364,7 @@ module.exports = function liturgy(realm) {
       intent.orationMass = state.orationMass || null;
       intent.orationTerritory = state.orationTerritory || null;
       intent.rubrics = state.apparatus.rubrics;
+      for (const key of ['sprinkling', 'lowMassPrayers']) intent[key] = state.apparatus[key] === true;
       if (state.comparison) {
         intent.comparing = true;
         intent.peer = state.comparison.sides[1].edition.id;

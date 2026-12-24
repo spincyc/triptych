@@ -42,6 +42,8 @@
     const candidates = Array.from(reading.querySelectorAll('[data-semantic-location]'));
     let target = candidates[0];
     for (const candidate of candidates) {
+      // Nobody is reading inside a closed fold.
+      if (candidate.closest('.order-fold:not([open])')) continue;
       if (candidate.getBoundingClientRect().top <= line) target = candidate;
       else break;
     }

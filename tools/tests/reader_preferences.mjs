@@ -38,7 +38,7 @@ function page(changes = {}) {
     textDisplay: changes.textDisplay,
     scriptureCompanion: changes.companion ? { id: changes.companion } : undefined,
     apparatus: { why: changes.why === true, rubrics: changes.rubrics !== false,
-      sourceNotes: changes.sourceNotes === true }
+      sourceNotes: changes.sourceNotes === true, sprinkling: changes.sprinkling === true }
   };
 }
 const hashOf = link => Object.fromEntries(new URLSearchParams(link.split('#')[1]));
@@ -51,6 +51,22 @@ test('every setup key is saved at the reader’s own change, and only where it d
     'scripture-companion': 'clementine-vulgate', rubrics: '0', why: '1', 'source-notes': '1' }, page({ mode: 'missal', ordinary: 'en' }));
   assert.deepEqual(Preferences.read(win), { mode: 'missal', orations: 'en', 'ordinary-lang': 'la',
     'text-display': 'latin-and-selected', 'scripture-companion': 'clementine-vulgate', rubrics: '0', why: '1', 'source-notes': '1' });
+});
+
+test('the sprinkling and the prayers after Low Mass are saved, and fill the day alone', () => {
+  const win = browser();
+  Preferences.rememberChange(win, { sprinkling: '0' }, page());
+  assert.equal(win.held.size, 0);
+  Preferences.rememberChange(win, { sprinkling: '1', 'low-mass-prayers': '1' }, page({ mode: 'missal' }));
+  const saved = Preferences.read(win);
+  assert.deepEqual(saved, { sprinkling: '1', 'low-mass-prayers': '1' });
+  const fill = (entrance, hash) => Contract.withRemembered(Contract.parseLegacy(entrance, hash), saved).recognized;
+  assert.deepEqual(fill('day', '#date=2026-12-27&low-mass-prayers=0'),
+    { date: '2026-12-27', 'low-mass-prayers': '0', sprinkling: '1' });
+  assert.deepEqual(fill('propers', ''), {});
+  const link = target => hashOf(Preferences.linkTo(target, { state: page({ sprinkling: true }), saved }));
+  assert.equal(link('day').sprinkling, '1');
+  assert.equal(link('propers').sprinkling, undefined);
 });
 
 test('stepping, choosing a Mass, and passing modes save nothing', () => {
