@@ -1307,6 +1307,12 @@ created orations are labelled as the project's, cautioned as unreviewed and
 non-liturgical; derive their current count from the inventory rather than this
 guidance page.
 
+A `sources` row also carries `public_label` and `public_note`: the book's short
+name with its year, and one or two plain sentences for a reader. Pages print
+these. `caution` stays the full record and is never set in the reading; a row
+without a `public_note` still shows its `caution`. A chant entry's
+`witness_note` publishes only its remark about the wording, as `wording_note`.
+
 `check-calendar-masses` refuses a `source_id` that resolves to no record in the
 source library, in the propers and in the sidecar alike. An id that names
 nothing is worse than none at all: it reads as provenance and answers nothing.

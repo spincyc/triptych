@@ -1222,6 +1222,37 @@ def public_witness_caution(value: object) -> str | None:
     return caution
 
 
+# A chant's entry note is record keeping around at most one remark a reader can
+# use: how the printed English differs from the words shown.
+_CHANT_ENTRY_NOTE = re.compile(
+    r"The facing Latin is the chant of the 1962 Missal; accents, spelling, pointing and "
+    r"printed citations are not counted as differences\."
+    r"(?: One reading serves the \d+ appointments whose 1962 Latin is the same text\.)?"
+    r"(?P<wording>.*?)\s*Retained Latin UTF-8 SHA-256 [0-9a-f]{64}\.?",
+    re.DOTALL,
+)
+
+
+def public_wording_note(value: object) -> str | None:
+    """The remark about the wording in one chant entry's note, or None."""
+
+    note = _CHANT_ENTRY_NOTE.fullmatch(public_witness_caution(value) or "")
+    return note["wording"].strip() or None if note else None
+
+
+def public_source_notes(witness: dict) -> dict:
+    """A source row's short name and note for readers.
+
+    `caution` stays the full record. These two are what a page may print.
+    """
+
+    return {
+        field: text
+        for field in ("public_label", "public_note")
+        if (text := public_witness_caution(witness.get(field)))
+    }
+
+
 def translation_manifest(masses: list[dict], witnesses: dict) -> list[dict]:
     """The witnesses a page may offer for this calendar's orations, in order.
 
@@ -1293,6 +1324,7 @@ def translation_manifest(masses: list[dict], witnesses: dict) -> list[dict]:
                 # pre-1955 hand missal is not an approved liturgical
                 # translation, and the caution travels with the offer.
                 "caution": caution,
+                **public_source_notes(witness),
                 # The notice a rightsholder's grant is conditioned on. It rides
                 # on the witness row, beside the label and the caution, so it
                 # cannot be separated from the words it covers by any renderer
@@ -3948,6 +3980,10 @@ def carry_translations(
                     cautions.append(text)
             if cautions:
                 item["caution"] = "\n\n".join(cautions)
+            item.update(public_source_notes(witness))
+            wording = item.get("lang") != "es" and public_wording_note(recorded.get("witness_note"))
+            if wording:
+                item["wording_note"] = wording
             carried_translations.append(item)
         carried_owner["translations"] = carried_translations
         return carried_owner
