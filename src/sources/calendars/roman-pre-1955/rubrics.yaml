@@ -1168,7 +1168,8 @@ mass_choices:
     When a greater double, double or semidouble occupies the vigil, private
     Masses may be of the feast or of the vigil. On an Ember Day they may also
     be of the vigil.
-  when: {with_candidate: vigil-saint-bartholomew}
+  # No private Mass of a vigil on a double of the second class: Additiones I.1, Bonn PDF 48.
+  when: {with_candidate: vigil-saint-bartholomew, except_winners: [immaculati-cordis-beatae-mariae-virginis]}
   default: null
   open_because: At a private Mass the priest is free to choose.
   among:
@@ -1242,9 +1243,9 @@ mass_choices:
   default: null
   open_because: At a private Mass the priest is free to choose.
   among:
-  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Additiones I.2 and General Rubrics XIII.1, Bonn PDF 48 and 43; Bonn PDF 605', why: 'On an Ember Day the Office is of that day. The vigil is commemorated, but its Gospel is not read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
-  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-thomas, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-thomas, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the vigil, with a commemoration of the Ember Day.'}
 - id: private-mass-vigil-of-the-ascension
   what: A private Mass on the Vigil of the Ascension
   locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480

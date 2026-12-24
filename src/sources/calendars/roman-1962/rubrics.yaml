@@ -871,8 +871,8 @@ mass_choices:
       The Missal prints a Mass of its own for this commemoration and permits it
       when 16 July is a Saturday.
 - id: seven-sorrows-where-devotions-are-held
-  what: The Mass of the Friday of Passion Week, or one of the two festive Masses of
-    the Seven Sorrows
+  what: The Mass of the Friday of Passion Week, or the festive Mass of the Seven
+    Sorrows
   locus: the Missal's own rubric at the Friday after Passion Sunday, printed p. 499
   why: >-
     Read off the controlling facsimile on 2026-08-02 at printed p. 499, digital
@@ -906,8 +906,8 @@ mass_choices:
   default: null
   open_because: >-
     A festive Mass of the Seven Sorrows may be said where the special devotions
-    in honour of the Mother of Sorrows are held. Whether they are held is a
-    local matter, so neither Mass is preferred here.
+    in honour of the Mother of Sorrows are held. Whether they are held depends
+    on the church, so neither Mass is preferred here.
   among:
   - id: missa-feriae
     label: The Mass of the Friday of Passion Week
@@ -928,9 +928,10 @@ mass_choices:
     takes: mass
     mass: comm-septem-dolorum-beatae-mariae-virginis
     locus: the Missal's own rubric at the Friday after Passion Sunday
+    # `permittuntur duae Missae festivae`: twice the one formulary, pp. 499-501.
     why: >-
-      Where the devotions are held, the Missal permits two festive Masses of the
-      Seven Sorrows. Their texts are printed at pp. 499-501.
+      Only where the devotions are held. The Missal then permits this Mass twice
+      on the day, with the same texts both times.
 
 # ---------------------------------------------------------------------------
 # Decision three. What becomes of the day that lost.
