@@ -1,6 +1,8 @@
 # Exact inherited-ledger accounting for the historical pre-1955 recension.
 #
-# The local entries hold witnessed English texts for positions that only this recension has.
+# The local entries hold witnessed English texts for positions that only this recension has,
+# and English for prayers whose Latin differs from the 1962 Missal in words or ending.
+# A few entries are our own study translations, each bound to the older Latin by its hash.
 # Their quotations are bound to exact TSV lines from the registered early Lefebvre printing,
 # and for the Finding of Stephen from the registered Lasance missal of 1945.
 # The effective pre-1955 calendar replaces the restored Palm Sunday, Good
@@ -5812,6 +5814,1586 @@ rights = "public-domain"
 source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
 text = "Forth comes the Standard of the King:\nAll hail, thou Mystery ador'd!\nHail, Cross! on which the Life Himself\nDied, and by death our life restor'd!\n\nOn which our Saviour's holy side,\nRent open with a cruel spear,\nOf blood and water poured a stream,\nTo wash us from defilement clear.\n\nO sacred wood! in Thee fulfill'd\nWas holy David's truthful lay!\nWhich told the world, that from a tree\nThe Lord should all the nations sway.\n\nMost royally empurpled o'er,\nHow beauteously thy stem doth shine!\nHow glorious was its lot to touch\nThose limbs so holy and divine!\n\nThrice blest, upon whose arms outstretched\nThe Saviour of the world reclined;\nBalance sublime! upon whose beam\nWas weighed the ransom of mankind.\n\nHail Cross! thou only hope of man,\nHail on this holy Passion-day!\nTo saints increase the grace they have;\nFrom sinners purge their guilt away.\n\nSalvation's spring, blest Trinity,\nBe praise to Thee through earth and skies:\nThou through the Cross the victory\nDost give; oh, also give the prize!\nAmen."
 text_structure = {text_sha256 = "e4bbf538d827c663eac056d8605fcfbfdf69f6004c3ee73a8f46762e4c4d758e", checked = "Lefebvre 1925, printed p. 681-682, PDF p. 715-716, read on the page image; stanzas and verses as printed.", stanzas = [{offset = 0, opens = "Forth comes the"}, {offset = 147, opens = "On which our"}, {offset = 282, opens = "O sacred wood!"}, {offset = 424, opens = "Most royally empurpled"}, {offset = 557, opens = "Thrice blest, upon"}, {offset = 704, opens = "Hail Cross! thou"}, {offset = 848, opens = "Salvation's spring, blest"}]}
+
+# English for prayers whose words or ending differ from the 1962 Missal.
+# The printed English comes from Lefebvre (1925) and Lasance (1945). Nine prayers have our own study translation.
+
+[[entries]]
+mass = "comm-s-theclae-virginis-martyris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1662"
+ia_leaf = 1697
+ia_leaf_range = [1697, 1697]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-theclae-virginis-martyris-collect-source"
+collated = "Comm. S. Theclae Virginis et Martyris. Collect. English and facing Latin, printed p. 1662, physical PDF p. 1698."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-theclae-virginis-martyris-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, Almighty God, that we who keep the birthday of blessed Thecla, Thy virgin and martyr, may both rejoice in her yearly festival, and profit by the example of such great faith. Through our Lord."}]
+
+[[entries]]
+mass = "cathedrae-s-petri-apostoli"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1218"
+ia_leaf = 1253
+ia_leaf_range = [1253, 1253]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-collect-source"
+collated = "Cathedrae S. Petri Apostoli. Collect. English and facing Latin, printed p. 1218, physical PDF p. 1254."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-collect-english"
+witness_note = "The page is the Mass of the Chair of St Peter at Rome, 18 January. The older missal uses the same Mass on 22 February."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who, upon blessed Peter, Thine apostle, didst bestow the priestly power of binding and loosing, and didst give to him the keys of the kingdom of heaven: grant that his intercession may ensure our deliverance from the bondage of sin. Who livest and reignest."}]
+
+[[entries]]
+mass = "cathedrae-s-petri-apostoli"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1221"
+ia_leaf = 1256
+ia_leaf_range = [1256, 1256]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-secret-source"
+collated = "Cathedrae S. Petri Apostoli. Secret. English and facing Latin, printed p. 1221, physical PDF p. 1257."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-secret-english"
+witness_note = "The page is the Mass of the Chair of St Peter at Rome, 18 January. The older missal uses the same Mass on 22 February."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "We beseech Thee, O Lord, that the prayer of the blessed apostle Peter may commend to Thee the prayers and sacrifice of Thy Church; that what we celebrate in his honour may procure for us pardon. Through our Lord."}]
+
+[[entries]]
+mass = "cathedrae-s-petri-apostoli"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1221"
+ia_leaf = 1256
+ia_leaf_range = [1256, 1256]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-postcommunion-source"
+collated = "Cathedrae S. Petri Apostoli. Postcommunion. English and facing Latin, printed p. 1221, physical PDF p. 1257."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-cathedrae-s-petri-apostoli-postcommunion-english"
+witness_note = "The page is the Mass of the Chair of St Peter at Rome, 18 January. The older missal uses the same Mass on 22 February."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the sacrifice we have offered give us joy, O Lord; that as we proclaim Thee wonderful in Thy apostle Peter, we may receive through him the gift of Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "s-catharinae-virginis-martyris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1770-1771"
+ia_leaf = 1809
+ia_leaf_range = [1809, 1810]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-catharinae-virginis-martyris-collect-source"
+collated = "S. Catharinae Virginis et Martyris. Collect. English and facing Latin, printed pp. 1770-1771, physical PDF pp. 1810-1811."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-catharinae-virginis-martyris-collect-english"
+witness_note = "The page prints no English for the ending «Qui tecum»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who on the top of Mount Sinai didst give the law to Moses, and in wondrous wise, by means of Thy holy Angels didst place there the body of blessed Catharine, Thy virgin and martyr: grant that, through her merits and prayers, we may come to Christ, the true mountain whence is all our help."}]
+
+[[entries]]
+mass = "comm-ss-placidi-sociorum-martyrum"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "238"
+ia_leaf = 271
+ia_leaf_range = [271, 271]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-placidi-sociorum-martyrum-postcommunion-source"
+collated = "Ss. Placidi et Sociorum Martyrum. Postcommunion. English and facing Latin, printed p. 238, physical PDF p. 272."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-placidi-sociorum-martyrum-postcommunion-english"
+witness_note = "The entry for St Placid and his Companions (printed p. 1684, PDF p. 1720) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant us, we beseech Thee, O Lord, by the intercession of Thy holy Martyrs N. and N. that what we take bodily we may receive with pure minds. Through our Lord."}]
+
+[[entries]]
+mass = "praesentatione-beatae-mariae-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1762"
+ia_leaf = 1801
+ia_leaf_range = [1801, 1801]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-praesentatione-beatae-mariae-virginis-collect-source"
+collated = "In Praesentatione Beatae Mariae Virginis. Collect. English and facing Latin, printed p. 1762, physical PDF p. 1802."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-praesentatione-beatae-mariae-virginis-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God Who was pleased that on this day the Blessed Mary ever a Virgin, the dwelling-place of the Holy Ghost, should be presented in the temple of Jerusalem: we beseech Thee, let her prayers obtain from Thee that we one day be found worthy to be presented in the temple of Thy glory. Through our Lord... in the unity of the same."}]
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "7f98b0d04d20269b83af7f0ca5e392e5c26b005549c392999d1e3e1b83abee21"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
+translations = [{lang = "en", rights = "project-created", text = "Lord, you said, \"Unless you become like little children, you will not enter the kingdom of heaven.\" Grant us, we pray, to follow in the footsteps of Saint Thérèse the virgin in humility and simplicity of heart, so that we may attain eternal rewards, you who live."}]
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "10ddffb4d40ee12a47be7878678586446d9893d6d61e6a18784d0c92661f450f"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
+translations = [{lang = "en", rights = "project-created", text = "Lord, we pray, may the holy prayer of Saint Thérèse, your virgin, win your favor for our sacrifice, so that what is solemnly offered in her honor may be made acceptable by her merits. Through the Lord."}]
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "54ac5237b2e09dd3ccb2f3e82efe898d404d2f3933fd690457d60bd258624a66"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beata» where the missal has «sancta»."
+translations = [{lang = "en", rights = "project-created", text = "Lord, may the heavenly mystery inflame us with that fire of love by which Saint Thérèse, your virgin, devoted herself to you for humankind as a sacrificial victim of love. Through the Lord."}]
+
+[[entries]]
+mass = "comm-ss-gervasii-protasii-martyrum"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "238"
+ia_leaf = 271
+ia_leaf_range = [271, 271]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-collect-source"
+collated = "Comm. Ss. Gervasii et Protasii Martyrum. Collect. English and facing Latin, printed p. 238, physical PDF p. 272."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-collect-english"
+witness_note = "The entry for SS. Gervase and Protase (printed p. 1425, PDF p. 1461) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who year by year gladdenest us with the solemnity of Thy holy Martyrs N. and N., mercifully grant that we, who rejoice in their merits, may be enkindled by their examples. Through our Lord."}]
+
+[[entries]]
+mass = "comm-ss-gervasii-protasii-martyrum"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "a71ac0f62756d1c5a02a7fb0d7c52975403171f835c8d19c9a5d370ea9249266"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that names the martyrs. The missal leaves out the names in this prayer."
+translations = [{lang = "en", rights = "project-created", text = "Be appeased, we ask, Lord, by the gifts offered, and through the intercession of your holy Martyrs defend us from every danger. Through our Lord."}]
+
+[[entries]]
+mass = "comm-ss-gervasii-protasii-martyrum"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "241"
+ia_leaf = 274
+ia_leaf_range = [274, 274]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-postcommunion-source"
+collated = "Comm. Ss. Gervasii et Protasii Martyrum. Postcommunion. English and facing Latin, printed p. 241, physical PDF p. 275."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-postcommunion-english"
+witness_note = "The entry for SS. Gervase and Protase (printed p. 1425, PDF p. 1461) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May this Communion, O Lord cleanse us from guilt: and Thy holy Martyrs N. and N. interceding, make us partakers of the heavenly remedy. Through our Lord."}]
+
+[[entries]]
+mass = "s-bibianae-virginis-martyris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "289"
+ia_leaf = 322
+ia_leaf_range = [322, 322]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bibianae-virginis-martyris-secret-source"
+collated = "S. Bibianae Virginis et Martyris. Secret. English and facing Latin, printed p. 289, physical PDF p. 323."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bibianae-virginis-martyris-secret-english"
+witness_note = "The entry for St Bibiana (printed p. 1182, PDF p. 1218) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously accept, O Lord, the offerings dedicated unto Thee through the merits of blessed N. Thy Virgin and Martyr: and grant that they may turn to our perpetual support. Through our Lord."}]
+
+[[entries]]
+mass = "september-ember-wednesday"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1122"
+ia_leaf = 1155
+ia_leaf_range = [1155, 1155]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-september-ember-wednesday-collect-source"
+collated = "Ember Wednesday of September. Collect. English and facing Latin, printed p. 1122, physical PDF p. 1156."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-september-ember-wednesday-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Succour, in Thy mercy, our weakness, we beseech thee, O Lord: and in pity renew that poor strength of ours which of its nature is ever wasting away. Through our Lord."}]
+
+[[entries]]
+mass = "nativitate-domini-octave"
+form_id = "dawn"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "392"
+ia_leaf = 425
+ia_leaf_range = [425, 425]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-nativitate-domini-octave-dawn-secret-source"
+collated = "In Nativitate Domini, with octave (dawn). Secret. English and facing Latin, printed p. 392, physical PDF p. 426."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-nativitate-domini-octave-dawn-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May our gifts, we beseech Thee, O Lord, be agreeable to the mysteries of this day's Nativity, and ever pour down upon us peace: that, even as He Who was born Man shone forth also as God, so these earthly fruits may bestow upon us that which is divine. Through the same Lord."}]
+
+[[entries]]
+mass = "comm-s-praxedis-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1514"
+ia_leaf = 1549
+ia_leaf_range = [1549, 1549]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-praxedis-virginis-collect-source"
+collated = "S. Praxedis Virginis. Collect. English and facing Latin, printed p. 1514, physical PDF p. 1550."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-praxedis-virginis-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously hear us, O God of our salvation, and grant that we who keep with joy the festival of blessed Praxedes, Thy virgin, may, by our feeling of loving devotion, advance in our knowledge of Thee. Through our Lord."}]
+
+[[entries]]
+mass = "pentecost-ember-friday"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "989"
+ia_leaf = 1022
+ia_leaf_range = [1022, 1022]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-ember-friday-secret-source"
+collated = "Ember Friday of Pentecost. Secret. English and facing Latin, printed p. 989, physical PDF p. 1023."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-ember-friday-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the sacrifice we offer in Thy sight, O Lord, be consumed by that divine fire which, through the Holy Spirit, enkindled the hearts of the disciples of Christ Thy Son. Through the same Lord... in the unity of the same."}]
+
+[[entries]]
+mass = "s-camilli-lellis-confessoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1504-1505"
+ia_leaf = 1539
+ia_leaf_range = [1539, 1540]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-camilli-lellis-confessoris-secret-source"
+collated = "S. Camilli de Lellis Confessoris. Secret. English and facing Latin, printed pp. 1504-1505, physical PDF pp. 1540-1541."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-camilli-lellis-confessoris-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the spotless Victim, by which we renew the work of the boundless love of our Lord Jesus Christ, be to us, through the intercession of St. Camillus, a wholesome remedy against all infirmities of body and soul, and in our last agony comfort and protection. Through our Lord."}]
+
+[[entries]]
+mass = "pentecost-monday"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "975"
+ia_leaf = 1008
+ia_leaf_range = [1008, 1008]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-monday-secret-source"
+collated = "Monday within the Octave of Pentecost. Secret. English and facing Latin, printed p. 975, physical PDF p. 1009."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-monday-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Deign, we beseech Thee, O Lord, to sanctify these gifts; and having received the oblation of this spiritual victim, make of us too an eternal gift worthy of Thee! Through our Lord."}]
+
+[[entries]]
+mass = "s-augustini-episcopi-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266"
+ia_leaf = 299
+ia_leaf_range = [299, 299]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-augustini-episcopi-confessoris-ecclesiae-doctoris-secret-source"
+collated = "S. Augustini Episcopi, Confessoris et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 266, physical PDF p. 300."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-augustini-episcopi-confessoris-ecclesiae-doctoris-secret-english"
+witness_note = "The entry for St Augustine (printed p. 1614, PDF p. 1650) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the pious prayer of blessed N. Thy Pontiff (or Confessor) and Doctor not be wanting to us, O Lord; may it both render our offerings acceptable, and ever obtain for us Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "s-augustini-episcopi-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266-267"
+ia_leaf = 299
+ia_leaf_range = [299, 300]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-augustini-episcopi-confessoris-ecclesiae-doctoris-postcommunion-source"
+collated = "S. Augustini Episcopi, Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed pp. 266-267, physical PDF pp. 300-301."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-augustini-episcopi-confessoris-ecclesiae-doctoris-postcommunion-english"
+witness_note = "The entry for St Augustine (printed p. 1614, PDF p. 1650) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May blessed N. Thy Pontiff (or Confessor) and illustrious Doctor approach to intercede for us, O Lord, we beseech Thee, that these Thy Sacrifices may obtain for us salvation. Through our Lord."}]
+
+[[entries]]
+mass = "pentecost-2"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1046"
+ia_leaf = 1079
+ia_leaf_range = [1079, 1079]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-2-collect-source"
+collated = "Second Sunday after Pentecost. Collect. English and facing Latin, printed p. 1046, physical PDF p. 1080."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-2-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, O Lord, that we may have a perpetual fear and love of Thy holy name, for Thou never ceasest to direct and govern by Thy grace, those whom Thou instructest in the solidity of Thy love. Through our Lord."}]
+
+[[entries]]
+mass = "comm-s-sabbae-abbatis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "276"
+ia_leaf = 309
+ia_leaf_range = [309, 309]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-sabbae-abbatis-collect-source"
+collated = "Comm. S. Sabbae Abbatis. Collect. English and facing Latin, printed p. 276, physical PDF p. 310."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-sabbae-abbatis-collect-english"
+witness_note = "The entry for St Sabbas (printed p. 1186, PDF p. 1222) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the intercession of the blessed Abbot N., we beseech Thee, O Lord, commend us unto Thee, that what we may not have through our own merits, we may gain through his patronage. Through our Lord."}]
+
+[[entries]]
+mass = "comm-s-sabbae-abbatis"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "cfa2a496624772eaa7cde9f51c8a774c2e9195548a50a9014a5c2c794b7cc48b"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
+  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+translations = [{lang = "en", rights = "project-created", text = "Lord, we ask that Saint Sabbas may earnestly plead that the sacrificial offerings placed upon the holy altars may bring us salvation. Through the Lord."}]
+
+[[entries]]
+mass = "comm-s-sabbae-abbatis"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "e38a3b3a622347d4f402c40736f420010acbae40f519257a9b54015092057f93"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
+  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+translations = [{lang = "en", rights = "project-created", text = "Lord, may blessed Sabbas protect us, together with the reception of your sacrament, by interceding for us, so that we may experience what distinguished his way of life and receive the help of his intercession. Through our Lord."}]
+
+[[entries]]
+mass = "beatae-mariae-virginis-a-rosario"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1689"
+ia_leaf = 1724
+ia_leaf_range = [1724, 1724]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-beatae-mariae-virginis-a-rosario-collect-source"
+collated = "Beatae Mariae Virginis a Rosario. Collect. English and facing Latin, printed p. 1689, physical PDF p. 1725."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-beatae-mariae-virginis-a-rosario-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Whose only-begotten Son, by His life, death and resurrection, hath purchased for us the reward of eternal life: grant, we beseech Thee, that, meditating on these mysteries in the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain, and obtain what they promise. Through the same."}]
+
+[[entries]]
+mass = "s-ioannis-gualberti-abbatis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "276"
+ia_leaf = 309
+ia_leaf_range = [309, 309]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioannis-gualberti-abbatis-collect-source"
+collated = "S. Ioannis Gualberti Abbatis. Collect. English and facing Latin, printed p. 276, physical PDF p. 310."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioannis-gualberti-abbatis-collect-english"
+witness_note = "The entry for St John Gualbert (printed p. 1495, PDF p. 1531) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the intercession of the blessed Abbot N., we beseech Thee, O Lord, commend us unto Thee, that what we may not have through our own merits, we may gain through his patronage. Through our Lord."}]
+
+[[entries]]
+mass = "comm-s-mennae-martyris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "222"
+ia_leaf = 255
+ia_leaf_range = [255, 255]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-mennae-martyris-collect-source"
+collated = "Comm. S. Mennae Martyris. Collect. English and facing Latin, printed p. 222, physical PDF p. 256."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-mennae-martyris-collect-english"
+witness_note = "The entry for St Mennas (printed p. 1753, PDF p. 1793) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, O Almighty God, that we who celebrate the festival of blessed N. Thy Martyr, may by his intercession be strengthened in the love of Thy name. Through our Lord."}]
+
+[[entries]]
+mass = "comm-ss-chrysanthi-dariae-martyrum"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1713"
+ia_leaf = 1751
+ia_leaf_range = [1751, 1751]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-chrysanthi-dariae-martyrum-secret-source"
+collated = "Ss. Chrysanthi et Dariae Martyrum. Secret. English and facing Latin, printed p. 1713, physical PDF p. 1752."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-chrysanthi-dariae-martyrum-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May, O Lord, the sacred victim Thy people offer up, find great favour in Thy sight: inasmuch as it is on the festival-day of Thy holy martyrs Chrysanthus and Darias that it is solemnly sacrificed. Through our Lord."}]
+
+[[entries]]
+mass = "s-petri-alcantara-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "276"
+ia_leaf = 309
+ia_leaf_range = [309, 309]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-petri-alcantara-confessoris-postcommunion-source"
+collated = "S. Petri de Alcantara Confessoris. Postcommunion. English and facing Latin, printed p. 276, physical PDF p. 310."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-petri-alcantara-confessoris-postcommunion-english"
+witness_note = "The entry for St Peter of Alcantara (printed p. 1707, PDF p. 1743) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "We beseech Thee, Almighty God, that we who have received heavenly food may, through the intercession of blessed N. Thy Confessor, be protected by it from all harm. Through our Lord."}]
+
+[[entries]]
+mass = "s-birgittae-viduae"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1695"
+ia_leaf = 1730
+ia_leaf_range = [1730, 1730]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-birgittae-viduae-collect-source"
+collated = "S. Birgittae Viduae. Collect. English and facing Latin, printed p. 1695, physical PDF p. 1731."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-birgittae-viduae-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O Lord our God, Who through Thine only-begotten Son, didst reveal secrets of heaven to blessed Bridget; grant, through her loving intercession, that we Thy servants may rejoice with gladness at the revelation of Thine eternal glory. Through the same."}]
+
+[[entries]]
+mass = "commemoratione-s-pauli-apostoli"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1463"
+ia_leaf = 1498
+ia_leaf_range = [1498, 1498]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-collect-source"
+collated = "In Commemoratione S. Pauli Apostoli. Collect. English and facing Latin, printed p. 1463, physical PDF p. 1499."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who didst teach the multitude of the Gentiles by the preaching of blessed Paul the apostle; grant us, we beseech Thee, to experience his patronage with Thee, whose commemoration we celebrate. Through our Lord."}]
+
+[[entries]]
+mass = "commemoratione-s-pauli-apostoli"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1464"
+ia_leaf = 1499
+ia_leaf_range = [1499, 1499]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-secret-source"
+collated = "In Commemoratione S. Pauli Apostoli. Secret. English and facing Latin, printed p. 1464, physical PDF p. 1500."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Moved by the prayers of Paul, Thine apostle, do Thou, O Lord, hallow the offerings of Thy people: and may this holy sacrifice, ever acceptable to Thee Who hast ordained it, be yet more grateful in Thy sight, inasmuch as with it our holy Protector pleads to Thee in our behalf. Through our Lord."}]
+
+[[entries]]
+mass = "commemoratione-s-pauli-apostoli"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1465"
+ia_leaf = 1500
+ia_leaf_range = [1500, 1500]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-postcommunion-source"
+collated = "In Commemoratione S. Pauli Apostoli. Postcommunion. English and facing Latin, printed p. 1465, physical PDF p. 1501."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commemoratione-s-pauli-apostoli-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Relying, O Lord, on the intercession of blessed Paul, Thine apostle, we, who have received Thy sacraments, most humbly beg of Thee, that the mysteries we have celebrated to His glory, may profit us to the healing of our souls. Through our Lord."}]
+
+[[entries]]
+mass = "s-petri-chrysologi-episcopi-confessoris-ecclesiae"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266"
+ia_leaf = 299
+ia_leaf_range = [299, 299]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-petri-chrysologi-episcopi-confessoris-ecclesiae-secret-source"
+collated = "S. Petri Chrysologi Episcopi, Confessoris et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 266, physical PDF p. 300."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-petri-chrysologi-episcopi-confessoris-ecclesiae-secret-english"
+witness_note = "The entry for St Peter Chrysologus (printed p. 1185, PDF p. 1221) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the pious prayer of blessed N. Thy Pontiff (or Confessor) and Doctor not be wanting to us, O Lord; may it both render our offerings acceptable, and ever obtain for us Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "s-iustini-martyris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1335"
+ia_leaf = 1370
+ia_leaf_range = [1370, 1370]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iustini-martyris-secret-source"
+collated = "S. Iustini Martyris. Secret. English and facing Latin, printed p. 1335, physical PDF p. 1371."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iustini-martyris-secret-english"
+witness_note = "The facing Latin has «adversus» where the missal has «adversum»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously receive, O Lord, these our offerings, the marvellous mystery of which Thy holy martyr Justin resolutely defended against the calumnies of ungodly men. Through our Lord."}]
+
+[[entries]]
+mass = "comm-ss-ursulae-ac-sociarum-virginum"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "290"
+ia_leaf = 323
+ia_leaf_range = [323, 323]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-ursulae-ac-sociarum-virginum-collect-source"
+collated = "Comm. Ss. Ursulae ac Sociarum Virginum et Martyrum. Collect. English and facing Latin, printed p. 290, physical PDF p. 324."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-ursulae-ac-sociarum-virginum-collect-english"
+witness_note = "The entry for SS. Ursula and her Companions (printed p. 1711, PDF p. 1747) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant us, we beseech Thee, O Lord our God, to reverence with unceasing devotion the victories of Thy holy Virgins and Martyrs N. and N.; that whom with worthy minds we cannot celebrate, we may at least approach with lowly homage. Through our Lord."}]
+
+[[entries]]
+mass = "comm-ss-ursulae-ac-sociarum-virginum"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "291"
+ia_leaf = 324
+ia_leaf_range = [324, 324]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-ursulae-ac-sociarum-virginum-postcommunion-source"
+collated = "Comm. Ss. Ursulae ac Sociarum Virginum et Martyrum. Postcommunion. English and facing Latin, printed p. 291, physical PDF p. 325."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-ursulae-ac-sociarum-virginum-postcommunion-english"
+witness_note = "The entry for SS. Ursula and her Companions (printed p. 1711, PDF p. 1747) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant us, we beseech Thee, O Lord, by the intercession of Thy holy Virgins and Martyrs N. and N., that what we take with the mouth we may receive with pure minds. Through our Lord."}]
+
+[[entries]]
+mass = "s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266"
+ia_leaf = 299
+ia_leaf_range = [299, 299]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae-secret-source"
+collated = "S. Ioannis Chrysostomi Episcopi, Confessoris et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 266, physical PDF p. 300."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae-secret-english"
+witness_note = "The entry for St John Chrysostom (printed p. 1240, PDF p. 1276) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the pious prayer of blessed N. Thy Pontiff (or Confessor) and Doctor not be wanting to us, O Lord; may it both render our offerings acceptable, and ever obtain for us Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "s-polycarpi-episcopi-martyris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "219"
+ia_leaf = 252
+ia_leaf_range = [252, 252]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-polycarpi-episcopi-martyris-collect-source"
+collated = "S. Polycarpi Episcopi et Martyris. Collect. English and facing Latin, printed p. 219, physical PDF p. 253."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-polycarpi-episcopi-martyris-collect-english"
+witness_note = "The entry for St Polycarp (printed p. 1238, PDF p. 1274) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who givest us joy by the annual solemnity of blessed N. Thy Martyr and Bishop, mercifully grant that we may rejoice in the protection of him whose birthday we celebrate. Through our Lord."}]
+
+[[entries]]
+mass = "s-polycarpi-episcopi-martyris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "221"
+ia_leaf = 254
+ia_leaf_range = [254, 254]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-polycarpi-episcopi-martyris-secret-source"
+collated = "S. Polycarpi Episcopi et Martyris. Secret. English and facing Latin, printed p. 221, physical PDF p. 255."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-polycarpi-episcopi-martyris-secret-english"
+witness_note = "The entry for St Polycarp (printed p. 1238, PDF p. 1274) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Sanctify, O Lord, the offerings devoted to Thee: and, by the intercession of blessed N. Thy Martyr and Bishop, by the same look favourably upon us. Through our Lord."}]
+
+[[entries]]
+mass = "s-margaritae-mariae-alacoque-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "6209e781d048e1d96972ea1fcfb85ed49f69b035ea48daa89494b7581af435f0"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has only the first of the saint’s two names."
+translations = [{lang = "en", rights = "project-created", text = "Lord Jesus Christ, who wonderfully revealed the unfathomable riches of your Heart to blessed Margaret Mary, virgin, grant us, through her merits and by imitating her, that, loving you in all things and above all things, we may be worthy to have a lasting home in that same Heart of yours: who live and reign."}]
+
+[[entries]]
+mass = "s-margaritae-mariae-alacoque-virginis"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lasance-1945"
+printed_page = "1241"
+ia_leaf = 1241
+ia_leaf_range = [1241, 1241]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-margaritae-mariae-alacoque-virginis-secret-source"
+collated = "S. Margaritae Mariae Alacoque Virginis. Secret. English and facing Latin, printed p. 1241, physical PDF p. 1242."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.margaret-mary-secret-english-1329a0d3"
+publication_artifact_sha256 = "1329a0d3cc295831d07eae60164b50b647b61556c051e4bcf813e20d5eed497d"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-margaritae-mariae-alacoque-virginis-secret-english"
+witness_note = "The 1925 Lefebvre missal does not print this Mass. The page leaves out Mary from the English name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "May the offerings of Thy people be accepted by Thee, O Lord, and grant that we be enkindled with that divine fire sent forth from the Heart of Thy Son, with which blessed Margaret was so ardently inflamed. Through the same."}]
+
+[[entries]]
+mass = "conversione-s-pauli-apostoli"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1234"
+ia_leaf = 1269
+ia_leaf_range = [1269, 1269]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-collect-source"
+collated = "In Conversione S. Pauli Apostoli. Collect. English and facing Latin, printed p. 1234, physical PDF p. 1270."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who didst set up Blessed Paul, the Apostle, to be the teacher of all mankind: vouchsafe that we, who this day celebrate his conversion, may be drawn to Thee by the example he has left us. Through our Lord."}]
+
+[[entries]]
+mass = "conversione-s-pauli-apostoli"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1221"
+ia_leaf = 1256
+ia_leaf_range = [1256, 1256]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-secret-source"
+collated = "In Conversione S. Pauli Apostoli. Secret. English and facing Latin, printed p. 1221, physical PDF p. 1257."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-secret-english"
+witness_note = "The entry of 25 January (printed p. 1237, PDF p. 1273) sends the reader to this page, where the prayer stands in the Mass of 18 January."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Sanctify, O Lord, the offerings of Thy people through the prayers of Thy apostle Paul, that what are pleasing to Thee by Thy institution, may become more pleasing by the patronage of him supplicating for us. Through our Lord."}]
+
+[[entries]]
+mass = "conversione-s-pauli-apostoli"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1221"
+ia_leaf = 1256
+ia_leaf_range = [1256, 1256]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-postcommunion-source"
+collated = "In Conversione S. Pauli Apostoli. Postcommunion. English and facing Latin, printed p. 1221, physical PDF p. 1257."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-conversione-s-pauli-apostoli-postcommunion-english"
+witness_note = "The entry of 25 January (printed p. 1237, PDF p. 1273) sends the reader to this page, where the prayer stands in the Mass of 18 January. The page prints no English for the ending «Per Dominum»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being sanctified, O Lord, by Thy saving mysteries, we beseech Thee, that his prayer may not fail us, by whose patronage Thou hast granted us to be directed."}]
+
+[[entries]]
+mass = "s-bernardi-abbatis-ecclesiae-doctoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "263-264"
+ia_leaf = 296
+ia_leaf_range = [296, 297]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-collect-source"
+collated = "S. Bernardi Abbatis et Ecclesiae Doctoris. Collect. English and facing Latin, printed pp. 263-264, physical PDF pp. 297-298."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-collect-english"
+witness_note = "The entry for St Bernard (printed p. 1599, PDF p. 1635) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who didst give unto Thy people blessed N. to be a minister of eternal salvation: grant, we beseech Thee, that he whom we have had as a teacher of life on earth, we may be worthy to have as an intercessor in heaven. Through our Lord."}]
+
+[[entries]]
+mass = "s-bernardi-abbatis-ecclesiae-doctoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266"
+ia_leaf = 299
+ia_leaf_range = [299, 299]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-secret-source"
+collated = "S. Bernardi Abbatis et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 266, physical PDF p. 300."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-secret-english"
+witness_note = "The entry for St Bernard (printed p. 1599, PDF p. 1635) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the pious prayer of blessed N. Thy Pontiff (or Confessor) and Doctor not be wanting to us, O Lord; may it both render our offerings acceptable, and ever obtain for us Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "s-bernardi-abbatis-ecclesiae-doctoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266-267"
+ia_leaf = 299
+ia_leaf_range = [299, 300]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-postcommunion-source"
+collated = "S. Bernardi Abbatis et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed pp. 266-267, physical PDF pp. 300-301."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bernardi-abbatis-ecclesiae-doctoris-postcommunion-english"
+witness_note = "The entry for St Bernard (printed p. 1599, PDF p. 1635) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May blessed N. Thy Pontiff (or Confessor) and illustrious Doctor approach to intercede for us, O Lord, we beseech Thee, that these Thy Sacrifices may obtain for us salvation. Through our Lord."}]
+
+[[entries]]
+mass = "nativitate-beatae-mariae-virginis"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1630-1631"
+ia_leaf = 1665
+ia_leaf_range = [1665, 1666]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-nativitate-beatae-mariae-virginis-secret-source"
+collated = "In Nativitate Beatae Mariae Virginis. Secret. English and facing Latin, printed pp. 1630-1631, physical PDF pp. 1666-1667."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-nativitate-beatae-mariae-virginis-secret-english"
+witness_note = "The facing Latin leaves out «in» before «Nativitatis»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May all our hope of help, O Lord, ever be in the loving kindness of thine only-begotten Son. May He, Jesus Christ, our Lord, Who when born of a virgin took not from, but hallowed, his mother's virginity, on this festival-day of her Nativity, wash away from our souls all stain of sin, and make our offerings to find favour in Thy sight: Who liveth."}]
+
+[[entries]]
+mass = "s-brunonis-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1685"
+ia_leaf = 1720
+ia_leaf_range = [1720, 1720]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-brunonis-confessoris-postcommunion-source"
+collated = "S. Brunonis Confessoris. Postcommunion. English and facing Latin, printed p. 1685, physical PDF p. 1721."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-brunonis-confessoris-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Vouchsafe, we beseech Thee, Almighty God, that the heavenly bread of which we have partaken, may, by the intercession of Blessed Bruno, Thy Confessor, strengthen us against all adversity. Through our Lord."}]
+
+[[entries]]
+mass = "s-alfonsi-mariae-ligorio-episcopi-confessoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1550"
+ia_leaf = 1585
+ia_leaf_range = [1585, 1585]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-alfonsi-mariae-ligorio-episcopi-confessoris-secret-source"
+collated = "S. Alfonsi Mariae de Ligorio Episcopi, Confessoris et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 1550, physical PDF p. 1586."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-alfonsi-mariae-ligorio-episcopi-confessoris-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O Lord Jesus Christ, consume our hearts with heavenly fire as a sacrifice for an odour of sweetness, who didst grant to blessed Alphonsus Mary to celebrate these mysteries, and by the same to exhibit himself a holy sacrifice to Thee. Who livest and reignest."}]
+
+[[entries]]
+mass = "pentecost-9"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1086"
+ia_leaf = 1119
+ia_leaf_range = [1119, 1119]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-9-collect-source"
+collated = "Ninth Sunday after Pentecost. Collect. English and facing Latin, printed p. 1086, physical PDF p. 1120."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-pentecost-9-collect-english"
+witness_note = "The page prints no English for the ending «Per Dominum»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Let Thy merciful ears, O Lord, be open to the prayers of Thy suppliants: and in order that to those who seek, Thou mayest surely give that for which they ask, make them to ask only for those things which are well-pleasing to Thee."}]
+
+[[entries]]
+mass = "comm-ss-mauritii-sociorum-martyrum"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1660"
+ia_leaf = 1695
+ia_leaf_range = [1695, 1695]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-mauritii-sociorum-martyrum-collect-source"
+collated = "Comm. Ss. Mauritii et Sociorum Martyrum. Collect. English and facing Latin, printed p. 1660, physical PDF p. 1696."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-mauritii-sociorum-martyrum-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O Almighty God, listen, we beseech Thee, to our prayers: and grant that this solemn festival of Thy holy martyrs Maurice and his fellow-sufferers, may be to us an occasion of spiritual joy; for as much as we glory in celebrating the natal-day of the saints, in whose prayers we put our trust. Through our Lord."}]
+
+[[entries]]
+mass = "s-francisci-borgiae-confessoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "c3a8b8e376bfa8f7d54dcdf86a46392f83bfc02b4d10b66ebd06e737b8d8744e"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+translations = [{lang = "en", rights = "project-created", text = "Lord, we pray, may Saint Francis earnestly ask that the sacrificial offerings placed upon the sacred altars bring us salvation. Through the Lord."}]
+
+[[entries]]
+mass = "s-francisci-borgiae-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+source_latin_sha256 = "ad3ac23dbeb98e69cbbf411db99ba11e88109feeea28d68c80211d9c0e4a7f16"
+source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
+source_latin_publication_source_ids = [
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
+]
+translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
+translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
+translations = [{lang = "en", rights = "project-created", text = "Lord, may blessed Francis, by interceding for us, join the reception of your sacrament in protecting us, so that we may experience the excellence of his way of life and receive the help of his intercession. Through our Lord."}]
+
+[[entries]]
+mass = "s-thomae-aquino-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266-267"
+ia_leaf = 299
+ia_leaf_range = [299, 300]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-thomae-aquino-confessoris-ecclesiae-doctoris-postcommunion-source"
+collated = "S. Thomae de Aquino Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed pp. 266-267, physical PDF pp. 300-301."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-thomae-aquino-confessoris-ecclesiae-doctoris-postcommunion-english"
+witness_note = "The entry for St Thomas Aquinas (printed p. 1284, PDF p. 1320) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May blessed N. Thy Pontiff (or Confessor) and illustrious Doctor approach to intercede for us, O Lord, we beseech Thee, that these Thy Sacrifices may obtain for us salvation. Through our Lord."}]
+
+[[entries]]
+mass = "s-timothei-episcopi-martyris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "218"
+ia_leaf = 251
+ia_leaf_range = [251, 251]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-timothei-episcopi-martyris-secret-source"
+collated = "S. Timothei Episcopi et Martyris. Secret. English and facing Latin, printed p. 218, physical PDF p. 252."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-timothei-episcopi-martyris-secret-english"
+witness_note = "The entry for St Timothy (printed p. 1233, PDF p. 1269) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously accept, O Lord, the offerings devoted to Thee, through the merits of blessed N. Thy Martyr and Bishop; and grant that they may become a perpetual support to us. Through our Lord."}]
+
+[[entries]]
+mass = "s-timothei-episcopi-martyris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "218-219"
+ia_leaf = 251
+ia_leaf_range = [251, 252]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-timothei-episcopi-martyris-postcommunion-source"
+collated = "S. Timothei Episcopi et Martyris. Postcommunion. English and facing Latin, printed pp. 218-219, physical PDF pp. 252-253."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-timothei-episcopi-martyris-postcommunion-english"
+witness_note = "The entry for St Timothy (printed p. 1233, PDF p. 1269) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being refreshed with the participation of the holy gift, we beseech Thee, O Lord our God, that by the intercession of blessed N. Thy Martyr and Bishop, we may experience the effect of what we celebrate. Through our Lord."}]
+
+[[entries]]
+mass = "commune-doctorum-non-pontificis"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266-267"
+ia_leaf = 299
+ia_leaf_range = [299, 300]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commune-doctorum-non-pontificis-postcommunion-source"
+collated = "Commune Doctorum, pro Doctore non Pontifice. Postcommunion. English and facing Latin, printed pp. 266-267, physical PDF pp. 300-301."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-commune-doctorum-non-pontificis-postcommunion-english"
+witness_note = "The page prints one Common for Doctors who were bishops and for those who were not, with the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May blessed N. Thy Pontiff (or Confessor) and illustrious Doctor approach to intercede for us, O Lord, we beseech Thee, that these Thy Sacrifices may obtain for us salvation. Through our Lord."}]
+
+[[entries]]
+mass = "easter-sunday"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "880"
+ia_leaf = 913
+ia_leaf_range = [913, 913]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-easter-sunday-postcommunion-source"
+collated = "Easter Sunday. Postcommunion. English and facing Latin, printed p. 880, physical PDF p. 914."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-easter-sunday-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Pour forth upon us, O Lord, the spirit of Thy love, that, by Thy lovingkindness, Thou mayest make to be of one mind those whom Thou hast fed with the Paschal sacraments. Through our Lord... in the unity of the same."}]
+
+[[entries]]
+mass = "s-hilarii-episcopi-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "263-264"
+ia_leaf = 296
+ia_leaf_range = [296, 297]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-hilarii-episcopi-confessoris-ecclesiae-doctoris-collect-source"
+collated = "S. Hilarii Episcopi, Confessoris et Ecclesiae Doctoris. Collect. English and facing Latin, printed pp. 263-264, physical PDF pp. 297-298."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-hilarii-episcopi-confessoris-ecclesiae-doctoris-collect-english"
+witness_note = "The entry for St Hilary (printed p. 1210, PDF p. 1246) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who didst give unto Thy people blessed N. to be a minister of eternal salvation: grant, we beseech Thee, that he whom we have had as a teacher of life on earth, we may be worthy to have as an intercessor in heaven. Through our Lord."}]
+
+[[entries]]
+mass = "s-hilarii-episcopi-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266"
+ia_leaf = 299
+ia_leaf_range = [299, 299]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-hilarii-episcopi-confessoris-ecclesiae-doctoris-secret-source"
+collated = "S. Hilarii Episcopi, Confessoris et Ecclesiae Doctoris. Secret. English and facing Latin, printed p. 266, physical PDF p. 300."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-hilarii-episcopi-confessoris-ecclesiae-doctoris-secret-english"
+witness_note = "The entry for St Hilary (printed p. 1210, PDF p. 1246) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the pious prayer of blessed N. Thy Pontiff (or Confessor) and Doctor not be wanting to us, O Lord; may it both render our offerings acceptable, and ever obtain for us Thy pardon. Through our Lord."}]
+
+[[entries]]
+mass = "passion-thursday"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "696"
+ia_leaf = 729
+ia_leaf_range = [729, 729]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-passion-thursday-collect-source"
+collated = "Thursday of Passion Week. Collect. English and facing Latin, printed p. 696, physical PDF p. 730."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-passion-thursday-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, Almighty God: that the dignity of human nature wounded by excess, may be reformed by attention to medicinal temperance. Through our Lord."}]
+
+[[entries]]
+mass = "comm-s-alexii-confessoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "270"
+ia_leaf = 303
+ia_leaf_range = [303, 303]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-alexii-confessoris-collect-source"
+collated = "S. Alexii Confessoris. Collect. English and facing Latin, printed p. 270, physical PDF p. 304."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-alexii-confessoris-collect-english"
+witness_note = "The entry for St Alexius (printed p. 1502, PDF p. 1538) sends the reader to this Common. The Common prints N. for the name. That page prints “p. 370” by mistake for p. 270."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who dost gladden us by the yearly solemnity of blessed N. Thy Confessor, mercifully grant that we who celebrate his birthday, may also imitate his actions. Through our Lord."}]
+
+[[entries]]
+mass = "friday-after-ash-wednesday"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "529"
+ia_leaf = 562
+ia_leaf_range = [562, 562]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-friday-after-ash-wednesday-postcommunion-source"
+collated = "Friday after Ash Wednesday. Postcommunion. English and facing Latin, printed p. 529, physical PDF p. 563."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-friday-after-ash-wednesday-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Pour forth upon us, O Lord, the spirit of Thy love: that, by Thy mercy, Thou mayest make us of one mind, whom Thou hast fed with the one bread from heaven. Through our Lord."}]
+
+[[entries]]
+mass = "s-teresiae-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1703"
+ia_leaf = 1738
+ia_leaf_range = [1738, 1738]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-teresiae-virginis-collect-source"
+collated = "S. Teresiae Virginis. Collect. English and facing Latin, printed p. 1703, physical PDF p. 1739."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-teresiae-virginis-collect-english"
+witness_note = "The facing Latin leaves out «tuæ» after «Virginis»; the English “Thy blessed virgin” has it."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously hear us, O God our Saviour; that as we rejoice in the festival of Thy blessed virgin Teresa, so we may be fed with the food of her heavenly teaching and grow in loving devotion towards Thee. Through our Lord."}]
+
+[[entries]]
+mass = "s-antonii-abbatis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "276"
+ia_leaf = 309
+ia_leaf_range = [309, 309]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-collect-source"
+collated = "S. Antonii Abbatis. Collect. English and facing Latin, printed p. 276, physical PDF p. 310."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-collect-english"
+witness_note = "The entry for St Anthony (printed p. 1217, PDF p. 1253) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the intercession of the blessed Abbot N., we beseech Thee, O Lord, commend us unto Thee, that what we may not have through our own merits, we may gain through his patronage. Through our Lord."}]
+
+[[entries]]
+mass = "s-antonii-abbatis"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "278"
+ia_leaf = 311
+ia_leaf_range = [311, 311]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-secret-source"
+collated = "S. Antonii Abbatis. Secret. English and facing Latin, printed p. 278, physical PDF p. 312."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-secret-english"
+witness_note = "The entry for St Anthony (printed p. 1217, PDF p. 1253) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May Thy holy Abbot N., we beseech Thee, O Lord, obtain that the victims placed upon Thy holy altar may profit us unto salvation. Through our Lord."}]
+
+[[entries]]
+mass = "s-antonii-abbatis"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "279"
+ia_leaf = 312
+ia_leaf_range = [312, 312]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-postcommunion-source"
+collated = "S. Antonii Abbatis. Postcommunion. English and facing Latin, printed p. 279, physical PDF p. 313."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-abbatis-postcommunion-english"
+witness_note = "The entry for St Anthony (printed p. 1217, PDF p. 1253) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the blessed Abbot N. by his intercession, and the reception of Thy Sacrament, protect us, O Lord; that we may put into practice the virtues of his life, and experience the help of his intercession. Through our Lord."}]
+
+[[entries]]
+mass = "s-iosephi-calasanctii-confessoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1611"
+ia_leaf = 1646
+ia_leaf_range = [1646, 1646]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iosephi-calasanctii-confessoris-collect-source"
+collated = "S. Iosephi Calasanctii Confessoris. Collect. English and facing Latin, printed p. 1611, physical PDF p. 1647."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iosephi-calasanctii-confessoris-collect-english"
+witness_note = "The facing Latin has «provenire» where the missal has «providere»; the English “to provide” gives the word of the missal."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who by means of Saint Joseph, Thy confessor, hast vouchsafed to provide Thy Church with fresh help towards imbuing the minds of the young with the spirit of understanding and of piety: grant, we beseech Thee, that, having him for advocate and for pattern, we may in such wise work and in such wise teach, as to deserve from Thee an everlasting reward. Through our Lord."}]
+
+[[entries]]
+mass = "s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "266-267"
+ia_leaf = 299
+ia_leaf_range = [299, 300]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae-postcommunion-source"
+collated = "S. Gregorii Nazianzeni Episcopi, Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed pp. 266-267, physical PDF pp. 300-301."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae-postcommunion-english"
+witness_note = "The entry for St Gregory Nazianzen (printed p. 1374, PDF p. 1410) sends the reader to this Common. The Common prints N. for the name. It is one Common for Doctors who were bishops and for those who were not, and gives the second reading in brackets."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May blessed N. Thy Pontiff (or Confessor) and illustrious Doctor approach to intercede for us, O Lord, we beseech Thee, that these Thy Sacrifices may obtain for us salvation. Through our Lord."}]
+
+[[entries]]
+mass = "s-gregorii-thaumaturgi-episcopi-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "258"
+ia_leaf = 291
+ia_leaf_range = [291, 291]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gregorii-thaumaturgi-episcopi-confessoris-postcommunion-source"
+collated = "S. Gregorii Thaumaturgi Episcopi et Confessoris. Postcommunion. English and facing Latin, printed p. 258, physical PDF p. 292."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gregorii-thaumaturgi-episcopi-confessoris-postcommunion-english"
+witness_note = "The entry for St Gregory Thaumaturgus (printed p. 1758, PDF p. 1798) sends the reader to this Common. The Common prints N. for the name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, Almighty God: that by showing gratitude for the gifts which we have received, by the intercession of blessed N. Thy Confessor and Bishop, we may obtain yet greater benefits. Through our Lord."}]
+
+[[entries]]
+mass = "s-ignatii-episcopi-martyris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1246"
+ia_leaf = 1281
+ia_leaf_range = [1281, 1281]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ignatii-episcopi-martyris-postcommunion-source"
+collated = "S. Ignatii Episcopi et Martyris. Postcommunion. English and facing Latin, printed p. 1246, physical PDF p. 1282."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ignatii-episcopi-martyris-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being refreshed with the participation of the holy gift, we beseech Thee, O Lord our God, that by the intercession of blessed Ignatius, Thy martyr and bishop, we may experience the effect of what we celebrate. Through our Lord."}]
+
+[[entries]]
+mass = "s-gabrielis-archangeli"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1304"
+ia_leaf = 1339
+ia_leaf_range = [1339, 1339]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gabrielis-archangeli-collect-source"
+collated = "S. Gabrielis Archangeli. Collect. English and facing Latin, printed p. 1304, physical PDF p. 1340."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-gabrielis-archangeli-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who didst choose from among all the other Angels the Archangel Gabriel to announce the mystery of Thy incarnation, grant in Thy mercy that after celebrating his feast on earth we may reap in heaven the effect of his protection. Who livest."}]
+
+[[entries]]
+mass = "s-antonii-padua-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1415"
+ia_leaf = 1450
+ia_leaf_range = [1450, 1450]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-source"
+collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Collect. English and facing Latin, printed p. 1415, physical PDF p. 1451."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the votive solemnity of blessed Antony, Thy confessor, give joy to Thy Church, O God; that it may be ever defended by spiritual assistance, and deserve to possess eternal joys. Through our Lord."}]
+
+[[entries]]
+mass = "s-antonii-padua-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1416"
+ia_leaf = 1451
+ia_leaf_range = [1451, 1451]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-source"
+collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed p. 1416, physical PDF p. 1452."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being filled with divine gifts, we beseech Thee, O Lord, that by the merits and intercession of blessed Antony, Thy confessor, we may experience the effect of the salutary sacrifice. Through our Lord."}]
+
+[[entries]]
+mass = "s-iacobi-apostoli"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1526"
+ia_leaf = 1561
+ia_leaf_range = [1561, 1561]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iacobi-apostoli-postcommunion-source"
+collated = "S. Iacobi Apostoli. Postcommunion. English and facing Latin, printed p. 1526, physical PDF p. 1562."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-iacobi-apostoli-postcommunion-english"
+witness_note = "The page prints no English for the ending «Per Dominum»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Come to our help, we beseech Thee, O Lord: and listen to the pleading, in our behalf, of Thy blessed apostle James, on the joyful return of whose festival-day we have received Thy holy sacraments."}]
+
+[[entries]]
+mass = "s-ioachim-patris-beatae-mariae-virginis"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1593"
+ia_leaf = 1628
+ia_leaf_range = [1628, 1628]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioachim-patris-beatae-mariae-virginis-collect-source"
+collated = "S. Ioachim, Patris Beatae Mariae Virginis, Confessoris. Collect. English and facing Latin, printed p. 1593, physical PDF p. 1629."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-ioachim-patris-beatae-mariae-virginis-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God Who, in preference to any other of Thy saints, wast pleased to choose blessed Joachim to be the father of the mother of Thy Son: grant that we who keep his feast-day, may at all times feel him to be our heavenly patron. Through the same Lord."}]
+
+[[entries]]
+mass = "s-bartholomaei-apostoli"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1605"
+ia_leaf = 1640
+ia_leaf_range = [1640, 1640]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bartholomaei-apostoli-collect-source"
+collated = "S. Bartholomaei Apostoli. Collect. English and facing Latin, printed p. 1605, physical PDF p. 1641."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bartholomaei-apostoli-collect-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Almighty and everlasting God, Who, because hallowed by its being the festival of Thy blessed Apostle, Bartholomew, hast made this to be for us a day of pleasantness and of spiritual joy; teach Thy Church, we beseech Thee, ever to love what he loved, and ever to set forth what he taught. Through our Lord."}]
+
+[[entries]]
+mass = "s-bartholomaei-apostoli"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1607"
+ia_leaf = 1642
+ia_leaf_range = [1642, 1642]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bartholomaei-apostoli-secret-source"
+collated = "S. Bartholomaei Apostoli. Secret. English and facing Latin, printed p. 1607, physical PDF p. 1643."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
+publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-bartholomaei-apostoli-secret-english"
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Celebrating the festival-day of blessed Bartholomew, Thine apostle, we beg of Thee, O Lord, that we who offer up this sacrifice in his honour, may by his help, share in the good gifts Thou bestowest. Through our Lord."}]
 
 [[untranslated]]
 mass = "vigil-saint-matthew"

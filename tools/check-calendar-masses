@@ -4015,11 +4015,31 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
         except (OSError, yaml.YAMLError) as error:
             problems.append(f"{path}: cannot validate untranslated targets: {error}")
             calendar_document = {}
+        # A recension may hold English for a prayer it inherits, because its own
+        # book prints other words or another ending there. That prayer stands in
+        # the resolved calendar, not in the recension's file.
+        stated = {(mass.get("key"), proper.get("name"))
+                  for _, mass in iter_masses(calendar_document)
+                  for group in (mass, *(mass.get("forms") or []))
+                  if isinstance(group, dict)
+                  for proper in group.get("propers") or []
+                  if isinstance(proper, dict)} if isinstance(calendar_document, dict) else set()
+        named_masses = {entry["mass"] for _, entry in active_entries
+                        if isinstance(entry.get("mass"), str)
+                        and (entry["mass"], entry.get("proper")) not in stated}
+        inherited_masses: list[tuple[str, dict]] = []
+        if named_masses and isinstance(calendar_document, dict) and calendar_document.get("text_from"):
+            try:
+                resolved = study_tool.load_calendar(path.parent.parent, path.parent.name)
+                inherited_masses = [(kind, mass) for kind, mass in iter_masses(resolved)
+                                    if mass.get("key") in named_masses]
+            except (ValueError, KeyError, TypeError, OSError) as error:
+                problems.append(f"{path}: cannot resolve inherited translation targets: {error}")
         exact_targets: dict[tuple[str, str, str, str, int], dict[str, object]] = {}
         target_counts: dict[tuple[str, str, str, str], int] = {}
         legacy_form_ids: dict[tuple[str, str], str] = {}
         if isinstance(calendar_document, dict):
-            for _, mass in iter_masses(calendar_document):
+            for _, mass in [*iter_masses(calendar_document), *inherited_masses]:
                 mass_key = str(mass.get("key") or "")
                 legacy_form_ids[(mass_key, "")] = TRANSLATION_MAIN_FORM_ID
                 groups: list[tuple[str, object]] = [

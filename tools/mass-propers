@@ -1974,12 +1974,11 @@ def study_translation_source_context(calendar: str, root: Path, *,
     return document, records, sources
 
 
-def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -> dict:
-    """Match an exact form, occurrence and cycle against publishable Latin."""
-    expected_sha = entry["source_latin_sha256"]
-    owner_masses = _calendars.mass_index(document)
-    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
-    mass_key, form_id, name, cycle, occurrence = identity
+def latin_owner_at(
+    identity: tuple[str, str, str, str, int], owner_masses: dict, path: Path
+) -> tuple[str, str, dict]:
+    """The Mass, form label and Proper that own the Latin at one exact place."""
+    mass_key, form_id, name, _, occurrence = identity
     mass = owner_masses.get(mass_key)
     if mass is None:
         raise ValueError(f"{path}: study translation names no Latin source mass {mass_key!r}")
@@ -1996,6 +1995,35 @@ def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -
     if not 1 <= occurrence <= len(owners):
         raise ValueError(f"{path}: study translation has no exact Latin source occurrence {identity!r}")
     proper = owners[occurrence - 1]
+    return mass_key, form, proper
+
+
+def inherited_study_is_for_other_latin(
+    entry: dict, identity: tuple[str, str, str, str, int], document: dict, path: Path
+) -> bool:
+    """Whether an ancestor's bound study English never reached this calendar.
+
+    It is bound to the ancestor's Latin. Where this calendar's own book prints
+    other words or another ending there, `study_translation_matches_body`
+    already withholds it, so an entry of this calendar's own is no duplicate.
+    """
+    if not STUDY_TRANSLATION_SOURCE_FIELDS & set(entry):
+        return False
+    _, _, proper = latin_owner_at(identity, _calendars.mass_index(document), path)
+    cycle = identity[3]
+    bodies = ([proper] if cycle == CYCLE_ALL else
+              [one for _, key, one in cycle_owners(proper) if key == cycle])
+    return (len(bodies) == 1 and isinstance(bodies[0].get("text"), str)
+            and not study_translation_matches_body(entry, bodies[0]))
+
+
+def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -> dict:
+    """Match an exact form, occurrence and cycle against publishable Latin."""
+    expected_sha = entry["source_latin_sha256"]
+    owner_masses = _calendars.mass_index(document)
+    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
+    mass_key, form, proper = latin_owner_at(identity, owner_masses, path)
+    _, form_id, name, cycle, occurrence = identity
     carried = sanitize_source_proper(
         document, (mass_key, form, name), (*identity[:3], occurrence),
         proper, records, SURFACES, owner_masses=owner_masses,
@@ -3192,7 +3220,7 @@ def translation_overlay(
         path = inventory_root(root) / f"{owner}-proper-translations-v1.toml"
         document = _calendars.read_toml(path)
         owner_document = _calendars.load_document(root, owner, effective=False)
-        study_context = None
+        study_context = owner_latin = None
         if owner not in owner_scripture_targets:
             owner_scripture_targets[owner] = calendar_scripture_targets(root, owner)
 
@@ -3347,7 +3375,11 @@ def translation_overlay(
                 if problems:
                     raise ValueError(f"{path}: " + "; ".join(problems))
             if identity in entry_owners:
-                raise ValueError(f"{path}: duplicate translation entry target {identity!r}")
+                if owner_latin is None and entry_owners[identity] != owner:
+                    owner_latin = load_calendar(root, owner)
+                if entry_owners[identity] == owner or not inherited_study_is_for_other_latin(
+                        overlay[identity], identity, owner_latin, path):
+                    raise ValueError(f"{path}: duplicate translation entry target {identity!r}")
             languages = {
                 str(row.get("lang") or "")
                 for row in entry.get("translations") or []
