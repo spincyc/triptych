@@ -29,6 +29,7 @@ from _calendars import (
     COMMON_SETS,
     DEPARTURE_OVERLAYS,
     OVERLAY_FIELDS,
+    PART_TITLES,
     RECENSION,
     ORDINARY_DISPOSITION,
     REFERENCE_EXCLUDES,
@@ -45,6 +46,7 @@ from _calendars import (
     load_document,
     mass_index,
     preceding_services,
+    part_titles,
     partition,
     proper_family,
     read_yaml,
@@ -332,6 +334,7 @@ MASS_FIELDS = frozenset(
         "notes",
         "ordinary_frame",
         "ordinary_appointments",
+        PART_TITLES,
         "precedes",
         "preceding_service",
         "propers",
@@ -2131,6 +2134,10 @@ def check_entry(
     if not isinstance(entry, dict):
         problems.append(f"{where}: entry is not a mapping")
         return None
+    try:
+        part_titles(entry)
+    except ValueError as error:
+        problems.append(f"{where}: {error}")
     unknown = field_names(set(entry) - MASS_FIELDS)
     if unknown:
         problems.append(

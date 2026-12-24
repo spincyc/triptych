@@ -22,6 +22,9 @@ class BrowserCoreDataTests(unittest.TestCase):
     def test_gzip_packs(self) -> None:
         self.run_suite("browser_core_gzip_packs.mjs")
 
+    def test_part_titles(self) -> None:
+        self.run_suite("browser_core_part_titles.mjs")
+
 
 if __name__ == "__main__":
     unittest.main()

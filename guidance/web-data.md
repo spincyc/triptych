@@ -593,6 +593,10 @@ sets each stanza as its own paragraph inside one `.composed` group and each
 `rubric` as a rubric span, never as principal text; it applies a structure
 whole or not at all.
 
+The first Proper of a part of a long rite may carry
+`"part_title": {"la": "…", "en": "…"}`. The reader sets it as a heading above
+that Proper. `src/sources/calendars/README.md` owns the source rows.
+
 A source-side translation-absence audit is richer than its public projection.
 Generated Proper absence rows expose exactly `{target, lang, state}`. `target`
 contains only `{mass, form_id, proper, cycle, occurrence, extent}`; `state` is

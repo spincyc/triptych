@@ -496,6 +496,21 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   border-left: 2px solid var(--section-pale);
 }
 
+/* The heading of a part of a long rite: the Prophecies, the blessing of the font. */
+.rite-part {
+  margin: 0 0 1.25rem;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  line-height: 1.3;
+  color: var(--section-ink);
+  break-after: avoid;
+}
+.rite-part-second {
+  display: block;
+  font-size: 0.75em;
+  font-style: italic;
+}
+
 /* Section text is set in --section-ink rather than --section-accent. The
    accent is a rule-and-marker colour: at 0.8rem the gold of the scripture
    section does not carry enough contrast on white to be read as text, and the

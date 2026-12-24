@@ -4491,6 +4491,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             else ""
         )
         latin_inherited = bool(text_from) and text_from != calendar
+        part_titles = _calendars.part_titles(mass)
         for proper_index, (form, proper, taken_from) in enumerate(
             appointed_propers(document, mass, owner_masses=owner_masses), 1
         ):
@@ -4723,6 +4724,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 )
                 if projected:
                     built_proper[TEXT_STRUCTURE] = projected
+            if not form and proper["name"] in part_titles:
+                built_proper["part_title"] = part_titles[proper["name"]]
             if _calendars.ORDINARY_DISPOSITION in carried:
                 built_proper[_calendars.ORDINARY_DISPOSITION] = (
                     public_ordinary_disposition(

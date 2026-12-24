@@ -1898,6 +1898,21 @@ window.Triptych = (function () {
       incipit: titles.incipit || null, second: second ? { text: second, lang: other[lang] } : null };
   }
 
+  /** The heading of a part of a long rite, above the first Proper of that part. */
+  function partTitle(titles, level) {
+    const title = titleOf({ name: titles.en, titles: titles });
+    const node = el('p', 'rite-part');
+    node.setAttribute('role', 'heading');
+    node.setAttribute('aria-level', String(level).slice(1));
+    [title, title.second].filter(Boolean).forEach(function (part, index) {
+      if (index) node.append(' ');
+      const span = el('span', index ? 'rite-part-second' : null, part.text);
+      span.lang = part.lang;
+      node.append(span);
+    });
+    return node;
+  }
+
   /** One line for lists, links and tabs. */
   function titleText(row) {
     const title = titleOf(row);
@@ -4374,6 +4389,7 @@ window.Triptych = (function () {
       if (written) reference.appendChild(el('span', 'citation-numbering', written));
       heading.appendChild(reference);
     }
+    if (proper.part_title) section.appendChild(partTitle(proper.part_title, level));
     section.appendChild(heading);
     const consultation = proper.source_consultation;
     const frameNote = consultation ? {text: consultation.note, url: consultation.url} : held.frameNote;

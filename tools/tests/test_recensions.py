@@ -925,6 +925,32 @@ class TrackedRecensionTest(unittest.TestCase):
             with self.subTest(name), self.assertRaisesRegex(ValueError, "precedes"):
                 _calendars.preceding_services({"candles": first, "candlemas": second}, edition)
 
+    def test_the_parts_of_a_long_rite_have_headings(self):
+        headed = {
+            "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
+                               "vigil-of-pentecost-rites": 3, "blessing-of-candles": 2, "blessing-of-ashes": 1},
+            "roman-1962": {"good-friday": 4, "easter-vigil": 8},
+        }
+        for calendar, expected in headed.items():
+            masses = _calendars.mass_index(_calendars.load_document(self.root, calendar))
+            found = {key: _calendars.part_titles(mass) for key, mass in masses.items()}
+            self.assertEqual({key: len(rows) for key, rows in found.items() if rows}, expected)
+        self.assertEqual(found["easter-vigil"]["First Prophecy"], {"la": "De lectionibus", "en": "The Lessons"})
+
+        row = {"before": "B", "la": "x", "en": "x", "from": "heading", "at": "x"}
+        mass = {"propers": [{"name": "A"}, {"name": "B"}, {"name": "C"}, {"name": "C"}]}
+        self.assertEqual(_calendars.part_titles({**mass, "part_titles": [row]}), {"B": {"la": "x", "en": "x"}})
+        for name, rows in (
+            ("no rows", []),
+            ("an unknown Proper", [{**row, "before": "D"}]),
+            ("a name that occurs twice", [{**row, "before": "C"}]),
+            ("another order", [row, {**row, "before": "A"}]),
+            ("no page", [{**row, "at": " "}]),
+            ("an unknown origin", [{**row, "from": "editor"}]),
+        ):
+            with self.subTest(name), self.assertRaisesRegex(ValueError, "part_titles"):
+                _calendars.part_titles({**mass, "part_titles": rows})
+
     def test_a_rite_takes_its_chants_out_of_the_inherited_mass(self):
         """The 1962 calendar holds the ash chants in the Mass; the older book states them in the rite."""
         taken = [

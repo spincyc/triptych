@@ -267,6 +267,30 @@ publishes only offsets, as `guidance/web-data.md` describes; the witness, its
 lines, the page record and `opens` stay on the source side. The 1962 Pentecost
 Sequence and Alleluia, their Lasance and Caswall English, are the first users.
 
+## A long rite may name its parts
+
+A Mass or service of many Propers may carry `part_titles`, one row for each
+part, in the order of its Propers:
+
+```yaml
+part_titles:
+- {before: First Prophecy, la: 'De lectionibus', en: 'The Lessons', from: heading, at: '1962 typical edition, printed p. 194, PDF 275'}
+```
+
+- `before` is the first Proper of the part. Its name must occur once in the Mass.
+- `la` is what the page calls the part and `en` a plain English form of it.
+- `from` says where the page has the words: `heading`, `running-head` or
+  `rubric`. Words from a rubric may stand in another case here, because the
+  rubric uses them inside a sentence. `at` is the page.
+
+The rows belong to the Mass and not to the Proper, so a text borrowed through
+`takes_from` does not bring the heading of its own rite with it. Only `la` and
+`en` are published, as `part_title` on the Proper.
+
+A service that names the inherited Mass it `precedes` may also carry
+`precedes.takes`, a list of Propers which the base calendar holds inside that
+Mass and this book prints in the service. They then stand only in the service.
+
 ## Latin provenance and publication
 
 The Latin `text` in this index is a transcription lead. Its presence does not
