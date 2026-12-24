@@ -47562,44 +47562,21 @@ sections:
       date: 05-10
       rank: III
       kind: sanctoral
-      notes: 'The scripture-bearing propers are recorded by their printed citations, and the orations the Missal
-        prints for this day, the Collect, the Secret and the Postcommunion, carry published Latin
-        bodies collated to the controlling 1962 edition, each on the public-domain witness its row in
-        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml names. Identity, rank and
-        the printed citations were read on 2026-08-01 from the embedded text layer of
-        the CMAA facsimile of the controlling edition at printed p. 522 (digital p.
-        603), not from the facsimile images, and that reading was not visually
-        collated.'
+      notes: >-
+        The Missal gives this day the Mass of the Common named below, except for its Collect,
+        no. 2534, marked P. It also prints the Secret and the Postcommunion in full, nos. 2536 and
+        2538, both marked C; they are the Common's own words with the saint's name filled in, and
+        they stay here as the day prints them. Everything else comes from the Common. Read on
+        2026-12-23 on the page image of the CMAA facsimile of the controlling edition, printed
+        pp. 522-523 (PDF pp. 603-604). Until that date this entry held the Introit, Lesson, Gospel,
+        Offertory and Communion of Saints Gordian and Epimachus, whose Mass follows on printed
+        p. 523; they are withdrawn. Each prayer's public-domain witness is in its row of
+        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml.
+      takes_from:
+        mass: commune-confessoris-pontificis-1
+        citation: Missa Statuit, de Communi Confessoris Pontificis I loco [19], praeter orationem
+          sequentem
       propers:
-      - name: Introit
-        source: mixed
-        verses:
-        - book: Psalms
-          ranges:
-          - begin:
-              chapter: 144
-              verse: 10
-            end:
-              chapter: 144
-              verse: 11
-          ref: Psalms 144:10-11
-        - book: Psalms
-          ranges:
-          - begin:
-              chapter: 144
-              verse: 1
-            end:
-              chapter: 144
-              verse: 1
-          ref: Psalms 144:1
-        notes: >-
-          Printed p. 523; artifact PDF p. 604. Preexisting material under 17 U.S.C.
-          103(b), corroborated in the public-domain Desclee Tournai 1889, text-layer
-          line 58240.
-        text: |
-          Sancti tui, Domine, benedicent te: gloriam regni tui dicent, alleluia,
-          alleluia. Exaltabo te, Deus meus Rex: et benedicam nomini tuo in saeculum,
-          et in saeculum saeculi. ℣. Gloria Patri.
       - name: Collect
         source: composed
         notes: >-
@@ -47612,50 +47589,6 @@ sections:
           Sancti Antonini, Domine, Confessoris tui atque Pontificis meritis adjuvemur:
           ut, sicut te in illo mirabilem praedicamus, ita in nos misericordem fuisse
           gloriemur. Per Dominum.
-      - name: Lesson
-        source: scripture
-        verses:
-        - book: Revelation
-          ranges:
-          - begin:
-              chapter: 19
-              verse: 1
-            end:
-              chapter: 19
-              verse: 9
-          ref: Revelation 19:1-9
-      - name: Gospel
-        source: scripture
-        verses:
-        - book: John
-          ranges:
-          - begin:
-              chapter: 15
-              verse: 5
-            end:
-              chapter: 15
-              verse: 11
-          ref: John 15:5-11
-      - name: Offertory
-        source: mixed
-        verses:
-        - book: Psalms
-          ranges:
-          - begin:
-              chapter: 31
-              verse: 11
-            end:
-              chapter: 31
-              verse: 11
-          ref: Psalms 31:11
-        notes: >-
-          Printed p. 524; artifact PDF p. 605. Preexisting material under 17 U.S.C.
-          103(b), corroborated in the public-domain Pustet Ratisbon 1862, text-layer
-          line 60852; Mame Tours 1922, artifact PDF p. 897; Desclee Tournai 1889,
-          text-layer line 58347; Lasance/Walsh, revised 1945, text-layer line 144957.
-        text: |
-          Laetamini in Domino et exsultate, justi: et gloriamini, omnes recti corde,
-          alleluia, alleluia.
       - name: Secret
         source: composed
         notes: >-
@@ -47666,25 +47599,6 @@ sections:
         text: |
           Sancti tui, quaesumus, Domine, nos ubique laetificent: ut, dum eorum merita
           recolimus, patrocinia sentiamus. Per Dominum.
-      - name: Communion
-        source: mixed
-        verses:
-        - book: Psalms
-          ranges:
-          - begin:
-              chapter: 32
-              verse: 1
-            end:
-              chapter: 32
-              verse: 1
-          ref: Psalms 32:1
-        notes: >-
-          Printed p. 524; artifact PDF p. 605. Preexisting material under 17 U.S.C.
-          103(b), corroborated in the public-domain Pustet Ratisbon 1862, text-layer
-          line 62918; Mame Tours 1922, artifact PDF p. 709; Desclee Tournai 1889,
-          text-layer line 58363; Lasance/Walsh, revised 1945, text-layer line 108359.
-        text: |
-          Gaudete, justi, in Domino, alleluia: rectos decet collaudatio, alleluia.
       - name: Postcommunion
         source: composed
         notes: >-
