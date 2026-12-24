@@ -857,18 +857,39 @@
       frame.form_id === context.formId) || null;
   }
 
-  /** An element, or a proper with a text of its own, without the words a rubric
-   *  leaves out on this date. `close` is the stop the remaining words then need. */
+  /** An element, or a proper with a text of its own, as it is said on this day,
+   *  or as far as its Mass alone decides without one. `scripts/_said_words.py`
+   *  states what each span means; `without_unsaid_words` is the Python twin. */
   function withoutUnsaidWords(element, day) {
     const cut = (side) => {
-      const span = (side.conditional_spans || []).find((one) =>
-        one.unsaid && day && spanCovers(one.unsaid, day) === true);
-      return span ? {...side, text: side.text.slice(0, -span.text.length).trimEnd() + (span.close || '')} : side;
+      let text = side.text;
+      (side.conditional_spans || []).forEach((span) => {
+        // The Order of Mass marks words it keeps in place; day.js shows those.
+        if (span.said && span.as === undefined) return;
+        const days = span.said || span.unsaid;
+        const covers = days && day ? spanCovers(days, day) : null;
+        if (days && covers === null) return;
+        const spoken = !days || covers === Boolean(span.said);
+        const put = spoken ? (span.as === undefined ? span.text : span.as) : span.close || '';
+        const at = put === span.text ? -1 : text.lastIndexOf(span.text);
+        if (at >= 0) text = text.slice(0, at) + put + text.slice(at + span.text.length);
+      });
+      // On its own day a feast is said, not commemorated.
+      const settled = day && (side.said_words || []).some((row) => row.commemorated !== undefined);
+      return text === side.text && !settled ? side : {...side, text: text === side.text ? text : text.trimEnd(),
+        ...(settled ? {said_words: side.said_words.map(({start, end, said}) => ({start, end, said}))} : {})};
     };
     const held = cut(element);
     const sides = element.translations || [];
     const translations = sides.map(cut);
     return translations.every((side, index) => side === sides[index]) ? held : {...held, translations};
+  }
+
+  /** Whether a prayer still has an N. where its Mass gives no name to say. */
+  function leavesName(side) {
+    const named = side.said_words || [];
+    return Array.from((side.text || '').matchAll(/\bN\./g)).some((mark) =>
+      !named.some((row) => row.start <= mark.index && mark.index < row.end));
   }
 
   /** One element as this Mass has it on this day; `day` holds the date and the year's anchors. */
@@ -1208,8 +1229,11 @@
     'Prayer after Communion': 'prayer-after-communion'
   });
 
+  /** `scripts/_said_words.py` gives a qualified part its plain name where its
+   *  Mass has no other of that kind. */
   function semanticProperId(proper, qualified) {
-    const name = proper && proper.name || '';
+    const plain = proper && proper.heading && !proper.heading.said && proper.heading.text;
+    const name = plain || proper && proper.name || '';
     if (SEMANTIC_SLOTS[name]) return SEMANTIC_SLOTS[name];
     if (!qualified) return null;
     const family = /^(.+?) \(.+\)$/.exec(name);
@@ -2438,7 +2462,7 @@
           slot: slot, conclusion_group: 2, conclusion_final: last, ending: last ? 'said' : 'not-said',
           of_name: unit.of_name, private_only: unit.private_only || null, absent: absent,
           members: absent ? [] : [{key: own ? context.mainKey : unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper,
-            of_name: unit.of_name, ...(own ? {saint: unit.source_key} : {})}],
+            of_name: unit.of_name}],
           execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
       }
       return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups, ...(moved.length ? {moved: moved} : {})};
@@ -2677,9 +2701,9 @@
         // synthesized execution text or silently suppress a received ending.
         const unresolved = [];
         if (unit.position > 1 && series.length > 2) unresolved.push('intermediate-conclusion-spans-unbound');
-        if (group.members.some(function (member) {
-          return /\bN\./.test(member.proper.text || '');
-        })) unresolved.push('source-name-placeholder-unbound');
+        if (group.members.some(function (member) { return leavesName(member.proper); })) {
+          unresolved.push('source-name-placeholder-unbound');
+        }
         group.execution = {state: unresolved.length ? 'unresolved' : 'source-wording',
           unresolved: unresolved, basis: execution.locus};
         return group;
@@ -2703,6 +2727,7 @@
     resolveElements: resolveElements,
     appointedFormularyElement: appointedFormularyElement,
     withoutUnsaidWords: withoutUnsaidWords,
+    spanCovers: spanCovers,
     occasionGroups: occasionGroups,
     nestGroups: nestGroups,
     elementShows: elementShows,

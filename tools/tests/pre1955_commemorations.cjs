@@ -62,8 +62,7 @@ const octave = mass('octave', {Collect: 'seven', Secret: 'eight', Postcommunion:
 {
   const vigil = mass('vigil', {Collect: 'one', 'Collect (Saint)': 'own', Secret: 'two', Postcommunion: 'three'});
   const [collect, secret] = plan(vigil, [saint, octave], {printed: {saint: 'Saint'}});
-  assert.deepEqual(collect.groups.map(one => [one.members[0].key, one.members[0].sourceIndex, one.members[0].saint]),
-    [['vigil', 1, 'saint'], ['octave', 0, undefined]]);
+  assert.deepEqual(collect.groups.map(one => [one.members[0].key, one.members[0].sourceIndex]), [['vigil', 1], ['octave', 0]]);
   assert.deepEqual(collect.moved, [1]);
   assert.deepEqual([secret.groups[0].members[0].key, secret.moved], ['saint', undefined]);
 }
@@ -178,9 +177,9 @@ const dom = require(root + '/scripts/lectern/dom.js');
 Object.assign(globalThis, {document: dom.document, window: globalThis, location: {search: '', hash: '', pathname: '/'},
   history: {replaceState() {}, pushState() {}}, addEventListener() {}});
 vm.runInThisContext(fs.readFileSync(root + '/src/web/browser/shared/browser-core.js', 'utf8'));
-const prayer = text => ({name: 'Collect', kind: 'composed', translations: [{lang: 'en', text}]});
-const draw = (titles, text, group = {}) => {
-  const held = {key: 'owner', titles, propers: [prayer(text)]};
+const prayer = (text, said_words) => ({name: 'Collect', kind: 'composed', translations: [{lang: 'en', text, said_words}]});
+const draw = (titles, text, group = {}, said_words) => {
+  const held = {key: 'owner', titles, propers: [prayer(text, said_words)]};
   const first = {key: 'main', propers: [prayer('First prayer.')]};
   return globalThis.Triptych.renderProper(first.propers[0], {}, null, {orations: 'en',
     eventId: 'proper/' + edition + '/main/001', structure: {calendar: edition, masses: [first, held]},
@@ -191,18 +190,16 @@ const draw = (titles, text, group = {}) => {
         sourceHooks: [{kind: 'proper-structure', id: edition + '/owner/001'}],
         selected: {language: 'en', availability: 'held'}}], ...group}]});
 };
-for (const [title, text, words, left] of [
-  ['Saint Giles, Abbot', 'blessed N., pray', 'blessed Giles, pray', false],
-  ['Saint Peter of Alexandria, Bishop, Martyr', 'blessed N. Thy Martyr', 'blessed Peter Thy Martyr', false],
-  ['The Vigil of Saint Bartholomew, Apostle', 'blessed N. Thine', 'blessed Bartholomew Thine', false],
-  ['Saints Soter and Caius, Popes, Martyrs', 'blessed N. and N. (Thy', 'blessed Soter and Caius (Thy', false],
-  ['Saints Sixtus, Felicissimus, and Agapitus, Martyrs', 'holy N. and N., save', 'holy Sixtus, Felicissimus and Agapitus, save', false],
-  ['Saint Eustace and Companions, Martyrs', 'holy N. and N., save', 'holy N. and N., save', true],
-  ['Saint Urban I, Pope, Martyr', 'holy N. and N., save', 'holy N. and N., save', true]
+// `scripts/_said_words.py` marks the words; a commemoration takes its own.
+for (const [text, said_words, words, left] of [
+  ['blessed N., pray', [{start: 8, end: 10, said: 'Giles'}], 'blessed Giles, pray', false],
+  ['this feast (memory) of N.', [{start: 5, end: 19, said: 'feast', commemorated: 'memory'}, {start: 23, end: 25, said: 'Giles'}],
+    'this memory of Giles', false],
+  ['holy N. and N., save', undefined, 'holy N. and N., save', true]
 ]) {
-  const drawn = draw({en: title}, text);
-  assert(drawn.textContent.includes(words), title);
-  assert.equal(drawn.textContent.includes('In place of N. the name of the saint is said.'), left, title);
+  const drawn = draw({en: 'Saint Giles, Abbot'}, text, {}, said_words);
+  assert(drawn.textContent.includes(words), words);
+  assert.equal(drawn.textContent.includes('In place of N. the name of the saint is said.'), left, words);
 }
 assert.match(draw({en: 'Saint Giles, Abbot'}, 'x', {members: [], absent: 'not-held'}).textContent,
   /This edition does not hold this prayer yet/);

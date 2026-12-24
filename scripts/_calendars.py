@@ -103,6 +103,9 @@ TAKES_FROM = "takes_from"
 # season nor a date; unlike a Common they are complete in themselves.
 CHOSEN_KINDS = ("requiem", "votive", "occasional-prayers")
 COMMON_SETS = "common_sets"
+# In a Common set: two of its options are one prayer, printed with and without
+# the words said only in one place. Fields: src/sources/calendars/README.md.
+PLACE_WORDS = "place_words"
 REFERENCE_FIELDS = ("mass", "form", "proper", "citation", "note", "latin_ending", COMMON_SETS, "appointment_overrides")
 # A proper that takes its text from elsewhere holds no text of its own. Naming
 # the slot twice is the restatement this key exists to remove, so the incipit
@@ -1298,6 +1301,12 @@ def _with_designation(root: Path, calendar: str, document: dict) -> dict:
 UNSAID_ALLELUIAS = "unsaid_closing_alleluias"
 UNSAID_RUBRIC = "unsaid_rubric"
 _CLOSING_ALLELUIA = re.compile(r"(?is)^(?P<words>.*\w)(?P<stop>[,.])(?P<alleluia>\s+all?el[uú][ijy]a\.\s*)$")
+# "(T. P. Alleluia, alleluia.)": what an antiphon adds in Eastertide, as Latin and
+# English books bracket it.
+ALLELUIAS = r"all?el[uú][ijy]a(?:,?\s+all?el[uú][ijy]a)*"
+BRACKETED_ALLELUIA = re.compile(
+    r"(?i)(?P<stop>[^\w\s]?)(?P<gap>\s*)\((?:T\.\s*P\.|P\.\s*T\.|In Paschal time,|Easter Time:)"
+    rf"\s*(?P<words>{ALLELUIAS})\.?\)(?P<after>[.!?]?)")
 
 
 def closing_alleluia_span(text: str) -> dict:
@@ -1308,6 +1317,22 @@ def closing_alleluia_span(text: str) -> dict:
     if found["stop"] == ".":
         return {"text": found["alleluia"]}
     return {"text": found["stop"] + found["alleluia"], "close": "."}
+
+
+def bracketed_alleluia_span(found: re.Match) -> dict:
+    """One bracketed Alleluia: `as` it is sung, and the stop that `close`s the words without it."""
+    stop, words = found["stop"], " ".join(found["words"].split())
+    if stop and stop in ".!?":
+        return {"text": found.group(), "close": stop,
+                "as": stop + (found["gap"] or " ") + words[0].upper() + words[1:] + "."}
+    end = found["after"] or "."
+    keep = "" if stop in ("", ",", ";", ":") else stop
+    return {"text": found.group(), "close": keep + end, "as": f"{keep}, {words[0].lower()}{words[1:]}{end}"}
+
+
+def closing_brackets(text: str) -> re.Match | None:
+    """The bracketed Alleluia that ends a text, if one does."""
+    return next((one for one in BRACKETED_ALLELUIA.finditer(text) if not text[one.end():].strip()), None)
 
 
 def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dict]:
@@ -1351,7 +1376,11 @@ def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dic
             if token in rules or not row or TAKES_FROM in row:
                 raise ValueError(f"{field}: no single held text at {token}")
             try:
-                closing_alleluia_span(str(row.get("text") or ""))
+                # A recension's own Latin comes later, from its book. Its base may
+                # bracket what that book prints plain; `state_unsaid_alleluia` sees both.
+                stamp = masses.get(held[0], {}).get(RECENSION) or {}
+                if not (stamp.get(RECENSION_BASE) and closing_brackets(str(row.get("text") or ""))):
+                    closing_alleluia_span(str(row.get("text") or ""))
             except ValueError as error:
                 raise ValueError(f"{field}: {token}: {error}") from error
             rules[token] = {"held": held, "unsaid": dict(days), "locus": f"{locus}, PDF {place['page']}",
@@ -1383,8 +1412,10 @@ def state_unsaid_alleluia(
             return side
         if "text_structure" in side:
             raise ValueError("a text with recorded stanzas or actions cannot lose its closing Alleluia")
-        return {**side, "conditional_spans": [
-            {**closing_alleluia_span(side["text"]), "unsaid": rule["unsaid"], "locus": rule["locus"]}]}
+        # A translation may bracket the Alleluia its Latin says all year but these days.
+        found = closing_brackets(side["text"]) if side is not proper else None
+        span = bracketed_alleluia_span(found) if found else closing_alleluia_span(side["text"])
+        return {**side, "conditional_spans": [{**span, "unsaid": rule["unsaid"], "locus": rule["locus"]}]}
 
     result = {**marked(proper), UNSAID_RUBRIC: rule["rubric"]}
     if proper.get("translations"):
@@ -1409,22 +1440,37 @@ def gregorian_easter(year: int) -> calendar_date:
     return calendar_date(year, month, day)
 
 
-def without_unsaid_words(proper: dict, date: str) -> dict:
-    """The proper as said on `date`; `withoutUnsaidWords` in ordinary-seating.js is its twin."""
-    if UNSAID_RUBRIC not in proper:
-        return proper
-    said_on = calendar_date.fromisoformat(date)
-    offset = (said_on - gregorian_easter(said_on.year)).days
+def without_unsaid_words(proper: dict, date: str | None) -> dict:
+    """The proper as said on `date`, or as far as its Mass alone decides where no date is known.
+
+    `scripts/_said_words.py` states what each span means, and
+    `withoutUnsaidWords` in ordinary-seating.js is the twin of this function.
+    """
+    offset = None
+    if date:
+        said_on = calendar_date.fromisoformat(date)
+        offset = (said_on - gregorian_easter(said_on.year)).days
 
     def said(side: dict) -> dict:
+        text = side.get("text")
         for span in side.get("conditional_spans") or []:
-            if "unsaid" in span and span["unsaid"]["from"] <= offset <= span["unsaid"]["to"]:
-                return {**side, "text": side["text"].removesuffix(span["text"]).rstrip() + span.get("close", "")}
-        return side
+            days = span.get("said") or span.get("unsaid")
+            if days and offset is None:
+                continue
+            spoken = not days or (days["from"] <= offset <= days["to"]) == ("said" in span)
+            put = span.get("as", span["text"]) if spoken else span.get("close", "")
+            if put != span["text"]:
+                at = text.rindex(span["text"])
+                text = text[:at] + put + text[at + len(span["text"]):]
+        return side if text == side.get("text") else {**side, "text": text.rstrip()}
 
-    result = said(proper)
-    if proper.get("translations"):
-        result = {**result, "translations": [said(one) for one in proper["translations"]]}
+    result, sides = said(proper), proper.get("translations") or []
+    told = [said(one) for one in sides]
+    if any(new is not old for new, old in zip(told, sides)):
+        result = {**result, "translations": told}
+    days = (proper.get("heading") or {}).get("said")
+    if days and offset is not None and days["from"] <= offset <= days["to"]:
+        result = {**result, "heading": {"text": proper["heading"]["text"]}}
     if result.get("text") != proper.get("text") and (proper.get("latin") or {}).get("text_sha256"):
         latin = proper["latin"]
         result["latin"] = {**latin, "source_text_sha256": latin["text_sha256"],
@@ -3652,6 +3698,12 @@ def _common_set_propers(
                     if family in local_override_families and family not in seated:
                         selected_names.add(member)
                         seated.add(family)
+            # Two printings of one prayer, for two places: the fuller one stands,
+            # and its reader is told which words the place decides.
+            shown = (group.get(PLACE_WORDS) or {}).get("shown")
+            if shown in (candidates or []):
+                selected_names.update(
+                    member for member in options.get(shown) or [] if proper_family(member) not in seated)
         else:
             problems.append(f"{group_where}.state must be selected or unresolved")
     extra = sorted(set(selections) - set(definitions), key=str)

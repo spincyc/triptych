@@ -48,6 +48,15 @@ class UnsaidClosingAlleluia(unittest.TestCase):
             {"text": ", alleluia.\n", "close": ".", "unsaid": DAYS, "locus": "Technical book, PDF 7"}])
         self.assertEqual(proper["translations"][0]["conditional_spans"][0]["text"], " Alleluia.")
 
+    def test_a_translation_may_bracket_what_the_latin_says_all_year(self) -> None:
+        document = source()
+        rules, saint = C.unsaid_alleluia_rules(document), C.mass_index(document)["saint"]
+        proper = C.state_unsaid_alleluia(
+            {"name": "Offertory", "text": PRINTED, "translations": [{"text": "Technical English words. (P. T. Alleluia.)"}]},
+            rules, saint, "main", ("common", "main", "Offertory", 1))
+        for date, shown in (("2026-02-01", "Technical English words."), ("2026-09-03", "Technical English words. Alleluia.")):
+            self.assertEqual(C.without_unsaid_words(proper, date)["translations"][0]["text"], shown)
+
     def test_another_text_of_the_same_name_is_left_alone(self) -> None:
         document = source()
         rules = C.unsaid_alleluia_rules(document)
@@ -100,6 +109,16 @@ console.log(JSON.stringify(dates.map((date) => seating.withoutUnsaidWords(proper
         for text in ("Technical words.", "Technical words. (T. P. Alleluia.)", "Technical words, alleluia, alleluia."):
             with self.subTest(text=text), self.assertRaisesRegex(ValueError, "one plain Alleluia"):
                 C.unsaid_alleluia_rules(source(text))
+
+    def test_a_recension_may_bracket_only_the_words_of_its_base(self) -> None:
+        document = source("Technical words. (T. P. Alleluia.)")
+        common = C.mass_index(document)["common"]
+        common["recension"] = {"text_from": "base"}
+        rules, held = C.unsaid_alleluia_rules(document), ("common", "main", "Offertory", 1)
+        own = {"name": "Offertory", "text": PRINTED, "translations": [{"text": "Words. (P. T. Alleluia.)"}]}
+        self.assertIn("conditional_spans", C.state_unsaid_alleluia(own, rules, common, "main", held))
+        with self.assertRaisesRegex(ValueError, "one plain Alleluia"):
+            C.state_unsaid_alleluia({**own, "text": "Technical words. (T. P. Alleluia.)"}, rules, common, "main", held)
 
     def test_a_place_without_a_held_text_stops_loading(self) -> None:
         with self.assertRaisesRegex(ValueError, "no single held text"):

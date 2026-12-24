@@ -1531,7 +1531,7 @@
         const unplaced = T.typedUnplacedSeat(event);
         const region = unplaced && event.seat.region === 'before-frame'
           ? 'Before Mass' : (unplaced ? 'After Mass' : 'Propers');
-        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         exposeReaderLocus(section, branchLocus ? branchLocus + ' · ' + region : region, label);
         documentFragment.appendChild(section);
         contents.push({
@@ -1978,7 +1978,7 @@
       if (event.seat && event.seat.placement === 'unseated' && !T.typedUnplacedSeat(event)) {
         throw new Error('a source Proper has an invalid unseated disposition: ' + event.id);
       }
-      const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+      const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       const node = exposeReaderLocus(
         renderProperEvent(
           event, proper, eventOrdinal, structure, bible, fragments,
@@ -2202,7 +2202,7 @@
         const unplaced = T.typedUnplacedSeat(event);
         const unplacedDivision = unplaced && event.seat.region === 'before-frame'
           ? 'Before Mass' : (unplaced ? 'After Mass' : null);
-        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        const label = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
           namedDivision(unplacedDivision || seatedSection && T.massPartName(seatedSection.name, state.languages.ordinary) ||

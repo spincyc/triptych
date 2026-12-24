@@ -26,6 +26,7 @@ from _browser_data import ProductError, assert_working_output, committed_data_ro
 
 import _calendars  # noqa: E402
 import _calendar_titles  # noqa: E402
+import _said_words  # noqa: E402
 import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
 import _memorial_readings  # noqa: E402
@@ -1140,6 +1141,8 @@ def public_common_sets(value: dict) -> dict:
                     for option_id, members in (group.get("options") or {}).items()
                     if isinstance(option_id, str) and isinstance(members, list)
                 },
+                **({_calendars.PLACE_WORDS: {key: group[_calendars.PLACE_WORDS][key] for key in ("shown", "without")}}
+                   if _calendars.PLACE_WORDS in group else {}),
             }
             continue
         projected[group_id] = {
@@ -3595,6 +3598,32 @@ def source_slot_identity(
     return owner_key, form_id, owner_name, occurrence
 
 
+def said_words_stater(root: Path, calendar: str, titles: dict, owner_masses: dict, publish):
+    """Mark, beside each published Proper, what its Mass and its day settle in it.
+
+    `publish(mass, form, proper, taken_from)` gives a source Proper as this surface
+    publishes it, with its translations. `scripts/_said_words.py` has the rules.
+    """
+    names = _said_words.read_names(root, titles)
+
+    def state(mass: dict, rows: list, form: str, taken_from: dict | None, carried: dict) -> dict:
+        name = str(carried.get("name") or "")
+        family = _calendars.proper_family(name)
+        place = _said_words.place_words_of(owner_masses, mass, taken_from)
+        without = None
+        if place:
+            common = owner_masses[taken_from["mass"]]
+            other = next(one for one in common["propers"] if one["name"] == place["other"])
+            without = publish(common, "", other, None)
+        return _said_words.state(
+            carried, calendar=calendar, saint=_said_words.saint_of(names, titles, mass["key"], name),
+            borrowed=bool(taken_from), place=place, without=without,
+            alone=1 == sum(_calendars.proper_family(str(row.get("name") or "")) == family
+                           for one, row, _ in rows if one == form))
+
+    return state
+
+
 def apply_appointed_latin_ending(proper: dict, reference: dict | None) -> dict:
     """Apply the printed local ending only after the source body clears publication."""
     if not reference or "latin_ending" not in reference or not proper.get("text"):
@@ -4552,6 +4581,16 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
     )
     listings = list_presentation(document)
     titles = _calendar_titles.titles_of(root, calendar)
+
+    def publish(mass: dict, form: str, proper: dict, taken_from: dict | None) -> dict:
+        key = overlay_key(mass, form, proper, taken_from)
+        identity = source_slot_identity(document, mass, form, proper, taken_from, owner_masses=owner_masses)
+        carried = carry_translations(calendar, key, proper, overlay, stale, identity, witnesses)
+        carried = sanitize_source_proper(
+            document, key, identity, carried, latin_records, STRUCTURE_SURFACES, owner_masses=owner_masses)
+        return apply_appointed_latin_ending(carried, taken_from)
+
+    state_said_words = said_words_stater(root, calendar, titles, owner_masses, publish)
     masses = []
     for kind, mass in (selected if selected is not None else masses_of(document)):
         propers = []
@@ -4567,9 +4606,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         )
         latin_inherited = bool(text_from) and text_from != calendar
         part_titles = _calendars.part_titles(mass)
-        for proper_index, (form, proper, taken_from) in enumerate(
-            appointed_propers(document, mass, owner_masses=owner_masses), 1
-        ):
+        rows = appointed_propers(document, mass, owner_masses=owner_masses)
+        for proper_index, (form, proper, taken_from) in enumerate(rows, 1):
             # A borrowed proper is looked up under the mass that prints it; the
             # rule and its reason live on `overlay_key`. Twelve such rows sat in
             # the 1962 sidecar for the four resumed Sundays after the Epiphany,
@@ -4584,16 +4622,10 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 identity[3],
             )
             current_form_id = form_id_for_label(mass, form)
-            carried = carry_translations(
-                calendar, key, proper, overlay, stale, identity, witnesses
-            )
-            carried = sanitize_source_proper(
-                document, key, identity, carried, latin_records,
-                STRUCTURE_SURFACES, owner_masses=owner_masses,
-            )
-            carried = apply_appointed_latin_ending(carried, taken_from)
+            carried = publish(mass, form, proper, taken_from)
             carried = _calendars.state_unsaid_alleluia(
                 carried, unsaid_alleluias, mass, current_form_id, identity)
+            carried = state_said_words(mass, rows, form, taken_from, carried)
 
             # Each citation is read under its own numbering, by the one rule
             # `numbered_proper_entries` states: a cycle's, else its proper's,
@@ -4809,10 +4841,12 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                         carried[_calendars.ORDINARY_DISPOSITION]
                     )
                 )
-            if _calendars.UNSAID_RUBRIC in carried:
-                built_proper[_calendars.UNSAID_RUBRIC] = carried[_calendars.UNSAID_RUBRIC]
-                if built_proper.get("text"):
-                    built_proper["conditional_spans"] = carried["conditional_spans"]
+            for field in (_calendars.UNSAID_RUBRIC, _said_words.HEADING, _said_words.DIRECTION):
+                if field in carried:
+                    built_proper[field] = carried[field]
+            for field in (_said_words.SPANS, _said_words.SAID_WORDS):
+                if built_proper.get("text") and field in carried:
+                    built_proper[field] = carried[field]
             if "appointment_identity" in carried:
                 built_proper["appointment_identity"] = _calendars.validate_appointment_coordinate(carried["appointment_identity"])
             if _calendars.SOURCE_PATH_RELATION in carried:
@@ -6660,26 +6694,26 @@ def run_show_one(arguments: argparse.Namespace) -> dict:
     unsaid_alleluias = _calendars.unsaid_alleluia_rules(document)
     merged = []
     absences: list[dict[str, str]] = []
+    owner_masses = _calendars.mass_index(document)
+
+    def publish(mass: dict, form: str, proper: dict, taken_from: dict | None) -> dict:
+        key = overlay_key(mass, form, proper, taken_from)
+        identity = source_slot_identity(document, mass, form, proper, taken_from)
+        carried = carry_translations(arguments.calendar, key, proper, overlay, stale, identity, witnesses)
+        carried = sanitize_source_proper(document, key, identity, carried, latin_records, CLI_SURFACES)
+        return apply_appointed_latin_ending(carried, taken_from)
+
+    state_said_words = said_words_stater(
+        Path(arguments.root), arguments.calendar,
+        _calendar_titles.titles_of(Path(arguments.root), arguments.calendar), owner_masses, publish)
     for form, proper, taken_from in arguments.appointed:
-        key = overlay_key(payload["mass"], form, proper, taken_from)
         identity = source_slot_identity(
             document, payload["mass"], form, proper, taken_from
         )
-        carried = carry_translations(
-            arguments.calendar,
-            key,
-            proper,
-            overlay,
-            stale,
-            identity,
-            witnesses,
-        )
-        carried = sanitize_source_proper(
-            document, key, identity, carried, latin_records, CLI_SURFACES,
-        )
-        carried = apply_appointed_latin_ending(carried, taken_from)
+        carried = publish(payload["mass"], form, proper, taken_from)
         carried = _calendars.state_unsaid_alleluia(
             carried, unsaid_alleluias, payload["mass"], form_id_for_label(payload["mass"], form), identity)
+        carried = state_said_words(payload["mass"], arguments.appointed, form, taken_from, carried)
         # Distinguishes a proper nobody has looked at from one deliberately
         # left without English, which is the distinction the `untranslated`
         # ledger exists to record; the structure pass writes the same key.

@@ -871,7 +871,7 @@
       if (typedUnplacedSeat(event)) {
         section.dataset.readerLocusMajor = 'Outside the Order of Mass';
       }
-      section.dataset.readerLocusUnit = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+      section.dataset.readerLocusUnit = T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       fragment.appendChild(section);
       contents.push({
         id: event.id,

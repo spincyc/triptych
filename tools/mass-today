@@ -58,6 +58,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
+import _said_words  # noqa: E402
 from _browser_data import ProductError, verified_products  # noqa: E402
 from _ordinary_text import element_lines, witness_notices, wrap as wrap_lines  # noqa: E402
 from _tooling import (  # noqa: E402
@@ -2605,7 +2606,8 @@ def expanded_event_projection(
 
 def proper_head(proper: dict) -> str:
     """A proper's name, its form where it has one, and its scripture references."""
-    head = str(proper.get("name") or "proper")
+    heading = proper.get("heading") or {}
+    head = str((None if "said" in heading else heading.get("text")) or proper.get("name") or "proper")
     if proper.get("form"):
         head += f" [{proper['form']}]"
     refs = [
@@ -2629,8 +2631,12 @@ def proper_lines(
     why: bool,
     conclusion: dict | None = None,
     source_local: dict | None = None,
+    commemorated: bool | None = None,
 ) -> list[str]:
-    """One proper of the day, expanded: its words, and where they came from."""
+    """One proper of the day, expanded: its words, and where they came from.
+
+    `commemorated` says whether its Mass is said or only commemorated.
+    """
     body = indent + "  "
     lines = [""]
     lines.extend(indent + one for one in style.heading(proper_head(proper)))
@@ -2645,6 +2651,9 @@ def proper_lines(
         ))
     if why and seat:
         lines.append(body + style.note(f"seated here by {seat.get('locus')}"))
+    if proper.get("direction"):
+        direction = proper["direction"]
+        lines.append(body + style.note(direction.get(lang) or direction["en"]))
 
     # A verified language-only whole-body absence does not turn the cited
     # Bible excerpt into that missing antiphon. The producer already validated
@@ -2753,7 +2762,9 @@ def proper_lines(
                      "Source-derived execution for this selected proper rite" if conclusion.get("scope") == "proper-rite"
                      else "Source-derived execution for this dated Mass")
             lines.append(body + style.note(label))
-            lines.extend(wrap_lines(member["display_text"] if corrected else member["priest_text"], body, WIDTH))
+            spoken = member["display_text"] if corrected else _said_words.said_text(
+                proper, member["source_text"], commemorated, spoken=member["priest_text"])
+            lines.extend(wrap_lines(spoken, body, WIDTH))
             if conclusion.get("response"):
                 lines.append(body + "R. " + conclusion["response"]["text"])
             if correction:
@@ -2769,7 +2780,8 @@ def proper_lines(
                 lines.append("")
                 if attribution:
                     lines.append(body + style.note(f"[{attribution}]"))
-                lines.extend(wrap_lines(text, body, WIDTH))
+                lines.extend(wrap_lines(
+                    text if conclusion else _said_words.said_text(proper, text, commemorated), body, WIDTH))
             if note:
                 lines.extend(note_lines(note, body, style.note))
     roles = [_calendars.citation_reading_role(verse, proper.get("source"))
@@ -2953,12 +2965,13 @@ def render_expanded_mass(
         origins = mass.get("proper_origins") or []
         origin = origins[event["sourceIndex"]] if origins else {"mass": mass["key"], "source_index": event["sourceIndex"]}
         return event_id(origin["mass"], origin["source_index"])
-    def pour(held: list, conclusion=None, historical=None) -> None:
+    def pour(held: list, conclusion=None, historical=None, commemorated=False) -> None:
         for proper, seat in held:
             for line in proper_lines(
                 proper, style, indent,
                 lang=requested_language(arguments), witness=arguments.witness,
                 seat=seat, why=arguments.why, conclusion=conclusion, source_local=historical,
+                commemorated=commemorated,
             ):
                 print(line)
 
@@ -2988,7 +3001,8 @@ def render_expanded_mass(
                     continue
                 aside(("Or: " if group.get("alternative") else "") + str(member.get("of_name") or member["key"])
                       + "; conclusion group " + str(group["conclusion_group"]))
-                pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])))
+                pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])),
+                     commemorated=group["kind"] == "commemoration")
             if group.get("name_note") and "N." in json.dumps([member["proper"] for member in group["members"]]):
                 aside(group["name_note"])
             if group.get("private_only"):

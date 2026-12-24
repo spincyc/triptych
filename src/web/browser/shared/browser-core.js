@@ -3180,13 +3180,35 @@ window.Triptych = (function () {
     return node;
   }
 
+  /**
+   * The words a prayer has on its day in place of what the book prints there:
+   * the saint's name for N., or one of two readings. `scripts/_said_words.py`
+   * marks them. A row with `commemorated` waits until the page knows whether
+   * the Mass is said or commemorated.
+   */
+  function saidRows(side, held) {
+    return (side && side.said_words || []).filter(function (row) {
+      return row.commemorated === undefined || held && held.commemorated;
+    }).map(function (row) {
+      return {kind: 'said', start: row.start, end: row.end,
+        text: row.commemorated === undefined ? row.said : row.commemorated};
+    });
+  }
+
+  function saidWords(source, row) {
+    if (!/^N(?!\p{L})/u.test(source.slice(row.start, row.end))) return document.createTextNode(row.text);
+    const node = el('span', 'supplied-name', row.text);
+    node.title = SPANISH ? 'El libro imprime N.' : 'The book prints N.';
+    return node;
+  }
+
   /** Append [from, to) of the text, with its rubric spans, to `target`. */
   function appendStructured(target, source, from, to, actions, marks) {
     let at = from;
     actions.forEach(function (action) {
       if (action.start < from || action.end > to) return;
       appendVersicled(target, source, at, action.start, marks, from);
-      target.appendChild(inlineRubric(source, action, marks));
+      target.appendChild(action.kind === 'said' ? saidWords(source, action) : inlineRubric(source, action, marks));
       at = action.end;
     });
     appendVersicled(target, source, at, to, marks, from);
@@ -3197,15 +3219,16 @@ window.Triptych = (function () {
    * boundaries are recorded, a group whose stanzas are paragraphs of their
    * own. Either way the element carries the `composed` class, the language,
    * and the label as its first child, so every consumer reads one shape.
+   * `said` are the rows of `saidRows`, offsets into this same text.
    */
-  function composedBody(text, structure, label) {
+  function composedBody(text, structure, label, said) {
     const source = String(text);
     const usable = usableStructure(source, structure);
     const marks = versicleMarksIn(source);
     const stanzas = usable && usable.stanzas.length > 1 ? usable.stanzas : null;
     const node = el(stanzas ? 'div' : 'p', stanzas ? 'composed composed-stanzas' : 'composed');
     if (label) node.appendChild(label);
-    const actions = usable ? usable.actions : [];
+    const actions = (usable ? usable.actions : []).concat(said || []).sort(function (a, b) { return a.start - b.start; });
     if (!stanzas) {
       appendStructured(node, source, 0, source.length, actions, marks);
       return node;
@@ -3350,7 +3373,7 @@ window.Triptych = (function () {
       }
       return {
         text: proper.text, lang: SOURCE_LANGUAGE, missing: false, source: null,
-        structure: proper.text_structure || null
+        structure: proper.text_structure || null, side: proper
       };
     }
     const rawCandidates = (proper.translations || []).filter((translation) => {
@@ -3380,6 +3403,7 @@ window.Triptych = (function () {
       return {
         text: found.text,
         structure: found.text_structure || null,
+        side: found,
         lang: asked,
         missing: false,
         source: found.source_id || found.source || null,
@@ -3653,6 +3677,13 @@ window.Triptych = (function () {
     return choices;
   }
 
+  /** Whether the words already have the name that this relation leaves unbound. */
+  function namedOtherwise(owner, execution) {
+    return execution.state !== 'name-bound' && (owner.translations || []).some(function (side) {
+      return side.text === execution.relation.template.text && saidRows(side).length > 0;
+    });
+  }
+
   function renderNameExecution(container, held) {
     const selected = held.nameExecution, relation = selected.relation;
     const source = relation.template, controller = relation.name_controller;
@@ -3729,7 +3760,8 @@ window.Triptych = (function () {
     const body = composedBody(corrected ? member.display_text : member.priest_text, structure,
       composedLabel((corrected ? (member.role === 'petition' ? 'Editorial reading in the shared conclusion group' : 'Editorial reading with sourced conclusion') :
         member.role === 'petition' ? 'Prayer in the shared conclusion group' :
-        'Prayer with its ending') + ' · ' + languageName(language)));
+        'Prayer with its ending') + ' · ' + languageName(language)),
+      corrected ? null : saidRows(original.side, held).filter(function (row) { return row.end <= prefix; }));
     body.dataset.speaker = 'priest';
     wrapper.appendChild(body);
     if (execution.response) {
@@ -3887,7 +3919,7 @@ window.Triptych = (function () {
         ? composedLabel(shownLang === 'es' ? 'Traducción al español' : 'Texto en latín', 'es')
         : composedLabel(kind + (shownLang !== SOURCE_LANGUAGE ? ' · ' + languageName(shownLang)
           : (asked !== SOURCE_LANGUAGE ? ' · ' + languageName(SOURCE_LANGUAGE) : '')));
-      const composed = composedBody(shown, structure, label);
+      const composed = composedBody(shown, structure, label, saidRows(oration.text ? oration.side : owner, held));
       composed.lang = shownLang;
       if (shownLang === SOURCE_LANGUAGE && asked !== SOURCE_LANGUAGE) {
         composed.setAttribute('data-unit-original', SOURCE_LANGUAGE);
@@ -4448,7 +4480,8 @@ window.Triptych = (function () {
     const bundle = fragments && fragments.fragments ? fragments : null;
     const companion = bundle && bundle.companion;
     if (bundle) fragments = bundle.fragments;
-    const held = options || {};
+    const held = options && options.nameExecution && namedOtherwise(proper, options.nameExecution)
+      ? Object.assign({}, options, {nameExecution: null}) : options || {};
     // The adapter leaves out the words unsaid on the day, or gives the book's
     // rubric about them where no day is known.
     const unsaid = held.unsaid || {};
@@ -4458,7 +4491,8 @@ window.Triptych = (function () {
     const under = 'h' + Math.min(6, Number(String(level).slice(1) || 3) + 1);
     const section = el('section', 'proper');
 
-    const label = held.partName || proper.name;
+    const plain = proper.heading && !proper.heading.said && proper.heading.text;
+    const label = held.partName || plain || proper.name;
     const name = massPartName(label || 'Proper', held.orations);
     const heading = el(level, 'proper-name', name);
     if (label && name !== label) heading.lang = 'es';
@@ -4501,15 +4535,17 @@ window.Triptych = (function () {
         section.appendChild(note);
       }
     }
-    if (unsaid.rubric) {
+    const direction = unsaid.rubric || proper.direction;
+    if (direction) {
       const wanted = held.orations || SOURCE_LANGUAGE;
       const langs = held.textDisplay === 'latin-and-selected' && wanted !== SOURCE_LANGUAGE
         ? [SOURCE_LANGUAGE, wanted] : [wanted];
       for (const lang of langs) {
-        const rubric = el('i', 'inline-rubric', unsaid.rubric[lang]);
+        const rubric = el('i', 'inline-rubric', direction[lang]);
         rubric.lang = lang;
         const line = el('p', 'composed-note');
-        if (proper.conditional_spans) line.title = proper.conditional_spans[0].locus;
+        const locus = direction.locus || (proper.conditional_spans || [{}])[0].locus;
+        if (locus) line.title = locus;
         line.appendChild(rubric);
         section.appendChild(line);
       }
@@ -4749,56 +4785,13 @@ window.Triptych = (function () {
       'Open Day to resolve the dated Mass of the Office.';
   }
 
-  /**
-   * The names a prayer from a Common takes, from the English title of the day:
-   * "Saint Giles, Abbot" gives Giles. Companions without a name give none.
-   */
-  function saintNames(title) {
-    const found = /\bSaint(s?) (.+)$/.exec(title || '');
-    if (!found) return [];
-    const parts = found[2].split(/, (?:and )?| and /);
-    if (!found[1]) return / and Companions/.test(found[2]) ? [] : [parts[0].split(' ')[0]];
-    const rank = parts.findIndex(function (part) {
-      return /^(?:Popes?|Bishops?|Martyrs?|Virgins?|Confessors?|Abbots?|Deacons?|Priests?|Doctors?|Apostles?|Widows?)\b/.test(part);
+  /** The first shown text under `root` that still has an N. for the priest to
+   *  fill. A commemoration inside it says so for itself. */
+  function leavesName(root) {
+    return Array.from(root.querySelectorAll('.composed')).find(function (body) {
+      const other = body.closest('details, .commemorated-oration');
+      return (!other || !root.contains(other)) && /(?<!\p{L})N(?!\p{L}|\.\s*S\.)/u.test(wordsOf(body));
     });
-    const names = parts.slice(0, rank < 0 ? undefined : rank).map(function (part) { return part.split(' ')[0]; });
-    return names.some(function (name) { return /^(?:Companions?|his|her|their|the)$/i.test(name); }) ? [] : names;
-  }
-
-  /**
-   * Say a prayer from a Common with the saint's name: the book prints N. for it.
-   * Only the shown English changes. True where an N. is left for the priest.
-   */
-  function nameTheSaint(root, names) {
-    const joined = names.length > 2 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names.join(' and ');
-    const marks = /\bN\b\.?(?:(?:,? and|,) N\b\.?)*/g;
-    const texts = [];
-    (function walk(node, lang) {
-      Array.from(node.childNodes).forEach(function (child) {
-        if (child.nodeType === 3) {
-          if (/\bN\b/.test(child.nodeValue)) texts.push({node: child, lang: lang});
-        } else if (child.nodeType === 1 && !['composed-note', 'proper-name', 'composed-label'].some(function (name) {
-          return child.classList.contains(name);
-        })) walk(child, child.lang || lang);
-      });
-    }(root, ''));
-    let left = false;
-    texts.forEach(function (text) {
-      const words = text.node.nodeValue;
-      // "N. and N." asks for several names, a single N. for one.
-      if (text.lang !== 'en' || !names.length || words.match(marks).some(function (mark) {
-        return / N\b/.test(mark) !== names.length > 1;
-      })) { left = true; return; }
-      let end = 0;
-      words.replace(marks, function (mark, at) {
-        const name = el('span', 'supplied-name', joined);
-        name.title = SPANISH ? 'El libro imprime N.' : 'The book prints N.';
-        text.node.before(words.slice(end, at), name);
-        end = at + mark.length;
-      });
-      text.node.nodeValue = words.slice(end);
-    });
-    return left;
   }
 
   /** Render exact separately attributed bodies, never a synthesized prayer. */
@@ -4834,15 +4827,16 @@ window.Triptych = (function () {
         });
         const proper = owner && owner.propers[Number(hook.id.slice(hook.id.lastIndexOf('/') + 1)) - 1];
         if (!proper) throw new Error('inseparable prayer has no exact production owner: ' + member.id);
-        const named = member.saint && structure.masses.find(function (one) { return one.key === member.saint; }) || owner;
         const level = Number(String(options.heading || 'h3').slice(1)) || 3;
         const rendered = renderProper(proper, bible, fragments, Object.assign({}, options, {
           orationGroups: null, executionSource: member.executionSource || null, nameExecution: member.nameExecution || null,
-          conclusionExecution: member.conclusionExecution || null, heading: 'h' + Math.min(6, level + 1)
+          conclusionExecution: member.conclusionExecution || null, heading: 'h' + Math.min(6, level + 1),
+          commemorated: group.kind === 'commemoration'
         }));
         const title = rendered.querySelector('.proper-name');
         if (title && member.of_name) {
-          title.textContent = (group.alternative ? (SPANISH ? 'O bien: ' : 'Or: ') : '') + (group.ending ? group.slot : proper.name) + ' — ';
+          title.textContent = (group.alternative ? (SPANISH ? 'O bien: ' : 'Or: ') : '') +
+            (group.ending ? group.slot : proper.heading && !proper.heading.said ? proper.heading.text : proper.name) + ' — ';
           title.appendChild(nameNode(member.of_name, options.orations, 'proper-of'));
         }
         const before = [];
@@ -4859,8 +4853,8 @@ window.Triptych = (function () {
         }
         wrapper.appendChild(rendered);
         if (group.kind === 'seasonal') {
-          if (group.name_note && /\bN\b/.test(rendered.textContent)) wrapper.appendChild(el('p', 'composed-note', group.name_note));
-        } else if (group.ending && nameTheSaint(rendered, saintNames(named.titles && named.titles.en || titleOf(member.of_name).text))) {
+          if (group.name_note && leavesName(rendered)) wrapper.appendChild(el('p', 'composed-note', group.name_note));
+        } else if (leavesName(rendered)) {
           wrapper.appendChild(el('p', 'composed-note', SPANISH ? 'En lugar de N. se dice el nombre del santo.'
             : 'In place of N. the name of the saint is said.'));
         }
@@ -5374,6 +5368,21 @@ window.Triptych = (function () {
     });
   }
 
+  /** What N. means, said once, under the first text that has one. */
+  function composeOpenNames(root) {
+    root.querySelectorAll('.open-name-note').forEach(function (old) { old.remove(); });
+    const body = leavesName(root);
+    const owner = body && body.closest('.proper, .ordinary-element');
+    if (!owner) return;
+    let block = body;
+    while (block.parentNode !== owner) block = block.parentNode;
+    const note = el('p', 'composed-note open-name-note',
+      SPANISH ? 'Donde aparece N. se dice un nombre.' : 'Where N. stands, a name is said.');
+    note.setAttribute('role', 'note');
+    note.setAttribute('data-copy', 'skip');
+    block.after(note);
+  }
+
   function composeReading(root) {
     if (!root || typeof root.querySelectorAll !== 'function') return;
     const shell = root.closest('[data-reader-mode]');
@@ -5387,6 +5396,7 @@ window.Triptych = (function () {
       form = name.textContent;
     });
     composeIncipits(root);
+    composeOpenNames(root);
     if (reading) composeSources(root);
     if (mode === 'study') root.querySelectorAll('.cited-passages[data-missal-text-given]').forEach(function (passages) {
       foldNote(passages, 'text-note', SPANISH ? 'El mismo pasaje en la Biblia' : 'The same passage in the Bible');

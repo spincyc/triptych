@@ -1,0 +1,104 @@
+# The name a saint's own Mass puts for the N. of a borrowed prayer.
+#
+# A Common prints N. where the name belongs. On the saint's own day the Missal
+# prints the prayer again with the name in it, in the case the sentence needs.
+# This table holds those forms, so that a reader can say the prayer as that page
+# has it. The texts themselves keep their N.; `scripts/_said_words.py` marks it.
+#
+# `la` forms are the ones the texts of the Mass ask for: nom, gen, acc, abl.
+# `at` is the page that prints them: "1962" is the registered CMAA facsimile
+# (PDF page), "Bonn" the typeset printing of the older Missal. Each form was
+# found in the text layer of that page or read on its image; the accents are the
+# printed ones, and consonant i is written j as in the held texts. An older text
+# takes the accents, a 1962 text stands without them as its record does. `en` is
+# the name in the English title of the day.
+# A Mass without a Latin form here has no Latin N. in this edition.
+schema: triptych-saint-names/v1
+# A prayer for another saint, printed inside a Mass, takes that saint's name.
+printed_for:
+  vigil-epiphany:
+    Collect (S. Telesphori): comm-s-telesphori-papae-martyris
+masses:
+  comm-s-aegidii-abbatis: {en: Giles, la: {nom: Ægídius, gen: Ægídii}, at: 1962 PDF 726}
+  comm-s-aniceti-papae-martyris: {en: Anicetus, la: {acc: Anicétum}, at: 1962 PDF 588}
+  comm-s-apolloniae-virginis-martyris: {en: Apollonia, la: {gen: Apollóniæ, abl: Apollónia}, at: 1962 PDF 554}
+  comm-s-barbarae-virginis-martyris: {en: Barbara, la: {gen: Bárbaræ, abl: Bárbara}, at: 1962 PDF 514}
+  comm-s-blasii-episcopi-martyris: {en: Blaise, la: {gen: Blásii, abl: Blásio}, at: 1962 PDF 549}
+  comm-s-christinae-virginis-martyris: {en: Christina, la: {nom: Christína, gen: Christínæ, abl: Christína}, at: 1962 PDF 681}
+  comm-s-christophori-martyris: {en: Christopher, la: {gen: Christóphori}, at: 1962 PDF 681}
+  comm-s-dorotheae-virginis-martyris: {en: Dorothy, la: {nom: Dorothéa, gen: Dorothéæ, abl: Dorothéa}, at: Bonn PDF 644}
+  comm-s-eleutherii-papae-martyris: {en: Eleutherius, la: {acc: Eleuthérium}, at: 1962 PDF 616}
+  comm-s-emerentianae-virginis-martyris: {en: Emerentiana, la: {nom: Emerentiána, gen: Emerentiánæ, abl: Emerentiána}, at: 1962 PDF 533}
+  comm-s-evaristi-papae-martyris: {en: Evaristus, la: {acc: Evarístum}, at: 1962 PDF 781}
+  comm-s-felicis-i-papae-martyris: {en: Felix, la: {acc: Felícem}, at: 1962 PDF 620}
+  comm-s-hadriani-martyris: {en: Hadrian, la: {gen: Hadriáni}, at: 1962 PDF 731}
+  comm-s-hilarionis-abbatis: {en: Hilarion, la: {nom: Hilárion, gen: Hilariónis}, at: 1962 PDF 774}
+  comm-s-hygini-papae-martyris: {en: Hyginus, la: {acc: Hygínum}, at: 1962 PDF 123}
+  comm-s-ioannis-i-papae-martyris: {en: John, la: {acc: Joánnem}, at: 1962 PDF 611}
+  comm-s-liborii-episcopi-confessoris: {en: Liborius, la: {gen: Libórii, abl: Libório}, at: 1962 PDF 680}
+  comm-s-lucii-i-papae-martyris: {en: Lucius, la: {acc: Lúcium}, at: 1962 PDF 564}
+  comm-s-marci-papae-confessoris: {en: Mark, la: {acc: Marcum}, at: 1962 PDF 758}
+  comm-s-margaritae-virginis-martyris: {en: Margaret, la: {nom: Margaríta, gen: Margarítæ, abl: Margaríta}, at: 1962 PDF 675}
+  comm-s-mauri-abbatis: {en: Maurus, la: {nom: Maurus, gen: Mauri}, at: 1962 PDF 525}
+  comm-s-melchiadis-papae-martyris: {en: Melchiades, la: {acc: Melchíadem}, at: 1962 PDF 520}
+  comm-s-pantaleonis-martyris: {en: Pantaleon, la: {abl: Pantaleóne}, at: 1962 PDF 684}
+  comm-s-petri-alexandrini-episcopi-martyris: {en: Peter, la: {gen: Petri, abl: Petro}, at: 1962 PDF 808}
+  comm-s-petronillae-virginis: {en: Petronilla, la: {gen: Petroníllæ}, at: 1962 PDF 621}
+  comm-s-pii-i-papae-martyris: {en: Pius, la: {acc: Pium}, at: 1962 PDF 664}
+  comm-s-pontiani-papae-martyris: {en: Pontianus, la: {acc: Pontiánum}, at: 1962 PDF 802}
+  comm-s-pudentianae-virginis: {en: Pudentiana, la: {gen: Pudentiánæ}, at: 1962 PDF 614}
+  comm-s-remigii-episcopi-confessoris: {en: Remigius, la: {gen: Remígii, abl: Remígio}, at: 1962 PDF 753}
+  comm-s-romani-martyris: {en: Romanus, la: {abl: Románo}, at: 1962 PDF 701}
+  comm-s-silverii-papae-martyris: {en: Silverius, la: {acc: Silvérium}, at: 1962 PDF 639}
+  comm-s-simeonis-episcopi-martyris: {en: Simeon, la: {gen: Simeónis, abl: Simeóne}, at: 1962 PDF 558}
+  comm-s-stephani-i-papae-martyris: {en: Stephen, la: {acc: Stéphanum}, at: 1962 PDF 692}
+  comm-s-telesphori-papae-martyris: {en: Telesphorus, la: {acc: Telésphorum}, at: 1962 PDF 117}
+  comm-s-theclae-virginis-martyris: {en: Thecla, la: {gen: Theclæ, abl: Thecla}, at: 1962 PDF 748}
+  comm-s-urbani-i-papae-martyris: {en: Urban, la: {gen: Urbáni, abl: Urbáno}, at: 1962 PDF 616}
+  comm-s-vitalis-martyris: {en: Vitalis}
+  comm-ss-eustachii-sociorum-martyrum: {en: Eustace and Companions, la: {gen: Eustáchii et Sociórum ejus, abl: Eustáchio et Sóciis ejus}, at: 1962 PDF 745}
+  comm-ss-faustini-iovitae-martyrum: {en: Faustinus and Jovita, la: {gen: Faustíni et Jovítæ}, at: 1962 PDF 557}
+  comm-ss-xysti-ii-papae-felicissimi: {en: "Sixtus, Felicissimus, and Agapitus", la: {abl: "Xysto, Felicíssimo et Agapíto"}, at: 1962 PDF 696}
+  s-anacleti-papae-martyris: {en: Anacletus}
+  s-andreae-corsini-episcopi-confessoris: {en: Andrew, la: {abl: Andréa}, at: 1962 PDF 549}
+  s-anselmi-episcopi-confessoris-ecclesiae-doctoris: {en: Anselm, la: {nom: Ansélmus, gen: Ansélmi, acc: Ansélmum}, at: 1962 PDF 589}
+  s-antonii-mariae-claret-episcopi-confessoris: {en: Anthony Mary, la: {gen: Antónii Maríæ}, at: 1962 PDF 775}
+  s-bedae-venerabilis-confessoris-ecclesiae-doctoris: {en: Bede, la: {nom: Beda, gen: Bedæ}, at: 1962 PDF 618}
+  s-benedicti-abbatis: {en: Benedict, la: {nom: Benedíctus, gen: Benedícti}, at: 1962 PDF 574}
+  s-caroli-episcopi-confessoris: {en: Charles, la: {abl: Cárolo}, at: 1962 PDF 791}
+  s-catharinae-virginis-martyris: {en: Catharine, la: {gen: Catharínæ, abl: Catharína}, at: 1962 PDF 807}
+  s-clarae-virginis: {en: Clare, la: {gen: Claræ}, at: 1962 PDF 705}
+  s-didaci-confessoris: {en: Didacus, la: {abl: Dídaco}, at: 1962 PDF 799}
+  s-ephraem-syri-diaconi-confessoris-ecclesiae: {en: Ephrem, la: {nom: Ephræm, gen: Ephræm}, at: 1962 PDF 636}
+  s-eusebii-episcopi-martyris: {en: Eusebius, la: {gen: Eusébii, abl: Eusébio}, at: 1962 PDF 522}
+  s-felicis-valois-confessoris: {en: Felix, la: {abl: Felíce}, at: 1962 PDF 803}
+  s-francisci-salesii-episcopi-confessoris-ecclesiae: {en: Francis, la: {nom: Francíscus, gen: Francísci}, at: 1962 PDF 542}
+  s-gregorii-barbadici-episcopi-confessoris: {en: Gregory, la: {abl: Gregório}, at: 1962 PDF 635}
+  s-gulielmi-abbatis: {en: William, la: {nom: Guliélmus}, at: 1962 PDF 645}
+  s-hyacinthi-confessoris: {en: Hyacinth, la: {gen: Hyacínthi}, at: 1962 PDF 711}
+  s-ioannis-a-cruce-confessoris-ecclesiae: {en: John, la: {nom: Joánnes, gen: Joánnis}, at: 1962 PDF 807}
+  s-isidori-episcopi-confessoris-ecclesiae-doctoris: {en: Isidore, la: {nom: Isidórus, gen: Isidóri, acc: Isidórum}, at: 1962 PDF 584}
+  s-laurentii-brundusio-confessoris-ecclesiae-doctoris: {en: Lawrence, la: {nom: Lauréntius, gen: Lauréntii}, at: 1962 PDF 676}
+  s-laurentii-iustiniani-episcopi-confessoris: {en: Laurence, la: {gen: Lauréntii, abl: Lauréntio}, at: 1962 PDF 731}
+  s-leonis-i-papae-confessoris-ecclesiae: {en: Leo, la: {acc: Leónem}, at: 1962 PDF 585}
+  s-leonis-ii-papae-confessoris: {en: Leo}
+  s-lini-papae-martyris: {en: Linus, la: {acc: Linum}, at: 1962 PDF 748}
+  s-martinae-virginis-martyris: {en: Martina, la: {gen: Martínæ, abl: Martína}, at: 1962 PDF 542}
+  s-martini-i-papae-martyris: {en: Martin, la: {acc: Martínum}, at: 1962 PDF 798}
+  s-nicolai-tolentino-confessoris: {en: Nicholas, la: {gen: Nicolái, abl: Nicoláo}, at: 1962 PDF 733}
+  s-norberti-episcopi-confessoris: {en: Norbert, la: {abl: Norbérto}, at: 1962 PDF 627}
+  s-patricii-episcopi-confessoris: {en: Patrick, la: {abl: Patrício}, at: 1962 PDF 569}
+  s-petri-canisii-confessoris-ecclesiae-doctoris: {en: Peter, la: {nom: Petrus, gen: Petri}, at: 1962 PDF 593}
+  s-petri-damiani-episcopi-confessoris-ecclesiae: {en: Peter, la: {nom: Petrus, gen: Petri}, at: 1962 PDF 560}
+  s-philippi-benitii-confessoris: {en: Philip, la: {abl: Philíppo}, at: 1962 PDF 716}
+  s-romualdi-abbatis: {en: Romuald, la: {nom: Romuáldus, gen: Romuáldi}, at: 1962 PDF 553}
+  s-stanislai-episcopi-martyris: {en: Stanislaus, la: {abl: Stanisláo}, at: 1962 PDF 602}
+  s-thomae-villanova-episcopi-confessoris: {en: Thomas}
+  s-ubaldi-episcopi-confessoris: {en: Ubaldus, la: {abl: Ubáldo}, at: 1962 PDF 613}
+  ss-cleti-marcellini-paparum-martyrum: {en: Cletus and Marcellinus, la: {acc: Cletum et Marcellínum}, at: 1962 PDF 593}
+  ss-perpetuae-felicitatis-martyrum: {en: Perpetua and Felicitas, la: {gen: Perpétuæ et Felicitátis}, at: 1962 PDF 564}
+  ss-soteris-caii-paparum-martyrum: {en: Soter and Caius, la: {acc: Sotérem et Cajum}, at: 1962 PDF 589}
+  vigil-saint-bartholomew: {en: Bartholomew, la: {gen: Bartholomǽi}, at: Bonn PDF 859}
+  vigil-saint-james: {en: James, la: {gen: Jacóbi}, at: Bonn PDF 812}
+  vigil-saint-matthias: {en: Matthias, la: {gen: Matthíæ}, at: Bonn PDF 654}
+  vigil-saint-thomas: {en: Thomas, la: {gen: Thomæ}, at: Bonn PDF 607}

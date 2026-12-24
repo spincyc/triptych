@@ -994,8 +994,33 @@ The structure marks the closing words of the Latin and of each translation with
 the `unsaid` span of the Order of Mass inventories. A dated Mass leaves them out
 on those days. A view with no date shows the antiphon as printed, under the
 direction. Loading stops if the antiphon does not close in one plain Alleluia,
-so one printed `(T. P. Alleluia.)` cannot be listed. Building the structure
-stops if a translation of it does not.
+so one printed `(T. P. Alleluia.)` cannot be listed. The words a recension takes
+from its base may have the brackets; building the structure stops if its own
+Latin has them. A translation may have them, or a plain Alleluia, but not none.
+
+## A printed alternative the day settles
+
+A Missal leaves small choices to the priest's eye. A calendar keeps them as
+printed. `scripts/_said_words.py` marks them beside the words, by rule, when the
+structure is built, and a reader says what the day or the Mass settles:
+
+- `(T. P. Alleluia.)` and its English forms: said from the Mass of the Easter
+  Vigil to the end of Eastertide, with no label and no brackets. On other days
+  it is not there.
+- "Ps. 64, 2-3." inside a chant: a printed label, never part of the words.
+- `N.` in a prayer: the saint of the Mass, in the case the sentence asks for.
+- `(Martyrem tuum atque)` and "bishop (or confessor)": settled by the Latin
+  title of the Mass.
+- `solemnitatem (commemorationem)`: the first word when the Mass is said, the
+  second when it is commemorated.
+- "Secret (Pro Martyre tantum)": headed "Secret" in a Mass that takes this one
+  from a Common.
+
+`saint-names.yaml` holds the names. A Mass has its English name, and each Latin
+form that its prayers need with the page that prints it. Loading stops if a name
+is not in the title of its Mass. Add a form only from a printed page. Where the
+form is not held, or the name is open, as for the Pope or in a Common, `N.`
+stays and the page says what it stands for.
 
 ## A form may be celebrated on the evening before
 

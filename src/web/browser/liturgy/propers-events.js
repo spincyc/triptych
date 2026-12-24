@@ -69,7 +69,7 @@
     const wrapper = T.el('section', 'cycle-choice');
     wrapper.tabIndex = -1;
     wrapper.appendChild(T.el(held.heading || 'h2', null,
-      T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
+      T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
     wrapper.appendChild(T.el('p', 'cycle-choice-note',
       'Several cycles are held. They remain separate below until one is chosen.'));
     const controls = T.el('div', 'cycle-choice-controls');
@@ -324,7 +324,7 @@
         const unplaced = T.typedUnplacedSeat(source);
         node.dataset.readerLocusMajor = unplaced
           ? 'Outside the Order of Mass' : division;
-        node.dataset.readerLocusUnit = T.massPartName(source.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        node.dataset.readerLocusUnit = T.massPartName(source.heading || source.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         contents.push({ id: source.id, label: node.dataset.readerLocusUnit,
           element: node, group: unplaced ? 'Outside the Order of Mass' : 'Appointed propers' });
         return node;

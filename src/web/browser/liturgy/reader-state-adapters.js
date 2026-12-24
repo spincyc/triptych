@@ -809,15 +809,25 @@
     return offer ? Object.assign(event, {sourceLocalActorOffer: offer}) : event;
   }
 
-  /* An antiphon whose closing Alleluia its book leaves unsaid on some days. A
-   * dated Mass has it as said that day, in every language. A view with no date
-   * has it as printed, with the book's rubric to show beside it.
+  /* A Proper as it is said on this date, in every language: with the Alleluias
+   * of its season, and headed without the season's name. A view with no date
+   * has it as printed, with the book's own rubric to show beside it.
    */
   function saidProper(proper, date, anchors) {
-    if (!proper.unsaid_rubric) return {proper: proper, unsaid: null};
-    if (!date) return {proper: proper, unsaid: {rubric: proper.unsaid_rubric}};
-    const said = Seating.withoutUnsaidWords(proper, {date: date, anchors: anchors});
-    return {proper: said, unsaid: said === proper ? null : {proper: said}};
+    const day = date ? {date: date, anchors: anchors} : null;
+    let said = Seating.withoutUnsaidWords(proper, day);
+    const heading = proper.heading;
+    if (heading && heading.said && day && Seating.spanCovers(heading.said, day) === true) {
+      said = Object.assign({}, said, {heading: {text: heading.text}});
+    }
+    const shown = said === proper ? {} : {proper: said};
+    if (!day && proper.unsaid_rubric) shown.rubric = proper.unsaid_rubric;
+    return {proper: said, unsaid: Object.keys(shown).length ? shown : null};
+  }
+
+  /** The name a contents list gives a part whose printed name says more than the day needs. */
+  function plainHeading(proper) {
+    return proper.heading && !proper.heading.said ? {heading: proper.heading.text} : {};
   }
 
   function ordinaryTranslationApplicability(scope, context) {
@@ -1311,6 +1321,7 @@
       const event = projectProper(said.proper, source ? source.sourceProperIndex : row.sourceIndex,
         owner || mass, request, structure, cycleMode, seat, semantic);
       if (said.unsaid) event.unsaid = said.unsaid;
+      Object.assign(event, plainHeading(said.proper));
       return rite ? Object.assign({}, event, {properRite: rite}) : event;
     }
     const prepared = prepareAppointments(mass, properRows, request, structure, dayContext);
@@ -3079,7 +3090,6 @@
             member.proper, member.sourceIndex, owner, request, structure, 'day',
             event.seat, semanticSlot({name: group.slot}));
           projected.of_name = member.of_name;
-          if (member.saint) projected.saint = member.saint;
           if (member.applicability) projected.sourceHooks.push({
             kind: 'proper-appointment', id: JSON.stringify(member.applicability)
           });
@@ -3873,8 +3883,9 @@
       const proper = selector && selector.family !== null
         ? Object.assign({}, rawProper, rawProper[selector.family][selector.cycle]) : rawProper;
       if (!rawGenerated) throw new Error('mass-today has no raw source row for admitted appointment');
-      const selected = cliMaterial(proper, adaptedRequest,
-        saidProper(generatedProper, input.derived.date, input.derived.liturgicalYear && input.derived.liturgicalYear.anchors).proper);
+      const said = saidProper(generatedProper, input.derived.date,
+        input.derived.liturgicalYear && input.derived.liturgicalYear.anchors).proper;
+      const selected = cliMaterial(proper, adaptedRequest, said);
       if (dedicationSelection && held.sourceMass === dedicationSelection.target.mass && generatedProper.name === dedicationSelection.proper) {
         semanticSlotOverride = semanticSlot({name: 'Secret'});
       }
@@ -3891,7 +3902,7 @@
         sourceHooks: sourceHooks(
           proper, selected, request.edition.id, held.sourceMass, held.sourceProperIndex
         )
-      }, rite ? {properRite: rite} : {});
+      }, plainHeading(said), rite ? {properRite: rite} : {});
       const sourceMass = input.structure.masses.find(function (one) { return one.key === held.sourceMass; });
       const offer = sourceLocalActorOffer(generatedProper, event.id, sourceMass, adaptedRequest, input.structure, 'day');
       return offer ? Object.assign(event, {sourceLocalActorOffer: offer}) : event;

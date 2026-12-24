@@ -593,6 +593,23 @@ sets each stanza as its own paragraph inside one `.composed` group and each
 `rubric` as a rubric span, never as principal text; it applies a structure
 whole or not at all.
 
+Four more fields say how a Proper is read on its day. None changes a text.
+`scripts/_said_words.py` writes them and states their meaning:
+
+```json
+"conditional_spans": [{"text": ". (T. P. Alleluia.)", "as": ". Alleluia.", "close": ".",
+                       "said": {"anchor": "easter", "from": -1, "to": 55}}],
+"said_words": [{"start": 25, "end": 27, "said": "Blasii"}],
+"heading": {"text": "Secret"},
+"direction": {"la": "…", "en": "…", "es": "…", "locus": "…"}
+```
+
+`conditional_spans` stands on a chant and `said_words` on a prayer, in the Latin
+and in each translation. A span without days holds on every page. `said_words`
+counts UTF-16 code units; a row with `commemorated` is read only where the page
+knows whether the Mass is said or commemorated. A `heading` with `said` holds on
+those days. A `direction` is shown above the prayer.
+
 The first Proper of a part of a long rite may carry
 `"part_title": {"la": "…", "en": "…"}`. The reader sets it as a heading above
 that Proper. `src/sources/calendars/README.md` owns the source rows.
