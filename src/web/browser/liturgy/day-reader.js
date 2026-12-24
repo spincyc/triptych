@@ -928,12 +928,14 @@
     const taken = winner.formulary;
     if (taken && taken.kind === 'borrowed') {
       const rule = taken.rule || {};
-      // The 1960 rubric (RGMR) governs the 1962 Missal only.
-      const said = rubrics.calendar === 'roman-1962' ? String(rule.rule || '') : '';
+      // The 1960 rubric (RGMR) governs the 1962 Missal only; the earlier book has its own.
+      const said = String(rule.rule || '');
       const page = /provided otherwise.*?printed (p\. \d+)/.exec(said);
+      const locus = rubrics.calendar !== 'roman-1962'
+        ? (/^the rubric at the end of [^:]+/.exec(said) || [''])[0].replace(/^t/, 'T')
+        : page ? 'RGMR 299; Roman Missal 1962, ' + page[1] : (/^RGMR \d+/.exec(said) || [''])[0];
       rows.push(reasoningParagraph(null, 'This weekday has no Mass of its own and takes another: ' +
-        T.titleText(taken.name) + '.', page ? 'RGMR 299; Roman Missal 1962, ' + page[1]
-          : (/^RGMR \d+/.exec(said) || [''])[0]));
+        T.titleText(taken.name) + '.', locus));
     } else if (taken && taken.kind === 'own' && taken.printed) {
       rows.push(reasoningParagraph(null, 'The Missal has several Masses of Our Lady for Saturdays. ' +
         'This is the one headed “' + taken.printed + '”.', taken.locus));

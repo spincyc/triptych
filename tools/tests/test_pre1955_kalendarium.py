@@ -183,6 +183,13 @@ class ResolvedDays(unittest.TestCase):
                 self.assertIn(f"september-ember-{name}",
                               [row["key"] for row in self.older.year(civil_year)["days"][stamp]])
 
+    def test_a_weekday_without_a_mass_cites_a_rubric_of_the_older_missal(self):
+        year = self.older.year(2026)
+        rule = year["rules"][year["ferial_formulary"]["2026-10-22"][0]["rule"]]["rule"]
+        self.assertTrue(rule.startswith("the rubric at the end of the First Sunday of Advent:"))
+        # RGMR is the code of 1960.
+        self.assertNotIn("RGMR", str(year))
+
     def test_postconciliar_ash_wednesday_and_lateran_dedication(self):
         # Universal Norms 16 a, 59 table 2; 5, 59 table 5.
         self.assert_winners({

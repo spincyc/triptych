@@ -342,6 +342,14 @@ FERIAL_SEASONS_1962 = (
 
 FERIAL_RULE = "RGMR 299: the Mass of the preceding Sunday, "
 
+# The earlier Missal has the same rule in its own words, among the rubrics that
+# end the First Sunday of Advent: "Per totum annum, si dicenda sit infra
+# hebdomadam Missa de Feria, resumitur Missa Dominicæ præcedentis, nisi propria
+# Missa assignetur" (Bonn reprint, printed p. 4, PDF 108; the Tours printing of
+# 1922 begins "Infra hebdomadam, si dicenda sit").
+EARLIER_FERIAL_LOCUS = "the rubric at the end of the First Sunday of Advent"
+EARLIER_FERIAL_RULE = EARLIER_FERIAL_LOCUS + ": the Mass of the preceding Sunday, "
+
 CHRISTMASTIDE_FERIAL_RULE = (
     "RGMR 299 provided otherwise: the 1962 Missal's rubric at printed p. 34 "
     "gives the Mass of 1 January to the ferias falling from 2 to 5 January"
@@ -380,6 +388,15 @@ FERIAL_NOTE_1962 = FERIAL_NOTE.replace(
     "that explicitly provides otherwise may name a different formulary than "
     "the preceding Sunday's.",
 )
+
+FERIAL_NOTE_EARLIER = FERIAL_NOTE.replace(
+    "RGMR 299 gives a proper Mass to the ferias of Lent and Passiontide and to the "
+    "six Ember Days of Advent and September, and appoints the Mass of the "
+    "preceding Sunday on every other feria unless the rubrics provide "
+    "otherwise.",
+    EARLIER_FERIAL_LOCUS + " appoints the Mass of the preceding Sunday, unless a "
+    "proper Mass is assigned.",
+).replace("because RGMR 299 gives", "because that rubric gives")
 
 # ---------------------------------------------------------------------------
 # SCOPED BORROWING: decided 2026-08-01, built by nobody yet
@@ -813,11 +830,12 @@ def build_1962(
     """
     year = Year(target_calendar, ending, known)
     earlier = target_calendar == "roman-pre-1955"
+    ferial_rule = EARLIER_FERIAL_RULE if earlier else FERIAL_RULE
     a = year.anchors
     easter = a.easter
 
     year.put(a.begins, "advent-1", "the fourth Sunday before 25 December")
-    year.governs(a.begins, "advent-1", FERIAL_RULE + "the First Sunday of Advent")
+    year.governs(a.begins, "advent-1", ferial_rule + "the First Sunday of Advent")
     for n in (2, 3, 4):
         year.put(
             a.begins + timedelta(days=7 * (n - 1)),
@@ -827,7 +845,7 @@ def build_1962(
         year.governs(
             a.begins + timedelta(days=7 * (n - 1)),
             f"advent-{n}",
-            FERIAL_RULE + f"Sunday {n} of Advent",
+            ferial_rule + f"Sunday {n} of Advent",
         )
 
     # The Ember Days of Advent follow the Third Sunday of Advent, which hangs
@@ -859,13 +877,13 @@ def build_1962(
         )
         if kept:
             year.governs(kept, "sunday-within-octave-of-nativity",
-                         FERIAL_RULE + "the Sunday within the octave of the Nativity")
+                         ferial_rule + "the Sunday within the octave of the Nativity")
     elif within <= date(ending - 1, 12, 31):
         year.put(within, "sunday-within-octave-of-nativity", "the Sunday falling 26-31 December")
         year.governs(
             within,
             "sunday-within-octave-of-nativity",
-            FERIAL_RULE + "the Sunday within the octave of the Nativity",
+            ferial_rule + "the Sunday within the octave of the Nativity",
         )
     else:
         year.refuse(
@@ -919,10 +937,10 @@ def build_1962(
     year.governs(
         first_after,
         "mass-of-the-first-sunday-after-epiphany",
-        FERIAL_RULE
+        ferial_rule
         + "the first Sunday after 6 January, whose own formulary the Missal "
-        "prints at printed p. 40 for the ferias of the week that follows it, "
-        "the Holy Family having taken the Sunday",
+        + ("prints for the ferias " if earlier else "prints at printed p. 40 for the ferias ")
+        + "of the week that follows it, the Holy Family having taken the Sunday",
     )
     for n in range(2, count + 1):
         year.put(
@@ -933,7 +951,7 @@ def build_1962(
         year.governs(
             first_after + timedelta(days=7 * (n - 1)),
             f"epiphany-{n}",
-            FERIAL_RULE + f"Sunday {n} after 6 January",
+            ferial_rule + f"Sunday {n} after 6 January",
         )
 
     # Septuagesima is stated as Easter -63 and Ash Wednesday as Easter -46, so
@@ -946,7 +964,7 @@ def build_1962(
         (a.sexagesima, "sexagesima"),
         (a.quinquagesima, "quinquagesima"),
     ):
-        year.governs(sunday, key, FERIAL_RULE + f"{key.capitalize()} Sunday")
+        year.governs(sunday, key, ferial_rule + f"{key.capitalize()} Sunday")
 
     year.put(a.ash_wednesday, "ash-wednesday", "Easter -46")
     for offset, name in ((1, "thursday"), (2, "friday"), (3, "saturday")):
@@ -1001,7 +1019,7 @@ def build_1962(
     for step, name in enumerate(WEEKDAYS, start=1):
         year.put(easter + timedelta(days=step), f"easter-{name}", f"Easter +{step}")
     year.put(easter + timedelta(days=7), "low-sunday", "Easter +7")
-    year.governs(easter + timedelta(days=7), "low-sunday", FERIAL_RULE + "Low Sunday")
+    year.governs(easter + timedelta(days=7), "low-sunday", ferial_rule + "Low Sunday")
     for n in (2, 3, 4, 5):
         year.put(
             easter + timedelta(days=7 + 7 * (n - 1)),
@@ -1011,7 +1029,7 @@ def build_1962(
         year.governs(
             easter + timedelta(days=7 + 7 * (n - 1)),
             f"easter-{n}",
-            FERIAL_RULE + f"Sunday {n} after Easter",
+            ferial_rule + f"Sunday {n} after Easter",
         )
 
     # The two Litanies share one formulary, `in Litaniis maioribus et minoribus`,
@@ -1102,7 +1120,7 @@ def build_1962(
     year.governs(
         a.trinity,
         "mass-of-the-first-sunday-after-pentecost",
-        FERIAL_RULE
+        ferial_rule
         + "the first Sunday after Pentecost, whose own formulary the Missal "
         "prints for the ferias of the week that follows it, Trinity Sunday "
         "having taken the Sunday",
@@ -1163,7 +1181,7 @@ def build_1962(
             + " to "
             + refusal_to.isoformat(),
             "the Most Holy Name of Jesus occupies the Sunday those ferias "
-            "follow, and RGMR 299 gives them the Mass of the preceding "
+            "follow, and the Missal gives them the Mass of the preceding "
             "Sunday, which this calendar index does not carry; borrowing the "
             "feast's own Mass instead would decide by preference what no "
             "rubric read here decides",
@@ -1193,7 +1211,7 @@ def build_1962(
     for slot in range(2, min(23, after - 1) + 1):
         when = a.pentecost + timedelta(days=7 * slot)
         year.put(when, f"pentecost-{slot}", f"slot {slot} of {after} Sundays after Pentecost")
-        year.governs(when, f"pentecost-{slot}", FERIAL_RULE + f"Sunday {slot} after Pentecost")
+        year.governs(when, f"pentecost-{slot}", ferial_rule + f"Sunday {slot} after Pentecost")
     for index, ordinal in enumerate(range(7 - resumed, 7)):
         slot = 24 + index
         year.put(
@@ -1204,7 +1222,7 @@ def build_1962(
         year.governs(
             a.pentecost + timedelta(days=7 * slot),
             f"resumed-epiphany-{ordinal}",
-            FERIAL_RULE
+            ferial_rule
             + f"slot {slot} after Pentecost, which resumes Sunday {ordinal} "
             "after the Epiphany",
         )
@@ -1217,7 +1235,7 @@ def build_1962(
     year.governs(
         a.sunday_before_advent,
         "last-sunday-after-pentecost",
-        FERIAL_RULE + "the last Sunday after Pentecost",
+        ferial_rule + "the last Sunday after Pentecost",
     )
     # A Sunday with no place left is kept on the Saturday before the Sunday that
     # took its place, with every privilege of an occurring Sunday: the Bonn
@@ -2098,7 +2116,8 @@ def year_document(index: dict, civil_year: int, built: dict[int, Year]) -> dict:
     if ferial:
         document["ferial_formulary"] = ferial
         document["ferial_formulary_note"] = (
-            FERIAL_NOTE_1962 if name == "roman-1962" else FERIAL_NOTE
+            FERIAL_NOTE_1962 if name == "roman-1962"
+            else FERIAL_NOTE_EARLIER if name == "roman-pre-1955" else FERIAL_NOTE
         )
     return document
 
