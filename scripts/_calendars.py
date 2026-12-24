@@ -1340,12 +1340,13 @@ def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dic
             token = (coord["mass"], coord["form_id"], coord["proper"], coord["occurrence"])
             rows = _form_rows(masses.get(coord["mass"], {}), coord["form_id"]) or []
             index = _row_index(rows, coord["proper"], coord["occurrence"])
-            row = rows[index] if index >= 0 else {}
+            row, held = rows[index] if index >= 0 else {}, token
             # A Mass may print its own direction over a text it takes from another.
             taken = row.get(TAKES_FROM)
             if taken and coord["occurrence"] == 1 and not taken.get("form"):
+                held = (taken["mass"], "main", taken.get("proper") or coord["proper"], 1)
                 rows = _form_rows(masses.get(taken["mass"], {}), "main") or []
-                index = _row_index(rows, taken.get("proper") or coord["proper"], 1)
+                index = _row_index(rows, held[2], 1)
                 row = rows[index] if index >= 0 else {}
             if token in rules or not row or TAKES_FROM in row:
                 raise ValueError(f"{field}: no single held text at {token}")
@@ -1353,7 +1354,7 @@ def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dic
                 closing_alleluia_span(str(row.get("text") or ""))
             except ValueError as error:
                 raise ValueError(f"{field}: {token}: {error}") from error
-            rules[token] = {"unsaid": dict(days), "locus": f"{locus}, PDF {place['page']}",
+            rules[token] = {"held": held, "unsaid": dict(days), "locus": f"{locus}, PDF {place['page']}",
                             "rubric": {lang: entry[lang] for lang in ("la", "en", "es")}}
     return rules
 
@@ -1365,21 +1366,15 @@ def state_unsaid_alleluia(
 
     The Mass that prints the antiphon, this one or the one it is taken from,
     may direct this over words held in a third; `owner` is where they are held.
+    Another text the Mass has under the same name, as for Eastertide, is left alone.
     """
     name = str(proper.get("name") or "")
     printing, reference = (mass["key"], form_id, name, 1), reference_of(mass)
-    rows = [row for row in _form_rows(mass, form_id) or [] if row.get("name") == name]
-    if reference and not rows:
+    if reference and not any(row.get("name") == name for row in _form_rows(mass, form_id) or []):
         printing = (reference.get("mass"), reference.get("form") or "main", name, 1)
-    elif len(rows) > 1 and printing in rules:
-        # The direction stands beside the first of them, not beside the one for
-        # another season.
-        held = [(row.get(TAKES_FROM) or {}).get("mass", mass["key"]) for row in rows]
-        if owner[0] not in held:
-            raise ValueError(f"{UNSAID_ALLELUIAS}: cannot tell which {name} of {mass['key']} is meant")
-        if owner[0] != held[0] or owner[0] == mass["key"] and owner[3] != 1:
-            printing = None
-    rule = rules.get(printing) or rules.get(owner)
+    rule = rules.get(printing)
+    if not rule or rule["held"] != tuple(owner):
+        rule = rules.get(tuple(owner))
     if not rule:
         return proper
 

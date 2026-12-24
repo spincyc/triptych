@@ -48,6 +48,14 @@ class UnsaidClosingAlleluia(unittest.TestCase):
             {"text": ", alleluia.\n", "close": ".", "unsaid": DAYS, "locus": "Technical book, PDF 7"}])
         self.assertEqual(proper["translations"][0]["conditional_spans"][0]["text"], " Alleluia.")
 
+    def test_another_text_of_the_same_name_is_left_alone(self) -> None:
+        document = source()
+        rules = C.unsaid_alleluia_rules(document)
+        common = C.mass_index(document)["common"]
+        paschal = {"name": "Offertory", "text": "Technical words, alleluia, alleluia."}
+        self.assertEqual(
+            C.state_unsaid_alleluia(paschal, rules, common, "main", ("paschal", "main", "Offertory", 1)), paschal)
+
     def test_only_the_named_days_lose_it_in_every_language(self) -> None:
         for date, cut in (("2026-01-31", False), ("2026-02-01", True), ("2026-04-04", True), ("2026-04-05", False)):
             with self.subTest(date=date):
@@ -87,8 +95,6 @@ console.log(JSON.stringify(dates.map((date) => seating.withoutUnsaidWords(proper
             own, rules, martyrs, "main", ("martyrs", "main", "Offertory", 1)))
         self.assertIs(C.state_unsaid_alleluia(
             other, rules, martyrs, "main", ("paschal", "main", "Offertory", 1)), other)
-        with self.assertRaisesRegex(ValueError, "cannot tell which"):
-            C.state_unsaid_alleluia(other, rules, martyrs, "main", ("elsewhere", "main", "Offertory", 1))
 
     def test_any_other_ending_stops_loading(self) -> None:
         for text in ("Technical words.", "Technical words. (T. P. Alleluia.)", "Technical words, alleluia, alleluia."):
