@@ -2826,6 +2826,62 @@ inspection_status = "inspected"
 inspection = "Ordo IV (the bishop’s Mass of Minden), Ordo XIII (a pontifical of Salzburg) and Ordo XVII (the pontifical of Archbishop Christian of Mainz) were read, pp. 176–188, 207–208 and 216–217. Read in the scan’s text layer, which has reading errors."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-foldvary-2025"
+title = "Miklós István Földváry, study of old Hungarian traces in the liturgy of Prague, Musicologica Slovaca 16 (2025), no. 1, DOI 10.31577/musicoslov.2025.1.7"
+url = "https://www.sav.sk/journals/uploads/06301554From%20Chartvirgus%20to%20Tobias_Archaic%20Hungarian%20Traces%20in%20the%20Liturgy%20of%20Prague.pdf"
+inspection_status = "inspected"
+inspection = "PDF read, above all pp. 114–121 and the summary."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-frb-4"
+title = "Fontes rerum Bohemicarum, vol. IV (Prague 1884)"
+url = "https://archive.org/details/fontesrerumbohem04emle"
+inspection_status = "inspected"
+inspection = "Read: the chronicle of Francis of Prague, pp. 482 and 493; Beneš, pp. 537–538."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-olomouc-1488-pages-book"
+title = "Missal of Olomouc (Bamberg: Sensenschmidt, 1488), copy of the Rhineland library centre"
+url = "https://www.dilibri.de/rlb/content/titleinfo/1452963"
+inspection_status = "inspected"
+inspection = "Page images read: calendar (scans 11–16), Good Friday (230–231), Easter (238–239), offertory (302, f. 139r), Canon and Communion (350–363)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-slavicky-2022"
+title = "Tomáš Slavický, study of the Rorate Mass in Moravia, Musicologica Olomucensia 34/2 (2022), DOI 10.5507/mo.2022.012"
+url = "https://musicologica.upol.cz/pdfs/mus/2022/02/02.pdf"
+inspection_status = "inspected"
+inspection = "PDF read, pp. 29–48; it quotes the synod of Prague of 1605 and the books of 1694 and 1699."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-wroclaw-1505-book"
+title = "Missal of Wrocław (Kraków: Haller and Hyber, 1505), copy of the Jagiellonian Library"
+url = "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR048586"
+inspection_status = "inspected"
+inspection = "Page images read: Good Friday and Holy Saturday (scans 225–226), Gloria and offertory (scans 286–288, ff. 128–129), the Communion prayers (scans 334–336)."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-zdeb-1968"
+title = "Emilia Zdeb, Dzieje rorat w Polsce, Rocznik Teologiczny Śląska Opolskiego 1 (1968), pp. 315–355"
+url = "https://theo-logos.pl/bitstreams/a52ce6f0-90a6-4ed7-81e2-60a27d0080e1/download"
+inspection_status = "inspected"
+inspection = "PDF read, pp. 319, 325–333 and the conclusion; it quotes the charters of 1349 and 1543 and the Roman answers of 1744 and 1752 in Latin."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-krakow-1484-berlin"
+title = "Missale Cracoviense (Mainz: Peter Schöffer, 10 November 1484), copy of the Staatsbibliothek zu Berlin, 2° Inc 1541"
+url = "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN890785864"
+inspection_status = "inspected"
+inspection = "Page images read on 2026-12-23 by two readers: ff. 87r-88v (images 0181-0184), Offertory, prefaces and Sanctus; ff. 91r-96r (images 0189-0199), Canon and communion rite; f. 96v (image 0200), thanksgiving. The text is registered as krakow-1484-ordo-missae."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4473,6 +4529,78 @@ basis = "Printed by Martène as his Ordo XIII."
 limitations = "Martène only says that the book was about six hundred years old. Read in his edition, not in the manuscript."
 evidence = [
   { source_id = "rel-martene-1763-book", locus = "Ordo XIII, pp. 207–208 (scan leaves 249–250)" },
+]
+
+[[entities]]
+id = "ce-rorate-poland"
+label = "The dawn Mass “Rorate” in Poland"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The sung Mass of Mary on the days of Advent in Poland and the Roman rule of 1744 for it."
+basis = "Told by Zdeb from charters, Missals and Roman answers."
+limitations = "A custom and a rule, and not one book."
+evidence = [
+  { source_id = "rel-zdeb-1968", locus = "pp. 326–333" },
+]
+
+[[entities]]
+id = "ce-rorate-bohemia"
+label = "The dawn Mass “Rorate” in Bohemia"
+kind = "textual-tradition"
+family = "historic-prague-use"
+scope = "The sung Mass of Mary on the days of Advent in Bohemia and the Roman leave of 1864 for it."
+basis = "Told by Slavický from chant books, the synod of 1605 and later books."
+limitations = "A custom and a rule, and not one book."
+evidence = [
+  { source_id = "rel-slavicky-2022", locus = "pp. 29–34" },
+]
+
+[[entities]]
+id = "ce-prague-marian-singers"
+label = "The singers of the daily Mass of Mary at Prague"
+kind = "textual-tradition"
+family = "historic-prague-use"
+scope = "The group of twenty-four that Charles founded in Prague cathedral."
+basis = "Told in the chronicle of Francis of Prague."
+limitations = "A foundation, and not a book. Its Masses were not read."
+evidence = [
+  { source_id = "rel-frb-4", locus = "p. 493" },
+]
+
+[[entities]]
+id = "ce-wroclaw-marian-singers"
+label = "The singers of the daily Mass of Mary at Wrocław"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The like group that Bishop Przecław founded at Wrocław."
+basis = "Named in the chronicle of Francis of Prague."
+limitations = "A foundation, and not a book. Its Masses were not read."
+evidence = [
+  { source_id = "rel-frb-4", locus = "p. 493" },
+]
+
+[[entities]]
+id = "ce-prague-light-hymn"
+label = "The hymn at the new light of Easter in Prague books"
+kind = "textual-tradition"
+family = "historic-prague-use"
+scope = "“Inventor rutili” with the verse “Sunt et spiritibus” in books of Prague, from the twelfth century on."
+basis = "Described by Földváry."
+limitations = "Known here only from his study."
+evidence = [
+  { source_id = "rel-foldvary-2025", locus = "pp. 114–121" },
+]
+
+[[entities]]
+id = "ce-hungary-light-hymn"
+label = "The hymn at the new light of Easter in Hungarian books"
+kind = "textual-tradition"
+family = "historic-esztergom-use"
+scope = "“Inventor rutili” with the verse “Sunt et spiritibus” in books of Hungary."
+basis = "Described by Földváry."
+limitations = "Known here only from his study."
+evidence = [
+  { source_id = "rel-foldvary-2025", locus = "pp. 114–121" },
 ]
 
 [[relationships]]
@@ -7508,6 +7636,112 @@ basis = "Martène says so in his introduction to the Salzburg text."
 limitations = "The two texts were not compared line by line here. Martène thought that the book of Minden itself came from Salzburg; present-day catalogues place it at Minden."
 evidence = [
   { source_id = "rel-martene-1763-book", locus = "Ordo XIII, pp. 207–208 and introduction" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-rorate-poland-to-bohemia"
+kind = "reception"
+label = "Rome gives Bohemia the Polish rule for the dawn Mass"
+from = "eucharistic-books:entity:ce-rorate-poland"
+to = "eucharistic-books:entity:ce-rorate-bohemia"
+certainty = "sourced"
+scope = "The rule for singing the Mass Rorate in Advent."
+basis = "Slavický says that the leave of 17 November 1864 extended to the dioceses of Bohemia the older rule of 1744 for the kingdom of Poland."
+limitations = "It is the rule that was taken over. The custom itself is older in Bohemia than 1864, and it is not shown that it came from Poland."
+evidence = [
+  { source_id = "rel-slavicky-2022", locus = "p. 32" },
+  { source_id = "rel-zdeb-1968", locus = "p. 332" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-marian-singers-prague-to-wroclaw"
+kind = "reception"
+label = "A group of singers for Mary, first at Prague and then at Wrocław"
+from = "eucharistic-books:entity:ce-prague-marian-singers"
+to = "eucharistic-books:entity:ce-wroclaw-marian-singers"
+certainty = "sourced"
+scope = "The foundation of a group that sings a daily Mass of Mary."
+basis = "The chronicle counts the group at Wrocław as the fourth of the kind that began at Prague."
+limitations = "It does not show that the two groups used the same words or melodies."
+evidence = [
+  { source_id = "rel-frb-4", locus = "p. 493" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-peace-words-krakow-wroclaw"
+kind = "shared-text"
+label = "The same words at the kiss of peace in Kraków and Wrocław"
+from = "western:ce-krakow-krakow-1484"
+to = "western:ce-wroclaw-wroclaw-1505-krakow-variantsac"
+certainty = "sourced"
+scope = "The words “Habete vinculum pacis et caritatis”."
+basis = "Both printed books have the words at the kiss of peace; they were read in both."
+limitations = "It does not show that one book took them from the other. Books of other countries were not searched for them."
+evidence = [
+  { source_id = "rel-krakow-1484-berlin", locus = "f. 95r" },
+  { source_id = "rel-wroclaw-1505-book", locus = "scans 334–336" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-peace-words-krakow-olomouc"
+kind = "shared-text"
+label = "The same words at the kiss of peace in Kraków and Olomouc"
+from = "western:ce-krakow-krakow-1484"
+to = "western:ce-olomouc-olomouc-1488-missale-olomucense-bamberg"
+certainty = "sourced"
+scope = "The words “Habete vinculum pacis et caritatis” and “Pax Christi et ecclesie habundet”."
+basis = "Both printed books have both sentences, in another order."
+limitations = "It does not show that one book took them from the other. Books of other countries were not searched for them."
+evidence = [
+  { source_id = "rel-krakow-1484-berlin", locus = "f. 95r" },
+  { source_id = "rel-olomouc-1488-pages-book", locus = "scan 359" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-offertory-krakow-wroclaw"
+kind = "shared-text"
+label = "The same row of offertory prayers in Kraków and Wrocław"
+from = "western:ce-krakow-krakow-1484"
+to = "western:ce-wroclaw-wroclaw-1505-krakow-variantsac"
+certainty = "sourced"
+scope = "The prayers from “Veni … sanctificator” to “Orate pro me peccatore”."
+basis = "Both books have “Quid retribuam” with “Calicem salutaris”, “Suscipe sancta Trinitas”, “Veni sancte Spiritus”, “Sanctifica quesumus”, “In spiritu humilitatis” and “Orate pro me” in this order."
+limitations = "The wording was not compared letter by letter, and Wrocław also has words for the incense. It does not show which diocese had the row first."
+evidence = [
+  { source_id = "rel-krakow-1484-berlin", locus = "ff. 87r–87v" },
+  { source_id = "rel-wroclaw-1505-book", locus = "scans 286–288, ff. 128–129" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "ce-light-hymn-hungary-prague"
+kind = "borrowing"
+label = "Did Prague take a verse of its Easter hymn from Hungary?"
+from = "eucharistic-books:entity:ce-hungary-light-hymn"
+to = "eucharistic-books:entity:ce-prague-light-hymn"
+certainty = "attributed"
+scope = "One verse of the hymn “Inventor rutili”."
+basis = "Földváry argues that early Hungarian customs had a part in the making of the use of Prague and counts this verse among the signs."
+limitations = "This is the view of one scholar of 2025. The shared verse alone does not show which country had it first."
+evidence = [
+  { source_id = "rel-foldvary-2025", locus = "pp. 114–121" },
 ]
 comparison_ids = []
 git_ancestry = false

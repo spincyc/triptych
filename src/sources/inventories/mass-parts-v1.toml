@@ -20353,6 +20353,1700 @@ transition = "germany-2026-12:own-masses-to-speyer-2023"
 change = 0
 
 # ============================================================================
+# Poland
+# ============================================================================
+
+[[uses]]
+id = "poland"
+title = "Poland"
+called = "the Mass in Poland"
+group = "Dioceses and countries"
+about = "The Latin Mass in Poland, with Wrocław and Warmia, from a letter to a king about 1027 to the Polish Missal of today; one step tells of Lithuania."
+open = "1532.goodfriday"
+traditions = ["central-europe-2026-12:poland", "polish-historic-uses:krakow", "polish-historic-uses:gniezno", "polish-historic-uses:wroclaw", "polish-historic-uses:poznan", "polish-historic-uses:plock", "polish-historic-uses:warmia", "polish-diocesan-roman", "central-europe-2026-12:lithuania"]
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria"
+original = "Gloria in excelsis"
+lang = "la"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+original = "Lectiones"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "sermon"
+name = "Creed, sermon and prayers in Polish"
+group = "Word"
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+original = "Offertorium"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "preface"
+name = "Prefaces"
+original = "Praefatio"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "Canon and Eucharistic Prayers"
+original = "Canon missae"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising of the host and the cup"
+original = "Elevatio"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "mixing"
+name = "Mixing of host and wine"
+original = "Commixtio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+original = "Pax"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+original = "Communio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "closing"
+name = "Thanks after Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "rorate"
+name = "The dawn Mass of Advent"
+original = "Rorate"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "goodfriday"
+name = "Good Friday and the grave of Christ"
+original = "Feria sexta in Parasceve"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "easter"
+name = "Easter"
+original = "Pascha"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of choir and people"
+original = "Cantus"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language of the Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Printed directions"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
+group = "The whole book"
+
+# ---- Poland, 1027
+
+[[events]]
+use = "poland"
+id = "1027"
+title = "A letter to King Mieszko"
+stages = ["central-europe-2026-12:poland-1027"]
+
+# ---- Poland, 1110
+
+[[events]]
+use = "poland"
+id = "1110"
+title = "What Kraków cathedral owned"
+stages = ["central-europe-2026-12:poland-1110"]
+
+# ---- Poland, 1248
+
+[[events]]
+use = "poland"
+id = "1248"
+title = "A papal envoy at Wrocław"
+stages = ["central-europe-2026-12:poland-1248"]
+
+# ---- Poland, 1279
+
+[[events]]
+use = "poland"
+id = "1279"
+title = "A council at Buda for Hungary and Poland"
+stages = ["central-europe-2026-12:poland-1279"]
+
+# ---- Poland, 1285
+
+[[events]]
+use = "poland"
+id = "1285"
+title = "Archbishop Jakub Świnka: speak Polish"
+stages = ["central-europe-2026-12:poland-1285"]
+
+# ---- Poland, 1349
+
+[[events]]
+use = "poland"
+id = "1349"
+title = "The dawn Mass of Advent"
+stages = ["central-europe-2026-12:poland-1349"]
+
+# ---- Poland, 1484
+
+[[events]]
+use = "poland"
+id = "1484"
+title = "The first printed Missal of Kraków"
+stages = ["polish-historic-uses:krakow-1484"]
+
+# ---- Poland, 1492
+
+[[events]]
+use = "poland"
+id = "1492"
+title = "One Missal for Gniezno and Kraków"
+stages = ["central-europe-2026-12:gniezno-krakow-1492"]
+
+# ---- Poland, 1505
+
+[[events]]
+use = "poland"
+id = "1505"
+title = "The Missal of Wrocław"
+stages = ["central-europe-2026-12:wroclaw-1505"]
+
+# ---- Poland, 1532
+
+[[events]]
+use = "poland"
+id = "1532"
+title = "Two orders of offertory at Kraków"
+stages = ["western-collations-2026-12:krakow-1532-tomicki"]
+
+# ---- Poland, 1543
+
+[[events]]
+use = "poland"
+id = "1543"
+title = "A king pays for a Rorate Mass every day"
+stages = ["central-europe-2026-12:rorantists-1543"]
+
+# ---- Poland, 1577
+
+[[events]]
+use = "poland"
+id = "1577"
+title = "A synod takes the Roman Missal"
+stages = ["central-europe-2026-12:piotrkow-1577"]
+
+# ---- Poland, 1583
+
+[[events]]
+use = "poland"
+id = "1583"
+title = "What the experts want to keep"
+stages = ["central-europe-2026-12:advice-1583"]
+
+# ---- Poland, 1587
+
+[[events]]
+use = "poland"
+id = "1587"
+title = "Bishop Kromer’s Missal for Warmia"
+stages = ["polish-historic-uses:warmia-1587-kromer"]
+
+# ---- Poland, 1607
+
+[[events]]
+use = "poland"
+id = "1607"
+title = "Warmia gives up its own Missal"
+stages = ["central-europe-2026-12:warmia-1607"]
+
+# ---- Poland, 1611
+
+[[events]]
+use = "poland"
+id = "1611"
+title = "Own Masses for the saints of Poland"
+stages = ["central-europe-2026-12:polish-saints-1611"]
+
+# ---- Poland, 1631
+
+[[events]]
+use = "poland"
+id = "1631"
+title = "The grave of Christ in the Polish book of rites"
+stages = ["central-europe-2026-12:ritual-1631"]
+
+# ---- Poland, 1738
+
+[[events]]
+use = "poland"
+id = "1738"
+title = "A Roman Missal printed for Wrocław"
+stages = ["polish-historic-uses:wroclaw-1738-roman-propers"]
+
+# ---- Poland, 1744
+
+[[events]]
+use = "poland"
+id = "1744"
+title = "Rome answers Kraków about the dawn Mass"
+stages = ["central-europe-2026-12:rorate-1744"]
+
+# ---- Poland, 1752
+
+[[events]]
+use = "poland"
+id = "1752"
+title = "A Mass for love of the people"
+stages = ["central-europe-2026-12:rorate-1752"]
+
+# ---- Poland, 1838
+
+[[events]]
+use = "poland"
+id = "1838"
+title = "A Polish song between Latin verses"
+stages = ["central-europe-2026-12:hymnal-1838"]
+
+# ---- Poland, 1874
+
+[[events]]
+use = "poland"
+id = "1874"
+title = "The whole Missal in Polish, for reading along"
+stages = ["central-europe-2026-12:missal-for-people-1874"]
+
+# ---- Poland, 1961
+
+[[events]]
+use = "poland"
+id = "1961"
+title = "Polish at the sung Mass"
+stages = ["central-europe-2026-12:polish-songs-1961"]
+
+# ---- Poland, 1966
+
+[[events]]
+use = "poland"
+id = "1966"
+title = "The priest greets the people in Polish"
+stages = ["central-europe-2026-12:polish-1966"]
+
+# ---- Poland, 1967
+
+[[events]]
+use = "poland"
+id = "1967"
+title = "The bishops keep the Canon in Latin"
+stages = ["central-europe-2026-12:canon-latin-1967"]
+
+# ---- Poland, 1968
+
+[[events]]
+use = "poland"
+id = "1968"
+title = "The Latin and Polish altar Missal"
+stages = ["central-europe-2026-12:latin-polish-1968"]
+
+# ---- Poland, 1970
+
+[[events]]
+use = "poland"
+id = "1970"
+title = "The whole Mass in Polish"
+stages = ["central-europe-2026-12:all-polish-1970"]
+
+# ---- Poland, 1986
+
+[[events]]
+use = "poland"
+id = "1986"
+title = "The Roman Missal for the dioceses of Poland"
+stages = ["regional-variants:poland1986"]
+
+# ---- Poland, 1987
+
+[[events]]
+use = "poland"
+id = "1987"
+title = "Lithuania: the Missal in Lithuanian"
+stages = ["central-europe-2026-12:lithuania-1987"]
+
+# ---- Poland, 2009
+
+[[events]]
+use = "poland"
+id = "2009"
+title = "More saints in the Polish Missal"
+stages = ["central-europe-2026-12:poland-2009"]
+
+[[changes]]
+use = "poland"
+part = "language"
+state = "first"
+says = "Matilda praises King Mieszko II because he can honour God in his own language and in Latin, and now in Greek too. She does not say what was prayed in which language."
+pin = "71eb65221151"
+transition = "central-europe-2026-12:to-poland-1027"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "first"
+says = "With her letter Matilda sends the king a book about the order of services at Rome. Whether anyone in Poland followed it is not known."
+pin = "3f7466e6add0"
+transition = "central-europe-2026-12:to-poland-1027"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "added"
+says = "The cathedral of Kraków owns two Missals. Beside them stand separate books for the Mass: three with the chants and five with the readings."
+pin = "a54c88c72270"
+transition = "central-europe-2026-12:to-poland-1110"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "communion"
+state = "first"
+says = "Among the silver of Kraków cathedral is a tube. Elsewhere such tubes were used to drink from the cup at Communion; the list does not say who used this one."
+pin = "4d6eb769bc56"
+transition = "central-europe-2026-12:to-poland-1110"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "sermon"
+state = "rubric"
+says = "On Sundays and feasts, after the Gospel, the priest is to say the Our Father and the Creed aloud in the people’s language, or at least the Our Father. The pope’s envoy had met many who knew neither."
+pin = "c218fdc7afc0"
+transition = "central-europe-2026-12:to-poland-1248"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "raising"
+state = "first"
+says = "The priest is to lift the host high enough to be seen, but not too high."
+pin = "c9f93c33410f"
+transition = "central-europe-2026-12:to-poland-1279"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "raising"
+state = "rubric"
+says = "When the host and the cup are shown, clergy and people kneel with bare heads."
+pin = "2c3070495dbc"
+transition = "central-europe-2026-12:to-poland-1279"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "communion"
+state = "rubric"
+says = "Priests may not give the consecrated host to small children at Easter. The children get bread that has only been blessed."
+pin = "6b2a3b88b585"
+transition = "central-europe-2026-12:to-poland-1279"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "preface"
+state = "rubric"
+says = "Only ten prefaces may be used. A preface is the solemn thanks that opens the great prayer of the Mass and changes with the feast."
+pin = "2b25d5bd9cd9"
+transition = "central-europe-2026-12:to-poland-1279"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "sermon"
+state = "rubric"
+says = "On Sundays, when the Creed has been sung, the priest explains the Creed, the Our Father and the Hail Mary in Polish. This takes the place of the sermon; a priest who is able also explains the Gospel."
+pin = "35598e109295"
+transition = "central-europe-2026-12:to-poland-1285"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "sermon"
+state = "added"
+says = "After the priest’s Sunday talk in Polish all the people confess their sins together aloud. The form begins with Polish words that mean “I repent before God”."
+pin = "75cca3f0f316"
+transition = "central-europe-2026-12:to-poland-1285"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "sermon"
+state = "added"
+says = "At Sunday Mass the priest asks the people to pray for the pope, the clergy, kings and princes, for peace, for those who gave to the church, and for the dead who are buried there."
+pin = "64c557a405f0"
+transition = "central-europe-2026-12:to-poland-1285"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "raising"
+state = "rubric"
+says = "A bell is rung before the host is lifted, so that people come running to see it."
+pin = "0a93ba7df7f8"
+transition = "central-europe-2026-12:to-poland-1285"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "first"
+says = "Bishop Bodzanta pays for a Mass of Mary to be sung in Advent at the grave of Saint Stanislaus in Kraków cathedral. It is about the angel’s message to Mary."
+pin = "bd8efe965d31"
+transition = "central-europe-2026-12:to-poland-1349"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "first"
+says = "A Missal of Gniezno from the fourteenth century has a Mass of Mary for the weekdays of Advent. Its long song before the Gospel begins “He is sent to the Virgin”."
+pin = "a9ae680153ad"
+transition = "central-europe-2026-12:to-poland-1349"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "offertory"
+state = "first"
+says = "When the cup stands ready the priest asks God to come and bless the gifts. He prays to the Trinity, bows with “In a humble spirit”, and asks brothers and sisters to pray for him."
+pin = "3bd4bccbe9f4"
+transition = "central-europe-2026-12:to-krakow-1484"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "peace"
+state = "first"
+says = "The priest gives the kiss of peace with the words: “Have the bond of peace and love, that you may be fit for the holy mysteries of Christ.”"
+pin = "343494413ad0"
+transition = "central-europe-2026-12:to-krakow-1484"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "communion"
+state = "first"
+says = "Before he takes the host the priest says: “What shall I give back to the Lord for all he has given me? I will take the bread of heaven.” He says nearly the same before he drinks."
+pin = "3cb8228bc079"
+transition = "central-europe-2026-12:to-krakow-1484"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "closing"
+state = "first"
+says = "For his thanks after Mass the priest has the Song of the three young men from the Book of Daniel and the hymn “Hail, holy Queen”."
+pin = "9fd99659123d"
+transition = "central-europe-2026-12:to-krakow-1484"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "first"
+says = "On Good Friday nothing is consecrated. The priest uses the host kept from the day before, puts a small piece into the cup in silence, and gives Communion in silence to all who wish it."
+pin = "d06ef0362be8"
+transition = "central-europe-2026-12:to-gniezno-krakow-1492"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "easter"
+state = "first"
+says = "On Easter morning all the people walk round the churchyard with crosses, incense and Gospel books. They are sprinkled with fresh water from the font."
+pin = "f05daf686c15"
+transition = "central-europe-2026-12:to-gniezno-krakow-1492"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "feasts"
+state = "first"
+says = "The calendar has Saint Florian on 4 May, Saint Stanislaus, the martyred bishop of Kraków, on 8 May, and the Visitation, Mary’s visit to Elizabeth, on 2 July."
+pin = "6e0b847cee13"
+transition = "central-europe-2026-12:to-gniezno-krakow-1492"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "gloria"
+state = "first"
+says = "The Missal of Wrocław has a Gloria with extra words in honour of Mary, such as “crowning Mary” near the end."
+pin = "dbc8b6cdb12a"
+transition = "central-europe-2026-12:to-wroclaw-1505"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "first"
+says = "The book of Wrocław warns the priest on Good Friday: he must not think that the wine in the cup has become the Blood of Christ because a piece of the host was put into it."
+pin = "ad598ed2f7b1"
+transition = "central-europe-2026-12:to-wroclaw-1505"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "first"
+says = "After the evening service of Good Friday the cross is carried to a “grave” in the church of Wrocław. The choir sings in a low voice: “See how the just man dies.”"
+pin = "e050f24cc737"
+transition = "central-europe-2026-12:to-wroclaw-1505"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "easter"
+state = "first"
+says = "On Holy Saturday new fire is struck from a flint. The priest walks round it seven times while the seven psalms of penance are said."
+pin = "6489dc8ca5b4"
+transition = "central-europe-2026-12:to-wroclaw-1505"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "rubric"
+says = "Those of the people who wish go to Communion on Good Friday after the evening prayer, Vespers."
+pin = "c1ade5af84f1"
+transition = "central-europe-2026-12:to-krakow-1532"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "first"
+says = "On Good Friday host and cross are carried to a “grave” in the church and laid in it. Instead of the cross it may be an image of the risen Christ. Lamps burn there without a break, and the psalms are read."
+pin = "a9cd2f1710f6"
+transition = "central-europe-2026-12:to-krakow-1532"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "easter"
+state = "first"
+says = "Before the first prayer of Easter morning, the host and an image of the risen Christ are taken out of the “grave” in the church. They are carried three times round the choir while the bells ring."
+pin = "4855c6a97a79"
+transition = "central-europe-2026-12:to-krakow-1532"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "offertory"
+state = "added"
+says = "The Missal of Kraków now gives two orders for offering bread and wine. The Roman one comes first, and the old one of the diocese follows."
+pin = "e08c4010626f"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rubrics"
+state = "added"
+says = "Red headings tell the priest which order for offering bread and wine he is reading: the one “in the manner of the Roman Church” or the one “by the old custom of the diocese of Kraków”."
+pin = "dfbf47ec853d"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "mixing"
+state = "moved"
+says = "The priest now drops the small piece of the host into the cup before the “Lamb of God”. In 1484 he did it after. The words said with it are also changed."
+pin = "098f55f2e891"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "peace"
+state = "removed"
+says = "At the kiss of peace only “Peace be with you” is left. The longer words of 1484, “Have the bond of peace and love”, are gone."
+pin = "4af7ac482270"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "communion"
+state = "replaced"
+says = "The words with which the priest takes host and cup are changed, and a prayer is added in which he asks that Communion may not bring him judgement."
+pin = "1673c52d5867"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 4
+
+[[changes]]
+use = "poland"
+part = "communion"
+state = "reworded"
+says = "In a prayer before Communion one word is changed. The priest asks that he may “cling to” the commandments of Christ, and no longer that he may “obey” them."
+pin = "229c35a1202e"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 5
+
+[[changes]]
+use = "poland"
+part = "canon"
+state = "reworded"
+says = "Two small points change in the Canon, the great prayer over bread and wine. “He gave” becomes “and he gave”, and the priest asks that “we” be filled with blessing, where the book of 1484 has “they”."
+pin = "b4605f4c5954"
+transition = "western-collations-2026-12:krakow-1484-to-1532"
+change = 6
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "rubric"
+says = "In the king’s chapel at Kraków the Mass “Rorate”, about the angel’s message to Mary, is to be sung in several voices every day of the year. In Advent the singers follow the rule of the cathedral."
+pin = "f237bfaa259d"
+transition = "central-europe-2026-12:to-rorantists-1543"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "replaced"
+says = "A synod at Piotrków takes the Roman Missal for all the dioceses of the Polish church province, so that prayers and chant are the same. Another study says that the Roman Missal was discussed only in 1578."
+pin = "f089e88b9f9d"
+transition = "central-europe-2026-12:to-piotrkow-1577"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "chant"
+state = "rubric"
+says = "Most of the experts want to keep the melody that Kraków uses for the preface, but to give up the sequences, long songs before the Gospel. Printing them costs too much."
+pin = "67574dd63fe6"
+transition = "central-europe-2026-12:to-advice-1583"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "replaced"
+says = "Bishop Marcin Kromer prints a new Missal for Warmia, in the north. The Canon and the order of the book are Roman; the Masses, readings, melodies and customs are mostly those of Warmia."
+pin = "c937a1ba314b"
+transition = "polish-historic-uses:warmia-1497-to-1587"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "replaced"
+says = "Warmia, in the north, gives up its own Missal, which Bishop Kromer had printed twenty years before. The cathedral at Frombork uses the Roman Missal from 1607."
+pin = "e5030f18186d"
+transition = "central-europe-2026-12:to-warmia-1607"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "feasts"
+state = "added"
+says = "A small book gives Masses for Polish feasts to go with the Roman Missal, among them Casimir on 4 March, Adalbert on 23 April, Stanislaus on 8 May, Hyacinth on 16 August and Hedwig on 15 October."
+pin = "d62f1816cdf9"
+transition = "central-europe-2026-12:to-polish-saints-1611"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "rubric"
+says = "On Good Friday the consecrated host is carried to “God’s Grave”, a place made ready in church. The book for the whole Polish church province prints this custom; the Roman book of rites does not have it."
+pin = "3f7476fc59a2"
+transition = "central-europe-2026-12:to-ritual-1631"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "easter"
+state = "rubric"
+says = "On Easter morning the grave of Christ in church is opened and the consecrated host is carried in procession. The Polish book of rites has this custom; the Roman one does not."
+pin = "53fcc9055f39"
+transition = "central-europe-2026-12:to-ritual-1631"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "replaced"
+says = "Wrocław now prints the Roman Missal and puts the Masses of its own diocese into it in full, so that the priest need not turn pages. When Wrocław gave up its old Missal is not known here."
+pin = "4ee8ff2232ef"
+transition = "central-europe-2026-12:to-wroclaw-1738"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "rubric"
+says = "Rome lets Poland sing the Mass “Rorate” of Mary every day in Advent, except on great feasts. The Gloria may be sung only on Saturdays and in the days after a feast of Mary, and the Creed not at all."
+pin = "0da105ae44bb"
+transition = "central-europe-2026-12:to-rorate-1744"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "rubric"
+says = "Rome says that the Mass “Rorate” has no higher rank, though crowds come and it is sung with great solemnity. It is to be held only as a devotion of the people."
+pin = "30c69d2f5230"
+transition = "central-europe-2026-12:to-rorate-1752"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "rorate"
+state = "rubric"
+says = "At the dawn Mass of Advent the people sing verses of a Polish song between the verses of the Latin song “He is sent to the Virgin”. A printed hymnal tells them how."
+pin = "7d002c20a5cb"
+transition = "central-europe-2026-12:to-hymnal-1838"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "language"
+state = "added"
+says = "Lay people can now follow the whole Mass in a Polish book, with the prayers of every feast. At the altar the Mass stays in Latin."
+pin = "b7172de0d8f8"
+transition = "central-europe-2026-12:to-missal-for-people-1874"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "chant"
+state = "rubric"
+says = "At sung Masses the people may sing the Gloria, the Creed, the “Holy, holy, holy” and the “Lamb of God” in Polish."
+pin = "97192a3506b8"
+transition = "central-europe-2026-12:to-polish-songs-1961"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "readings"
+state = "rubric"
+says = "At a sung Mass the readings may be read in Polish after they have been sung in Latin."
+pin = "bddc830299e9"
+transition = "central-europe-2026-12:to-polish-songs-1961"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "preface"
+state = "rubric"
+says = "The preface, the solemn thanks before the great prayer, may now be sung or said in Polish. So may the greetings and the words that send the people home."
+pin = "0ca77b730b2a"
+transition = "central-europe-2026-12:to-polish-1966"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "canon"
+state = "rubric"
+says = "The Polish bishops decide that the Canon, the great prayer over bread and wine, stays in Latin, even when people are present."
+pin = "f5ec3e715af6"
+transition = "central-europe-2026-12:to-canon-latin-1967"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "book"
+state = "replaced"
+says = "A new altar Missal has Latin on the left and Polish on the right. The prayers of the day are still those of the old Missal, while the fixed parts already have the changes made since the Council."
+pin = "49f605add522"
+transition = "central-europe-2026-12:to-latin-polish-1968"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "canon"
+state = "added"
+says = "The new altar Missal has four Eucharistic Prayers, the great prayers over bread and wine, in place of the one Canon."
+pin = "26ffd9c8c033"
+transition = "central-europe-2026-12:to-latin-polish-1968"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "language"
+state = "rubric"
+says = "Every text of a Mass with the people may be in Polish, also the great prayer over bread and wine."
+pin = "d083bb3dea6d"
+transition = "central-europe-2026-12:to-all-polish-1970"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "goodfriday"
+state = "added"
+says = "After Communion on Good Friday the consecrated host is laid in the “grave of the Lord”. The Polish Missal has this rite in its text, because old Missals of Poland had the custom."
+pin = "d03530225655"
+transition = "central-europe-2026-12:to-poland-1986"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "easter"
+state = "added"
+says = "After the Easter Vigil the consecrated host is lifted from the “grave of the Lord” and carried in a procession of the Resurrection, at night or at dawn. This is an old custom of the dioceses of Poland."
+pin = "ebbc093bfee1"
+transition = "central-europe-2026-12:to-poland-1986"
+change = 1
+
+[[changes]]
+use = "poland"
+part = "preface"
+state = "added"
+says = "The Polish Missal has five more prefaces of its own: Mary in sorrow, Mary Queen of Poland, Saint Adalbert, Saint Stanislaus and Saint Hedwig."
+pin = "6217f00614ac"
+transition = "central-europe-2026-12:to-poland-1986"
+change = 2
+
+[[changes]]
+use = "poland"
+part = "canon"
+state = "added"
+says = "Beside the four Eucharistic Prayers of the Roman Missal the book has a fifth in four forms, two about reconciliation and three for Masses with children."
+pin = "17a0f1db70ea"
+transition = "central-europe-2026-12:to-poland-1986"
+change = 3
+
+[[changes]]
+use = "poland"
+part = "language"
+state = "first"
+says = "In Lithuania the main Roman Missal is printed in Lithuanian. A small Missal with the Masses for the dead had come before it, in 1982."
+pin = "307ac6f04b2a"
+transition = "central-europe-2026-12:to-lithuania-1987"
+change = 0
+
+[[changes]]
+use = "poland"
+part = "feasts"
+state = "added"
+says = "New saints and the changed borders of the dioceses make a larger part for the saints necessary. The rest of the Missal stays as it was printed in 1986."
+pin = "6c8474bd5a6d"
+transition = "central-europe-2026-12:to-poland-2009"
+change = 0
+
+# ============================================================================
+# Bohemia and Moravia
+# ============================================================================
+
+[[uses]]
+id = "bohemia"
+title = "Bohemia and Moravia"
+called = "the Mass in Bohemia and Moravia"
+group = "Dioceses and countries"
+about = "The Latin Mass at Prague and Olomouc from the first bishop of Prague to the Mass in Czech, with the long quarrel about the cup for lay people; one step tells of Slovakia."
+open = "1414.chalice"
+traditions = ["central-europe-2026-12:bohemia", "central-europe-round3:olomouc", "prague-romano-bohemian-missal", "central-europe-2026-12:slovakia"]
+
+[[uses.parts]]
+id = "offertory"
+name = "Bread and wine"
+original = "Offertorium"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Canon"
+original = "Canon missae"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Mixing and kiss of peace"
+original = "Pax"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "private"
+name = "Prayers of the priest before Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "How often people receive Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "chalice"
+name = "The cup for lay people"
+original = "Calix"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of choir and people"
+original = "Cantus"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "sequences"
+name = "Long songs before the Gospel"
+original = "Sequentiae"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "marian"
+name = "Daily Mass of Mary and the dawn Mass of Advent"
+original = "Rorate"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Good Friday and the night of Easter"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language of the Mass"
+group = "The whole book"
+
+[[uses.parts]]
+id = "words"
+name = "Words of the Mass in Czech"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rules"
+name = "Rules for priest and people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
+group = "The whole book"
+
+# ---- Bohemia and Moravia, 968
+
+[[events]]
+use = "bohemia"
+id = "968"
+title = "Prague gets its own bishop"
+stages = ["central-europe-2026-12:prague-968"]
+
+# ---- Bohemia and Moravia, 1271
+
+[[events]]
+use = "bohemia"
+id = "1271"
+title = "Dean Vitus gives the cathedral new books"
+stages = ["central-europe-2026-12:prague-1271"]
+
+# ---- Bohemia and Moravia, 1294
+
+[[events]]
+use = "bohemia"
+id = "1294"
+title = "Bishop Tobias’s book of rites"
+stages = ["central-europe-2026-12:prague-1294"]
+
+# ---- Bohemia and Moravia, 1329
+
+[[events]]
+use = "bohemia"
+id = "1329"
+title = "A bishop brings a feast from France"
+stages = ["central-europe-2026-12:prague-1329"]
+
+# ---- Bohemia and Moravia, 1343
+
+[[events]]
+use = "bohemia"
+id = "1343"
+title = "Twenty-four men sing for Mary every day"
+stages = ["central-europe-2026-12:prague-1343"]
+
+# ---- Bohemia and Moravia, 1354
+
+[[events]]
+use = "bohemia"
+id = "1354"
+title = "The feast of the Lance and the Nails"
+stages = ["central-europe-2026-12:prague-1354"]
+
+# ---- Bohemia and Moravia, 1368
+
+[[events]]
+use = "bohemia"
+id = "1368"
+title = "The song of Saint Wenceslas"
+stages = ["central-europe-2026-12:prague-1368"]
+
+# ---- Bohemia and Moravia, 1386
+
+[[events]]
+use = "bohemia"
+id = "1386"
+title = "The Visitation of Mary"
+stages = ["central-europe-2026-12:prague-1386"]
+
+# ---- Bohemia and Moravia, 1388
+
+[[events]]
+use = "bohemia"
+id = "1388"
+title = "Once a month at most"
+stages = ["central-europe-2026-12:prague-1388"]
+
+# ---- Bohemia and Moravia, 1389
+
+[[events]]
+use = "bohemia"
+id = "1389"
+title = "Matthias of Janov takes back his words"
+stages = ["central-europe-2026-12:prague-1389"]
+
+# ---- Bohemia and Moravia, 1391
+
+[[events]]
+use = "bohemia"
+id = "1391"
+title = "As often as they wish"
+stages = ["central-europe-2026-12:prague-1391"]
+
+# ---- Bohemia and Moravia, 1406
+
+[[events]]
+use = "bohemia"
+id = "1406"
+title = "Only four old songs"
+stages = ["central-europe-2026-12:prague-1406"]
+
+# ---- Bohemia and Moravia, 1412
+
+[[events]]
+use = "bohemia"
+id = "1412"
+title = "Follow the book of Prague"
+stages = ["central-europe-2026-12:prague-1412"]
+
+# ---- Bohemia and Moravia, 1414
+
+[[events]]
+use = "bohemia"
+id = "1414"
+title = "The cup for the people"
+stages = ["central-europe-2026-12:prague-1414"]
+
+# ---- Bohemia and Moravia, 1415
+
+[[events]]
+use = "bohemia"
+id = "1415"
+title = "The Council of Constance says no"
+stages = ["central-europe-2026-12:constance-1415"]
+
+# ---- Bohemia and Moravia, 1417
+
+[[events]]
+use = "bohemia"
+id = "1417"
+title = "Small children too"
+stages = ["central-europe-2026-12:prague-1417"]
+
+# ---- Bohemia and Moravia, 1420
+
+[[events]]
+use = "bohemia"
+id = "1420"
+title = "Two ways of saying Mass"
+stages = ["central-europe-2026-12:tabor-1420"]
+
+# ---- Bohemia and Moravia, 1436
+
+[[events]]
+use = "bohemia"
+id = "1436"
+title = "Peace at Jihlava"
+stages = ["central-europe-2026-12:compacts-1436"]
+
+# ---- Bohemia and Moravia, 1461
+
+[[events]]
+use = "bohemia"
+id = "1461"
+title = "The Mass in Czech"
+stages = ["central-europe-2026-12:rokycana-1461"]
+
+# ---- Bohemia and Moravia, 1462
+
+[[events]]
+use = "bohemia"
+id = "1462"
+title = "Pope Pius II ends the agreement"
+stages = ["central-europe-2026-12:pius-1462"]
+
+# ---- Bohemia and Moravia, 1486
+
+[[events]]
+use = "bohemia"
+id = "1486"
+title = "A Mass book of the Utraquists"
+stages = ["central-europe-2026-12:kutna-hora-1486"]
+
+# ---- Bohemia and Moravia, 1488
+
+[[events]]
+use = "bohemia"
+id = "1488"
+title = "The Missal of Olomouc"
+stages = ["central-europe-2026-12:olomouc-1488-mass"]
+
+# ---- Bohemia and Moravia, 1564
+
+[[events]]
+use = "bohemia"
+id = "1564"
+title = "The pope allows the cup"
+stages = ["central-europe-2026-12:pius4-1564"]
+
+# ---- Bohemia and Moravia, 1588
+
+[[events]]
+use = "bohemia"
+id = "1588"
+title = "The altar book of Adam of Tábor"
+stages = ["central-europe-2026-12:utraquist-1588"]
+
+# ---- Bohemia and Moravia, 1605
+
+[[events]]
+use = "bohemia"
+id = "1605"
+title = "The synod of Archbishop Berka"
+stages = ["central-europe-2026-12:synod-1605"]
+
+# ---- Bohemia and Moravia, 1621
+
+[[events]]
+use = "bohemia"
+id = "1621"
+title = "The end of the cup"
+stages = ["central-europe-2026-12:cup-ends-1621"]
+
+# ---- Bohemia and Moravia, 1694
+
+[[events]]
+use = "bohemia"
+id = "1694"
+title = "After the dawn Mass, the Mass of the day"
+stages = ["central-europe-2026-12:olomouc-1694"]
+
+# ---- Bohemia and Moravia, 1735
+
+[[events]]
+use = "bohemia"
+id = "1735"
+title = "The Roman Missal with the Masses of Bohemia"
+stages = ["central-europe-2026-12:romano-bohemicum-1735"]
+
+# ---- Bohemia and Moravia, 1864
+
+[[events]]
+use = "bohemia"
+id = "1864"
+title = "The Polish rule for Bohemia"
+stages = ["central-europe-2026-12:rorate-1864"]
+
+# ---- Bohemia and Moravia, 1966
+
+[[events]]
+use = "bohemia"
+id = "1966"
+title = "The old Mass in Czech"
+stages = ["central-europe-2026-12:czech-1966"]
+
+# ---- Bohemia and Moravia, 1969
+
+[[events]]
+use = "bohemia"
+id = "1969"
+title = "The new order of Mass in Czech"
+stages = ["central-europe-2026-12:czech-1969"]
+
+# ---- Bohemia and Moravia, 1977
+
+[[events]]
+use = "bohemia"
+id = "1977"
+title = "A Czech Missal for Sundays"
+stages = ["central-europe-2026-12:czech-1977"]
+
+# ---- Bohemia and Moravia, 2021
+
+[[events]]
+use = "bohemia"
+id = "2021"
+title = "Slovakia: a new Missal in Slovak"
+stages = ["central-europe-2026-12:slovakia-2021"]
+
+[[changes]]
+use = "bohemia"
+part = "language"
+state = "rubric"
+says = "A letter under the name of Pope John lets Bohemia have a bishop. The Mass is not to follow the Slavonic books of the Bulgarians or Russians but the rules of Rome, with priests who know Latin well."
+pin = "2a8c99d788d8"
+transition = "central-europe-2026-12:to-prague-968"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chant"
+state = "first"
+says = "When the first bishop is led to his seat, the clergy sing “We praise you, O God” in Latin. The duke and his nobles sing a German line with “Kyrie eleison”, and the simple people call out only “Kyrie eleison”."
+pin = "7eb93e68f811"
+transition = "central-europe-2026-12:to-prague-968"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "book"
+state = "replaced"
+says = "The old books of Prague cathedral are worn out and cause mistakes. Dean Vitus has new Missals and chant books written, and many other churches correct their books from them."
+pin = "37711c089102"
+transition = "central-europe-2026-12:to-prague-1271"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "holyweek"
+state = "first"
+says = "When the light of Easter night is handed out at Prague, the hymn “Maker of the shining light” is sung. One of its verses marks books of Prague, and it is also found in Hungary."
+pin = "98cbdbcb0204"
+transition = "central-europe-2026-12:to-prague-1294"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "feasts"
+state = "first"
+says = "Bishop John brings the feast of Saint Martha home from the papal court in France. He has new songs and a life of the saint from Marseille, and the whole diocese is to keep the day."
+pin = "74553bbb68c0"
+transition = "central-europe-2026-12:to-prague-1329"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "marian"
+state = "first"
+says = "Charles, the later emperor, pays twenty-four men to sing the prayers of the day and a Mass in honour of Mary every day at dawn in Prague cathedral. A like group is then set up at Wrocław."
+pin = "4627b37ff9c8"
+transition = "central-europe-2026-12:to-prague-1343"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "feasts"
+state = "added"
+says = "The pope grants Charles IV a feast of the Lance that opened the side of Jesus and of the Nails of the Cross. It falls in the second week after Easter, in all Germany and Bohemia."
+pin = "a81b809f71b4"
+transition = "central-europe-2026-12:to-prague-1354"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chant"
+state = "rubric"
+says = "The archbishop grants forty days’ indulgence, a remission of penance, to all who sing the Czech song “Saint Wenceslas, duke of the Czech land”. The song is already old."
+pin = "774b59d2a85b"
+transition = "central-europe-2026-12:to-prague-1368"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "feasts"
+state = "added"
+says = "The archbishop orders the feast of the Visitation, Mary’s visit to Elizabeth, on 2 July. It is to be kept like a Sunday, with its own prayers and eight days of feast."
+pin = "53403b1449b6"
+transition = "central-europe-2026-12:to-prague-1386"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "rules"
+state = "first"
+says = "Whoever kneels in church when the name of Jesus or Mary is heard gains forty days’ indulgence, a remission of penance."
+pin = "7e46bba0e09f"
+transition = "central-europe-2026-12:to-prague-1386"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "communion"
+state = "rubric"
+says = "Lay people in Prague may receive Communion once a month at most. The priest Milíč had earlier led a group there in which lay people received it every day."
+pin = "8e382ed2a29c"
+transition = "central-europe-2026-12:to-prague-1388"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "communion"
+state = "rubric"
+says = "The priest Matthias of Janov must declare in the cathedral that lay people should not be urged to receive Communion every day. His large book defends frequent Communion all the same."
+pin = "a75bcec79989"
+transition = "central-europe-2026-12:to-prague-1389"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "communion"
+state = "replaced"
+says = "Those who are sorry for their sins and have confessed them well may now receive Communion as often as they wish."
+pin = "42e3bb710d4a"
+transition = "central-europe-2026-12:to-prague-1391"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chant"
+state = "rubric"
+says = "New songs in Czech are forbidden. The people may keep four old ones, among them “Lord, have mercy on us” and “Saint Wenceslas”."
+pin = "2dc797221fbc"
+transition = "central-europe-2026-12:to-prague-1406"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "book"
+state = "rubric"
+says = "Every parish priest is to sing Mass as the mother church of Prague does. He must follow the rule book of Prague and no other."
+pin = "5aeb20181a9c"
+transition = "central-europe-2026-12:to-prague-1412"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "first"
+says = "In four churches of Prague priests begin to give lay people not only the host but also the cup. Within two years almost every parish of the city does so, says a chronicler on their side."
+pin = "605578b657b3"
+transition = "central-europe-2026-12:to-prague-1414"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "rubric"
+says = "The Council of Constance forbids priests to give the cup to lay people. Many priests in Bohemia go on doing so against the Council."
+pin = "0f86ed5c3eb3"
+transition = "central-europe-2026-12:to-constance-1415"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "communion"
+state = "added"
+says = "Priests who give lay people the cup also give Communion to all who are baptised, even babies."
+pin = "58320b93c6ef"
+transition = "central-europe-2026-12:to-prague-1417"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "canon"
+state = "removed"
+says = "The priests of Tábor leave out the Canon, the long prayer over bread and wine. All say the Our Father. Then the priest says only the words of Jesus, aloud and in Czech, so that the people know what is done."
+pin = "ddc4acaf22d4"
+transition = "central-europe-2026-12:to-tabor-1420"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "rules"
+state = "rubric"
+says = "The priests of Tábor say Mass in ordinary grey clothes, on any table and with any cup. A meeting at Prague decides that priests there keep the vestments and the chalice, but without great splendour."
+pin = "3c54e7d3f5da"
+transition = "central-europe-2026-12:to-tabor-1420"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "rubric"
+says = "The Council of Basel makes peace with the Bohemians. In Bohemia and Moravia lay people who have the custom of the cup may keep it; those who receive only the host may keep to that. No one may blame the other."
+pin = "9c92626860a5"
+transition = "central-europe-2026-12:to-compacts-1436"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "language"
+state = "rubric"
+says = "Jan Rokycana, the leader of those who give the cup, reads the readings and prayers of the Mass in Czech. Some of his priests say the whole Mass in Czech, others only the Gospel or the Canon. So opponents complain."
+pin = "58218a78b9b5"
+transition = "central-europe-2026-12:to-rokycana-1461"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "rubric"
+says = "The Bohemians ask Pope Pius II to confirm the peace of 1436. He refuses and declares it void. In Bohemia the cup is still given."
+pin = "4661862ad369"
+transition = "central-europe-2026-12:to-pius-1462"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "canon"
+state = "rubric"
+says = "The Utraquists, who give the people the cup, keep the Latin Missal of Prague almost unchanged. Their book from Kutná Hora still prays for the pope, although they are not at peace with him."
+pin = "4dff75d38bb2"
+transition = "central-europe-2026-12:to-kutna-hora-1486"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "offertory"
+state = "first"
+says = "At Olomouc the priest has only three short prayers over bread and wine: “Receive, holy Trinity”, “In a humble spirit”, and “Pray for me, brothers and sisters”."
+pin = "ac2dd117d6c5"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "peace"
+state = "first"
+says = "The piece of the host is put into the cup after the “Lamb of God”. Then the priest gives the peace with the words “Have the bond of peace and love”."
+pin = "7f6e7f64b14e"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "private"
+state = "first"
+says = "Before Communion the priest has several private prayers. One is “Lord, let me know myself, let me know you.”"
+pin = "a3e907d768e2"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 2
+
+[[changes]]
+use = "bohemia"
+part = "sequences"
+state = "first"
+says = "The Easter song “Praise to the Easter victim” has a hostile verse: Mary alone, who tells the truth, is more to be believed than “the lying crowd of the Jews”."
+pin = "5e9af34f7ba3"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 3
+
+[[changes]]
+use = "bohemia"
+part = "holyweek"
+state = "rubric"
+says = "On Good Friday a piece of the host kept from the day before is put into the cup without a word. There is no “Lamb of God” and no kiss of peace. The pages tell only of the priest’s Communion."
+pin = "aeb1f4f5c758"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 4
+
+[[changes]]
+use = "bohemia"
+part = "feasts"
+state = "added"
+says = "The calendar of Olomouc has Cyril and Methodius, the brothers who brought the Mass in Slavonic to Moravia, on 9 March. It also has Wenceslas on 4 March, Procopius on 4 July and the feast of the Lance."
+pin = "0685d5ca7570"
+transition = "central-europe-2026-12:to-olomouc-1488-mass"
+change = 5
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "rubric"
+says = "Pope Pius IV lets lay people in the lands of the archbishop of Prague receive from the cup. They must first confess their sins and declare that Christ is whole under the bread alone."
+pin = "61ec277cb0c7"
+transition = "central-europe-2026-12:to-pius4-1564"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "canon"
+state = "rubric"
+says = "A handwritten altar book of the Utraquists, who give the people the cup, shortens the Canon. The pope is no longer named, and the prayers for the dead and with the names of saints are missing. A short Czech Mass has no Canon at all."
+pin = "e5a22e276f6c"
+transition = "central-europe-2026-12:to-utraquist-1588"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "rules"
+state = "rubric"
+says = "The synod forbids the “dry Mass”, a service that looks like a Mass but has no Canon and no consecration. A priest may say only one Mass a day."
+pin = "d1645d5f5bc8"
+transition = "central-europe-2026-12:to-synod-1605"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "marian"
+state = "rubric"
+says = "The synod praises an old custom: all through Advent a Mass of Mary, called “Rorate”, is sung very early in the morning. The custom may be kept for ever."
+pin = "55bb3ca03c23"
+transition = "central-europe-2026-12:to-synod-1605"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "chalice"
+state = "removed"
+says = "The pope no longer allows the cup for lay people in Bohemia. The leave had done harm and no good, writes his envoy. The priest of the great Týn church in Prague resists and is put in prison."
+pin = "c1d1c8d7e3b2"
+transition = "central-europe-2026-12:to-cup-ends-1621"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "marian"
+state = "rubric"
+says = "The books of rites of Olomouc and Prague praise the dawn Mass of Mary in Advent, “Rorate”. In cathedrals a second Mass must be sung after it, the one that the Roman Missal has for that day."
+pin = "2820e548ccb2"
+transition = "central-europe-2026-12:to-olomouc-1694"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "book"
+state = "replaced"
+says = "Bohemia uses the Roman Missal, printed at Prague with the Masses of its own feasts in their places. When the old Missal of Prague was given up is not known here."
+pin = "d55403a3ec59"
+transition = "central-europe-2026-12:to-romano-bohemicum-1735"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "feasts"
+state = "added"
+says = "Many days are marked “in Bohemia”: Cyril and Methodius, Adalbert, Vitus, Procopius, the feast of the Lance on the Friday after Easter week, and Saint John of Nepomuk on 16 May."
+pin = "62cc8fe1ba91"
+transition = "central-europe-2026-12:to-romano-bohemicum-1735"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "marian"
+state = "rubric"
+says = "Rome lets the dioceses of Bohemia sing the dawn Mass “Rorate” in Advent by the rule that it had given to Poland in 1744. There are rules for the sung and for the quiet form."
+pin = "f378140f0265"
+transition = "central-europe-2026-12:to-rorate-1864"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "language"
+state = "rubric"
+says = "The bishops of Czechoslovakia allow Mass in the people’s language, with leave from Rome. The order of the Mass is still the old one."
+pin = "b19e19271171"
+transition = "central-europe-2026-12:to-czech-1966"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "language"
+state = "replaced"
+says = "The new order of Mass begins in Czech on the first Sunday of Advent. The words from “Lord, have mercy” to “Lamb of God” are taken from an older book for lay people."
+pin = "47e12cf7a5bb"
+transition = "central-europe-2026-12:to-czech-1969"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "words"
+state = "first"
+says = "The Czech answer after the consecration ends by calling on Jesus Christ by name. The Latin words do not do this."
+pin = "a16834967ab1"
+transition = "central-europe-2026-12:to-czech-1969"
+change = 1
+
+[[changes]]
+use = "bohemia"
+part = "words"
+state = "reworded"
+says = "In the confession of sins the Czech verb is put into the present tense. The past tense had a form for men only; the changed words fit women too."
+pin = "a20bd98a61d2"
+transition = "central-europe-2026-12:to-czech-1977"
+change = 0
+
+[[changes]]
+use = "bohemia"
+part = "language"
+state = "replaced"
+says = "In Slovakia the Latin Church uses a Slovak Missal printed at Bratislava. It follows the third edition of the Roman Missal of today."
+pin = "0381d67688e8"
+transition = "central-europe-2026-12:to-slovakia-2021"
+change = 0
+
+# ============================================================================
 # Gaul
 # ============================================================================
 
@@ -24737,7 +26431,7 @@ also = [
 id = "our-father"
 title = "The Our Father and the breaking of the bread"
 about = "Who says it, what follows it, and what is said while the bread is broken."
-parts = ["pater", "fraction", "lamb"]
+parts = ["pater", "fraction", "lamb", "mixing"]
 
 [[themes]]
 id = "peace"
@@ -24755,7 +26449,7 @@ also = [
 id = "communion"
 title = "Communion"
 about = "Who receives, how often, in one form or in both, and what is said before and after."
-parts = ["communion", "blessing", "post"]
+parts = ["communion", "blessing", "post", "chalice"]
 
 [[themes]]
 id = "end"
@@ -24794,7 +26488,7 @@ parts = ["book", "order", "mass", "liturgy", "who", "where"]
 id = "feasts"
 title = "Feasts and the calendar"
 about = "Feasts that come, move and go, and the prayers of the day."
-parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts"]
+parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian"]
 
 [[themes]]
 id = "holy-week"
@@ -24882,15 +26576,18 @@ steps = [
 [[stories]]
 id = "peoples-cup"
 title = "The cup is given, withdrawn, and offered again"
-one_sentence = "At first everyone drank from the cup; in the Middle Ages lay people slowly stopped; a permission of 1564 for lands of the emperor lasted only a few years."
+one_sentence = "At first everyone drank from the cup; in the Middle Ages lay people slowly stopped. Bohemia fought for it from 1414 and kept it until 1621; elsewhere in the emperor’s lands a permission of 1564 lasted only a few years."
 certainty = "Scholars disagree on how fast the cup was withdrawn. No law began it."
 steps = [
   { at = "roman/150.communion" },
   { at = "roman/492.communion" },
   { at = "roman/700.communion", says = "The pope and the bishops" },
   { at = "roman/1110.communion" },
+  { at = "bohemia/1414.chalice" },
+  { at = "bohemia/1436.chalice" },
   { at = "germany/1564.communion" },
   { at = "germany/1568.communion" },
+  { at = "bohemia/1621.chalice" },
   { at = "roman/2002.rubrics", says = "The General" },
 ]
 
@@ -25532,4 +27229,75 @@ steps = [
   { at = "germany/1933.people" },
   { at = "salzburg/1937.people" },
   { at = "germany/1965.altar" },
+]
+
+[[stories]]
+id = "polish-at-mass"
+title = "How Polish came into the Mass"
+one_sentence = "From 1248 the priest had to say the Our Father and the Creed in the people’s language, and in 1970 the whole Mass with the people could be in Polish."
+certainty = "Each step is read in the rules or in a study that cites them. How well the old rules were kept is not known."
+steps = [
+  { at = "poland/1248.sermon" },
+  { at = "poland/1285.sermon", says = "On Sundays, when the Creed" },
+  { at = "poland/1874.language" },
+  { at = "poland/1961.chant" },
+  { at = "poland/1966.preface" },
+  { at = "poland/1967.canon" },
+  { at = "poland/1970.language" },
+]
+
+[[stories]]
+id = "cup-in-bohemia"
+title = "The cup in Bohemia: taken, granted, allowed, ended"
+one_sentence = "Priests in Prague gave lay people the cup in 1414; a council forbade it, another council granted it, one pope refused it, one pope allowed it, and in 1621 it ended."
+certainty = "The start, the peace of 1436 and the letters of 1564 and 1621 are read in editions; the council of 1415 is read as reported."
+steps = [
+  { at = "bohemia/1414.chalice" },
+  { at = "bohemia/1415.chalice" },
+  { at = "bohemia/1436.chalice" },
+  { at = "bohemia/1462.chalice" },
+  { at = "bohemia/1564.chalice" },
+  { at = "bohemia/1621.chalice" },
+]
+
+[[stories]]
+id = "how-often-communion"
+title = "How often may lay people receive?"
+one_sentence = "In three years Prague changed its mind: in 1388 once a month was the limit, and in 1391 people could come as often as they wished."
+certainty = "The rule of 1388 is read as reported by a scholar; the statements of 1389 and 1391 are read in an edition."
+steps = [
+  { at = "bohemia/1388.communion" },
+  { at = "bohemia/1389.communion" },
+  { at = "bohemia/1391.communion" },
+  { at = "bohemia/1417.communion" },
+]
+
+[[stories]]
+id = "dawn-mass-of-advent"
+title = "“Rorate”: a Mass before sunrise in Advent"
+one_sentence = "The sung Mass of Mary in Advent is known in Kraków from 1349; Rome set rules for Poland in 1744 and gave the same rules to Bohemia in 1864."
+certainty = "The rule of 1864 is said by a modern scholar to be the Polish one. That the custom itself went from one country to the other is not shown. The tale that a king or a saint began it is not used here."
+steps = [
+  { at = "bohemia/1343.marian" },
+  { at = "poland/1349.rorate", says = "Bishop Bodzanta pays" },
+  { at = "poland/1543.rorate" },
+  { at = "bohemia/1605.marian" },
+  { at = "poland/1744.rorate" },
+  { at = "poland/1752.rorate" },
+  { at = "poland/1838.rorate" },
+  { at = "bohemia/1864.marian" },
+]
+
+[[stories]]
+id = "grave-of-christ"
+title = "The grave of Christ in Polish churches"
+one_sentence = "In 1505 and 1532 cross and host were laid in a “grave” on Good Friday, and the Polish Missal of 1986 has a grave for the Sacrament too."
+certainty = "The old Missals are read page by page; the book of 1631 is known from two studies and the Missal of 1986 from an official report."
+steps = [
+  { at = "poland/1505.goodfriday", says = "After the evening service" },
+  { at = "poland/1532.goodfriday", says = "On Good Friday host and cross" },
+  { at = "poland/1532.easter", says = "Before the first prayer" },
+  { at = "poland/1631.goodfriday" },
+  { at = "poland/1986.goodfriday" },
+  { at = "poland/1986.easter" },
 ]

@@ -586,6 +586,28 @@
       ],
       "certainty": "The likeness of the words is certain. The way from one book to the next is not known.",
       "what_would_change_our_mind": "An older book from another region with the same two prayers, or a Mainz Missal from between 1250 and 1480 without them."
+    },
+    {
+      "id": "chain-ce-bond-of-peace",
+      "title": "“Have the bond of peace” in three dioceses",
+      "one_sentence": "The Missals of Kraków, Olomouc and Wrocław, printed between 1484 and 1505, have the same words for the kiss of peace.",
+      "links": [
+        "ce-peace-words-krakow-wroclaw",
+        "ce-peace-words-krakow-olomouc"
+      ],
+      "certainty": "The words were read on the pages of all three books. Where they come from is not known here.",
+      "what_would_change_our_mind": "An older book from which all three could have taken the words.",
+      "note": "Kraków dropped the words by 1532."
+    },
+    {
+      "id": "chain-ce-rorate-rule",
+      "title": "One Roman rule for the dawn Mass in two countries",
+      "one_sentence": "In 1744 Rome told Kraków how to sing the dawn Mass of Advent, and in 1864 it gave the same rule to Bohemia.",
+      "links": [
+        "ce-rorate-poland-to-bohemia"
+      ],
+      "certainty": "The rule of 1744 is quoted in Latin by Zdeb; that the leave of 1864 extends it is said by Slavický.",
+      "what_would_change_our_mind": "The words of the leave of 1864, if they named another rule."
     }
   ],
   "parallels": [
@@ -2325,6 +2347,48 @@
           "english": "Have the bond of peace and love, that you may be fit for the most holy mysteries"
         }
       ]
+    },
+    {
+      "id": "par-ce-bond-of-peace",
+      "title": "The words at the kiss of peace in Kraków and Olomouc",
+      "relationship_ids": [
+        "ce-peace-words-krakow-olomouc"
+      ],
+      "witnesses": [
+        {
+          "key": "krakow",
+          "label": "Missal of Kraków, 1484",
+          "language": "la",
+          "locus": "f. 95r",
+          "source_id": "rel-krakow-1484-berlin",
+          "read_from": "page image"
+        },
+        {
+          "key": "olomouc",
+          "label": "Missal of Olomouc, 1488",
+          "language": "la",
+          "locus": "scan 359",
+          "source_id": "rel-olomouc-1488-pages-book",
+          "read_from": "page image"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "krakow": "Habete vinculum pacis et caritatis ut apti sitis sacrosanctis misterijs cristi",
+            "olomouc": "Habete vinculum pacis et caritatis ut apti sitis sacrosanctis misteriis xpi"
+          },
+          "english": "Have the bond of peace and love, that you may be fit for the most holy mysteries of Christ."
+        },
+        {
+          "text": {
+            "krakow": "Pax cristi et ecclesie habundet semper in cordibus nostris per spiritum sanctum qui datus est nobis",
+            "olomouc": "Pax cristi et ecclesie habundet in cordibus vestris per spiritum sanctum qui datus est vobis"
+          },
+          "english": "May the peace of Christ and of the Church abound in our (Olomouc: your) hearts through the Holy Spirit who has been given to us (Olomouc: to you)."
+        }
+      ],
+      "note": "In Kraków “Habete vinculum” comes first; in Olomouc it comes last."
     }
   ],
   "families": [
