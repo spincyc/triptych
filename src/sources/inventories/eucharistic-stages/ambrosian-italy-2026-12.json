@@ -1564,7 +1564,7 @@
         {
           "component": "lectionary",
           "before": "The older order had other Gospels for the Sundays after Pentecost.",
-          "after": "Editors give these Sundays another series of Gospels. The readings from Advent to Pentecost stay as they were.",
+          "after": "Editors give these Sundays another series of Gospels. Most of the readings from Advent to Pentecost stay as they were.",
           "locus_before": "gospel book of Busto Arsizio, as described by Alzati",
           "locus_after": "later Milanese books, as described by Alzati",
           "evidence": [
@@ -1957,7 +1957,7 @@
         {
           "component": "ordinary",
           "before": "The manuscripts give no private prayers for the offering.",
-          "after": "The book gives some sixteen prayers of offering to choose from, for different needs.",
+          "after": "The book gives nineteen prayers of offering to choose from, for different needs.",
           "locus_before": "edition of 1913, pp. 413–414",
           "locus_after": "ff. 106v–108r",
           "evidence": [
@@ -2078,7 +2078,7 @@
           "component": "propers",
           "before": "Nearly all Sundays have one reading before the Gospel.",
           "after": "Several of the readings from the Old Testament are back.",
-          "locus_before": "oldest printed missal, as described by Le Brun",
+          "locus_before": "missal of 1482, as described by Le Brun",
           "locus_after": "missals from 1499 to 1560, as described by Le Brun",
           "evidence": [
             {
@@ -2151,8 +2151,8 @@
         },
         {
           "component": "anaphoras",
-          "before": "No duke is named in the Canon.",
-          "after": "The Canon prays for “our king and duke”.",
+          "before": "No duke is named in the litany of Lent.",
+          "after": "The litany of the Sundays in Lent prays for “our king and duke”.",
           "locus_before": "older missals",
           "locus_after": "missal of 1560",
           "evidence": [
@@ -2590,7 +2590,7 @@
         {
           "component": "propers",
           "before": "Only some of the readings from the Old Testament are printed.",
-          "after": "Nearly all are back. Which of the two may be left out is ruled.",
+          "after": "Nearly all are back. At the chief Mass of a chapter and at parish Masses this reading may not be left out, even without singing.",
           "locus_before": "missals up to 1560",
           "locus_after": "missal of 1609",
           "evidence": [
@@ -2699,13 +2699,13 @@
       "evidence_level": "primary-description",
       "summary": "The two Orders of Mass compared prayer by prayer.",
       "components": [
-        "ordinary",
-        "anaphoras"
+        "anaphoras",
+        "ordinary"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "Some sixteen prayers of offering for different needs.",
+          "before": "Nineteen prayers of offering for different needs.",
           "after": "Four prayers, followed by a blessing of the gifts.",
           "locus_before": "ff. 106v–108r",
           "locus_after": "pp. 194–195",
@@ -2757,6 +2757,20 @@
               "source_id": "ambrosian-1640-book",
               "locus": "p. 208",
               "claim": "Has it at Masses for the dead."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Canon names the bishop and the emperor.",
+          "after": "The Canon names the pope, the bishop, the emperor and the king, “our duke”.",
+          "locus_before": "f. 112r",
+          "locus_after": "p. 201",
+          "evidence": [
+            {
+              "source_id": "ambrosian-1640-book",
+              "locus": "p. 201",
+              "claim": "“N. Imperatore, et N. Rege, Duce nostro”."
             }
           ]
         }
@@ -3127,9 +3141,9 @@
         {
           "component": "rubrics",
           "before": "The priest reads at the altar.",
-          "after": "Readings are given facing the people, and a layman may read them. A sermon belongs to every Mass on Sundays and holy days.",
+          "after": "Readings are given facing the people, and a layman may read them. A sermon belongs to every Mass on Sundays and holy days. The people’s prayer after it is allowed, with directions of its own for Milan.",
           "locus_before": "missal of 1954, pp. 214–216",
-          "locus_after": "instruction of 1964, articles 49–55, applied to Milan",
+          "locus_after": "instruction of 1964, articles 49–56, applied to Milan",
           "evidence": [
             {
               "source_id": "ambrosian-italy-2026-12:notitiae-1965",
@@ -3346,8 +3360,8 @@
       "evidence_level": "primary-description",
       "summary": "The Order of Mass before and after the reform.",
       "components": [
-        "ordinary",
-        "anaphoras"
+        "anaphoras",
+        "ordinary"
       ],
       "changes": [
         {
@@ -3433,6 +3447,20 @@
               "source_id": "ambrosian-prayers-1975",
               "locus": "whole decree",
               "claim": "Approves the two prayers."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Since the Missal of 1609 the name of Ambrose is missing in the Canon.",
+          "after": "The first eucharistic prayer names Ambrose again, and so do others.",
+          "locus_before": "Missal of 1902, Canon, in the edition of 1913",
+          "locus_after": "Order of Mass of 1976, leaf 10; also leaves 13, 14, 16, 18 and 20",
+          "evidence": [
+            {
+              "source_id": "ambrosian-italy-2026-12:order-1976",
+              "locus": "leaf 10",
+              "claim": "Names Ambrose with all the saints."
             }
           ]
         }
@@ -4376,7 +4404,7 @@
         {
           "component": "ordinary",
           "before": "The missal has the Gospel of John and the “Hail, holy Queen”, and no blessing.",
-          "after": "Every Mass ends with the blessing, the Gospel of John and the “Hail, holy Queen”, sung aloud by the choir.",
+          "after": "High Mass ends with the blessing, the Gospel of John and the “Hail, holy Queen”, which the choir says aloud.",
           "locus_before": "p. 440",
           "locus_after": "synod of Monreale, 1554, p. 133",
           "evidence": [
@@ -4426,7 +4454,7 @@
         {
           "component": "ordinary",
           "before": "The dioceses of Sicily say a Mass of French type that the Normans had brought about five hundred years before.",
-          "after": "One after another they take the books of Pius V: Syracuse and Monreale in 1569, Mazara in 1575, Messina again in 1588.",
+          "after": "Syracuse and Monreale take the Roman Breviary in 1569. Mazara orders the new Breviary and Missal in 1575, Messina again in 1588. Catania and Cefalù had the Roman use before.",
           "locus_before": "pp. 81–134",
           "locus_after": "pp. 404–409",
           "evidence": [
@@ -4639,7 +4667,7 @@
         {
           "component": "ordinary",
           "before": "The guide has no words for the person who brings a gift.",
-          "after": "Whoever brings bread puts it into the bishop’s hand and says: “To you, Lord my creator, I offer this gift for the forgiveness of all my sins.” The bishop answers with a prayer for the giver.",
+          "after": "Whoever brings bread puts it into the hand of the bishop or priest and says: “To you, Lord my creator, I offer this gift for the forgiveness of all my sins.” The celebrant answers with a prayer for the giver.",
           "locus_before": "chapter 23",
           "locus_after": "pp. 138–139",
           "evidence": [
@@ -4811,7 +4839,7 @@
       "changes": [
         {
           "component": "ordinary",
-          "before": "People bring bread to the priest, and he says long prayers of his own unworthiness.",
+          "before": "Bread is brought to the priest in procession, and he says long prayers of his own unworthiness.",
           "after": "The procession and these prayers are gone. The server brings bread and wine together to the priest.",
           "locus_before": "pp. 135–148",
           "locus_after": "pp. 153–157",
@@ -4831,7 +4859,7 @@
           "claim": "Compares the older and the newer order."
         }
       ],
-      "limitations": "Amiet sees here the Mass becoming the affair of the priest alone.",
+      "limitations": "Amiet sees here the Mass becoming the affair of the priest alone. He thinks that only the clergy present brought the bread. The older order describes a solemn Mass, the newer one above all a simple one.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -4955,7 +4983,7 @@
         },
         {
           "component": "rubrics",
-          "before": "Monza alone had resisted.",
+          "before": "Monza had protested, and Treviglio had refused the rite too.",
           "after": "Treviglio and other places ask for the same. Today 44 parishes of the diocese are Roman, most of them in the deaneries of Monza, Treviglio and Trezzo.",
           "locus_before": "June 1578",
           "locus_after": "after October 1578",
