@@ -4039,6 +4039,66 @@ window.Triptych = (function () {
         (present(publication.first_publication_body) ? ' · ' + publication.first_publication_body : '') : null};
   }
 
+  /*
+   * The older missals end most prayers with the first words of the ending. A tap
+   * on them opens the whole, in the wording of the table in the Lasance missal of
+   * 1945 (its conclusions.json; test_prayer_endings holds the two together).
+   */
+  const PRAYER_ENDINGS = [
+    { la: /Per\s+D[oó]minum(?:\s+nostrum(?:\s+Jesum\s+Christum)?)?\.$/, en: /(?:Through (?:our|the) Lord|Thro')\.$/i,
+      whole: { la: 'Per Dominum nostrum Jesum Christum filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Through Our Lord Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Per\s+e[uú][mn]dem\s+D[oó]minum(?:\s+nostrum)?\.$/, en: /Thro(?:ugh|') the same(?: (?:our )?Lord)?\.$/i,
+      whole: { la: 'Per eumdem Dominum nostrum Jesum Christum, filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Through the same Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Qui\s+tecum(?:\s+vivit(?:\s+et\s+regnat(?:\s+in\s+unit[aá]te)?)?)?\.$/, en: /Who with Thee(?: liveth(?: and reigneth)?)?\.$/i,
+      whole: { la: 'Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Qui\s+vivis(?:\s+et\s+regnas(?:\s+cum\s+Deo\s+Patre(?:\s+in\s+unit[aá]te)?)?)?\.$/, en: /Who livest(?: and reignest)?\.$/i,
+      whole: { la: 'Qui vivis et regnas, cum Deo Patre in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Who livest and reignest, with God the Father, in the unity of the Holy Ghost, God, world without end.' } }
+  ];
+
+  /**
+   * The ending a text prints short, or null. English takes the table's English only
+   * where it too says "Thee", and where the Latin, if held, names the same ending.
+   */
+  function shortEnding(text, language, latin) {
+    const body = String(text).trimEnd();
+    const row = PRAYER_ENDINGS.find(function (one) { return one[language] && one[language].test(body); });
+    if (!row || language === 'en' && (!/\b(?:Thee|Thou|Thy|Thine)\b/i.test(body) ||
+        latin && !row.la.test(String(latin).trimEnd()))) return null;
+    return { start: body.search(row[language]), whole: row.whole[language] };
+  }
+
+  /** Let the short ending of a composed prayer open the whole one, and close it again. */
+  function openableEnding(node, text, language, latin) {
+    const ending = shortEnding(text, language, latin);
+    let tail = node;
+    while (tail && tail.nodeType !== 3) tail = tail.lastChild;
+    const cue = ending && String(text).trimEnd().slice(ending.start);
+    if (!cue || !tail || !tail.nodeValue.trimEnd().endsWith(cue)) return;
+    tail.nodeValue = tail.nodeValue.trimEnd().slice(0, -cue.length);
+    const button = el('span', 'prayer-ending', cue);
+    button.setAttribute('role', 'button');
+    button.tabIndex = 0;
+    button.title = 'Show the whole ending';
+    button.setAttribute('aria-expanded', 'false');
+    function toggle() {
+      const open = button.getAttribute('aria-expanded') === 'false';
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = open ? ending.whole : cue;
+      button.title = open ? 'Show it as the book prints it' : 'Show the whole ending';
+    }
+    button.addEventListener('click', toggle);
+    button.addEventListener('keydown', function (event) {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      toggle();
+    });
+    tail.parentNode.appendChild(button);
+  }
+
   /**
    * The versions of one text where several books hold it and the reader has
    * named none, in the order the inventory records: the maintainer chose Caswall
@@ -4115,6 +4175,7 @@ window.Triptych = (function () {
       if (shownLang === SOURCE_LANGUAGE && asked !== SOURCE_LANGUAGE) {
         composed.setAttribute('data-unit-original', SOURCE_LANGUAGE);
       }
+      openableEnding(composed, shown, shownLang, latinHeld && owner.text);
       container.appendChild(composed);
       const qualified = shownLang === SOURCE_LANGUAGE ? latinQualifiedPresentation(owner) : null;
       if (qualified) {
@@ -5981,6 +6042,7 @@ window.Triptych = (function () {
     composedBody: composedBody,
     textSide: textSide,
     renderProper: renderProper,
+    shortEnding: shortEnding,
     orationContextText: orationContextText,
     uncompiledNote: uncompiledNote,
     composeReading: composeReading,
