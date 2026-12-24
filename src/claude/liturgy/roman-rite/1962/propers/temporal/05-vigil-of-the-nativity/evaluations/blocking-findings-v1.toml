@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "0c8ae33eb6a1e55c"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 10
+advisory_count = 11
 observation_count = 1
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 24
 standing = 0
 accepted_count = 0
 advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0c8ae33eb6a1e55c"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[advisories]]
@@ -184,6 +196,14 @@ severity = "advisory"
 location = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex:86-90 (How can the Son of God be predestinated?)"
 problem = "'None of the three makes him God's Son by his resurrection' has no clear reference: the sentence before names two authors, and the section has discussed four (Irenaeus, Chrysostom, Augustine, Aquinas). 'That is why the Collect can call him the Only-begotten' then makes the prayer's wording depend on these commentators. The study says less: 'On none of these explanations did he become God's Son by rising. So the Collect can say ...' (sections/40-son-of-david-king-of-glory.tex:49)."
 required_result = "The reader can tell which authors or explanations are meant, and the Collect and Secret are shown to agree with these explanations without being said to rest on them."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Web page lines 347 and 251; sections/40-son-of-david-king-of-glory.tex lines 16-17 and sections/20-today-and-morning.tex lines 138-142"
+problem = "Two quotations in the study's own English have no note in their own paragraph. Gregory of Nyssa's 'out of the pits of sin' follows note 51, which closes the paragraph before it; Jerome's 'But after the glory of the Lord appeared...' is covered only by note 30, which closes the paragraph after it. Both quotations are accurate (PG 46:692, Ina se ton barathron tes hamartias ekbalon; Jerome on Isa 40:3-5, 'Sed postquam apparuit gloria Domini'), the author is named in each sentence, and the notes nearby give the right loci. The conversion reproduces the source exactly, so this is a matter of the study's note placement and not of the page."
+required_result = "If these sections are opened for another reason, each of the two paragraphs carries a note giving the author, work and locus of its quotation and saying that it is rendered here. Nothing in the conversion needs to change."
 
 [[observations]]
 stage = "homily-review"
