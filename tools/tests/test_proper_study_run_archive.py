@@ -1630,6 +1630,43 @@ class CitationAndTransliterationSlashTests(Fixture):
             with self.subTest(sample=sample):
                 self.retained_result(summary=sample)
                 self.assertIn("private absolute filesystem path", self.refusal())
+class QuotedWordGlossTests(Fixture):
+    """A quoted foreign word joined to its one-word gloss ('palaestae'/wrestling) is prose."""
+
+    def test_quoted_word_and_gloss_stay_exact(self) -> None:
+        path, _ = self.retained_result(
+            summary="Ambrose on Psalm 38 (the 'palaestae'/wrestling image), then 'λόγος'/word.")
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("REVIEW_INPUTS: [{\"basis\":\"the 'palaestae'/wrestling image\"}]\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        expected_result, expected_packet = path.read_bytes(), packet.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected_result)
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), expected_packet)
+        self.assertFalse((dest / ARCHIVER.REDACTION_RECEIPT).exists())
+
+    def test_pathlike_quoted_forms_still_refuse(self) -> None:
+        for sample in (
+            "System subpath 'palaestae'/tmp/x still refuses.",
+            "User subpath 'palaestae'/Users/someone still refuses.",
+            "Quoted root 'home'/someone still refuses.",
+            "Quoted root 'Users'/someone still refuses.",
+            "Extra segment 'palaestae'/wrestling/notes still refuses.",
+            "File extension 'palaestae'/wrestling.txt still refuses.",
+            "Hyphenated 'palaestae'/my-dir still refuses.",
+            "Numeric 'palaestae'/123 still refuses.",
+            "Alphanumeric 'palaestae'/dir2 still refuses.",
+            "Short word 'hu'/autos still refuses.",
+            "Short gloss 'palaestae'/ab still refuses.",
+            "Prefixed notes/'palaestae'/wrestling still refuses.",
+            "Unquoted path /wrestling still refuses.",
+        ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
+
 class RepositoryAncestorTests(Fixture):
     """Elided strict ancestor prefixes (<ancestor>/...) in retained result strings."""
 
