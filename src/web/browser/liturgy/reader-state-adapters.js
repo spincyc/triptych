@@ -3119,6 +3119,8 @@
   }
 
   function withProperRiteExecution(events, request, structure) {
+    // The older Missal's prayers are held with the endings they print.
+    if (structure.calendar !== 'roman-1962') return events;
     function apply(event) {
       if (event.kind === 'proper-choice') return Object.assign({}, event, {options: event.options.map(function (option) {
         return event.selection.state === 'selected' && option.id === event.selection.option

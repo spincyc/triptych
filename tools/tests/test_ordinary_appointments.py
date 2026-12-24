@@ -531,15 +531,13 @@ class OrdinaryAppointments(unittest.TestCase):
         self.assertEqual(day["propers"][-2:], [
             ["Postcommunion", "postcommunio"], ["Oratio super populum", "oratio-super-populum"]])
         self.assertNotIn("conclusio/oratio-super-populum-cues", self.report["adventFeria1962"]["ordinary"])
-        # The pre-1955 recension inherits the words, not that 1962 seat. Its
-        # own Ordinary leaves the prayer unplaced, so the generic frame cannot
-        # seat it, but the printed Preface direction remains independently
-        # inspectable without inventing that seat.
+        # The pre-1955 Ordinary seats it by its own rubrics since 2026-12-24.
         day = self.report["lentFeriaPre1955"]
         self.assertEqual(day["sourceAppointments"]["preface"]["option"], "quadragesima")
-        self.assertEqual(day["frame"]["applicability"], "unavailable")
-        self.assertEqual(day["ordinary"], [])
-        self.assertIn(["Oratio super populum", None], day["propers"])
+        self.assertIsNone(day["frame"])
+        cue = day["ordinary"].index("conclusio/oratio-super-populum-cues")
+        self.assertEqual(day["ordinary"][cue + 1], "conclusio/dominus-vobiscum-ite-missa-est")
+        self.assertEqual(day["propers"][-1], ["Oratio super populum", "oratio-super-populum"])
         # A saint's day the Bonn formulary gives no direction for. Its general
         # rubrics find no Preface in the day it commemorates, in an octave or
         # in the season, so the common one is said, and no Creed.

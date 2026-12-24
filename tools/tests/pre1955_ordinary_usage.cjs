@@ -40,9 +40,13 @@ const JOHN = ['initium-sancti-evangelii', 'in-principio-erat-verbum', 'fuit-homo
   'in-mundo-erat', 'deo-gratias'].map(key => 'conclusio/' + key);
 const HYMNS = ['praeparatio/gloria-in-excelsis', 'oblatio/credo-in-unum-deum'];
 
+// The rows a Mass must bring for its own prayer over the people.
+const overPeople = (mass, form) => ordinary.proper_rites[0].appointments
+  .filter(row => row.mass === mass && row.form_id === form)
+  .flatMap(row => Array.from({length: row.occurrence}, () => ({name: row.proper, ...(form === 'main' ? {} : {form_id: form})})));
 function resolve(mass, formId, dated) {
   return seating.resolveElements(ordinary, {}, {
-    'proper-rite-context': {calendar: edition, mass, formId: formId || 'main', properRows: []},
+    'proper-rite-context': {calendar: edition, mass, formId: formId || 'main', properRows: overPeople(mass, formId || 'main')},
     'appointment-context': dated || {}
   });
 }
@@ -122,6 +126,18 @@ check('third-day-within-octave-s-ioannis', null, [], [], JOHN, dated('2026-12-27
 check('third-day-within-octave-s-ioannis', null, JOHN, [], [], dated('2027-12-27', '2028-04-16'));
 // A day that is not settled decides nothing about it.
 check('pentecost-10', null, [], [], JOHN, dated('2027-07-25', '2027-03-28', {settled: false}));
+
+// The prayer over the people: the weekday Masses of Lent have its invitation just
+// before the last greeting, and a feast that commemorates the weekday has not.
+const OVER = 'conclusio/oratio-super-populum-cues';
+for (const [mass, form] of [['ash-wednesday'], ['lent-1-tuesday'], ['lent-1-ember-saturday', 'longer'], ['passion-friday'],
+  ['holy-wednesday']]) {
+  const keys = resolve(mass, form).shown.map(row => row.element.key);
+  assert.equal(keys[keys.indexOf(OVER) + 1], 'conclusio/dominus-vobiscum-ite-missa-est', mass);
+}
+check('s-matthiae-apostoli', null, [], [OVER], [], dated('2026-02-24', '2026-04-05',
+  {commemorated: [{key: 'lent-1-tuesday', nature: 'feria'}]}));
+check('mass-of-the-lords-supper', null, [], [OVER]);
 
 // Whose Gospel stands in St John's place, and where the book leaves it open.
 const source = (mass, office, form = 'main') => {
@@ -242,6 +258,17 @@ if (days) {
   const joseph = day('2027-03-19', 's-ioseph-sponsi-beatae-mariae-virginis');
   assert(joseph('praeparatio/judica-me-deus') && joseph('oblatio/gloria-patri') && !joseph(john));
   assert(!day('2027-05-03', 'invention-holy-cross')(john));
+  // It follows the Postcommunion with every commemoration, and is said once.
+  for (const [date, key] of [['2026-02-19', 'thursday-after-ash-wednesday'], ['2026-03-31', 'holy-tuesday']]) {
+    const {events} = read(date, key);
+    const at = events.findIndex(event => event.id === 'ordinary-element/' + OVER);
+    assert.equal(events[at + 1].editionSlotLabel, 'Oratio super populum');
+    assert.equal(events[at + 2].id, 'ordinary-element/conclusio/dominus-vobiscum-ite-missa-est');
+    const post = events.findIndex(event => event.editionSlotLabel === 'Postcommunion');
+    assert(post > 0 && post < at && events[post].orationGroups.length > 0, date);
+    assert(!events[at + 1].properRiteExecution, 'the older book prints the ending itself');
+  }
+  assert(!day('2026-02-24', 's-matthiae-apostoli')(OVER));
   assert(day('2027-05-03', 'rogation-mass')(john));
 
   // Another Gospel stands after the blessing with its own identity, and the

@@ -49,6 +49,19 @@ class ProperRites(unittest.TestCase):
         self.assertEqual([(r["form_id"], r["occurrence"]) for r in found[0]["appointments"]
                           if r["proper"] == "Oratio"], [("longer", 6), ("shorter", 2)])
 
+    def test_the_older_edition_declares_its_own_weekday_masses(self):
+        source = M.read_toml(self.sources / "inventories/roman-pre-1955-ordo-missae-v1.toml")
+        rite, = M.proper_rite_table(source, self.sources, "test")
+        self.assertEqual(rite["edition"], "roman-pre-1955")
+        # The two books agree on the Masses. The shorter Ember Saturday is the later book's alone.
+        self.assertEqual({row["mass"] for row in rite["appointments"]},
+                         {row["mass"] for row in self.rite["appointments"]})
+        self.assertNotIn("shorter", {row["form_id"] for row in rite["appointments"]})
+        self.assertTrue(all("Bonn PDF" in row["locus"] and "Tours 1922 PDF" in row["locus"]
+                            for row in rite["appointments"]))
+        source["proper_rites"][0]["edition"] = "roman-1962"
+        with self.assertRaises(M.SourceError): M.proper_rite_table(source, self.sources, "test")
+
     def test_absent_declaration_preserves_existing_calendars(self):
         self.assertEqual(M.proper_rite_table({"calendar": "postconciliar"}, self.sources, "test"), [])
 

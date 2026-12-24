@@ -89,7 +89,7 @@ not_decided_here = [
   "Which Preface, Communicantes or Hanc igitur a given formulary takes. The formulary's own printed direction is the mass index's `ordinary_appointments`; this file declares only what the frame shows for each appointed option, the dated spans and defaults the book's own Canon headings state (`[[appointments]]`), and a typed stand-in where nothing establishes the appointment.",
   "Anything about how the rite is performed. The rubrics transcribed here are the book's own, in its own words, and are evidence of what it printed in 1861 and of nothing else.",
   "Whether any element's Latin is the wording the 1920 typical edition prints. The Latin here is this 1861 book's own, transcribed from its facing column; the departures that are known are named on the elements that carry them and in the advisory above, and no element-by-element collation against the 1920 book is asserted.",
-  "Where a proper stands that the Ordo Missae does not place. A slot is declared only where the 1920 book states the position in terms; the oration super populum of the Lenten ferias, the chants of an Ember Saturday after the first, and the whole of Good Friday and the paschal Vigil are left unplaced, and a page that reads this file must show them in the missal's own order rather than guess at a seat for them.",
+  "Where a proper stands that the Ordo Missae does not place. A slot is declared only where the 1920 book states the position in terms; the chants of an Ember Saturday after the first, and the whole of Good Friday and the paschal Vigil are left unplaced, and a page that reads this file must show them in the missal's own order rather than guess at a seat for them.",
 ]
 
 # ---------------------------------------------------------------- witnesses
@@ -107,6 +107,7 @@ artifacts = [
   "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en",
   "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided",
   "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en-turn-divided",
+  "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.oratio-super-populum-cues-english-20261112",
 ]
 
 # The same printing, witnessing its other column. `id` is the edition's real
@@ -189,6 +190,7 @@ artifacts = [
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112",
 ]
 
 [[witnesses]]
@@ -4337,6 +4339,38 @@ name = "Dominus vobiscum"
 conditions = [{ kind = "include-when-any", predicates = ["pre-1955-requiem"], basis = "Ordo Missae: the greeting stands before each of the three endings (Bonn PDF 449, printed p. 345; Tours 1922 PDF 466, printed p. 352). All Souls says so again (Bonn PDF 941; Tours PDF 1005)." }]
 note = "Only the two turns of the greeting recur here. The words for the Dead follow in their own element."
 
+[[sections.inserted]]
+key = "oratio-super-populum-cues"
+before = "dominus-vobiscum-ite-missa-est"
+kind = "prayer"
+name = "Prayer over the people: invitation"
+latin_incipit = "Oremus. Humiliate capita vestra Deo,"
+conditions = [{ kind = "include-when-proper-rite", rite = "oratio-super-populum", basis = "Ritus servandus XI nn. 2-3 (Bonn PDF 74-75, printed pp. 74*-75*; Tours 1922 PDF 85-86, printed pp. lxxv-lxxvi) and the rubrics of Ash Wednesday (Bonn PDF 185, printed p. 81; Tours PDF 187, printed p. 73)." }]
+note = "The priest says Oremus. The deacon, if there is one, turns to the people and says Humiliate capita vestra Deo. Otherwise the priest says it himself before the book, without turning round (rubric of Ash Wednesday)."
+latin_turns = [{ key = "oremus", seq = [1], speaker = "priest" }, { key = "humiliate", seq = [2], speaker = "deacon-or-priest" }]
+english_turns = [{ key = "oremus", seq = [1], speaker = "priest" }, { key = "humiliate", seq = [2], speaker = "deacon-or-priest" }]
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112"
+element = "oratio-super-populum-cues"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112; Bonn printed p. 74*, PDF p. 74, right column."
+target_wording = "word-exact"
+reading_note = "The Missal's own words (1922 Mame). The deacon says the second sentence at a solemn Mass; otherwise the priest says both."
+note = "Ritus servandus XI n. 2, printed p. lxxv, PDF p. 85. Its words were compared with the Bonn printing on the page images on 2026-12-24 and agree. No independent review has taken place."
+
+[sections.inserted.english]
+witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
+artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.oratio-super-populum-cues-english-20261112"
+element = "oratio-super-populum-cues"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "Historical English of the 1861 lay missal, printed p. 119, PDF p. 130. Not an approved liturgical translation."
+
 [[sections.turn_partitions]]
 element = "deo-gratias"
 lang = "en"
@@ -4542,6 +4576,56 @@ counterpart = "rubric-at-place"
 reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
 note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. A separate agent read these Latin words again (workflows/reviews/ordinary-1920-latin-second-reading-2026-12-23/receipt.json); this join has had no independent review. The full stop after 'Dómino' is the 1922 printing's; Bonn has a comma."
 
+# The prayer over the people. The rubric on Ash Wednesday keeps it to the Masses of
+# the weekday, up to and including Wednesday of Holy Week. A feast in Lent that
+# commemorates the weekday therefore has none. It follows all the Postcommunions,
+# each with its usual ending, and has an ending of its own.
+[[proper_rites]]
+id = "oratio-super-populum"
+edition = "roman-pre-1955"
+semantic_role = "prayer-over-people"
+own_conclusion = true
+locus = "Ritus servandus XI nn. 2-3 (Bonn PDF 74-75, printed pp. 74*-75*; Tours 1922 PDF 85-86, printed pp. lxxv-lxxvi) and the rubric of Ash Wednesday, \"Et hic modus dicendi Orationem super populum servatur tantummodo in Missis de Feria, usque ad Feriam IV Majoris Hebdomadæ inclusive\" (Bonn PDF 185, printed p. 81; Tours PDF 187, printed p. 73)"
+appointments = [
+  { mass = "ash-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 185, printed p. 81; Tours 1922 PDF 187, printed p. 73" },
+  { mass = "thursday-after-ash-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 187, printed p. 83; Tours 1922 PDF 190, printed p. 76" },
+  { mass = "friday-after-ash-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 189, printed p. 85; Tours 1922 PDF 192, printed p. 78" },
+  { mass = "saturday-after-ash-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 191, printed p. 87; Tours 1922 PDF 194, printed p. 80" },
+  { mass = "lent-1-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 197, printed p. 93; Tours 1922 PDF 199, printed p. 85" },
+  { mass = "lent-1-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 198, printed p. 94; Tours 1922 PDF 200, printed p. 86" },
+  { mass = "lent-1-ember-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 201, printed p. 97; Tours 1922 PDF 203, printed p. 89" },
+  { mass = "lent-1-thursday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 202, printed p. 98; Tours 1922 PDF 205, printed p. 91" },
+  { mass = "lent-1-ember-friday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 205, printed p. 101; Tours 1922 PDF 207, printed p. 93" },
+  { mass = "lent-1-ember-saturday", form_id = "longer", proper = "Oratio", occurrence = 6, locus = "Bonn PDF 209, printed p. 105; Tours 1922 PDF 212, printed p. 98" },
+  { mass = "lent-2-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 213, printed p. 109; Tours 1922 PDF 216, printed p. 102" },
+  { mass = "lent-2-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 215, printed p. 111; Tours 1922 PDF 218, printed p. 104" },
+  { mass = "lent-2-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 216, printed p. 112; Tours 1922 PDF 220, printed p. 106" },
+  { mass = "lent-2-thursday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 218, printed p. 114; Tours 1922 PDF 222, printed p. 108" },
+  { mass = "lent-2-friday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 221, printed p. 117; Tours 1922 PDF 224, printed p. 110" },
+  { mass = "lent-2-saturday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 224, printed p. 120; Tours 1922 PDF 228, printed p. 114" },
+  { mass = "lent-3-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 229, printed p. 125; Tours 1922 PDF 232, printed p. 118" },
+  { mass = "lent-3-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 230, printed p. 126; Tours 1922 PDF 234, printed p. 120" },
+  { mass = "lent-3-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 233, printed p. 129; Tours 1922 PDF 237, printed p. 123" },
+  { mass = "lent-3-thursday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 234, printed p. 130; Tours 1922 PDF 238, printed p. 124" },
+  { mass = "lent-3-friday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 237, printed p. 133; Tours 1922 PDF 242, printed p. 128" },
+  { mass = "lent-3-saturday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 241, printed p. 137; Tours 1922 PDF 246, printed p. 132" },
+  { mass = "lent-4-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 245, printed p. 141; Tours 1922 PDF 250, printed p. 136" },
+  { mass = "lent-4-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 247, printed p. 143; Tours 1922 PDF 252, printed p. 138" },
+  { mass = "lent-4-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 251, printed p. 147; Tours 1922 PDF 256, printed p. 142" },
+  { mass = "lent-4-thursday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 253, printed p. 149; Tours 1922 PDF 258, printed p. 144" },
+  { mass = "lent-4-friday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 256, printed p. 152; Tours 1922 PDF 261, printed p. 147" },
+  { mass = "lent-4-saturday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 257, printed p. 153; Tours 1922 PDF 263, printed p. 149" },
+  { mass = "passion-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 263, printed p. 159; Tours 1922 PDF 268, printed p. 154" },
+  { mass = "passion-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 265, printed p. 161; Tours 1922 PDF 271, printed p. 157" },
+  { mass = "passion-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 267, printed p. 163; Tours 1922 PDF 273, printed p. 159" },
+  { mass = "passion-thursday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 269, printed p. 165; Tours 1922 PDF 275, printed p. 161" },
+  { mass = "passion-friday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 271, printed p. 167; Tours 1922 PDF 277, printed p. 163" },
+  { mass = "passion-saturday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 273, printed p. 169; Tours 1922 PDF 280, printed p. 166" },
+  { mass = "holy-monday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 291, printed p. 187; Tours 1922 PDF 300, printed p. 186" },
+  { mass = "holy-tuesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 297, printed p. 193; Tours 1922 PDF 306, printed p. 192" },
+  { mass = "holy-wednesday", form_id = "main", proper = "Oratio super populum", occurrence = 1, locus = "Bonn PDF 305, printed p. 201; Tours 1922 PDF 314, printed p. 200" },
+]
+
 [[slots]]
 key = "introitus"
 after = "praeparatio/rubrica-benedictio-incensi-et-introitus"
@@ -4624,6 +4708,12 @@ after = "conclusio/dominus-vobiscum-ante-postcommunionem"
 propers = ["Postcommunion"]
 qualified = true
 locus = "Ritus servandus XI, 1, which appoints the prayers after Communion `eisdem modo, numero et ordine` as the orations at the beginning of Mass"
+
+[[slots]]
+key = "oratio-super-populum"
+before = "conclusio/dominus-vobiscum-ite-missa-est"
+rite = "oratio-super-populum"
+locus = "Ritus servandus XI n. 2: after the prayers after Communion and before the greeting that leads to the dismissal (Bonn PDF 74, printed p. 74*; Tours 1922 PDF 85, printed p. lxxv)"
 
 [[slots]]
 key = "benedictio-sponsorum"
@@ -4847,6 +4937,7 @@ turns_basis = "Each declared Spanish row translates the corresponding identified
 "communio/sanguis-domini-nostri" = { element = "communio-sanguis-domini-nostri", basis_sha256 = "f85001f600d3cf7c62bd280a9c2e5b3463c9ef14b9a774bac2519d6ed40f82f8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/quod-ore-sumpsimus" = { element = "conclusio-quod-ore-sumpsimus", basis_sha256 = "2ad6062ababc5d4e9b9621a1346a543adb5323ba14701f58db80ff045df7a562", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/corpus-tuum-domine" = { element = "conclusio-corpus-tuum-domine", basis_sha256 = "bde86f4856234be33e4260b6ff0e552ec02813564976ea4f6b2cd280fea2096e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/oratio-super-populum-cues" = { element = "conclusio-oratio-super-populum-cues", basis_sha256 = "0933aaa16b35ebc11e7896a65ffea31534c98a347205f63db4104258bcd94d2d", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [182], key = "oremus", speaker = "priest" }, { seq = [183], key = "humiliate", speaker = "deacon-or-priest" }] }
 "conclusio/dominus-vobiscum-ite-missa-est" = { element = "conclusio-dominus-vobiscum-ite-missa-est", basis_sha256 = "51db4698e80f26245fccb09b1405d3259b0ccce4eedf83beb8fa6e09a09b89c8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [184], key = "priest-1", speaker = "priest" }, { seq = [185], key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [186], key = "priest-2", speaker = "priest" }, { seq = [187], key = "server-2", printed_marker = "R.", speaker = "server" }] }
 "conclusio/placeat-tibi-sancta-trinitas" = { element = "conclusio-placeat-tibi-sancta-trinitas", basis_sha256 = "53e1f3618dbdb2f7fd1e256778c3fdaf4f194ce8ec9ebfc61a3c17fa73c71e87", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
 "conclusio/in-principio-erat-verbum" = { element = "conclusio-in-principio-erat-verbum", basis_sha256 = "9fca249e146be1d49ca6650e4d2805ed834d98b6db2229969800d4ca7462e7e9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
@@ -5126,6 +5217,10 @@ predicate = "pre-1955-requiem"
 text = "Only in Masses of the Dead."
 
 [[undated.rules]]
+rite = "oratio-super-populum"
+text = "Only in the weekday Masses of Lent, from Ash Wednesday to Wednesday of Holy Week. A feast in Lent has none. The day’s Prayer over the People follows."
+
+[[undated.rules]]
 elements = ["conclusio/dominus-vobiscum-ite-missa-est"]
 text = "One of the two endings is said: “Go, you are dismissed” when the Gloria is said, otherwise “let us bless the Lord”, with some exceptions. Masses of the Dead end with the words below instead."
 
@@ -5237,6 +5332,10 @@ label = "Communion"
 [[undated.places]]
 slot = "postcommunio"
 label = "Postcommunion"
+
+[[undated.places]]
+slot = "oratio-super-populum"
+said_at = "conclusio/oratio-super-populum-cues"
 
 [[undated.places]]
 slot = "benedictio-sponsorum"

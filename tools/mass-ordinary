@@ -1529,6 +1529,10 @@ def occasion_masses(source: dict, sections: list[dict], sources: Path, name: str
             raise SourceError(f"{name}: except_masses names an unknown or repeated Mass")
 
 
+# The editions whose weekday Masses have a prayer over the people and preliminary
+# lessons. The older one inherits most of these Masses, so its rows are read from
+# the merged calendar.
+FERIAL_FRAME_CALENDARS = ("roman-1962", "roman-pre-1955")
 PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus", "appointments"}
 PROPER_RITE_APPOINTMENT_FIELDS = {"mass", "form_id", "proper", "occurrence", "locus"}
 
@@ -1970,18 +1974,18 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
 def proper_rite_table(source: dict, sources: Path, name: str) -> list[dict]:
     """Join finite source-declared rites to exact authored prayer appointments.
 
-    A displayed name or seasonal date is not a rite. This first closed role is
-    the 1962 ferial prayer over the people; a new role or recension requires an
-    explicit schema extension, rather than borrowing this source's rules.
+    A displayed name or seasonal date is not a rite. The one role is the prayer
+    over the people on the weekdays of Lent. Each edition declares its own Masses
+    and its own rubric; a new role or edition requires an explicit extension.
     """
     if "proper_rites" not in source:
         return []
     declared = source["proper_rites"]
     calendar = source.get("calendar")
-    if calendar != "roman-1962" or not isinstance(declared, list) or not declared:
-        raise SourceError(f"{name}: proper_rites requires a nonempty Roman 1962 source declaration")
+    if calendar not in FERIAL_FRAME_CALENDARS or not isinstance(declared, list) or not declared:
+        raise SourceError(f"{name}: proper_rites requires a nonempty source declaration of an edition that has them")
     try:
-        document = _calendars.load_document(sources / "calendars", calendar, effective=False)
+        document = _calendars.load_document(sources / "calendars", calendar)
     except (OSError, ValueError) as error:
         raise SourceError(f"{name}: proper rites cannot read their calendar source: {error}") from error
     if document.get("calendar") != calendar:
