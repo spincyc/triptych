@@ -1425,6 +1425,20 @@ class OrdinaryTool(unittest.TestCase):
         self.assertIn({"anchor": "pentecost", "from": 0, "to": 6}, rules["creed_octave_spans"])
         self.assertEqual(tool.hymn_rule_table({"calendar": "roman-pre-1955"}, sources, "fixture"), {})
 
+    def test_the_1962_table_names_one_other_last_gospel(self):
+        tool = self.tool_module
+        sources = ROOT / "src/sources"
+        source = tomllib.loads((sources / "inventories/roman-1962-ordo-missae-v1.toml").read_text())
+        row, = source["ordinary_usage"]["last_gospel"]["another"]
+        self.assertEqual((row["mass"], row["gospel"]["proper"], row["conditional"]),
+                         ("palm-sunday", "Gospel of the Blessing of Palms", True))
+        for last in ({"another": [row], "commemorated": ["sunday"]}, {"another": [row | {"mass": "trinity"}]},
+                     {"another": [row | {"locus": " "}]}, {"another": [row | {"note": ""}]},
+                     {"another": [row | {"gospel": {"mass": "palm-sunday", "proper": "Gospel"}}]}):
+            with self.subTest(last=last), self.assertRaisesRegex(tool.SourceError, "last Gospel"):
+                tool.hymn_rule_table(source | {"ordinary_usage": source["ordinary_usage"] | {"last_gospel": last}},
+                                     sources, "fixture")
+
     def test_preliminary_lessons_bind_the_entire_form_in_order(self):
         tool = self.tool_module
         sources = ROOT / "src/sources"

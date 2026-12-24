@@ -7862,6 +7862,13 @@ omitted_preparation = ["easter-vigil"]
 threefold_miserere_nobis = ["chrism-mass", "mass-of-the-lords-supper"]
 last_gospel_omitted = [{mass = "chrism-mass", form = "main"}, {mass = "nativitate-domini-octave", form = "day"}, {mass = "palm-sunday", form = "main"}, {mass = "easter-vigil", form = "main"}]
 
+# The only other last Gospel of this book. Everywhere else it is St John or none
+# (nn. 509-510); a commemorated day never brings its own.
+[ordinary_usage.last_gospel]
+another = [
+  { mass = "palm-sunday", form = "main", gospel = { mass = "palm-sunday", proper = "Gospel of the Blessing of Palms" }, conditional = true, note = "Read at Masses without the blessing of palms. The Mass that follows the blessing and procession has no last Gospel.", locus = "RGMR 509 and 510 c (printed p. xxxv, PDF p. 33) and Dominica II Passionis, rubric 18: \"In ceteris Missis, sine benedictione ramorum, legitur in fine sequens Evangelium, ut in benedictione ramorum\" (printed p. 141, PDF p. 222)." },
+]
+
 [[special_mass_frames]]
 mass = "easter-vigil"
 form_id = "main"

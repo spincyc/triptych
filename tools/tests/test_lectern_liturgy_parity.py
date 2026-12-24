@@ -274,6 +274,31 @@ class LiturgyParityTests(unittest.TestCase):
             _, held = reading("2026-12-25", mass="nativitate-domini-octave", form=form)
             self.assertEqual("conclusio/initium-sancti-evangelii" in held, form != "day")
 
+    def test_1962_has_another_last_gospel_on_palm_sunday_only(self) -> None:
+        def last(calendar, day, **choices):
+            row = bridge.call("liturgy", "day", calendar, day, {
+                "ordinary": True, "orations": "en", "bible": "douay-rheims", **choices})["rows"][0]
+            ids = [event["id"] for event in row["events"]]
+            at = [index for index, one in enumerate(ids) if one.startswith("last-gospel/")]
+            if not at:
+                return None
+            self.assertEqual(ids[at[0] - 1], "ordinary-element/conclusio/benedicat-vos-omnipotens-deus")
+            self.assertNotIn("ordinary-element/conclusio/initium-sancti-evangelii", ids)
+            return words(row["events"][at[0]]["blocks"])
+
+        palms = last("roman-1962", "2027-03-21")
+        for part in ("Last Gospel", "Gospel of the Blessing of Palms", "Matthew 21:1-9",
+                     "Masses without the blessing of palms", "Hosanna to the son of David"):
+            self.assertIn(part, palms)
+        # A commemorated feria, the third Mass of Christmas and Trinity Sunday bring none.
+        self.assertIsNone(last("roman-1962", "2027-03-19", mass="s-ioseph-sponsi-beatae-mariae-virginis"))
+        self.assertIsNone(last("roman-1962", "2026-12-25", mass="nativitate-domini-octave", form="day"))
+        self.assertIsNone(last("roman-1962", "2026-05-31"))
+        # The older book reads the Gospel of the Sunday that is commemorated.
+        older = last("roman-pre-1955", "2026-10-18")
+        for part in ("Last Gospel", "Twenty-first Sunday after Pentecost", "Matthew 18:23-35", "an account of his servants"):
+            self.assertIn(part, older)
+
     def test_memorial_prayer_sources_respect_the_dated_season_and_feria(self) -> None:
         for date, mass, group in (("2027-07-16", "our-lady-mount-carmel", "mary-ordinary"),
                                   ("2027-02-11", "our-lady-lourdes", "mary-lent-local")):

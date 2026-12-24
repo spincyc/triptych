@@ -1600,7 +1600,7 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
                            "primary": primary}}
     usage = source.get("ordinary_usage")
     if usage is not None:
-        fields = {"locus", "passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis", "last_gospel_omitted"}
+        fields = {"locus", "passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis", "last_gospel_omitted", "last_gospel"}
         if not isinstance(usage, dict) or set(usage) != fields or not usage["locus"]:
             raise SourceError(f"{name}: invalid 1962 Ordinary usage declaration")
         for group in ("passion_temporal", "conditional_preparation", "omitted_preparation", "threefold_miserere_nobis"):
@@ -1613,6 +1613,16 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
             forms = {form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}
             if pair["form"] not in forms:
                 raise SourceError(f"{name}: invalid last Gospel form {pair}")
+        last = usage["last_gospel"]
+        if not isinstance(last, dict) or set(last) != {"another"} or not isinstance(last["another"], list):
+            raise SourceError(f"{name}: last Gospel declaration names only the Masses with another Gospel")
+        for row in last["another"]:
+            # St John is already left out of a Mass that may have another Gospel.
+            if (not isinstance(row, dict) or set(row) - {"conditional"} != {"mass", "form", "gospel", "note", "locus"}
+                    or row.get("conditional", True) is not True or not str(row["locus"]).strip()
+                    or {"mass": row["mass"], "form": row["form"]} not in usage["last_gospel_omitted"]):
+                raise SourceError(f"{name}: invalid last Gospel declaration {row}")
+            check_last_gospel(row, masses, name)
         result["ordinary_usage"] = usage
     return result
 
