@@ -399,7 +399,9 @@
       'pre-1955-lavabo-doxology': !requiem && !passiontide,
       'pre-1955-agnus-dei': !requiem && !usage.no_agnus_dei.masses.includes(selected.mass),
       'pre-1955-last-gospel-of-john': requiem ||
-        pre1955LastGospelOfJohn(usage.last_gospel, selected, predicates)
+        pre1955LastGospelOfJohn(usage.last_gospel, selected, predicates),
+      // The Order of Mass shows it; a Mass of the Missal is without it.
+      'pre-1955-lay-book-addition': false
     };
   }
 

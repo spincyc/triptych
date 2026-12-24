@@ -568,6 +568,13 @@ class OrdinaryAppointments(unittest.TestCase):
             self.assertNotIn(key, ordinary)
         self.assertIn(["Postcommunion", "postcommunio"], self.report["pentecost1962"]["propers"])
 
+    def test_pre_1955_masses_are_without_what_the_lay_book_adds(self) -> None:
+        for day in ("pentecostPre1955", "saintPre1955", "holyFamilyPre1955"):
+            ordinary = self.report[day]["ordinary"]
+            self.assertIn("conclusio/dominus-vobiscum-ite-missa-est", ordinary)
+            for key in ("rubrica-oratio-addita", "oratio-et-famulos-heading", "et-famulos"):
+                self.assertNotIn("conclusio/" + key, ordinary, day)
+
     def test_pre_1955_seasonal_orations_are_not_said_on_pentecost(self) -> None:
         ordinary = self.report["pentecostPre1955"]["ordinary"]
         for key in (

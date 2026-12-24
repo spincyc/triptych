@@ -4396,6 +4396,18 @@ conditions = [{ kind = "include-when-any", predicates = ["a-cunctis-season"], ba
 element = "rubrica-postcommunio-paschalis"
 conditions = [{ kind = "include-when-any", predicates = ["concede-season"], basis = "The paschal substitution Concede for the seasonal orations. Established as NOT said from Passion Sunday to Saturday in albis and through the octave of Pentecost, where a single oration contra persecutores is said instead (Bonn Additiones tit. VI n. 1 and 6), artifact pp. 56*-57*), and on the vigil of Pentecost, which omits the seasonal orations (tit. VI n. 1; Proprium printed p. 399). Elsewhere the rank of the day decides and it stays unresolved. Added 2026-10-19 (C2 gap G5)." }]
 
+[[sections.element_conditions]]
+element = "rubrica-oratio-addita"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-lay-book-addition"], basis = "An addition of the 1861 lay book. Neither the 1922 Tours Missal nor the registered Bonn printing was found to print it, by a search of both text layers on 2026-12-23 (see the absence et-famulos-not-in-the-missal). It stays in the Order of Mass as that book prints it and is part of no Mass." }]
+
+[[sections.element_conditions]]
+element = "oratio-et-famulos-heading"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-lay-book-addition"], basis = "An addition of the 1861 lay book. Neither the 1922 Tours Missal nor the registered Bonn printing was found to print it, by a search of both text layers on 2026-12-23 (see the absence et-famulos-not-in-the-missal). It stays in the Order of Mass as that book prints it and is part of no Mass." }]
+
+[[sections.element_conditions]]
+element = "et-famulos"
+conditions = [{ kind = "include-when-any", predicates = ["pre-1955-lay-book-addition"], basis = "An addition of the 1861 lay book. Neither the 1922 Tours Missal nor the registered Bonn printing was found to print it, by a search of both text layers on 2026-12-23 (see the absence et-famulos-not-in-the-missal). It stays in the Order of Mass as that book prints it and is part of no Mass." }]
+
 # C4 step 2 (2026-10-19): the same reviewed child rows as roman-1962, with
 # speakers and printed markers only; see each partition's basis.
 [[sections.turn_partitions]]

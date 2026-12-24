@@ -549,9 +549,9 @@ regression before the next begins:
    - Placing a vigil on the preceding civil date needs `calendar-days` support.
    - The postconciliar proper Communicantes for Eucharistic Prayer I is not
      modelled.
-   - The pre-1955 frame still lists the 1861 book's *Et famulos*, which neither
-     the 1922 nor the Bonn printing has. The browser page of a Mass leaves it out
-     (2026-12-24); the inventory, the terminal and `mass-today` still carry it;
+   - The 1861 book's *Et famulos*, which neither the 1922 nor the Bonn printing
+     has, stands on the pre-1955 Order of Mass page and in no Mass: the inventory
+     says so for the page, the terminal and `mass-today` (2026-12-24).
 4. claim-local truth in both entrances (G9–G13, G17), implemented 2026-10-19.
    Both entrances state each unit's claim from its coverage record:
    - a Bible-reconstructed unit carries one quiet line, on screen and in print

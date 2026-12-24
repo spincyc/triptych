@@ -4415,9 +4415,8 @@
       });
       return { id: relation.id, basis: relation.basis, chosen: chosen, ownedChoiceIds: relation.ownedChoiceIds, paths: paths };
     }).filter(function (relation) { return relation.paths.length; });
-    const added = laterAdditions(input.ordinary);
     return Object.assign({}, result, { request: original, principalChoices: filled, otherReadings: others,
-      events: result.events.filter(function (event) { return !added.has(event.id); }).map(function (event) {
+      events: result.events.map(function (event) {
         return decided.indexOf(event.id) >= 0 ? Object.assign({}, event, { decided: true }) : event;
       }) });
   }
@@ -4431,17 +4430,7 @@
     return forms.length > 1 && own.length === 1 ? Object.assign({}, input.request, { form: own[0].id }) : input.request;
   }
 
-  /**
-   * What the lay book of 1861 adds to the Order of Mass and the Missal itself
-   * does not print. The Order of Mass page keeps it; the page of a Mass is without it.
-   */
-  function laterAdditions(ordinary) {
-    return new Set((ordinary && ordinary.sections || []).flatMap(function (section) {
-      return (section.elements || []).filter(function (element) {
-        return element.absent && element.absent.latin === 'et-famulos-not-in-the-missal';
-      }).map(function (element) { return 'ordinary-element/' + element.key; });
-    }));
-  }
+
 
   return Object.freeze({
     properEventId: properEventId,
