@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-24"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 92
-source_surface_file_count = 4170
-snapshot = "sha256:c7846d37b5f97a4fdbd12872e70a5ec71b765f61bc0f0e949222be3ecf87358b"
+publication_count = 94
+source_surface_file_count = 4345
+snapshot = "sha256:6b22595cd5de2e3ef3e51e62c5eab7906eb9a25d8bb47c458ebb2f3bd716ed6c"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -887,6 +887,34 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -8583,7 +8611,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml"
-sha256 = "29e1869b6d53e757dfb3f3acc541edf3732ef587a8e6ba469c45a55c0bebd0e9"
+sha256 = "9566f3b6f907404beb5169b35ceff8a9b66558367780e05e9ade8325cdfbde70"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
 
@@ -19077,19 +19105,25 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
-sha256 = "ea672f89807a9017682d28c83bfac0c56727406193805923b64f0c4113552926"
+sha256 = "f50664c992db1c57ed8cfc3f586f9c78c2d2ce56bb22a6f8a9b85190d4ff2a7d"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "eb940cb1ffeb5833074c7ad8b1bdc13e7ceb726f7d7a848d0dd4a6af6c8f4404"
+sha256 = "a09114e31dbdb72900317dd931c456959dc0bd0ffaad2db015ea62b68845d049"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md"
-sha256 = "aa4b53ad00fb6243ea27492c6bfb64c63b3d2f14ee201e75061f4728ad947b78"
+sha256 = "fcf1b830a39fe8dcb1dbb82cdb0ac4f55f859789fc1b0116f9b0a93f0829f162"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md"
+sha256 = "f824e3cd2f55b5a5006823135bdb0bedcb98fd3f113125a3a9a89a808494edf1"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -21572,6 +21606,1032 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/blocking-findings-v1.toml"
+sha256 = "abaf18e9dceeb56f0edd80ddd256efbf7e232610c160d68ec6fe47490e6d5563"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/artifact-gates-0000.txt"
+sha256 = "a59945169a8751048720c397321781cdee2e87c3712c305b611e7914a1f2512b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/artifact-gates-0001.txt"
+sha256 = "138cdbe9c2ea223122d246af851796e29af6b8ed26cee3581f19cef64098024b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/author-study-0000.txt"
+sha256 = "9134501e4238bef43894e6bdbdda6087ee6f9c2e27c8b438e8c0b22ac48d398b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/author-study-0001.txt"
+sha256 = "e28f2076f210c05ec423d362e2185e675259316ee49478db60505d397a7207e3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/author-study-0002.txt"
+sha256 = "17239b05d959334e8a0712876a2f7b028e280b648abde12c20b92ef0b06ea23d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/author-study-0003.txt"
+sha256 = "d411dc17fc2148a4d2068831efc98768282b8c0af5ca070d0687a67da902e021"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/author-study-0004.txt"
+sha256 = "d15860bd5b5f375ef92fc155ae92d8bffbbf654c43cf4a81e17574d6d96600f0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/build-artifacts-0000.txt"
+sha256 = "d24c79a10d1211ac2bc05eca424cea2a6a99fceb665ba7bc492fbdff9680f659"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/build-artifacts-0001.txt"
+sha256 = "ad60314dc9d2741a19d96fcff1b782f848a44f918df1923a268d2b494f3ee9aa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-homily-0000.txt"
+sha256 = "b200af627e36a2fe4c49e8f7af9c69a91168463068eec628d03f5e7aa6eb3ef6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-homily-0001.txt"
+sha256 = "a552e0acc78d535aface7afe9d435d33855674e8f4f1c92a3a2665eb67c17cd8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-synthesis-0000.txt"
+sha256 = "bc10dbf241eb5bf6657a67dc5e946c8dcdcbdf61fe94bf6683ddbbffd979825f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-synthesis-0001.txt"
+sha256 = "6af55b2b83d87cec5f3d1ee5cfbfbdd9c7603782eb008ded6e3b3b6fa46e0d5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-synthesis-0002.txt"
+sha256 = "3a07503dc7bf0b2e1d46a6c96cc792ebee608d942ab0cd939bfa58e316971eef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/derive-synthesis-0003.txt"
+sha256 = "f820d18679adfd557c6ce87771e27c4441d802d72ad4c325ccdf6ab6f9a54ff1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/generate-web-0000.txt"
+sha256 = "b6e1248bd1807ea39c4b475324b0d66951402afbc02f496a3aa0febf758857d7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/homily-preflight-0000.txt"
+sha256 = "3b2920416ea27db4b3d7658e92f4970157f421677c5f50086eb352ef2d14d29a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/homily-preflight-0001.txt"
+sha256 = "cda0aa53055741e7d41d2be87798f982df04483e176d4ba590c5e96824cb6cc9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/homily-review-0000.txt"
+sha256 = "0b895971777df13ae5e5e2c64ac1ce816d70f8d5030d6bf4d5fc25f17081aa83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/homily-review-0001.txt"
+sha256 = "ed7381acb9cdf450e89a1ce0e3f768e3a3909695aa74d1778fc891cdf6cfb8b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/install-publication-0000.txt"
+sha256 = "37774adfb2d06b8bd27585085813f6d5fa1343a0b1351aa641ae91e75955c9ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/publication-gates-0000.txt"
+sha256 = "0702758d700c109abb9f165c9a10ebb54a2ed31a6433b21b75cb5544bc39f450"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-0000.txt"
+sha256 = "09cb4f4d4dafcedd0a8242bc7bd01ec72fdc6d1a6f5d837fc89e358f25549d05"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-0001.txt"
+sha256 = "1c0fd21931a1d1254fa2418692241805363c82ce9a117070b2b2ea1c32c76c33"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-0002.txt"
+sha256 = "0c33952fc93f54bd7501b3ff30b9641bf6a952c20bacbb28f06d3bbc90fd6ba8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-0003.txt"
+sha256 = "a4522507cabef8c3483f1f6a9bfb23a87a90a6d141000ccf3d77bad42852a623"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-preflight-0000.txt"
+sha256 = "620f0b51c11ec2edb388acd612a5756752f5916937def5eb05a7a69695e7e8ab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-preflight-0001.txt"
+sha256 = "eb8d5f56f51484643406b83b1a27c212e71041fea09365d4c7965702023813f8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-preflight-0002.txt"
+sha256 = "8fab2a1c4f39d2579075765d53fb5b3b5695a42b6e37e1bdcb0169e3a161d74d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-preflight-0003.txt"
+sha256 = "632164811c5b891b1eac33dd2a971c04af7930614544d80ce6f0c51349d717b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-review-0000.txt"
+sha256 = "d6567fd7e877da9d89e1539d4750a19c2e7cf12c70f03851b2497d2200640cf2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-review-0001.txt"
+sha256 = "5d40f837ae08d40acd64b839998d85d373dcaf2edca45b440e5109366d43fd53"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-review-0002.txt"
+sha256 = "01f4ea0c8996e547c47e073d0c222eccd01088793d261a27c71608cb26e9a6e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/research-review-0003.txt"
+sha256 = "606c5a353c8e05f0af078c2c6d745b7ebecdf5c00902f0046206f2690c5c81e3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/resolve-context-0000.txt"
+sha256 = "3c283043aba1c5fd2faeb95c0f514b9c6df6714bff32a0a5a2469789f97827a1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/scope-gate-0000.txt"
+sha256 = "b8f97c5261eece009c2271dda0fca899f1d750274b471b8f393473e1042187a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/source-registration-0000.txt"
+sha256 = "0c9d59fef96dce8ab9f232b5124e494d2795de3cabbfc3ad4680dd463c655bd2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/source-registration-0001.txt"
+sha256 = "040dc6aef4a755217bb83280a5492ab379ab8314a8c3bd4a44387abf236efc75"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/source-registration-0002.txt"
+sha256 = "81a7e79b14778513f756776146f0d87436f35c159f735f4d256c2f19d38ba604"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/source-registration-0003.txt"
+sha256 = "66b9ea699e6c279ffd63e00e875c389fc82ade6ec75f0f407738020d3245c7ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-preflight-0000.txt"
+sha256 = "abfb4bce03c88fe738f7d65b9edb37892b5b4c882772fd2d072e703e1da8b4af"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-preflight-0001.txt"
+sha256 = "234b9095cf5e7841eaa9aaa8ac3c7338c0d7d9e4a363d3680a96609334ab56a2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-preflight-0002.txt"
+sha256 = "8edd416c3621564c87250469ff10d30fb201d16e36393f6a03429ee8b5f9975f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-preflight-0003.txt"
+sha256 = "5c4d02b8d9ae3b62cb9e337692f74be139d3568b68d0e458e3b6ac072a6fbb13"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-preflight-0004.txt"
+sha256 = "8e05408d96dbbfea020ad04e0ca4d84337c9e73c7c99bec2cd2b18d47cd4c7b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-review-0000.txt"
+sha256 = "5d44fc249778d6270db184cd0494308761f8f93c3a60dc9fa9081e3b61c77aca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-review-0001.txt"
+sha256 = "94a092617cd2b29af815f3055159019b837cd3caac05411e8d005e0b7eeb99e8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-review-0002.txt"
+sha256 = "0a459755b453142c55536308fd5d8fc91e8b430a64db3bec90cf1c9c0e48eb5e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-review-0003.txt"
+sha256 = "78e1f036ed30ae968e685bdb84705cc3ed0cc0d4b51e53032e6518648f3d4f2f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/study-review-0004.txt"
+sha256 = "d09e374fcd1f5085cab54d7647265195b7c73dc4b052d19415064ea2f09f657f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-preflight-0000.txt"
+sha256 = "f4a012d95f0e1a431daf0816f1ba6aee8c051c3cc836851445888fe0b561f6a7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-preflight-0001.txt"
+sha256 = "d56fc5c0122d9d82ecdf388bf527ab97f6cfeed8880fcc61c1913fd32771f464"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-preflight-0002.txt"
+sha256 = "ab1909be487106272e72792c82370627f8baa40a762034f09935517aa5bc700d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-preflight-0003.txt"
+sha256 = "c3cf961f0af63543a0c9c536ffbaa0a64d85137ddfd8057bee55196e9ca15801"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-review-0000.txt"
+sha256 = "cfddda5f8d0b37b997ec6b6f7a5b3f3b52a79357d430563a37430b36af64d93b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-review-0001.txt"
+sha256 = "fa5cc22e465c3923a50cb71ffaa1195fcad3a1d78ae0b5f795a05f50873001e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-review-0002.txt"
+sha256 = "cebae2c7317ce807e28451c20dd5b4439bd66e25ea93dcae04c046ebd334a86a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/synthesis-review-0003.txt"
+sha256 = "2e5659e52f4ad4c58040539498919c7d140bceb933bf7854b0ade6f368fb0338"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/packets/web-review-0000.txt"
+sha256 = "50819e44d02f3549965c16208ca19eea8139ab437e72f4ea9a691ed12af62c4f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/record.md"
+sha256 = "4bbb08ce01e96910ed4db0dffa32d428f489fa0963017a885bd2021e8ff68b5d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/format.tex"
+sha256 = "fc08666b6036ff74c0555e23c3f8f2eddbad9caabf3e1a71e48b25b4de1c3098"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generated/scriptural-date-location-page.tex"
+sha256 = "f577f3ea0fc05c10b345d91234a8b63659c4f67994b300710718dd50fc8d299f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generated/scriptural-date-location.tex"
+sha256 = "6f54dd0a029bda9c410c4ac0b99883b3e91227983630b6e5d81bfb7062720b9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/homily.tex"
+sha256 = "ac0efb821024c576a2abe83b9dff7d63ca2b030ab25d35f6b6d19e425ccdaf8c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/instance/manifest.md"
+sha256 = "897c99ea36f8f9f2fc1c5ed311309520c4f448a960ebca220f0fcf9b2f01d0f7"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/main.tex"
+sha256 = "846744225d1bba4712e9eef608a797affafc60e04a86fa29ed15398749ea37c7"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/proper-components.toml"
+sha256 = "cdc41be152aa1c6f6084b054045382b6f6416d67c00b464ab7d869cba11a0155"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+sha256 = "ce96922f2451d08b5969a624956f1abd54b60adb67f145bd2017811b04b6cefa"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/publication.toml"
+sha256 = "23dfdf75f5ead87249d6c584ccb6c369c39ab8b34667bff0ef636130b19fd3eb"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-annotations.tex"
+sha256 = "22e36726e028e541243ee96d757cd4dd54d55da478fa084b678178dd129dab88"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-inputs.toml"
+sha256 = "51d7895179b3bac7b976675c44d2d66d7e23cd0cb24e89ec882a4d76b8d26b79"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-table.tex"
+sha256 = "2a9d7f76738665b262088d67918a070a5f2bca36b856f32fef09761fa4805126"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology.toml"
+sha256 = "82c3ebd635aa6460ffafbb51eb979c7c0e5a4b506ae41457b400998d9623730f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md"
+sha256 = "22fa7166a8ab0ae116a8218bfce1311a1beea79d23681804736b3d621b7077e8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md"
+sha256 = "3c021c1318cf49235e9d39c42b49453c070f3bf5ac74f6882f3b1f8255867ea5"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md"
+sha256 = "88770526a237fc63980a2457af9a81fcda7c6d57271a8eea0359b13315850c6f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/review-dependencies.toml"
+sha256 = "e6e7e360e8b6a2be4919e4c010f1c38f1696de3e2fcda8b43117f3c3ebe0d1c4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md"
+sha256 = "502137029d6d7cc33f00e07ff0e26c6d18e6eb20cfbeb40cb5a4d432f4e2bd2a"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml"
+sha256 = "db9f4a351840beb6c71729ac324d76a2d892281f8d4292ef4856a9128b1221b8"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-dispositions.toml"
+sha256 = "f1d5d92100a0e4437274636fe114ba253c84c4d60645d9e4eea0f24dc3196a9b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/00-opening.tex"
+sha256 = "ade06baa43aff36318007218d05b16033ca351fd00f775508aedcda055efcd1d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/05-appointed-texts.tex"
+sha256 = "ab9e86c00d314ca4cacb5a3b52f52573793b11bb2df36cf8b4acb182b7c025f4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/10-texts-in-setting.tex"
+sha256 = "4087b7d74a80383f408f7f895abc905944e6db5da3ad6808c82c9eb6874360b2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/20-son-of-david.tex"
+sha256 = "5fdb9a7595bef3108f7fa94c71f4c5755db3fe763d5f06affdd42de0c960db6f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/30-joseph-the-just.tex"
+sha256 = "3fa6860f184ae45cca7b045f441ccd2e12a745b44ea2cf264b1e2ffb6769502f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/40-bride-and-dawn.tex"
+sha256 = "06ac0d4ae36ea0b234e2b867faf3665142eafe49d4bef1ca7265d2119dd2855e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/50-comparison.tex"
+sha256 = "8068ca1be26ce24bb5bcf8a476c846274969a4c350b7a1058580d5fceaea9ba8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/85-liturgical-resolution.tex"
+sha256 = "adcbfb3ed2271ae0a3eb6cf869798b1cc5253753816f812c360b9f97cac1b382"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/90-apparatus.tex"
+sha256 = "8d33d5278fb6e1d99f8c0e7a4afde5dcf1f0b52258c500ef0c5c434615c91ecb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/concise/01-inventory.tex"
+sha256 = "23a0fd566e8e585f60b73c5e6fc6d348c90dced299609a762eed21aca93867d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/concise/02-overview.tex"
+sha256 = "b8a3c74fe8d418c9ccec7a07a80ee1811473c7e7b38e75321bf8f0e5e420be68"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/concise/04-themes.tex"
+sha256 = "edf85c7acf7f4fdad816dc3eefff4e2e030bff8596478e0e3cf4697e9ef4c3cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/concise/10-commentary.tex"
+sha256 = "0c53c2048713c65fcccb31bb9524af06adbe6c40a8ed73e27d5f00258c050a6d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/concise/90-apparatus.tex"
+sha256 = "1305090d17e607088e51279923ec1f1117c19ca50944412eb646c5511f58a953"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily/10-homily.tex"
+sha256 = "459ecc8a4da570bfa5cb876950a4cafaf4f42d72429e2ee22d7e5e24717d7835"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily/90-note.tex"
+sha256 = "c475ff6fa158c41691c11530c0602948a853fceb7686f37cf7c78966ed154571"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/synthesis.tex"
+sha256 = "bff1d2043c216dc8deacb1eb1ae923e8774557bb9ba43306c3371a27520c20c0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/web-edition.toml"
+sha256 = "7cd6f06eb8b078d658ae36cf8c40b551e49174f64637aed4990258a360b9a5d3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml"
+sha256 = "8c7f53c0a64b095d30a8c94f03154fa7718fe27cb22c155350f210fb7a3358f7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/artifact-gates-0000.txt"
+sha256 = "7ee267bb58e3f6f6bdca56f727a797f50aabdfc4de0f3de598abf229a23f2ab6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/author-study-0000.txt"
+sha256 = "48daa90c2c2415e89b1fad08e1d541a0bdb075a66767371360f81d58585cf84a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/author-study-0001.txt"
+sha256 = "d76d6c62621e044dfd0d154605963c0d931625de4474a18d43a1260d84a7de3f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/build-artifacts-0000.txt"
+sha256 = "45c9aab837e6544ba2d46e66526b123c0c370586e56f543430c486716bd74471"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/derive-homily-0000.txt"
+sha256 = "be102e564adf66b1b8516f00a431c47d6a78aa95863d00e17ee33c06710f2b9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/derive-synthesis-0000.txt"
+sha256 = "355ddc51aad9c842119a17ee92393f38af63590468ac77ce2249452172623acd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/generate-web-0000.txt"
+sha256 = "579fbfdfc7ead913dc405a785d3011c3709293a62f61806a74344b6a02ec81ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/homily-preflight-0000.txt"
+sha256 = "4fcda7aabba67cefaa8525cc3046cf45cb01b73d773d6463c3ce480453555714"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/homily-review-0000.txt"
+sha256 = "683d4f98007d4ec4fd207b9caf14460a31c3465408dd610a2df7db62172457fb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/install-publication-0000.txt"
+sha256 = "d7b4bbf79b2fce1f54af50bb39ee1c43a23acacecc83e8ed84850af9f8e8b5dd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/publication-gates-0000.txt"
+sha256 = "7c503c58042e7414f53cd24f4bb612f15f9180d054cf5aa85b8430616218e48b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-0000.txt"
+sha256 = "74a7d8922df553d9761183ef2563a83ad8758292748802b90dafa6afe57ebae1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-0001.txt"
+sha256 = "a2eaa07826bab114abfa20b65605e67fae82bde2549b51b89c2867a7b12e0332"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-0002.txt"
+sha256 = "568a43ee21d9177a0b7e03029eb2cdda0642d9cb9cac736fe0d3b3d9d020025e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-preflight-0000.txt"
+sha256 = "c8bbceb0ab8a3ff71e67e16fecf104562a74c08d9b417003e6a7d8355d9068bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-preflight-0001.txt"
+sha256 = "d788ccb27d26faf72c8bbdbacd616729540fe06d7d82a9acc25f63a4bffbc330"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-preflight-0002.txt"
+sha256 = "455c8c049dd8bea390b39feb7ce5cfb30cf427554d2c719b0051463b8363ec11"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-review-0000.txt"
+sha256 = "e5fba451d5918f310119f8c36551212bcc37cb4212523a8568c96386f9706f6e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-review-0001.txt"
+sha256 = "ea056d9eba65864ada72867a1bd8a907410a96405fc8aad3aff26b574e802eac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/research-review-0002.txt"
+sha256 = "bc26016341553d2c91bfa16ec2856cc42107a5c3069c1a02f815fbba7a807d5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/resolve-context-0000.txt"
+sha256 = "7559ce00b362a7ba5d269067438422147ea3c6fc859aac86781a04caac999ffd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/scope-gate-0000.txt"
+sha256 = "b23143df4e77fcb0c97c4b2302b22d77ab1d706465c94682b4bde0ffb584f9cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/source-registration-0000.txt"
+sha256 = "aa1cd9e4b37416b8e1a62b40cb762a36cb4b7d53ea858c007893139fce0ac20a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/source-registration-0001.txt"
+sha256 = "ee92e066ec9b5d8329e331facac1f4c1b2b2fb8e6699f1eb38fe23e678d9a5df"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/source-registration-0002.txt"
+sha256 = "dc62911e4afb25ef0895818c3391c823b14de973f72d2b95267e5b4b5bba4989"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/study-preflight-0000.txt"
+sha256 = "f217a140cb79ca5a55d58498ee41ce575b4924d532d1149a3b5f894a01f40dea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/study-preflight-0001.txt"
+sha256 = "5c09bebcbd15a18ba266e9ffb9f5c39a7fa6cfdefbf9e57cde4629254620ae22"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/study-review-0000.txt"
+sha256 = "f2bc53050d45e44b197c464e952555d1bc459ef8104475b659620855523c01e2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/study-review-0001.txt"
+sha256 = "793444e1b865c14f54c89e101ccc7b4d38bc344dbcc76e7f7a1d6d9f702cff15"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/synthesis-preflight-0000.txt"
+sha256 = "2a21d51f08e8edc52b5573d4fdcf202c59d8469283891031b1823d29d935415a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/synthesis-review-0000.txt"
+sha256 = "0826bd531f9526b9d70ea4b5882984e02478ab1ce1f07fa7c0c84e5047fc6d99"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/packets/web-review-0000.txt"
+sha256 = "a254aa8495b7352de32ca917f952f04e461812d994022ffd0e82459607f24fad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/record.md"
+sha256 = "2bc2c4d1f52936cf2156366402bd13cbc2916f5a7c7bd54036793389f349cf4d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/format.tex"
+sha256 = "c68c3785d01585e6d1d86f0bae10f5dc21fd9d2435b1fb1c8abb66d123c5c530"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex"
+sha256 = "f26fcaedf6c60a08cecd5c199eaf5a1c40147e845a9d58a303f533f6d357e946"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location.tex"
+sha256 = "da9169d493c175e64d66acfbb04f26715633851e5f7d6f4903be212330a47224"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex"
+sha256 = "fd2d9f2bc8734c38057bbd029053f473dd91067e233821405a89ce81526c195c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
+sha256 = "a95112a5bbc152558dd5467b5a95dac7f1c2e0a94573d065ef93228c77a83a0f"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+sha256 = "3d04f6a2acfea7e5dc87d79e9c632bf4aefb12a6a5893bb8984c21fb358c0ca1"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+sha256 = "acd482e2281b1109d0c8e4c5d62be5400c77e4ef02fe9fac4f4b40a054005332"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+sha256 = "72a3efafdd7582c82c2d3c344a2599c18c802c34bd3e1ea0796c8cf667a1bae6"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml"
+sha256 = "b674dd410a378f0bb96b9ac4f82263c05f3ea510370f444d2066837ff44f1c4e"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex"
+sha256 = "741e9a6d48c203e049222219841b53db09927853c8b15595b5b97f5465670749"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
+sha256 = "bc6b643fc18555558d31b7bd2e186eb3770423920f94fb8524907fd697ec9e60"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex"
+sha256 = "50622cb44f7fc5a0875d973a649ea375e30a46db0ba34594e3e6163e2ab85a40"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml"
+sha256 = "4531ce28a588866862e0ab9b6c3e785ebe2d37bbd1458abf8e6e85f834f35b7c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md"
+sha256 = "e463a72bf161e53dec8e6a66ceda177cc287085186e80616e292775e82f9ae15"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md"
+sha256 = "84f4de5d1063857946f21b6a21a4948e6a82557e4c1f1e548d02dea580287bdb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md"
+sha256 = "16df5cbac760ce0c42f771552f68f070d6eb6f0f96ee76a659407a48b42eec8f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/review-dependencies.toml"
+sha256 = "d0da1a33e405782b20060b77d1df598b0f2173a0edaf4364ecbfa9eb9d48f294"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md"
+sha256 = "a32f58cbce3c577445641aed2ab139e8b4d174b524ca1b23116f8bdb87cbe202"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml"
+sha256 = "4e29e71d23ddc56f1e7a3c821c8df4386b3ad632d964622e93a22c2b853b544a"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml"
+sha256 = "5daae7d73605837c51ee93846fd3006577ec3b82ac95f4db80cef2723229596e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/00-opening.tex"
+sha256 = "1ee84be04ec96908d8b7cc66cc08ebdf5ed3fec504d44096188098037536e32b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/05-appointed-texts.tex"
+sha256 = "9c2daa6c1017b54cebecb5749e1cb085139f49a602cb1b98b113ae73b61ff995"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/10-texts-in-setting.tex"
+sha256 = "4637726dd31f2625ab3b2586fe9ab1edd6f7229c6c4f89ebbcacc3db596d7a86"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/20-made-of-a-woman.tex"
+sha256 = "264d5249b12850e32ab69ed8449b610e36a774a418253c070822a33f595046d4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/30-his-name-was-called-jesus.tex"
+sha256 = "f45382dd76f2fc8c818c74db83677fe2caf7041f7c8072a79fa2d4ec2366a8a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/40-mary-kept-all-these-words.tex"
+sha256 = "af0b34b3d82b581e8e51dde5b7824bb54fe61f1f290ce0aba5ef978103412a8c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/50-comparison.tex"
+sha256 = "db85d7933b620762cb4dcbbb9d9f8c8279d6707ab459dc62aa5b78899168d840"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/85-liturgical-resolution.tex"
+sha256 = "948f9beb3260a5c1915e8cb604c854452da099b3918ff417c3da0e52e5d0c015"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex"
+sha256 = "0336e60f08ea0537fdacee5f1da254cbf8ec4a4cd20ea11bee60e697da3757db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/01-inventory.tex"
+sha256 = "c554ec4e6ed51c4c2bb3f8bdbbe6cd7b0800bd0df1503ac1c06c6f76dfe06d9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/02-overview.tex"
+sha256 = "14f4c67d6b4772cde5623c2e8bd46a81bea5f9eccd5e652f3bd17f526a2bf379"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/04-themes.tex"
+sha256 = "5b07e2add7758726823d1ba1a87a9cf62685e8ba705b42ce44c2b21ba27bf318"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/10-commentary.tex"
+sha256 = "bb5d2ba8fc3fad986cd080a474b0ff6dfbd43e36bc1892da9547dfb5bd1c7c78"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/90-apparatus.tex"
+sha256 = "19c265cbef554f18548720ce472a269f4ba018bb8a4e00694f2a4135104f666c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/10-homily.tex"
+sha256 = "f7c2f1fe30e9a0a22d8cef6e54a3f7b3ae0fb2c436744cbf6693cf1c50fdeb21"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/90-note.tex"
+sha256 = "c263b9caca189d98e0d2844b9cfce371c65845aca47bd5f702d3d891166dc392"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+sha256 = "596dbec7bbfd30501b2f74c384eaabd656562ef386ba3f4b49406e0da037542e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml"
+sha256 = "b98f7b3bb3f3d58551040aabd5eb33e7ad441c6deee19426f7b620c961f1c3fc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a/generated/scriptural-date-location-evidence.tex"
 sha256 = "a7ace6e40cc444cf94b9ffef11b76bd89c3c0071a5046d2b5d8274b879119d9c"
 kind = "rendered-content"
@@ -23770,6 +24830,24 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
 sha256 = "d0acf2bf9a3634bf6f63e3790621d3f0a7ad9ca3cee41aa2320ba123c56f37b5"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+sha256 = "99aec2d518a6e93354f5f836bec15fac0f19d79d818339c29004b98eee875eff"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+sha256 = "30fe0d7171b234cc00aabe9afccb5a57b37df2f8b5ddb1c34d515d83343712a2"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+sha256 = "7daed9865e5e881abb7cd8d882214058b37dd3c718a2e1b4c77fe283e706c4b6"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
