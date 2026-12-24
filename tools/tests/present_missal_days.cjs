@@ -1,4 +1,5 @@
-/* The present Missal on its own days: the memorials that give a weekday only their Collect.
+/* The present Missal on its own days: the order of the rites that are not an
+ * ordinary Mass, and the memorials that give a weekday only their Collect.
  * It reads the built data through the adapter that the page uses. */
 'use strict';
 const assert = require('node:assert/strict');
@@ -21,6 +22,24 @@ function read(date, mass, form) {
   request.options = { ordinary: true, legitimate: {} };
   const derived = M.derive({ date, year: load('calendar/postconciliar/' + date.slice(0, 4)), rubrics });
   return { branch: derived.options[0], result: A.adaptDay({ request, derived, structure, ordinary }) };
+}
+
+/** The page's parts in order: the Order by its last word, a proper by its name. */
+function order(result) {
+  return result.events.flatMap(function name(event) {
+    if (event.kind === 'proper-choice') return event.options.flatMap(one => one.events.flatMap(name));
+    return event.kind === 'proper' ? [event.editionSlotLabel] : [event.id.replace(/^ordinary-element\//, '')];
+  });
+}
+function follows(date, wanted, unwanted, mass, form) {
+  const held = order(read(date, mass, form).result);
+  let at = -1;
+  wanted.forEach(one => {
+    const next = held.indexOf(one, at + 1);
+    assert.ok(next > at, date + ': ' + one + ' does not follow in ' + held.slice(Math.max(0, at)).join(' | '));
+    at = next;
+  });
+  unwanted.forEach(one => assert.ok(!held.includes(one), date + ': ' + one + ' has no place on this day'));
 }
 
 const parts = {
@@ -53,6 +72,33 @@ const parts = {
       assert.ok(!branch.readable.some(one => one.collect_only), date);
       assert.ok(!result.events.some(one => one.orationGroups), date);
     });
+  },
+  days() {
+    follows('2026-03-29', ['palm-sunday/forms', "Gospel of the Lord's Entrance into Jerusalem", 'palm-sunday/simple-entrance',
+      'ritus-initiales/kyrie', 'Collect', 'Passion of the Lord', 'symbolum/oratio-universalis', 'ritus-communionis/pater-noster'],
+    ['ritus-initiales/gloria-in-excelsis', 'liturgia-verbi/evangelium']);
+    follows('2026-04-02', ['ritus-initiales/gloria-in-excelsis', 'Collect', 'Gospel', 'mass-of-the-lords-supper/washing-of-feet',
+      'symbolum/oratio-universalis', 'ritus-communionis/pater-noster', 'Prayer after Communion', 'mass-of-the-lords-supper/transfer'],
+    ['symbolum/symbolum-nicaenum', 'symbolum/symbolum-apostolicum'], 'mass-of-the-lords-supper');
+    follows('2026-04-03', ['good-friday/silent-entrance', 'Passion', 'good-friday/intercessions', 'good-friday/adoration-of-the-cross',
+      'ritus-communionis/pater-noster', 'ritus-communionis/beati-ad-cenam', 'Prayer after Communion'],
+    ['ritus-initiales/signum-crucis', 'ritus-communionis/pax-domini', 'praeparatio-donorum/orate-fratres']);
+    follows('2026-04-04', ['Blessing of the Fire', 'Easter Proclamation (Exsultet)', 'First Reading', 'Prayer after the Seventh Reading',
+      'ritus-initiales/gloria-in-excelsis', 'Collect', 'Epistle', 'easter-vigil/alleluia', 'Gospel', 'easter-vigil/address-at-the-font',
+      'Litany of the Saints', 'symbolum/oratio-universalis', 'ritus-communionis/pater-noster', 'ritus-conclusionis/dimissio-appointed'],
+    ['symbolum/symbolum-nicaenum', 'ritus-initiales/kyrie']);
+    follows('2026-05-24', ['pentecost/opening', 'Collect (before the readings)', 'ordinary-section/pentecost/word', 'First Reading', 'Prayer after the Fourth Reading',
+      'ritus-initiales/gloria-in-excelsis', 'Collect (after Gloria)', 'Reading from the Apostle', 'pentecost/rest-of-the-mass'],
+    [], 'pentecost', 'extended-vigil');
+    follows('2026-02-18', ['Gospel', 'ash-wednesday/blessing-of-ashes', 'ash-wednesday/giving-of-ashes', 'symbolum/oratio-universalis'],
+      ['ritus-initiales/kyrie', 'ritus-initiales/actus-paenitentialis-i']);
+    follows('2026-02-02', ['presentation-lord/blessing-of-candles', 'Collect'], ['ritus-initiales/actus-paenitentialis-i']);
+    // Every part of a rite's own order says something: words, a direction, or that the text is missing.
+    ordinary.special_mass_frames.forEach(frame => (frame.parts || []).forEach(({ element }) => {
+      const absent = Object.values(element.absent || {});
+      assert.ok(element.direction || absent.some(one => one !== 'not-a-text') ||
+        frame.seats.some(seat => seat.anchor === element.key), element.key + ' is a bare name');
+    }));
   }
 };
 parts[part]();

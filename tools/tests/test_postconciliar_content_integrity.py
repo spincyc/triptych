@@ -658,19 +658,25 @@ process.stdout.write(JSON.stringify(results));
                 })
 
     def test_exceptional_rites_state_and_project_nonfull_ordinary_frames(self):
-        """Non-Mass and branch-sensitive rites never inherit a full Mass frame."""
+        """A formulary that is no Mass of a day never inherits a full Mass frame.
+
+        Palm Sunday, Holy Thursday evening, Good Friday, the Easter Vigil and the
+        long Vigil of Pentecost have an order of their own in the inventory.
+        """
         expected = {
-            "palm-sunday": "unavailable",
-            "mass-of-the-lords-supper": "unavailable",
-            "good-friday": "none",
-            "easter-vigil": "unavailable",
             "ot-1": "none",
             "ot-34": "none",
         }
         # 2026-10-19 (C2 G7): IGMR 64 seats the Sequence before the Alleluia,
         # so the Easter, Pentecost Day and Corpus Christi forms take the full
         # frame and no longer withhold it.
-        expected_forms = {("pentecost", "extended-vigil"): "unavailable"}
+        own_order = {(frame["mass"], frame["form_id"]) for frame in tomllib.loads(
+            (ROOT / "src/sources/inventories/postconciliar-ordo-missae-v1.toml").read_text(encoding="utf-8")
+        )["special_mass_frames"]}
+        self.assertLessEqual({
+            ("palm-sunday", "main"), ("mass-of-the-lords-supper", "main"), ("good-friday", "main"),
+            ("easter-vigil", "main"), ("pentecost", "extended-vigil"),
+        }, own_order)
         source = {str(mass.get("key") or ""): mass for _, _, mass in self.rows}
         generated = propers_tool.calendar_structure(
             CALENDARS, "postconciliar", propers_tool.book_tokens()
@@ -700,18 +706,7 @@ process.stdout.write(JSON.stringify(results));
                     observed_forms[(key, str(form.get("id") or ""))] = form[
                         "ordinary_frame"
                     ]["applicability"]
-        self.assertEqual(observed_forms, expected_forms)
-        for (key, form_id), applicability in expected_forms.items():
-            source_form = next(
-                form for form in source[key]["forms"] if form.get("id") == form_id
-            )
-            emitted_form = next(
-                form for form in emitted[key]["forms"] if form.get("id") == form_id
-            )
-            frame = source_form["ordinary_frame"]
-            self.assertEqual(frame.get("applicability"), applicability)
-            self.assertTrue(str(frame.get("basis") or "").strip())
-            self.assertEqual(emitted_form.get("ordinary_frame"), frame)
+        self.assertEqual(observed_forms, {})
 
         for key in ("chrism-mass", "easter-sunday", "corpus-christi"):
             self.assertNotIn("ordinary_frame", source[key], key)

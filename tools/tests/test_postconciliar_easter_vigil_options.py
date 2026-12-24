@@ -84,7 +84,8 @@ class PostconciliarEasterVigilOptionsTest(unittest.TestCase):
     def test_other_vigil_modules_and_conditional_gaps_are_preserved(self):
         rows = self.mass["propers"]
         names = [p["name"] for p in rows]
-        self.assertEqual(self.mass["ordinary_frame"]["applicability"], "unavailable")
+        # The Vigil's order of its own stands in the inventory.
+        self.assertNotIn("ordinary_frame", self.mass)
         third = next(p for p in rows if p["name"] == "Third Reading")
         self.assertEqual(third["verses"], [self.citations.parse_citation("Exodus 14:15-15:1")])
         self.assertNotIn("ordinary_disposition", third)

@@ -16,6 +16,9 @@ class PresentMissalDays(unittest.TestCase):
     def test_a_memorial_gives_a_greater_weekday_only_its_collect(self):
         self.probe("collects")
 
+    def test_the_rites_with_an_order_of_their_own_have_it(self):
+        self.probe("days")
+
 
 if __name__ == "__main__":
     unittest.main()
