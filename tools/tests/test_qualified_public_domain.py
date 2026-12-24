@@ -446,6 +446,23 @@ class FiniteScopeKeyTests(unittest.TestCase):
         self.assertTrue(PQ._finite_20261029_claims(row))
         self.assertTrue(PQ.row_problems(row))
 
+    def test_a_pre_1955_body_at_the_same_place_stands_alone(self):
+        import _proper_finite_latin_20261029 as finite
+        import _proper_latin
+        import _proper_qualified_latin as PQ
+        ledger = ROOT / "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml"
+        row = next(one for one in tomllib.loads(ledger.read_text(encoding="utf-8"))["entries"]
+                   if (one["mass"], one["proper"]) == ("good-friday", "Improperia"))
+        self.assertTrue(finite.claims_row(row))
+        self.assertEqual([], _proper_latin._row_problems("row", row))
+        scope = next(one for one in finite._scopes() if one["key"][2] == "Improperia")
+        for field, value in (("text_sha256", scope["body_sha256"]), ("source_id", scope["source_id"]),
+                             ("publication_source_ids", [scope["artifact_id"]]),
+                             ("verification_source_id", scope["verification_source_id"]),
+                             ("publication_basis", PQ.BASIS)):
+            with self.subTest(field):
+                self.assertTrue(PQ.row_problems({**row, field: value}))
+
 
 if __name__ == "__main__":
     unittest.main()
