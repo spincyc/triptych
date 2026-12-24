@@ -397,6 +397,7 @@
       locusChip.type = 'button';
       locusChip.className = 'ws-locus-chip';
       locusChip.title = 'Change date, missal, or texts';
+      locusChip.setAttribute('aria-haspopup', 'dialog');
       locusChip.textContent = 'Date';
       locusChip.addEventListener('click', function () {
         forward('date', locusChip);
@@ -429,6 +430,7 @@
       locusChip.type = 'button';
       locusChip.className = 'ws-locus-chip';
       locusChip.title = 'Choose or search for a Mass';
+      locusChip.setAttribute('aria-haspopup', 'dialog');
       locusChip.textContent = 'Choose a Mass';
       locusChip.addEventListener('click', function () {
         forward('browse', locusChip);
@@ -579,6 +581,7 @@
     contentsWingBtn.title = 'Show or hide the parts of this Mass';
     contentsWingBtn.addEventListener('click', function () {
       setContentsWing(!ui.contentsOpen);
+      if (ui.contentsOpen) contentsWing.focus({ preventScroll: true });
     });
 
     const inspectorWingBtn = doc.createElement('button');
@@ -590,6 +593,7 @@
     inspectorWingBtn.title = 'Show or hide the edition, its sources, and links';
     inspectorWingBtn.addEventListener('click', function () {
       setInspectorWing(!ui.inspectorOpen);
+      if (ui.inspectorOpen) inspectorWing.focus({ preventScroll: true });
     });
 
     wingsGroup.append(contentsWingBtn, inspectorWingBtn);
@@ -628,6 +632,7 @@
     contentsWing.id = 'workspace-contents-wing';
     contentsWing.dataset.workspacePanel = 'contents';
     contentsWing.setAttribute('aria-label', 'Mass outline');
+    contentsWing.tabIndex = -1;
     contentsWing.hidden = true;
 
     const contentsHead = doc.createElement('header');
@@ -660,6 +665,7 @@
     inspectorWing.id = 'workspace-inspector-wing';
     inspectorWing.dataset.workspacePanel = 'inspector';
     inspectorWing.setAttribute('aria-label', 'Sources and links');
+    inspectorWing.tabIndex = -1;
     inspectorWing.hidden = true;
 
     const inspectorHead = doc.createElement('header');
@@ -722,7 +728,8 @@
     inspectorBody.setAttribute('aria-labelledby', 'ws-tab-' + ui.inspectorTab);
 
     inspectorWing.append(inspectorHead, tabBar, inspectorBody);
-    shell.append(contentsWing, inspectorWing);
+    // The panels stand over the page's sides, but Tab reaches them from their buttons.
+    bar.after(contentsWing, inspectorWing);
 
     /* ------------------------------------------------------------------
      * Wing & Popover State Controllers
@@ -836,6 +843,15 @@
         event.preventDefault();
         closeFormularyPopover();
         formularyChip.focus({ preventScroll: true });
+      } else {
+        // A side panel may stay open while one reads: Escape is for the one in use.
+        [[contentsWing, contentsWingBtn, setContentsWing], [inspectorWing, inspectorWingBtn,
+          function (open) { setInspectorWing(open); }]].forEach(function (panel) {
+          if (panel[0].hidden || !(panel[0].contains(doc.activeElement) || panel[1] === doc.activeElement)) return;
+          event.preventDefault();
+          panel[2](false);
+          panel[1].focus({ preventScroll: true });
+        });
       }
     });
 
@@ -1175,9 +1191,10 @@
       } else {
         const empty = doc.createElement('p');
         empty.className = 'ws-note';
-        empty.textContent = orations === 'es' ? 'No se dispone de una traducción al español para esta selección.'
+        empty.textContent = snap.outcome === 'unresolved' ? 'Choose a Mass first. The versions of its prayers will stand here.'
+          : orations === 'es' ? 'No se dispone de una traducción al español para esta selección.'
           : 'No English version of these prayers is held.';
-        if (orations === 'es') empty.lang = 'es';
+        if (orations === 'es' && snap.outcome !== 'unresolved') empty.lang = 'es';
         popover.appendChild(empty);
       }
 

@@ -259,6 +259,39 @@ class ReaderKeepsThePageTest(unittest.TestCase):
                          {"missal": "postconciliar", "bible": "douay-rheims", "orations": "la"})
         self.assertIsNone(seen["shared"], "an address that names its missal stands as it is")
 
+    def test_the_side_panels_open_and_close_by_keyboard(self):
+        key = {name: {"do": "key", "key": name, "code": name, "virtualKeyCode": code}
+               for name, code in (("Escape", 27), ("Tab", 9))}
+        at = ("(() => { const at = document.activeElement; return [at.id || at.textContent || at.tagName, "
+              "[...document.querySelectorAll('[data-workspace-panel]')].map(one => !one.hidden)]; })()")
+        button = "document.querySelector('[aria-controls=workspace-%s-wing]')"
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            *[step for name in ("contents", "inspector") for step in (
+                act(f"{button % name}.focus(); {button % name}.click(); true"), act(at, name),
+                key["Tab"], act(f"document.getElementById('workspace-{name}-wing').contains(document.activeElement)",
+                                name + "Tab"),
+                key["Escape"], act(at, name + "Closed"))],
+        ])
+        self.assertEqual(seen["contents"], ["workspace-contents-wing", [True, False]])
+        self.assertEqual(seen["contentsClosed"], ["Contents", [False, False]])
+        self.assertEqual(seen["inspector"], ["workspace-inspector-wing", [False, True]])
+        self.assertEqual(seen["inspectorClosed"], ["Sources", [False, False]])
+        self.assertTrue(seen["contentsTab"] and seen["inspectorTab"])
+
+    def test_the_missal_menu_does_not_deny_a_version_before_a_mass_is_chosen(self):
+        menu = ("(() => { document.querySelector('.ws-witness-chip').click(); const text = "
+                "document.querySelector('.workspace-popover:not([hidden])').textContent;"
+                " document.querySelector('.ws-witness-chip').click(); return text; })()")
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar", "choice"), act(menu, "open"),
+            *doing(click("[data-choice-option=dawn]"), "chosen"), act(menu, "after"),
+        ])
+        self.assertEqual(seen["choice"]["outcome"], "unresolved")
+        self.assertIn("Choose a Mass first.", seen["open"])
+        self.assertNotIn("No English version", seen["open"])
+        self.assertIn("No English version of these prayers is held.", seen["after"])
+
     def test_quick_steps_each_count(self):
         """Five steps, four of them asked for while the new year is still loading."""
         seen = play([

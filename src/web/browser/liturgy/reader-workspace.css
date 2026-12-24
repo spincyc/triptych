@@ -469,6 +469,10 @@
   box-shadow: 0 0.5rem 2rem rgb(44 40 36 / 10%);
 }
 
+.reader-instrument [data-workspace-panel]:focus {
+  outline: none;
+}
+
 .reader-instrument [data-workspace-panel][hidden] {
   display: none !important;
 }
