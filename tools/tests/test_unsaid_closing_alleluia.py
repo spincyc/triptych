@@ -120,6 +120,26 @@ console.log(JSON.stringify(dates.map((date) => seating.withoutUnsaidWords(proper
         with self.assertRaisesRegex(ValueError, "one plain Alleluia"):
             C.state_unsaid_alleluia({**own, "text": "Technical words. (T. P. Alleluia.)"}, rules, common, "main", held)
 
+    def test_a_taker_may_say_it_only_on_the_named_days(self) -> None:
+        document = source(mass="saint")
+        direction = document["unsaid_closing_alleluias"]["directions"][0]
+        direction["said"] = {"anchor": "easter", "from": -1, "to": 55}
+        rules, saint = C.unsaid_alleluia_rules(document), C.mass_index(document)["saint"]
+        held = ("common", "main", "Offertory", 1)
+        proper = C.state_unsaid_alleluia({"name": "Offertory", "text": PRINTED, "translations": [{"text": ENGLISH}]},
+                                         rules, saint, "main", held)
+        for date, cut in (("2026-01-31", True), ("2026-04-03", True), ("2026-04-04", False), ("2026-05-30", False), ("2026-06-01", True)):
+            with self.subTest(date=date):
+                said = C.without_unsaid_words(proper, date)
+                self.assertEqual(said["text"], "Technical words\nof the antiphon." if cut else PRINTED)
+                self.assertEqual(said["translations"][0]["text"], "Technical English words." if cut else ENGLISH)
+        common = C.mass_index(document)["common"]
+        self.assertNotIn("conditional_spans", C.state_unsaid_alleluia(
+            {"name": "Offertory", "text": PRINTED}, rules, common, "main", held))
+        direction["said"] = {"anchor": "easter", "from": 55, "to": -1}
+        with self.assertRaisesRegex(ValueError, "days counted from easter"):
+            C.unsaid_alleluia_rules(document)
+
     def test_a_place_without_a_held_text_stops_loading(self) -> None:
         with self.assertRaisesRegex(ValueError, "no single held text"):
             C.unsaid_alleluia_rules(source(proper="Communion"))

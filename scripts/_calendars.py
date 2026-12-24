@@ -1344,14 +1344,16 @@ def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dic
     if not isinstance(table, dict) or set(table) != {"unsaid", "locus", "directions"}:
         raise ValueError(f"{field} requires exactly unsaid, locus and directions")
     days, locus = table["unsaid"], table["locus"]
-    if (not isinstance(days, dict) or set(days) != {"anchor", "from", "to"} or days["anchor"] != "easter"
-            or type(days["from"]) is not int or type(days["to"]) is not int or days["from"] > days["to"]):
-        raise ValueError(f"{field}.unsaid requires days counted from easter")
     if not isinstance(locus, str) or not locus.strip() or not isinstance(table["directions"], list):
         raise ValueError(f"{field} requires a locus and a list of directions")
+    for held_days in (days, *(one["said"] for one in table["directions"] if isinstance(one, dict) and "said" in one)):
+        if (not isinstance(held_days, dict) or set(held_days) != {"anchor", "from", "to"}
+                or held_days["anchor"] != "easter" or type(held_days["from"]) is not int
+                or type(held_days["to"]) is not int or held_days["from"] > held_days["to"]):
+            raise ValueError(f"{field}: said and unsaid require days counted from easter")
     masses, rules = mass_index(document), {}
     for entry in table["directions"]:
-        if (not isinstance(entry, dict) or set(entry) != {"la", "en", "es", "places"}
+        if (not isinstance(entry, dict) or set(entry) - {"said"} != {"la", "en", "es", "places"}
                 or any(not isinstance(entry[lang], str) or not entry[lang].strip() for lang in ("la", "en", "es"))
                 or not isinstance(entry["places"], list) or not entry["places"]):
             raise ValueError(f"{field}: a direction requires la, en, es and places")
@@ -1383,7 +1385,9 @@ def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dic
                     closing_alleluia_span(str(row.get("text") or ""))
             except ValueError as error:
                 raise ValueError(f"{field}: {token}: {error}") from error
-            rules[token] = {"held": held, "unsaid": dict(days), "locus": f"{locus}, PDF {place['page']}",
+            # The book may name the days that have the Alleluia, not those without it.
+            when = {"said": dict(entry["said"])} if "said" in entry else {"unsaid": dict(days)}
+            rules[token] = {"held": held, "when": when, "locus": f"{locus}, PDF {place['page']}",
                             "rubric": {lang: entry[lang] for lang in ("la", "en", "es")}}
     return rules
 
@@ -1415,7 +1419,8 @@ def state_unsaid_alleluia(
         # A translation may bracket the Alleluia its Latin says all year but these days.
         found = closing_brackets(side["text"]) if side is not proper else None
         span = bracketed_alleluia_span(found) if found else closing_alleluia_span(side["text"])
-        return {**side, "conditional_spans": [{**span, "unsaid": rule["unsaid"], "locus": rule["locus"]}]}
+        spoken = {"as": span["text"]} if "said" in rule["when"] else {}
+        return {**side, "conditional_spans": [{**spoken, **span, **rule["when"], "locus": rule["locus"]}]}
 
     result = {**marked(proper), UNSAID_RUBRIC: rule["rubric"]}
     if proper.get("translations"):

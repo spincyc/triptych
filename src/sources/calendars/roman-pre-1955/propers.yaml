@@ -1415,6 +1415,14 @@ unsaid_closing_alleluias:
     es: En las Misas votivas después de Septuagésima se omite el Aleluya al final de la Comunión siguiente.
     places:
     - {mass: most-holy-name-of-jesus, form_id: main, proper: Communion, occurrence: 1, page: 149}
+  # Pentecost's Offertory, printed here with its Alleluia for Eastertide only.
+  # Mame 1922 (PDF 949) prints it without.
+  - la: "(T. P. Allelúja.)"
+    en: The closing Alleluia is said only in Eastertide.
+    es: El Aleluya final se dice solo en el tiempo pascual.
+    said: {anchor: easter, from: -1, to: 55}
+    places:
+    - {mass: votive-holy-spirit, form_id: main, proper: Offertory, occurrence: 1, page: 1036}
 
 # The two earlier printings place one chant between the Epistle and Gospel
 # of the major and minor Litanies. The four later alternatives have no seat.

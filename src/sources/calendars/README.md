@@ -986,6 +986,8 @@ unsaid_closing_alleluias:
 ```
 
 Each place is where the book prints the direction, and `page` is the PDF page.
+A direction may have `said`, the days that have the Alleluia, where a Mass
+prints the borrowed antiphon with "(T. P. Alleluia.)".
 `printed` keeps a misprint of the book that `la` corrects. A Mass that takes the
 antiphon from a listed place follows it. The English and Spanish directions are
 the project's. A recension states its own table and does not inherit its base's.
