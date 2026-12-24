@@ -51,8 +51,8 @@ def element(key: str, name: str, body: str, kind: str = "prayer") -> str:
 
 
 def page(mode: str) -> str:
-    older = ("historical antecedent", "historical-antecedent")
-    exact = ("exact target wording", "exact-target")
+    older = ("older translation", "historical-antecedent")
+    exact = ("Missal text", "exact-target")
     pair = lambda la, en: ('<div class="text-pair">' + side("la", exact[0], la, exact[1]) +
                            side("en", older[0], en, older[1]) + "</div>")
     reading = "".join([
@@ -63,7 +63,7 @@ def page(mode: str) -> str:
         element("a/absent", "Oremus te rogamus", '<p class="notice">Not shown: its Latin.</p>'),
         element("canon/forma", "Hoc est enim", pair("HOC EST ENIM CORPUS MEUM.", "For this is My Body"), "form"),
         element("a/study", "The greeting", '<div class="text-pair">' + side("la", exact[0], "Salve.", exact[1]) +
-                side("en", "study translation", "Hail.", "study-translation", "project-created") + "</div>"),
+                side("en", "Triptych study translation", "Hail.", "study-translation", "project-created") + "</div>"),
         f'<section class="proper"><h3 class="proper-name">Introit<span class="proper-ref">Psalm 24</span></h3>'
         f'<p class="unit-claim" data-unit-claim="bible-reconstruction" data-unit-bible="Douay-Rheims (Challoner)">'
         f'{FULL_CLAIM}</p><p class="passage" lang="en">To thee, O Lord.</p>'
@@ -146,14 +146,13 @@ class ReaderComposition(unittest.TestCase):
         labels = self.missal["labels"]
         self.assertEqual(len(labels), 8)
         for text, _seen in labels:
-            self.assertRegex(text, r"exact target wording|historical antecedent|study translation")
+            self.assertRegex(text, r"Missal text|older translation|study translation")
         # First pair, then the pair whose English is a study translation; the
         # facing column is named with it so that both begin on one line.
         self.assertEqual([seen for _text, seen in labels], [True, True] + [False] * 4 + [True, True])
         self.assertIn("Latin · Missal text", labels[0][0])
         self.assertIn("English · older translation", labels[1][0])
         self.assertIn("English · Triptych study translation", labels[7][0])
-        self.assertFalse(any(self.missal["relation"]))
 
     def test_study_keeps_every_exact_label_in_view(self) -> None:
         self.assertTrue(all(seen for _text, seen in self.study["labels"]))
@@ -173,7 +172,7 @@ class ReaderComposition(unittest.TestCase):
 
     def test_numbering_is_said_once_and_every_fact_stays_reachable(self) -> None:
         self.assertEqual(self.missal["editions"], [[
-            False, "block", ["summary", "ul"], "This Bible numbers some passages differently",
+            False, "block", ["summary", "ul"], "About these texts",
             [EDITION, "Psalm 25:1-3 (Hebrew numbering): Ps 24:1-3 in this edition's Vulgate numbering",
              "Psalm 85:8 (Hebrew numbering): Ps 84:8 in this edition's Vulgate numbering"]]])
         lines = [line for _name, _ref, recast in RECASTS for line in (EDITION, recast)]

@@ -333,8 +333,9 @@ class MissalExemplarParityTests(unittest.TestCase):
         self.assertNotIn("The Latin original is shown", rendered)
         self.assertNotIn("Lectio Actuum Apostolorum", rendered)
         self.assertIn("Lesson from the Acts of the Apostles.", rendered)
-        self.assertIn("Translation: Lasance and Walsh, The New Roman Missal (1945 revision)", rendered)
-        self.assertIn("not the Missal’s wording", rendered)
+        self.assertIn("Translation: The New Roman Missal (Lasance and Walsh, 1945)", rendered)
+        # The Missal's own lesson stands alone; the cited passage is not repeated.
+        self.assertNotIn("not the Missal’s wording", rendered)
 
 
 if __name__ == "__main__":

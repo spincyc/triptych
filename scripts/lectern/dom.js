@@ -260,7 +260,7 @@ function read(root) {
       if (node.dataset && node.dataset.cycle) inner.classes.push('cycle-' + node.dataset.cycle);
       // The browser closes routine translation research by default. The
       // terminal's Study asks the same owner for an explicitly open disclosure.
-      const apparatus = ['translation-apparatus', 'source-citation-apparatus', 'source-local-actor-quotation']
+      const apparatus = ['source-citation-apparatus', 'source-local-actor-quotation']
         .find((name) => names.includes(name));
       if (node.tagName === 'DETAILS' && apparatus && !node.hasAttribute('open')) {
         inner.classes.push(apparatus + '-closed');

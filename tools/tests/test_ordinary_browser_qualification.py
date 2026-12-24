@@ -103,7 +103,7 @@ assert.equal(en.textContent.split('Source: Synthetic historical English witness'
 assert.equal(la.textContent.split('Source: Synthetic Latin witness').length - 1, 1);
 assert.equal(en.textContent.includes('Source: Synthetic Latin witness'), false);
 assert.equal(la.textContent.includes(english.reading_note), false);
-assert.ok(en.querySelector('.text-side-label').textContent.includes('historical antecedent'));
+assert.ok(en.querySelector('.text-side-label').textContent.includes('older translation'));
 """)
 
     def test_a_seated_proper_answers_for_the_element_that_announced_it(self):

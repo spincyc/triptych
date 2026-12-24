@@ -84,7 +84,7 @@ class MissalPresentationUnitTests(unittest.TestCase):
         self.assertIn("all represented texts available", formatted)
         self.assertTrue(is_complete_notice(complete))
 
-        partial = "English Propers: 1/4 represented texts, 1/4 uses available. Exact target wording remains incomplete."
+        partial = "English Propers: 1/4 represented texts, 1/4 uses available. Not all of it is this Missal’s own wording."
         self.assertIn("1/4", format_coverage_notice(partial))
         self.assertFalse(is_complete_notice(partial))
 
@@ -386,7 +386,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                       if value and value[2:4] == ("ordinary-variant", ("eucharistic-prayer", "ep-iv"))]
             self.assertEqual([(territory, label) for _, territory, label in offers], [
                 ("corpus-christi-thursday", "IV"),
-                ("corpus-christi-transferred-to-sunday", "IV — applicability unresolved"),
+                ("corpus-christi-transferred-to-sunday", "IV — not settled for this day"),
             ])
             listing = app.screen.query_one(OptionList)
             listing.highlighted = listing.get_option_index(str(offers[0][0]))

@@ -76,7 +76,7 @@ _NON_RUBRIC_CLASSES = frozenset({
     "unit-absence",
     "translation-credit",
     "translation-qualification",
-    "translation-apparatus",
+    "translation-wording",
     "published-prayer-link",
 })
 
@@ -400,14 +400,12 @@ def blocks(ink: Ink, items: list[dict], *, accent: str = "$primary", missal_mode
         idx += 1
         names = block.get("classes", [])
         name_set = set(names)
-        if missal_mode and "translation-apparatus-closed" in name_set:
-            # The disclosure itself is opened by Study. Adjacent credits, rights
-            # qualifications and warnings still accompany their text.
-            continue
+
         # Deduplicate repeated identical base Ordinary witness credits/notes in
         # Missal mode while preserving the first occurrence, every distinct
         # witness, and every statutory priority-6/grant notice verbatim.
-        if missal_mode and seen_notes is not None and (name_set & {"ordinary-reading-source", "ordinary-reading-note"}):
+        if missal_mode and seen_notes is not None and (name_set & {
+                "ordinary-reading-source", "ordinary-reading-note", "translation-credit", "translation-qualification"}):
             note_key = _block_plain(block)
             if note_key in seen_notes:
                 continue
@@ -431,7 +429,7 @@ def blocks(ink: Ink, items: list[dict], *, accent: str = "$primary", missal_mode
                            ordinary_element=ordinary_element)
         if action or gloss or rubric:
             ink(" ]", "italic $text-muted" if gloss else "italic $rubric")
-        if {"translation-apparatus-closed", "source-local-actor-quotation-closed"} & name_set:
+        if "source-local-actor-quotation-closed" in name_set:
             ink("  (d Study)", "$text-muted")
         ink.line()
         previous_block = names
@@ -474,9 +472,8 @@ def seat_note(event: dict) -> str | None:
     seat = event.get("seat") or {}
     if seat.get("placement") == "unseated" and seat.get("region") in ("before-frame", "after-frame"):
         position = "before" if seat["region"] == "before-frame" else "after"
-        # propers-events.js:118 / day-reader.js:1866
-        return ("Exceptional source placement: the source assigns this Proper " + position +
-                " the ordinary Mass frame. It remains here in source order; no Ordinary seat is invented.")
+        # browser-core.js decorateUnplacedProper
+        return "The Missal places this " + position + " the Order of Mass."
     return None
 
 
@@ -534,7 +531,7 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
                 ink.line(note, "italic $warning")
         elif kind == "proper-choice":
             # A Missal follows the elected option. Read keeps the alternative texts for comparison.
-            ink.line(event.get("title") or "Source Proper choice", f"bold {accent}")
+            ink.line(event.get("title") or "Choice", f"bold {accent}")
             if event.get("note") and not missal_mode:
                 ink.line(event["note"], "italic $warning")
             if event.get("basis") and not missal_mode:
@@ -598,7 +595,7 @@ def ordinary_variant_groups(ordinary: dict):
             applicability = option.get("applicability")
             label = option["name"]
             if applicability == "unresolved":
-                label += " — applicability unresolved"
+                label += " — not settled for this day"
             elif applicability == "inapplicable":
                 label += " — not appointed here"
             if option["id"] == selected:
@@ -633,7 +630,7 @@ def choice_label(event: dict, option: dict) -> str:
     """A source proper choice's option, by the page's name for it."""
     opt_id = option.get("id") or ""
     opt_name = "Pray (optional)" if opt_id == "pray" else ("Omit" if opt_id == "omit" else (option.get("label") or opt_id))
-    return f"{event.get('title') or 'Source Proper choice'}  →  {opt_name}"
+    return f"{event.get('title') or 'Choice'}  →  {opt_name}"
 
 
 def clean_choice_reason(choice: dict, view: dict) -> str:

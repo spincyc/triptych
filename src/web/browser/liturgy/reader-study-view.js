@@ -371,7 +371,7 @@
     }
     if (selected.availability !== 'held') {
       if (selected.availability === 'choice-required') {
-        return ['Several translations are held for this text. Choose one to read it.'];
+        return ['Several translations are held for this text. One is shown, and the others are folded below it.'];
       }
       return [absenceSentence(T, event, source, edition)];
     }
@@ -400,7 +400,8 @@
     const witness = (context.ordinary && context.ordinary.translations || []).find(function (one) {
       return one.source_id === selected.sourceId;
     });
-    const book = bookName(translation && translation.source_label || witness && witness.label);
+    const book = translation && translation.public_label ||
+      bookName(translation && translation.source_label || witness && witness.label);
     if (!book && !relation) return out;
     out.push('The ' + language + ' is taken from ' + (book || 'a published book') +
       (relation === 'exact-target' ? ', and translates this edition’s text.' :
@@ -448,7 +449,7 @@
     const add = function (text) { if (text) lines.push({ text: text }); };
     if (event.choice) {
       add('The Missal offers ' + (event.choice.count > 1 ? event.choice.count + ' texts' : 'a choice') +
-        ' here' + (event.choice.state === 'selected' ? '; the one you chose is shown.' : ', and one is used.'));
+        ' here' + (event.choice.state === 'selected' ? '; one is shown.' : ', and one is used.'));
     }
     if (event.kind === 'ordinary-element') {
       ordinarySentences(T, event, context).forEach(add);

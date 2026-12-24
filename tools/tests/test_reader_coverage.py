@@ -129,9 +129,19 @@ const input = JSON.parse(fs.readFileSync(0, 'utf8'));
 function node(tag) {
   return {
     tagName: tag, className: '', children: [], attributes: {}, _text: '', lang: '',
-    appendChild(child) { this.children.push(child); return child; },
+    appendChild(child) { this.children.push(child); child.parentNode = this; return child; },
     setAttribute(name, value) { this.attributes[name] = String(value); },
     removeChild() {},
+    querySelectorAll(selector) {
+      const [, name, not] = /^\.([\w-]+)(?::not\(\.([\w-]+)\))?$/.exec(selector);
+      const found = [];
+      (function walk(one) { (one.children || []).forEach((child) => {
+        const names = (child.className || '').split(' ');
+        if (names.includes(name) && !names.includes(not)) found.push(child);
+        walk(child);
+      }); })(this);
+      return found;
+    },
     get firstChild() { return this.children[0] || null; },
     set textContent(value) { this._text = String(value); this.children = []; },
     get textContent() { return this._text + this.children.map((c) => c.textContent).join(''); }

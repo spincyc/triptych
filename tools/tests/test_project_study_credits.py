@@ -90,12 +90,14 @@ for (const source of [null, '']) {
         self.run_case(r"""
 const historical = T.translationCredits({
   source: 'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861',
-  sourceLabel: 'A full declared title', caution: 'Historical source research.'
+  sourceLabel: 'A full declared title', caution: 'Historical source research.',
+  publicLabel: 'A short title (1861)', publicNote: 'A plain note.', wordingNote: 'A remark on these words.'
 });
 assert.equal(historical.querySelector('.translation-credit').textContent,
-  'Translation: The Roman Missal for the Laity (Cummiskey, 1861)');
-assert.ok(historical.querySelector('.translation-apparatus'));
-assert.ok(flat(historical).includes('Historical lay translation; not approved for liturgical use.'));
+  'Translation: A short title (1861)');
+assert.equal(historical.querySelector('.translation-qualification').textContent, 'A plain note.');
+assert.equal(historical.querySelector('.translation-wording').textContent, 'A remark on these words.');
+assert.equal(flat(historical).includes('Historical source research.'), false);
 for (const sourceLabel of [null, 'Declared unclassified title']) {
   const source = 'edition.synthetic.unclassified';
   const node = T.translationCredits({source, sourceLabel, caution});

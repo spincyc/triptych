@@ -362,9 +362,8 @@ module.exports = function liturgy(realm) {
     const selected = event.selection && event.selection.option || null;
     return {
       title: T.properChoiceLabel(event),
-      note: selected // source-choice-controls.js:54-56
-        ? 'The selected source option is shown first. Other source options remain collapsed and are not cumulative.'
-        : 'The source appoints one of these alternatives here. None is selected; the option groups below are not cumulative.',
+      note: selected ? null // source-choice-controls.js renderProperChoice
+        : (event.options || []).some((option) => option.omission) ? 'This may be said or left out.' : 'One of these is used.',
       options: (event.options || []).map((option) => {
         const row = {id: option.id, label: T.titleCase(String(option.id).replace(/[-_]+/g, ' '))};
         try { return Object.assign(row, {unavailable: false}, probe(event.id, option.id)); }
@@ -690,7 +689,7 @@ module.exports = function liturgy(realm) {
         const selected = T.orationFor(textOwner, state.orations, state.witness || null);
         if (!selected.source && !selected.caution && !selected.notice) return;
         host.appendChild(T.el('h3', 'proper-name', proper.name || 'Proper'));
-        host.appendChild(T.translationCredits(selected, { expanded: true }));
+        host.appendChild(T.translationCredits(selected));
         added = true;
       });
       if (added) fragment.appendChild(host);

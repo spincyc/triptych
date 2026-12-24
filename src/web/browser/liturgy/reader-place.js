@@ -564,6 +564,8 @@
         reading.focus({ preventScroll: true });
       }
       hadFocus = false;
+      // The page is folded and labelled before a place on it is measured.
+      if (T.composeReading) T.composeReading(reading);
       finish();
       clearNotice();
       if (shell.openSurface() && !same) shell.close({ restoreFocus: false, restoreScroll: false });

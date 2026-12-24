@@ -35,28 +35,20 @@ if (check === 'read') {
   const node = T.renderProper(owner, {}, null, {orations: 'en', translationWitness: witness});
   const text = flat(node);
   assert.ok(text.includes(selected.text), 'the literal prayer remains readable');
-  assert.ok(text.includes('early version dated to 1925 by its catalogue'));
-  assert.ok(text.includes('Its translator is unnamed, and its wording follows that printing.'));
+  assert.ok(text.includes(selected.publicNote), 'the plain note of the book stands with the prayer');
   assert.equal(text.includes('whole OCR'), false);
   assert.equal(text.includes('whole-OCR'), false);
   assert.equal(text.includes('"method_path"'), false, 'routine research stays closed in Read');
-  const disclosure = node.querySelector('.translation-apparatus');
-  assert.ok(disclosure && !disclosure.hasAttribute('open'));
-  assert.ok(disclosure.querySelectorAll('p').some(p => p.textContent === selected.caution),
-    'the complete caution is retained byte for byte in the disclosure');
 }
 
 if (check === 'study') {
   for (const [key, role] of [['easter-sunday', 'Collect'],
     ['comm-s-sabinae-martyris', 'Collect'], ['comm-s-sabinae-martyris', 'Secret']]) {
     const selected = T.orationFor(proper(key, role), 'en', witness);
-    assert.ok(selected.text && selected.caution);
-    const node = T.translationCredits(selected, {expanded: true});
-    const disclosure = node.querySelector('.translation-apparatus');
-    assert.ok(disclosure && disclosure.hasAttribute('open'));
-    assert.ok(disclosure.querySelectorAll('p').some(p => p.textContent === selected.caution),
-      key + ' ' + role + ' retains its complete entry-specific caution');
-    assert.ok(flat(node).includes(selected.caution));
+    assert.ok(selected.text && selected.caution, key + ' ' + role + ' keeps its full caution in the data');
+    const node = T.translationCredits(selected);
+    assert.equal(node.querySelector('.translation-credit').textContent, 'Translation: ' + selected.publicLabel);
+    assert.equal(node.querySelector('.translation-qualification').textContent, selected.publicNote);
   }
 }
 
@@ -104,13 +96,6 @@ if (check === 'boundaries') {
   const unclassified = T.translationCredits(unknown);
   assert.equal(unclassified.querySelector('details'), null);
   assert.ok(flat(unclassified).includes(unknown.caution), 'generic fallback is unchanged');
-  for (const source of [
-    'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945',
-    'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861']) {
-    const previous = T.translationCredits({source, caution: 'Existing witness control'});
-    assert.ok(previous.querySelector('.translation-apparatus'));
-    assert.ok(flat(previous).includes('Historical lay translation; not approved for liturgical use.'));
-  }
 }
 """
 

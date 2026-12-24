@@ -546,11 +546,6 @@
    */
   function ordinaryPreamble(file) {
     const body = T.el('div', 'mass-head');
-    // Named for where it now stands. It used to head the page, so "The Ordinary
-    // of the Mass" was a title; at the foot it is a note about the frame the
-    // reader has just read the Mass in, and it says so.
-    body.appendChild(T.el('h3', 'mass-name', 'About this Ordinary: ' + file.title));
-
     const language = chosenLanguage(file);
     body.appendChild(T.el('p', 'entry-meta', [
       file.capability === 'ordinary-only' ? file.edition : file.edition_short || file.edition,
@@ -592,8 +587,8 @@
       }
     }
 
-    const wrapper = T.el('section', 'ordinary-preamble');
-    wrapper.appendChild(annotated(body, ordinaryMargin(file)));
+    const wrapper = T.el('details', 'text-note ordinary-preamble');
+    wrapper.append(T.el('summary', null, 'About this Order of Mass and its books'), annotated(body, ordinaryMargin(file)));
     return wrapper;
   }
 

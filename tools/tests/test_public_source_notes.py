@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import re
+import shutil
+import subprocess
 import tomllib
 import unittest
 from importlib.machinery import SourceFileLoader
@@ -50,6 +53,20 @@ class PublicSourceNotes(unittest.TestCase):
         self.assertIsNone(tool.public_wording_note(None))
         self.assertEqual(tool.public_source_notes({"public_label": "A book (1900)", "caution": "Long."}),
                          {"public_label": "A book (1900)"})
+
+    @unittest.skipUnless(shutil.which("node"), "node is required")
+    def test_a_part_s_note_is_told_apart_into_direction_remark_and_page(self) -> None:
+        source = (ROOT / "src/web/browser/shared/browser-core.js").read_text(encoding="utf-8")
+        cut = source[source.index("  const PAGE_SENTENCE ="):source.index("  /**\n   * One proper, with its text.")]
+        said = ("The priest says this at the Epistle side. He does not sign the book. Bonn PDF 275, printed p. 171. "
+                "The books differ in one word.")
+        run = subprocess.run(["node", "-e", cut + f"console.log(JSON.stringify(noteParts({json.dumps(said)})));"],
+                             capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(run.stdout), {
+            "direction": "The priest says this at the Epistle side. He does not sign the book.",
+            "page": "Bonn PDF 275, printed p. 171.",
+            "remark": "The books differ in one word.",
+        })
 
 
 if __name__ == "__main__":

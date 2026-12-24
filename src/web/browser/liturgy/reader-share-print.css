@@ -228,8 +228,14 @@
     max-width: 70rem;
     margin-inline: auto;
   }
-  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)),
-  .reader-instrument .reader-document:has(.scripture-pair) .proper:not(:has(.text-pair)),
+  /* Among facing columns a text in one language stands in the middle of the
+     page, under the same full rule as the rest, and not beside an empty column. */
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) { max-width: none; margin-left: 0; }
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > :not(.proper-name),
+  .reader-instrument .reader-document .proper:has(> .text-pair) > .cited-passages {
+    width: min(100%, var(--instrument-measure));
+    margin-inline: auto;
+  }
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed-note,

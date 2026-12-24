@@ -312,6 +312,7 @@ body:has(.reader-instrument) > .site-footer,
   width: 0.6rem;
   height: 0.6rem;
   border-radius: 50%;
+  margin-right: 0.35em;
   border: 1px solid rgb(44 40 36 / 26%);
   flex: none;
 }
@@ -385,7 +386,8 @@ body:has(.reader-instrument) > .site-footer,
 }
 .reader-instrument[data-reader-mode="missal"] .reader-identity .reader-context { display: none; }
 .reader-instrument .reader-inline-sources { display: none; }
-.witness-context-repeats { display: none; }
+/* A book's note stands once in the page, folded; see foldSourceNotes. */
+.reader-instrument .reader-document [data-told] { display: none; }
 @media screen {
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-inline-sources {
     display: flex;
@@ -403,19 +405,17 @@ body:has(.reader-instrument) > .site-footer,
     accent-color: var(--instrument-accent);
   }
   /* Hide routine per-element bibliographic clutter in Read & Missal unless toggled ON.
-     A notice a rightsholder requires (.ordinary-grant, .translation-notice) and a stated
-     absence (.unit-absence) always remain visible. This project's own account of its
-     publication basis stays beside the words behind one press (details.publication-note),
-     and the Scripture claim is said once at the head and marked at each unit. */
+     The head of the page says it once (composeSources). A notice a rightsholder requires
+     (.ordinary-grant, .translation-notice) and a stated absence (.unit-absence) always
+     remain visible. This project's own account of its publication basis stays beside the
+     words behind one press (details.publication-note), and the Scripture claim is said
+     once at the head and marked at each unit. */
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .ordinary-locus, details.translation-apparatus) {
+    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus,
+      .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
+      .conclusion-source-quotation, .ordinary-element details.text-note[data-said-above]) {
     display: none;
   }
-  /* A note word for word the same as one above it is said once and counted there. */
-  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    .unit-witness-context.is-repeated { display: none; }
-  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    .witness-context-repeats { display: inline; }
   .reader-instrument[data-reader-mode="missal"]:has(.reader-inline-sources input:not(:checked))
     .ordinary-element > .proper-name > .proper-ref {
     display: none;
@@ -430,7 +430,8 @@ body:has(.reader-instrument) > .site-footer,
   }
   /* Visually hide routine "Composed text — not scripture" stamps in Read & Missal
      while keeping exact DOM text for assistive technology and semantic checks. */
-  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document .proper .composed-label {
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document .proper .composed-label,
+  .reader-instrument .reader-document .proper .text-side[data-text-availability="held"] .composed-label {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -457,10 +458,7 @@ body:has(.reader-instrument) > .site-footer,
  * A fact that repeats is clipped from sight and never from the document: it is
  * still spoken, searched for and tested. Study and Compare show it every time.
  * ------------------------------------------------------------------------- */
-.reader-instrument .text-side-plain { display: none; }
-.reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .text-side-plain { display: inline; font-weight: 400; letter-spacing: 0; }
 .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document :is(
-    .text-side-plain + .text-side-relation,
     .text-side[data-label-repeats] > .text-side-label,
     .unit-claim[data-claim-marked]),
 .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):not(:has(.reader-inline-sources input:checked)) .reader-document :is(
@@ -504,7 +502,7 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument:not(:is([data-reader-mode="read"],[data-reader-mode="missal"])) .scripture-basis-more { display: none; }
 /* Said once at the head; clipped here on screen alone, so it is still spoken and printed. */
 @media screen {
-  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-said-above] {
+  .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-said-above]:not(details) {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -514,6 +512,8 @@ body:has(.reader-instrument) > .site-footer,
     white-space: nowrap;
   }
 }
+/* The Missal's own words stand above in this language; Study sets the Bible beside them. */
+.reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-missal-text-given] { display: none; }
 .reader-instrument .scripture-basis-mark { color: var(--instrument-accent); font-style: normal; }
 .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .reader-document [data-claim-mark]::after {
   content: "\2009†";
@@ -716,6 +716,7 @@ body:has(.reader-instrument) > .site-footer,
 
 .reader-instrument .reader-document .passage { margin-block: 0.8rem 0; }
 .reader-instrument .reader-document .citation { margin-top: 0.9rem; }
+.reader-instrument .reader-document .cited-passages { margin-top: 1.1rem; }
 .reader-instrument .reader-document .citation-ref { color: var(--instrument-faint); font: 500 0.78rem/1.4 var(--instrument-sans); font-variant-numeric: tabular-nums; text-align: left; }
 .reader-instrument .reader-document .verse-num { color: var(--instrument-accent); font: 600 0.62em/1 var(--instrument-sans); font-variant-numeric: tabular-nums; }
 .reader-instrument .reader-document .row-meta { color: var(--instrument-faint); font-family: var(--instrument-sans); font-size: 0.78rem; line-height: 1.5; }
@@ -812,7 +813,7 @@ body:has(.reader-instrument) > .site-footer,
   text-align: left;
 }
 /* After a prayer's own note it opens the passage that follows. */
-.reader-instrument .reader-document :is(.composed-note, .publication-note, .translation-apparatus, .translation-credits) + .unit-claim {
+.reader-instrument .reader-document :is(.composed-note, .publication-note, .translation-credits) + .unit-claim {
   margin-top: 1rem;
 }
 /* The cycle heading is a preceding label, so its claim stays below it. */
@@ -825,13 +826,24 @@ body:has(.reader-instrument) > .site-footer,
  * so its kind is never carried by colour alone. */
 .reader-instrument .reader-document .composed-stanzas > .stanza { margin: 0; }
 .reader-instrument .reader-document .composed-stanzas > .stanza + .stanza { margin-top: 0.62em; }
-.reader-instrument .reader-document .inline-rubric {
+.reader-instrument .reader-document :is(.inline-rubric, .rite-direction) {
   color: var(--instrument-accent);
   font-style: italic;
 }
-@media (forced-colors: active) {
-  .reader-instrument .reader-document .inline-rubric { color: CanvasText; }
+.reader-instrument .reader-document .rite-direction {
+  max-width: 60ch;
+  margin: 0 0 0.9rem;
+  font: italic 1rem/1.45 var(--instrument-serif);
 }
+@media (forced-colors: active) {
+  .reader-instrument .reader-document :is(.inline-rubric, .rite-direction) { color: CanvasText; }
+}
+/* A commemoration is one more prayer of the Mass, under the heading of its kind. */
+.reader-instrument .reader-document .commemorated-oration { margin-top: 1.9rem; }
+.reader-instrument .reader-document .commemorated-oration > .proper { max-width: none; margin: 0; }
+.reader-instrument .reader-document .commemorated-oration > .rite-direction { margin: 0.9rem 0 0; }
+.reader-instrument .reader-document .proper-name:has(> .proper-of) { justify-content: flex-start; column-gap: 0.4rem; }
+.reader-instrument .reader-document .proper-of { font-variant-caps: normal; font-feature-settings: normal; letter-spacing: 0; }
 /* Selection in a Proper follows what a copy of it carries: the versicle glyph
  * is text, while labels written for assistive technology and the reader's
  * own claim lines about the text are not. (The Ordinary's dialogue rows keep
@@ -866,7 +878,7 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-faint);
   font: 0.76rem/1.45 var(--instrument-sans);
 }
-.reader-instrument .reader-document details.translation-apparatus > summary,
+
 .reader-instrument .reader-document .day-reasoning > summary,
 .reader-instrument .reader-document .edition-transcription-notes > summary,
 .reader-instrument .reader-document .candidate-other-readings > summary,
@@ -981,6 +993,7 @@ body:has(.reader-instrument) > .site-footer,
 }
 .reader-instrument .reader-document .ordinary-locus { color: var(--instrument-faint); font: 500 0.65rem/1.2 var(--instrument-sans); }
 .reader-instrument .reader-document .ordinary-preamble { margin: 2rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--instrument-line); }
+.reader-instrument .reader-document .ordinary-preamble :is(.mass-head, .entry-meta, .row-meta) { max-width: 70ch; text-align: left; }
 .reader-instrument .reader-document .ordinary-absence { border-left: 2px solid var(--instrument-line); padding-left: 0.75rem; }
 
 .reader-instrument .ordinary-absence-inline {
@@ -1174,11 +1187,9 @@ body:has(.reader-instrument) > .site-footer,
   background: transparent;
 }
 
-.reader-instrument .reader-document .proper-choice {
+.reader-instrument .reader-document .proper-choice:not(.is-settled) {
   max-width: var(--instrument-measure);
-  margin: 1.8rem 0 2rem 2.9rem;
-  padding: 0.75rem 0 0.25rem 1rem;
-  border-left: 2px solid var(--instrument-accent);
+  margin: 1.8rem 0 2rem;
 }
 .reader-instrument .reader-document .proper-choice-title {
   margin: 0 0 0.3rem;
@@ -1193,11 +1204,14 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-soft);
   font: 0.78rem/1.5 var(--instrument-sans);
 }
+
+/* Said once, at the first of the parts that stand together. */
+.reader-instrument .reader-document .proper-unplaced-before-frame + .proper-unplaced-before-frame .proper-unplaced-note,
+.reader-instrument .reader-document .proper-unplaced-after-frame + .proper-unplaced-after-frame .proper-unplaced-note {
+  display: none;
+}
 .reader-instrument .proper-choice-settings {
   margin: 0.35rem 0 0.75rem;
-}
-.reader-instrument .proper-choice-settings > .proper-choice-basis {
-  margin: 0.35rem 0 0.6rem;
 }
 .reader-instrument .reader-document .proper-choice-options { display: grid; gap: 1.1rem; }
 .reader-instrument .reader-document .proper-choice-option {
@@ -1206,9 +1220,10 @@ body:has(.reader-instrument) > .site-footer,
   border: 0;
   border-top: 1px solid var(--instrument-line);
 }
-.reader-instrument .reader-document .proper-choice-option[aria-current="true"] {
-  padding-left: 0.75rem;
-  border-left: 2px solid var(--instrument-accent);
+.reader-instrument .reader-document .proper-choice-option[aria-current="true"],
+.reader-instrument .reader-document .is-settled > .proper-choice-option {
+  padding: 0;
+  border: 0;
 }
 .reader-instrument .reader-document .proper-choice-option-title {
   margin: 0 0 0.75rem;
@@ -1220,14 +1235,11 @@ body:has(.reader-instrument) > .site-footer,
   min-height: 2.75rem;
   cursor: pointer;
 }
-.reader-instrument .reader-document .proper-choice-member.proper {
+.reader-instrument .reader-document .proper-choice:not(.is-settled) .proper-choice-member.proper {
   max-width: none;
   margin: 1.35rem 0 0;
 }
-.reader-instrument .reader-document .proper-choice-member .proper-name {
-  margin-left: 0;
-  padding-left: 0;
-}
+
 .reader-instrument .reader-document .proper-unplaced {
   padding-left: 1rem;
   border-left: 3px dashed var(--instrument-accent);
@@ -1264,6 +1276,20 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-soft);
   font: 0.88rem/1.5 var(--instrument-sans);
 }
+/* A day that offers several Masses: plain rows on the page itself. */
+.reader-instrument .candidate-choice:is(.calendar-formulary-choice, .proper-form-choice) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.reader-instrument .candidate-choice-lead {
+  margin: 0 0 0.35rem;
+  color: var(--instrument-ink);
+  font: 1.1875rem/1.45 var(--instrument-serif);
+}
+.reader-instrument .candidate-choice-words { display: grid; gap: 0.15rem; min-width: 0; }
+.reader-instrument button.candidate-choice-option .candidate-choice-words { font-size: 1.06rem; }
+.reader-instrument .candidate-choice-words > small { color: var(--instrument-soft); }
 .reader-instrument details.candidate-choice {
   padding: 0 0.75rem;
   border-left: 1px solid var(--instrument-line);
@@ -1301,8 +1327,7 @@ body:has(.reader-instrument) > .site-footer,
 @media (pointer: coarse) {
   .reader-instrument details.candidate-choice > summary { min-height: 44px; }
 }
-.reader-instrument .candidate-choice h2,
-.reader-instrument .proper-form-choice h2 {
+.reader-instrument .candidate-choice h2 {
   margin: 0 0 0.35rem;
   color: var(--instrument-ink);
   font: 600 1.15rem/1.25 var(--instrument-serif);
@@ -2160,7 +2185,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-document .citation-ref { break-after: avoid; }
   .reader-instrument .reader-document .unit-claim { break-after: avoid; }
   .reader-instrument .day-step-controls { display: none !important; }
-  .reader-instrument details:not([open]):not(.reader-coverage, .publication-note, .text-note[data-names-witness]) { display: none; }
+  .reader-instrument details:not([open]):not(.reader-coverage, .publication-note, .source-note, .scripture-basis-more, .text-note[data-names-witness]) { display: none; }
   /* Links to other sites are closed on screen and dead on paper; the editions
      and the coverage notice beside them are printed. */
   .reader-instrument .reader-witness-links { display: none; }
@@ -2168,11 +2193,13 @@ body:has(.reader-instrument) > .site-footer,
      words, and a note about a text names what that text is. */
   .reader-instrument .reader-document :is(.publication-note, .text-note) > summary { min-height: 0; font-size: 7.5pt; }
   .reader-instrument .reader-document :is(.publication-note, .text-note):is(details, [open]) > summary::before { content: none; }
-  .reader-instrument .reader-document .publication-note::details-content { display: block; content-visibility: visible; }
+  .reader-instrument .reader-document :is(.publication-note, .source-note, .scripture-basis-more)::details-content { display: block; content-visibility: visible; }
   .reader-instrument .reader-document .publication-note > .composed-note { margin-top: 0; font-size: 7.5pt; line-height: 1.3; }
   .reader-instrument .reader-document .scripture-basis { margin-bottom: 0.14in; font-size: 9.5pt; }
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .ordinary-locus, .text-side-meta, details.translation-apparatus) {
+    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus, .text-side-meta,
+      .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
+      .conclusion-source-quotation) {
     display: none;
   }
   .reader-instrument[data-reader-mode="missal"]:has(.reader-inline-sources input:not(:checked))

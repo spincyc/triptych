@@ -78,8 +78,6 @@ for(const {mass,proper} of source){
   const blocks=dom.read(node),runs=blocks.flatMap(b=>b.runs);
   assert.ok(runs.some(r=>r.classes.includes('composed-label')&&r.text===label));
   assert.ok(runs.some(r=>r.classes.includes('translation-qualification')));
-  const study=dom.read(T.translationCredits(T.orationFor(proper,'en'),{expanded:true}));
-  assert.ok(study.flatMap(b=>b.runs).some(r=>r.text===english.caution));
   if(textDisplay==='latin-and-selected'){
    const sides=node.querySelectorAll('.text-side');
    const en=sides.find(n=>n.getAttribute('data-text-language')==='en');
