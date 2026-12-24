@@ -3,21 +3,27 @@ batch = "nuptial-mass"
 disposition = "accepted"
 independent = true
 reviewer = "An independent Claude reading agent, page-image review on 23 December 2026. It did not take part in the transcription."
-method = "The collating agent read each prayer in full on both page images, and compared its words by script with the typeset text of Bonn. The independent reader then read all six in full on both page images against typed texts. Three words had been altered on purpose, and the reader reported all three. Every other word agreed, apart from the Bonn misprints that the rows name."
-entries_sha256 = "e4483c0f1e8734ac7312e09ee7601e8d2e09330531b96f9003d9b892055185f8"
+method = "The collating agent read each prayer in full on both page images, and compared its words by script with the typeset text of Bonn. The independent reader then read all six in full on both page images against typed texts. Three words had been altered on purpose, and the reader reported all three. Every other word agreed, apart from the Bonn misprints that the rows name. The 7 chants were added on 24 December 2026. The collating agent read each in full on both page images, and compared its words by script with the typeset text of Bonn. The independent reader has not read the chants."
+entries_sha256 = "41e57d98d81637fc90a7c135db9d5c878fd7f847bfe11e41f1ffc0095ad99621"
 page_reads = [
+  "votive-spouses|main|Introit|||1",
   "votive-spouses|main|Collect|||1",
+  "votive-spouses|main|Gradual|||1",
+  "votive-spouses|main|Alleluia|||1",
+  "votive-spouses|main|Tract|||1",
+  "votive-spouses|main|Alleluia (Tempore paschali)|||1",
+  "votive-spouses|main|Offertory|||1",
   "votive-spouses|main|Secret|||1",
   "votive-spouses|main|Prayer over the Spouses|||1",
   "votive-spouses|main|Nuptial Blessing|||1",
+  "votive-spouses|main|Communion|||1",
   "votive-spouses|main|Postcommunion|||1",
   "votive-spouses|main|Blessing of the Spouses|||1",
 ]
-spot_reads = [
-]
+spot_reads = []
 
 [sample]
-selection = "The independent reader read every row of the batch, so the sample is the whole batch."
+selection = "The independent reader read every prayer of the batch, and none of its chants. The sample is all the prayers."
 rows = [
   "votive-spouses|main|Collect|||1",
   "votive-spouses|main|Secret|||1",

@@ -3,15 +3,21 @@ calendar = "roman-pre-1955"
 base_calendar = "roman-1962"
 batch = "nuptial-mass"
 collated_on = "2026-12-23"
-masses = [
-  "votive-spouses",
+masses = ["votive-spouses"]
+evidence_sha256 = "7ca8f827e1e2cf49f0b3069707262fbed389719e6516baa9de560500c717b6bc"
+transformations = [
+  "join printed line wraps",
+  "regularize initials",
+  "retain Bonn stress, ligatures, pointing and literal conclusion",
+  "leave out scripture references and rubrics that the base text does not carry",
+  "write the versicle sign as the base text writes it",
+  "space the Paschal-time sign as «T. P.»",
 ]
-evidence_sha256 = "c171364119468ec43ef97d64d6308ca8753dff11bf637a61c857dafac5b3caea"
-transformations = ["join printed line wraps", "regularize initials", "retain Bonn stress, ligatures, pointing and literal conclusion"]
+unresolved = []
 
 [body]
 passage_id = "passage.triptych.pre-1955-nuptial-mass-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-nuptial-mass-latin-projection.editorial-projection-2026-12-23.prayers-f93ecf32"
+artifact_id = "artifact.triptych.pre-1955-nuptial-mass-latin-projection.editorial-projection-2026-12-23.prayers-42857d1d"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -33,7 +39,24 @@ page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-qu
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-nuptial-mass-review-v1.toml"
-sha256 = "e794da42e4835d99d6ca470d173d5805fa8cddf4f02b42bc432d4590136f5eef"
+sha256 = "81f2dc0c76446da67e90a8b2add361a9ae586914dc28c170decb1fc139ea7d6e"
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bc72c417834063038ec5dac309d8437ff7fae044b162b707198c59037d25d5ad"
+text_sha256 = "dc067fabc451cce3340ea1ddceb354eb4202ad1d0590ebbcf83b4d0fe01d5ab1"
+line = 1
+evidence = "page-images-read"
+witness_place = "printed p. [85], PDF p. 1051, left column"
+control_place = "printed p. [84], PDF p. 962, right column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
 
 [[entries]]
 mass = "votive-spouses"
@@ -44,7 +67,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "55a695d217c8f169e3c7866a6394fc0ba13ccd23e3a6b82111ec01c9b99fbf0e"
 text_sha256 = "77ad8dda79232a9ed250a1e7c7de88be9809d201a90dc045efa36f22ce070c5e"
-line = 1
+line = 2
 evidence = "page-images-read"
 witness_place = "printed p. [85], PDF p. 1051, right column"
 control_place = "printed p. [84], PDF p. 962, right column"
@@ -55,13 +78,95 @@ corrections = [{ printed = "ministrate", read = "ministrátur", basis = "control
 [[entries]]
 mass = "votive-spouses"
 form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2de88726b37421e40c94c9b10695cae4bb05cf54e18080342372066e6e7e8c0e"
+text_sha256 = "ff707de48738015e5c3ef0bb24dd9476596087548902a91fedec28d20b64781b"
+line = 3
+evidence = "page-images-read"
+witness_place = "printed p. [86], PDF p. 1052, left column"
+control_place = "printed p. [85], PDF p. 963, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "139f3532b0122f31c395821af2dae73d9452199f23db136cafd874f056ccb1a4"
+text_sha256 = "a481ae27bd33ad2729d16531ec500b1cee9906c85d900a7e7abc864b718d4f84"
+line = 4
+evidence = "page-images-read"
+witness_place = "printed p. [86], PDF p. 1052, left column"
+control_place = "printed p. [85], PDF p. 963, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "649e09ceb30bfd94e4ed1b983a257b9078590bf63a55df76a3576728eb4bcdbc"
+text_sha256 = "677698689a50d3ba24b764099ed23f103f063da93a30d518ad19082c5c6d534f"
+line = 5
+evidence = "page-images-read"
+witness_place = "printed p. [86], PDF p. 1052, left column"
+control_place = "printed p. [85], PDF p. 963, right column"
+conclusion = ""
+inherited_conclusion = ""
+corrections = [{ printed = "vitae tuæ", read = "vitæ tuæ", basis = "pointing" }]
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c5a5cc11f35b99526dd1c6db00cb9963e5b1279598c3d0baf3d39764e5591402"
+text_sha256 = "278620a8fbad8a24839b9b99e65d4d3d2e4046af6bb63d0e65fa7637ef7529fb"
+line = 6
+evidence = "page-images-read"
+witness_place = "printed p. [86], PDF p. 1052, left column"
+control_place = "printed p. [85], PDF p. 963, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c88766d451561c1770f05a58d4f1674a9c22b2f1339c61cdc6348e9668efda09"
+text_sha256 = "6ef8e19b8b017b4db3159b3a6347c96dc0b423cc345b34325867c5f6ae1a5241"
+line = 7
+evidence = "page-images-read"
+witness_place = "printed p. [86], PDF p. 1052, right column"
+control_place = "printed p. [86], PDF p. 964, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
 proper = "Secret"
 course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "911222442760001aac715811d2606134c230cdd2ca8918a202dd8d4f13094b28"
 text_sha256 = "23777d09dcf1f7bc34f52f5f034513b2cc105873629a026edbef6149386f5f2e"
-line = 2
+line = 8
 evidence = "page-images-read"
 witness_place = "printed p. [86], PDF p. 1052, right column"
 control_place = "printed p. [86], PDF p. 964, left column"
@@ -78,7 +183,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "fe8ff26ac96cb019bc4a70ba7ba7f3f18817c4463db02c7bbf9d5e077f170a14"
 text_sha256 = "213912af9c3f794823dd72a07e5067a6e145aa967eb59202d5176cb89ac063df"
-line = 3
+line = 9
 evidence = "page-images-read"
 witness_place = "printed p. [86], PDF p. 1052, right column"
 control_place = "printed p. [86], PDF p. 964, left column"
@@ -94,7 +199,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "42e9b1c046272bbcfcd95931401f26f558cc7480d112b942554ae82bc70c825b"
 text_sha256 = "9ba4c89971680618d03094d2139bcb611463653356a7d14391e81ab105ffe165"
-line = 4
+line = 10
 evidence = "page-images-read"
 witness_place = "printed p. [86], PDF p. 1052, right column, continuing on PDF p. 1053"
 control_place = "printed p. [86], PDF p. 964, left column, continuing in the right column"
@@ -106,13 +211,30 @@ variants = [{ inherited = "subole", witness = "sóbole" }]
 [[entries]]
 mass = "votive-spouses"
 form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "58f0d23f4dea0f8e7190ffa091f9dfbffa937d54c195e9cf564ff34092f5a73f"
+text_sha256 = "ded24072c93f00f1041f63a8cad75c5dc0771f73c21aa528198ecba51263a4d5"
+line = 11
+evidence = "page-images-read"
+witness_place = "printed p. [87], PDF p. 1053, right column"
+control_place = "printed p. [87], PDF p. 965, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 printing gives this chant without the Paschal-time alleluia in brackets; the Bonn printing has it."
+
+[[entries]]
+mass = "votive-spouses"
+form_id = "main"
 proper = "Postcommunion"
 course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "fe11d99658f4343dcb933f7f830acd705e999d0521b0b11b0c76939d670b2d32"
 text_sha256 = "4a94648d22075c5291691c51fbd51e3b313f41f7f52beaa7423d367ef14f4a23"
-line = 5
+line = 12
 evidence = "page-images-read"
 witness_place = "printed p. [87], PDF p. 1053, right column"
 control_place = "printed p. [87], PDF p. 965, left column"
@@ -129,87 +251,10 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "5158730a66afd7ce90007d973506f80b5b55b5b483dddaf4a860f30b0e4da438"
 text_sha256 = "e993d2e7a21a236c823f81b9cff9bcea2b573f7b5f31bdc50b2b821c570a0632"
-line = 6
+line = 13
 evidence = "page-images-read"
 witness_place = "printed p. [87], PDF p. 1053, right column"
 control_place = "printed p. [87], PDF p. 965, left column"
 conclusion = ""
 inherited_conclusion = ""
 corrections = [{ printed = "Deus. per", read = "Deus, per", basis = "control-page-image" }]
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bc72c417834063038ec5dac309d8437ff7fae044b162b707198c59037d25d5ad"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2de88726b37421e40c94c9b10695cae4bb05cf54e18080342372066e6e7e8c0e"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "139f3532b0122f31c395821af2dae73d9452199f23db136cafd874f056ccb1a4"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "649e09ceb30bfd94e4ed1b983a257b9078590bf63a55df76a3576728eb4bcdbc"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Alleluia (Tempore paschali)"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c5a5cc11f35b99526dd1c6db00cb9963e5b1279598c3d0baf3d39764e5591402"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c88766d451561c1770f05a58d4f1674a9c22b2f1339c61cdc6348e9668efda09"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
-
-[[unresolved]]
-mass = "votive-spouses"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "58f0d23f4dea0f8e7190ffa091f9dfbffa937d54c195e9cf564ff34092f5a73f"
-reason = "not-collated"
-detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
