@@ -134,7 +134,8 @@ class ResolvedDays(unittest.TestCase):
                 for day, (branch,) in self.older.derive(list(stamps)).items()}
 
     def test_every_litany_day_commemorates_the_rogations(self):
-        # Bonn PDF 477-478, 692 and 694; Additions V.1, PDF 55.
+        # Bonn PDF 477-478, 692 and 694; Additions V.1, PDF 55. The vigil and the
+        # feria add the prayers of the season to make three: PDF 478, 480 and 481.
         expected = {
             "2026-04-25": ["litania-maior", "rogation-mass"],
             "2027-04-25": ["litania-maior", "easter-4", "rogation-mass"],
@@ -145,11 +146,13 @@ class ResolvedDays(unittest.TestCase):
             "2025-05-27": ["s-bedae-venerabilis-confessoris-ecclesiae-doctoris", "rogation-mass",
                            "comm-s-ioannis-i-papae-martyris"],
             "2027-05-05": ["s-pii-v-papae-confessoris", "vigil-of-the-ascension", "rogation-mass"],
-            "2028-05-24": ["vigil-of-the-ascension", "rogation-mass"],
-            "2026-05-11": ["rogation-mass"],
+            "2028-05-24": ["vigil-of-the-ascension", "rogation-mass", "commune-festorum-bmv"],
+            "2026-05-11": ["rogation-mass", "commune-festorum-bmv", "prayers-church-freedom"],
         }
-        for kind in ("low_mass", "sung_non_conventual"):
-            self.assertEqual(self.prayers(expected, kind), expected, kind)
+        self.assertEqual(self.prayers(expected), expected)
+        # 3 May, "in Missis privatis tantum": the sung Mass leaves out the martyrs.
+        expected["2027-05-03"].pop()
+        self.assertEqual(self.prayers(expected, "sung_non_conventual"), expected)
 
     def test_easter_monday_keeps_its_litanies_only_in_the_older_book(self):
         # Bonn PDF 477 and 692 move them from Easter Sunday alone; RG 80 from both.
