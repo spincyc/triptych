@@ -803,6 +803,27 @@
   /** The version of the prayers when no one book is chosen: each text from a book that has it. */
   const ANY_VERSION = 'Whichever has the text';
 
+  const DAY_KINDS = {
+    sunday: 'Sunday', feast: 'feast', solemnity: 'solemnity', memorial: 'memorial',
+    'optional-memorial': 'optional memorial', commemoration: 'commemoration',
+    'commemoration-of-the-dead': 'commemoration of the dead', feria: 'weekday', weekday: 'weekday',
+    vigil: 'vigil', 'day-within-an-octave': 'day within an octave',
+    'sacred-triduum': 'day of the Sacred Triduum', triduum: 'day of the Easter Triduum'
+  };
+  const CLASS_WORDS = {I: 'First-class', II: 'Second-class', III: 'Third-class', IV: 'Fourth-class'};
+
+  /** The rank of a day in plain words; a rule that covers two kinds of day names the one it is. */
+  function dayRank(winner) {
+    if (!winner) return '';
+    if (winner.rank || winner.grade) return winner.rank || winner.grade;
+    const name = String(winner.name || '') + ' ' + String(winner.key || '');
+    const kind = winner.nature === 'solemnity-or-sunday' ? (/sunday/i.test(name) ? 'Sunday' : 'solemnity')
+      : winner.nature === 'vigil-or-octave-day' ? (/octave/i.test(name) ? 'octave day' : 'vigil')
+        : DAY_KINDS[winner.nature] || '';
+    const words = CLASS_WORDS[winner.class] ? CLASS_WORDS[winner.class] + ' ' + (kind || 'day') : kind;
+    return words.charAt(0).toUpperCase() + words.slice(1);
+  }
+
   const dayStanding = {
     said: 'Mass of the day', option: 'May also be said', additional: 'Additional Mass',
     commemorated: 'Commemorated', displaced: 'Not said on this day', unresolved: 'Order not settled'
@@ -1626,10 +1647,7 @@
         chips.push(T.el('span', 'identity-chip', text));
       }
       if (winner) {
-        const rank = winner.rank || winner.grade ||
-          (winner.class ? 'Class ' + winner.class +
-            (winner.nature && winner.nature !== 'other' ? ' · ' + T.titleCase(winner.nature) : '')
-            : (winner.nature && winner.nature !== 'other' ? T.titleCase(winner.nature) : null));
+        const rank = dayRank(winner);
         if (rank && T.titleCase(season || '') !== rank) chips.push(T.el('span', 'identity-chip', rank));
       }
       const lectionary = result && result.calendarResult && result.calendarResult.lectionary;
@@ -2370,6 +2388,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayStanding: dayStanding, ANY_VERSION: ANY_VERSION, dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayStanding: dayStanding, dayRank: dayRank, ANY_VERSION: ANY_VERSION, dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

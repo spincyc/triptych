@@ -223,6 +223,7 @@ year = 1920
 calendar = "demo"
 capability = "dated"
 qualification = "A stated limit. No separate act row is recorded."
+public_note = "A stated limit."
 sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
 '''
 

@@ -5498,7 +5498,7 @@ window.Triptych = (function () {
     return 'This Missal’s ' + (prayers ? 'own prayers' : 'other texts') + [
       closed.length ? ' may not be published here in ' + listed(closed, 'or') : '',
       pending.length ? ' are not given here in ' + listed(pending, 'or') + ' yet' : ''
-    ].filter(Boolean).join(' and') + '; at each stands where it can be read.';
+    ].filter(Boolean).join(' and') + '. Each has a link to a place where it can be read.';
   }
 
   /** Where the page's words come from: said once at its head, marked at each unit. */
@@ -5666,8 +5666,12 @@ window.Triptych = (function () {
     });
     foldSourceNotes(root);
     root.querySelectorAll('[data-publication-basis]').forEach(function (note) {
-      if (!PROJECT_NOTICE_BASES.has(note.getAttribute('data-publication-basis'))) return;
-      foldNote(note, 'publication-note', SPANISH ? 'Nota de publicación' : 'Publication note', !reading);
+      const basis = note.getAttribute('data-publication-basis');
+      if (!PROJECT_NOTICE_BASES.has(basis)) return;
+      // The words of the notice are the rights record's own; only its heading is ours.
+      foldNote(note, 'publication-note', basis === 'project-created'
+        ? (SPANISH ? 'Traducción propia' : 'Our own wording, not approved for Mass')
+        : (SPANISH ? 'Derechos de este texto' : 'About the rights in this text'), !reading);
     });
     // A note that the Missal prints no such text here warns before the words.
     // Any other note follows them, and names the witness when it changes.

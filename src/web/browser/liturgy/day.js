@@ -417,7 +417,7 @@
         if (missalPrintsNothing(element, file)) note.setAttribute('data-no-counterpart', '');
         section.appendChild(note);
       }
-      // No label above the words. "Composed text — not scripture" is true of
+      // No label above the words. One word for the kind of text is true of
       // every element of an Ordinary, so saying it 195 times said nothing 194
       // of those times; what distinguishes a rubric from a prayer here is how
       // it is set, which is what distinguishes them in the book.

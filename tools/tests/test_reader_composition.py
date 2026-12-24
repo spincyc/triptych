@@ -193,7 +193,7 @@ class ReaderComposition(unittest.TestCase):
 
     def test_rights_notice_stays_beside_its_words_behind_one_press(self) -> None:
         self.assertEqual(self.missal["notice"], [[NOTICE, False, "proper"]])
-        self.assertEqual(self.missal["summary"], ["Publication note"])
+        self.assertEqual(self.missal["summary"], ["About the rights in this text"])
         # A notice a rightsholder requires is never folded.
         self.assertEqual(self.missal["grant"], [[GRANT, False, True]])
 

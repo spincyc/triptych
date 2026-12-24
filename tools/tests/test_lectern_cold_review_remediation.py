@@ -67,12 +67,12 @@ class MissalPresentationUnitTests(unittest.TestCase):
         from lectern.widgets import Ink
 
         sample = [{"tag": "p", "classes": ["composed-label"], "runs": [
-            {"text": "Composed text — not scripture", "classes": ["composed-label"]},
+            {"text": "Prayer", "classes": ["composed-label"]},
         ]}]
         for mode in (False, True):
             with self.subTest(missal_mode=mode):
                 out = blocks(Ink(), sample, missal_mode=mode).content().plain
-                self.assertNotIn("Composed text — not scripture", out)
+                self.assertNotIn("Prayer", out)
 
     def test_complete_ratios_omitted_and_partial_ratios_retained(self) -> None:
         from lectern.missal import format_coverage_notice, is_complete_notice

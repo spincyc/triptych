@@ -1518,9 +1518,8 @@
         const wdl = doc.createElement('dl');
         wdl.className = 'ws-kv';
         if (snap.winner && snap.winner.name) addKv(wdl, 'Appointed', win.Triptych.titleText(snap.winner));
-        if (snap.winner && (snap.winner.rank || snap.winner.grade || snap.winner.class)) {
-          addKv(wdl, 'Rank', snap.winner.rank || snap.winner.grade || ('Class ' + snap.winner.class));
-        }
+        const rank = root.TriptychSourceChoiceControls.dayRank(snap.winner);
+        if (rank) addKv(wdl, 'Rank', rank);
         if (snap.colour) addKv(wdl, 'Vestments', root.TriptychReaderPlace.colourText(snap.colour));
         if (snap.season) addKv(wdl, 'Season', humanRights(snap.season) + (snap.week ? ' · Week ' + snap.week : ''));
         secWhy.appendChild(wdl);
