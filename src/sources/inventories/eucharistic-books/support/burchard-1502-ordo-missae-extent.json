@@ -1,0 +1,4130 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "book_id": "burchard-1502-ordo-missae",
+  "title": "John Burchard’s Order of Mass (Rome 1502), read in the edition of J. Wickham Legg (London 1904): what the priest says and does at Mass: page and unit census",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "ordo.ante-missam.rubrica-ordo-servandus",
+    "ordo.ante-missam.rubrica-hora-et-locus",
+    "ordo.ante-missam.rubrica-horae-canonicae",
+    "ordo.ante-missam.summe-sacerdos",
+    "ordo.ante-missam.rubrica-induitur",
+    "ordo.ante-missam.introibo-in-domum-tuam",
+    "ordo.ante-missam.rubrica-perlegit-missam",
+    "ordo.ante-missam.da-domine-virtutem",
+    "ordo.ante-missam.ad-amictum",
+    "ordo.ante-missam.ad-albam",
+    "ordo.ante-missam.ad-cingulum",
+    "ordo.ante-missam.ad-manipulum",
+    "ordo.ante-missam.ad-stolam",
+    "ordo.ante-missam.ad-casulam",
+    "ordo.ante-missam.rubrica-orationes-ex-devotione",
+    "ordo.ante-missam.rubrica-praeparatio-calicis",
+    "ordo.praeparatio.rubrica-ingressus",
+    "ordo.praeparatio.in-nomine-patris",
+    "ordo.praeparatio.antiphona-introibo",
+    "ordo.praeparatio.rubrica-interessentes",
+    "ordo.praeparatio.psalmus-iudica-me",
+    "ordo.praeparatio.antiphona-introibo-repetita",
+    "ordo.praeparatio.adiutorium-nostrum",
+    "ordo.praeparatio.confiteor",
+    "ordo.praeparatio.confiteor-coram-praelato",
+    "ordo.praeparatio.misereatur-tui",
+    "ordo.praeparatio.confiteor-ministri",
+    "ordo.praeparatio.misereatur-vestri",
+    "ordo.praeparatio.indulgentiam",
+    "ordo.praeparatio.versiculi-deus-tu-conversus",
+    "ordo.praeparatio.aufer-a-nobis",
+    "ordo.praeparatio.rubrica-intelligibili-voce",
+    "ordo.praeparatio.rubrica-ascendit-ad-altare",
+    "ordo.praeparatio.oramus-te",
+    "ordo.praeparatio.rubrica-osculum-altaris",
+    "ordo.praeparatio.rubrica-introitus",
+    "ordo.praeparatio.kyrie",
+    "ordo.praeparatio.rubrica-gloria",
+    "ordo.praeparatio.gloria",
+    "ordo.praeparatio.rubrica-gloria-de-beata-virgine",
+    "ordo.praeparatio.rubrica-gloria-dicenda",
+    "ordo.praeparatio.rubrica-prophetia",
+    "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+    "ordo.praeparatio.rubrica-oratio-diei",
+    "ordo.praeparatio.rubrica-altare-versum-ad-populum",
+    "ordo.praeparatio.rubrica-numerus-collectarum",
+    "ordo.praeparatio.rubrica-lectiones",
+    "ordo.evangelium.rubrica-missale-pro-evangelio",
+    "ordo.evangelium.munda-cor-meum",
+    "ordo.evangelium.iube-domne",
+    "ordo.evangelium.rubrica-evangelium-sine-ministris",
+    "ordo.evangelium.rubrica-osculum-evangelii",
+    "ordo.evangelium.credo",
+    "ordo.evangelium.rubrica-credo",
+    "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+    "ordo.offertorium.rubrica-offertorium",
+    "ordo.offertorium.rubrica-oblatio-populi",
+    "ordo.offertorium.suscipe-sancte-pater",
+    "ordo.offertorium.deus-qui-humanae-substantiae",
+    "ordo.offertorium.rubrica-aqua-defunctorum",
+    "ordo.offertorium.offerimus-tibi-calicem",
+    "ordo.offertorium.in-spiritu-humilitatis",
+    "ordo.offertorium.veni-sanctificator",
+    "ordo.offertorium.lavabo",
+    "ordo.offertorium.suscipe-sancta-trinitas",
+    "ordo.offertorium.orate-fratres",
+    "ordo.offertorium.suscipiat-dominus",
+    "ordo.offertorium.suscipiat-a-celebrante",
+    "ordo.offertorium.rubrica-secretae",
+    "ordo.praefatio.rubrica-praefatio",
+    "ordo.praefatio.dialogus",
+    "ordo.praefatio.praefatio-communis",
+    "ordo.praefatio.sanctus",
+    "ordo.canon.te-igitur",
+    "ordo.canon.memento-vivorum",
+    "ordo.canon.communicantes",
+    "ordo.canon.rubrica-intorticium",
+    "ordo.canon.hanc-igitur",
+    "ordo.canon.quam-oblationem",
+    "ordo.canon.qui-pridie",
+    "ordo.canon.simili-modo",
+    "ordo.canon.unde-et-memores",
+    "ordo.canon.supra-quae",
+    "ordo.canon.supplices",
+    "ordo.canon.memento-defunctorum",
+    "ordo.canon.nobis-quoque",
+    "ordo.canon.per-quem",
+    "ordo.canon.per-ipsum",
+    "ordo.canon.concluding-response",
+    "ordo.communio.praeceptis-salutaribus",
+    "ordo.communio.pater-noster",
+    "ordo.communio.libera-nos",
+    "ordo.communio.pax-domini",
+    "ordo.communio.haec-commixtio",
+    "ordo.communio.agnus-dei",
+    "ordo.communio.domine-qui-dixisti",
+    "ordo.communio.pax-tecum",
+    "ordo.communio.rubrica-pax-defunctorum",
+    "ordo.communio.agnus-dei-defunctorum",
+    "ordo.communio.domine-fili-dei-vivi",
+    "ordo.communio.perceptio",
+    "ordo.communio.panem-caelestem",
+    "ordo.communio.domine-non-sum-dignus",
+    "ordo.communio.corpus-domini",
+    "ordo.communio.quid-retribuam",
+    "ordo.communio.sanguis-domini",
+    "ordo.communio.quod-ore-sumpsimus",
+    "ordo.communio.rubrica-communio-populi",
+    "ordo.communio.corpus-tuum",
+    "ordo.communio.rubrica-ablutio-et-communio",
+    "ordo.communio.dominus-vobiscum-ad-postcommunionem",
+    "ordo.communio.rubrica-postcommunio",
+    "ordo.conclusio.dominus-vobiscum-ad-dimissionem",
+    "ordo.conclusio.dimissio",
+    "ordo.conclusio.oratio-super-populum",
+    "ordo.conclusio.dimissio-defunctorum",
+    "ordo.conclusio.placeat-tibi",
+    "ordo.conclusio.benedictio",
+    "ordo.conclusio.rubrica-benedictio-coram-praelato",
+    "ordo.conclusio.dominus-vobiscum-ad-ultimum-evangelium",
+    "ordo.conclusio.ultimum-evangelium",
+    "ordo.conclusio.rubrica-recessus",
+    "ordo.gratiarum-actio.psalmi-et-antiphona",
+    "ordo.gratiarum-actio.preces",
+    "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+    "ordo.gratiarum-actio.actiones-nostras",
+    "ordo.gratiarum-actio.rubrica-vadit-in-pace",
+    "ordo.missae-speciales.de-missa-defunctorum",
+    "ordo.missae-speciales.de-duabus-vel-tribus-missis",
+    "ordo.missae-speciales.de-missa-sicca",
+    "ordo.missae-speciales.de-missa-navali",
+    "ordo.missae-speciales.de-missa-coram-infirmo"
+  ],
+  "scope": "The Order of Mass with the Canon in John Burchard’s \"Ordo Missae\" printed at Rome by Johann Besicken, 29 August 1502, as J. Wickham Legg printed it in 1904: pp. 126-174 of the edition of 1904, from the words on what this order is and who keeps it, p. 126 to the Mass said for a sick person, p. 174. It has 132 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The book of 1502 was not seen. The text is that of Legg’s reprint, where italic type stands for the red letters. The readings of the Venice Missal of 1501, which Legg gives in his notes, are not part of this text. Neither the front matter of the book nor the text of the other printings is claimed.",
+  "pages": [
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Page file p. 1: Internet Archive leaf n6, title page. Kept as evidence for the identity and date of the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          2,
+          2
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Page file p. 2: Internet Archive leaf n33, p. xxvi. Kept as evidence for the books from which the edition was made; not a part of the registered text."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          3,
+          3
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Page file p. 3: Internet Archive leaf n34, p. xxvii. Kept as evidence for the books from which the edition was made; not a part of the registered text."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          4,
+          4
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.rubrica-ordo-servandus",
+        "ordo.ante-missam.rubrica-hora-et-locus",
+        "ordo.ante-missam.rubrica-horae-canonicae"
+      ],
+      "description": "Page file p. 4: Internet Archive leaf n165, p. 126. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          5,
+          5
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.summe-sacerdos"
+      ],
+      "description": "Page file p. 5: Internet Archive leaf n166, p. 127. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          6,
+          6
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.summe-sacerdos"
+      ],
+      "description": "Page file p. 6: Internet Archive leaf n167, p. 128. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          7,
+          7
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.summe-sacerdos"
+      ],
+      "description": "Page file p. 7: Internet Archive leaf n168, p. 129. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          8,
+          8
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.rubrica-induitur",
+        "ordo.ante-missam.introibo-in-domum-tuam",
+        "ordo.ante-missam.rubrica-perlegit-missam"
+      ],
+      "description": "Page file p. 8: Internet Archive leaf n169, p. 130. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          9,
+          9
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.da-domine-virtutem",
+        "ordo.ante-missam.ad-amictum",
+        "ordo.ante-missam.ad-albam"
+      ],
+      "description": "Page file p. 9: Internet Archive leaf n170, p. 131. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          10,
+          10
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.ante-missam.ad-cingulum",
+        "ordo.ante-missam.ad-manipulum",
+        "ordo.ante-missam.ad-stolam",
+        "ordo.ante-missam.ad-casulam",
+        "ordo.ante-missam.rubrica-orationes-ex-devotione",
+        "ordo.ante-missam.rubrica-praeparatio-calicis"
+      ],
+      "description": "Page file p. 10: Internet Archive leaf n171, p. 132. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          11,
+          11
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-ingressus"
+      ],
+      "description": "Page file p. 11: Internet Archive leaf n172, p. 133. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          12,
+          12
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.in-nomine-patris",
+        "ordo.praeparatio.antiphona-introibo",
+        "ordo.praeparatio.rubrica-interessentes"
+      ],
+      "description": "Page file p. 12: Internet Archive leaf n173, p. 134. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          13,
+          13
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.psalmus-iudica-me",
+        "ordo.praeparatio.antiphona-introibo-repetita",
+        "ordo.praeparatio.adiutorium-nostrum",
+        "ordo.praeparatio.confiteor"
+      ],
+      "description": "Page file p. 13: Internet Archive leaf n174, p. 135. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          14,
+          14
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.confiteor",
+        "ordo.praeparatio.confiteor-coram-praelato",
+        "ordo.praeparatio.misereatur-tui",
+        "ordo.praeparatio.confiteor-ministri",
+        "ordo.praeparatio.misereatur-vestri"
+      ],
+      "description": "Page file p. 14: Internet Archive leaf n175, p. 136. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          15,
+          15
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.indulgentiam",
+        "ordo.praeparatio.versiculi-deus-tu-conversus",
+        "ordo.praeparatio.aufer-a-nobis",
+        "ordo.praeparatio.rubrica-intelligibili-voce",
+        "ordo.praeparatio.rubrica-ascendit-ad-altare"
+      ],
+      "description": "Page file p. 15: Internet Archive leaf n176, p. 137. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          16,
+          16
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.oramus-te",
+        "ordo.praeparatio.rubrica-osculum-altaris",
+        "ordo.praeparatio.rubrica-introitus",
+        "ordo.praeparatio.kyrie"
+      ],
+      "description": "Page file p. 16: Internet Archive leaf n177, p. 138. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          17,
+          17
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-gloria",
+        "ordo.praeparatio.gloria",
+        "ordo.praeparatio.rubrica-gloria-de-beata-virgine",
+        "ordo.praeparatio.rubrica-gloria-dicenda"
+      ],
+      "description": "Page file p. 17: Internet Archive leaf n178, p. 139. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          18,
+          18
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-prophetia"
+      ],
+      "description": "Page file p. 18: Internet Archive leaf n179, p. 140. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          19,
+          19
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+        "ordo.praeparatio.rubrica-oratio-diei"
+      ],
+      "description": "Page file p. 19: Internet Archive leaf n180, p. 141. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          20,
+          20
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-altare-versum-ad-populum",
+        "ordo.praeparatio.rubrica-numerus-collectarum"
+      ],
+      "description": "Page file p. 20: Internet Archive leaf n181, p. 142. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          21,
+          21
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-numerus-collectarum"
+      ],
+      "description": "Page file p. 21: Internet Archive leaf n182, p. 143. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          22,
+          22
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-numerus-collectarum"
+      ],
+      "description": "Page file p. 22: Internet Archive leaf n183, p. 144. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          23,
+          23
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praeparatio.rubrica-lectiones"
+      ],
+      "description": "Page file p. 23: Internet Archive leaf n184, p. 145. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          24,
+          24
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.evangelium.rubrica-missale-pro-evangelio",
+        "ordo.evangelium.munda-cor-meum",
+        "ordo.evangelium.iube-domne",
+        "ordo.evangelium.rubrica-evangelium-sine-ministris"
+      ],
+      "description": "Page file p. 24: Internet Archive leaf n185, p. 146. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          25,
+          25
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.evangelium.rubrica-evangelium-sine-ministris",
+        "ordo.evangelium.rubrica-osculum-evangelii",
+        "ordo.evangelium.credo"
+      ],
+      "description": "Page file p. 25: Internet Archive leaf n186, p. 147. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          26,
+          26
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.evangelium.credo",
+        "ordo.evangelium.rubrica-credo",
+        "ordo.offertorium.dominus-vobiscum-ad-offertorium"
+      ],
+      "description": "Page file p. 26: Internet Archive leaf n187, p. 148. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          27,
+          27
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.offertorium.rubrica-offertorium",
+        "ordo.offertorium.rubrica-oblatio-populi",
+        "ordo.offertorium.suscipe-sancte-pater",
+        "ordo.offertorium.deus-qui-humanae-substantiae"
+      ],
+      "description": "Page file p. 27: Internet Archive leaf n188, p. 149. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          28,
+          28
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.offertorium.deus-qui-humanae-substantiae",
+        "ordo.offertorium.rubrica-aqua-defunctorum",
+        "ordo.offertorium.offerimus-tibi-calicem",
+        "ordo.offertorium.in-spiritu-humilitatis"
+      ],
+      "description": "Page file p. 28: Internet Archive leaf n189, p. 150. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          29,
+          29
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.offertorium.veni-sanctificator",
+        "ordo.offertorium.lavabo",
+        "ordo.offertorium.suscipe-sancta-trinitas",
+        "ordo.offertorium.orate-fratres"
+      ],
+      "description": "Page file p. 29: Internet Archive leaf n190, p. 151. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          30,
+          30
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.offertorium.orate-fratres",
+        "ordo.offertorium.suscipiat-dominus",
+        "ordo.offertorium.suscipiat-a-celebrante",
+        "ordo.offertorium.rubrica-secretae",
+        "ordo.praefatio.rubrica-praefatio"
+      ],
+      "description": "Page file p. 30: Internet Archive leaf n191, p. 152. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          31,
+          31
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.praefatio.dialogus",
+        "ordo.praefatio.praefatio-communis",
+        "ordo.praefatio.sanctus"
+      ],
+      "description": "Page file p. 31: Internet Archive leaf n192, p. 153. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          32,
+          32
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.te-igitur",
+        "ordo.canon.memento-vivorum"
+      ],
+      "description": "Page file p. 32: Internet Archive leaf n193, p. 154. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          33,
+          33
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.memento-vivorum",
+        "ordo.canon.communicantes",
+        "ordo.canon.rubrica-intorticium",
+        "ordo.canon.hanc-igitur",
+        "ordo.canon.quam-oblationem"
+      ],
+      "description": "Page file p. 33: Internet Archive leaf n194, p. 155. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          34,
+          34
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.qui-pridie"
+      ],
+      "description": "Page file p. 34: Internet Archive leaf n195, p. 156. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          35,
+          35
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.simili-modo"
+      ],
+      "description": "Page file p. 35: Internet Archive leaf n196, p. 157. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          36,
+          36
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.unde-et-memores",
+        "ordo.canon.supra-quae",
+        "ordo.canon.supplices",
+        "ordo.canon.memento-defunctorum"
+      ],
+      "description": "Page file p. 36: Internet Archive leaf n197, p. 158. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          37,
+          37
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.memento-defunctorum",
+        "ordo.canon.nobis-quoque",
+        "ordo.canon.per-quem",
+        "ordo.canon.per-ipsum"
+      ],
+      "description": "Page file p. 37: Internet Archive leaf n198, p. 159. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          38,
+          38
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.canon.concluding-response",
+        "ordo.communio.praeceptis-salutaribus",
+        "ordo.communio.pater-noster",
+        "ordo.communio.libera-nos"
+      ],
+      "description": "Page file p. 38: Internet Archive leaf n199, p. 160. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          39,
+          39
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.communio.pax-domini",
+        "ordo.communio.haec-commixtio",
+        "ordo.communio.agnus-dei",
+        "ordo.communio.domine-qui-dixisti"
+      ],
+      "description": "Page file p. 39: Internet Archive leaf n200, p. 161. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          40,
+          40
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.communio.pax-tecum",
+        "ordo.communio.rubrica-pax-defunctorum",
+        "ordo.communio.agnus-dei-defunctorum",
+        "ordo.communio.domine-fili-dei-vivi"
+      ],
+      "description": "Page file p. 40: Internet Archive leaf n201, p. 162. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          41,
+          41
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.communio.perceptio",
+        "ordo.communio.panem-caelestem",
+        "ordo.communio.domine-non-sum-dignus",
+        "ordo.communio.corpus-domini",
+        "ordo.communio.quid-retribuam"
+      ],
+      "description": "Page file p. 41: Internet Archive leaf n202, p. 163. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          42,
+          42
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.communio.quid-retribuam",
+        "ordo.communio.sanguis-domini",
+        "ordo.communio.quod-ore-sumpsimus",
+        "ordo.communio.rubrica-communio-populi",
+        "ordo.communio.corpus-tuum",
+        "ordo.communio.rubrica-ablutio-et-communio"
+      ],
+      "description": "Page file p. 42: Internet Archive leaf n203, p. 164. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          43,
+          43
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.communio.dominus-vobiscum-ad-postcommunionem",
+        "ordo.communio.rubrica-postcommunio",
+        "ordo.conclusio.dominus-vobiscum-ad-dimissionem",
+        "ordo.conclusio.dimissio"
+      ],
+      "description": "Page file p. 43: Internet Archive leaf n204, p. 165. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          44,
+          44
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.conclusio.oratio-super-populum",
+        "ordo.conclusio.dimissio-defunctorum",
+        "ordo.conclusio.placeat-tibi",
+        "ordo.conclusio.benedictio"
+      ],
+      "description": "Page file p. 44: Internet Archive leaf n205, p. 166. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          45,
+          45
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.conclusio.benedictio",
+        "ordo.conclusio.rubrica-benedictio-coram-praelato"
+      ],
+      "description": "Page file p. 45: Internet Archive leaf n206, p. 167. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          46,
+          46
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.conclusio.dominus-vobiscum-ad-ultimum-evangelium",
+        "ordo.conclusio.ultimum-evangelium"
+      ],
+      "description": "Page file p. 46: Internet Archive leaf n207, p. 168. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          47,
+          47
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.conclusio.rubrica-recessus",
+        "ordo.gratiarum-actio.psalmi-et-antiphona"
+      ],
+      "description": "Page file p. 47: Internet Archive leaf n208, p. 169. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          48,
+          48
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.gratiarum-actio.psalmi-et-antiphona",
+        "ordo.gratiarum-actio.preces"
+      ],
+      "description": "Page file p. 48: Internet Archive leaf n209, p. 170. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          49,
+          49
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+        "ordo.gratiarum-actio.actiones-nostras",
+        "ordo.gratiarum-actio.rubrica-vadit-in-pace"
+      ],
+      "description": "Page file p. 49: Internet Archive leaf n210, p. 171. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          50,
+          50
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.missae-speciales.de-missa-defunctorum",
+        "ordo.missae-speciales.de-duabus-vel-tribus-missis"
+      ],
+      "description": "Page file p. 50: Internet Archive leaf n211, p. 172. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          51,
+          51
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.missae-speciales.de-missa-sicca",
+        "ordo.missae-speciales.de-missa-navali"
+      ],
+      "description": "Page file p. 51: Internet Archive leaf n212, p. 173. Only the listed units on this page belong to the book."
+    },
+    {
+      "witness_id": "burchard-legg-1904-pages",
+      "ranges": [
+        [
+          52,
+          52
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "ordo.missae-speciales.de-missa-coram-infirmo"
+      ],
+      "description": "Page file p. 52: Internet Archive leaf n213, p. 174. Only the listed units on this page belong to the book."
+    }
+  ],
+  "cues": [],
+  "print_notes": [
+    {
+      "unit_id": "ordo.ante-missam.rubrica-hora-et-locus",
+      "locus": "p. 126",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-horae-canonicae",
+      "locus": "p. 126",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-induitur",
+      "locus": "p. 130",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-perlegit-missam",
+      "locus": "p. 130",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "locus": "p. 133",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-interessentes",
+      "locus": "p. 134",
+      "note": "Doubt of the readers at \"genuflectere debet\": debent; \"debet\" is printed with a plural subject. The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-intelligibili-voce",
+      "locus": "p. 137",
+      "note": "Doubt of the readers at \"dicit debent\": dici; \"dicit\" is printed; \"dici debent\" is wanted and stands in the side note. The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ascendit-ad-altare",
+      "locus": "p. 137",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-osculum-altaris",
+      "locus": "p. 138",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "locus": "p. 138",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "locus": "p. 139",
+      "note": "Doubt of the readers at \"«Spiritus et alme …»\": words of the prayer, not directions; the edition prints these seven lines in italics because the book has them in red; the next direction says when they are said. The book prints \"et in in terra\", so given. The lines about Mary are printed in red. They are words of the prayer, said only in Masses of the Virgin."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-dicenda",
+      "locus": "p. 139",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-prophetia",
+      "locus": "p. 140",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-oratio-diei",
+      "locus": "p. 141",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-altare-versum-ad-populum",
+      "locus": "p. 142",
+      "note": "Doubt of the readers at \"non si vertit\": non se vertit; \"si\" is printed; the side note has \"se non vertit\". The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-numerus-collectarum",
+      "locus": "pp. 142 to 144",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "locus": "p. 145",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-missale-pro-evangelio",
+      "locus": "p. 146",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-osculum-evangelii",
+      "locus": "p. 147",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "locus": "p. 148",
+      "note": "Doubt of the readers at \"perperea\": propterea / praeterea; see the editor's note 3. The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "locus": "p. 149",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "locus": "p. 151",
+      "note": "Doubt of the readers at \"miseerre\": miserere; a slip of type in the edition or in the book of 1502."
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "locus": "p. 152",
+      "note": "The first line is a side heading. The old book lists its side headings in a table at the front, sometimes in slightly different words."
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "locus": "p. 154",
+      "note": "Doubt of the readers at \"antistite nostro. B.\": N.; \"B.\" is printed here; the rubric that follows quotes the words with \"N\". The words for a bishop and for the pope stand between the common words."
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "locus": "pp. 154 to 155",
+      "note": "Doubt of the readers at \"circumastantium\": circumstantium; a slip of type."
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "locus": "p. 155",
+      "note": "Doubt of the readers at \"names\": Mathei; Matthew is not in the printed list: \"Bartholomei\" is followed by \"Symonis\"."
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "locus": "p. 156",
+      "note": "Doubt of the readers at \"et infra dicetur\": vt infra dicetur; \"et\" is printed; \"vt\" is wanted."
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "locus": "p. 157",
+      "note": "Doubt of the readers at \"remissionum\": remissionem; \"remissionum\" is printed."
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "locus": "p. 160",
+      "note": "Doubt of the readers at \"eundum\": eundem; \"eundum\" is printed."
+    },
+    {
+      "unit_id": "ordo.communio.dominus-vobiscum-ad-postcommunionem",
+      "locus": "p. 165",
+      "note": "Doubt of the readers at \"dissimilis\": disiunctis; the editor's note 1: \"Sic: disiunctis: V.\"."
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "locus": "p. 165",
+      "note": "Prayers that the direction only names are kept in the line of the direction."
+    },
+    {
+      "unit_id": "ordo.conclusio.oratio-super-populum",
+      "locus": "p. 166",
+      "note": "Prayers that the direction only names are kept in the line of the direction."
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-defunctorum",
+      "locus": "p. 166",
+      "note": "Prayers that the direction only names are kept in the line of the direction."
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.actiones-nostras",
+      "locus": "p. 171",
+      "note": "Doubt of the readers at \"funiatur\": finiatur; \"funiatur\" is printed."
+    }
+  ],
+  "source_boundary_audit": {
+    "start": "The words on what this order is and who keeps it, p. 126",
+    "end": "The Mass said for a sick person, p. 174",
+    "unit_count": 132,
+    "printed_crosses": 34,
+    "physical_lines": 538,
+    "words": 14829,
+    "line_type_counts": {
+      "direction": 236,
+      "heading": 28,
+      "reading": 274
+    },
+    "reading_artifact_sha256": "18e04db8c7f41069ba4a081681400507ff52b825f1ff3240c527f02993008135",
+    "parts_of_the_settled_reading_left_out": [
+      {
+        "source_unit": "001",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "002",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "003",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "004",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "005",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "005a",
+        "why": "front matter of the book: title, letters, privilege of the pope, table of the side notes"
+      },
+      {
+        "source_unit": "272",
+        "why": "the printer's note at the end"
+      }
+    ],
+    "editorial_words_taken_out": 0,
+    "note": "unit_id, slot and native path are the same as in roman-1570-ordo-missae and roman-1570-canon-missae wherever the same prayer or direction is meant; a unit that this book lacks is absent from the list. A direction keeps the words of prayers that it quotes."
+  },
+  "serialization_line_classes": [
+    {
+      "unit_id": "ordo.ante-missam.rubrica-ordo-servandus",
+      "physical_lines": [
+        {
+          "line": 1,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-hora-et-locus",
+      "physical_lines": [
+        {
+          "line": 2,
+          "type": "heading"
+        },
+        {
+          "line": 3,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-horae-canonicae",
+      "physical_lines": [
+        {
+          "line": 4,
+          "type": "heading"
+        },
+        {
+          "line": 5,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.summe-sacerdos",
+      "physical_lines": [
+        {
+          "line": 6,
+          "type": "direction"
+        },
+        {
+          "line": 7,
+          "type": "reading"
+        },
+        {
+          "line": 8,
+          "type": "reading"
+        },
+        {
+          "line": 9,
+          "type": "reading"
+        },
+        {
+          "line": 10,
+          "type": "reading"
+        },
+        {
+          "line": 11,
+          "type": "reading"
+        },
+        {
+          "line": 12,
+          "type": "reading"
+        },
+        {
+          "line": 13,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-induitur",
+      "physical_lines": [
+        {
+          "line": 14,
+          "type": "direction"
+        },
+        {
+          "line": 15,
+          "type": "heading"
+        },
+        {
+          "line": 16,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.introibo-in-domum-tuam",
+      "physical_lines": [
+        {
+          "line": 17,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-perlegit-missam",
+      "physical_lines": [
+        {
+          "line": 18,
+          "type": "direction"
+        },
+        {
+          "line": 19,
+          "type": "heading"
+        },
+        {
+          "line": 20,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.da-domine-virtutem",
+      "physical_lines": [
+        {
+          "line": 21,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-amictum",
+      "physical_lines": [
+        {
+          "line": 22,
+          "type": "direction"
+        },
+        {
+          "line": 23,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-albam",
+      "physical_lines": [
+        {
+          "line": 24,
+          "type": "direction"
+        },
+        {
+          "line": 25,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-cingulum",
+      "physical_lines": [
+        {
+          "line": 26,
+          "type": "direction"
+        },
+        {
+          "line": 27,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-manipulum",
+      "physical_lines": [
+        {
+          "line": 28,
+          "type": "direction"
+        },
+        {
+          "line": 29,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-stolam",
+      "physical_lines": [
+        {
+          "line": 30,
+          "type": "direction"
+        },
+        {
+          "line": 31,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.ad-casulam",
+      "physical_lines": [
+        {
+          "line": 32,
+          "type": "direction"
+        },
+        {
+          "line": 33,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-orationes-ex-devotione",
+      "physical_lines": [
+        {
+          "line": 34,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.ante-missam.rubrica-praeparatio-calicis",
+      "physical_lines": [
+        {
+          "line": 35,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "physical_lines": [
+        {
+          "line": 36,
+          "type": "direction"
+        },
+        {
+          "line": 37,
+          "type": "heading"
+        },
+        {
+          "line": 38,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "physical_lines": [
+        {
+          "line": 39,
+          "type": "direction"
+        },
+        {
+          "line": 40,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "physical_lines": [
+        {
+          "line": 41,
+          "type": "direction"
+        },
+        {
+          "line": 42,
+          "type": "reading"
+        },
+        {
+          "line": 43,
+          "type": "direction"
+        },
+        {
+          "line": 44,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-interessentes",
+      "physical_lines": [
+        {
+          "line": 45,
+          "type": "heading"
+        },
+        {
+          "line": 46,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "physical_lines": [
+        {
+          "line": 47,
+          "type": "direction"
+        },
+        {
+          "line": 48,
+          "type": "reading"
+        },
+        {
+          "line": 49,
+          "type": "direction"
+        },
+        {
+          "line": 50,
+          "type": "reading"
+        },
+        {
+          "line": 51,
+          "type": "reading"
+        },
+        {
+          "line": 52,
+          "type": "reading"
+        },
+        {
+          "line": 53,
+          "type": "reading"
+        },
+        {
+          "line": 54,
+          "type": "reading"
+        },
+        {
+          "line": 55,
+          "type": "direction"
+        },
+        {
+          "line": 56,
+          "type": "reading"
+        },
+        {
+          "line": 57,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "physical_lines": [
+        {
+          "line": 58,
+          "type": "reading"
+        },
+        {
+          "line": 59,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "physical_lines": [
+        {
+          "line": 60,
+          "type": "direction"
+        },
+        {
+          "line": 61,
+          "type": "reading"
+        },
+        {
+          "line": 62,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "physical_lines": [
+        {
+          "line": 63,
+          "type": "direction"
+        },
+        {
+          "line": 64,
+          "type": "reading"
+        },
+        {
+          "line": 65,
+          "type": "direction"
+        },
+        {
+          "line": 66,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor-coram-praelato",
+      "physical_lines": [
+        {
+          "line": 67,
+          "type": "direction"
+        },
+        {
+          "line": 68,
+          "type": "reading"
+        },
+        {
+          "line": 69,
+          "type": "direction"
+        },
+        {
+          "line": 70,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "physical_lines": [
+        {
+          "line": 71,
+          "type": "direction"
+        },
+        {
+          "line": 72,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor-ministri",
+      "physical_lines": [
+        {
+          "line": 73,
+          "type": "direction"
+        },
+        {
+          "line": 74,
+          "type": "reading"
+        },
+        {
+          "line": 75,
+          "type": "direction"
+        },
+        {
+          "line": 76,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "physical_lines": [
+        {
+          "line": 77,
+          "type": "direction"
+        },
+        {
+          "line": 78,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "physical_lines": [
+        {
+          "line": 79,
+          "type": "direction"
+        },
+        {
+          "line": 80,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "physical_lines": [
+        {
+          "line": 81,
+          "type": "direction"
+        },
+        {
+          "line": 82,
+          "type": "reading"
+        },
+        {
+          "line": 83,
+          "type": "reading"
+        },
+        {
+          "line": 84,
+          "type": "reading"
+        },
+        {
+          "line": 85,
+          "type": "reading"
+        },
+        {
+          "line": 86,
+          "type": "reading"
+        },
+        {
+          "line": 87,
+          "type": "reading"
+        },
+        {
+          "line": 88,
+          "type": "reading"
+        },
+        {
+          "line": 89,
+          "type": "reading"
+        },
+        {
+          "line": 90,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "physical_lines": [
+        {
+          "line": 91,
+          "type": "direction"
+        },
+        {
+          "line": 92,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-intelligibili-voce",
+      "physical_lines": [
+        {
+          "line": 93,
+          "type": "heading"
+        },
+        {
+          "line": 94,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ascendit-ad-altare",
+      "physical_lines": [
+        {
+          "line": 95,
+          "type": "heading"
+        },
+        {
+          "line": 96,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "physical_lines": [
+        {
+          "line": 97,
+          "type": "direction"
+        },
+        {
+          "line": 98,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-osculum-altaris",
+      "physical_lines": [
+        {
+          "line": 99,
+          "type": "heading"
+        },
+        {
+          "line": 100,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "physical_lines": [
+        {
+          "line": 101,
+          "type": "direction"
+        },
+        {
+          "line": 102,
+          "type": "heading"
+        },
+        {
+          "line": 103,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "physical_lines": [
+        {
+          "line": 104,
+          "type": "reading"
+        },
+        {
+          "line": 105,
+          "type": "direction"
+        },
+        {
+          "line": 106,
+          "type": "reading"
+        },
+        {
+          "line": 107,
+          "type": "reading"
+        },
+        {
+          "line": 108,
+          "type": "direction"
+        },
+        {
+          "line": 109,
+          "type": "reading"
+        },
+        {
+          "line": 110,
+          "type": "reading"
+        },
+        {
+          "line": 111,
+          "type": "direction"
+        },
+        {
+          "line": 112,
+          "type": "reading"
+        },
+        {
+          "line": 113,
+          "type": "reading"
+        },
+        {
+          "line": 114,
+          "type": "direction"
+        },
+        {
+          "line": 115,
+          "type": "reading"
+        },
+        {
+          "line": 116,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "physical_lines": [
+        {
+          "line": 117,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "physical_lines": [
+        {
+          "line": 118,
+          "type": "reading"
+        },
+        {
+          "line": 119,
+          "type": "direction"
+        },
+        {
+          "line": 120,
+          "type": "reading"
+        },
+        {
+          "line": 121,
+          "type": "direction"
+        },
+        {
+          "line": 122,
+          "type": "reading"
+        },
+        {
+          "line": 123,
+          "type": "direction"
+        },
+        {
+          "line": 124,
+          "type": "reading"
+        },
+        {
+          "line": 125,
+          "type": "direction"
+        },
+        {
+          "line": 126,
+          "type": "reading"
+        },
+        {
+          "line": 127,
+          "type": "direction"
+        },
+        {
+          "line": 128,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-de-beata-virgine",
+      "physical_lines": [
+        {
+          "line": 129,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-dicenda",
+      "physical_lines": [
+        {
+          "line": 130,
+          "type": "heading"
+        },
+        {
+          "line": 131,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-prophetia",
+      "physical_lines": [
+        {
+          "line": 132,
+          "type": "direction"
+        },
+        {
+          "line": 133,
+          "type": "heading"
+        },
+        {
+          "line": 134,
+          "type": "direction"
+        },
+        {
+          "line": 135,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "physical_lines": [
+        {
+          "line": 136,
+          "type": "direction"
+        },
+        {
+          "line": 137,
+          "type": "reading"
+        },
+        {
+          "line": 138,
+          "type": "direction"
+        },
+        {
+          "line": 139,
+          "type": "reading"
+        },
+        {
+          "line": 140,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-oratio-diei",
+      "physical_lines": [
+        {
+          "line": 141,
+          "type": "heading"
+        },
+        {
+          "line": 142,
+          "type": "direction"
+        },
+        {
+          "line": 143,
+          "type": "heading"
+        },
+        {
+          "line": 144,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-altare-versum-ad-populum",
+      "physical_lines": [
+        {
+          "line": 145,
+          "type": "heading"
+        },
+        {
+          "line": 146,
+          "type": "direction"
+        },
+        {
+          "line": 147,
+          "type": "heading"
+        },
+        {
+          "line": 148,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-numerus-collectarum",
+      "physical_lines": [
+        {
+          "line": 149,
+          "type": "heading"
+        },
+        {
+          "line": 150,
+          "type": "direction"
+        },
+        {
+          "line": 151,
+          "type": "direction"
+        },
+        {
+          "line": 152,
+          "type": "direction"
+        },
+        {
+          "line": 153,
+          "type": "direction"
+        },
+        {
+          "line": 154,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "physical_lines": [
+        {
+          "line": 155,
+          "type": "direction"
+        },
+        {
+          "line": 156,
+          "type": "reading"
+        },
+        {
+          "line": 157,
+          "type": "direction"
+        },
+        {
+          "line": 158,
+          "type": "heading"
+        },
+        {
+          "line": 159,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-missale-pro-evangelio",
+      "physical_lines": [
+        {
+          "line": 160,
+          "type": "heading"
+        },
+        {
+          "line": 161,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "physical_lines": [
+        {
+          "line": 162,
+          "type": "direction"
+        },
+        {
+          "line": 163,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "physical_lines": [
+        {
+          "line": 164,
+          "type": "direction"
+        },
+        {
+          "line": 165,
+          "type": "reading"
+        },
+        {
+          "line": 166,
+          "type": "direction"
+        },
+        {
+          "line": 167,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sine-ministris",
+      "physical_lines": [
+        {
+          "line": 168,
+          "type": "direction"
+        },
+        {
+          "line": 169,
+          "type": "reading"
+        },
+        {
+          "line": 170,
+          "type": "reading"
+        },
+        {
+          "line": 171,
+          "type": "direction"
+        },
+        {
+          "line": 172,
+          "type": "reading"
+        },
+        {
+          "line": 173,
+          "type": "direction"
+        },
+        {
+          "line": 174,
+          "type": "reading"
+        },
+        {
+          "line": 175,
+          "type": "reading"
+        },
+        {
+          "line": 176,
+          "type": "direction"
+        },
+        {
+          "line": 177,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-osculum-evangelii",
+      "physical_lines": [
+        {
+          "line": 178,
+          "type": "heading"
+        },
+        {
+          "line": 179,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "physical_lines": [
+        {
+          "line": 180,
+          "type": "direction"
+        },
+        {
+          "line": 181,
+          "type": "reading"
+        },
+        {
+          "line": 182,
+          "type": "direction"
+        },
+        {
+          "line": 183,
+          "type": "reading"
+        },
+        {
+          "line": 184,
+          "type": "direction"
+        },
+        {
+          "line": 185,
+          "type": "reading"
+        },
+        {
+          "line": 186,
+          "type": "direction"
+        },
+        {
+          "line": 187,
+          "type": "reading"
+        },
+        {
+          "line": 188,
+          "type": "direction"
+        },
+        {
+          "line": 189,
+          "type": "reading"
+        },
+        {
+          "line": 190,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "physical_lines": [
+        {
+          "line": 191,
+          "type": "heading"
+        },
+        {
+          "line": 192,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+      "physical_lines": [
+        {
+          "line": 193,
+          "type": "direction"
+        },
+        {
+          "line": 194,
+          "type": "reading"
+        },
+        {
+          "line": 195,
+          "type": "direction"
+        },
+        {
+          "line": 196,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "physical_lines": [
+        {
+          "line": 197,
+          "type": "direction"
+        },
+        {
+          "line": 198,
+          "type": "heading"
+        },
+        {
+          "line": 199,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-oblatio-populi",
+      "physical_lines": [
+        {
+          "line": 200,
+          "type": "direction"
+        },
+        {
+          "line": 201,
+          "type": "reading"
+        },
+        {
+          "line": 202,
+          "type": "direction"
+        },
+        {
+          "line": 203,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "physical_lines": [
+        {
+          "line": 204,
+          "type": "direction"
+        },
+        {
+          "line": 205,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "physical_lines": [
+        {
+          "line": 206,
+          "type": "direction"
+        },
+        {
+          "line": 207,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-aqua-defunctorum",
+      "physical_lines": [
+        {
+          "line": 208,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "physical_lines": [
+        {
+          "line": 209,
+          "type": "direction"
+        },
+        {
+          "line": 210,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "physical_lines": [
+        {
+          "line": 211,
+          "type": "direction"
+        },
+        {
+          "line": 212,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "physical_lines": [
+        {
+          "line": 213,
+          "type": "direction"
+        },
+        {
+          "line": 214,
+          "type": "reading"
+        },
+        {
+          "line": 215,
+          "type": "direction"
+        },
+        {
+          "line": 216,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 1
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "physical_lines": [
+        {
+          "line": 217,
+          "type": "direction"
+        },
+        {
+          "line": 218,
+          "type": "reading"
+        },
+        {
+          "line": 219,
+          "type": "reading"
+        },
+        {
+          "line": 220,
+          "type": "reading"
+        },
+        {
+          "line": 221,
+          "type": "reading"
+        },
+        {
+          "line": 222,
+          "type": "reading"
+        },
+        {
+          "line": 223,
+          "type": "reading"
+        },
+        {
+          "line": 224,
+          "type": "reading"
+        },
+        {
+          "line": 225,
+          "type": "reading"
+        },
+        {
+          "line": 226,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "physical_lines": [
+        {
+          "line": 227,
+          "type": "direction"
+        },
+        {
+          "line": 228,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "physical_lines": [
+        {
+          "line": 229,
+          "type": "direction"
+        },
+        {
+          "line": 230,
+          "type": "reading"
+        },
+        {
+          "line": 231,
+          "type": "direction"
+        },
+        {
+          "line": 232,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "physical_lines": [
+        {
+          "line": 233,
+          "type": "direction"
+        },
+        {
+          "line": 234,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-a-celebrante",
+      "physical_lines": [
+        {
+          "line": 235,
+          "type": "direction"
+        },
+        {
+          "line": 236,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "physical_lines": [
+        {
+          "line": 237,
+          "type": "heading"
+        },
+        {
+          "line": 238,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "physical_lines": [
+        {
+          "line": 239,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "physical_lines": [
+        {
+          "line": 240,
+          "type": "reading"
+        },
+        {
+          "line": 241,
+          "type": "reading"
+        },
+        {
+          "line": 242,
+          "type": "reading"
+        },
+        {
+          "line": 243,
+          "type": "direction"
+        },
+        {
+          "line": 244,
+          "type": "reading"
+        },
+        {
+          "line": 245,
+          "type": "reading"
+        },
+        {
+          "line": 246,
+          "type": "reading"
+        },
+        {
+          "line": 247,
+          "type": "direction"
+        },
+        {
+          "line": 248,
+          "type": "reading"
+        },
+        {
+          "line": 249,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "physical_lines": [
+        {
+          "line": 250,
+          "type": "reading"
+        },
+        {
+          "line": 251,
+          "type": "direction"
+        },
+        {
+          "line": 252,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "physical_lines": [
+        {
+          "line": 253,
+          "type": "direction"
+        },
+        {
+          "line": 254,
+          "type": "reading"
+        },
+        {
+          "line": 255,
+          "type": "direction"
+        },
+        {
+          "line": 256,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "physical_lines": [
+        {
+          "line": 257,
+          "type": "direction"
+        },
+        {
+          "line": 258,
+          "type": "reading"
+        },
+        {
+          "line": 259,
+          "type": "direction"
+        },
+        {
+          "line": 260,
+          "type": "reading"
+        },
+        {
+          "line": 261,
+          "type": "direction"
+        },
+        {
+          "line": 262,
+          "type": "reading"
+        },
+        {
+          "line": 263,
+          "type": "direction"
+        },
+        {
+          "line": 264,
+          "type": "reading"
+        },
+        {
+          "line": 265,
+          "type": "direction"
+        },
+        {
+          "line": 266,
+          "type": "reading"
+        },
+        {
+          "line": 267,
+          "type": "direction"
+        },
+        {
+          "line": 268,
+          "type": "direction"
+        },
+        {
+          "line": 269,
+          "type": "reading"
+        },
+        {
+          "line": 270,
+          "type": "direction"
+        },
+        {
+          "line": 271,
+          "type": "reading"
+        },
+        {
+          "line": 272,
+          "type": "direction"
+        },
+        {
+          "line": 273,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 3
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "physical_lines": [
+        {
+          "line": 274,
+          "type": "reading"
+        },
+        {
+          "line": 275,
+          "type": "direction"
+        },
+        {
+          "line": 276,
+          "type": "direction"
+        },
+        {
+          "line": 277,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "physical_lines": [
+        {
+          "line": 278,
+          "type": "direction"
+        },
+        {
+          "line": 279,
+          "type": "reading"
+        },
+        {
+          "line": 280,
+          "type": "direction"
+        },
+        {
+          "line": 281,
+          "type": "reading"
+        },
+        {
+          "line": 282,
+          "type": "reading"
+        },
+        {
+          "line": 283,
+          "type": "reading"
+        },
+        {
+          "line": 284,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-intorticium",
+      "physical_lines": [
+        {
+          "line": 285,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "physical_lines": [
+        {
+          "line": 286,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "physical_lines": [
+        {
+          "line": 287,
+          "type": "direction"
+        },
+        {
+          "line": 288,
+          "type": "reading"
+        },
+        {
+          "line": 289,
+          "type": "direction"
+        },
+        {
+          "line": 290,
+          "type": "reading"
+        },
+        {
+          "line": 291,
+          "type": "direction"
+        },
+        {
+          "line": 292,
+          "type": "reading"
+        },
+        {
+          "line": 293,
+          "type": "direction"
+        },
+        {
+          "line": 294,
+          "type": "reading"
+        },
+        {
+          "line": 295,
+          "type": "direction"
+        },
+        {
+          "line": 296,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 5
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "physical_lines": [
+        {
+          "line": 297,
+          "type": "direction"
+        },
+        {
+          "line": 298,
+          "type": "reading"
+        },
+        {
+          "line": 299,
+          "type": "direction"
+        },
+        {
+          "line": 300,
+          "type": "reading"
+        },
+        {
+          "line": 301,
+          "type": "direction"
+        },
+        {
+          "line": 302,
+          "type": "reading"
+        },
+        {
+          "line": 303,
+          "type": "direction"
+        },
+        {
+          "line": 304,
+          "type": "reading"
+        },
+        {
+          "line": 305,
+          "type": "direction"
+        },
+        {
+          "line": 306,
+          "type": "reading"
+        },
+        {
+          "line": 307,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 1
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "physical_lines": [
+        {
+          "line": 308,
+          "type": "reading"
+        },
+        {
+          "line": 309,
+          "type": "direction"
+        },
+        {
+          "line": 310,
+          "type": "reading"
+        },
+        {
+          "line": 311,
+          "type": "direction"
+        },
+        {
+          "line": 312,
+          "type": "reading"
+        },
+        {
+          "line": 313,
+          "type": "direction"
+        },
+        {
+          "line": 314,
+          "type": "reading"
+        },
+        {
+          "line": 315,
+          "type": "direction"
+        },
+        {
+          "line": 316,
+          "type": "reading"
+        },
+        {
+          "line": 317,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 1
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "physical_lines": [
+        {
+          "line": 318,
+          "type": "direction"
+        },
+        {
+          "line": 319,
+          "type": "reading"
+        },
+        {
+          "line": 320,
+          "type": "direction"
+        },
+        {
+          "line": 321,
+          "type": "reading"
+        },
+        {
+          "line": 322,
+          "type": "direction"
+        },
+        {
+          "line": 323,
+          "type": "reading"
+        },
+        {
+          "line": 324,
+          "type": "direction"
+        },
+        {
+          "line": 325,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 5
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "physical_lines": [
+        {
+          "line": 326,
+          "type": "direction"
+        },
+        {
+          "line": 327,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "physical_lines": [
+        {
+          "line": 328,
+          "type": "direction"
+        },
+        {
+          "line": 329,
+          "type": "reading"
+        },
+        {
+          "line": 330,
+          "type": "direction"
+        },
+        {
+          "line": 331,
+          "type": "reading"
+        },
+        {
+          "line": 332,
+          "type": "direction"
+        },
+        {
+          "line": 333,
+          "type": "reading"
+        },
+        {
+          "line": 334,
+          "type": "direction"
+        },
+        {
+          "line": 335,
+          "type": "reading"
+        },
+        {
+          "line": 336,
+          "type": "direction"
+        },
+        {
+          "line": 337,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 3
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "physical_lines": [
+        {
+          "line": 338,
+          "type": "reading"
+        },
+        {
+          "line": 339,
+          "type": "direction"
+        },
+        {
+          "line": 340,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "physical_lines": [
+        {
+          "line": 341,
+          "type": "direction"
+        },
+        {
+          "line": 342,
+          "type": "reading"
+        },
+        {
+          "line": 343,
+          "type": "direction"
+        },
+        {
+          "line": 344,
+          "type": "reading"
+        },
+        {
+          "line": 345,
+          "type": "reading"
+        },
+        {
+          "line": 346,
+          "type": "reading"
+        },
+        {
+          "line": 347,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "physical_lines": [
+        {
+          "line": 348,
+          "type": "direction"
+        },
+        {
+          "line": 349,
+          "type": "reading"
+        },
+        {
+          "line": 350,
+          "type": "direction"
+        },
+        {
+          "line": 351,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 3
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "physical_lines": [
+        {
+          "line": 352,
+          "type": "direction"
+        },
+        {
+          "line": 353,
+          "type": "reading"
+        },
+        {
+          "line": 354,
+          "type": "direction"
+        },
+        {
+          "line": 355,
+          "type": "reading"
+        },
+        {
+          "line": 356,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 5
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "physical_lines": [
+        {
+          "line": 357,
+          "type": "reading"
+        },
+        {
+          "line": 358,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "physical_lines": [
+        {
+          "line": 359,
+          "type": "reading"
+        },
+        {
+          "line": 360,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "physical_lines": [
+        {
+          "line": 361,
+          "type": "direction"
+        },
+        {
+          "line": 362,
+          "type": "reading"
+        },
+        {
+          "line": 363,
+          "type": "direction"
+        },
+        {
+          "line": 364,
+          "type": "reading"
+        },
+        {
+          "line": 365,
+          "type": "direction"
+        },
+        {
+          "line": 366,
+          "type": "reading"
+        },
+        {
+          "line": 367,
+          "type": "direction"
+        },
+        {
+          "line": 368,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "physical_lines": [
+        {
+          "line": 369,
+          "type": "direction"
+        },
+        {
+          "line": 370,
+          "type": "reading"
+        },
+        {
+          "line": 371,
+          "type": "direction"
+        },
+        {
+          "line": 372,
+          "type": "reading"
+        },
+        {
+          "line": 373,
+          "type": "direction"
+        },
+        {
+          "line": 374,
+          "type": "reading"
+        },
+        {
+          "line": 375,
+          "type": "direction"
+        },
+        {
+          "line": 376,
+          "type": "reading"
+        },
+        {
+          "line": 377,
+          "type": "direction"
+        },
+        {
+          "line": 378,
+          "type": "reading"
+        },
+        {
+          "line": 379,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "physical_lines": [
+        {
+          "line": 380,
+          "type": "direction"
+        },
+        {
+          "line": 381,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 3
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "physical_lines": [
+        {
+          "line": 382,
+          "type": "direction"
+        },
+        {
+          "line": 383,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "physical_lines": [
+        {
+          "line": 384,
+          "type": "direction"
+        },
+        {
+          "line": 385,
+          "type": "reading"
+        },
+        {
+          "line": 386,
+          "type": "direction"
+        },
+        {
+          "line": 387,
+          "type": "reading"
+        },
+        {
+          "line": 388,
+          "type": "direction"
+        },
+        {
+          "line": 389,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "physical_lines": [
+        {
+          "line": 390,
+          "type": "direction"
+        },
+        {
+          "line": 391,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "physical_lines": [
+        {
+          "line": 392,
+          "type": "direction"
+        },
+        {
+          "line": 393,
+          "type": "reading"
+        },
+        {
+          "line": 394,
+          "type": "direction"
+        },
+        {
+          "line": 395,
+          "type": "reading"
+        },
+        {
+          "line": 396,
+          "type": "direction"
+        },
+        {
+          "line": 397,
+          "type": "reading"
+        },
+        {
+          "line": 398,
+          "type": "direction"
+        },
+        {
+          "line": 399,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "physical_lines": [
+        {
+          "line": 400,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "physical_lines": [
+        {
+          "line": 401,
+          "type": "reading"
+        },
+        {
+          "line": 402,
+          "type": "reading"
+        },
+        {
+          "line": 403,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "physical_lines": [
+        {
+          "line": 404,
+          "type": "direction"
+        },
+        {
+          "line": 405,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "physical_lines": [
+        {
+          "line": 406,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "physical_lines": [
+        {
+          "line": 407,
+          "type": "direction"
+        },
+        {
+          "line": 408,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "physical_lines": [
+        {
+          "line": 409,
+          "type": "direction"
+        },
+        {
+          "line": 410,
+          "type": "reading"
+        },
+        {
+          "line": 411,
+          "type": "direction"
+        },
+        {
+          "line": 412,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "physical_lines": [
+        {
+          "line": 413,
+          "type": "direction"
+        },
+        {
+          "line": 414,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "physical_lines": [
+        {
+          "line": 415,
+          "type": "direction"
+        },
+        {
+          "line": 416,
+          "type": "reading"
+        },
+        {
+          "line": 417,
+          "type": "direction"
+        },
+        {
+          "line": 418,
+          "type": "reading"
+        },
+        {
+          "line": 419,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "physical_lines": [
+        {
+          "line": 420,
+          "type": "direction"
+        },
+        {
+          "line": 421,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "physical_lines": [
+        {
+          "line": 422,
+          "type": "direction"
+        },
+        {
+          "line": 423,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "physical_lines": [
+        {
+          "line": 424,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "physical_lines": [
+        {
+          "line": 425,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ablutio-et-communio",
+      "physical_lines": [
+        {
+          "line": 426,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.dominus-vobiscum-ad-postcommunionem",
+      "physical_lines": [
+        {
+          "line": 427,
+          "type": "reading"
+        },
+        {
+          "line": 428,
+          "type": "direction"
+        },
+        {
+          "line": 429,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-postcommunio",
+      "physical_lines": [
+        {
+          "line": 430,
+          "type": "direction"
+        },
+        {
+          "line": 431,
+          "type": "direction"
+        },
+        {
+          "line": 432,
+          "type": "direction"
+        },
+        {
+          "line": 433,
+          "type": "direction"
+        },
+        {
+          "line": 434,
+          "type": "direction"
+        },
+        {
+          "line": 435,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.dominus-vobiscum-ad-dimissionem",
+      "physical_lines": [
+        {
+          "line": 436,
+          "type": "reading"
+        },
+        {
+          "line": 437,
+          "type": "direction"
+        },
+        {
+          "line": 438,
+          "type": "reading"
+        },
+        {
+          "line": 439,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "physical_lines": [
+        {
+          "line": 440,
+          "type": "reading"
+        },
+        {
+          "line": 441,
+          "type": "direction"
+        },
+        {
+          "line": 442,
+          "type": "reading"
+        },
+        {
+          "line": 443,
+          "type": "direction"
+        },
+        {
+          "line": 444,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.oratio-super-populum",
+      "physical_lines": [
+        {
+          "line": 445,
+          "type": "direction"
+        },
+        {
+          "line": 446,
+          "type": "reading"
+        },
+        {
+          "line": 447,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-defunctorum",
+      "physical_lines": [
+        {
+          "line": 448,
+          "type": "direction"
+        },
+        {
+          "line": 449,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "physical_lines": [
+        {
+          "line": 450,
+          "type": "direction"
+        },
+        {
+          "line": 451,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "physical_lines": [
+        {
+          "line": 452,
+          "type": "direction"
+        },
+        {
+          "line": 453,
+          "type": "reading"
+        },
+        {
+          "line": 454,
+          "type": "direction"
+        },
+        {
+          "line": 455,
+          "type": "reading"
+        },
+        {
+          "line": 456,
+          "type": "direction"
+        },
+        {
+          "line": 457,
+          "type": "reading"
+        },
+        {
+          "line": 458,
+          "type": "direction"
+        },
+        {
+          "line": 459,
+          "type": "reading"
+        },
+        {
+          "line": 460,
+          "type": "reading"
+        },
+        {
+          "line": 461,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 4
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-benedictio-coram-praelato",
+      "physical_lines": [
+        {
+          "line": 462,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.dominus-vobiscum-ad-ultimum-evangelium",
+      "physical_lines": [
+        {
+          "line": 463,
+          "type": "direction"
+        },
+        {
+          "line": 464,
+          "type": "reading"
+        },
+        {
+          "line": 465,
+          "type": "reading"
+        },
+        {
+          "line": 466,
+          "type": "direction"
+        },
+        {
+          "line": 467,
+          "type": "reading"
+        },
+        {
+          "line": 468,
+          "type": "reading"
+        },
+        {
+          "line": 469,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "physical_lines": [
+        {
+          "line": 470,
+          "type": "reading"
+        },
+        {
+          "line": 471,
+          "type": "direction"
+        },
+        {
+          "line": 472,
+          "type": "reading"
+        },
+        {
+          "line": 473,
+          "type": "direction"
+        },
+        {
+          "line": 474,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-recessus",
+      "physical_lines": [
+        {
+          "line": 475,
+          "type": "direction"
+        },
+        {
+          "line": 476,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "physical_lines": [
+        {
+          "line": 477,
+          "type": "reading"
+        },
+        {
+          "line": 478,
+          "type": "direction"
+        },
+        {
+          "line": 479,
+          "type": "reading"
+        },
+        {
+          "line": 480,
+          "type": "reading"
+        },
+        {
+          "line": 481,
+          "type": "reading"
+        },
+        {
+          "line": 482,
+          "type": "reading"
+        },
+        {
+          "line": 483,
+          "type": "reading"
+        },
+        {
+          "line": 484,
+          "type": "reading"
+        },
+        {
+          "line": 485,
+          "type": "reading"
+        },
+        {
+          "line": 486,
+          "type": "reading"
+        },
+        {
+          "line": 487,
+          "type": "reading"
+        },
+        {
+          "line": 488,
+          "type": "reading"
+        },
+        {
+          "line": 489,
+          "type": "reading"
+        },
+        {
+          "line": 490,
+          "type": "reading"
+        },
+        {
+          "line": 491,
+          "type": "reading"
+        },
+        {
+          "line": 492,
+          "type": "reading"
+        },
+        {
+          "line": 493,
+          "type": "reading"
+        },
+        {
+          "line": 494,
+          "type": "reading"
+        },
+        {
+          "line": 495,
+          "type": "reading"
+        },
+        {
+          "line": 496,
+          "type": "reading"
+        },
+        {
+          "line": 497,
+          "type": "reading"
+        },
+        {
+          "line": 498,
+          "type": "reading"
+        },
+        {
+          "line": 499,
+          "type": "direction"
+        },
+        {
+          "line": 500,
+          "type": "reading"
+        },
+        {
+          "line": 501,
+          "type": "reading"
+        },
+        {
+          "line": 502,
+          "type": "reading"
+        },
+        {
+          "line": 503,
+          "type": "reading"
+        },
+        {
+          "line": 504,
+          "type": "reading"
+        },
+        {
+          "line": 505,
+          "type": "reading"
+        },
+        {
+          "line": 506,
+          "type": "reading"
+        },
+        {
+          "line": 507,
+          "type": "direction"
+        },
+        {
+          "line": 508,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "physical_lines": [
+        {
+          "line": 509,
+          "type": "direction"
+        },
+        {
+          "line": 510,
+          "type": "reading"
+        },
+        {
+          "line": 511,
+          "type": "reading"
+        },
+        {
+          "line": 512,
+          "type": "reading"
+        },
+        {
+          "line": 513,
+          "type": "direction"
+        },
+        {
+          "line": 514,
+          "type": "reading"
+        },
+        {
+          "line": 515,
+          "type": "reading"
+        },
+        {
+          "line": 516,
+          "type": "reading"
+        },
+        {
+          "line": 517,
+          "type": "reading"
+        },
+        {
+          "line": 518,
+          "type": "reading"
+        },
+        {
+          "line": 519,
+          "type": "reading"
+        },
+        {
+          "line": 520,
+          "type": "reading"
+        },
+        {
+          "line": 521,
+          "type": "reading"
+        },
+        {
+          "line": 522,
+          "type": "reading"
+        },
+        {
+          "line": 523,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "physical_lines": [
+        {
+          "line": 524,
+          "type": "direction"
+        },
+        {
+          "line": 525,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.actiones-nostras",
+      "physical_lines": [
+        {
+          "line": 526,
+          "type": "direction"
+        },
+        {
+          "line": 527,
+          "type": "reading"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.rubrica-vadit-in-pace",
+      "physical_lines": [
+        {
+          "line": 528,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-defunctorum",
+      "physical_lines": [
+        {
+          "line": 529,
+          "type": "heading"
+        },
+        {
+          "line": 530,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-duabus-vel-tribus-missis",
+      "physical_lines": [
+        {
+          "line": 531,
+          "type": "heading"
+        },
+        {
+          "line": 532,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-sicca",
+      "physical_lines": [
+        {
+          "line": 533,
+          "type": "heading"
+        },
+        {
+          "line": 534,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-navali",
+      "physical_lines": [
+        {
+          "line": 535,
+          "type": "heading"
+        },
+        {
+          "line": 536,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    },
+    {
+      "unit_id": "ordo.missae-speciales.de-missa-coram-infirmo",
+      "physical_lines": [
+        {
+          "line": 537,
+          "type": "heading"
+        },
+        {
+          "line": 538,
+          "type": "direction"
+        }
+      ],
+      "printed_crosses": 0
+    }
+  ]
+}

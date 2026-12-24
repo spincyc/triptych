@@ -277,7 +277,7 @@
       "title": "J. Wickham Legg, The Sarum Missal edited from three early manuscripts (Oxford: Clarendon Press, 1916)",
       "url": "https://archive.org/details/sarummissaledite00cathrich",
       "kind": "critical-edition",
-      "inspection": "Complete 652-page PDF acquired and hashed. Page images inspected: printed pp. vi, viii–ix, xvi (PDF 10, 12–13, 20); dates, manuscript identities, Ordinary comparison and later additions checked.",
+      "inspection": "Complete 652-page PDF acquired and hashed. Page images inspected: printed pp. vi, viii–ix, xvi (PDF 10, 12–13, 20); dates, manuscript identities, Ordinary comparison and later additions checked. Pp. 216-230, the Order of Mass, were read in full on 2026-12-23 by two readers.",
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "This is a critical edition published in 1916, not a state of the liturgy in 1916. It tells the manuscripts C, A, B and M apart. Its general comparison with the printed books does not name one print as the direct successor. The manuscript itself was not compared again."
@@ -297,7 +297,7 @@
       "title": "W. G. Henderson, Missale ad usum percelebris ecclesiae Herfordensis (Leeds, 1874)",
       "url": "https://archive.org/details/missaleadusumpe00churgoog",
       "kind": "critical-edition",
-      "inspection": "Complete 522-page PDF acquired and hashed. Images inspected: title (PDF 8), pp. iii–v (PDF 10–12), pp. 54–55 (PDF 109–110).",
+      "inspection": "Complete 522-page PDF acquired and hashed. Images inspected: title (PDF 8), pp. iii–v (PDF 10–12), pp. 54–55 (PDF 109–110). Pp. 114-140, the Order of Mass, were read in full on 2026-12-23 by two readers.",
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "The edition of 1874 reprints the book of 1502 with variants from the manuscripts. The medieval manuscript and the original leaves of 1502 were not compared separately. The editor's statement that only one manuscript survived was made in his time and is not a present count. Prayers for Henry VIII and Anne, added later by hand in some copies, do not belong to the printed book of 1502."
@@ -307,7 +307,7 @@
       "title": "W. G. Henderson, Missale ad usum insignis ecclesiae Eboracensis, vol. I (Surtees Society 59, 1874)",
       "url": "https://archive.org/details/missaleadusumin00churgoog",
       "kind": "critical-edition",
-      "inspection": "Complete 316-page volume I PDF acquired and hashed. Images inspected: pp. v–vi, ix–xi, xiii (PDF 10–11, 14–16, 18). Volume II was separately acquired in full (392 pages), but its detailed text comparison was not completed.",
+      "inspection": "Complete 316-page volume I PDF acquired and hashed. Images inspected: pp. v–vi, ix–xi, xiii (PDF 10–11, 14–16, 18). Volume II was separately acquired in full (392 pages), but its detailed text comparison was not completed. Pp. 165-172 and 182-211, the Order of Mass, were read in full on 2026-12-23 by two readers.",
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "The edition combines manuscripts and prints; it is neither a medieval book nor one historical missal. The printed table on p. vi and the detailed descriptions disagree about the letters and dates of the manuscripts, so manuscript D is not given here as a securely dated book. No new family tree of the manuscripts was drawn, and the original books were not compared in full."
@@ -1346,14 +1346,16 @@
       "components": [
         "ordinary",
         "rubrics",
-        "calendar"
+        "calendar",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:sarum-crawford-latin24"
       ],
       "witness_label": "Sarum Missal, John Rylands Library Latin MS 24; Legg manuscript C",
       "summary": "Veni Creator belongs at the beginning of Mass. The relics feast is entered on 15 September and Corpus Christi is absent from the base book. Prayers for individual vestments in a vacant space are a much later hand.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:sarum-crawford-ordo-missae",
       "evidence": [
         {
           "source_id": "latin-uses:crawford-catalogue",
@@ -1364,6 +1366,11 @@
           "source_id": "latin-uses:legg1916",
           "locus": "pp. vi and xvi (PDF 10, 20)",
           "claim": "Identifies C and distinguishes its base Ordinary/calendar from late additions."
+        },
+        {
+          "source_id": "latin-uses:legg1916",
+          "locus": "Pp. 216-230 of the edition of 1916",
+          "claim": "The Order of Mass with the Canon was transcribed in 66 sections, as the edition of 1916 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "The years shown stand for the century that scholars give; they do not mean that it was used all through it. This does not date the beginning of the Sarum use, and the prayers added later are not dated to the first hand.",
@@ -1438,16 +1445,20 @@
       "end_year": 1502,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Selected proper differences from the Whitchurch manuscript.",
+      "scope": "The Order of Mass with the prefaces and the Canon, and selected differences in the proper Masses from the Whitchurch manuscript.",
       "components": [
-        "propers"
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:hereford-1502"
       ],
       "witness_label": "Missale Herfordense, Rouen: Pierre Olivier and Jean Mauditier for Jean Richard, 1502; represented by Henderson 1874",
       "summary": "The printed second-Sunday-of-Lent Secret is Ecclesiae tuae, Domine, munera placatus assume. Henderson reports that the manuscript’s Dubricius Mass is absent from the printing.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:hereford-1502-ordo-missae",
       "evidence": [
         {
           "source_id": "latin-uses:henderson-hereford1874",
@@ -1458,6 +1469,11 @@
           "source_id": "latin-uses:henderson-hereford1874",
           "locus": "pp. iv–v and 54–55 (PDF 11–12, 109–110)",
           "claim": "Reports the Dubricius difference and allows the manuscript Secret to be compared with the printed base text."
+        },
+        {
+          "source_id": "latin-uses:henderson-hereford1874",
+          "locus": "Pp. 114-140 of the edition of 1874",
+          "claim": "The Order of Mass with the prefaces and the Canon was transcribed in 116 sections, as the edition of 1874 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "The book of 1502 was read in Henderson's critical reprint. The difference between the two books does not show when or why the prayers came apart, or prove that a decree of the diocese removed a local feast.",
@@ -1472,26 +1488,34 @@
       "end_year": 1533,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Henderson's comparison of five printed editions.",
+      "scope": "The Order of Mass with the Canon as Henderson prints it, and his comparison of five printed editions.",
       "components": [
         "rubrics",
         "calendar",
-        "chant"
+        "chant",
+        "ordinary",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:york-printing-series"
       ],
       "witness_label": "York missals: Violette, undated c. 1509; Gachet 1516; Bernard/Cousin 1517; Gachet 1530; Regnault 1533",
       "summary": "The earliest printing lacks the monthly calendar notices and places Modus finiendi Collectas and Considerationes circa Missam differently. Henderson reports shared errors across the sequence, including an omitted Holy Saturday rubric line and Petrocius placed in April rather than June; musical note lengths also vary.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:york-printed-ordo-missae",
       "evidence": [
         {
           "source_id": "latin-uses:henderson-york1874",
           "locus": "pp. vi and xiii (PDF 11, 18)",
           "claim": "Lists the early prints and describes their limited differences and continuing shared errors."
+        },
+        {
+          "source_id": "latin-uses:henderson-york1874",
+          "locus": "Pp. 165-172 and 182-211 of the edition of 1874",
+          "claim": "The Order of Mass with the Canon was transcribed in 135 sections, as the edition of 1874 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
-      "limitations": "This is a group of printings, not one complete book and not five proven revisions. The first print has no date; c. 1509 is the editor's estimate. He calls the family tree he proposes for the manuscripts tentative.",
+      "limitations": "This is a group of printings, not one complete book and not five proven revisions. The first print has no date; c. 1509 is the editor's estimate. He calls the family tree he proposes for the manuscripts tentative. The Order of Mass given here is that of Henderson’s edition. It does not say which of the five printings has each word.",
       "reception": "The book is printed for the use of York. Henderson describes many differences of ceremony in the earlier manuscripts, so what is printed must not be taken to hold for all medieval York books."
     },
     {
@@ -2073,7 +2097,7 @@
     {
       "id": "latin-uses:york-medieval-mss",
       "tradition_id": "york",
-      "label": "Medieval York missals in manuscript (15th century)",
+      "label": "Medieval York missals in manuscript (14th and 15th centuries)",
       "date_label": "1400–1450",
       "start_year": 1400,
       "end_year": 1450,

@@ -2159,6 +2159,21 @@ The study that dates the first of them is kept with them: *Der Canon Missae vom 
 
 All these printed texts are public domain in the United States by publication date. The retained page images, page PDFs, the study and the normalized readings are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal and do not record chant.
 
+### The Order of Mass in books of Milan and England, and Burchard (23 December 2026)
+
+Eight bounded Latin constituents give the Order of Mass with the Canon. They are registered under `src/sources/inventories/eucharistic-books/`:
+
+- **Sacramentary of Biasca**, read in *Missale Ambrosianum duplex* (Milan: Ghirlanda, 1913) (`ambrosian-biasca-ordo-missae`, 57 units; pp. 413-418 of the edition of 1913). Page images: Internet Archive item `missaleambrosian0000antm`; no licence is stated.
+- **Missale Ambrosianum**, Milan: Sirturi, 1640 (`ambrosian-1640-ordo-missae`, 110 units; pp. 191-199, 201-203 and 205-211). Page images: Rome, Biblioteca Nazionale Centrale, digitized by Google; Internet Archive item `bub_gb_6ApfhlfCMksC`, Public Domain Mark 1.0.
+- **Missale Ambrosianum**, Milan: de Sirturis, 1712 (`ambrosian-1712-ordo-missae`, 115 units; pp. 141-147 and 149-159). Page images: München, Bayerische Staatsbibliothek, Res/2 Liturg. 182, bsb10869665; No Copyright - Non-Commercial Use Only 1.0. That condition stays with the page images.
+- **Missale Ambrosianum** of 1902, read in the same edition of 1913 (`ambrosian-1902-ordo-missae`, 114 units; pp. 233-248 of the edition of 1913, right column). Page images: Internet Archive item `missaleambrosian0000antm`; no licence is stated.
+- **The Sarum Missal**, edited by J. Wickham Legg (Oxford: Clarendon Press, 1916) (`sarum-crawford-ordo-missae`, 66 units; pp. 216-230 of the edition of 1916). Page images: University of California Libraries; Internet Archive item `sarummissaledite00cathrich`, marked NOT_IN_COPYRIGHT.
+- **Missale ad usum Ecclesiae Eboracensis**, edited by W. G. Henderson (Surtees Society, 1874) (`york-printed-ordo-missae`, 135 units; pp. 165-172 and 182-211 of the edition of 1874). Page images: University of Michigan, digitized by Google; Internet Archive item `missaleadusumin00churgoog`, marked NOT_IN_COPYRIGHT.
+- **Missale ad usum Ecclesiae Herfordensis**, edited by W. G. Henderson (Leeds, 1874) (`hereford-1502-ordo-missae`, 116 units; pp. 114-140 of the edition of 1874). Page images: Harvard University, digitized by Google; Internet Archive item `missaleadusumpe00churgoog`, marked NOT_IN_COPYRIGHT.
+- **John Burchard, Ordo Missae** (Rome, 1502), read in J. Wickham Legg, *Tracts on the Mass* (London: Henry Bradshaw Society, 1904) (`burchard-1502-ordo-missae`, 132 units; pp. 126-174 of the edition of 1904). Page images: University of California Libraries; Internet Archive item `tractsonmass00leggrich`, marked NOT_IN_COPYRIGHT.
+
+All these printed texts are public domain in the United States by publication date. The page images, page PDFs and normalized readings kept here are not offered under Triptych's CC BY 4.0 license. The readings are for comparison: they do not transcribe a whole Missal and do not record chant.
+
 ### Self-hosted web editorial fonts (3 December 2026)
 
 The public site ships self-hosted, `unicode-range`-subsetted WOFF2 webfonts under `release/public-alpha/assets/fonts/` alongside their verbatim SIL Open Font License 1.1 files, explicitly allowlisted by `tools/public-alpha` (no external CDN font requests, no Reserved Font Names):

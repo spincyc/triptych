@@ -1,0 +1,2852 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "hereford-1502-ordo-missae",
+  "title": "Hereford Missal of 1502, read in the edition of W. G. Henderson (1874): the Order of Mass with the prefaces and the Canon",
+  "scope": "The Order of Mass with the prefaces and the Canon in the Missal of Hereford printed at Rouen in 1502, as W. G. Henderson printed it in 1874: pp. 114-140 of the edition of 1874, from the heading of the Order of Mass, p. 114 to the \"Speculum Sacerdotum\", p. 140. It has 116 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The book of 1502 and the manuscript were not seen. Where the edition sets a direction of the manuscript of Whitchurch beside that of the printed book, the manuscript’s words are units of their own with the ending -ms, and the extent record says for each unit which layer it is from. The manuscript has lost leaves in the Canon. Where a page prints only first words, or cuts an ending short, only those words are given (5 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "latin-uses:hereford-1502"
+  ],
+  "catalogue_witness_ids": [
+    "western:hereford-1502"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The end of the Easter Vigil, p. 114",
+    "The editor’s notes, headings and signs",
+    "All other parts of the Missal",
+    "Page numbers, running heads and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Rouen, 1 September 1502; read here in the edition of 1874",
+    "start_year": 1502,
+    "end_year": 1502,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-old-title",
+        "locus": "P. iii: the edition is made from the printed book of 1502 \"collated with a Manuscript of the fourteenth Century, preserved in the Library of University College, Oxford\"; the old book was printed at Rouen by Petrus Olivier and Johannes Mauditier at the cost of Johannes Richard, 1 September 1502."
+      },
+      {
+        "source_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-title-page",
+        "locus": "Title page: Missale ad usum percelebris Ecclesiae Herfordensis. 1874."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/hereford-1502-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/hereford-1502-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "hereford-henderson-1874-pages",
+      "edition_id": "edition.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson",
+      "artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "scope_pages": [
+        [
+          4,
+          30
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile",
+          "locus": "Page file pp. 4-30: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.rubrica-conclusiones-orationum",
+      "slot": "rubrica-conclusiones-orationum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-conclusiones-orationum"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-rubrica-conclusiones-orationum",
+      "text_sha256": "95e6ae03eff309c9b5314f50149dcaf4eeedbd3e591970dba92edde215a7d850",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "3ac4f2c2d5acc7f3e9a41df31175a4cce790da1756d49b807648ba594e1b9b5d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "8820f4c3c245363e468cb77d10f4b8ec4238a3590d9ac9febb88b473c5dd9dd8",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "ef06cca09abe3fa96f30a20f20f3327c07ba401bbbf6fb1d6cb8d66b08ed2cce",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie-et-preces",
+      "slot": "kyrie-et-preces",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie-et-preces"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-kyrie-et-preces",
+      "text_sha256": "b657461f34a9db4b9fd544c5abaea5696dea6a604ec0f684380e68f45b623421",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.actiones-nostras",
+      "slot": "actiones-nostras",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "actiones-nostras"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-actiones-nostras",
+      "text_sha256": "c35ea74a5fd6a19b6e5d2f7bd5630712cca784968208f7dc62602ff3a16bb545",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "de32de69a73264c7b03ffb28a6c19385caca55017620be443681b16ca4e3fe00",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-confiteor",
+      "text_sha256": "2b9f084c554354190edeac397d19b566d7a1ad32d85b3578ff4e643c6c83a274",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "a19e602a0d5041bb27fc7b21a33466ccba09041759a95452d81a8d39623729ae",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "e56b4d3d16f63da8d500051e83bdacafdddb02acf26b353b4d5659e729d2e17d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "d37b84199b7f3b0ca3f0d6c00be2268f08824b6c492b04646443b32907a22a70",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "slot": "kyrie",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-kyrie",
+      "text_sha256": "0cf268e00fbe4d9db4cf3e58939687457fd6d2e26e5e29eb67a3500b136b0b13",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "4696fc85d0df23a12353d73909ddbd53338ed3fe3d723f238c4ec5d818a93e73",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-de-beata-virgine",
+      "slot": "gloria-de-beata-virgine",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-de-beata-virgine"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-gloria-de-beata-virgine",
+      "text_sha256": "00de2a4481001f62f6fac4f047166fc2d9b5fab96069ade1a2c8d0856ed62490",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "d4d2a4b3e5c8e0626cabaa2c547630e88e3c5a75c1a46056993a499c698a0aa8",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "62bddb9ca98e6342a19dde0ca34149f10f8ae5e6c6ce18e7c4c26647f337cfe8",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sollemne",
+      "slot": "rubrica-evangelium-sollemne",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sollemne"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-evangelium-rubrica-evangelium-sollemne",
+      "text_sha256": "bf09f2638af0d7e7f6ffb28433139a917e0cefb1e0ebb8e1069a948e4cb63dfd",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-evangelium-credo",
+      "text_sha256": "d9cc94bb622af0cb6b052f69529afb72ddf382e604ca50521b55170b145166f5",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "slot": "rubrica-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-offertorium"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-rubrica-offertorium",
+      "text_sha256": "32dd3d4ac59ae45370c5c9fbc71eaf4fbc2e6b21fc74fda86681eee7f472a4fa",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "23c84a8b998abd4d07c7e280320a923405ed02d3aecb5cacf0b9f9631dba4f3e",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-veni-creator",
+      "slot": "rubrica-veni-creator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-veni-creator"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-rubrica-veni-creator",
+      "text_sha256": "b9833f5d6be1d27d2ec320a59928101e63651fbda329ff52bc5bb212a6f08ff3",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.ure-igni",
+      "slot": "ure-igni",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "ure-igni"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-ure-igni",
+      "text_sha256": "65a5b8cb5ca9b3d72ae5caf15314bb7fe4a56fa5d6902a45de099fc23d05e854",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "e6483b906b58ac37b2c4846efd1af0940f9b7eb5115b809df9b80510eb814315",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "40332097b78ce8a3b205cd4ca4e379f1f5c3d4b8a4dfa40ec70bf3823c7f8a3f",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-orate-fratres",
+      "text_sha256": "f77d083c45dbee5bd88113cec2b8543592a0ca456639b2df85b2c0700e7a68f6",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres-pro-defunctis",
+      "slot": "orate-fratres-pro-defunctis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres-pro-defunctis"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-orate-fratres-pro-defunctis",
+      "text_sha256": "a39ea4b517fd91cd5762536ec81300776df9ad451b08038ec5f1d63c6ef952c1",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "b6146bb524738325379a1387da07649dba978e58590b466a05c3468229e280db",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "ccfae42e6edd346afa28f11245f368258fa2c76e23e18bf35c0df1e5c38b0b66",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "afdd72f7d78fff6457bb315cc209550927c5b04860b903e958a868b9e66511d5",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "slot": "praefatio-communis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-praefatio-communis",
+      "text_sha256": "eceda6bc70cd19b4e6e3a41d22126e58fe0bb968e7c602c49e6d1f34ca2749a6",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.et-ideo-cum-angelis",
+      "slot": "et-ideo-cum-angelis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "et-ideo-cum-angelis"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-et-ideo-cum-angelis",
+      "text_sha256": "b1aee4925729fa1ba1bb508a1c7c59867a2b8f63e0089ea49b4cb2bedad764d2",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.nativitatis-die",
+      "slot": "nativitatis-die",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "nativitatis-die"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-nativitatis-die",
+      "text_sha256": "59159ed64803a78b4bc982efbe252584e81d7cd19db4f58b7d18dde00435ffc4",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis-nocte",
+      "slot": "communicantes-nativitatis-nocte",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis-nocte"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-nativitatis-nocte",
+      "text_sha256": "75504fef45f30b8a37a75fc565d55529df7781e5dfd5152e52d54ce9a11a4555",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis-die",
+      "slot": "communicantes-nativitatis-die",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis-die"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-nativitatis-die",
+      "text_sha256": "76fc73c8d27e0c15808af3d80de1151685fd08162a8c210cf20bdad5ca1418c2",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.epiphaniae",
+      "slot": "epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "epiphaniae"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-epiphaniae",
+      "text_sha256": "d52fcb2ce3e5435703a88eaf13fc1ff41372a2fa4de57554500319a07bb2d626",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-epiphaniae",
+      "slot": "communicantes-epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-epiphaniae"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-epiphaniae",
+      "text_sha256": "1dc4ce476dac85264598777871225b365574e20c7869500040c52bbece2a7bfb",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.quadragesimae",
+      "slot": "quadragesimae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "quadragesimae"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-quadragesimae",
+      "text_sha256": "eb684d57f50fa301c7ed80e4b2934cb4b9a8ed45697b23e4c52ff4fae86df1b4",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.crucis",
+      "slot": "crucis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "crucis"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-crucis",
+      "text_sha256": "d209964274c29e6f2b928d74442ab69afbd4193605e8a92da7e4ebd84b340a4f",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-cenae-domini",
+      "slot": "communicantes-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-cenae-domini"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-cenae-domini",
+      "text_sha256": "f3d415f1894a9a410c6b92e476987f87944442dbf02827bb2066299350aeac0e",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-cenae-domini",
+      "slot": "hanc-igitur-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-cenae-domini"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-hanc-igitur-cenae-domini",
+      "text_sha256": "1e28069800a50442dde7cd4d4319b8d1a369369f1b523873c145de8d0f808e0c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.qui-pridie-cenae-domini",
+      "slot": "qui-pridie-cenae-domini",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "qui-pridie-cenae-domini"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-qui-pridie-cenae-domini",
+      "text_sha256": "30883c9bee9601291424dc7864a7c5cacd0ea303b458fb8d52f9a3667ff8a6a9",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.paschae",
+      "slot": "paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "paschae"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-paschae",
+      "text_sha256": "36268e1c2dc0f65762dc0faf82a76287fff39cef1361da4695f51953784ca044",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-paschae",
+      "slot": "communicantes-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-paschae"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-paschae",
+      "text_sha256": "419a9318a53c563d5c22201fc89f017d909bbf18031db7e14bec147ea8e3e912",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-paschae",
+      "slot": "hanc-igitur-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-paschae"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-hanc-igitur-paschae",
+      "text_sha256": "a6a1d57a675afc4f7fd2d1057ade1c7df5cf4c18fd9ec62e61aec22e5c3d0402",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.ascensionis",
+      "slot": "ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "ascensionis"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-ascensionis",
+      "text_sha256": "d142b26c4e1f75a47263a744b57a97a8050392727c6d925b7f00a7d731fa9541",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-ascensionis",
+      "slot": "communicantes-ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-ascensionis"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-ascensionis",
+      "text_sha256": "5843527afa530979126fe80fe31e2e08072a7ef761d9d0513a118859baf94a9b",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.pentecostes",
+      "slot": "pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "pentecostes"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          13,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-pentecostes",
+      "text_sha256": "5fe6fba26d9002ad334dc742af9fbfce0f51888214243068e6f8f3d390d018db",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-pentecostes",
+      "slot": "communicantes-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-pentecostes"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-communicantes-pentecostes",
+      "text_sha256": "8e0e70cb2f00ce9473562a00005a532a7cfbde62a50c4513e3579bee2d4ba588",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-pentecostes",
+      "slot": "hanc-igitur-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-pentecostes"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-hanc-igitur-pentecostes",
+      "text_sha256": "2597186ff0c0319de1d7f46bf69fb451ac48e08a8683527ef6623063c73c1b9c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.trinitatis",
+      "slot": "trinitatis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "trinitatis"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          14,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-trinitatis",
+      "text_sha256": "7ffa723d699536d694cad94d1841a447fca580a29808f36912449a081c7aeed1",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.beatae-virginis",
+      "slot": "beatae-virginis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "beatae-virginis"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          15,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-beatae-virginis",
+      "text_sha256": "e2a494d81fb02d4a8c5b72951be7a6080171782ed699734a173ba30949686672",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefationes.apostolorum",
+      "slot": "apostolorum",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "apostolorum"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefationes-apostolorum",
+      "text_sha256": "4d54ad01522c988bd40119f6e191af7e21d1c714de24ce77cb0d855c5016c57b",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-te-igitur",
+      "text_sha256": "de3de7e4319b7d0f02cf37202f04c25ce05f8459b9eec71fd51e9175d659e568",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-memento-vivorum",
+      "text_sha256": "5e1b93264980e4d853a8de1d75c2678dd29ab217e123c170ada388793de7cbe2",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-communicantes",
+      "text_sha256": "be22828ee528e48109ad2fa741d25e53edc93e76bab0c25b6fa80a755b039a41",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-hanc-igitur",
+      "text_sha256": "2dd13dd24f732c3a61efcec8184ca36143ee535c6ce3a9cc2340ba0e1900b606",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          17,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-quam-oblationem",
+      "text_sha256": "d3c2d0bc790b774735a709892409f44990f866f47b1629678260b875e0fd90ae",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-qui-pridie",
+      "text_sha256": "4374d4268f0e1c986a1608280b4c29436c7e1b53c046a4a85a6b6a64069f5a5c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-qui-pridie-ms",
+      "slot": "rubrica-qui-pridie-ms",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-qui-pridie-ms"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-rubrica-qui-pridie-ms",
+      "text_sha256": "c4135c13dc50b7744dbb35887c237e93a9166f12de6a49ae56f2f2907b119138",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-simili-modo",
+      "text_sha256": "9ba7d9a10674aedaddc9aedbd0f453bca8310fed0d86950b0c15e6f2948a1cfc",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-simili-modo-ms",
+      "slot": "rubrica-simili-modo-ms",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-simili-modo-ms"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          18,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-rubrica-simili-modo-ms",
+      "text_sha256": "8c83490f1eb31c2e39c01ec6b6cb4a5177659ae0f68ccf107d26cc4c7965f74d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-unde-et-memores",
+      "text_sha256": "36139f0425f51fda5768e18a723a951eba500ea55e32477672d38a9495b70f05",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-unde-et-memores-ms",
+      "slot": "rubrica-unde-et-memores-ms",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-unde-et-memores-ms"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-rubrica-unde-et-memores-ms",
+      "text_sha256": "4be3359d3f03af0b896827caf54fc50478a5dbaecf5de11a380a05a2206bfd99",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-supra-quae",
+      "text_sha256": "5bd408fd721a667f5c0d45fd2fdfa0f50c0538159538cc138f53508db95a4691",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-supplices",
+      "text_sha256": "ef54732483eb0a47859075a625082560afb551f8bc8caa0f583813bdd35e6f30",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-supplices-ms",
+      "slot": "rubrica-supplices-ms",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-supplices-ms"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          19,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-rubrica-supplices-ms",
+      "text_sha256": "2537b9bb71fab5deaf6124ede5079760dc03597ebda18a3ced7f45c7f9243e8b",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-memento-defunctorum",
+      "text_sha256": "a7e9d5e1ce596bb815a80646722a421d175d2f7f48d744a060a9db0128a479e8",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.rubrica-memento-defunctorum-ms",
+      "slot": "rubrica-memento-defunctorum-ms",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "rubrica-memento-defunctorum-ms"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-rubrica-memento-defunctorum-ms",
+      "text_sha256": "5cb2a0da5727b75f5ee51a6b0249df4c5dbd4950357ee8facf74c96c29466252",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-nobis-quoque",
+      "text_sha256": "7890230d2c8ae7ec958f930f9132a60b1f802de26dcc3d3ecea73c2ce9b2f4e0",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-per-quem",
+      "text_sha256": "6ad247ebb59477828d9a42868a7e0fee364617a32d26febd959fd45dec2c2d01",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          20,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-per-ipsum",
+      "text_sha256": "c1cc23b13d1c4561fe2c666ab673071578aa61419d1c63d51735a49756dfa448",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-canon-concluding-response",
+      "text_sha256": "b2016ebc252d9864e02a35eefbddaf8fb2312ed51b2eefa9a2b23c62a71f7af4",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f638a84d18dde0de0c851018c4375ff5203bbdb25edcf3b2adc02ace164d60aa",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-pater-noster",
+      "text_sha256": "5acb2f2fc8ab6800b8f51d4a40cf1af2a1f3c639385f2064e74e43e1a2e43350",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-libera-nos",
+      "text_sha256": "02490d9734319481b066fcb832cb6410f4160d216584984f8a0316c23f05db2c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-libera-nos-ms",
+      "slot": "rubrica-libera-nos-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-libera-nos-ms"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-libera-nos-ms",
+      "text_sha256": "6e1aef7be796b398e952355c76c77591b03cdbb2ea2353c47df1ea25bc04f6ce",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-pax-domini",
+      "text_sha256": "ca6558165733b2a58d68b41af89fd0e75292a7ba26192eb22d678ba5c4760dba",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-domini-ms",
+      "slot": "rubrica-pax-domini-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-domini-ms"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-pax-domini-ms",
+      "text_sha256": "f719016885c80cfbd1dab59909ea3a744406520e66927369894fcf36f24f431c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-agnus-dei",
+      "slot": "rubrica-agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-agnus-dei"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-agnus-dei",
+      "text_sha256": "f820fb7bf7e7f746a7fe7e4a6f7a6dc034429067ebcd15dec0e89f0ad55e260f",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-agnus-dei",
+      "text_sha256": "74ff79d24a96e0a43f5d9385d3f8f7fa87cfb64a61da05acd827da18da0996b9",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-agnus-dei-defunctorum",
+      "text_sha256": "0650a05fb0232ea1a08d0c714852dfffdc4561c1bf9b9c40e671622c8d0c0007",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum-ms",
+      "slot": "agnus-dei-defunctorum-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum-ms"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-agnus-dei-defunctorum-ms",
+      "text_sha256": "9cb43ab9d46e869c4b4da6d21cd99a0a96bf1137f2d51dc1049605a8e3c8878d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-haec-commixtio",
+      "text_sha256": "3fae706f32da128dfc3c203493e0ba0959c10a2aa16b805aa184cfa75941e2e2",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-haec-commixtio-ms",
+      "slot": "rubrica-haec-commixtio-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-haec-commixtio-ms"
+      ],
+      "source_order": 84,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-haec-commixtio-ms",
+      "text_sha256": "8eac559425e97cbcb6ae2c67ea769dd2ba2989677a59835683444227004666ae",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 85,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "372d3d655bb4338db32719f35b1b7acc2e652591b71bf73deaeb1dc9b96f632e",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.habete-vinculum-pacis",
+      "slot": "habete-vinculum-pacis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "habete-vinculum-pacis"
+      ],
+      "source_order": 86,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-habete-vinculum-pacis",
+      "text_sha256": "b74bdae2d09f442b7f7bda398d2fa9ea45a92ee9a6b5292fcc69abbb620b7f31",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "slot": "rubrica-pax-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-defunctorum"
+      ],
+      "source_order": 87,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-pax-defunctorum",
+      "text_sha256": "9ba28d0cb25f728b2405961fe326b844eb9db9d01069ef5b4a423882bed9add3",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.domine-sancte-pater",
+      "slot": "domine-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-sancte-pater"
+      ],
+      "source_order": 88,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          23
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-domine-sancte-pater",
+      "text_sha256": "f76e338ae8506b13226669cef4d60c75ab04a1c1259c9fed73d8eb573c5e1e3e",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 89,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          23,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "33ade95450c566af8c567e7a1ef94d6a9f62e788b2bb4995f3a7a58b2dbbe251",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.deus-pater-fons-et-origo",
+      "slot": "deus-pater-fons-et-origo",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "deus-pater-fons-et-origo"
+      ],
+      "source_order": 90,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-deus-pater-fons-et-origo",
+      "text_sha256": "72b348618b1cfeba3f00cac4502f9621600503c50d8f14a87e861b02ccab93c9",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.agimus-tibi-deo-patri",
+      "slot": "agimus-tibi-deo-patri",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agimus-tibi-deo-patri"
+      ],
+      "source_order": 91,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-agimus-tibi-deo-patri",
+      "text_sha256": "b0a3e788ec257a7bdbb8360cc380760d716cbeedf375a97d58269f37d7ce4987",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 92,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-corpus-domini",
+      "text_sha256": "ba9c0c52e966327bbda5c57d84a314dd46e426c920767cea96c5833310eced4d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 93,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-sanguis-domini",
+      "text_sha256": "bf92abb6775194ea4609dff037744da59474bf517234834bee4463620bf8e0ca",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-corpus-domini-ms",
+      "slot": "rubrica-corpus-domini-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-corpus-domini-ms"
+      ],
+      "source_order": 94,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-corpus-domini-ms",
+      "text_sha256": "9d8502f03ae98326edfa9d2666a47fbfcca82171b70c2bca7543920a2753699f",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 95,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "7f318ff3ff866db3428028f6efeb032267180ffe8e94dbc09514feca0bbc460f",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.haec-nos-communio",
+      "slot": "haec-nos-communio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-nos-communio"
+      ],
+      "source_order": 96,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          24,
+          24
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-haec-nos-communio",
+      "text_sha256": "130d0256cdc8fadba5a7d894fef619ef5f33e12703626cce0b72c35f835d2a66",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.tres-sunt-ms",
+      "slot": "tres-sunt-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "tres-sunt-ms"
+      ],
+      "source_order": 97,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-tres-sunt-ms",
+      "text_sha256": "20be92e10f97f67b14dfc2ab0b3fd513739ec2539f730de7434635876c3b2f60",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 98,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "b441f5e129c52e9db1ce1a9f96a7219b950ae9bfd24c32cd59ce38774a06dd17",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.lavabo-post-communionem",
+      "slot": "lavabo-post-communionem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "lavabo-post-communionem"
+      ],
+      "source_order": 99,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-lavabo-post-communionem",
+      "text_sha256": "e2cd227b1bd3becc06751d62de85a143e8372f72f836a31573ecc9e72607c9d8",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ablutio-ms",
+      "slot": "rubrica-ablutio-ms",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ablutio-ms"
+      ],
+      "source_order": 100,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-ablutio-ms",
+      "text_sha256": "8e35f96376ea2c01afee1210c8b88c2e7fb8ade6fc433bbe7384000d69e33672",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 101,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-conclusio-dimissio",
+      "text_sha256": "67e60f30358723553319fdac90bb415b9ef50c185ff878c8f660ffb66d6eb298",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 102,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          25,
+          25
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "3c468824cba15808279c50899d03923e8ee97795a197d3ae27e638f87774b7ad",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-placeat-ms",
+      "slot": "rubrica-placeat-ms",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-placeat-ms"
+      ],
+      "source_order": 103,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-conclusio-rubrica-placeat-ms",
+      "text_sha256": "c1eb8c84b2dc68757cf815cab49cf3fa660429c598d07c46e7f59cce21e76a16",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "slot": "psalmi-et-antiphona",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "psalmi-et-antiphona"
+      ],
+      "source_order": 104,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-gratiarum-actio-psalmi-et-antiphona",
+      "text_sha256": "64aae5ce881108a3508188828c6ad0cf604607d98ee7cbf7114bb6756fe84fc7",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "slot": "preces",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "preces"
+      ],
+      "source_order": 105,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-gratiarum-actio-preces",
+      "text_sha256": "ac2e52ac76fc7f73d47ba99d4c53fade17e90b66284455b545adcd40547e1685",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "slot": "deus-qui-tribus-pueris",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-qui-tribus-pueris"
+      ],
+      "source_order": 106,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-gratiarum-actio-deus-qui-tribus-pueris",
+      "text_sha256": "6f119497486417ce5048cb7cf832655da9aa4b29fec79db3de6b9887f59abd23",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.protector-in-te-sperantium",
+      "slot": "protector-in-te-sperantium",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "protector-in-te-sperantium"
+      ],
+      "source_order": 107,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          26
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-gratiarum-actio-protector-in-te-sperantium",
+      "text_sha256": "eb2366f20808fca2468c1cb28c68680f92dd7ff324c28a18a3146fda1068dbd7",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis-sine-notis",
+      "slot": "praefatio-communis-sine-notis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis-sine-notis"
+      ],
+      "source_order": 108,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          26,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-praefatio-communis-sine-notis",
+      "text_sha256": "eb19b94a56b17900a0d95785b39f2d13bcd5910d902a4d27841973566ad5da1d",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 109,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-sanctus",
+      "text_sha256": "fe281d2b7a81b458ae4407d1f24dad9ee0bd34fc33e9dc2b9ef267d34f56a5d1",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.adoramus-te-christe",
+      "slot": "adoramus-te-christe",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "adoramus-te-christe"
+      ],
+      "source_order": 110,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-adoramus-te-christe",
+      "text_sha256": "4fcc9d9b8fa318101d6c6f1902ec2933d1b1d3777f6e9fcef81dd6ca0978333e",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-osculum-libri",
+      "slot": "rubrica-osculum-libri",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-osculum-libri"
+      ],
+      "source_order": 111,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          27
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-praefatio-rubrica-osculum-libri",
+      "text_sha256": "35791714dc7b3bf667daaee1f76696a4363fc45d7103850fc7dec3e6ac473939",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 112,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          27,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "2c340e429196d1f0c7d02ee93b7d6e4bbe2a8dbce5caa61edc989f639cf4a513",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-preces-pro-pace",
+      "slot": "rubrica-preces-pro-pace",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-preces-pro-pace"
+      ],
+      "source_order": 113,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-rubrica-preces-pro-pace",
+      "text_sha256": "77ea23f9490ce9366b39e91bf581287ace2d29499b222330a1c080aef22f3af4",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.preces-pro-rege-et-pace",
+      "slot": "preces-pro-rege-et-pace",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "preces-pro-rege-et-pace"
+      ],
+      "source_order": 114,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-preces-pro-rege-et-pace",
+      "text_sha256": "bd78bd1398b50443ad2975a702891a06bba09a32ebb2d435cf9440d40793a82c",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.communio.orationes-pro-rege-et-pace",
+      "slot": "orationes-pro-rege-et-pace",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "orationes-pro-rege-et-pace"
+      ],
+      "source_order": 115,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          29,
+          29
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-communio-orationes-pro-rege-et-pace",
+      "text_sha256": "6683af25e12e6a46c98a9d2c4dea0c4a87242e0f6b1d79a491fa0a6d7be6f9a5",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    },
+    {
+      "unit_id": "ordo.ante-missam.speculum-sacerdotum",
+      "slot": "speculum-sacerdotum",
+      "native_path": [
+        "ordo-missae",
+        "ante-missam",
+        "speculum-sacerdotum"
+      ],
+      "source_order": 116,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "hereford-henderson-1874-pages",
+      "witness_pages": [
+        [
+          30,
+          30
+        ]
+      ],
+      "passage_id": "passage.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-ante-missam-speculum-sacerdotum",
+      "text_sha256": "b8a9cfbcc1e05506fec49b2b5557a5c92d01f612418b63aee4c0ef1489d30524",
+      "verified_against_artifact_id": "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6",
+      "verified_against_artifact_sha256": "bc65fbe6182d5c2a4f357155b4ab3f5c86fb7ff4b9ef5ae365b5c48684bb6c93"
+    }
+  ]
+}

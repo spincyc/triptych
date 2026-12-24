@@ -1,0 +1,2708 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "ambrosian-1640-ordo-missae",
+  "title": "Ambrosian Missal, Milan 1640: the Order of Mass with the prefaces and the Canon, without the lost page 204",
+  "scope": "The parts of the Order of Mass, the prefaces and the Canon that the scan holds in the Ambrosian Missal of Cardinal Cesare Monti (Milan 1640): pp. 191-199, 201-203 and 205-211, from the title \"Ordinarium Missae\", p. 191 to the last Gospel, p. 211. It has 110 units, with prayers and directions on separate lines. The Canon stands between the Sanctus and the breaking of the bread. It breaks off after the words over the cup and begins again in the Memento of the dead’s place with \"Nobis quoque\", because p. 204 is not in the scan. One copy. Page 204 is missing in the scan: p. 203 is followed by p. 205. It held the end of the words over the cup, the direction for showing the cup, the remembrance and the two prayers after it, and the Memento of the dead. Those words are not registered here, and it is not said that the book lacked them. Much of the red ink is weak; the notes name the doubtful words. Where a page prints only first words, or cuts an ending short, only those words are given (1 unit). Neither a whole Canon, nor the whole Missal, nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "ambrosian-1640"
+  ],
+  "catalogue_witness_ids": [
+    "western:ambrosian-1640-print"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The lost page 204, with the end of the words over the cup, the direction for showing the cup, Unde et memores, Supra quae, Supplices and the Memento of the dead; the gap is recorded in the native extent record",
+    "The engraving of the Crucifixion, p. 200",
+    "All other parts of the book",
+    "Page numbers, running heads, signatures, catchwords, signs that point to another place, and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Printed at Milan, 1640",
+    "start_year": 1640,
+    "end_year": 1640,
+    "evidence": [
+      {
+        "source_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-title-page",
+        "locus": "Engraved title: Missale Ambrosianum. Mediolani, apud Io. Ambrosium Sirturum, haer. Pontii et Picaleae, impress. archiep. MDCXL."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/ambrosian-1640-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/ambrosian-1640-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "milan-1640-rome-pages",
+      "edition_id": "edition.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640",
+      "artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "scope_pages": [
+        [
+          3,
+          11
+        ],
+        [
+          13,
+          22
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile",
+          "locus": "Page file pp. 3-11, 13-22: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.titulus",
+      "slot": "titulus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "titulus"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-titulus",
+      "text_sha256": "e7fe5211439dce5e9b581dee5aa4adbfd7dada5888fabd436e30f324f388113b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-in-nomine-patris",
+      "text_sha256": "88352b9b35466bca0f1cb2b6e13574b6a5febbcee74083a5836e6aba5c1978fb",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "8e9cd13b7cb08fc0e5e44d5ff4f3c2435573a6e6416d0056df97ad68192c343b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "bf7e734ef1a6ce4fa0fe8f4705065f519cbc68af020a7010c03a6cb8cfc5c97a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confessio",
+      "slot": "rubrica-confessio",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confessio"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rubrica-confessio",
+      "text_sha256": "4cab5f20b3059b643f36c8d0826850461a9196188004cd8c5f45cb29415e9278",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-confiteor",
+      "text_sha256": "bf317c67f3d37af7952d69188390481b8bfd813788cfec75063d2bcaccec7d49",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-misereatur-tui",
+      "text_sha256": "367de0abf92181edd61f149e5c4aa002fc639393a5186f48d60ecc3c9b1a5826",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confiteor-ministrorum",
+      "slot": "rubrica-confiteor-ministrorum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confiteor-ministrorum"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rubrica-confiteor-ministrorum",
+      "text_sha256": "9348445fee9bf915799b25f5011824362a1194541a47f76b7f350ff51265f6c6",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "44366e0dfe3a6cfbe43205135136a231490828df60c729eb99fe264a3eb09d49",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-indulgentiam",
+      "text_sha256": "b307d31af36b0cee869d8ae969fde09e0d13d903ba74ca5fd51b5263db989d83",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "3fb31173f27636e02ac23b24ac0ba2339c9b759d14c5bc81fef142b3fdb8b143",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.sit-nomen-domini",
+      "slot": "sit-nomen-domini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "sit-nomen-domini"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-sit-nomen-domini",
+      "text_sha256": "d804e4c9653e92a963724c1df034e185f3c32715a6b9a7bacb615bbcc62f2f53",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rogo-te-altissime",
+      "slot": "rogo-te-altissime",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rogo-te-altissime"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rogo-te-altissime",
+      "text_sha256": "0e2cfe84dc0d111557f76b37efc5ffa822fe6b54c6190f9a122fd6695c23ac39",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "4d5a88a37a4c6989437d43a6d1f163a4d618ca47794a8bb228299a36e6cafe8b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-illo-benedicaris",
+      "slot": "oratio-ab-illo-benedicaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-ab-illo-benedicaris"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-oratio-ab-illo-benedicaris",
+      "text_sha256": "9d1f622f4e39ffb51a782b81c89c64d081dc827f48089bdbdef9f40642aac5ff",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "f81314871f8761cb43b5695927ca91673d50a44d82fbd606434f7a6e739d026b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ante-gloriam",
+      "slot": "dominus-vobiscum-ante-gloriam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ante-gloriam"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-dominus-vobiscum-ante-gloriam",
+      "text_sha256": "751e39300adaaa4744ce586c2f2499440ce457b6b8b5b5db0a711bad00c14a00",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rubrica-gloria",
+      "text_sha256": "db4a7d6df25da1d2f68ca281e616be7f2be40f1ba99fcc4ddee1c2ef666d7b7f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ante-gloriam-cum-cantu",
+      "slot": "dominus-vobiscum-ante-gloriam-cum-cantu",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ante-gloriam-cum-cantu"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-dominus-vobiscum-ante-gloriam-cum-cantu",
+      "text_sha256": "751e39300adaaa4744ce586c2f2499440ce457b6b8b5b5db0a711bad00c14a00",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          4,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-gloria",
+      "text_sha256": "1adbd824a7ee93127e7dcba0e2a32664f7a4804594651ad822fe0fcf22519390",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie-post-gloriam",
+      "slot": "kyrie-post-gloriam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie-post-gloriam"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-kyrie-post-gloriam",
+      "text_sha256": "a378f001ad8871102a9d69740a10d4e8c0e27bc0a32772cee074254ede5771b7",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "e70eaa29fb0bd841a1dd4e411e5363ea7e3b6fb0a9366076a10f7bb1226b9b09",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.benedictio-ad-lectionem",
+      "slot": "benedictio-ad-lectionem",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "benedictio-ad-lectionem"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-benedictio-ad-lectionem",
+      "text_sha256": "74ba8718c569ed25310d515172f096f1905e98640f1e461f16e5e5eccf2353a5",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.benedictio-ad-epistolam",
+      "slot": "benedictio-ad-epistolam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "benedictio-ad-epistolam"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-benedictio-ad-epistolam",
+      "text_sha256": "69ed4d709fc872e1fe11b428f33d0710e3b0853f6db1eca1d886213a4dd82a1a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "69e9706e920e8e895aa5eaa8b457729bb13ff72ecc07c95b308dc00c9452223c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "0ec651f4c01a237bbe97d953510b82c761b2717b1c204e383643c06c06163852",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-pronuntiandum",
+      "slot": "rubrica-evangelium-pronuntiandum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-pronuntiandum"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-rubrica-evangelium-pronuntiandum",
+      "text_sha256": "8fb3d482e4671b0bcd23009c3bda90587db7695228f12782e42e8ea5dc089a2b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "4be331ced1b5b8db89c144bd29233b2577eff4bea65450f22d41b7b481768dc2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-lectum",
+      "slot": "rubrica-evangelium-lectum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-lectum"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-rubrica-evangelium-lectum",
+      "text_sha256": "f960e8f3e1913a57c88b819c920de4ae147674a2efc2ed509edeaf49f0f9ea36",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.per-evangelica-dicta",
+      "slot": "per-evangelica-dicta",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "per-evangelica-dicta"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-per-evangelica-dicta",
+      "text_sha256": "8b830febb7098fb201ee2dfd8b4a257b71c31b2fe5da2695016f0271e9c2c9eb",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-de-rubricis-generalibus",
+      "slot": "rubrica-de-rubricis-generalibus",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-de-rubricis-generalibus"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-rubrica-de-rubricis-generalibus",
+      "text_sha256": "4549ee0a3213f9ed5a9c264b77d205a32a65bca175ec23fc83b36c9e805a0012",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.kyrie-post-evangelium",
+      "slot": "kyrie-post-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "kyrie-post-evangelium"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-kyrie-post-evangelium",
+      "text_sha256": "f95185691061883b7ad12fe16840d4b806034707c7aeb21529bf05e2605d4808",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.antiphona-post-evangelium",
+      "slot": "antiphona-post-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "antiphona-post-evangelium"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-antiphona-post-evangelium",
+      "text_sha256": "d3143b03148776464457183ce7e66a702b2c38047c2db9020f62c0dfd873516e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.pacem-habete",
+      "slot": "pacem-habete",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "pacem-habete"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-pacem-habete",
+      "text_sha256": "9dd82b247b0fdd7d4ff4ec881bfea15e9243e9869b15305a6e0d7d2f5831f445",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.super-sindonem",
+      "slot": "super-sindonem",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "super-sindonem"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-super-sindonem",
+      "text_sha256": "c2d877808c93dcf955d3302054c25c776620c38690978fb7c0b0bd62e8d9e080",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.titulus-offertorii",
+      "slot": "titulus-offertorii",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "titulus-offertorii"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-titulus-offertorii",
+      "text_sha256": "9c2569a7bbb66df97bbc4aacdca363cd0ecc7b2cb124cbd7dc1e725c2d0f4006",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-hunc-panem",
+      "slot": "suscipe-hunc-panem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipe-hunc-panem"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-suscipe-hunc-panem",
+      "text_sha256": "1c7903becc4f46103215dc0ed450a847a7b8d9b44b7eab6f4b673acf5857c2be",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.de-latere-christi",
+      "slot": "de-latere-christi",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "de-latere-christi"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-de-latere-christi",
+      "text_sha256": "b7ffcceb58d087bce1ffceef1586dc77576d7572acd530aeba5b0111d2ab5f7e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-hunc-calicem",
+      "slot": "suscipe-hunc-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipe-hunc-calicem"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-suscipe-hunc-calicem",
+      "text_sha256": "93b4f1d47f527a8d8d2ba49f75da1c809c0f368088a6a08a7a781377d7f72ce2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.omnipotens-sempiterne-deus-placabilis",
+      "slot": "omnipotens-sempiterne-deus-placabilis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "omnipotens-sempiterne-deus-placabilis"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-omnipotens-sempiterne-deus-placabilis",
+      "text_sha256": "08ae60ae65b4c9054190015cdd7a6aeb16f94696543ecf898a4b9986e91c4253",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.et-suscipe-pro-ecclesia",
+      "slot": "et-suscipe-pro-ecclesia",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "et-suscipe-pro-ecclesia"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-et-suscipe-pro-ecclesia",
+      "text_sha256": "e6028bf0f5cd6de1e69667ccb7649b46349ec98e1f0710ea377976771ed0fe63",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "6af259d64c5d6973ed29777dd92582a0e1e977d6493226028ccc0678705832c9",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.et-suscipe-pro-emundatione",
+      "slot": "et-suscipe-pro-emundatione",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "et-suscipe-pro-emundatione"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-et-suscipe-pro-emundatione",
+      "text_sha256": "e8225ab6f75db35d6a5d72ffe8adf95756ddec5a9b30714efa00b8fb359179b8",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.benedictio-dei-omnipotentis",
+      "slot": "benedictio-dei-omnipotentis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "benedictio-dei-omnipotentis"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-benedictio-dei-omnipotentis",
+      "text_sha256": "4bf8c03911c40136adb0dbf31d759da8a1f862f10c7726abbdc995c48a5104e7",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-oratio-per-intercessionem",
+      "text_sha256": "76ad3d296f3e8055da9b53e37b9a8770b09edfe4fdd2a4a83828084d9c501812",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-oratio-incensum-istud",
+      "text_sha256": "8dee000927a7dbb7761efca0ecc14ef40b512310eacc86334b112fa5998fecea",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-psalmus-dirigatur",
+      "text_sha256": "f5881bdcc42cd40a70f9035e4e1e699d3a5b0d6fb007cefcf9f0fb754ed7ad68",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.ecce-odor-sanctorum",
+      "slot": "ecce-odor-sanctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "ecce-odor-sanctorum"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-ecce-odor-sanctorum",
+      "text_sha256": "4d510c6a05f794b8761823345e53347645281d339f16027e9ebd6d6bb91d2aa8",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "slot": "rubrica-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-offertorium"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-rubrica-offertorium",
+      "text_sha256": "c4dc7d988c2974f0e17ce4081f2d7f2acc899838b38791f5ea26bde8b8a27dc4",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.titulus-symboli",
+      "slot": "titulus-symboli",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "titulus-symboli"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-titulus-symboli",
+      "text_sha256": "89b8e9b8009ba2e90ab43672e009245e50e2f927c8769dd1357e39efb1ae8110",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-rubrica-credo",
+      "text_sha256": "f8a89f799c1c7414918398f7f976e310bf5ef126d4be53c2ea21faa6599c49c0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-evangelium-credo",
+      "text_sha256": "d2c41d762fb2dc0010660c7dfa7ad1d2cd2ac4eca802deb35510ba8b0fadc9e4",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.offertorium.super-oblata",
+      "slot": "super-oblata",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "super-oblata"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-offertorium-super-oblata",
+      "text_sha256": "7db866d546cc7fd89eeeb11a82344342e21ff9989a25576e0dfcf00033b18543",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.titulus-praefationum",
+      "slot": "titulus-praefationum",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "titulus-praefationum"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-titulus-praefationum",
+      "text_sha256": "17b80fab72429993bbdfe26073f56cbf3bf93bf5a07fd7430f4d8bca81c26c2a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "280376380e04b98a70605b616a6fbc633047a0b10a52a751c079711d0b696757",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "fa613dfaf134aaf08b93b374e577c34555248f168b96a52a3cb88ce951fb9c4e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "slot": "praefatio-communis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          9,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-praefatio-communis",
+      "text_sha256": "cb716a65c45e6e94290b3733cadd4c93742fd4a1bc0d7c2b5b0766c013bbf4ee",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-sanctus",
+      "text_sha256": "eb45a34d8a6a6b1d410f62d5dcafb55542af20f5740ed93ae078b2dbd2a837fa",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefatio.clausulae-praefationum",
+      "slot": "clausulae-praefationum",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "clausulae-praefationum"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefatio-clausulae-praefationum",
+      "text_sha256": "cb7fc87cd7caea9b37d7ee4bffe5e40a7a9d07500b6f28bddae479472e525802",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.titulus-canonis",
+      "slot": "titulus-canonis",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "titulus-canonis"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-titulus-canonis",
+      "text_sha256": "5503a3d838cacc0eefae438996082733b84aae078cf33d8592d74d6119d459f0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.opening-rubric",
+      "slot": "opening-rubric",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "opening-rubric"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-opening-rubric",
+      "text_sha256": "28642a0f5e6a7c9fedd23323032c4aaa708e7bfbc4b5f709d9e17aeac514cced",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-te-igitur",
+      "text_sha256": "84ccba49afa107c84735f74eeeed093b75ac7c1eea6e280ea4a7b17ef1d129f4",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-memento-vivorum",
+      "text_sha256": "756ea20a48f8dee3b2414b5ba801927b3f67809bba5961bae4500cca2905bc77",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis",
+      "slot": "communicantes-nativitatis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-communicantes-nativitatis",
+      "text_sha256": "9a9298bc6827d0e15593ba9571a9a881d36e4de5a4a92eac82cc42ffc86c0da0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-epiphaniae",
+      "slot": "communicantes-epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-epiphaniae"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-communicantes-epiphaniae",
+      "text_sha256": "adac626cf02a44cc12f7bb79949e4ecd8e7f3fe52e191f918d7d992a182d1681",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-paschae",
+      "slot": "communicantes-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-paschae"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          13,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-communicantes-paschae",
+      "text_sha256": "449aac408b25a1e10c80fb800fc9790345c0d857c7a3ab84d2c25e60a8396039",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-paschae",
+      "slot": "hanc-igitur-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-paschae"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-hanc-igitur-paschae",
+      "text_sha256": "7bc1fc0a7dcfb49c6708de531f3a56692f28fc4588bcc578de5dcb5e335a5103",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-ascensionis",
+      "slot": "communicantes-ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-ascensionis"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-communicantes-ascensionis",
+      "text_sha256": "e86e19e766526f41eee4cab3f281837030a33002a80eeabccff56b706a3a5a1c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-pentecostes",
+      "slot": "communicantes-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-pentecostes"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-communicantes-pentecostes",
+      "text_sha256": "82f1009929be42258e1450f0269c9399f669bd36fc11eb3e5ec1b900f196ae5a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-pentecostes",
+      "slot": "hanc-igitur-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-pentecostes"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-praefationes-hanc-igitur-pentecostes",
+      "text_sha256": "375b7afd11f67bd60ec16c0716bae9cf5e880b1b285088c7aaf2a8838fcd37ec",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-communicantes",
+      "text_sha256": "0e25bc9fa4afd505fd1c9cb01755b7744b93326cd08daa954d77e3ec1e89d62a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-hanc-igitur",
+      "text_sha256": "fc41c545eff0cfe292d80b353a5341733754d3c13c70d99ba921ad0487442d01",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-quam-oblationem",
+      "text_sha256": "48e8d7b20b70b759da8fd8d8feb02dc40a854ba0ffec08015e3a439a482bb669",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.lotio-digitorum",
+      "slot": "lotio-digitorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "lotio-digitorum"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-lotio-digitorum",
+      "text_sha256": "314431460905a9f545335120bba6aa61e6107f9711cdc27a61f5980defd884d6",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-qui-pridie",
+      "text_sha256": "e46f7c58697fb609ee5cef0606c0b9b200065dfc816c510020fd37ec4051c09c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-simili-modo",
+      "text_sha256": "1df26c677d4aa330af286ce46282df99614c766a01664768fc66eb5a6e937cb0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-nobis-quoque",
+      "text_sha256": "cbb7a70eb06a0a2a9751f52739d7ab23f57809ca987e1b5feb2235a6056febfa",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-per-quem",
+      "text_sha256": "979694343b7b510c6b820a5108af9892e6230f2c7ba8c3d9e52575d8606c3142",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-per-ipsum",
+      "text_sha256": "9716a78db4c78e7e4efbc2f542a862e2e12ec2ea80738ae39200938d94d9474d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-canon-concluding-response",
+      "text_sha256": "fe1079f7f41f1d8660fb6d01c04791cfadc91e22e9b348af38a5e2b532977ea2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum-frangitur",
+      "slot": "corpus-tuum-frangitur",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-frangitur"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-corpus-tuum-frangitur",
+      "text_sha256": "98958408c1027a60e5218261090b547b73ac9a2edbc9c120979af980abaf8f97",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-tuus-sit-nobis",
+      "slot": "sanguis-tuus-sit-nobis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-tuus-sit-nobis"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-sanguis-tuus-sit-nobis",
+      "text_sha256": "011e93392fe8d3fb225f6ea2ce7f692a4b089767eb446307b6aae127219d153a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-haec-commixtio",
+      "text_sha256": "87380649d0ac93ff15c9f6ed8e0e26c19674d6f49c7453c1002c9c4b7148d260",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-confractorium",
+      "slot": "rubrica-confractorium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-confractorium"
+      ],
+      "source_order": 84,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-rubrica-confractorium",
+      "text_sha256": "99c4ae540d4ded69ea8b68dfae42029c5670424ab76c53e6e3c121b714ef2321",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 85,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "806e7ad8ba1be419bd816878990a4004c913c290d65bdac5dec6f4e8073abc0c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 86,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          17,
+          18
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-pater-noster",
+      "text_sha256": "f9cb9b96385e8682052fa107296c859f26237fe93e879f9d9292e2b954017f30",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 87,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          18,
+          19
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-libera-nos",
+      "text_sha256": "d5f49b0bdbbc27c5d9b4084f1aec0efc2567f8d32290d640dda28d4c1d565b5e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.pax-et-communicatio",
+      "slot": "pax-et-communicatio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-et-communicatio"
+      ],
+      "source_order": 88,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-pax-et-communicatio",
+      "text_sha256": "d8de4acc509b5aaaa8117ad00a741153d77aecb7cbccf6784410ae3e174bd46e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.offerte-vobis-pacem",
+      "slot": "offerte-vobis-pacem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "offerte-vobis-pacem"
+      ],
+      "source_order": 89,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          19,
+          19
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-offerte-vobis-pacem",
+      "text_sha256": "2d8a0148f8aafb2350db172d98e276d4f9043f24337a1e06759c91b104b7561e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 90,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          19,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-agnus-dei-defunctorum",
+      "text_sha256": "0a71943fd0c32a7491ba891d1d06701db32d264c6f162ceb7fac66f5d03f4a5a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ante-orationes",
+      "slot": "rubrica-ante-orationes",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ante-orationes"
+      ],
+      "source_order": 91,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-rubrica-ante-orationes",
+      "text_sha256": "c2029bc6d0f7d1bf83cb17b3ef3ac0331ece58faacc7a0a9dfbfda05b97b9f23",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 92,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "55f41a6cd0d9809eb3cdcde420f0da21f485cf810e64a1d3aa79c868435d446f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 93,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-pax-tecum",
+      "text_sha256": "ae1e9b72cd8c8f239eb5746038e5a84ee710d470166a29c03253006da4b5bf52",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-sancte-pater",
+      "slot": "domine-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-sancte-pater"
+      ],
+      "source_order": 94,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-domine-sancte-pater",
+      "text_sha256": "ec9b84cb0fbe504fbfa3a41aa2131729f4046c0accf678c15e08ce24afff4c99",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 95,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "fa362cfd1e191d86a43744bee3657673affc37865927b0e66ace53ddc66b6d63",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 96,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "baea58358c2194095b622a51e61b64475fb23459c69e7c0af9cde70db45eb767",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 97,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-panem-caelestem",
+      "text_sha256": "034503ccd77d9ab469ca2c5f612953645365a1a7861b16e9377bde8796428d43",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 98,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          20
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-corpus-domini",
+      "text_sha256": "62b2016ae9f1ca1bae667ea2f0f0105be6aeef806502f90442dcb68f3a68721d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 99,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          20,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-quid-retribuam",
+      "text_sha256": "e85dea1ca9b35140448c5b75fe32c0b0dd669324ca4638cf7ef8710732fb9f30",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.praesta-quaeso",
+      "slot": "praesta-quaeso",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praesta-quaeso"
+      ],
+      "source_order": 100,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-praesta-quaeso",
+      "text_sha256": "56264de6097bc920c547815308ccf73018ddb08eca3504af4f02ef0c23c192e1",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 101,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-rubrica-communio-populi",
+      "text_sha256": "0a7a92902899390bbef91bfa60af68c4f64c433977a6dc3c3b503f1b124a5fdd",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 102,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "3b215077199ae66a75f023ea0c1bb8aa483e6ab4f646fec00d1566263a4fd731",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.confirma-hoc",
+      "slot": "confirma-hoc",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "confirma-hoc"
+      ],
+      "source_order": 103,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-confirma-hoc",
+      "text_sha256": "f53904caa4b26f0b8bcd610ca5db7b54afa18c6d0c5416e2f0b6865db4cd7652",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-transitorium",
+      "slot": "rubrica-transitorium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-transitorium"
+      ],
+      "source_order": 104,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-communio-rubrica-transitorium",
+      "text_sha256": "5d499d1e2798e46f3de38acc982dbe43c1c9ddff77c33db0b5ec593b57f10359",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 105,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          22
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-dimissio",
+      "text_sha256": "2bddc22ee0a97e458c58f728493e19d011af196eb48d37b07ae06883eda449c1",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-defunctorum",
+      "slot": "dimissio-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-defunctorum"
+      ],
+      "source_order": 106,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-dimissio-defunctorum",
+      "text_sha256": "45428ae611cb34faf9e307591da0b209837658f2392576dc99a2093ceb22dc43",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 107,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "e1c427028b857241b6c1f7f1f18b0ae4060628f98a4151649293e0b533936898",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 108,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-benedictio-finalis",
+      "text_sha256": "e7a917207e401b7d1bbda484cce90c430c427e9308dc916e0f2a81de44920131",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-ultimum-evangelium",
+      "slot": "rubrica-ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-ultimum-evangelium"
+      ],
+      "source_order": 109,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          21,
+          21
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-rubrica-ultimum-evangelium",
+      "text_sha256": "f49489a39718bb17946c64e31e5fd6bb79eea306098f086a34566b270ae1b352",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 110,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1640-rome-pages",
+      "witness_pages": [
+        [
+          22,
+          22
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-conclusio-ultimum-evangelium",
+      "text_sha256": "ace73bda877e8f8cbfcca9d5f1915a10b5636cae62f895fd8bdca32aec775c0b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35",
+      "verified_against_artifact_sha256": "85867f35adcd8bfb8b608cfda4d0b43faf57020fe13e416b60f3b9c174a87ba3"
+    }
+  ]
+}

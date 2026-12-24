@@ -2340,13 +2340,16 @@ date = "1751/1902"
 kind = "two-recension-candidates"
 status = "recorded-existing-audit"
 route = "https://gallica.bnf.fr/ark:/12148/bpt6k15031331"
-qualification = "1913 Ratti/Magistretti Duplex critically collates separate 1751 and 1902 source states for Proprium de tempore. 1913 is a critical-publication date, not a third liturgical recension. Each original book/front matter and precise changes need examination."
+qualification = "1913 Ratti/Magistretti Duplex critically collates separate 1751 and 1902 source states for Proprium de tempore. 1913 is a critical-publication date, not a third liturgical recension. Each original book/front matter and precise changes need examination. Later work: the Order of Mass with the prefaces and the Canon of 1902, right column of pp. 233-248 of the edition of 1913, is a bounded constituent of 114 units, read by two readers on 2026-12-23. The column of 1751 is not registered."
 existing_record = "missale-ambrosianum"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
 chronology_layout = "unpositioned-pending-date-evidence-or-dispute-resolution"
+transcription_status = "order-of-mass-with-canon-of-1902-from-the-edition-of-1913; 1751-not-transcribed"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-reading-fde7ad18"]
 
 [[candidates]]
 id = "ambrosian-1976"
@@ -2797,7 +2800,7 @@ date = "1502"
 kind = "historic-local-use-witness"
 status = "checked-research-catalogue"
 sources = ["hereford-usuarium"]
-qualification = "Historical ancestry/context, not current independent Catholic rite. Two same-year database records not evidence for two recensions."
+qualification = "Historical ancestry/context, not current independent Catholic rite. Two same-year database records not evidence for two recensions. Later work: the Order of Mass with the prefaces and the Canon (pp. 114-140 of the edition of 1874) is a bounded constituent of 116 units, read by two readers on 2026-12-23. The original of 1502 was not seen."
 date_role = "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date"
 chronology_start = 1502
 chronology_end = 1502
@@ -2805,6 +2808,9 @@ chronology_kind = "publication"
 chronology_certainty = "reported-in-inspected-source"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
+transcription_status = "order-of-mass-with-canon-pp114-140-of-the-edition-of-1874; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson"
+source_library_artifact_ids = ["artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-facsimile-bc65fbe6", "artifact.diocese-of-hereford.missale-ad-usum-herfordensis.1874-henderson.ordo-reading-fd908960"]
 
 [[candidates]]
 id = "old-gelasian-reg-lat-316"
@@ -3170,7 +3176,7 @@ title = "York missal printed witnesses"
 kind = "printed-witness-cluster"
 status = "checked-catalogue-metadata"
 sources = ["york-usuarium"]
-qualification = "Series IDs7120-7123/6357. Comparison needed to distinguish editions and reprints;1100-1516 editorial assemblage ID90 is excluded as a single copying date. Henderson p. xiii compares all five printed editions; the earliest is undated and c.1509 is attributed, not printed. Keep substantive differences separate from five catalogue years."
+qualification = "Series IDs7120-7123/6357. Comparison needed to distinguish editions and reprints;1100-1516 editorial assemblage ID90 is excluded as a single copying date. Henderson p. xiii compares all five printed editions; the earliest is undated and c.1509 is attributed, not printed. Keep substantive differences separate from five catalogue years. Later work: the Order of Mass with the Canon (pp. 165-172 and 182-211 of the edition of 1874) is a bounded constituent of 135 units, read by two readers on 2026-12-23. The edition does not say which printing gives each word."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-not-yet-collated"
 date = "1509/1516/1517/1530/1533"
@@ -3182,6 +3188,9 @@ chronology_certainty = "catalogue-reported-years"
 existing_inventory = "src/sources/inventories/latin-missal-acts-v1.toml"
 existing_record = "eboracensis-1517"
 overlap_note = "1517 is already represented. Other printed dates extend witness discovery without claiming new recensions."
+transcription_status = "order-of-mass-with-canon-pp165-172-and-182-211-of-the-edition-of-1874; no-single-printing-transcribed"
+source_library_edition_id = "edition.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson"
+source_library_artifact_ids = ["artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-facsimile-987434de", "artifact.diocese-of-york.missale-ad-usum-eboracensis.1874-henderson.ordo-reading-c6003bb6"]
 
 [[candidates]]
 id = "hereford-medieval"
@@ -3937,7 +3946,7 @@ kind = "revised-partial-mass-ordo"
 status = "checked-critical-edition-or-original-research"
 sources = ["legg-tracts-1904", "burchard-badw-repertory"]
 source_locus = "pp.xxvi–xxvii,121–174; BL/BM C.52.d.14"
-qualification = "Expanded ceremonial compared with1501 V. Papal preliminary letter concerns a printing privilege; no universal mandatory-use act inferred."
+qualification = "Expanded ceremonial compared with1501 V. Papal preliminary letter concerns a printing privilege; no universal mandatory-use act inferred. Later work: the text (pp. 126-174 of the edition of 1904) is a bounded constituent of 132 units, read by two readers on 2026-12-23. The printer’s note gives the day, 29 August 1502."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "substantive-revision-established-for-ceremonial-component"
 date_role = "publication-witness-date"
@@ -3945,9 +3954,11 @@ chronology_start = 1502
 chronology_end = 1502
 chronology_kind = "publication-witness-date"
 chronology_certainty = "reported-by-inspected-critical-edition"
-acquisition_status = "not-acquired-in-this-pass"
-transcription_status = "no-verified-transcription"
-collation_status = "relies-on-cited-scholarly-comparison-not-new-full-collation"
+acquisition_status = "edition-of-1904-acquired; original-not-seen"
+transcription_status = "order-of-mass-pp126-174-of-the-edition-of-1904; front-matter-not-registered"
+collation_status = "compared-by-program-with-the-order-of-mass-of-1570"
+source_library_edition_id = "edition.johannes-burchard.ordo-missae.1904-london-legg"
+source_library_artifact_ids = ["artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-facsimile-b7a719aa", "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-reading-18e04db8"]
 
 [[candidates]]
 id = "roman-1541-liechtenstein-burchard"
@@ -7150,8 +7161,8 @@ research_review = "src/sources/inventories/eucharistic-research-reviews/roman-ad
 id = "ambrosian"
 title = "Ambrosian sacramentaries, missals and reform stages"
 status = "bounded-repertoire-and-selected-primary-acts-reviewed; full-recension-census-open"
-sources = ["milan-publisher-2024", "ambrosian-latin-approval-1974", "ambrosian-second-approval-2023", "ambrosian-promulgation-excerpt-2024", "ambrosian-latin-publisher-2026", "ambrosian-src-amiet-1960", "ambrosian-src-amiet-1995", "ambrosian-src-usuarium-404", "ambrosian-src-notitiae-1965", "ambrosian-src-1981", "ambrosian-frontmatter-route-2024", "amiet-census-usuarium-6032", "amiet-census-usuarium-6033", "amiet-census-usuarium-6035", "amiet-census-usuarium-6036", "amiet-census-usuarium-6037", "amiet-census-usuarium-6038", "amiet-census-usuarium-6039", "amiet-census-usuarium-6042", "amiet-census-usuarium-6044", "amiet-census-usuarium-6045", "amiet-census-usuarium-6048", "amiet-census-usuarium-6497", "ambrosian-src-1609-prague", "ambrosian-src-1712-bsb"]
-candidate_ids = ["ambrosian-1475", "ambrosian-1751-1902", "ambrosian-1976", "ambrosian-1981-latin", "ambrosian-1990", "ambrosian-2008-lectionary", "ambrosian-2020-ordo", "ambrosian-2024", "ambrosian-1974-latin-reform", "ambrosian-2026-latin", "ambrosian-1499-print", "ambrosian-1640-print", "ambrosian-1954-fifth", "ambrosian-1965-latin-italian", "ambrosian-1975-prayers", "ambrosian-2010-sanctoral", "ambrosian-2011-evangeliario", "ambrosian-2016-short-readings", "ambrosian-1986-update", "amiet-usuarium-6032", "amiet-usuarium-6033", "amiet-usuarium-6035", "amiet-usuarium-6036", "amiet-usuarium-6037", "amiet-usuarium-6038", "amiet-usuarium-6039", "amiet-usuarium-6042", "amiet-usuarium-6044", "amiet-usuarium-6045", "amiet-usuarium-6048", "amiet-usuarium-6497", "ambrosian-1609-prague-33b22", "ambrosian-1712-bsb-liturg-182"]
+sources = ["milan-publisher-2024", "ambrosian-latin-approval-1974", "ambrosian-second-approval-2023", "ambrosian-promulgation-excerpt-2024", "ambrosian-latin-publisher-2026", "ambrosian-src-amiet-1960", "ambrosian-src-amiet-1995", "ambrosian-src-usuarium-404", "ambrosian-src-notitiae-1965", "ambrosian-src-1981", "ambrosian-frontmatter-route-2024", "amiet-census-usuarium-6032", "amiet-census-usuarium-6033", "amiet-census-usuarium-6035", "amiet-census-usuarium-6036", "amiet-census-usuarium-6037", "amiet-census-usuarium-6038", "amiet-census-usuarium-6039", "amiet-census-usuarium-6042", "amiet-census-usuarium-6044", "amiet-census-usuarium-6045", "amiet-census-usuarium-6048", "amiet-census-usuarium-6497", "ambrosian-src-1609-prague", "ambrosian-src-1712-bsb", "wr-ambrosian-duplex-1913"]
+candidate_ids = ["ambrosian-1475", "ambrosian-1751-1902", "ambrosian-1976", "ambrosian-1981-latin", "ambrosian-1990", "ambrosian-2008-lectionary", "ambrosian-2020-ordo", "ambrosian-2024", "ambrosian-1974-latin-reform", "ambrosian-2026-latin", "ambrosian-1499-print", "ambrosian-1640-print", "ambrosian-1954-fifth", "ambrosian-1965-latin-italian", "ambrosian-1975-prayers", "ambrosian-2010-sanctoral", "ambrosian-2011-evangeliario", "ambrosian-2016-short-readings", "ambrosian-1986-update", "amiet-usuarium-6032", "amiet-usuarium-6033", "amiet-usuarium-6035", "amiet-usuarium-6036", "amiet-usuarium-6037", "amiet-usuarium-6038", "amiet-usuarium-6039", "amiet-usuarium-6042", "amiet-usuarium-6044", "amiet-usuarium-6045", "amiet-usuarium-6048", "amiet-usuarium-6497", "ambrosian-1609-prague-33b22", "ambrosian-1712-bsb-liturg-182", "ambrosian-biasca-ceriani-1913"]
 remaining_work = "2026-10-21 batch4: 1640 Monti letter, 1954 decree and selected pages, and 1981 front matter, Prex V-VI and reformed Sanctoral units inspected; 1712 Archinto letter describes an emended reprint. Remaining: 1594, 1609 and 1902 originals; pre-1902 and post-typical front matter; 1965 book/fascicles and possible 1966 printing; 1972 experiment; 1975 prayers; 1981 changed passages; original 1986 update and 1990 updated reprint; 2008–2016 lectionary parts; 2020 order; Latin 1981/2026 collation. 2024 Italian files are consultation only."
 scope = "western-original-source-trajectory"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
@@ -8295,7 +8306,7 @@ title = "Sarum Missal, John Rylands Library Latin MS 24 (Crawford)"
 kind = "identified-manuscript-witness"
 status = "checked-critical-edition-description"
 sources = ["medieval-legg1916", "medieval-crawford-catalogue"]
-qualification = "Exact manuscript, Legg C; modern holding catalogue dates it to the mid-thirteenth century. Numeric century bounds are approximate, not use-duration dates. Critical-edition Ordinary/calendar description inspected; original manuscript not newly collated."
+qualification = "Exact manuscript, Legg C; modern holding catalogue dates it to the mid-thirteenth century. Numeric century bounds are approximate, not use-duration dates. Critical-edition Ordinary/calendar description inspected; original manuscript not newly collated. Later work: the Order of Mass with the Canon (pp. 216-230 of the edition of 1916) is a bounded constituent of 66 units, read by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "bounded-historical-book-state-not-newly-established-universal-recension"
 date = "1200–1299"
@@ -8305,6 +8316,9 @@ chronology_end = 1299
 chronology_kind = "manuscript-copying"
 chronology_certainty = "source-reported-approximate"
 source_locus = "Legg 1916 pp. vi, xvi (PDF 10, 20); Rylands catalogue opening description."
+transcription_status = "order-of-mass-with-canon-pp216-230-of-the-edition-of-1916; whole-book-not-transcribed"
+source_library_edition_id = "edition.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg"
+source_library_artifact_ids = ["artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac", "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-reading-db62f3f4"]
 
 [[candidates]]
 id = "sarum-bologna2565"
@@ -19750,13 +19764,15 @@ kind = "printing-witness"
 status = "bounded-source-inspection-or-qualified-catalogue"
 sources = ["ambrosian-src-1640"]
 source_locus = "engraved title; text not collated"
-qualification = "Milan 1640 engraved title inspected. Prior audit flags an archiepiscopal revision letter in OCR; inspect it and collate before calling this a reprint or distinct recension. 2026-10-21 (batch 4, confirmed by cold review): the undated Monti letter is inspected and states its revision programme (stage ambrosian-1640); the book remains uncollated."
+qualification = "Milan 1640 engraved title inspected. Prior audit flags an archiepiscopal revision letter in OCR; inspect it and collate before calling this a reprint or distinct recension. 2026-10-21 (batch 4, confirmed by cold review): the undated Monti letter is inspected and states its revision programme (stage ambrosian-1640); the book remains uncollated. Later work: the Order of Mass, the prefaces and the Canon (pp. 191-199, 201-203 and 205-211) are a bounded constituent of 110 units, read by two readers on 2026-12-23; p. 204 is missing in the scan."
 scope_disposition = "in-scope-witness-or-component; source-language-review-where-Italian"
 version_status = "witness-or-component; distinct-whole-book-recension-unestablished"
 chronology_start = 1640
 chronology_end = 1640
 chronology_kind = "publication-or-component-year"
 chronology_certainty = "source-qualified"
+transcription_status = "order-of-mass-with-canon-pp191-211-without-p204; whole-book-not-transcribed"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-facsimile-85867f35", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-sirturi-1640.ordo-reading-78046866"]
 
 [[sources]]
 id = "ambrosian-src-1609-prague"
@@ -19809,18 +19825,20 @@ kind = "printing-witness"
 status = "original-title-and-letter-inspected"
 sources = ["ambrosian-src-1712-bsb"]
 route = "https://www.digitale-sammlungen.de/en/view/bsb10869665"
-qualification = "Exact copy of the 1712 Archinto edition. Archinto's letter describes a new printing needed because copies were worn, emended to the latest exemplar; no revision programme is stated, so it is a reprint witness without a stage. Other copies: BNE (Europeana bdh0000214667) and archive.org missale-ambrosianum-1712 (holding unstated)."
+qualification = "Exact copy of the 1712 Archinto edition. Archinto's letter describes a new printing needed because copies were worn, emended to the latest exemplar; no revision programme is stated. Its directions are more exact than those of 1640 (stage ambrosian-italy-2026-12:milan-1712). Other copies: BNE (Europeana bdh0000214667) and archive.org missale-ambrosianum-1712 (holding unstated). The Order of Mass with the prefaces and the Canon (pp. 141-147 and 149-159) is a bounded constituent of 115 units, read by two readers on 2026-12-23."
 scope_disposition = "in-scope-original-book-or-historical-witness"
-version_status = "reprint-witness; substantive-difference-not-established"
+version_status = "documented-book-state; bounded text compared"
 date_role = "publication-year-on-title"
 acquisition_status = "whole-digitization-acquired-by-prior-lane-scratch-only"
-transcription_status = "not-transcribed"
-collation_status = "not-collated"
+transcription_status = "order-of-mass-with-canon-pp141-159; whole-book-not-transcribed"
+collation_status = "order-of-mass-compared-by-program-with-1640-and-1902"
 holding = "München, Bayerische Staatsbibliothek, Res/2 Liturg. 182"
 chronology_start = 1712
 chronology_end = 1712
 chronology_kind = "publication"
 chronology_certainty = "original-title-inspected"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-facsimile-6281f73e", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-reading-b10fab00"]
 
 [[candidates]]
 id = "ambrosian-1954-fifth"
@@ -44857,3 +44875,29 @@ chronology_certainty = "undated print; range of Wallau 1904"
 transcription_status = "order-of-mass-and-canon-from-quam-oblationem-on-nine-leaves; whole-book-not-transcribed"
 source_library_edition_id = "edition.catholic-church.canon-missae.1458-mainz-fust-schoeffer"
 source_library_artifact_ids = ["artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-facsimile-f11630ea", "artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-reading-e158c099"]
+
+[[sources]]
+id = "wr-ambrosian-duplex-1913"
+url = "https://archive.org/details/missaleambrosian0000antm"
+type = "critical-edition"
+inspection = "Page images read on 2026-12-23: title page, list of the manuscripts, pp. 233-248 (Order of Mass and Canon of 1751 and 1902 side by side; the column of 1902 in full by two readers) and pp. 413-418 (Ceriani’s text of the Order of Mass from old Milanese manuscripts, in full by two readers)."
+
+[[candidates]]
+id = "ambrosian-biasca-ceriani-1913"
+family = "ambrosian"
+title = "Sacramentary of Biasca (Milan, Biblioteca Ambrosiana, A 24 bis inf.), as printed in the edition of 1913"
+kind = "manuscript-witness"
+status = "checked-critical-edition-text"
+sources = ["wr-ambrosian-duplex-1913"]
+qualification = "The Order of Mass with the Canon as A. M. Ceriani printed it from this manuscript, with additions from other old Milanese manuscripts that he marks. A bounded constituent of 57 units was read by two readers on 2026-12-23; the extent record says for each unit which manuscript it is from. The manuscript itself was not seen. The edition gives it to the ninth century; the USUARIUM catalogue gives 901-955."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "documented-book-state; bounded text compared"
+date = "9th or 10th century"
+date_role = "manuscript-copying"
+chronology_start = 801
+chronology_end = 955
+chronology_kind = "manuscript-copying"
+chronology_certainty = "source-reported-approximate"
+transcription_status = "order-of-mass-with-canon-pp413-418-of-the-edition-of-1913; manuscript-not-seen"
+source_library_edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex"
+source_library_artifact_ids = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.biasca-facsimile-29a58b20", "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.biasca-reading-bee34795"]

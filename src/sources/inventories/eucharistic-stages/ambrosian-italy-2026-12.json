@@ -743,15 +743,23 @@
         "anaphoras",
         "rubrics"
       ],
-      "witness_ids": [],
+      "witness_ids": [
+        "western:ambrosian-1712-bsb-liturg-182"
+      ],
       "witness_label": "Missale Ambrosianum, Milan, 1712; Munich, Bavarian State Library, Liturg. 182",
       "summary": "The prayers are those of 1640, as far as both can be compared. The directions for the priest’s hands, bows and kisses are more exact.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:ambrosian-1712-ordo-missae",
       "evidence": [
         {
           "source_id": "ambrosian-italy-2026-12:milan-1712-book",
           "locus": "pp. 141–159",
           "claim": "Gives the Order of Mass and the Canon."
+        },
+        {
+          "source_id": "ambrosian-italy-2026-12:milan-1712-book",
+          "locus": "Pp. 141-147 and 149-159",
+          "claim": "The Order of Mass with the prefaces and the Canon was transcribed in 115 sections, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "One page of the missal of 1640 is missing in the scan, so a few prayers could not be compared. The rest of the book was not read.",
@@ -2866,7 +2874,16 @@
         }
       ],
       "limitations": "The comparison was made by another worker of this project on the page images.",
-      "comparison_ids": [],
+      "comparison_ids": [
+        "ambrosian-1640-1712-ordo-missae-praeparatio",
+        "ambrosian-1640-1712-ordo-missae-evangelium",
+        "ambrosian-1640-1712-ordo-missae-offertorium",
+        "ambrosian-1640-1712-ordo-missae-praefatio",
+        "ambrosian-1640-1712-ordo-missae-praefationes",
+        "ambrosian-1640-1712-ordo-missae-canon",
+        "ambrosian-1640-1712-ordo-missae-communio",
+        "ambrosian-1640-1712-ordo-missae-conclusio"
+      ],
       "historical_parentage": "attributed",
       "git_ancestry": false,
       "text_inheritance": false

@@ -1,0 +1,1653 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "sarum-crawford-ordo-missae",
+  "title": "Sarum Missal of the 13th century (Manchester, Rylands Latin MS 24), read in the edition of J. Wickham Legg (Oxford 1916): the Order of Mass with the Canon",
+  "scope": "The Order of Mass with the Canon in the Missal of Salisbury that Legg calls C (Manchester, John Rylands Library, Latin MS 24): pp. 216-230 of the edition of 1916, from the hymn \"Veni creator\", p. 216 to the prayers of thanksgiving after Mass, p. 230. It has 66 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The manuscript was not seen. The text is that of Legg’s edition. What the editor adds in square brackets is left out here; the notes of the units name those places. Readings of other manuscripts stand in the edition’s notes and are not part of this text. Where a page prints only first words, or cuts an ending short, only those words are given (9 units). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "latin-uses:sarum-crawford"
+  ],
+  "catalogue_witness_ids": [
+    "western:sarum-crawford-latin24"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Headings and words that the editor supplies in square brackets",
+    "The editor’s notes with the readings of other manuscripts (his B, A and M)",
+    "The prefaces of the seasons and feasts, which this edition prints in another place",
+    "All other parts of the Missal",
+    "Page numbers, folio numbers and note signs"
+  ],
+  "date": {
+    "kind": "attestation",
+    "label": "Manuscript of the 13th century; read here in the edition of 1916",
+    "start_year": 1200,
+    "end_year": 1299,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-manuscript-date",
+        "locus": "P. vi: the manuscript that belonged to the Earl of Crawford was written in the thirteenth century in the opinion of Sir Edward Maunde Thompson; a note in it names Henry of Chichester, who resigned his office at Crediton in 1264; at the end of the Order of Mass stands \"Sicque completur officium misse secundum usum Sarum\"."
+      },
+      {
+        "source_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-base-manuscript",
+        "locus": "P. ix: the editor takes the Crawford manuscript for his text, as the earliest Missal of that use known to him, and because it was complete."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/sarum-crawford-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/sarum-crawford-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "sarum-legg-1916-pages",
+      "edition_id": "edition.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg",
+      "artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "scope_pages": [
+        [
+          4,
+          18
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile",
+          "locus": "Page file pp. 4-18: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.veni-creator",
+      "slot": "veni-creator",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "veni-creator"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-veni-creator",
+      "text_sha256": "e1f8ca669e864a051cdd8e05cff476960a8a53103a1348675dd30aa65d8b06f0",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.deus-cui-omne-cor-patet",
+      "slot": "deus-cui-omne-cor-patet",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "deus-cui-omne-cor-patet"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-deus-cui-omne-cor-patet",
+      "text_sha256": "c37fd7281e54c6be6c04bac3a9b1fab7ed282a8dba792c0876c43cd4d414047b",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "a967da639380c5c64f83a230f16687d9052dbe3bd51b869cea13522844e68ced",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie-et-preces",
+      "slot": "kyrie-et-preces",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie-et-preces"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-kyrie-et-preces",
+      "text_sha256": "12b7218f74a8e3d3fdf557a865f1e2f3b59361ddde612b4a0c04090ca4cf7944",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "8f9bb4587b7b36a27434a81a00ccf94406cae9fa32b4b8b52c8d0ef751b45fa9",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-confiteor",
+      "text_sha256": "ee391d6064cd774ec305c3dfa0c1fb467f875dc0a3cb18f0abbc2bd8639a0cc2",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ante-incoationem-missae",
+      "slot": "rubrica-ante-incoationem-missae",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ante-incoationem-missae"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-rubrica-ante-incoationem-missae",
+      "text_sha256": "7b5d5210a1bbfd484e0f2220f2bd1545bbf54b55b09113a8dfad3b381cdfabaa",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "11e8457b57c0861b2f38bb69e407262e1db7b1245b5e1de21d0156943a3fcad1",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.habete-pacis-osculum",
+      "slot": "habete-pacis-osculum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "habete-pacis-osculum"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-habete-pacis-osculum",
+      "text_sha256": "565b17a21946857c37ebf187b45493f2c41c0531a4611a0f7388c6ad4b10d05d",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "00e91405b5cbeef4287976045279a738be73d1d98b5c4f5e64ef152a4ec55f84",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.ante-conspectum-divinae-maiestatis",
+      "slot": "ante-conspectum-divinae-maiestatis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "ante-conspectum-divinae-maiestatis"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-ante-conspectum-divinae-maiestatis",
+      "text_sha256": "959db3722f0df9b45849a2d7664b900a75a933b2eee5a1c95cc8fdde0a93ea6e",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-ipso-sanctificetur",
+      "slot": "incensum-ab-ipso-sanctificetur",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "incensum-ab-ipso-sanctificetur"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praeparatio-incensum-ab-ipso-sanctificetur",
+      "text_sha256": "39248698499966fd1d901cec4be8d1efe5c543955620eb0f09ff4a7e03d44406",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "19aa60db9aa33469d7fe22c5d59b31b90644dd9bd97f1e7e14df79399f0b3cad",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "ba3ef31a4e3c4a43e8ba7445415a5307fe14ee31ae7584d3b8b3fb36fde48480",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas-altera",
+      "slot": "suscipe-sancta-trinitas-altera",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipe-sancta-trinitas-altera"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-suscipe-sancta-trinitas-altera",
+      "text_sha256": "5fcabdd58f9f8d516f6d6ef28a1ea789bf68d89f73c6e460f75aaad0425c96a6",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "f1dabf008407e8d58bcd5501427ab05b4c2f7a2069aef9624c89277a83bc5c4c",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sancte-spiritus",
+      "slot": "veni-sancte-spiritus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "veni-sancte-spiritus"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-veni-sancte-spiritus",
+      "text_sha256": "31f99d4677f30b9ca35cfaea6c5ed7497c1a9373357aa3acbf35f1f4d067ff6a",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-orate-fratres",
+      "text_sha256": "116bbdf1cc18844ce5f8907042f3e67c0a2053d6daef6186ef377ca60e2fc109",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.sancti-spiritus-gratia",
+      "slot": "sancti-spiritus-gratia",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "sancti-spiritus-gratia"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-sancti-spiritus-gratia",
+      "text_sha256": "fd5698aca25cef6b832f81d0001b458d71c4f981728c97f23a036da27d2f6e9c",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres-pro-defunctis",
+      "slot": "orate-fratres-pro-defunctis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres-pro-defunctis"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-orate-fratres-pro-defunctis",
+      "text_sha256": "3ad4cad29df62d72e0b2d07cab9ddbce0feb196455894181dfed8c3647c8ca93",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.requiem-aeternam-responsio",
+      "slot": "requiem-aeternam-responsio",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "requiem-aeternam-responsio"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-requiem-aeternam-responsio",
+      "text_sha256": "89627b43a1143f33f71b483def71fdafc352c9385f6b05b2b4eb5c9b74721424",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "2df8489e5612ec827790892742a5125d23cb6559f5e5a1c708285a229c50e446",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "7fa1c6b75bfc7bf408b5637e612e89a273f3cd4dac95d16f2e9816a163d19dde",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "slot": "praefatio-communis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praefatio-praefatio-communis",
+      "text_sha256": "65dedfeb0ac54f5d9490e4fcf8bc58f67339fc461050aefe51a65d042df68edf",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praefatio.et-ideo-cum-angelis",
+      "slot": "et-ideo-cum-angelis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "et-ideo-cum-angelis"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praefatio-et-ideo-cum-angelis",
+      "text_sha256": "991820ede5349d80b4002f76168bf12d0b72eef9368669b7f56d1cd031207dd9",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-praefatio-sanctus",
+      "text_sha256": "4caf090209d459ece2583ff5aebe0a44f5982f0236eba78f9c52d75c13257d71",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.opening-rubric",
+      "slot": "opening-rubric",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "opening-rubric"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-opening-rubric",
+      "text_sha256": "8db8f49b7954f69af570d75542337f71c61415828a75eeb4636afd987c6fe42a",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-te-igitur",
+      "text_sha256": "2efb674bba36c7fdc5b8fd71de306544d6bd72d3dc147434fdc4bb117e4dd56c",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-memento-vivorum",
+      "text_sha256": "e5263ef3e3699d41b1b006b8c5baf6cd76df0286a54fb1de5193981e9cb72027",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-communicantes",
+      "text_sha256": "0fa98272f27430c9532f614995c680848d33ce8954f5728590c13b60be993426",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-hanc-igitur",
+      "text_sha256": "6ff0db70a30e686927da05ff687a7d09410712634798ace0ec2a0e325c50aee1",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-quam-oblationem",
+      "text_sha256": "d94f43f53c116dd4b59ba0d28badb44e29583cdaf58375cadaaa29980e6b42c0",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-qui-pridie",
+      "text_sha256": "e294cba88f4f45f300f3f8e39308f402935d2afdce26390ffdb0930e7b6c0504",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-simili-modo",
+      "text_sha256": "0a0d228973fbac77f1465d669d13bf21803155768ff7346238793bff851b1d10",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-unde-et-memores",
+      "text_sha256": "c9dd7ea096f527f3e66858881978fbd459eb1414d8929bace9e1c855ba8099ba",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-supra-quae",
+      "text_sha256": "206f6aea4d95c8e214de4920cd46e41490d8d42015cd5a756d9fdb57066a91dc",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-supplices",
+      "text_sha256": "57b358ce3e526c266fba6b78e19a7fc8427a6ab1d61599822d79e866ae0f64c3",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-memento-defunctorum",
+      "text_sha256": "74e9096371fca27a0270c3b0e0f6c218bc9022fbe3b11d3360a6e3af2c8d5f96",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-nobis-quoque",
+      "text_sha256": "c7035088db979102935e07a233a46a6224aa7773ecf79c9c88a8cfe80551b738",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-per-quem",
+      "text_sha256": "3b5b1853c8d8ae91b33a8c9a8a589cd35bd2339d415d55910da9565acfc20955",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-per-ipsum",
+      "text_sha256": "2d292504446e6a4c94ac7b5d576c4f735033ffdbe42f3a95467cfab74060f506",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-canon-concluding-response",
+      "text_sha256": "87f5c096a9eee737830e89c16c65a2233b79f2c3aa28655b1896e626dbd71dfb",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "ef856a4b3d518a94163bf22fd66d9d5b8dfe458fd2fa32b8a524fbeea2cf3185",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-pater-noster",
+      "text_sha256": "f3f99da81661a4f1a21d9b14f518b58b1fa8c95e6aa31addbc5e41e385db46a9",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-libera-nos",
+      "text_sha256": "fcbf35e1e14787222b2fdef1d27d8a707ecc0478a59808a9cb153f55d1db784a",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-pax-domini",
+      "text_sha256": "262b83e9acf597f488a5eae849566bbe1e17ec1927e42eec583805531c129f48",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-agnus-dei",
+      "text_sha256": "c17d56b07e91b441de01772aeee5cd188602d6b0c5e0f1933cc5a20239d30b4a",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-haec-commixtio",
+      "text_sha256": "474a6b19bb45f2c109f455812edb5b99bd4c3ec4971d70eb14035f4674e7f707",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "0507f5f00e1c402d6b19483312078e9637437de664f7e4474c293c4fe1d590b7",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.domine-sancte-pater",
+      "slot": "domine-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-sancte-pater"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-domine-sancte-pater",
+      "text_sha256": "5d399b0a58efe0f6d6ddc0f3f0013e6cca5e170494a107f48f4fc2b928dc8fd4",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.habete-vinculum-pacis",
+      "slot": "habete-vinculum-pacis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "habete-vinculum-pacis"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-habete-vinculum-pacis",
+      "text_sha256": "0b450a82c26cffe265eb1b0bf1fc93d3062589f4a30ab223384e6f3dc13f0139",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.deus-pater-fons-et-origo",
+      "slot": "deus-pater-fons-et-origo",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "deus-pater-fons-et-origo"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-deus-pater-fons-et-origo",
+      "text_sha256": "4ff54fcd90617a6c8bb6a77a8448837941097e0734d410cac480849d864330eb",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "bb4874dc14156c646af03c175e19aad1328d220cf978b44af78cf1696f210d6d",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.agimus-tibi-deo-patri",
+      "slot": "agimus-tibi-deo-patri",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agimus-tibi-deo-patri"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-agimus-tibi-deo-patri",
+      "text_sha256": "be666b563a0d5c2c3e8efbfdc6abac04b1b5bc39f2f6b8a498b6910fa9889a92",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.corporis-et-sanguinis-tui",
+      "slot": "corporis-et-sanguinis-tui",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corporis-et-sanguinis-tui"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-corporis-et-sanguinis-tui",
+      "text_sha256": "65af4f4521398e452600c8519816a33eb982836f7fe63600b2071e83c607e962",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.ave-sanctissima-caro",
+      "slot": "ave-sanctissima-caro",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "ave-sanctissima-caro"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-ave-sanctissima-caro",
+      "text_sha256": "0e952d76d3cb4ff19f33099886f0c6646d5f490728259c0a61ed0bfb4feb0512",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.ave-caelestis-potus",
+      "slot": "ave-caelestis-potus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "ave-caelestis-potus"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-ave-caelestis-potus",
+      "text_sha256": "d73dea67986fca5ebf5b445c0e25bc9c3af54d570a7a804225eb6f998bca74bd",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.gratias-tibi-ago",
+      "slot": "gratias-tibi-ago",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "gratias-tibi-ago"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-gratias-tibi-ago",
+      "text_sha256": "46555d41aa97c8e4716579fbf8ce9135e08ded8a3f79bd7153d03a8112f588c7",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.haec-nos-communio",
+      "slot": "haec-nos-communio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-nos-communio"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-haec-nos-communio",
+      "text_sha256": "8a8c1e7fe8fb8a64a4ec25f19b9234da3fe135cd574b38ab5f79312a9bef2e9f",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.benedicta-a-filio-tuo",
+      "slot": "benedicta-a-filio-tuo",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "benedicta-a-filio-tuo"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-benedicta-a-filio-tuo",
+      "text_sha256": "ec1884a299de5521db0e5a9459c6034e61e304d793aa7548e20fdfc9dfe72033",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "8591b8864f6932018385eeaf11071a2cd705bdf34852767ca8afb77759d908cf",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "1e1a67d11b8094b46ffee28b9237da751a0f48911159a0555400806d4d949c59",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.conclusio.in-nomine-patris-in-fine",
+      "slot": "in-nomine-patris-in-fine",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "in-nomine-patris-in-fine"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-conclusio-in-nomine-patris-in-fine",
+      "text_sha256": "43088e178d550415d6c6f1024a44a1a985e67d20020ebc188b7bfdee09464923",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.psalmi-et-antiphona",
+      "slot": "psalmi-et-antiphona",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "psalmi-et-antiphona"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-gratiarum-actio-psalmi-et-antiphona",
+      "text_sha256": "371552293c6d19e9ef8ad93fae39a567d60c58681a78f0b5171921f62e04b0f4",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.preces",
+      "slot": "preces",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "preces"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-gratiarum-actio-preces",
+      "text_sha256": "eaa71aa7392c258128d8abf64c6792504d3393d7173bb81fe36d5328569eabee",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    },
+    {
+      "unit_id": "ordo.gratiarum-actio.deus-qui-tribus-pueris",
+      "slot": "deus-qui-tribus-pueris",
+      "native_path": [
+        "ordo-missae",
+        "gratiarum-actio",
+        "deus-qui-tribus-pueris"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "sarum-legg-1916-pages",
+      "witness_pages": [
+        [
+          18,
+          18
+        ]
+      ],
+      "passage_id": "passage.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-gratiarum-actio-deus-qui-tribus-pueris",
+      "text_sha256": "89684cd2bdc2a5c6176af4f293a06b1d78c2055f3deeab7b979413fdb88b1ca5",
+      "verified_against_artifact_id": "artifact.diocese-of-salisbury.missale-ad-usum-sarum.1916-oxford-clarendon-legg.ordo-facsimile-723912ac",
+      "verified_against_artifact_sha256": "723912ac8c4e83117b2f50e612ad120e6711c6dffec6a9a48a2dbdec3c25d4e7"
+    }
+  ]
+}

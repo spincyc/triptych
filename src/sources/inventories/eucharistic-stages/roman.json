@@ -42,7 +42,7 @@
       "title": "Legg, Tracts on the Mass (1904)",
       "url": "https://archive.org/download/tractsonmass00leggrich/tractsonmass00leggrich.pdf",
       "kind": "critical-edition",
-      "inspection": "Read page images of printed xxvi–xxvii, PDF 34–35, identifying 1501 and 1502 recensions and concrete expansion; earlier review read comparative notes 249–250.",
+      "inspection": "Read page images of printed xxvi–xxvii, PDF 34–35, identifying 1501 and 1502 recensions and concrete expansion; earlier review read comparative notes 249–250. Pp. 121-174, the text of 1502, were read in full on 2026-12-23 by two readers.",
       "checked_on": "2026-10-16",
       "status": "inspected",
       "limitations": "A scholar's comparison, not a new full comparison. The older claim that 1502 was the first separate edition is out of date."
@@ -608,7 +608,7 @@
       "end_year": 1501,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "A short description of the opening ceremonies of Mass.",
+      "scope": "A short description of the ceremonies of the whole Mass.",
       "components": [
         "ordinary",
         "rubrics"
@@ -633,7 +633,7 @@
       "id": "roman-stages-1502",
       "tradition_id": "roman-stages-curial",
       "label": "Expanded Burchard ceremonial",
-      "date_label": "1502",
+      "date_label": "29 August 1502",
       "start_year": 1502,
       "end_year": 1502,
       "date_kind": "publication",
@@ -641,19 +641,26 @@
       "scope": "A separate book of ceremonies.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:burchard-ordo-1502"
       ],
       "witness_label": "Rome 1502 Johann Besicken; BM C.52.d.14",
       "summary": "Expanded Ordo Missae with substantial added directions.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:burchard-1502-ordo-missae",
       "evidence": [
         {
           "source_id": "roman-stages-source-legg",
           "locus": "xxvi–xxvii; PDF 34–35",
           "claim": "1502 text expanded relative to 1501; explicit examples."
+        },
+        {
+          "source_id": "roman-stages-source-legg",
+          "locus": "Pp. 126-174 of the edition of 1904",
+          "claim": "The Order of Mass with the Canon was transcribed in 132 sections, as the edition of 1904 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "Not a complete missal. It is not said to be the first separate edition of Burchard, and it is not proved to be the only source of the Ritus of Pius V.",
@@ -2203,7 +2210,15 @@
         }
       ],
       "limitations": "Likeness of words is no proof that the men of 1570 worked from this very printing. The four chapters of the directions were read once, by one reader, and the general rules at the front were not read. Burchard is read in Legg’s edition.",
-      "comparison_ids": [],
+      "comparison_ids": [
+        "burchard-1502-roman-1570-ordo-missae-praeparatio",
+        "burchard-1502-roman-1570-ordo-missae-evangelium",
+        "burchard-1502-roman-1570-ordo-missae-offertorium",
+        "burchard-1502-roman-1570-ordo-missae-praefatio",
+        "burchard-1502-roman-1570-ordo-missae-canon",
+        "burchard-1502-roman-1570-ordo-missae-communio",
+        "burchard-1502-roman-1570-ordo-missae-conclusio"
+      ],
       "historical_parentage": "attributed"
     },
     {
@@ -4107,7 +4122,7 @@
       "id": "roman-stages-pre-pian-delta",
       "tradition_id": "roman-stages-curial",
       "period": "1502–1570",
-      "missing": "Exact full ritual comparison establishing direction, not merely shared rules.",
+      "missing": "A full comparison of Burchard with the directions of 1570. Four chapters have been compared: about half of their words are Burchard’s.",
       "next_source": "Legg 249–250 and identified 1571 Varisco copy; a comparison of the sections in 1474/1570.",
       "consequence": "No line is drawn directly from Burchard to the whole missal of 1570."
     },

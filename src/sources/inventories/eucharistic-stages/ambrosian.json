@@ -138,7 +138,7 @@
       "title": "Missale Ambrosianum, Milan: Giovanni Ambrogio Sirturi with the heirs of Pontio and Piccaglia, archiepiscopal printers, 1640 (Google-digitized copy)",
       "url": "https://archive.org/details/bub_gb_6ApfhlfCMksC",
       "kind": "primary-book",
-      "inspection": "Complete 772-page PDF downloaded earlier (SHA-256 a2c349195305c12f6d7ca6428b5d84cf198bdcaaf60b2385862dba997c6a20ea, 78039485 bytes) reopened on 2026-10-21. Page images inspected: engraved title PDF 5 (Mediolani, apud Io. Ambrosium Sirturum, impress. Archiep., MDCXL); undated letter of Cesare Monti, cardinal archbishop, to the Milanese clergy, PDF 7; alphabetical saints index PDF 8-9 (V entries, PDF 9); February calendar PDF 11; Sanctoral printed p. 396, PDF 434.",
+      "inspection": "Complete 772-page PDF downloaded earlier (SHA-256 a2c349195305c12f6d7ca6428b5d84cf198bdcaaf60b2385862dba997c6a20ea, 78039485 bytes) reopened on 2026-10-21. Page images inspected: engraved title PDF 5 (Mediolani, apud Io. Ambrosium Sirturum, impress. Archiep., MDCXL); undated letter of Cesare Monti, cardinal archbishop, to the Milanese clergy, PDF 7; alphabetical saints index PDF 8-9 (V entries, PDF 9); February calendar PDF 11; Sanctoral printed p. 396, PDF 434. Pp. 191-211 were read in full on 2026-12-23 by two readers; p. 204 is missing in the scan.",
       "checked_on": "2026-10-21",
       "status": "inspected",
       "limitations": "Certain pages were read; the whole book was not compared. Monti's letter has no date in the image that was read; the year 1640 is that of the engraved title. The page of the book on archive.org could not be reached on 21 October 2026 and was not checked again; an earlier copy of the file was used."
@@ -416,7 +416,8 @@
       ],
       "witness_label": "Missale Ambrosianum, Milan: Giovanni Ambrogio Sirturi with the heirs of Pontio and Piccaglia, archiepiscopal printers, 1640; letter of Cardinal Cesare Monti",
       "summary": "Monti's letter says a new edition was needed, that ancient manuscripts, liturgical writers and Milanese records were consulted, that proper prayers and whole Masses of certain saints, instituted after the last edition or by Monti himself, were put in their places, and that the chant notation was restored on expert advice. The 4 February calendar entry is the Chair of Peter at Antioch; the Masses of the saints pass from Blaise to that Chair (by referral) and then to Agatha, with no Veronica Mass.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:ambrosian-1640-ordo-missae",
       "evidence": [
         {
           "source_id": "ambrosian-1640-book",
@@ -432,9 +433,14 @@
           "source_id": "ambrosian-1640-book",
           "locus": "February calendar PDF 11; Sanctoral printed p. 396, PDF 434; index PDF 9",
           "claim": "4 February is the Chair of Peter at Antioch; no Veronica proper stands between Blaise and Agatha, and the saints index has no Veronica entry."
+        },
+        {
+          "source_id": "ambrosian-1640-book",
+          "locus": "Pp. 191-199, 201-203 and 205-211",
+          "claim": "The parts of the Order of Mass, the prefaces and the Canon that the scan holds was transcribed in 110 sections, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
-      "limitations": "The letter names the kinds of change but not each Mass that was changed, and it does not say which edition it revises. The Mass of Veronica is missing in the calendar, the index and the page of the saints that were read. This does not date its removal, which Lang already reports for 1594. The whole book was not compared.",
+      "limitations": "The letter names the kinds of change but not each Mass that was changed, and it does not say which edition it revises. The Mass of Veronica is missing in the calendar, the index and the page of the saints that were read. This does not date its removal, which Lang already reports for 1594. The whole book was not compared. By a slip of the printer the pages after 201 carry the numbers 102 and 103; they are counted here as 202 and 203.",
       "reception": "The letter commends the book to the priests of the Milanese Church. Continuous or exclusive use is not established."
     },
     {
@@ -487,14 +493,16 @@
       "components": [
         "propers",
         "ordinary",
-        "anaphoras"
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:ambrosian-1751-1902"
       ],
       "witness_label": "Missale Ambrosianum, editio typica, Milan, Agnelli, 1902; Ferrari authority.",
       "summary": "Revised state associated with Ceriani manuscript research. Full official title: Missale Ambrosianum ex decreto Pii IX P.M. restitutum, iussu S.S.D.N. Leonis PP. XIII recognitum, Andreae Caroli Cardinalis Ferrari Archiepiscopi auctoritate editum. Editio typica (Milan, 1902), executing the 17 July 1877 SRC restoration norm.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:ambrosian-1902-ordo-missae",
       "evidence": [
         {
           "source_id": "ambrosian-calloni",
@@ -505,6 +513,11 @@
           "source_id": "ambrosian-ward-1996",
           "locus": "p. 243 n. 12",
           "claim": "Identifies 1902 pp. 401–402."
+        },
+        {
+          "source_id": "ambrosian-duplex-1913",
+          "locus": "Pp. 233-248 of the edition of 1913, right column",
+          "claim": "The Order of Mass with the prefaces and the Canon was transcribed in 114 sections, as the edition of 1913 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "The book itself was not read. The Order of Mass, the Canon and Holy Thursday were compared with 1751 in the edition of 1913; the rest was not. Rome approved the book on 21 December 1901 after a meeting on 10 December; Cardinal Ferrari’s edict is dated Epiphany 1902 and allows older approved copies to be used until further notice. That this book comes next before that of 1974 in time does not show that it was its source.",
@@ -789,10 +802,13 @@
         "rubrics",
         "ordinary"
       ],
-      "witness_ids": [],
+      "witness_ids": [
+        "western:ambrosian-biasca-ceriani-1913"
+      ],
       "witness_label": "Milan, Biblioteca Ambrosiana, MS A 24 bis inf. (Sacramentary of Biasca; USUARIUM 5961)",
       "summary": "Widely recognized as the oldest surviving Ambrosian sacramentary of the Milan tradition, historically linked to Biasca in Ticino and preserved in the Biblioteca Ambrosiana (A 24 bis inf.); critically edited by Odilo Heiming (1969) and used by Ceriani in preparing the 1902 typical edition.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
+      "text_binding": "native-book:ambrosian-biasca-ordo-missae",
       "evidence": [
         {
           "source_id": "ambrosian-usuarium-5961",
@@ -803,6 +819,11 @@
           "source_id": "ambrosian-calloni",
           "locus": "manuscript corpus and 1902 restoration overview",
           "claim": "Identifies Biasca among the foundational early Ambrosian sacramentaries consulted in the manuscript tradition and the Ceriani restoration."
+        },
+        {
+          "source_id": "ambrosian-duplex-1913",
+          "locus": "Pp. 413-418 of the edition of 1913",
+          "claim": "The Order of Mass with the Canon was transcribed in 57 sections, as the edition of 1913 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
         }
       ],
       "limitations": "USUARIUM gives 901–955, while some scholars allow a copying date late in the 9th century; images of the leaves were not seen here. Its Order of Mass and Canon were read in Ceriani’s text, printed in 1913 (pp. 413–418); he fills gaps from other manuscripts at marked places and dates the book to the ninth century.",
