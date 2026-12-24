@@ -781,10 +781,9 @@ Nine Common families have dated referrals with independently confirmed chant
 appointments. Attestation attaches to the named feast, donor, role and seasonal
 rubric. The calendar records separately whether the words of that role have
 been established. Other inherited words can be consulted with their edition
-of residence shown. Most Latin Collects, Secrets and Postcommunions are attested
-against the Bonn witness and the 1922 Tours printing, each with the way it was
-checked (section 10.5). The chants are not. The Ordinary draws in
-part on an 1861 lay witness. The coverage header reports what each domain
+of residence shown. Most Latin Collects, Secrets, Postcommunions and chants are
+attested against the Bonn witness and the 1922 Tours printing, each with the way
+it was checked (section 10.5). The Ordinary draws in part on an 1861 lay witness. The coverage header reports what each domain
 supplies. [Calendar record](../src/sources/calendars/roman-pre-1955/propers.yaml)
 
 The maintainer's 2026-10-19 decision accepts the Bonn 2004 reimpressio of the
