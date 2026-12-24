@@ -18,7 +18,9 @@ from pathlib import Path
 
 from tools.tests.test_browser_truthfulness import HARNESS, browser
 
-from tools.tests._product_data import browser_data_root
+from tools.tests._product_data import browser_data_root, read_json
+
+from _gzip_packs import bucket_name  # `_product_data` puts scripts/ on the path
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRATCH = ROOT / ".scratch/browser-print"
@@ -29,6 +31,13 @@ SOURCE_EDITION = (
 )
 CATENA = "structure/catena/01-gen/001.json"
 OPEN_ALL = "for (const one of document.querySelectorAll('.passage-toggle[aria-expanded=false]')) one.click()"
+
+
+def packed(family, key):
+    """Where the Source Library keeps `key`, and what it keeps there."""
+    spec = read_json("structure/sources/index.json")[family]
+    path = spec["prefix"] + bucket_name(key, spec["buckets"]) + spec["suffix"]
+    return path, read_json(path)[key]
 
 
 def drive(plan):
@@ -100,8 +109,12 @@ PRINT_STUB = """window.printCalls = 0; window.print = () => {
 
 class CompleteSelectionPrintTests(unittest.TestCase):
     def source_plan(self, blocked=False):
-        edition = json.loads((DATA / SOURCE_EDITION).read_text())
+        _, edition = packed("edition_packs", SOURCE_EDITION)
         passage = next(row for row in edition["passages"] if row.get("readable"))
+        text_path, payload = packed("text_packs", passage["id"])
+        if "part" in payload:  # a passage the Catena shows keeps its text there
+            text_path = payload["part"]
+            payload = read_json(text_path)[passage["id"]]
         address = "#edition=" + edition["edition"]["id"] + "&passage=" + passage["id"]
         plan = {"acts": [
             {"do": "navigate", "url": route("sources", address)},
@@ -112,11 +125,11 @@ class CompleteSelectionPrintTests(unittest.TestCase):
             eval_js("({calls: printCalls, snapshot: window.printSnapshot, hash: location.hash, originalHash, restored: JSON.stringify(originalDetails) === JSON.stringify([...document.querySelectorAll('#reader details')].map(d => d.open)), status: document.querySelector('.browser-print-status').textContent})", "result")
         ]}
         if blocked:
-            plan["blocked"] = ["*" + passage["text_path"]]
-        return plan, passage
+            plan["blocked"] = ["*" + text_path]
+        return plan, passage, payload
 
     def test_source_prints_complete_passage_with_qualifications_and_restores_details(self):
-        plan, passage = self.source_plan()
+        plan, passage, payload = self.source_plan()
         if os.environ.get("TRIPTYCH_PRINT_CAPTURES") == "1":
             plan["acts"].extend([
                 {"do": "media", "media": "print"},
@@ -131,12 +144,11 @@ class CompleteSelectionPrintTests(unittest.TestCase):
         self.assertEqual(seen["hash"], seen["originalHash"])
         self.assertIn(passage["artifact_id"], seen["snapshot"]["source"])
         self.assertIn(passage["locus"], seen["snapshot"]["identity"])
-        payload = json.loads((DATA / passage["text_path"]).read_text())
         self.assertEqual(" ".join(payload["text"].split()),
                          " ".join(seen["snapshot"]["passageText"].split()))
 
     def test_source_transport_failure_never_opens_print(self):
-        plan, _ = self.source_plan(blocked=True)
+        plan, _, _ = self.source_plan(blocked=True)
         seen = drive(plan)["result"]
         self.assertEqual(seen["calls"], 0)
         self.assertIn("Print unavailable", seen["status"])
