@@ -50,10 +50,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("internal candidate", html)
         self.assertNotIn("W3 candidate", html)
         for description in (
-            "Continuous reading of the appointed texts.",
-            "Continuous Ordinary with appointed propers in place.",
-            "Expanded notes and apparatus.",
-            "Translations, Bible editions, languages or readings for one Mass.",
+            "The prayers and readings of the Mass.",
+            "The whole Mass, with its own texts in their places.",
+            "With notes on where each text comes from.",
+            "One Mass in two translations, Bibles, languages or readings.",
         ):
             self.assertEqual(html.count(description), 1)
         self.assertNotIn("prototypes/reader-shell", html)
@@ -271,10 +271,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(source.count('aria-disabled="true"'), 0)
         self.assertEqual(source.count(' disabled>'), 0)
         for name, description in (
-            ("Read", "Continuous reading of the appointed texts."),
-            ("Missal", "Continuous Ordinary with appointed propers in place."),
-            ("Study", "Expanded notes and apparatus."),
-            ("Compare", "Translations, Bible editions, languages or readings for one Mass."),
+            ("Read", "The prayers and readings of the Mass."),
+            ("Missal", "The whole Mass, with its own texts in their places."),
+            ("Study", "With notes on where each text comes from."),
+            ("Compare", "One Mass in two translations, Bibles, languages or readings."),
         ):
             self.assertIn(f"<strong>{name}</strong><span>{description}</span>", source)
 

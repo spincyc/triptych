@@ -250,8 +250,8 @@ class LiturgyAdapterTests(unittest.TestCase):
         built = bridge.call("liturgy", "compare", "roman-1962", "roman-pre-1955", "2026-10-25", {})
         said = [" ".join(run["text"] for run in block["runs"]) for block in built["blocks"]]
         self.assertEqual(built["title"], "Compare calendar results")
-        self.assertIn("Calendar results on this date", said)
-        self.assertIn("Compare corresponding Propers", said)
+        self.assertIn("The day in each calendar", said)
+        self.assertIn("The same parts of the Mass, side by side", said)
         refused = bridge.call("liturgy", "compare", "roman-1962", "postconciliar", "2026-08-02", {})
         self.assertIn("remain unresolved", refused["refused"])
         self.assertNotIn("blocks", refused)

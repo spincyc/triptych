@@ -382,14 +382,14 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
             self.assertNotIn("internal candidate", source.lower())
             self._assert_production_action_ownership(source, first_action)
             for copy in (
-                "Continuous reading of the appointed texts.",
-                "Expanded notes and apparatus.",
+                "The prayers and readings of the Mass.",
+                "With notes on where each text comes from.",
             ):
                 self.assertIn(copy, source)
             self.assertIn(
-                "Parallel editions and recensions." if path == PRODUCTION_DAY else
+                "Two missals side by side." if path == PRODUCTION_DAY else
                 # e28407c80 expanded Propers beyond oration-language pairs.
-                "Translations, Bible editions, languages or readings for one Mass.",
+                "One Mass in two translations, Bibles, languages or readings.",
                 source,
             )
 

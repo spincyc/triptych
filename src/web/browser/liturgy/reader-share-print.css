@@ -66,14 +66,6 @@
     margin-bottom: 0.06in;
     font-size: 11pt;
   }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts {
-    row-gap: 0;
-  }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dt,
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dd {
-    padding-block: 0;
-    line-height: 1.25;
-  }
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-pair,
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-calendar-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
