@@ -275,6 +275,17 @@ def constructed_page(use: str, *cells: dict) -> dict:
                         "changes": [{"part": part, "state": state, "says": says}]} for year, part, state, says in cells]}
 
 
+class Chooser(unittest.TestCase):
+    """The list of pages, and the list of Churches."""
+    def test_pages_stand_by_group_and_title(self):
+        uses = [{"id": one, "group": group, "title": title} for one, group, title in
+                (("lyon", "Places", "Lyon"), ("books", "Roman", "First books"), ("roman", "Roman", "Roman"), ("north", "Places", "The North"), ("cologne", "Places", "Cologne"))]
+        data = {"default_use": "roman", "groups": ["Roman", "Places"]}
+        self.assertEqual([use["id"] for use in parts.in_groups(data, uses)], ["roman", "books", "cologne", "lyon", "north"])
+        with self.assertRaisesRegex(parts.MassPartsError, "its group is not in `groups`"):
+            parts.in_groups({**data, "groups": ["Roman"]}, uses)
+
+
 class Threads(unittest.TestCase):
     """Stories and themes are told in the sentences of the rows, and add none."""
     THEMES = [{"id": "creed", "title": "The Creed", "about": "Said.", "parts": ["creed"]},

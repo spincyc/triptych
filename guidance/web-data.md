@@ -1391,7 +1391,8 @@ static-hosting limits:
     `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and
     `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
     records above and `mass-parts-v1.toml`, which only classifies those records;
-    `index.json` names each as `mass_*_path`. A story (`[[stories]]`) is a list of
+    `index.json` names each as `mass_*_path`. `groups` orders the list of pages;
+    within a group they stand by title. A story (`[[stories]]`) is a list of
     rows and is told in their own sentences, so a claim is written once. A theme
     (`[[themes]]`, one file each in `mass-themes/*.json.gz`) gathers one part of
     the Mass from every use by year, also in the sentences of the rows; every part

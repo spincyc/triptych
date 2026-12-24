@@ -753,11 +753,22 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
         spare = {row["id"] for row in declared} - set(events)
         if spare and shelves_ is not None:
             raise MassPartsError(f"{use['id']}: these events hold no change: {sorted(spare)}")
+    out_uses = in_groups(data, out_uses)
     return {
         "schema": SCHEMA, "form": mass.FORM_ID, "default_use": data["default_use"],
         "states": [{key: limits[one][key] for key in ("id", "label") } for one in limits],
         "uses": out_uses, "stories": stories(data, out_uses), "themes": themes(data, out_uses), "names": [_names(records, row) for row in data.get("names", [])],
     }
+
+
+def in_groups(data: Mapping[str, object], uses: list[dict]) -> list[dict]:
+    """The pages as the chooser lists them: by group in the declared order, then by title, the opening page first."""
+    groups = data.get("groups")
+    if groups is None:
+        return uses
+    if lost := [use["id"] for use in uses if use["group"] not in groups]:
+        raise MassPartsError(f"{lost[0]}: its group is not in `groups`")
+    return sorted(uses, key=lambda use: (groups.index(use["group"]), use["id"] != data["default_use"], use["title"].removeprefix("The ").casefold()))
 
 
 def stories(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> list[dict]:

@@ -24,6 +24,20 @@ id = "mass-parts-v1"
 default_use = "roman"
 texts = "src/sources/inventories/mass-text-evolution-v1.toml"
 
+# The groups of pages, in the order of the chooser. Within a group the pages stand by title.
+groups = [
+  "Roman",
+  "By language and place",
+  "Dioceses and countries",
+  "Other Latin rites",
+  "Religious orders",
+  "Byzantine",
+  "Armenian",
+  "Alexandrian",
+  "West Syriac",
+  "East Syriac",
+]
+
 # Books kept beside the Catholic ones for comparison.
 for_comparison = [
   "coptic-orthodox-comparison",
@@ -13406,7 +13420,7 @@ change = 1
 id = "lyon"
 title = "Lyon"
 called = "the Mass of Lyon"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the Church of Lyon. It goes back to the Roman books of Charlemagne’s time. In 2020 it was sung in one church of the city; what has been allowed since 2021 is not known here."
 open = "1866.book"
 traditions = ["lyon-romano-lugdunense"]
@@ -13704,7 +13718,7 @@ change = 3
 id = "glagolitic"
 title = "Glagolitic"
 called = "the Roman Mass in Church Slavonic"
-group = "Other Latin rites"
+group = "By language and place"
 about = "The Roman Mass in Church Slavonic among the Croats: who was allowed to use it, and its books, written and printed in Glagolitic letters."
 open = "1531.canon"
 traditions = ["slavonic-roman"]
@@ -13967,9 +13981,9 @@ change = 0
 
 [[uses]]
 id = "england"
-title = "Sarum, York and Hereford"
+title = "England: Sarum, York, Hereford"
 called = "the Mass in medieval England"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass in England before the break with Rome, and how it ended: the uses of Salisbury (Sarum), York and Hereford, and what Scotland and Ireland took from them."
 open = "1502.feasts"
 traditions = ["sarum", "york", "hereford", "england-north:england-general", "england-north:scotland", "england-north:rouen-palm-sunday"]
@@ -14637,7 +14651,7 @@ change = 0
 id = "esztergom"
 title = "Esztergom"
 called = "the Mass of Esztergom"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the first see of Hungary, of the diocese of Zagreb and of the hermits of Saint Paul."
 open = "1484.chant"
 traditions = ["esztergom", "zagreb-diocesan-missal", "pauline"]
@@ -14894,7 +14908,7 @@ change = 0
 id = "trier"
 title = "Trier"
 called = "the Mass of Trier"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the old archdiocese of Trier on the Moselle. In 1608 it took over many Roman prayers, but it had a Missal of its own until 1888."
 open = "1608.offertory"
 traditions = ["central-orders-2026-12:trier"]
@@ -15101,7 +15115,7 @@ change = 0
 id = "cologne"
 title = "Cologne"
 called = "the Mass of Cologne"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the archdiocese of Cologne. Its last Missal of its own came out in 1756. Rome refused a new one in 1850."
 open = "1625.order"
 traditions = ["central-orders-2026-12:cologne"]
@@ -15248,7 +15262,7 @@ change = 0
 id = "muenster"
 title = "Münster"
 called = "the Mass of Münster"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the diocese of Münster in Westphalia. In 1835 it was the last German diocese to print a Missal of its own."
 open = "1784.chant"
 traditions = ["german-regional:muenster"]
@@ -15405,7 +15419,7 @@ change = 0
 id = "augsburg"
 title = "Augsburg"
 called = "the Mass of Augsburg"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the diocese of Augsburg in the south of Germany. The bishop gave it up for the Roman Missal in 1597."
 open = "1597.book"
 traditions = ["central-europe-round3:augsburg"]
@@ -15566,7 +15580,7 @@ change = 1
 id = "mainz"
 title = "Mainz"
 called = "the Mass of Mainz"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the archdiocese of Mainz. It became Roman in two steps, in 1602 and in 1698."
 open = "1602.offertory"
 traditions = ["central-europe-round3:mainz"]
@@ -15691,7 +15705,7 @@ change = 1
 id = "salzburg"
 title = "Salzburg"
 called = "the Mass of Salzburg"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the archdiocese of Salzburg. In 1605 the archbishop printed the Roman Missal with the feasts of Salzburg."
 open = "1605.offertory"
 traditions = ["german-regional:salzburg"]
@@ -15793,7 +15807,7 @@ change = 2
 id = "paris"
 title = "Paris"
 called = "the Mass of Paris"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass of the Church of Paris before it went back to the Roman books in the nineteenth century. Its Missal of 1738 was used far beyond Paris, and some of its prayers are in the Roman Missal today."
 open = "1738.preface"
 traditions = ["french-local-round2-paris"]
@@ -16203,9 +16217,9 @@ change = 0
 
 [[uses]]
 id = "north"
-title = "Nidaros, Lund and Uppsala"
+title = "The North: Nidaros, Lund, Uppsala"
 called = "the Mass in the medieval North"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "The Mass in Norway, Denmark and Sweden: the last Latin Missals, printed between 1484 and 1519, and the Lutheran orders that replaced them."
 open = "1519.offertory"
 traditions = ["nidaros-provincial-missal", "lund-print", "uppsala-1513-print", "turku-aboense-missal"]
@@ -16501,7 +16515,7 @@ change = 1
 id = "aquileia"
 title = "Aquileia, Venice and Benevento"
 called = "the Mass in the old local uses of Italy"
-group = "Other Latin rites"
+group = "Dioceses and countries"
 about = "Three old uses of Italy that gave way to Rome: the patriarchs of Aquileia, Saint Mark’s in Venice, and the chant of the south."
 open = "1596.gloria"
 traditions = ["italian-local-round2:aquileia", "england-north:venice-st-mark", "italian-local-round2:benevento"]
@@ -17650,7 +17664,7 @@ change = 1
 id = "zaire"
 title = "Congo (Zaire)"
 called = "the Roman Mass in the dioceses of Zaire"
-group = "Roman"
+group = "By language and place"
 about = "The Roman Missal as adapted for the dioceses of what was then Zaire, now the Democratic Republic of the Congo."
 open = "1988.penance"
 traditions = ["zaire-roman-adaptation"]
@@ -17905,7 +17919,7 @@ why = "Nothing changed: the words are those of 1931, and that row tells them."
 id = "ordinariates"
 title = "Ordinariates (Anglican heritage)"
 called = "the Mass of the personal ordinariates"
-group = "Roman"
+group = "By language and place"
 about = "The Roman Mass for communities that come from the Anglican tradition: first in parishes of the United States, then in ordinariates, which are much like dioceses."
 open = "2015.canon"
 traditions = ["ordinariate-divine-worship"]
@@ -18058,7 +18072,7 @@ change = 0
 id = "language"
 title = "The language of the Mass"
 called = "the Roman Mass, seen by its language"
-group = "Roman"
+group = "By language and place"
 about = "In which language may Mass be said, sung and read? What popes, councils and bishops answered, from the Slavs of Moravia to our own day."
 open = "1562.whole"
 traditions = ["languages-missions:language", "global-mission-china-roman"]
@@ -18759,7 +18773,7 @@ change = 0
 id = "local-forms"
 title = "Local forms"
 called = "the Roman Mass in its local forms"
-group = "Roman"
+group = "By language and place"
 about = "What bishops in Mexico, Peru, India, Brazil, Switzerland, Australia and the Amazon asked for, allowed or forbade in the Roman Mass. Congo and the ordinariates have their own pages."
 open = "1969.gestures"
 traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-india-adaptations", "global-mission-brazil-eucharistic-prayer", "global-mission-broome-australia", "global-mission-chiapas-adaptations", "languages-missions:country-prayers", "languages-missions:amazon"]
