@@ -194,7 +194,8 @@ module.exports = function liturgy(realm) {
           name: winner.formulary.name || null } : null,
       } : null,
       readable: (option.readable || []).map((one) => ({ key: one.key, label: one.label, state: one.state,
-        why: one.why || null, locus: one.locus || null, disposition: one.disposition || null })),
+        why: one.why || null, locus: one.locus || null, disposition: one.disposition || null,
+        ...(one.collect_only ? { collect_only: true } : {}) })),
       unsettled: (option.unsettled || []).map((one) => ({ what: one.what, why: one.why })),
       orations: option.orations || null,
       remarks: option.remarks || [],
@@ -395,7 +396,7 @@ module.exports = function liturgy(realm) {
       T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, bibles()) : null;
     const elements = T.ordinaryElementIndex(ordinary || {});
     const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
-    const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
+    const sections = T.ordinarySectionIndex(ordinary);
     const groups = Seating.occasionGroups(ordinary);
     const out = [];
     for (const event of result.events || []) {

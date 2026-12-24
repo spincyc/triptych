@@ -19752,18 +19752,6 @@ sections:
       name: Palm Sunday of the Passion of the Lord
       registry: pc-s16
       season: holy-week
-      ordinary_frame:
-        applicability: unavailable
-        basis: >-
-          This entry bundles the Commemoration of the Lord's Entrance, two
-          alternative blessings of branches, the procession, and the following
-          Mass. The boundary and alternative-bearing pre-Mass rite have not yet
-          been represented by a specialized frame, so the normal Order of Mass
-          is withheld rather than seating those units as though they belonged
-          inside it.
-        public_note: >-
-          The blessing of branches, the procession and the Mass of the day are
-          given here in turn. The Order of Mass is not set around them yet.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 80, printed page 26, nn.
@@ -20713,19 +20701,6 @@ sections:
       name: Evening Mass of the Lord's Supper
       registry: pc-t01
       season: triduum
-      ordinary_frame:
-        applicability: unavailable
-        basis: >-
-          This source orders the Washing of Feet after the Gospel and before
-          the Presentation of the Gifts, then appoints the transfer procession
-          and chant at the place of reposition after Communion. The normal
-          Order-of-Mass frame cannot represent both exceptional boundaries, and
-          a specialized frame has not yet been modeled, so the generic frame is
-          withheld while every source row remains in order.
-        public_note: >-
-          The washing of feet comes after the Gospel, and after Communion the
-          Sacrament is carried to the place of repose. The Order of Mass with
-          these changes is not here yet; the texts of the day are.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 83, printed page 29, n. 39.
@@ -20960,19 +20935,6 @@ sections:
       name: Celebration of the Lord's Passion
       registry: pc-t02
       season: triduum
-      ordinary_frame:
-        applicability: none
-        basis: >-
-          The Celebration of the Lord's Passion is not a Mass and has its own
-          four-part order: the Liturgy of the Word, Solemn Intercessions,
-          Adoration of the Holy Cross, and Holy Communion. The postconciliar
-          Order-of-Mass inventory explicitly leaves the whole Good Friday
-          liturgy unseated, so applying the normal full Order of Mass would
-          invent a frame the source does not appoint.
-        public_note: >-
-          Good Friday has no Mass. This is the Celebration of the Lord's
-          Passion: the Liturgy of the Word, the Solemn Intercessions, the
-          Adoration of the Holy Cross and Holy Communion.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact page 83, printed page 29, n. 40.
@@ -21363,18 +21325,10 @@ sections:
       name: The Easter Vigil in the Holy Night
       registry: pc-t03
       season: triduum
-      ordinary_frame:
-        applicability: unavailable
-        basis: >-
-          The Easter Vigil is a composite rite: the Service of Light, repeated
-          Liturgy-of-the-Word modules, the Baptismal Liturgy, and the Eucharist,
-          with reduced-reading and initiation or reception branches. The
-          current Ordinary-frame contract represents only a normal full frame,
-          not this partial branch-sensitive order, so the normal frame is
-          withheld until the exceptional rite can be represented without
-          invention.
-        public_note: >-
-          The full order of the Vigil is not here yet; only its own texts are.
+      ordinary_appointments:
+        dismissal:
+          option: paschal-double-alleluia
+          locus: Missale Romanum 2002 digital PDF p. 224, Vigilia paschalis in nocte sancta, n. 69; kept through the whole Octave.
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact pages 84-85, printed pages
@@ -24792,21 +24746,12 @@ sections:
               source_id: edition.catholic-church.missale-romanum.vatican-typica-tertia-2002
       - id: extended-vigil
         name: Vigil Mass, extended form
-        ordinary_frame:
-          applicability: unavailable
-          basis: 'passage.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.english-completion-20261029-postconciliar-phase2-pentecost-extended-module,
-            official 2008 Supplementum, artifact pp. 62-66 / printed pp. 380-384, nn. 1-13. This is a finite partial
-            module for the extended Pentecost Vigil: the before-reading Collect, four ordered Old Testament readings
-            and corresponding prayers, after-Gloria Collect, and Romans 8:22-27 continuation are represented. Six
-            after-reading prayer options occupy four prayer seats, with three mutually exclusive options after Ezekiel.
-            The opening admits either Vespers joined to Mass or the usual Mass opening; Gloria and the second Collect
-            follow the four Old Testament readings. The special Ordinary frame, the optional replacement of psalmody
-            with silence, and the unselected Vespers branches remain unmodeled. No normal frame, opening branch or
-            complete Vigil formulary is inferred from this excerpt. The Lectionary readings are appointed ad libitum:
-            this records the source order, not an obligation to use all four. Reading-omission pathways remain unmodeled.'
-          public_note: >-
-            In the longer form of this Vigil four readings from the Old Testament, each with its
-            prayer, come before the reading from Romans. The full order is not here yet.
+        # Notitiae 44 (2008), Supplementum, artifact pp. 62-66 / printed pp. 380-384, nn. 1-13. The rows are what
+        # those pages print for this form: the Collect before the readings, four readings the Lectionary offers ad
+        # libitum with their psalms and prayers, the Collect after the Gloria and Romans 8:22-27. The rest is that
+        # of the Vigil Mass (n. 11) and is not repeated here; the inventory's special frame says so in its place.
+        ordinary_appointments:
+          dismissal: {option: paschal-double-alleluia, locus: "Notitiae 44 (2008), Supplementum ad Missam in Vigilia Pentecostes, n. 13, printed p. 384: the people are dismissed with a double Alleluia, answered with a double Alleluia"}
         propers:
         - name: Collect (before the readings)
           source: composed

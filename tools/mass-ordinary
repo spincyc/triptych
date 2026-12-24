@@ -210,10 +210,14 @@ A Mass with several lessons, such as an Ember Saturday, repeats those names. Its
 `lesson_frames` row states the whole order from the Kyrie to the Gospel, and each
 edition states its own.
 
+A rite that departs from the common Order, such as Good Friday or the Easter
+Vigil, declares in `special_mass_frames` what it leaves out, what it adds and
+where its propers stand.
+
 What is NOT declared is as deliberate as what is. A proper the missal does not
-place --- the whole of Good Friday --- gets no slot, and a page must show it in the missal's own order rather than seat it
-somewhere plausible. That is the refusal this layer owes: a seat invented for a
-proper resolves cleanly, reads correctly, and is wrong.
+place gets no slot, and a page must show it in the missal's own order rather
+than seat it somewhere plausible. That is the refusal this layer owes: a seat
+invented for a proper resolves cleanly, reads correctly, and is wrong.
 """
 from __future__ import annotations
 
@@ -1985,7 +1989,79 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
     return frames
 
 
-def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], name: str) -> list[dict]:
+PART_PLACES = ("before", "after")
+PART_FIELDS = {
+    "key", "name", "kind", "speaker", "latin_incipit", "missal_number", "direction",
+    "alternatives", "absent_latin", "absent_english", "absent_spanish", *PART_PLACES,
+}
+
+
+def special_frame_parts(row: dict, keys: list[str], build, absences: dict, where: str) -> list[dict]:
+    """The parts that one exceptional Mass has and the common Order has not.
+
+    A part is an element like any other, built and checked by the same code. It
+    stands before or after one element of the common Order, whether or not that
+    element is said at this Mass. A part that names no absence has no words of
+    its own; one whose words the book prints and this project does not hold
+    names the reason for each language.
+    """
+    declared = row.get("parts", [])
+    if not isinstance(declared, list):
+        raise SourceError(f"{where}: malformed special Mass frame parts")
+    sides = [language["absent"] for language in LANGUAGES]
+    parts = []
+    for entry in declared:
+        place = [side for side in PART_PLACES if isinstance(entry, dict) and side in entry]
+        withheld = [side for side in sides if isinstance(entry, dict) and "absent_" + side in entry]
+        if (len(place) != 1 or set(entry) - PART_FIELDS or entry[place[0]] not in keys
+                or withheld and withheld != sides
+                or any(not isinstance(entry.get(field), str) or not entry[field].strip()
+                       for field in {"key", "name"} | (entry.keys() & {"direction", "missal_number"}))):
+            raise SourceError(f"{where}: invalid special Mass frame part {entry!r}")
+        if entry.get("absent_spanish", "not-a-text") not in absences:
+            raise SourceError(f"{where}: unknown absence at special Mass frame part {entry['key']}")
+        element = build({"key": row["mass"], "elements": [
+            {"kind": "prayer" if withheld else "rubric", **{"absent_" + side: "not-a-text" for side in sides}}
+            | {key: value for key, value in entry.items() if key not in ("direction", *PART_PLACES)}
+        ]})[0]
+        element["absent"]["spanish"] = entry.get("absent_spanish", "not-a-text")
+        if "direction" in entry:
+            element["direction"] = entry["direction"]
+        parts.append({"anchor": entry[place[0]], "where": place[0], "element": element})
+    return parts
+
+
+def special_frame_order(keys: list[str], parts: list[dict]) -> list[str]:
+    """Every address of one Mass in reading order, said or not."""
+    order = []
+    for key in keys:
+        for where in PART_PLACES:
+            order.extend(part["element"]["key"] for part in parts if (part["anchor"], part["where"]) == (key, where))
+            if where == "before":
+                order.append(key)
+    return order
+
+
+def special_frame_sections(row: dict, order: list[str], excluded: list[str], taken: set[str], where: str) -> list[dict]:
+    """The Mass's own divisions, each from one part to another in reading order."""
+    declared = row.get("sections", [])
+    if not isinstance(declared, list):
+        raise SourceError(f"{where}: malformed special Mass frame sections")
+    reached = -1
+    for entry in declared:
+        if (not isinstance(entry, dict) or set(entry) != {"key", "name", "first", "last"}
+                or any(not isinstance(value, str) or not value.strip() for value in entry.values())
+                or entry["key"] in taken or entry["first"] in excluded
+                or entry["first"] not in order or entry["last"] not in order
+                or not reached < order.index(entry["first"]) <= order.index(entry["last"])):
+            raise SourceError(f"{where}: invalid special Mass frame section {entry!r}")
+        taken.add(entry["key"])
+        reached = order.index(entry["last"])
+    return [dict(entry) for entry in declared]
+
+
+def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], name: str,
+                             build=None, absences: dict | None = None) -> list[dict]:
     """Verify each exceptional Ordinary against its actual formulary and source elements."""
     if "special_mass_frames" not in source:
         return []
@@ -1998,7 +2074,8 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
     seen = set()
     for row in declarations:
         required = {"mass", "form_id", "locus", "exclude", "seats"}
-        if not isinstance(row, dict) or not required <= row.keys() <= required | {"include", "exclude_ranges"}:
+        if not isinstance(row, dict) or not required <= row.keys() <= required | {
+                "include", "exclude_ranges", "parts", "sections", "directions"}:
             raise SourceError(f"{name}: malformed special Mass frame")
         address = row["mass"], row["form_id"]
         mass = masses.get(address[0], {})
@@ -2018,6 +2095,16 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
         if (len(set(excluded)) != len(excluded) or len(set(included)) != len(included)
                 or not set(excluded + included) <= set(keys) or set(excluded) & set(included)):
             raise SourceError(f"{name}: invalid special Mass frame elements at {address}")
+        where = f"{name}: {address[0]}/{address[1]}"
+        parts = special_frame_parts(row, keys, build, absences or {}, where)
+        order = special_frame_order(keys, parts)
+        if len(set(order)) != len(order):
+            raise SourceError(f"{where}: repeated special Mass frame part")
+        divisions = special_frame_sections(row, order, excluded, {s["key"] for s in sections}, where)
+        directions = row.get("directions", {})
+        if (not isinstance(directions, dict) or not set(directions) <= set(keys) - set(excluded)
+                or any(not isinstance(text, str) or not text.strip() for text in directions.values())):
+            raise SourceError(f"{where}: a direction needs a part of the common Order that is said at this Mass")
         names = [proper["name"] for proper in holder.get("propers", [])]
         seats = []
         seated = set()
@@ -2029,7 +2116,7 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
                     ("source_url" in seat and not re.fullmatch(r"https://media\.churchmusicassociation\.org/pdf/missale62\.pdf#page=[1-9]\d*", seat["source_url"])) or
                     not seat["id"] or
                     seat["id"] in {s["id"] for s in seats} or seat["where"] not in ("before", "after") or
-                    seat["anchor"] not in keys or seat["anchor"] in excluded or not seat["propers"]):
+                    seat["anchor"] not in order or seat["anchor"] in excluded or not seat["propers"]):
                 raise SourceError(f"{name}: invalid special Mass frame seat at {address}")
             targets = []
             for entry in seat["propers"]:
@@ -2045,7 +2132,10 @@ def special_mass_frame_table(source: dict, sources: Path, sections: list[dict], 
                 targets.append(target)
             seats.append({**seat, "propers": targets})
         frames.append({"mass": address[0], "form_id": address[1], "locus": row["locus"],
-                       "exclude": excluded, "include": included, "seats": seats})
+                       "exclude": excluded, "include": included, "seats": seats,
+                       **({"parts": parts} if parts else {}),
+                       **({"sections": divisions} if divisions else {}),
+                       **({"directions": directions} if directions else {})})
     return frames
 
 
@@ -4595,7 +4685,11 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
 
     attach_spanish_study(source, sections, witnesses, restricted, absences, library, name)
     attach_ordinary_witness_links(source, sections, library, name)
-    special_frames = special_mass_frame_table(source, sources, sections, name)
+    special_frames = special_mass_frame_table(
+        source, sources, sections, name,
+        lambda own: from_inventory(own, witnesses, restricted, absences, options, library, name, appointments),
+        absences,
+    )
     slots = slot_table(source, sections, name, proper_rites)
     proper_rite_coverage(proper_rites, slots, sections, name)
     appointment_coverage(appointments, sections, name)
@@ -4745,8 +4839,11 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         "not-applicable": "inapplicable",
     }
     coverage_witnesses = {(row["lang"], row["source_id"]): row for row in manifest}
-    for section in sections:
-        for element in section["elements"]:
+    # A part of one Mass alone carries its own coverage and stays out of the
+    # totals, which count the common Order.
+    own_parts = [part["element"] for frame in special_frames for part in frame.get("parts", [])]
+    for elements, counted in [(section["elements"], True) for section in sections] + [(own_parts, False)]:
+        for element in elements:
             disposition = {}
             for language in LANGUAGES:
                 reason = element["absent"][language["absent"]]
@@ -4767,7 +4864,8 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 component="ordinary-body", witnesses=coverage_witnesses,
                 ordinary_absences=disposition,
             )
-            coverage_units.append(element["coverage"])
+            if counted:
+                coverage_units.append(element["coverage"])
     return {
         "schema": OUT_SCHEMA,
         "calendar": calendar,

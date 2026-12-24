@@ -563,6 +563,19 @@ then the implicit full frame. The cross-layer Ordinary checker rejects orphan
 choice groups, mixed seats, unknown or backwards full-frame rows, middle-frame
 unplaced claims, and an unplaced claim made stale by a newly declared slot.
 
+An Ordinary's `special_mass_frames` rows may carry `parts` (`{anchor, where,
+element}`), `sections` (`{key, name, first, last}`) and `directions` (element
+key to sentence) for a rite with an order of its own. Consumers take the parts
+into the reading order through `OrdinarySeating.resolveElements`, look them up
+through `Triptych.ordinaryElementIndex` and `ordinarySectionIndex`, and never
+count them in the common Order's coverage.
+
+In the postconciliar rubrics, `commemoration.surviving_qualification` names the
+classes of day and of memorial for which only the Collect of the memorial may be
+said. The model then puts `alternatives` on the day's one oration and
+`collect_only: true` on the memorial's `readable` row. Such a row stays readable
+by its address and is never offered as a Mass of that day.
+
 A recension projection retains its aggregate historical boundary as the
 top-level `stands_before` list. Each generated `mass.recension` stamp retains
 the optional `act` on its primary claim and on every row under `also`. These ids

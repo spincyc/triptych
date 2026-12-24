@@ -62,7 +62,7 @@ not_decided_here = [
   "Which Eucharistic Prayer a priest should use. The Missal offers four and the choice is his; the option this file marks default is simply the first the Missal prints.",
   "Whether the Latin editio typica itself may be republished. This inventory records an independent historical-source basis only for its named joined words. Unfilled elements retain their individual witness, wording, model or publication-surface limits. No source verification transfers the controlling book's authority, and no approved English is published by this frame.",
   "The Prefaces, of which the Missal prints fifty; they are proper to the day and belong to the propers layer, not to the invariant frame.",
-  "Where a proper stands that this file does not seat. The chants of the Paschal Triduum and the whole of the Good Friday liturgy are left unplaced; a page reading this file must show them in the Missal's own order beside the proper they follow rather than invent a seat for them.",
+  "Where a proper stands that neither the slots nor a special Mass frame of this file seat. A page reading this file must show it in the Missal's own order beside the proper it follows rather than invent a seat for it.",
   "Whether elements carried here at the `uncollated` grade are word-identical with the editio typica. They are carried because the words themselves are attested in a public-domain witness this project has read at a named leaf, never because an older text has been silently relabelled as the target. That is not an established identity and it is not written down as one. At the Pax the study quotes the target versicle but does not establish the response at n. 127; eight Roman Canon children each name the untested extent or configuration that keeps the complete older row uncollated; and the other six state their own exact evidence bounds beside their words. The repository's verified 2002 Ordo evidence plus the official bounded 2008 variation list does not by itself establish all those identities; settling them requires the missing word-level comparisons.",
   "Whether an antecedent witness's spelling should ever be brought toward the controlling edition's. It is not, anywhere here. The 1861 column prints justum for iustum, Jesu for Iesu, the ae- and oe-ligatures, Et expecto for Et exspecto, and at least one plain misprint - nodie for hodie - and every one remains in that source artifact. The In spiritu humilitatis selection now names the independently collated 1862 Pustet source; no 1861 artifact byte is repaired. Smoothing them would manufacture a target witness this project has not established; carrying them silently under a heading naming the editio typica would attribute a lay printer's misprints to the Holy See. Naming them is the only honest third option and it is what this file does.",
 ]
@@ -3399,27 +3399,96 @@ elements = [
   "ritus-conclusionis/recessus",
 ]
 
+# ---------------------------------------------------------------- special rites
+#
+# The rites of the great days, from the rubrics of the 2002 Missal. A frame
+# leaves out what the rite leaves out, seats the day's own chants and prayers,
+# and names in its place every part that the common Order does not have. The
+# directions are this project's own short account of what is done, never the
+# Missal's words. A part whose words are not held says so in the page's usual
+# sentence. Where the Missal prints several ways of doing a thing, the page
+# gives them all, each with its condition.
+
 [[special_mass_frames]]
 mass = "ash-wednesday"
 form_id = "main"
 locus = "Missale Romanum 2002, Feria IV Cinerum, PDF pp. 123–125. Blessing and imposition after the homily replace the Penitential Act. The Missal passes from the greeting to the Collect, and from the distribution to the Universal Prayer, without the Creed."
 exclude = ["ritus-initiales/gloria-in-excelsis", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum"]
-exclude_ranges = [{first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie"}]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+]
+
+[[special_mass_frames.parts]]
+key = "blessing-of-ashes"
+name = "The blessing of the ashes"
+after = "liturgia-verbi/homilia"
+kind = "prayer"
+speaker = "priest"
+direction = "After the homily the priest invites all to pray and keeps a short silence. He then says one of two prayers and sprinkles the ashes with holy water."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "giving-of-ashes"
+name = "The giving of the ashes"
+after = "liturgia-verbi/homilia"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest puts ashes on all who come to him, and says to each one of two sentences."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
 
 [[special_mass_frames.seats]]
 id = "chants-at-imposition"
-anchor = "liturgia-verbi/homilia"
+anchor = "ash-wednesday/giving-of-ashes"
 where = "after"
-propers = ["Antiphon at the Distribution of Ashes 1", "Antiphon at the Distribution of Ashes 2", "Antiphon at the Distribution of Ashes 3", "Responsory at the Distribution of Ashes"]
-note = "After the homily the priest invites prayer, keeps a short silence, blesses the ashes using one of two prayers, and sprinkles them. These chants accompany the imposition of ashes. Another suitable chant may be sung. The priest then washes his hands and proceeds to the Universal Prayer."
+propers = [
+  "Antiphon at the Distribution of Ashes 1",
+  "Antiphon at the Distribution of Ashes 2",
+  "Antiphon at the Distribution of Ashes 3",
+  "Responsory at the Distribution of Ashes",
+]
+note = "These chants, or another suitable chant, are sung while the ashes are given. The priest then washes his hands, and the Universal Prayer follows."
+
+[[special_mass_frames.sections]]
+key = "ash-wednesday/ashes"
+name = "The Ashes and the Universal Prayer"
+first = "ash-wednesday/blessing-of-ashes"
+last = "symbolum/oratio-universalis"
 
 [[special_mass_frames]]
 mass = "presentation-lord"
 form_id = "main"
 locus = "Missale Romanum 2002, In Praesentatione Domini, nos. 1–11, PDF pp. 422–425. The Procession begins outside the destination church. The Solemn Entrance starts at the door or inside the church. Both use the same order for lighting, greeting, blessing, procession, entrance chant, altar veneration, Gloria and Collect."
 exclude = ["ritus-initiales/introitus"]
-exclude_ranges = [{first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie"}]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+]
 include = ["ritus-initiales/gloria-in-excelsis"]
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+after = "ritus-initiales/greeting-response"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says in a few words what is celebrated today. The Missal has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "blessing-of-candles"
+name = "The blessing of the candles"
+after = "ritus-initiales/greeting-response"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says one of two prayers and sprinkles the candles with holy water."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
 
 [[special_mass_frames.seats]]
 id = "lighting-the-candles"
@@ -3430,10 +3499,14 @@ note = "The people light their candles before the Sign of the Cross and greeting
 
 [[special_mass_frames.seats]]
 id = "procession-with-candles"
-anchor = "ritus-initiales/gloria-in-excelsis"
-where = "before"
-propers = ["Procession Chant 1 with Canticle", "Procession Chant 2", "Another Suitable Chant during the Procession"]
-note = "After the greeting and address the priest uses one of the two blessing prayers and sprinkles the candles. Following the invitation, the people carry their lighted candles in procession, singing one of the two printed chants or another suitable chant."
+anchor = "presentation-lord/blessing-of-candles"
+where = "after"
+propers = [
+  "Procession Chant 1 with Canticle",
+  "Procession Chant 2",
+  "Another Suitable Chant during the Procession",
+]
+note = "After an invitation the people carry their lighted candles in procession, singing one of the two printed chants or another suitable chant."
 
 [[special_mass_frames.seats]]
 id = "entrance-after-procession"
@@ -3442,9 +3515,851 @@ where = "before"
 propers = ["Entrance Antiphon"]
 note = "The Mass entrance chant accompanies entry into the church. At the altar the priest venerates it and may incense it, then goes to the chair for the Gloria and Collect."
 
+[[special_mass_frames]]
+mass = "palm-sunday"
+form_id = "main"
+locus = "Missale Romanum 2002, Dominica in Palmis de Passione Domini, nos. 1–27, PDF pp. 164–174. Three forms of the entrance (nos. 2–18). After the procession or the solemn entrance the Mass begins with the Collect, the Kyrie being free (nos. 11, 15, 19). The Passion has no candles, incense, greeting or signing of the book (no. 21); the Creed and the Universal Prayer follow (no. 22)."
+exclude = ["ritus-initiales/introitus", "ritus-initiales/gloria-in-excelsis", "liturgia-verbi/evangelium"]
+
+[special_mass_frames.directions]
+"ritus-initiales/actus-paenitentialis-i" = "At the simple entrance only."
+"ritus-initiales/actus-paenitentialis-ii" = "At the simple entrance only."
+"ritus-initiales/actus-paenitentialis-iii" = "At the simple entrance only."
+"ritus-initiales/kyrie" = "At the simple entrance the Kyrie is said as usual. After the procession or the solemn entrance it may be left out."
+"liturgia-verbi/homilia" = "A short homily may follow the Passion. A time of silence may also be kept."
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the Lord’s Passion."
+
+[[special_mass_frames.parts]]
+key = "forms"
+name = "Three ways to begin"
+before = "ritus-initiales/signum-crucis"
+missal_number = "nn. 2–18"
+direction = "The Mass begins in one of three ways: with a procession to the church, with a solemn entrance inside the church, or with the simple entrance. The first two use what stands under this heading. The simple entrance stands after it."
+
+[[special_mass_frames.parts]]
+key = "entrance-homily"
+name = "A short homily"
+after = "ritus-initiales/greeting-response"
+missal_number = "n. 8"
+direction = "A short homily may be given here."
+
+[[special_mass_frames.parts]]
+key = "at-the-altar"
+name = "At the altar"
+after = "ritus-initiales/greeting-response"
+missal_number = "nn. 11, 15"
+direction = "The priest venerates the altar and may incense it. The other opening rites are left out, and the Mass goes on with the Collect. The Kyrie may be said first."
+
+[[special_mass_frames.parts]]
+key = "simple-entrance"
+name = "The simple entrance"
+after = "ritus-initiales/greeting-response"
+missal_number = "nn. 16–18"
+direction = "Where there is neither a procession nor a solemn entrance, the Mass begins here. The Sign of the Cross and the greeting, given above, follow the Entrance Antiphon."
+
+[[special_mass_frames.seats]]
+id = "palm-gathering"
+anchor = "palm-sunday/forms"
+where = "after"
+propers = ["Antiphon at the Commemoration of the Lord's Entrance"]
+note = "The people gather with branches in their hands. This or another suitable chant is sung as the priest comes to them."
+
+[[special_mass_frames.seats]]
+id = "palm-address"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = ["Address before the Blessing of Branches"]
+note = "The priest uses these or similar words."
+
+[[special_mass_frames.seats]]
+id = "palm-blessing"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = [{ name = "Blessing of Branches", occurrence = 1 }, { name = "Blessing of Branches", occurrence = 2 }]
+note = "The priest says one of the two prayers and sprinkles the branches with holy water in silence."
+
+[[special_mass_frames.seats]]
+id = "palm-entrance-gospel"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = [{ name = "Gospel of the Lord's Entrance into Jerusalem", occurrence = 1 }, { name = "Gospel of the Lord's Entrance into Jerusalem", occurrence = 2 }]
+note = "This Gospel is read in the usual way. Incense may be used."
+
+[[special_mass_frames.seats]]
+id = "palm-invitation"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = ["Invitation to the Procession"]
+note = "The priest, the deacon or another minister may use these or similar words."
+
+[[special_mass_frames.seats]]
+id = "palm-procession"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = [
+  "Procession Antiphon 1",
+  "Procession Antiphon 2",
+  "Hymn to Christ the King",
+]
+note = "These or other suitable chants in honour of Christ the King are sung on the way to the church."
+
+[[special_mass_frames.seats]]
+id = "palm-entry"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = ["Responsory at the Entrance into the Church"]
+note = "This or another chant about the Lord’s entrance is sung as the procession enters the church. At the solemn entrance it is sung as the priest goes to the altar."
+
+[[special_mass_frames.seats]]
+id = "palm-simple-entrance"
+anchor = "palm-sunday/simple-entrance"
+where = "after"
+propers = ["Entrance Antiphon"]
+
+[[special_mass_frames.seats]]
+id = "palm-passion"
+anchor = "liturgia-verbi/homilia"
+where = "before"
+propers = ["Passion of the Lord", "Passion of the Lord (shorter form)"]
+note = "The Passion is read without candles or incense, without the greeting and without signing the book. A deacon reads it or, where there is none, the priest. Lay readers may take part, the words of Christ being kept for the priest where possible."
+
+[[special_mass_frames.sections]]
+key = "palm-sunday/commemoration"
+name = "The Commemoration of the Lord’s Entrance"
+first = "palm-sunday/forms"
+last = "palm-sunday/at-the-altar"
+
+[[special_mass_frames]]
+mass = "chrism-mass"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria V Hebdomadae Sanctae, Ad Missam chrismatis, nos. 1–14, PDF pp. 177–180. Gloria (no. 6); the priests renew their promises after the homily (nos. 8–9); Universal Prayer without the Creed (no. 10). The oil of the sick is blessed before the end of the Eucharistic Prayer, the other oils after Communion, or all after the Liturgy of the Word (no. 5)."
+exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum"]
+seats = []
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the priesthood of Christ and the ministry of priests."
+
+[[special_mass_frames.parts]]
+key = "renewal-of-promises"
+name = "The renewal of priestly promises"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 9"
+kind = "dialogue"
+direction = "The bishop asks the priests to renew the promises of their ordination, and asks the people to pray for them and for him."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "oils-together"
+name = "The blessing of the oils after the readings"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 5"
+direction = "For pastoral reasons the bishop may bless all the oils here, and not at the places given below."
+
+[[special_mass_frames.parts]]
+key = "oil-of-the-sick"
+name = "The blessing of the oil of the sick"
+before = "prex-eucharistica/per-quem"
+missal_number = "n. 5"
+direction = "The bishop blesses the oil of the sick here, before the end of the Eucharistic Prayer. The text is in the book of the bishop’s rites."
+
+[[special_mass_frames.parts]]
+key = "chrism"
+name = "The blessing of the oil of catechumens and of the chrism"
+after = "ritus-communionis/post-communionem"
+missal_number = "n. 5"
+direction = "The bishop blesses these oils here, after Communion. The texts are in the book of the bishop’s rites."
+
+[[special_mass_frames.sections]]
+key = "chrism-mass/promises"
+name = "The Priestly Promises and the Universal Prayer"
+first = "chrism-mass/renewal-of-promises"
+last = "symbolum/oratio-universalis"
+
+[[special_mass_frames]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria V in Cena Domini, Ad Missam vespertinam, nos. 1–44, PDF pp. 181–190. Gloria with bells (no. 7); washing of feet where a pastoral reason suggests it (nos. 10–12); Universal Prayer without the Creed (no. 13); own forms in the Roman Canon (nos. 17–23); transfer of the Sacrament after the Prayer after Communion (nos. 37–41), or the usual end of Mass where the Passion is not celebrated next day in the same church (no. 44)."
+exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur", "prex-eucharistica/qui-pridie"]
+exclude_ranges = [
+  { first = "ritus-conclusionis/benedictio", last = "ritus-conclusionis/recessus" },
+]
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"ritus-initiales/gloria-in-excelsis" = "The bells are rung during the Gloria. They are then silent until the Gloria of the Easter Vigil, unless the bishop has decided otherwise."
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the sacrifice and the sacrament of Christ, the first of the Eucharist."
+
+[[special_mass_frames.parts]]
+key = "washing-of-feet"
+name = "The washing of feet"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 10–13"
+direction = "Where there is good reason for it, the washing of feet follows the homily. The priest pours water over the feet of those who have been chosen, and dries them. Where it does not take place, the Universal Prayer follows at once."
+
+[[special_mass_frames.parts]]
+key = "communicantes"
+name = "Eucharistic Prayer I — Communicantes"
+before = "prex-eucharistica/communicantes"
+missal_number = "n. 20"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "hanc-igitur"
+name = "Eucharistic Prayer I — Hanc igitur"
+before = "prex-eucharistica/hanc-igitur"
+missal_number = "n. 21"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Hanc igitur oblationem servitutis nostrae"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "qui-pridie"
+name = "Eucharistic Prayer I — Qui pridie"
+before = "prex-eucharistica/qui-pridie"
+missal_number = "n. 23"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Qui, pridie quam pro nostra omniumque salute pateretur"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "transfer"
+name = "The procession to the place of repose"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 37–38"
+direction = "There is no blessing and no dismissal. The priest incenses the Blessed Sacrament, takes a white humeral veil, and carries the Sacrament through the church to the place of repose, with cross, candles and incense."
+
+[[special_mass_frames.parts]]
+key = "silent-adoration"
+name = "Silent prayer and departure"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 40–41"
+direction = "All pray in silence for a while. The priest and the ministers genuflect and leave. Later the altar is stripped."
+
+[[special_mass_frames.parts]]
+key = "usual-ending"
+name = "Where Good Friday is not celebrated in the same church"
+after = "ritus-communionis/post-communionem"
+missal_number = "n. 44"
+direction = "There is no transfer. The Mass ends as usual, with the blessing and the dismissal, and the Blessed Sacrament is put in the tabernacle."
+
+[[special_mass_frames.seats]]
+id = "maundy-washing"
+anchor = "mass-of-the-lords-supper/washing-of-feet"
+where = "after"
+propers = [
+  "Washing of Feet, Antiphon 1",
+  "Washing of Feet, Antiphon 2",
+  "Washing of Feet, Antiphon 3",
+  "Washing of Feet, Antiphon 4",
+  "Washing of Feet, Antiphon 5",
+  "Washing of Feet, Antiphon 6",
+  "Washing of Feet, Antiphon 7",
+]
+note = "Some of these antiphons, or other suitable chants, are sung during the washing."
+
+[[special_mass_frames.seats]]
+id = "maundy-gifts"
+anchor = "praeparatio-donorum/benedictus-es-panem"
+where = "before"
+propers = ["Antiphon at the Presentation of the Gifts"]
+note = "The people may bring gifts for the poor with the bread and wine. This or another suitable chant is sung meanwhile."
+
+[[special_mass_frames.seats]]
+id = "maundy-transfer"
+anchor = "mass-of-the-lords-supper/transfer"
+where = "after"
+propers = ["Hymn at the Transfer of the Blessed Sacrament"]
+note = "This hymn without its last two stanzas, or another chant of the Eucharist, is sung during the procession."
+
+[[special_mass_frames.seats]]
+id = "maundy-repose"
+anchor = "mass-of-the-lords-supper/transfer"
+where = "after"
+propers = ["Chant at the Place of Reposition"]
+note = "The Blessed Sacrament is set in the tabernacle and incensed while this or another chant of the Eucharist is sung. The tabernacle is then closed."
+
+[[special_mass_frames.sections]]
+key = "mass-of-the-lords-supper/washing"
+name = "The Washing of Feet and the Universal Prayer"
+first = "mass-of-the-lords-supper/washing-of-feet"
+last = "symbolum/oratio-universalis"
+
+[[special_mass_frames.sections]]
+key = "mass-of-the-lords-supper/reposition"
+name = "The Transfer of the Blessed Sacrament"
+first = "mass-of-the-lords-supper/transfer"
+last = "mass-of-the-lords-supper/usual-ending"
+
+[[special_mass_frames]]
+mass = "good-friday"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria VI in Passione Domini, nos. 4–32, PDF pp. 191–203. The celebration is not a Mass. It takes from the Order of Mass the readings and, in its third part, the Our Father with its embolism, Ecce Agnus Dei, Domine non sum dignus and Communion (nos. 22–30). It has no prayer or sign of peace, no fraction, no Agnus Dei, no blessing with the Sign of the Cross and no dismissal."
+exclude = ["liturgia-verbi/evangelium", "ritus-communionis/purificatio"]
+exclude_ranges = [
+  { first = "ritus-initiales/introitus", last = "ritus-initiales/collecta" },
+  { first = "symbolum/symbolum-nicaenum", last = "symbolum/oratio-universalis" },
+  { first = "praeparatio-donorum/benedictus-es-panem", last = "praeparatio-donorum/super-oblata" },
+  { first = "prex-eucharistica/praefationis-dialogus", last = "prex-eucharistica/doxologia" },
+  { first = "ritus-communionis/domine-iesu-christe-qui-dixisti", last = "ritus-communionis/perceptio-corporis-et-sanguinis" },
+  { first = "ritus-conclusionis/benedictio", last = "ritus-conclusionis/recessus" },
+]
+
+[special_mass_frames.directions]
+"liturgia-verbi/homilia" = "A short homily follows the Passion. At its end the people may be invited to pray for a while."
+"ritus-communionis/libera-nos" = "The priest says this prayer alone, and the people answer as at Mass."
+"ritus-communionis/ecce-agnus-dei" = "There is no prayer or sign of peace, no breaking of the bread and no Agnus Dei."
+
+[[special_mass_frames.parts]]
+key = "silent-entrance"
+name = "The silent entrance"
+before = "liturgia-verbi/lectio-prima"
+missal_number = "nn. 5–6"
+direction = "The priest and the deacon, in red vestments, go to the altar in silence and lie face down or kneel. All kneel and pray in silence. The priest then goes to the chair and says one of two prayers, without “Let us pray”."
+
+[[special_mass_frames.parts]]
+key = "intercessions"
+name = "The Solemn Intercessions"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 11–13"
+direction = "The deacon or a lay minister gives each intention. All pray in silence, kneeling or standing, and the priest says the prayer. In grave public need the bishop may add an intention."
+
+[[special_mass_frames.parts]]
+key = "showing"
+name = "The showing of the Cross"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 15–16"
+direction = "This is done in one of two ways. Either the veiled Cross is brought to the altar and uncovered in three stages, or the Cross without a veil is carried through the church and lifted up three times. Each time these words are sung, and all kneel and adore in silence."
+
+[[special_mass_frames.parts]]
+key = "adoration-of-the-cross"
+name = "The adoration of the Cross"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 17–20"
+direction = "The priest, the clergy and the people come one by one and honour the Cross by genuflecting or by another sign, such as a kiss."
+
+[[special_mass_frames.parts]]
+key = "bringing-of-the-sacrament"
+name = "The Blessed Sacrament is brought to the altar"
+before = "ritus-communionis/pater-noster"
+missal_number = "n. 22"
+direction = "A cloth is spread on the altar. The deacon or the priest brings the Blessed Sacrament from the place of repose while all stand in silence."
+
+[[special_mass_frames.parts]]
+key = "quiet-prayer"
+name = "The priest’s quiet prayer"
+after = "ritus-communionis/libera-nos"
+missal_number = "n. 25"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Perceptio Corporis tui, Domine Iesu Christe"
+absent_latin = "antecedent-diverges-at-named-words"
+absent_english = "priest-prayer-said-quietly"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "departure"
+name = "The departure in silence"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 32–33"
+direction = "All genuflect to the Cross and leave in silence. Later the altar is stripped."
+
+[[special_mass_frames.seats]]
+id = "friday-opening-prayer"
+anchor = "good-friday/silent-entrance"
+where = "after"
+propers = ["Prayer", "Prayer (alternative)"]
+
+[[special_mass_frames.seats]]
+id = "friday-chant-before-gospel"
+anchor = "liturgia-verbi/acclamatio-ante-evangelium"
+where = "after"
+propers = ["Chant before the Gospel"]
+
+[[special_mass_frames.seats]]
+id = "friday-passion"
+anchor = "liturgia-verbi/homilia"
+where = "before"
+propers = ["Passion"]
+note = "The Passion is read as on Palm Sunday: without candles or incense, without the greeting and without signing the book."
+
+[[special_mass_frames.seats]]
+id = "friday-intercessions"
+anchor = "good-friday/intercessions"
+where = "after"
+propers = [
+  "Solemn Intercession I: For Holy Church",
+  "Solemn Intercession II: For the Pope",
+  "Solemn Intercession III: For all orders and degrees of the faithful",
+  "Solemn Intercession IV: For catechumens",
+  "Solemn Intercession V: For the unity of Christians",
+  "Solemn Intercession VI: For the Jewish people",
+  "Solemn Intercession VII: For those who do not believe in Christ",
+  "Solemn Intercession VIII: For those who do not believe in God",
+  "Solemn Intercession IX: For those in public office",
+  "Solemn Intercession X: For those in tribulation",
+]
+
+[[special_mass_frames.seats]]
+id = "friday-showing"
+anchor = "good-friday/showing"
+where = "after"
+propers = ["Showing of the Holy Cross"]
+
+[[special_mass_frames.seats]]
+id = "friday-adoration"
+anchor = "good-friday/adoration-of-the-cross"
+where = "after"
+propers = [
+  "Antiphon at the Adoration of the Holy Cross",
+  "Improperia",
+  "Hymn at the Adoration of the Holy Cross",
+]
+note = "These or other suitable chants are sung during the adoration."
+
+[[special_mass_frames.seats]]
+id = "friday-communion-psalm"
+anchor = "ritus-communionis/communio"
+where = "after"
+propers = ["Psalm during Communion"]
+note = "This psalm or another suitable chant may be sung during Communion."
+
+[[special_mass_frames.seats]]
+id = "friday-prayer-over-the-people"
+anchor = "ritus-communionis/post-communionem"
+where = "after"
+propers = ["Prayer over the People"]
+note = "The deacon or the priest may first invite the people to bow for the blessing."
+
+[[special_mass_frames.sections]]
+key = "good-friday/opening"
+name = "The Entrance"
+first = "good-friday/silent-entrance"
+last = "good-friday/silent-entrance"
+
+[[special_mass_frames.sections]]
+key = "good-friday/cross"
+name = "The Adoration of the Holy Cross"
+first = "good-friday/showing"
+last = "good-friday/adoration-of-the-cross"
+
+[[special_mass_frames.sections]]
+key = "good-friday/communion"
+name = "Holy Communion"
+first = "good-friday/bringing-of-the-sacrament"
+last = "good-friday/departure"
+
+[[special_mass_frames]]
+mass = "easter-vigil"
+form_id = "main"
+locus = "Missale Romanum 2002, Vigilia paschalis in nocte sancta, nos. 7–69, PDF pp. 205–224. Lucernarium (nos. 8–19); Liturgy of the Word with seven readings from the Old Testament, Gloria, Collect, Epistle, Alleluia and Gospel (nos. 20–36); Baptismal Liturgy with its branches (nos. 37–58), without the Creed; Eucharist (nos. 59–69). Own forms in the Roman Canon: Ordo Missae nos. 86–87, PDF pp. 349–350."
+exclude = ["ritus-initiales/introitus", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur"]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+  { first = "liturgia-verbi/lectio-prima", last = "liturgia-verbi/acclamatio-ante-evangelium" },
+]
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"ritus-initiales/gloria-in-excelsis" = "After the last reading from the Old Testament, with its psalm and its prayer, the candles of the altar are lit. The priest begins the Gloria, and the bells are rung."
+"liturgia-verbi/evangelium" = "Incense is carried at the Gospel, but no candles."
+"liturgia-verbi/homilia" = "The homily is not left out, even if it is short."
+"symbolum/oratio-universalis" = "There is no Creed. The newly baptized take part in this prayer for the first time."
+"praeparatio-donorum/benedictus-es-panem" = "The bread and wine are brought by the newly baptized or, for small children, by their parents or godparents."
+"prex-eucharistica/praefatio" = "Tonight’s Preface is the first of Easter, with its words for this night."
+"ritus-communionis/ecce-agnus-dei" = "The priest may first say a few words to the newly baptized about their first Communion."
+
+[[special_mass_frames.parts]]
+key = "gathering"
+name = "At the fire"
+before = "ritus-initiales/signum-crucis"
+missal_number = "nn. 7–8, 13"
+direction = "The church is dark. The people gather outside, where a fire has been prepared, and hold candles that are not yet lit. Where a fire outside is not possible, all this is done at the church door."
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+after = "ritus-initiales/greeting-response"
+missal_number = "n. 9"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says in a few words what this night is. The Missal has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "readings"
+name = "Nine readings"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "nn. 20–23"
+direction = "There are seven readings from the Old Testament, then the Epistle and the Gospel. All are read where possible. For grave reasons there may be fewer, but at least three from the Old Testament, and the reading of the crossing of the Red Sea is never left out. After each reading come its psalm and its prayer. A time of silence may take the place of the psalm."
+
+[[special_mass_frames.parts]]
+key = "address-before-the-readings"
+name = "The address before the readings"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "n. 22"
+kind = "prayer"
+speaker = "priest"
+direction = "All sit down. The priest uses the text of the Missal or similar words."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "alleluia"
+name = "The Alleluia"
+before = "liturgia-verbi/evangelium"
+missal_number = "n. 34"
+direction = "All stand. The priest sings Alleluia three times, each time on a higher note, and all repeat it. The psalm follows, and the people answer Alleluia."
+
+[[special_mass_frames.parts]]
+key = "at-the-font"
+name = "At the font"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 37–42, 54"
+direction = "The priest goes to the font or, if the people cannot see it, to a vessel of water before the altar. Those to be baptized are called forward with their godparents. What follows depends on the place. With baptisms, everything is used but the Blessing of Water. Without baptisms, where the font is blessed, the Prayer after the Litany and the baptisms are left out too. With neither, the rite begins at the Blessing of Water."
+
+[[special_mass_frames.parts]]
+key = "address-at-the-font"
+name = "The address at the font"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 40"
+kind = "prayer"
+speaker = "priest"
+direction = "The Missal has one text for a night with baptisms, and another for the blessing of the font without baptisms."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "baptisms"
+name = "The baptisms"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 48–52"
+direction = "If there are baptisms, they take place here, with the texts of the books for the baptism of adults and of children. The adults, and the parents and godparents of the children, renounce sin and profess the faith. After the baptism the children are anointed with chrism, and all the newly baptized receive a white garment and a lighted candle."
+
+[[special_mass_frames.parts]]
+key = "confirmation"
+name = "Confirmation"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 53"
+direction = "Adults who have been baptized are confirmed at once, by the bishop or by the priest who baptized them."
+
+[[special_mass_frames.parts]]
+key = "remembering-the-baptized"
+name = "For the newly baptized"
+after = "prex-eucharistica/sanctus"
+missal_number = "n. 63"
+direction = "If there were baptisms, the newly baptized and their godparents are remembered in the Eucharistic Prayer. Each prayer has its own words for this."
+
+[[special_mass_frames.parts]]
+key = "communicantes"
+name = "Eucharistic Prayer I — Communicantes"
+before = "prex-eucharistica/communicantes"
+missal_number = "Order of Mass, n. 86"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Communicantes, et noctem sacratissimam celebrantes"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "hanc-igitur"
+name = "Eucharistic Prayer I — Hanc igitur"
+before = "prex-eucharistica/hanc-igitur"
+missal_number = "Order of Mass, n. 87"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Hanc igitur oblationem servitutis nostrae"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.seats]]
+id = "vigil-fire"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Blessing of the Fire"]
+
+[[special_mass_frames.seats]]
+id = "vigil-candle"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Inscription of the Paschal Candle"]
+note = "The priest cuts a cross, the letters Alpha and Omega and the numbers of the year into the paschal candle, and says these words."
+
+[[special_mass_frames.seats]]
+id = "vigil-grains"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Insertion of the Grains of Incense"]
+note = "Five grains of incense may then be set into the candle in the form of a cross. This may be left out."
+
+[[special_mass_frames.seats]]
+id = "vigil-lighting"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Lighting of the Paschal Candle"]
+note = "The priest lights the candle from the new fire."
+
+[[special_mass_frames.seats]]
+id = "vigil-procession"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Acclamation in the Procession"]
+note = "The deacon carries the candle into the church and sings this three times: at the door, in the middle of the church and before the altar. The people light their candles from it. The lights of the church are then lit, but not the candles of the altar."
+
+[[special_mass_frames.seats]]
+id = "vigil-exsultet"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Easter Proclamation (Exsultet)"]
+note = "The deacon or, where there is none, the priest or a singer proclaims it. All stand with lighted candles. It has a longer and a shorter form."
+
+[[special_mass_frames.seats]]
+id = "vigil-old-testament"
+anchor = "easter-vigil/address-before-the-readings"
+where = "after"
+propers = [
+  "First Reading",
+  "First Reading (shorter form)",
+  { name = "Responsorial Psalm", occurrence = 1 },
+  "Responsorial Psalm (alternative after the First Reading)",
+  "Prayer after the First Reading",
+  "Prayer after the First Reading (alternative)",
+  "Second Reading",
+  "Second Reading (shorter form)",
+  { name = "Responsorial Psalm", occurrence = 2 },
+  "Prayer after the Second Reading",
+  "Third Reading",
+  { name = "Canticle", occurrence = 1 },
+  "Prayer after the Third Reading",
+  "Prayer after the Third Reading (alternative)",
+  "Fourth Reading",
+  { name = "Responsorial Psalm", occurrence = 3 },
+  "Prayer after the Fourth Reading",
+  "Fifth Reading",
+  { name = "Canticle", occurrence = 2 },
+  "Prayer after the Fifth Reading",
+  "Sixth Reading",
+  { name = "Responsorial Psalm", occurrence = 4 },
+  "Prayer after the Sixth Reading",
+  "Seventh Reading",
+  { name = "Responsorial Psalm", occurrence = 5 },
+  "Prayer after the Seventh Reading",
+  "Prayer after the Seventh Reading (alternative)",
+]
+
+[[special_mass_frames.seats]]
+id = "vigil-epistle"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Epistle"]
+
+[[special_mass_frames.seats]]
+id = "vigil-alleluia-psalm"
+anchor = "easter-vigil/alleluia"
+where = "after"
+propers = [{ name = "Responsorial Psalm", occurrence = 6 }]
+
+[[special_mass_frames.seats]]
+id = "vigil-litany"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Litany of the Saints"]
+note = "Two singers sing the litany, and all stand and answer. Names of other saints may be added, above all those of the church, of the place and of those to be baptized. It is left out if there are no baptisms and the font is not blessed."
+
+[[special_mass_frames.seats]]
+id = "vigil-prayer-after-the-litany"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Prayer after the Litany"]
+note = "If there are baptisms."
+
+[[special_mass_frames.seats]]
+id = "vigil-baptismal-water"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Blessing of Baptismal Water", "Acclamation after the Blessing of Baptismal Water"]
+note = "If there are baptisms or the font is blessed. The paschal candle may be lowered into the water."
+
+[[special_mass_frames.seats]]
+id = "vigil-blessing-of-water"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Blessing of Water"]
+note = "If there are no baptisms and the font is not blessed."
+
+[[special_mass_frames.seats]]
+id = "vigil-promises"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Renewal of Baptismal Promises"]
+note = "All stand with lighted candles and renew the promises of their baptism."
+
+[[special_mass_frames.seats]]
+id = "vigil-sprinkling"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Antiphon at the Sprinkling"]
+note = "The priest sprinkles the people with the blessed water while this or another chant about baptism is sung."
+
+[[special_mass_frames.seats]]
+id = "vigil-solemn-blessing"
+anchor = "ritus-conclusionis/benedictio"
+where = "after"
+propers = ["Solemn Blessing"]
+note = "The last blessing in the books for baptism may be used in its place."
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/light"
+name = "The Service of Light"
+first = "easter-vigil/gathering"
+last = "easter-vigil/address"
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/word"
+name = "The Liturgy of the Word"
+first = "easter-vigil/readings"
+last = "liturgia-verbi/homilia"
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/baptism"
+name = "The Baptismal Liturgy"
+first = "easter-vigil/at-the-font"
+last = "symbolum/oratio-universalis"
+
 # Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
 # recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
 # section/element address. The hash pins both selections and their scope.
+
+[[special_mass_frames]]
+mass = "pentecost"
+form_id = "extended-vigil"
+locus = "Variationes et additiones in Missale Romanum, Notitiae 44 (2008), Supplementum ad Missam in Vigilia Pentecostes, pp. 380–384, nn. 1–13. The opening with First Vespers or without (nn. 2–3); readings with their psalms and prayers (nn. 4–8); Gloria and Collect (nn. 9–10); the Apostle, and the Mass goes on as usual (n. 11); the Magnificat after Communion where Vespers are joined (n. 12); dismissal (n. 13)."
+exclude = []
+exclude_ranges = [
+  { first = "liturgia-verbi/lectio-prima", last = "liturgia-verbi/lectio-secunda" },
+]
+
+[special_mass_frames.directions]
+"ritus-initiales/actus-paenitentialis-i" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/actus-paenitentialis-ii" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/actus-paenitentialis-iii" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/kyrie" = "Where Vespers come first the Kyrie may be left out."
+"ritus-initiales/gloria-in-excelsis" = "The priest begins the Gloria after the last of these readings and its prayer."
+
+[[special_mass_frames.parts]]
+key = "opening"
+name = "With Vespers or without"
+before = "ritus-initiales/introitus"
+missal_number = "nn. 2–3"
+direction = "This Mass may begin in the usual way. It may also follow First Vespers at once: then it begins with the opening verse of Vespers and the hymn Veni, creator Spiritus, or with the Entrance Antiphon, the procession and the greeting. The psalms of Vespers follow, and after them the Collect."
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "n. 3"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest may say a few words about this vigil. The book has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "readings"
+name = "The readings of the vigil"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "nn. 4–8"
+direction = "The Lectionary offers four readings and leaves their use free. After each come its psalm and its prayer. A time of silence may take the place of the psalm."
+
+[[special_mass_frames.parts]]
+key = "rest-of-the-mass"
+name = "The rest of the Mass"
+before = "liturgia-verbi/acclamatio-ante-evangelium"
+missal_number = "n. 11"
+direction = "From here the Mass goes on as usual. Its Alleluia, Gospel and other prayers and chants are those of the Vigil Mass in its simple form."
+
+[[special_mass_frames.parts]]
+key = "magnificat"
+name = "The Magnificat"
+after = "ritus-communionis/communio"
+missal_number = "n. 12"
+direction = "Where Vespers were joined to the Mass, the Magnificat with its antiphon is sung after Communion."
+
+[[special_mass_frames.seats]]
+id = "pentecost-first-collect"
+anchor = "ritus-initiales/kyrie"
+where = "after"
+propers = ["Collect (before the readings)"]
+
+[[special_mass_frames.seats]]
+id = "pentecost-old-testament"
+anchor = "pentecost/readings"
+where = "after"
+propers = [
+  "First Reading",
+  "Responsorial Psalm after the First Reading",
+  "Prayer after the First Reading",
+  "Second Reading",
+  { name = "Responsorial Psalm after the Second Reading", occurrence = 1 },
+  { name = "Responsorial Psalm after the Second Reading", occurrence = 2 },
+  "Prayer after the Second Reading",
+  "Third Reading",
+  "Responsorial Psalm after the Third Reading",
+  { name = "Prayer after the Third Reading", occurrence = 1 },
+  { name = "Prayer after the Third Reading", occurrence = 2 },
+  { name = "Prayer after the Third Reading", occurrence = 3 },
+  "Fourth Reading",
+  "Responsorial Psalm after the Fourth Reading",
+  "Prayer after the Fourth Reading",
+]
+
+[[special_mass_frames.seats]]
+id = "pentecost-collect"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Collect (after Gloria)"]
+
+[[special_mass_frames.seats]]
+id = "pentecost-apostle"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Reading from the Apostle"]
+
+[[special_mass_frames.sections]]
+key = "pentecost/word"
+name = "The Liturgy of the Word"
+first = "pentecost/address"
+last = "liturgia-verbi/homilia"
 
 [[absences]]
 key = "spanish-misal-restricted"

@@ -1582,6 +1582,13 @@
     return {losers: out, commemorations: admitted.sort((a, b) => place(a) - place(b)), ceiling: null};
   }
 
+  /** The rule by which a memorial gives this day its Collect and nothing else, or null. */
+  function collectOnly(rubrics, winner, loser) {
+    const rule = (rubrics.commemoration || {}).surviving_qualification;
+    return rule && winner && (rule.applies_when_winner_basis || []).includes(winner.basis.id) &&
+      (rule.applies_when_loser_basis || []).includes(loser.basis.id) ? rule : null;
+  }
+
   function dispose(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
     if (winner && winner.ferialOccurrence) {
       return disposeFerialFeasts(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations);
@@ -1636,6 +1643,11 @@
           why: reduction.what,
           latin: reduction.latin || null
         });
+        continue;
+      }
+      const collect = collectOnly(rubrics, winner, loser);
+      if (collect) {
+        out.push({candidate: loser, id: loser.id, disposition: 'reduced', locus: collect.locus, why: collect.what});
         continue;
       }
       remaining.push(loser);
@@ -2192,6 +2204,8 @@
         label: candidate.name,
         state: one.disposition === 'unresolved' ? 'unresolved' :
           (one.disposition === 'commemorated' || one.disposition === 'attached' ? 'commemorated' : 'displaced'),
+        // Its Collect may be taken; the rest of its Mass is not said today.
+        ...(one.disposition === 'reduced' ? {collect_only: true} : {}),
         disposition: one.disposition,
         locus: one.locus || null,
         why: one.why
@@ -2526,20 +2540,17 @@
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
 
-    // The postconciliar rite adds nothing to its one collect, but a memorial
-    // reduced on a privileged weekday may supply it. That is a substitution and
+    // The postconciliar rite adds nothing to its one collect, but on a
+    // privileged weekday a memorial may supply it. That is a substitution and
     // must never be rendered as a second oration.
-    if (!commemorates && orations.all.length) {
-      const reduced = low.losers.filter((one) => one.disposition === 'reduced');
-      const qualification = (rubrics.commemoration || {}).surviving_qualification || null;
-      if (reduced.length && qualification) {
-        orations.all[0].alternative = {
-          of: reduced[0].id,
-          of_name: reduced[0].candidate.name,
-          locus: qualification.locus,
-          what: qualification.what
-        };
-      }
+    const collects = commemorates || !orations.all.length ? [] :
+      low.losers.filter((one) => one.disposition === 'reduced' && collectOnly(rubrics, winner, one.candidate));
+    if (collects.length) {
+      const rule = rubrics.commemoration.surviving_qualification;
+      orations.all[0].alternatives = collects.map((one) => ({
+        of: one.id, source_key: candidateFormularyKey(one.candidate), of_name: one.candidate.name,
+        locus: rule.locus, what: rule.what
+      }));
     }
 
     const overOfThePeople = (rubrics.orations || {}).prayer_over_the_people || null;
@@ -2685,6 +2696,9 @@
         scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: candidateOrationKey(winner),
         commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus,
         lessons: placed.multiple_lessons, ...printedPrayers(placed, candidateOrationKey(winner))
+      }} : collects.length ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'collect-of-a-memorial', principal: candidateOrationKey(winner),
+        slots: ['Collect'], locus: rubrics.commemoration.surviving_qualification.locus
       }} : {}),
       ceilings: ceilings,
       extras: extras,
