@@ -100,7 +100,8 @@ const STATES = [
  * Each entry is a deep link a reader could have been sent, written in the keys the
  * page's own instrument reads. The keys were read off the built JavaScript:
  *
- *   /catena/index.html            catena.js writeHash: book, chapter, bible, voice
+ *   /catena/index.html            catena.js KEYS: book, chapter, bible, voice, verses,
+ *                                 at, only, order, layout
  *   /history/index.html           history.js writeHash: station, unit
  *   /law/index.html               law.js writeState: canon, par, line, act
  *   /liturgy/index.html           reader-state.js PROPERS_KEYS

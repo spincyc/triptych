@@ -92,6 +92,7 @@ CORPUS_CACHE_RECORD_LIMIT = 100_000
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _gzip_packs  # noqa: E402
+import _parsed_cache  # noqa: E402
 from _tooling import cached_json, code_fingerprint, tree_fingerprint  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
@@ -171,7 +172,7 @@ PACK_SCHEMA = "triptych-hash-packs/v1"
 EDITION_PACKS_DIRECTORY = "edition-packs"
 EDITION_PACK_BUCKETS = 256
 TEXT_PACKS_DIRECTORY = "text-packs"
-TEXT_PACK_BUCKETS = 512
+TEXT_PACK_BUCKETS = 256
 ARTIFACT_SHARED_FIELDS = (
     "artifact_type",
     "media_type",
@@ -500,6 +501,33 @@ def corpus(library) -> list[dict]:
     )
 
 
+class _Reading(_parsed_cache.Lean):
+    """A reading whose words stay with the passage's record until they are asked for.
+
+    The record may itself have left them in the record cache, so that a corpus of
+    every passage does not hold the text of every passage.
+    """
+
+    __slots__ = ("_passage",)
+
+    @classmethod
+    def of_record(cls, reading: dict, passage: dict) -> _Reading:
+        self = cls({**reading, "text": _parsed_cache.LATER})
+        self._passage = passage
+        return self
+
+    def _long(self) -> dict:
+        return {"text": self._passage["text"]}
+
+
+def _corpus_passage(library, passage: dict) -> dict:
+    """One passage as the corpus holds it: its short fields, and the reading that has the words."""
+    reading = reading_of(library, passage)
+    if reading.get("source") == "transcription":
+        reading = _Reading.of_record(reading, passage)
+    return {**{name: passage[name] for name in passage if name not in _parsed_cache.LONG}, "reading": reading}
+
+
 def _corpus(library) -> list[dict]:
     """The uncached derivation `corpus` wraps."""
     records = library.records
@@ -545,9 +573,7 @@ def _corpus(library) -> list[dict]:
             # reports; it is not this tool's to resolve, and inventing a work to
             # hang it under would hide it.
             continue
-        passages = []
-        for passage in passages_by_edition.get(record.record_id, ()):
-            passages.append({**passage, "reading": reading_of(library, passage)})
+        passages = [_corpus_passage(library, one) for one in passages_by_edition.get(record.record_id, ())]
         passages.sort(key=lambda one: _natural(str(one.get("locus") or "")))
         artifacts = sorted(
             artifacts_by_edition.get(record.record_id, ()),
@@ -1286,9 +1312,50 @@ def _as_bytes(body: str | bytes) -> bytes:
     return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
 
 
+def without_headings(root: Path, works: list[dict]) -> None:
+    """Leave out of the published words the headings that are a publisher's and not the author's.
+
+    `_catena_notes` holds the list. Only this projection changes: the source
+    record, and what `passage` prints from it, keep the heading.
+    """
+    import _catena_notes
+    try:
+        notes = _catena_notes.load(root)
+    except _catena_notes.NotesError as error:
+        raise ReaderError(str(error)) from error
+    for passage in (one for work in works for edition in work["editions"] for one in edition["passages"]):
+        if passage["id"] in notes.headings and passage["reading"]["readable"]:
+            reading = passage["reading"]
+            passage["reading"] = {**reading, "text": notes.words(passage["id"], reading["text"])}
+
+
+def text_part_stubs(root: Path, works: list[dict]) -> dict[str, dict[str, str]]:
+    """The passages whose words the Catena publishes, each as a pointer to them.
+
+    One text is published once. The Catena keeps a passage's words with the
+    chapter they comment on, and this library keeps `{"part": <path>}` in the
+    passage's own bucket, so opening it here costs one more request and no
+    second copy. `_catena.TextParts` decides the path from the edges and
+    these same records, without reading what the Catena wrote.
+    """
+    from _catena import EDGES_RELATIVE, CatenaError, text_part_paths
+    if not (root / EDGES_RELATIVE).is_file():
+        return {}
+    readable = (
+        (passage["id"], str(passage.get("locus") or ""), passage["reading"]["text"])
+        for work in works for edition in work["editions"] for passage in edition["passages"]
+        if passage["reading"]["readable"]
+    )
+    try:
+        return {identifier: {"part": path} for identifier, path in text_part_paths(root, readable).items()}
+    except CatenaError as error:
+        raise ReaderError(str(error)) from error
+
+
 def _text_pack_json(mapping: dict) -> bytes:
     """Group similar prose within gzip's window. Passage IDs still own lookup."""
-    ordered = sorted(mapping.items(), key=lambda pair: (pair[1]["language"] or "", pair[0]))
+    ordered = sorted(mapping.items(), key=lambda pair: (
+        "part" in pair[1], pair[1].get("part") or pair[1].get("language") or "", pair[0]))
     canonical = _gzip_packs.canonical_json_bytes
     entries = (canonical(key).removesuffix(b"\n") + b":" + canonical(row).removesuffix(b"\n")
                for key, row in ordered)
@@ -1311,6 +1378,8 @@ def _structure_files(root: Path, works: list[dict], counted: dict):
     if works and (root / CROSSWALK).is_file():
         yield "native-scripture.json", _serialise(native_browser_product(root)).encode("utf-8")
     versions = reviewed_versions(root, works) if works else {}
+    without_headings(root, works)
+    stubs = text_part_stubs(root, works) if works else {}
     editions: dict[str, dict[str, tuple[dict, dict]]] = {}
     texts: dict[str, dict[str, tuple[dict, dict, dict]]] = {}
     for work in works:
@@ -1336,7 +1405,8 @@ def _structure_files(root: Path, works: list[dict], counted: dict):
     for bucket in sorted(texts):
         name = f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"
         raw = _text_pack_json({
-            identifier: text_payload(*row) for identifier, row in texts.pop(bucket).items()
+            identifier: stubs.get(identifier) or text_payload(*row)
+            for identifier, row in texts.pop(bucket).items()
         })
         yield name, _gzip_packs.gzip_bytes(raw)
 

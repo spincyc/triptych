@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.expositio-in-canticum-habacuc.2026-12-23-migne-pl91-wikisource.latin-text-d962c981"
+edition_id = "edition.bede.expositio-in-canticum-habacuc.2026-12-23-migne-pl91-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s eighth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230928 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "d962c9813502721c0a1ab443104477664470833f493033b26bd036efe70bbc9b"
+byte_size = 47858
+path = "src/sources/works/bede/expositio-in-canticum-habacuc/editions/2026-12-23-migne-pl91-wikisource/artifacts/latin-text-d962c981/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.bede.expositio-in-canticum-habacuc.2026-12-23-migne-pl91-wikisource.wikitext-delivery-f633840b"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

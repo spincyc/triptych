@@ -26,6 +26,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -54,24 +55,18 @@ def read_catena_spine(book_folder: str, chapter_key: str) -> dict:
     legacy = structure_path(f"catena/{book_folder}/{chapter_key}.json")
     if legacy.is_file():
         return json.loads(legacy.read_text(encoding="utf-8"))
-    book_pack = structure_path(f"catena/books/{book_folder}.json.gz")
-    return read_json_or_gz(book_pack)["chapters"][chapter_key]
+    return read_json_or_gz(structure_path(f"catena/chapters/{book_folder}/{chapter_key}.json.gz"))
 
 
 def read_catena_text_payload(ident: str) -> dict:
     legacy = structure_path(f"catena/text/{ident}.json")
     if legacy.is_file():
         return json.loads(legacy.read_text(encoding="utf-8"))
-    index = read_json("structure/catena/index.json")
-    apparatus_desc = index["apparatus_packs"]
-    text_desc = index["text_packs"]
-    apparatus = read_json_or_gz(
-        data_path(f"{apparatus_desc['prefix']}{bucket_name(ident, apparatus_desc['buckets'])}{apparatus_desc['suffix']}")
+    packs = read_json("structure/sources/index.json")["text_packs"]
+    pointer = read_json_or_gz(
+        data_path(f"{packs['prefix']}{bucket_name(ident, packs['buckets'])}{packs['suffix']}")
     )[ident]
-    text_record = read_json_or_gz(
-        data_path(f"{text_desc['prefix']}{bucket_name(ident, text_desc['buckets'])}{text_desc['suffix']}")
-    )[ident]
-    return {**apparatus, "text": text_record["text"]}
+    return read_json_or_gz(data_path(pointer["part"]))[ident]
 
 NODE = shutil.which("node")
 TEXTUAL = importlib.util.find_spec("textual") is not None
@@ -151,7 +146,9 @@ class CatenaAdapterTests(unittest.TestCase):
 
     def test_a_chapter_with_no_record_is_said_to_hold_nothing(self) -> None:
         opening = bridge.call("catena", "opening")
-        book = next(one for one in opening["books"] if not one["present"])
+        book = next((one for one in opening["books"] if not one["present"]), None)
+        if book is None:
+            self.skipTest("every book of the canon has a record")
         view = bridge.call("catena", "view", book["token"], 1, "", "")
         self.assertFalse(view["held"])
         self.assertEqual(view["chain"]["fragments"], [])
@@ -190,16 +187,33 @@ class CatenaAdapterTests(unittest.TestCase):
         with self.assertRaisesRegex(Refused, "verse selection is invalid"):
             bridge.call("catena", "body", "Phil", 1, "", ident, "21x")
 
+    def test_a_view_says_all_that_the_chapter_records_of_its_authors_dates_and_texts(self) -> None:
+        spine = read_catena_spine("01-gen", "001")
+        shown = {row["id"]: row for row in bridge.call("catena", "view", "Gen", 1, "", "")["chain"]["fragments"]}
+        told = set()
+        for row in spine["fragments"]:
+            source = spine["sources"][str(row["source"])]
+            for name in ("standing_note", "quality_note", "translation_kind"):
+                self.assertEqual(shown[row["id"]][name], source.get(name) or "", (row["id"], name))
+            for name in ("date_text", "first_published"):  # the year is the same; the page writes "c." and a long dash
+                figures = [re.findall(r"\d+", said or "") for said in (shown[row["id"]][name], source.get(name))]
+                self.assertEqual(*figures, (row["id"], name))
+            self.assertEqual(bool(shown[row["id"]]["credit"]), source["voice"] == "translation")
+            told |= {name for name in ("standing_note", "quality_note", "translation_kind", "date_text") if source.get(name)}
+        self.assertEqual(len(told), 4, "the chapter no longer shows each kind of note")
+
     def test_catena_view_carries_spans_verse_map_by_verse_order_and_human_recast(self) -> None:
         mark = bridge.call("catena", "view", "Mark", 1, "douay-rheims", "")
         self.assertTrue(mark["scripture"]["canonicalAligned"])
         self.assertIsNotNone(mark["verse_commentary"])
         self.assertEqual(mark["verse_commentary"]["count"], 45)
-        self.assertEqual(mark["chain"]["fragments"][0]["span"],
+        aurea = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel."
+        spans = {row["id"]: row["span"] for row in mark["chain"]["fragments"]}
+        self.assertEqual(spans[aurea + "01-01-01"],
                          {"start": 1, "end": 1, "crossesBefore": False, "crossesAfter": False})
         self.assertEqual(sorted(mark["chain"]["by_verse_order"]),
                          list(range(len(mark["chain"]["fragments"]))))
-        body = bridge.call("catena", "body", "Mark", 1, "", mark["chain"]["fragments"][1]["id"], "2-3")
+        body = bridge.call("catena", "body", "Mark", 1, "", aurea + "01-02-03", "2-3")
         self.assertFalse(body["missing"])
         self.assertTrue(any(block["kind"] == "lemma" for block in body["blocks"]))
         self.assertTrue(any(block["speaker"] for block in body["blocks"]))
@@ -612,11 +626,11 @@ class DrawingTests(unittest.TestCase):
 
     def test_the_chain_arrives_with_every_author_closed(self) -> None:
         closed = self.snapshot("--surface", "catena", "--ref", "Gen 1")
-        self.assertIn("▸ Basil of Caesarea", closed)
-        self.assertNotIn("Homiliae in Hexaemeron", closed)
+        first = re.search(r"▸ (\S+(?: \S+)*)", closed).group(1)  # the oldest author of the chapter
+        self.assertNotIn("● Genesis 1:", closed)
         opened = self.snapshot("--surface", "catena", "--ref", "Gen 1", "--keys", "enter")
-        self.assertIn("▾ Basil of Caesarea", opened)
-        self.assertIn("Homiliae in Hexaemeron", opened)
+        self.assertIn(f"▾ {first}", opened)
+        self.assertIn("● Genesis 1:", opened)
 
     def test_an_open_choice_is_drawn_open(self) -> None:
         drawn = self.snapshot("--surface", "day", "--date", "2026-10-22", "--calendar", "postconciliar")

@@ -96,6 +96,7 @@
   function voicePhrase(entry) {
     if (!entry) return '';
     if (entry.voice === ORIGINAL) return 'the author\u2019s own language';
+    if (entry.voice === ENGLISH) return entry.language ? 'English, no machine translation' : 'English';
     return nameLanguage(entry.language) + ' translation';
   }
 
@@ -524,102 +525,40 @@
    * namespace and not a longer spelling of this one.
    */
   const TEXT_HOME = 'structure/catena/text/';
-  const PACK_SCHEMA = 'triptych-hash-packs/v1';
-  const BOOK_PACKS_SCHEMA = 'triptych-catena-book-packs/v1';
-  const BOOK_PACK_SCHEMA = 'triptych-catena-book-pack/v1';
-  const APPARATUS_PACK_HOME = 'structure/catena/apparatus-packs/';
-  const SOURCES_TEXT_PACK_HOME = 'structure/sources/text-packs/';
-  const BOOK_PACK_HOME = 'structure/catena/books/';
+  const CHAPTER_PACKS_SCHEMA = 'triptych-catena-chapter-packs/v1';
+  const TEXT_PARTS_SCHEMA = 'triptych-catena-text-parts/v1';
+  const CHAPTER_PACK_HOME = 'structure/catena/chapters/';
+  const TEXT_PART_HOME = 'structure/catena/parts/';
   const PARAGRAPH_PACK_HOME = 'structure/paragraphs/';
   const PACK_SUFFIX = '.json.gz';
   const PARAGRAPH_PACK_MODE = 'edition-gzip';
-  const HASH_PACK_MEMBERS = ['schema', 'buckets', 'prefix', 'suffix'];
-  const BOOK_PACK_MEMBERS = ['schema', 'prefix', 'suffix'];
+  const PACK_MEMBERS = ['schema', 'prefix', 'suffix'];
   const PARAGRAPH_PACK_MEMBERS = ['pack_mode', 'pack_prefix', 'pack_suffix'];
   const APPARATUS_FIELDS = [
-    'basis', 'date_basis', 'acknowledgement', 'snippets', 'source_record', 'text_structure'
+    'basis', 'date_basis', 'acknowledgement', 'snippets', 'source_record', 'text_structure',
+    'english_versions'
   ];
 
-  /** Deterministic UTF-8 FNV-1a 32-bit hash matching scripts/_gzip_packs.py. */
-  function fnv1a32(text) {
-    const str = String(text);
-    let h = 0x811c9dc5;
-    for (let i = 0; i < str.length; i += 1) {
-      let cp = str.charCodeAt(i);
-      if (cp >= 0xd800 && cp <= 0xdbff && i + 1 < str.length) {
-        const lo = str.charCodeAt(i + 1);
-        if (lo >= 0xdc00 && lo <= 0xdfff) {
-          cp = 0x10000 + ((cp - 0xd800) << 10) + (lo - 0xdc00);
-          i += 1;
-        }
-      }
-      if (cp < 0x80) {
-        h ^= cp;
-        h = Math.imul(h, 0x01000193) >>> 0;
-      } else if (cp < 0x800) {
-        h ^= 0xc0 | (cp >> 6);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | (cp & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-      } else if (cp < 0x10000) {
-        h ^= 0xe0 | (cp >> 12);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | ((cp >> 6) & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | (cp & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-      } else {
-        h ^= 0xf0 | (cp >> 18);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | ((cp >> 12) & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | ((cp >> 6) & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-        h ^= 0x80 | (cp & 0x3f);
-        h = Math.imul(h, 0x01000193) >>> 0;
-      }
-    }
-    return h >>> 0;
+  /** The part of its home chapter that holds a passage's words, `01-gen/001-2`,
+   *  or ''. It becomes a request, so it is byte-exact or it is nothing. */
+  function partName(value) {
+    return typeof value === 'string' &&
+      /^[0-9]{2}-[a-z0-9]+(?:[.-][a-z0-9]+)*\/[0-9]+-[1-9][0-9]*$/.test(value) ? value : '';
   }
 
-  function bucketName(key, buckets) {
-    const width = Math.max(2, String(buckets - 1).length);
-    return String(fnv1a32(key) % buckets).padStart(width, '0');
-  }
-
-  function validHashPackSpec(spec, expectedPrefix) {
-    if (realmAdmitsThenable()) return null;
+  /** Whether a pack descriptor is exactly the one this page was written for. */
+  function validPackSpec(spec, expectedSchema, expectedPrefix) {
+    if (realmAdmitsThenable()) return false;
     const record = bag(spec);
-    if (record !== spec || !plainPrototype(record)) return null;
+    if (record !== spec || !plainPrototype(record)) return false;
     const above = Object.getPrototypeOf(record);
-    if (above !== null && HASH_PACK_MEMBERS.some((name) => name in above)) return null;
-    const verdict = { contaminated: false };
-    const schema = ownMember(record, 'schema', verdict);
-    const buckets = whole(ownMember(record, 'buckets', verdict));
-    const prefix = ownMember(record, 'prefix', verdict);
-    const suffix = ownMember(record, 'suffix', verdict);
-    if (verdict.contaminated || schema !== PACK_SCHEMA || buckets === null || buckets > 4096 ||
-        prefix !== expectedPrefix || suffix !== PACK_SUFFIX) {
-      return null;
-    }
-    return Object.freeze({ buckets: buckets, prefix: prefix, suffix: suffix });
-  }
-
-  function validBookPackSpec(spec) {
-    if (realmAdmitsThenable()) return null;
-    const record = bag(spec);
-    if (record !== spec || !plainPrototype(record)) return null;
-    const above = Object.getPrototypeOf(record);
-    if (above !== null && BOOK_PACK_MEMBERS.some((name) => name in above)) return null;
+    if (above !== null && PACK_MEMBERS.some((name) => name in above)) return false;
     const verdict = { contaminated: false };
     const schema = ownMember(record, 'schema', verdict);
     const prefix = ownMember(record, 'prefix', verdict);
     const suffix = ownMember(record, 'suffix', verdict);
-    if (verdict.contaminated || schema !== BOOK_PACKS_SCHEMA ||
-        prefix !== BOOK_PACK_HOME || suffix !== PACK_SUFFIX) {
-      return null;
-    }
-    return Object.freeze({ prefix: prefix, suffix: suffix });
+    return !verdict.contaminated && schema === expectedSchema &&
+      prefix === expectedPrefix && suffix === PACK_SUFFIX;
   }
 
   /**
@@ -782,6 +721,28 @@
     return { first, last, key: first === last ? String(first) : first + '-' + last };
   }
 
+  /** What a reader may type for a verse: "vv. 3-8", "3–8", "3 - 8", "03", or
+   * "8:28" when 8 is the chapter being read. The address keeps parseVerses'
+   * strict form; this only brings a typed entry to it. */
+  function readVerseEntry(value, chapter) {
+    // No verse is this long, and the patterns below are slow on a long run of spaces.
+    if (typeof value !== 'string' || value.length > 64) return null;
+    let text = value.trim().replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s*-\s*/g, '-')
+      .replace(/^(?:vv?|verses?)\.?\s*(?=[0-9])/i, '');
+    const prefixed = /^([0-9]+)\s*[:.]\s*(.+)$/.exec(text);
+    if (prefixed) {
+      if (Number(prefixed[1]) !== whole(chapter)) return null;
+      text = prefixed[2];
+    }
+    return parseVerses(text.replace(/\b0+(?=[0-9])/g, ''));
+  }
+
+  /** True when a hash names a place in the page rather than a chapter. Every
+   * address this page writes carries key=value pairs; an in-page link has none. */
+  function pageAnchor(hash) {
+    return typeof hash === 'string' && /^#[A-Za-z][A-Za-z0-9_-]*$/.test(hash);
+  }
+
   /** Inclusive intersection, never a clipping of the fragment's own extent.
    * This uses Vulgate addresses, independently of the displayed Bible. */
   function touchesPassage(extent, chapter, verses) {
@@ -884,16 +845,6 @@
     }).join('; ');
   }
 
-  /** Does this fragment cross a chapter boundary? The page says so when it does. */
-  function spansChapters(extent) {
-    // A CROSSING IS A CLAIM, so it is made only from two real numbers: two
-    // arrays are never `===`, and comparing them coerced announced a boundary
-    // crossing for a record that established no boundary at all.
-    const first = whole(bag(extent).first_chapter);
-    const last = whole(bag(extent).last_chapter);
-    return first !== null && last !== null && last > first;
-  }
-
   /**
    * A chapter file's fragments, PROJECTED — one typed record each, or none.
    *
@@ -944,7 +895,10 @@
   const SHARED_WITH_EDITION = [
     'work_id', 'author', 'work', 'date', 'language', 'voice', 'edition',
     'edition_published', 'translators', 'container', 'rights', 'attribution',
-    'rights_basis', 'acknowledgement', 'composition_date_status', 'composition_date_basis'];
+    'rights_basis', 'acknowledgement', 'composition_date_status', 'composition_date_basis',
+    'person', 'translation_kind', 'date_text', 'first_published', 'standing_note', 'quality_note'];
+  const TRANSLATION_KINDS = ['human', 'machine', 'machine-assisted'];
+  const RELATIONS = ['direct', 'passing', 'bookwide'];
 
   const UNESTABLISHED_DATE = 'Composition date not established';
 
@@ -965,7 +919,8 @@
   }
 
   /** Keep the dated chain's exact order. Only explicitly undated texts form
-   *  the second section, where author/work/extent/id order claims no year. */
+   *  the second section, where author/work/extent order claims no year. Rows alike
+   *  in all of these keep the order of the file, which reads locators as numbers. */
   function commentaryGroups(fragments) {
     const dated = [], undated = [];
     for (const row of records(fragments)) {
@@ -975,7 +930,7 @@
       const extent = bag(ownData(row, 'extent'));
       return [sound(ownData(row, 'author')), sound(ownData(row, 'work')),
         whole(ownData(extent, 'first_chapter')) || 0,
-        whole(ownData(extent, 'first_verse')) || 0, ident(ownData(row, 'id'))];
+        whole(ownData(extent, 'first_verse')) || 0];
     };
     undated.sort((a, b) => {
       const left = order(a), right = order(b);
@@ -1000,14 +955,14 @@
   // A reviewed link names a separate admitted passage. Neither similar titles
   // nor overlapping Scripture extents establish a translation relationship.
   const NO_ENGLISH_LINKS = Object.freeze([]);
-  function englishVersionLinks(value) {
+  function englishVersionLinks(value, basisOnly) {
     if (!Array.isArray(value)) return NO_ENGLISH_LINKS;
     const links = new Map();
     for (const entry of records(ownMembers(value, {}))) {
       const passage_id = ident(ownData(entry, 'passage_id'));
       const coverage = ownData(entry, 'coverage');
       const basis = sound(ownData(entry, 'basis'));
-      if (passage_id && basis && (coverage === 'whole' || coverage === 'excerpt')) {
+      if (passage_id && (basisOnly ? basis : coverage === 'whole' || coverage === 'excerpt')) {
         links.set(passage_id, links.has(passage_id) ? null : Object.freeze({ passage_id, coverage, basis }));
       }
     }
@@ -1296,6 +1251,8 @@
       attribution: sound(said('attribution')),
       rights_basis: sound(said('rights_basis')),
       review: sound(said('review')),
+      // Which text part holds the words and their apparatus (`textTarget`).
+      part: partName(said('part')),
       // The licence travels above the words, so the two states are kept apart:
       // a note that is sound text, and a note that ARRIVED and is not text.
       // Collapsing them printed nothing where the record had said something
@@ -1305,8 +1262,26 @@
       // answering the second descriptor differently printed one state and
       // reported the other.
       acknowledgement: sound(acknowledged),
-      acknowledgement_broken: broken(acknowledged)
+      acknowledgement_broken: broken(acknowledged),
+      ...preview(said)
     });
+  }
+
+  /** What a row may say of itself before it is opened. A member the record does
+   *  not state, or states in another form, is left off rather than guessed. */
+  function preview(said) {
+    const person = ident(said('person')), notes = {};
+    for (const name of ['opening', 'date_text', 'first_published', 'standing_note', 'quality_note']) {
+      const words = sound(said(name));
+      if (words) notes[name] = words;
+    }
+    const kind = said('translation_kind'), relation = said('relation');
+    return {
+      ...(person ? { person } : {}),
+      ...(TRANSLATION_KINDS.includes(kind) ? { translation_kind: kind } : {}),
+      ...(RELATIONS.includes(relation) ? { relation } : {}),
+      ...notes
+    };
   }
 
   /**
@@ -1411,6 +1386,12 @@
     return witnessed('leads', chapterProjection(file)).leads;
   }
 
+  /** The translation shown in place of a withdrawn one, and why, or null. */
+  function chapterReplacement(file, id) {
+    return witnessed('withdrawn', chapterProjection(file)).withdrawn
+      .find((one) => one.passage_id === id) || null;
+  }
+
   /**
    * THE PROJECTION OF A PAYLOAD THAT IS NOT A CHAPTER SPINE AT ALL.
    *
@@ -1429,7 +1410,8 @@
     editions: Object.freeze([]),
     refusals: Object.freeze(Object.create(null)),
     blocked: Object.freeze([]),
-    leads: Object.freeze([])
+    leads: Object.freeze([]),
+    withdrawn: Object.freeze([])
   });
 
   /**
@@ -1710,16 +1692,17 @@
    *
    * Every request-critical member of the spine is taken here and nowhere
    * else. Each raw property is read into a local ONCE — `fragments`,
-   * `sources`, `refusals`, `unfetched`, `blocked`, `leads` — because a record
-   * that answers a second read differently is exactly the state this exists
-   * to refuse, and because two reads of one name are two observations of it.
+   * `sources`, `refusals`, `unfetched`, `blocked`, `leads`, `withdrawn` —
+   * because a record that answers a second read differently is exactly the
+   * state this exists to refuse, and because two reads of one name are two
+   * observations of it.
    * What comes back is frozen own data, with no accessor of its own and no
    * inherited semantic value, so a later mutation of the raw chapter cannot
    * reach a consumer that already has it.
    */
   function normalizeChapter(record) {
     const pass = ++passes;
-    // THE SIX RAW MEMBERS, ONE OWN-DATA READ EACH (`ownMember` says why), and
+    // THE SEVEN RAW MEMBERS, ONE OWN-DATA READ EACH (`ownMember` says why), and
     // one verdict for everything below that would have answered from
     // somewhere the record does not carry.
     const verdict = { contaminated: realmAdmitsThenable() };
@@ -1729,6 +1712,7 @@
     const stopped = ownMember(record, 'unfetched', verdict);
     const barred = ownMember(record, 'blocked', verdict);
     const leading = ownMember(record, 'leads', verdict);
+    const gone = ownMember(record, 'withdrawn', verdict);
     // THE MEMBER INVENTORY, TAKEN ONCE AS AN INVENTORY.
     //
     // V14, the V13 review: the list was read once for its members and again
@@ -1852,6 +1836,7 @@
     const refusals = normalizeRefusals(refused, verdict);
     const blocked = Object.freeze(blockedRows(barred, verdict));
     const leads = Object.freeze(leadRows(leading, verdict));
+    const withdrawn = Object.freeze(withdrawnRows(gone, verdict));
     const unreadable = verdict.contaminated
       || inventory === null
       || (carried !== undefined && held !== carried)
@@ -1875,6 +1860,7 @@
     made.refusals = refusals;
     made.blocked = blocked;
     made.leads = leads;
+    made.withdrawn = withdrawn;
     // `sealed`, not `whole`: this file already has a `whole()` that types a
     // recorded number, and a const of that name would shadow it for the
     // length of this function.
@@ -2020,6 +2006,7 @@
   const snippetSets = new WeakMap();
   const snippetProblems = new WeakMap();
   const sourceRecords = new WeakMap();
+  const versionBases = new WeakMap();
   const textStructures = new WeakMap();
 
   function sealText(fields) {
@@ -2122,30 +2109,23 @@
       return Object.freeze({ mode: 'invalid', path: directPath });
     }
     const above = Object.getPrototypeOf(root);
-    if (above !== null && ('apparatus_packs' in above || 'text_packs' in above)) {
+    if (above !== null && 'text_parts' in above) {
       return Object.freeze({ mode: 'invalid', path: directPath });
     }
-    const appSpot = Object.getOwnPropertyDescriptor(root, 'apparatus_packs');
-    const txtSpot = Object.getOwnPropertyDescriptor(root, 'text_packs');
-    if (appSpot === undefined && txtSpot === undefined) {
-      return Object.freeze({ mode: 'direct', path: directPath });
-    }
-    if (appSpot === undefined || txtSpot === undefined ||
-        !Object.hasOwn(appSpot, 'value') || !Object.hasOwn(txtSpot, 'value')) {
-      return Object.freeze({ mode: 'invalid', path: directPath });
-    }
-    const appSpec = validHashPackSpec(appSpot.value, APPARATUS_PACK_HOME);
-    const txtSpec = validHashPackSpec(txtSpot.value, SOURCES_TEXT_PACK_HOME);
+    const spot = Object.getOwnPropertyDescriptor(root, 'text_parts');
+    if (spot === undefined) return Object.freeze({ mode: 'direct', path: directPath });
     const id = ident(ownData(row, 'id'));
-    if (!appSpec || !txtSpec || !id || directPath !== TEXT_HOME + id + '.json') {
+    const part = partName(ownData(row, 'part'));
+    if (!Object.hasOwn(spot, 'value') || !id || !part ||
+        !validPackSpec(spot.value, TEXT_PARTS_SCHEMA, TEXT_PART_HOME) ||
+        directPath !== TEXT_HOME + id + '.json') {
       return Object.freeze({ mode: 'invalid', path: directPath });
     }
     return Object.freeze({
       mode: 'packed',
       id: id,
       path: directPath,
-      textPath: SOURCES_TEXT_PACK_HOME + bucketName(id, txtSpec.buckets) + PACK_SUFFIX,
-      apparatusPath: APPARATUS_PACK_HOME + bucketName(id, appSpec.buckets) + PACK_SUFFIX
+      partPath: TEXT_PART_HOME + part + PACK_SUFFIX
     });
   }
 
@@ -2168,13 +2148,13 @@
     return { state: 'ok', value: entry };
   }
 
-  /** True only when `pack` is a valid plain bucket that genuinely lacks `id`. */
+  /** True only when `pack` is a valid plain part that genuinely lacks `id`. */
   function packMissing(pack, id) {
     return packEntry(pack, id).state === 'missing';
   }
 
-  // While the other half of a fragment is in flight retain only this
-  // member. Preserve the distinction between an absent and an invalid entry.
+  // Retain only this member of a part. Preserve the distinction between an
+  // absent and an invalid entry.
   function packSlice(pack, id) {
     const entry = packEntry(pack, id);
     if (entry.state === 'invalid') return null;
@@ -2183,32 +2163,21 @@
     return slice;
   }
 
-  /** Finalize a fragment body from split canonical text (Sources pack) and
-   *  Catena apparatus (Catena pack). Never accepts `text` from apparatus or
-   *  Catena apparatus fields from Sources. */
-  function packedTextPayload(id, textPack, apparatusPack) {
+  /** Finalize a fragment body from its entry in a text part: the words, and the
+   *  apparatus members this page knows by name. */
+  function packedTextPayload(id, part) {
     const wantId = ident(id);
     if (!wantId || realmAdmitsThenable()) return textPayload(null);
-    const textRes = packEntry(textPack, wantId);
-    const appRes = packEntry(apparatusPack, wantId);
-    if (textRes.state !== 'ok' || appRes.state !== 'ok') return textPayload(null);
+    const held = packEntry(part, wantId);
+    if (held.state !== 'ok') return textPayload(null);
     const verdict = { contaminated: false };
-    const rawText = ownMember(textRes.value, 'text', verdict);
     const merged = Object.create(null);
     merged.id = wantId;
-    if (rawText !== undefined) merged.text = rawText;
-    const appAbove = Object.getPrototypeOf(appRes.value);
-    for (const name of APPARATUS_FIELDS) {
-      const spot = Object.getOwnPropertyDescriptor(appRes.value, name);
-      if (spot !== undefined) {
-        if (!Object.hasOwn(spot, 'value')) { verdict.contaminated = true; break; }
-        merged[name] = spot.value;
-      } else if (appAbove !== null && name in appAbove) {
-        verdict.contaminated = true;
-        break;
-      }
+    for (const name of ['text', ...APPARATUS_FIELDS]) {
+      const value = ownMember(held.value, name, verdict);
+      if (verdict.contaminated) return textPayload(null);
+      if (value !== undefined) merged[name] = value;
     }
-    if (verdict.contaminated) return textPayload(null);
     return textPayload(merged);
   }
 
@@ -2238,6 +2207,7 @@
     if (snippets === null) snippetProblems.set(made,
       'The recorded commentary snippets do not identify valid exact passages in this text. The fragment cannot be shown.');
     sourceRecords.set(made, readSourceRecord(ownData(record, 'source_record')));
+    versionBases.set(made, englishVersionLinks(ownData(record, 'english_versions'), true));
     textStructures.set(made, !made.unreadable ? readTextStructure(record, text) : null);
     return made;
   }
@@ -2446,6 +2416,9 @@
       const as = a.span ? a.span.start : Infinity;
       const bs = b.span ? b.span.start : Infinity;
       if (as !== bs) return as - bs;
+      const carried = Number(!!(b.span && b.span.crossesBefore)) -
+        Number(!!(a.span && a.span.crossesBefore));
+      if (carried) return carried;
       const ae = a.span ? (a.span.end === null ? Infinity : a.span.end) : Infinity;
       const be = b.span ? (b.span.end === null ? Infinity : b.span.end) : Infinity;
       if (ae !== be) return ae - be;
@@ -2468,15 +2441,17 @@
 
   function humanRefusal(problem, bibleLabel) {
     const text = sound(problem);
-    if (!text) return '';
-    const m = /^([a-z0-9-]+):\s*canonical\s+(\S+)\s+(\d+)\s+spans\s+(\d+-\d+),\s*but this edition prints\s+(\d+-\d+);\s*no chapter correspondence is recorded in its verse aliases\.?$/i.exec(text);
-    if (m) {
-      const name = sound(bibleLabel) || m[1];
-      return name + ' prints ' + m[2] + ' ' + m[3] + ':' + m[5] +
-        ' where the Vulgate prints ' + m[4] +
-        '. Because no verse-by-verse correspondence is recorded for this chapter yet, this edition is not substituted here.';
+    // The generator names the edition first and writes for a maintainer. The
+    // reader needs what it means here and what to do about it.
+    if (/^The (Scripture chapter correspondence could|recorded Scripture extent) /.test(text)) {
+      return 'This chapter could not be read in ' + (sound(bibleLabel) || 'this edition') +
+        '. Reloading may recover it; the commentary is unaffected.';
     }
-    return text;
+    return /^[a-z0-9-]+: /.test(text)
+      ? (sound(bibleLabel) || 'This edition') + ' arranges this part of the book differently, and ' +
+        'which of its verses belong to this chapter is not established. Choose another edition to ' +
+        'read the chapter here; the commentary is unaffected.'
+      : text.replace(/ \([^()]*\.json(?:\.gz)?\)/, '');
   }
 
   function humanRecast(note) {
@@ -2553,6 +2528,13 @@
 
   function sourceRecord(content) { return sourceRecords.get(content) || null; }
 
+  /** Why this English corresponds to the passage whose loaded body is given, or
+   *  ''. The ground travels with the words it explains, not with the chapter. */
+  function versionBasis(content, englishId) {
+    const link = (versionBases.get(content) || []).find((one) => one.passage_id === englishId);
+    return link ? link.basis : '';
+  }
+
   /* ------------------------------------------------------------------------
    * The index, and the addresses derived from it
    *
@@ -2611,10 +2593,17 @@
   }
 
   /** One of them by its token, or null. */
+  const booksByToken = new WeakMap();
   function bookOf(canon, token) {
     const wanted = sound(token);
-    if (!wanted) return null;
-    return canonBooks(canon).find((book) => book.token === wanted) || null;
+    if (!wanted || !Array.isArray(canon)) return null;
+    let books = booksByToken.get(canon);
+    if (!books) {
+      books = new Map();
+      for (const book of canonBooks(canon)) if (!books.has(book.token)) books.set(book.token, book);
+      booksByToken.set(canon, books);
+    }
+    return books.get(wanted) || null;
   }
 
   // 'present' also lists research-only chapters. Only explicit excerpt counts
@@ -2729,49 +2718,26 @@
     return readable ? recorded : null;
   }
 
-  /** Resolve one chapter spine target: either a per-book gzip pack (`packed: true`)
-   *  when `book_packs` is declared, or a direct per-chapter path when absent.
-   *  Fails closed (`null`) on polluted, accessor-backed, or invalid `book_packs`. */
+  /** Resolve one chapter's file: its gzipped shard when `chapter_packs` is
+   *  declared, or a direct path when absent. Fails closed (`null`) on a
+   *  polluted, accessor-backed or invalid descriptor. */
   function chapterTarget(index, token, chapter) {
     if (realmAdmitsThenable()) return null;
     const root = bag(index);
     if (root !== index || !plainPrototype(root)) return null;
     const above = Object.getPrototypeOf(root);
-    if (above !== null && 'book_packs' in above) return null;
-    const spot = Object.getOwnPropertyDescriptor(root, 'book_packs');
+    if (above !== null && 'chapter_packs' in above) return null;
+    const spot = Object.getOwnPropertyDescriptor(root, 'chapter_packs');
     const direct = chapterPath(index, token, chapter);
     if (spot === undefined) {
-      if (!direct) return direct;
-      return Object.freeze({ packed: false, path: direct, key: '', logical: direct });
+      return direct ? Object.freeze({ path: direct, logical: direct }) : direct;
     }
-    if (!Object.hasOwn(spot, 'value') || !validBookPackSpec(spot.value)) return null;
+    if (!Object.hasOwn(spot, 'value') ||
+        !validPackSpec(spot.value, CHAPTER_PACKS_SCHEMA, CHAPTER_PACK_HOME)) return null;
     if (!direct) return direct;
-    const match = /^structure\/catena\/([a-z0-9]+(?:[.-][a-z0-9]+)*)\/([0-9]+)\.json$/.exec(direct);
+    const match = /^structure\/catena\/([a-z0-9]+(?:[.-][a-z0-9]+)*\/[0-9]+)\.json$/.exec(direct);
     if (!match) return null;
-    return Object.freeze({
-      packed: true,
-      path: BOOK_PACK_HOME + match[1] + PACK_SUFFIX,
-      key: match[2],
-      logical: direct
-    });
-  }
-
-  /** Extract one chapter spine from a loaded book pack under E1 own-data checks. */
-  function bookChapter(pack, chapterKey) {
-    if (realmAdmitsThenable()) return null;
-    if (typeof chapterKey !== 'string' || !/^[0-9]+$/.test(chapterKey)) return null;
-    const root = bag(pack);
-    if (root !== pack || !plainPrototype(root)) return null;
-    const verdict = { contaminated: false };
-    const schema = ownMember(root, 'schema', verdict);
-    const chapters = ownMember(root, 'chapters', verdict);
-    if (verdict.contaminated || schema !== BOOK_PACK_SCHEMA) return null;
-    if (bag(chapters) !== chapters || !plainPrototype(chapters)) return null;
-    const above = Object.getPrototypeOf(chapters);
-    if (above !== null && chapterKey in above) return null;
-    const spot = Object.getOwnPropertyDescriptor(chapters, chapterKey);
-    if (!spot || !Object.hasOwn(spot, 'value')) return null;
-    return spot.value;
+    return Object.freeze({ path: CHAPTER_PACK_HOME + match[1] + PACK_SUFFIX, logical: direct });
   }
 
   /**
@@ -2972,6 +2938,46 @@
       'The Scripture chapter correspondence could not be read; no chapter is substituted.' };
   }
 
+  /** The canonical verses each printed verse of one part carries, from the
+   * generator's record and nothing else. An unreadable record links nothing: a
+   * printed number is never taken for a canonical one. */
+  function printedLinks(citation, edition, token, chapter, book, number, verses) {
+    const links = bag(citation.links);
+    const own = Object.hasOwn(links, edition) ? links[edition] : links['*'];
+    const out = Object.create(null);
+    if (own === 'identity') {
+      if (book === token && number === chapter) for (const key in verses) out[key] = [Number(key)];
+      return out;
+    }
+    for (const entry of list(own)) {
+      const run = bag(entry), carried = list(run.canonical);
+      const first = whole(run.first), last = whole(run.last);
+      const from = whole(carried[0]), to = whole(carried[1]);
+      if ((bookToken(run.book) || token) !== book || whole(run.chapter) !== number ||
+          first === null || last === null || from === null || to === null || to - from > 999) continue;
+      for (const key in verses) {
+        const step = Number(key) - first;
+        if (step < 0 || Number(key) > last) continue;
+        out[key] = last - first === to - from ? [from + step]
+          : Array.from({ length: Math.max(0, to - from + 1) }, (_, offset) => from + offset);
+      }
+    }
+    return out;
+  }
+
+  /** What one printed verse opens: its canonical address, and how many of the
+   * mapped fragments stand on any verse it carries. */
+  function verseLink(map, canonical) {
+    const carried = list(canonical);
+    if (!carried.length) return null;
+    const first = carried[0], last = carried[carried.length - 1], ids = new Set();
+    for (const verse of carried) {
+      const hit = bag(bag(map).byVerse)[String(verse)];
+      if (hit) for (const id of hit.fragmentIds) ids.add(id);
+    }
+    return { key: first === last ? String(first) : first + '-' + last, first, last, count: ids.size };
+  }
+
   /** Read only the generator's edition-specific ranges. Numbering conversion
    *  remains in the source tools; these hooks use the shared chapter cache and
    *  citation picker in both the browser and the terminal reader. */
@@ -3031,12 +3037,34 @@
           return scriptureUnavailable('The recorded Scripture extent is not present in this edition’s chapter fragment.');
         }
         for (const line of selected) verses[line.number] = line.text;
-        parts.push({ book, chapter: number, verses, marks,
-          name: named ? named.name : book,
-          label: io.format([locus], { book: named ? named.name : book }) });
+        // A number the edition omits breaks the run and not the chapter.
+        const before = parts[parts.length - 1];
+        const joined = before && before.book === book && before.chapter === number &&
+          before.high < low ? before : null;
+        const part = joined || { book, chapter: number, verses: Object.create(null), marks,
+          name: named ? named.name : book, loci: [] };
+        Object.assign(part.verses, verses);
+        part.high = high;
+        part.loci.push(locus);
+        part.label = io.format(part.loci, { book: part.name });
+        part.canonical = printedLinks(citation, bible.id, token, chapter, book, number, part.verses);
+        if (!joined) parts.push(part);
       }
       const recast = sound(io.recast(citation, picked));
-      return { ok: true, parts, note: recast ? 'Shown as ' + recast + '.' : '' };
+      let shown = 0, linked = 0;
+      for (const part of parts) {
+        shown += Object.keys(part.verses).length;
+        linked += Object.keys(part.canonical).length;
+      }
+      return { ok: true, parts, note: recast ? 'Shown as ' + recast + '.' : '', linked: linked > 0,
+        lastVerse: Math.max(0, ...parts.flatMap((part) => Object.values(part.canonical).flat())),
+        // Whether a printed number may stand for the canonical one.
+        direct: linked === shown && parts.length === 1 && parts[0].book === token &&
+          parts[0].chapter === chapter && Object.keys(parts[0].canonical).every((key) =>
+            parts[0].canonical[key].includes(Number(key))),
+        linkNote: linked === shown ? '' : linked
+          ? 'This edition divides some verses here differently; those verses are not linked to the commentary.'
+          : 'This edition’s verses do not match the Vulgate’s one for one in this chapter, so they are not linked to the commentary.' };
     } catch (error) {
       return scriptureUnavailable('The Scripture chapter correspondence could not be loaded: ' +
         (sound(bag(error).message) || 'unreadable record') + '.');
@@ -3631,6 +3659,25 @@
     return rows;
   }
 
+  /**
+   * The withdrawn translations of a chapter, each with the one in its place.
+   *
+   * A row that cannot name both, or gives no reason, replaces nothing: the page
+   * then says of the link what it says of any passage that is not here.
+   */
+  function withdrawnRows(value, verdict) {
+    const rows = [];
+    for (const one of records(ownMembers(value, verdict))) {
+      const row = Object.freeze({
+        passage_id: ident(ownMember(one, 'passage_id', verdict)),
+        replaced_by: ident(ownMember(one, 'replaced_by', verdict)),
+        reason: sound(ownMember(one, 'reason', verdict))
+      });
+      if (row.passage_id && row.replaced_by && row.reason) rows.push(row);
+    }
+    return rows;
+  }
+
   // The two claims a recorded refusal may make, closed at
   // `scripts/_projection.py` so that a third has to be argued for rather than
   // typed: `displaced` — the numbers agree and the text boundary does not;
@@ -3695,6 +3742,9 @@
    * choosing between them is choosing between two translations.
    * --------------------------------------------------------------------- */
 
+  // All the English there is: the author's own, and every translation into it.
+  const ENGLISH = 'english';
+  const ENGLISH_HUMAN = ENGLISH + ':human';
   const ORIGINAL = 'original';
   const TRANSLATION = 'translation';
 
@@ -3843,6 +3893,8 @@
     'is not a value this page could match; the record it would be matched ' +
     'against could not be read whole';
 
+  const ADDRESS_KEYS = ['book', 'chapter', 'bible', 'voice', 'verses', 'at', 'only', 'order', 'layout'];
+
   /**
    * Everything wrong with one cited address, in the order the page states it.
    *
@@ -3854,18 +3906,33 @@
     // The one argument this cannot type: a `URLSearchParams`. It is asked for
     // what it is rather than assumed to be it, because this is an exported
     // entry point and the page's own habit is not a contract a caller reads.
-    if (!hash || typeof hash.getAll !== 'function' ||
-        typeof hash.get !== 'function') {
+    if (!hash || ['get', 'getAll', 'keys'].some((name) => typeof hash[name] !== 'function')) {
       return bad;
     }
     const flag = (key, value, note) => bad.push({ key, value, note });
     const said = (whole, negative) => (whole ? negative : UNMATCHED);
-    // Multiplicity first: a recognized key cited twice is refused even when
-    // the citations agree; a stranger's key is not judged, and no write keeps
-    // one. (An undecodable percent-value stays literal, and fails.)
-    for (const key of ['book', 'chapter', 'bible', 'voice', 'verses']) {
+    // A name the page does not know is said, not dropped: `Book=John` would
+    // otherwise open the first book without a word.
+    for (const key of new Set(hash.keys())) {
+      if (!ADDRESS_KEYS.includes(key)) {
+        flag(key, hash.getAll(key).join(', '), 'is not used here; an address may give ' +
+          ADDRESS_KEYS.slice(0, -1).join(', ') + ' and ' + ADDRESS_KEYS[ADDRESS_KEYS.length - 1]);
+      }
+    }
+    // Multiplicity: a recognized key cited twice is refused even when the
+    // citations agree. (An undecodable percent-value stays literal, and fails.)
+    for (const key of ADDRESS_KEYS) {
       const all = hash.getAll(key);
       if (all.length > 1) flag(key, all.join(', '), 'is cited more than once');
+    }
+    for (const [key, allowed, note] of [
+      ['at', ident, 'is not the address of a passage'],
+      ['only', ident, 'is not the address of an author'],
+      ['order', (value) => value === 'verse' || value === 'work', 'is not an order; it may be “verse”'],
+      ['layout', (value) => ['split', 'scripture', 'commentary'].includes(value),
+        'is not a layout; it may be “scripture” or “commentary”']]) {
+      const value = hash.get(key) || '';
+      if (value && !allowed(value)) flag(key, value, note);
     }
     // `records`, not `list`: this reads `one.token` and `one.id` of every
     // member, and a `null` among them threw — the exact omission this file's
@@ -3916,7 +3983,9 @@
       // key, and the grammar is not restated here to fix it: the key is
       // required to be the canonical text it claims to be.
       const parsed = parseVoiceKey(voice);
-      if (voice !== sound(voice) || /\s/.test(voice) ||
+      if (voice === ENGLISH || voice === ENGLISH_HUMAN) {
+        // Any chapter may be asked for its English; one that has none says so.
+      } else if (voice !== sound(voice) || /\s/.test(voice) ||
           (voice !== ORIGINAL &&
           !(parsed && parsed.voice === TRANSLATION && voiceLanguage(parsed.language)))) {
         flag('voice', voice, 'is not a voice — “original”, or “translation:” plus a language');
@@ -3942,7 +4011,7 @@
     // `[object Object]` and then took it apart as though it were a key.
     const key = sound(wanted);
     if (!key) return null;
-    if (key === ORIGINAL) return { key: key, voice: ORIGINAL, language: '' };
+    if (key === ORIGINAL || key === ENGLISH) return { key: key, voice: key, language: '' };
     const cut = key.indexOf(':');
     if (cut < 0) return null;
     return {
@@ -3963,6 +4032,11 @@
    */
   function matchesVoice(fragment, wanted) {
     if (!wanted) return true;
+    if (wanted === ENGLISH || wanted === ENGLISH_HUMAN) {
+      const row = bag(fragment);
+      return row.language === 'en' && (wanted === ENGLISH ||
+        row.voice === ORIGINAL || row.translation_kind === 'human');
+    }
     return voiceKey(fragment) === wanted;
   }
 
@@ -3973,6 +4047,8 @@
     versionLabels: versionLabels,
     englishVersionLabels: versionLabels,
     parseVerses: parseVerses,
+    readVerseEntry: readVerseEntry,
+    pageAnchor: pageAnchor,
     touchesPassage: touchesPassage,
     passageSelection: passageSelection,
     passageProblem: passageProblem,
@@ -3984,6 +4060,7 @@
     chapterProjection: chapterProjection,
     chapterBlocked: chapterBlocked,
     chapterLeads: chapterLeads,
+    chapterReplacement: chapterReplacement,
     chapterPasses: chapterPasses,
     chapterWitness: chapterWitness,
     rowProjection: rowProjection,
@@ -3997,12 +4074,14 @@
     packMissing: packMissing,
     packSlice: packSlice,
     packedTextPayload: packedTextPayload,
+    versionBasis: versionBasis,
     fragmentRow: fragmentRow,
     textPayload: textPayload,
     textBlocks: textBlocks,
     fragmentChapterSpan: fragmentChapterSpan,
     fragmentChapterSpans: fragmentChapterSpans,
     verseCommentaryMap: verseCommentaryMap,
+    verseLink: verseLink,
     commentaryByVerse: commentaryByVerse,
     dedupeNotes: dedupeNotes,
     humanRefusal: humanRefusal,
@@ -4015,7 +4094,6 @@
     TEXT_SCHEMA: TEXT_SCHEMA,
     formatExtent: formatExtent,
     formatFragmentExtent: formatFragmentExtent,
-    spansChapters: spansChapters,
     chapterVoices: chapterVoices,
     matchesVoice: matchesVoice,
     voiceKey: voiceKey,
@@ -4033,7 +4111,6 @@
     bookOf: bookOf,
     chapterPath: chapterPath,
     chapterTarget: chapterTarget,
-    bookChapter: bookChapter,
     paragraphPath: paragraphPath,
     paragraphTarget: paragraphTarget,
     paragraphEntry: paragraphEntry,
@@ -4082,12 +4159,9 @@
     trail: trail,
     leaf: leaf,
     TEXT_HOME: TEXT_HOME,
-    APPARATUS_PACK_HOME: APPARATUS_PACK_HOME,
-    SOURCES_TEXT_PACK_HOME: SOURCES_TEXT_PACK_HOME,
-    BOOK_PACK_HOME: BOOK_PACK_HOME,
+    CHAPTER_PACK_HOME: CHAPTER_PACK_HOME,
+    TEXT_PART_HOME: TEXT_PART_HOME,
     PARAGRAPH_PACK_HOME: PARAGRAPH_PACK_HOME,
-    fnv1a32: fnv1a32,
-    bucketName: bucketName,
     TEXT_REFUSED: TEXT_REFUSED,
     TEXT_UNESTABLISHED: TEXT_UNESTABLISHED,
     textTrail: textTrail,

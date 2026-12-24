@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.in-proverbia-salomonis-libri-iii.hcf-chatgpt-pl91.complete-normalized-aff92f78"
+edition_id = "edition.bede.in-proverbia-salomonis-libri-iii.hcf-chatgpt-pl91"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Historical Christian Faith places every work of its collection in the public domain and names ChatGPT as translator of its texts from Migne. The heading of this file names Migne’s Patrologia Latina, volume 91, as its source. https://github.com/HistoricalChristianFaith/Writings-Database/blob/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/README.md"
+rights_jurisdiction = "United States"
+provenance = "The whole published file. Passages were cut where the Latin is cut, and each pair was compared by its quoted verse, names, numbers and references."
+retrieved = "2026-12-23"
+sha256 = "aff92f786a234160d525266f0bce562c155c0c3086dd3b81e2d4bc6e8815aed9"
+byte_size = 360421
+path = "src/sources/works/bede/in-proverbia-salomonis-libri-iii/editions/hcf-chatgpt-pl91/artifacts/complete-normalized-aff92f78/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/Bede/Commentary%20on%20Proverbs.html"
+derived_from = "artifact.bede.in-proverbia-salomonis-libri-iii.hcf-chatgpt-pl91.complete-hcf-html-579d596b"
+transformation = "In source order, remove the markup, decode entities and normalize whitespace. Put each passage on its own line, and the headings and verse labels between passages on lines of their own. No word is changed, added or removed."
+encoding = "utf-8"

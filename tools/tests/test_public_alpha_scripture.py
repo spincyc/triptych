@@ -52,8 +52,16 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         ]})
         self.prefix = "src/web/data/structure/catena/"
         self.write_json(self.prefix + "index.json", {
-            "scripture": "structure/catena/scripture/", "canon": [],
+            "scripture": "structure/catena/scripture/", "canon": [], "held": [], "chapter_digits": 3,
+            **{name: {"schema": schema, "prefix": f"structure/catena/{folder}/", "suffix": ".json.gz"}
+               for name, schema, folder in (
+                   ("chapter_packs", "triptych-catena-chapter-packs/v1", "chapters"),
+                   ("text_parts", "triptych-catena-text-parts/v1", "parts"))},
         })
+        # The word index has its own tests; this fixture has no commentary to make one from.
+        search = mock.patch.object(self.tool, "_verify_catena_search", return_value=[])
+        search.start()
+        self.addCleanup(search.stop)
         self.daniel = {
             "schema": "triptych-catena-scripture/v1", "token": "Dan",
             "chapters": {"13": {

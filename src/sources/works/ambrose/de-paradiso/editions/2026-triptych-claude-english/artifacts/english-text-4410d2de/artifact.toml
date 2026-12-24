@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-paradiso.2026-triptych-claude-english.english-text-4410d2de"
+edition_id = "edition.ambrose.de-paradiso.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from Latin in the public domain. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage beside the English that it replaces."
+retrieved = "2026-12-23"
+sha256 = "4410d2de68e732530c0e9ff31fe4637ae9e7105ec790f42f31d54ed74775ffb4"
+byte_size = 110295
+path = "src/sources/works/ambrose/de-paradiso/editions/2026-triptych-claude-english/artifacts/english-text-4410d2de/source.txt"
+indexable = true
+projected_from = ["artifact.ambrose.de-paradiso.2024-historical-christian-faith-migne-latin.chapter-paragraphs-af299890"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the work, with a blank line between them."
+encoding = "utf-8"

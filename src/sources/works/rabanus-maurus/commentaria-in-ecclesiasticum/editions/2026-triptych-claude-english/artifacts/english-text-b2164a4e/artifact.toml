@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.rabanus-maurus.commentaria-in-ecclesiasticum.2026-triptych-claude-english.english-text-b2164a4e"
+edition_id = "edition.rabanus-maurus.commentaria-in-ecclesiasticum.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 109. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "b2164a4e704ab1310a1a24cf957457680d8083a305bf671bf13f6268904f2868"
+byte_size = 1176531
+path = "src/sources/works/rabanus-maurus/commentaria-in-ecclesiasticum/editions/2026-triptych-claude-english/artifacts/english-text-b2164a4e/source.txt"
+indexable = true
+projected_from = ["artifact.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.latin-text-06bdbdef"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

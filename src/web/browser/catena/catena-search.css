@@ -1,0 +1,96 @@
+/* Search results. A result reads as a passage row does: year, author, work,
+ * place, words. The reader's own words are marked in violet, which on this page
+ * is what has been chosen. Loaded after catena.css; colours, faces and control
+ * sizes are the site's. */
+
+.search-form { display: flex; max-width: 38rem; margin: 1rem 0 0.85rem; }
+.search-form input {
+  flex: 1; min-width: 0; min-height: var(--control-min); padding: 0.35rem 0.8rem; font: 400 1.1875rem/1.35 var(--serif);
+  color: var(--ink); background: var(--panel); border: 1px solid var(--hairline-strong, var(--section-line)); border-right: 0;
+  border-radius: var(--radius, 0.25rem) 0 0 var(--radius, 0.25rem); -webkit-appearance: none; appearance: none;
+}
+.search-form input::placeholder { color: var(--ink-faint); }
+.search-form button {
+  min-height: var(--control-min); padding: 0.35rem 1.1rem; font: 600 0.9375rem/1.25 var(--sans); color: var(--section-ink); background: var(--panel);
+  border: 1px solid var(--hairline-strong, var(--section-line)); border-radius: 0 var(--radius, 0.25rem) var(--radius, 0.25rem) 0; cursor: pointer;
+}
+.search-form :is(input, button):hover { border-color: var(--section-accent); }
+.search-form button:hover { background: var(--section-row); }
+
+.search-filters { display: flex; gap: 0.5rem 1.5rem; margin-bottom: 1.5rem; }
+.search-field { display: flex; align-items: center; gap: 0.45rem; min-width: 0; }
+.search-field select {
+  flex: 0 1 13.5rem; width: 13.5rem; min-width: 0; min-height: var(--control-compact); padding: 0.3rem 0.55rem; font: 400 0.9375rem/1.35 var(--sans);
+  color: var(--ink); background: var(--panel); border: 1px solid var(--hairline-strong, var(--section-line)); border-radius: var(--radius, 0.25rem);
+}
+.search-field select:hover { border-color: var(--section-accent); }
+
+.search-body { container: search / inline-size; max-width: 76rem; }
+[data-catena="search"] :is(.chapter-controls, .edition-controls, .view-menu, .pane-bar) { display: none; }
+[data-catena="search"] #main-content.catena-page { background: var(--surface); }
+.search-body .commentary-head { margin-bottom: 1rem; }
+.search-group { border-top: 1px solid var(--section-accent); }
+.search-group + .search-group { margin-top: 1.75rem; }
+.catena-page .search-group > .tier-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.65rem; border-top: 0; }
+.search-group .tier-count { margin-left: 0; }
+.catena-page .search-all { margin-left: auto; font: 600 0.875rem/1.4 var(--sans); color: var(--section-ink); text-underline-offset: 0.2em; }
+.search-rows { margin: 0; padding: 0; list-style: none; }
+.search-row { border-top: 1px solid var(--rule); }
+.search-row > .text-button { margin: 0 0 0.6rem 8.75rem; }
+
+.search-link {
+  display: grid; grid-template-columns: 3.75rem 4.75rem minmax(0, 40rem) minmax(10.5rem, 1fr); column-gap: 0.25rem; align-items: baseline;
+  padding: 0.65rem 0 0.7rem; color: var(--ink-soft); text-decoration: none;
+}
+.catena-page a.search-link { color: var(--ink-soft); text-decoration: none; }
+.search-year, .search-facts { font: var(--small)/1.45 var(--sans); font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+.search-who { grid-column: 2 / 4; font: 1.125rem/1.4 var(--serif); color: var(--ink); text-wrap: pretty; }
+.search-facts { grid-row: 1 / 3; grid-column: 4; text-align: right; text-wrap: balance; }
+.search-link .passage-place { grid-column: 2; }
+.search-words { grid-column: 3; font: 1.0625rem/1.5 var(--serif); text-wrap: pretty; overflow-wrap: break-word; }
+/* Two lines on a wide page, four on a phone: the room most of them need, held while they load. */
+.search-words { min-height: 3em; }
+.search-words:empty::before { content: "\200b"; }
+.search-words.is-lost { font: 0.9375rem/1.6 var(--sans); }
+.search-words mark { padding: 0.05em 0.12em; font-weight: 600; color: var(--section-ink); background: var(--section-row); border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+a.search-link:hover .search-words { color: var(--ink); }
+a.search-link:hover .passage-place { text-decoration: underline; text-underline-offset: 0.2em; }
+
+.search-more { margin-top: 1.5rem; padding-top: 0.6rem; border-top: 1px solid var(--section-accent); }
+.search-foot { max-width: 60ch; margin-top: 2.5rem; font: 0.875rem/1.5 var(--sans); color: var(--ink-soft); }
+.search-foot p { margin: 0 0 0.5rem; }
+.search-body .nothing .text-button { display: block; }
+
+/* With room, the book stands beside its passages. */
+@container search (min-width: 64rem) {
+  .search-group { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; }
+  .catena-page .search-group > .tier-head { flex-direction: column; align-items: flex-start; align-self: start; gap: 0.1rem; padding-top: 0.7rem; }
+  .search-group .tier-name { font-size: 1.0625rem; }
+  .catena-page .search-all { margin: 0.25rem 0 0; }
+  .search-row:first-child { border-top: 0; }
+}
+@container search (max-width: 60rem) { .search-words { min-height: 4.5em; } }
+/* On a phone the facts join the year under the name, and the words take the width. */
+@container search (max-width: 40rem) {
+  .search-link { grid-template-columns: auto minmax(0, 1fr); column-gap: 0; padding: 0.75rem 0; }
+  .search-who { grid-area: 1 / 1 / auto / 3; }
+  .search-year::after { content: "\00a0· "; white-space: pre; }
+  .search-facts { grid-area: auto; text-align: left; }
+  .search-link .passage-place { grid-column: 1 / 3; margin-top: 0.3rem; }
+  .search-words { grid-column: 1 / 3; min-height: 6em; }
+  .search-row > .text-button { margin-left: 0; }
+}
+@media (max-width: 47.5rem) {
+  .search-form { margin-top: 0.75rem; }
+  /* Each choice says what it is of, so on a phone the three stand in one line without their labels. */
+  .search-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin-bottom: 1.1rem; }
+  .search-field { display: block; }
+  .search-field .field-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .search-field select { width: 100%; min-height: var(--control-min); padding-inline: 0.4rem 0; font-size: 1rem; }
+  .catena-page .search-all, .search-more .text-button { min-height: var(--control-min); display: inline-flex; align-items: center; }
+}
+@media (forced-colors: active) { .search-words mark { outline: 1px solid Highlight; } }
+@media print {
+  .search-form, .search-filters, .search-more, .search-all { display: none !important; }
+  .search-row { break-inside: avoid; }
+}

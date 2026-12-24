@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from _tooling import prune_cache, tree_fingerprint  # noqa: E402
 import _artifact_store  # noqa: E402
+import _parsed_cache  # noqa: E402
 import _qualified_public_domain  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
@@ -1121,6 +1122,38 @@ def _parse_toml_batch_forked(
     return stream()
 
 
+PARSED_TOGETHER_FROM = 512
+
+
+def _parse_toml_from_cache(library: Library, manifest_paths: list[Path]):
+    """The same records out of the cache the Catena keeps, or None while it holds few of them.
+
+    The cache answers for the exact bytes just read. It costs a fraction of the
+    parsing and needs no worker processes, each of which held its share of the library.
+    A passage leaves its text in the cache until something reads it.
+    """
+    kept = _parsed_cache.Records(library.root)
+    if not kept.keeps_most(manifest_paths):
+        kept.close()
+        return None
+
+    def stream():
+        try:
+            for path, body in _parsed_cache.read_ahead(map(str, manifest_paths)):
+                try:
+                    if isinstance(body, OSError):
+                        raise body
+                    data, key = kept.parse(body)
+                except (OSError, UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+                    yield None, f"cannot parse TOML: {error}"
+                else:
+                    yield _parsed_cache.Lean.of(_intern_data(data), kept, key, path), None
+        finally:
+            kept.close()  # what is asked for later opens it again
+
+    return stream()
+
+
 def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = None) -> None:
     if not library.source_root.exists():
         library.errors.append(f"{library.relative(library.source_root)}: source root does not exist")
@@ -1134,8 +1167,11 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
-    if workers > 1 and len(manifest_paths) >= 512:
-        parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
+    if len(manifest_paths) >= PARSED_TOGETHER_FROM:
+        # One processor is no reason to pass the cache by: only the workers need more.
+        parsed_stream = _parse_toml_from_cache(library, manifest_paths)
+        if parsed_stream is None and workers > 1:
+            parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
         for path in manifest_paths:
@@ -3337,7 +3373,57 @@ def _work_for_source(library: Library, source_id: str) -> Record | None:
     return works[0] if len(works) == 1 else None
 
 
+LOCUS_PATTERNS_RELATIVE = Path("src/sources/inventories/source-locus-patterns-v1.toml")
+LOCUS_PATTERNS_SCHEMA = "triptych-source-locus-patterns/v1"
+
+
+def _additional_locus_patterns(library: Library) -> dict[str, str]:
+    """Reviewed loci of a work beyond its own pattern, by work id.
+
+    Kept beside the work record, whose fingerprint reviewed bindings pin.
+    """
+    path = library.root / LOCUS_PATTERNS_RELATIVE
+    if not path.is_file():
+        return {}
+    data = _read_toml(library, path)
+    if data is None:
+        return {}
+    rows = data.get("patterns")
+    if data.get("schema") != LOCUS_PATTERNS_SCHEMA or not isinstance(rows, list):
+        library.error(path, f"needs schema {LOCUS_PATTERNS_SCHEMA} and a patterns array")
+        return {}
+    patterns: dict[str, str] = {}
+    for ordinal, row in enumerate(rows, start=1):
+        label = f"patterns[{ordinal}]"
+        if not isinstance(row, dict) or set(row) != {"work_id", "pattern", "basis"} or not all(
+            _is_string(value) for value in row.values()
+        ):
+            library.error(path, f"{label} needs exactly work_id, pattern and basis, each a nonempty string")
+            continue
+        work = library.records.get(row["work_id"])
+        if work is None or not _is_string(work.data.get("locus_pattern")):
+            library.error(path, f"{label}: {row['work_id']} is not a work with a locus_pattern")
+        elif row["work_id"] in patterns:
+            library.error(path, f"{label} repeats {row['work_id']}")
+        elif len(row["pattern"]) > 512:
+            library.error(path, f"{label}.pattern must not exceed 512 characters")
+        else:
+            try:
+                re.compile(row["pattern"])
+            except (re.error, OverflowError, RecursionError) as error:
+                library.error(path, f"{label} has an invalid pattern: {error}")
+            else:
+                patterns[row["work_id"]] = row["pattern"]
+    return patterns
+
+
 def _validate_loci(library: Library) -> None:
+    additional = _additional_locus_patterns(library)
+
+    def refused(work: Record, pattern: str, locus: str) -> bool:
+        more = additional.get(work.record_id)
+        return re.fullmatch(pattern, locus) is None and (more is None or re.fullmatch(more, locus) is None)
+
     for record in sorted(library.records.values(), key=lambda item: item.record_id):
         if record.record_type not in {"segment", "passage"}:
             continue
@@ -3346,7 +3432,7 @@ def _validate_loci(library: Library) -> None:
             pattern = work.data.get("locus_pattern") if work else None
             if _is_string(pattern) and _is_string(record.data.get("locus")):
                 try:
-                    if re.fullmatch(pattern, record.data["locus"]) is None:
+                    if refused(work, pattern, record.data["locus"]):
                         library.error(record.path, f"locus does not match {work.record_id} locus_pattern: "
                                                    f"{record.data['locus']} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -3383,7 +3469,7 @@ def _validate_loci(library: Library) -> None:
         for locus in loci:
             if _is_string(locus):
                 try:
-                    if re.fullmatch(pattern, locus) is None:
+                    if refused(work, pattern, locus):
                         library.error(binding.path, f"bindings[{binding.ordinal}] locus does not match "
                                       f"{work.record_id}: {locus} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -3626,7 +3712,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "8"
+LIBRARY_CACHE_VERSION = "10"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
@@ -3645,7 +3731,8 @@ def _library_cache_entry(root: Path, check_binding_fingerprints: bool) -> Path |
     pub_fp, pub_count = tree_fingerprint(pub_roots, prune_names=frozenset({"evaluations"})) if pub_roots else ("", 0)
     if src_count + pub_count < LIBRARY_CACHE_FLOOR:
         return None
-    fingerprint = hashlib.sha256(f"{src_fp}\0{pub_fp}".encode("ascii")).hexdigest()
+    # The record cache, where the passages' text stays, begins afresh with each Python.
+    fingerprint = hashlib.sha256(f"{src_fp}\0{pub_fp}\0{sys.version_info[:3]}".encode("ascii")).hexdigest()
     # The flag changes which validations run, so it changes the errors and must
     # be part of the identity rather than an unrecorded assumption.
     suffix = "fp" if check_binding_fingerprints else "nofp"
@@ -3676,6 +3763,11 @@ def _cache_record(record: Record) -> dict[str, Any]:
         "record_id": record.record_id,
         "data": record.data,
     }
+    held = record.data.stored() if isinstance(record.data, _parsed_cache.Lean) else None
+    if held is not None:
+        # The record cache has the text, under a digest of the manifest it came from.
+        row["data"], row["text_in_record_cache"], _path = held
+        return row
     text = record.data.get("text")
     # Short strings can cost less than storing a digest. The validator permits
     # whitespace variation, but a cache must preserve every character.
@@ -3688,8 +3780,10 @@ def _cache_record(record: Record) -> dict[str, Any]:
     return row
 
 
-def _cache_record_data(row: dict[str, Any]) -> dict[str, Any]:
+def _cache_record_data(row: dict[str, Any], records: _parsed_cache.Records) -> dict[str, Any]:
     data = row["data"]
+    if "text_in_record_cache" in row:
+        return _parsed_cache.Lean.restored(data, records, row["text_in_record_cache"], row["path"])
     if "joined_text_sha256" not in row:
         if "text" in data and data["text"] is None:
             raise ValueError("missing passage text digest")
@@ -3755,12 +3849,14 @@ def _library_roundtrips_json(library: Library) -> bool:
     ):
         return False
     for record_id, record in library.records.items():
+        # Text left in the record cache does not pass through JSON.
+        held = record.data.stored() if isinstance(record.data, _parsed_cache.Lean) else None
         if not (
             type(record_id) is str
             and isinstance(record.path, Path)
             and type(record.record_type) is str
             and type(record.record_id) is str
-            and _is_json_exact(record.data)
+            and _is_json_exact(record.data if held is None else held[0])
         ):
             return False
     for binding in library.bindings:
@@ -3776,12 +3872,13 @@ def _library_roundtrips_json(library: Library) -> bool:
     return True
 
 
-def _restore_record(row: dict[str, Any]) -> Record:
+def _restore_record(row: dict[str, Any], records: _parsed_cache.Records) -> Record:
+    row["data"] = _intern_data(row["data"])
     return Record(
         path=Path(row["path"]),
         record_type=sys.intern(row["record_type"]),
         record_id=row["record_id"],
-        data=_intern_data(_cache_record_data(row)),
+        data=_cache_record_data(row, records),
     )
 
 
@@ -3789,18 +3886,19 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
     """Rebuild the library the projection came from."""
     raw_records = held["records"]
     records: dict[str, Record] = {}
+    texts = _parsed_cache.Records(Path(held["root"]))
     if consume:
         # Release each row as we rebuild it, preserving manifest order for
         # passages with the same locus. popitem() would reverse that order.
         for record_id in tuple(raw_records):
-            records[record_id] = _restore_record(raw_records.pop(record_id))
+            records[record_id] = _restore_record(raw_records.pop(record_id), texts)
     else:
         for record_id, row in raw_records.items():
             records[record_id] = Record(
                 path=Path(row["path"]),
                 record_type=sys.intern(row["record_type"]),
                 record_id=row["record_id"],
-                data=_cache_record_data(row),
+                data=_cache_record_data(row, texts),
             )
     bindings = [
         Binding(
@@ -3844,8 +3942,9 @@ def _write_library_cache(handle, library: Library) -> None:
     handle.write("},\n" + encode(metadata)[1:])
 
 
-def _read_library_cache(handle) -> Library:
+def _read_library_cache(handle, root: Path) -> Library:
     """Restore each record before reading the next, bounding the parse buffer."""
+    texts = _parsed_cache.Records(root)
     if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
         raise ValueError("invalid library cache header")
     records = {}
@@ -3863,7 +3962,7 @@ def _read_library_cache(handle) -> Library:
         if (key in records or key != row["record_id"] or key != row["data"]["id"]
                 or row["record_type"] != row["data"]["record_type"]):
             raise ValueError("duplicate or mismatched library record")
-        records[key] = _restore_record(row)
+        records[key] = _restore_record(row, texts)
     else:
         raise ValueError("truncated library cache")
     metadata = json.loads(b"{" + handle.read())
@@ -3933,7 +4032,7 @@ def load_library(
     if entry is not None:
         try:
             with entry.open("rb") as handle:
-                return _read_library_cache(handle)
+                return _read_library_cache(handle, root)
         except (OSError, ValueError, KeyError, TypeError):
             pass
 

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.latin-text-60f07a63"
+edition_id = "edition.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s eighth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 174510 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "60f07a630f4bb27cfc436f7356d0da78cd13bfdbafa0e10eed346bfe90a1895e"
+byte_size = 105626
+path = "src/sources/works/bede/retractatio-in-actus-apostolorum/editions/2026-12-23-migne-pl92-wikisource/artifacts/latin-text-60f07a63/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.wikitext-delivery-76726c5b"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

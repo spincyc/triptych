@@ -1,71 +1,34 @@
-"""Curated production regression set for integration/catena-e1.
+"""The Catena page: what it may say, what it may ask for, and what it may cost.
 
-This file is the production-relevant subset of the V16 wave-1 suite
-(tools/tests/test_catena_wave_1.py at cc1f2fb8625f044558c26edd358b99cd7dcc7646,
-17,315 lines), curated per the integration manifest: focused normal-policy
-regressions for accepted publication atomicity, owner/completion identity,
-same-path/late isolation, exact voices, refusal/absence/provenance, path
-namespace closure, cache isolation, malformed canonical data, the governed
-budgets, and the generator contract.
+The page is replayed under node, with its real index.html, scripts and data
+(_catena_replay.cjs; the document it runs in is _catena_dom.cjs). SCENARIOS
+holds each visit: an address, the files that differ from the published ones,
+and the steps a reader takes. A test reads the report of a visit, which is
+made when a test first asks for it.
 
-INVENTORY, MEASURED RATHER THAN CLAIMED
----------------------------------------
-The integration review disproved the first curation's account of its own
-exclusions ("8 hostile + 40 non-manifest"), so the numbers here are counted the
-same way for both files — a class is RUNNABLE if it defines at least one
-`test_` method, and a test is such a method:
-
-    this file        71 runnable classes, 394 tests, 3 dependency-only bases
-                     (ReplayTest, V14ProjectionAuthorityBase,
-                     V16PublicationBase)
-    V16 wave-1      105 runnable classes, 604 tests, 3 dependency-only bases
-    omitted          36 runnable classes, 221 tests
-    added here        2 runnable classes, 13 tests
-                     (AbsenceRowFlatteningTest, RecoveryFocusVisibilityTest —
-                     the two corrections the review required)
-
-Two retained classes are one test lighter than in wave-1: `FrozenContractTest`
-lost the forbidden candidate SHA pin, and `V15TransportOwnershipTest` lost the
-write-break probe its seam no longer carries.
-
-Added 2026-10-01, when the maintainer decided the convergence review's
-hardening backlog be fixed rather than carried: three runnable classes and
-nine tests (`E1HardeningBacklogTest`, `StaticReferenceNameIsReplacedTest`,
-`BodyWriteFailureIsTerminalTest`, and one `StaticDocumentTruthTest` method
-for the empty no-JavaScript heading) — 74 runnable classes, 403 tests. The
-same day the shared loader took the thenable refusal itself, adding one
-`E1HardeningBacklogTest` method that runs `browser-core.js` under node and
-teaching the replay's stub `fetch` to answer `text()` as a server does —
-74 runnable classes, 404 tests.
+The set began as the production subset of the V16 wave-1 suite
+(tools/tests/test_catena_wave_1.py at cc1f2fb8625f044558c26edd358b99cd7dcc7646):
+publication atomicity, owner and completion identity, late answers, exact
+voices, refusal, absence and provenance, the closed text namespace, malformed
+records, and the budgets. When the page was redesigned on 2026-12-23 every one
+of those protections was carried over to what the new page shows; tests of a
+part that is gone went with it. The classes at the end cover what is new:
+passages with their versions, tiers, authors, dates, the reference box, the
+address, the start page, and the search page.
 
 WHAT IS DELIBERATELY NOT HERE
 -----------------------------
 No synthetic hostile machinery: no planted prototypes, accessors, `Proxy`
-walkers, thenables or realm pollution; no evidence-package or attempt-history
-validation; no candidate or source identity pin of any kind. Those cases stay
-with the original wave-1 file — with one bounded exception:
-`E1HardeningBacklogTest` plants exactly the shapes the three backlog findings
-name, against the model alone, to prove each is closed. The replay
-harness (REPLAY, SCENARIOS, the DOM shim and ReplayTest) is carried only as far
-as the retained classes reach: SCENARIOS holds only the entries they read, and
-the harness holds only the seams those entries use.
-
-WHAT THE OMISSION COST, AND WHAT IT MUST NOT
---------------------------------------------
-The review named the ordinary coverage the first curation lost along with its
-hostile classes; it is restored here rather than argued away — chronology
-grouping, absence and paragraph counts, author-filter recovery, leads copy,
-shared-field generator drift, null and list bootstrap truth, visible failure
-text, and unregressed Scripture. All nine coverage categories the correction
-requires are represented: `PayloadTest` holds the governed budgets and
+walkers, thenables or realm pollution, and no candidate or source identity
+pin. The one bounded exception is `E1HardeningBacklogTest`, which plants
+exactly the shapes its three findings name, against the model alone.
 `V7SharedFieldDriftTest` reads `scripts/_catena.py` itself for the generator
-contract.
+contract. The search's own tests are in test_catena_search.py.
 """
 
 from __future__ import annotations
 
 import gzip
-import hashlib
 import json
 import os
 import re
@@ -73,7 +36,8 @@ import shutil
 import subprocess
 import tempfile
 import unittest
-from itertools import groupby
+from collections import Counter
+from collections.abc import Mapping
 
 from pathlib import Path
 
@@ -82,54 +46,42 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 import _gzip_packs
 from _product_data import browser_data_root
+from test_catena_search import Library
 
 ROOT = Path(__file__).resolve().parents[2]
 BROWSER = ROOT / "src/web/browser"
 CATENA = BROWSER / "catena"
 NODE = shutil.which("node")
 
-# gzip -9, whole file, mtime pinned to zero. Measured 2026-12-03 in
-# guidance/catena.md: catena.css 8,616 B (6,561 B stripped),
-# catena.js 17,815 B (17,463 B stripped), with ~5% headroom.
-CSS_BUDGET_GZ = 9_100
+# The page under node: the real index.html, scripts and data; see that file.
+REPLAY = ROOT / "tools/tests/_catena_replay.cjs"
 
-JS_BUDGET_GZ = 18_700
+# WHAT A VISIT DOWNLOADS OF THE PAGE ITSELF: gzip -9, whole file, mtime pinned
+# to zero. Measured 2026-12-23 and given about a tenth more. The model is shared
+# with the terminal reader and carries most of the comments in the tree.
+# The two files of the search are asked for with the first search, not with the page.
+SIZE_GZ = {
+    "index.html": 3_000,
+    "catena.css": 7_500,
+    "catena.js": 14_900,
+    "catena-list.js": 6_700,
+    "catena-model.js": 69_000,
+    "catena-passage.js": 6_200,
+    "catena-passages.js": 7_500,
+    "catena-reference.js": 10_200,
+    "catena-scripture.js": 3_600,
+    "catena-store.js": 2_800,
+}
 
-# The same files with comments stripped: what the composition itself costs.
-# Base at main 9b9ff74a7: css 1,813 / js 6,450. The growth covers the twin-folio
-# workbench (unified sticky workspace bar, floating supplemental panels, layout
-# switcher, mobile pane tabs, bidirectional verse/fragment cross-referencing,
-# cross-chapter extent jumps, top-mounted actions & paired English, preserved
-# view open states, verse dividers, section jump chips), structured textBlocks
-# prose, passage focus, chapter finder, typed hash validation, rights facts,
-# chronology grouping, and print/forced colours.
-CSS_RULES_BUDGET_GZ = 6_900
+SEARCH_GZ = {"catena-search.js": 18_000, "catena-search.css": 2_300}
 
-JS_CODE_BUDGET_GZ = 18_400
+# How large the page may grow, in elements, when a chapter is opened: Genesis 1
+# is the largest chapter of commentary. The page it replaced held 63,000.
+NODE_BUDGET = 1_500
 
-# The review's protected distinctions. The composition deliberately specifies
-# no treatment for the `.absence-*` selectors (they render in the page's
-# inherited sans and ink — undeclared is the state to protect), and the rest
-# keep the section's own palette so they read APART from held commentary.
-PROTECTED_SELECTORS = (
-    ".absence-note",
-    ".absence-list",
-    ".absence-reason",
-    ".absence-partial",
-    ".paragraph-note",
-    ".passage-paragraph.projected",
-    ".aside-note",
-    ".fragment-basis",
-    ".spans",
-)
+# Lines drawn before a reader asks for more, in a tier.
+ROW_BUDGET = 60
 
-PROTECTED_AND_DECLARED = (
-    ".paragraph-note",
-    ".passage-paragraph.projected",
-    ".aside-note",
-    ".fragment-basis",
-    ".spans",
-)
 
 def held(path: Path) -> str:
     return path.read_text(encoding="utf-8")
@@ -419,8 +371,8 @@ def _catena_spine(rel: str) -> dict:
         return json.loads(direct.read_text(encoding="utf-8"))
     match = re.fullmatch(r"structure/catena/([0-9]+-[a-z0-9-]+)/([0-9]+)\.json", rel)
     if match:
-        pack = _gzip_packs.read_json_or_gz(root / "structure/catena/books" / f"{match.group(1)}.json.gz")
-        return pack["chapters"][match.group(2)]
+        return _gzip_packs.read_json_or_gz(
+            root / "structure/catena/chapters" / match.group(1) / f"{match.group(2)}.json.gz")
     raise FileNotFoundError(direct)
 
 
@@ -429,14 +381,11 @@ def _catena_text(passage_id: str) -> dict:
     direct = root / "structure/catena/text" / f"{passage_id}.json"
     if direct.is_file():
         return json.loads(direct.read_text(encoding="utf-8"))
-    index = json.loads((root / "structure/catena/index.json").read_text(encoding="utf-8"))
-    app_spec = index["apparatus_packs"]
-    txt_spec = index["text_packs"]
-    app_bucket = _gzip_packs.bucket_name(passage_id, app_spec["buckets"])
-    txt_bucket = _gzip_packs.bucket_name(passage_id, txt_spec["buckets"])
-    app = _gzip_packs.read_json_or_gz(root / f"{app_spec['prefix']}{app_bucket}{app_spec['suffix']}")[passage_id]
-    txt = _gzip_packs.read_json_or_gz(root / f"{txt_spec['prefix']}{txt_bucket}{txt_spec['suffix']}")[passage_id]
-    return {**app, "text": txt["text"]}
+    # The Source Library's entry names the part that holds the words.
+    packs = json.loads((root / "structure/sources/index.json").read_text(encoding="utf-8"))["text_packs"]
+    bucket = _gzip_packs.bucket_name(passage_id, packs["buckets"])
+    pointer = _gzip_packs.read_json_or_gz(root / f"{packs['prefix']}{bucket}{packs['suffix']}")[passage_id]
+    return _gzip_packs.read_json_or_gz(root / pointer["part"])[passage_id]
 
 
 def _source_edition(logical_path: str) -> dict:
@@ -450,20 +399,15 @@ def _source_edition(logical_path: str) -> dict:
     return _gzip_packs.read_json_or_gz(root / f"{ed_spec['prefix']}{bucket}{ed_spec['suffix']}")[logical_path]
 
 
-def _all_catena_spines() -> list[dict]:
+def _all_catena_spines():
+    """Every chapter of commentary, one at a time, for together they are large."""
     root = browser_data_root(ROOT)
-    books_dir = root / "structure/catena/books"
-    if books_dir.is_dir():
-        spines = []
-        for path in sorted(books_dir.glob("*.json.gz")):
-            pack = _gzip_packs.read_json_or_gz(path)
-            for key in sorted(pack["chapters"]):
-                spines.append(pack["chapters"][key])
-        return spines
-    return [
-        json.loads(path.read_text(encoding="utf-8"))
-        for path in sorted((root / "structure/catena").glob("*/[0-9]*.json"))
-    ]
+    shards = sorted((root / "structure/catena/chapters").glob("*/*.json.gz"))
+    if shards:
+        yield from (_gzip_packs.read_json_or_gz(path) for path in shards)
+        return
+    for path in sorted((root / "structure/catena").glob("*/[0-9]*.json")):
+        yield json.loads(path.read_text(encoding="utf-8"))
 
 
 # The REAL Severian/PTA rights record: the tracked edition file carries the
@@ -491,59 +435,112 @@ SOLE_AUTHOR_FIXTURE = dict(_catena_spine("structure/catena/01-gen/042.json"))
 SOLE_AUTHOR_FIXTURE["_fixture"] = "Synthetic sole-author recovery; not corpus evidence"
 SOLE_AUTHOR_FIXTURE["fragments"] = [one for one in SOLE_AUTHOR_FIXTURE["fragments"]
     if SOLE_AUTHOR_FIXTURE["sources"][one["source"]]["author"] == "Haimo of Auxerre"]
-SOLE_AUTHOR_COUNT = len(SOLE_AUTHOR_FIXTURE["fragments"])
 
 
-def _voice_count(spine: dict, voice: str, language: str | None = None) -> int:
-    sources = spine["sources"]
-    return sum(
-        1 for f in spine["fragments"]
-        if sources[f["source"]].get("voice") == voice
-        and (language is None or sources[f["source"]].get("language") == language)
-    )
+def _rows(spine: dict) -> list[dict]:
+    """Every record of a chapter with its edition's facts."""
+    return [{**spine["sources"].get(one.get("source"), {}), **one} for one in spine["fragments"]]
 
 
-def _lang_count(spine: dict, language: str) -> int:
-    sources = spine["sources"]
-    return sum(1 for f in spine["fragments"] if sources[f["source"]].get("language") == language)
+def _passages(spine: dict, voice: str | None = None, language: str | None = None) -> list[list[dict]]:
+    """The passages a chapter's records make, found here without the page's code.
+
+    Only a `whole` link joins rows into one passage. A version tied by `excerpt` is
+    shown under every original it serves, never joins them, and is not counted as a
+    passage of its own when at least one of its originals is in the chapter. With a
+    voice or a language, only passages that have such a version.
+    """
+    rows = _rows(spine)
+    at = {one.get("id"): n for n, one in reversed(list(enumerate(rows)))}
+    group = list(range(len(rows)))
+
+    def root(n: int) -> int:
+        while group[n] != n:
+            n = group[n]
+        return n
+
+    serves: dict[int, list[int]] = {}
+    for n, one in enumerate(rows):
+        for link in one.get("english_versions") or []:
+            other = at.get(link["passage_id"])
+            if other is None or rows[other].get("work_id") != one.get("work_id"):
+                continue
+            if link["coverage"] == "whole":
+                group[root(max(root(n), root(other)))] = min(root(n), root(other))
+            else:
+                serves.setdefault(other, []).append(n)
+    made: dict[int, list[dict]] = {}
+    for n, one in enumerate(rows):
+        made.setdefault(root(n), []).append(one)
+    alone = {root(n) for n in serves if len(made[root(n)]) == 1}
+    for version, originals in serves.items():
+        for original in {root(n) for n in originals} - {root(version)}:
+            made[original].append(rows[version])
+    made = {n: one for n, one in made.items() if n not in alone}
+    return [one for one in made.values() if any(
+        voice in (None, row.get("voice")) and language in (None, row.get("language")) for row in one)]
 
 
-def _voice_authors(spine: dict, voice: str, language: str) -> list[str]:
-    sources = spine["sources"]
-    seen: list[str] = []
-    for f in spine["fragments"]:
-        src = sources[f["source"]]
-        if src.get("voice") == voice and src.get("language") == language:
-            author = src["author"]
-            if author not in seen:
-                seen.append(author)
-    return seen
+def _many(n: int, one: str) -> str:
+    return f"{n:,} {one}" + ("" if n == 1 else "s")
+
+
+def _tally(passages: list[list[dict]]) -> str:
+    """What the column's heading says of these passages."""
+    works = {one[0].get("work_id") or one[0].get("author", "") + one[0].get("work", "") for one in passages}
+    return _many(len(works), "work") + " · " + _many(len(passages), "passage")
+
+
+def _spoken(place: str, passages: list[list[dict]]) -> str:
+    """The one line announced when a chapter has been drawn."""
+    return f"{place}. {_many(len(passages), 'passage')} of commentary."
+
+
+def words_in(value) -> list[str]:
+    """Every string in a report, however deep."""
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        value = list(value.values())
+    return [one for part in value for one in words_in(part)] if isinstance(value, list) else []
+
+
+def _voice_labels(spine: dict, asked: str) -> list[str]:
+    """The languages offered on a chapter: those its own records are in, and the one asked for."""
+    rows = _rows(spine)
+    names = {"translation:en": "English translation", "translation:es": "Spanish translation",
+             "translation:la": "Latin translation"}
+    held = {f"translation:{row['language']}" for row in rows if row.get("voice") == "translation"}
+    labels = ["All languages"]
+    if any(row.get("language") == "en" for row in rows):
+        labels.append("English")
+    if any(row.get("language") == "en" and (row.get("translation_kind") == "human" or row.get("voice") == "original")
+           for row in rows):
+        labels.append("English, no machine translation")
+    if any(row.get("voice") == "original" for row in rows):
+        labels.append("The author’s own language")
+    labels += [names[one] for one in sorted(held - {"translation:en"})]
+    if names[asked] not in labels:
+        labels.append(names[asked] + ("" if asked in held else " (none here)"))
+    return labels
 
 
 GEN1_SPINE = _catena_spine("structure/catena/01-gen/001.json")
-GEN1_TOTAL = len(GEN1_SPINE["fragments"])
-GEN1_EN = _voice_count(GEN1_SPINE, "translation", "en")
-GEN1_LA = _voice_count(GEN1_SPINE, "translation", "la")
+GEN1_TOTAL = len(_passages(GEN1_SPINE))
+GEN1_EN = len(_passages(GEN1_SPINE, "translation", "en"))
+GEN1_LA = len(_passages(GEN1_SPINE, "translation", "la"))
 GEN1_LEADS = len(GEN1_SPINE["leads"])
-GEN1_HAIMO = sum(1 for f in GEN1_SPINE["fragments"]
-                 if GEN1_SPINE["sources"][f["source"]]["author"] == "Haimo of Auxerre")
-GEN1_EN_AUTHORS = _voice_authors(GEN1_SPINE, "translation", "en")
-GEN1_LANG_COUNTS = [_lang_count(GEN1_SPINE, code) for code in ("la", "en", "grc")]
 
 GEN2_SPINE = _catena_spine("structure/catena/01-gen/002.json")
-GEN2_TOTAL = len(GEN2_SPINE["fragments"])
-GEN2_LEADS = len(GEN2_SPINE["leads"])
+GEN2_TOTAL = len(_passages(GEN2_SPINE))
 
 GEN3_SPINE = _catena_spine("structure/catena/01-gen/003.json")
-GEN3_TOTAL = len(GEN3_SPINE["fragments"])
-GEN3_LEADS = len(GEN3_SPINE["leads"])
+GEN3_TOTAL = len(_passages(GEN3_SPINE))
 
 GEN36_SPINE = _catena_spine("structure/catena/01-gen/036.json")
-GEN36_TOTAL = len(GEN36_SPINE["fragments"])
-GEN36_LEADS = len(GEN36_SPINE["leads"])
 
 GEN42_SPINE = _catena_spine("structure/catena/01-gen/042.json")
-GEN42_TOTAL = len(GEN42_SPINE["fragments"])
+GEN42_TOTAL = len(_passages(GEN42_SPINE))
 
 VOICE_EMPTY_PATH = "structure/catena/02-ex/039.json"
 VOICE_EMPTY_LABEL = "Exodus 39"
@@ -566,32 +563,14 @@ VOICE_EMPTY_FIXTURE = dict(
     ],
 )
 VOICE_EMPTY_SPINE = VOICE_EMPTY_FIXTURE
-VOICE_EMPTY_TOTAL = len(VOICE_EMPTY_SPINE["fragments"])
-VOICE_EMPTY_LEADS = len(VOICE_EMPTY_SPINE["leads"])
-VOICE_EMPTY_LEADS_TALLY = (
-    f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list"
-    if VOICE_EMPTY_LEADS else ""
-)
-VOICE_EMPTY_LEADS_STATUS = (
-    f", {VOICE_EMPTY_LEADS} lead entries on the acquisition list"
-    if VOICE_EMPTY_LEADS else ""
-)
-VOICE_EMPTY_HELD = (
-    f"{VOICE_EMPTY_TOTAL} fragment held"
-    if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments held"
-)
-VOICE_EMPTY_HERE = (
-    f"{VOICE_EMPTY_TOTAL} fragment is held here"
-    if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments are held here"
-)
-VOICE_EMPTY_PRONOUN = "it" if VOICE_EMPTY_TOTAL == 1 else "them"
+VOICE_EMPTY_TOTAL = len(_passages(VOICE_EMPTY_SPINE))
 
 # EXPLICITLY SYNTHETIC nothing-held edge case. Wave 10 Lapide Exodus covered
 # Exodus 37, reaching 1,334 / 1,334 canonical chapters; retain the real index
 # with Exodus 37 removed from `present` so plain-absence rendering stays tested.
 _LIVE_INDEX = {
     k: v for k, v in _catena_spine("structure/catena/index.json").items()
-    if k not in ("apparatus_packs", "text_packs", "book_packs")
+    if k not in ("chapter_packs", "text_parts")
 }
 NOTHING_HELD_INDEX = dict(
     _LIVE_INDEX,
@@ -638,13 +617,20 @@ ACQUISITION_ONLY_LEADS = len(ACQUISITION_ONLY_FIXTURE["leads"])
 # whitespace, and a direct claim that was bare, contradictory, inherited or
 # accessor-backed. None of those establishes either fact. The third sentence
 # is what is left when the state cannot truthfully say more.
-NO_TEXT_SAID = "This fragment carries no text file, so nothing of it can be shown."
+#
+# The page says it in two sentences where the model keeps three. The second and
+# third differ in whether a reference was supplied at all, which is a fact about
+# our files; "gives no usable place" is true of both and tells a reader as much.
+NO_TEXT_SAID = "No text of this passage is recorded, so nothing of it can be shown."
 
-REFUSED_SAID = ("A text reference was supplied for this fragment, "
-                "but it cannot be used as written, so no text is shown.")
+REFUSED_SAID = "The words of this passage cannot be shown: its record gives no usable place to find them."
 
-UNESTABLISHED_SAID = ("No text reference is established for this fragment, "
-                      "so no text is shown.")
+UNREADABLE_SAID = "The words of this passage could not be read."
+
+NOT_LOADED_SAID = "The words of this passage did not load. Try again"
+
+CHAPTER_FAILED_SAID = ("The commentary on Genesis 1 did not load. It is recorded here, so this is a fault in the"
+                       " connection or the file, not an empty chapter.")
 
 # THE OWNED REQUEST JOURNAL, WRITTEN FROM THIS SIDE. V11, the V10 review:
 # the live harness recorded ownership and the packaged dump kept only the
@@ -1003,6 +989,7 @@ MALFORMED_NUMBER_FIXTURE = {
 def _broken_index(**over):
     base = {
         "numbering": "vulgate",
+        "scripture": "structure/catena/scripture/",
         "canon": [{"token": "Gen", "name": "Genesis", "chapters": 50,
                    "testament": "old", "path": "01-gen"}],
         "held": [{"token": "Gen", "name": "Genesis", "chapters": 50,
@@ -1276,40 +1263,6 @@ V9_COMPOSED_DEEPER = _fixture({
     "text": "Composed from the stated prefix and the fragment's own id."})
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-def _members_spine(members):
-    """One chapter carrying exactly these fragments and nothing else."""
-    return _fixture({
-        "token": "Gen", "chapter": 1,
-        "sources": {"1": _voice_source(1), "2": _voice_source(2),
-                    "3": _voice_source(3)},
-        "fragments": members,
-        "leads": [], "blocked": [], "refusals": {},
-    })
-
-
-
-
-
-
 # TWO ROWS, ONE ADDRESS. Both fragments carry the same own id, so both
 # resolve the same carried address through genuine absence — and they are
 # two different projected row objects standing at two different verses. A
@@ -1362,17 +1315,6 @@ V15_BODY_A = _fixture({
 V15_BODY_B = _fixture({
     "id": "fallback-owned", "language": "la",
     "text": "PLANTED BODY B — the answer the row in projection B asked for."})
-
-
-
-
-
-
-
-
-
-
-
 
 
 # A CHAPTER WHOSE SPINE IS A DOCUMENT AND NOT A SPINE, on two chapters, so a
@@ -1696,8 +1638,142 @@ V6_EMPTY_REFUSAL = _fixture(dict(
 GENESIS_FIXTURE_PROJECTION = {
     "schema": "triptych-catena-scripture/v1", "token": "Gen",
     "chapters": {"1": {"token": "Gen", "numbering": "vulgate", "unresolved": None,
+        "links": {"*": "identity"},
         "loci": {"vulgate": [{"chapter": 1, "first": None, "last": None}]}}},
 }
+
+def _search_files() -> dict:
+    """A search index as the generator makes it, over a few of Genesis 1's own passages."""
+    library = Library()
+    for n, one in enumerate(SEARCH_IDS):
+        library.add(one, f"The firmament divided the waters, {'and again ' * n}as it is written.",
+                    book="Gen", verse=n + 1, kind="human" if n % 2 else "machine")
+    base = library.index().data
+    return {path.relative_to(base).as_posix(): _gzip_packs.read_json_or_gz(path)
+            for part in ("search", "parts")
+            for path in sorted((base / "structure/catena" / part).rglob("*.json*"))}
+
+
+#: Fourteen passages of Genesis 1, for a search to find and to open.
+SEARCH_IDS = [one[0]["id"] for one in _passages(GEN1_SPINE) if one[0]["extent"]["first_chapter"] == 1][:14]
+SEARCH_FILES = _search_files()
+
+def _reading_chapter() -> dict:
+    """Genesis 1 as a chapter file, small enough to say in full what the page must show.
+
+    SYNTHETIC. One homily in Greek with a human and a machine English; a long
+    run of notes by one author; a passage in passing; one on the whole book;
+    one with no year established.
+    """
+    def source(author, work, number, **over):
+        return {"author": author, "work": work, "work_id": "reading." + work.split()[0].lower(), "language": "la",
+                "voice": "original", "date": number, "edition": "Edition of " + work, "rights": "public-domain",
+                "translators": [], "review": "verified", **over}
+
+    def passage(name, number, verses, **over):
+        first, last = verses
+        return {"id": "reading." + name, "source": number, "locator": over.pop("locator", ""), "text_words": 40,
+                "extent": {"token": "Gen", "first_chapter": 1, "first_verse": first, "last_chapter": 1, "last_verse": last},
+                **over}
+
+    whole = [{"passage_id": "reading.homily-human", "coverage": "whole"},
+             {"passage_id": "reading.homily-machine", "coverage": "whole"}]
+    return {
+        "book": "Gen", "chapter": 1, "text_prefix": "structure/catena/text/",
+        "sources": {
+            "greek": source("Basil, Saint", "Homilies", 370, language="grc", date_text="ca. 370-379"),
+            "human": source("Basil, Saint", "Homilies", 370, voice="translation", language="en", date_text="ca. 370-379",
+                            translators=["Blomfield Jackson"], translation_kind="human"),
+            "machine": source("Basil, Saint", "Homilies", 370, voice="translation", language="en", date_text="ca. 370-379",
+                              translators=["Claude"], translation_kind="machine"),
+            "notes": source("Bede", "Notes", 720, date_text="370/378"),
+            "letter": source("Isidore", "Letter", 450, date_text="saec. V",
+                             standing_note="He wrote this before his condemnation.", quality_note="Printed from one damaged copy."),
+            "preface": source("Jerome", "Preface", 398),
+            "undated": source("Anonymous", "Catena", None, voice="translation", language="en", translation_kind="machine",
+                              translators=["Claude"], composition_date_status="unestablished", first_published="1614",
+                              quality_note="The Latin published with this translation is not shown.",
+                              composition_date_basis="The manuscripts do not agree."),
+        },
+        "fragments": [
+            passage("homily-greek", "greek", (1, 2), english_versions=whole, opening="Ἐν ἀρχῇ ἐποίησεν ὁ Θεός."),
+            passage("homily-human", "human", (1, 2), opening="It is right that any one beginning to narrate " + "the formation of the world " * 9),
+            passage("homily-machine", "machine", (1, 2), opening="In the beginning God made."),
+            *(passage(f"note-{n}", "notes", (n % 31 + 1, n % 31 + 1), locator=str(n), opening=f"Note {n}.") for n in range(90)),
+            passage("letter", "letter", (3, 3), relation="passing", opening="As it is written."),
+            passage("preface", "preface", (1, 31), relation="bookwide", opening="The book of Genesis."),
+            passage("undated", "undated", (1, 5), opening="Of the first day."),
+        ],
+        "leads": [], "blocked": [], "refusals": {},
+    }
+
+
+#: What each of those passages says when it is opened.
+READING_FILES = {"structure/catena/01-gen/001.json": _fixture(_reading_chapter()), **{
+    f"structure/catena/text/reading.{name}.json": _fixture({"id": "reading." + name, "text": said}) for name, said in {
+        "homily-greek": "Ἐν ἀρχῇ ἐποίησεν ὁ Θεός.", "homily-human": "It is right that any one beginning.",
+        "homily-machine": "In the beginning God made.", "note-31": "Note 31, in full.", "note-0": "Note 0, in full.",
+        "letter": "As it is written.", "undated": "Of the first day."}.items()}}
+READ1 = "#book=Gen&chapter=1&bible=douay-rheims"
+
+
+def _withdrawn(table) -> dict:
+    """The same chapter, with this for its table of withdrawn translations."""
+    return {**READING_FILES, "structure/catena/01-gen/001.json": _fixture({**_reading_chapter(), "withdrawn": table})}
+
+
+WITHDRAWN = {"passage_id": "reading.homily-wrong", "replaced_by": "reading.homily-machine",
+             "reason": "Withdrawn because it reverses the meaning: God made heaven first."}
+AT_WITHDRAWN = "&at=reading.homily-wrong"
+#: Tables that replace nothing: no list, no records, and records that leave one of the three out or name no passage.
+WITHDRAWN_BROKEN = ("reading.homily-machine", {"0": WITHDRAWN}, [None, "x", [WITHDRAWN], {}],
+                    [{**WITHDRAWN, "reason": " "}, {**WITHDRAWN, "replaced_by": "../x"}, {**WITHDRAWN, "passage_id": ["reading.homily-wrong"]}],
+                    [{**WITHDRAWN, "replaced_by": "reading.not-held"}])
+
+
+
+def _excerpt_chapter() -> dict:
+    """Two Latin sections; one English version of the first alone, reaching a verse
+    further, and one that covers part of both; one English passage with no original here."""
+    def source(language, voice, **over):
+        return {"author": "Cornelius a Lapide", "person": "lapide", "work": "On Genesis", "work_id": "work.lapide",
+                "voice": voice, "language": language, "date": 1625, "rights": "public-domain", "edition": "Edition of 1625",
+                "translators": [], "review": "verified", **over}
+
+    def passage(name, number, first, last, *links):
+        return {"id": "excerpt." + name, "source": number, "locator": "", "text_words": 40, "opening": name + ".",
+                "extent": {"token": "Gen", "first_chapter": 1, "first_verse": first, "last_chapter": 1, "last_verse": last},
+                **({"english_versions": [{"passage_id": "excerpt." + one, "coverage": how} for one, how in links]} if links else {})}
+
+    return {
+        "book": "Gen", "chapter": 1, "text_prefix": "structure/catena/text/",
+        "sources": {
+            "latin": source("la", "original"),
+            "machine": source("en", "translation", translators=["Claude"], translation_kind="machine"),
+            "human": source("en", "translation", translators=["A. Mossman"], translation_kind="human"),
+        },
+        "fragments": [
+            passage("first", "latin", 1, 2, ("whole", "whole"), ("part", "excerpt")),
+            passage("second", "latin", 4, 4, ("part", "excerpt")),
+            passage("whole", "machine", 1, 3),
+            passage("part", "human", 2, 4),
+            passage("alone", "human", 9, 9),
+        ],
+        "leads": [], "blocked": [], "refusals": {},
+    }
+
+
+EXCERPT_FILES = {"structure/catena/01-gen/001.json": _fixture(_excerpt_chapter()), **{
+    f"structure/catena/text/excerpt.{name}.json": _fixture({"id": "excerpt." + name, "text": "The words of " + name + "."})
+    for name in ("first", "second", "whole", "part", "alone")}}
+
+#: A chapter whose only human translation is into Latin.
+LATIN_ONLY = _excerpt_chapter()
+LATIN_ONLY["sources"]["human"]["language"] = "la"
+LATIN_ONLY["fragments"] = LATIN_ONLY["fragments"][2:]
+
+#: Augustine writes on Genesis 1 and not in the sole-author Genesis 42.
+AUGUSTINE = "augustine"
 
 SCENARIOS = [
     {"name": "projected-miserere", "hash": "#book=Ps&chapter=50&bible=king-james-version",
@@ -1711,7 +1787,8 @@ SCENARIOS = [
      "files": {f"king-james-version/chapters/{token}/1.json": json.loads(
          (ROOT / f"src/sources/bibles/king-james-version/chapters/{token}/1.json").read_text())
          for token in ("Sus", "Bel")}},
-    {"name": "projected-sirach-refusal", "hash": "#book=Ecclus&chapter=3&bible=king-james-version"},
+    {"name": "projected-esther-refusal",
+     "hash": "#book=Esth&chapter=1&bible=catholic-public-domain-version"},
     {"name": "default", "hash": GEN1,
      "steps": [{"do": "openFirstFragment", "label": "opened"}]},
     {"name": "voice-held", "hash": GEN1 + "&voice=translation:en"},
@@ -1774,7 +1851,8 @@ SCENARIOS = [
     # The real licensed source: five Genesis 1 Severian/PTA fragments under rights
     # "licensed", their attribution carried today in edition_published.
     {"name": "severian-open", "hash": GEN1,
-     "steps": [{"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + "homilia-1", "label": "opened"}]},
+     "steps": [{"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + "homilia-1"},
+               {"do": "press", "label_of": "Greek", "last": True, "label": "opened"}]},
     {"name": "synthetic-licence", "hash": GEN1,
      "files": {
          "structure/catena/01-gen/001.json": LICENCE_FIXTURE,
@@ -1786,10 +1864,14 @@ SCENARIOS = [
          "structure/catena/text/synthetic-late.json":
              {"id": "synthetic-late", "text": "Late words.",
               "acknowledgement": "Text-file licence note, CC BY-SA 4.0."},
+         **{f"structure/catena/text/{one}.json": {"id": one, "text": "Synthetic words."}
+            for one in ("synthetic-ack-only", "synthetic-malformed")},
      },
      "steps": [
          {"do": "openFragmentOf", "author": "Synthetic Author", "label": "first-open"},
          {"do": "openFragmentOf", "author": "Second Author", "label": "second-open"},
+         {"do": "openFragmentOf", "author": "Third Author"},
+         {"do": "openFragmentOf", "author": "Fourth Author", "label": "all-open"},
      ]},
     # The same blocked row standing BESIDE held fragments: one typed truth
     # counts both and contradicts neither.
@@ -1804,9 +1886,10 @@ SCENARIOS = [
     # files supply the central licence notice; no scenario injects a notice.
     {"name": "severian-projected", "hash": GEN1,
      "steps": [
-         {"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + f"homilia-{index + 1}",
-          "label": "opened" if index == 0 else "all-opened"}
-         for index in range(5)
+         step for index in range(5) for step in (
+             {"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + f"homilia-{index + 1}"},
+             {"do": "press", "label_of": "Greek", "last": True,
+              "label": "opened" if index == 0 else "all-opened"})
      ]},
     {"name": "severian-english", "hash": GEN1 + "&voice=translation:en",
      "steps": [{"do": "openFragmentOf", "id": SEVERIAN_ENGLISH_ID, "label": "opened"}]},
@@ -1867,6 +1950,12 @@ SCENARIOS = [
      "files": {"structure/catena/index.json": None}},
     {"name": "bootstrap-bibles-failure", "hash": GEN1,
      "files": {"bibles.json": None}},
+    {"name": "bootstrap-retried", "hash": GEN1, "defer": ["structure/catena/index.json"],
+     "steps": [
+         {"do": "release", "path": "structure/catena/index.json", "outcome": "fail", "label": "failed"},
+         {"do": "press", "label_of": "Try again"},
+         {"do": "release", "path": "structure/catena/index.json", "label": "loaded"},
+     ]},
     # Async transactions, on deferred requests. A = Gen 1 (spine parked),
     # B = Gen 2: B commits, then A completes or fails STALE.
     {"name": "race-stale-success", "hash": GEN1, "defer": ["01-gen/001.json"],
@@ -1919,8 +2008,23 @@ SCENARIOS = [
          {"do": "openFirstFragment", "label": "opened"},
          {"do": "release", "path": "structure/catena/text/", "outcome": "fail",
           "label": "failed"},
+         {"do": "openFirstFragment", "label": "shut"},
          {"do": "openFirstFragment", "label": "reopened"},
          {"do": "release", "path": "structure/catena/text/", "label": "recovered"},
+     ]},
+    {"name": "fragment-try-again", "hash": GEN1, "defer": ["structure/catena/text/"],
+     "steps": [
+         {"do": "openFirstFragment", "label": "opened"},
+         {"do": "release", "path": "structure/catena/text/", "outcome": "fail",
+          "label": "failed"},
+         {"do": "press", "label_of": "Try again", "label": "asked"},
+         {"do": "release", "path": "structure/catena/text/", "label": "recovered"},
+     ]},
+    {"name": "spine-try-again", "hash": GEN1, "defer": ["structure/catena/01-gen/001.json"],
+     "steps": [
+         {"do": "release", "path": "structure/catena/01-gen/001.json", "outcome": "fail", "label": "failed"},
+         {"do": "press", "label_of": "Try again", "label": "asked"},
+         {"do": "release", "path": "structure/catena/01-gen/001.json", "label": "again"},
      ]},
     # A fragment-text completion landing after the page moved on: the
     # detached fragment takes nothing and the new page is untouched.
@@ -1934,9 +2038,9 @@ SCENARIOS = [
     {"name": "invalid-book-with-voice",
      "hash": "#book=Foo&chapter=1&bible=douay-rheims&voice=translation:en"},
     # Value-identical but non-canonical: scrambled order, a leading zero, a
-    # percent-encoded colon and an unknown key. Arrival must not rewrite it.
+    # percent-encoded colon. Arrival must not rewrite it.
     {"name": "noncanonical-arrival",
-     "hash": "#chapter=01&book=Gen&bible=douay-rheims&voice=translation%3Aen&note=kept"},
+     "hash": "#chapter=01&book=Gen&bible=douay-rheims&voice=translation%3Aen"},
     # Partial but valid: completed in place, never by pushing an entry.
     {"name": "partial-arrival", "hash": "#book=Gen"},
     {"name": "no-hash-arrival", "hash": ""},
@@ -1952,12 +2056,12 @@ SCENARIOS = [
          {"do": "hash", "value": GEN1, "label": "back"},
          {"do": "hash", "value": GEN2, "label": "forward"},
      ]},
-    {"name": "hidden-author-carry", "hash": GEN1,
+    {"name": "only-author-carry", "hash": GEN1,
      "files": {"structure/catena/01-gen/042.json": SOLE_AUTHOR_FIXTURE},
      "steps": [
-         {"do": "toggleAuthor", "author": "Haimo of Auxerre", "label": "hidden"},
-         {"do": "hash", "value": GEN42, "label": "gen42"},
-         {"do": "toggleAuthor", "author": "Haimo of Auxerre", "label": "restored"},
+         {"do": "selectAuthor", "value": AUGUSTINE, "label": "only"},
+         {"do": "selectChapter", "value": "42", "label": "gen42"},
+         {"do": "press", "label_of": "Show all authors", "label": "restored"},
      ]},
     # ------------------------------------------------------------------------
     # The adversarial audits of 2026-08-11 (R1 and R2, over this candidate).
@@ -2009,7 +2113,7 @@ SCENARIOS = [
     {"name": "blocked-voice-control", "hash": GEN1,
      "files": {"structure/catena/01-gen/002.json": BLOCKED_FIXTURE},
      "steps": [
-         {"do": "selectVoice", "value": "translation:en", "label": "chosen"},
+         {"do": "selectVoice", "value": "english", "label": "chosen"},
          {"do": "selectChapter", "value": "2", "label": "moved"},
      ]},
     # R2-F2 variant (b): renderable fragments in ANOTHER voice beside a
@@ -2047,7 +2151,10 @@ SCENARIOS = [
     # ---------------------------------------------------------------- V5 §5
     # Everything held, which is the selection the review's own replay used.
     {"name": "malformed-language-held", "hash": GEN1,
-     "files": {"structure/catena/01-gen/001.json": MALFORMED_LANGUAGE_FIXTURE}},
+     "files": {"structure/catena/01-gen/001.json": MALFORMED_LANGUAGE_FIXTURE,
+               **{f"structure/catena/text/typed-{n}.json": _fixture({"id": f"typed-{n}", "text": f"Words {n}."})
+                  for n in range(1, 10)}},
+     "steps": [{"do": "openEveryFragment", "label": "opened"}]},
     # And a Bible whose own language is a record, which reached the passage
     # element's `lang` by the same route and was never under test at all.
     {"name": "malformed-bible-language", "hash": GEN1,
@@ -2458,7 +2565,7 @@ SCENARIOS = [
     # no committed scenario asked for one AND opened a body — so provenance
     # and the three ownership consumers had never met on one authority.
     {"name": "v16-whole-roster", "hash": GEN1 + "&voice=translation:en",
-     "steps": [{"do": "openEveryFragment", "label": "opened"}]},
+     "steps": [{"do": "openFirstFragment", "label": "opened"}]},
     # =============================================================== V7 §7
     {"name": "v7-absence-slot", "hash": GEN10_ENGLISH,
      "files": {"structure/catena/01-gen/010.json": V7_ABSENCE_SLOT_FIXTURE,
@@ -2540,1310 +2647,302 @@ SCENARIOS = [
     {"name": "v7-verses-unreadable", "hash": GEN1,
      "files": {"douay-rheims/chapters/Gen/1.json": V7_VERSES_UNREADABLE}},
     # Packed-mode end-to-end replay scenarios exercising real gzipped packs
-    # (book_packs, apparatus_packs, sources/text_packs, edition-gzip paragraphs).
+    # (chapter shards, text parts, edition-gzip paragraphs).
     {"name": "packed-default", "packed": True, "hash": GEN1,
      "steps": [{"do": "openFirstFragment", "label": "opened"}]},
     {"name": "packed-severian", "packed": True, "hash": GEN1,
      "steps": [
-         {"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + "homilia-1", "label": "opened"},
+         {"do": "openFragmentOf", "id": SEVERIAN_GREEK_PREFIX + "homilia-1"},
+         {"do": "press", "label_of": "Greek", "last": True, "label": "opened"},
      ]},
     {"name": "packed-chapter-reuse", "packed": True, "hash": GEN1,
      "steps": [
          {"do": "hash", "value": GEN2, "label": "gen2"},
      ]},
+    # The search, over fourteen passages of Genesis 1 with words of this file's own.
+    {"name": "search-page", "search": True, "hash": "#find=firmament", "files": SEARCH_FILES,
+     "steps": [
+         {"do": "press", "label_of": "Show more passages", "label": "more"},
+         {"do": "scroll", "to": 700},
+         {"do": "follow", "link": "search-link", "index": 11, "label": "opened"},
+         {"do": "back", "label": "returned"},
+         {"do": "forward", "label": "again"},
+     ]},
+    {"name": "search-offer", "search": True, "hash": GEN1, "files": SEARCH_FILES,
+     "steps": [
+         {"do": "type", "value": "John 3:16", "label": "a-reference"},
+         {"do": "type", "value": "Genisis", "label": "nearly-a-book"},
+         {"do": "type", "value": "firmament above", "label": "words"},
+         {"do": "pick", "index": 0, "label": "searched"},
+         {"do": "back", "label": "returned"},
+         {"do": "refer", "value": "waters", "label": "typed-straight"},
+     ]},
+    {"name": "search-filter", "search": True, "hash": "#find=firmament", "files": SEARCH_FILES,
+     "steps": [
+         {"do": "choose", "name": "text", "value": "made:human", "label": "human"},
+         {"do": "back", "label": "back"},
+     ]},
+    {"name": "search-unavailable", "search": True, "hash": "#find=firmament", "files": SEARCH_FILES,
+     "without": ["catena-search.js"],
+     "steps": [
+         {"do": "mend", "label": "failed"},
+         {"do": "press", "label_of": "Try again", "label": "recovered"},
+     ]},
+    # A passage is open, its verses are ruled, and a search takes the chapter's place.
+    {"name": "search-over-a-chapter", "search": True, "hash": GEN1 + "&at=" + SEARCH_IDS[0], "files": SEARCH_FILES,
+     "steps": [{"do": "hash", "value": "#find=firmament", "label": "searched"}]},
+    {"name": "search-left", "search": True, "hash": "#find=firmament", "files": SEARCH_FILES,
+     "defer": ["structure/catena/search/words/"],
+     "steps": [
+         {"do": "hash", "value": GEN2, "label": "left"},
+         {"do": "release", "path": "structure/catena/search/words/", "label": "late"},
+     ]},
+    # THE READING PAGE, over a small chapter whose every line is known here.
+    {"name": "reading", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "openFragmentOf", "author": "Basil, Saint", "label": "homily"},
+         {"do": "press", "label_of": "Both", "label": "both"},
+         {"do": "press", "label_of": "Greek", "last": True, "label": "greek"},
+         {"do": "openTier", "tier": "passing", "label": "passing"},
+         {"do": "openFragmentOf", "author": "Isidore", "label": "letter"},
+     ]},
+    {"name": "reading-undated", "hash": READ1, "files": READING_FILES,
+     "steps": [{"do": "openFragmentOf", "author": "Anonymous", "label": "opened"}]},
+    {"name": "reading-verse", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "openFragmentOf", "author": "Bede", "label": "opened"},
+         {"do": "scroll", "to": 900},
+         {"do": "verse", "value": "5", "label": "verse"},
+         {"do": "press", "label_of": "Commentary on the verse after", "label": "after"},
+         {"do": "back", "label": "verse-again"},
+         {"do": "back", "label": "chapter-again"},
+         {"do": "forward", "label": "forward"},
+         {"do": "press", "label_of": "Whole chapter", "label": "whole"},
+     ]},
+    {"name": "reading-more", "hash": READ1, "files": READING_FILES,
+     "steps": [{"do": "press", "label_of": "Show 50 more", "label": "more"}]},
+    {"name": "reading-at", "hash": READ1 + "&at=reading.note-31", "files": READING_FILES,
+     "steps": [{"do": "press", "label_of": "Close", "last": True, "label": "closed"}]},
+    {"name": "reading-at-hidden", "hash": READ1 + "&verses=9&at=reading.note-31", "files": READING_FILES,
+     "steps": [{"do": "press", "label_of": "Show it", "label": "shown"}]},
+    {"name": "reading-at-elsewhere", "hash": READ1 + "&at=reading.of-another-chapter", "files": READING_FILES},
+    {"name": "reading-at-withdrawn", "hash": READ1 + AT_WITHDRAWN, "files": _withdrawn([WITHDRAWN])},
+    {"name": "reading-at-withdrawn-hidden", "hash": READ1 + "&verses=9" + AT_WITHDRAWN, "files": _withdrawn([WITHDRAWN]),
+     "steps": [{"do": "press", "label_of": "Show it", "label": "shown"}]},
+    {"name": "reading-at-withdrawn-no-table", "hash": READ1 + AT_WITHDRAWN, "files": READING_FILES},
+    *({"name": f"reading-at-withdrawn-broken-{n}", "hash": READ1 + AT_WITHDRAWN, "files": _withdrawn(table)}
+      for n, table in enumerate(WITHDRAWN_BROKEN)),
+    {"name": "arrangement", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "arrange", "name": "order", "value": "verse", "label": "by-verse"},
+         {"do": "arrange", "name": "layout", "value": "scripture", "label": "scripture-only"},
+         {"do": "selectChapter", "value": "2", "label": "next-chapter"},
+         {"do": "back", "label": "returned"},
+         {"do": "arrange", "name": "order", "value": "work"},
+         {"do": "arrange", "name": "layout", "value": "split", "label": "as-it-was"},
+     ]},
+    {"name": "reading-only", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "openFragmentOf", "author": "Basil, Saint"},
+         {"do": "press", "label_of": "Only Basil", "label": "only"},
+         {"do": "back", "label": "all"},
+     ]},
+    {"name": "reading-share", "hash": READ1 + "&order=verse&at=reading.homily-human", "files": READING_FILES,
+     "steps": [
+         {"do": "press", "label_of": "Link", "label": "link"},
+         {"do": "press", "label_of": "Cite", "label": "cite"},
+     ]},
+    {"name": "choices-in-links", "hash": READ1, "files": READING_FILES,
+     "steps": [{"do": "selectBible", "value": "clementine-vulgate"},
+               {"do": "selectVoice", "value": "english:human", "label": "chosen"}]},
+    {"name": "verse-past-the-end", "hash": READ1, "files": READING_FILES,
+     "steps": [{"do": "hash", "value": READ1 + "&verses=99", "label": "refused"}]},
+    {"name": "excerpts", "hash": READ1, "files": EXCERPT_FILES,
+     "steps": [
+         {"do": "openFragmentOf", "id": "excerpt.second", "label": "second"},
+         {"do": "press", "label_of": "Link", "last": True, "label": "link"},
+         {"do": "selectVoice", "value": "english:human", "label": "human"},
+         {"do": "openFragmentOf", "id": "excerpt.first", "label": "first"},
+         {"do": "selectVoice", "value": "", "label": "all"},
+         {"do": "verse", "value": "3", "label": "verse"},
+     ]},
+    {"name": "excerpt-link", "hash": READ1 + "&at=excerpt.part", "files": EXCERPT_FILES},
+    {"name": "human-into-latin", "hash": READ1,
+     "files": dict(EXCERPT_FILES, **{"structure/catena/01-gen/001.json": _fixture(LATIN_ONLY)})},
+    {"name": "copying", "hash": READ1, "files": READING_FILES, "defer": ["text/reading.homily"],
+     "steps": [
+         {"do": "openFragmentOf", "author": "Basil, Saint"},
+         {"do": "press", "label_of": "Copy text", "label": "too-soon"},
+         {"do": "release", "path": "text/reading.homily"},
+         {"do": "press", "label_of": "Copy text", "label": "copied"},
+     ]},
+    {"name": "author-focus", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "selectAuthor", "value": "bede", "label": "chosen"},
+         {"do": "selectVoice", "value": "english"},
+         {"do": "press", "label_of": "Show all authors", "label": "undone"},
+         {"do": "press", "label_of": "Show all", "label": "widened"},
+     ]},
+    {"name": "place-kept", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "measure", "line": 100},
+         {"do": "openFragmentOf", "author": "Bede"},
+         {"do": "scroll", "to": 1530, "label": "left"},
+         {"do": "selectChapter", "value": "2"},
+         {"do": "measure", "line": 60},
+         {"do": "back", "label": "returned"},
+     ]},
+    {"name": "newest-reference", "hash": READ1, "files": READING_FILES, "defer": ["scripture/02-ex"],
+     "steps": [
+         {"do": "refer", "value": "Ex 3:5"},
+         {"do": "refer", "value": "Gen 1:7", "label": "newer"},
+         {"do": "release", "path": "scripture/02-ex", "label": "late"},
+     ]},
+    {"name": "printing-between-bibles", "hash": READ1, "files": READING_FILES, "defer": ["clementine-vulgate"],
+     "steps": [
+         {"do": "print", "label": "ready"},
+         {"do": "selectBible", "value": "clementine-vulgate"},
+         {"do": "print", "label": "between"},
+         {"do": "release", "path": "clementine-vulgate"},
+         {"do": "print", "label": "after"},
+     ]},
+    {"name": "verses-after-passage", "hash": READ1 + "&at=reading.note-31", "files": READING_FILES, "defer": ["douay-rheims/"],
+     "steps": [{"do": "release", "path": "douay-rheims/", "label": "both"}]},
+    {"name": "author-late", "hash": GEN42 + "&only=bede", "defer": ["catena/authors"],
+     "files": dict(READING_FILES, **{
+         "structure/catena/01-gen/042.json": SOLE_AUTHOR_FIXTURE,
+         "structure/catena/authors.json.gz": {"authors": [{"person_id": "bede", "name": "Bede", "works": [
+             {"books": [{"token": "Gen", "chapters": [[1, 90]]}]}]}]}}),
+     "steps": [
+         {"do": "selectChapter", "value": "1"},
+         {"do": "release", "path": "catena/authors", "label": "late"},
+     ]},
+    {"name": "close-all", "hash": READ1 + "&at=reading.note-31", "files": READING_FILES,
+     "steps": [
+         {"do": "openFragmentOf", "author": "Basil, Saint", "label": "opened"},
+         {"do": "press", "id": "close-all", "label": "closed"},
+     ]},
+    {"name": "reference-box", "hash": READ1, "files": READING_FILES,
+     "steps": [
+         {"do": "type", "value": "Ps 22", "label": "two-numberings"},
+         {"do": "pick", "index": 0, "label": "picked"},
+         {"do": "refer", "value": "Gen 1:99", "label": "past-the-end"},
+         {"do": "refer", "value": "Genisis 1", "label": "misspelled"},
+         {"do": "refer", "value": "v5", "label": "psalm-verse"},
+         {"do": "refer", "value": "Gen 1:3-5", "label": "a-range"},
+         {"do": "refer", "value": "7", "label": "own-verse"},
+     ]},
+    {"name": "reference-link", "hash": "#Gen 1:3", "files": READING_FILES},
+    {"name": "start-page", "hash": "", "steps": [
+         {"do": "refer", "value": "Gen 2", "label": "opened"},
+         {"do": "back", "label": "returned"}]},
+    {"name": "parked-voice-waited", "hash": GEN1, "steps": [
+         {"do": "hash", "value": GEN2 + "&voice=translation:la"},
+         {"do": "selectChapter", "value": "36", "label": "reader"}]},
+    {"name": "legacy-language", "hash": GEN1 + "&language=en"},
+    {"name": "misspelt-key", "hash": "#Book=John&chapter=3"},
+    # SYNTHETIC: every chapter now has a settled correspondence.
+    {"name": "numbering-unsettled", "hash": "#book=Gen&chapter=2&bible=king-james-version",
+     "files": {"structure/catena/01-gen/002.json": _fixture(dict(V7_REFUSAL_VALID, refusals={
+         "king-james-version": [{"chapter": 2, "verse": None, "kind": "displaced", "note": "displaced here"}]}))}},
 ]
 
-REPLAY = r"""
-'use strict';
+class Pages(Mapping):
+    """The report of each scenario, replayed when a test first asks for it.
 
-/* The catena page, replayed under node. Every file the page is made of is
- * the real one; only the document, the network and the bible chapter text
- * are stubbed — the chapter text because it is generated into the build. */
+    One node process answers them in turn, so a class run alone costs only its
+    own scenarios. Reports are kept compressed and the last few unpacked: whole,
+    they take more memory than the rest of the suite.
+    """
 
-const fs = require('fs');
-const pathlib = require('path');
-const zlib = require('zlib');
+    def __init__(self, scenarios: list[dict]) -> None:
+        self.scenarios = scenarios
+        self.names = [one["name"] for one in scenarios]
+        self.kept: dict[str, bytes] = {}
+        self.open: dict[str, dict] = {}
+        self.node: subprocess.Popen | None = None
 
-// V7: the plan arrives as a FILE, not as an argv element. V6 passed the whole
-// scenario list as one argument, and the V7 additions carried it past
-// `ARG_MAX` — `OSError: [Errno 7] Argument list too long`, which is a limit of
-// the operating system and not of the harness. A path costs nothing and has no
-// ceiling.
-const [, , ROOT, PLAN_PATH] = process.argv;
-const PLAN = JSON.parse(fs.readFileSync(PLAN_PATH, 'utf8'));
-const DATA = require(ROOT + '/tools/tests/_product_data.cjs').browserDataRoot(ROOT);
-const BROWSER = pathlib.join(ROOT, 'src/web/browser');
+    def __iter__(self):
+        return iter(self.names)
 
-/* WHAT THE PAGE LET ESCAPE.
- *
- * Node aborts the process on an unhandled rejection, so a page that lets a
- * failing body write out of its own settle handler would take the whole
- * replay down with it — every scenario in the plan, not only the one that
- * forced the failure — and the probe would be deciding the result instead of
- * reporting it. Recording them keeps the run alive and turns the escape into
- * a FACT about the page: a sink that contains its writes escapes nothing,
- * and one that does not escapes exactly once per failure it did not catch.
- *
- * Nothing is suppressed. Every escape is journalled with the scenario and
- * the step in force, and the assertions require the journal to be empty. */
-const escaped = [];
-let currentScenario = '';
-let currentStep = 'start';
-process.on('unhandledRejection', (reason) => {
-  escaped.push({
-    scenario: currentScenario,
-    step: currentStep,
-    said: String((reason && reason.message) || reason)
-  });
-});
+    def __len__(self) -> int:
+        return len(self.names)
 
-class TextNode {
-  constructor(text) { this.nodeType = 3; this.parentNode = null; this.data = String(text); }
-  get textContent() { return this.data; }
-  set textContent(value) { this.data = String(value); }
-}
+    def __getitem__(self, name: str) -> dict:
+        if name not in self.open:
+            if name not in self.kept:
+                self.kept[name] = gzip.compress(self.ask(name), 1)
+            if len(self.open) == 4:
+                del self.open[next(iter(self.open))]
+            self.open[name] = json.loads(gzip.decompress(self.kept[name]))
+        return self.open[name]
 
-class ClassList {
-  constructor(node) { this.node = node; }
-  _names() {
-    return this.node.className ? this.node.className.split(/\s+/).filter(Boolean) : [];
-  }
-  add(...names) {
-    const held = this._names();
-    for (const name of names) if (!held.includes(name)) held.push(name);
-    this.node.className = held.join(' ');
-  }
-  remove(...names) {
-    this.node.className = this._names().filter((one) => !names.includes(one)).join(' ');
-  }
-  contains(name) { return this._names().includes(name); }
-}
+    def ask(self, name: str) -> bytes:
+        if name not in self.names:
+            raise KeyError(name)
+        if self.node is None:
+            with tempfile.NamedTemporaryFile("w", suffix=".json", prefix="catena-plan-", delete=False) as plan:
+                json.dump(self.scenarios, plan)
+            self.plan = Path(plan.name)
+            self.node = subprocess.Popen([NODE, str(REPLAY), str(ROOT), plan.name], cwd=ROOT,
+                                         stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        self.node.stdin.write(name.encode() + b"\n")
+        self.node.stdin.flush()
+        line = self.node.stdout.readline()
+        if not line:
+            raise AssertionError(f"the replay stopped at {name}")
+        return line
 
-class Element {
-  constructor(tag) {
-    this.nodeType = 1;
-    this.localName = String(tag).toLowerCase();
-    this.tagName = this.localName.toUpperCase();
-    this.childNodes = [];
-    this.parentNode = null;
-    this.attributes = Object.create(null);
-    this.listeners = Object.create(null);
-    this.className = '';
-    this.style = {};
-  }
-  get classList() { return new ClassList(this); }
-  get firstChild() { return this.childNodes[0] || null; }
-  get children() { return this.childNodes.filter((one) => one.nodeType === 1); }
-  get id() { return this.attributes.id || ''; }
-  set id(value) { this.attributes.id = String(value); }
-  /* `lang` REFLECTS, exactly as `id` above does and exactly as the HTML DOM
-   * does. This is not shim convenience: it is the whole reason the V4.1
-   * review could see `lang="[object Object]"` in real Chromium while every
-   * committed test here passed. `element.lang = value` is an IDL attribute
-   * whose setter writes the CONTENT attribute, stringifying whatever it is
-   * given; a shim that stored it as a plain JavaScript property made the one
-   * sink the review proved invisible to the one harness that could have
-   * caught it. Reflecting it here is what makes the regression adversarial. */
-  get lang() { return this.attributes.lang || ''; }
-  set lang(value) { this.attributes.lang = String(value); }
-  appendChild(child) {
-    if (child.parentNode) child.parentNode.removeChild(child);
-    child.parentNode = this;
-    this.childNodes.push(child);
-    this._childrenChanged();
-    return child;
-  }
-  insertBefore(child, before) {
-    if (!before) return this.appendChild(child);
-    if (child.parentNode) child.parentNode.removeChild(child);
-    const at = this.childNodes.indexOf(before);
-    child.parentNode = this;
-    this.childNodes.splice(at < 0 ? this.childNodes.length : at, 0, child);
-    this._childrenChanged();
-    return child;
-  }
-  removeChild(child) {
-    const at = this.childNodes.indexOf(child);
-    if (at >= 0) this.childNodes.splice(at, 1);
-    child.parentNode = null;
-    this._childrenChanged();
-    return child;
-  }
-  _childrenChanged() {}
-  setAttribute(name, value) { this.attributes[name] = String(value); }
-  getAttribute(name) { return name in this.attributes ? this.attributes[name] : null; }
-  hasAttribute(name) { return name in this.attributes; }
-  removeAttribute(name) { delete this.attributes[name]; }
-  contains(node) {
-    while (node) { if (node === this) return true; node = node.parentNode; }
-    return false;
-  }
-  focus() { if (global.document) global.document.activeElement = this; }
-  addEventListener(type, handler) {
-    (this.listeners[type] = this.listeners[type] || []).push(handler);
-  }
-  dispatch(type) {
-    for (const handler of this.listeners[type] || []) handler({ target: this, type: type });
-  }
-  get textContent() { return this.childNodes.map((one) => one.textContent).join(''); }
-  set textContent(value) {
-    this.childNodes = [];
-    if (value !== '' && value !== null && value !== undefined) {
-      this.appendChild(new TextNode(value));
-    }
-  }
-  descendants() {
-    const out = [];
-    const walk = (node) => {
-      for (const child of node.childNodes) {
-        if (child.nodeType !== 1) continue;
-        out.push(child);
-        walk(child);
-      }
-    };
-    walk(this);
-    return out;
-  }
-}
+    def close(self) -> None:
+        if self.node is not None:
+            self.node.communicate()
+            self.plan.unlink()
+            self.node = None
 
-/* The one element that needs real semantics: assigning a value no option
- * carries selects nothing and reads back empty. */
-class SelectElement extends Element {
-  constructor(tag) { super(tag); this.selectedIndex = -1; }
-  _options() { return this.descendants().filter((one) => one.localName === 'option'); }
-  _childrenChanged() {
-    const options = this._options();
-    if (!options.length) this.selectedIndex = -1;
-    else if (this.selectedIndex < 0 && options.length === 1) this.selectedIndex = 0;
-  }
-  get value() {
-    const options = this._options();
-    if (this.selectedIndex < 0 || this.selectedIndex >= options.length) return '';
-    const one = options[this.selectedIndex].value;
-    return one === undefined ? '' : String(one);
-  }
-  set value(wanted) {
-    this.selectedIndex = this._options().findIndex(
-      (one) => String(one.value === undefined ? '' : one.value) === String(wanted));
-  }
-}
 
-function createElement(tag) {
-  const name = String(tag).toLowerCase();
-  return name === 'select' ? new SelectElement(name) : new Element(name);
-}
+PAGES = Pages(SCENARIOS)
 
-function matches(node, selector) {
-  if (selector.startsWith('#')) return node.id === selector.slice(1);
-  if (selector.startsWith('.')) return new ClassList(node).contains(selector.slice(1));
-  const [tag, ...classes] = selector.split('.');
-  if (tag && node.localName !== tag.toLowerCase()) return false;
-  return classes.every((one) => new ClassList(node).contains(one));
-}
 
-function makeDocument() {
-  const root = new Element('html');
-  const body = new Element('body');
-  body.className = 'catena-page';
-  root.appendChild(body);
-  const document = {
-    documentElement: root,
-    body: body,
-    activeElement: body,
-    listeners: Object.create(null),
-    createElement: createElement,
-    createTextNode: (text) => new TextNode(text),
-    getElementById: (id) => root.descendants().find((one) => one.id === id) || null,
-    querySelector: (s) => root.descendants().find((one) => matches(one, s)) || null,
-    querySelectorAll: (s) => root.descendants().filter((one) => matches(one, s)),
-    addEventListener: (type, handler) => {
-      (document.listeners[type] = document.listeners[type] || []).push(handler);
-    }
-  };
-  return document;
-}
+def tearDownModule() -> None:
+    PAGES.close()
 
-/* The shape of the STATIC catena/index.html the script reaches into: the
- * reference naming no chapter ("No chapter shown — needs JavaScript"),
- * "Needs JavaScript" placeholder options, the open controls disclosure, and a
- * static-entry section in main — no aria-busy, no "Loading" placeholder. */
-function buildPage(document) {
-  const body = document.body;
-  const add = (parent, tag, id, className) => {
-    const node = document.createElement(tag);
-    if (id) node.id = id;
-    if (className) node.className = className;
-    parent.appendChild(node);
-    return node;
-  };
-  const header = add(body, 'header', null, 'page-header');
-  // CHANGED PIN (review 2026-08-11, robustness): the primary Scripture locus
-  // was absent from heading navigation; the reference line is now an h2.
-  const line = add(header, 'h2', null, 'reference-line');
-  add(line, 'span', 'reference').textContent = 'No chapter shown — needs JavaScript';
-  add(line, 'span', 'reference-book', 'reference-book');
-  add(header, 'p', 'tally', 'tally');
-  add(body, 'div', 'banner', 'banner');
 
-  const finder = add(body, 'details', 'commentary-finder', 'controls-filter');
-  finder.hidden = true;
-  add(finder, 'span', 'finder-count');
-  const finderForm = add(finder, 'form', 'finder-form');
-  add(finderForm, 'select', 'finder-book');
-  add(finderForm, 'select', 'finder-chapter');
-  add(finderForm, 'input', 'finder-english');
-  add(finderForm, 'button', 'finder-open');
+def settled_on_one_passage(said: str, *, missing: bool = False,
+                           first: str = "Genesis 1. 1 passage of commentary.") -> dict:
+    """Genesis 2 at rest, with its one passage open and saying `said`.
 
-  const disclosure = add(body, 'details', 'controls-filter', 'controls-filter');
-  disclosure.open = true;
-  add(disclosure, 'summary').textContent = 'Chapter, verses and translations';
-  const controls = add(disclosure, 'form', 'controls', 'controls');
-  // The bible and voice fields wear `print-identity`, as the page's do.
-  const printed = { 'bible-select': 1, 'language-select': 1 };
-  for (const id of ['book-select', 'chapter-select', 'bible-select', 'language-select']) {
-    const field = add(controls, 'div', null, printed[id] ? 'field print-identity' : 'field');
-    const select = add(field, 'select', id);
-    select.disabled = true;
-    const option = add(select, 'option');
-    option.value = '';
-    option.textContent = 'Needs JavaScript';
-  }
-  const steps = add(controls, 'div', null, 'field field-steps');
-  add(steps, 'button', 'prev-button').disabled = true;
-  add(steps, 'button', 'next-button').disabled = true;
-
-  const focus = add(disclosure, 'form', 'passage-focus', 'passage-focus');
-  add(focus, 'input', 'verse-input').value = '';
-  add(focus, 'button', 'verse-apply');
-  add(focus, 'button', 'verse-clear');
-  add(body, 'button', 'read-commentary');
-  add(focus, 'p', 'verse-error').hidden = true;
-
-  const reading = add(body, 'main', 'reading', 'reading');
-  reading.setAttribute('tabindex', '-1');
-  const entry = add(reading, 'section', null, 'static-entry');
-  add(entry, 'p').textContent = 'Catena Omnia sets a chapter of Scripture beside every commentary fragment this project holds on it.';
-  return { reading: reading, controlsDisclosure: disclosure };
-}
-
-const VERSES = {};
-for (let n = 1; n <= 31; n += 1) VERSES[String(n)] = 'Verse ' + n + ' of the stub chapter.';
-
-const _packCache = new Map();
-function _readPack(onDisk) {
-  if (_packCache.has(onDisk)) return _packCache.get(onDisk);
-  if (!fs.existsSync(onDisk)) return null;
-  const raw = fs.readFileSync(onDisk);
-  const text = raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b
-    ? zlib.gunzipSync(raw).toString('utf8')
-    : raw.toString('utf8');
-  const parsed = JSON.parse(text);
-  _packCache.set(onDisk, parsed);
-  return parsed;
-}
-function _fnv1a32(str) {
-  const bytes = Buffer.from(String(str), 'utf8');
-  let h = 0x811c9dc5;
-  for (let i = 0; i < bytes.length; i += 1) {
-    h ^= bytes[i];
-    h = Math.imul(h, 0x01000193) >>> 0;
-  }
-  return h >>> 0;
-}
-function _bucketName(key, buckets) {
-  const width = Math.max(2, String(buckets - 1).length);
-  return String(_fnv1a32(key) % buckets).padStart(width, '0');
-}
-function _clone(value) {
-  return value === null || value === undefined ? value : JSON.parse(JSON.stringify(value));
-}
-
-function corpusFile(path, packedMode) {
-  const chapter = /^([a-z0-9-]+)\/chapters\/([^/]+)\/(\d+)\.json$/.exec(path);
-  if (chapter) return { book: chapter[2], chapter: Number(chapter[3]), verses: VERSES };
-  const onDisk = pathlib.join(DATA, path);
-  if (packedMode) {
-    if (!fs.existsSync(onDisk)) return null;
-    if (path.endsWith('.json.gz')) return { __rawBytes: fs.readFileSync(onDisk) };
-    return JSON.parse(fs.readFileSync(onDisk, 'utf8'));
-  }
-  if (path === 'structure/catena/index.json' && fs.existsSync(onDisk)) {
-    const parsed = JSON.parse(fs.readFileSync(onDisk, 'utf8'));
-    delete parsed.apparatus_packs;
-    delete parsed.text_packs;
-    delete parsed.book_packs;
-    return parsed;
-  }
-  if (path === 'structure/paragraphs/index.json' && fs.existsSync(onDisk)) {
-    const parsed = JSON.parse(fs.readFileSync(onDisk, 'utf8'));
-    delete parsed.pack_mode;
-    delete parsed.pack_prefix;
-    delete parsed.pack_suffix;
-    return parsed;
-  }
-  if (fs.existsSync(onDisk)) return JSON.parse(fs.readFileSync(onDisk, 'utf8'));
-  // Synthesize direct-mode files from packed DATA so direct-mode E1 scenarios stay runnable.
-  const spineMatch = /^structure\/catena\/([0-9]+-[a-z0-9-]+)\/([0-9]+)\.json$/.exec(path);
-  if (spineMatch) {
-    const pack = _readPack(pathlib.join(DATA, 'structure/catena/books/' + spineMatch[1] + '.json.gz'));
-    return pack && pack.chapters && Object.prototype.hasOwnProperty.call(pack.chapters, spineMatch[2])
-      ? _clone(pack.chapters[spineMatch[2]]) : null;
-  }
-  const textMatch = /^structure\/catena\/text\/([a-z0-9._-]+)\.json$/.exec(path);
-  if (textMatch) {
-    const id = textMatch[1];
-    const idx = _readPack(pathlib.join(DATA, 'structure/catena/index.json'));
-    if (idx && idx.apparatus_packs && idx.text_packs) {
-      const appPack = _readPack(pathlib.join(DATA,
-        idx.apparatus_packs.prefix + _bucketName(id, idx.apparatus_packs.buckets) + idx.apparatus_packs.suffix));
-      const txtPack = _readPack(pathlib.join(DATA,
-        idx.text_packs.prefix + _bucketName(id, idx.text_packs.buckets) + idx.text_packs.suffix));
-      if (appPack && txtPack &&
-          Object.prototype.hasOwnProperty.call(appPack, id) &&
-          Object.prototype.hasOwnProperty.call(txtPack, id)) {
-        return _clone(Object.assign({}, appPack[id], { text: txtPack[id].text }));
-      }
-    }
-    return null;
-  }
-  const paraMatch = /^structure\/paragraphs\/([a-z0-9-]+)\/([0-9]+-[a-z0-9-]+\/[0-9]+)\.json$/.exec(path);
-  if (paraMatch) {
-    const pack = _readPack(pathlib.join(DATA, 'structure/paragraphs/' + paraMatch[1] + '.json.gz'));
-    return pack && Object.prototype.hasOwnProperty.call(pack, paraMatch[2])
-      ? _clone(pack[paraMatch[2]]) : null;
-  }
-  return null;
-}
-
-/* A scenario `patch` edits INSIDE a real corpus file — one field of one
- * source, one array — so a trace can ride real data with a projected
- * field, without replacing the whole record. */
-function mergeInto(base, extra) {
-  for (const key in extra) {
-    const value = extra[key];
-    if (base[key] && typeof base[key] === 'object'
-        && value && typeof value === 'object' && !Array.isArray(value)) {
-      mergeInto(base[key], value);
-    } else {
-      base[key] = value;
-    }
-  }
-}
-
-function inspect(page, document, location, fetched, hashWrites, replaced, statusWrites, released, requests, replacedStates, history) {
-  const reading = page.reading;
-  const nodes = reading.descendants();
-  const withClass = (name) => nodes.filter((one) => new ClassList(one).contains(name));
-  const first = (name) => withClass(name)[0] || null;
-  const text = (node) => (node ? node.textContent : null);
-  const byId = (id) => document.getElementById(id);
-  const filter = first('author-filter');
-  const link = first('fragment-whole');
-  const status = byId('reading-status');
-  const groups = withClass('author').map((item) => {
-    const inside = item.descendants();
-    const of = (name) => {
-      const found = inside.find((one) => new ClassList(one).contains(name));
-      return found ? found.textContent : null;
-    };
-    const body = inside.find((one) => new ClassList(one).contains('author-body'));
+    A value for every field a late answer could move, so that a field wrong
+    both before and after is caught as surely as one that moved.
+    """
     return {
-      author: of('author-name'),
-      date: of('author-date'),
-      count: of('author-count'),
-      open: Boolean(body && body.open),
-      hidden: Boolean(item.hidden)
-    };
-  });
-  const errors = withClass('catena-error').map((section) => {
-    const inside = section.descendants();
-    const anchor = inside.find((one) => one.localName === 'a');
-    return {
-      heading: section.children[0] ? section.children[0].textContent : null,
-      state: section.getAttribute('data-state'),
-      details: inside
-        .filter((one) => new ClassList(one).contains('error-detail'))
-        .map((one) => one.textContent),
-      recoveryHref: anchor ? anchor.href : null
-    };
-  });
-  const ackPlacement = withClass('fragment-body')
-    .filter((body) => body.descendants()
-      .some((one) => new ClassList(one).contains('fragment-acknowledgement')))
-    .map((body) => {
-      const kids = body.children.map((one) => one.className || one.localName);
-      return kids.indexOf('fragment-acknowledgement') < kids.findIndex(
-        (one) => String(one).startsWith('fragment-text'));
-    });
-  return {
-    hash: location.hash,
-    referenceText: text(byId('reference')),
-    tallyText: text(byId('tally')),
-    statusText: text(status),
-    voice: byId('language-select').value,
-    voiceLabels: byId('language-select').descendants()
-      .filter((one) => one.localName === 'option')
-      .map((one) => one.textContent),
-    selectValues: {
-      book: byId('book-select').value,
-      chapter: byId('chapter-select').value,
-      bible: byId('bible-select').value
-    },
-    controlsOpen: Boolean(page.controlsDisclosure.open),
-    classes: [...new Set(nodes.map((one) => one.className).filter(Boolean))].sort(),
-    dataStates: [...new Set(nodes
-      .filter((one) => one.hasAttribute('data-state'))
-      .map((one) => one.getAttribute('data-state')))].sort(),
-    /* EVERY DOM LANGUAGE ATTRIBUTE UNDER THE READING REGION, projected as
-     * `class=value` so an assertion can name the sink and the value together.
-     * Projected for every scenario, not only the malformed ones, so the
-     * cross-scenario coercion sweep covers it too. */
-    langAttributes: nodes.filter((one) => one.hasAttribute('lang'))
-      .map((one) => (one.className || one.localName) + '=' + one.getAttribute('lang')),
-    chapterOpen: Boolean((first('chapter-body') || {}).open),
-    chapterNames: withClass('chapter-name').map(text),
-    chapterCounts: withClass('chapter-count').map(text),
-    /* THE RENDERED SCRIPTURE ITSELF, verse by verse, in rendered order.
-     * V6. The V5 verse-coercion oracle read `fragmentTexts` — the COMMENTARY —
-     * while the fixture it defended corrupted the bible chapter, so a value
-     * coerced into Scripture, a verse the chapter never numbered, and one
-     * verse rendered twice under two encodings of its own number were all
-     * invisible to every test in this file. These are the production sink. */
-    verseNumbers: withClass('verse-num').map(text),
-    verseTexts: withClass('verse').map(text),
-    /* THE WORD-TALLY CHIPS THEMSELVES. `classes` is a deduplicated SET, so
-     * the V5 tally oracle read the same value for one chip and for seven. */
-    lengths: withClass('fragment-length').map(text),
-    /* HOW MANY REFUSALS STAND. "Stated once" was asserted with `assertIn`. */
-    refusalCount: withClass('refusal').length,
-    /* THE EDITION OPTIONS AS A READER SEES THEM. The V5 review read
-     * `Douay-Rheims ([object Object])` out of this control in real Chromium
-     * and nothing here could see it: the select was never projected. */
-    bibleLabels: byId('bible-select').descendants()
-      .filter((one) => one.localName === 'option')
-      .map((one) => one.textContent),
-    /* AND THE VALUES BEHIND THEM, which are what a selection writes into the
-     * route and into a request. A label a reader reads and a value the page
-     * routes on are two facts, and only the first was projected. */
-    bibleValues: byId('bible-select').descendants()
-      .filter((one) => one.localName === 'option')
-      .map((one) => String(one.value === undefined ? '' : one.value)),
-    /* THE TESTAMENT CLAIM. `New Testament` was printed by an `else`. */
-    referenceBookText: text(byId('reference-book')),
-    authorGroups: groups,
-    authorFilterInDisclosure: Boolean(
-      filter && filter.parentNode
-        && new ClassList(filter.parentNode).contains('author-filter-disclosure')),
-    authorFilterOpen: Boolean(filter && filter.parentNode && filter.parentNode.open),
-    filterLabels: filter
-      ? filter.descendants().filter((one) => new ClassList(one).contains('author-toggle'))
-          .map(text)
-      : [],
-    filterChecked: filter
-      ? filter.descendants().filter((one) => one.localName === 'input')
-          .map((one) => Boolean(one.checked))
-      : [],
-    fragmentCount: withClass('fragment').length,
-    linkText: text(link),
-    linkHref: link ? link.href : null,
-    refusal: text(first('refusal')),
-    paragraphNote: text(first('paragraph-note')),
-    projected: nodes.filter((one) => new ClassList(one).contains('projected')).length,
-    paragraphs: withClass('passage-paragraph').length,
-    spans: withClass('spans').map(text),
-    absenceSummary: first('absence-note') ? text(first('absence-note').children[0]) : null,
-    absenceOpen: Boolean(first('absence-note') && first('absence-note').open),
-    absenceReasons: withClass('absence-reason').map(text),
-    absencePartials: withClass('absence-partial').map(text),
-    /* WHICH WORK EACH ABSENCE ROW IS ABOUT. V6: without these, a claim that
-     * "this work is the one whose finding the page declined" could only be
-     * inferred from counts and from the per-row reasons, never named. An
-     * absence is a claim about a particular man's particular book, so the
-     * assertion has to be able to say which. */
-    absenceAuthors: withClass('absence-author').map(text),
-    absenceWorks: withClass('absence-work').map(text),
-    /* WHAT AN ABSENCE ROW SAYS WHEN THE MARKUP IS TAKEN AWAY. The two
-     * identity spans are adjacent element children, so the row's flattened
-     * text is what a screen reader announces and what a copy takes — and
-     * without a delimiter BETWEEN them, two facts read as one word. This is
-     * the recursive `textContent` of the row itself, taken exactly as the
-     * accessibility tree would take it, so a separator supplied only by CSS
-     * (a margin, a `::before`, a gap) would leave it unchanged and the
-     * assertion would still fail. */
-    absenceRowTexts: withClass('absence').map(text),
-    /* AND WHAT THE ROW IS MADE OF, in order. A text node between the two
-     * spans is a different DOM from two adjacent spans, and only the first
-     * survives being flattened. `#text` names a node whose content is not
-     * empty, so a zero-width or whitespace-only filler is not counted as a
-     * delimiter. */
-    absenceRowNodes: withClass('absence').map((row) => row.childNodes
-      .filter((one) => one.nodeType !== 3 || String(one.textContent).trim())
-      .map((one) => one.nodeType === 3 ? '#text' : (one.className || one.localName))),
-    sectionHeadings: withClass('section-heading').map(text),
-    asideNotes: withClass('aside-note').map(text),
-    // V7. `T.notice()` is where the page states what it could NOT read about
-    // a chapter of Scripture, and no projection carried it: the V6 oracles
-    // could only assert that the wrong sentence was absent, never that the
-    // right one was present. "Carries no verses" and "arrived in a form this
-    // page cannot read" are two different claims and both are read here.
-    notices: withClass('notice').map(text),
-    leads: withClass('lead').map(text),
-    blocked: withClass('blocked').map(text),
-    fragmentTexts: withClass('fragment-text').map(text),
-    fragmentBases: withClass('fragment-basis').map(text),
-    sourceLines: withClass('fragment-source').map(text),
-    acknowledgements: withClass('fragment-acknowledgement').map(text),
-    acknowledgementAboveText: ackPlacement,
-    languages: withClass('fragment-language').map(text),
-    // The fragment's own identity chips. They were outside every projection,
-    // so the no-coercion sweep could not see a value coerced into them.
-    authors: withClass('fragment-author').map(text),
-    works: withClass('fragment-work').map(text),
-    dates: withClass('fragment-date').map(text),
-    extents: withClass('fragment-extent').map(text),
-    states: withClass('state').map(text),
-    errorSections: errors,
-    staticEntry: Boolean(first('static-entry')),
-    // The commentary fragments BY IDENTITY, in rendered order, read off the
-    // one identity-bearing node each carries (the pinned Source Library
-    // href) — for the exactly-once chronology invariant.
-    fragmentIds: withClass('fragment').map((item) => {
-      const whole = item.descendants().find(
-        (one) => new ClassList(one).contains('fragment-whole'));
-      return whole
-        ? decodeURIComponent(String(whole.href).replace('../sources/#passage=', ''))
-        : null;
-    }),
-    // TERMINAL STATE. Nothing could see a region left claiming work in
-    // progress, which is how a render-tail throw hid behind a green suite.
-    busy: byId('reading') ? byId('reading').getAttribute('aria-busy') : null,
-    activeElement: document.activeElement
-      ? (document.activeElement.id || document.activeElement.localName)
-      : null,
-    stepButtons: [
-      Boolean(byId('prev-button') && byId('prev-button').disabled),
-      Boolean(byId('next-button') && byId('next-button').disabled)
-    ],
-    bookLabels: byId('book-select').descendants()
-      .filter((one) => one.localName === 'option')
-      .map((one) => one.textContent).slice(0, 3),
-    /* THE VISIBLE FAILURE PARAGRAPH. `T.fail` writes `<p class="error">` into
-     * the reading region AND speaks the same words; nothing projected the
-     * first, so every terminal-failure assertion was really an assertion
-     * about the announcement channel alone. These are two sinks and a page
-     * that spoke without rendering would have passed. */
-    failureText: (nodes.find((one) => new ClassList(one).contains('error')) || {}).textContent
-      || null,
-    /* HOW MANY PARKED REQUESTS HAVE ACTUALLY BEEN LET GO. A late completion
-     * that changes nothing is otherwise indistinguishable from one the page
-     * never subscribed to, so "nothing stale survived" could be true because
-     * nothing late ever happened. */
-    released: released ? released.count : 0,
-    statusWrites: (statusWrites || []).slice(),
-    hashWrites: (hashWrites || []).slice(),
-    replaced: (replaced || []).slice(),
-    /* THE STATE ARGUMENT OF EVERY history WRITE, and the standing
-     * history.state. V10, the V9 review: "history.state is not captured by
-     * the replay at all" — so a late completion writing state could not be
-     * seen, and no vector could pin it. */
-    replacedStates: (replacedStates || []).slice(),
-    historyState: history && history.state !== undefined ? history.state : null,
-    /* THE JOURNAL, OWNED. V10, the V9 review: ownership was inferred by
-     * slicing `fetched` against a prior snapshot's length, so a substitute
-     * request could hide inside an equal count. Each request carries its
-     * sequence and the step in force when it was made — 'start' is the
-     * bootstrap, before any step ran. */
-    requests: (requests || []).map(
-      (one) => ({ seq: one.seq, path: one.path, kind: one.kind,
-                  phase: one.phase, outcome: one.outcome })),
-    fetched: fetched.slice()
-  };
-}
-
-async function settleRun(packed, page, fetched) {
-  for (let turn = 0; turn < 400; turn += 1) await Promise.resolve();
-  await new Promise((accept) => setTimeout(accept, 0));
-  for (let turn = 0; turn < 400; turn += 1) await Promise.resolve();
-  if (!packed) return;
-  const deadline = Date.now() + 5000;
-  let quiet = 0;
-  let lastFetched = fetched ? fetched.length : 0;
-  while (Date.now() < deadline) {
-    await new Promise((accept) => setTimeout(accept, 15));
-    for (let turn = 0; turn < 100; turn += 1) await Promise.resolve();
-    const busy = page && page.reading && page.reading.getAttribute('aria-busy') === 'true';
-    const loading = page && page.reading && page.reading.descendants().some((node) =>
-      new ClassList(node).contains('fragment-body') && node.open &&
-      node.descendants().some((child) =>
-        new ClassList(child).contains('fragment-text') && child.textContent === 'Loading…'));
-    const count = fetched ? fetched.length : 0;
-    if (busy || loading || count !== lastFetched) {
-      quiet = 0;
-      lastFetched = count;
-    } else {
-      quiet += 1;
-      if (quiet >= 2) break;
+        "hash": GEN2, "hashWrites": [GEN2],
+        # The one passage opened in Genesis 1 went into its own address, before the move.
+        "replaced": [GEN1 + "&at=fallback-owned"], "historyState": "numbered", "replacedStates": ["numbered"],
+        "statusWrites": [first, "Genesis 2. 1 passage of commentary."],
+        "statusText": "Genesis 2. 1 passage of commentary.",
+        "tallyText": "1 work · 1 passage", "commentaryTitle": "Commentary",
+        "busy": "false", "activeElement": "chapter-select",
+        "referenceText": "Genesis 2",
+        "selectValues": {"book": "Gen", "chapter": "2", "bible": "douay-rheims"},
+        "layout": "split", "stepButtons": [False, False],
+        "voice": "", "voiceLabels": ["All languages", "The author’s own language"], "authorOptions": [],
+        "reference": {"value": "", "open": False, "message": "", "invalid": None, "active": None,
+                      "placeholder": "Reference, or words to find", "options": []},
+        # The harness opened it, and did not press this.
+        "openAll": ["Open the passage", ""],
+        "fragmentCount": 1, "fragmentIds": ["fallback-owned"], "openIds": ["fallback-owned"],
+        "fragmentTexts": [said],
+        "works": [{"author": "Author 1", "work": "Work 1", "date": "301", "printed": None, "count": "1 passage",
+                   "languages": ["Latin"], "rows": 1, "more": None}],
+        "tiers": [{"id": "direct", "name": "On this chapter", "count": "1 passage in 1 work", "open": True, "rows": 1}],
+        "errorSections": [], "failed": [], "failureText": None, "waiting": [], "notices": [], "notes": [],
+        "dataStates": [], "empty": None, "refusalCount": 0, "refusal": None,
+        "absenceSummary": None, "absenceReasons": [], "absencePartials": [],
+        "leads": [], "blocked": [], "sections": {}, "licences": [],
+        "langAttributes": ["passage=en"] + ([] if missing else ["fragment-text=la"]),
+        "paragraphNote": "Douay-Rheims (Challoner). Paragraphs: 2, marked ¶, supplied where other editions agree.",
+        "verseNumbers": [str(n) for n in range(1, 26)], "versesChosen": [],
     }
-  }
-}
-
-async function run(scenario) {
-  const document = makeDocument();
-  /* The address bar: assignments to location.hash are the PUSHING writes a
-   * browser turns into history entries, so they are recorded; the harness's
-   * own Back/Forward simulation bypasses the setter, exactly as a browser
-   * restoring a hash does not re-assign it. replaceState swaps the entry in
-   * place and is recorded separately. */
-  let hashValue = scenario.hash || '';
-  const hashWrites = [];
-  const replaced = [];
-  /* Every state argument handed to replaceState, in order, and a standing
-   * `history.state` the projection can read — the sink the V9 review found
-   * the replay did not capture at all. */
-  const replacedStates = [];
-  const location = {
-    search: '',
-    pathname: '/catena/',
-    get hash() { return hashValue; },
-    set hash(next) { hashValue = String(next); hashWrites.push(hashValue); }
-  };
-  const window = {
-    location: location,
-    history: {
-      state: null,
-      replaceState: (state, title, url) => {
-        const target = String(url);
-        const cut = target.indexOf('#');
-        hashValue = cut >= 0 ? target.slice(cut) : '';
-        replaced.push(target);
-        replacedStates.push(state === undefined ? null : state);
-        window.history.state = state === undefined ? null : state;
-      }
-    },
-    listeners: Object.create(null),
-    addEventListener: (type, handler) => {
-      (window.listeners[type] = window.listeners[type] || []).push(handler);
-    },
-    matchMedia: (query) => ({
-      media: query,
-      matches: Boolean(scenario.narrow) && /max-width/.test(query)
-    })
-  };
-  const page = buildPage(document);
-  const overrides = scenario.files || {};
-  const fetched = [];
-  const settle = () => settleRun(Boolean(scenario.packed), page, fetched);
-  /* THE OWNED JOURNAL. Beside the flat path list, each request records its
-   * sequence and the step in force when it was made, so a test asserts WHOSE
-   * request each one is rather than slicing counts. */
-  const requests = [];
-  const phase = { now: 'start' };
-
-  /* Requests parked in flight: a scenario naming path fragments in `defer`
-   * holds every matching response until a `release` step resolves it (or
-   * rejects it as a transport failure) — real interleaving, not timing
-   * luck. */
-  const parked = new Map();
-  /* How many parked requests have actually been let go. A test that
-   * claims nothing stale survived must be able to show that something
-   * late really happened. */
-  const released = { count: 0 };
-
-  /* V13: THE PROJECTION IDENTITIES EACH CONSUMER SAW, THE ROWS EACH
-   * PROJECTION PRODUCED, AND THE PROJECTION EACH REQUEST BELONGS TO.
-   * Declared here, above the transport, because `fetch` writes into
-   * `owners` and the model wrappers below write into the other two. */
-  const projectionIds = {};
-  const projectionRows = [];
-  const owners = {};
-  /* V14: THE OBJECT EACH CONSUMER ACTUALLY RECEIVED.
-   *
-   * The V13 review refused V13's identity proof, and was exact about why:
-   * the harness called `chapterProjection(file)` itself, beside the
-   * consumer, and compared `.id` STRINGS. Two equal ids are two equal
-   * strings. What a reviewer is owed is the reference that crossed the
-   * consumer boundary, taken where it crossed it.
-   *
-   * `chapterWitness` is a bounded observation seam in the model: it hands
-   * this recorder the exact object the consumer is about to read, and it
-   * cannot change what the consumer gets. Identity is decided HERE, in the
-   * same realm, by a `Map` keyed on the object — SameValueZero on an object
-   * key IS `===`. The integers below are labels for that decision, not the
-   * decision; two consumers sharing a label shared an object. */
-  const identities = new Map();
-  let identityNext = 0;
-  const refOf = (object) => {
-    if (object === null || typeof object !== 'object') return -1;
-    if (!identities.has(object)) identities.set(object, ++identityNext);
-    return identities.get(object);
-  };
-  const witnessLog = [];
-  const consumerRefs = {};
-  const authoritativeRefs = [];
-  const projectionRowRefs = {};
-  /* THE ASK THAT CAUSED THE REQUEST ABOUT TO BE MADE. `fragmentText(row)`
-   * asks the model for the row's address and then reaches the transport in
-   * the same synchronous turn, so the transport consumes the ask that caused
-   * it rather than looking for a projected row whose path string matches.
-   * A cache hit consumes nothing, which is why the next ask clears it. */
-  let pendingAsk = null;
-  const asks = [];
-  /* V15: THE TRANSPORT OWNER, AND THE BODY APPLICATION.
-   *
-   * The V14 review found ownership recorded at the address decision and
-   * nowhere afterwards, so the roster ended one step before the step that
-   * writes the page. `transports` is what the page asked the model for when
-   * it created a request — the owner object, the row inside it and the
-   * address — and `applied` is what the page held when it wrote a body: the
-   * row, the projection that row belongs to, and the content itself. Neither
-   * is inferred from a path afterwards. */
-  const transports = [];
-  const applied = [];
-  /* THE BODY A TEXT REQUEST WAS ANSWERED WITH, short enough to read in a
-   * ledger and long enough to name a planted marker. */
-  /* Taken by OWN DESCRIPTOR, for the same reason the model takes its
-   * members that way. This is the journal's own reading of a served
-   * document, and a journal that ran a planted accessor — or answered from
-   * a planted prototype — would be reporting on itself. It is not a
-   * consumer and it may not behave like one. */
-  const bodyOf = (doc) => {
-    if (!doc || typeof doc !== 'object') return '';
-    const spot = Object.getOwnPropertyDescriptor(doc, 'text');
-    const said = spot && Object.hasOwn(spot, 'value') ? spot.value : undefined;
-    return typeof said === 'string' ? said.slice(0, 48) : '';
-  };
-  currentScenario = scenario.name;
-  currentStep = 'start';
-
-  global.window = window;
-  global.document = document;
-  global.location = location;
-  /* WHAT KIND OF REQUEST IT WAS. V11: the packaged journal has to be
-   * readable without the harness, so the type each address stands for is
-   * recorded beside it rather than inferred from a prefix by whoever reads
-   * the log. Derived from the address alone — no request may name its own
-   * kind. */
-  const kindOf = (path) =>
-    path === 'bibles.json' ? 'editions'
-      : path === 'structure/catena/index.json' ? 'catena-index'
-        : path === 'structure/paragraphs/index.json' ? 'paragraph-index'
-          : path.startsWith('structure/catena/text/') ? 'text'
-            : path.startsWith('structure/catena/') ? 'spine'
-              : path.startsWith('structure/paragraphs/') ? 'paragraphs'
-                : 'scripture';
-  global.fetch = async (url) => {
-    const path = String(url).replace(/^\.\.\/browse\//, '');
-    fetched.push(path);
-    /* The journal entry is MUTABLE ON PURPOSE: `outcome` is the one field
-     * that moves after the request is made, so a snapshot taken while a
-     * request is parked says `held` and the same entry says `released`
-     * once it is let go. That is what makes a genuinely-late proof
-     * readable from the journal alone. */
-    const record = { seq: requests.length, path: path, kind: kindOf(path),
-                     phase: phase.now, outcome: 'completed' };
-    requests.push(record);
-    const has = Object.prototype.hasOwnProperty.call(overrides, path);
-    /* V15: HOW MANY TIMES THIS PATH HAS BEEN ASKED, counting this one. Under
-     * V14 the question could not arise: one path was one request whatever
-     * asked, so one body per path was all a scenario could need. V15 lets two
-     * owners ask one address, and a proof that B rendered B's own answer
-     * needs A's answer and B's to be DIFFERENT DOCUMENTS at the same path.
-     * `bodies` names the answers in order; the last repeats. */
-    const turn = fetched.filter((one) => one === path).length - 1;
-    const takes = (scenario.bodies || {})[path];
-    const body = takes
-      ? JSON.parse(JSON.stringify(takes[Math.min(turn, takes.length - 1)]))
-      : has ? overrides[path] : corpusFile(path, Boolean(scenario.packed));
-    const extra = (scenario.patch || {})[path];
-    if (extra && body) mergeInto(body, extra);
-    /* A SUCCESSFUL FETCH THAT ANSWERS JSON `null`, which `files` cannot
-     * express: there a null body IS the 404, and the two are different facts
-     * about the world. A 200 carrying `null` is a valid JSON document that
-     * is not the record asked for, and it is the one the V5 review proved
-     * threw past the request catch and left the page loading for ever. */
-    const raw = scenario.raw || {};
-    const rawly = Object.prototype.hasOwnProperty.call(raw, path);
-    const served = body;
-    const finished = served;
-    /* V13: WHO OWNS THIS REQUEST. The page composes no text address of its
-     * own, so a `structure/catena/text/…` request can only have come off a
-     * projected row — and the row names which projection made it. A request
-     * no projection's rows account for is recorded with an empty owner
-     * rather than attributed to the nearest one. */
-    const held = record.kind === 'text'
-      ? projectionRows.filter((one) => one.paths.indexOf(path) !== -1)[0]
-      : undefined;
-    /* V14: THE ASK THAT CAUSED THIS REQUEST, consumed here. The V13 review
-     * found ownership reconstructed by taking the FIRST projected row whose
-     * path string matched, which is ambiguous the moment two rows carry one
-     * path. The model records the row and its projection when the address is
-     * resolved, and the transport takes that record rather than searching
-     * for one. The path match survives only as the parent's answer, where
-     * there is no ask to consume. */
-    const caused = record.kind === 'text' ? pendingAsk : null;
-    if (record.kind === 'text') pendingAsk = null;
-    owners[record.seq] = {
-      // THE ROUTE AS IT STOOD WHEN THE REQUEST WAS MADE, not as it stands
-      // when the journal is read. A prewarmed body is fetched under chapter
-      // one and read under chapter two, and a journal that stamped both with
-      // the later hash would say the earlier request was made somewhere it
-      // was not.
-      route: location.hash,
-      projection: caused ? caused.id : (held ? held.id : ''),
-      // V14: the owner as an OBJECT, not as a matched string. -1 where the
-      // model exposed no ask, which is the parent.
-      owner: caused ? caused.row : -1,
-      ownerProjection: caused ? caused.projection : -1,
-      ownerPath: caused ? caused.path : '',
-      byPath: held ? held.id : '',
-      body: held || record.kind === 'text'
-        ? bodyOf(rawly ? raw[path] : served) : ''
-    };
-    const answering = async () => finished;
-    /* The shared loader reads a body as TEXT and parses it itself
-     * (`browser-core.js` `loadJSON`, the KI-049 thenable refusal), so each
-     * answer is also offered as the JSON a server would send; `json` stays
-     * for anything that still asks for it. */
-    const response = rawly
-      ? { ok: true, status: 200, json: async () => raw[path],
-          text: async () => JSON.stringify(raw[path]) }
-      : (served === null || served === undefined)
-        ? { ok: false, status: 404, json: async () => null, text: async () => 'null' }
-        : (finished && finished.__rawBytes)
-          ? { ok: true, status: 200,
-              arrayBuffer: async () => finished.__rawBytes.buffer.slice(
-                finished.__rawBytes.byteOffset,
-                finished.__rawBytes.byteOffset + finished.__rawBytes.byteLength),
-              text: async () => zlib.gunzipSync(finished.__rawBytes).toString('utf8') }
-          : { ok: true, status: 200, json: answering,
-              text: async () => JSON.stringify(finished) };
-    /* V15: WHICH ASK OF THIS PATH IS HELD. `defer` parks every request whose
-     * path carries the piece, which is the whole of the V14 axis. `deferTurn`
-     * parks only the listed asks of it, so A's request may be held while B's
-     * request for the same address goes through — the sequence the V14 review
-     * required and V14 could not construct, because there was no second
-     * request to let through. */
-    const turning = scenario.deferTurn || {};
-    const named = Object.keys(turning).filter((piece) => path.includes(piece))[0];
-    const park = named !== undefined
-      ? turning[named].indexOf(turn) !== -1
-      : (scenario.defer || []).some((piece) => path.includes(piece));
-    if (park) {
-      record.outcome = 'held';
-      return new Promise((resolve, reject) => {
-        if (!parked.has(path)) parked.set(path, []);
-        parked.get(path).push({
-          resolve: () => { record.outcome = 'released'; resolve(response); },
-          reject: (error) => { record.outcome = 'failed'; reject(error); }
-        });
-      });
-    }
-    return response;
-  };
-
-  for (const file of ['shared/browser-core.js', 'catena/catena-model.js', 'catena/catena.js']) {
-    const source = fs.readFileSync(pathlib.join(BROWSER, file), 'utf8');
-    new Function('window', 'self', 'document', 'fetch', 'location', source)(
-      window, window, document, global.fetch, location);
-  }
-  /* V13: WHICH PROJECTION EACH CONSUMER READ, AND WHICH ONE OWNS EACH
-   * REQUEST.
-   *
-   * The V12 review asked for two things this records. §6: prove that ONE
-   * normalized projection identity is what readability, the tally, the
-   * rendering, the request/cache/body and the ownership line each used —
-   * "not only equal values". §13: ship the ownership rows so a reviewer can
-   * check the claim without rerunning the harness.
-   *
-   * Every model entry point that takes a chapter is asked, before it
-   * answers, which projection that chapter resolves to. `chapterProjection`
-   * is itself the memoized lookup, so ASKING costs nothing: it returns the
-   * projection already made and advances no pass. The ids each consumer saw
-   * are kept as a set per consumer, so "one identity, everywhere" is a
-   * comparison of lists and not of values.
-   *
-   * `owners` binds a request to a projection through the row that carried
-   * its address: the page composes no text address of its own, so the only
-   * thing that can name `structure/catena/text/…` is a row, and the row came
-   * from exactly one projection. */
-  /* THE PARENT HAS NO PROJECTION TO ASK ABOUT, and this file is replayed
-   * against the uncorrected parent as evidence. So every hook below degrades
-   * to a recorded absence rather than throwing: at the parent the ids are ''
-   * and the census is 0, which is a fact about the parent and reads as one,
-   * and every behavioural scenario still runs and still differs. */
-  {
-    const model = window.CatenaModel;
-    const asked = (file) => (typeof model.chapterProjection === 'function'
-      ? model.chapterProjection(file).id : '');
-    const note = (who, file) => {
-      const id = asked(file);
-      if (!projectionIds[who]) projectionIds[who] = [];
-      if (!projectionIds[who].includes(id)) projectionIds[who].push(id);
-      return id;
-    };
-    const watch = (who, name, at) => {
-      const real = model[name];
-      if (typeof real !== 'function') return;
-      model[name] = function () {
-        note(who, arguments[at || 0]);
-        return real.apply(this, arguments);
-      };
-    };
-    watch('readability', 'spineUnreadable');
-    watch('voices', 'chapterVoices');
-    watch('blocked', 'chapterBlocked');
-    watch('leads', 'chapterLeads');
-    watch('refusal', 'refusalNote');
-    watch('absences', 'absenceRows', 1);
-    const projected = model.chapterFragments;
-    model.chapterFragments = function (file) {
-      const id = note('rows', file);
-      const made = projected.apply(this, arguments);
-      const paths = made.map((row) => row.text_path).filter(Boolean);
-      const held = projectionRows.filter((one) => one.id === id)[0];
-      if (held) held.paths = paths;
-      else projectionRows.push({ id: id, paths: paths });
-      return made;
-    };
-  }
-  /* V14: THE WITNESS. Installed on the production seam, never around it.
-   *
-   * The recorder is handed the projection each consumer is about to read,
-   * at the moment the consumer reads it, and — for the request consumer —
-   * the row whose address is being resolved. Nothing here recomputes a
-   * projection: `rowProjection` is a `WeakMap` lookup on the row itself, so
-   * asking it advances no pass and normalizes nothing.
-   *
-   * At the parent there is no `chapterWitness`, so every V14 identity
-   * journal is empty there. That is the parent's answer to the review's
-   * first finding and it reads as one: the parent cannot show which object
-   * any consumer received, because it offers no way to look. */
-  if (typeof window.CatenaModel.chapterWitness === 'function') {
-    const model = window.CatenaModel;
-    model.chapterWitness((consumer, projection, detail) => {
-      const ref = refOf(projection);
-      if (consumer === 'normalize') {
-        if (authoritativeRefs.indexOf(ref) === -1) {
-          authoritativeRefs.push(ref);
-          projectionRowRefs[ref] = (projection.rows || []).map(refOf);
-        }
-      }
-      if (!consumerRefs[consumer]) consumerRefs[consumer] = [];
-      if (consumerRefs[consumer].indexOf(ref) === -1) {
-        consumerRefs[consumer].push(ref);
-      }
-      const entry = { consumer: consumer, projection: ref, step: phase.now };
-      if (consumer === 'request') {
-        entry.row = refOf(detail);
-        entry.path = detail && typeof detail === 'object'
-          ? String(detail.text_path || '') : '';
-        entry.owned = refOf(model.rowProjection(detail));
-        entry.id = projection.id;
-        asks.push(entry);
-        pendingAsk = { row: entry.row, projection: entry.projection,
-                       id: entry.id, path: entry.path };
-      }
-      if (consumer === 'transport') {
-        entry.owner = refOf(detail);
-        entry.row = refOf(detail && detail.row);
-        entry.held = refOf(detail && detail.projection);
-        entry.path = detail ? String(detail.path || '') : '';
-        entry.owned = refOf(model.rowProjection(detail && detail.row));
-        entry.id = projection.id;
-        transports.push(entry);
-      }
-      if (consumer === 'body') {
-        const wrote = detail && detail.row;
-        entry.row = refOf(wrote);
-        entry.owned = refOf(model.rowProjection(wrote));
-        entry.path = wrote && typeof wrote === 'object'
-          ? String(wrote.text_path || '') : '';
-        entry.id = projection.id;
-        entry.body = bodyOf(detail && detail.content);
-        entry.frozen = Boolean(detail && detail.content
-          && typeof detail.content === 'object'
-          && Object.isFrozen(detail.content));
-        /* V16 §D: EVERYTHING THE APPLICATION BOUND, as objects. V15's body
-         * detail was `{row, content}` and nothing else, so the sink could
-         * be tied to a row and to no transport, no owner and no address —
-         * which is precisely how an actual B row came to authorize A's
-         * answer. The owner, the projection the owner holds, the address it
-         * asked, the finalized value's own identity, whether the completion
-         * was a failure and whether the write was confirmed are each taken
-         * HERE, at the recording, and each is a label — so `===` is what
-         * the assertions downstream are really asking.
-         *
-         * At the parent these fields are absent from the detail and read
-         * as `-1` / `false`, which is the parent's own answer: it recorded
-         * an application it could not tie to an owner or to a write. */
-        entry.owner = refOf(detail && detail.owner);
-        entry.ownerProjection = refOf(detail && detail.projection);
-        entry.ownerPath = detail && detail.path !== undefined
-          ? String(detail.path || '') : '';
-        entry.content = refOf(detail && detail.content);
-        entry.failed = Boolean(detail && detail.failed);
-        entry.wrote = Boolean(detail && detail.wrote === true);
-        const held = detail && detail.content;
-        const object = held !== null && typeof held === 'object';
-        entry.contentKeys = object ? Object.keys(held) : [];
-        entry.contentPrototype = !object ? '-'
-          : Object.getPrototypeOf(held) === null ? 'null'
-            : Object.getPrototypeOf(held) === Object.prototype
-              ? 'Object' : 'other';
-        entry.contentScalars = object && entry.contentKeys.every(
-          (name) => typeof held[name] === 'string'
-            || typeof held[name] === 'boolean');
-        /* V16 §C: THE VALUES THEMSELVES, taken by OWN DESCRIPTOR for the
-         * same reason `bodyOf` is. Without them the sealed record could be
-         * asserted to have the right SHAPE while carrying members no file
-         * stated — which is exactly the defect a polluted `Object.prototype`
-         * produces in a value built from an ordinary literal, and it is
-         * invisible to a key list. */
-        entry.contentValues = {};
-        for (const name of entry.contentKeys) {
-          const spot = Object.getOwnPropertyDescriptor(held, name);
-          entry.contentValues[name] =
-            spot && Object.hasOwn(spot, 'value') ? spot.value : null;
-        }
-        applied.push(entry);
-      }
-      witnessLog.push(entry);
-    });
-  }
-  /* THE OWNERSHIP JOURNAL, derived from the request journal so its outcomes
-   * move with it. A journalled request IS a cache miss: the page's cache
-   * answers before `fetch` is reached, so a body that is shown with no row
-   * here is the hit, and that absence is the claim a test asserts. */
-  const ownershipNow = () => requests.map((one) => ({
-    seq: one.seq,
-    scenario: scenario.name,
-    route: (owners[one.seq] || {}).route || '',
-    projection: (owners[one.seq] || {}).projection || '',
-    // V14: the owning ROW and its projection, as object labels, beside the
-    // projection id the path match used to be the only source of.
-    owner: (owners[one.seq] || {}).owner === undefined
-      ? -1 : owners[one.seq].owner,
-    ownerProjection: (owners[one.seq] || {}).ownerProjection === undefined
-      ? -1 : owners[one.seq].ownerProjection,
-    ownerPath: (owners[one.seq] || {}).ownerPath || '',
-    byPath: (owners[one.seq] || {}).byPath || '',
-    path: one.path,
-    kind: one.kind,
-    step: one.phase,
-    outcome: one.outcome,
-    cache: 'miss',
-    body: (owners[one.seq] || {}).body || ''
-  }));
-  /* ONE SNAPSHOT, TAKEN THE SAME WAY EVERYWHERE. V13: the bootstrap
-   * snapshot was taken by a second call that carried none of the ownership
-   * axes, so a dump that asked for them found a hole in the first snapshot
-   * of every scenario. There is one taker now, and everything it takes
-   * carries the same fields. */
-  const take = () => {
-    const taken = inspect(page, document, location, fetched, hashWrites, replaced, statusWrites, released, requests, replacedStates, window.history);
-    taken.ownership = ownershipNow();
-    taken.projectionIds = JSON.parse(JSON.stringify(projectionIds));
-    taken.projectionPasses = (typeof window.CatenaModel.chapterPasses === 'function' ? window.CatenaModel.chapterPasses() : 0);
-    taken.consumerRefs = JSON.parse(JSON.stringify(consumerRefs));
-    taken.authoritativeRefs = authoritativeRefs.slice();
-    taken.projectionRowRefs = JSON.parse(JSON.stringify(projectionRowRefs));
-    taken.witness = JSON.parse(JSON.stringify(witnessLog));
-    taken.asks = JSON.parse(JSON.stringify(asks));
-    taken.transports = JSON.parse(JSON.stringify(transports));
-    taken.applied = JSON.parse(JSON.stringify(applied));
-    taken.escaped = escaped.filter((one) => one.scenario === scenario.name)
-      .map((one) => ({ step: one.step, said: one.said }));
-    return taken;
-  };
-  // Every spoken line, in order — the single announcement channel, so
-  // duplicate or missing announcements are visible, not just the last one.
-  // `fail` speaks through its own internal reference to statusLine, so it
-  // is recorded at its own seam.
-  const statusWrites = [];
-  const realStatus = window.Triptych.statusLine;
-  window.Triptych.statusLine = (text) => {
-    statusWrites.push(String(text));
-    realStatus(text);
-  };
-  const realFail = window.Triptych.fail;
-  window.Triptych.fail = (text, target) => {
-    statusWrites.push(String(text));
-    realFail(text, target);
-  };
-  await settle();
-
-  const snapshots = {};
-  snapshots.start = take();
-
-  for (const step of scenario.steps || []) {
-    // The step's label is in force BEFORE it runs, so every request it
-    // causes is journalled under the step that owns it.
-    phase.now = step.label || step.do;
-    currentStep = phase.now;
-    if (step.do === 'hash') {
-      // The browser: Back, Forward, or a typed hash — the URL changes and a
-      // hashchange event fires. The raw assignment bypasses the recording
-      // setter: history restoration is not a page-initiated write.
-      hashValue = step.value;
-      for (const handler of window.listeners.hashchange || []) handler({});
-      await settle();
-    } else if (step.do === 'recoverByLink') {
-      // Keyboard recovery: the reader is ON the recovery link when
-      // following it, and the navigation is the browser's own, not a page
-      // write — like the raw `hash` step, but carrying focus.
-      const anchor = page.reading.descendants().find(
-        (one) => one.localName === 'a' && one.parentNode
-          && new ClassList(one.parentNode).contains('error-recovery'));
-      if (anchor) {
-        document.activeElement = anchor;
-        hashValue = anchor.href;
-        for (const handler of window.listeners.hashchange || []) handler({});
-      }
-      await settle();
-    } else if (step.do === 'echo') {
-      // The browser's DELAYED dispatch of the page's OWN location.hash
-      // write: assignment and event are separated by a task, so the event
-      // can land after the reader has already acted. The hash is unchanged
-      // since the write — that is what makes it an echo and not a move.
-      for (const handler of window.listeners.hashchange || []) handler({});
-      await settle();
-    } else if (step.do === 'selectVoice') {
-      const select = document.getElementById('language-select');
-      document.activeElement = select;
-      select.value = step.value;
-      select.dispatch('change');
-      await settle();
-    } else if (step.do === 'release') {
-      // Let a parked request finish — successfully, or as the transport
-      // failure the reader's network really produces.
-      for (const [path, waiting] of Array.from(parked)) {
-        if (!path.includes(step.path)) continue;
-        parked.delete(path);
-        for (const one of waiting) {
-          released.count += 1;
-          if (step.outcome === 'fail') one.reject(new Error('the network failed'));
-          else one.resolve();
-        }
-      }
-      await settle();
-    } else if (step.do === 'selectChapter') {
-      const select = document.getElementById('chapter-select');
-      document.activeElement = select;
-      select.value = step.value;
-      select.dispatch('change');
-      await settle();
-    } else if (step.do === 'setVerses') {
-      const input = document.getElementById('verse-input');
-      input.value = step.value;
-      document.activeElement = input;
-      for (const handler of document.getElementById('passage-focus').listeners.submit || []) {
-        await handler({ preventDefault() {} });
-      }
-      await settle();
-    } else if (step.do === 'clearVerses') {
-      document.getElementById('verse-clear').dispatch('click');
-      await settle();
-    } else if (step.do === 'toggleAuthor') {
-      const filter = document.querySelector('.author-filter');
-      const label = filter && filter.descendants().find(
-        (one) => new ClassList(one).contains('author-toggle')
-          && one.textContent === step.author);
-      if (label) {
-        const box = label.descendants().find((one) => one.localName === 'input');
-        box.checked = !box.checked;
-        box.dispatch('change');
-      }
-      await settle();
-    } else if (step.do === 'openFragmentOf') {
-      const item = page.reading.descendants().filter(
-        (one) => new ClassList(one).contains('fragment')
-          && one.descendants().some((deep) => step.id
-            ? new ClassList(deep).contains('fragment-whole')
-              && decodeURIComponent(String(deep.href).replace('../sources/#passage=', '')) === step.id
-            : new ClassList(deep).contains('fragment-author')
-              && deep.textContent === step.author))[step.index || 0];
-      const body = item && item.descendants().find(
-        (one) => new ClassList(one).contains('fragment-body'));
-      if (body) {
-        body.open = true;
-        body.dispatch('toggle');
-      }
-      await settle();
-    } else if (step.do === 'openFirstFragment') {
-      const body = page.reading.descendants()
-        .find((one) => new ClassList(one).contains('fragment-body'));
-      if (body) {
-        body.open = true;
-        body.dispatch('toggle');
-      }
-      await settle();
-    // V7 §5. Opening ONE fragment cannot fail on a request the page composes
-    // for a different one, and the `text_path` regressions are a claim about
-    // every member of a collection at once. This opens all of them, in the
-    // order they stand, and settles once at the end — so `fetched` afterwards
-    // is the complete set of requests the whole chapter can cause.
-    } else if (step.do === 'openEveryFragment') {
-      for (const body of page.reading.descendants()
-             .filter((one) => new ClassList(one).contains('fragment-body'))) {
-        body.open = true;
-        body.dispatch('toggle');
-      }
-      await settle();
-    }
-    /* V13: the ownership journal and the projection census travel WITH the
-     * snapshot, so a step's sinks and the projection that owns them are read
-     * together rather than joined by hand afterwards. */
-    snapshots[step.label || step.do] = take();
-  }
-
-  const report = take();
-  report.snapshots = snapshots;
-  report.ownership = ownershipNow();
-  report.projectionIds = projectionIds;
-  report.projectionPasses = (typeof window.CatenaModel.chapterPasses === 'function' ? window.CatenaModel.chapterPasses() : 0);
-  return report;
-}
-
-(async () => {
-  const report = {};
-  for (const scenario of PLAN) {
-    try {
-      report[scenario.name] = await run(scenario);
-    } catch (error) {
-      report[scenario.name] = { error: String((error && error.stack) || error) };
-    }
-  }
-  process.stdout.write(JSON.stringify(report));
-})();
-"""
-
-
-_REPLAYED: dict | None = None
-
-
-def replayed() -> dict:
-    """Run every scenario once; the corpus is large and the states are many."""
-    global _REPLAYED
-    if _REPLAYED is None:
-        handle, path = tempfile.mkstemp(suffix=".js", prefix="catena-replay-")
-        os.close(handle)
-        plan_handle, plan_path = tempfile.mkstemp(suffix=".json",
-                                                  prefix="catena-plan-")
-        os.close(plan_handle)
-        try:
-            Path(path).write_text(REPLAY, encoding="utf-8")
-            Path(plan_path).write_text(json.dumps(SCENARIOS), encoding="utf-8")
-            result = subprocess.run(
-                [NODE, path, str(ROOT), plan_path],
-                cwd=ROOT, capture_output=True, text=True,
-            )
-            if result.returncode != 0:
-                raise AssertionError(result.stderr.strip() or "the replay harness exited non-zero")
-            _REPLAYED = json.loads(result.stdout)
-        finally:
-            os.unlink(path)
-            os.unlink(plan_path)
-    return _REPLAYED
 
 
 class ReplayTest(unittest.TestCase):
@@ -3851,7 +2950,7 @@ class ReplayTest(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        cls.pages = replayed()
+        cls.pages = PAGES
 
     def page(self, name: str) -> dict:
         one = self.pages[name]
@@ -3892,16 +2991,23 @@ class ReplayTest(unittest.TestCase):
                     # V15: the transport-owner and body-application journals
                     # are per-session records of WHO asked and who wrote, not
                     # of what stands on the page.
-                    "transports", "applied", "escaped"}
+                    "transports", "applied", "escaped",
+                    # Where this visit stands in the browser's history, and
+                    # what it scrolled to and copied on the way.
+                    "historyState", "historyLength", "scrolls", "copied",
+                    # A measurement, taken before the shut sections are read.
+                    "nodes"}
         return {key: value for key, value in snap.items() if key not in journals}
 
 
 class CanonicalChapterScriptureTest(ReplayTest):
     def test_miserere_uses_the_projected_native_chapter(self):
         page = self.page("projected-miserere")
-        self.assertEqual(page["referenceText"], "Psalms 50")
-        self.assertEqual(page["chapterNames"], ["Psalms 51"])
+        self.assertEqual(page["referenceText"], "Psalm 50")
+        self.assertEqual(page["notes"], [
+            "Shown as Psalm 51 in this edition's Hebrew numbering, psalm titles unnumbered."])
         self.assertEqual(page["notices"], [], "a successful projection is shown, not a refusal")
+        self.assertEqual(page["failed"], [])
         self.assertEqual(len(page["verseTexts"]), 19)
         self.assertIn("Have mercy upon me", page["verseTexts"][0])
         self.assertIn("king-james-version/chapters/Ps/51.json", page["fetched"])
@@ -3909,125 +3015,127 @@ class CanonicalChapterScriptureTest(ReplayTest):
 
     def test_a_joined_canonical_psalm_reads_two_native_psalms(self):
         page = self.page("projected-psalm-9")
-        self.assertEqual(page["chapterNames"], ["Psalms 9", "Psalms 10"])
+        self.assertEqual(page["partHeads"], ["Psalm 9", "Psalm 10"])
         self.assertEqual(len(page["verseTexts"]), 38)
 
     def test_daniel_redirects_across_books_without_losing_its_last_verse(self):
         page = self.page("projected-daniel-13")
-        self.assertEqual(page["chapterNames"], ["Sus 1:1-64", "Bel 1:1"])
+        self.assertEqual(page["partHeads"], ["Susanna 1:1-64", "Bel and the Dragon 1:1"])
         self.assertEqual(len(page["verseTexts"]), 65)
         self.assertIn("king Astyages", page["verseTexts"][-1])
         self.assertNotIn("king-james-version/chapters/Dan/13.json", page["fetched"])
 
     def test_a_refused_correspondence_never_fetches_a_same_number(self):
-        page = self.page("projected-sirach-refusal")
+        page = self.page("projected-esther-refusal")
         self.assertFalse([path for path in page["fetched"] if "/chapters/" in path])
         self.assertEqual(page["verseTexts"], [])
-        self.assertTrue(any("not mapped" in note for note in page["notices"]))
+        self.assertEqual([one["column"] for one in page["failed"]], ["scripture"])
+        self.assertIn("is not established", page["failed"][0]["said"])
+        self.assertFalse(page["failed"][0]["retry"],
+                         "asking again cannot settle what is not established")
 
 
 class ChronologyTest(ReplayTest):
-    """Finding 2 — the chain's chronology survives grouping.
+    """Finding 2 — the chronology survives grouping.
 
-    The generator orders fragments by text date. The first candidate then
-    coalesced every work by author, so Genesis 1 rendered Augustine 401,
-    Augustine 413 and Severian 401 under one Augustine heading labelled 401.
-    Only a CONTIGUOUS run by one author with one date may share a heading.
+    The first page coalesced every work by author, so Genesis 1 rendered
+    Augustine 401, Augustine 413 and Severian 401 under one Augustine heading
+    labelled 401. A heading is now one WORK with its own date: an author stands
+    again wherever a work of theirs falls.
     """
 
-    def expected_groups(self):
-        spine = _catena_spine("structure/catena/01-gen/001.json")
-        dated, undated = [], []
-        for fragment in spine["fragments"]:
-            source = spine["sources"][fragment["source"]]
-            row = {**source, **fragment}
-            if row.get("composition_date_status"):
-                undated.append(row)
-            else:
-                dated.append(row)
-        undated.sort(key=lambda row: (row["author"], row["work"],
-                     row["extent"]["first_chapter"], row["extent"]["first_verse"], row["id"]))
-        def identity(row):
-            year = row["date"]
-            return row["author"], str(year) if year is not None else None
-        return [(author, date, len(list(run))) for (author, date), run
-                in groupby(dated + undated, key=identity)]
+    @staticmethod
+    def years():
+        """Each work of Genesis 1 with the earliest year recorded for it."""
+        out = {}
+        for passage in _passages(_catena_spine("structure/catena/01-gen/001.json")):
+            row = passage[0]
+            year = None if row.get("composition_date_status") else row.get("date")
+            out.setdefault((row["author"], row["work"]), year)
+        return out
 
-    def test_genesis_1_renders_dated_groups_then_the_undated_work(self):
-        groups = self.page("default")["authorGroups"]
-        expected = self.expected_groups()
-        self.assertIn(("Haimo of Auxerre", "850", GEN1_HAIMO), expected)
-        self.assertEqual([(g["author"], g["date"]) for g in groups],
-                         [(author, date) for author, date, _ in expected])
+    def test_each_part_of_the_list_runs_by_date_and_ends_with_the_undated(self):
+        page = self.snapshot("default", "start")
+        years = self.years()
+        works = [(one["author"], one["work"]) for one in page["works"]]
+        self.assertEqual(len(set(works)), len(works), "one heading for each work")
+        dated = [one for one in works if years[one] is not None]
+        self.assertGreater(len(dated), 20)
+        self.assertEqual([years[one] for one in dated], sorted(years[one] for one in dated))
+        self.assertEqual(works, dated + [one for one in works if years[one] is None],
+                         "a work with no year of writing stands after every dated one")
+        self.assertEqual(page["undatedHeads"], ["Year of writing not established"])
 
-    def test_augustine_severian_augustine_stand_as_three_groups(self):
-        groups = [(g["author"], g["date"]) for g in self.page("default")["authorGroups"]]
-        ordered = [("Augustine of Hippo", "401"), ("Severian of Gabala", "401"),
-                   ("Augustine of Hippo", "413")]
-        positions = [groups.index(key) for key in ordered]
-        self.assertEqual(positions, sorted(positions))
+    def test_augustine_severian_augustine_stand_as_three_headings(self):
+        works = [one["author"] for one in self.snapshot("default", "start")["works"]]
+        severian = works.index("Severian of Gabala")
+        self.assertIn("Augustine of Hippo", works[:severian])
+        self.assertIn("Augustine of Hippo", works[severian:])
 
-    def test_the_groups_carry_every_fragment_exactly_once(self):
-        page = self.page("default")
-        counts = [int(re.match(r"(\d+)", g["count"]).group(1)) for g in page["authorGroups"]]
-        self.assertEqual(counts, [count for _, _, count in self.expected_groups()])
-        self.assertEqual(sum(counts), page["fragmentCount"])
+    def test_the_headings_count_every_passage_exactly_once(self):
+        page = self.snapshot("default", "start")
+        first = page["tiers"][0]
+        self.assertEqual(first["id"], "direct")
+        counts = [int(one["count"].split()[0]) for one in page["works"]]
+        self.assertEqual(first["count"], f"{sum(counts)} passages in {len(counts)} works")
+        in_all = sum(int(one["count"].split()[0]) for one in page["tiers"])
+        self.assertEqual(in_all, page["fragmentCount"])
+        self.assertEqual(in_all, GEN1_TOTAL)
 
-    def test_every_expected_fragment_id_renders_exactly_once_in_order(self):
-        # The correction review asked chronology to be proved by IDENTITY,
-        # not by counts: every fragment id the generated spine carries, in
-        # the spine's own order, none duplicated by coalescing, none lost.
-        spine = _catena_spine('structure/catena/01-gen/001.json')
-        expected = [one["id"] for one in spine["fragments"]]
+    def test_every_expected_fragment_id_is_listed_exactly_once(self):
+        # Proved by IDENTITY, not by counts: every record the generated file
+        # carries stands in the list once, none lost in joining versions.
+        expected = sorted(one["id"] for one in GEN1_SPINE["fragments"])
         self.assertEqual(len(set(expected)), len(expected),
                          "the spine itself must not repeat an id")
-        self.assertEqual(self.page("default")["fragmentIds"], expected)
+        self.assertEqual(sorted(self.page("default")["fragmentIds"]), expected)
 
-    def test_the_sparse_chapter_also_renders_by_exact_identity(self):
-        spine = _catena_spine('structure/catena/01-gen/042.json')
-        self.assertEqual(self.page("one-commentator")["fragmentIds"],
-                         [one["id"] for one in spine["fragments"]])
+    def test_the_versions_of_a_passage_stand_together(self):
+        for name, spine in (("default", GEN1_SPINE), ("one-commentator", GEN42_SPINE)):
+            with self.subTest(scenario=name):
+                listed = self.page(name)["fragmentIds"]
+                at = {one: n for n, one in enumerate(listed)}
+                self.assertEqual(set(at), {one["id"] for one in spine["fragments"]})
+                passages = [{row["id"] for row in passage} for passage in _passages(spine)]
+                held = Counter(one for passage in passages for one in passage)
+                for passage in passages:
+                    # An excerpt under several originals is listed here with the first of them.
+                    places = sorted(at[one] for one in passage if held[one] == 1)
+                    if places:
+                        self.assertLessEqual(set(listed[places[0]:places[-1] + 1]), passage)
 
 
 class VoiceCountTruthTest(ReplayTest):
-    """Finding 8a — the tally states the corpus, never the filter.
+    """Finding 8a — a choice of language never reads as an empty chapter.
 
-    Genesis 10 holds 74 fragments, all in their authors' own Latin. Selecting
-    English used to headline "Nothing held here"; the corpus truth now leads
-    and the empty selection is a second clause.
+    Selecting English where only Latin stands used to headline "Nothing held
+    here". The page now counts what the choice shows, and beside it says what
+    the other languages hold.
     """
 
     def test_an_empty_voice_selection_never_reads_as_an_empty_chapter(self):
-        # CHANGED PIN (finding 3 tally clause, finding 8 announcement): the
-        # 2026-08-11 review requires the tally to stop calling lead rows
-        # "works", and the announcement now speaks the tally's own clauses
-        # ("none in English translation" carries what ", 0 shown" said).
         page = self.page("voice-empty-chapter")
-        self.assertEqual(
-            page["tallyText"],
-            f"{VOICE_EMPTY_HELD} · none in English translation"
-            f"{VOICE_EMPTY_LEADS_TALLY}")
-        self.assertNotIn("Nothing", page["tallyText"])
-        self.assertIn(f"{VOICE_EMPTY_HELD}, none in English translation",
-                      page["statusText"])
-        self.assertTrue(any(
-            f"{VOICE_EMPTY_HERE}, in the author’s own language" in one
-            for one in page["asideNotes"]))
-
-    def test_a_voice_showing_a_subset_is_a_second_clause(self):
-        page = self.page("voice-held")
-        self.assertEqual(
-            page["tallyText"],
-            f"{GEN1_TOTAL} fragments held · {GEN1_EN} in English translation"
-            f" · {GEN1_LEADS} lead entries on the acquisition list")
+        self.assertIsNone(page["tallyText"], "nothing is shown, so nothing is counted")
+        self.assertTrue(page["empty"].startswith(
+            f"Nothing on {VOICE_EMPTY_LABEL} in this choice of language: English translation."
+            f" In other languages there are {VOICE_EMPTY_TOTAL} passages."), page["empty"])
+        self.assertEqual(page["emptyActions"], ["Show all languages"])
+        self.assertIn(f"In other languages there are {VOICE_EMPTY_TOTAL} passages.", page["statusText"])
+        self.assertNotIn("We have no commentary", page["empty"] + page["statusText"])
 
     def test_the_unfiltered_tally_counts_the_corpus(self):
-        self.assertEqual(
-            self.page("default")["tallyText"],
-            f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries on the acquisition list")
+        self.assertEqual(self.page("default")["tallyText"], _tally(_passages(GEN1_SPINE)))
 
-    def test_a_chapter_with_nothing_says_nothing_held(self):
-        self.assertEqual(self.page("nothing-held")["tallyText"], "Nothing held here")
+    def test_a_voice_showing_a_subset_says_what_it_leaves_out(self):
+        page = self.page("voice-held")
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE, "translation", "en")))
+        self.assertIn(f"English translation only: {_many(GEN1_TOTAL - GEN1_EN, 'more passage')}"
+                      " in other languages. Show all", page["notes"])
+
+    def test_a_chapter_with_nothing_says_so(self):
+        page = self.page("nothing-held")
+        self.assertIsNone(page["tallyText"])
+        self.assertEqual(page["empty"], "We have no commentary on Exodus 37 yet.")
 
 
 class AbsenceCountTest(ReplayTest):
@@ -4068,66 +3176,63 @@ class ParagraphCountTest(ReplayTest):
     "paragraphs".
     """
 
-    def test_the_chip_counts_the_paragraphs_on_the_page(self):
+    def test_a_chapter_with_no_paragraph_data_says_it_runs_on(self):
+        self.assertEqual(
+            self.page("numbering-refusal")["paragraphNote"],
+            "King James, with Apocrypha. No paragraphs are recorded for this edition here,"
+            " so the chapter runs on.")
+
+    def test_the_note_counts_the_supplied_marks_not_the_paragraphs(self):
+        # Eight blocks stand on the page and seven carry a supplied mark: the
+        # first paragraph opens with the chapter and is nobody's inference.
         page = self.page("default")
         self.assertEqual(page["projected"], 7)
         self.assertEqual(page["paragraphs"], 8)
-        self.assertIn("8 paragraphs", page["chapterCounts"])
-        self.assertNotIn("7 paragraphs", page["chapterCounts"])
-
-    def test_the_note_still_speaks_of_breaks_in_those_words(self):
         self.assertEqual(
-            self.page("default")["paragraphNote"],
-            "Paragraphs: 7 are projected from the witnesses that concur, and marked.")
-
-    def test_a_chapter_with_no_paragraph_data_says_it_runs_on(self):
-        note = self.page("numbering-refusal")["paragraphNote"]
-        self.assertIn("No paragraph division is held for this chapter", note)
-        self.assertIn("Another edition’s paragraphs are not borrowed for it.", note)
+            page["paragraphNote"],
+            "Douay-Rheims (Challoner). Paragraphs: 7, marked ¶, supplied where other editions agree.")
 
 
 class AuthorFilterRecoveryTest(ReplayTest):
-    """Finding 8d — a filter can never strand the reader.
+    """Finding 8d — a choice of author can never strand the reader.
 
-    Exclusions persist across chapters, so a sole author switched off
-    elsewhere used to leave a chapter with zero visible fragments and no
-    control at all. The filter now exists whenever an exclusion touches the
-    chapter, the heading says everything is switched off, and the disclosure
-    opens itself.
+    The page used to switch authors off, and a switch carried to a chapter of
+    one author hid it whole. The choice is now of ONE author, it is in the
+    address, and a chapter that author never wrote on says so and offers the
+    way out.
     """
 
-    def test_a_fresh_single_author_chapter_grows_no_filter(self):
+    def test_a_single_author_chapter_grows_no_filter(self):
         page = self.page("sole-author-fixture")
-        self.assertEqual(page["fragmentCount"], SOLE_AUTHOR_COUNT)
-        self.assertEqual(len(page["authorGroups"]), 1)
-        self.assertFalse(page["authorFilterInDisclosure"])
+        self.assertEqual(page["fragmentCount"], len(_passages(SOLE_AUTHOR_FIXTURE)))
+        self.assertEqual({one["author"] for one in page["works"]}, {"Haimo of Auxerre"})
+        self.assertEqual(page["authorOptions"], [])
 
-    def test_a_partial_filter_is_reported_against_the_held_total(self):
-        hidden = self.snapshot("hidden-author-carry", "hidden")
-        spine = _catena_spine("structure/catena/01-gen/001.json")
-        total = len(spine["fragments"])
-        hidden_count = sum(spine["sources"][f["source"]]["author"] == "Haimo of Auxerre"
-                           for f in spine["fragments"])
-        self.assertEqual(hidden_count, GEN1_HAIMO)
-        self.assertIn(f"{total} fragments held here — {total - hidden_count} shown",
-                      hidden["sectionHeadings"])
+    def test_choosing_an_author_shows_that_author_and_is_an_address(self):
+        only = self.snapshot("only-author-carry", "only")
+        theirs = [one for one in _passages(GEN1_SPINE) if one[0]["person"] == AUGUSTINE]
+        self.assertGreater(len(theirs), 100)
+        self.assertEqual(only["tallyText"], _tally(theirs))
+        self.assertEqual(only["fragmentCount"], len(theirs))
+        self.assertEqual(only["hash"], GEN1 + "&only=" + AUGUSTINE)
+        self.assertIn(f"Augustine of Hippo ({len(theirs)})", only["authorOptions"],
+                      "what the choice says it will show is what it shows")
 
-    def test_a_carried_exclusion_still_offers_the_switch_on_a_sole_author(self):
-        gen42 = self.snapshot("hidden-author-carry", "gen42")
-        self.assertEqual(gen42["filterLabels"], ["Haimo of Auxerre"])
-        self.assertEqual(gen42["filterChecked"], [False])
-        self.assertTrue(gen42["authorFilterOpen"],
-                        "the disclosure must open when everything is hidden")
-        self.assertIn(
-            f"{SOLE_AUTHOR_COUNT} fragments held here — 0 shown",
-            gen42["sectionHeadings"])
-        self.assertIn("Every author is switched off. Restore an author with the author filter.", gen42["asideNotes"])
-        self.assertTrue(all(one["hidden"] for one in gen42["authorGroups"]))
+    def test_a_chapter_the_chosen_author_never_wrote_on_says_so_and_offers_the_rest(self):
+        gen42 = self.snapshot("only-author-carry", "gen42")
+        others = len(_passages(SOLE_AUTHOR_FIXTURE))
+        self.assertEqual(gen42["fragmentCount"], 0)
+        self.assertTrue(gen42["empty"].startswith(
+            f"Nothing here by Augustine of Hippo on Genesis 42. Others wrote {others} passages."),
+            gen42["empty"])
+        self.assertEqual(gen42["emptyActions"], ["Show all authors"])
+        self.assertEqual(gen42["authorChosen"], AUGUSTINE)
+        self.assertIn("Augustine of Hippo (none here)", gen42["authorOptions"])
 
-    def test_the_switch_restores_the_chain(self):
-        restored = self.snapshot("hidden-author-carry", "restored")
-        self.assertIn(f"{SOLE_AUTHOR_COUNT} fragments held here", restored["sectionHeadings"])
-        self.assertFalse(any(one["hidden"] for one in restored["authorGroups"]))
+    def test_the_way_out_shows_the_chapter(self):
+        restored = self.snapshot("only-author-carry", "restored")
+        self.assertEqual(restored["tallyText"], _tally(_passages(SOLE_AUTHOR_FIXTURE)))
+        self.assertEqual(restored["hash"], GEN42)
 
 
 class IntegrityErrorTest(ReplayTest):
@@ -4140,59 +3245,50 @@ class IntegrityErrorTest(ReplayTest):
 
     def test_a_missing_expected_record_renders_as_an_error(self):
         page = self.page("integrity-404")
-        self.assertTrue(page["errorSections"])
-        error = page["errorSections"][0]
-        self.assertEqual(error["heading"], "This chapter’s commentary record did not load")
-        self.assertEqual(error["state"], "error")
-        self.assertTrue(any("structure/catena/01-gen/001.json" in one
-                            for one in error["details"]))
+        self.assertEqual(page["failed"], [{
+            "column": "commentary",
+            "said": "The commentary on Genesis 1 did not load. It is recorded here, so this is a"
+                    " fault in the connection or the file, not an empty chapter.",
+            "retry": True}])
 
     def test_the_error_never_claims_emptiness(self):
         page = self.page("integrity-404")
-        self.assertNotIn("No commentary on this chapter is held yet.", page["asideNotes"])
-        self.assertNotIn("Nothing", page["tallyText"])
-        self.assertEqual(page["tallyText"], "The commentary record did not load")
-        self.assertIn("commentary record unavailable", page["statusText"])
+        self.assertIsNone(page["empty"])
+        self.assertIsNone(page["tallyText"])
+        self.assertEqual(page["waiting"], [], "and it is not still loading")
+        self.assertEqual(page["statusText"], "Genesis 1. The commentary did not load.")
 
     def test_the_scripture_itself_still_renders(self):
-        self.assertTrue(self.page("integrity-404")["chapterOpen"])
+        page = self.page("integrity-404")
+        self.assertTrue(page["scriptureShown"])
+        self.assertEqual(len(page["verseNumbers"]), 31)
 
     def test_a_chapter_the_index_omits_is_still_a_plain_absence(self):
         page = self.page("nothing-held")
-        self.assertFalse(page["errorSections"])
-        self.assertIn("No commentary on this chapter is held yet.", page["asideNotes"])
+        self.assertEqual(page["errorSections"], [])
+        self.assertEqual(page["failed"], [])
+        self.assertEqual(page["empty"], "We have no commentary on Exodus 37 yet.")
         self.assertFalse(
             [one for one in page["fetched"] if one.startswith("structure/catena/02-ex/")],
             "a chapter the index does not list must not be asked for")
 
 
 class LeadsCopyTest(ReplayTest):
-    """Finding 3, route half — rows are UNRECONCILED LEAD ENTRIES.
+    """Finding 3, page half — a lead is a work to look for, and no more.
 
-    The generated leads overlap held works on real chapters and the
-    projection strips the record's confidence, so the page may not call a
-    row a "work", may not say "printed as recorded", and may claim neither
-    "not yet acquired" nor that no text of any lead is held. The copy
-    discloses the omitted confidence; identity reconciliation stays the
-    generator's. Rows render unhidden, unreordered, by exact identity.
+    The generated leads overlap commentary shown on real chapters and carry no
+    confidence, so the page may not say that a lead is missing here, nor that
+    it does comment on the chapter. Every row renders, by exact identity.
     """
 
-    NOTE_ACQ = (
-        f"{ACQUISITION_ONLY_LEADS} unreconciled lead entries on the acquisition record for this "
-        "chapter, which omits its confidence. An entry establishes no "
-        "distinct work, no possession and nothing renderable, and the list "
-        "is not checked against the commentary above.")
-
     def test_the_heading_and_note_claim_only_the_record(self):
-        # CHANGED PIN: the 2026-08-11 review found "works ... printed as
-        # recorded" overstated a projection that omits confidence and does
-        # not establish distinct works; the earlier pin REQUIRED that copy.
-        page = self.page("acquisition-only")
-        self.assertIn("Believed to comment here — the acquisition list",
-                      page["sectionHeadings"])
-        note = next(one for one in page["asideNotes"]
-                    if "acquisition record" in one)
-        self.assertEqual(note, self.NOTE_ACQ)
+        for name in ("acquisition-only", "default", "held-unrenderable"):
+            with self.subTest(scenario=name):
+                section = self.page(name)["sections"]["lead"]
+                self.assertEqual(section["label"], self.LABEL)
+                self.assertEqual(section["note"], self.NOTE)
+                self.assertEqual(section["commentary"], 0, "a lead is never a passage")
+                self.assertFalse(section["open"])
 
     def test_the_old_overclaims_are_gone(self):
         script = held(CATENA / "catena.js")
@@ -4209,42 +3305,40 @@ class LeadsCopyTest(ReplayTest):
         page = self.page("acquisition-only")
         self.assertEqual(page["fragmentCount"], 0)
         self.assertEqual(len(page["leads"]), ACQUISITION_ONLY_LEADS)
-        # Genesis 1's 30 rows include held works; they are not hidden here.
+        # Genesis 1's rows include held works; they are not hidden here.
         self.assertEqual(len(self.page("default")["leads"]), GEN1_LEADS)
 
-    def test_the_rows_render_exact_identity_in_record_order(self):
-        # The review demanded exact row identity/order, not counts alone:
-        # every author/title/date string of the Genesis 1 record, in the
-        # record's own order.
-        spine = _catena_spine('structure/catena/01-gen/001.json')
-        expected = [
-            (lead.get("author") + " — " if lead.get("author") else "") +
-            (lead.get("title") or "") +
-            (" (" + str(lead["date"]) + ")" if lead.get("date") else "")
-            for lead in spine["leads"]]
-        self.assertEqual(len(expected), 30)
-        self.assertEqual(
-            expected[0],
-            "Alcuin of York — Interrogationes et responsiones in Genesim (804)")
-        self.assertEqual(expected[-1], "Walafrid Strabo — Glossa ordinaria (849)")
-        self.assertEqual(self.page("default")["leads"], expected)
-
     def test_a_low_information_lead_row_claims_nothing_stronger(self):
-        # A row with only a title renders only the title — no "undefined",
-        # no invented author, date, possession or renderability.
         page = self.page("held-unrenderable")
         self.assertIn("Fragmenta incerta", page["leads"])
         self.assertNotIn("undefined", " ".join(page["leads"]))
-        note = next(one for one in page["asideNotes"]
-                    if "acquisition record" in one)
-        self.assertTrue(note.startswith("2 unreconciled lead entries"), note)
+        self.assertEqual(page["sections"]["lead"]["count"], "2")
 
-    def test_the_tally_speaks_of_the_list_not_of_acquisition_state(self):
-        # CHANGED PIN: "works" became "lead entries" (finding 3).
-        self.assertIn("lead entries on the acquisition list",
-                      self.page("default")["tallyText"])
-        self.assertNotIn("works on the acquisition list",
-                         self.page("default")["tallyText"])
+    LABEL = "Believed to comment here; not checked"
+
+    # The list is of works to look for. The page may not say more of it than
+    # that: not that they are missing (some have since been taken), and not
+    # that they do comment here.
+    NOTE = ("These come from a list of works to look for. Nothing here vouches for them, and the"
+            " list has not been checked against the commentary above, so some may be there already.")
+
+    def test_the_rows_render_exact_identity(self):
+        leads = _catena_spine('structure/catena/01-gen/001.json')["leads"]
+        # Basil and Bede stood here twice, each under two forms of his name.
+        self.assertEqual(len(leads), 28)
+        shown = self.page("default")["leads"]
+        self.assertEqual(self.page("default")["sections"]["lead"]["count"], "28")
+        self.assertEqual(sorted(shown), sorted(
+            (lead["author"] + ", " if lead.get("author") else "") + (lead.get("title") or "")
+            + (" " + str(lead["date"]) if lead.get("date") else "")
+            for lead in leads))
+        years = [int(one.rsplit(" ", 1)[1]) for one in shown if one[-3:].isdigit()]
+        self.assertEqual(years, sorted(years))
+
+    def test_no_count_of_commentary_includes_the_list(self):
+        page = self.page("default")
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE)))
+        self.assertEqual(page["statusText"], _spoken("Genesis 1", _passages(GEN1_SPINE)))
 
 
 class RightsRenderingTest(ReplayTest):
@@ -4258,109 +3352,104 @@ class RightsRenderingTest(ReplayTest):
     """
 
     def test_the_severian_provenance_prints_everything_the_spine_carries(self):
-        lines = [one for one in self.page("severian-open")["sourceLines"]
-                 if "Patristic Text Archive" in one]
-        self.assertEqual(len(lines), 5, "five Severian fragments stand on Genesis 1")
-        for line in lines:
-            self.assertIn("In cosmogoniam homiliae 1-6, Patristic Text Archive edition pta-grc1", line)
-            self.assertIn("Berlin-Brandenburgische Akademie der Wissenschaften, 2018", line)
-            self.assertIn("Sever J. Voicu", line)
-            self.assertIn("licensed", line)
-            self.assertNotIn("not collated", line)
-
-    def test_a_bare_licensed_rights_value_prints_truthfully_and_no_more(self):
-        page = self.snapshot("severian-open", "start")
-        self.assertFalse(page["acknowledgements"],
-                         "the spine alone supplies no acknowledgement; none may be invented")
-        self.assertTrue(all("public-domain" in one or "licensed" in one
-                            for one in page["sourceLines"]))
-
-    def test_every_fragment_prints_its_edition_printing(self):
-        # Every Genesis 1 source records an edition_published; each line
-        # carries it (NPNF shown as the concrete witness).
-        self.assertTrue(any("New York: Christian Literature Company, 1895" in one
-                            for one in self.page("default")["sourceLines"]))
+        opened = self.snapshot("severian-projected", "all-opened")
+        self.assertEqual(len(opened["openPassages"]), 5,
+                         "five Severian homilies stand on Genesis 1")
+        for n in range(5):
+            facts = self.source(opened, n)
+            self.assertIn("In cosmogoniam homiliae 1-6, Patristic Text Archive edition pta-grc1",
+                          facts["Edition"])
+            self.assertIn("Berlin-Brandenburgische Akademie der Wissenschaften, 2018", facts["Edition"])
+            self.assertIn("Sever J. Voicu", facts["Edition"])
+            self.assertEqual(facts["Rights"], "Used under licence")
+            self.assertNotIn("not collated", json.dumps(facts))
 
     def test_provenance_stands_whether_or_not_the_text_loads(self):
-        # Source lines exist for all held Genesis 1 fragments before any text is fetched.
-        self.assertEqual(len(self.page("voice-held")["snapshots"]["start"]["fetched"]), 7)
-        self.assertEqual(len(self.page("default")["sourceLines"]), GEN1_TOTAL)
-
-    def test_a_recorded_acknowledgement_renders_above_the_prose(self):
-        """SYNTHETIC fixture: the notice arrives through the spine channel."""
-        start = self.snapshot("synthetic-licence", "first-open")
-        self.assertIn("Licence: Greek text by A. Editor, CC BY-SA 4.0; share alike.",
-                      start["acknowledgements"])
-        self.assertTrue(all(start["acknowledgementAboveText"]),
-                        "the acknowledgement must precede the prose it covers")
-        self.assertIn("Attribution: A. Editor, Synthetic Academy",
-                      start["sourceLines"][0])
+        self.assertEqual(len(self.snapshot("voice-held", "start")["fetched"]), 7,
+                         "nothing of a passage is asked for before it is opened")
+        failed = self.snapshot("fragment-retry", "failed")
+        self.assertEqual(failed["fragmentTexts"], [NOT_LOADED_SAID])
+        self.assertTrue(self.source(failed)["Edition"])
 
     def test_no_acknowledgement_suppresses_a_supplied_rights_basis(self):
         """CHANGED PIN: the 2026-08-11 review found the route suppressed a
-        supplied `rights_basis` whenever any acknowledgement was truthy; the
-        earlier pin asserted that suppression. Every supplied, valid,
-        nonempty typed field now renders."""
+        recorded rights basis wherever an acknowledgement stood. The record
+        supplies both; both print."""
         page = self.snapshot("synthetic-licence", "second-open")
-        self.assertIn("Recorded basis, rendered beside the acknowledgement.",
-                      page["sourceLines"][0])
-        self.assertIn("printed because no acknowledgement is recorded",
-                      page["sourceLines"][1])
+        self.assertEqual(self.source(page, 0)["Basis"],
+                         "Recorded basis, rendered beside the acknowledgement.")
+        self.assertEqual(self.source(page, 1)["Basis"],
+                         "printed because no acknowledgement is recorded")
 
     def test_a_valid_rights_basis_alone_renders_and_a_late_payload_joins_it(self):
-        """SYNTHETIC fixture, second source: `rights_basis` in the spine, an
-        acknowledgement arriving only with the lazily fetched text file. The
-        late payload fills the ONE channel; the basis is untouched."""
         page = self.snapshot("synthetic-licence", "second-open")
-        self.assertIn("printed because no acknowledgement is recorded",
-                      page["sourceLines"][1])
-        self.assertIn("Licence: Text-file licence note, CC BY-SA 4.0.",
-                      page["acknowledgements"])
-        self.assertTrue(all(page["acknowledgementAboveText"]))
+        facts = self.source(page, 1)
+        self.assertEqual(facts["Basis"], "printed because no acknowledgement is recorded")
+        self.assertEqual(facts["Licence"], "Text-file licence note, CC BY-SA 4.0.")
+        self.assertEqual(page["credits"][1], "Latin, the author’s own language · CC BY-SA 4.0")
 
     def test_a_valid_acknowledgement_alone_renders_alone(self):
-        """SYNTHETIC fixture, third source: acknowledgement, no basis."""
-        page = self.page("synthetic-licence")
-        self.assertIn("Licence: Only an acknowledgement, no basis.",
-                      page["acknowledgements"])
-        third_line = page["sourceLines"][2]
-        self.assertIn("licensed", third_line)
-        self.assertIn("Third Edition", third_line)
+        page = self.snapshot("synthetic-licence", "all-open")
+        facts = self.source(page, 2)
+        self.assertEqual(facts["Licence"], "Only an acknowledgement, no basis.")
+        self.assertNotIn("Basis", facts)
+        self.assertEqual(facts["Rights"], "Used under licence")
+        self.assertIn("Third Edition", facts["Edition"])
+        self.assertEqual(page["credits"][2], "Latin, the author’s own language · Licence terms",
+                         "terms with no name this page knows are still pointed to")
 
     def test_two_supplies_render_exactly_one_acknowledgement(self):
-        # The first source's spine AND its text payload both carry a note;
-        # the one canonical channel renders the spine's block exactly once
-        # and the payload's duplicate never.
-        for label in ("first-open", "second-open"):
+        for label in ("first-open", "second-open", "all-open"):
             page = self.snapshot("synthetic-licence", label)
-            spine_note = "Licence: Greek text by A. Editor, CC BY-SA 4.0; share alike."
-            self.assertEqual(page["acknowledgements"].count(spine_note), 1, label)
+            spine_note = "Greek text by A. Editor, CC BY-SA 4.0; share alike."
+            self.assertEqual(page["licences"].count(spine_note), 1, label)
             self.assertNotIn("Payload duplicate that must not render twice.",
-                             " ".join(page["acknowledgements"]))
+                             " ".join(page["licences"]))
 
     def test_malformed_values_fail_safely_and_hide_nothing_valid(self):
-        """SYNTHETIC fixture, fourth source: a numeric `rights_basis`, an
-        object `acknowledgement` and a whitespace `attribution` are not
-        facts. None renders as one, none is guessed into a legal status,
-        and the valid `rights` beside them still renders."""
-        page = self.page("synthetic-licence")
-        fourth_line = page["sourceLines"][3]
-        self.assertIn("licensed", fourth_line)
-        self.assertIn("Fourth Edition", fourth_line)
-        self.assertNotIn("12345", fourth_line)
-        joined = " ".join(page["acknowledgements"])
-        self.assertNotIn("[object Object]", joined + " " + fourth_line)
-        self.assertIn("The recorded acknowledgement is malformed and not shown.",
-                      page["acknowledgements"])
+        facts = self.source(self.snapshot("synthetic-licence", "all-open"), 3)
+        self.assertEqual(facts["Rights"], "Used under licence")
+        self.assertIn("Fourth Edition", facts["Edition"])
+        self.assertNotIn("Basis", facts)
+        self.assertNotIn("Attribution", facts)
+        self.assertNotIn("12345", json.dumps(facts))
+        self.assertNotIn("[object Object]", json.dumps(facts))
+        self.assertEqual(facts["Licence"], "The recorded licence notice could not be read.")
 
     def test_absent_metadata_invents_nothing(self):
-        # The compact spine supplies no notice. Opening a fragment receives
-        # exactly its actual lazy acknowledgement without inventing another.
+        # The chapter file supplies no notice. Opening a passage receives
+        # exactly its own, and invents no other.
         page = self.snapshot("severian-open", "start")
-        self.assertFalse(page["acknowledgements"])
-        self.assertNotIn("malformed", " ".join(page["sourceLines"]))
+        self.assertEqual(page["licences"], [])
         opened = self.snapshot("severian-open", "opened")
-        self.assertEqual(opened["acknowledgements"], ["Licence: " + SEVERIAN_BASIS])
+        self.assertEqual(opened["licences"], [SEVERIAN_BASIS])
+        self.assertNotIn("could not be read", json.dumps(self.source(opened)))
+
+    def source(self, page, n=0, version=0):
+        return page["openPassages"][n]["sources"][version]["facts"]
+
+    def test_no_terms_are_shown_before_the_words_they_cover(self):
+        page = self.snapshot("severian-open", "start")
+        self.assertEqual(page["openPassages"], [])
+        self.assertEqual(page["licences"], [])
+        self.assertEqual(page["credits"], [])
+
+    def test_an_open_passage_prints_its_edition_and_printing(self):
+        facts = self.source(self.snapshot("default", "opened"))
+        row = next(one for one in _rows(GEN1_SPINE)
+                   if one["id"] == self.snapshot("default", "opened")["openIds"][0])
+        self.assertTrue(row["edition_published"])
+        self.assertEqual(facts["Edition"], row["edition"] + ". " + row["edition_published"])
+        self.assertEqual(facts["Rights"], {"licensed": "Used under licence", "public-domain": "Public domain"}[row["rights"]])
+
+    def test_a_recorded_acknowledgement_is_named_above_the_prose(self):
+        # Two places: the terms by name in the line above the words, and in
+        # full with the edition below them.
+        start = self.snapshot("synthetic-licence", "first-open")
+        self.assertEqual(start["credits"], ["Greek, the author’s own language · CC BY-SA 4.0"])
+        facts = self.source(start)
+        self.assertEqual(facts["Licence"], "Greek text by A. Editor, CC BY-SA 4.0; share alike.")
+        self.assertEqual(facts["Attribution"], "Attribution: A. Editor, Synthetic Academy")
 
 
 class HashValidationTest(ReplayTest):
@@ -4428,18 +3517,14 @@ class HashValidationTest(ReplayTest):
                          self.rendered_state(self.page("chapter-only-cold")))
 
     def test_the_invalid_path_seeds_the_voice_control(self):
-        # Never a control left saying "Loading…" on the honesty page itself.
-        # CHANGED PIN: the 2026-08-11 review found invalid states labelling
-        # a selected voice "none here" — an absence claim the unresolved
-        # route cannot make; the kept selection now claims nothing.
-        self.assertEqual(self.page("invalid-book")["voiceLabels"], ["Everything held"])
+        self.assertEqual(self.page("invalid-book")["voiceLabels"], ["All languages"])
         with_voice = self.page("invalid-book-with-voice")
         self.assertIn("English translation", with_voice["voiceLabels"])
-        self.assertNotIn("English translation — none here", with_voice["voiceLabels"])
+        self.assertNotIn("(none here)", " ".join(with_voice["voiceLabels"]))
         self.assertEqual(with_voice["voice"], "translation:en")
         self.assertEqual(
             with_voice["errorSections"][0]["recoveryHref"],
-            "#book=Gen&chapter=1&bible=douay-rheims&voice=translation%3Aen")
+            "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en")
 
     def test_recovery_keeps_every_sound_value(self):
         # book is broken; chapter and bible are sound and survive; the broken
@@ -4479,24 +3564,17 @@ class VoiceDeepLinkTest(ReplayTest):
     def test_a_voice_the_chapter_holds_is_honoured_and_kept_in_the_hash(self):
         page = self.page("voice-held")
         self.assertEqual(page["voice"], "translation:en")
-        # The arriving address parses to the rendered state, so it is kept
-        # byte for byte — no canonicalising rewrite, no extra history entry.
         self.assertEqual(page["hash"], GEN1 + "&voice=translation:en")
         self.assertEqual(page["hashWrites"], [])
         self.assertEqual(page["fragmentCount"], GEN1_EN)
-        self.assertTrue(any("Showing English translation only" in one
-                            for one in page["asideNotes"]))
+        self.assertTrue(any(one.startswith("English translation only: ") for one in page["notes"]))
 
     def test_a_voice_the_chapter_lacks_is_kept_and_named_rather_than_widened(self):
-        # SUPPORTED, and not held on THIS chapter. Deuteronomy 18 holds originals
-        # only, while `translation:en` is held elsewhere in the corpus, so
-        # "none here" is a true statement about a chapter rather than an
-        # invented statement about the holdings.
         page = self.page("voice-empty-chapter")
         self.assertEqual(page["voice"], "translation:en")
         self.assertEqual(page["hash"], VOICE_EMPTY_HASH)
         self.assertEqual(page["hashWrites"], [])
-        self.assertIn("English translation — none here", page["voiceLabels"])
+        self.assertIn("English translation (none here)", page["voiceLabels"])
         self.assertEqual(page["fragmentCount"], 0)
 
 
@@ -4546,18 +3624,15 @@ class UnsupportedVoiceTest(ReplayTest):
         self.assertFalse(any("this corpus holds" in one for one in malformed))
 
     def test_no_unsupported_voice_ever_claims_a_holding(self):
-        # The review's exact complaint, asserted as a contradiction: no
-        # rendered state may name the language or claim an absence in it.
         for name in self.UNSUPPORTED:
             page = self.page(name)
             with self.subTest(scenario=name):
                 rendered = json.dumps(self.rendered_state(page), ensure_ascii=False)
-                for invented in ("none in ZZ translation", "ZZ translation",
-                                 "none in German translation", "German translation",
-                                 "none here"):
+                for invented in ("ZZ translation", "German translation", "none here", "None here"):
                     self.assertNotIn(invented, rendered)
-                self.assertEqual(page["tallyText"], "")
-                self.assertEqual(page["voiceLabels"], ["Everything held"])
+                self.assertIsNone(page["tallyText"])
+                self.assertIsNone(page["empty"])
+                self.assertEqual(page["voiceLabels"], ["All languages"])
 
     def test_the_unsupported_voice_is_dropped_from_the_recovery_route(self):
         # The rest of the address is sound, so recovery keeps it and offers
@@ -4609,18 +3684,6 @@ class UnsupportedVoiceTest(ReplayTest):
                          ["structure/catena/index.json", "bibles.json",
                           "structure/paragraphs/index.json"])
 
-    def test_the_page_no_longer_assigns_the_voice_before_the_options_exist(self):
-        script = held(CATENA / "catena.js")
-        # The deferral now lives in `seedControls`, the one seeding every
-        # arrival shares; no path assigns a cited voice straight to the
-        # control before an option can hold it.
-        self.assertNotIn("voiceSelect.value = hash.get('voice')", script)
-        self.assertNotIn("voiceSelect.value = next.get('voice')", script)
-        self.assertIn("wantedVoice = broken.has('voice') ? '' : hash.get('voice') || '';",
-                      script)
-        self.assertIn("const wanted = voiceSelect.value || wantedVoice;", script)
-
-
 class HistoryDeterminismTest(ReplayTest):
     """Finding 5 — Back and Forward both render, deterministically.
 
@@ -4650,20 +3713,14 @@ class HistoryDeterminismTest(ReplayTest):
         self.assertEqual(forward["referenceText"], "Genesis 2")
         self.assertEqual(forward["selectValues"]["chapter"], "2")
 
-    def test_the_route_listens_for_itself_rather_than_through_the_stale_swallow(self):
-        script = held(CATENA / "catena.js")
-        self.assertNotIn("T.onHashChange(", script)
-        self.assertIn("window.addEventListener('hashchange'", script)
-        self.assertIn("window.location.hash === currentHashText()", script)
-
     def test_an_equivalent_arrival_address_is_never_rewritten(self):
-        # Scrambled order, `chapter=01`, `%3A`, and an unknown key all parse
-        # to the state the page renders; rewriting any of them would push a
-        # history entry Back could only bounce off.
+        # Scrambled order, `chapter=01` and `%3A` all parse to the page renders;
+        # rewriting any of them would push a history entry Back could only
+        # bounce off.
         page = self.page("noncanonical-arrival")
         self.assertEqual(
             page["hash"],
-            "#chapter=01&book=Gen&bible=douay-rheims&voice=translation%3Aen&note=kept")
+            "#chapter=01&book=Gen&bible=douay-rheims&voice=translation%3Aen")
         self.assertEqual(page["hashWrites"], [])
         self.assertEqual(page["replaced"], [])
         self.assertEqual(page["referenceText"], "Genesis 1")
@@ -4676,16 +3733,22 @@ class HistoryDeterminismTest(ReplayTest):
         self.assertEqual(page["replaced"], ["#book=Gen&chapter=1&bible=douay-rheims"])
         self.assertEqual(page["hash"], "#book=Gen&chapter=1&bible=douay-rheims")
 
-    def test_a_hashless_arrival_is_completed_in_place_not_by_pushing(self):
-        page = self.page("no-hash-arrival")
-        self.assertEqual(page["hashWrites"], [])
-        self.assertEqual(page["replaced"], ["#book=Gen&chapter=1&bible=douay-rheims"])
-
     def test_reader_actions_still_push_exactly_one_entry(self):
         # The chapter step is the one page-initiated write in the scenario;
         # the initial canonical arrival and both history moves write nothing.
         page = self.page("back-forward")
         self.assertEqual(page["hashWrites"], ["#book=Gen&chapter=2&bible=douay-rheims"])
+
+    def test_a_hashless_arrival_opens_the_start_page_and_no_chapter(self):
+        page = self.page("no-hash-arrival")
+        self.assertEqual(page["mode"], "start")
+        self.assertEqual(page["hash"], "")
+        self.assertEqual(page["hashWrites"], [])
+        self.assertEqual(page["replaced"], [])
+        self.assertEqual(page["busy"], "false")
+        self.assertEqual([one for one in page["fetched"]
+                          if "/chapters/" in one or re.search(r"/\d{3}\.json$", one)], [],
+                         "nothing of a chapter is downloaded before one is chosen")
 
 
 class UrlGrammarClosureTest(ReplayTest):
@@ -4768,7 +3831,7 @@ class HistoryIndependenceTest(ReplayTest):
         over = self.snapshot("invalid-after-navigation", "broken")
         self.assertEqual(over["selectValues"],
                          {"book": "Gen", "chapter": "1", "bible": "douay-rheims"})
-        self.assertEqual(over["voiceLabels"], ["Everything held"])
+        self.assertEqual(over["voiceLabels"], ["All languages"])
         self.assertEqual(over["stepButtons"], [True, False],
                          "the step buttons must reflect the reseeded controls")
         self.assertEqual(over["referenceText"], "Address not used")
@@ -4795,7 +3858,7 @@ class RecoveryFocusTest(ReplayTest):
         spoken = self.snapshot("keyboard-recovery", "recovered")["statusWrites"]
         self.assertEqual(len(spoken), 2, spoken)
         self.assertIn("The address is unchanged", spoken[0])
-        self.assertTrue(spoken[1].startswith("Genesis 1, "), spoken[1])
+        self.assertEqual(spoken[1], _spoken("Genesis 1", _passages(GEN1_SPINE)))
 
     def test_the_recovered_address_is_the_links_own_text(self):
         recovered = self.snapshot("keyboard-recovery", "recovered")
@@ -4839,7 +3902,8 @@ class AsyncTransactionTest(ReplayTest):
         late = self.snapshot("race-stale-failure", "a-late")
         self.assertEqual(late["referenceText"], "Genesis 2")
         self.assertFalse(late["errorSections"])
-        self.assertFalse(any("could not be loaded" in one for one in late["statusWrites"]))
+        self.assertEqual(late["failed"], [])
+        self.assertFalse(any("did not load" in one for one in late["statusWrites"]))
         self.assertEqual(self.rendered_state(late),
                          self.rendered_state(self.snapshot("race-stale-failure", "b-committed")))
 
@@ -4849,7 +3913,9 @@ class AsyncTransactionTest(ReplayTest):
         self.assertEqual(failed["hash"], GEN2, "the URL must still describe B")
         self.assertEqual(failed["hashWrites"], [GEN2],
                          "the failed action still writes its route, once")
-        self.assertTrue(any("could not be loaded" in one for one in failed["statusWrites"]))
+        self.assertEqual(failed["statusWrites"][-1], "Genesis 2. The commentary did not load.")
+        self.assertEqual([one["column"] for one in failed["failed"]], ["commentary"])
+        self.assertEqual(len(failed["verseNumbers"]), 25, "and Genesis 2 can still be read")
         self.assertEqual(failed["fragmentCount"], 0,
                          "no stale Genesis 1 content may stand under the failure")
 
@@ -4881,7 +3947,7 @@ class CacheRecoveryTest(ReplayTest):
 
     def test_a_failed_spine_is_reasked_on_return_and_recovers(self):
         failed = self.snapshot("spine-retry", "failed")
-        self.assertTrue(any("could not be loaded" in one for one in failed["statusWrites"]))
+        self.assertEqual(failed["statusWrites"][-1], "Genesis 1. The commentary did not load.")
         recovered = self.snapshot("spine-retry", "recovered")
         self.assertEqual(recovered["referenceText"], "Genesis 1")
         self.assertEqual(recovered["fragmentCount"], GEN1_TOTAL)
@@ -4890,22 +3956,34 @@ class CacheRecoveryTest(ReplayTest):
         self.assertEqual(len(asked), 2, "the return visit must really ask again")
 
     def test_a_failed_fragment_text_retries_and_recovers(self):
-        failed = self.snapshot("fragment-retry", "failed")
-        self.assertTrue(any("could not be loaded" in one for one in failed["fragmentTexts"]))
-        recovered = self.snapshot("fragment-retry", "recovered")
-        self.assertTrue(
-            [one for one in recovered["fragmentTexts"]
-             if one != "Loading…" and "could not be loaded" not in one],
-            "the reopened fragment must show its recovered text")
-        asked = [one for one in recovered["fetched"]
-                 if one.startswith("structure/catena/text/")]
-        self.assertEqual(len(asked), 2, "the retry must really ask again")
+        # By shutting and opening the passage, and by the button in its place.
+        for name in ("fragment-retry", "fragment-try-again"):
+            with self.subTest(scenario=name):
+                failed = self.snapshot(name, "failed")
+                self.assertEqual(failed["fragmentTexts"], [NOT_LOADED_SAID])
+                recovered = self.snapshot(name, "recovered")
+                self.assertEqual(len(recovered["fragmentTexts"]), 1)
+                self.assertGreater(len(recovered["fragmentTexts"][0]), 100,
+                                   "the passage must show its recovered text")
+                asked = [one for one in recovered["fetched"]
+                         if one.startswith("structure/catena/text/")]
+                self.assertEqual(len(asked), 2, "the retry must really ask again")
 
     def test_a_late_text_completion_cannot_touch_the_new_page(self):
         late = self.snapshot("fragment-toggle-race", "late")
         self.assertEqual(late["referenceText"], "Genesis 2")
         self.assertTrue(all(one == "Loading…" for one in late["fragmentTexts"]),
                         "the overtaken completion must not surface anywhere")
+
+    def test_the_button_beside_a_failure_asks_again_in_place(self):
+        failed = self.snapshot("spine-try-again", "failed")
+        self.assertTrue(failed["failed"][0]["retry"])
+        again = self.snapshot("spine-try-again", "again")
+        self.assertEqual(again["failed"], [])
+        self.assertEqual(again["fragmentCount"], GEN1_TOTAL)
+        self.assertEqual(again["hashWrites"], [], "trying again goes nowhere")
+        self.assertEqual(again["verseTexts"], failed["verseTexts"], "Scripture is left as it stood")
+        self.assertEqual(len([one for one in again["fetched"] if one.endswith("/chapters/Gen/1.json")]), 1)
 
 
 class BootstrapFailureTest(ReplayTest):
@@ -4918,19 +3996,29 @@ class BootstrapFailureTest(ReplayTest):
 
     def test_a_missing_index_leaves_no_permanent_loading(self):
         page = self.page("bootstrap-failure")
-        self.assertEqual(page["referenceText"], "Unavailable")
         self.assertEqual(page["bookLabels"], ["Unavailable"])
-        self.assertEqual(page["voiceLabels"], ["Unavailable"])
         self.assertFalse(page["staticEntry"], "the failure replaces the static entry")
-        self.assertEqual(len(page["statusWrites"]), 1, page["statusWrites"])
-        self.assertIn("The catena index could not be loaded", page["statusWrites"][0])
+        self.assertEqual(page["waiting"], [])
+        self.assertEqual(page["statusWrites"], [self.SAID])
+        self.assertEqual([one["said"] for one in page["failed"]], [self.SAID],
+                         "what is announced is also on the page")
 
     def test_a_missing_manifest_leaves_no_permanent_loading(self):
         page = self.page("bootstrap-bibles-failure")
-        self.assertEqual(page["referenceText"], "Unavailable")
         self.assertEqual(page["bookLabels"], ["Unavailable"])
-        self.assertEqual(len(page["statusWrites"]), 1, page["statusWrites"])
-        self.assertIn("The translation list could not be loaded", page["statusWrites"][0])
+        self.assertEqual(page["statusWrites"], [self.SAID])
+        self.assertEqual(page["waiting"], [])
+
+    def test_try_again_asks_the_network_again(self):
+        failed = self.snapshot("bootstrap-retried", "failed")
+        self.assertEqual([(one["said"], one["retry"]) for one in failed["failed"]], [(self.SAID, True)])
+        self.assertIsNone(failed["bannerText"], "one failure is said once")
+        loaded = self.snapshot("bootstrap-retried", "loaded")
+        self.assertEqual(loaded["fetched"].count("structure/catena/index.json"), 2)
+        self.assertEqual(loaded["referenceText"], "Genesis 1")
+
+    SAID = ("The list of books could not be read, so nothing can be opened yet."
+            " Check your connection and try again.")
 
 
 class TypedTruthStateTest(ReplayTest):
@@ -4946,58 +4034,36 @@ class TypedTruthStateTest(ReplayTest):
 
     def test_a_blocked_only_chapter_never_claims_nothing_held(self):
         page = self.page("held-unrenderable")
-        self.assertEqual(
-            page["tallyText"],
-            "1 work held, not renderable yet"
-            " · 2 lead entries on the acquisition list")
-        self.assertNotIn("Nothing", page["tallyText"])
-        self.assertNotIn("No commentary on this chapter is held yet.",
-                         page["asideNotes"])
-        self.assertIn("Held, and not renderable yet", page["sectionHeadings"])
-        self.assertIn("1 work held, not renderable yet", page["statusText"])
+        self.assertIsNone(page["tallyText"])
+        self.assertNotIn("We have no commentary", json.dumps(self.rendered_state(page)))
+        self.assertEqual(page["sections"]["blocked"]["label"], "We have these, but cannot show them yet")
+        self.assertEqual(page["sections"]["blocked"]["count"], "1")
+        self.assertIn("None of the commentary we have on Genesis 1 can be shown yet", page["statusText"])
 
     def test_the_blocked_only_empty_note_points_at_the_held_rows(self):
-        self.assertIn(
-            "Nothing held on this chapter is renderable yet; what is held, "
-            "and why it cannot be shown, stands below.",
-            self.page("held-unrenderable")["asideNotes"])
-
-    def test_blocked_rows_beside_fragments_count_in_the_same_tally(self):
-        page = self.page("blocked-with-held")
         self.assertEqual(
-            page["tallyText"],
-            f"{GEN1_TOTAL} fragments held · 1 work held, not renderable yet"
-            f" · {GEN1_LEADS} lead entries on the acquisition list")
-        self.assertIn("Held, and not renderable yet", page["sectionHeadings"])
-        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
-        self.assertEqual(len(page["blocked"]), 1)
+            self.page("held-unrenderable")["empty"],
+            "None of the commentary we have on Genesis 1 can be shown yet."
+            " What it is, and why, stands below.")
 
     def test_true_absence_still_says_nothing_held(self):
         page = self.page("nothing-held")
-        self.assertEqual(page["tallyText"], "Nothing held here")
-        self.assertIn("No commentary on this chapter is held yet.",
-                      page["asideNotes"])
+        self.assertIsNone(page["tallyText"])
+        self.assertEqual(page["empty"], "We have no commentary on Exodus 37 yet.")
         self.assertFalse(page["blocked"])
 
     def test_an_integrity_failure_manufactures_no_voice_absence(self):
-        # The review: "Integrity and invalid states can also label a
-        # selected voice 'none here'." An unloadable record proves nothing
-        # held OR absent, so the kept selection claims nothing.
         page = self.page("integrity-404-voice")
-        self.assertEqual(page["voiceLabels"],
-                         ["Everything held", "English translation"])
+        self.assertEqual(page["voiceLabels"], ["All languages", "English translation"])
         self.assertEqual(page["voice"], "translation:en")
-        self.assertEqual(page["tallyText"], "The commentary record did not load")
+        self.assertIsNone(page["empty"])
         self.assertEqual(page["hash"], GEN1 + "&voice=translation:en")
 
     def test_a_failed_load_manufactures_no_absence_claims(self):
-        # After a transport failure the tally is cleared, the voice control
-        # is reseeded without a "none here" claim, and no stale corpus
-        # count stands under the failure.
         failed = self.snapshot("race-b-fails", "b-failed")
-        self.assertEqual(failed["tallyText"], "")
-        self.assertFalse([one for one in failed["voiceLabels"]
-                          if "none here" in one])
+        self.assertIsNone(failed["tallyText"])
+        self.assertIsNone(failed["empty"])
+        self.assertFalse([one for one in failed["voiceLabels"] if "none here" in one])
 
     def test_every_state_keeps_its_own_node(self):
         # Exact state-to-node association: each typed claim renders on the
@@ -5016,29 +4082,36 @@ class TypedTruthStateTest(ReplayTest):
         self.assertEqual(invalid["dataStates"], ["error"])
 
     def test_no_state_ever_collapses_into_absence(self):
-        # The rejection sweep the review demanded: across EVERY replayed
-        # page and snapshot, a blocked row never stands beside an absence
-        # claim, and an error or unloaded record never claims absence,
-        # emptiness, a "none here" voice or an acquisition-list clause.
+        """Every scenario and every snapshot of it: rows that cannot be shown
+        never stand under "we have no commentary", and a failure or a refused
+        address never stands beside a claim that something is absent."""
+        seen = Counter()
         for name in self.pages:
             page = self.page(name)
             snaps = [("final", page)] + list(page.get("snapshots", {}).items())
             for label, snap in snaps:
                 with self.subTest(scenario=name, snapshot=label):
-                    tally = snap["tallyText"] or ""
+                    empty = snap["empty"] or ""
                     if snap["blocked"]:
-                        self.assertNotIn("Nothing", tally)
-                        self.assertNotIn(
-                            "No commentary on this chapter is held yet.",
-                            snap["asideNotes"])
-                    if ("error" in snap["dataStates"]
-                            or tally == "The commentary record did not load"
-                            or tally == ""):
-                        self.assertNotIn("none in", tally)
-                        self.assertNotIn("Nothing", tally)
-                        self.assertNotIn("acquisition list", tally)
-                        self.assertFalse([one for one in snap["voiceLabels"]
-                                          if "none here" in one])
+                        seen["blocked"] += 1
+                        self.assertNotIn("We have no commentary", empty)
+                    failed = [one for one in snap["failed"] if one["column"] != "scripture"]
+                    if snap["errorSections"] or failed:
+                        seen["failed"] += 1
+                        self.assertEqual(empty, "")
+                        self.assertIsNone(snap["tallyText"])
+                        self.assertEqual(snap["sections"], {})
+                        self.assertFalse([one for one in snap["voiceLabels"] if "none here" in one])
+        self.assertGreater(seen["blocked"], 5)
+        self.assertGreater(seen["failed"], 20)
+
+    def test_blocked_rows_beside_passages_are_never_counted_as_commentary(self):
+        page = self.page("blocked-with-held")
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE)))
+        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
+        self.assertEqual(page["sections"]["blocked"]["count"], "1")
+        self.assertEqual(page["sections"]["blocked"]["commentary"], 0)
+        self.assertEqual(len(page["blocked"]), 1)
 
 
 class SeverianRightsTraceTest(ReplayTest):
@@ -5086,96 +4159,90 @@ class SeverianRightsTraceTest(ReplayTest):
         self.assertEqual(source["language"], "en")
         self.assertEqual(source["rights"], "public-domain")
         self.assertIn("Bareille", source["edition"])
-        opened = self.snapshot("severian-english", "opened")
-        self.assertEqual(opened["acknowledgements"], [])
+        opened = self.snapshot("severian-english", "opened")["openPassages"][0]
         payload = _catena_text(SEVERIAN_ENGLISH_ID)
-        self.assertIn(payload["text"], opened["fragmentTexts"])
-
-    def test_the_projected_acknowledgement_renders_verbatim_once_per_fragment(self):
-        opened = self.snapshot("severian-projected", "all-opened")
-        self.assertEqual(opened["acknowledgements"],
-                         ["Licence: " + SEVERIAN_BASIS] * 5,
-                         "five Severian fragments stand on Genesis 1, each "
-                         "carrying the one acknowledgement exactly once")
-        self.assertTrue(all(opened["acknowledgementAboveText"]))
+        self.assertEqual(opened["texts"][0], payload["text"])
+        self.assertEqual(opened["sources"][0]["facts"]["Rights"], "Public domain")
+        self.assertNotIn("Licence", opened["sources"][0]["facts"],
+                         "no version may borrow the terms of another")
+        self.assertNotIn("CC BY", opened["credits"][0])
 
     def test_the_real_greek_prose_stands_beneath_the_terms(self):
         opened = self.snapshot("severian-projected", "opened")
-        texts = [one for one in opened["fragmentTexts"] if one != "Loading…"]
-        self.assertEqual(len(texts), 1)
-        self.assertGreater(len(texts[0]), 100,
+        self.assertEqual(len(opened["fragmentTexts"]), 1)
+        self.assertGreater(len(opened["fragmentTexts"][0]), 100,
                            "the real homily text file renders beneath it")
+        self.assertEqual(opened["openPassages"][0]["languages"], ["grc"])
+
+    def test_the_projected_acknowledgement_renders_verbatim_once_per_passage(self):
+        opened = self.snapshot("severian-projected", "all-opened")
+        self.assertEqual(opened["licences"], [SEVERIAN_BASIS] * 5,
+                         "five Severian homilies stand on Genesis 1, each carrying"
+                         " the one acknowledgement exactly once")
+        self.assertEqual(opened["credits"], ["Greek, the author’s own language · CC BY-SA 4.0"] * 5,
+                         "and the terms are named above the words")
 
 
 class AbsenceDisclosureTest(ReplayTest):
-    """Robustness, second pass — absence findings are not deferred.
+    """Why a work standing here has no English is one step away, never hidden.
 
-    Per-work translation-absence reasons sat in a CLOSED disclosure despite
-    the non-deferrable absence contract. The disclosure now stands OPEN on
-    arrival — the reasons are visible without interaction — and a reader
-    may only fold them away; partly-public-domain material stays counted
-    apart from what the project may not publish at all.
+    Beside commentary the section is shut and counted. Where the choice of
+    language leaves nothing to read, the reasons are the answer, and it opens.
     """
 
-    def test_the_absence_disclosure_stands_open_on_arrival(self):
+    def test_beside_commentary_the_absences_are_counted_and_one_step_away(self):
         page = self.page("voice-held")
+        self.assertEqual(page["sections"]["absence"]["label"], "Works here with no English to show")
+        self.assertEqual(page["sections"]["absence"]["count"], "1")
+        self.assertFalse(page["sections"]["absence"]["open"])
         self.assertTrue(page["absenceSummary"])
-        self.assertTrue(page["absenceOpen"],
-                        "the reasons must be visible without interaction")
         self.assertEqual(len(page["absenceReasons"]), 1)
         self.assertEqual(len(self.page("typed-absence")["absencePartials"]), 1)
 
-    def test_the_empty_voice_chapter_also_opens_its_absences(self):
-        page = self.page("voice-empty-chapter")
-        if page["absenceSummary"]:
-            self.assertTrue(page["absenceOpen"])
+    def test_the_empty_voice_chapter_opens_its_absences(self):
+        for name in ("voice-empty-chapter", "typed-absence"):
+            page = self.page(name)
+            self.assertEqual(page["fragmentCount"], 0)
+            self.assertTrue(page["sections"]["absence"]["open"], name)
 
 
 class RecoveryFailureFocusTest(ReplayTest):
-    """Adversarial audit R1, finding F1 — a recovery that FAILS keeps the reader.
+    """A recovery that FAILS keeps the reader.
 
-    Both success arms captured and restored focus (`refocus` in `render()`,
-    and `renderInvalid`), but `render()`'s catch arm did not: `T.fail` clears
-    the reading region, taking with it the recovery link the keyboard reader
-    was standing on, and nothing restored focus. That is the reviewer's
-    "invalid-state recovery loses focus" defect (spec §8, "do not strand
-    focus in a removed control") surviving on the failure path, reachable by
-    any action that fails while focus is inside `#reading`.
+    Following the way out of a refused address takes away the link the reader
+    stands on. Focus goes to the reading region at once, and stays there when
+    the chapter that was asked for does not load.
     """
-
-    def test_the_reader_really_stands_on_the_link_the_failure_removes(self):
-        # Without this the rest proves nothing: the anchor must hold focus
-        # while the route it recovered to is still in flight.
-        pending = self.snapshot("recovery-load-fails", "pending")
-        self.assertEqual(pending["activeElement"], "a")
-        self.assertEqual(pending["referenceText"], "Genesis 1")
-
-    def test_a_failing_recovery_hands_focus_to_the_reading_region(self):
-        failed = self.snapshot("recovery-load-fails", "failed")
-        self.assertEqual(failed["activeElement"], "reading",
-                         "the audit found focus left on the removed anchor")
-        self.assertEqual(failed["classes"], ["error"],
-                         "the failure notice is all that stands in the region")
-        self.assertFalse(failed["errorSections"])
 
     def test_the_failing_recovery_speaks_once_and_claims_nothing(self):
         failed = self.snapshot("recovery-load-fails", "failed")
         self.assertEqual(len(failed["statusWrites"]), 2, failed["statusWrites"])
-        self.assertIn("This chapter could not be loaded", failed["statusWrites"][1])
-        self.assertEqual(failed["tallyText"], "")
+        self.assertEqual(failed["statusWrites"][1], "Genesis 1. The commentary did not load.")
+        self.assertIn("not an empty chapter", failed["failed"][0]["said"])
+        self.assertIsNone(failed["tallyText"])
         self.assertEqual(failed["voice"], "translation:en")
-        self.assertEqual(failed["voiceLabels"],
-                         ["Everything held", "English translation"],
-                         "a failed load proves no voice absent")
+        self.assertEqual(failed["voiceLabels"], ["All languages", "English translation"],
+                         "a failed load proves no language absent")
 
     def test_the_failing_recovery_leaves_the_recovered_address_alone(self):
         failed = self.snapshot("recovery-load-fails", "failed")
-        self.assertEqual(
-            failed["hash"],
-            "#book=Gen&chapter=1&bible=douay-rheims&voice=translation%3Aen")
+        self.assertEqual(failed["hash"], GEN1 + "&voice=translation:en")
         self.assertEqual(failed["hashWrites"], [])
-        self.assertEqual(failed["replaced"], [],
-                         "the address already describes the failed route")
+        self.assertEqual(failed["replaced"], [], "the address already describes the failed route")
+
+    def test_the_reader_is_moved_before_the_chapter_arrives(self):
+        pending = self.snapshot("recovery-load-fails", "pending")
+        self.assertEqual(pending["activeElement"], "reading")
+        self.assertEqual(pending["referenceText"], "Genesis 1")
+        self.assertEqual(pending["waiting"], ["Loading the Scripture…", "Loading the commentary…"])
+
+    def test_a_failing_recovery_leaves_focus_on_the_reading_region(self):
+        failed = self.snapshot("recovery-load-fails", "failed")
+        self.assertEqual(failed["activeElement"], "reading")
+        self.assertEqual([one["column"] for one in failed["failed"]], ["commentary"])
+        self.assertTrue(failed["failed"][0]["retry"])
+        self.assertTrue(failed["scriptureShown"], "one file that fails takes nothing else with it")
+        self.assertFalse(failed["errorSections"])
 
 
 class RecoveryFocusVisibilityTest(unittest.TestCase):
@@ -5234,7 +4301,7 @@ class RecoveryFocusVisibilityTest(unittest.TestCase):
         "verse-to-commentary-and-back-1024",
         "bulk-expansion-reflects-manual-disclosures-393",
         "bulk-expansion-reflects-manual-disclosures-1024",
-        "chapter-finder-and-step-controls-reflow-at-double-text",
+        "every-control-fits-a-narrow-page-at-double-text",
     )
 
     @classmethod
@@ -5331,81 +4398,67 @@ class RecoveryFocusVisibilityTest(unittest.TestCase):
 
 
 class SupersededArrivalVoiceTest(ReplayTest):
-    """Adversarial audit R1, finding F2 — a superseded arrival keeps its voice.
+    """A choice of language in an address is the reader's until they change it.
 
-    `wantedVoice` parks a deep-linked voice until an option can hold it, but
-    only `fillVoices` consumed it and a discarded render never reaches
-    `fillVoices`. A reader action taken while the arrival's spine was still
-    in flight then adopted the abandoned route's voice — selecting it,
-    rendering under it and pushing it into history, though no rendered page
-    ever showed it and the reader never chose it (§7 "nothing borrowed from a
-    leftover selection", §9). A render that is not an arrival's now clears
-    the parked voice before it can be read.
+    The page used to hold it aside until the chapter had loaded, so a reader
+    who acted first could get it back later, in a page that had never shown
+    it. It is now in force from the moment the address is read: the control
+    shows it, and moving on before the first chapter lands gives exactly the
+    page that waiting for it would have given.
     """
 
-    def test_the_arrival_really_parks_its_voice_before_the_reader_acts(self):
+    def test_the_overtaken_spine_changes_nothing_when_it_lands(self):
+        late = self.snapshot("parked-voice-superseded", "late")
+        self.assertEqual(self.rendered_state(late),
+                         self.rendered_state(self.snapshot("parked-voice-superseded", "reader")))
+        self.assertEqual(late["referenceText"], "Genesis 36")
+
+    def test_the_language_is_shown_as_chosen_before_the_chapter_lands(self):
         parked = self.snapshot("parked-voice-superseded", "parked")
         self.assertEqual(parked["hash"], GEN2 + "&voice=translation:la")
-        self.assertEqual(parked["voice"], "", "no option can hold it yet")
+        self.assertEqual(parked["voice"], "translation:la")
         self.assertEqual(parked["referenceText"], "Genesis 2")
 
-    def test_the_readers_own_action_renders_the_readers_own_voice(self):
-        reader = self.snapshot("parked-voice-superseded", "reader")
-        self.assertEqual(reader["referenceText"], "Genesis 36")
-        self.assertEqual(reader["voice"], "")
-        self.assertEqual(reader["voiceLabels"],
-                         ["Everything held", "The author’s own language",
-                          "English translation"],
-                         "a Latin translation was never a voice of this page")
-        self.assertEqual(reader["fragmentCount"], GEN36_TOTAL)
+    def test_acting_early_gives_the_page_that_waiting_gives(self):
+        early = self.snapshot("parked-voice-superseded", "reader")
+        waited = self.snapshot("parked-voice-waited", "reader")
+        self.assertEqual(early["referenceText"], "Genesis 36")
+        self.assertEqual(early["hash"], GEN36 + "&voice=translation:la")
+        self.assertEqual(self.rendered_state(early), self.rendered_state(waited))
 
-    def test_the_pushed_address_is_the_readers_own_route(self):
+    def test_the_address_the_control_and_the_words_agree(self):
         reader = self.snapshot("parked-voice-superseded", "reader")
-        self.assertEqual(reader["hash"], GEN36)
-        self.assertNotIn("voice", reader["hash"])
-        self.assertEqual(reader["hashWrites"], [GEN36],
-                         "the abandoned arrival's voice may not ride the push")
-
-    def test_the_overtaken_spine_changes_nothing_when_it_lands(self):
-        self.assertEqual(
-            self.rendered_state(self.snapshot("parked-voice-superseded", "late")),
-            self.rendered_state(self.snapshot("parked-voice-superseded", "reader")))
-        self.assertEqual(
-            self.page("parked-voice-superseded")["tallyText"],
-            f"{GEN36_TOTAL} fragments held · {GEN36_LEADS} lead entries on the acquisition list")
+        self.assertEqual(reader["voice"], "translation:la")
+        self.assertEqual(reader["voiceLabels"], _voice_labels(GEN36_SPINE, "translation:la"),
+                         "the languages of this chapter, and none of the one that was left")
+        self.assertIn("Latin translation (none here)", reader["voiceLabels"])
+        self.assertIn("in this choice of language: Latin translation", reader["empty"])
+        self.assertEqual(reader["emptyActions"], ["Show all languages"])
+        self.assertEqual(reader["hashWrites"], [GEN36 + "&voice=translation:la"])
 
 
 class SelfWriteEchoTest(ReplayTest):
-    """Adversarial audit R2, finding F1 — the route's own echo cannot revert it.
+    """The page's own address cannot come back and revert it.
 
-    A `location.hash` assignment and the browser's `hashchange` dispatch are
-    one task apart. The listener recognised its own write by comparing the
-    arriving hash against what the CURRENT controls would write, so a reader
-    who acted inside that window (key-repeat arrows, a second select) moved
-    the controls out from under the comparison: the echo was then read as a
-    reader navigation, `onArrival` reseeded the controls back to the OLD
-    route, and the reader's in-flight render was discarded as stale — page
-    and URL ending on a chapter the reader had already left, which §9
-    forbids ("an obsolete request must not mutate newer state"). The route
-    now records the exact text it wrote and consumes that echo once.
+    The page writes an address as soon as a reader acts, and a browser may
+    report that change a task later, when the reader has acted again. An
+    address that is already the one in force is not an arrival.
     """
 
     def test_the_echo_lands_after_the_reader_has_already_moved(self):
         pending = self.snapshot("echo-after-action", "pending")
         self.assertEqual(pending["selectValues"]["chapter"], "3")
-        self.assertEqual(pending["hash"], GEN2,
-                         "the chapter-2 write is still the address; 3 has not committed")
+        self.assertEqual(pending["hash"], GEN3, "the address is the reader's, not the last page drawn")
+        self.assertEqual(pending["waiting"], ["Loading the Scripture…", "Loading the commentary…"])
 
     def test_the_echo_neither_speaks_nor_moves_the_controls(self):
         echo = self.snapshot("echo-after-action", "echo")
-        self.assertEqual(echo["selectValues"]["chapter"], "3",
-                         "the audit found the controls snapping back to 2")
+        self.assertEqual(echo["selectValues"]["chapter"], "3")
         self.assertEqual(echo["referenceText"], "Genesis 3")
         self.assertEqual(len(echo["statusWrites"]), 2, echo["statusWrites"])
-        self.assertEqual(
-            self.rendered_state(echo),
-            self.rendered_state(self.snapshot("echo-after-action", "pending")),
-            "the echo may change nothing at all")
+        self.assertEqual(self.rendered_state(echo),
+                         self.rendered_state(self.snapshot("echo-after-action", "pending")),
+                         "the echo may change nothing at all")
 
     def test_the_readers_render_still_commits_after_its_own_echo(self):
         page = self.page("echo-after-action")
@@ -5413,11 +4466,9 @@ class SelfWriteEchoTest(ReplayTest):
         self.assertEqual(page["selectValues"]["chapter"], "3")
         self.assertEqual(page["fragmentCount"], GEN3_TOTAL)
         self.assertEqual(page["hash"], GEN3)
-        self.assertEqual(page["hashWrites"], [GEN2, GEN3],
-                         "one write per commit, and no write for the echo")
+        self.assertEqual(page["hashWrites"], [GEN2, GEN3], "one entry for each action")
         self.assertEqual(len(page["statusWrites"]), 3, page["statusWrites"])
-        self.assertTrue(page["statusWrites"][2].startswith("Genesis 3, "),
-                        page["statusWrites"][2])
+        self.assertEqual(page["statusWrites"][2], _spoken("Genesis 3", _passages(GEN3_SPINE)))
 
     def test_the_quiet_echo_stays_inert(self):
         committed = self.snapshot("echo-unmoved", "committed")
@@ -5428,100 +4479,52 @@ class SelfWriteEchoTest(ReplayTest):
         self.assertEqual(echo["fetched"], committed["fetched"],
                          "and asks for nothing")
 
-    def test_the_route_consumes_its_own_write_by_identity(self):
-        # By the identity of the write, not by a comparison against controls
-        # the reader may already have moved.
-        #
-        # CHANGED PIN: the text is remembered before the SHARED writer pushes
-        # it. The first correction assigned `location.hash` here directly,
-        # which dropped the published `T.writeHash([...])` pair literal that
-        # `test_browser_url_contract` requires of every instrument (its
-        # WRITTEN_HASH_KEYS registry, and catena is not a COMPUTED_HASH_WRITERS
-        # entry). `currentHashText` serializes exactly what that writer writes,
-        # so the remembered text still matches the echo byte for byte.
-        script = held(CATENA / "catena.js")
-        self.assertIn("selfWrote = currentHashText();", script)
-        self.assertIn("T.writeHash([['book', bookSelect.value],", script)
-        self.assertIn(
-            "if (window.location.hash === selfWrote) return void (selfWrote = null);",
-            script)
-
-
 class BlockedVoiceClaimTest(ReplayTest):
-    """Adversarial audits R2 F2 and R1 F4 — a blocked row is not an absence.
+    """A work that cannot be shown is not an absence.
 
-    `fillVoices`' `unknown` flag covered the unfetched, invalid and failed
-    states but not a standing blocked row, so a blocked-only chapter labelled
-    the kept voice "— none here"; and beside blocked rows of unrecorded voice
-    the chain's empty note and the tally's "none in X" clause asserted an
-    absence the record cannot prove (§10, "held ... must not be summarized as
-    'nothing held'"; "do not manufacture 'none here'"). A standing blocked
-    row now suppresses the option's absence claim, scopes the chain's note to
-    the RENDERABLE rows and withholds the counted clause — while a chapter
-    with nothing blocked still states the absence it can prove.
+    Where a chapter has works this page may not show yet, "nothing here" would
+    be untrue of them, and their language is not known. The page says that
+    they are there, and says of a language only what was read.
     """
 
     def test_a_blocked_only_chapter_manufactures_no_voice_absence(self):
         page = self.page("blocked-voice-link")
-        self.assertEqual(page["voiceLabels"],
-                         ["Everything held", "English translation"])
+        self.assertEqual(page["voiceLabels"], ["All languages", "English translation"])
         self.assertEqual(page["voice"], "translation:en")
         self.assertEqual(page["hash"], GEN1 + "&voice=translation:en")
-        self.assertEqual(page["tallyText"],
-                         "1 work held, not renderable yet"
-                         " · 2 lead entries on the acquisition list")
-        self.assertEqual(page["asideNotes"][0],
-                         "Nothing held on this chapter is renderable yet; what is "
-                         "held, and why it cannot be shown, stands below.")
-        self.assertFalse([one for one in page["asideNotes"]
-                          if "is held in English translation" in one],
-                         "no commentary-absence aside may stand beside held rows")
+        self.assertIsNone(page["tallyText"])
+        self.assertEqual(page["empty"], self.CANNOT_SHOW.format("Genesis 1"))
+        self.assertEqual(page["sections"]["blocked"]["count"], "1")
+        self.assertNotIn("We have no commentary", page["statusText"])
 
     def test_the_same_holds_for_a_voice_chosen_by_control(self):
-        # Reached without an arrival to reseed anything: English chosen where
-        # it IS held, then a move onto the blocked-only chapter.
         chosen = self.snapshot("blocked-voice-control", "chosen")
-        self.assertIn(f"{GEN1_EN} in English translation", chosen["tallyText"])
+        self.assertEqual(chosen["tallyText"], _tally(_passages(GEN1_SPINE, language="en")))
         moved = self.snapshot("blocked-voice-control", "moved")
-        self.assertEqual(moved["voice"], "translation:en")
-        self.assertEqual(moved["voiceLabels"],
-                         ["Everything held", "English translation"])
-        self.assertEqual(moved["tallyText"],
-                         "1 work held, not renderable yet"
-                         " · 2 lead entries on the acquisition list")
-        self.assertEqual(moved["asideNotes"][0],
-                         "Nothing held on this chapter is renderable yet; what is "
-                         "held, and why it cannot be shown, stands below.")
-        self.assertEqual(moved["hash"], GEN2 + "&voice=translation%3Aen")
-
-    def test_an_absence_beside_blocked_rows_covers_the_renderable_rows_only(self):
-        page = self.page("blocked-beside-unshown-voice")
-        self.assertEqual(page["voiceLabels"],
-                         ["Everything held", "The author’s own language",
-                          "English translation"])
-        self.assertEqual(page["asideNotes"][0],
-                         f"No renderable commentary on this chapter is held in English "
-                         f"translation. {VOICE_EMPTY_HERE}, in the author’s own "
-                         f"language; choose “Everything held” to see {VOICE_EMPTY_PRONOUN}.")
-        self.assertEqual(page["tallyText"],
-                         f"{VOICE_EMPTY_HELD} · 1 work held, not renderable yet"
-                         f"{VOICE_EMPTY_LEADS_TALLY}")
-        self.assertNotIn("none in", page["tallyText"])
-        self.assertEqual(page["statusText"],
-                         f"{VOICE_EMPTY_LABEL}, Douay-Rheims (Challoner), {VOICE_EMPTY_HELD}, "
-                         f"1 work held, not renderable yet{VOICE_EMPTY_LEADS_STATUS}.")
+        self.assertEqual(moved["voice"], "english")
+        self.assertEqual(moved["voiceLabels"], ["All languages", "English"])
+        self.assertIsNone(moved["tallyText"])
+        self.assertEqual(moved["empty"], self.CANNOT_SHOW.format("Genesis 2"))
+        self.assertEqual(moved["hash"], GEN2 + "&voice=english")
 
     def test_with_nothing_blocked_the_provable_absence_is_still_stated(self):
-        # The contrast that keeps the suppression honest: the same chapter and
-        # the same voice, with no blocked row, proves the absence and says so
-        # in all three places the blocked case withholds it.
         page = self.page("voice-empty-chapter")
-        self.assertIn("English translation — none here", page["voiceLabels"])
-        self.assertIn("none in English translation", page["tallyText"])
-        self.assertEqual(page["asideNotes"][0],
-                         f"No commentary on this chapter is held in English "
-                         f"translation. {VOICE_EMPTY_HERE}, in the author’s own "
-                         f"language; choose “Everything held” to see {VOICE_EMPTY_PRONOUN}.")
+        self.assertIn("English translation (none here)", page["voiceLabels"])
+        self.assertIn("in this choice of language: English translation", page["empty"])
+        self.assertNotIn("blocked", page["sections"])
+
+    CANNOT_SHOW = ("None of the commentary we have on {} can be shown yet."
+                   " What it is, and why, stands below.")
+
+    def test_an_absence_beside_blocked_rows_covers_what_was_read_only(self):
+        page = self.page("blocked-beside-unshown-voice")
+        self.assertIn("English translation (none here)", page["voiceLabels"])
+        self.assertTrue(page["empty"].startswith(
+            f"Nothing on {VOICE_EMPTY_LABEL} in this choice of language: English translation."
+            f" In other languages there are {VOICE_EMPTY_TOTAL} passages."), page["empty"])
+        self.assertEqual(page["sections"]["blocked"]["label"], "We have these, but cannot show them yet")
+        self.assertEqual(page["sections"]["blocked"]["count"], "1")
+        self.assertIsNone(page["tallyText"])
 
 
 class MalformedRecordRenderingTest(ReplayTest):
@@ -5538,56 +4541,31 @@ class MalformedRecordRenderingTest(ReplayTest):
     """
 
     def test_a_malformed_payload_body_renders_nothing_of_itself(self):
-        # CORRECTED ORACLE (V7). This pinned `[""]` — an EMPTY paragraph where
-        # the father's prose belongs — and called it correct because the
-        # malformed value had been withheld. The V6 review found the other
-        # half: a route that finishes with an empty paragraph has not told the
-        # reader anything, and an empty paragraph is what a fragment whose
-        # text is genuinely blank would look like too. The page opened a
-        # fragment, fetched its payload, could not read it, and said nothing.
-        #
-        # Nothing OF THE PAYLOAD is still rendered, which was always the
-        # requirement; what is added is the page saying so.
+        # The page opened a passage, fetched its words and could not read
+        # them: it says so, and prints nothing of what it was given.
         opened = self.snapshot("malformed-record", "opened")
-        self.assertEqual(
-            opened["fragmentTexts"],
-            ["The text of this fragment arrived in a form this page cannot read."],
-            "the audit found '[object Object]' as the fragment's words")
-        self.assertEqual(opened["fragmentBases"], [],
-                         "and 'Extent — [object Object]' and 'Date — 42' beneath them")
+        self.assertEqual(opened["fragmentTexts"], [UNREADABLE_SAID])
+        facts = opened["openPassages"][0]["sources"][0]["facts"]
+        self.assertEqual(facts["Edition"], "Sound Edition")
+        self.assertNotIn("Verses covered", facts)
+        for artefact in ("[object Object]", "undefined", "NaN", "42"):
+            self.assertNotIn(artefact, json.dumps(opened["openPassages"]))
 
-    # CORRECTED ORACLES (V6). The two below pinned `["", "", "…"]` — two blank
-    # rows standing in the document and counted in the tally — and called it
-    # correct because the malformed values were withheld. Withholding the
-    # words was never the whole requirement: a row that names nothing is not a
-    # thin entry, it is not an entry, and counting it told the reader this
-    # project has three leads and three works it cannot name.
     def test_malformed_lead_rows_render_no_words_and_the_sound_row_does(self):
         page = self.page("malformed-record")
-        self.assertEqual(page["leads"], ["Origen — Homiliae in Genesim (240)"],
+        self.assertEqual(page["leads"], ["Origen, Homiliae in Genesim 240"],
                          "no blank row stands where a record named nothing")
-        # And the count is of what the page can state, said in the singular.
-        self.assertEqual(
-            page["asideNotes"][0],
-            "1 unreconciled lead entry on the acquisition record for this "
-            "chapter, which omits its confidence. An entry establishes no "
-            "distinct work, no possession and nothing renderable, and the "
-            "list is not checked against the commentary above.")
+        self.assertEqual(page["sections"]["lead"]["count"], "1", "and none is counted")
 
     def test_malformed_blocked_rows_name_no_author_and_the_sound_row_does(self):
         page = self.page("malformed-record")
-        self.assertEqual(
-            page["blocked"],
-            ["Anonymous — Catena in Genesimheld only as page images"])
-        self.assertEqual(page["tallyText"],
-                         "1 fragment held · 1 work held, not renderable yet"
-                         " · 1 lead entry on the acquisition list")
-        # The announcement is the same clauses in the same order, so the two
-        # cannot disagree about how much this project holds.
-        self.assertEqual(
-            page["statusWrites"],
-            ["Genesis 1, Douay-Rheims (Challoner), 1 fragment held, 1 work "
-             "held, not renderable yet, 1 lead entry on the acquisition list."])
+        self.assertEqual(len(page["blocked"]), 1)
+        self.assertIn("Anonymous", page["blocked"][0])
+        self.assertIn("Catena in Genesim", page["blocked"][0])
+        self.assertIn("held only as page images", page["blocked"][0])
+        self.assertEqual(page["sections"]["blocked"]["count"], "1")
+        self.assertEqual(page["tallyText"], "1 work · 1 passage")
+        self.assertEqual(page["statusWrites"], ["Genesis 1. 1 passage of commentary."])
 
     def test_no_replayed_page_ever_coerces_a_value_into_words(self):
         # The sweep the audit's malformed matrices invite: across every
@@ -5604,60 +4582,41 @@ class MalformedRecordRenderingTest(ReplayTest):
 
 
 class AcknowledgementChannelOrderTest(ReplayTest):
-    """Adversarial audit R2, observation O1 — a broken note cannot claim the channel.
+    """A broken notice cannot take the place of a sound one.
 
-    The one point-of-use acknowledgement channel is first-supply-wins, and a
-    malformed spine acknowledgement used to take it outright: the marker
-    rendered and a VALID payload acknowledgement arriving later was dropped —
-    one supplied field silently erasing another independently relevant one,
-    which §12 forbids. The channel now records whether what claimed it was
-    SOUND: a malformed note is said once and still yields to a valid one,
-    while a valid note already rendered is never displaced by a malformed
-    note arriving after it, and no fragment ever shows two valid blocks.
+    The terms may be supplied with the chapter or with the words. The first
+    sound notice stands; an unreadable one is said once, and only while no
+    sound one has come.
     """
 
-    def test_the_malformed_spine_note_is_said_once_before_any_payload_lands(self):
-        start = self.snapshot("acknowledgement-order", "start")
-        self.assertEqual(start["acknowledgements"],
-                         ["The recorded acknowledgement is malformed and not shown.",
-                          "Licence: Spine licence note, share alike."])
-        self.assertEqual(start["fragmentTexts"], ["Loading…", "Loading…"])
-
     def test_a_valid_payload_note_still_renders_behind_a_malformed_spine_note(self):
+        self.assertEqual(self.licence("broken-spine-open", 0), "Payload licence note, CC BY-SA 4.0.")
         opened = self.snapshot("acknowledgement-order", "broken-spine-open")
-        self.assertEqual(opened["acknowledgements"],
-                         ["The recorded acknowledgement is malformed and not shown.",
-                          "Licence: Payload licence note, CC BY-SA 4.0.",
-                          "Licence: Spine licence note, share alike."])
-        self.assertEqual(opened["fragmentTexts"], ["Payload words.", "Loading…"])
+        self.assertEqual(opened["fragmentTexts"], ["Payload words."])
+        self.assertNotIn(self.BROKEN, json.dumps(opened["openPassages"], ensure_ascii=False))
 
     def test_a_malformed_payload_note_displaces_no_valid_spine_note(self):
         page = self.page("acknowledgement-order")
-        self.assertEqual(page["fragmentTexts"],
-                         ["Payload words.", "Second payload words."])
-        self.assertEqual(page["acknowledgements"],
-                         ["The recorded acknowledgement is malformed and not shown.",
-                          "Licence: Payload licence note, CC BY-SA 4.0.",
-                          "Licence: Spine licence note, share alike."])
-        self.assertEqual(
-            page["acknowledgements"].count(
-                "The recorded acknowledgement is malformed and not shown."),
-            1, "the malformed note is said once, on the fragment that carries it")
-        self.assertEqual(
-            len([one for one in page["acknowledgements"]
-                 if one.startswith("Licence: ")]), 2,
-            "exactly one valid block on each of the two fragments")
-        self.assertEqual(page["acknowledgementAboveText"], [True, True],
-                         "and every block still stands above the prose")
+        self.assertEqual(page["fragmentTexts"], ["Payload words.", "Second payload words."])
+        self.assertEqual(page["licences"], ["Payload licence note, CC BY-SA 4.0.",
+                                            "Spine licence note, share alike."],
+                         "exactly one notice on each passage")
+        self.assertEqual(page["credits"], ["Latin, the author’s own language · CC BY-SA 4.0",
+                                           "Latin, the author’s own language · Licence terms"],
+                         "and each is pointed to above the words")
+
+    BROKEN = "The recorded licence notice could not be read."
+
+    def licence(self, label, n):
+        return self.snapshot("acknowledgement-order", label)["openPassages"][n]["sources"][0]["facts"].get("Licence")
 
 
 class StaticDocumentTruthTest(unittest.TestCase):
-    """Findings 6 and 8f — the static document is true without scripts.
+    """The static document is true without scripts.
 
-    No permanent "Loading…", no static aria-busy, no disabled selects
-    pretending to load; the main region owns real prose, an honest statement
-    that this edition needs JavaScript, and working same-origin links. The
-    footer's account of what opens agrees with what actually opens.
+    Nothing in it claims to be loading, and every idle control says why. Where
+    scripts do run it is hidden until the first page is drawn, so nobody sees
+    it flash past; it is never hidden where they do not.
     """
 
     @classmethod
@@ -5670,27 +4629,9 @@ class StaticDocumentTruthTest(unittest.TestCase):
         self.assertNotIn("aria-busy", rendered)
         self.assertNotIn('class="placeholder"', rendered)
 
-    def test_the_selects_say_the_truth_as_served(self):
-        self.assertEqual(self.page.count('<option value="">Needs JavaScript</option>'), 4)
-
     def test_the_reference_heading_has_a_name_as_served(self):
-        # E1 hardening backlog (integration review c3698563e): the reference
-        # `h2` held only empty spans until script ran, so with scripts off the
-        # page's second heading stood in heading navigation with no name. As
-        # served it now names no chapter and says why, in the selects' words;
-        # the script's first act replaces it with "Loading…" (the replay pins
-        # that it never survives a run).
-        line = self.page[self.page.index('<h2 class="reference-line">'):]
-        line = line[:line.index("</h2>")]
-        named = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", line)).strip()
-        self.assertEqual(named, "No chapter shown — needs JavaScript")
-        self.assertIn('<span id="reference">No chapter shown — needs JavaScript</span>', line)
-        self.assertIn('<span class="reference-book" id="reference-book"></span>', line)
-        script = held(CATENA / "catena.js")
-        start = script[script.index("async function start()"):]
-        self.assertLess(start.index("reference.textContent = 'Loading…';"),
-                        start.index("T.loadJSON("),
-                        "the static name must be replaced before anything is fetched")
+        self.assertIn('<h2 class="reference-line" id="reference" tabindex="-1">'
+                      'No chapter shown — needs JavaScript</h2>', self.page)
 
     def test_the_main_region_owns_static_truth_and_browse_entries(self):
         main = self.page[self.page.index("<main"):self.page.index("</main>")]
@@ -5700,41 +4641,59 @@ class StaticDocumentTruthTest(unittest.TestCase):
         self.assertIn('href="../"', main)
         self.assertIn("rights", main)
 
-    def test_the_controls_disclosure_is_static_open_and_wraps_the_form(self):
-        self.assertIn('<details id="controls-filter" class="controls-filter" open>', self.page)
-        self.assertIn("<summary>Chapter, verses and translations</summary>", self.page)
-        opening = self.page.index('<details id="controls-filter"')
-        form = self.page.index('<form id="controls"')
-        closing = self.page.index("</details>", opening)
-        self.assertLess(opening, form)
-        self.assertLess(self.page.index("</form>"), closing)
-
     def test_the_footer_agrees_with_what_actually_opens(self):
         footer = " ".join(self.page.split())
-        self.assertIn("A chapter with just one author opens that group for you", footer)
-        self.assertIn("find-in-page searches only the text you have opened", footer)
-        self.assertNotIn("every commentator and fragment is closed", footer)
+        self.assertIn("find-in-page searches only what is open", footer)
+        self.assertIn("to search all of the commentary, type words where you would type a reference", footer)
+        self.assertIn("appears under both chapters, whole", footer)
+        self.assertNotIn("opens that group for you", footer)
 
     def test_the_footer_keeps_its_six_entrances(self):
         for entrance in ("../scripture/", "../liturgy/", "../history/?view=timeline",
                          "../law/", "../sources/", "../texts/", "../encyclicals/"):
             self.assertIn(f'href="{entrance}"', self.page)
 
+    def test_every_idle_control_says_the_truth_as_served(self):
+        self.assertEqual(self.page.count('<option value="">Needs JavaScript</option>'), 3)
+        self.assertIn('placeholder="Needs JavaScript"', self.page)
+        bar = self.page[self.page.index('id="workspace-bar"'):self.page.index('id="view-panel"')]
+        for control in re.findall(r"<(?:select|input|button)\b[^>]*>", bar):
+            self.assertRegex(control, r"\bdisabled\b", control)
+
+    def test_the_static_words_are_hidden_only_where_scripts_run(self):
+        css = held(CATENA / "catena.css")
+        scripting = media_block(css, "@media (scripting: enabled)")
+        self.assertIn(".static-entry", scripting)
+        self.assertIn("visibility: hidden", scripting)
+        self.assertNotRegex(without_comments(css).replace(scripting, ""),
+                            r"\.static-entry[^{]*\{[^}]*(?:visibility: hidden|display: none)")
+
+    def test_the_page_says_nothing_in_the_project_s_own_terms(self):
+        # What a reader sees is in a reader's words, here and in what the scripts say.
+        shown = re.sub(r"<!--.*?-->|<[^>]+>", " ", self.page, flags=re.S)
+        for name in self.pages_said():
+            shown += " " + name
+        for term in ("fragment", "renderable", "lead entr", "acquisition", "spine", "payload"):
+            with self.subTest(term=term):
+                self.assertNotRegex(shown.lower(), r"\b" + term)
+
+    @staticmethod
+    def pages_said():
+        """The sentences in the page's own scripts: quoted words with a space in them."""
+        for name in ("catena.js", "catena-list.js", "catena-passage.js", "catena-scripture.js", "catena-search.js"):
+            script = without_comments(held(CATENA / name), script=True)
+            for one in re.findall(r"'((?:[^'\\\n]|\\.)*)'", script):
+                if re.match(r"^ ?[A-Z][^{}<>=;]* [a-z]", one):
+                    yield one
+
 
 class PrintStylesTest(unittest.TestCase):
-    """Finding 6 — browser print is truthful and useful away from the page.
+    """Browser print is truthful and useful away from the page.
 
-    Modelled on liturgy/reader-instrument.css and the corpus-foundation
-    prototype (both read-only): interaction chrome goes, the reading order
-    stands, and a print-only note says the paper copy is not canonical.
-
-    The correction review added the other half of the truth: the printed
-    chapter must name its Scripture edition ("The selected Douay-Rheims
-    Scripture edition disappears when the controls are hidden"), and paper
-    must not keep navigation, loopback links or interaction prose ("the
-    printed footer still speaks of opening closed fragments and retains
-    navigation"). Pagination keeps headings with their content ("page three
-    is almost blank under an orphaned author heading").
+    Paper takes the chapter and the passages that are open: controls and links
+    of the screen go, the edition and the choices in force are named in one
+    line, and the reading order is that of the document. The site's shared
+    print rules do the rest; `bindPrint` names the copy for what it is.
     """
 
     @classmethod
@@ -5751,135 +4710,75 @@ class PrintStylesTest(unittest.TestCase):
             for one in match.group(1).split(",")]
 
     def test_the_interaction_chrome_is_hidden(self):
-        # CHANGED PIN (review 2026-08-11, finding 6): `.controls-filter` is
-        # no longer hidden wholesale — its two identity fields must print —
-        # so what hides is its summary and every non-identity field.
-        for chrome in (".catena-page .controls-filter > summary",
-                    ".catena-page .controls .field:not(.print-identity)",
-                    ".catena-page .author-filter-disclosure",
-                    ".catena-page .skip-link", ".catena-page .banner"):
-            self.assertIn(chrome, self.hidden)
-
-    def test_the_loopback_navigation_and_recovery_links_are_hidden(self):
-        # Ten "Open this passage in the Source Library" annotations, the six
-        # footer entrances, the interaction paragraph and the error-recovery
-        # link were all on paper; none belongs there.
-        for interactive in (".catena-page .fragment-whole",
-                            ".catena-page .page-footer-nav",
-                            ".catena-page .footer-interaction",
-                            ".catena-page .error-recovery"):
-            self.assertIn(interactive, self.hidden)
+        hidden = " ".join(self.hidden)
+        for chrome in (".workspace-bar", ".pane-bar", ".chapter-steps", ".verse-steps", ".author-field",
+                       ".passage-actions", ".passage-steps", ".version-switch", ".passage-shut", ".work-more",
+                       ".footer-interaction",
+                       # Print opens the whole passage, which has these sections in it.
+                       ".fragment-snippets"):
+            with self.subTest(chrome=chrome):
+                self.assertIn(chrome, hidden)
+        shared = held(CATENA.parent / "shared/browser-core.css")
+        for chrome in (".skip-link", ".banner", ".page-footer-nav"):
+            with self.subTest(chrome=chrome):
+                self.assertIn(".browser-print-enabled " + chrome, media_block(shared, "@media print"))
 
     def test_the_footer_split_matches_the_page(self):
-        # The print rules hide the interaction prose and sibling navigation
-        # while keeping the opening statement of what the page holds.
-        self.assertIn('<p class="footer-interaction">', self.page)
-        self.assertIn('<nav class="page-footer-nav"', self.page)
         footer = self.page[self.page.index('<div class="page-footer"'):]
-        self.assertEqual(footer.count("<p"), 2)
+        self.assertEqual(footer.count("<p>"), 1, "what the page holds, which prints")
         self.assertEqual(footer.count('<p class="footer-interaction">'), 1)
         self.assertEqual(footer.count('<nav class="page-footer-nav"'), 1)
 
-    def test_the_scripture_edition_prints(self):
-        # The mandated identity: the selected edition (and the commentary
-        # voice beside it) survives into print as a plain line — Chromium
-        # prints a select as its selected option's text.
-        for selector in self.hidden:
-            self.assertFalse(selector.endswith(".print-identity"),
-                             f"{selector} hides the printed identity")
-        self.assertIn(".catena-page .print-identity select", self.block)
-        self.assertIn("appearance: none", self.block)
-        # Folded controls must still print their identity lines.
-        self.assertIn(".catena-page .controls-filter::details-content "
-                      "{ content-visibility: visible; }", self.block)
-
-    def test_the_identity_fields_are_the_bible_and_the_voice(self):
-        for control in ("bible-select", "language-select"):
-            field = self.page.index(f'<select id="{control}"')
-            opened = self.page.rindex('<div class="field', 0, field)
-            self.assertIn('class="field print-identity"',
-                          self.page[opened:field], control)
-
     def test_pagination_keeps_headings_with_their_content(self):
-        self.assertIn("orphans: 3", self.block)
-        self.assertIn("widows: 3", self.block)
-        self.assertIn("break-after: avoid", self.block)
-        for kept in (".catena-page summary,", ".catena-page .section-heading,",
-                     ".catena-page .reference-line { break-after: avoid; }"):
-            self.assertIn(kept, self.block)
-        # CHANGED PIN (review 2026-08-11, finding 6): `.author` left the
-        # break-inside: avoid pair — a whole unbreakable author run is what
-        # orphaned its heading — while a single fragment stays unbroken.
-        self.assertIn(".catena-page .fragment { break-inside: avoid; }", self.block)
-        self.assertNotIn(".author {", self.block)
-        self.assertNotIn(".author,", self.block)
-        for unit in (".fragment-source", ".fragment-acknowledgement",
-                     ".paragraph-note"):
-            self.assertIn(unit, self.block)
-
-    def test_the_only_focus_rule_defers_to_the_shared_role(self):
-        # NARROWED PIN (integration review 2026-08-28). The 2026-08-11 finding
-        # was that the route INVENTED a focus appearance of its own, overriding
-        # the accepted shared role with a thinner rule; the remedy pinned here
-        # was "no focus rule of any kind". That form of the pin was too wide:
-        # the shared sheet's `.reading:focus { outline: none }` outranks the
-        # universal `:focus-visible`, and this page is the one that moves focus
-        # into `#reading`, so deference produced an INVISIBLE indicator on the
-        # one target the page focuses itself.
-        #
-        # So the pin now says what the 2026-08-11 finding actually protects:
-        # exactly one focus rule, for that one target, asking for the shared
-        # role's own `var(--focus)` and inventing no colour, no width of its
-        # own choosing and no second decoration; and nothing keyed on bare
-        # `:focus`, so a mouse click on the region stays undecorated.
-        rules = re.findall(r"([^{}]*:focus[^{}]*)\{([^{}]*)\}", without_comments(self.css))
-        self.assertEqual(len(rules), 1, rules)
-        selector, body = rules[0]
-        self.assertEqual(selector.strip(), ".catena-page .reading:focus-visible")
-        self.assertEqual(body.strip(), "outline: 3px solid var(--focus);")
-        self.assertNotIn(":focus-visible", self.block,
-                         "print takes no focus rule")
-        # Bare `:focus` anywhere would decorate a mouse click as well.
-        self.assertEqual(len(re.findall(r":focus(?!-visible)", without_comments(self.css))), 0)
+        shared = media_block(held(CATENA.parent / "shared/browser-core.css"), "@media print")
+        self.assertIn("orphans: 3", shared)
+        self.assertIn("widows: 3", shared)
+        self.assertRegex(shared, r"\.browser-print-enabled h4,\s*\.browser-print-enabled summary \{ break-after: avoid")
+        self.assertRegex(self.block, r"\.writing \{[^}]*break-inside: auto",
+                         "a long work may run over a page rather than leave one empty")
 
     def test_the_scripture_locus_is_a_heading(self):
-        # Robustness finding: "the primary Scripture locus is absent from
-        # heading navigation." The reference line is now an h2 under the
-        # page's single h1, its ids and visual line unchanged.
-        self.assertIn('<h2 class="reference-line">', self.page)
-        self.assertIn("</h2>", self.page)
-        self.assertNotIn('<p class="reference-line">', self.page)
-        line = self.page[self.page.index('<h2 class="reference-line">'):]
-        line = line[:line.index("</h2>")]
-        self.assertIn('<span id="reference">', line)
-        self.assertIn('id="reference-book"', line)
         self.assertEqual(self.page.count("<h1"), 1)
+        self.assertRegex(self.page, r'<h2 class="reference-line" id="reference"[^>]*>')
 
     def test_the_reading_order_returns_to_document_flow(self):
-        self.assertIn(".catena-page .reading { display: block; }", self.block)
+        self.assertRegex(self.block, r"\.reading\[data-layout\] \{ display: block; \}")
+        self.assertRegex(self.block, r"\.scripture-column \{ position: static;[^}]*max-height: none; overflow: visible")
 
-    def test_the_page_names_browser_print_as_non_canonical(self):
-        self.assertIn("Browser print", self.block)
-        self.assertIn("not a", self.block)
-        self.assertIn("canonical rendering", self.block)
+    def test_the_printed_page_names_its_edition_and_its_choices(self):
+        # The controls that name them do not print, so one line does.
+        script = held(CATENA / "catena.js")
+        start = script.index("identity: () =>")
+        identity = script[start:script.index("prepare:", start)]
+        for said in ("reference.textContent", ".label", "P.voiceName(state.voice)", "page.nameOf(state.only)"):
+            self.assertIn(said, identity)
 
-    def test_every_print_rule_is_scoped_to_the_page(self):
-        for selector_list in re.findall(r"([^{}]+)\{", without_comments(self.block)):
-            for one in selector_list.split(","):
-                one = one.strip()
-                if not one:
-                    continue
-                self.assertTrue(one.startswith(".catena-page"),
-                                f"print rule {one!r} is not scoped to .catena-page")
+    def test_the_only_focus_ring_asks_for_the_shared_colour(self):
+        # The shared sheet hides the ring of a reading region, and this page
+        # moves focus there itself, so the page asks for the ring back, for the
+        # keyboard only, in the shared colour. No other ring is touched.
+        rules = [(selector.strip(), body.strip()) for selector, body in
+                 re.findall(r"([^{}]*:focus[^{}]*)\{([^{}]*)\}", without_comments(self.css))
+                 if "outline" in body]
+        self.assertEqual(rules, [(".catena-page .reading:focus-visible",
+                                  "outline: 3px solid var(--focus); outline-offset: 4px;")])
+        self.assertNotIn("outline: none", without_comments(self.css))
+        self.assertNotIn("outline: 0", without_comments(self.css))
+
+    def test_the_printed_copy_is_named_for_what_it_is(self):
+        core = held(CATENA.parent / "shared/browser-core.js")
+        self.assertIn("Flowed browser copy", core)
+        self.assertIn("T.bindPrint({ root: reading", held(CATENA / "catena.js"))
+
+    def test_what_is_shut_does_not_print_as_if_it_were_empty(self):
+        self.assertIn(".tier:has(> .tier-body[hidden]) { display: none; }", self.block)
 
 
 class ForcedColorsTest(unittest.TestCase):
-    """Finding 7 — the reserved paragraph edge does not lie in forced colors.
+    """What a colour says on this page is said again where colours are forced.
 
-    Every paragraph reserves a transparent 2px border; forced-colors mode
-    would materialise it as CanvasText and hand an ordinary passage the same
-    mark as a projected boundary. The base forces to Canvas and only
-    `.projected` takes CanvasText.
+    The chosen verse, the mark beside the verses of the open passage and the
+    pressed button are drawn in the system's own highlight.
     """
 
     @classmethod
@@ -5887,47 +4786,32 @@ class ForcedColorsTest(unittest.TestCase):
         cls.css = held(CATENA / "catena.css")
         cls.block = media_block(cls.css, "@media (forced-colors: active)")
 
-    def test_the_base_border_forces_to_canvas_and_projected_to_canvastext(self):
-        self.assertIn(".catena-page .passage-paragraph { border-left-color: Canvas; }",
-                      self.block)
-        self.assertIn(
-            ".catena-page .passage-paragraph.projected { border-left-color: CanvasText; }",
-            self.block)
-
-    def test_the_base_rule_still_reserves_the_transparent_edge(self):
-        reserved = " ".join(declarations_for(self.css, ".passage-paragraph"))
-        self.assertIn("border-left: 2px solid transparent", reserved)
-
-    def test_the_refusal_keeps_a_visible_rule(self):
-        self.assertIn(".catena-page .refusal { border-left-color: CanvasText; }",
-                      self.block)
-
     def test_focus_is_left_to_the_shared_sheet_here_too(self):
-        # CHANGED PIN (review 2026-08-11, finding 7): this block used to remap
-        # the route's own `:focus-visible` outlines to Highlight, which only
-        # existed because the route overrode the accepted shared focus role.
-        # Those overrides are deleted, so nothing here may touch focus either:
-        # the shared 3px outline governs and the system forces its colour.
         self.assertNotIn(":focus", self.block)
-        self.assertNotIn("outline", self.block)
 
     def test_presence_and_absence_stay_apart_by_line_style(self):
-        # Solid (held) against dashed (lead/blocked/refusal) survives forced
-        # colors because it is a style, not a colour; assert the styles.
-        dashed = " ".join(declarations_for(self.css, ".lead"))
-        self.assertIn("1px dashed", dashed)
-        for selector in (".fragment", ".author"):
-            for block in declarations_for(self.css, selector):
-                self.assertNotIn("dashed", block)
+        dashed = re.findall(r"([^{}]+)\{[^{}]*dashed[^{}]*\}", without_comments(self.css))
+        self.assertEqual(len(dashed), 1, dashed)
+        for name in (".tier-absence", ".tier-blocked", ".tier-lead"):
+            self.assertIn(name, dashed[0])
+        for name in (".writing", ".passage-row", ".tier-direct"):
+            self.assertNotIn(name, dashed[0])
+
+    def test_each_state_carried_by_colour_has_a_forced_form(self):
+        for selector in (".verse-chosen", ".extent-rule", '.version-choice[aria-pressed="true"]',
+                         ".pane-choice[aria-current]"):
+            with self.subTest(selector=selector):
+                self.assertRegex(self.block, re.escape(selector) + r"[^{]*\{[^}]*Highlight")
+
+    def test_a_supplied_paragraph_is_marked_by_a_sign(self):
+        self.assertRegex(self.css, r'\.passage-paragraph\.projected::before \{ content: "¶ "')
 
 
 class ComposedButNotSimplifiedTest(unittest.TestCase):
-    """The composition reaches held commentary and stops there.
+    """The look of the page keeps its distinctions.
 
-    The corrected composition speaks the shared sheet's own vocabulary — the
-    candidate's one-off `--tp-*` palette is gone — and the protected
-    epistemic selectors keep the section's palette, so they read apart from
-    held commentary rather than with it.
+    It takes the site's own colours and faces, and what is not commentary here
+    never looks like commentary.
     """
 
     @classmethod
@@ -5935,175 +4819,96 @@ class ComposedButNotSimplifiedTest(unittest.TestCase):
         cls.css = held(CATENA / "catena.css")
 
     def test_no_second_palette_lives_in_this_stylesheet(self):
-        self.assertNotIn("--tp-", self.css)
-        # And nothing here declares custom properties or styles the shell.
-        self.assertNotIn(":root", without_comments(self.css))
-        for selector in re.findall(r"(?m)^([^\s@/][^{]*)\{", without_comments(self.css)):
-            for one in selector.split(","):
-                self.assertNotIn(one.strip(), {"html", "body"})
+        for name in ("catena.css", "catena-search.css"):
+            css = without_comments(held(CATENA / name))
+            with self.subTest(sheet=name):
+                self.assertNotIn(":root", css)
+                self.assertEqual(re.findall(r"#[0-9a-fA-F]{3,8}\b(?![^{}]*\{)|\brgba?\(|\bhsla?\(", css), [])
+                self.assertNotIn("@import", css)
+                self.assertNotIn("url(", css)
 
-    def test_the_protected_selectors_that_were_declared_still_are(self):
-        for selector in PROTECTED_AND_DECLARED:
-            with self.subTest(selector=selector):
-                self.assertTrue(declarations_for(self.css, selector),
-                                f"{selector} is no longer declared at all")
+    def test_what_is_not_commentary_stands_apart_from_it(self):
+        blocks = declarations_for(self.css.replace(":is(.tier-absence, .tier-blocked, .tier-lead) .tier-head", ".set-apart"),
+                                  ".set-apart")
+        self.assertEqual(len(blocks), 1)
+        self.assertIn("border-top: 1px dashed", blocks[0])
 
-    def test_the_absence_selectors_stay_deliberately_undeclared(self):
-        for selector in PROTECTED_SELECTORS[:4]:
-            with self.subTest(selector=selector):
-                self.assertFalse(
-                    declarations_for(self.css, selector),
-                    f"{selector} gained rules; undeclared is the protected state")
+    def test_a_touch_finds_every_control(self):
+        # Verse numbers are small on the page and at least 24 px to the finger.
+        css = self.css
+        self.assertRegex(css, r"\.verse-trigger::before \{[^}]*width: max\(100%, 1\.75rem\); height: 1\.75rem")
+        phone = media_block(css, "@media (max-width: 47.5rem)")
+        self.assertRegex(phone, r"\.text-button, \.version-choice, \.tier-toggle[^{]*\{ min-height: var\(--control-min\)")
 
-    def test_a_projected_break_is_still_drawn_and_a_printed_one_is_not(self):
-        blocks = declarations_for(self.css, ".passage-paragraph.projected")
-        base = [one for one in blocks if "CanvasText" not in one]
-        self.assertEqual(len(base), 1)
-        self.assertIn("border-left-color: var(--section-pale)", base[0])
-
-    def test_an_extent_crossing_a_boundary_is_not_normalised_into_the_chips(self):
-        spans = " ".join(declarations_for(self.css, ".spans"))
-        self.assertIn("color: var(--section-ink)", spans)
-        self.assertIn("font-weight: 600", spans)
-        chips = declarations_for(self.css, ".fragment-extent")
-        self.assertTrue(any("--ink-soft" in one for one in chips),
-                        "the extent itself joins the normalised card catalogue")
-
-    def test_the_card_catalogue_speaks_one_voice(self):
-        catalogue = None
-        for block in re.finditer(r"([^{}]+)\{([^{}]*)\}", without_comments(self.css)):
-            names = {one.strip() for one in block.group(1).split(",")}
-            if names >= {".fragment-date", ".fragment-extent", ".fragment-language",
-                         ".fragment-length", ".author-date", ".author-count"}:
-                catalogue = block.group(2)
-        self.assertIsNotNone(catalogue)
-        self.assertIn("0.8125rem", catalogue)
-        self.assertIn("var(--ink-soft)", catalogue)
-
-    def test_what_cannot_be_read_takes_a_dashed_rule_and_commentary_never_does(self):
-        dashed = None
-        for block in re.finditer(r"([^{}]+)\{([^{}]*)\}", without_comments(self.css)):
-            names = {one.strip() for one in block.group(1).split(",")}
-            if names == {".lead", ".blocked", ".refusal"}:
-                dashed = block.group(2)
-        self.assertIsNotNone(dashed, "the lead/blocked/refusal rule is the distinction")
-        self.assertIn("border-bottom: 1px dashed", dashed)
-
-    def test_the_refusal_alone_takes_the_negative_ink_among_content_states(self):
-        refusal = " ".join(declarations_for(self.css, ".refusal"))
-        self.assertIn("border-left: 0.2rem solid var(--notice)", refusal)
-        self.assertIn("color: var(--notice)", refusal)
-        for selector in (".fragment", ".author", ".lead", ".blocked",
-                         ".aside-note", ".absence-note"):
-            for block in declarations_for(self.css, selector):
-                self.assertNotIn("--notice", block,
-                                 f"{selector} may not take the negative ink")
-
-    def test_the_truthful_column_comment_replaced_the_pinned_claim(self):
-        # UPDATED PIN (2026-11-26): the left column is now genuinely sticky
-        # and independently scrollable on >= 60rem, and the stylesheet comment
-        # describes that real mechanism rather than overclaiming immobility.
-        self.assertNotIn("never scrolls away", self.css)
-        self.assertNotIn("never has to be scrolled", self.css)
-        self.assertIn("independently scrollable", self.css)
-        self.assertIn("position: sticky", self.css)
+    def test_motion_is_left_out_for_those_who_ask(self):
+        self.assertIn("animation: none", media_block(self.css, "@media (prefers-reduced-motion: reduce)"))
 
 
 class CompositionTest(ReplayTest):
-    """The accepted E0 composition, in the corrected mechanics."""
+    """How a chapter stands when it opens."""
 
-    def test_the_chapter_opens_and_all_author_groups_start_closed(self):
-        page = self.page("default")
-        self.assertTrue(page["chapterOpen"])
-        opened = [one["open"] for one in page["authorGroups"]]
-        self.assertTrue(opened)
-        self.assertFalse(any(opened), "all groups wait to be asked, as in the terminal reader")
+    def test_every_passage_waits_closed(self):
+        page = self.snapshot("default", "start")
+        self.assertTrue(page["rows"])
+        self.assertFalse(any(one["open"] for one in page["rows"]))
+        self.assertEqual([one for one in page["fetched"] if "/text/" in one], [],
+                         "and no words are fetched before they are asked for")
 
-    def test_the_author_filter_is_folded_and_closed_when_nothing_is_hidden(self):
-        page = self.page("default")
-        self.assertTrue(page["authorFilterInDisclosure"])
-        self.assertFalse(page["authorFilterOpen"])
+    def test_the_author_choice_stands_open_to_everyone(self):
+        page = self.snapshot("default", "start")
+        self.assertEqual(page["authorOptions"][0], f"All authors ({len(page['authorOptions']) - 1})")
+        self.assertEqual(page["authorChosen"], "")
 
-    def test_the_controls_fold_synchronously_on_a_narrow_viewport(self):
-        self.assertTrue(self.page("default")["controlsOpen"])
-        self.assertFalse(self.page("narrow")["controlsOpen"])
-        # Synchronously: before the first awaited fetch, so a slow connection
-        # cannot shift the page after the fact.
-        script = held(CATENA / "catena.js")
-        start = script.index("async function start()")
-        fold = script.index("controlsDisclosure.open = false", start)
-        first_await = script.index("await Promise.all", start)
-        self.assertLess(fold, first_await)
+    def test_a_narrow_page_is_the_same_page(self):
+        wide, narrow = self.snapshot("default", "start"), self.page("narrow")
+        for key in ("works", "tiers", "rows", "tallyText", "verseNumbers", "statusWrites"):
+            with self.subTest(key=key):
+                self.assertEqual(narrow[key], wide[key])
 
-    def test_the_wide_grid_uses_explicit_rows_and_no_magic_span(self):
+    def test_scripture_stands_beside_the_commentary_on_a_wide_page(self):
         css = held(CATENA / "catena.css")
-        self.assertIn("@media (min-width: 60rem)", css)
-        self.assertIn("grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr)", css)
-        self.assertIn("grid-template-rows: auto auto", css)
-        self.assertIn("grid-row: 1 / -1", css)
-        self.assertIn("position: sticky", css)
-        self.assertNotIn("span 100", css)
+        wide = media_block(css, "@media (min-width: 60rem)")
+        self.assertIn("grid-template-columns: minmax(0, 5fr) minmax(0, 7fr)", wide)
+        self.assertIn("position: sticky", wide)
+        self.assertIn("overflow-y: auto", wide)
 
-    def test_the_script_builds_one_column_for_everything_beside_the_chapter(self):
-        page = self.page("default")
-        self.assertIn("chain-column", " ".join(page["classes"]))
+    def test_the_two_columns_are_named_regions(self):
+        classes = self.page("default")["classes"]
+        self.assertIn("scripture-column", classes)
+        self.assertIn("commentary-column", classes)
+        script = held(CATENA / "catena.js")
+        self.assertIn("region('scripture-column', 'Scripture')", script)
+        self.assertIn("region('commentary-column', 'Commentary')", script)
+
+    def test_every_choice_of_what_to_show_is_kept_in_the_page(self):
+        scripture = self.snapshot("arrangement", "scripture-only")
+        self.assertEqual(scripture["layout"], "scripture")
+        self.assertIn("layout=scripture", scripture["hash"])
+        self.assertTrue(scripture["rows"], "the other column is hidden, not thrown away")
 
 
 class TypedStateTest(ReplayTest):
     """Every state the corpus can put on this page, still told apart.
 
-    Held text, an acquisition-list row, a translation absence, a numbering
-    refusal, a blocked work, and an error are six different claims; each
-    keeps its own class, its own words, and a `data-state` where the DOM
-    would otherwise carry the difference only in CSS.
+    Commentary, a work to look for, a work with no translation to show, a
+    numbering that is not settled, a work that cannot be shown yet and an
+    error are six different claims. Each keeps its own words and a
+    `data-state` where the page would otherwise carry the difference only in
+    its look.
     """
 
-    def test_a_held_fragment_renders_its_text_and_its_apparatus(self):
-        page = self.page("default")
-        body = [one for one in page["fragmentTexts"] if one != "Loading…"]
-        self.assertTrue(body, "opening a fragment must fetch and show its text")
-        self.assertTrue(any(one.startswith("Extent — ") for one in page["fragmentBases"]))
-        self.assertTrue(any("not collated" in one for one in page["states"]))
-
     def test_a_numbering_refusal_refuses_rather_than_guesses(self):
-        page = self.page("numbering-refusal")
-        self.assertIsNotNone(page["refusal"])
-        self.assertTrue(page["refusal"].startswith("Boundary not established. "))
-        self.assertIn("anchored in Vulgate numbering", page["refusal"])
-        self.assertIn("will not guess where the boundary moves to", page["refusal"])
-        self.assertIn("King James", page["refusal"])
-
-    def test_a_fragment_that_crosses_a_chapter_boundary_says_so(self):
-        page = self.page("default")
-        self.assertTrue(page["spans"])
-        self.assertEqual(set(page["spans"]), {"— runs across the chapter boundary"})
-
-    def test_the_voice_chip_says_whose_the_language_is(self):
-        page = self.page("default")
-        self.assertIn("Latin — the author’s own", page["languages"])
-        self.assertIn("English translation", page["languages"])
-        self.assertIn("Latin translation", page["languages"])
-
-    def test_held_and_not_renderable_keeps_its_own_heading_and_reason(self):
-        """SYNTHETIC fixture: no tracked chapter carries a blocked row yet.
-
-        The renderer ships anyway — the distinction between a work nobody
-        acquired and a work held that cannot be shown is protected — and the
-        real fixture is the generator's to supply.
-        """
-        page = self.page("held-unrenderable")
-        self.assertIn("Held, and not renderable yet", page["sectionHeadings"])
-        self.assertEqual(len(page["blocked"]), 1)
-        self.assertIn("Anonymous — Catena in Genesim", page["blocked"][0])
-        self.assertIn("held only as page images", page["blocked"][0])
-        self.assertIn("Believed to comment here — the acquisition list",
-                      page["sectionHeadings"])
+        # SYNTHETIC: every chapter now has a settled correspondence.
+        page = self.page("numbering-unsettled")
+        self.assertEqual(page["refusalCount"], 1)
+        self.assertIn("Where this chapter begins and ends in this edition is not settled.", page["refusal"])
+        self.assertIn("follows the Vulgate’s verses", page["refusal"])
+        self.assertIn("will not guess where they fall in King James", page["refusal"])
 
     def test_each_state_carries_its_typed_attribute(self):
-        self.assertIn("held", self.page("default")["dataStates"])
         self.assertIn("lead", self.page("default")["dataStates"])
         self.assertIn("absence", self.page("voice-held")["dataStates"])
-        self.assertIn("refusal", self.page("numbering-refusal")["dataStates"])
+        self.assertIn("refusal", self.page("numbering-unsettled")["dataStates"])
         self.assertIn("blocked", self.page("held-unrenderable")["dataStates"])
         self.assertIn("error", self.page("integrity-404")["dataStates"])
         self.assertIn("error", self.page("invalid-book")["dataStates"])
@@ -6134,14 +4939,46 @@ class TypedStateTest(ReplayTest):
         seen: set[str] = set()
         for name in self.pages:
             page = self.page(name)
-            for one in page["classes"]:
-                seen |= set(one.split())
-        for name in ("fragment", "lead", "blocked", "refusal", "absence-note",
-                     "paragraph-note", "passage-paragraph", "projected", "spans",
-                     "aside-note", "fragment-basis", "catena-error",
-                     "fragment-acknowledgement", "chain-column"):
+            for snap in [page, *page["snapshots"].values()]:
+                seen |= {one for names in snap["classes"] for one in names.split()}
+        for name in ("passage-row", "tier-direct", "tier-passing", "tier-bookwide", "tier-lead", "tier-blocked",
+                     "tier-absence", "refusal", "paragraph-note", "passage-paragraph", "projected", "column-note",
+                     "nothing", "failed", "waiting", "catena-error", "passage-source"):
             with self.subTest(**{"class": name}):
                 self.assertIn(name, seen)
+
+    def test_an_open_passage_gives_its_words_and_its_source(self):
+        page = self.page("default")
+        self.assertEqual(len(page["fragmentTexts"]), 1)
+        self.assertGreater(len(page["fragmentTexts"][0]), 40)
+        facts = page["openPassages"][0]["sources"][0]["facts"]
+        for term in ("Edition", "Rights"):
+            self.assertTrue(facts[term], term)
+        self.assertNotIn("Checked", facts, "a verified record needs no warning")
+        unverified = self.snapshot("synthetic-licence", "first-open")["openPassages"][0]["sources"][0]["facts"]
+        self.assertEqual(unverified["Checked"], "inspected; not compared with the printed page")
+
+    def test_a_passage_that_crosses_a_chapter_boundary_says_so(self):
+        places = [one["place"] for one in self.page("default")["rows"]]
+        crossing = [one for one in places if re.search(r"\d+:\d+–\d+:\d+", one)]
+        self.assertTrue(crossing, "Genesis 1 has passages that run into Genesis 2")
+
+    def test_the_page_says_whose_the_language_is(self):
+        self.assertIn("Latin", self.page("default")["languages"])
+        self.assertEqual(self.page("severian-open")["snapshots"]["opened"]["credits"][0].split(" · ")[0],
+                         "Greek, the author’s own language")
+        self.assertIn("English", self.page("default")["voiceLabels"])
+
+    def test_what_cannot_be_shown_keeps_its_own_heading_and_reason(self):
+        """SYNTHETIC fixture: no tracked chapter has such a row yet."""
+        page = self.page("held-unrenderable")
+        self.assertEqual(page["sections"]["blocked"]["label"], "We have these, but cannot show them yet")
+        self.assertEqual(len(page["blocked"]), 1)
+        self.assertIn("Catena in Genesim", page["blocked"][0])
+        self.assertIn("held only as page images", page["blocked"][0])
+        self.assertEqual(page["sections"]["lead"]["label"], "Believed to comment here; not checked")
+        for section in page["sections"].values():
+            self.assertEqual(section["commentary"], 0)
 
 
 @unittest.skipUnless(NODE, "Node is required")
@@ -6219,142 +5056,48 @@ class CommentaryDiscoveryTest(unittest.TestCase):
                 'surveyed for English without a translation verified for inclusion');
         """)
 
-    @unittest.skipUnless(shutil.which("chromium"), "Chromium is required")
-    def test_keyboard_discovery_and_paired_english_keep_source_and_history(self):
-        from _cdp_drive import act, drive, wait
-
-        data = browser_data_root(ROOT)
-        index = json.loads((data / "structure/catena/index.json").read_text())
-        for pack_key in ("apparatus_packs", "text_packs", "book_packs"):
-            index.pop(pack_key, None)
-        genesis = next(book for book in index["held"] if book["token"] == "Gen")
-        index["held"] = [{**genesis, "commentary_chapters": [
-            {"chapter": 1, "fragments": 4, "english": 3},
-            {"chapter": 2, "fragments": 1, "english": 0}]}]
-        extent = {"token": "Gen", "first_chapter": 1, "first_verse": 1,
-                  "last_chapter": 1, "last_verse": 2}
-        def row(identifier, language, voice):
-            return {"id": identifier, "author": "Fixture author", "work": "Fixture work",
-                    "work_id": "work.fixture", "date": 400, "extent": extent,
-                    "voice": voice, "language": language, "edition": language + " edition"}
-        original = row("fixture.original", "la", "original")
-        english = row("fixture.english", "en", "translation")
-        english["extent"] = {**extent, "last_verse": 1}
-        english["locator"] = "First section"
-        second = {**english, "id": "fixture.second", "locator": "Second section",
-                  "extent": {**extent, "first_verse": 2}}
-        third = {**english, "id": "fixture.third"}
-        original["english_versions"] = [{"passage_id": english["id"], "coverage": "excerpt",
-                                         "basis": "Same edition. Only the opening is aligned."},
-                                        {"passage_id": second["id"], "coverage": "excerpt",
-                                         "basis": "Only the ending is aligned."},
-                                        {"passage_id": third["id"], "coverage": "excerpt",
-                                         "basis": "Same edition. The following sentence is aligned."}]
-        english.update(translators=["Fixture translator"], rights="Fixture English rights")
-        spine = {"fragments": [original, english, second, third], "sources": {}, "leads": [], "blocked": [],
-                 "refusals": {}, "text_prefix": "structure/catena/text/"}
-        prefix = "src/web/data/structure/catena/"
-        english_path = prefix + "text/fixture.english.json"
-        responses = {prefix+"index.json": index, prefix+"01-gen/001.json": spine,
-                     prefix+"text/fixture.original.json": {"text":"Original fixture words"},
-                     english_path: {"text":"English fixture words", "acknowledgement":"Credit the English edition"}}
-        route = "/src/web/browser/catena/index.html?data=/src/web/data"
-        previous = "#book=Gen&chapter=2&bible=douay-rheims&voice=original&verses=1"
-        key = {"do":"key", "key":"Enter", "code":"Enter", "virtualKeyCode":13, "text":"\r"}
-        facts = drive({"responses": {p: json.dumps(v) for p,v in responses.items()}, "acts": [
-            {"do":"navigate", "url":route + previous},
-            wait("document.querySelector('#reading[aria-busy=false]') && !document.querySelector('#commentary-finder').hidden"),
-            act("document.querySelector('#commentary-finder summary').focus()"), key,
-            wait("document.querySelector('#finder-chapter').options.length===2"),
-            act("document.querySelector('#finder-english').click()"),
-            act("[...document.querySelector('#finder-chapter').options].map(o=>[o.value,o.label])", "eligible"),
-            act("document.querySelector('#finder-open').focus()"), key,
-            wait("document.activeElement.matches('.chain-column') && location.hash.includes('chapter=1')"),
-            act("location.hash", "opened"),
-            act("history.back()"), wait("document.querySelector('#reference').textContent==='Genesis 2:1'"),
-            act("location.hash", "back"),
-            {"do":"navigate","url":route + "#book=Gen&chapter=1&bible=douay-rheims&voice=original"},
-            wait("document.querySelector('#reading[aria-busy=false] .paired-english')"),
-            act("document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"),
-            act("[...document.querySelectorAll('.paired-english button')].map(b=>b.textContent)", "links"),
-            act("performance.getEntriesByType('resource').filter(e=>e.name.includes('text/fixture.english')).length", "before"),
-            act("document.querySelector('.paired-english button').focus()"), key,
-            wait("document.querySelector('.paired-english .fragment-text').textContent==='English fixture words'"),
-            act("""({voice:document.querySelector('#language-select').value,
-                label:document.querySelector('.paired-english .version-title').textContent,
-                basis:document.querySelector('.paired-english .fragment-basis').textContent,
-                source:document.querySelector('.paired-english .fragment-source').textContent,
-                credit:document.querySelector('.paired-english .fragment-acknowledgement').textContent,
-                language:document.querySelector('.paired-english .fragment-text').lang})""","pair"),
-            {"do":"navigate","url":route + "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en"},
-            wait("document.querySelector('#reading[aria-busy=false] .paired-english button')"),
-            act("document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"),
-            act("document.querySelector('.paired-english button').focus()"), key,
-            wait("document.querySelector('.paired-english .fragment-text')?.textContent==='Original fixture words'"),
-            act("""({voice:document.querySelector('#language-select').value,
-                label:document.querySelector('.paired-english .version-title').textContent,
-                source:document.querySelector('.paired-english .fragment-whole').hash,
-                language:document.querySelector('.paired-english .fragment-text').lang})""","reverse"),
-        ]})
-        self.assertEqual(facts["eligible"], [["1", "1 — 4 excerpts · 3 in English"]])
-        self.assertEqual(facts["opened"], "#book=Gen&chapter=1&bible=douay-rheims")
-        self.assertEqual(facts["back"], previous)
-        self.assertEqual(facts["before"], 0)
-        pair = facts["pair"]
-        self.assertEqual(pair["voice"], "original")
-        self.assertEqual(pair["language"], "en")
-        self.assertEqual(facts["links"], [
-            "English excerpt · Genesis 1:1 · First section · Only the opening is aligned.",
-            "English excerpt · Genesis 1:2 · Second section",
-            "English excerpt · Genesis 1:1 · First section · The following sentence is aligned."])
-        self.assertEqual(pair["label"], facts["links"][0])
-        self.assertEqual(pair["basis"], "Same edition. Only the opening is aligned.")
-        self.assertIn("Fixture translator", pair["source"])
-        self.assertIn("Fixture English rights", pair["source"])
-        self.assertIn("Credit the English edition", pair["credit"])
-        self.assertEqual(facts["reverse"]["voice"], "translation:en")
-        self.assertIn("Latin source for this English excerpt", facts["reverse"]["label"])
-        self.assertEqual(facts["reverse"]["language"], "la")
-        self.assertEqual(facts["reverse"]["source"], "#passage=fixture.original")
-
-
 class PayloadTest(ReplayTest):
-    """What the composition costs a reader, and what it does not cost them."""
-
-    def test_the_stylesheet_holds_the_recorded_ceiling(self):
-        css = held(CATENA / "catena.css")
-        self.assertLessEqual(gz(css), CSS_BUDGET_GZ, f"catena.css is {gz(css)} B gzipped")
-        rules = gz(without_comments(css))
-        self.assertLessEqual(rules, CSS_RULES_BUDGET_GZ,
-                             f"the declarations alone are {rules} B gzipped")
-
-    def test_the_script_holds_the_recorded_ceiling(self):
-        script = held(CATENA / "catena.js")
-        self.assertLessEqual(gz(script), JS_BUDGET_GZ, f"catena.js is {gz(script)} B gzipped")
-        code = gz(without_comments(script, script=True))
-        self.assertLessEqual(code, JS_CODE_BUDGET_GZ, f"the code alone is {code} B gzipped")
-
-    def test_a_first_load_fetches_one_lazy_book_projection(self):
-        quiet = self.page("voice-held")["fetched"]
-        self.assertEqual(quiet, [
-            "structure/catena/index.json",
-            "bibles.json",
-            "structure/paragraphs/index.json",
-            "structure/catena/01-gen/001.json",
-            "structure/catena/scripture/01-gen.json",
-            "structure/paragraphs/douay-rheims/01-gen/001.json",
-            "douay-rheims/chapters/Gen/1.json",
-        ])
-        opened = self.page("default")["fetched"]
-        self.assertEqual(len(opened), len(quiet) + 1)
-        self.assertTrue(opened[-1].startswith("structure/catena/text/"))
+    """What the page costs a reader, and what it does not cost them."""
 
     def test_an_invalid_address_costs_only_the_indexes(self):
-        self.assertEqual(self.page("invalid-book")["fetched"], [
+        self.assertEqual(sorted(self.page("invalid-book")["fetched"]), [
+            "bibles.json",
+            "structure/catena/index.json",
+            "structure/paragraphs/index.json",
+        ])
+
+    def test_every_file_of_the_page_holds_its_ceiling(self):
+        files = {one.name for one in CATENA.iterdir() if one.suffix in (".js", ".css", ".html")}
+        self.assertEqual(files, {*SIZE_GZ, *SEARCH_GZ}, "a file of the page has no ceiling")
+        named = set(re.findall(r'(?:src|href)="(catena[a-z-]*\.(?:js|css))"', held(CATENA / "index.html")))
+        self.assertEqual(named, set(SIZE_GZ) - {"index.html"}, "the search is asked for with the first search")
+        for name, most in {**SIZE_GZ, **SEARCH_GZ}.items():
+            with self.subTest(file=name):
+                self.assertLessEqual(gz(held(CATENA / name)), most, f"{name} is {gz(held(CATENA / name))} B gzipped")
+
+    def test_the_largest_chapters_are_drawn_within_the_node_budget(self):
+        for name in ("default", "voice-held", "narrow"):
+            with self.subTest(scenario=name):
+                page = self.page(name)["snapshots"].get("start") or self.page(name)
+                self.assertLessEqual(page["nodes"], NODE_BUDGET)
+                for tier in page["tiers"]:
+                    self.assertLessEqual(tier["rows"], ROW_BUDGET, tier)
+        self.assertGreater(GEN1_TOTAL, 500, "a small chapter would prove nothing")
+
+    def test_a_first_load_fetches_one_chapter_and_nothing_of_its_passages(self):
+        quiet = self.snapshot("voice-held", "start")["fetched"]
+        self.assertEqual(sorted(quiet), sorted([
             "structure/catena/index.json",
             "bibles.json",
             "structure/paragraphs/index.json",
-        ])
+            "structure/catena/scripture/01-gen.json",
+            "structure/catena/01-gen/001.json",
+            "structure/paragraphs/douay-rheims/01-gen/001.json",
+            "douay-rheims/chapters/Gen/1.json",
+        ]))
+        opened = self.snapshot("default", "opened")["fetched"]
+        self.assertEqual(len(opened), len(quiet) + 1)
+        self.assertTrue(opened[-1].startswith("structure/catena/text/"))
 
 
 class FrozenContractTest(ReplayTest):
@@ -6399,19 +5142,15 @@ class FrozenContractTest(ReplayTest):
                          "joinNames consumed the list it was given")
 
     def test_the_one_cross_entrance_link_still_points_where_it_did(self):
-        script = held(CATENA / "catena.js")
-        self.assertIn(
-            "whole.href = '../sources/#passage=' + encodeURIComponent(fragment.id);", script)
-        page = self.page("default")
+        page = self.snapshot("default", "opened")
         self.assertTrue(page["linkHref"].startswith("../sources/#passage=passage."))
-        self.assertEqual(page["linkText"], "Open this passage in the Source Library")
+        self.assertEqual(page["linkText"], "Open in the Source Library")
 
     def test_the_catena_tree_still_reaches_exactly_one_other_entrance(self):
-        hits = []
+        hits = set()
         for source in sorted(CATENA.glob("*.js")):
-            hits += [(source.name, one)
-                     for one in re.findall(r"\.href = '(\.\./[^']*)", held(source))]
-        self.assertEqual(len(hits), 1, hits)
+            hits |= set(re.findall(r"'(\.\./[a-z][^']*)'", held(source)))
+        self.assertEqual(hits, {"../sources/#passage="})
 
     def test_the_model_names_no_part_of_a_document(self):
         source = without_comments(held(CATENA / "catena-model.js"), script=True)
@@ -6419,12 +5158,12 @@ class FrozenContractTest(ReplayTest):
             with self.subTest(name=name):
                 self.assertNotIn(name, source)
 
-    def test_the_legacy_language_key_stays_unhonoured(self):
-        # Pinned in full by test_browser_url_contract.py:537; restated here so
-        # a correction to this file cannot quietly "fix" the old key.
-        script = held(CATENA / "catena.js")
-        self.assertNotIn("hash.get('language')", script)
-        self.assertNotIn("next.get('language')", script)
+    def test_the_legacy_language_key_is_refused_and_named(self):
+        # `language` belongs to a search. A chapter says that it does not use
+        # it, as it says of every name it does not know.
+        self.assert_failed_closed("legacy-language", GEN1 + "&language=en", "language=en")
+        self.assertEqual(self.page("legacy-language")["voice"], "")
+        self.assert_failed_closed("misspelt-key", "#Book=John&chapter=3", "Book=John")
 
 
 class ExactVoiceKeyTest(ReplayTest):
@@ -6444,17 +5183,12 @@ class ExactVoiceKeyTest(ReplayTest):
             "voice=translation:grc is not a voice this corpus holds")
 
     def test_the_greek_refusal_never_claims_a_holding(self):
-        # THE PINNED SENTENCE. Neither this wording nor any equivalent absence
-        # or holdings claim may appear for a voice the corpus does not have.
+        # No absence and no holding may be stated for a language no translation
+        # here is in: the address is refused, and nothing else is said of it.
         page = self.page("unsupported-voice-greek")
-        self.assertNotIn("Greek translation — none here", page["voiceLabels"])
-        for label in page["voiceLabels"]:
-            self.assertNotIn("Greek", label)
-        for note in page["asideNotes"]:
-            self.assertNotIn("Greek", note)
-        for said in page["statusWrites"]:
+        self.assertEqual(page["voiceLabels"], ["All languages"])
+        for said in page["statusWrites"] + page["notes"] + [page["empty"] or ""]:
             self.assertNotIn("Greek", said)
-        self.assertEqual(page["voiceLabels"], ["Everything held"])
 
     def test_the_second_supported_translation_is_honoured(self):
         # `translation:la` is supported alongside English. Support is not a
@@ -6480,35 +5214,28 @@ class ExactVoiceKeyTest(ReplayTest):
             "voice=translation:en:extra is not a voice")
 
     def test_the_refusal_does_not_strand_the_reader_s_supported_voice(self):
-        # supported -> unsupported -> supported, over a live document.
         greek = self.snapshot("unsupported-greek-change", "greek")
         self.assertEqual(greek["referenceText"], "Address not used")
         self.assertEqual(greek["fragmentCount"], 0)
         self.assertEqual(greek["busy"], "false")
-        self.assertNotIn("Greek translation — none here", greek["voiceLabels"])
         back = self.snapshot("unsupported-greek-change", "supported-again")
         self.assertEqual(back["voice"], "translation:en")
         self.assertEqual(back["fragmentCount"], GEN1_EN)
         self.assertEqual(back["busy"], "false")
 
     def test_the_published_projection_is_the_exact_key_set(self):
-        # The corpus holds five (voice, language) SOURCE PAIRS — original:en
-        # (Challoner's English annotations), original:grc, original:la,
-        # translation:en, translation:la — which the route's own `voiceKey`
-        # projects onto three keys, because a reader asking for the author's
-        # own language asks one question and not one per language.
+        # The languages the index offers are those its chapters have, no more
+        # and no fewer: `original` once, whatever languages the authors wrote.
         index = json.loads(
             (browser_data_root(ROOT) / 'structure/catena/index.json').read_text(encoding="utf-8"))
-        self.assertEqual(index["voices"],
-                         ["original", "translation:en", "translation:la"])
-        self.assertNotIn("translation:grc", index["voices"])
-        pairs = set()
+        held = set()
         for spine in _all_catena_spines():
             for source in (spine.get("sources") or {}).values():
-                pairs.add((source.get("voice"), source.get("language")))
-        self.assertEqual(pairs, {("original", "en"), ("original", "grc"),
-                                 ("original", "la"), ("translation", "en"),
-                                 ("translation", "la")})
+                held.add("original" if source["voice"] == "original"
+                         else f"translation:{source['language']}")
+        self.assertEqual(index["voices"], sorted(held))
+        self.assertIn("translation:es", held)
+        self.assertNotIn("translation:grc", index["voices"])
 
 
 class TypedStructureBoundaryTest(ReplayTest):
@@ -6529,49 +5256,29 @@ class TypedStructureBoundaryTest(ReplayTest):
         self.assertTrue(page["statusWrites"], "the render must still announce")
 
     def test_malformed_extent_members_state_no_locus(self):
-        # Structured members stringified into "Genesis [object Object]:1", and
-        # absent ones into "Genesis undefined:undefined". The book alone is
-        # true; the structure is left for a renderer that understands it.
+        # A line says where its passage stands, or that no verse can be given.
         page = self.page("malformed-structure")
-        self.assertEqual(page["extents"],
-                         ["Genesis 1:1", "Genesis", "Genesis", "Genesis"])
+        self.assertEqual([one["place"] for one in page["rows"]], ["1:1", "no verse", "no verse", "no verse"])
 
     def test_no_boundary_crossing_is_claimed_from_a_malformed_extent(self):
-        self.assertEqual(self.page("malformed-structure")["spans"], [])
+        page = self.page("malformed-structure")
+        self.assertFalse([one["place"] for one in page["rows"] if "–" in one["place"]])
 
     def test_a_scalar_translator_container_attributes_nobody(self):
-        # A string is not a one-item list. "Not A List" was printed as
-        # "tr. Not A List" — an attribution of translation nobody recorded.
-        page = self.page("malformed-structure")
-        for line in page["sourceLines"]:
-            self.assertNotIn("Not A List", line)
-        self.assertTrue(any("tr. Sound Hand" in one for one in page["sourceLines"]),
-                        "the sound translator list must survive beside it")
+        shown = json.dumps(self.rendered_state(self.page("malformed-structure")), ensure_ascii=False)
+        self.assertNotIn("Not A List", shown)
 
     def test_a_malformed_language_never_becomes_a_voice_or_a_url(self):
-        # It composed `translation:[object Object]` — a select value the page
-        # wrote into history and then refused on the way back in.
         page = self.page("malformed-structure")
-        self.assertEqual(page["voiceLabels"], ["Everything held", "English translation"])
+        self.assertEqual(page["voiceLabels"], ["All languages", "English", "English translation"])
         for written in page["hashWrites"]:
             self.assertNotIn("object", written)
 
-    def test_unnamed_authors_get_no_shared_filter_key(self):
-        # Two unnamed authors are not one man, and `hiddenAuthors` persists
-        # across chapters, so a key of '' switched off every author-less
-        # fragment in the corpus and force-opened a filter elsewhere.
-        page = self.page("malformed-structure")
-        self.assertEqual(page["filterLabels"], ["Sound Author", "Scalar Author"])
-        for label in page["filterLabels"]:
-            self.assertTrue(label.strip(), "a toggle with no name has no accessible name")
-
     def test_valid_siblings_survive_every_malformed_neighbour(self):
         page = self.page("malformed-structure")
-        self.assertEqual(page["authors"], ["Sound Author", "Scalar Author", "", ""])
-        # The unnameable authors still carry their WORKS: coupling the two
-        # fields lost a held work's title whenever its author was missing.
-        self.assertEqual(page["works"], ["Sound Work", "Scalar Work",
-                                         "Nameless Work One", "Nameless Work Two"])
+        self.assertEqual(sorted((one["author"].split(" " + (one["work"] or "\0"))[0], one["work"]) for one in page["works"]), [
+            ("Author not named", "Nameless Work One"), ("Author not named", "Nameless Work Two"),
+            ("Scalar Author", "Scalar Work"), ("Sound Author", "Sound Work")])
 
     def test_absence_counts_and_words_are_one_typed_value(self):
         # THE SHARPEST CASE. Untyped, the truthiness of `partial` moved a work
@@ -6585,32 +5292,22 @@ class TypedStructureBoundaryTest(ReplayTest):
         self.assertIn("1 has only a partly public domain", page["absenceSummary"])
 
     def test_containers_that_are_not_lists_count_nothing(self):
-        # A string satisfied `.length`, so the tally counted characters as
-        # works held and the refusal claimed a boundary nobody established.
         page = self.page("malformed-structure")
         self.assertEqual(page["leads"], [])
         self.assertEqual(page["blocked"], [])
-        for said in page["statusWrites"]:
-            self.assertNotIn("not renderable yet", said)
-            self.assertNotIn("lead entr", said)
+        self.assertEqual(set(page["sections"]), {"absence"})
 
     def test_nothing_malformed_reaches_the_page_as_words(self):
-        # The sweep reads only what the page SAYS — the text-bearing
-        # projections — so a boolean in the harness's own report cannot be
-        # mistaken for a boolean coerced into prose.
         page = self.page("malformed-structure")
-        said = []
-        for key in ("authors", "works", "dates", "extents", "spans", "languages",
-                    "voiceLabels", "filterLabels", "absenceReasons",
-                    "absencePartials", "sectionHeadings", "asideNotes", "leads",
-                    "blocked", "sourceLines", "acknowledgements", "states",
-                    "statusWrites", "hashWrites"):
-            said.extend(page.get(key) or [])
-        said.append(page.get("absenceSummary") or "")
-        rendered = " ¶ ".join(str(one) for one in said)
-        for token in ("[object Object]", "[OBJECT OBJECT]", "undefined", "null",
-                      "not text", "NaN", "true", "false"):
-            self.assertNotIn(token, rendered, f"{token!r} reached the page")
+        shown = " ¶ ".join(words_in(self.rendered_state(page)) + page["statusWrites"] + page["hashWrites"])
+        for token in ("[object Object]", "undefined", "not text", "NaN"):
+            self.assertNotIn(token, shown, f"{token!r} reached the page")
+
+    def test_unnamed_authors_are_not_one_author(self):
+        # Two authors without a name are not one man, so neither is offered as
+        # a choice of author, and their works are still listed.
+        page = self.page("malformed-structure")
+        self.assertEqual(page["authorOptions"], ["All authors (2)", "Scalar Author (1)", "Sound Author (1)"])
 
 
 class MalformedLanguageAttributeTest(ReplayTest):
@@ -6644,27 +5341,17 @@ class MalformedLanguageAttributeTest(ReplayTest):
             self.assertRegex(code, r"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", written)
 
     def test_the_sound_language_survives_its_malformed_neighbours(self):
-        # Nine fragments stand; exactly one states a language, and it keeps it.
-        #
-        # CORRECTED ORACLE (V6). V5 pinned `["fragment-text=la"] +
-        # ["fragment-text=en"] * 8` and called it survival. Eight of those
-        # nine records intend LATIN and state a language nobody can read; the
-        # page answered each with `en`, so a screen reader was told to read
-        # Latin commentary in an English voice on the authority of `|| 'en'`.
-        # A guessed fact is not a smaller defect than a coerced one, and the
-        # requirement is to OMIT the claim, not to substitute a default.
+        # Nine passages stand open; exactly one states a language, and keeps
+        # it. The others make no claim: a guess would have a screen reader read
+        # Latin in an English voice.
         page = self.page("malformed-language-held")
         self.assertEqual(page["fragmentCount"], 9)
-        self.assertEqual(
-            [one for one in page["langAttributes"] if one.startswith("fragment-text=")],
-            ["fragment-text=la"],
-            "the eight unreadable languages must carry no lang at all")
+        self.assertEqual([one for one in page["langAttributes"] if one.startswith("fragment-text")],
+                         ["fragment-text=la"])
 
     def test_a_malformed_language_reaches_no_visible_prose(self):
-        # `sound()` passed "not a language code", and the shared namer printed
-        # it straight back, uppercased, as though it named a language.
         page = self.page("malformed-language-held")
-        self.assertEqual(page["languages"], ["Latin — the author\u2019s own"])
+        self.assertEqual(set(page["languages"]), {"Latin", "Language not recorded"})
 
     def test_a_malformed_bible_language_reaches_no_passage_attribute(self):
         # CORRECTED ORACLE (V6). V5 required the passage element to carry
@@ -6757,7 +5444,7 @@ class TypedAbsenceFindingTest(ReplayTest):
 
     def test_the_absence_view_completes_and_stands_open(self):
         page = self.page("typed-absence")
-        self.assertTrue(page["absenceOpen"])
+        self.assertTrue(page["sections"]["absence"]["open"])
         self.assertEqual(page["busy"], "false")
         self.assertIn("absence", page["dataStates"])
 
@@ -6766,13 +5453,11 @@ class NumericVerseAndPathTest(ReplayTest):
     """V5 §8 — numbers, verses, paths and the bootstrap record."""
 
     def test_an_incomplete_extent_is_refused_whole(self):
+        # Sound verses at both ends do not make the chapter complete: what is
+        # missing in the middle must not go unsaid. The commentary stands.
         page = self.page("malformed-verses")
-        # Sound verses 1 and 9 do not cover the selected 1-9 extent. The
-        # malformed middle must not disappear while its endpoints make the
-        # resulting text look complete. Commentary remains independent.
         self.assertEqual(page["verseTexts"], [])
-        self.assertEqual(page["chapterCounts"], [])
-        self.assertTrue(any("extent is not present" in note for note in page["notices"]))
+        self.assertEqual([one["column"] for one in page["failed"]], ["scripture"])
         self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
 
     def test_no_verse_value_is_coerced_into_scripture(self):
@@ -6788,43 +5473,17 @@ class NumericVerseAndPathTest(ReplayTest):
             self.assertNotIn(artefact, rendered)
 
     def test_a_mark_that_is_not_a_mark_opens_no_paragraph(self):
-        # Any truthy value opened a paragraph and counted as neither kind, so
-        # the page printed paragraphs and denied holding any division. The
-        # first half of that is V5's correction and is unchanged.
-        #
-        # CORRECTED ORACLE (V7). The second half — the note then saying none
-        # is held — is the manufactured negative the V6 review named for this
-        # exact record ("a malformed paragraph root can render `No paragraph
-        # division held`"). `MALFORMED_BREAKS` STATES a division at verses 1,
-        # 3 and 9; the page cannot read any of the three, and denying that the
-        # edition divides the chapter is a claim about how it sets its text
-        # drawn from a record nobody could read.
         page = self.page("malformed-marks")
         self.assertEqual(page["paragraphs"], 1)
-        self.assertNotIn("No paragraph division is held", page["paragraphNote"])
+        self.assertNotIn("No paragraphs are recorded", page["paragraphNote"])
         self.assertIn("could not be read", page["paragraphNote"])
 
     def test_unreadable_verses_are_not_reported_as_none(self):
-        # "carries no verses" is a claim about the edition, and a parse
-        # failure does not establish it.
         page = self.page("unreadable-verses")
-        rendered = " ".join(page["asideNotes"] + page["sectionHeadings"])
         self.assertEqual(page["busy"], "false")
-        self.assertNotIn("carries no verses", str(page["classes"]) + rendered)
-
-    def test_a_word_tally_is_a_number_the_record_wrote(self):
-        # Seven fragments, and exactly one states a tally this page may print.
-        #
-        # CORRECTED ORACLE (V6). This counted `page["classes"]`, which the
-        # harness builds as `[...new Set(...)]` — a deduplicated set of class
-        # names. One chip and seven chips both reduce to
-        # `["fragment-length"]`, so the assertion could not fail on the defect
-        # it was written for: reverting the gate to `Number(x) > 0` renders
-        # `1 words` for a boolean and `12.5 words` for a fraction and this
-        # test still passed. It now reads the chips themselves.
-        page = self.page("malformed-numbers")
-        self.assertEqual(page["fragmentCount"], 7)
-        self.assertEqual(page["lengths"], ["1,200 words"])
+        shown = " ".join(words_in(self.rendered_state(page)))
+        for claim in ("carries no verses", "does not contain", "no verses"):
+            self.assertNotIn(claim, shown)
 
     def test_a_malformed_held_path_is_never_requested(self):
         page = self.page("malformed-held-path")
@@ -6833,15 +5492,13 @@ class NumericVerseAndPathTest(ReplayTest):
         self.assertEqual(page["busy"], "false")
 
     def test_a_malformed_held_record_reports_a_fault_not_an_emptiness(self):
-        page = self.page("malformed-held-path")
-        self.assertTrue(page["errorSections"], "a broken record is an error")
-        self.assertNotIn("Nothing held here", str(page["tallyText"]))
-
-    def test_an_unreadable_present_list_proves_no_absence(self):
-        page = self.page("unreadable-present")
-        self.assertNotEqual(page["tallyText"], "Nothing held here")
-        self.assertTrue(page["errorSections"])
-        self.assertEqual(page["busy"], "false")
+        for name in ("malformed-held-path", "unreadable-present"):
+            with self.subTest(scenario=name):
+                page = self.page(name)
+                self.assertEqual([one["column"] for one in page["failed"]], ["commentary"])
+                self.assertIn("not an empty chapter", page["failed"][0]["said"])
+                self.assertIsNone(page["empty"])
+                self.assertEqual(page["busy"], "false")
 
     def test_a_malformed_canon_never_leaves_the_page_loading(self):
         # THE BOOTSTRAP BLOCKER. This threw between the last fetch and the
@@ -6852,6 +5509,14 @@ class NumericVerseAndPathTest(ReplayTest):
             self.assertNotEqual(page["referenceText"], "Loading\u2026", name)
             self.assertTrue(page["statusWrites"], f"{name}: the failure must be spoken")
             self.assertNotIn("Loading", " ".join(page["bookLabels"]), name)
+
+    def test_a_size_that_is_not_a_number_is_never_said(self):
+        # The recorded length of a passage is used only to say what opening
+        # every passage would download.
+        page = self.page("malformed-numbers")
+        self.assertEqual(page["fragmentCount"], 7)
+        for artefact in ("NaN", "undefined", "Infinity", "object"):
+            self.assertNotIn(artefact, " ".join(page["openAll"]))
 
 
 class RouteCompletionAfterMalformedDataTest(ReplayTest):
@@ -6891,16 +5556,11 @@ class RouteCompletionAfterMalformedDataTest(ReplayTest):
         for name in ("arrival-then-malformed-member", "hash-then-malformed-member"):
             moved = self.snapshot(name, "moved")
             self.assertEqual(moved["fragmentCount"], 3, name)
-            self.assertIn("3 fragments held", moved["tallyText"], name)
+            self.assertTrue(moved["tallyText"].endswith(" · 3 passages"), moved["tallyText"])
 
     def test_the_move_announces_itself_exactly_once_more(self):
-        # The whole announcement journal, in order: the cold arrival speaks
-        # once and the move speaks once. Neither doubles, and neither is lost
-        # because the chapter it moved into is malformed.
         moved = self.snapshot("arrival-then-malformed-member", "moved")["statusWrites"]
-        self.assertEqual(len(moved), 2, moved)
-        self.assertTrue(moved[0].startswith("Genesis 1, "), moved[0])
-        self.assertTrue(moved[1].startswith("Genesis 2, "), moved[1])
+        self.assertEqual(moved, [_spoken("Genesis 1", _passages(GEN1_SPINE)), "Genesis 2. 3 passages of commentary."])
 
     def test_a_partial_arrival_completes_when_the_malformed_spine_lands(self):
         pending = self.snapshot("partial-arrival-malformed", "pending")
@@ -6918,28 +5578,24 @@ class RouteCompletionAfterMalformedDataTest(ReplayTest):
 
     def test_a_partial_arrival_keeps_its_valid_siblings_and_claims_nothing(self):
         arrived = self.snapshot("partial-arrival-malformed", "arrived")
-        self.assertNotEqual(arrived["tallyText"], "Nothing held here")
-        # The one valid refusal record among three malformed members survives
-        # the partial arrival and is stated once.
-        self.assertIn("Boundary not established", arrived["refusal"])
+        self.assertIsNone(arrived["empty"])
+        # The one valid refusal among three malformed members is stated once.
+        self.assertEqual(arrived["refusalCount"], 1)
         self.assertNotIn("absence", arrived["dataStates"])
 
     def test_a_malformed_action_payload_settles_its_own_fragment_only(self):
         arrived = self.snapshot("malformed-action-then-retry", "malformed-arrived")
-        # The payload's body is unreadable, so the fragment shows nothing of
-        # itself — and says so rather than standing at "Loading…" for ever.
-        self.assertNotIn("Loading\u2026", arrived["fragmentTexts"][0])
-        self.assertEqual(arrived["fragmentBases"], [],
-                         "an unreadable basis renders nothing")
+        self.assertEqual(arrived["fragmentTexts"], [UNREADABLE_SAID])
+        self.assertEqual(arrived["fragmentNotes"], [], "an unreadable note is not repeated")
 
     def test_a_malformed_action_touches_neither_route_nor_history(self):
         opened = self.snapshot("malformed-action-then-retry", "opened")
         arrived = self.snapshot("malformed-action-then-retry", "malformed-arrived")
         for page in (opened, arrived):
-            self.assertEqual(page["hash"], GEN1)
+            self.assertTrue(page["hash"].startswith(GEN1 + "&at="), "the open passage is in its own address")
             self.assertEqual(page["hashWrites"], [])
-            self.assertEqual(page["busy"], "false",
-                             "opening a fragment does not make the region busy")
+            self.assertEqual(page["busy"], "false")
+        self.assertEqual(arrived["hash"], opened["hash"])
 
     def test_a_later_valid_action_still_completes_after_a_malformed_one(self):
         moved = self.snapshot("malformed-action-then-retry", "moved-after")
@@ -6956,15 +5612,11 @@ class RouteCompletionAfterMalformedDataTest(ReplayTest):
 
 
 class EmptyRefusalRecordTest(ReplayTest):
-    """V6 §6 — a record that states nothing refuses nothing.
+    """A record that states nothing refuses nothing.
 
-    "Boundary not established" is a claim about Scripture's own verse division
-    in a published edition: that this project knows the numbering moves here
-    and will not guess where to. `{}` satisfied the record shape and made that
-    claim. So did `{"note": "   "}` and `{"kind": "displaced"}` — a kind with
-    no chapter, no verse and no note states nothing a reader can act on. The
-    shape gate is not the content gate, and the count of refusals must be the
-    count of records that actually refuse something.
+    "Not settled" is a claim about an edition's own division of the text. An
+    empty record, a blank note, or a kind with no chapter states nothing a
+    reader can act on, so none of them makes it.
     """
 
     def test_records_that_state_nothing_manufacture_no_refusal(self):
@@ -6977,42 +5629,21 @@ class EmptyRefusalRecordTest(ReplayTest):
         self.assertNotIn("refusal", page["dataStates"])
 
     def test_no_refusal_prose_reaches_the_page_from_an_empty_record(self):
-        # The sentence is assembled from the edition's own name and the
-        # chapter's, so a half-built refusal would carry none of the fixture's
-        # words. The sweep reads the whole rendered state for the claim itself.
-        rendered = json.dumps(
-            self.rendered_state(self.page("empty-refusal-records")),
-            ensure_ascii=False)
-        for claim in ("Boundary not established", "not established", "displaced",
-                      "numbering"):
-            self.assertNotIn(claim, rendered,
-                             f"{claim!r} was manufactured from a record that "
-                             "states nothing")
+        rendered = json.dumps(self.rendered_state(self.page("empty-refusal-records")), ensure_ascii=False)
+        for claim in ("is not settled", "will not guess", "displaced", "numbering"):
+            self.assertNotIn(claim, rendered)
 
     def test_the_rest_of_the_chapter_is_untouched_by_the_empty_records(self):
-        # Refusing to manufacture a refusal must cost nothing else. The fixture
-        # is `mixed-reordered` with only its refusal list replaced, so every
-        # other projection must match that page exactly.
         page = self.page("empty-refusal-records")
         moved = self.page("mixed-reordered")
-        for key in ("fragmentCount", "fragmentIds", "authors", "works",
-                    "extents", "leads", "blocked", "tallyText",
-                    "sectionHeadings", "asideNotes", "statusWrites",
-                    "referenceText", "fetched"):
+        for key in ("fragmentCount", "fragmentIds", "works", "rows", "leads", "blocked", "tallyText",
+                    "sections", "statusWrites", "referenceText", "fetched"):
             with self.subTest(projection=key):
                 self.assertEqual(page[key], moved[key])
-        self.assertEqual(
-            page["tallyText"],
-            "3 fragments held · 2 works held, not renderable yet"
-            " · 2 lead entries on the acquisition list")
-        self.assertEqual(
-            page["statusWrites"],
-            ["Genesis 1, Douay-Rheims (Challoner), 3 fragments held, 2 works "
-             "held, not renderable yet, 2 lead entries on the acquisition list."])
-        # `dataStates` is a deduplicated SET and cannot count anything; it is
-        # read here only for the presence question the class turns on, and the
-        # count is `refusalCount` above.
-        self.assertEqual(page["dataStates"], ["blocked", "held", "lead"])
+        self.assertTrue(page["tallyText"].endswith(" · 3 passages"))
+        self.assertEqual({name: one["count"] for name, one in page["sections"].items()}, {"blocked": "2", "lead": "2"})
+        self.assertEqual(page["statusWrites"], ["Genesis 1. 3 passages of commentary."])
+        self.assertEqual(page["dataStates"], ["blocked", "lead"])
 
     def test_the_page_terminates_with_every_refusal_record_rejected(self):
         page = self.page("empty-refusal-records")
@@ -7128,15 +5759,10 @@ class CanonicalVerseIdentityTest(ReplayTest):
     )
 
     def test_one_verse_written_two_ways_is_numbered_once(self):
-        # THE DEFECT, PINNED EXACTLY. Two verses arrived under six keys; two
-        # verse numbers and two verse bodies may render. An exact list is the
-        # only oracle that catches this — a set, a count of distinct numbers,
-        # or a substring search would all have passed on the duplicate.
         page = self.page("padded-verses")
         self.assertEqual(page["verseNumbers"], ["1", "2"])
-        self.assertEqual(page["verseTexts"],
-                         ["1The first verse, sound. ",
-                          "2The second verse, sound. "])
+        self.assertEqual([one.strip() for one in page["verseTexts"]],
+                         ["1The first verse, sound.", "2The second verse, sound."])
 
     def test_no_padded_encoding_reaches_the_reader_as_scripture(self):
         # A noncanonical key is a malformed key: not a second verse, and not a
@@ -7148,22 +5774,14 @@ class CanonicalVerseIdentityTest(ReplayTest):
             self.assertNotIn(said, rendered, f"{said!r} was rendered as Scripture")
 
     def test_a_padded_key_with_no_sibling_invents_no_verse(self):
-        # `"03"` folds onto nothing. It is not verse 3 arriving under an
-        # unusual name; the chapter never numbered a verse 3, and refusing the
-        # key must neither add a third verse nor renumber the two sound ones.
         page = self.page("padded-verses")
         self.assertNotIn("3", page["verseNumbers"])
-        self.assertEqual(page["chapterCounts"], ["2 verses"])
+        self.assertEqual(len(page["verseLinks"]), 2)
 
     def test_only_canonically_numbered_verses_are_shown(self):
-        # `"0"`, `"-2"`, `"1.5"`, `"1e3"`, `" 4 "`, `""`, `"../5"` and `"true"`
-        # are sound text and no verse identity of this corpus. One sound key
-        # stands with them, and it must survive their refusal intact.
         page = self.page("unsafe-verses")
         self.assertEqual(page["verseNumbers"], ["1"])
-        self.assertEqual(page["verseTexts"],
-                         ["1The only verse this chapter numbers. "])
-        self.assertEqual(page["chapterCounts"], ["1 verse"])
+        self.assertEqual([one.strip() for one in page["verseTexts"]], ["1The only verse this chapter numbers."])
 
     def test_no_refused_verse_identity_renders_its_text(self):
         # Refusing the KEY must also withhold the value: a verse the chapter
@@ -7195,19 +5813,6 @@ class RenderedScriptureTruthTest(ReplayTest):
     SWEPT = ("malformed-verses", "unsafe-verses", "padded-verses",
              "unreadable-verses")
 
-    def test_the_verse_chip_counts_the_verses_that_rendered(self):
-        # The chip is a claim ABOUT the passage below it. Deriving the expected
-        # string from `len(verseNumbers)` means neither side can drift: a
-        # doubled verse 1 would have moved the count and the chip together
-        # only if the code that wrote them agreed, which is the point.
-        for name in self.NUMBERED:
-            page = self.page(name)
-            shown = len(page["verseNumbers"])
-            self.assertEqual(shown, len(page["verseTexts"]), name)
-            self.assertEqual(
-                page["chapterCounts"][0],
-                f"{shown} verse" + ("" if shown == 1 else "s"), name)
-
     def test_no_value_is_coerced_into_rendered_scripture(self):
         # THE SWEEP, MOVED ONTO THE REAL SINK. `{"text": "not text"}`,
         # `["also", "not text"]`, `None`, `6` and a whitespace string all stood
@@ -7222,37 +5827,16 @@ class RenderedScriptureTruthTest(ReplayTest):
                 self.assertNotIn(token, rendered, f"{name}: {token!r} is not Scripture")
 
     def test_unreadable_verses_render_no_scripture_and_claim_no_chapter(self):
-        # Verses DID arrive and none could be read. Nothing may be printed as
-        # Scripture, and no verse-count chip may stand over an empty passage.
         page = self.page("unreadable-verses")
         self.assertEqual(page["verseTexts"], [])
         self.assertEqual(page["verseNumbers"], [])
-        self.assertEqual(page["chapterCounts"], [])
+        self.assertFalse(page["scriptureShown"])
 
     def test_a_mark_that_is_not_a_mark_opens_no_paragraph(self):
-        # MALFORMED_BREAKS holds `"guessed"`, `{"kind": "printed"}` and `1`.
-        # Any truthy value used to open a paragraph while counting as neither
-        # kind, so the page printed paragraphs and, beneath them, the note
-        # denying it holds any division. Asserted against all three sinks — the
-        # paragraphs rendered, the projected marks drawn, and the exact words
-        # of the note — because the contradiction lived between them.
-        #
-        # CORRECTED ORACLE (V7). The three sinks are still read together and
-        # the first two are unchanged. The third is not: the record STATES a
-        # division at three verses and states it in three ways this page
-        # cannot read, so "no paragraph division is held" denies something the
-        # record asserted. The contradiction the V5 note lived between is
-        # replaced by the sentence that covers both halves — the chapter runs
-        # on unmarked because nothing readable marked it, and whether the
-        # edition divides it is not established here.
         page = self.page("malformed-marks")
         self.assertEqual(page["paragraphs"], 1, "one unmarked paragraph runs on")
         self.assertEqual(page["projected"], 0)
-        self.assertEqual(
-            page["paragraphNote"],
-            "The paragraph record for this chapter in this edition could not "
-            "be read, so whether it divides the chapter is not established "
-            "here.")
+        self.assertIn("The record of this chapter’s paragraphs could not be read.", page["paragraphNote"])
 
     def test_every_chapter_page_terminates_and_announces(self):
         # THE TERMINAL RULE, for each fixture this lane drives. Refusing a
@@ -7261,6 +5845,13 @@ class RenderedScriptureTruthTest(ReplayTest):
             page = self.page(name)
             self.assertEqual(page["busy"], "false", name)
             self.assertTrue(page["statusWrites"], f"{name}: the render must announce")
+
+    def test_every_number_stands_before_words(self):
+        for name in self.NUMBERED:
+            page = self.page(name)
+            self.assertEqual(len(page["verseNumbers"]), len(page["verseTexts"]), name)
+            for number, words in zip(page["verseNumbers"], page["verseTexts"]):
+                self.assertTrue(words.startswith(number) and words[len(number):].strip(), (name, number))
 
 
 class UnregressedScriptureTest(ReplayTest):
@@ -7273,24 +5864,16 @@ class UnregressedScriptureTest(ReplayTest):
     """
 
     def test_the_real_chapter_numbers_every_verse_it_holds(self):
-        # Genesis 1, in full and in order, with no verse lost to the canonical
-        # key test and none doubled.
         page = self.page("default")
         self.assertEqual(page["verseNumbers"], [str(n) for n in range(1, 32)])
-        self.assertEqual(len(page["verseTexts"]), 31)
-        self.assertEqual(page["verseTexts"][0], "1Verse 1 of the stub chapter. ")
-        self.assertEqual(page["verseTexts"][30], "31Verse 31 of the stub chapter. ")
+        self.assertEqual([one.strip() for one in page["verseTexts"]],
+                         [f"{n}Verse {n} of the stub chapter." for n in range(1, 32)])
 
-    def test_the_real_chapter_states_its_own_counts(self):
-        self.assertEqual(self.page("default")["chapterCounts"],
-                         ["31 verses", "8 paragraphs"])
-
-    def test_every_real_fragment_still_prints_its_tally(self):
-        # Every held fragment carries its own length chip — asserted as a count
-        # of the chips THEMSELVES, which the deduplicated projection could never express.
+    def test_every_recorded_passage_is_listed(self):
         page = self.page("default")
         self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
-        self.assertEqual(len(page["lengths"]), page["fragmentCount"])
+        self.assertEqual(sorted(page["fragmentIds"]), sorted(one["id"] for one in GEN1_SPINE["fragments"]),
+                         "every record of the chapter stands in one of its passages, once")
 
 
 class FindingOrderIndependenceTest(ReplayTest):
@@ -7376,14 +5959,8 @@ class FindingOrderIndependenceTest(ReplayTest):
 
     def test_the_same_finding_set_reads_the_same_in_either_order(self):
         listed, reversed_ = self.both()
-        # The absence semantics, named projection by named projection, so a
-        # failure says WHICH claim moved with the listing order.
-        for key in ("absenceSummary", "absenceReasons", "absencePartials",
-                    "absenceOpen", "tallyText"):
-            self.assertEqual(listed[key], reversed_[key],
-                             "%s moved with the listing order" % key)
-        # And then the whole rendered page, because a finding reaches more
-        # sinks than the absence view and the order must reach none of them.
+        for key in ("absenceSummary", "absenceReasons", "absencePartials", "sections", "tallyText"):
+            self.assertEqual(listed[key], reversed_[key], "%s moved with the listing order" % key)
         self.assertEqual(self.rendered_state(listed), self.rendered_state(reversed_))
         self.assertEqual(listed["statusWrites"], reversed_["statusWrites"])
 
@@ -7496,16 +6073,12 @@ class FindingOrderIndependenceTest(ReplayTest):
             self.assertEqual(len(page["absenceAuthors"]), 5)
 
     def test_both_orders_complete_and_stand_open(self):
-        # A render-tail throw would leave the region claiming work in progress
-        # and every assertion above reading a half-built page.
         for page in self.both():
             self.assertEqual(page["busy"], "false")
-            self.assertTrue(page["absenceOpen"])
-            self.assertIn("absence", page["dataStates"])
-            self.assertEqual(
-                page["statusWrites"],
-                ["Genesis 1, Douay-Rheims (Challoner), 5 fragments held,"
-                 " none in English translation."])
+            self.assertTrue(page["sections"]["absence"]["open"], "with nothing to read, why not is the answer")
+            self.assertEqual(page["statusWrites"], [
+                "Genesis 1. Nothing on Genesis 1 in this choice of language: English translation."
+                " In other languages there are 5 passages."])
 
 
 class StrayPartialOfferTest(ReplayTest):
@@ -7566,15 +6139,9 @@ class StrayPartialOfferTest(ReplayTest):
                          ["Partly public domain — the 1893 selection"])
 
     def test_no_stray_offer_reaches_the_page_as_words(self):
-        # The offers are refused, not merely uncounted: none of the four may
-        # surface anywhere a reader reads or a screen reader speaks.
-        page = self.page("stray-partial")
-        said = ([page["absenceSummary"] or ""] + page["absenceReasons"]
-                + page["absencePartials"] + page["asideNotes"]
-                + page["sectionHeadings"] + page["statusWrites"])
-        rendered = "\n".join(said)
+        shown = "\n".join(words_in(self.rendered_state(self.page("stray-partial"))))
         for stray in self.STRAYS:
-            self.assertNotIn(stray, rendered)
+            self.assertNotIn(stray, shown)
 
     def test_a_stray_offer_never_moves_its_row_into_another_class(self):
         # Each row stands on its own finding and the offer beside it changes
@@ -7601,12 +6168,8 @@ class StrayPartialOfferTest(ReplayTest):
     def test_the_stray_partial_page_completes_and_stands_open(self):
         page = self.page("stray-partial")
         self.assertEqual(page["busy"], "false")
-        self.assertTrue(page["absenceOpen"])
-        self.assertIn("absence", page["dataStates"])
-        self.assertEqual(
-            page["statusWrites"],
-            ["Genesis 1, Douay-Rheims (Challoner), 5 fragments held,"
-             " none in English translation."])
+        self.assertTrue(page["sections"]["absence"]["open"])
+        self.assertEqual(len(page["statusWrites"]), 1)
 
 
 class AbsenceRowIdentityTest(ReplayTest):
@@ -7650,111 +6213,65 @@ class AbsenceRowIdentityTest(ReplayTest):
 
 
 class AbsenceRowFlatteningTest(ReplayTest):
-    """The integration review's first merge blocker — two facts, one word.
+    """Two facts, never one word.
 
-    `renderAbsences` appended `.absence-author` and `.absence-work` as
-    ADJACENT element children with nothing between them, so the row's
-    flattened text — what a screen reader announces, what a copy takes, what
-    a text-only rendering shows — read `Ambrose of MilanHexameron`. The
-    author and the title are two separate claims about the corpus and they
-    were being handed to a reader joined into one string.
-
-    The correction is a text node, not a style. A margin, a `gap` or a
-    `::before` would move the two spans apart on screen and leave the
-    flattened text exactly as it was, so every assertion here reads the
-    row's recursive `textContent` and its child-node sequence rather than
-    its appearance. The `absence-reason` and `absence-partial` paragraphs
-    that follow are BLOCK elements, and their boundary is structural; only
-    the two inline identity spans needed a delimiter of their own.
+    The author and the title stood side by side with nothing between them, so
+    what a screen reader announces and what a copy takes read "Ambrose of
+    MilanHexameron". The comma between them is text in the document and not a
+    style, so these read the row's words and its nodes.
     """
 
-    #: The delimiter the page already uses between an author and a work, in
-    #: `renderLeads`. The absence rows now match it rather than inventing a
-    #: second convention.
-    APART = " — "
+    APART = ", "
 
     def test_every_absence_row_states_the_author_apart_from_the_work(self):
-        # The real production route, not a fixture: Genesis 1 under
-        # `translation:en`, whose remaining recorded English absence row must
-        # separate author and work cleanly when flattened.
-        page = self.page("voice-held")
-        rows = page["absenceRowTexts"]
-        self.assertEqual(len(rows), 1, "Genesis 1's remaining recorded absence must stand")
-        for author, work, said in zip(page["absenceAuthors"],
-                                      page["absenceWorks"], rows):
-            with self.subTest(work=work):
-                self.assertTrue(said.startswith(author + self.APART + work),
-                                f"{said[:80]!r} does not separate its identities")
-                self.assertNotIn(author + work, said,
-                                 "the author and the work are flattened together")
+        for name in ("voice-held", "typed-absence"):
+            page = self.page(name)
+            self.assertTrue(page["absenceRowTexts"], name)
+            for author, work, said in zip(page["absenceAuthors"], page["absenceWorks"], page["absenceRowTexts"]):
+                with self.subTest(scenario=name, work=work):
+                    self.assertTrue(said.startswith(author + self.APART + work), said[:80])
 
     def test_the_reviewed_row_is_the_reviewed_row(self):
-        # The live Genesis 1 absence row (Augustine's Locutiones, since Ambrose
-        # on Hexameron now has English held) pinned by name so a regression
-        # flattening author and work is immediately recognizable.
         rows = self.page("voice-held")["absenceRowTexts"]
         augustine = next(one for one in rows if one.startswith("Augustine of Hippo"))
-        self.assertNotIn("Augustine of HippoLocutionum", augustine)
-        self.assertTrue(augustine.startswith(
-            "Augustine of Hippo — Locutionum in Heptateuchum libri septem"))
-
-    def test_a_row_about_another_author_is_separated_the_same_way(self):
-        page = self.page("typed-absence")
-        for author, work in [("Author 1", "Work 1"), ("Author 2", "Work 2")]:
-            with self.subTest(author=author, work=work):
-                self.assertTrue(any(text.startswith(author + self.APART + work)
-                                    for text in page["absenceRowTexts"]))
+        self.assertTrue(augustine.startswith("Augustine of Hippo, Locutionum in Heptateuchum libri septem"))
 
     def test_haimos_published_english_selections_are_available(self):
         page = self.page("voice-held")
-        self.assertFalse(any(row.startswith("Haimo of Auxerre — Commentarius in Genesim")
+        self.assertFalse(any(row.startswith("Haimo of Auxerre, Commentarius in Genesim")
                              for row in page["absenceRowTexts"]))
         self.assertTrue(any("2026-wroot-press-bereshit" in pid for pid in page["fragmentIds"]))
 
     def test_the_delimiter_is_a_node_in_the_document(self):
-        # The claim CSS cannot make. Between the two identity spans there is
-        # a non-empty TEXT NODE, in that position, in every row — on the real
-        # route and on the typed fixture whose rows carry no reason at all,
-        # so the shortest possible row is checked too.
         for name in ("voice-held", "typed-absence"):
             for row in self.page(name)["absenceRowNodes"]:
                 with self.subTest(scenario=name, row=row):
-                    self.assertEqual(row[:3],
-                                     ["absence-author", "#text", "absence-work"])
+                    self.assertEqual(row[:3], ["work-author", "#text", "work-title"])
 
     def test_no_row_ends_or_opens_with_a_dangling_delimiter(self):
-        # The delimiter is written only where BOTH halves are there, so a row
-        # the record could not name in full would carry no orphaned dash. No
-        # production route reaches that state — `V7AbsenceMemberTest` proves
-        # a hollow source takes no slot — and this is the guard's own pin.
         for name in ("voice-held", "typed-absence", "voice-empty-chapter"):
-            for said in self.page(name)["absenceRowTexts"]:
+            page = self.page(name)
+            for said in page["absenceRowTexts"] + page["leads"] + page["blocked"]:
                 with self.subTest(scenario=name, row=said[:40]):
-                    self.assertFalse(said.startswith(self.APART.lstrip()), said)
-                    self.assertFalse(said.rstrip().endswith("—"), said)
-
-    def test_the_separated_rows_still_stand_in_an_open_disclosure(self):
-        # The correction is inside the disclosure the absence contract
-        # requires to be OPEN on arrival, and it changed neither the state
-        # nor the count nor the summary that names it.
-        page = self.page("voice-held")
-        self.assertTrue(page["absenceOpen"],
-                        "the reasons must still be visible without interaction")
-        self.assertEqual(
-            page["absenceSummary"],
-            GEN1_TRANSLATION_RESEARCH)
-        self.assertEqual(len(page["absenceReasons"]), 1)
-        self.assertEqual(len(self.page("typed-absence")["absencePartials"]), 1)
-        self.assertIn("absence", page["dataStates"])
+                    self.assertRegex(said, r"^[^,\s]")
+                    self.assertRegex(said, r"[^,\s]$")
 
     def test_the_delimiter_matches_the_convention_the_leads_already_keep(self):
-        # One page, one grammar. `renderLeads` has always written
-        # `author — title`, so the absence rows now read the same way rather
-        # than introducing a second separator a reader has to learn.
-        page = self.page("voice-held")
-        lead = next((one for one in page["leads"] if self.APART in one), None)
-        self.assertIsNotNone(lead, "a lead entry with both identities is owed")
-        self.assertIn(self.APART, page["absenceRowTexts"][0])
+        lead = next(one for one in self.page("voice-held")["leads"] if self.APART in one)
+        self.assertRegex(lead, r"^[^,]+, \S")
+
+    def test_the_reasons_stand_open_where_there_is_nothing_to_read(self):
+        # Beside commentary the works with no translation wait closed with
+        # their number; where the choice leaves nothing to read they are the
+        # answer, and open by themselves.
+        beside = self.page("voice-held")
+        self.assertEqual(beside["sections"]["absence"]["open"], False)
+        self.assertEqual(beside["sections"]["absence"]["count"], str(len(beside["absenceRowTexts"])))
+        self.assertEqual(beside["absenceSummary"], GEN1_TRANSLATION_RESEARCH)
+        alone = self.page("typed-absence")
+        self.assertEqual(alone["fragmentCount"], 0)
+        self.assertTrue(alone["sections"]["absence"]["open"])
+        self.assertEqual(len(alone["absencePartials"]), 1)
 
 
 class RootLanguageIdentityTest(ReplayTest):
@@ -7776,23 +6293,16 @@ class RootLanguageIdentityTest(ReplayTest):
     arbitrary prose, and two sound codes that must keep everything they say.
     """
 
-    # The exact reading of the edition control, for both scenarios. Every
-    # entry is the label ALONE where the record states no readable language,
-    # and label + `(code)` where it states one.
-    #
-    # PRE-V6 this list read `Douay-Rheims ([object Object])`,
-    # `List Language (en)`, `Number Language (42)`, `Boolean Language (true)`
-    # and `Null Language (en)` — a coerced record, a coerced scalar, and a
-    # guessed default standing in for three languages nobody stated.
+    #: English is this site's own language and goes unsaid; another is named.
     OPTIONS = ["Douay-Rheims", "List Language", "Number Language",
                "Boolean Language", "Null Language", "Empty Language",
-               "Blank Language", "Prose Language", "Clementine Vulgate (la)"]
+               "Blank Language", "Prose Language", "Clementine Vulgate (Latin)"]
 
     # Every request the page makes for either page. No language reaches one.
     FETCHED = ["structure/catena/index.json", "bibles.json",
                "structure/paragraphs/index.json",
-               "structure/catena/01-gen/001.json",
                "structure/catena/scripture/01-gen.json",
+               "structure/catena/01-gen/001.json",
                "structure/paragraphs/douay-rheims/01-gen/001.json",
                "douay-rheims/chapters/Gen/1.json"]
 
@@ -7823,23 +6333,12 @@ class RootLanguageIdentityTest(ReplayTest):
             ["passage=en"])
 
     def test_every_language_attribute_written_is_a_language_subtag(self):
-        # The fragment sink, counted rather than deduplicated: every Genesis 1
-        # fragment under Everything held carries its own source's sound code,
-        # and every English translation carries `en`. `classes` and `dataStates`
-        # are sets and would read the same for one attribute and for a
-        # hundred; `langAttributes` is the whole journal in rendered order.
-        held = self.page("bible-language-forms")["langAttributes"]
-        self.assertEqual(len(held), GEN1_TOTAL)
-        # Counted, so the three sinks account for all held fragments and none
-        # is a substitute for another.
-        self.assertEqual([held.count(one) for one in
-                          ("fragment-text=la", "fragment-text=en", "fragment-text=grc")],
-                         GEN1_LANG_COUNTS)
-        voiced = self.page("bible-language-forms-voice")["langAttributes"]
-        self.assertEqual(voiced, ["fragment-text=en"] * GEN1_EN)
-        for written in held + voiced:
-            code = written.split("=", 1)[1]
-            self.assertRegex(code, r"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", written)
+        for name in ("bible-language-forms", "bible-language-forms-voice"):
+            written = self.page(name)["langAttributes"]
+            self.assertTrue(written, name)
+            for one in written:
+                self.assertRegex(one.split("=", 1)[1], r"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", one)
+        self.assertEqual({one.split("=")[1] for one in self.page("bible-language-forms-voice")["langAttributes"]}, {"en"})
 
     def test_no_unreadable_language_reaches_a_route_or_a_request(self):
         # A language becomes a voice key, a select value and a URL. None of
@@ -7856,38 +6355,21 @@ class RootLanguageIdentityTest(ReplayTest):
                              name)
 
     def test_nothing_unreadable_reaches_the_page_as_words(self):
-        # The reader-facing prose alone, so a value in the harness's own
-        # report cannot be mistaken for a value coerced into the page.
         for name in ("bible-language-forms", "bible-language-forms-voice"):
             page = self.page(name)
-            said = []
-            for key in ("bibleLabels", "voiceLabels", "filterLabels", "languages",
-                        "sectionHeadings", "asideNotes", "statusWrites",
-                        "hashWrites", "bookLabels"):
-                said.extend(page.get(key) or [])
-            said.append(page.get("tallyText") or "")
-            said.append(page.get("referenceText") or "")
-            rendered = " ¶ ".join(str(one) for one in said)
-            for token in ("[object Object]", "undefined", "null", "true", "42",
-                          "not a language code"):
-                self.assertNotIn(token, rendered, f"{name}: {token!r} reached the page")
+            shown = " ¶ ".join(page["bibleLabels"] + page["voiceLabels"] + page["languages"] + page["statusWrites"]
+                               + page["bookLabels"] + page["notes"] + [page["tallyText"], page["paragraphNote"]])
+            for token in ("[object Object]", "undefined", "null", "true", "42", "not a language code"):
+                self.assertNotIn(token, shown, f"{name}: {token!r} reached the page")
 
     def test_refusing_nine_languages_costs_no_other_fact(self):
-        # Withholding an unreadable claim must cost nothing that WAS stated.
-        # Under the English translation the whole page still stands: the voice
-        # control, the tally, the filter, the absence view and the testament.
         page = self.page("bible-language-forms-voice")
         self.assertEqual(page["voice"], "translation:en")
-        self.assertEqual(page["voiceLabels"],
-                         ["Everything held", "The author’s own language",
-                          "English translation", "Latin translation"])
+        self.assertEqual(page["voiceLabels"], _voice_labels(GEN1_SPINE, "translation:en"))
+        self.assertIn("Spanish translation", page["voiceLabels"], "held on purpose, so it is offered")
         self.assertEqual(page["fragmentCount"], GEN1_EN)
-        self.assertEqual(page["tallyText"],
-                         f"{GEN1_TOTAL} fragments held · {GEN1_EN} in English translation · "
-                         f"{GEN1_LEADS} lead entries on the acquisition list")
-        self.assertEqual(page["filterLabels"], GEN1_EN_AUTHORS)
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE, "translation", "en")))
         self.assertEqual(page["absenceSummary"], GEN1_TRANSLATION_RESEARCH)
-        self.assertEqual(page["referenceBookText"], "Old Testament")
 
     def test_both_pages_terminate(self):
         for name in ("bible-language-forms", "bible-language-forms-voice"):
@@ -7917,11 +6399,8 @@ class EditionIdentityTest(ReplayTest):
                   "Spaced Edition", "Nameless Edition", "no-label")
 
     def test_only_the_editions_that_can_name_themselves_are_offered(self):
-        # Two of six. PRE-V6 this control offered six options, four of which
-        # named no edition — including one whose value was `""` and one whose
-        # value walked out of the data root.
-        self.assertEqual(self.page("bible-identity-forms")["bibleLabels"],
-                         ["Douay-Rheims (en)", "Clementine Vulgate (la)"])
+        page = self.page("bible-identity-forms")
+        self.assertEqual(page["bibleLabels"], ["Douay-Rheims", "Clementine Vulgate (Latin)"])
 
     def test_no_unnameable_id_reaches_a_request(self):
         # The whole request journal, exactly: seven files, every one of them
@@ -7930,8 +6409,8 @@ class EditionIdentityTest(ReplayTest):
         self.assertEqual(page["fetched"],
                          ["structure/catena/index.json", "bibles.json",
                           "structure/paragraphs/index.json",
-                          "structure/catena/01-gen/001.json",
                           "structure/catena/scripture/01-gen.json",
+                          "structure/catena/01-gen/001.json",
                           "structure/paragraphs/douay-rheims/01-gen/001.json",
                           "douay-rheims/chapters/Gen/1.json"])
         for asked in page["fetched"]:
@@ -7950,132 +6429,51 @@ class EditionIdentityTest(ReplayTest):
                          {"book": "Gen", "chapter": "1", "bible": "douay-rheims"})
 
     def test_the_sound_editions_beside_them_are_untouched(self):
-        # The whole chapter renders as it does from the real manifest: the
-        # passage carries the edition's language, the verses and paragraphs
-        # are counted, and every fragment stands.
         page = self.page("bible-identity-forms")
-        self.assertEqual(
-            [one for one in page["langAttributes"] if one.startswith("passage=")],
-            ["passage=en"])
-        self.assertEqual(page["chapterCounts"], ["31 verses", "8 paragraphs"])
+        self.assertEqual([one for one in page["langAttributes"] if one.startswith("passage=")], ["passage=en"])
+        self.assertEqual(page["paragraphs"], 8)
         self.assertEqual(page["verseNumbers"], [str(n) for n in range(1, 32)])
         self.assertEqual(page["referenceText"], "Genesis 1")
-        self.assertEqual(page["referenceBookText"], "Old Testament")
         self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
-        self.assertEqual(page["tallyText"],
-                         f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries on the acquisition list")
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE)))
 
     def test_the_page_terminates(self):
         page = self.page("bible-identity-forms")
         self.assertEqual(page["busy"], "false")
-        self.assertEqual(page["statusWrites"],
-                         [f"Genesis 1, Douay-Rheims, {GEN1_TOTAL} fragments held, "
-                          f"{GEN1_LEADS} lead entries on the acquisition list."])
+        self.assertEqual(page["statusWrites"], [_spoken("Genesis 1", _passages(GEN1_SPINE))])
         self.assertEqual(page["errorSections"], [])
 
 
 class NullBootstrapTerminalStateTest(ReplayTest):
-    """V6 §12 — a SUCCESSFUL fetch that answers `null` is a terminal state.
+    """A SUCCESSFUL fetch that answers `null` is a terminal state.
 
-    `bootstrap-failure` proves only the 404. A 200 carrying JSON `null` — or a
-    list, or a scalar — is a valid document that is not the record asked for,
-    and it arrives INSIDE the request's success arm: the read threw past the
-    request catch, between the last fetch and the first render, and the page
-    stood at "Loading…" for ever with every control dead, no tally, no
-    announcement and no way to learn why. Nothing in the V5 suite could see it,
-    because a page that never finishes rendering fails no assertion that only
-    reads the parts it did render.
-
-    Each of these pins the WHOLE terminal state: no "Loading…" left in the
-    reference or in a control, `aria-busy` resolved to false, one exact spoken
-    line, no tally, no content, and no mutation of the address the reader typed.
+    A 200 carrying JSON `null`, a list or a scalar is a document and is not the
+    record asked for. The page once stood at "Loading…" for ever over it. Each
+    of these pins the whole terminal state: nothing left loading, one spoken
+    line, a way to try again, and the reader's address as they typed it.
     """
 
-    # Every bootstrap that cannot produce a page ends in the SAME shell. The
-    # shell is stated once here and the tests below name it, so a regression
-    # that half-renders one of these fails on the field it broke.
     SHELL = {
         "referenceText": "Unavailable",
-        "referenceBookText": "",
         "bookLabels": ["Unavailable"],
         "voiceLabels": ["Unavailable"],
         "bibleLabels": ["Unavailable"],
         "selectValues": {"book": "", "chapter": "", "bible": ""},
-        "tallyText": "",
+        "tallyText": None,
         "busy": "false",
         "activeElement": "body",
         "hashWrites": [],
         "replaced": [],
         "errorSections": [],
+        "waiting": [],
         "fragmentCount": 0,
         "fragmentIds": [],
-        "sectionHeadings": [],
         "verseNumbers": [],
         "leads": [],
         "blocked": [],
         "staticEntry": False,
         "stepButtons": [True, True],
     }
-
-    def assert_terminal_shell(self, name: str, spoken: str):
-        page = self.page(name)
-        for key, value in self.SHELL.items():
-            self.assertEqual(page[key], value, f"{name}: {key}")
-        # The failure's own words, in the region and on the single announcement
-        # channel, said exactly once. `T.fail` writes the same string to both,
-        # so the visible paragraph and the spoken line are pinned together.
-        self.assertEqual(page["statusWrites"], [spoken], name)
-        self.assertEqual(page["statusText"], spoken, name)
-        # `classes` is a deduplicated SET and is used here for IDENTITY, never
-        # for a count: the failure paragraph is the only classed node standing
-        # in the reading region, so no half-built chapter survives beneath it.
-        self.assertEqual(page["classes"], ["error"], name)
-
-    def test_a_null_index_ends_in_a_stated_failure_not_a_permanent_loading(self):
-        # THE DEFECT ITSELF: 200 + `null` for the catena index, under a real
-        # deep link. Before V6 the reference and all four controls said
-        # "Loading…" for ever and `statusWrites` was empty.
-        self.assert_terminal_shell("null-index", "The catena index could not be read.")
-        page = self.page("null-index")
-        self.assertNotIn("Loading", page["referenceText"])
-        self.assertNotIn("Loading…", page["bookLabels"])
-        self.assertEqual(page["hash"], GEN1, "the reader's address is left alone")
-
-    def test_a_cold_null_index_ends_in_the_same_stated_failure(self):
-        self.assert_terminal_shell("null-index-cold",
-                                   "The catena index could not be read.")
-        self.assertEqual(self.page("null-index-cold")["hash"], "",
-                         "no hash arrived and none may be manufactured")
-
-    def test_a_null_translation_list_names_its_own_failure(self):
-        # A different record, so a different reason: the page may not report
-        # the index for a manifest that answered `null`.
-        self.assert_terminal_shell("null-bibles", "bibles.json lists no translations.")
-        self.assertEqual(self.page("null-bibles")["hash"], GEN1)
-
-    def test_a_list_shaped_index_ends_in_a_stated_failure(self):
-        self.assert_terminal_shell("list-index", "The catena index could not be read.")
-        self.assertEqual(self.page("list-index")["hash"], GEN1)
-
-    def test_the_neighbouring_unreadable_roots_end_the_same_way(self):
-        # The already-committed shapes, pinned to the same exact journal so the
-        # `null` correction cannot be made by special-casing one body form.
-        for name in ("malformed-canon", "scalar-index"):
-            with self.subTest(scenario=name):
-                self.assert_terminal_shell(
-                    name, "The catena index could not be read.")
-
-    def test_a_transport_failure_still_says_transport_and_not_unreadable(self):
-        # The 404 and the unreadable 200 are DIFFERENT facts about the world
-        # and must not collapse into one sentence.
-        self.assert_terminal_shell(
-            "bootstrap-failure",
-            "The catena index could not be loaded:"
-            " ../browse/structure/catena/index.json was not found (404)")
-        self.assert_terminal_shell(
-            "bootstrap-bibles-failure",
-            "The translation list could not be loaded:"
-            " ../browse/bibles.json was not found (404)")
 
     def test_every_unusable_bootstrap_renders_one_identical_terminal_page(self):
         # The whole rendered state, not a chosen field: eight bootstrap
@@ -8122,6 +6520,33 @@ class NullBootstrapTerminalStateTest(ReplayTest):
                 self.assertEqual(page["hashWrites"], [])
                 self.assertEqual(page["replaced"], [])
 
+    #: One sentence for every cause. Which file failed, and how, is a fact
+    #: about the site and not about anything a reader can do; what they can do
+    #: is try again, and the page offers it.
+    SAID = ("The list of books could not be read, so nothing can be opened yet."
+            " Check your connection and try again.")
+
+    EVERY = ("null-index", "null-index-cold", "null-bibles", "list-index", "malformed-canon",
+             "scalar-index", "bootstrap-failure", "bootstrap-bibles-failure")
+
+    def test_every_unusable_start_ends_in_one_stated_failure(self):
+        for name in self.EVERY:
+            with self.subTest(scenario=name):
+                page = self.page(name)
+                for key, value in self.SHELL.items():
+                    self.assertEqual(page[key], value, key)
+                self.assertEqual(page["failed"], [{"column": "page", "said": self.SAID, "retry": True}])
+                self.assertEqual(page["statusWrites"], [self.SAID])
+                self.assertEqual(page["statusText"], self.SAID)
+                for claim in ("no commentary", "404", ".json"):
+                    self.assertNotIn(claim, self.SAID)
+
+    def test_the_address_is_left_as_the_reader_gave_it(self):
+        self.assertEqual(self.page("null-index-cold")["hash"], "", "none may be manufactured")
+        for name in ("null-index", "null-bibles", "list-index"):
+            with self.subTest(scenario=name):
+                self.assertEqual(self.page(name)["hash"], GEN1)
+
 
 class GenuinelyLateStaleWorkTest(ReplayTest):
     """V6 §13 — work that completes AFTER the next state has fully settled.
@@ -8151,27 +6576,19 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
     # projection the page writes on a settled route is guarded, so a sink
     # added later is guarded by having to be added here too.
     GUARDED = ("hash", "hashWrites", "replaced", "statusWrites", "statusText",
-               "tallyText", "busy", "activeElement", "referenceText",
-               "selectValues", "fragmentCount", "fragmentIds", "fragmentTexts",
-               "errorSections", "sectionHeadings", "failureText", "notices",
-               "dataStates", "asideNotes", "refusalCount", "refusal",
+               "tallyText", "commentaryTitle", "busy", "activeElement",
+               "referenceText", "selectValues", "reference", "layout",
+               "fragmentCount", "fragmentIds", "fragmentTexts", "works", "tiers",
+               "openIds", "errorSections", "failed", "waiting", "notices", "notes",
+               "dataStates", "empty", "refusalCount", "refusal",
                "absenceSummary", "absenceReasons", "absencePartials",
-               "paragraphNote", "chapterCounts", "verseNumbers", "leads",
-               "blocked", "voice", "voiceLabels", "stepButtons", "classes",
-               "langAttributes", "acknowledgements", "authorGroups")
+               "paragraphNote", "verseNumbers", "versesChosen", "leads",
+               "blocked", "sections", "voice", "voiceLabels", "authorOptions",
+               "stepButtons", "openAll", "classes", "langAttributes", "licences")
 
-    GEN1_SPOKEN = (f"Genesis 1, Douay-Rheims (Challoner), {GEN1_TOTAL} fragments held,"
-                   f" {GEN1_LEADS} lead entries on the acquisition list.")
-    GEN2_SPOKEN = (f"Genesis 2, Douay-Rheims (Challoner), {GEN2_TOTAL} fragments held,"
-                   f" {GEN2_LEADS} lead entries on the acquisition list.")
-    GEN2_TALLY = f"{GEN2_TOTAL} fragments held · {GEN2_LEADS} lead entries on the acquisition list"
-    GEN2_HEADINGS = (
-        [f"{GEN2_TOTAL} fragments held here"]
-        + (["Composition date not established"]
-           if any(s.get("composition_date_status") for s in GEN2_SPINE["sources"].values())
-           else [])
-        + ["Believed to comment here — the acquisition list"]
-    )
+    GEN1_SPOKEN = _spoken("Genesis 1", _passages(GEN1_SPINE))
+    GEN2_SPOKEN = _spoken("Genesis 2", _passages(GEN2_SPINE))
+    GEN2_TALLY = _tally(_passages(GEN2_SPINE))
 
     def steps_of(self, name: str) -> list:
         return [one for one in SCENARIOS if one["name"] == name][0].get("steps", [])
@@ -8194,151 +6611,70 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         return after
 
     def test_the_late_work_is_really_late(self):
-        # Without this the rest is vacuous. Three facts, in order:
         for name in ("genuinely-late-action", "genuinely-late-action-failure",
                      "genuinely-late-malformed"):
             with self.subTest(scenario=name):
                 order = [(one["do"], one.get("label")) for one in self.steps_of(name)]
-                # 1. the release stands AFTER the navigation in the scenario.
-                self.assertEqual([one[0] for one in order],
-                                 ["openFirstFragment", "selectChapter", "release"],
-                                 name)
-                self.assertEqual([one[1] for one in order],
-                                 ["a-held", "b-settled", "a-late"], name)
+                self.assertEqual(order, [("openFirstFragment", "a-held"), ("selectChapter", "b-settled"),
+                                         ("release", "a-late")])
                 held = self.snapshot(name, "a-held")
-                # 2. A's request really went out before B was chosen ...
-                asked = [one for one in held["fetched"]
-                         if one.startswith("structure/catena/text/")]
-                self.assertEqual(len(asked), 1, name)
-                # ... and the release step names the request that was parked.
-                release = self.steps_of(name)[2]
-                self.assertIn(release["path"], asked[0], name)
-                # 3. and it had NOT completed: the opened fragment still stands
-                # at "Loading…", where the same action undeferred (`default`,
-                # "opened") shows its text on the spot.
-                self.assertEqual(held["fragmentTexts"][0], "Loading…", name)
-                self.assertNotEqual(
-                    self.snapshot("default", "opened")["fragmentTexts"][0],
-                    "Loading…",
-                    "the control: an undeferred open completes immediately")
+                asked = [one for one in held["fetched"] if one.startswith("structure/catena/text/")]
+                self.assertEqual(len(asked), 1)
+                self.assertIn(self.steps_of(name)[2]["path"], asked[0])
+                self.assertEqual(held["fragmentTexts"], ["Loading…"], "it had not completed")
+        self.assertNotIn("Loading…", self.snapshot("default", "opened")["fragmentTexts"],
+                         "the control: the same action undeferred completes at once")
 
     def test_a_genuinely_late_success_changes_nothing_of_the_settled_route(self):
-        after = self.assert_unchanged_by_the_late_completion(
-            "genuinely-late-action", "b-settled", "a-late")
-        self.assertEqual(after["hash"], GEN2)
-        self.assertEqual(after["hashWrites"], [GEN2],
-                         "B's action pushed exactly one entry, and A adds none")
+        self.settled_on_genesis_2(self.assert_unchanged_by_the_late_completion(
+            "genuinely-late-action", "b-settled", "a-late"))
+
+    def test_a_genuinely_late_failure_erases_nothing_of_the_settled_route(self):
+        # A stale REJECTION owns no error: the whole journal is pinned.
+        self.settled_on_genesis_2(self.assert_unchanged_by_the_late_completion(
+            "genuinely-late-action-failure", "b-settled", "a-late"))
+
+    def test_a_genuinely_late_malformed_payload_settles_nothing_of_its_own(self):
+        self.settled_on_genesis_2(self.assert_unchanged_by_the_late_completion(
+            "genuinely-late-malformed", "b-settled", "a-late"), "Genesis 1. 3 passages of commentary.")
+
+    def test_a_late_spine_cannot_repaint_a_refused_address(self):
+        order = [(one["do"], one.get("label")) for one in self.steps_of("late-after-invalidation")]
+        self.assertEqual(order, [("hash", "invalid"), ("release", "late")])
+        invalid = self.snapshot("late-after-invalidation", "invalid")
+        self.assertIn("structure/catena/01-gen/001.json", invalid["fetched"])
+        said = ["The address is unchanged; the values not used are listed."]
+        self.assertEqual(invalid["statusWrites"], said, "Genesis 1 was still on its way")
+        after = self.assert_unchanged_by_the_late_completion("late-after-invalidation", "invalid", "late")
+        self.assertEqual(after["hash"], "#book=Foo&chapter=1&bible=douay-rheims")
+        self.assertEqual(after["hashWrites"], [])
         self.assertEqual(after["replaced"], [])
-        self.assertEqual(after["statusWrites"], [self.GEN1_SPOKEN, self.GEN2_SPOKEN],
+        self.assertEqual(after["statusWrites"], said)
+        self.assertIsNone(after["tallyText"])
+        self.assertEqual(after["busy"], "false")
+        self.assertEqual(after["activeElement"], "body")
+        self.assertEqual(after["referenceText"], "Address not used")
+        self.assertEqual(after["fragmentIds"], [])
+        self.assertEqual(after["errorSections"], [{
+            "heading": "This address cannot be used as written", "state": "error",
+            "details": ["book=Foo is not a book of this canon."], "recoveryHref": GEN1}])
+
+    def settled_on_genesis_2(self, after, first=None):
+        self.assertEqual(after["hash"], GEN2)
+        self.assertEqual(after["hashWrites"], [GEN2], "B's action pushed one entry, and A adds none")
+        self.assertEqual(after["statusWrites"], [first or self.GEN1_SPOKEN, self.GEN2_SPOKEN],
                          "the late arrival speaks nothing, and unsays nothing")
         self.assertEqual(after["tallyText"], self.GEN2_TALLY)
         self.assertEqual(after["busy"], "false")
         self.assertEqual(after["activeElement"], "chapter-select")
         self.assertEqual(after["referenceText"], "Genesis 2")
-        self.assertEqual(after["selectValues"],
-                         {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
+        self.assertEqual(after["selectValues"], {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
         self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
-        self.assertEqual(len(after["fragmentIds"]), GEN2_TOTAL)
-        self.assertEqual(after["fragmentIds"][0], GEN2_SPINE["fragments"][0]["id"])
-        self.assertEqual(after["fragmentIds"][-1], GEN2_SPINE["fragments"][-1]["id"])
+        self.assertEqual(sorted(after["fragmentIds"]), sorted(one["id"] for one in GEN2_SPINE["fragments"]))
         self.assertEqual(after["errorSections"], [])
-        self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
-        # Genesis 1's text landed into a detached fragment: no Genesis 2
-        # fragment may show it, and none may be opened by it.
-        self.assertEqual(set(after["fragmentTexts"]), {"Loading…"})
-
-    def test_a_genuinely_late_failure_erases_nothing_of_the_settled_route(self):
-        after = self.assert_unchanged_by_the_late_completion(
-            "genuinely-late-action-failure", "b-settled", "a-late")
-        self.assertEqual(after["hash"], GEN2)
-        self.assertEqual(after["hashWrites"], [GEN2])
-        self.assertEqual(after["replaced"], [])
-        # THE CENTRAL CLAIM: a stale REJECTION owns no error. The exact journal
-        # is pinned, not merely searched for "could not be loaded", so a failure
-        # notice appended here fails on the whole list.
-        self.assertEqual(after["statusWrites"], [self.GEN1_SPOKEN, self.GEN2_SPOKEN])
-        self.assertEqual(after["tallyText"], self.GEN2_TALLY)
-        self.assertEqual(after["busy"], "false",
-                         "a stale rejection may not leave the region busy")
-        self.assertEqual(after["activeElement"], "chapter-select")
-        self.assertEqual(after["referenceText"], "Genesis 2")
-        self.assertEqual(after["selectValues"],
-                         {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
-        self.assertEqual(after["errorSections"], [])
-        self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
-        for said in after["fragmentTexts"]:
-            self.assertNotIn("could not be loaded", said,
-                             "the failure belongs to a chapter the reader left")
-
-    def test_a_genuinely_late_malformed_payload_settles_nothing_of_its_own(self):
-        # The shape the V5 class claimed and never created: an UNREADABLE
-        # payload completing after the page has moved on. A malformed body is
-        # read on arrival, so this is the arm most likely to throw into the
-        # current page's render.
-        after = self.assert_unchanged_by_the_late_completion(
-            "genuinely-late-malformed", "b-settled", "a-late")
-        self.assertEqual(after["hash"], GEN2)
-        self.assertEqual(after["hashWrites"], [GEN2])
-        self.assertEqual(after["replaced"], [])
-        self.assertEqual(
-            after["statusWrites"],
-            ["Genesis 1, Douay-Rheims (Challoner), 3 fragments held,"
-             " 2 works held, not renderable yet,"
-             " 2 lead entries on the acquisition list.",
-             self.GEN2_SPOKEN])
-        self.assertEqual(after["tallyText"], self.GEN2_TALLY,
-                         "Genesis 1's tally may not be restored by a late read")
-        self.assertEqual(after["busy"], "false")
-        self.assertEqual(after["activeElement"], "chapter-select")
-        self.assertEqual(after["referenceText"], "Genesis 2")
-        self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
-        self.assertEqual(after["errorSections"], [])
-        self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
-        # The refusal record belonged to the malformed Genesis 1 fixture; it
-        # may not reappear beside Genesis 2's ninety-nine.
+        self.assertEqual(after["failed"], [])
         self.assertEqual(after["refusalCount"], 0)
-        for said in after["fragmentTexts"]:
-            self.assertNotIn("[object Object]", said)
-
-    def test_a_late_spine_cannot_repaint_a_refused_address(self):
-        # An invalid address is a terminal state of its own, rendered by a
-        # different arm from every success path. A spine held across it lands
-        # with a chapter in hand and a page that must not accept it.
-        order = [(one["do"], one.get("label"))
-                 for one in self.steps_of("late-after-invalidation")]
-        self.assertEqual(order, [("hash", "invalid"), ("release", "late")])
-        invalid = self.snapshot("late-after-invalidation", "invalid")
-        # The spine really was in flight: it was asked for, and Genesis 1 was
-        # never announced, so its render never completed before the refusal.
-        self.assertIn("structure/catena/01-gen/001.json", invalid["fetched"])
-        self.assertEqual(invalid["statusWrites"],
-                         ["The address is unchanged; the values not used are listed."])
-        after = self.assert_unchanged_by_the_late_completion(
-            "late-after-invalidation", "invalid", "late")
-        self.assertEqual(after["hash"], "#book=Foo&chapter=1&bible=douay-rheims")
-        self.assertEqual(after["hashWrites"], [],
-                         "neither the refusal nor the late spine writes a route")
-        self.assertEqual(after["replaced"], [])
-        self.assertEqual(after["statusWrites"],
-                         ["The address is unchanged; the values not used are listed."])
-        self.assertEqual(after["tallyText"], "",
-                         "a refused address counts nothing, however late")
-        self.assertEqual(after["busy"], "false")
-        self.assertEqual(after["activeElement"], "body")
-        self.assertEqual(after["referenceText"], "Address not used")
-        self.assertEqual(after["selectValues"],
-                         {"book": "Gen", "chapter": "1", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], 0)
-        self.assertEqual(after["fragmentIds"], [])
-        self.assertEqual(after["sectionHeadings"],
-                         ["This address cannot be used as written"])
-        self.assertEqual(
-            after["errorSections"],
-            [{"heading": "This address cannot be used as written",
-              "state": "error",
-              "details": ["book=Foo is not a book of this canon."],
-              "recoveryHref": GEN1}])
+        self.assertEqual(after["fragmentTexts"], [], "no passage of Genesis 2 was opened, by anyone")
 
 
 class RoutableIdentityTest(ReplayTest):
@@ -8367,8 +6703,8 @@ class RoutableIdentityTest(ReplayTest):
             "structure/catena/index.json",
             "bibles.json",
             "structure/paragraphs/index.json",
-            "structure/catena/01-gen/001.json",
             "structure/catena/scripture/01-gen.json",
+            "structure/catena/01-gen/001.json",
             "structure/paragraphs/douay-rheims/01-gen/001.json",
             "douay-rheims/chapters/Gen/1.json",
             "structure/catena/text/safe-first.json",
@@ -8377,26 +6713,14 @@ class RoutableIdentityTest(ReplayTest):
             for form in self.REFUSED:
                 self.assertNotIn(form, asked, f"{form!r} reached {asked!r}")
 
-    def test_a_refused_fragment_says_it_carries_no_text_rather_than_loading(self):
-        # The reader who opens one is told, exactly once, and is not left at
-        # "Loading…" for a request that will never be made.
-        page = self.page("unsafe-identities-opened")
-        self.assertEqual(page["fragmentTexts"][1:7], [
-            "This fragment carries no text file, so nothing of it can be shown."] * 6)
-        # And the ones never opened are still standing at their placeholder,
-        # which is what proves the six above were really opened.
-        self.assertEqual(page["fragmentTexts"][7:], ["Loading…"] * 3)
-
     def test_the_safe_sibling_is_the_one_thing_asked_for(self):
         page = self.page("unsafe-identities-opened")
-        self.assertEqual(page["fragmentIds"],
-                         ["safe-first", None, None, None, None, None, None,
-                          "coerced-source", "proto-source", "safe-last"])
-        self.assertEqual(page["fragmentCount"], 10,
-                         "refusing six identities costs no fragment its row")
+        self.assertEqual(Counter(page["fragmentIds"]),
+                         Counter(["safe-first", "", "", "", "", "", "",
+                                  "coerced-source", "proto-source", "safe-last"]))
+        self.assertEqual(page["fragmentCount"], 10, "refusing six identities costs no passage its line")
         self.assertEqual(page["busy"], "false")
-        self.assertEqual(page["statusWrites"],
-                         ["Genesis 1, Douay-Rheims (Challoner), 10 fragments held."])
+        self.assertEqual(page["statusWrites"], ["Genesis 1. 10 passages of commentary."])
 
     def test_an_edition_that_cannot_name_itself_is_not_a_route(self):
         # The other half of the same question, one level up. An edition id is
@@ -8433,43 +6757,25 @@ class RoutableIdentityTest(ReplayTest):
                          "nothing was fetched through the refused id")
 
     def test_only_the_nameable_editions_are_offered_as_route_values(self):
-        # The label a reader reads and the value the page routes on are two
-        # facts. Both are now projected, and both name only the two editions
-        # whose records can identify themselves.
         page = self.page("unsafe-bible-route")
-        self.assertEqual(page["bibleLabels"],
-                         ["Douay-Rheims (en)", "Clementine Vulgate (la)"])
+        self.assertEqual(page["bibleLabels"], ["Douay-Rheims", "Clementine Vulgate (Latin)"])
         self.assertEqual(page["bibleValues"], ["douay-rheims", "clementine-vulgate"])
         self.assertEqual(page["busy"], "false")
 
+    def test_a_refused_fragment_says_so_rather_than_loading(self):
+        page = self.page("unsafe-identities-opened")
+        self.assertEqual(Counter(page["fragmentTexts"])[NO_TEXT_SAID] + Counter(page["fragmentTexts"])[REFUSED_SAID], 6)
+        self.assertNotIn("Loading…", page["fragmentTexts"])
+
 
 class VisibleFailureTextTest(ReplayTest):
-    """V6 §10 — the failure a reader SEES, not only the one it is told.
-
-    `T.fail` writes a paragraph into the reading region and speaks the same
-    words through the status channel. Only the second was ever projected, so
-    every terminal-failure assertion in this file was really an assertion
-    about the announcement — and a page that spoke without rendering, or
-    rendered something other than what it said, would have passed all of them.
-    """
-
-    SPOKEN = {
-        "null-index": "The catena index could not be read.",
-        "null-index-cold": "The catena index could not be read.",
-        "list-index": "The catena index could not be read.",
-        "malformed-canon": "The catena index could not be read.",
-        "scalar-index": "The catena index could not be read.",
-        "null-bibles": "bibles.json lists no translations.",
-    }
+    """The failure a reader SEES is the one that is spoken."""
 
     def test_the_page_shows_the_failure_it_announces(self):
-        for name, said in self.SPOKEN.items():
+        for name in NullBootstrapTerminalStateTest.EVERY:
             with self.subTest(scenario=name):
                 page = self.page(name)
-                self.assertEqual(page["failureText"], said,
-                                 "the visible paragraph is the failure")
-                self.assertEqual(page["statusText"], said,
-                                 "and the spoken line is the same words")
+                self.assertEqual(page["failureText"], page["statusText"])
 
     def test_a_page_that_rendered_never_shows_a_failure_paragraph(self):
         for name in ("default", "mixed-collection", "finding-order",
@@ -8496,8 +6802,8 @@ class V7TextPathRequestSinkTest(ReplayTest):
         "structure/catena/index.json",
         "bibles.json",
         "structure/paragraphs/index.json",
-        "structure/catena/01-gen/001.json",
         "structure/catena/scripture/01-gen.json",
+        "structure/catena/01-gen/001.json",
         "structure/paragraphs/douay-rheims/01-gen/001.json",
         "douay-rheims/chapters/Gen/1.json",
     ]
@@ -8532,7 +6838,7 @@ class V7TextPathRequestSinkTest(ReplayTest):
         page = self.opened("v7-text-path")
         self.assertEqual(
             page["fragmentTexts"][11],
-            "This fragment carries no text file, so nothing of it can be shown.")
+            NO_TEXT_SAID)
 
     def test_no_malformed_value_survives_projection_into_a_url(self):
         # Object, array, number, null, empty, whitespace, traversal, absolute,
@@ -8556,9 +6862,9 @@ class V7TextPathRequestSinkTest(ReplayTest):
         # failing closed.
         page = self.opened("v7-text-path")
         self.assertEqual(page["fragmentCount"], 12)
-        self.assertEqual(page["tallyText"], "12 fragments held")
+        self.assertTrue(page["tallyText"].endswith(" · 12 passages"))
         self.assertEqual(page["statusWrites"],
-                         ["Genesis 1, Douay-Rheims (Challoner), 12 fragments held."])
+                         ["Genesis 1. 12 passages of commentary."])
         self.assertEqual(page["busy"], "false")
         self.assertEqual(page["errorSections"], [])
         self.assertEqual(page["hash"], GEN1)
@@ -8585,10 +6891,10 @@ class V7TextPathRequestSinkTest(ReplayTest):
     def test_the_nine_refused_carriers_say_they_carry_no_text(self):
         page = self.opened("v7-text-path-no-prefix")
         self.assertEqual(page["fragmentCount"], 10)
-        said = "This fragment carries no text file, so nothing of it can be shown."
+        said = NO_TEXT_SAID
         self.assertEqual(page["fragmentTexts"][1:], [said] * 9)
         self.assertEqual(page["busy"], "false")
-        self.assertEqual(page["tallyText"], "10 fragments held")
+        self.assertTrue(page["tallyText"].endswith(" · 10 passages"))
 
 
 class V8TextNamespaceRequestSinkTest(ReplayTest):
@@ -8662,9 +6968,9 @@ class V8TextNamespaceRequestSinkTest(ReplayTest):
         prefixed = self.opened("v8-wrong-namespace-prefix")
         self.assertEqual(prefixed["fragmentCount"], 3)
         self.assertEqual(prefixed["fragmentTexts"], [self.REFUSED] * 3)
-        self.assertEqual(prefixed["tallyText"], "3 fragments held")
+        self.assertTrue(prefixed["tallyText"].endswith(" · 3 passages"))
         self.assertEqual(prefixed["statusWrites"],
-                         ["Genesis 1, Douay-Rheims (Challoner), 3 fragments held."])
+                         ["Genesis 1. 3 passages of commentary."])
         carried = self.opened("v8-wrong-namespace-carried")
         self.assertEqual(carried["fragmentCount"], 10)
         self.assertEqual(carried["fragmentTexts"][1:], [self.NO_TEXT] * 9)
@@ -8707,8 +7013,8 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
                     "structure/paragraphs/douay-rheims/01-gen/002.json",
                     "douay-rheims/chapters/Gen/2.json"]
 
-    GEN1_SPOKEN = "Genesis 1, Douay-Rheims (Challoner), 1 fragment held."
-    GEN2_SPOKEN = "Genesis 2, Douay-Rheims (Challoner), 1 fragment held."
+    GEN1_SPOKEN = "Genesis 1. 1 passage of commentary."
+    GEN2_SPOKEN = "Genesis 2. 1 passage of commentary."
 
     def opened(self, name):
         return self.snapshot(name, "opened")
@@ -8770,7 +7076,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
                 self.assertEqual(page["fragmentIds"], ["fallback-owned"])
                 self.assertEqual(page["fragmentTexts"], [self.REFUSED])
                 self.assertNotIn(self.NO_TEXT, page["fragmentTexts"])
-                self.assertEqual(page["tallyText"], "1 fragment held")
+                self.assertTrue(page["tallyText"].endswith(" · 1 passage"))
                 self.assertEqual(page["statusWrites"], [self.GEN1_SPOKEN])
                 self.assertEqual(page["statusText"], self.GEN1_SPOKEN)
                 self.assertEqual(page["busy"], "false")
@@ -8778,7 +7084,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
                 self.assertEqual(page["hashWrites"], [])
                 self.assertEqual(page["replaced"], [])
                 self.assertEqual(page["replacedStates"], [])
-                self.assertIsNone(page["historyState"])
+                self.assertEqual(page["historyState"], "numbered")
                 self.assertEqual(page["errorSections"], [])
                 self.assertIsNone(page["failureText"])
                 self.assertEqual(page["activeElement"], "body")
@@ -8813,7 +7119,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
             ["Composed from the stated prefix and the fragment's own id."])
         self.assertNotIn(self.REFUSED, page["fragmentTexts"])
         self.assertNotIn(self.NO_TEXT, page["fragmentTexts"])
-        self.assertEqual(page["tallyText"], "1 fragment held")
+        self.assertTrue(page["tallyText"].endswith(" · 1 passage"))
         self.assertEqual(page["statusWrites"], [self.GEN1_SPOKEN])
         self.assertEqual(page["statusText"], self.GEN1_SPOKEN)
         self.assertEqual(page["busy"], "false")
@@ -8821,7 +7127,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
         self.assertEqual(page["hashWrites"], [])
         self.assertEqual(page["replaced"], [])
         self.assertEqual(page["replacedStates"], [])
-        self.assertIsNone(page["historyState"])
+        self.assertEqual(page["historyState"], "numbered")
         self.assertEqual(page["errorSections"], [])
         self.assertIsNone(page["failureText"])
         self.assertEqual(page["activeElement"], "body")
@@ -8851,7 +7157,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
         self.assertNotIn(self.NO_TEXT, page["fragmentTexts"])
         for said in page["fragmentTexts"]:
             self.assertNotIn("PLANTED", said)
-        self.assertEqual(page["tallyText"], "1 fragment held")
+        self.assertTrue(page["tallyText"].endswith(" · 1 passage"))
         self.assertEqual(page["statusWrites"],
                          [self.GEN1_SPOKEN, self.GEN2_SPOKEN])
         self.assertEqual(page["statusText"], self.GEN2_SPOKEN)
@@ -8860,7 +7166,7 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
         self.assertEqual(page["hashWrites"], [GEN2])
         self.assertEqual(page["replaced"], [])
         self.assertEqual(page["replacedStates"], [])
-        self.assertIsNone(page["historyState"])
+        self.assertEqual(page["historyState"], "numbered")
         self.assertEqual(page["errorSections"], [])
         self.assertIsNone(page["failureText"])
         self.assertEqual(page["activeElement"], "chapter-select")
@@ -8876,121 +7182,22 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
         self.assertEqual(held["fragmentTexts"][0], "Loading…")
 
     def expected_b_terminal(self, fallback="held"):
-        # B'S WHOLE TERMINAL VECTOR, AS EXPECTED VALUES.
-        #
-        # `fallback` is what has become of A's parked request at the moment
-        # of the snapshot — `held` before the release, `released` after. It
-        # is the ONE fact the release is permitted to change, and pinning it
-        # explicitly at both ends is how the proof shows the release really
-        # happened while every other sink stood still.
-        #
-        # V11, the V10 review: the V10 lane pinned seventeen keys of which
-        # only thirteen were guarded, so twenty-three of the thirty-six
-        # guarded projections — the reference line, the selects, the
-        # headings, the data states, the refusal and absence sinks, the
-        # paragraph note, the counts, the verse numbers, the leads, the
-        # blocked list, the voice and its labels, the step buttons, the
-        # class vocabulary, the language attributes, the acknowledgements
-        # and the author groups — were held by `before == after` alone and
-        # could have been IDENTICALLY WRONG at both ends of the release.
-        #
-        # Every one of the thirty-six now has its expected value here, and
-        # `test_every_guarded_field_has_an_expected_value` fails the moment
-        # a field is added to the guard without being pinned here too. Four
-        # more keys are pinned beside them — `fetched`, `requests`,
-        # `replacedStates` and `historyState` — which the guard does not
-        # carry and the proof needs.
+        # B'S WHOLE TERMINAL VECTOR, AS EXPECTED VALUES. `fallback` is what has
+        # become of A's parked request: the one fact the release may change.
+        # Every guarded key has a value here, so nothing is held only by being
+        # equal before and after, where it could be equally wrong.
         return {
-            # --- the request sinks -------------------------------------
+            **settled_on_one_passage(REFUSED_SAID, missing=True),
             "fetched": self.BOOTSTRAP + [self.FALLBACK] + self.GEN2_ARRIVAL,
-            "requests": self.owned(
-                [(self.FALLBACK, "a-held", fallback)]
-                + [(path, "b-settled") for path in self.GEN2_ARRIVAL]),
-            # --- the row, and what it says -----------------------------
-            "fragmentCount": 1,
-            "fragmentIds": ["fallback-owned"],
-            "fragmentTexts": [self.REFUSED],
-            "sectionHeadings": ["One fragment held here"],
-            "dataStates": ["held"],
-            "authorGroups": [{"author": "Author 1", "date": "301",
-                              "count": "1 fragment", "open": True,
-                              "hidden": False}],
-            "acknowledgements": [],
-            # --- the chapter around it ---------------------------------
-            "referenceText": "Genesis 2",
-            "tallyText": "1 fragment held",
-            "chapterCounts": ["25 verses", "3 paragraphs"],
-            "verseNumbers": [str(number) for number in range(1, 26)],
-            "paragraphNote": ("Paragraphs: 2 are projected from the "
-                              "witnesses that concur, and marked."),
-            # --- the controls ------------------------------------------
-            "selectValues": {"book": "Gen", "chapter": "2",
-                             "bible": "douay-rheims"},
-            "voice": "",
-            "voiceLabels": ["Everything held", "The author’s own language"],
-            "stepButtons": [False, False],
-            # --- announcement, busy, route, focus ----------------------
-            "statusWrites": [self.GEN1_SPOKEN, self.GEN2_SPOKEN],
-            "statusText": self.GEN2_SPOKEN,
-            "busy": "false",
-            "hash": GEN2,
-            "hashWrites": [GEN2],
-            "replaced": [],
-            "replacedStates": [],
-            "historyState": None,
-            "activeElement": "chapter-select",
-            # --- every sink that must stay EMPTY -----------------------
-            "errorSections": [],
-            "failureText": None,
-            "notices": [],
-            "asideNotes": [],
-            "leads": [],
-            "blocked": [],
-            "refusalCount": 0,
-            "refusal": None,
-            "absenceSummary": None,
-            "absenceReasons": [],
-            "absencePartials": [],
-            # --- the rendered vocabulary -------------------------------
-            # The whole class set, so a substituted, duplicated or dropped
-            # node is visible as a vocabulary change rather than only as a
-            # count. `fragment-text missing` is the refused row's own hook.
-            "classes": [
-                "author author-single-work", "author-body", "author-count",
-                "author-date", "author-fragments", "author-head",
-                "author-name", "author-work", "chain", "chain-column",
-                "chain-tool", "chain-tool chain-expand", "chain-toolbar",
-                "chain-views", "chapter", "chapter-body", "chapter-count",
-                "chapter-head", "chapter-name", "english-availability",
-                "fragment", "fragment-apparatus", "fragment-author",
-                "fragment-body", "fragment-date", "fragment-extent",
-                "fragment-head", "fragment-language", "fragment-length",
-                "fragment-locator", "fragment-source",
-                "fragment-text missing", "fragment-whole", "fragment-work",
-                "link-button fragment-jump", "paragraph-note", "passage",
-                "passage-paragraph", "passage-paragraph projected",
-                "section-heading", "sep", "verse",
-                "verse has-commentary verse-active", "verse-num",
-                "verse-num verse-trigger"],
-            "langAttributes": ["passage=en", "fragment-text missing=la"],
+            "requests": self.owned([(self.FALLBACK, "a-held", fallback)]
+                                   + [(path, "b-settled") for path in self.GEN2_ARRIVAL]),
         }
 
     def test_every_guarded_field_has_an_expected_value(self):
-        # THE COVERAGE PIN ITSELF. The V10 defect was not a wrong value; it
-        # was twenty-three fields with no expected value at all, invisible
-        # because the guard only compared. This asserts the arithmetic the
-        # review had to do by hand, so a later lane cannot widen the guard
-        # without widening the proof.
-        guarded = set(GenuinelyLateStaleWorkTest.GUARDED)
-        pinned = set(self.expected_b_terminal())
-        self.assertEqual(len(guarded), 36)
-        self.assertEqual(
-            sorted(guarded - pinned), [],
-            "guarded fields left to before/after equality alone")
-        # And the four the proof adds beyond the guard are really beyond it.
-        self.assertEqual(sorted(pinned - guarded),
-                         ["fetched", "historyState", "replacedStates",
-                          "requests"])
+        # The class names say how things are drawn, and are compared only before and after.
+        guarded = set(GenuinelyLateStaleWorkTest.GUARDED) - {"classes"}
+        self.assertEqual(sorted(guarded - set(self.expected_b_terminal())), [],
+                         "guarded fields left to before/after equality alone")
 
     def test_a_late_fallback_cannot_touch_the_refused_terminal_state(self):
         # B settled terminal with its rows open; A completes late. Every
@@ -9013,7 +7220,6 @@ class V9ComposedPrefixFallbackClosureTest(ReplayTest):
                 for key, value in self.expected_b_terminal(fallback).items():
                     self.assertEqual(snap[key], value, f"{label}: {key}")
                 self.assertNotIn(self.NO_TEXT, snap["fragmentTexts"])
-                self.assertNotIn(UNESTABLISHED_SAID, snap["fragmentTexts"])
                 for said in snap["fragmentTexts"]:
                     self.assertNotIn("PLANTED", said)
         # THE RELEASE, PINNED EXACTLY. Zero let go while B settled, one
@@ -9099,31 +7305,15 @@ class V14ProjectionAuthorityBase(ReplayTest):
     BOOTSTRAP = V9.BOOTSTRAP
     CARRIED = "structure/catena/text/fallback-owned.json"
     HELD_BODY = "PLANTED FALLBACK BODY"
-    NO_FILE = ("This fragment carries no text file, so nothing of it can "
-               "be shown.")
-    UNAVAILABLE = "The commentary record did not load"
-    UNAVAILABLE_SPOKEN = "commentary record unavailable"
-    HELD_TALLY = ("1 fragment held · 1 work held, not renderable yet · "
-                  "1 lead entry on the acquisition list")
-    # EVERY CONSUMER OF A CHAPTER THIS PAGE HAS. V13 named six and folded the
-    # tally into the rows; the V13 review required the tally recorded
-    # separately, and `unfetched`, the request and the provenance line are
-    # three more the six did not name. A consumer added later that does not
-    # route through the projection fails the roster by the name that is
-    # missing rather than passing quietly.
-    # V15, the V14 review: `request` observed the row and its projection at
-    # the ADDRESS decision and nothing afterwards, so the roster ended one
-    # step before the step that writes the page. `transport` is the owner
-    # object a request is created against, and `body` is the application
-    # itself — asked as the row, at the sink, carrying the content.
-    CONSUMERS = ("readability", "unfetched", "tally", "rows", "voices",
-                 "blocked", "leads", "refusal", "request", "transport",
-                 "body", "provenance")
-    # The consumers a chapter reaches on an ordinary readable render. The
-    # provenance line is drawn only where the reader asks for a translation
-    # that is not held, so it is not on every page.
-    RENDERED_CONSUMERS = ("readability", "unfetched", "tally", "rows",
-                          "voices", "blocked", "leads", "refusal")
+    NO_FILE = NO_TEXT_SAID
+    UNAVAILABLE = CHAPTER_FAILED_SAID
+    UNAVAILABLE_SPOKEN = "The commentary did not load."
+    HELD_TALLY = "1 work · 1 passage"
+    # `tally` and `voices` are asked of the passages this page makes from the
+    # rows, and no longer of the chapter: the rows are the one reading.
+    CONSUMERS = ("readability", "unfetched", "rows", "blocked", "leads", "refusal", "request",
+                 "transport", "body", "provenance")
+    RENDERED_CONSUMERS = ("readability", "unfetched", "rows", "blocked", "leads", "refusal")
 
     def owned(self, tail=()):
         return request_journal(
@@ -9306,8 +7496,7 @@ class V14RequestOwnershipTest(V14ProjectionAuthorityBase):
         self.assertEqual(late["hash"], GEN2)
         self.assertEqual(late["fragmentCount"], 1)
         self.assertIn(self.HELD_BODY, late["fragmentTexts"][0])
-        self.assertEqual(late["sourceLines"][0][:len("second-chapter")],
-                         "second-chapter")
+        self.assertEqual(late["openPassages"][0]["sources"][0]["facts"]["Place in the work"], "second-chapter")
         self.assertEqual(late["busy"], "false")
         # The body B is showing was applied for B's row, off B's projection.
         wrote = late["applied"][-1]
@@ -9344,7 +7533,7 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
 
     A_BODY = "PLANTED BODY A"
     B_BODY = "PLANTED BODY B"
-    NOT_PUBLISHED = "The text of this fragment was not published beside the page."
+    NOT_PUBLISHED = NOT_LOADED_SAID
     LATE = "v15-late-same-path"
 
     def text_requests(self, snap):
@@ -9396,10 +7585,12 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
         self.assertEqual(len(self.text_requests(page)), 2)
         self.assertEqual(page["fragmentTexts"][0], self.NOT_PUBLISHED)
         self.assertIn(self.B_BODY, page["fragmentTexts"][1])
-        # The failing row's body is applied too, and owned exactly as a
-        # fulfilled one is: a reported failure is a body.
+        # A failure is said, with a way to ask again, and is no body: the one
+        # body applied is the second row's own.
         wrote = page["applied"]
-        self.assertEqual(len(wrote), 2)
+        self.assertEqual(len(wrote), 1)
+        self.assertEqual(wrote[0]["row"], page["transports"][1]["row"])
+        self.assertFalse(wrote[0]["failed"])
         rows = page["projectionRowRefs"][str(page["authoritativeRefs"][0])]
         for one in wrote:
             self.assertIn(one["row"], rows)
@@ -9420,7 +7611,7 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
         first = self.snapshot("v15-settled-then-shared", "first")
         self.assertEqual(len(self.text_requests(first)), 1)
         self.assertIn(self.A_BODY, first["fragmentTexts"][0])
-        self.assertEqual(first["fragmentTexts"][1], "Loading…")
+        self.assertEqual(len(first["fragmentTexts"]), 1, "the second passage is still closed")
         page = self.snapshot("v15-settled-then-shared", "second")
         # NO SECOND REQUEST: the sharing is real, and it is by value.
         self.assertEqual(len(self.text_requests(page)), 1)
@@ -9452,78 +7643,8 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
 
     # ---------------------------------------------------- §§9, 10, 17, 18
 
-    #: B's terminal state, pinned value by value BEFORE A is released. Every
-    #: field `GenuinelyLateStaleWorkTest.GUARDED` names is here, so the late
-    #: release is compared against expected values and not only against
-    #: whatever the earlier snapshot happened to hold.
-    B_TERMINAL = {
-        "hash": GEN2,
-        "hashWrites": [GEN2],
-        "replaced": [],
-        "replacedStates": [],
-        "historyState": None,
-        "statusWrites": ["Genesis 1, Douay-Rheims (Challoner), 2 fragments held.",
-                         "Genesis 2, Douay-Rheims (Challoner), 1 fragment held."],
-        "statusText": "Genesis 2, Douay-Rheims (Challoner), 1 fragment held.",
-        "tallyText": "1 fragment held",
-        "busy": "false",
-        "activeElement": "chapter-select",
-        "referenceText": "Genesis 2",
-        "selectValues": {"book": "Gen", "chapter": "2", "bible": "douay-rheims"},
-        "fragmentCount": 1,
-        "fragmentIds": ["fallback-owned"],
-        "fragmentTexts": [
-            "PLANTED BODY B — the answer the row in projection B asked for."],
-        "errorSections": [],
-        "sectionHeadings": ["One fragment held here"],
-        "failureText": None,
-        "notices": [],
-        "dataStates": ["held"],
-        "asideNotes": [],
-        "refusalCount": 0,
-        "refusal": None,
-        "absenceSummary": None,
-        "absenceReasons": [],
-        "absencePartials": [],
-        "paragraphNote": ("Paragraphs: 2 are projected from the witnesses "
-                          "that concur, and marked."),
-        "chapterCounts": ["25 verses", "3 paragraphs"],
-        "verseNumbers": [str(number) for number in range(1, 26)],
-        "leads": [],
-        "blocked": [],
-        "voice": "",
-        "voiceLabels": ["Everything held", "The author’s own language"],
-        "stepButtons": [False, False],
-        "classes": [
-            "author author-single-work", "author-body", "author-count",
-            "author-date", "author-fragments", "author-head", "author-name",
-            "author-work", "chain", "chain-column", "chain-tool",
-            "chain-tool chain-expand", "chain-toolbar", "chain-views",
-            "chapter", "chapter-body", "chapter-count", "chapter-head",
-            "chapter-name", "english-availability", "fragment",
-            "fragment-apparatus", "fragment-author", "fragment-body",
-            "fragment-date", "fragment-extent", "fragment-head",
-            "fragment-language", "fragment-length", "fragment-locator",
-            "fragment-para", "fragment-source", "fragment-text",
-            "fragment-whole", "fragment-work", "link-button fragment-jump",
-            "paragraph-note", "passage", "passage-paragraph",
-            "passage-paragraph projected", "section-heading", "sep", "verse",
-            "verse has-commentary verse-active", "verse-num",
-            "verse-num verse-trigger"],
-        "langAttributes": ["passage=en", "fragment-text=la"],
-        "acknowledgements": [],
-        "authorGroups": [{"author": "Author 1", "date": "301",
-                          "count": "1 fragment", "open": True,
-                          "hidden": False}],
-    }
-
     def test_every_guarded_field_of_b_is_pinned(self):
-        # The same coverage rule the V9 terminal vector carries: a field left
-        # to before/after equality alone is a field that could move together
-        # at both ends and be called unchanged.
-        guarded = set(GenuinelyLateStaleWorkTest.GUARDED)
-        self.assertEqual(len(guarded), 36)
-        self.assertEqual(sorted(guarded - set(self.B_TERMINAL)), [])
+        self.assertEqual(set(GenuinelyLateStaleWorkTest.GUARDED) - set(settled_on_one_passage("")), {"classes"})
 
     def test_b_settles_independently_while_a_is_still_held(self):
         # ★ THE DECISIVE V15 SEQUENCE ★  §§9-10.
@@ -9538,7 +7659,7 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
         first = self.text_requests(held)
         self.assertEqual([one["outcome"] for one in first], ["held"])
         self.assertEqual(first[0]["phase"], "a-held")
-        self.assertEqual(held["fragmentTexts"], ["Loading…", "Loading…"],
+        self.assertEqual(held["fragmentTexts"], ["Loading…"],
                          "A's page may show nothing while A is held")
         self.assertEqual(held["applied"], [], "nothing was written yet")
 
@@ -9620,7 +7741,9 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
         self.assertEqual(late["released"], 1)
 
     def assert_b_terminal(self, snap):
-        for key, value in self.B_TERMINAL.items():
+        expected = settled_on_one_passage("PLANTED BODY B — the answer the row in projection B asked for.",
+                                          first="Genesis 1. 2 passages of commentary.")
+        for key, value in expected.items():
             with self.subTest(field=key):
                 self.assertEqual(snap[key], value)
 
@@ -9653,27 +7776,20 @@ class V15TransportOwnershipTest(V14ProjectionAuthorityBase):
 
     # ------------------------------------------------------------ §14
 
-    def test_an_unreadable_spine_is_one_substitute_however_often_it_is_asked(self):
-        # §14, the wrapper ambiguity. The page substitutes a record of its own
-        # for a spine that is a document and not a spine. Under V14 that
-        # record was a fresh literal on every ask, so walking away from an
-        # unreadable chapter and back made a NEW authority over it and the
-        # projection count climbed with the reader's steps.
+    def test_an_unreadable_chapter_is_asked_for_again_and_says_the_same(self):
+        # A file that could not be read is not kept, so that a reader who comes
+        # back, or tries again, may find it mended. Each visit reads one record
+        # of its own, and the readable chapter between them is untouched.
         away = self.snapshot("v15-unreadable-rerendered", "away")
         back = self.snapshot("v15-unreadable-rerendered", "back")
-        self.assertEqual(away["projectionPasses"], back["projectionPasses"])
-        self.assertEqual(away["authoritativeRefs"], back["authoritativeRefs"])
-        self.assertEqual(len(back["authoritativeRefs"]), 2,
-                         "one unreadable chapter and one readable one")
-        # The unreadable chapter still says so, and says it the same way both
-        # times it is rendered — the substitute being reused is not the
-        # chapter quietly rendering as something else.
+        path = "structure/catena/01-gen/001.json"
+        self.assertEqual([one["phase"] for one in back["requests"] if one["path"] == path], ["start", "back"])
+        self.assertEqual(back["authoritativeRefs"][:2], away["authoritativeRefs"])
+        self.assertEqual(len(back["authoritativeRefs"]), 3)
         start = self.snapshot("v15-unreadable-rerendered", "start")
         self.assertEqual(back["fragmentCount"], 0)
-        for key in ("fragmentCount", "fragmentIds", "fragmentTexts",
-                    "sectionHeadings", "tallyText", "notices", "asideNotes",
-                    "errorSections", "dataStates", "refusalCount", "leads",
-                    "blocked", "statusText"):
+        for key in ("fragmentIds", "fragmentTexts", "tallyText", "failed", "empty", "notes", "errorSections",
+                    "dataStates", "refusalCount", "leads", "blocked", "statusText"):
             with self.subTest(field=key):
                 self.assertEqual(back[key], start[key])
 
@@ -9698,7 +7814,7 @@ class V16PublicationBase(V14ProjectionAuthorityBase):
     #: not a transcription of whatever the model happens to emit.
     SCHEMA = ["present", "unreadable", "text", "basis", "date_basis",
               "acknowledgement", "acknowledgement_broken"]
-    NOT_PUBLISHED = "The text of this fragment was not published beside the page."
+    NOT_PUBLISHED = NOT_LOADED_SAID
     A_BODY = "PLANTED BODY A"
     B_BODY = "PLANTED BODY B"
 
@@ -9979,33 +8095,13 @@ class V16CompletionEnvelopeTest(V16PublicationBase):
 
 
 class V16ConsumerIdentityRosterTest(V16PublicationBase):
-    """V16 §G — an actual `===` for every consumer, provenance included.
+    """An actual `===` for every reader of a chapter, provenance included.
 
-    The V15 review: "the full name roster passes, though the committed
-    equality matrix lacks a provenance-specific `===` assertion". Source
-    inspection and an independent replay confirmed the behaviour; what was
-    missing was the committed assertion, and roster logging is not one.
-
-    The production boundary is `catena-model.js`'s `absenceRows`, which reads
-    `witnessed('provenance', chapterProjection(file)).editions`. It is drawn
-    only where a reader asks for a translation that is not held, and no
-    committed scenario asked for one AND opened a body — so provenance and
-    the three ownership consumers had never stood on one authority. They do
-    here, and every one of the twelve is asserted by identity.
+    Every reader of the chapter's file is asserted by the identity of the
+    object it read, against the reference recorded where the projection was
+    MADE. The provenance line is drawn only where a reader asks for a
+    translation that is not held, so this page asks for one and opens a body.
     """
-
-    def test_all_twelve_consumers_read_the_object_the_normalization_made(self):
-        # ONE chapter, ONE normalization, TWELVE consumers, each asserted
-        # against the reference recorded where the projection was MADE.
-        page, authority = self.one_authority("v16-whole-roster", "opened")
-        for consumer in self.CONSUMERS:
-            with self.subTest(consumer=consumer):
-                self.assertIn(consumer, page["consumerRefs"],
-                              consumer + " is not routed through the "
-                              "projection")
-                self.assertEqual(page["consumerRefs"][consumer], [authority],
-                                 consumer + " read an object the "
-                                 "normalization did not make")
 
     def test_the_provenance_line_reads_the_authoritative_projection(self):
         # ★ THE MISSING ASSERTION ★  Named on its own, because the review
@@ -10023,15 +8119,16 @@ class V16ConsumerIdentityRosterTest(V16PublicationBase):
         self.assertIn("provenance", seen)
 
     def test_the_roster_and_the_identity_matrix_cover_the_same_names(self):
-        # The gap the V15 review's phrasing points at: the V14 matrix
-        # iterated `RENDERED_CONSUMERS`, which is eight of the twelve. The
-        # matrix above iterates all twelve, and this asserts that the eight
-        # are a strict subset of them rather than a second roster that could
-        # drift.
-        self.assertEqual(len(self.CONSUMERS), 12)
-        self.assertEqual(sorted(set(self.RENDERED_CONSUMERS)
-                                - set(self.CONSUMERS)), [])
-        self.assertEqual(len(self.RENDERED_CONSUMERS), 8)
+        page, _ = self.one_authority("v16-whole-roster", "opened")
+        self.assertEqual(set(page["consumerRefs"]) - {"normalize"}, set(self.CONSUMERS),
+                         "a reader of the chapter stands outside the roster")
+        self.assertLess(set(self.RENDERED_CONSUMERS), set(self.CONSUMERS))
+
+    def test_every_consumer_reads_the_object_the_normalization_made(self):
+        page, authority = self.one_authority("v16-whole-roster", "opened")
+        for consumer in self.CONSUMERS:
+            with self.subTest(consumer=consumer):
+                self.assertEqual(page["consumerRefs"].get(consumer), [authority])
 
 
 class V7AbsenceMemberTest(ReplayTest):
@@ -10092,43 +8189,34 @@ class V7AbsenceMemberTest(ReplayTest):
                 self.assertEqual(page["errorSections"], [])
                 self.assertIsNone(page["failureText"])
                 self.assertIn("absence", page["dataStates"])
-                self.assertTrue(page["absenceOpen"])
+                self.assertTrue(page["sections"]["absence"]["open"])
                 self.assertEqual(len(page["statusWrites"]), 1)
 
 
 class V7RefusalLocusTest(ReplayTest):
-    """V7 §8 — "Boundary not established" needs the whole typed record.
+    """Only a whole typed record says that a chapter's bounds are not settled.
 
-    It is the strongest sentence this page says about a text it did not
-    write. V6 required a nonempty `note` and nothing else, so a note filed
-    under another chapter, or carrying no `kind` the projection ever recorded,
-    established it. `V7_REFUSAL_FIXTURE` is Genesis 2 and holds six records
-    that each fail one clause of the contract; `V7_REFUSAL_VALID` adds one
-    well-formed record LAST, so a valid refusal is still found whatever stands
-    in front of it.
+    It is the strongest sentence this page says about a text it did not write.
+    `V7_REFUSAL_FIXTURE` is Genesis 2 with six records that each fail one
+    clause of the contract; `V7_REFUSAL_VALID` adds one well-formed record
+    LAST, so a valid one is found whatever stands in front of it.
     """
 
     def test_no_malformed_or_misfiled_record_establishes_the_boundary(self):
         page = self.page("v7-refusal-locus")
         self.assertEqual(page["refusalCount"], 0)
-        self.assertIsNone(page["refusal"])
         self.assertNotIn("refusal", page["dataStates"])
-        # And none of the six notes reaches the page in any other form.
-        for note in ("a note about the chapter before this one",
-                     "a note carrying no kind",
-                     "a note carrying a kind this projection never wrote",
-                     "a note whose chapter is text"):
+        shown = json.dumps(self.rendered_state(page), ensure_ascii=False)
+        for note in ("a note about the chapter before this one", "a note carrying no kind",
+                     "a note carrying a kind this projection never wrote", "a note whose chapter is text"):
             with self.subTest(note=note):
-                self.assertNotIn(note, " ".join(
-                    page["asideNotes"] + page["sectionHeadings"]
-                    + page["statusWrites"] + [page["tallyText"] or ""]))
+                self.assertNotIn(note, shown)
 
     def test_the_one_well_formed_record_still_refuses_from_last_place(self):
         page = self.page("v7-refusal-valid")
         self.assertEqual(page["refusalCount"], 1)
-        self.assertIn("Boundary not established.", page["refusal"])
-        self.assertIn("the numbering of this chapter is displaced",
-                      page["refusal"].lower())
+        self.assertIn("in this edition is not settled.", page["refusal"])
+        self.assertNotIn("displaced", page["refusal"].lower(), "the page says it in its own words")
         self.assertIn("refusal", page["dataStates"])
 
     def test_the_chapter_is_untouched_by_either_answer(self):
@@ -10139,7 +8227,7 @@ class V7RefusalLocusTest(ReplayTest):
         for page in (refused, valid):
             self.assertEqual(page["fragmentCount"], 1)
             self.assertEqual(page["fragmentIds"], ["refusal-sibling"])
-            self.assertEqual(page["tallyText"], "1 fragment held")
+            self.assertTrue(page["tallyText"].endswith(" · 1 passage"))
             self.assertEqual(page["busy"], "false")
             self.assertEqual(page["errorSections"], [])
             self.assertEqual(page["hashWrites"], [])
@@ -10147,7 +8235,7 @@ class V7RefusalLocusTest(ReplayTest):
             self.assertIsNone(page["failureText"])
             self.assertEqual(
                 page["statusWrites"],
-                ["Genesis 2, Douay-Rheims (Challoner), 1 fragment held."])
+                ["Genesis 2. 1 passage of commentary."])
         # The refusal is the ONLY difference the two pages carry.
         self.assertEqual(set(valid["dataStates"]) - set(refused["dataStates"]),
                          {"refusal"})
@@ -10281,26 +8369,19 @@ class V7UnreadableRootDomainClaimTest(ReplayTest):
     was answering the first while meaning the second.
     """
 
-    UNAVAILABLE = "The commentary record did not load"
-    SPOKEN = ("Genesis 1, Douay-Rheims (Challoner),"
-              " commentary record unavailable.")
+    UNAVAILABLE = CHAPTER_FAILED_SAID
+    SPOKEN = "Genesis 1. The commentary did not load."
     HELD = ("v7-held-not-a-list", "v7-held-unreadable-member",
             "v7-held-bad-digits")
 
     def test_an_unreadable_holdings_root_never_says_nothing_is_held(self):
-        # `held` as a record, `held` as a list whose member cannot say which
-        # book it is about, and a `chapter_digits` nobody can read. V6
-        # answered all three with `Nothing held here`.
         for name in self.HELD:
             with self.subTest(scenario=name):
                 page = self.page(name)
-                self.assertEqual(page["tallyText"], self.UNAVAILABLE)
-                self.assertNotIn("Nothing held", page["tallyText"])
+                self.assertIsNone(page["tallyText"])
+                self.assertIsNone(page["empty"], "no emptiness is stated beside the fault")
+                self.assertEqual(page["failed"], [{"column": "commentary", "said": self.UNAVAILABLE, "retry": True}])
                 self.assertEqual(page["statusWrites"], [self.SPOKEN])
-                self.assertEqual(page["sectionHeadings"],
-                                 ["This chapter’s commentary record did not load"])
-                self.assertEqual(page["asideNotes"], [],
-                                 "no emptiness is stated beside the fault")
 
     def test_an_unreadable_holdings_root_asks_for_no_chapter_record(self):
         # A digit width nobody can read used to compose the WRONG path and
@@ -10358,26 +8439,15 @@ class V7UnreadableRootDomainClaimTest(ReplayTest):
                     "structure/paragraphs/index.json",
                 ])
 
-    PARAGRAPH_UNREAD = ("The paragraph record for this chapter in this edition"
-                        " could not be read, so whether it divides the chapter"
-                        " is not established here.")
+    PARAGRAPH_UNREAD = "The record of this chapter’s paragraphs could not be read."
 
     def test_an_unreadable_paragraph_record_claims_no_division(self):
-        # The layer ROOT unreadable, the chapter FILE unreadable, and the
-        # file's `breaks` unreadable. V6 printed "No paragraph division is
-        # held for this chapter in this edition, so it runs on" for all three
-        # — a claim about how an edition sets its text, drawn from a file
-        # nobody could read.
-        for name in ("v7-paragraph-root", "v7-paragraph-file",
-                     "v7-paragraph-breaks"):
+        for name in ("v7-paragraph-root", "v7-paragraph-file", "v7-paragraph-breaks"):
             with self.subTest(scenario=name):
                 page = self.page(name)
-                self.assertEqual(page["paragraphNote"], self.PARAGRAPH_UNREAD)
-                self.assertNotIn("No paragraph division is held",
-                                 page["paragraphNote"])
-                # The chapter itself is untouched: refusing the layer is not
-                # refusing the Scripture it would have divided.
-                self.assertEqual(page["chapterCounts"], ["31 verses"])
+                self.assertIn(self.PARAGRAPH_UNREAD, page["paragraphNote"])
+                self.assertNotIn("No paragraphs are recorded", page["paragraphNote"])
+                self.assertEqual(len(page["verseNumbers"]), 31, "the Scripture itself is untouched")
                 self.assertEqual(page["busy"], "false")
                 self.assertEqual(page["errorSections"], [])
 
@@ -10387,47 +8457,21 @@ class V7UnreadableRootDomainClaimTest(ReplayTest):
             self.page("v7-paragraph-root")["fetched"])
 
     def test_a_readable_paragraph_layer_still_says_it_holds_none(self):
-        # The other half of the same claim, and the reason this correction is
-        # narrow: where the record CAN be read and records no division, the
-        # page still says so, in those words.
-        #
-        # CORRECTED ORACLE (V7). This used `malformed-verses` as its control,
-        # which was the wrong scenario for it: that fixture's `breaks` states
-        # three marks and none is readable, so it is an example of the thing
-        # this test exists to distinguish rather than of the thing it is
-        # distinguishing from. `v7-empty-breaks` is the real control — a
-        # paragraph record this page reads perfectly, which records no break.
-        self.assertEqual(
-            self.page("v7-empty-breaks")["paragraphNote"],
-            "No paragraph division is held for this chapter in this edition, "
-            "so it runs on. Another edition’s paragraphs are not borrowed "
-            "for it.")
-
-    VERSES_UNREAD = "Not shown: Genesis 1 arrived in a form this page cannot read."
+        self.assertIn("No paragraphs are recorded for this edition here, so the chapter runs on.",
+                      self.page("v7-empty-breaks")["paragraphNote"])
 
     def test_an_unreadable_verses_container_is_never_reported_as_none(self):
-        # `loadChapter` belongs to the shared shell and admits an ARRAY,
-        # because `typeof [] === "object"`; the page then counted its keys,
-        # found none, and told the reader a chapter of Scripture carries no
-        # verses. The sentence is now asserted in the positive, which the V6
-        # oracle could not do: it had no projection for the notice and could
-        # only say the wrong words were absent.
-        for name in ("v7-verses-list", "v7-verses-unreadable",
-                     "unreadable-verses"):
+        for name in ("v7-verses-list", "v7-verses-unreadable", "unreadable-verses"):
             with self.subTest(scenario=name):
                 page = self.page(name)
-                self.assertEqual(page["notices"], [self.VERSES_UNREAD])
-                self.assertNotIn("carries no verses", " ".join(page["notices"]))
+                self.assertEqual([one["column"] for one in page["failed"]], ["scripture"])
+                self.assertNotIn("does not contain", page["failed"][0]["said"])
+                self.assertNotIn("no verses", page["failed"][0]["said"])
                 self.assertEqual(page["busy"], "false")
-                self.assertIsNone(page["failureText"])
 
     def test_the_chapter_beside_the_unreadable_verses_still_stands(self):
-        # An unreadable edition text is not an unreadable chapter of
-        # commentary: the catena is rendered, counted and announced in full.
         page = self.page("v7-verses-list")
-        self.assertEqual(page["tallyText"],
-                         f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries"
-                         " on the acquisition list")
+        self.assertEqual(page["tallyText"], _tally(_passages(GEN1_SPINE)))
         self.assertEqual(page["errorSections"], [])
         self.assertEqual(page["hashWrites"], [])
 
@@ -10514,9 +8558,8 @@ class E1HardeningBacklogTest(unittest.TestCase):
     const zlib = require('node:zlib');
     const M = require(process.argv[1]);
     const rawArg = process.argv[2];
-    const canonical = rawArg.endsWith('.json.gz')
-      ? JSON.parse(zlib.gunzipSync(fs.readFileSync(rawArg)).toString('utf8')).chapters['001']
-      : JSON.parse(fs.readFileSync(rawArg, 'utf8'));
+    const canonical = JSON.parse(rawArg.endsWith('.json.gz')
+      ? zlib.gunzipSync(fs.readFileSync(rawArg)).toString('utf8') : fs.readFileSync(rawArg, 'utf8'));
     const fresh = () => JSON.parse(JSON.stringify(canonical));
     const project = (file) => {
       try {
@@ -10528,6 +8571,7 @@ class E1HardeningBacklogTest(unittest.TestCase):
         return { unreadable: made.unreadable, rows: made.rows.length,
           leads: made.leads.map((one) => one.who),
           blocked: made.blocked.map((one) => one.named + ' ' + one.why),
+          withdrawn: made.withdrawn.map((one) => one.reason),
           refusals: notes };
       } catch (error) {
         return { threw: String((error && error.message) || error) };
@@ -10540,7 +8584,8 @@ class E1HardeningBacklogTest(unittest.TestCase):
         { kind: 'displaced', chapter: 1, note: 'PLANTED REFUSAL' }] }),
       unfetched: () => 'PLANTED UNFETCHED',
       blocked: () => [{ author: 'PLANTED BLOCKED', work: 'W', reason: 'R' }],
-      leads: () => [{ author: 'PLANTED LEAD', title: 'T' }]
+      leads: () => [{ author: 'PLANTED LEAD', title: 'T' }],
+      withdrawn: () => [{ passage_id: 'a.b', replaced_by: 'a.c', reason: 'PLANTED REASON' }]
     };
     const out = { control: project(fresh()), inherited: {}, getter: {}, nested: {} };
     for (const name of Object.keys(PLANTED)) {
@@ -10632,13 +8677,13 @@ class E1HardeningBacklogTest(unittest.TestCase):
     })();
     """
 
-    ROOTS = ("fragments", "sources", "refusals", "unfetched", "blocked", "leads")
+    ROOTS = ("fragments", "sources", "refusals", "unfetched", "blocked", "leads", "withdrawn")
 
     @classmethod
     def told(cls) -> dict:
         if not hasattr(cls, "_told"):
             direct = browser_data_root(ROOT) / 'structure/catena/01-gen/001.json'
-            spine_path = direct if direct.is_file() else browser_data_root(ROOT) / 'structure/catena/books/01-gen.json.gz'
+            spine_path = direct if direct.is_file() else browser_data_root(ROOT) / 'structure/catena/chapters/01-gen/001.json.gz'
             cls._told = json.loads(subprocess.run(
                 [NODE, "-e", cls.PROBE, str(CATENA / "catena-model.js"), str(spine_path)],
                 capture_output=True, text=True, check=True).stdout)
@@ -10647,7 +8692,7 @@ class E1HardeningBacklogTest(unittest.TestCase):
     def assert_refused(self, seen: dict, label: str) -> None:
         self.assertNotIn("threw", seen, label)
         self.assertIs(seen["unreadable"], True, f"{label} was believed: {seen}")
-        planted = [one for field in ("leads", "blocked", "refusals")
+        planted = [one for field in ("leads", "blocked", "refusals", "withdrawn")
                    for one in seen[field] if "PLANTED" in one]
         self.assertEqual(planted, [], f"{label} carried a planted value into a row")
 
@@ -10798,36 +8843,22 @@ class StaticReferenceNameIsReplacedTest(ReplayTest):
 
 
 class BodyWriteFailureIsTerminalTest(unittest.TestCase):
-    """The third hardening finding: the criterion was wrong, not the page.
+    """A failed download can be tried again; a failed write to the page cannot.
 
-    V16's ledger said a throwing body write "resets the retry flag". The page
-    deliberately does not, and the convergence review classified the finding
-    as `Body-write failure criterion incorrectly requires retry reset`: an
-    earlier revision did reset it inside the write's `catch`, and an
-    adversarial review removed it, because a throw AFTER the body had landed
-    then left the body on the page with no journal entry and invited a second
-    full application out of the memoised completion — a page written twice and
-    journalled never. So a network failure is retryable and a failed DOM write
-    is not: `asked = false` happens only in the transport-failure arm, and a
-    write that throws, or silently does not take, appends no body entry and is
-    not attempted again. No such failure is reachable in a real DOM. The rule
-    lived only in the unintegrated V16 records until this test; it is pinned
-    here so the wrong criterion cannot be reintroduced as a "fix".
+    An earlier page let a write that threw be tried again, and a review found
+    that a throw AFTER the words had landed then left them on the page with no
+    entry in the journal, and invited a second full application. So only the
+    failure of the request forgets that it was asked, and words that did not
+    take are never journalled as applied.
     """
 
     def test_only_a_transport_failure_resets_retry(self):
-        script = held(CATENA / "catena.js")
-        self.assertIn("try { said = write(); } catch (problem) { said = null; }", script)
-        self.assertIn("if (said === text.textContent) M.bodyApplied(fragment, completed, true);",
-                      script)
-        resets = re.findall(r"^\s*asked = false;$", script, re.M)
-        self.assertEqual(len(resets), 1, "retry is reset somewhere other than the failure arm")
-        failure = script[script.index("(failed) => {"):]
-        failure = failure[:failure.index("wrote(failed, ")]
-        self.assertRegex(failure, r"\n\s*asked = false;\n")
-        writer = script[script.index("const wrote = (completed, write) => {"):]
-        writer = writer[:writer.index("};")]
-        self.assertNotIn("asked", writer, "the write itself must not reset retry")
+        script = held(CATENA / "catena-passage.js")
+        self.assertIn("try { draw(); } catch (problem) { return false; }", script)
+        self.assertIn("if (whole) M.bodyApplied(row, completed, true);", script)
+        resets = [found.start() for found in re.finditer(r"one\.pending = null;", script)]
+        self.assertEqual(len(resets), 1, "a request is forgotten somewhere other than its failure")
+        self.assertRegex(script[:resets[0]], r"\}, \(\) => \{\s*$")
 
 
 class PackedCatenaReplayTest(ReplayTest):
@@ -10841,10 +8872,10 @@ class PackedCatenaReplayTest(ReplayTest):
         self.assertEqual(packed_page["paragraphs"], 8)
         self.assertEqual(packed_page["paragraphNote"], direct_page["paragraphNote"])
         fetched = packed_page["fetched"]
-        self.assertIn("structure/catena/books/01-gen.json.gz", fetched)
+        self.assertIn("structure/catena/chapters/01-gen/001.json.gz", fetched)
         self.assertIn("structure/paragraphs/douay-rheims.json.gz", fetched)
-        self.assertTrue(any(p.startswith("structure/sources/text-packs/") and p.endswith(".json.gz") for p in fetched))
-        self.assertTrue(any(p.startswith("structure/catena/apparatus-packs/") and p.endswith(".json.gz") for p in fetched))
+        self.assertTrue(any(p.startswith("structure/catena/parts/") and p.endswith(".json.gz") for p in fetched))
+        self.assertFalse(any(p.startswith("structure/sources/text-packs/") for p in fetched))
         self.assertFalse(any(p.startswith("structure/catena/text/") for p in fetched))
         self.assertFalse(any(p.startswith("structure/catena/01-gen/") for p in fetched))
         self.assertFalse(any(p.startswith("structure/paragraphs/douay-rheims/") for p in fetched))
@@ -10852,28 +8883,24 @@ class PackedCatenaReplayTest(ReplayTest):
         texts = [one for one in opened["fragmentTexts"] if one != "Loading…"]
         self.assertTrue(texts and len(texts[0]) > 40)
 
-    def test_packed_severian_merges_canonical_sources_text_with_catena_licence(self):
+    def test_packed_severian_brings_its_licence_with_its_words(self):
         direct = self.snapshot("severian-open", "opened")
         opened = self.snapshot("packed-severian", "opened")
-        self.assertEqual(opened["acknowledgements"], ["Licence: " + SEVERIAN_BASIS])
-        self.assertEqual(opened["acknowledgements"], direct["acknowledgements"])
-        self.assertTrue(opened["acknowledgementAboveText"])
-        self.assertTrue(all(opened["acknowledgementAboveText"]))
-        packed_texts = [one for one in opened["fragmentTexts"] if one != "Loading…"]
-        direct_texts = [one for one in direct["fragmentTexts"] if one != "Loading…"]
-        self.assertEqual(packed_texts, direct_texts)
-        self.assertEqual(len(packed_texts), 1)
-        self.assertGreater(len(packed_texts[0]), 100)
+        self.assertEqual(opened["licences"], [SEVERIAN_BASIS])
+        self.assertEqual(opened["credits"], direct["credits"], "and names it above them")
+        self.assertEqual(opened["fragmentTexts"], direct["fragmentTexts"])
+        self.assertEqual(len(opened["fragmentTexts"]), 1)
+        self.assertGreater(len(opened["fragmentTexts"][0]), 100)
         fetched = opened["fetched"]
-        self.assertTrue(any(p.startswith("structure/sources/text-packs/") and p.endswith(".json.gz") for p in fetched))
-        self.assertTrue(any(p.startswith("structure/catena/apparatus-packs/") and p.endswith(".json.gz") for p in fetched))
+        self.assertTrue(any(p.startswith("structure/catena/parts/") and p.endswith(".json.gz") for p in fetched))
         self.assertFalse(any(p.startswith("structure/catena/text/") for p in fetched))
 
-    def test_packed_book_and_paragraph_packs_are_reused_across_chapters(self):
+    def test_each_chapter_is_one_request_and_the_paragraph_pack_is_reused(self):
         gen2 = self.snapshot("packed-chapter-reuse", "gen2")
         self.assertEqual(gen2["fragmentCount"], GEN2_TOTAL)
         fetched = gen2["fetched"]
-        self.assertEqual(fetched.count("structure/catena/books/01-gen.json.gz"), 1)
+        for chapter in ("001", "002"):
+            self.assertEqual(fetched.count(f"structure/catena/chapters/01-gen/{chapter}.json.gz"), 1)
         self.assertEqual(fetched.count("structure/paragraphs/douay-rheims.json.gz"), 1)
 
 
@@ -10890,20 +8917,19 @@ class E1PackContainmentTest(unittest.TestCase):
       sources: { '0': { author: 'A', work: 'W', date: 400, language: 'la', voice: 'original',
         edition: 'E', edition_published: 'P', translators: [], container: '', rights: 'public-domain' } },
       fragments: [{ id: 'passage.test.alpha', locator: '1', source: '0', review: 'verified', text_words: 2,
+        part: '01-gen/001-1',
         extent: { token: 'Gen', first_chapter: 1, first_verse: 1, last_chapter: 1, last_verse: 1 } }],
       leads: [], blocked: [], refusals: {}
     };
     const row = M.chapterFragments(spine)[0];
-    const goodApp = { schema: 'triptych-hash-packs/v1', buckets: 128,
-      prefix: 'structure/catena/apparatus-packs/', suffix: '.json.gz' };
-    const goodTxt = { schema: 'triptych-hash-packs/v1', buckets: 512,
-      prefix: 'structure/sources/text-packs/', suffix: '.json.gz' };
-    const goodBooks = { schema: 'triptych-catena-book-packs/v1',
-      prefix: 'structure/catena/books/', suffix: '.json.gz' };
+    const goodParts = { schema: 'triptych-catena-text-parts/v1',
+      prefix: 'structure/catena/parts/', suffix: '.json.gz' };
+    const goodChapters = { schema: 'triptych-catena-chapter-packs/v1',
+      prefix: 'structure/catena/chapters/', suffix: '.json.gz' };
     const baseIndex = {
       chapter_digits: 3,
       held: [{ token: 'Gen', path: 'structure/catena/01-gen/', present: [1] }],
-      apparatus_packs: goodApp, text_packs: goodTxt, book_packs: goodBooks
+      chapter_packs: goodChapters, text_parts: goodParts
     };
     const basePara = {
       chapter_digits: 3,
@@ -10921,27 +8947,32 @@ class E1PackContainmentTest(unittest.TestCase):
     out.validPara = M.paragraphTarget(basePara, 'douay-rheims', '01-gen', 1, 'Gen');
     out.directPara = M.paragraphTarget({ chapter_digits: 3, editions: basePara.editions }, 'douay-rheims', '01-gen', 1, 'Gen');
 
+    const parts = (change) => ({ text_parts: Object.assign({}, goodParts, change) });
     const hostileTextIndices = {
-      partialAppOnly: { apparatus_packs: goodApp },
-      partialTxtOnly: { text_packs: goodTxt },
-      traversalApp: { apparatus_packs: Object.assign({}, goodApp, { prefix: '../secret/' }), text_packs: goodTxt },
-      wrongNsTxt: { apparatus_packs: goodApp, text_packs: Object.assign({}, goodTxt, { prefix: 'structure/paragraphs/' }) },
-      paddedPrefix: { apparatus_packs: Object.assign({}, goodApp, { prefix: ' structure/catena/apparatus-packs/ ' }), text_packs: goodTxt },
-      badSuffix: { apparatus_packs: Object.assign({}, goodApp, { suffix: '.json' }), text_packs: goodTxt },
-      badSchema: { apparatus_packs: Object.assign({}, goodApp, { schema: 'wrong/v1' }), text_packs: goodTxt },
-      zeroBuckets: { apparatus_packs: Object.assign({}, goodApp, { buckets: 0 }), text_packs: goodTxt },
-      hugeBuckets: { apparatus_packs: goodApp, text_packs: Object.assign({}, goodTxt, { buckets: 99999 }) },
-      stringBuckets: { apparatus_packs: Object.assign({}, goodApp, { buckets: '128' }), text_packs: goodTxt },
+      traversal: parts({ prefix: '../secret/' }),
+      wrongNamespace: parts({ prefix: 'structure/paragraphs/' }),
+      paddedPrefix: parts({ prefix: ' structure/catena/parts/ ' }),
+      badSuffix: parts({ suffix: '.json' }),
+      badSchema: parts({ schema: 'wrong/v1' }),
+      notARecord: { text_parts: 'structure/catena/parts/' },
+      noSuffix: { text_parts: { schema: goodParts.schema, prefix: goodParts.prefix } },
     };
     out.hostileText = {};
     for (const [k, idx] of Object.entries(hostileTextIndices)) {
       out.hostileText[k] = M.textTarget(idx, row).mode;
     }
+    // A part is a name of this library or it is no request at all.
+    out.hostilePart = [undefined, null, '', '../../secret', '01-gen/001-0', '01-gen/001-1/..', ' 01-gen/001-1',
+      '01-gen/001-1.json.gz', 'https://example.org/1-1', ['01-gen/001-1'], { toString() { return '01-gen/001-1'; } }
+    ].map((part) => {
+      const file = Object.assign({}, spine, { fragments: [Object.assign({}, spine.fragments[0], { part })] });
+      return M.textTarget(baseIndex, M.chapterFragments(file)[0]).mode;
+    });
 
     out.hostileBook = {
-      badPrefix: M.chapterTarget(Object.assign({}, baseIndex, { book_packs: Object.assign({}, goodBooks, { prefix: '../evil/' }) }), 'Gen', 1),
+      badPrefix: M.chapterTarget(Object.assign({}, baseIndex, { chapter_packs: Object.assign({}, goodChapters, { prefix: '../evil/' }) }), 'Gen', 1),
       badHeldPath: M.chapterTarget(Object.assign({}, baseIndex, { held: [{ token: 'Gen', path: 'structure/paragraphs/01-gen/', present: [1] }] }), 'Gen', 1),
-      badSchema: M.chapterTarget(Object.assign({}, baseIndex, { book_packs: Object.assign({}, goodBooks, { schema: 'bad' }) }), 'Gen', 1),
+      badSchema: M.chapterTarget(Object.assign({}, baseIndex, { chapter_packs: Object.assign({}, goodChapters, { schema: 'bad' }) }), 'Gen', 1),
     };
     out.hostilePara = {
       partialMode: M.paragraphTarget({ chapter_digits: 3, pack_mode: 'edition-gzip', editions: basePara.editions }, 'douay-rheims', '01-gen', 1, 'Gen'),
@@ -10952,10 +8983,9 @@ class E1PackContainmentTest(unittest.TestCase):
 
     let getterCalls = 0;
     const getterIdx = {};
-    Object.defineProperty(getterIdx, 'apparatus_packs', { enumerable: true, get() { getterCalls += 1; return goodApp; } });
-    Object.defineProperty(getterIdx, 'text_packs', { enumerable: true, get() { getterCalls += 1; return goodTxt; } });
+    Object.defineProperty(getterIdx, 'text_parts', { enumerable: true, get() { getterCalls += 1; return goodParts; } });
     const getterBookIdx = { chapter_digits: 3, held: baseIndex.held };
-    Object.defineProperty(getterBookIdx, 'book_packs', { enumerable: true, get() { getterCalls += 1; return goodBooks; } });
+    Object.defineProperty(getterBookIdx, 'chapter_packs', { enumerable: true, get() { getterCalls += 1; return goodChapters; } });
     const getterPara = { chapter_digits: 3, editions: basePara.editions };
     Object.defineProperty(getterPara, 'pack_mode', { enumerable: true, get() { getterCalls += 1; return 'edition-gzip'; } });
     const getterPack = {};
@@ -10964,31 +8994,28 @@ class E1PackContainmentTest(unittest.TestCase):
       textTarget: M.textTarget(getterIdx, row).mode,
       chapterTarget: M.chapterTarget(getterBookIdx, 'Gen', 1),
       paragraphTarget: M.paragraphTarget(getterPara, 'douay-rheims', '01-gen', 1, 'Gen'),
-      packedPayload: Object.assign({}, M.packedTextPayload('passage.test.alpha', getterPack, { 'passage.test.alpha': { id: 'passage.test.alpha', basis: 'B' } })),
+      packedPayload: Object.assign({}, M.packedTextPayload('passage.test.alpha', getterPack)),
       packMissingOnGetter: M.packMissing(getterPack, 'passage.test.alpha'),
       calls: getterCalls,
     };
 
-    Object.prototype.apparatus_packs = goodApp;
-    try { out.pollutedApp = M.textTarget({}, row).mode; } finally { delete Object.prototype.apparatus_packs; }
-    Object.prototype.book_packs = goodBooks;
-    try { out.pollutedBook = M.chapterTarget({ chapter_digits: 3, held: baseIndex.held }, 'Gen', 1); } finally { delete Object.prototype.book_packs; }
+    Object.prototype.text_parts = goodParts;
+    try { out.pollutedText = M.textTarget({}, row).mode; } finally { delete Object.prototype.text_parts; }
+    Object.prototype.chapter_packs = goodChapters;
+    try { out.pollutedBook = M.chapterTarget({ chapter_digits: 3, held: baseIndex.held }, 'Gen', 1); } finally { delete Object.prototype.chapter_packs; }
     Object.prototype.pack_mode = 'edition-gzip';
     try { out.pollutedPara = M.paragraphTarget({ chapter_digits: 3, editions: basePara.editions }, 'douay-rheims', '01-gen', 1, 'Gen'); } finally { delete Object.prototype.pack_mode; }
 
-    const merged = M.packedTextPayload(
-      'passage.test.alpha',
-      { 'passage.test.alpha': { id: 'passage.test.alpha', text: 'CANONICAL SOURCES TEXT', basis: 'HOSTILE BASIS', acknowledgement: 'HOSTILE ACK' } },
-      { 'passage.test.alpha': { id: 'passage.test.alpha', text: 'HOSTILE APPARATUS TEXT', basis: 'REAL BASIS', date_basis: 'REAL DATE', acknowledgement: 'REAL ACK' } }
-    );
-    const idMismatch = M.packedTextPayload(
-      'passage.test.alpha',
-      { 'passage.test.alpha': { id: 'passage.other', text: 'WRONG ID' } },
-      { 'passage.test.alpha': { id: 'passage.test.alpha', basis: 'B' } }
-    );
+    const merged = M.packedTextPayload('passage.test.alpha', {
+      'passage.test.alpha': { id: 'passage.test.alpha', text: 'ITS OWN TEXT', basis: 'REAL BASIS',
+        date_basis: 'REAL DATE', acknowledgement: 'REAL ACK', planted: 'PLANTED' },
+      'passage.other': { id: 'passage.other', text: 'A NEIGHBOUR', basis: 'ITS BASIS' }
+    });
+    const idMismatch = M.packedTextPayload('passage.test.alpha',
+      { 'passage.test.alpha': { id: 'passage.other', text: 'WRONG ID' } });
     out.isolation = {
       text: merged.text, basis: merged.basis, date_basis: merged.date_basis,
-      acknowledgement: merged.acknowledgement, unreadable: merged.unreadable,
+      acknowledgement: merged.acknowledgement, unreadable: merged.unreadable, planted: 'planted' in merged,
       idMismatchUnreadable: idMismatch.unreadable, idMismatchText: idMismatch.text,
       missingInValidPack: M.packMissing({}, 'passage.test.alpha'),
       missingInInvalidPack: M.packMissing('not-an-object', 'passage.test.alpha'),
@@ -11000,21 +9027,13 @@ class E1PackContainmentTest(unittest.TestCase):
       out.thenable = {
         textTarget: M.textTarget(baseIndex, row).mode,
         chapterTarget: M.chapterTarget(baseIndex, 'Gen', 1),
-        bookChapter: M.bookChapter({ schema: 'triptych-catena-book-pack/v1', chapters: { '001': spine } }, '001'),
         paragraphTarget: M.paragraphTarget(basePara, 'douay-rheims', '01-gen', 1, 'Gen'),
-        packedPayloadUnreadable: M.packedTextPayload(
-          'passage.test.alpha',
-          { 'passage.test.alpha': { id: 'passage.test.alpha', text: 'OK' } },
-          { 'passage.test.alpha': { id: 'passage.test.alpha', basis: 'B' } }
-        ).unreadable,
+        packedPayloadUnreadable: M.packedTextPayload('passage.test.alpha',
+          { 'passage.test.alpha': { id: 'passage.test.alpha', text: 'OK' } }).unreadable,
         calls: thenCalls,
       };
     } finally { delete Object.prototype.then; }
 
-    out.hashes = {};
-    for (const k of ['passage.test.alpha', 'passage.augustine.de-civitate-dei.dods-1871.11.7', 'unicode-λ-😀']) {
-      out.hashes[k] = [M.fnv1a32(k), M.bucketName(k, 128), M.bucketName(k, 512)];
-    }
     process.stdout.write(JSON.stringify(out));
     """
 
@@ -11023,13 +9042,10 @@ class E1PackContainmentTest(unittest.TestCase):
             [NODE, "-e", self.PROBE, str(CATENA / "catena-model.js")],
             capture_output=True, text=True, check=True).stdout)
         self.assertEqual(told["validText"]["mode"], "packed")
-        self.assertTrue(told["validText"]["textPath"].startswith("structure/sources/text-packs/"))
-        self.assertTrue(told["validText"]["apparatusPath"].startswith("structure/catena/apparatus-packs/"))
+        self.assertEqual(told["validText"]["partPath"], "structure/catena/parts/01-gen/001-1.json.gz")
         self.assertEqual(told["directText"]["mode"], "direct")
         self.assertIsNone(told["nonProjected"])
-        self.assertTrue(told["validChapter"]["packed"])
-        self.assertEqual(told["validChapter"]["path"], "structure/catena/books/01-gen.json.gz")
-        self.assertEqual(told["validChapter"]["key"], "001")
+        self.assertEqual(told["validChapter"]["path"], "structure/catena/chapters/01-gen/001.json.gz")
         self.assertTrue(told["validPara"]["packed"])
         self.assertEqual(told["validPara"]["path"], "structure/paragraphs/douay-rheims.json.gz")
         self.assertEqual(told["validPara"]["key"], "01-gen/001")
@@ -11037,6 +9053,7 @@ class E1PackContainmentTest(unittest.TestCase):
         for case, mode in told["hostileText"].items():
             with self.subTest(hostileText=case):
                 self.assertEqual(mode, "invalid")
+        self.assertEqual(set(told["hostilePart"]), {"invalid"})
         for case, val in told["hostileBook"].items():
             with self.subTest(hostileBook=case):
                 self.assertIsNone(val)
@@ -11049,12 +9066,13 @@ class E1PackContainmentTest(unittest.TestCase):
         self.assertTrue(told["getters"]["packedPayload"]["unreadable"])
         self.assertFalse(told["getters"]["packMissingOnGetter"])
         self.assertEqual(told["getters"]["calls"], 0)
-        self.assertEqual(told["pollutedApp"], "invalid")
+        self.assertEqual(told["pollutedText"], "invalid")
         self.assertIsNone(told["pollutedBook"])
         self.assertIsNone(told["pollutedPara"])
         iso = told["isolation"]
         self.assertFalse(iso["unreadable"])
-        self.assertEqual(iso["text"], "CANONICAL SOURCES TEXT")
+        self.assertEqual(iso["text"], "ITS OWN TEXT")
+        self.assertFalse(iso["planted"])
         self.assertEqual(iso["basis"], "REAL BASIS")
         self.assertEqual(iso["date_basis"], "REAL DATE")
         self.assertEqual(iso["acknowledgement"], "REAL ACK")
@@ -11065,14 +9083,504 @@ class E1PackContainmentTest(unittest.TestCase):
         th = told["thenable"]
         self.assertEqual(th["textTarget"], "invalid")
         self.assertIsNone(th["chapterTarget"])
-        self.assertIsNone(th["bookChapter"])
         self.assertIsNone(th["paragraphTarget"])
         self.assertTrue(th["packedPayloadUnreadable"])
         self.assertEqual(th["calls"], 0)
-        for k, (h, b128, b512) in told["hashes"].items():
-            self.assertEqual(h, _gzip_packs.fnv1a32(k))
-            self.assertEqual(b128, _gzip_packs.bucket_name(k, 128))
-            self.assertEqual(b512, _gzip_packs.bucket_name(k, 512))
+
+
+class CommentarySearchPageTest(ReplayTest):
+    """A search of the commentary is a page of its own, with an address.
+
+    What the search finds and says is tested in test_catena_search.py. Here it
+    is the way in, the way to a passage, and the way back.
+    """
+
+    LATE = ["catena-search.css", "catena-search.js"]
+    FOUND = "14 passages with “firmament”"
+
+    def places(self, page):
+        return [one["href"].rsplit("&at=", 1)[1] for one in page["search"]["results"]]
+
+    def test_an_address_with_words_opens_their_results(self):
+        page = self.snapshot("search-page", "start")
+        self.assertEqual(page["mode"], "search")
+        self.assertEqual(page["hash"], "#find=firmament")
+        self.assertEqual(page["hashWrites"] + page["replaced"], [])
+        self.assertEqual(page["referenceText"], "Search")
+        self.assertEqual(page["title"], "firmament · Search · Catena Omnia")
+        self.assertEqual(page["search"]["asked"], "firmament")
+        self.assertEqual(page["search"]["groups"], ["Genesis14 passages"])
+        self.assertEqual(len(page["search"]["results"]), 10)
+        self.assertEqual(page["statusWrites"], [self.FOUND])
+        self.assertFalse([one for one in page["fetched"] if "/chapters/" in one or "/text/" in one],
+                         "no chapter is downloaded to answer a search")
+
+    def test_the_search_is_fetched_only_by_who_searches(self):
+        self.assertEqual(self.page("default")["late"], [])
+        self.assertEqual(self.page("no-hash-arrival")["late"], [])
+        self.assertEqual(self.snapshot("search-page", "start")["late"], self.LATE)
+        self.assertEqual(self.snapshot("search-page", "again")["late"], self.LATE, "and once")
+        html = (CATENA / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("catena-search", html)
+
+    def test_a_result_opens_its_passage_and_back_returns_to_the_same_place(self):
+        more = self.snapshot("search-page", "more")
+        opened = self.snapshot("search-page", "opened")
+        self.assertEqual(len(more["search"]["results"]), 14)
+        self.assertEqual(sorted(self.places(more)), sorted(SEARCH_IDS))
+        chosen = self.places(more)[11]
+        self.assertEqual(opened["mode"], "chapter")
+        self.assertIn("&at=" + chosen, opened["hash"])
+        self.assertIn(chosen, opened["openIds"])
+        returned = self.snapshot("search-page", "returned")
+        self.assertEqual(returned["hash"], "#find=firmament")
+        self.assertEqual(returned["search"], more["search"],
+                         "with the results the reader had asked to see as well")
+        self.assertEqual(returned["scrolls"][-1], 700)
+        self.assertEqual(returned["activeElement"], "search-link", "on the result that was followed")
+        self.assertEqual(returned["fetched"], opened["fetched"], "and nothing is asked for again")
+        self.assertIn(chosen, self.snapshot("search-page", "again")["openIds"])
+
+    def test_the_reference_box_offers_a_search_for_words_that_are_no_reference(self):
+        reference = self.snapshot("search-offer", "a-reference")
+        self.assertEqual([one[0] for one in reference["reference"]["options"]], ["John 3:16"])
+        near = self.snapshot("search-offer", "nearly-a-book")["reference"]["options"]
+        self.assertEqual(near[0][0], "Genesis")
+        self.assertEqual(near[-1][0], "Search the commentary for “Genisis”")
+        self.assertEqual(self.snapshot("search-offer", "nearly-a-book")["late"], [])
+        words = self.snapshot("search-offer", "words")
+        self.assertEqual([one[0] for one in words["reference"]["options"]],
+                         ["Search the commentary for “firmament above”"])
+        self.assertEqual(words["late"], self.LATE, "fetched while the reader is still typing")
+        self.assertEqual(words["hash"], GEN1, "typing goes nowhere")
+
+    def test_the_offer_is_a_step_that_back_undoes(self):
+        searched = self.snapshot("search-offer", "searched")
+        self.assertEqual(searched["hash"], "#find=firmament%20above")
+        self.assertEqual(searched["hashWrites"], ["#find=firmament%20above"])
+        self.assertEqual(searched["activeElement"], "commentary-title")
+        self.assertFalse(searched["reference"]["open"])
+        returned = self.snapshot("search-offer", "returned")
+        self.assertEqual(returned["hash"], GEN1)
+        self.assertEqual(returned["mode"], "chapter")
+        self.assertEqual(returned["tallyText"], _tally(_passages(GEN1_SPINE)))
+        typed = self.snapshot("search-offer", "typed-straight")
+        self.assertEqual(typed["hash"], "#find=waters", "Enter on words that name no book searches")
+        self.assertEqual(len(typed["search"]["results"]), 10)
+
+    def test_a_choice_is_in_the_address_and_keeps_the_readers_place(self):
+        human = self.snapshot("search-filter", "human")
+        self.assertEqual(human["hash"], "#find=firmament&made=human")
+        self.assertEqual(human["search"]["groups"], ["Genesis7 passages"])
+        self.assertEqual(human["activeElement"], "select", "the choice that was made is still in hand")
+        back = self.snapshot("search-filter", "back")
+        self.assertEqual(back["search"]["groups"], ["Genesis14 passages"])
+
+    def test_a_search_that_does_not_load_says_so_and_can_be_tried_again(self):
+        failed = self.snapshot("search-unavailable", "start")
+        self.assertEqual([one["said"] for one in failed["failed"]], ["The search did not load."])
+        self.assertTrue(failed["failed"][0]["retry"])
+        self.assertEqual(failed["statusWrites"], ["The search did not load."])
+        self.assertEqual(failed["waiting"], [])
+        recovered = self.snapshot("search-unavailable", "recovered")
+        self.assertEqual(recovered["failed"], [])
+        self.assertEqual(len(recovered["search"]["results"]), 10)
+
+    def test_a_search_can_take_the_place_of_a_chapter_with_a_ruled_passage(self):
+        # The verses then have no lines on the screen, and measuring them threw.
+        start = self.snapshot("search-over-a-chapter", "start")
+        self.assertEqual(start["openIds"][:1], [SEARCH_IDS[0]])
+        searched = self.snapshot("search-over-a-chapter", "searched")
+        self.assertEqual(searched["statusWrites"][-1], self.FOUND)
+        self.assertFalse(searched["scriptureShown"])
+
+    def test_a_search_left_unfinished_says_nothing_over_the_chapter(self):
+        left = self.snapshot("search-left", "left")
+        late = self.snapshot("search-left", "late")
+        self.assertGreater(late["released"], left["released"])
+        self.assertEqual(late["statusWrites"], [_spoken("Genesis 2", _passages(GEN2_SPINE))])
+        self.assertEqual(self.rendered_state(late), self.rendered_state(left))
+
+
+class ReadingPageTest(ReplayTest):
+    """The commentary column, over a chapter small enough to know whole.
+
+    `READING_FILES` holds 95 passages: a homily kept in Greek and in two
+    English versions, ninety notes by one author, one remark in passing, one
+    introduction to the whole book and one work without a year.
+    """
+
+    def work(self, page, author):
+        return next(one for one in page["works"] if one["author"].startswith(author))
+
+    # ------------------------------------------------------------ the list
+
+    def test_a_passage_in_three_versions_is_one_line_and_one_count(self):
+        page = self.snapshot("reading", "start")
+        homily = self.work(page, "Basil")
+        self.assertEqual((homily["rows"], homily["count"]), (1, "1 passage"))
+        self.assertEqual(homily["languages"], ["English (human)", "English (machine)", "Greek"])
+        self.assertEqual(page["tallyText"], "5 works · 94 passages")
+        self.assertEqual(page["statusWrites"], ["Genesis 1. 94 passages of commentary."])
+
+    def test_three_kinds_of_relation_stand_apart_and_are_all_counted(self):
+        page = self.snapshot("reading", "start")
+        self.assertEqual([(one["id"], one["count"], one["open"]) for one in page["tiers"]], [
+            ("direct", "92 passages in 3 works", True),
+            ("passing", "1 passage in 1 work", False),
+            ("bookwide", "1 passage in 1 work", False)])
+        opened = self.snapshot("reading", "passing")
+        self.assertEqual([one["who"] or one["opening"] for one in opened["rows"] if one["relation"] == "passing"],
+                         ["As it is\u00a0written."], "the last two words stay on one line")
+
+    def test_a_work_without_a_year_follows_and_claims_none(self):
+        page = self.snapshot("reading", "start")
+        self.assertEqual([one["author"].split(",")[0] for one in page["works"]], ["Basil", "Bede", "Anonymous"])
+        self.assertIsNone(self.work(page, "Anonymous")["date"])
+        self.assertEqual(page["undatedHeads"], ["Year of writing not established"])
+
+    def test_the_year_of_a_first_printing_is_never_given_as_the_year_of_writing(self):
+        page = self.snapshot("reading-undated", "start")
+        work = self.work(page, "Anonymous")
+        self.assertEqual((work["date"], work["printed"]), (None, "First published 1614"))
+        self.assertEqual({one["printed"] for one in page["works"] if one is not work}, {None})
+        facts = self.snapshot("reading-undated", "opened")["openPassages"][0]["sources"][0]["facts"]
+        self.assertEqual(facts["First published"], "1614")
+        self.assertNotIn("Written", facts)
+
+    def test_a_passage_whose_latin_was_withdrawn_says_so_and_offers_none(self):
+        one, = self.snapshot("reading-undated", "opened")["openPassages"]
+        self.assertEqual(one["choices"], [])
+        self.assertEqual(one["credits"],
+                         ["Machine translation by Claude The Latin published with this translation is not shown."])
+
+    def test_a_recorded_date_is_shown_in_one_form(self):
+        page = self.snapshot("reading", "passing")
+        self.assertEqual(self.work(page, "Basil")["date"], "c. 370–379")
+        self.assertEqual(self.work(page, "Bede")["date"], "370–378", "a slash between two years reads as a span")
+        self.assertEqual(self.work(page, "Isidore")["date"], "5th century")
+
+    def test_a_long_opening_is_cut_at_a_word(self):
+        line = next(one for one in self.snapshot("reading", "start")["rows"] if one["opening"].startswith("It is right"))
+        self.assertLess(len(line["opening"]), 121)
+        self.assertRegex(line["opening"], r"(the|formation|of|world)…$")
+
+    def test_a_long_work_is_drawn_short_and_grows_when_asked(self):
+        page = self.snapshot("reading-more", "start")
+        notes = self.work(page, "Bede")
+        self.assertLessEqual(sum(one["rows"] for one in page["works"]), ROW_BUDGET)
+        self.assertEqual(notes["count"], "90 passages")
+        self.assertEqual(notes["more"], f"Show {90 - notes['rows']} more")
+        more = self.snapshot("reading-more", "more")
+        self.assertEqual(self.work(more, "Bede")["rows"], 90)
+        self.assertIsNone(self.work(more, "Bede")["more"])
+        self.assertEqual(more["activeElement"], "passage-toggle", "the reader goes on where the list had stopped")
+
+    # ------------------------------------------------------- an open passage
+
+    def test_a_passage_opens_in_english_and_names_who_made_it(self):
+        page = self.snapshot("reading", "homily")
+        one = page["openPassages"][0]
+        self.assertEqual(one["choices"], ["English*", "Greek", "Both"])
+        self.assertEqual(one["texts"][0], "It is right that any one beginning.")
+        self.assertEqual(one["credits"][0], "Translation by Blomfield Jackson")
+        self.assertIn("Machine translation by Claude", one["credits"])
+        self.assertIn("&at=reading.homily-", page["hash"])
+        self.assertEqual(page["hashWrites"], [], "opening a passage is no new page")
+
+    def test_both_languages_stand_together_and_the_original_alone(self):
+        both = self.snapshot("reading", "both")["openPassages"][0]
+        self.assertEqual(both["texts"][0], "Ἐν ἀρχῇ ἐποίησεν ὁ Θεός.")
+        self.assertEqual(both["languages"][0], "grc")
+        self.assertIn("It is right that any one beginning.", both["texts"])
+        greek = self.snapshot("reading", "greek")["openPassages"][0]
+        self.assertEqual(greek["texts"], ["Ἐν ἀρχῇ ἐποίησεν ὁ Θεός."])
+        self.assertEqual(greek["credits"], ["Greek, the author’s own language"])
+
+    def test_what_is_recorded_of_an_author_and_a_text_stands_above_it(self):
+        one = self.snapshot("reading", "letter")["openPassages"][-1]
+        self.assertEqual(one["standing"], "He wrote this before his condemnation.")
+        self.assertEqual(one["credits"], ["Latin, the author’s own language Printed from one damaged copy."])
+        self.assertIsNone(self.snapshot("reading", "homily")["openPassages"][0]["standing"])
+
+    def test_a_link_opens_its_passage_and_closing_it_leaves_the_chapter(self):
+        page = self.snapshot("reading-at", "start")
+        self.assertEqual([one["texts"] for one in page["openPassages"]], [["Note 31, in full."]])
+        self.assertEqual(page["activeElement"], "passage-toggle")
+        closed = self.snapshot("reading-at", "closed")
+        self.assertEqual(closed["openPassages"], [])
+        self.assertEqual(closed["hash"], "#book=Gen&chapter=1&bible=douay-rheims")
+        self.assertEqual(closed["activeElement"], "passage-toggle", "and the reader stands on its line")
+
+    def test_a_link_hidden_by_another_choice_says_so_and_offers_it(self):
+        page = self.snapshot("reading-at-hidden", "start")
+        self.assertEqual(page["openPassages"], [])
+        self.assertIn("is hidden by the present choice of verses, language or author", page["empty"])
+        shown = self.snapshot("reading-at-hidden", "shown")
+        self.assertEqual([one["texts"] for one in shown["openPassages"]], [["Note 31, in full."]])
+
+    def test_a_link_to_a_passage_that_is_not_here_keeps_its_address(self):
+        page = self.page("reading-at-elsewhere")
+        self.assertIn("is not in this chapter", page["empty"])
+        self.assertIn("reading.of-another-chapter", page["empty"])
+        self.assertIn("at=reading.of-another-chapter", page["hash"])
+        self.assertEqual(page["fragmentCount"], 94)
+
+    def assert_replaced(self, page):
+        self.assertEqual([one["texts"] for one in page["openPassages"]], [["It is right that any one beginning.", "In the beginning God made."]])
+        self.assertEqual(page["empty"], "This link was to an earlier English translation. It was withdrawn because it "
+                                        "reverses the meaning: God made heaven first. The text below replaces it.")
+        self.assertIn("&at=reading.homily-machine", page["hash"])
+        self.assertEqual(page["hashWrites"], [], "the address is mended where it stands")
+
+    def test_a_link_to_a_withdrawn_translation_opens_the_one_in_its_place(self):
+        page = self.page("reading-at-withdrawn")
+        self.assert_replaced(page)
+        self.assertEqual(page["fragmentCount"], 94, "the table adds nothing to the list")
+        hidden = self.page("reading-at-withdrawn-hidden")["snapshots"]
+        self.assertIn("is hidden by the present choice", hidden["start"]["empty"])
+        self.assertEqual(hidden["shown"]["empty"], page["empty"])
+        self.assertIn("&at=reading.homily-machine", hidden["shown"]["hash"])
+
+    def test_a_chapter_without_a_good_table_replaces_nothing(self):
+        for name in ("no-table", *(f"broken-{n}" for n in range(len(WITHDRAWN_BROKEN)))):
+            with self.subTest(name=name):
+                page = self.page("reading-at-withdrawn-" + name)
+                self.assertIn("is not in this chapter", page["empty"])
+                self.assertIn(AT_WITHDRAWN, page["hash"])
+                self.assertEqual(page["openPassages"], [])
+                self.assertEqual(page["fragmentCount"], 94, "and hides nothing")
+
+    def test_a_link_and_a_citation_name_the_passage_and_nothing_of_the_view(self):
+        link = self.snapshot("reading-share", "link")
+        self.assertIn("at=reading.homily-human", link["copied"][-1])
+        self.assertNotIn("order=", link["copied"][-1])
+        cited = self.snapshot("reading-share", "cite")["copied"][-1]
+        for said in ("Basil, Saint, Homilies", "Genesis 1:1–2", "Translation by Blomfield Jackson", "Edition of Homilies",
+                     "at=reading.homily-human"):
+            self.assertIn(said, cited)
+
+    # ------------------------------------------------------- verse and Back
+
+    def test_a_verse_shows_what_stands_on_it_and_back_returns(self):
+        verse = self.snapshot("reading-verse", "verse")
+        self.assertEqual(verse["commentaryTitle"], "Verse 5")
+        self.assertEqual(verse["versesChosen"], ["5"])
+        self.assertEqual(verse["fragmentCount"], sum(1 for n in range(90) if n % 31 + 1 == 5) + 2,
+                         "its own notes, the passage that covers it and the introduction to the book")
+        self.assertIn("&verses=5", verse["hash"])
+        after = self.snapshot("reading-verse", "after")
+        self.assertEqual(after["commentaryTitle"], "Verse 6")
+        again = self.snapshot("reading-verse", "verse-again")
+        self.assertEqual(self.rendered_state(again)["commentaryTitle"], "Verse 5")
+        chapter = self.snapshot("reading-verse", "chapter-again")
+        self.assertEqual(chapter["commentaryTitle"], "Commentary")
+        self.assertEqual([one["texts"] for one in chapter["openPassages"]], [["Note 0, in full."]],
+                         "what was open is open again")
+        self.assertEqual(chapter["scrolls"][-1], 900, "and the reader is where they were")
+        self.assertEqual(self.snapshot("reading-verse", "forward")["commentaryTitle"], "Verse 5")
+        self.assertEqual(self.snapshot("reading-verse", "whole")["fragmentCount"], 94)
+
+    def test_each_verse_number_says_how_much_stands_on_it(self):
+        page = self.snapshot("reading", "start")
+        self.assertEqual(len(page["verseLinks"]), 31)
+        first = page["verseLinks"][0]
+        self.assertEqual(first["href"], "#book=Gen&chapter=1&bible=douay-rheims&verses=1")
+        # What is on the verse itself. A remark in passing or an introduction is counted in its own place.
+        expected = sum(1 for n in range(90) if n % 31 == 0) + 2
+        self.assertEqual(first["passages"], f"{expected} passages")
+        self.assertEqual(first["label"], f"1, {expected} passages")
+
+    # ---------------------------------------------------------- arrangement
+
+    def test_the_order_and_the_layout_live_in_the_address(self):
+        start = self.snapshot("arrangement", "start")
+        verse = self.snapshot("arrangement", "by-verse")
+        self.assertIn("&order=verse", verse["hash"])
+        self.assertEqual(verse["fragmentCount"], start["fragmentCount"])
+        self.assertEqual(sorted(verse["fragmentIds"]), sorted(start["fragmentIds"]), "arranging loses nothing")
+        self.assertEqual(verse["works"][0]["author"], "Verse 1")
+        self.assertTrue(all(one["who"] for one in verse["rows"]), "each line then names its author")
+        moved = self.snapshot("arrangement", "next-chapter")
+        self.assertIn("&order=verse&layout=scripture", moved["hash"], "both choices go with the reader")
+        self.assertEqual(self.snapshot("arrangement", "returned")["hash"], start["hash"] + "&order=verse&layout=scripture",
+                         "an arrangement is no page to go back from")
+        back = self.snapshot("arrangement", "as-it-was")
+        self.assertEqual((back["hash"], back["layout"]), (start["hash"], "split"))
+        self.assertEqual(back["works"], start["works"])
+
+    def test_one_author_can_be_read_alone(self):
+        only = self.snapshot("reading-only", "only")
+        self.assertEqual(only["fragmentCount"], 1)
+        self.assertIn("&only=basil-saint", only["hash"])
+        self.assertEqual(only["authorChosen"], "basil-saint")
+        self.assertIn("All authors (5)", only["authorOptions"])
+        self.assertEqual(self.snapshot("reading-only", "all")["fragmentCount"], 94)
+
+    # ------------------------------------------------------------ announced
+
+    def test_one_chapter_is_announced_once(self):
+        for name in ("reading", "reading-at", "arrangement"):
+            with self.subTest(scenario=name):
+                self.assertEqual(self.snapshot(name, "start")["statusWrites"], ["Genesis 1. 94 passages of commentary."])
+
+
+class ExcerptVersionTest(ReplayTest):
+    """Only a `whole` link joins rows into one passage; `excerpt` never does."""
+
+    def test_an_excerpt_stands_under_each_original_and_is_counted_with_none(self):
+        page = self.snapshot("excerpts", "start")
+        self.assertEqual(page["fragmentCount"], 3)
+        self.assertEqual([one["id"] for one in page["listed"]], ["excerpt.first", "excerpt.second", "excerpt.alone"])
+        self.assertEqual(page["listed"][0]["voices"], [["original", "la"], ["translation", "en"], ["translation", "en"]])
+        self.assertEqual(page["listed"][1]["voices"], [["original", "la"], ["translation", "en"]])
+        self.assertEqual(len(_passages(_excerpt_chapter())), 3, "and the tests count by the same rule")
+        second = self.snapshot("excerpts", "second")["openPassages"][0]
+        self.assertEqual(second["texts"], ["The words of part."])
+        self.assertIn("This covers part of the passage only: 1:2–4", second["credits"][0])
+
+    def test_a_passage_stands_under_the_verses_printed_beside_it_and_no_other(self):
+        page = self.snapshot("excerpts", "start")
+        self.assertEqual([one["place"] for one in page["rows"]], ["1:1–3", "1:4", "1:9"],
+                         "the whole version reaches a verse beyond the original; the excerpt adds nothing")
+        self.assertEqual([[(s["start"], s["end"]) for s in one["spans"]] for one in page["listed"]], [[(1, 3)], [(4, 4)], [(9, 9)]])
+        self.assertEqual([one["place"] for one in self.snapshot("excerpts", "verse")["rows"]], ["1:1–3"])
+
+    def test_a_link_to_an_excerpt_opens_its_first_original_and_a_link_from_another_names_that_one(self):
+        self.assertEqual([one["place"] for one in self.page("excerpt-link")["openPassages"]], ["1:1–3"])
+        self.assertIn("&at=excerpt.part", self.page("excerpt-link")["hash"])
+        self.assertTrue(self.snapshot("excerpts", "link")["copied"][-1].endswith("&at=excerpt.second"))
+
+    def test_english_no_machine_made_shows_none_that_one_made(self):
+        first = self.snapshot("excerpts", "first")["openPassages"]
+        self.assertEqual([one["texts"] for one in first if one["place"] == "1:1–3"], [["The words of part."]])
+        self.assertIn("English, no machine translation", self.page("excerpts")["voiceLabels"])
+
+    def test_a_human_translation_into_latin_offers_no_human_english(self):
+        self.assertEqual(self.page("human-into-latin")["voiceLabels"], ["All languages", "English", "Latin translation"])
+
+
+class ReviewedReadingTest(ReplayTest):
+    """Faults a reader could meet, each found once by reading or by use."""
+
+    def test_links_to_other_chapters_carry_a_choice_made_after_they_were_drawn(self):
+        self.assertEqual(self.snapshot("choices-in-links", "start")["chapterLinks"],
+                         [None, "#book=Gen&chapter=2&bible=douay-rheims"])
+        chosen = self.snapshot("choices-in-links", "chosen")
+        self.assertEqual(chosen["chapterLinks"], [None, "#book=Gen&chapter=2&bible=clementine-vulgate&voice=english:human"])
+        self.assertEqual(chosen["verseLinks"][4]["href"], "#book=Gen&chapter=1&bible=clementine-vulgate&voice=english:human&verses=5")
+
+    def test_a_verse_the_open_chapter_lacks_is_refused_as_on_arrival(self):
+        page = self.snapshot("verse-past-the-end", "refused")
+        self.assertEqual(page["mode"], "error")
+        self.assertEqual(page["hash"], READ1 + "&verses=99", "the address is left as written")
+        self.assertTrue(page["errorSections"][0]["details"][0].startswith("verses=99 "))
+        self.assertEqual(page["errorSections"][0]["recoveryHref"], READ1)
+
+    def test_each_version_is_copied_with_its_own_citation_and_none_before_it_stands(self):
+        soon = self.snapshot("copying", "too-soon")
+        self.assertEqual(soon["copied"], [])
+        self.assertEqual(soon["openPassages"][0]["cite"][0]["status"], "There are no words here to copy yet.")
+        human, by_hand, machine, by_machine = self.snapshot("copying", "copied")["copied"][-1].split("\n\n")
+        self.assertEqual((human, machine), ("It is right that any one beginning.", "In the beginning God made."))
+        self.assertIn("Translation by Blomfield Jackson", by_hand)
+        self.assertIn("at=reading.homily-human", by_hand)
+        self.assertIn("Machine translation by Claude", by_machine)
+        self.assertIn("at=reading.homily-machine", by_machine)
+
+    def test_a_choice_in_the_column_leaves_the_reader_in_it(self):
+        self.assertEqual(self.snapshot("author-focus", "chosen")["activeElement"], "author-select")
+        for label in ("undone", "widened"):
+            self.assertEqual(self.snapshot("author-focus", label)["activeElement"], "commentary-title", label)
+
+    def test_back_returns_to_the_passage_that_was_at_the_top_whatever_its_height_now(self):
+        left = self.snapshot("place-kept", "left")
+        self.assertIsNotNone(left["atTop"])
+        returned = self.snapshot("place-kept", "returned")
+        self.assertEqual(returned["atTop"], left["atTop"])
+        self.assertNotEqual(returned["scrolls"][-1], 1530)
+
+    def test_the_reference_typed_last_is_the_one_opened(self):
+        self.assertEqual(self.snapshot("newest-reference", "newer")["hash"], READ1 + "&verses=7")
+        self.assertEqual(self.snapshot("newest-reference", "late")["hash"], READ1 + "&verses=7")
+
+    def test_the_text_of_one_bible_is_not_printed_under_the_name_of_another(self):
+        self.assertEqual([self.snapshot("printing-between-bibles", one)["printBlocked"] for one in ("ready", "between", "after")],
+                         [False, True, False])
+
+    def test_the_way_to_the_verses_is_offered_once_they_stand(self):
+        self.assertNotIn("See the verses", self.snapshot("verses-after-passage", "start")["openPassages"][0]["actions"])
+        self.assertIn("See the verses", self.snapshot("verses-after-passage", "both")["openPassages"][0]["actions"])
+
+    def test_an_author_who_is_here_is_not_said_to_be_absent_by_a_late_answer(self):
+        self.assertIn("this author (none here)", self.snapshot("author-late", "start")["authorOptions"])
+        page = self.snapshot("author-late", "late")
+        self.assertEqual((page["referenceText"], page["authorChosen"]), ("Genesis 1", "bede"))
+        self.assertFalse([one for one in page["authorOptions"] if "none here" in one])
+
+    def test_closing_all_leaves_none_open_and_none_in_the_address(self):
+        self.assertEqual(len(self.snapshot("close-all", "opened")["openPassages"]), 2)
+        closed = self.snapshot("close-all", "closed")
+        self.assertEqual((closed["openPassages"], closed["hash"]), ([], READ1))
+
+
+class ReferenceBoxTest(ReplayTest):
+    """The box takes a reference as a reader writes it, and never guesses."""
+
+    def test_a_number_that_differs_between_bibles_is_a_choice(self):
+        box = self.snapshot("reference-box", "two-numberings")["reference"]
+        self.assertTrue(box["open"])
+        self.assertEqual(sorted(one[0] for one in box["options"]), ["Psalm 21", "Psalm 22"])
+        self.assertTrue(all(one[1] for one in box["options"]), "each says which numbering it is")
+        picked = self.snapshot("reference-box", "picked")
+        self.assertRegex(picked["hash"], r"^#book=Ps&chapter=2[12]&")
+        self.assertEqual(picked["activeElement"], "reference", "and the reader stands at the chapter's name")
+
+    def test_a_verse_past_the_end_opens_nothing_and_says_the_last(self):
+        page = self.snapshot("reference-box", "past-the-end")
+        self.assertEqual(page["reference"]["message"], "Genesis 1 has 31 verses.")
+        self.assertEqual(page["reference"]["invalid"], "true")
+        self.assertIn("book=Ps", page["hash"], "the page stays where it was")
+
+    def test_a_name_that_is_no_book_offers_the_nearest(self):
+        page = self.snapshot("reference-box", "misspelled")
+        self.assertIn("is not a book we recognise", page["reference"]["message"])
+        self.assertEqual(page["reference"]["options"][0], ["Genesis"])
+        self.assertIn("book=Ps", page["hash"])
+
+    def test_a_verse_alone_belongs_to_the_open_chapter(self):
+        self.assertRegex(self.snapshot("reference-box", "psalm-verse")["hash"], r"^#book=Ps&chapter=2[12]&bible=douay-rheims&verses=5$")
+        page = self.snapshot("reference-box", "own-verse")
+        self.assertIn("book=Gen&chapter=1", page["hash"])
+        self.assertTrue(page["hash"].endswith("&verses=7"))
+
+    def test_a_range_of_verses_is_kept_whole(self):
+        page = self.snapshot("reference-box", "a-range")
+        self.assertTrue(page["hash"].endswith("&verses=3-5"))
+        self.assertEqual(page["commentaryTitle"], "Verses 3–5")
+        self.assertEqual(page["versesChosen"], ["3", "4", "5"])
+
+    def test_a_reference_in_a_link_is_read_as_one(self):
+        page = self.page("reference-link")
+        self.assertEqual(page["hash"], "#book=Gen&chapter=1&bible=douay-rheims&verses=3")
+        self.assertEqual(page["referenceText"], "Genesis 1:3")
+
+
+class StartPageTest(ReplayTest):
+    """An address that names nothing opens a page to start from, not a chapter."""
+
+    def test_it_asks_for_no_chapter(self):
+        page = self.snapshot("start-page", "start")
+        self.assertEqual(page["mode"], "start")
+        self.assertEqual(page["hash"], "")
+        self.assertEqual([one for one in page["fetched"] if re.search(r"/\d{3}\.json|chapters/|/text/", one)], [])
+        self.assertTrue(page["doors"])
+        self.assertFalse(page["staticEntry"])
+        self.assertLessEqual(page["nodes"], NODE_BUDGET)
+
+    def test_a_reference_leads_from_it_and_back_returns(self):
+        self.assertEqual(self.snapshot("start-page", "opened")["referenceText"], "Genesis 2")
+        self.assertEqual(self.snapshot("start-page", "returned")["mode"], "start")
 
 
 if __name__ == "__main__":

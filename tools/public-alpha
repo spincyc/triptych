@@ -9689,7 +9689,8 @@ def verify_web_data(
             errors.append(str(exc))
         return data
 
-    errors.extend(_verify_catena_source_text_packs(data_root, read_structure))
+    errors.extend(_verify_catena_text_parts(data_root, read_structure))
+    errors.extend(_verify_catena_search(data_root))
     for path in sorted(
         p for p in (data_root / "structure").rglob("*")
         if p not in visited and p.is_file() and _is_json_data_path(p.name)
@@ -9743,104 +9744,126 @@ def verify_web_data(
     return errors
 
 
-def _verify_catena_source_text_packs(data_root: Path, read_structure=load_json_file) -> list[str]:
-    """Prove every packed Catena passage ID resolves in Sources' shared text packs."""
-    catena_index_path = data_root / "structure/catena/index.json"
-    if not catena_index_path.is_file():
+def _verify_catena_search(data_root: Path) -> list[str]:
+    """Prove that the word index was made from the very passages this artifact shows."""
+    import _catena_search
+    # Commentary without a word index is refused, and so is a word index without commentary.
+    if not any((data_root / part).exists() for part in (
+            f"{_catena_search.CATENA}/index.json", f"{_catena_search.CATENA}/chapters", _catena_search.DIRECTORY)):
         return []
     try:
-        catena_index = read_structure(catena_index_path, "structure/catena/index.json")
-    except ReleaseError as exc:
+        return _catena_search.verify(data_root)
+    except _catena_search.SearchError as exc:
         return [str(exc)]
-    if not isinstance(catena_index, dict) or "apparatus_packs" not in catena_index:
+
+
+def _verify_catena_text_parts(data_root: Path, read_structure=load_json_file) -> list[str]:
+    """Prove that every passage the Catena shows has its words, once, where both pages look.
+
+    A chapter row names a text part, and the Source Library's bucket for the same
+    passage holds only a pointer to that part. Either can be wrong while every
+    file is well formed, and then a reader opens a passage and gets nothing.
+    """
+    from _catena_products import CHAPTER_PACKS_SCHEMA, CHAPTERS_PREFIX, PARTS_PREFIX, SUFFIX, TEXT_PARTS_SCHEMA
+    from _gzip_packs import bucket_name
+    label = "structure/catena/index.json"
+    if not (data_root / label).is_file():
         return []
     errors: list[str] = []
-    apparatus = catena_index.get("apparatus_packs")
-    text_packs = catena_index.get("text_packs")
-    if (
-        not isinstance(apparatus, dict)
-        or apparatus.get("prefix") != "structure/catena/apparatus-packs/"
-        or apparatus.get("suffix") != ".json.gz"
-        or not isinstance(apparatus.get("buckets"), int)
-        or apparatus["buckets"] < 1
-    ):
-        return ["structure/catena/index.json: invalid apparatus_packs descriptor"]
-    if (
-        not isinstance(text_packs, dict)
-        or text_packs.get("prefix") != "structure/sources/text-packs/"
-        or text_packs.get("suffix") != ".json.gz"
-        or not isinstance(text_packs.get("buckets"), int)
-        or text_packs["buckets"] < 1
-    ):
-        return ["structure/catena/index.json: invalid text_packs descriptor"]
-    sources_index_path = data_root / "structure/sources/index.json"
-    if sources_index_path.is_file():
+
+    def read(relative: str) -> object:
         try:
-            sources_index = read_structure(sources_index_path, "structure/sources/index.json")
+            return read_structure(data_root / relative, relative)
         except ReleaseError as exc:
             errors.append(str(exc))
-        else:
-            if not isinstance(sources_index, dict) or sources_index.get("text_packs") != text_packs:
-                errors.append(
-                    "structure/catena/index.json: text_packs descriptor disagrees with structure/sources/index.json"
-                )
-    if (data_root / "structure/catena/text").exists():
-        errors.append("structure/catena/text/ must not coexist with apparatus_packs")
-    from _gzip_packs import bucket_name
-    apparatus_dir = data_root / apparatus["prefix"]
-    if not apparatus_dir.is_dir():
-        return errors + ["structure/catena: missing apparatus-packs directory"]
-    source_cache: dict[str, set[str]] = {}
-    missing_passages: list[str] = []
-    duplicated_text_passages: list[str] = []
-    text_buckets = text_packs["buckets"]
-    text_prefix = text_packs["prefix"]
-    text_suffix = text_packs["suffix"]
-    for pack_path in sorted(apparatus_dir.glob("*.json.gz")):
-        rel = pack_path.relative_to(data_root).as_posix()
-        try:
-            entries = read_structure(pack_path, rel)
-        except ReleaseError as exc:
-            errors.append(str(exc))
-            continue
-        if not isinstance(entries, dict):
-            errors.append(f"{rel}: apparatus pack must be a JSON object")
-            continue
-        for passage_id in sorted(entries):
-            entry = entries[passage_id]
-            if isinstance(entry, dict) and "text" in entry:
-                duplicated_text_passages.append(passage_id)
-            bucket = bucket_name(passage_id, text_buckets)
-            target_rel = f"{text_prefix}{bucket}{text_suffix}"
-            present = source_cache.get(target_rel)
-            if present is None:
-                target_path = data_root / target_rel
-                if not target_path.is_file():
-                    present = set()
-                else:
-                    try:
-                        loaded = read_structure(target_path, target_rel)
-                        present = {
-                            k for k, v in loaded.items()
-                            if isinstance(v, dict) and isinstance(v.get("text"), str) and v["text"]
-                        } if isinstance(loaded, dict) else set()
-                        del loaded
-                    except ReleaseError as exc:
-                        errors.append(str(exc))
-                        present = set()
-                source_cache[target_rel] = present
-            if passage_id not in present:
-                missing_passages.append(passage_id)
-    if duplicated_text_passages:
-        errors.append(
-            "catena apparatus packs must not duplicate canonical passage text: "
-            f"{duplicated_text_passages[:10]!r} ({len(duplicated_text_passages)} in all)"
-        )
-    if missing_passages:
-        errors.append(
-            "catena apparatus references passages absent from sources text packs: "
-            f"{missing_passages[:10]!r} ({len(missing_passages)} in all)"
-        )
+            return None
+
+    def several(problem: str, found: Iterable[str]) -> None:
+        found = sorted(found)
+        if found:
+            errors.append(f"{problem}: {found[:10]!r} ({len(found)} in all)")
+
+    index = read(label)
+    if errors:
+        return errors
+    if not isinstance(index, dict):
+        return [f"{label}: not an object"]
+    for name, schema, prefix in (
+        ("chapter_packs", CHAPTER_PACKS_SCHEMA, CHAPTERS_PREFIX),
+        ("text_parts", TEXT_PARTS_SCHEMA, PARTS_PREFIX),
+    ):
+        if index.get(name) != {"schema": schema, "prefix": prefix, "suffix": SUFFIX}:
+            return errors + [f"{label}: {'invalid' if name in index else 'missing'} {name} descriptor"]
+    for retired in ("text", "books", "apparatus-packs"):
+        if (data_root / "structure/catena" / retired).exists():
+            errors.append(f"structure/catena/{retired}/ must not coexist with chapter shards and text parts")
+
+    def under(prefix: str) -> list[str]:
+        return sorted(path.relative_to(data_root).as_posix() for path in (data_root / prefix).rglob("*.json.gz"))
+
+    part_of: dict[str, str] = {}
+    wordless, repeated = [], []
+    for relative in under(PARTS_PREFIX):
+        entries = read(relative)
+        for passage_id, entry in entries.items() if isinstance(entries, dict) else ():
+            if not isinstance(entry, dict) or not isinstance(entry.get("text"), str) or not entry["text"].strip():
+                wordless.append(passage_id)
+            if part_of.setdefault(passage_id, relative) != relative:
+                repeated.append(passage_id)
+    several("catena text parts hold passages without words", wordless)
+    several("catena text parts repeat passages", repeated)
+
+    shards = {
+        f"{CHAPTERS_PREFIX}{str(book['path']).removeprefix('structure/catena/')}"
+        f"{int(chapter):0{int(index['chapter_digits'])}d}{SUFFIX}"
+        for book in index.get("held") or () for chapter in book["present"]
+    }
+    found = set(under(CHAPTERS_PREFIX))
+    several("catena chapter shards missing", shards - found)
+    several("catena chapter shards the index does not record", found - shards)
+    shown, astray = set(), set()
+    for relative in sorted(shards & found):
+        chapter = read(relative)
+        for row in chapter.get("fragments") or () if isinstance(chapter, dict) else ():
+            shown.add(row["id"])
+            if part_of.get(row["id"]) != f"{PARTS_PREFIX}{row.get('part')}{SUFFIX}":
+                astray.add(row["id"])
+    several("catena rows name a text part that does not hold them", astray)
+    several("catena text parts hold passages no chapter shows", set(part_of) - shown)
+
+    sources = "structure/sources/index.json"
+    if not (data_root / sources).is_file():
+        return errors
+    library = read(sources)
+    if library is None and errors:
+        return errors
+    packs = library.get("text_packs") if isinstance(library, dict) else None
+    if packs is None:
+        return errors + [f"{sources}: missing text_packs descriptor"]
+    if (
+        not isinstance(packs, dict)
+        or packs.get("prefix") != "structure/sources/text-packs/"
+        or packs.get("suffix") != SUFFIX
+        or not isinstance(packs.get("buckets"), int)
+        or packs["buckets"] < 1
+    ):
+        return errors + [f"{sources}: invalid text_packs descriptor"]
+    pointed: set[str] = set()
+    misdirected, empty = [], []
+    for relative in under(packs["prefix"]):
+        entries = read(relative)
+        for passage_id, entry in entries.items() if isinstance(entries, dict) else ():
+            home = f"{packs['prefix']}{bucket_name(passage_id, packs['buckets'])}{packs['suffix']}"
+            if isinstance(entry, dict) and "part" in entry:
+                if home == relative:
+                    pointed.add(passage_id)
+                if set(entry) != {"part"} or part_of.get(passage_id) != entry["part"]:
+                    misdirected.append(passage_id)
+            elif not isinstance(entry, dict) or not isinstance(entry.get("text"), str) or not entry["text"]:
+                empty.append(passage_id)
+    several("sources text packs point to a part that does not hold the passage", misdirected)
+    several("sources text packs hold neither words nor a pointer", empty)
+    several("catena passages the sources text packs do not point to", set(part_of) - pointed)
     return errors
 
 

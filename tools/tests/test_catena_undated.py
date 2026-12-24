@@ -182,16 +182,14 @@ class UndatedAdmissionTests(CatenaFixture):
         directory, files, _written = _catena._structure_files(self.root, self.root / "out")
         index = json.loads(files[directory / "index.json"])
         folder = next(book["path"] for book in index["canon"] if book["token"] == "Gen")
-        book_pack = _gzip_packs.loads_json_or_gz(files[directory / "books" / f"{folder}.json.gz"])
-        spine = book_pack["chapters"][f"{1:0{index['chapter_digits']}d}"]
+        name = f"{folder}/{1:0{index['chapter_digits']}d}.json.gz"
+        spine = _gzip_packs.loads_json_or_gz(files[directory / "chapters" / name])
         source = spine["sources"][spine["fragments"][0]["source"]]
         self.assertIsNone(source["date"])
         self.assertEqual(source["composition_date_status"], "unestablished")
         self.assertEqual(source["composition_date_basis"], REASON)
-        bucket = _gzip_packs.bucket_name(self.passage_id, index["apparatus_packs"]["buckets"])
-        app_pack = _gzip_packs.loads_json_or_gz(files[directory / "apparatus-packs" / f"{bucket}.json.gz"])
-        payload = app_pack[self.passage_id]
-        self.assertNotIn("text", payload)
+        part = files[directory / "parts" / f"{spine['fragments'][0]['part']}.json.gz"]
+        payload = _gzip_packs.loads_json_or_gz(part)[self.passage_id]
         self.assertEqual(payload["date_basis"], REASON)
 
     def test_unknown_without_text_is_still_refused(self) -> None:

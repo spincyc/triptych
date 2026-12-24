@@ -621,6 +621,9 @@ class TimelineControllerTests(unittest.TestCase):
                         tp = sources_index["text_packs"]
                         pack_path = data_root / f"{tp['prefix']}{bucket_name(unit['source_id'], tp['buckets'])}{tp['suffix']}"
                         source = read_json_or_gz(pack_path)[unit["source_id"]]
+                        # A passage the Catena also shows is held once, beside its other versions.
+                        if "part" in source:
+                            source = read_json_or_gz(data_root / source["part"])[unit["source_id"]]["source_record"]
                     self.assertEqual(unit["text_edition_id"], source["edition_id"])
                     self.assertEqual(unit["source_artifact_id"], source["artifact_id"])
 

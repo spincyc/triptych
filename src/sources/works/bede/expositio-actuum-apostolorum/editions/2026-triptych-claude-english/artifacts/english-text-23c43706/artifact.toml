@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.expositio-actuum-apostolorum.2026-triptych-claude-english.english-text-23c43706"
+edition_id = "edition.bede.expositio-actuum-apostolorum.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 92. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "23c437069786e2cb408b51be6d898ed0d8ea373a730697f6074c1779709cdf00"
+byte_size = 73432
+path = "src/sources/works/bede/expositio-actuum-apostolorum/editions/2026-triptych-claude-english/artifacts/english-text-23c43706/source.txt"
+indexable = true
+projected_from = ["artifact.bede.expositio-actuum-apostolorum.2026-12-23-migne-pl92-wikisource.latin-text-8167f751"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

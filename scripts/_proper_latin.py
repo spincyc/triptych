@@ -31,6 +31,7 @@ import tempfile
 import tomllib
 
 import _calendars
+import _parsed_cache
 import _qualified_public_domain
 from _session_derivations import session_derived
 from _tooling import code_fingerprint, prune_cache, tree_fingerprint
@@ -821,13 +822,19 @@ def _source_library_cache_entry(root: Path) -> Path | None:
     fingerprint, counted = tree_fingerprint([r for r in roots if r.is_dir()])
     if counted < SOURCE_LIBRARY_CACHE_FLOOR:
         return None
-    code = code_fingerprint(__file__, TRUSTED_REPOSITORY / "tools/source-library")
-    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.jsonl"
+    code = code_fingerprint(
+        __file__, TRUSTED_REPOSITORY / "tools/source-library", TRUSTED_REPOSITORY / "scripts/_parsed_cache.py")
+    # An entry points into the record cache, whose keys are made afresh for each Python.
+    python = ".".join(map(str, sys.version_info[:3]))
+    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}-{python}.jsonl"
 
 
-def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
+def _read_source_library_cache(
+    entry: Path, root: Path = TRUSTED_REPOSITORY
+) -> tuple[dict, tuple[str, ...]]:
     """Decode one record at a time. Only admit a complete, matching stream."""
     records = {}
+    texts = _parsed_cache.Records(root)
     with entry.open("rb") as stream:
         header = stream.readline()
         metadata = json.loads(header)
@@ -839,10 +846,10 @@ def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
         for _ in range(metadata["count"]):
             line = stream.readline()
             digest.update(line)
-            key, record = json.loads(line)
+            key, record, *text = json.loads(line)
             if not isinstance(key, str) or key in records or not isinstance(record, dict):
                 raise ValueError("invalid source projection row")
-            records[key] = record
+            records[key] = _parsed_cache.Lean.restored(record, texts, *text) if text else record
         if stream.readline() != json.dumps(digest.hexdigest()).encode() + b"\n" or stream.read(1):
             raise ValueError("incomplete or corrupt source projection")
     return records, tuple(metadata["problems"])
@@ -866,7 +873,9 @@ def _write_source_library_cache(entry: Path, records: dict, problems: tuple[str,
 
             write({"count": len(records), "problems": list(problems)})
             for key, record in records.items():
-                write([key, record])
+                # A passage whose text is in the record cache is written with a pointer to it.
+                stored = record.stored() if isinstance(record, _parsed_cache.Lean) else None
+                write([key, record] if stored is None else [key, *stored])
             aside.write(json.dumps(digest.hexdigest()).encode() + b"\n")
         os.replace(aside.name, entry)
     finally:
@@ -902,7 +911,7 @@ def _source_library_records(
     entry = _source_library_cache_entry(root)
     if entry is not None:
         try:
-            records, problems = _read_source_library_cache(entry)
+            records, problems = _read_source_library_cache(entry, root)
             _SOURCE_LIBRARY_CACHE[root] = (records, problems)
             return records, list(problems)
         except (OSError, ValueError, KeyError, TypeError, RecursionError):
@@ -935,8 +944,8 @@ def _source_library_records(
             for problem in library.errors
         )
         records = {
-            record_id: {
-                **dict(record.data),
+            record_id: record.data if type(record.data) is not dict else {
+                **record.data,
                 "record_type": record.record_type,
                 "id": record.record_id,
             }

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.rabanus-maurus.commentaria-in-librum-sapientiae.2026-12-23-migne-pl109-wikisource.latin-text-ef641c2b"
+edition_id = "edition.rabanus-maurus.commentaria-in-librum-sapientiae.2026-12-23-migne-pl109-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Rabanus Maurus’s ninth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230917 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "ef641c2b4ce690f634bd94327ec170ba3b2c0d34898cda18e59398a1d5e497c6"
+byte_size = 263534
+path = "src/sources/works/rabanus-maurus/commentaria-in-librum-sapientiae/editions/2026-12-23-migne-pl109-wikisource/artifacts/latin-text-ef641c2b/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.rabanus-maurus.commentaria-in-librum-sapientiae.2026-12-23-migne-pl109-wikisource.wikitext-delivery-d98a5763"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

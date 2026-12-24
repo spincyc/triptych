@@ -1,8 +1,8 @@
 # The catena: presenting commentary beside the passage it comments on
 
 A design study for a page that walks the Bible chapter by chapter, shows the
-chapter's text in a translation the reader chooses, and beneath it shows every
-commentary fragment this project holds on that chapter, in chronological order.
+chapter's text in a translation the reader chooses, and beside it shows the
+commentary this project holds on that chapter, oldest first.
 
 The name is descriptive. A *catena* is the genre — a chain of excerpted comment
 running beside the text — and this is not a reproduction of Aquinas's
@@ -14,9 +14,9 @@ This began as a design study written before anything was built, so that the
 addressing, granularity and storage decisions would be settled *before*
 acquisition — those being the decisions that are expensive to revisit once
 several thousand fragments have landed under the wrong key. That worked, and the
-study has since been overtaken by its own subject: the page is live at `/catena/`,
-the edge exists, and a Genesis pilot has put 44 fragments through the whole
-apparatus, 23 English and 21 Latin, over six solved chapters. Where the study first got a figure or a rule wrong, the correction is
+study has since been overtaken by its own subject: the page is live at `/catena/`
+and the edge exists. [Section 7](#the-page-as-it-stands) describes the page as it is
+now. Where the study first got a figure or a rule wrong, the correction is
 made **in place and marked**, because a design document that quietly agrees with
 whatever was built is no longer evidence of anything.
 
@@ -196,6 +196,41 @@ source this project can reach models it.
 > selected edition is not established. It does not fall back to the same verse
 > number, which is precisely the wrong answer dressed as the right one.
 
+**Amendment, 2026-12-23: Rule 4 is applied to the chapter and to the verse
+separately.** The rule was applied to the whole chapter at once, and it failed
+in both directions. One verse without a mapping withheld all of John 6 in the
+King James; and a chapter with no recorded problem was linked verse N to verse N,
+so that in every English psalm whose title the Vulgate counts as a verse the
+commentary stood one verse away from its text. Three statements replace that:
+
+- *The chapter is established* when the canonical chapter's verses are placed in
+  the edition by recorded evidence, more than half of them at the least, or when
+  the edition's chapters are recorded as corresponding and its verses as not
+  (Tobit, Judith and Ecclesiasticus in the King James, the Revised Version and
+  the World English Bible). An established chapter is shown whole. Any other is
+  refused, in words written for a reader; the recorded reason stays in the data.
+- *A verse is established* when `scripts/_catena_alignment.py` gives the
+  canonical verse or verses it carries. Links, counts, highlighting and the way
+  from a passage to its verses are keyed by the canonical verse, and the page
+  prints the edition's own number. A verse that is not established is shown without a link, and one
+  sentence says that some verses, or all of them, are not linked.
+- *The same number is never evidence by itself.* Identity needs the first verse,
+  the last verse and the full set of numbers to agree with the canonical chapter,
+  and no recorded title, alias, shift or collation to say otherwise.
+
+Where the count differs, or the numbers agree and the text does not, the evidence
+is a collation: the chapter read side by side in the tracked texts and written
+into the `COLLATIONS` table of that module. A row that does not account for every
+verse on both sides stops the build. The table is a record, like the psalter's
+departures. Nothing is aligned by comparing words when the site is
+built. A chapter whose numbers agree and whose verses divide at different words
+can still be missed; it is corrected by adding its row.
+
+The sixteen psalms flagged above are a fact about the English division of those
+psalms. They were applied to every edition, and by their Hebrew numbers. An
+edition with Vulgate psalm numbering owes no refusal for them, and the three
+English editions are now collated for all sixteen.
+
 ---
 
 ## 3. Granularity: store the extent, derive the chapter
@@ -289,13 +324,21 @@ An absent or malformed date alone never creates this class. The declaration
 cannot accompany a numeric `text_date` or a numeric year in the work's
 `composed`; an old `text_date_basis` still requires its integer override.
 
+**Amended 2026-12-23.** A date found later for a whole work is recorded in
+`src/sources/inventories/catena-work-dates-v1.toml`, so that adding one does not
+change a work record that reviewed bindings are pinned to. A `composition` row
+takes the place of the declaration for every fragment of that work. A
+`first-publication` row does not: the year a book was printed is not the year it
+was written, so it is shown as a year of printing and the text stays undated. A
+row never overrides a year in the work record or a fragment's own `text_date`.
+
 The generator emits `date: null`, `composition_date_status: "unestablished"`
 and the trimmed reason as `composition_date_basis`, also retained in the
 ordinary lazy `date_basis` payload. Dated rows retain their dates and meaning.
-Web and terminal readers place these rows under **Composition date not
-established**, separately from the dated chain, ordered by author, work,
-extent and passage identity. Their counts include admitted undated fragments,
-and the reason remains available with the source apparatus.
+Both readers place these rows after the dated ones and apart from them, in order of
+author and work: the page under **Year of writing not established**, the terminal
+reader under **Composition date not established**. Their counts include admitted
+undated fragments, and the reason stands in the notes of the passage.
 
 This date class changes no other admission rule: checked explicit text,
 controller ownership, work and author identity, rights, translation voice and
@@ -491,10 +534,19 @@ Three consequences worth stating, because each was a decision:
   language* once. Translations are offered by the language they translate into,
   because English and Latin are different offers.
 
-Where a chapter holds nothing in the chosen voice the page says so and names
-what it does hold, exactly as it already did for a language. Genesis 1 is the
-worked case: 107 fragments, 84 in their authors' own language, 14 in English
-translation and 9 in Latin translation [verified 2026-08-01].
+Where a chapter holds nothing in the language chosen, the page says so, says how many
+passages it has in other languages, and offers to show them.
+
+**Who made a translation is a second fact, and it is stated too — 2026-12-23.**
+Most of the English here was made by a language model, and a reader weighing a
+sentence needs to know that before quoting it. `translation_kind` says `human`,
+`machine` or `machine-assisted`, and one function derives it from what the
+edition record names. `review: verified` says that the words agree with the
+artifact they were taken from; it says nothing about who translated them. A
+record that names only a publisher establishes no kind. The page then says that the
+record does not tell whether a person or a machine made the translation, and
+`catena check` lists the edition. An ancient
+translator is `human` even when nobody knows the name.
 
 ### Three prerequisites the survey turned up
 
@@ -527,136 +579,210 @@ translation and 9 in Latin translation [verified 2026-08-01].
   binding files carry pins. This is deliberate policy, not a bug. New records are
   cheap; edits to old ones are not.
 
-### And the page is largely already written
+### What binds any page built on this data
 
-`src/web/browser/shared/browser-core.js` already provides the chapter cache, the
-translation selector, `renderLocus`, `renderCitation`, `recastLoci` — which
-prints *"…in this edition's vulgate numbering"* rather than leaving a reader to
-doubt — a render token that discards an overtaken selection, and four named
-failure renderings. The proven way to feed new data through it is the adapter in
-`plan-model.js`, which rewraps a reading as a citation-shaped object so the shared
-renderer serves it unchanged. A catena needs that adapter, not a front end.
+Two rules from the header of `src/web/browser/shared/browser-core.js` bind the
+catena and rule out the obvious shortcut:
 
-Two constraints from that file's own header bind the catena and rule out the
-obvious shortcut:
+- **The cost of a new translation is additive, never multiplicative.** It adds
+  that translation's own files and changes nothing else.
+- **The join is made in the browser, at read time.** No static pages, no verse
+  text inside the structure files, and no cache on disk for each pair.
 
-> file counts must be **additive, never multiplicative** — adding a translation
-> adds that translation's fragments and changes nothing else;
->
-> the join belongs **at read time** in the browser: do not turn this into static
-> pages, do not inline verse text into the structure files, and do not build a
-> per-pair cache on disk.
-
-A catena that pre-rendered chapter × translation × fragment-set would break both.
+A catena that rendered chapter × translation × fragment-set in advance would break
+both.
 
 ---
 
-### Passage focus in the web and terminal readers — 2026-11-07
+### The page as it stands
 
-The optional `verses` address selects one canonical Vulgate verse or ascending
-range within the selected chapter. Both readers check its endpoints against the
-Scripture shard’s canonical bounds before changing the reading. Selection
-retains each overlapping fragment’s full natural extent and the full Scripture
-chapter in its edition’s own numbering. Chapter navigation clears the focus;
-web history restores it. Typed invalid input preserves the current valid
-reading; an invalid deep link stays unchanged and shows a recovery page.
+This part describes `/catena/` for whoever changes it. The page is
+`src/web/browser/catena/`. `tools/tests/test_catena_production.py` replays it
+against the published data and holds most of what follows;
+`tools/tests/catena_recovery_focus_gate.mjs` checks focus and reflow in a real
+browser. The terminal reader shares `catena-model.js`, so a function there keeps
+its name and its answers. Its own layout is described in
+[`scripts/lectern/README.md`](../scripts/lectern/README.md).
 
-Web and Lectern use the same `CatenaModel.passageSelection` and
-`passageProblem` functions. Author groups arrive collapsed, author exclusions
-persist across chapters, and English counts describe held excerpts rather than
-complete coverage. Acquisition leads, blocked works and translation research
-are explicitly chapter context when a verse filter is active. Matching fragments
-precede chapter translation research in both readers. A keyboard-accessible
-“Read commentary” action beside the range controls moves focus directly to
-the results, including on narrow screens, without changing the address.
+**What stands where.**
 
-At the 2026-11-07 passage-focus checkpoint, gzip-9 payloads were 13,632 bytes for `catena.js`
-(9,050 without comments) and 8,185 for `catena.css` (2,910 rules only). The
-regression ceilings were 14,000/9,300 and 8,500/3,000 bytes respectively. The
-increase supports passage selection, validation and author controls; it adds no
-shard family or additional payload request.
+- From `60rem` up, Scripture stands on the left and stays in view while the commentary
+  beside it scrolls. Below that Scripture comes first and commentary follows; a bar at
+  the foot says which of the two is on the screen and goes to the other where the
+  reader left it.
+- One bar stands above both: the reference box, book and chapter, Bible, commentary
+  language, and **View**. Below `75rem` the Bible and the language move into View. On
+  a phone only the book and chapter stay when the page scrolls, because the room is
+  for the text.
+- Scripture and commentary load and fail separately, so a Bible that does not load
+  hides no commentary. A failure offers another try and is never kept as an answer.
+- An address with nothing in it opens the start page: the reference box, a few places
+  to begin, and every book. It fetches no chapter.
 
-The November 24 catalogue and parallel-reading controls let readers choose an
-excerpt-bearing chapter before downloading its spine and open a checked English
-counterpart beside the non-English passage. The controller measures 14,760
-bytes with gzip-9 (10,201 without comments), and the stylesheet 8,628 (3,327
-without comments). The respective ceilings are 15,000/10,300 and 8,800/3,350.
-The chapter catalogue uses the existing index request. English wording is
-fetched only when the reader opens it.
+**The commentary column.**
 
-The 2026-11-24 independent review checked the English Mark sections against
-the CCEL paragraph sequence and all 677 canonical verse addresses. It also
-confirmed the three Advent lessons on pp. 216–217 of Bute’s Winter volume,
-and distinguished the three Oxford excerpts of Bede at Luke 2:7 in both
-readers. Those excerpts share a printed locator; their checked textual bases
-identify the swaddling clothes, the manger and the inn.
+- **A passage is one piece of commentary by one author.** Its original and its
+  translations are versions of it and count once, because three languages of one
+  homily are not three witnesses. Only a checked `english_versions` link within one
+  work joins versions; an unlinked pair stands as two passages. Only a `whole` link
+  joins rows into one passage. A version tied by `excerpt` is shown under every
+  original it serves, never joins them, and is not counted as a passage of its own
+  when at least one of its originals is in the chapter.
+- The verses printed beside a passage are the verses it is listed under: those its
+  first version is recorded on, widened where another whole version reaches further.
+  An excerpt widens nothing.
+- **Comment on the chapter, mentions in passing, and passages on the whole book are
+  three lists.** The first that has anything is open; the others wait closed with
+  their counts. A quotation in a work about something else must not read as comment
+  on the verse.
+- After them, closed and never counted as commentary: the works with nothing in the
+  language chosen and why, the works held that cannot be shown yet, and the works
+  only believed to comment here.
+- A passage is one entry: its verses and its opening words. Ordered by work, the
+  author, the title and the year stand once above its passages. A translation is
+  marked as made by a person or a machine, or by a maker unknown.
+- A list opens with about 60 entries. Every work shows up to the same number of them,
+  and at least one, so that a long work does not hide the short ones; the rest are
+  one step away.
 
-### Side-by-side reading, verse linkage and structured prose — 2026-11-26
+**Order and choices.**
 
-At `60rem` (960px) and above the Scripture column is now sticky and
-independently scrollable (`position: sticky`, `max-height: calc(100dvh - 2rem)`,
-`overflow-y: auto`) beside the commentary chain, so `1024×768` and wider
-viewports read Scripture alongside long commentary without losing the passage.
-When a chapter's displayed numbering matches its canonical Vulgate numbering
-directly (single native part, no recast note and no Rule 4 refusal), each
-commented verse links to the shareable chapter address with that verse selected.
-Activating it moves focus to the matching commentary. The selected verse links
-back to the whole chapter. Opening a fragment highlights its reviewed verse
-ranges and scrolls within the wide Scripture pane. An explicit “See” action
-reopens Scripture and returns keyboard focus to the chosen range on either layout. Under recast numbering or a Rule 4 refusal, no canonical verse numbers
-are stamped onto native text.
+- By work, oldest first. Within a work, by verse. Works whose year of writing is not
+  established follow under a heading that says so, in order of author. The year of a
+  first printing is named as one.
+- By verse, under the verse where each passage begins. Within a verse, dated
+  passages come before undated ones.
+- The list prints the date in the words of its record, cut at the first comma or
+  bracket and with its form made uniform (`c.`, an en dash). The whole of it stands
+  with the source.
+- Commentary language is a choice between everything, English, English with no
+  machine translation, the author's own language, and a translation into one other
+  language. A passage stays if any of its versions answers. Asked for no machine
+  translation, an open passage shows no English that a machine made. Otherwise a
+  person's English stands before a machine's.
+- One author can be chosen, and stays chosen from chapter to chapter. Where that
+  author has nothing, the page says so and links the nearest chapters before and
+  after that have something.
+- **An empty list says which choice emptied it and offers to undo that choice.**
 
-Fragment bodies and reviewed snippets render through the shared fail-closed
-`CatenaModel.textBlocks` helper into `<blockquote class="fragment-lemma">`,
-`<p class="fragment-para">`, `<strong class="speaker-name">`,
-`<em class="lemma-transition">` and `<span class="ed-note">` nodes while
-preserving verbatim `textContent` across whitespace-only block separators.
-Single-author chapters (such as Aquinas's *Catena Aurea* chapters on Matthew
-and Mark) open their sole author group on arrival while multi-author chapters
-continue to arrive closed; a compact toolbar provides `By author` / `By verse`
-ordering and `Expand all` / `Collapse all`. Checked paired English stands after
-the original-language prose, left-aligned, without repeating the parent's author
-and work header. Verbose `Date —`, `Extent —` and deduplicated `Excerpt —`
-notes fold inside `Editorial & dating notes`, while licence acknowledgements
-stay above the prose and edition provenance stays visible beneath it. Passing
-the book token to `CatenaModel.paragraphPath` consults the paragraph manifest
-so unparagraphed chapters issue zero 404 requests.
+**Choosing a verse.** A verse number shows the commentary that touches the verse.
+Chosen again, it leads back to the whole chapter. Neither side is clipped: the
+chapter stays whole and a passage keeps its full extent (Rule 5). The count given
+with a number is of comment on the verse, in the present choice; mentions in passing
+are left out of it. A verse with no established correspondence is printed without a
+link (§2). Opening a passage rules the margin beside its verses, except where it
+takes in the whole chapter, since a rule beside everything marks nothing.
 
-At this checkpoint, gzip-9 payloads measure **6,039 bytes** for `catena.css`
-(**4,474** declarations only) and **13,864 bytes** for `catena.js` (**13,507**
-without comments); the regression ceilings in `tools/tests/test_catena_production.py`
-are `6,400 / 4,700` and `14,600 / 14,200` bytes respectively (~5% headroom).
+**The address is the state.** Every choice writes it and every arrival reads it.
 
-### Twin-folio workbench overhaul — 2026-12-03
+| Key | Names |
+| --- | --- |
+| `book`, `chapter`, `bible` | the chapter, and the edition it is read in |
+| `verses` | one canonical verse, or an ascending range such as `3-5` |
+| `voice` | `english`, `english:human`, `original`, or `translation:<language>` |
+| `at` | a passage, by the id of any of its versions |
+| `only` | an author, by person id |
+| `order`, `layout` | `verse`; `scripture` or `commentary`. The usual ones are not written |
 
-At `60rem` (960px) and above, the page container widens to `94rem` with a
-compact single-strip masthead (`Cormorant` display headings, `EB Garamond`
-Scripture and patristic prose, `Triptych Sans` UI controls with tabular
-numerals), a unified sticky workspace bar, and a proportional twin-folio grid
-(`grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr)`). A `Split` /
-`Scripture` / `Commentary` layout switcher lives in the masthead without
-entering the URL hash, while `Find commentary` and manual `Filter authors`
-open as anchored floating popovers that never collapse `#controls-filter` or
-shift Scripture downward; carried author exclusions and empty-selection
-recovery keep the author filter pinned in flow.
+- A new chapter, verse, Bible, language or author is a step that Back undoes. Opening
+  a passage, the order and the layout change the address in place. Within one visit
+  Back opens the same passages and puts the one that was at the top of the screen
+  there again. A height in pixels does not last, because what stands above may be
+  drawn at another height.
+- A link to another chapter carries the present choices, and is written again when one
+  of them changes.
+- An `at` that names an excerpt of several originals opens the first of them. A link
+  made from one of them names that original instead.
+- Changing the chapter drops `verses` and `at`, which belong to it, and keeps the
+  other choices.
+- `#find=` is a search, with `in`, `only`, `language` and `made` to narrow it. A bare
+  reference after the `#`, or in `ref=`, is read as if it had been typed.
+- **An address that cannot be used is never corrected silently.** An unknown key or
+  value, a verse the chapter does not have, or a key given twice leaves the address as
+  written, whether the chapter is already open or not.
+  The page names what is wrong and links the address without it. Otherwise the reader
+  would be told that they had asked for another chapter.
+- A passage in `at` that the other choices hide is offered. One that is not in the
+  chapter is said not to be, with a link to the Source Library.
 
-Fragment headers carry top-mounted `See v. N` Scripture jumps, same-page
-cross-chapter extent links (`#book=...&chapter=...`), and top-mounted paired
-English toggles above the licence acknowledgement and prose. Scripture verses
-surface commentary density via `data-commentary-count` / `data-density`
-attributes and CSS `::after` without mutating verse `textContent`, with
-bidirectional hover/focus highlighting across panes. `By author` / `By verse`
-preserves open author and fragment states across toggles, adds visual verse
-dividers in `By verse`, and offers section quick-jump chips for undated
-commentary, absences, leads, and blocked works. Double `.chapter` nesting and
-clipped negative-margin projected paragraph borders are eliminated, and mobile
-viewports (`<= 59.9375rem`) add a sticky `Scripture` / `Commentary` jump strip
-with even superscript verse leading and `44×44px` chrome targets.
+**When text loads.**
 
-At this checkpoint, gzip-9 payloads measure **8,616 bytes** for `catena.css`
-(**6,561** declarations only) and **17,815 bytes** for `catena.js` (**17,463**
-without comments); the regression ceilings in `tools/tests/test_catena_production.py`
-are `9,100 / 6,900` and `18,700 / 18,400` bytes respectively (~5% headroom).
+- Opening a chapter fetches the chapter's record and its Scripture, and no words of
+  commentary. A passage's words are fetched when it is opened and kept for the visit.
+- Opening every passage at once is offered under View. It says roughly how much it
+  will download before it starts, and can be stopped.
+- A passage holds a screen's height until its words arrive, so that nothing moves
+  under the reader. A late answer writes nothing into a passage that has left the
+  page.
+- The browser's find-in-page sees only what is open. The page says so and points to
+  its own search.
+
+**An open passage** stays where its line was. Above the words stands what a reader
+must know before quoting them: a note on the author's standing where there is one,
+who or what made the translation, any note on the quality of the text, and any
+licence whose terms go with it. Below them stand the other places it comments
+on, the notes, the source with its edition and licence, the ways to link, cite and
+copy it, and the next passage.
+
+- It opens in the version the address names, unless the reader last asked for both
+  languages together; then in the language last chosen; then in the language chosen
+  for the chapter; then in English, or failing that in the author's own. **Both** sets
+  the original beside the English where there is room.
+- **Copy text** gives each version shown and after it that version's own citation, so
+  that no translator is credited with another's words. It copies no words that have
+  not arrived.
+- **The words are the record's own.** Structure adds paragraphs, italics for the
+  verse explained and weight for a speaker's name, never a letter, and text is
+  never read as markup. Where the structure does not account for every word, the text
+  is shown without it. The text face would print *u* as *v* in Latin; that is
+  switched off.
+- With a verse chosen, the reviewed sections on it come first, as the next part sets
+  out.
+
+**Search.** Words that are no reference are offered as a search, and its two files
+load with the first search, because most visits never search. Results stand under
+their books, and each opens at its passage. Where a phrase has a word too common to
+be indexed, the count says "up to" until the passages have been read. The Latin or
+Greek behind an English version is not searched, and the page says so.
+[Web data](web-data.md#fragmentation-chapter-addressed-spine-content-addressed-payload)
+owns the index.
+
+**Printing** prints the chapter and the passages now open. A closed passage in an
+open list prints as its line. The copy names the chapter, the Bible, the language and
+the author chosen. A passage whose words are not all there stops the print, and so
+does a choice changed while it is being prepared, or a Bible still loading; the browser's own print command is
+held to the same test. Part of a selection must not pass for the whole.
+
+**Keyboard and focus.**
+
+- The verse numbers are one Tab stop. The arrows, Home and End move among them, so
+  that a long psalm does not stand between a reader and the commentary.
+- Outside a control, the left and right arrows change the chapter. In the reference
+  box, up and down move through what it offers and Enter takes it. Escape closes an
+  open menu and returns to what opened it.
+- Closing a passage returns to its line. **See the verses** goes to its first verse,
+  and is offered once the verses stand and can be matched. A choice made in the
+  commentary column keeps the reader on that control, or on the heading of the
+  commentary where the control is gone.
+  A verse chosen from the commentary, or on a narrow page, leads to the heading of
+  the commentary.
+- A verse number answers over at least `1.75rem` each way. At 320 pixels with the
+  text doubled, no control leaves the page.
+- A new chapter is announced in one line, not read out.
+
+**Budgets.** Raise one only with a reason, in the change that needs it.
+
+- Every file of the page has a ceiling after gzip, in `SIZE_GZ` and `SEARCH_GZ` in
+  `test_catena_production.py`. A file without one fails.
+- The largest chapter is first drawn in at most 1,500 elements, with at most 60
+  entries in a list.
+- An address that cannot be used costs only the indexes. A chapter costs its own files
+  and no commentary text. Opening a passage costs one request at most.
+- A link to a passage longer than the screen has a layout shift score below 0.02
+  when the words arrive (`test_catena_snippets_reader.py`).
+- [Web
+  data](web-data.md#fragmentation-chapter-addressed-spine-content-addressed-payload)
+  owns the limits on the data files.
 
 ### Verse-specific excerpts within a held passage — 2026-11-08
 

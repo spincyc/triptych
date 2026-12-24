@@ -20,6 +20,7 @@ from unittest.mock import patch
 
 import _canon
 import _catena
+import _catena_products
 import _catena_scope
 import _gzip_packs
 import _loci
@@ -82,26 +83,19 @@ def build_catalog(root: Path) -> dict:
     directory, products, _ = _catena._structure_files(root, destination)
     catalog = json.loads(products[directory / "index.json"])
     catalog.pop("absences")  # The source-owned reason is read when requested.
-    for key in ("apparatus_packs", "text_packs", "book_packs"):
+    # This reader asks the sources for one chapter or one passage at a time, so
+    # it is told of no shard, no text part and no author index.
+    for key in ("chapter_packs", "text_parts", "authors"):
         catalog.pop(key, None)
     chapters, spines = {}, {}
-    books_dir = directory / _catena.BOOK_PACKS_DIRECTORY
+    shards = directory / _catena_products.CHAPTERS_DIRECTORY
     for path, body in products.items():
-        if path.parent == books_dir and path.name.endswith(".json.gz"):
-            folder = path.name.removesuffix(".json.gz")
-            pack = _gzip_packs.loads_json_or_gz(body)
-            for padded, chapter in sorted((pack.get("chapters") or {}).items()):
-                spines[f"structure/catena/{folder}/{padded}.json"] = chapter
-                chapters.setdefault(folder, {})[str(chapter["chapter"])] = [
-                    row["id"] for row in chapter["fragments"]]
+        if path.parent.parent != shards:
             continue
-        if path.parent == directory or path.parent.name in {
-            "text", "scripture", _catena.APPARATUS_PACKS_DIRECTORY, _catena.BOOK_PACKS_DIRECTORY,
-        }:
-            continue
-        chapter = json.loads(body)
-        spines[path.relative_to(destination).as_posix()] = chapter
-        chapters.setdefault(path.parent.name, {})[str(chapter["chapter"])] = [
+        chapter = _gzip_packs.loads_json_or_gz(body)
+        folder, padded = path.parent.name, path.name.removesuffix(_catena_products.SUFFIX)
+        spines[f"structure/catena/{folder}/{padded}.json"] = chapter
+        chapters.setdefault(folder, {})[str(chapter["chapter"])] = [
             row["id"] for row in chapter["fragments"]]
     paragraph_directory, paragraph_products, _ = _catena._paragraph_files(root, destination)
     paragraphs_index = json.loads(paragraph_products[paragraph_directory / "index.json"])

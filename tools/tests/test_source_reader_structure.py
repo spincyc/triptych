@@ -211,7 +211,7 @@ fragments:
             sources_dir = target / "structure/sources"
             index = json.loads((sources_dir / "index.json").read_text(encoding="utf-8"))
             self.assertEqual(index["text_packs"], {
-                "schema": "triptych-hash-packs/v1", "buckets": 512,
+                "schema": "triptych-hash-packs/v1", "buckets": 256,
                 "prefix": "structure/sources/text-packs/", "suffix": ".json.gz",
             })
             self.assertEqual(index["edition_packs"], {

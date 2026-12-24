@@ -2464,19 +2464,16 @@ def main(argv: list[str] | None = None) -> int:
                 path.write_text(body, encoding="utf-8")
             return {"status": "ok", "register": str(path), "books": len(report["books"])}
         if arguments.command == "audit":
-            import json
             import _catena_audit
             if arguments.check and not arguments.output:
                 raise ValueError("audit --check requires --output")
             payload = _catena_audit.report(arguments.root)
-            rendered = json.dumps(payload, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
             if arguments.output:
                 if arguments.check:
-                    if not arguments.output.is_file() or arguments.output.read_text(encoding="utf-8") != rendered:
+                    if not _catena_audit.is_current(payload, arguments.output):
                         raise ValueError("held corpus audit report is missing or stale")
                 else:
-                    arguments.output.parent.mkdir(parents=True, exist_ok=True)
-                    arguments.output.write_text(rendered, encoding="utf-8")
+                    _catena_audit.write(payload, arguments.output)
             return payload
         if arguments.command == "coverage":
             return run_coverage(arguments)
