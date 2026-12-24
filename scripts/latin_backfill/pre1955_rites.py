@@ -30,6 +30,8 @@ gives it an English or a stated gap of its own: then that 1962 English is exclud
 """
 from __future__ import annotations
 
+import csv
+import io
 import json
 import re
 import sys
@@ -309,15 +311,24 @@ def main(path: str) -> None:
     print(f"{name}: {count} Latin texts, {len(added)} English texts, {len(freed)} suppressions of 1962 English removed")
 
 
+def transcript(rows: list[list]) -> str:
+    """One text to a line; a text of several verses makes the whole table hold its texts as JSON."""
+    header, several = list(FIELDS), any("\n" in row[-1] for row in rows)
+    if several:
+        header[-1] = "english_json"
+        rows = [[*row[:-1], json.dumps(row[-1], ensure_ascii=False)] for row in rows]
+    table = io.StringIO()
+    csv.writer(table, delimiter="\t", lineterminator="\n").writerows([header, *rows])
+    return table.getvalue()
+
+
 def land_english(name: str, title: str, witness: str, rows: list, second: str) -> list[str]:
     """One transcription of a witness, its passages, and the ledger entries that quote it."""
     w = WITNESSES[witness]
     stem, edition, top, scan = w["stem"], f"edition.{w['stem']}", w["folder"], w["scan"]
     label = f"{name}-en"
-    lines = ["\t".join(FIELDS)] + ["\t".join(map(str, (
-        r["mass"], "main", r["proper"], "all", r.get("occurrence", 1), span(r["printed"]), span(r["pdf"]),
-        r["english"].replace("\n", "\\n")))) for r in rows]
-    data = ("\n".join(lines) + "\n").encode()
+    data = transcript([[r["mass"], "main", r["proper"], "all", r.get("occurrence", 1), span(r["printed"]), span(r["pdf"]), r["english"]]
+                       for r in rows]).encode()
     digest, artifact, folder = sha256(data).hexdigest(), f"artifact.{stem}.{label}", top / "artifacts" / label
     folder.mkdir(parents=True)
     (folder / "text.tsv").write_bytes(data)
