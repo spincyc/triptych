@@ -46,8 +46,7 @@
     'requiem', 'votive', 'occasional-prayers'];
   const KIND_LABELS = {
     seasonal: 'Seasonal', christological: 'Christological',
-    marian: 'Marian', sanctoral: 'Sanctoral', requiem: 'Masses for the dead',
-    votive: 'Wedding and votive Masses', 'occasional-prayers': 'Occasional prayers',
+    marian: 'Marian', sanctoral: 'Sanctoral',
     'weekday-orations': 'Weekday prayers'
   };
   const MODE_LABELS = { read: 'Read', missal: 'Missal', study: 'Study', compare: 'Compare' };
@@ -231,7 +230,8 @@
     const keys = KIND_SEQUENCE.filter(kind => held.has(kind)).concat(
       Array.from(held.keys()).filter(kind => KIND_SEQUENCE.indexOf(kind) < 0)
     );
-    return keys.map(kind => ({ kind, label: KIND_LABELS[kind] || T.titleCase(kind), masses: held.get(kind) }));
+    return keys.map(kind => ({ kind, masses: held.get(kind), label: KIND_LABELS[kind] ||
+      ListPresentation && ListPresentation.chosenLabel(kind, held.get(kind)) || T.titleCase(kind) }));
   }
 
   function missalRow(id) { return runtime.missals.find(row => row.id === id) || null; }
