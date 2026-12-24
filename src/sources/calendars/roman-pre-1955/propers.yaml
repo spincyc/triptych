@@ -544,16 +544,19 @@ recension_coverage:
         Each is the first occurrence of its main form in the identified Bonn
         2004 reimpressio of a conformed edition of about 1954. The printed conclusions are
         retained. Four further inventories attest most of the other orations
-        in Bonn and in the 1922 Tours printing. They cover the Sundays and feasts
+        and chants in Bonn and in the 1922 Tours printing. They cover the Sundays and feasts
         of the Lord, the weekdays and Ember days, the Commons and the
-        sanctoral, name how each prayer was checked, and list every unresolved
+        sanctoral, name how each text was checked, and list every unresolved
         body with its reason. These are witness-state bodies, without
         civil-date authority, an authenticated Vatican 1920 claim or generic
         exact-target identity. All other resident inherited Latin bodies
         remain withheld; English dictionaries and inheritance are unchanged.
         Forty-three prayers and chants of thirteen Masses, and of the Common
         for the Vigil of an Apostle, are stated here because no inherited
-        body answers them. They were read on the page images of the same two printings.
+        body answers them. So are twenty-two more of the octave of Stephen, the
+        Vigil of the Epiphany, Philip and James, the Finding of the Cross, the
+        Apparition of Michael and Pope Mark. All of these were read on the page
+        images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
         The Mass of Palm Sunday is stated whole, read on the page images of both
         printings. Four other Holy Week rites carry the Scripture readings
@@ -1578,11 +1581,11 @@ sections:
         source: composed
         consultation_page: 131
         notes: Separate octave Collect in the Stephen formulary, appointed on January 2 by Bonn PDF 150.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Omnipotens sempiterne Deus, qui primitias Martyrum in beati Levitae Stephani
+          sanguine dedicasti: tribue, quaesumus; ut pro nobis intercessor exsistat, qui pro
+          suis etiam persecutoribus exoravit Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum.
       - name: Lesson
         takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
       - name: Gradual
@@ -1692,20 +1695,19 @@ sections:
         source: composed
         consultation_page: 150
         notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui nos beati Telesphori Martyris tui atque Pontificis annua sollemnitate
+          laetificas: concede propitius; ut, cujus natalicia colimus, de ejusdem etiam
+          protectione gaudeamus. (Per Dominum.)
       - name: Collect (De S. Maria)
         source: composed
         consultation_page: 150
         notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui salutis aeternae, beatae Mariae virginitate fecunda, humano generi praemia
+          praestitisti: tribue, quaesumus; ut ipsam pro nobis intercedere sentiamus, per quam
+          meruimus auctorem vitae suscipere, Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum vivit.
       - name: Epistle
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Gradual
@@ -1728,20 +1730,17 @@ sections:
         source: composed
         consultation_page: 152
         notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Munera tibi, Domine, dicata sanctifica: et, intercedente beato Telesphoro Martyre
+          tuo atque Pontifice, per eadem nos placatus intende. (Per Dominum.)
       - name: Secret (De S. Maria)
         source: composed
         consultation_page: 152
         notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Tua, Domine, propitiatione, et beatae Mariae semper Virginis intercessione, ad
+          perpetuam atque praesentem haec oblatio nobis proficiat prosperitatem et pacem. Per
+          Dominum.
       - name: Communion
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Postcommunion
@@ -1750,20 +1749,18 @@ sections:
         source: composed
         consultation_page: 152
         notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Refecti participatione muneris sacri, quaesumus, Domine, Deus noster: ut, cujus
+          exsequimur cultum, intercedente beato Telesphoro Martyre tuo atque Pontifice,
+          sentiamus effectum. (Per Dominum nostrum.)
       - name: Postcommunion (De S. Maria)
         source: composed
         consultation_page: 152
         notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Haec nos communio, Domine, purget a crimine: et, intercedente beata Virgine Dei
+          Genetrice Maria, caelestis remedii faciat esse consortes. Per eundem Dominum
+          nostrum.
 
     - key: palm-sunday
       name: Dominica in Palmis
@@ -3322,11 +3319,9 @@ sections:
         source: composed
         consultation_page: 702
         notes: The Collect of the apostles in Eastertide.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui nos annua Apostolorum tuorum Philippi et Jacobi sollemnitate laetificas:
+          praesta, quaesumus: ut, quorum gaudemus meritis, instruamur exemplis. Per Dominum.
       - name: Lesson
         source: scripture
         verses:
@@ -3368,11 +3363,9 @@ sections:
         source: composed
         consultation_page: 703
         notes: The Secret of the apostles in Eastertide.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Munera, Domine, quae pro Apostolorum tuorum Philippi et Jacobi sollemnitate
+          deferimus, propitius suscipe: et mala omnia, quae meremur, averte. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -3385,11 +3378,9 @@ sections:
         source: composed
         consultation_page: 703
         notes: The Postcommunion of the apostles in Eastertide.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Quaesumus, Domine, salutaribus repleti mysteriis: ut, quorum sollemnia celebramus,
+          eorum orationibus adjuvemur. Per Dominum.
 
     - key: invention-holy-cross
       name: In Inventione Sanctae Crucis
@@ -3420,11 +3411,10 @@ sections:
         source: composed
         consultation_page: 706
         notes: The proper Collect of the Finding of the Cross.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui in praeclara salutiferae Crucis Inventione passionis tuae miracula
+          suscitasti: concede; ut, vitalis ligni pretio, aeternae vitae suffragia consequamur:
+          Qui vivis et regnas.
       - name: Epistle
         source: scripture
         verses:
@@ -3437,11 +3427,10 @@ sections:
         source: composed
         consultation_page: 707
         notes: The Eastertide pair includes a psalm verse with a liturgical addition and the verse Dulce lignum.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Alleluia, alleluia. V. Dicite in gentibus, quia Dominus regnavit a ligno. Alleluia.
+          V. Dulce lignum, dulces clavos, dulcia ferens pondera: quae sola fuisti digna
+          sustinere Regem caelorum et Dominum. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -3462,29 +3451,25 @@ sections:
         source: composed
         consultation_page: 708
         notes: The Secret of the Finding of the Cross.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Sacrificium, Domine, quod tibi immolamus, placatus intende: ut ab omni nos eruat
+          bellorum nequitia, et per vexillum sanctae Crucis Filii tui, ad conterendas
+          potestatis adversae insidias, nos in tuae protectionis securitate constituat. Per
+          eundem Dominum nostrum.
       - name: Communion
         source: composed
         consultation_page: 708
         notes: The Communion of the Finding of the Cross.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Per signum Crucis de inimicis nostris libera nos, Deus noster, alleluia.
       - name: Postcommunion
         source: composed
         consultation_page: 708
         notes: The Postcommunion of the Finding of the Cross.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Repleti alimonia caelesti et spiritali poculo recreati, quaesumus, omnipotens Deus:
+          ut ab hoste maligno defendas, quos per lignum sanctae Crucis Filii tui, arma
+          justitiae pro salute mundi, triumphare jussisti. Per eundem Dominum.
 
     - key: apparition-saint-michael
       name: In Apparitione Sancti Michaelis Archangeli
@@ -3513,11 +3498,10 @@ sections:
         source: composed
         consultation_page: 712
         notes: The Collect of the Apparition of Michael.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Deus, qui, miro ordine, Angelorum ministeria hominumque dispensas: concede
+          propitius; ut, a quibus tibi ministrantibus in caelo semper assistitur, ab his in
+          terra vita nostra muniatur. Per Dominum nostrum.
       - name: Lesson
         source: scripture
         verses:
@@ -3530,11 +3514,10 @@ sections:
         source: composed
         consultation_page: 713
         notes: The two Eastertide Alleluia verses for the Apparition.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Alleluia, alleluia. V. Sancte Michael Archangele, defende nos in praelio: ut non
+          pereamus in tremendo judicio. Alleluia. V. Concussum est mare et contremuit terra,
+          ubi Archangelus Michael descendit de caelo. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -3555,11 +3538,10 @@ sections:
         source: composed
         consultation_page: 713
         notes: The Secret of the Apparition.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Hostias tibi, Domine, laudis offerimus, suppliciter deprecantes: ut easdem, angelico
+          pro nobis interveniente suffragio, et placatus accipias, et ad salutem nostram
+          provenire concedas. Per Dominum.
       - name: Communion
         source: scripture
         verses:
@@ -3572,11 +3554,9 @@ sections:
         source: composed
         consultation_page: 714
         notes: The Postcommunion of the Apparition.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Beati Archangeli tui Michaelis intercessione suffulti: supplices te, Domine,
+          deprecamur; ut, quod ore prosequimur, contingamus et mente. Per Dominum.
 
     - key: vigil-saint-matthias
       name: In Vigilia S. Matthiae Apostoli
@@ -3829,29 +3809,23 @@ sections:
         source: composed
         consultation_page: 907
         notes: The dated Collect for Mark in Bonn, printed p. 803.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Exaudi, Domine, preces nostras: et, interveniente beato Marco Confessore tuo atque
+          Pontifice, indulgentiam nobis tribue placatus et pacem. Per Dominum.
       - name: Secret
         source: composed
         consultation_page: 907
         notes: The dated Secret for Mark in Bonn, printed p. 803.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Accepta tibi sit, Domine, sacratae plebis oblatio pro tuorum honore Sanctorum:
+          quorum se meritis de tribulatione percepisse cognoscit auxilium. Per Dominum.
       - name: Postcommunion
         source: composed
         consultation_page: 907
         notes: The dated Postcommunion for Mark in Bonn, printed p. 803.
-        text_status:
-          state: unavailable
-          scope: proper-body
-          reasons:
-          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+        text: |
+          Da, quaesumus, Domine, fidelibus populis Sanctorum tuorum semper veneratione
+          laetari: et eorum perpetua supplicatione muniri. Per Dominum.
 
     - key: s-birgittae-viduae
       name: S. Birgittae Viduae
