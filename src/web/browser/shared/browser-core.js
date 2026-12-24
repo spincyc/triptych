@@ -1485,7 +1485,7 @@ window.Triptych = (function () {
     }
     block.appendChild(notice(SPANISH ? 'No se pudo precisar el pasaje exacto en esta edición. ' +
       'Prueben con otra traducción.'
-      : 'the exact verses could not be placed in this Bible, which numbers them differently. ' +
+      : 'the exact verses could not be placed in this Bible, which divides or words this passage differently. ' +
         'Another translation may have them.'));
     const details = el('details', 'fold');
     details.appendChild(el('summary', 'fold-summary', SPANISH ? 'Motivo de la dificultad (en inglés)' : 'The recorded reason'));
