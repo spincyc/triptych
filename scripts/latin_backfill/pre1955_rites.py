@@ -55,9 +55,10 @@ BONN = "catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28
 BONN_DIR = MISSAL / "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
 BONN_SHA = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
 SAME = (("eumdem", "eundem"), ("eamdem", "eandem"), ("solemn", "sollemn"), ("quatuor", "quattuor"),
-        ("foecund", "fecund"), ("genitric", "genetric"), ("quotidian", "cotidian"),
+        ("foecund", "fecund"), ("genitric", "genetric"), ("genitrix", "genetrix"), ("quotidian", "cotidian"),
         ("praeli", "proeli"), ("inclyt", "inclit"), ("intellig", "intelleg"), ("adstant", "astant"), ("foen", "faen"))
 ENDING = {"nostrum", "jesum", "christum", "vivit", "et", "regnat", "cum", "deo", "patre", "in", "unitate", "ejusdem"}  # words one book prints of an ending and the other leaves out
+RESPONSE = {"ora", "orate", "pro", "nobis", "libera", "nos", "domine", "te", "rogamus", "audi"}
 SAME_WORDS = {"pene": "paene", "alleluja": "alleluia"}
 PARENT = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
 LASANCE_NAME, LEFEBVRE_NAME = "lasance-1945-printing-1946", "lefebvre-1925"
@@ -150,6 +151,8 @@ def main(path: str) -> None:
         theirs = [slips.get(w, w) for w in theirs]
         if ("Antiphon" in row["proper"] or row["proper"] == "Introit") and len(ours) - len(theirs) < 5 and ours[:len(theirs)] == theirs:
             theirs = ours  # the cue that repeats the chant is shorter in 1922
+        if row["proper"].startswith("Litany") and [w for w in ours if w not in RESPONSE] == [w for w in theirs if w not in RESPONSE]:
+            theirs = ours  # a response stands in full in one printing and as one word in the other
         if not same_but_ending(ours, theirs):
             raise SystemExit(f"{key}: the words differ: {[(ours[i:j], theirs[k:m]) for t, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes() if t != 'equal']}")
         row["differences"] = differences(row["latin"], row["tours"])
@@ -169,7 +172,7 @@ def main(path: str) -> None:
           ("rights_status", "public-domain"), ("rights_jurisdiction", "United States"),
           ("rights_basis", "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."),
           ("derived_from", f"artifact.{TOURS}.ia-scan-pdf-9873693a"),
-          ("transformation", "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics. V. stands for the versicle sign and R. for the response sign. A misprint is kept."),
+          ("transformation", "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and the rubrics between texts. V. stands for the versicle sign and R. for the response sign. A misprint is kept."),
           ("retrieved", DATE), ("notes", read), ("sha256", digest), ("byte_size", len(data)),
           ("path", str((folder / "text.tsv").relative_to(ROOT))), ("encoding", "utf-8"), ("indexable", True))
     passage = (("schema", 2), ("record_type", "passage"))
