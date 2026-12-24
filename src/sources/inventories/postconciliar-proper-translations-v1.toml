@@ -37,7 +37,7 @@ target = "src/sources/calendars/postconciliar/propers.yaml"
 recorded_on = "2026-10-29"
 
 merge = """
-Dated 2026-12-24, English for the Latin of the older printings: 92 of the 116 places that had Latin and no English now have it. Twelve quote an old printed translation: Lefebvre 1925 (5), Lasance 1945 and its printing of 1946 (6), and Bute 1908 (1); four pages, three of Lefebvre and one of the 1946 printing, were newly read on their images. Eighty are study translations by Triptych, made from the Latin that stands here; where the same Latin already had study English, that English was taken over. The other 24 are antiphons whose words are those of the cited Bible verses, which the page shows in English; their gaps stay recorded. The three antiphons of Sundays 20, 27 and 30 were left alone because their Latin is under correction. An AI agent made the translations and read each one a second time against the Latin; no person and no second agent has reviewed them. The record is workflows/reviews/missal-english-completion-2026-12-24/postconciliar/translation-review.json.
+Dated 2026-12-24, English for the Latin of the older printings: 93 places that had Latin and no English now have it. Twelve quote an old printed translation: Lefebvre 1925 (5), Lasance 1945 and its printing of 1946 (6), and Bute 1908 (1); four pages, three of Lefebvre and one of the 1946 printing, were newly read on their images. Eighty-one are study translations by Triptych, made from the Latin that stands here; where the same Latin already had study English, that English was taken over. Antiphons whose words are those of the cited Bible verses received none, because the page shows the verses in English; their gaps stay recorded, and those of Sundays 6 and 26 (second Communion Antiphon) are among them. An AI agent made the translations and read each one a second time against the Latin; no person and no second agent has reviewed them. The record is workflows/reviews/missal-english-completion-2026-12-24/postconciliar/translation-review.json.
 
 Dated 2026-10-29, temporal source increment: five complete old petitions support original study English with exact finite variants and source cues preserved. Lent5's full conventional ending has its own independently witnessed old complete formula and explicit two-inflection assessment; it is not expanded from the old per cue. Historical page proofs are retained separately from whole-artifact controllers. Printed2002 and2008 correspondence remains unresolved; earlier unavailable source routes and fingerprints are conserved.
 
@@ -35839,17 +35839,22 @@ availability = "unavailable"
 reason = { kind = "no-exemplar" }
 note = "No public-domain English of this Latin antiphon has been bound yet. The cited Bible verses are shown separately. No restriction is asserted for a particular text."
 
-[[untranslated]]
+[[entries]]
 mass = "ot-7"
 form_id = "main"
 proper = "Communion Antiphon (alternative)"
 cycle = "all"
 occurrence = 1
+source_latin_sha256 = "c0ca068f483a6f47520ebe83e55042ea17af54b9bd65743ebc760d5dab484ff9"
+source_latin_passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.old-antiphons-20261224-domine-ego-credidi-quia-tu"
+source_latin_publication_source_ids = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.old-antiphons-20261224-second-antiphons-latin", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+translation_review = "workflows/reviews/missal-english-completion-2026-12-24/postconciliar/translation-review.json"
+
+[[entries.translations]]
 lang = "en"
-extent = "body"
-availability = "unavailable"
-reason = { kind = "no-exemplar" }
-note = "No public-domain English of this Latin antiphon has been bound yet. The cited Bible verses are shown separately. No restriction is asserted for a particular text."
+rights = "project-created"
+text = "Lord, I have believed that you are Christ, the Son of the living God, who have come into this world."
+notice = "Original Triptych study translation of the independently sourced historical Latin text. Not approved liturgical English."
 
 [[untranslated]]
 mass = "ot-26"
