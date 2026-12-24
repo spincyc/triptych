@@ -112,6 +112,43 @@ class PrayerWords(unittest.TestCase):
         self.assertEqual(prayer(text, None, commemorated=True), "qui hanc commemorationem agimus")
         self.assertEqual(prayer(text, None, commemorated=None), text)
 
+    def test_companions_follow_the_saint_they_are_named_with(self) -> None:
+        names = {"masses": {"a": {"en": "Placidus and His Companions"}, "b": {"en": "Ursula and Her Companions"},
+                            "c": {"en": "Eustace and Companions"}}, "printed_for": {}}
+        self.assertEqual([prayer("Thy holy Martyrs N. and N. praying", W.saint_of(names, {}, key, "Collect"), "en") for key in "abc"],
+                         [f"Thy holy Martyrs {name} praying" for name in (
+                             "Placidus and his companions", "Ursula and her companions", "Eustace and his companions")])
+
+    def test_a_commemorated_prayer_keeps_its_own_words(self) -> None:
+        # The feast's own Collect has other words when the feast is said, and the
+        # page hands them on; they are no words of the prayer that follows it.
+        feast = {"name": "Collect", "source": "composed", "text": "Deus, qui hanc solemnitatem agimus.",
+                 W.SAID_WORDS: [{"start": 14, "end": 27, "said": "solemnitatem", "commemorated": "memoriam"}]}
+        other = {"name": "Collect", "source": "composed", "text": "Auxilium tuum nobis impende."}
+        script = r"""
+const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
+const [root, feast, other] = [process.argv[1], ...process.argv.slice(2).map(JSON.parse)];
+const dom = require(path.join(root, 'scripts/lectern/dom.js'));
+Object.assign(globalThis, {document: dom.document, window: globalThis, location: {search: '', hash: '', pathname: '/'},
+  history: {replaceState() {}, pushState() {}}, addEventListener() {}});
+vm.runInThisContext(fs.readFileSync(path.join(root, 'src/web/browser/shared/browser-core.js'), 'utf8'));
+const structure = {calendar: 'demo', masses: [{key: 'feast', propers: [feast]}, {key: 'other', propers: [other]}]};
+const node = globalThis.Triptych.renderProper(feast, {}, null, {orations: 'la', eventId: 'proper/demo/feast/001', structure,
+  partName: 'Feast only', partOf: 'Feast form', unsaid: {proper: {...feast, said_words: [{start: 14, end: 27, said: 'solemnitatem'}]}},
+  orationGroups: [{kind: 'commemoration', count: 1, locus: 'n. 1', position: 2, members: [{id: 'proper/demo/other/001',
+    sourceHooks: [{kind: 'proper-structure', id: 'demo/other/001'}]}]}]});
+const words = (one) => dom.read(one).map((block) => block.runs.map((run) => run.text).join('')).join('\n');
+console.log(JSON.stringify([words(node), words(node.querySelector('.commemorated-oration'))]));
+"""
+        done = subprocess.run(["node", "-e", script, str(ROOT), json.dumps(feast), json.dumps(other)],
+                              capture_output=True, text=True, timeout=60)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        page, commemoration = json.loads(done.stdout)
+        self.assertIn("solemnitatem", page)
+        self.assertIn("Auxilium tuum nobis", commemoration)
+        for words in ("solemnitatem", "Feast only", "Feast form"):
+            self.assertNotIn(words, commemoration)
+
     def test_the_words_of_the_place_stand_in_brackets(self) -> None:
         full, short = "Annue, nostris: ut, quicumque placeamus; ut, dum adjuvánte.", "Annue, nostris: ut, dum adjuvante."
         rows = W.words_of_place(full, short)

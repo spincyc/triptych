@@ -740,7 +740,7 @@
       return 'Several cycles remain valid. Each is preserved separately at its Proper until a cycle is chosen.';
     }
     if ((result.unresolvedChoices || []).length) {
-      return 'A translation or authorized option remains unresolved. No witness or option was selected by order.';
+      return 'The book leaves a choice here, or this edition holds more than one translation. Every text is on the page.';
     }
     const rows = result.coverage || [];
     if (rows.every(function (row) {

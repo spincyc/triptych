@@ -226,7 +226,8 @@ def saint_of(table: dict, titles: dict, mass: str, proper: str) -> dict | None:
     if not entry:
         return None
     rank = (titles.get(key) or {}).get("la", "")
-    return {"en": entry["en"].replace(" and Companions", " and his companions"), "la": entry.get("la") or {}, "several": " and " in entry["en"],
+    english = re.sub(r" and (?:(His|Her) )?Companions$", lambda one: f" and {(one[1] or 'His').lower()} companions", entry["en"])
+    return {"en": english, "la": entry.get("la") or {}, "several": " and " in entry["en"],
             "martyr": "Martyr" in rank, "bishop": bool(re.search(r"\b(?:Episcop|Pap)", rank))}
 
 

@@ -4299,7 +4299,7 @@
     const said = event.options.filter(function (one) { return !one.omission; });
     if (said.length === 1 && ids.length === 2) return said[0].id;
     if (only(['longer', 'shorter'])) return 'longer';
-    if (only(['principal', 'ad-libitum']) || only(['principal', 'psalm-19'])) return 'principal';
+    if (only(['principal', 'ad-libitum'])) return 'principal';
     if (ids.indexOf('common') >= 0) return 'common';
     if (year && ids.every(function (id) { return /^year-[abc]$/.test(id); }) && ids.indexOf(year) >= 0) return year;
     // An antiphon taken from the Gospel of the day goes with that Gospel.

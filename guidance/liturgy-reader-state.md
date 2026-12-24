@@ -139,6 +139,10 @@ carry a selected or default option. The resolver accepts only an explicit
 answer or a separately supplied deterministic source result; it has no first
 array, manifest, DOM, or incidental-source-order path. Multiple translation
 witnesses likewise remain unresolved unless the request identifies a witness.
+The page may still set them all, in the order the inventory records for them:
+the maintainer chose Caswall as the voice of the five Sequences, and another
+version of the *Dies irae* stands folded under his. The request stays without a
+witness.
 
 When the calendar cannot rank its candidates, `calendar-reading` carries
 `unresolved-reading-choice` with the resolver’s reason and readable

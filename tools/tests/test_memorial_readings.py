@@ -106,6 +106,38 @@ class JoinedReadings(unittest.TestCase):
             ["Entrance Antiphon", None], ["Collect", None], [FIRST, "feria"], [PSALM, "feria"],
             [VERSE, "feria"], [GOSPEL, "feria"], ["Prayer over the Offerings", None]])
 
+    def test_a_rule_of_the_weekday_goes_with_the_readings_it_governs(self) -> None:
+        def at(name: str, mass: str = "feria") -> dict:
+            return {"mass": mass, "form_id": "main", "proper": name, "occurrence": 1}
+
+        def member(name: str, mass: str = "feria") -> dict:
+            return {"appointment": at(name, mass), "material_cycle": {"family": None, "cycle": "all"}}
+
+        rows = slot(FIRST, PSALM, VERSE, GOSPEL)
+        for row, group in ((rows[0], "first"), (rows[3], "gospel")):
+            row.update(source_path_relation="year-a", appointment_identity=at(row["name"]),
+                       ordinary_disposition={"kind": "alternative", "group": group, "option": "one"})
+        rule = {"id": "year-a", "form_id": "main", "basis": "n. 1", "source_edition": "demo", "paths": [
+            {"id": "one", "standing": "principal", "calendar_cycles": {"family": "sunday", "in": ["A"]},
+             "choices": {"first": "one", "gospel": "one"}, "members": [member(FIRST), member(GOSPEL)]}]}
+        script = ("const m=require(process.argv[1]);const g=JSON.parse(process.argv[2]);const v=m.view(g);"
+                  "console.log(JSON.stringify([v.proper_source_paths||null,"
+                  "v.propers.filter(x=>x.source_path_relation).map(x=>x.appointment_identity),g]))")
+        for keep, names, choices in (([], [FIRST, GOSPEL], {"first": "one", "gospel": "one"}),
+                                     ([VERSE, GOSPEL], [FIRST], {"first": "one"}),
+                                     (list(readings.SLOTS), [], None)):
+            given = {"mass": {"key": "saint", "memorial_readings": {"keep": keep, "locus": "n. 1"},
+                              "propers": slot("Collect", FIRST, PSALM, VERSE, GOSPEL)},
+                     "weekday": {"key": "feria", "propers": rows, "proper_source_paths": [rule]}}
+            with self.subTest(keep=keep):
+                done = subprocess.run(["node", "-e", script, str(MODULE), json.dumps(given)],
+                                      check=True, capture_output=True, text=True)
+                paths, identities, after = json.loads(done.stdout)
+                self.assertEqual(identities, [at(name, "saint") for name in names])
+                self.assertEqual(paths, None if choices is None else [{**rule, "paths": [{
+                    **rule["paths"][0], "choices": choices, "members": [member(name, "saint") for name in names]}]}])
+                self.assertEqual(after, given)
+
     def test_a_weekday_reading_offered_ad_libitum_is_kept_beside_the_principal_one(self) -> None:
         script = "console.log(JSON.stringify(process.argv.slice(2).map(require(process.argv[1]).groupOf)))"
         done = subprocess.run(["node", "-e", script, str(MODULE), "First Reading (ad libitum)",

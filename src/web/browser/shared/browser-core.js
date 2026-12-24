@@ -3930,7 +3930,8 @@ window.Triptych = (function () {
 
   /**
    * The versions of one text where several books hold it and the reader has
-   * named none, in the order the producer publishes them.
+   * named none, in the order the inventory records: the maintainer chose Caswall
+   * as the voice of the five Sequences, and another of the Dies irae beside it.
    */
   function heldVersions(owner, language, witness) {
     if (witness || orationFor(owner, language, null).reason !== 'translation-choice-required') return [];
@@ -4962,7 +4963,9 @@ window.Triptych = (function () {
         if (!proper) throw new Error('inseparable prayer has no exact production owner: ' + member.id);
         const level = Number(String(options.heading || 'h3').slice(1)) || 3;
         const rendered = renderProper(proper, bible, fragments, Object.assign({}, options, {
-          orationGroups: null, executionSource: member.executionSource || null, nameExecution: member.nameExecution || null,
+          // What the page knows of the Mass's own prayer says nothing of this one.
+          orationGroups: null, unsaid: null, partName: null, partOf: null, frameNote: null,
+          executionSource: member.executionSource || null, nameExecution: member.nameExecution || null,
           conclusionExecution: member.conclusionExecution || null, heading: 'h' + Math.min(6, level + 1),
           commemorated: group.kind === 'commemoration'
         }));

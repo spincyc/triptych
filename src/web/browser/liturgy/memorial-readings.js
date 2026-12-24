@@ -74,6 +74,30 @@
     };
   }
 
+  // The weekday's rules for its readings ("in Year A this Gospel"), as rules of
+  // the memorial's Mass, for as many of those readings as it takes.
+  function rulesOf(weekday, readings, key) {
+    const taken = readings.filter(function (row) { return row.source_path_relation && row.appointment_identity; });
+    const place = function (at) { return JSON.stringify([at.form_id, at.proper, at.occurrence]); };
+    const places = new Set(taken.map(function (row) { return place(row.appointment_identity); }));
+    return (weekday.proper_source_paths || []).filter(function (rule) {
+      return taken.some(function (row) { return row.source_path_relation === rule.id; });
+    }).map(function (rule) {
+      return Object.assign({}, rule, { paths: rule.paths.map(function (path) {
+        const members = path.members.filter(function (one) { return places.has(place(one.appointment)); });
+        const groups = new Set(taken.filter(function (row) {
+          return members.some(function (one) { return place(one.appointment) === place(row.appointment_identity); });
+        }).map(function (row) { return (row.ordinary_disposition || {}).group; }));
+        return Object.assign({}, path, {
+          choices: Object.fromEntries(Object.entries(path.choices).filter(function (one) { return groups.has(one[0]); })),
+          members: members.map(function (one) {
+            return Object.assign({}, one, { appointment: Object.assign({}, one.appointment, { mass: key }) });
+          }),
+        });
+      }) });
+    });
+  }
+
   // The memorial's Mass with the joined readings in their place, for the
   // assembler. Each reading row names its Mass in `reading_of`. The Mass given is
   // not changed, and comes back as it is when there is nothing to join.
@@ -82,8 +106,11 @@
     const mass = input.mass;
     if (!joined) return mass;
     const readings = joined.rows.map(function (row) {
-      return Object.assign({}, row.proper, { form: '', form_id: 'main', reading_of: row.owner });
+      const ruled = row.from === WEEKDAY && row.proper.source_path_relation && row.proper.appointment_identity;
+      return Object.assign({}, row.proper, { form: '', form_id: 'main', reading_of: row.owner },
+        ruled ? { appointment_identity: Object.assign({}, ruled, { mass: mass.key }) } : {});
     });
+    const rules = rulesOf(input.weekday, readings, mass.key);
     const others = mass.propers.filter(function (one) { return groupOf(one.name) < 0; });
     const held = mass.propers.findIndex(function (one) { return groupOf(one.name) >= 0; });
     const collect = others.findIndex(function (one) { return one.name === 'Collect'; });
@@ -92,7 +119,7 @@
       : collect + 1;
     return Object.assign({}, mass, {
       propers: others.slice(0, at).concat(readings, others.slice(at)), joined_readings: joined,
-    });
+    }, rules.length ? { proper_source_paths: (mass.proper_source_paths || []).concat(rules) } : {});
   }
 
   // A day's structure with every memorial said on it joined to its weekday. The
