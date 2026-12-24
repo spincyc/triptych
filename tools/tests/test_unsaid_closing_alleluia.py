@@ -73,6 +73,23 @@ console.log(JSON.stringify(dates.map((date) => seating.withoutUnsaidWords(proper
             self.assertEqual(shown["text"], said["text"])
             self.assertEqual(shown["translations"], said["translations"])
 
+    def test_the_text_for_another_season_is_left_alone(self) -> None:
+        document = source(mass="martyrs")
+        masses = document["sections"]["common"]["masses"]
+        masses += [{"key": "paschal", "name": "Paschal Common", "propers": [
+                       {"name": "Offertory", "text": "Other technical words, alleluia, alleluia."}]},
+                   {"key": "martyrs", "name": "Martyrs", "propers": [
+                       {"name": "Offertory", "text": PRINTED},
+                       {"name": "Offertory", "takes_from": {"mass": "paschal"}}]}]
+        rules, martyrs = C.unsaid_alleluia_rules(document), masses[-1]
+        own, other = {"name": "Offertory", "text": PRINTED}, {"name": "Offertory", "text": masses[-2]["propers"][0]["text"]}
+        self.assertIn("conditional_spans", C.state_unsaid_alleluia(
+            own, rules, martyrs, "main", ("martyrs", "main", "Offertory", 1)))
+        self.assertIs(C.state_unsaid_alleluia(
+            other, rules, martyrs, "main", ("paschal", "main", "Offertory", 1)), other)
+        with self.assertRaisesRegex(ValueError, "cannot tell which"):
+            C.state_unsaid_alleluia(other, rules, martyrs, "main", ("elsewhere", "main", "Offertory", 1))
+
     def test_any_other_ending_stops_loading(self) -> None:
         for text in ("Technical words.", "Technical words. (T. P. Alleluia.)", "Technical words, alleluia, alleluia."):
             with self.subTest(text=text), self.assertRaisesRegex(ValueError, "one plain Alleluia"):

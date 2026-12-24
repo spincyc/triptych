@@ -1368,8 +1368,17 @@ def state_unsaid_alleluia(
     """
     name = str(proper.get("name") or "")
     printing, reference = (mass["key"], form_id, name, 1), reference_of(mass)
-    if reference and not any(row.get("name") == name for row in _form_rows(mass, form_id) or []):
+    rows = [row for row in _form_rows(mass, form_id) or [] if row.get("name") == name]
+    if reference and not rows:
         printing = (reference.get("mass"), reference.get("form") or "main", name, 1)
+    elif len(rows) > 1 and printing in rules:
+        # The direction stands beside the first of them, not beside the one for
+        # another season.
+        held = [(row.get(TAKES_FROM) or {}).get("mass", mass["key"]) for row in rows]
+        if owner[0] not in held:
+            raise ValueError(f"{UNSAID_ALLELUIAS}: cannot tell which {name} of {mass['key']} is meant")
+        if owner[0] != held[0] or owner[0] == mass["key"] and owner[3] != 1:
+            printing = None
     rule = rules.get(printing) or rules.get(owner)
     if not rule:
         return proper
