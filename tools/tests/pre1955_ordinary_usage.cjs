@@ -11,6 +11,7 @@ const seating = require('../../src/web/browser/liturgy/ordinary-seating.js');
 const adapters = require('../../src/web/browser/liturgy/reader-state-adapters.js');
 const model = require('../../src/web/browser/liturgy/assembly-model.js');
 const state = require('../../src/web/browser/liturgy/reader-state.js');
+const payload = require('../../src/web/browser/liturgy/reader-proper-payload.js');
 const edition = 'roman-pre-1955';
 const load = (root, name) => {
   let file = path.resolve(root, 'structure', name);
@@ -116,6 +117,44 @@ check('rogation-mass', null, JOHN, [], [], dated('2027-05-03', '2027-03-28', {st
 // A day that is not settled decides nothing about it.
 check('pentecost-10', null, [], [], JOHN, dated('2027-07-25', '2027-03-28', {settled: false}));
 
+// Whose Gospel stands in St John's place, and where the book leaves it open.
+const source = (mass, office, form = 'main') => {
+  const row = seating.lastGospelSource(ordinary, {calendar: edition, mass, formId: form}, office &&
+    {settled: true, standing: 'said', winner: {nature: 'feast'}, commemorated: [], sundays: [], ...office});
+  return row && row.mass;
+};
+const sunday = {key: 'pentecost-10', nature: 'sunday'};
+const vigil = {key: 'vigil-saint-matthias', nature: 'vigil'};
+const lent = {key: 'lent-1-monday', nature: 'feria'};
+assert.equal(source('nativitate-domini-octave', null, 'day'), 'epiphania-domini');
+assert.equal(source('nativitate-domini-octave', null, 'night'), null);
+assert.equal(source('trinity', null), 'mass-of-the-first-sunday-after-pentecost');
+assert.equal(source('palm-sunday', null), 'blessing-of-palms');
+assert.equal(source('christ-the-king', {sundays: ['pentecost-22']}), 'pentecost-22');
+assert.equal(source('christ-the-king', {}), null);
+assert.equal(source('s-iacobi-apostoli', {commemorated: [sunday]}), 'pentecost-10');
+// Two such days: the one commemorated first, whichever it is.
+assert.equal(source('s-petri-damiani', {commemorated: [lent, vigil]}), 'lent-1-monday');
+assert.equal(source('s-petri-damiani', {commemorated: [vigil, lent]}), 'vigil-saint-matthias');
+// The general rubric and the later addition disagree on a vigil in Lent.
+assert.equal(source('lent-2-tuesday', {winner: {nature: 'feria'}, commemorated: [vigil]}), null);
+assert.equal(source('s-ioannis', {commemorated: [{key: 'sunday-within-octave-of-nativity', nature: 'sunday'}]}), null);
+assert.equal(source('s-iacobi-apostoli', {commemorated: [{key: 'x', nature: 'feast'}]}), null);
+assert.equal(source('s-iacobi-apostoli', {commemorated: null}), null);
+for (const office of [null, {settled: false, commemorated: [sunday]}, {standing: 'additional', commemorated: [sunday]}]) {
+  assert.equal(source('s-iacobi-apostoli', office), null);
+}
+for (const mass of ['vigil-nativity-lord', 'holy-family', 'commemoratione-omnium-fidelium-defunctorum']) {
+  assert.equal(source(mass, {commemorated: [sunday]}), null);
+}
+
+// The page loads the Mass each named Gospel belongs to.
+const roots = (mass, candidates = []) => JSON.stringify(payload.dayRoots({options: [
+  {winner: null, orations: {}, readable: [{key: mass, state: 'said'}], candidates}]}, null, null, ordinary));
+assert(roots('trinity').includes('mass-of-the-first-sunday-after-pentecost'));
+assert(roots('christ-the-king', [{key: 'pentecost-22', nature: 'sunday'}]).includes('pentecost-22'));
+assert(!roots('pentecost-10', [{key: 'pentecost-10', nature: 'sunday'}]).includes('epiphania-domini'));
+
 // These rules never act on another edition's file or Mass.
 const foreign = seating.resolveElements(ordinary, {}, {'proper-rite-context':
   {calendar: 'roman-1962', mass: 'pentecost-10', formId: 'main', properRows: []}});
@@ -127,16 +166,19 @@ assert(!JSON.stringify(load(built, 'ordinary/roman-1962.json')).includes('pre-19
 if (days) {
   const structure = load(days, 'propers/' + edition + '.json');
   const rubrics = load(days, 'rubrics/' + edition + '.json');
-  const day = (date, key) => {
+  const read = (date, key, form) => {
     const derived = model.derive({date, year: load(days, 'calendar/' + edition + '/' + date.slice(0, 4) + '.json'), rubrics});
     const request = {
       schema: state.STATE_SCHEMA, entrance: 'day', edition: {id: edition}, calendar: {id: edition},
-      civilDate: date, requestedMode: 'missal', selectedReadableFormulary: {id: key},
+      civilDate: date, requestedMode: 'missal', selectedReadableFormulary: {id: key}, ...(form ? {form} : {}),
       bible: {id: 'douay-rheims', numbering: 'vulgate'}, languages: {orations: 'en', ordinary: 'en'},
       options: {ordinary: true, legitimate: {}}, apparatus: {why: false, rubrics: true},
       coverage: [], unresolvedChoices: [], sourceHooks: []
     };
-    const ids = new Set(adapters.adaptDay({request, derived, structure, rubrics, ordinary}).events.map(event => event.id));
+    return adapters.adaptDay({request, derived, structure, rubrics, ordinary});
+  };
+  const day = (date, key) => {
+    const ids = new Set(read(date, key).events.map(event => event.id));
     return element => ids.has('ordinary-element/' + element);
   };
   const john = 'conclusio/in-principio-erat-verbum';
@@ -146,4 +188,27 @@ if (days) {
   assert(joseph('praeparatio/judica-me-deus') && joseph('oblatio/gloria-patri') && !joseph(john));
   assert(!day('2027-05-03', 'invention-holy-cross')(john));
   assert(day('2027-05-03', 'rogation-mass')(john));
+
+  // Another Gospel stands after the blessing with its own identity, and the
+  // place is no longer open. St John is never beside it.
+  const last = (date, key, form) => {
+    const {events, ordinaryUnresolved} = read(date, key, form);
+    const at = events.findIndex(event => event.id.startsWith('last-gospel/'));
+    const open = ordinaryUnresolved.some(row => row.element === john);
+    if (at < 0) return open ? 'open' : null;
+    assert(!open && !events.some(event => event.id === 'ordinary-element/' + john));
+    assert.equal(events[at - 1].id, 'ordinary-element/conclusio/benedicat-vos-omnipotens-deus');
+    assert.equal(events[at].editionSlotLabel, 'Last Gospel');
+    assert.equal(new Set(events.map(event => event.id)).size, events.length);
+    return [events[at].id.split('/')[2], events[at].selected.references.join()].join(' ');
+  };
+  assert.equal(last('2027-03-19', 's-ioseph-sponsi-beatae-mariae-virginis'), 'passion-friday John 11:47-54');
+  assert.equal(last('2026-10-18', 's-lucae-evangelistae'), 'pentecost-21 Matthew 18:23-35');
+  assert.equal(last('2026-02-23', 's-petri-damiani-episcopi-confessoris-ecclesiae'), 'lent-1-monday Matthew 25:31-46');
+  assert.equal(last('2026-05-31', 'trinity'), 'mass-of-the-first-sunday-after-pentecost Luke 6:36-42');
+  assert.equal(last('2026-10-25', 'christ-the-king'), 'pentecost-22 Matthew 22:15-21');
+  assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'day'), 'epiphania-domini Matthew 2:1-12');
+  assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'dawn'), null);
+  assert.equal(last('2026-12-27', 'third-day-within-octave-s-ioannis'), 'open');
+  assert.equal(last('2027-05-03', 'invention-holy-cross'), 'open');
 }

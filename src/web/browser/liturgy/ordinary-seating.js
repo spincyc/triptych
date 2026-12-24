@@ -335,8 +335,9 @@
   }
 
   // The older book reads another Gospel in St John's place where it commemorates
-  // a Sunday, feria or vigil, and in the named Masses. That Gospel is not held
-  // here, so the place stays open (null) and St John is never shown for it.
+  // a Sunday, feria or vigil, and in the named Masses. This Order does not hold
+  // that Gospel: the place is open (null) and St John is never shown for it.
+  // `lastGospelSource` says whose Gospel a dated page may put there.
   function pre1955LastGospelOfJohn(rule, selected, predicates) {
     const named = (rows) => rows.some((row) =>
       row.mass === selected.mass && row.form === selected.formId);
@@ -349,6 +350,32 @@
     if ((office.commemorated || []).some((day) => rule.commemorated.includes(day.nature))) return null;
     return selected.mass !== rule.rogation_monday &&
       offsetFrom(context.anchors, 'easter', context.date) === 36 ? null : true;
+  }
+
+  /**
+   * Whose Gospel the book reads in St John's place in this Mass, or null where
+   * it names none or its rule leaves doubt. `office.commemorated` is in the order
+   * of the prayers, null where that order is not known; `office.sundays` holds
+   * the Sundays that fall on the date.
+   */
+  function lastGospelSource(file, selected, office) {
+    const usage = file && file.ordinary_usage;
+    const rule = usage && usage.last_gospel;
+    if (!rule || !selected || selected.calendar !== file.calendar) return null;
+    const at = (row) => row.mass === selected.mass && row.form === selected.formId;
+    const named = rule.another.find(at);
+    if (named) {
+      const sundays = office && office.sundays || [];
+      const mass = named.gospel.mass || (sundays.length === 1 ? sundays[0] : null);
+      return mass ? {mass, proper: named.gospel.proper, note: named.note, locus: named.locus,
+        conditional: named.conditional === true} : null;
+    }
+    if (!rule.commemorated || rule.saint_john.some(at) || usage.requiem.masses.includes(selected.mass) ||
+        !office || office.settled !== true || office.standing !== 'said') return null;
+    const first = (office.commemorated || []).find((day) => rule.commemorated.includes(day.nature));
+    if (!first || rule.left_open.includes(first.key) ||
+        (first.nature === 'vigil' && office.winner && office.winner.nature === 'feria')) return null;
+    return {mass: first.key, proper: 'Gospel', note: rule.note, locus: rule.locus, conditional: false};
   }
 
   // The older book's own rules, not the 1962 lists: nothing but the Psalm is
@@ -2435,6 +2462,7 @@
     chosenOption: chosenOption,
     selectionMap: selectionMap,
     predicateFacts: predicateFacts,
+    lastGospelSource: lastGospelSource,
     properRitesFor: properRitesFor,
     properCitations: properCitations,
     appointmentsFor: appointmentsFor,

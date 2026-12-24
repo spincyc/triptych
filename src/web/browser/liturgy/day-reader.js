@@ -471,7 +471,8 @@
     }
     const primaryStructure = DayReadPayload ? DayReadPayload.loadStructure({
       load: load, index: manifests.propersIndex, missal: missal,
-      parsed: parsed, derived: derived, mode: requestedMode, needsOrdinary: needsOrdinary
+      parsed: parsed, derived: derived, mode: requestedMode, needsOrdinary: needsOrdinary,
+      ordinary: loadsOrdinary ? rows[2] : null
     }) : load(structurePath(missal));
     let peerStructure = null;
     let peerDerived = null;
@@ -1496,7 +1497,10 @@
     });
     if (!mass) throw new Error('the validated resolved formulary is absent from production Proper data');
     const bible = bibleRow(state.bible.id);
-    const fragments = await T.fetchFragments(bible, T.citationsOf(mass), state, runtime.bibles);
+    const lastGospel = (result.events || []).filter(function (event) { return /^last-gospel\//.test(event.id); })
+      .map(function (event) { return sourceProper(event, structure); });
+    const fragments = await T.fetchFragments(bible,
+      T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, runtime.bibles);
     if (!isCurrent()) return false;
     const documentFragment = document.createDocumentFragment();
     const dedicationControl = dedicationLocationControl(result, structure, state, prefix);
@@ -1845,6 +1849,7 @@
       heading: heading,
       cycle: event.selected && event.selected.cycle || null,
       frameNote: event.seat && event.seat.frameNote,
+      partName: event.of_name && event.editionSlotLabel, partOf: event.of_name || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
       orationGroups: event.orationGroups || null, executionSource: event.executionSource || null, nameExecution: event.nameExecution || null,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null, orationContext: event.orationContext || null, eventId: event.id, structure: structure
@@ -2723,7 +2728,7 @@
     if (at < 0) return { kind: 'top', id: null };
     let best = null;
     rows.forEach(function (event, index) {
-      if (event.kind !== 'proper') return;
+      if (event.kind !== 'proper' || /^last-gospel\//.test(event.id)) return;
       const distance = Math.abs(index - at);
       if (!best || distance < best.distance || (distance === best.distance && index < best.index)) {
         best = { id: event.id, distance: distance, index: index };

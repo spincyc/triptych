@@ -1809,7 +1809,7 @@ window.Triptych = (function () {
     'Third Lesson': 'Tercera lectura', 'Fourth Lesson': 'Cuarta lectura', 'Fifth Lesson': 'Quinta lectura',
     'First Gradual': 'Primer gradual', 'Second Gradual': 'Segundo gradual',
     'Third Gradual': 'Tercer gradual', 'Fourth Gradual': 'Cuarto gradual',
-    'Sequence': 'Secuencia', 'Gospel': 'Evangelio', 'Offertory': 'Ofertorio',
+    'Sequence': 'Secuencia', 'Gospel': 'Evangelio', 'Last Gospel': 'Último Evangelio', 'Offertory': 'Ofertorio',
     'Secret': 'Secreta', 'Communion': 'Comunión', 'Postcommunion': 'Poscomunión',
     'Entrance Antiphon': 'Antífona de entrada', 'First Reading': 'Primera lectura',
     'Responsorial Psalm': 'Salmo responsorial', 'Second Reading': 'Segunda lectura',
@@ -4351,12 +4351,14 @@ window.Triptych = (function () {
     const under = 'h' + Math.min(6, Number(String(level).slice(1) || 3) + 1);
     const section = el('section', 'proper');
 
-    const name = massPartName(proper.name || 'Proper', held.orations);
+    const label = held.partName || proper.name;
+    const name = massPartName(label || 'Proper', held.orations);
     const heading = el(level, 'proper-name', name);
-    if (proper.name && name !== proper.name) heading.lang = 'es';
+    if (label && name !== label) heading.lang = 'es';
     // "Vigil Mass", "Mass at Dawn" — the form this proper belongs to, where a
     // day carries more than one.
-    if (proper.form) heading.appendChild(el('span', 'proper-form', proper.form));
+    if (held.partOf) heading.appendChild(titleNode('span', held.partOf, 'proper-form', true));
+    else if (proper.form) heading.appendChild(el('span', 'proper-form', proper.form));
 
     // The reference belongs beside the name, not on a line of its own: one
     // heading says what this proper is and where it comes from. Segments stay

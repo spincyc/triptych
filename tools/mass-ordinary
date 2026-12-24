@@ -1617,6 +1617,18 @@ def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
     return result
 
 
+def check_last_gospel(row: dict, masses: dict, name: str) -> None:
+    """The Gospel a book names for the end of a Mass is one held Scripture row."""
+    gospel = row["gospel"]
+    if (not isinstance(row["note"], str) or not row["note"].strip() or not isinstance(gospel, dict)
+            or set(gospel) not in ({"mass", "proper"}, {"day", "proper"}) or gospel.get("day", "sunday") != "sunday"):
+        raise SourceError(f"{name}: last Gospel of {row['mass']} needs its source and its note")
+    held = [proper for proper in masses.get(gospel.get("mass"), {}).get("propers", [])
+            if proper.get("name") == gospel["proper"] and proper.get("source") == "scripture"]
+    if "mass" in gospel and len(held) != 1:
+        raise SourceError(f"{name}: last Gospel of {row['mass']} is not one held Gospel: {gospel}")
+
+
 def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     """What the older book leaves out, and in which Masses, each rule with its place."""
     usage = source.get("ordinary_usage")
@@ -1644,18 +1656,25 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     requiem = result["requiem"]["masses"]
     requiem.extend(key for key, mass in sorted(masses.items())
                    if mass.get("kind") == "requiem" and key not in requiem)
-    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "rogation_monday"}, "last_gospel")
+    last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "left_open", "rogation_monday"}, "last_gospel")
     named = set()
     for pair in [*last["another"], *last["saint_john"]]:
-        placed(pair, {"mass", "form"}, "last_gospel Mass")
+        fields = {"mass", "form"}
+        if pair in last["another"]:
+            fields |= {"gospel", "note"} | ({"conditional"} if pair.get("conditional") is True else set())
+        placed(pair, fields, "last_gospel Mass")
+        if "gospel" in pair:
+            check_last_gospel(pair, masses, name)
         if pair["mass"] not in masses or (pair["mass"], pair["form"]) in named:
             raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage last_gospel")
         named.add((pair["mass"], pair["form"]))
         if pair["form"] not in ({form["id"] for form in masses[pair["mass"]].get("forms", [])} or {"main"}):
             raise SourceError(f"{name}: invalid last Gospel form {pair}")
     if (not isinstance(last["commemorated"], list) or not last["commemorated"]
-            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"} or last["rogation_monday"] not in masses):
-        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or Rogation Mass")
+            or not set(last["commemorated"]) <= {"sunday", "feria", "vigil"} or last["rogation_monday"] not in masses
+            or not isinstance(last["note"], str) or not last["note"].strip()
+            or not isinstance(last["left_open"], list) or not set(last["left_open"]) <= masses.keys()):
+        raise SourceError(f"{name}: ordinary_usage last_gospel names an unknown kind of day or Mass, or lacks its note")
     result["last_gospel"] = last
     return {"ordinary_usage": result}
 

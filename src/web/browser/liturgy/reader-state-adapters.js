@@ -2544,6 +2544,77 @@
     }).map(function (one) { return {key: one.key, nature: one.nature}; });
   }
 
+  /** The commemorated days in the order of their prayers, or null where one has none. */
+  function commemorationOrder(branch) {
+    const series = branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
+    const keys = series.flatMap(function (unit) {
+      return (unit.members || [unit]).map(function (one) { return one.source_key; });
+    });
+    const days = commemoratedDays(branch);
+    return days.every(function (day) { return keys.includes(day.key); })
+      ? days.sort(function (a, b) { return keys.indexOf(a.key) - keys.indexOf(b.key); }) : null;
+  }
+
+  function gospelStart(proper) {
+    const cited = (proper.citations || [])[0];
+    const locus = cited && cited.loci && (cited.loci.vulgate || [])[0];
+    return locus ? [cited.token || cited.book, locus.chapter, locus.first].join(' ') : null;
+  }
+
+  /**
+   * Put the Gospel read in St John's place where the Order leaves that place
+   * empty. It belongs to another Mass, so it has an identity of its own and
+   * joins the finished stream. Where it is not held, or begins like a Gospel of
+   * this Mass, nothing changes and the place stays open.
+   */
+  function withLastGospel(events, unresolved, ordinary, office, mass, rows, formId, request, structure) {
+    const unchanged = {events: events, unresolved: unresolved};
+    if (!ordinary) return unchanged;
+    const keys = [], place = [];
+    ordinary.sections.forEach(function (section) {
+      section.elements.forEach(function (element) {
+        const key = 'ordinary-element/' + element.key;
+        keys.push(key);
+        if ((element.conditions || []).some(function (row) {
+          return (row.predicates || []).some(function (one) { return /-last-gospel-of-john$/.test(one); });
+        })) place.push(key);
+      });
+    });
+    const source = Seating.lastGospelSource(ordinary,
+      {calendar: request.edition.id, mass: mass.key, formId: formId}, office);
+    const owner = source && place.length && structure.masses.find(function (one) { return one.key === source.mass; });
+    if (!owner || events.some(function (event) { return place.includes(event.id); })) return unchanged;
+    const held = (owner.propers || []).map(function (proper, index) {
+      return {proper: proper, index: index, refs: (proper.citations || []).map(function (one) { return one.ref; }).join('; ')};
+    }).filter(function (row) { return row.proper.name === source.proper && row.proper.source === 'scripture'; });
+    const start = held.length && gospelStart(held[0].proper);
+    if (!start || held.some(function (row) { return row.refs !== held[0].refs; }) ||
+        rows.some(function (row) { return row.proper.name === 'Gospel' && gospelStart(row.proper) === start; })) return unchanged;
+    const before = keys.indexOf(place[0]);
+    let at = -1;
+    events.forEach(function (event, index) {
+      const key = event.kind === 'ordinary-element' ? event.id
+        : event.seat && event.seat.anchor ? 'ordinary-element/' + event.seat.anchor : null;
+      if (key && keys.indexOf(key) >= 0 && keys.indexOf(key) < before) at = index;
+    });
+    if (at < 0) return unchanged;
+    const event = projectProper(held[0].proper, held[0].index, owner, request, structure, 'day', {
+      id: 'last-gospel', anchor: place[0].slice('ordinary-element/'.length), where: 'before',
+      locus: source.locus, placement: 'seated', frameNote: {text: source.note}
+    }, {state: 'mapped', identity: {id: 'last-gospel'}});
+    Object.assign(event, {
+      id: event.id.replace(/^proper\//, 'last-gospel/'), editionSlotLabel: 'Last Gospel',
+      of_name: source.proper === 'Gospel' ? owner.name : source.proper
+    });
+    return {
+      events: events.slice(0, at + 1).concat(event, events.slice(at + 1)),
+      // A Gospel for only some of the day's Masses does not settle the others.
+      unresolved: source.conditional ? unresolved : unresolved.filter(function (row) {
+        return !place.includes('ordinary-element/' + row.element);
+      })
+    };
+  }
+
   function branchWeek(branch, derived) {
     return branch && branch.week !== undefined ? branch.week : derived && derived.week;
   }
@@ -2677,6 +2748,13 @@
     const januaryPrayers = Model && Model.januaryWeekdayPrayers({mass: mass, derived: derived, branch: branch});
     if (januaryPrayers) events = Model.seatJanuaryPrayers(events, januaryPrayers);
     const textGap = presentSourceGap && unavailableFormularyText(mass, frame, events);
+    const closing = withLastGospel(events, seated.ordinaryUnresolved, riteReading ? null : ordinary, {
+      settled: branch.settled, winner: branch.winner, standing: readable.state,
+      commemorated: commemorationOrder(branch),
+      sundays: (branch.candidates || []).filter(function (one) {
+        return one.key && one.nature === 'sunday';
+      }).map(function (one) { return one.key; })
+    }, mass, properRows, formSelection.id || 'main', adaptedRequest, input.structure);
     return {
       entrance: 'day',
       request: request,
@@ -2698,14 +2776,14 @@
       ...(orationSelection ? {orationSelection: orationSelection} : {}),
       ...(dedicationSelection ? {dedicationSelection: dedicationSelection} : {}),
       ...(januaryPrayers ? {januaryPrayers: januaryPrayers} : {}),
-      events: events,
+      events: closing.events,
       ...(nameExecutionCoverage(events).occurrences ? {nameExecutionCoverage: nameExecutionCoverage(events)} : {}),
       ...(executionSourceCoverage(events).petitions ? {executionSourceCoverage: executionSourceCoverage(events)} : {}),
       ...(hasOwn(seated.prepared, 'usage') ? {properAppointmentUsage: seated.prepared.usage} : {}),
       sourcePathChoices: sourcePathChoices(seated.prepared, mass, request, events),
       coverage: coverageFor(
         input.structure, mass, seated.prepared.activeRows.map(function (row) { return row.proper; }),
-        adaptedRequest, ordinary, events, seated.ordinaryUnresolved, formSelection.form, seated.prepared.unresolved.concat(seated.prepared.sourcePathUnresolved)
+        adaptedRequest, ordinary, events, closing.unresolved, formSelection.form, seated.prepared.unresolved.concat(seated.prepared.sourcePathUnresolved)
       ),
       explicitAbsences: explicitAbsencesFor(branch, lectionary).concat(orationExecutionAbsences(events),
         claimLocalCollectAbsences(mass, request, formSelection.form)
@@ -2716,7 +2794,7 @@
         sourcePathUnresolvedChoices(seated.prepared, mass, request),
         alternativeChoices(events), translationChoices(events)
       ),
-      ordinaryUnresolved: seated.ordinaryUnresolved
+      ordinaryUnresolved: closing.unresolved
     };
   }
 

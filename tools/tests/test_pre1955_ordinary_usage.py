@@ -73,7 +73,14 @@ class OlderUsageRules(unittest.TestCase):
             ("last_gospel.another", [*another, another[0]], "unknown or repeated Mass"),
             ("last_gospel.another", [another[0] | {"form": "noon"}], "invalid last Gospel form"),
             ("last_gospel.commemorated", ["feast"], "unknown kind of day"),
-            ("last_gospel.rogation_monday", "no-such-mass", "unknown kind of day or Rogation Mass"),
+            ("last_gospel.rogation_monday", "no-such-mass", "unknown kind of day or Mass"),
+            ("last_gospel.left_open", ["no-such-mass"], "unknown kind of day or Mass"),
+            ("last_gospel.note", " ", "lacks its note"),
+            ("last_gospel.another", [another[0] | {"note": ""}], "needs its source and its note"),
+            ("last_gospel.another", [another[0] | {"conditional": False}], "its place in the book"),
+            ("last_gospel.another", [another[0] | {"gospel": {"day": "feria", "proper": "Gospel"}}], "needs its source"),
+            ("last_gospel.another", [another[0] | {"gospel": {"mass": "no-such-mass", "proper": "Gospel"}}], "not one held Gospel"),
+            ("last_gospel.another", [another[0] | {"gospel": {"mass": "epiphania-domini", "proper": "Collect"}}], "not one held Gospel"),
         ):
             with self.subTest(path=path, words=words), self.assertRaisesRegex(self.tool.SourceError, words):
                 self.table(change(path, value))

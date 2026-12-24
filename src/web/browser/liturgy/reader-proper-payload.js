@@ -103,9 +103,22 @@
     return Array.from(found);
   }
 
-  function dayRoots(derived, explicit, orationOwner) {
+  // The Masses whose Gospel ends a Mass shown today, where the Order of Mass
+  // names them in its own table. Commemorated Masses are already loaded.
+  function lastGospelRoots(branch, explicit, ordinary) {
+    const rule = ordinary && ordinary.ordinary_usage && ordinary.ordinary_usage.last_gospel;
+    const shown = (branch.readable || []).map(function (one) { return one.key; }).concat(explicit || []);
+    return (rule && rule.another || []).filter(function (row) { return shown.includes(row.mass); })
+      .flatMap(function (row) {
+        return row.gospel.mass || (branch.candidates || []).filter(function (one) {
+          return one.nature === row.gospel.day;
+        }).map(function (one) { return one.key; });
+      }).map(function (key) { return { key: key }; });
+  }
+
+  function dayRoots(derived, explicit, orationOwner, ordinary) {
     return [explicit, orationOwner, (derived && derived.options || []).map(function (branch) {
-      return { winner: branch.winner, orations: branch.orations,
+      return { last_gospel: lastGospelRoots(branch, explicit, ordinary), winner: branch.winner, orations: branch.orations,
         // Displaced celebrations remain in the index for explanation. Their
         // bodies become necessary only when a request explicitly names them.
         readable: (branch.readable || []).filter(function (one) { return one.state !== 'displaced'; }) };

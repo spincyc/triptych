@@ -162,7 +162,7 @@ module.exports = function liturgy(realm) {
 
   // A selected weekday-oration owner is read beside the day's own Masses.
   function dayRootsFor(derived, state) {
-    return Payload.dayRoots(derived, state.mass, state.orationMass);
+    return Payload.dayRoots(derived, state.mass, state.orationMass, state.ordinary ? ordinaryOf(derived.calendar) : null);
   }
 
   function selectedDay(calendar, iso, state) {
@@ -278,6 +278,7 @@ module.exports = function liturgy(realm) {
       heading: 'h3',
       cycle: event.selected && event.selected.cycle || null,
       frameNote: event.seat && event.seat.frameNote,
+      partName: event.of_name && event.editionSlotLabel, partOf: event.of_name || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
       orationGroups: event.orationGroups || null, executionSource: event.executionSource || null, nameExecution: event.nameExecution || null,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null, orationContext: event.orationContext || null, eventId: event.id, structure: owner,
@@ -388,7 +389,10 @@ module.exports = function liturgy(realm) {
       state = Object.assign({}, state, {sourceLocalActorTarget: offered[0].id});
     }
     const owner = structure(calendar);
-    const fragments = mass ? await T.fetchFragments(bible, T.citationsOf(mass), state, bibles()) : null;
+    const lastGospel = (result.events || []).filter((event) => /^last-gospel\//.test(event.id))
+      .map((event) => sourceProper(event, owner));
+    const fragments = mass ? await T.fetchFragments(bible,
+      T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, bibles()) : null;
     const elements = T.ordinaryElementIndex(ordinary || {});
     const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
     const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
