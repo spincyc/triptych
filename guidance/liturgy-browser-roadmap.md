@@ -549,12 +549,14 @@ regression before the next begins:
    - Placing a vigil on the preceding civil date needs `calendar-days` support.
    - The postconciliar proper Communicantes for Eucharistic Prayer I is not
      modelled.
-   - Whether the pre-1955 frame carries the 1861 book's *Et famulos* is
-     undecided;
+   - The pre-1955 frame still lists the 1861 book's *Et famulos*, which neither
+     the 1922 nor the Bonn printing has. The browser page of a Mass leaves it out
+     (2026-12-24); the inventory, the terminal and `mass-today` still carry it;
 4. claim-local truth in both entrances (G9–G13, G17), implemented 2026-10-19.
    Both entrances state each unit's claim from its coverage record:
-   - a Bible-reconstructed unit carries one quiet "Bible reconstruction ·
-     Missal wording not established" line, on screen and in print;
+   - a Bible-reconstructed unit carries one quiet line, on screen and in print
+     (worded "Set from the Bible · the Missal’s own wording may differ" since
+     2026-12-24; Read and Missal say it once at the head);
    - a missing translation leaves the held Latin visible beside its typed
      absence, and every absence names one of the five typed reasons;
    - pre-1955 Day shows the Propers recension caveat in its notice, Details
