@@ -1944,7 +1944,7 @@
     OrdinaryRenderer.configure({
       ordinaryLang: state.languages.ordinary || null, textDisplay: state.textDisplay || 'selected',
       variants: state.options && state.options.legitimate || {},
-      why: false
+      why: false, dated: true
     });
 
     const groups = ordinaryVariantGroups(ordinary, [result]);

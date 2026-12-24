@@ -1471,6 +1471,11 @@ window.Triptych = (function () {
       block.appendChild(notice(reason));
       return;
     }
+    // A book this Bible has not got is no failure of the page, and its record speaks plainly.
+    if (!SPANISH && /^This Bible does not contain /.test(reason)) {
+      block.appendChild(el('p', 'composed-note', reason));
+      return;
+    }
     block.appendChild(notice(SPANISH ? 'No se pudo precisar el pasaje exacto en esta edición. ' +
       'Prueben con otra traducción.'
       : 'the exact verses could not be placed in this Bible, which numbers them differently. ' +
@@ -1873,7 +1878,42 @@ window.Triptych = (function () {
     'The veneration of the altar and departure': 'Veneración del altar y salida'
   });
 
+  /* What the older Missals print beside the name of a part, to tell it from another. */
+  const PART_QUALIFIERS = Object.freeze({
+    'altera': 'another', 'alterum': 'another', 'vel': 'or', 'in plurali': 'for several',
+    'Altera oratio': 'another', 'Altera secreta': 'another', 'Altera postcommunio': 'another',
+    'Item altera oratio': 'another', 'Item altera secreta': 'another', 'Item altera postcommunio': 'another',
+    'Altera oratio, in plurali': 'another, for several',
+    'Pro Martyre tantum': 'for a Martyr only', 'Pro pluribus Martyribus tantum': 'for several Martyrs only',
+    'Pro Martyre tantum, item altera oratio': 'another, for a Martyr only',
+    'Pro Martyre tantum, item altera secreta': 'another, for a Martyr only',
+    'Pro Martyre tantum, item altera postcommunio': 'another, for a Martyr only',
+    'Pro pluribus Virginibus Martyribus': 'for several Virgin Martyrs',
+    'Pro pluribus Martyribus quae non sint Virgines': 'for several Martyrs who are not Virgins',
+    'alterum in Communi plurimorum Martyrum': 'another, from the Common of Several Martyrs',
+    'altera in Communi unius Martyris': 'another, from the Common of One Martyr',
+    'altera Epistola in Communi unius Martyris': 'another, from the Common of One Martyr',
+    'alterum in Communi Martyrum tempore paschali': 'another, from the Common of Martyrs in Eastertide',
+    'altera pro Doctoribus': 'another, for Doctors',
+    'In Adventu': 'in Advent', 'Tempore paschali': 'in Eastertide',
+    'In ipso die Dedicationis': 'on the day of the Dedication itself',
+    'In ecclesia ipsa dedicata': 'in the dedicated church itself',
+    'Extra ecclesiam ipsam dedicatam': 'outside the dedicated church',
+    'Pro defunctis fratribus, propinquis et benefactoribus': 'for deceased brethren, relatives and benefactors',
+    'Pro omnibus fidelibus defunctis': 'for all the faithful departed',
+    'Praesente defuncti cadavere': 'the body being present',
+    'Consecrator dicit': 'the consecrator says', 'Consecratus dicit': 'the consecrated says',
+    'Pontifex dicit': 'the bishop says', 'Abbas dicit': 'the abbot says', 'Electus dicit': 'the elect says',
+    'De S. Maria': 'of Our Lady', 'S. Telesphori': 'of Saint Telesphorus'
+  });
+
   function massPartName(label, language) {
+    // The sentence under such a heading says that the text is open.
+    label = label && label.replace(/ — appointment not established$/, '');
+    const told = language !== 'es' && language !== SOURCE_LANGUAGE && / \(([^()]+)\)$/.exec(label || '');
+    if (told && Object.hasOwn(PART_QUALIFIERS, told[1])) {
+      return label.slice(0, told.index) + ' (' + PART_QUALIFIERS[told[1]] + ')';
+    }
     if (language !== 'es' || !label) return label;
     if (/^Eucharistic Prayer [IV]+\b/.test(label)) return label.replace('Eucharistic Prayer', 'Plegaria eucarística');
     if (label.startsWith('Private preparation — ')) return label.replace('Private preparation', 'Preparación privada');
@@ -4530,7 +4570,7 @@ window.Triptych = (function () {
     const label = held.partName || plain || proper.name;
     const name = massPartName(label || 'Proper', held.orations);
     const heading = el(level, 'proper-name', name);
-    if (label && name !== label) heading.lang = 'es';
+    if (held.orations === 'es' && label && name !== label) heading.lang = 'es';
     // "Vigil Mass", "Mass at Dawn" — the form this proper belongs to, where a
     // day carries more than one.
     if (held.partOf) heading.appendChild(titleNode('span', held.partOf, 'proper-form', true));

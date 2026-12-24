@@ -328,7 +328,7 @@ module.exports = function liturgy(realm) {
     }));
   }
 
-  function renderedOrdinary(element, selected, ordinary, state, context) {
+  function renderedOrdinary(element, selected, ordinary, state, context, dated) {
     if (!element) return [];
     realm.script('liturgy/ordinary-seating.js');
     globalThis.LiturgyReaderStateAdapters = A;
@@ -336,7 +336,8 @@ module.exports = function liturgy(realm) {
     realm.script('liturgy/day.js');
     const renderer = globalThis.TriptychOrdinaryRenderer;
     renderer.configure({ ordinaryLang: selected.language || state.ordinaryLang || state.orations,
-      textDisplay: state.textDisplay || 'selected', variants: state.variants || {}, why: false });
+      textDisplay: state.textDisplay || 'selected', variants: state.variants || {}, why: false,
+      dated: dated });
     if (state.textDisplay === 'latin-and-selected') {
       return realm.dom.read(renderer.renderElement(element, ordinary, undefined, context));
     }
@@ -431,7 +432,8 @@ module.exports = function liturgy(realm) {
         const statements = groups.filter((group) => group.elements.includes(key)).map((group) => group.text);
         out.push(Object.assign(base, {
           ...(statements.length ? {statements} : {}),
-          blocks: renderedOrdinary(element, selected, ordinary, state, { calendar: calendar, formulary: mass && mass.key }),
+          blocks: renderedOrdinary(element, selected, ordinary, state, { calendar: calendar, formulary: mass && mass.key },
+            Boolean(result.calendarResult)),
           ...(element && element.missal_witness_links ? {sourceLinks: element.missal_witness_links} : {}),
           element: element ? { key: element.key, kind: element.kind, name: element.name || null,
             speaker: element.speaker || null, latin_incipit: element.latin_incipit || null,

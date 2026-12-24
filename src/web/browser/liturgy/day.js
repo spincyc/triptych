@@ -29,7 +29,9 @@
     // group id -> chosen option id
     variants: {},
     // Whether the reasoning (notes, derivation) stands in the margin.
-    why: false
+    why: false,
+    // Whether the page is of a day, or of a Mass without one.
+    dated: false
   };
 
   /* ------------------------------------------------------------------------
@@ -208,7 +210,9 @@
   function absenceSentence(file, lang, key) {
     const found = (file.absences || []).find((one) => one.key === key);
     if (!found) return absenceWord(file, key);
-    if (key === 'appointment-not-established') return 'Which text is said on this day is not settled here.';
+    if (key === 'appointment-not-established') {
+      return state.dated ? 'Which text is said on this day is not settled here.' : 'The day of the Mass decides which text is said here.';
+    }
     if (found.kind === 'outside-layer' || key === 'appointed-text-printed-with-formulary') {
       return 'This text changes with the day and is not given here yet.';
     }
@@ -281,7 +285,7 @@
     if (!element.name) return null;
     const name = T.massPartName(element.name, language);
     const heading = T.el(PART_HEADING, 'proper-name', name);
-    if (name !== element.name) heading.lang = 'es';
+    if (language === 'es' && name !== element.name) heading.lang = 'es';
     else markLatinName(heading, element);
     // The speaker is deliberately NOT set here any more. It rode in the heading
     // as a small grey span, which meant the 9 elements that carry a speaker and
@@ -788,6 +792,7 @@
       state.variants = Object.assign({}, held.variants || {});
     }
     if (Object.prototype.hasOwnProperty.call(held, 'why')) state.why = held.why === true;
+    state.dated = held.dated === true;
   }
 
   window.TriptychOrdinaryRenderer = Object.freeze({

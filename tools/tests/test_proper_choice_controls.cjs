@@ -755,6 +755,17 @@ test('an Ordinary part answered by its Proper is not listed beside it in Content
   assert.deepEqual(list(true), ['proper/roman-1962/x/001']);
   assert.deepEqual(list(false), ['ordinary-element/praeparatio/gloria-in-excelsis', 'proper/roman-1962/x/001']);
 });
+test('the English page names in English what tells one prayer from another', () => {
+  const core = fs.readFileSync(path.join(uiRoot, 'src/web/browser/shared/browser-core.js'), 'utf8');
+  const at = core.indexOf('  const PART_QUALIFIERS = Object.freeze({');
+  const name = vm.runInNewContext("const SOURCE_LANGUAGE = 'la', SPANISH_MASS_PARTS = {};\n" +
+    core.slice(at, core.indexOf('\n  });\n', at) + 7) + exactFunction(core, 'massPartName') + ';massPartName');
+  assert.equal(name('Collect (Pro omnibus fidelibus defunctis)', 'en'), 'Collect (for all the faithful departed)');
+  assert.equal(name('Collect (Pro omnibus fidelibus defunctis)', 'la'), 'Collect (Pro omnibus fidelibus defunctis)');
+  assert.equal(name('Gospel (an unknown remark)', 'en'), 'Gospel (an unknown remark)');
+  assert.equal(name('Communicantes — appointment not established', 'en'), 'Communicantes');
+  assert.equal(name(null, 'en'), null);
+});
 process.stdout.write(JSON.stringify({status: 'pass', groups: results.length, checks: results,
   bytes: Object.fromEntries(['source-choice-controls.js', 'reader-shell.js', 'propers-events.js', 'day-reader.js', 'propers-reader.js']
     .map((name) => [name, Buffer.byteLength(source(name))]))}, null, 2) + '\n');
