@@ -4593,6 +4593,30 @@ window.Triptych = (function () {
   }
 
   /**
+   * After the psalm verse of an Introit the antiphon is said again (1962 rubrics,
+   * n. 427): a direction says so. Where the book prints the Gloria Patri by its
+   * first words only, the notes on the text give what it prints.
+   */
+  function appendRepeatedAntiphon(section, proper, held) {
+    const line = el('p', 'rite-direction', SPANISH ? 'Se repite la antífona.' : 'The antiphon is repeated.');
+    const cues = [proper].concat(proper.translations || []).filter(function (side) {
+      const lang = side === proper ? SOURCE_LANGUAGE : side.lang;
+      return lang === held.orations || lang === SOURCE_LANGUAGE && held.textDisplay === 'latin-and-selected';
+    }).flatMap(function (side) {
+      return (side.conditional_spans || []).filter(function (span) { return span.cue === 'gloria-patri'; });
+    }).map(function (span) { return '“' + span.text.replace(/\s+/g, ' ') + '”'; });
+    const texts = section.querySelectorAll('.text-pair, .composed');
+    const last = Array.from(texts).filter(function (one) { return !one.parentElement.closest('.text-pair'); }).pop();
+    if (last) last.after(line);
+    else section.appendChild(line);
+    if (!cues.length) return;
+    const note = el('p', 'composed-note printed-cue-note', (SPANISH
+      ? 'El libro imprime el Gloria Patri solo con sus primeras palabras: '
+      : 'The book prints the Gloria Patri by its first words only: ') + Array.from(new Set(cues)).join(' · '));
+    line.after(note);
+  }
+
+  /**
    * One proper, with its text.
    *
    *   options.numbering  the numbering the structure file's references are in
@@ -4748,6 +4772,8 @@ window.Triptych = (function () {
           'Composed text — not scripture. The corpus carries its incipit only.')
       );
     }
+
+    if (missalTextShown && /^Introit\b/.test(proper.name || '')) appendRepeatedAntiphon(section, proper, held);
 
     if (held.orations === 'en' && proper.published_english_source &&
         (!hasOrationState || held.textDisplay !== 'latin-and-selected')) {

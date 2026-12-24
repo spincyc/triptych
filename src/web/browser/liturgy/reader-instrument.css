@@ -411,7 +411,7 @@ body:has(.reader-instrument) > .site-footer,
      words behind one press (details.publication-note), and the Scripture claim is said
      once at the head and marked at each unit. */
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus,
+    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .printed-cue-note, .ordinary-locus,
       .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
       .conclusion-source-quotation, .execution-source-apparatus, .name-execution-apparatus, .ordinary-element details.text-note[data-said-above]) {
     display: none;
@@ -2203,7 +2203,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-document .publication-note > .composed-note { margin-top: 0; font-size: 7.5pt; line-height: 1.3; }
   .reader-instrument .reader-document .scripture-basis { margin-bottom: 0.14in; font-size: 9.5pt; }
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
-    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus, .text-side-meta,
+    :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .printed-cue-note, .ordinary-locus, .text-side-meta,
       .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
       .conclusion-source-quotation, .execution-source-apparatus, .name-execution-apparatus) {
     display: none;

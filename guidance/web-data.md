@@ -605,7 +605,9 @@ Four more fields say how a Proper is read on its day. None changes a text.
 ```
 
 `conditional_spans` stands on a chant and `said_words` on a prayer, in the Latin
-and in each translation. A span without days holds on every page. `said_words`
+and in each translation. A span without days holds on every page. One with `cue`
+is the close of an Introit, where the book prints only the first words of the
+Gloria Patri: `as` has all of it, and the notes quote the print. `said_words`
 counts UTF-16 code units; a row with `commemorated` is read only where the page
 knows whether the Mass is said or commemorated. A `heading` with `said` holds on
 those days. A `direction` is shown above the prayer.
