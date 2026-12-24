@@ -21026,6 +21026,7 @@ id = "people-prayer"
 title = "The prayer of the people goes away and comes back"
 one_sentence = "In the second century all stood and prayed for everyone after the readings; by about 700 only the words “Let us pray” were left at Rome, and in 1964 the prayer itself returned."
 certainty = "Each step has its own source. No act that ended the prayer is known, and why it went is not told."
+theme = "named"
 steps = [
   { at = "roman/150.faithful" },
   { at = "roman/493.faithful" },
@@ -21038,6 +21039,7 @@ id = "few-communicants"
 title = "Few people receive Communion, and the Mass changes"
 one_sentence = "Writers between about 1080 and 1198 give one reason for several customs: most people at Mass no longer received Communion."
 certainty = "The writers themselves give this reason. They explain customs that were already there, so they may be guessing about the past."
+theme = "communion"
 steps = [
   { at = "roman/1080.dismissal" },
   { at = "roman/1130.offertory" },
@@ -21061,13 +21063,19 @@ steps = [
 
 [[stories]]
 id = "canon-voice"
-title = "The Canon falls silent and is heard again"
-one_sentence = "Among the Franks of the ninth century the priest said the great prayer so that no one heard it; since 1967 it may be said aloud."
-certainty = "When the silence began at Rome is not known."
+title = "The great prayer falls silent, and is heard again"
+one_sentence = "In the sixth century an emperor ordered the great prayer to be said so that people could hear it; East and West came to say it unheard, and since 1956 it may be said aloud again."
+certainty = "Each step has its own source. When the silence began in each Church is not known, and nothing shows that one took it from another."
+theme = "great-prayer"
 steps = [
-  { at = "roman/150.canon" },
-  { at = "roman/830.canon" },
+  { at = "greek/527.directions", says = "Bishops and priests must say" },
+  { at = "chaldean/gabriel.thanksgiving" },
+  { at = "roman/830.canon", says = "The Canon is now said" },
+  { at = "language/1794.whole" },
+  { at = "melkite/1956.anaphora", says = "Named prayers" },
   { at = "roman/1967.canon", says = "The Canon may" },
+  { at = "melkite/2001.anaphora", says = "The prayers are" },
+  { at = "pittsburgh/2007.aloud" },
 ]
 
 [[stories]]
@@ -21102,6 +21110,7 @@ id = "peace"
 title = "The kiss of peace changes its place"
 one_sentence = "Around 150 it came before the gifts were brought; by 416 at the latest it stood near Communion at Rome."
 certainty = "Both places are told by writers of the time. When it moved is not known."
+theme = "peace"
 steps = [
   { at = "roman/150.rubrics" },
   { at = "roman/416.communion" },
@@ -21326,12 +21335,16 @@ steps = [
 ]
 
 [[stories]]
-id = "creed-in-the-west"
-title = "The Creed comes into the Mass of the West"
-one_sentence = "The people of Spain said it from 589, churches in Gaul and Germany sang it by about 840, and Rome followed in 1014."
-certainty = "Each date has a witness of its own time. That Gaul took the custom from Spain is the view of scholars; no old writer read here says so."
+id = "creed-comes-in"
+title = "The Creed comes into the Mass, East and West"
+one_sentence = "It was said at Constantinople by about 512, in Spain from 589 and in Persia by about 600; Rome sang it only from 1014."
+certainty = "Constantinople rests on a writer hostile to its patriarch. The other dates have a witness of their own time. That Gaul took the custom from Spain is the view of scholars; no old writer read here says so."
+theme = "creed"
 steps = [
+  { at = "greek/512.creed" },
   { at = "mozarabic/589.creed" },
+  { at = "chaldean/gabriel.creed" },
+  { at = "armenian/stepanos.creed" },
   { at = "roman/810.creed" },
   { at = "roman/840.creed" },
   { at = "roman/1014.creed" },
@@ -21393,11 +21406,14 @@ steps = [
 [[stories]]
 id = "host-and-cup-shown"
 title = "First the host is shown, the cup much later"
-one_sentence = "The orders began to show the host in the thirteenth century; most of them showed the cup only from the fifteenth or sixteenth on."
+one_sentence = "About 1200 the bishop of Paris ordered the host to be shown only after the words of Jesus. The orders began to show it in the thirteenth century, and most of them showed the cup only from the fifteenth or sixteenth on."
 certainty = "The Cistercian orders of 1210 to 1437 were read. That of 1444 and the Dominican date rest on later scholars."
+theme = "consecration"
 steps = [
   { at = "cistercian/1119.raising" },
+  { at = "roman/1200.canon", says = "The priest lifts" },
   { at = "cistercian/1210.raising" },
+  { at = "roman/1216.canon", says = "Pope Honorius" },
   { at = "carthusian/1222.raising" },
   { at = "cistercian/1232.raising" },
   { at = "dominican/1256.raising" },
@@ -21426,6 +21442,7 @@ id = "lyon-to-charterhouse"
 title = "From Charlemagne’s palace to the Charterhouse"
 one_sentence = "Lyon took its singing from Charlemagne’s palace, its archbishop allowed only words of the Bible, and the Carthusians took over both the Mass and the rule."
 certainty = "Leidrad and Agobard say what they did. That the Carthusians followed them is the judgement of later scholars, who point to words that Guigo shares with Agobard."
+theme = "songs"
 steps = [
   { at = "lyon/814.chant" },
   { at = "lyon/840.chant" },
@@ -21446,14 +21463,20 @@ steps = [
 ]
 
 [[stories]]
-id = "latin-customs-east"
-title = "Latin customs come into the Syriac and Coptic Mass, and some go out again"
-one_sentence = "In the 19th century Catholics in Lebanon and Egypt took up customs of the Roman Mass; their bishops turned several of them back in 1888 and 1898."
-certainty = "The rules are read in the acts of the synods. That Copts gave up yeast and the cup is told by one visitor. How far the later rules were obeyed is not known."
+id = "roman-customs-east"
+title = "Roman customs enter the Eastern Churches, and many go out again"
+one_sentence = "From the Crusades on, Armenians, Maronites, Indians, Syrians and Copts took up customs of the Roman Mass or were made to; since 1881 many of these have been taken out."
+certainty = "Most steps are read in a book or in the acts of a synod. That Copts gave up yeast and the cup is told by one visitor. How far each rule was obeyed is not known."
+theme = "gestures"
 steps = [
+  { at = "armenian/latin.opening" },
+  { at = "armenian/latin.last" },
+  { at = "maronite/1594.institution" },
+  { at = "malabar/1599.anaphora", says = "The words of consecration" },
   { at = "syriac/1853.communion" },
   { at = "syriac/1853.lamb" },
   { at = "syriac/1853.last" },
+  { at = "italo-albanian/1881.anaphora" },
   { at = "coptic/1882.bread" },
   { at = "coptic/1882.communion" },
   { at = "syriac/1888.communion" },
@@ -21461,6 +21484,8 @@ steps = [
   { at = "syriac/1888.last" },
   { at = "coptic/cairo.bread" },
   { at = "coptic/cairo.communion" },
+  { at = "geez/1937.directions" },
+  { at = "pittsburgh/2007.directions", says = "The people are no longer" },
 ]
 
 [[stories]]
@@ -21478,12 +21503,17 @@ steps = [
 ]
 
 [[stories]]
-id = "holy-god-crucified"
-title = "“Who was crucified for us”: words added to “Holy God”"
-one_sentence = "At Antioch in the fifth century these words were added to the hymn; Syriac and Coptic Catholics left them out, and an English book of the Syro-Malankara Church has them."
-certainty = "Each step has its own source. When the Catholics left the words out is not known, nor whether the Syro-Malankara Church ever did."
+id = "holy-god"
+title = "“Holy God”: one hymn in many rites"
+one_sentence = "First heard of in 451, it was soon sung in Persia, Gaul and Armenia; Antioch added words to it, which Syriac and Coptic Catholics left out and an English book of 2023 has."
+certainty = "Each step has its own source. When the Catholics left the added words out is not known, nor whether the Syro-Malankara Church ever did."
+theme = "songs"
 steps = [
+  { at = "greek/451.opening", says = "The hymn" },
   { at = "syriac/peter.opening" },
+  { at = "chaldean/540.opening" },
+  { at = "gaul/720.holy-god" },
+  { at = "armenian/stepanos.opening", says = "A psalm" },
   { at = "coptic/1882.holy-god" },
   { at = "syriac/1888.opening" },
   { at = "malankara/2023.holy-god" },
@@ -21500,4 +21530,44 @@ steps = [
   { at = "syriac/1881.creed" },
   { at = "malankara/1930.creed" },
   { at = "malankara/2023.creed" },
+]
+
+[[stories]]
+id = "pope-named-east"
+title = "The pope’s name comes into the Eastern Liturgies"
+one_sentence = "Between 1599 and 1952 one Church after another began to print the name of the pope of Rome in its prayers, or was told to say it."
+certainty = "Each step has its own source. That a book does not name him does not prove that no priest did: among the Copts it was a custom before it was a rule."
+theme = "named"
+steps = [
+  { at = "malabar/1599.naming", says = "The pope and" },
+  { at = "ruthenian/1692.entrances", says = "The pope is named" },
+  { at = "italo-albanian/1742.names" },
+  { at = "romanian/1756.naming" },
+  { at = "pittsburgh/1773.pope" },
+  { at = "melkite/1839.anaphora", says = "The pope is named" },
+  { at = "romanian/1872.naming" },
+  { at = "syriac/1881.naming" },
+  { at = "coptic/cairo.naming" },
+  { at = "malankara/1930.naming" },
+  { at = "russian/1940.pope" },
+  { at = "greek/1950.living" },
+]
+
+[[stories]]
+id = "anaphoras-east"
+title = "The great prayers of the East: fewer and fewer, then more again"
+one_sentence = "For a thousand years patriarchs, synods and printed books left ever fewer of them in use; since 1945 old ones have come back into the Mass."
+certainty = "Each step has its own source. The Churches acted for different reasons, and each on its own."
+theme = "great-prayer"
+steps = [
+  { at = "chaldean/650.anaphoras" },
+  { at = "coptic/1131.anaphoras" },
+  { at = "armenian/1513.anaphoras" },
+  { at = "malabar/1599.anaphora", says = "The anaphoras of Theodore" },
+  { at = "maronite/1763.anaphoras", says = "Eight anaphoras" },
+  { at = "geez/1945.anaphoras" },
+  { at = "maronite/1973.anaphoras" },
+  { at = "malankara/1987.anaphora" },
+  { at = "maronite/2005.anaphoras" },
+  { at = "malabar/2018.anaphora" },
 ]
