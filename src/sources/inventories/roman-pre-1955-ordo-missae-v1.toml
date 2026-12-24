@@ -433,7 +433,7 @@ propers = ["Communicantes", "Hanc igitur", "Quam oblationem", "Qui pridie"]
 mass = "easter-vigil"
 form_id = "main"
 locus = "Bonn PDF 369–373, printed pp. 265–269, and Tours Mame 1922, PDF 381–384, printed pp. 267–270. The rites and the litany come first. The priest says Psalm 42 with the Gloria Patri and the Confiteor at the foot of the altar. 'Non dicitur Credo', 'Non dicitur Offertorium', 'pacis osculum non datur', 'Agnus Dei non dicitur nec Postcommunio: dicuntur tamen tres consuetae Orationes ante Communionem'. The Communicantes and Hanc igitur are printed for the night. Vespers follows Communion."
-exclude = ["praeparatio/rubrica-benedictio-incensi-et-introitus", "oblatio/nota-incarnationis", "oblatio/rubrica-offertorium"]
+exclude = ["praeparatio/rubrica-benedictio-incensi-et-introitus"]
 exclude_ranges = [
   {first = "oblatio/credo-heading", last = "oblatio/et-in-spiritum-sanctum"},
   {first = "canon/communicantes-nativitate", last = "canon/hanc-igitur"},
