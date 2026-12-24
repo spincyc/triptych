@@ -3105,7 +3105,7 @@ def resolve_propers(
                 if (inner["latin_ending"] != "omit-final-alleluia"
                         or not str(inner.get("citation") or "").strip()
                         or taken.get("name") != "Sequence"
-                        or not str(taken.get("text") or "").rstrip().endswith(" Amen. Alleluia.")):
+                        or not re.search(r" Amen\. Allel[uú][ij]a\.\s*\Z", str(taken.get("text") or ""))):
                     problems.append(f"mass {key}: a Latin Sequence ending requires the cited Amen. Alleluia. source")
                     continue
                 if document.get("calendar") == "roman-1962":

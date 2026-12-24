@@ -925,6 +925,15 @@ class TrackedRecensionTest(unittest.TestCase):
             with self.subTest(name), self.assertRaisesRegex(ValueError, "precedes"):
                 _calendars.preceding_services({"candles": first, "candlemas": second}, edition)
 
+    def test_the_older_spelling_of_alleluia_ends_the_pentecost_sequence(self):
+        """The older book's own text of the Sequence ends in «Allelúja»."""
+        document = _calendars.load_document(self.root, "roman-pre-1955")
+        masses = _calendars.mass_index(document)
+        sequence = next(proper for proper in masses["pentecost"]["propers"] if proper["name"] == "Sequence")
+        sequence["text"] = "Da perénne gáudium. Amen. Allelúja."
+        self.assertEqual(
+            _calendars.resolve_propers(document, masses["pentecost-ember-saturday"], masses=masses)[1], [])
+
     def test_the_parts_of_a_long_rite_have_headings(self):
         headed = {
             "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
