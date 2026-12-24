@@ -2722,6 +2722,62 @@ inspection_status = "inspected"
 inspection = "Chapter 43, sections 8–57, was read on the page images (scan images 133–138)."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "eastern-thin-declercq1952"
+title = "C. de Clercq, Histoire des conciles XI/2: Conciles des Orientaux catholiques, Paris 1952"
+url = "https://archive.org/details/histoiredesconci112hefele"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 571–601, 627, 642–666, 757–781 and 1037–1052."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-sharfeh-acts"
+title = "Synodus Sciarfensis Syrorum in Monte Libano celebrata anno 1888, Rome 1896"
+url = "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/478309/manifest"
+inspection_status = "inspected"
+inspection = "Read on page images: pp. 32–41, 85–90, 95–98 and 106–111."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-cairo-acts"
+title = "Synodus Alexandrina Coptorum habita Cairi in Aegypto anno 1898, Rome 1899"
+url = "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/324533/manifest"
+inspection_status = "inspected"
+inspection = "Read on page images: pp. 50–53, 88–91, 100–101, 105–108 and 179."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-mosul1881"
+title = "Service de la Messe selon le rit syrien, nouvelle édition, Mosul 1881"
+url = "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/310934"
+inspection_status = "inspected"
+inspection = "Read in the checked Syriac text of this library: pp. 15–16 and the prayers of the deacon."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-malankara-english2023"
+title = "English Order of the Holy Qurbono of the Syro-Malankara Catholic Church, 2023"
+url = "https://archive.malankaralibrary.com/ImageUpload/258457d35ed706e153ca5ee7ab629a09.pdf"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 18 and 32."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-mercer1915"
+title = "S. A. B. Mercer, The Ethiopic Liturgy, Milwaukee and London 1915"
+url = "https://archive.org/details/ethiopicliturgyi00mercuoft"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 84 and 146."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-thin-tuki1736"
+title = "Raphael Tuki, Missale copto-arabicum, Rome 1736"
+url = "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288"
+inspection_status = "inspected"
+inspection = "The page of the Creed, part II p. 86, was read earlier on the page image; see the stage source alexandrian-stages-tuki1736. It was not opened again for this link."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4105,6 +4161,54 @@ basis = "Described by King and Bonniwell."
 limitations = "The manuscript was not read."
 evidence = [
   { source_id = "rel-king", locus = "pp. 251–254" },
+]
+
+[[entities]]
+id = "eastern-thin-lebanon-1736"
+kind = "textual-tradition"
+label = "Synod of Mount Lebanon, 1736"
+scope = "The rules of the Maronite synod for the Mass and the sacraments."
+family = "west-syriac"
+basis = "The Syrian synod of 1888 cites it, and de Clercq names it as a model."
+limitations = "A set of rules for the Mass, not a service book. The acts were not opened here."
+evidence = [
+  { source_id = "eastern-thin-declercq1952", locus = "p. 601" },
+]
+
+[[entities]]
+id = "eastern-thin-blaj-1872"
+kind = "textual-tradition"
+label = "First council of Blaj, 1872"
+scope = "The rules of the Romanian council for the Liturgy and the sacraments."
+family = "byzantine"
+basis = "De Clercq names it as a model of the Syrian synod of 1888."
+limitations = "A set of rules for the Mass, not a service book. The acts were not opened here."
+evidence = [
+  { source_id = "eastern-thin-declercq1952", locus = "pp. 601 and 642–655" },
+]
+
+[[entities]]
+id = "eastern-thin-sharfeh-1888"
+kind = "textual-tradition"
+label = "Synod of Sharfeh, 1888"
+scope = "The rules of the Syrian Catholic synod for the Mass and the sacraments."
+family = "west-syriac"
+basis = "Read in the printed Latin acts."
+limitations = "A set of rules for the Mass, not a service book."
+evidence = [
+  { source_id = "eastern-thin-sharfeh-acts", locus = "pp. 32–41 and 85–111" },
+]
+
+[[entities]]
+id = "eastern-thin-cairo-1898"
+kind = "textual-tradition"
+label = "Synod of Alexandria, held at Cairo in 1898"
+scope = "The rules of the Coptic Catholic synod for the Mass and the sacraments."
+family = "alexandrian"
+basis = "Read in the printed Latin acts."
+limitations = "A set of rules for the Mass, not a service book."
+evidence = [
+  { source_id = "eastern-thin-cairo-acts", locus = "pp. 50–53, 88–91, 100–101 and 105–108" },
 ]
 
 [[relationships]]
@@ -6808,6 +6912,113 @@ limitations = "The words come from the Psalms and other churches may have used t
 evidence = [
   { source_id = "rel-legg-tracts", locus = "p. 77" },
   { source_id = "rel-conny-1859", locus = "p. 91" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-lebanon-to-sharfeh"
+kind = "borrowing"
+label = "The Syrian synod of 1888 draws on the Maronite synod of 1736"
+from = "eucharistic-books:entity:eastern-thin-lebanon-1736"
+to = "eucharistic-books:entity:eastern-thin-sharfeh-1888"
+certainty = "sourced"
+scope = "Rules on the sacraments."
+basis = "The Syrian acts cite the Synod of Mount Lebanon. De Clercq says that the Syrian bishops often used it without naming it."
+limitations = "Which rules on the Mass come from it was not worked out."
+evidence = [
+  { source_id = "eastern-thin-sharfeh-acts", locus = "pp. 89–90" },
+  { source_id = "eastern-thin-declercq1952", locus = "p. 601" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-blaj-to-sharfeh"
+kind = "borrowing"
+label = "The Syrian synod of 1888 draws on the Romanian council of 1872"
+from = "eucharistic-books:entity:eastern-thin-blaj-1872"
+to = "eucharistic-books:entity:eastern-thin-sharfeh-1888"
+certainty = "attributed"
+scope = "Rules of the synod as a whole."
+basis = "De Clercq names the Romanian council among the sources that the Syrian bishops used."
+limitations = "His judgement. The two texts were not compared here, and no rule on the Mass is named."
+evidence = [
+  { source_id = "eastern-thin-declercq1952", locus = "p. 601" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-sharfeh-to-cairo"
+kind = "borrowing"
+label = "The Coptic synod of 1898 follows the Syrian synod of 1888"
+from = "eucharistic-books:entity:eastern-thin-sharfeh-1888"
+to = "eucharistic-books:entity:eastern-thin-cairo-1898"
+certainty = "attributed"
+scope = "The second section, on the sacraments and the Mass."
+basis = "De Clercq says that the Syrian synod was the constant guide of this section and was often copied."
+limitations = "His judgement. On some points the two differ: the Syrians forbid the priest to bend the knee after the words of Jesus, and the Copts order it."
+evidence = [
+  { source_id = "eastern-thin-declercq1952", locus = "pp. 760–761" },
+  { source_id = "eastern-thin-sharfeh-acts", locus = "p. 107" },
+  { source_id = "eastern-thin-cairo-acts", locus = "p. 108" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-filioque-to-coptic-1736"
+kind = "borrowing"
+label = "“And the Son” enters the Coptic Mass printed at Rome in 1736"
+from = "eucharistic-books:entity:dc-roman-creed"
+to = "eastern:alex-coptic-1736"
+certainty = "sourced"
+scope = "The words “and the Son” in the Creed."
+basis = "The Missal of 1736 has them; the Mass of the Orthodox Copts does not."
+limitations = "That they come from the Creed of Rome follows from the place and the makers of the book; no source read here tells how they were put in."
+evidence = [
+  { source_id = "eastern-thin-tuki1736", locus = "part II, p. 86" },
+  { source_id = "eastern-thin-mercer1915", locus = "p. 84" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-filioque-to-mosul-1881"
+kind = "borrowing"
+label = "“And the Son” stands in the Syriac Mass printed at Mosul in 1881"
+from = "eucharistic-books:entity:dc-roman-creed"
+to = "eastern:syr-mosul-1881"
+certainty = "sourced"
+scope = "The words “and the Son” in the Creed."
+basis = "The Syriac book has them, and the synod of 1888 approves the addition."
+limitations = "The first Syriac Catholic book that could be read, not proved to be the first with the words. The title calls it a new edition."
+evidence = [
+  { source_id = "eastern-thin-mosul1881", locus = "pp. 15–16" },
+  { source_id = "eastern-thin-sharfeh-acts", locus = "p. 33, rule IV" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-thin-crucified-clause-malankara-2023"
+kind = "shared-text"
+label = "The Syro-Malankara book of 2023 has “who was crucified for us” in “Holy God”"
+from = "eucharistic-books:entity:dc-syriac-trisagion-clause"
+to = "eastern:syriac-malankara-mal-2023-english"
+certainty = "sourced"
+scope = "The words added to the hymn."
+basis = "The same words stand in the Mass of the Syrian Orthodox and, in Syriac and English, in the book of 2023."
+limitations = "By which books they came is not known."
+evidence = [
+  { source_id = "eastern-thin-malankara-english2023", locus = "p. 18" },
 ]
 comparison_ids = []
 git_ancestry = false
