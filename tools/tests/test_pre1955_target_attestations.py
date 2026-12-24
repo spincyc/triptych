@@ -6,6 +6,7 @@ artifact. Its review is an implementation fixture, not a source acceptance.
 from __future__ import annotations
 
 import copy
+import hashlib
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 import json
@@ -400,6 +401,28 @@ class PublicEvidenceTests(unittest.TestCase):
         note = tool.select_texts(proper, "la")[0][2]
         self.assertIn("the page images were not read for this prayer", note)
         self.assertIn("its use on this civil date is unverified", note)
+
+
+class MovedStructureTests(unittest.TestCase):
+    """A marked place follows its word when a witness spells the text otherwise."""
+
+    OLD = "Alleluia. (Hic genuflectitur) V. Veni, Sancte Spiritus. Alleluia. Amen."
+    NEW = "Allelúja. (Hic genuflectitur)V. Veni Sancte Spíritus. Allelúja. Amen."
+
+    def structure(self):
+        return {"text_sha256": hashlib.sha256(self.OLD.encode()).hexdigest(), "checked": "Page 1.",
+                "stanzas": [{"offset": 0, "opens": "Alleluia."},
+                            {"offset": self.OLD.index("Alleluia. Amen"), "opens": "Alleluia. Amen."}],
+                "actions": [{"kind": "rubric", "offset": 10, "text": "(Hic genuflectitur)"}]}
+
+    def test_places_are_found_again_by_their_words(self):
+        moved = attested.moved_structure(self.structure(), self.OLD, self.NEW)
+        self.assertEqual(moved["text_sha256"], hashlib.sha256(self.NEW.encode()).hexdigest())
+        self.assertEqual(moved["stanzas"][1], {"offset": self.NEW.index("Allelúja. Amen"), "opens": "Allelúja. Amen."})
+        self.assertEqual(moved["actions"][0]["offset"], self.NEW.index("(Hic"))
+
+    def test_nothing_is_carried_to_other_words(self):
+        self.assertIsNone(attested.moved_structure(self.structure(), self.OLD, self.NEW.replace("Veni", "Veni, veni")))
 
 
 if __name__ == "__main__":

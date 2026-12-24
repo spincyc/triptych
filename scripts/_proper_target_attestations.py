@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import copy
 from dataclasses import dataclass
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -625,6 +626,43 @@ def load(root: Path, calendar_root: Path, calendar: str, document: dict, sources
     return ([], problems) if problems else (admitted, [])
 
 
+def moved_structure(structure: dict, old: str, new: str) -> dict | None:
+    """The stanzas and rubrics of `old`, set at the same words of `new`.
+
+    A witness changes the spelling, accents and points of an inherited text, so
+    the places counted in the old text no longer fit. The words are the same and
+    in the same order; each place is therefore found again by its word. Where
+    that cannot be done exactly, nothing is carried over.
+    """
+    if structure.get("text_sha256") != hashlib.sha256(old.encode("utf-8")).hexdigest():
+        return structure  # already wrong for the inherited text: leave it for the check to refuse
+    before, after = (list(re.finditer(r"[^\W\d_]+", text)) for text in (old, new))
+    if words(old) != words(new) or len(before) != len(after):
+        return None
+    result = copy.deepcopy(structure)
+    for kind, field in (("stanzas", "opens"), ("actions", "text")):
+        for place in result.get(kind) or []:
+            number = sum(match.start() < place["offset"] for match in before)
+            if number == len(before):
+                return None
+            if kind == "stanzas":
+                start = after[number].start() if number else 0
+                size = len(place[field].split())
+                found = " ".join(new[start:].split()[:size])
+                if words(found) != words(place[field]):
+                    return None
+                place[field] = found
+            else:
+                start = after[number].start() - (before[number].start() - place["offset"])
+                if start < 0 or not new.startswith(place[field], start):
+                    return None
+            place["offset"] = start
+    result["text_sha256"] = hashlib.sha256(new.encode("utf-8")).hexdigest()
+    result["checked"] += (" The words of this calendar's own witness are the same; "
+                          "the places are set at the same words of its text.")
+    return result
+
+
 def apply(document: dict, rows: list[dict], *, copied: bool = False) -> dict:
     """Set each attested body, on a copy unless the caller already made one."""
     if not rows:
@@ -633,6 +671,13 @@ def apply(document: dict, rows: list[dict], *, copied: bool = False) -> dict:
     held = owners(result, {row["mass"] for row in rows})
     for row in rows:
         owner = held[tuple(row[field] for field in COORDINATE)][0]
+        structure = owner.get("text_structure")
+        if structure and isinstance(owner.get("text"), str) and owner["text"] != row["text"]:
+            moved = moved_structure(structure, owner["text"], row["text"])
+            if moved:
+                owner["text_structure"] = moved
+            else:
+                del owner["text_structure"]
         owner["text"] = row["text"]
         owner["_target_witness_context"] = dict(row["context"])
     return result
