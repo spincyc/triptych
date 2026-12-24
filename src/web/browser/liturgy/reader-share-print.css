@@ -318,15 +318,6 @@
   }
 }
 
-@media print {
-  .reader-document .execution-source-apparatus { display: block; break-inside: avoid; }
-  .reader-document .execution-source-apparatus details > :not(summary) { display: block; }
-}
-
-@media print {
-  .reader-document .name-execution-apparatus { display: block; break-inside: avoid; }
-}
-
 .reader-instrument .source-local-actor-controls { margin: 0 0 0.75rem; }
 .reader-instrument .source-local-actor-controls button {
   min-height: 2.25rem;

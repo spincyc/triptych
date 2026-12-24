@@ -199,7 +199,7 @@ process.stdout.write(JSON.stringify(results));
             with self.subTest(key=report['key'], mode=report['mode']):
                 self.assertEqual(report['prayers'], 3)
                 self.assertTrue(report['unchanged'] and report['noAttachment'] and report['hold'] and report['unsupported'])
-                self.assertTrue(all(r['holds'] == 1 and r['groups'] == 0 and 'does not establish Office or votive use' in r['text'] for r in report['rendered']))
+                self.assertTrue(all(r['holds'] == 1 and r['groups'] == 0 and 'This page has no date and does not settle which Mass is said' in r['text'] for r in report['rendered']))
 
     def test_read_and_missal_keep_every_member_exact_and_do_not_fill_english_or_latin_holds(self):
         harness = r"""
@@ -359,7 +359,7 @@ require(root + '/scripts/lectern/bridge.js');
             self.assertEqual(len(prayers), 3)
             for prayer in prayers:
                 text = words(prayer["blocks"])
-                self.assertEqual(text.count("These two prayers count as one"), 1)
+                self.assertEqual(text.count("These two prayers are said under one ending"), 1)
                 if identifier != "english": self.assertIn("Pauli", text)
             self.assertTrue(row["branch"]["settled"])
         study = words(replies["study"]["value"][0]["blocks"])
@@ -367,8 +367,8 @@ require(root + '/scripts/lectern/bridge.js');
         direct = replies['propers']['value']
         self.assertTrue(any(a['scope'] == 'inseparable-oration-assembly' for a in direct['explicitAbsences']))
         for prayer in [e for e in direct['events'] if e.get('slot') in {'Collect', 'Secret', 'Postcommunion'}]:
-            self.assertIn('does not establish Office or votive use', words(prayer['blocks']))
-            self.assertNotIn('These two prayers count as one', words(prayer['blocks']))
+            self.assertIn('This page has no date and does not settle which Mass is said', words(prayer['blocks']))
+            self.assertNotIn('These two prayers are said under one ending', words(prayer['blocks']))
         self.assertIn('Unresolved prayer assembly', words(replies['propers-study']['value']))
 
 

@@ -413,7 +413,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
     :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus,
       .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
-      .conclusion-source-quotation, .ordinary-element details.text-note[data-said-above]) {
+      .conclusion-source-quotation, .execution-source-apparatus, .name-execution-apparatus, .ordinary-element details.text-note[data-said-above]) {
     display: none;
   }
   .reader-instrument[data-reader-mode="missal"]:has(.reader-inline-sources input:not(:checked))
@@ -825,6 +825,7 @@ body:has(.reader-instrument) > .site-footer,
  * rubric printed inside a prayer is set as a rubric -- italic as well as red,
  * so its kind is never carried by colour alone. */
 .reader-instrument .reader-document .composed-stanzas > .stanza { margin: 0; }
+.reader-instrument .reader-document .composed-verse { white-space: pre-line; }
 .reader-instrument .reader-document .composed-stanzas > .stanza + .stanza { margin-top: 0.62em; }
 .reader-instrument .reader-document :is(.inline-rubric, .rite-direction) {
   color: var(--instrument-accent);
@@ -2199,7 +2200,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
     :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .ordinary-locus, .text-side-meta,
       .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,
-      .conclusion-source-quotation) {
+      .conclusion-source-quotation, .execution-source-apparatus, .name-execution-apparatus) {
     display: none;
   }
   .reader-instrument[data-reader-mode="missal"]:has(.reader-inline-sources input:not(:checked))

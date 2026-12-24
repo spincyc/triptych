@@ -42,8 +42,8 @@ for(const date of ['2026-06-30','2027-02-22','2060-02-22']){
  const result=adapt(date);for(const event of result.events.filter(e=>e.orationGroups)){
   const hook=event.sourceHooks.find(h=>h.kind==='proper-structure').id.split('/');const proper=structure.masses.find(m=>m.key===hook[1]).propers[Number(hook[2])-1];
   const node=Triptych.renderProper(proper,{},null,{orations:'en',eventId:event.id,structure,orationGroups:event.orationGroups,executionSource:event.executionSource||null});
-  const rows=bounded({events:[event]});for(const row of rows){const source=row.executionSource.source;const petition=source.source_text.slice(0,source.ranges[0].end);assert.ok(node.textContent.includes(petition));assert.ok(node.textContent.includes('Historical witness ending: '+source.source_text.slice(source.ranges[2].start)));assert.ok(node.textContent.includes(source.source_text));}
-  assert.ok(node.querySelector('.execution-source-apparatus').hasAttribute('data-copy'));assert.ok(dom.read(node).some(b=>b.runs.some(r=>r.text.includes('Historical witness ending:'))));checks++;
+  const rows=bounded({events:[event]});for(const row of rows){const source=row.executionSource.source;const petition=source.source_text.slice(0,source.ranges[0].end);assert.ok(node.textContent.includes(petition));assert.ok(node.textContent.includes('Ending in the book: '+source.source_text.slice(source.ranges[2].start)));assert.ok(node.textContent.includes(source.source_text));}
+  assert.ok(node.querySelector('.execution-source-apparatus').hasAttribute('data-copy'));assert.ok(dom.read(node).some(b=>b.runs.some(r=>r.text.includes('Ending in the book:'))));checks++;
  }
 }
 // Study preserves the source/execution distinction, public proof hooks and separate coverage.
