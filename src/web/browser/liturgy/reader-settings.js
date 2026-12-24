@@ -488,9 +488,12 @@
     const Share = win.TriptychReaderSharePrint;
     action(actions, 'settings-copy-today', 'Copy a link to today with my settings', async function (event) {
       const share = Share || win.TriptychReaderSharePrint;
-      const url = Preferences.todayLink(win, currentState(), (debug().observances || {}).offered);
+      const calendars = (debug().observances || {}).offered;
+      const url = Preferences.todayLink(win, currentState(), calendars);
       const copied = share && await share.copyUrl(url, win.navigator, doc, event.currentTarget || doc.activeElement);
-      sayStatus(copied ? 'Link copied. It opens the current day with these settings.'
+      sayStatus(copied ? 'Link copied. It opens the current day in this missal, with these languages and notes' +
+        (!calendars || calendars.length ? ' and these calendar settings' : '') + '. ' +
+        'Text size, typeface, spacing, width and screen stay with each device.'
         : 'The link could not be copied: ' + url);
     });
     action(actions, 'settings-details', 'Sources and details…', function () { openFromSheet('details'); });
@@ -607,7 +610,7 @@
         version.row.querySelector('label').textContent = languageName(state.languages.orations) + ' version';
         version.select.replaceChildren();
         const active = held.find(function (one) { return one.active; });
-        version.select.appendChild(new win.Option('All versions held', ''));
+        version.select.appendChild(new win.Option('Whichever has the text', ''));
         held.forEach(function (one) {
           version.select.appendChild(new win.Option(one.shortTitle || one.title || one.id, one.id));
         });

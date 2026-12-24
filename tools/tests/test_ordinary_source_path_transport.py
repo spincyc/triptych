@@ -138,14 +138,15 @@ class OrdinarySourcePathTransport(unittest.TestCase):
         with self.assertRaisesRegex(O.SourceError, 'every original unsupported applicability marker'):
             self.check_mass(mass, ordinary=ordinary)
 
-    def test_palm_unavailable_frame_is_preserved_without_a_full_frame_claim(self):
+    def test_palm_sunday_is_seated_in_its_own_order(self):
+        """Each path of the procession Gospel keeps the seat that this Mass names."""
         palm = next(m for m in self.structure['masses'] if m['key'] == 'palm-sunday')
-        self.assertEqual(palm['ordinary_frame']['applicability'], 'unavailable')
+        self.assertNotIn('ordinary_frame', palm)
         with patch.object(O.subprocess, 'run', wraps=O.subprocess.run) as run:
             result = self.check_mass(palm)
-        self.assertEqual(result['full_forms'], 0)
-        self.assertEqual(result['nonfull_forms'], 1)
-        self.assertFalse(json.loads(run.call_args.kwargs['input'])['forms'][0]['full'])
+        self.assertEqual(result['full_forms'], 1)
+        self.assertEqual(result['nonfull_forms'], 0)
+        self.assertTrue(json.loads(run.call_args.kwargs['input'])['forms'][0]['full'])
         self.assertNotIn('events', result['source_appointments'][0])
 
     def test_legacy_path_is_unchanged_and_missing_node_fails_for_new_paths(self):

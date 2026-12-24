@@ -49,7 +49,7 @@ KINDS = frozenset(
 )
 REQUIRED = frozenset({"key", "designator", "kind", "rite", "language", "year", "sources"})
 OPTIONAL = frozenset({
-    "act", "recension", "calendar", "qualification", "witnesses", "capability", "not_offered",
+    "act", "recension", "calendar", "qualification", "public_note", "witnesses", "capability", "not_offered",
 })
 # What a reader may do with an offered book. A row declares one of these or,
 # in `not_offered`, why there is nothing to read; never both, never neither.
@@ -144,7 +144,8 @@ def calendar_identity(repository: Path, calendar: str) -> dict | None:
             return {
                 "edition": row["designator"],
                 "edition_short": short_form(row["designator"]),
-                "edition_qualification": str(row.get("qualification") or ""),
+                # The page prints the plain note; `qualification` stays in the registry.
+                "edition_qualification": str(row.get("public_note") or ""),
                 "rite": str(row.get("rite") or ""),
                 "capability": str(row.get("capability") or ""),
             }
@@ -404,7 +405,7 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
         kind = row.get("kind")
         if kind not in KINDS:
             out.append(f"{where}.kind has unknown value {kind!r}")
-        for field in ("rite", "qualification"):
+        for field in ("rite", "qualification", "public_note"):
             value = row.get(field)
             if field in row and (not isinstance(value, str) or not value.strip()):
                 out.append(f"{where}.{field} must be a non-empty string")
@@ -460,6 +461,8 @@ def problems(repository: Path, *, required: bool = False) -> list[str]:
                     out.append(f"{where}.calendar {calendar!r} has no propers.yaml")
             if not isinstance(row.get("qualification"), str):
                 out.append(f"{where}: a reader calendar's designator needs its qualification")
+            if not isinstance(row.get("public_note"), str):
+                out.append(f"{where}: a reader calendar's designator needs its public_note")
 
     leads = document.get("leads", [])
     if not isinstance(leads, list):

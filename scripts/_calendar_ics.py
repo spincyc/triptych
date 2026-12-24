@@ -1544,18 +1544,22 @@ def resolve_span_events(
                         if disp == "reduced":
                             seen_sec_keys.add(lid)
                             l_link = cal_links.get(l_key)
+                            lenten = season_key == "lent"
                             secondary_specs.append({
                                 "key": lid,
                                 "lookup_key": l_key,
-                                "summary_prefix": "Optional Commemoration (Lent)",
+                                "summary_prefix": "Optional Commemoration (Lent)" if lenten else "Commemoration",
                                 "title": l_title,
                                 "latin": None,
-                                "rank": "Lenten Commemoration",
-                                "category": "SECONDARY,REDUCED-MEMORIAL",
+                                "rank": "Lenten Commemoration" if lenten else "Commemoration",
+                                "category": "SECONDARY,REDUCED-MEMORIAL" if lenten else "SECONDARY,COMMEMORATION",
                                 "subjects": list(l_link["subjects"]) if l_link else [],
                                 "med_group": l_link["meditation_group"] if l_link else default_med_group,
                                 "notes": [tr("Memorial reduced in Lent to an optional commemoration by its Collect (General Instruction of the Roman Missal, no. 355a).",
-                                    "En Cuaresma, la memoria se reduce a una conmemoración facultativa con la oración colecta (Instrucción General del Misal Romano, n. 355a).")],
+                                    "En Cuaresma, la memoria se reduce a una conmemoración facultativa con la oración colecta (Instrucción General del Misal Romano, n. 355a).")
+                                    if lenten else
+                                    tr("The Mass is of the weekday; the Collect of this memorial may be said in it (General Instruction of the Roman Missal, no. 355a).",
+                                    "La Misa es de la feria; en ella puede decirse la oración colecta de esta memoria (Instrucción General del Misal Romano, n. 355a).")],
                             })
                         elif disp == "transferred":
                             dest = loser.get("destination") or "another date"

@@ -243,10 +243,10 @@
     const box = input.reading.querySelector('.candidate-failure');
     if (!box) return;
     const heading = box.querySelector('h2');
-    if (heading) heading.textContent = 'Resolve choices before comparing';
+    if (heading) heading.textContent = 'Choose first, then compare';
     const T = root.Triptych;
     const actions = T.el('div', 'compare-recovery-actions');
-    const back = T.el('button', 'candidate-choice-apply', 'Return to Read to resolve choices');
+    const back = T.el('button', 'candidate-choice-apply', 'Choose in Read');
     back.type = 'button';
     back.addEventListener('click', function () {
       input.navigate({ mode: 'read' }, URL_KEYS, { location: { kind: 'top', id: null }, focus: 'title' });
@@ -371,7 +371,7 @@
       const cycleOption = dimension.querySelector('[value="lectionary-cycle"]');
       cycleOption.disabled = cycles.length < 2;
       [primary, peer].forEach(function (control) {
-        control.replaceChildren(new Option('Choose a held cycle', ''));
+        control.replaceChildren(new Option('Choose a year', ''));
         cycles.forEach(function (cycle) { control.appendChild(new Option(input.T.cycleLabel(cycle), cycle)); });
       });
       const alternatives = heldAlternatives(input.runtime.result);
@@ -429,11 +429,11 @@
         note.textContent = 'Choose two different translations.'; return;
       }
       if (alternatives && (!alternative.value || !peerAlternative.value || alternative.value === peerAlternative.value)) {
-        note.textContent = 'Choose two different source reading alternatives.';
+        note.textContent = 'Choose two different readings.';
         return;
       }
       if (!alternatives && !witnesses && !bibles && (cycles ? !primary.value || !peer.value || primary.value === peer.value : !select.value)) {
-        note.textContent = cycles ? 'Choose two different held cycles.' : 'Choose another oration language.';
+        note.textContent = cycles ? 'Choose two different years.' : 'Choose another language for the prayers.';
         return;
       }
       const captured = input.readerShell.captureSemanticLocation();

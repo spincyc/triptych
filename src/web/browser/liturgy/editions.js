@@ -17,17 +17,17 @@
   const NOT_OFFERED = Object.freeze({
     'rights-restricted': 'Still in copyright, so the text cannot be shown.',
     'rights-unresolved': 'Whether the text may be shown has not been settled.',
-    'no-copy': 'No copy of this book is held here.',
-    'not-prepared': 'A copy is held, but no text has been prepared for reading.'
+    'no-copy': 'We have no copy of this book.',
+    'not-prepared': 'We have a copy, but its text is not ready to read yet.'
   });
   const LEADS = Object.freeze({
-    'unestablished': 'The records deny or doubt that this edition exists.',
-    'reported-unverified': 'Only reported. Not checked against a copy.',
-    'authority-locus-unconfirmed': 'A copy is held, but the page that says who authorised the book has not been found.',
-    'copy-not-registered': 'Described in the records, but no copy is held here.'
+    'unestablished': 'It is doubtful that this edition ever existed.',
+    'reported-unverified': 'Reported by others; we have not checked a copy.',
+    'authority-locus-unconfirmed': 'We have a copy, but have not found the page that says who authorised the book.',
+    'copy-not-registered': 'Known only from descriptions; we have no copy.'
   });
   const LANGUAGES = Object.freeze({ la: 'Latin', en: 'English', es: 'Spanish' });
-  const UNKNOWN = 'The reason is not recorded.';
+  const UNKNOWN = 'We cannot say why.';
 
   function reasonFor(row) { return NOT_OFFERED[row.not_offered] || UNKNOWN; }
   function leadReason(row) { return LEADS[row.status] || UNKNOWN; }
@@ -117,7 +117,7 @@
       });
       if (data.leads.length) {
         const node = section('leads', 'Mentioned, but not confirmed');
-        node.appendChild(T.el('p', 'editions-note', 'Editions the records mention but have not established. None can be read here.'));
+        node.appendChild(T.el('p', 'editions-note', 'Editions that are mentioned somewhere but not confirmed. None can be read here.'));
         node.appendChild(rowsOf(data.leads, function (row) { return noteRow(row.subject, leadReason(row)); }));
       }
       if (data.not_listed.length) {

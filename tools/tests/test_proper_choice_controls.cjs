@@ -102,7 +102,8 @@ function environment() {
   const seated = new Element('section');
   assert.equal(context.Triptych.decorateUnplacedProper(seated, {kind: 'proper', seat: {placement: 'seated'}}), seated);
   Object.assign(T, {properChoiceLabel: context.Triptych.properChoiceLabel, ordinaryElementIndex: context.Triptych.ordinaryElementIndex,
-    typedUnplacedSeat: context.Triptych.typedUnplacedSeat, decorateUnplacedProper: context.Triptych.decorateUnplacedProper});
+    typedUnplacedSeat: context.Triptych.typedUnplacedSeat, decorateUnplacedProper: context.Triptych.decorateUnplacedProper,
+    plainNote: context.Triptych.plainNote, bookLabel: context.Triptych.bookLabel});
   context.Triptych = T;
   vm.runInContext(source('reading-choices.js'), context);
   vm.runInContext(source('source-choice-controls.js'), context);
@@ -464,15 +465,15 @@ test('changing the appointed prayer retires a witness only when its last text is
 test('dedicated CommonJS controls retain browser DOM, legacy migration, and disabled Day negatives', () => {
   const commonJS = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
   assert.deepEqual(Object.keys(commonJS).sort(), [
-    'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachSourcePathChoices',
+    'ANY_VERSION', 'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachServiceLinks', 'attachSourcePathChoices',
     'choiceOptionName', 'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayChoiceSection', 'dayFormLabel', 'dayFormTitle',
-    'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
+    'dayRank', 'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
     'detailsElsewhere', 'detailsLinkSection',
     'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
     'nameKept', 'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',
     'properChoiceRemovals', 'readableLabel', 'regionWords', 'renderProperChoice', 'renderTranslationWitnessChoice',
-    'replaceReading', 'shortWitnessTitle', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
+    'replaceReading', 'shortWitnessTitle', 'standingLabel', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
     'withheldPositions'
   ]);
   function snapshot(node) {

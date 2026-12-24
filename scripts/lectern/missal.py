@@ -36,7 +36,7 @@ _SOURCE_ID_RE = re.compile(r"\b(?:edition|artifact|passage)\.[a-z0-9_.-]+\b", re
 _COMPLETE_COVERAGE_RE = re.compile(
     r"(\d+)/(\d+)\s+represented texts,\s*(\d+)/(\d+)\s+uses available"
 )
-_COMPLETE_OF_RE = re.compile(r"(\d+)\s+of\s+(\d+)\s+(represented texts|uses)\b")
+_COMPLETE_OF_RE = re.compile(r"(\d+)\s+of\s+(\d+)\s+(represented texts|uses|texts)\b")
 _INCOMPLETE_MARKERS = (
     "unavailable",
     "incomplete",
@@ -52,6 +52,13 @@ _INCOMPLETE_MARKERS = (
     "does not hold",
     "partial",
     "restricted",
+    "none of",
+    "not every",
+    "not all",
+    "not been",
+    "not here",
+    "cannot be shown",
+    "choose a mass",
 )
 _RAW_AUDIT_JSON_RE = re.compile(r"\[\s*\{\s*\"source_word_1_based\".*?\}\s*\]", re.DOTALL)
 _RAW_AUDIT_SENTENCE_RE = re.compile(
@@ -302,7 +309,7 @@ def _render_block_runs(ink: Ink, block: dict, *, accent: str, missal_mode: bool,
                 ink(" — ")
         if "composed-label" in names:
             label, separator, language = text.partition(" · ")
-            if label == "Composed text — not scripture":
+            if label == "Prayer":
                 if separator and language.strip():
                     ink.line(language, _run_style(names, run.get("tags", []), ordinary_element=is_ordinary_el))
                 previous = names
@@ -458,7 +465,7 @@ def ordinary_element(ink: Ink, event: dict, ordinary: dict | None, *, rubrics: b
     filtered = []
     for block in event["blocks"]:
         bclasses = block.get("classes", [])
-        if not rubrics and ("is-action" in bclasses or "ordinary-head-rubric" in bclasses):
+        if not rubrics and {"is-action", "ordinary-head-rubric", "rite-direction"} & set(bclasses):
             continue
         if (outer_loci and block.get("pair") is not None and block.get("tag", "").startswith("h")
                 and _block_plain(block) in outer_loci):
@@ -722,7 +729,7 @@ def memorial_sources(view: dict) -> dict:
 def withheld_positions(ink: Ink, view: dict, before: str | None) -> None:
     for group in (view.get("partialReading") or {}).get("positions", []):
         if group["beforeEventId"] == before:
-            ink.line().line(group["label"], "bold").line("Use in this edition is unverified.", "italic $text-muted")
+            ink.line().line(group["label"], "bold").line("It is not certain that this missal uses this text here.", "italic $text-muted")
             for related in group.get("relatedReadings", []):
                 ink.line(related["label"] + "  [,] Reading settings", "$text-muted")
 
@@ -748,9 +755,9 @@ def formulary_gap(ink: Ink, view: dict) -> None:
 def source_witness(ink: Ink, view: dict, *, detail: bool = False) -> None:
     links = list(witness_readings(view))
     if view.get("partialReading") and not detail:
-        title = "Scripture from this rite" if view["partialReading"]["kind"] == "rite-scripture" else "Partial formulary"
+        title = "Scripture from this rite" if view["partialReading"]["kind"] == "rite-scripture" else "Part of this Mass"
         ink.line(title, "bold").line(view["partialReading"]["description"])
-        ink.line("Appointment sources  [d] Study" + ("  ·  [,] Source texts" if links else ""), "$text-muted")
+        ink.line("Why this is uncertain  [d] Study" + ("  ·  [,] Source texts" if links else ""), "$text-muted")
     opening = next((link for _, link in links if link.get("rite_opening")), None)
     if opening and not detail:
         ink.line("Complete rite in facsimile", "bold")

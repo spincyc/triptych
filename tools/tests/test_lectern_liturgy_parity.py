@@ -945,7 +945,7 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
         runs = [("℣.", ["vr-glyph"]), ("℟", ["cue-mark"]), ("P", ["cue-mark"]),
                 ("Priest", ["speaker-tag", "is-priest"])]
         fallback = blocks(Ink(), [{"runs": [
-            {"text": "Composed text — not scripture · Latin", "classes": ["composed-label"]},
+            {"text": "Prayer · Latin", "classes": ["composed-label"]},
             {"text": "Orémus."}]}], missal_mode=True)
         self.assertEqual(fallback.content().plain, "Latin\nOrémus.\n")
         for source, classes in runs:

@@ -672,7 +672,7 @@ class SourceDrivenFailClosedRegressionTests(unittest.TestCase):
     def test_ordinary_time_oration_gap_does_not_invent_a_collect(self) -> None:
         branch = self.assert_refused("ordinary-time-orations", "oration-owner")
         reason, = branch["unsettled"]
-        self.assertEqual(reason["what"], "the oration owner for an Ordinary Time weekday")
+        self.assertEqual(reason["what"], "The prayers of a weekday in Ordinary Time")
 
     def test_ordinary_time_condition_does_not_fire_when_the_weekday_loses(self) -> None:
         _, branch = self.results["ordinary-time-loses"]

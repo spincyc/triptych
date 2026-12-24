@@ -718,7 +718,7 @@ async function copiedProper(cdp, name) {
   })()`);
 }
 
-const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Set from the Bible/;
+const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Prayer · |Missal text|Bible text|Set from the Bible/;
 
 function assertCopied(row, label) {
   assert.ok(row && row.copied === true, label + ' copy command: ' + JSON.stringify(row));
@@ -784,9 +784,7 @@ function assertMixedClaims(value, label) {
       assert.deepEqual(row.claims, [], where);
     }
   }
-  assert.doesNotMatch(value.notice, /Bible reconstructions/, label + ' notice: ' + value.notice);
-  assert.match(value.notice, new RegExp(mixed.length + ' cited Bible passages beside Missal texts'),
-    label + ' notice: ' + value.notice);
+  assert.doesNotMatch(value.notice, /taken from the chosen Bible/, label + ' notice: ' + value.notice);
 }
 
 async function claimsSurvivePrint(cdp) {
@@ -846,10 +844,10 @@ async function assertions(cdp, base) {
     assert.equal(value.outcome, 'ready');
     // Held bodies do not establish target fidelity or exact Scripture wording.
     assert.equal(value.noticeHidden, false);
-    assert.match(value.notice, /represented texts/);
+    assert.match(value.notice, /texts proper to this Mass are here in Latin/);
     assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
-    assert.match(value.notice, /Bible reconstructions/);
+    assert.match(value.notice, /taken from the chosen Bible, not from the Missal/);
     assert.deepEqual(value.semantic.coverage.map(row => [row.scope, row.completeness]),
       [['formulary:advent-1', 'partial']]);
     assert.equal(value.semantic.resolved.formulary, 'advent-1');
@@ -888,7 +886,7 @@ async function assertions(cdp, base) {
     const claret = await snapshot(cdp);
     assert.equal(claret.outcome, 'ready');
     assert.equal(claret.noticeHidden, false);
-    assert.match(claret.notice, /Latin Propers: 3\/3 represented texts/);
+    assert.match(claret.notice, /All 3 texts proper to this Mass are here in Latin/);
     const collect = claret.semantic.events.find(row => row.editionSlotLabel === 'Collect');
     assert.match(collect.selected.text, /^Deus, qui beatum Antonium Mariam/);
     assert.deepEqual(claret.semantic.coverage.map(row => [row.scope, row.state]),
@@ -1079,23 +1077,18 @@ async function assertions(cdp, base) {
     await candidate(cdp, base, STATES.pre1955Trinity);
     let value = await snapshot(cdp);
     assert.equal(value.sourceHidden, false);
-    assert.match(value.source, /Recension coverage: Partial finding aid/);
-    assert.match(value.source, /Proper text source: .*1962.*inherited partial/i);
-    assert.match(value.notice, /partial finding aid/i);
-    assert.match(value.notice, /inherited material.*remains partial/i);
-    assert.match(value.notice, /Latin Propers: 0\/3 represented texts/);
+    assert.match(value.source, /^Text from the .*1962/);
+    assert.match(value.notice, /This Mass is given as in the .*1962.*has not been fully compared with this missal/);
 
     await candidate(cdp, base, STATES.pre1955Palm);
     value = await snapshot(cdp);
-    assert.match(value.source, /Departure: Replaced/);
-    assert.match(value.source, /Also: Renamed/);
-    assert.match(value.source, /Reslotted/);
+    assert.match(value.source, /^Text from the /);
+    assert.doesNotMatch(value.source, /Departure|Replaced|Reslotted|coverage/i);
 
     await candidate(cdp, base, STATES.pre1955Supper);
     value = await snapshot(cdp);
-    assert.match(value.source, /Departure stated by this recension/i);
-    assert.match(value.source, /Departure: Replaced/);
-    assert.match(value.source, /Also: Moved/);
+    assert.match(value.source, /^Text from the /);
+    assert.doesNotMatch(value.source, /Departure|Replaced|Moved|coverage/i);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.notEqual(await evaluate(cdp,
       `getComputedStyle(document.querySelector('#formulary-source')).display`), 'none');
@@ -2157,7 +2150,7 @@ async function assertions(cdp, base) {
     const labels = form.formularyLabels.concat(form.orationLabels);
     assert.ok(!labels.some(label => /\b0 of 0\b|0\/0/.test(label)), JSON.stringify(labels));
     assert.equal(form.formularyLabel,
-      'Monday of the First Week in Ordinary Time (no composed texts)');
+      'Monday of the First Week in Ordinary Time (no prayers here)');
     await escape(cdp);
   });
 
@@ -2261,7 +2254,7 @@ async function assertions(cdp, base) {
     // Complete roman-1962 oration languages omit redundant (N/M) counts.
     assert.deepEqual(form.orationLabels, ['Latin', 'English']);
     for (const [index, id] of form.witnesses.entries()) {
-      if (id) assert.ok(form.witnessLabels[index].includes(allSoulsEnglishRoles[id].length + ' of 9 uses'));
+      if (id) assert.ok(form.witnessLabels[index].includes(allSoulsEnglishRoles[id].length + ' of 9 texts'));
     }
     const witness = MULTIPLE_TRANSLATION_WITNESS;
     assert.ok(form.witnesses.includes(witness));

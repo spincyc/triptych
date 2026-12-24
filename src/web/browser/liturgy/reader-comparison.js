@@ -200,11 +200,11 @@
     }
     const dimension = input.comparison.dimension;
     if (entrance === 'day' && dimension !== 'recension') {
-      fail('Day comparison currently supports recension only');
+      fail('Only two missals can be compared for a day');
     }
     if (entrance === 'propers' &&
         ['oration-language', 'lectionary-cycle', 'reading-alternative', 'translation-witness', 'bible-edition'].indexOf(dimension) < 0) {
-      fail('Propers comparison supports translation witnesses, Bible editions, oration languages, held cycles and reading alternatives');
+      fail('Compare sets side by side two translations, two Bibles, two languages, two years or two readings');
     }
 
     const bibleComparison = dimension === 'bible-edition';

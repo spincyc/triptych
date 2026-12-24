@@ -1856,15 +1856,22 @@ class PropersMissalTests(unittest.TestCase):
         unresolved = {row["element"] for row in result["ordinaryUnresolved"]}
         self.assertIn("ritus-initiales/gloria-in-excelsis", unresolved)
         self.assertIn("symbolum/symbolum-nicaenum", unresolved)
-        good_friday = node_call({
+        prayers_only = node_call({
             "op": "adapt-propers-missal",
-            "request": self.state("postconciliar", "good-friday", "seasonal"),
+            "request": self.state("postconciliar", "ot-1", "weekday-orations"),
         })
-        self.assertFalse(any(row["kind"].startswith("ordinary") for row in good_friday["events"]))
-        frame = next(row for row in good_friday["coverage"]
+        self.assertFalse(any(row["kind"].startswith("ordinary") for row in prayers_only["events"]))
+        frame = next(row for row in prayers_only["coverage"]
                      if row["scope"] == "ordinary-frame:postconciliar")
         self.assertEqual(frame["state"], "absent")
         self.assertEqual(frame["reasons"][0]["applicability"], "none")
+        # Good Friday has an order of its own, and nothing of the common one that it leaves out.
+        good_friday = {row["id"] for row in node_call({
+            "op": "adapt-propers-missal",
+            "request": self.state("postconciliar", "good-friday", "seasonal"),
+        })["events"]}
+        self.assertIn("ordinary-element/good-friday/bringing-of-the-sacrament", good_friday)
+        self.assertNotIn("ordinary-element/ritus-initiales/signum-crucis", good_friday)
 
 
 class ParityTests(unittest.TestCase):
@@ -3165,28 +3172,19 @@ class ParityTests(unittest.TestCase):
                 )
                 self.assertTrue(frame["reasons"][0]["basis"])
 
-    def test_source_owned_postconciliar_exceptional_frames_reach_adapter(self) -> None:
-        cases = (
-            ("2027-03-26", "good-friday", "none", "absent", "semantic-absence"),
-            ("2027-03-27", "easter-vigil", "unavailable", "unavailable", "text-not-held"),
-        )
-        for date, mass, applicability, state, reason in cases:
+    def test_the_great_days_of_the_present_missal_reach_the_adapter_in_their_own_order(self) -> None:
+        for date, mass, own, left_out in (
+            ("2027-03-26", "good-friday", "good-friday/bringing-of-the-sacrament", "ritus-initiales/signum-crucis"),
+            ("2027-03-27", "easter-vigil", "easter-vigil/at-the-font", "symbolum/symbolum-nicaenum"),
+        ):
             with self.subTest(date=date, mass=mass):
                 result = node_call({
                     "op": "source-ordinary-frame", "id": "postconciliar",
                     "date": date, "mass": mass,
                 })
-                self.assertFalse(any(
-                    event["kind"].startswith("ordinary-") for event in result["events"]
-                ))
-                frame = next(
-                    row for row in result["coverage"]
-                    if row["scope"] == "ordinary-frame:postconciliar"
-                )
-                self.assertEqual(frame["state"], state)
-                self.assertEqual(frame["reasons"][0]["kind"], reason)
-                self.assertEqual(frame["reasons"][0]["applicability"], applicability)
-                self.assertTrue(frame["reasons"][0]["basis"])
+                events = {event["id"] for event in result["events"]}
+                self.assertIn("ordinary-element/" + own, events)
+                self.assertNotIn("ordinary-element/" + left_out, events)
 
     def test_source_claim_absences_and_common_sets_block_complete_coverage(self) -> None:
         fatima = node_call({

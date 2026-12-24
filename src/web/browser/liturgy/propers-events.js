@@ -71,7 +71,7 @@
     wrapper.appendChild(T.el(held.heading || 'h2', null,
       T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
     wrapper.appendChild(T.el('p', 'cycle-choice-note',
-      'Several cycles are held. They remain separate below until one is chosen.'));
+      'The texts of several years are here. All are shown below until you choose one.'));
     const controls = T.el('div', 'cycle-choice-controls');
     controls.setAttribute('role', 'group');
     controls.setAttribute('aria-label', 'Choose a cycle for ' + (event.editionSlotLabel || proper.name || 'this Proper'));
@@ -255,11 +255,8 @@
       ordinaryLang: state.languages.ordinary, textDisplay: state.textDisplay || 'selected',
       variants: state.options.legitimate || {}, why: false
     });
-    const sections = new Map();
+    const sections = T.ordinarySectionIndex(ordinary);
     const elements = T.ordinaryElementIndex(ordinary);
-    (ordinary.sections || []).forEach(function (section) {
-      sections.set(section.key, section);
-    });
     const ordinals = new Map((result.events || []).map(function (event, index) {
       return [event.id, index];
     }));
@@ -272,7 +269,7 @@
       section: function (event) {
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        division = T.massPartName(raw.name, state.languages.ordinary);
+        division = T.massPartName(event.name || raw.name, state.languages.ordinary);
         const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', division),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;
@@ -285,7 +282,7 @@
         const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
           calendar: state.edition.id, mass: result.resolved.formulary,
           formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        });
+        }, null, event.said || null);
         const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));

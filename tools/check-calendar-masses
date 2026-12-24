@@ -450,6 +450,8 @@ TEXT_STATUS_REASON_KINDS = frozenset(
 )
 ORDINARY_FRAME = "ordinary_frame"
 ORDINARY_FRAME_FIELDS = frozenset({"applicability", "basis"})
+# What the page says of the frame, where its basis speaks of the records.
+ORDINARY_FRAME_NOTE = "public_note"
 # What a formulary prints about the Ordinary variables the day takes: "Praefatio,
 # Communicantes et Hanc igitur propria", "Praefatio: De mysterio Pentecostes".
 # Each row names the variable, the option the formulary appoints and the printed
@@ -978,7 +980,7 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     if not isinstance(value, dict):
         problems.append(f"{where}: {ORDINARY_FRAME} must be a mapping")
         return
-    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS)
+    unknown = field_names(set(value) - ORDINARY_FRAME_FIELDS - {ORDINARY_FRAME_NOTE})
     missing = sorted(ORDINARY_FRAME_FIELDS - set(value))
     if unknown:
         problems.append(
@@ -998,6 +1000,11 @@ def check_ordinary_frame(where: str, value: object, problems: list[str]) -> None
     basis = value.get("basis")
     if not isinstance(basis, str) or not basis.strip():
         problems.append(f"{where}: {ORDINARY_FRAME}.basis must be a nonempty string")
+    note = value.get(ORDINARY_FRAME_NOTE, "said")
+    if not isinstance(note, str) or not note.strip():
+        problems.append(
+            f"{where}: {ORDINARY_FRAME}.{ORDINARY_FRAME_NOTE} must be a nonempty string"
+        )
 
 
 def check_cycle_mapping(
@@ -1257,6 +1264,8 @@ def check_proper(
             problems.append(f"{where}: composed proper must not carry verses")
     elif "verses" not in proper or ("text" not in proper and not has_body_status):
         problems.append(f"{where}: mixed proper needs both verses and text")
+    if calendar == WEEKDAY_CYCLES_CALENDAR:
+        check_recorded_opening(where, proper, problems)
     check_verses(where, proper.get("verses"), problems)
     if TEXT_STRUCTURE in proper:
         problems.extend(
@@ -2075,6 +2084,9 @@ def check_name(where: str, name: object, problems: list[str]) -> None:
         return
 
 
+ALTERNATIVE_SUFFIX = " (alternative)"
+
+
 def normalized_proper_body(text: str) -> str:
     """A composed Proper body reduced only by non-reading presentation.
 
@@ -2091,6 +2103,33 @@ def normalized_proper_body(text: str) -> str:
         if not character.isspace()
         and not unicodedata.category(character).startswith("P")
     )
+
+
+def latin_words(text: str) -> list[str]:
+    """The words of a Latin text without accents, pointing and i/j, u/v."""
+    parts = unicodedata.normalize("NFD", text.casefold())
+    plain = "".join(c for c in parts if not unicodedata.combining(c))
+    letters = str.maketrans({"æ": "ae", "œ": "oe", "j": "i", "v": "u"})
+    return re.findall("[a-z]+", plain.translate(letters))
+
+
+def check_recorded_opening(where: str, proper: dict, problems: list[str]) -> None:
+    """A text must hold the opening words recorded for its own place.
+
+    The opening words are read from the Missal's page before a text is found.
+    A text without them belongs to another place. They need not come first:
+    a responsory may begin with its sign, a chant with the number of its choir.
+    """
+    incipit, text = proper.get("incipit"), proper.get("text")
+    if not isinstance(incipit, str) or not isinstance(text, str):
+        return
+    opening = " ".join(latin_words(incipit))
+    if f" {opening} " not in f" {' '.join(latin_words(text))} ":
+        problems.append(
+            f"{where}: the text does not hold the recorded "
+            f"opening words {incipit!r}; it belongs to another place, or the "
+            "opening words are wrong"
+        )
 
 
 def check_duplicate_proper_bodies(
@@ -2123,7 +2162,12 @@ def check_duplicate_proper_bodies(
                     f"rather than a page reading ({'; '.join(damage[:6])}); transcribe "
                     "it from the page image rather than from a text layer"
                 )
-            identity = (name, normalized_proper_body(text))
+            # "Communion Antiphon (alternative)" is a second choice for the role
+            # "Communion Antiphon": were it the same words, it would be no choice.
+            identity = (
+                name.removesuffix(ALTERNATIVE_SUFFIX),
+                normalized_proper_body(text),
+            )
             if not identity[1]:
                 continue
             first = seen.get(identity)
@@ -2131,7 +2175,7 @@ def check_duplicate_proper_bodies(
                 problems.append(
                     f"{where}/{form_id}/{name}: duplicate normalized Proper body "
                     f"at source positions {first + 1} and {index + 1}; one body "
-                    "may occur once within the same mass, form, and exact Proper name"
+                    "may occur once within the same mass, form, and Proper role"
                 )
             else:
                 seen[identity] = index

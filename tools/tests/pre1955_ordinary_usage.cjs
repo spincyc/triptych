@@ -147,6 +147,40 @@ for (const [mass, form, text] of [['advent-ember-saturday', 'longer', 'Benedicá
   const turn = end.translations.find(row => row.lang === 'la').turns.find(row => row.key === 'priest-2').text;
   assert(plain(turn).startsWith(plain(text)) && !/\bvel\b/.test(turn), mass + ': ' + turn);
 }
+// Where the Order has no such direction, the Gloria of the day decides; a Mass
+// opened by its name has no day, and keeps both.
+const ending = (mass, day, form) => {
+  const row = resolve(mass, form, day).shown.map(one => one.element).find(one => one.key === ITE[0]);
+  return row.translations.find(side => side.lang === 'en').turns.find(turn => turn.key === 'priest-2').text;
+};
+const office = (key, basis, nature, weekday, formulary) => ({season: null, office: {settled: true, standing: 'said', weekday,
+  commemorated: [], winner: {key, basis, nature, formulary: formulary || null}}});
+const on = (date, easter, ...winner) => ({date, anchors: {easter}, appointments: {}, ...office(...winner)});
+const borrowed = key => ({kind: 'borrowed', key});
+for (const [expected, mass, day] of [
+  ['Go, you are dismissed.', 'pentecost-20', on('2026-10-11', '2026-04-05', 'pentecost-20', 'lesser-sunday', 'sunday', 'sunday')],
+  ['Let us bless the Lord.', 'pentecost-20', on('2026-10-12', '2026-04-05', 'pentecost-20', 'simple-feria', 'feria', 'monday', borrowed('pentecost-20'))],
+  ['Go, you are dismissed.', 'easter-2', on('2026-04-20', '2026-04-05', 'easter-2', 'simple-feria', 'feria', 'monday', borrowed('easter-2'))],
+  ['Go, you are dismissed, (or) let us bless the Lord.', 'pentecost-20', {}],
+  ['Go, you are dismissed, alleluia, alleluia.', 'easter-monday', {}]
+]) assert.equal(ending(mass, day), expected, mass + ' ' + (day.date || 'by name'));
+
+// The evangelist is named, and his first words are a beginning.
+const title = (book, chapter, first, lang = 'en') => seating.appointedFormularyElement(
+  [].concat(...ordinary.sections.map(section => section.elements)).find(row => row.key === 'oblatio/dominus-vobiscum-ante-evangelium'),
+  ordinary, {calendar: edition, mass: 'pentecost-10', formId: 'main', properRows: [
+    {name: 'Gospel', citations: [{book, loci: {vulgate: [{chapter, first, last: first + 3}]}}]}]}, {})
+  .translations.find(side => side.lang === lang).turns.find(turn => turn.key === 'priest-2').text;
+assert.match(title('Matthew', 22, 1), /The following .*St\. Matthew\.$/);
+assert.match(title('John', 1, 1), /The beginning .*St\. John\.$/);
+assert.match(title('Luke', 1, 5, 'la'), /Initium .* Lucam\.$/);
+assert.match(title('Luke', 1, 26, 'la'), /Sequentia .* Lucam\.$/);
+
+// A section keeps no name for a part that this Mass has not.
+const headings = (mass, form) => seating.massEvents(resolve(mass, form).shown, {before: [], buckets: new Map(), after: []})
+  .filter(event => event.kind === 'begin_section').map(event => event.section.name);
+assert(headings('pentecost-10').includes('The Ablutions and the Last Gospel'));
+assert(headings('trinity').includes('The Ablutions and the End of Mass'));
 
 // Whose Gospel stands in St John's place, and where the book leaves it open.
 const source = (mass, office, form = 'main') => {
@@ -236,9 +270,8 @@ for (const [expected, ...input] of [
 assert.equal(appointed('1951-07-31', '1951-03-25', 'votive-joseph', 'duplex-majus-other', [], {standing: 'option', own: 'sancto-ioseph'}), 'Creed, sancto-ioseph');
 
 // These rules never act on another edition's file or Mass.
-const foreign = seating.resolveElements(ordinary, {}, {'proper-rite-context':
-  {calendar: 'roman-1962', mass: 'pentecost-10', formId: 'main', properRows: []}});
-assert(!foreign.shown.some(row => row.element.key === 'conclusio/requiescant-in-pace'));
+assert.throws(() => seating.resolveElements(ordinary, {}, {'proper-rite-context':
+  {calendar: 'roman-1962', mass: 'pentecost-10', formId: 'main', properRows: []}}), /exact calendar/);
 assert(!JSON.stringify(load(built, 'ordinary/roman-1962.json')).includes('pre-1955-'));
 
 // The same through the day reader: a feria commemorated on St Joseph's feast,
@@ -380,6 +413,15 @@ if (days) {
   assert.equal(last('2027-05-03', 'invention-holy-cross'), 'rogation-mass Luke 11:5-13');
   const owners = (date) => model.derive({date, rubrics,
     year: load(days, 'calendar/' + edition + '/' + date.slice(0, 4) + '.json')}).options[0].orations.low_mass.map(row => row.source_key);
+  // The Vigil of St Thomas on an Ember Day gives way to no feast, and a double of
+  // the second class admits no private Mass of a vigil.
+  const choices = date => model.derive({date, rubrics,
+    year: load(days, 'calendar/' + edition + '/' + date.slice(0, 4) + '.json')}).options[0].massChoices;
+  const [ember] = choices('2026-12-19');
+  assert.deepEqual(ember.among.map(row => row.id), ['principal', 'vigil']);
+  assert(!ember.among.some(row => /feast/.test(row.why)));
+  assert.deepEqual(choices('2026-08-22'), []);
+  assert.equal(choices('2027-08-23').length, 1);
   // An Advent feria is commemorated with its Sunday's prayers and no last Gospel.
   assert.equal(last('2027-11-30', 's-andreae-apostoli'), null);
   assert.deepEqual(owners('2027-11-30'), ['s-andreae-apostoli', 'advent-1']);

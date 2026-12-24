@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.old-antiphons-20261224-second-antiphons-latin"
+edition_id = "edition.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin antiphons from a book first published before 1931 (1889), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-pdf-8de52106"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed and ae and oe ligatures opened. Words, order, spelling and pointing are kept as printed, with the asterisk and the versicle signs. Headings, notation and references are left out."
+retrieved = "2026-12-24"
+notes = "One row for each piece, with as much of it as the use needs. Each row has its own passage record."
+sha256 = "d54c5c20f6ac3448ece7b747f21e9b3c01002881c9969529898e202c42c8c65e"
+byte_size = 341
+path = "src/sources/works/catholic-church/missale-romanum/editions/1889-tournai-desclee-leo-xiii-recognitum/artifacts/old-antiphons-20261224-second-antiphons-latin/text.tsv"
+encoding = "utf-8"
+indexable = true

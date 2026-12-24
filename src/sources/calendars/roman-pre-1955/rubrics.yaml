@@ -421,7 +421,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex I classis. The rank of
-    person places it among double of the first classs.
+    person places it among the doubles of the first class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-i-bvm
@@ -433,7 +433,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex I classis. The rank of
-    person places it among double of the first classs.
+    person places it among the doubles of the first class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-i-apostles
@@ -445,7 +445,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex I classis. The rank of
-    person places it among double of the first classs.
+    person places it among the doubles of the first class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-i-other
@@ -457,7 +457,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex I classis. The rank of
-    person places it among double of the first classs.
+    person places it among the doubles of the first class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-ii-lord
@@ -470,7 +470,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex II classis. The rank of
-    person places it among double of the second classs.
+    person places it among the doubles of the second class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-ii-bvm
@@ -482,7 +482,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex II classis. The rank of
-    person places it among double of the second classs.
+    person places it among the doubles of the second class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-ii-apostles
@@ -494,7 +494,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex II classis. The rank of
-    person places it among double of the second classs.
+    person places it among the doubles of the second class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-ii-other
@@ -506,7 +506,7 @@ bases:
   commemoration: ordinary
   why: >-
     The Kalendarium gives this feast the grade duplex II classis. The rank of
-    person places it among double of the second classs.
+    person places it among the doubles of the second class.
   locus: >-
     DA, Titulus II.1 a-c; the Kalendarium record
 - id: duplex-majus-lord
@@ -1168,7 +1168,8 @@ mass_choices:
     When a greater double, double or semidouble occupies the vigil, private
     Masses may be of the feast or of the vigil. On an Ember Day they may also
     be of the vigil.
-  when: {with_candidate: vigil-saint-bartholomew}
+  # No private Mass of a vigil on a double of the second class: Additiones I.1, Bonn PDF 48.
+  when: {with_candidate: vigil-saint-bartholomew, except_winners: [immaculati-cordis-beatae-mariae-virginis]}
   default: null
   open_because: At a private Mass the priest is free to choose.
   among:
@@ -1242,9 +1243,9 @@ mass_choices:
   default: null
   open_because: At a private Mass the priest is free to choose.
   among:
-  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
+  - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Additiones I.2 and General Rubrics XIII.1, Bonn PDF 48 and 43; Bonn PDF 605', why: 'On an Ember Day the Office is of that day. The vigil is commemorated, but its Gospel is not read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
-  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-thomas, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the vigil, with a commemoration of the feast or feria.'}
+  - {id: vigil, label: Mass of the vigil, takes: mass, mass: vigil-saint-thomas, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the vigil, with a commemoration of the Ember Day.'}
 - id: private-mass-vigil-of-the-ascension
   what: A private Mass on the Vigil of the Ascension
   locus: Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480
@@ -1273,29 +1274,29 @@ mass_choices:
   - {id: principal, label: Mass of the Ember Day, takes: principal_mass, locus: 'Bonn PDF 605', why: 'The one conventual Mass is of the feria.'}
   - {id: octave, label: Mass of the octave, takes: mass, mass: within-octave-immaculate-conception, locus: 'Bonn PDF 605', why: 'A private Mass may be of the octave, with a commemoration of the feria.'}
 - id: first-sunday-after-epiphany-resumed
-  what: The Mass of the octave or of the displaced Sunday
+  what: The Mass of the octave, or of the Sunday whose place the Holy Family took
   locus: Bonn PDF 161; Catholic Directory for Scotland 1951, 8 January
   why: >-
     The Holy Family takes the Mass of the Sunday within the octave. The Missal
     places the Sunday Mass on the next feria whose Office is of the octave.
   when: {winner_basis: within-octave-second-order, with_candidate: mass-of-the-first-sunday-after-epiphany}
   default: null
-  open_because: The Directory prints both Masses for this day.
+  open_because: The Catholic Directory for Scotland prints both Masses for this day.
   among:
   - {id: octave, label: Mass of the octave of the Epiphany, takes: principal_mass, locus: 'Catholic Directory for Scotland 1951, 8 January', why: 'The Office is of the octave. The Sunday is commemorated.'}
-  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The displaced Sunday Mass is resumed on this feria.'}
+  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The Mass of the Sunday that the Holy Family replaced is said on this feria.'}
 - id: first-sunday-after-epiphany-on-19-january
-  what: The Mass of Our Lady on Saturday or of the displaced Sunday
+  what: The Mass of Our Lady on Saturday, or of the Sunday whose place the octave day took
   locus: Bonn PDF 161; Catholic Directory for Scotland 1952, 19 January
   why: >-
     When 13 January is a Sunday, the octave day of the Epiphany takes it and
     the Missal resumes the Sunday Mass on 19 January.
   when: {winner_basis: our-lady-on-saturday, with_candidate: mass-of-the-first-sunday-after-epiphany}
   default: null
-  open_because: The Directory prints both Masses for this day.
+  open_because: The Catholic Directory for Scotland prints both Masses for this day.
   among:
   - {id: saturday, label: Mass of Our Lady on Saturday, takes: principal_mass, locus: 'Catholic Directory for Scotland 1952, 19 January', why: 'The Office is of Our Lady. The Sunday is commemorated.'}
-  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The displaced Sunday Mass is resumed on 19 January.'}
+  - {id: sunday, label: Mass of the First Sunday after the Epiphany, takes: mass, mass: mass-of-the-first-sunday-after-epiphany, locus: 'Bonn PDF 161', why: 'The Mass of the Sunday that the octave day replaced is said on 19 January.'}
 
 # ---------------------------------------------------------------------------
 # Decision three. What becomes of the day that lost.
@@ -1383,8 +1384,8 @@ impediment:
     locus: Bonn General Rubrics III.3, PDF 37
     gloss: >-
       A common vigil never falls on a Sunday: it is kept on the Saturday before.
-      The calendar year files make that change. Under a primary first-class
-      double of the Lord nothing is done of a common vigil.
+      Under a primary first-class double of the Lord nothing is done of a common
+      vigil.
 
 # ---------------------------------------------------------------------------
 # Commemoration. The pre-1955 system has a richer commemoration apparatus
@@ -1440,15 +1441,16 @@ commemoration:
     principal: beatae-mariae-virginis-a-rosario
     month_day: '10-07'
     ordered: [comm-s-marci-papae-confessoris, comm-ss-sergii-bacchi-marcelli-apuleii]
+    # The prayers of the four Martyrs are on Bonn PDF 907; General Rubrics IV.1
+    # (PDF 37) excludes the Saturday Office of Our Lady.
     locus: Bonn PDF 55, 905–907 (Additions V.1 and printed pp. 801–803); Catholic Directory for Scotland 1951, PDF 68, October 7
     why: >-
       In the private Mass of the Most Holy Rosary, commemorate Mark, then
       Sergius, Bacchus, Marcellus and Apuleius. On Sunday its commemoration
       precedes theirs. The two sanctoral commemorations are omitted at sung
-      and conventual Masses. The prayers of the four Martyrs are on Bonn PDF 907.
-      Mark has those of the Common of Supreme Pontiffs, by the decree of 9 January 1942.
-      General Rubrics IV.1 (PDF 37) excludes the Saturday Office of Our Lady
-      when this double of the second class occurs.
+      and conventual Masses. Mark has the prayers of the Common of Supreme
+      Pontiffs, by the decree of 9 January 1942. The Office of Our Lady on
+      Saturday gives way to this double of the second class.
   matthias_vigil:
     vigil: vigil-saint-matthias
     feast_hosts: [s-petri-damiani-episcopi-confessoris-ecclesiae, cathedrae-s-petri-apostoli]
@@ -1662,9 +1664,9 @@ orations:
   prayer_over_the_people:
     locus: 1920 typical edition, Rubricae generales, De Orationibus
     what: >-
-      Added after the last postcommunion in Masses of the ferias of Lent and
-      Passiontide, the Sacred Triduum excepted; under its own conclusion; said
-      even when three postcommunions have preceded.
+      Added after the last Postcommunion in the Masses of the weekdays of Lent
+      and Passiontide, outside the Sacred Triduum, with a conclusion of its own.
+      It is said even when three Postcommunions have gone before.
     applies_when_winner_basis: [privileged-feria, greater-feria]
   imposed_prayer:
     locus: 1920 typical edition, Rubricae generales, De Orationibus

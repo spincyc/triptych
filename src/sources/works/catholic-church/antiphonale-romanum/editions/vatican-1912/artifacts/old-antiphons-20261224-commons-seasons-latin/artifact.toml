@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.antiphonale-romanum.vatican-1912.old-antiphons-20261224-commons-seasons-latin"
+edition_id = "edition.catholic-church.antiphonale-romanum.vatican-1912"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin antiphons from a book first published before 1931 (1912), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.catholic-church.antiphonale-romanum.vatican-1912.cmaa-facsimile-815f7393"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed and ae and oe ligatures opened. Words, order, spelling and pointing are kept as printed, with the asterisk and the versicle signs. Headings, notation and references are left out."
+retrieved = "2026-12-24"
+notes = "One row for each piece, with as much of it as the use needs. Each row has its own passage record."
+sha256 = "1e3bfd9c7e0cb8ac6e779c3e811d60b049b075fe67192fbfe4d41e275927bade"
+byte_size = 137
+path = "src/sources/works/catholic-church/antiphonale-romanum/editions/vatican-1912/artifacts/old-antiphons-20261224-commons-seasons-latin/text.tsv"
+encoding = "utf-8"
+indexable = true

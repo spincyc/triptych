@@ -373,7 +373,7 @@ class OrdinaryStructure(unittest.TestCase):
         greek = sides["la"]
         self.assertEqual(greek["target_wording"], "word-exact")
         self.assertIn("glj.htm#b41", greek["collation_finding"])
-        self.assertIn("Greek in Latin characters", greek["reading_note"])
+        self.assertIn("Greek in Latin letters", greek["reading_note"])
         self.assertEqual(greek["text"].splitlines(), ["Kyrie eleison."] * 2
                          + ["Christe eleison."] * 2 + ["Kyrie eleison."] * 2)
         for side in (greek, sides["en"], sides["es"]):
@@ -445,8 +445,9 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("P. Amen.", pater["text"])
         self.assertIn("additional priest P. Amen.", pater["note"])
         self.assertIn("source-only", pater["note"])
-        self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["reading_note"])
-        self.assertIn("additional priest Amen", pater["reading_note"])
+        self.assertIn("The older book divides the prayer between priest and server and ends it with an Amen.",
+                      pater["reading_note"])
+        self.assertIn("follows without that Amen", pater["reading_note"])
         self.assertNotIn("turns", pater)
         agnus_element = next(row for row in elements(self.files["postconciliar"])
                              if row["key"] == "ritus-communionis/agnus-dei")
@@ -459,7 +460,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(len(agnus["turns"]), 3)
         self.assertTrue(all(row["speaker"] is None and row["dialogue_role"] is None
                             for row in agnus["turns"]))
-        self.assertIn("not approved Missal English", agnus["reading_note"])
+        self.assertIn("not the approved 2011 translation", agnus["reading_note"])
         # Full English never rewrites the literal abbreviated Latin witness.
         old_latin = next(row for row in agnus_element["translations"] if row["lang"] == "la")
         self.assertEqual(old_latin["text"].count("*"), 3)
@@ -615,8 +616,10 @@ class OrdinaryStructure(unittest.TestCase):
         # Missal's own rubric. They are read, not spoken.
         rubrics = [(section, row) for section, row in replacements if row["element"] in (
             "rubrica-benedictio-incensi-et-introitus", "rubrica-epistola",
-            "rubrica-agnus-dei-in-missis-defunctorum")]
-        self.assertEqual(len(rubrics), 3)
+            "rubrica-agnus-dei-in-missis-defunctorum",
+            # 2026-12-24: the first ablution in the 1945 hand missal's words.
+            "rubrica-ablutio-prima")]
+        self.assertEqual(len(rubrics), 4)
         replacements = [one for one in replacements if one not in headings and one not in rubrics]
         self.assertEqual(len(replacements), 119)
         replacement_keys = {("roman-1962", section + "/" + row["element"], "en")
@@ -669,6 +672,12 @@ class OrdinaryStructure(unittest.TestCase):
                         "praefatio-sancto-ioseph", "praefatio-defunctis")
         } | {("roman-1962", "conclusio/benedicat-vos-omnipotens-deus", "la")} | {
             ("roman-1962", "conclusio/oratio-super-populum-cues", lang) for lang in ("en", "la")
+        } | {
+            # 2026-12-24: the older book's own cues, and the answer after the Epistle.
+            (calendar, key, lang) for lang in ("en", "la", "es")
+            for calendar, key in (("roman-pre-1955", "conclusio/oratio-super-populum-cues"),
+                                  ("roman-pre-1955", "oblatio/deo-gratias-post-epistolam"),
+                                  ("roman-1962", "oblatio/deo-gratias-post-epistolam"))
         }
         # Independently image-reviewed complete historical Prefaces also have
         # their own single source-body turn in the pre-1955 frame.  Bind the
@@ -825,7 +834,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual((apostles["relation"], apostles["collation"]),
                          ("antecedent", "uncollated"))
         self.assertNotIn("turns", apostles)
-        self.assertIn("not approved", apostles["reading_note"])
+        self.assertIn("not the approved 2011 translation", apostles["reading_note"])
         for calendar in ("roman-pre-1955",):
             opaque = next(
                 element for element in elements(self.files[calendar])
@@ -1105,8 +1114,8 @@ class OrdinaryStructure(unittest.TestCase):
                 self.assertIsNone(prayer["absent"]["english"])
                 self.assertNotIn("target_wording", english)
                 if prayer["key"].endswith("communicantes"):
-                    self.assertIn("common form only", english["reading_note"])
-                    self.assertIn("Seasonal proper forms remain unfilled", english["reading_note"])
+                    self.assertIn("of the common form", english["reading_note"])
+                    self.assertIn("The forms proper to great feasts are not here", english["reading_note"])
             else:
                 self.assertEqual((english["relation"], english["collation"]),
                                  ("antecedent", "uncollated"))
@@ -1142,7 +1151,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("perferri", supplices["text"])
         self.assertNotIn("praeferri", supplices["text"])
         self.assertNotIn("Per eumdem", supplices["text"])
-        self.assertIn("conclusion is omitted", supplices["reading_note"])
+        self.assertIn("without its conclusion", supplices["reading_note"])
 
     def test_every_language_names_the_side_that_records_its_absence(self) -> None:
         """A language on offer must be able to say why it is empty.
@@ -1566,7 +1575,8 @@ const distributions = ashes.filter(x => x.group?.startsWith('distribution-'));
 assert.equal(distributions.length, 4);
 assert.deepEqual(distributions.map(x => x.selection.state), Array(4).fill('required'));
 assert(distributions.every(x => x.seat.key === 'chants-at-imposition'));
-assert.match(distributions[0].seat.frameNote.text, /after the homily/i);
+assert.match(distributions[0].seat.frameNote.text, /while the ashes are given/i);
+assert(ashes.some(x => x.element?.key === 'ash-wednesday/giving-of-ashes'));
 const labels = ashes.map(x => x.element?.key || x.group);
 assert(labels.indexOf('liturgia-verbi/homilia') < labels.indexOf(distributions[0].group));
 assert(labels.indexOf(distributions[3].group) < labels.indexOf('symbolum/oratio-universalis'));
@@ -2195,7 +2205,8 @@ process.stdin.on('end', () => {
             # and five rubrics of the Missal enter with study English. Then the
             # sprinkling, the Communion of the faithful and the prayers after Low
             # Mass add 29 elements, all without Spanish.
-            [("en", 228, 3), ("la", 222, 9), ("es", 172, 59)],
+            # 2026-12-24: the answer after the Epistle, in all three languages.
+            [("en", 229, 3), ("la", 223, 9), ("es", 173, 59)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],
@@ -3807,7 +3818,7 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("Wherefore, we humbly pray and beseech Thee", canon["la"])
         self.assertIn("Te igitur, clementissime Pater", canon["la"])
         self.assertNotIn("The Latin is not given here yet.", canon["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", canon["la"])
+        self.assertNotIn("The book of 1861 has this only in English", canon["la"])
 
         # Accendat's independently checked Mame Latin is now held. This does
         # not turn the old Cummiskey column into a witness for those words.
@@ -3816,7 +3827,7 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("May the Lord enkindle", accendat["la"])
         self.assertNotIn("The Latin is not given here yet.", accendat["la"])
         self.assertIn("Accéndat in nobis", accendat["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", accendat["la"])
+        self.assertNotIn("The book of 1861 has this only in English", accendat["la"])
         self.assertNotIn("editio-typica", accendat["la"])
 
     def test_the_reason_is_stated_once_and_referred_to_after_that(self) -> None:
@@ -3839,16 +3850,16 @@ process.stdout.write(JSON.stringify({
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
+        self.assertIn("A note of the 1861 hand missal; the Missal prints no Latin here — "
                       "in 6 of its 231 parts.", preamble)
         self.assertRegex(
-            preamble, "This day’s Ordinary appointment is not established — in [1-9][0-9]* of its 231 parts")
+            preamble, "It is not settled whether this part is used on this day — in [1-9][0-9]* of its 231 parts")
         # A reason that covers nothing in this Ordinary is not told to a reader.
         self.assertNotIn("in 0 of its", preamble)
-        self.assertNotIn("The 1861 witness prints this block only in English", preamble)
+        self.assertNotIn("The book of 1861 has this only in English", preamble)
         self.assertNotIn("undefined", preamble)
-        self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", report["te_igitur_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["accendat_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["te_igitur_in_each"]["la"])
 
     def test_the_speaker_is_named_and_a_name_is_not_a_mark(self) -> None:
         """Who is speaking, in words, and never a ℣ standing over a response.
@@ -4528,20 +4539,17 @@ class ReadingContentsPage(unittest.TestCase):
 class ReaderPageScripts(unittest.TestCase):
     """Each entrance loads its own controller after the modules it needs."""
 
-    def test_day_explains_seats_from_seated_proper_events(self) -> None:
+    def test_each_entrance_loads_its_controller_after_its_modules(self) -> None:
         day = DAY_HTML.read_text(encoding="utf-8")
         self.assertNotIn('<script src="day.js"></script>', day)
         self.assertLess(
             day.index('<script src="reader-optional-runtime.js"></script>'),
             day.index('<script src="day-reader.js"></script>'),
         )
-        # Placement reasoning remains owned by the Day controller and comes
-        # only from actual seated Proper events and their source loci.
+        # Where the records seat a text stays in the data; "Why this Mass" does
+        # not recite it (2026-12-24).
         day_controller = (DAY_HTML.parent / "day-reader.js").read_text(encoding="utf-8")
-        start = day_controller.index("function appendOrdinaryReasoning(")
-        reasoning = day_controller[start:day_controller.index("\n  function ", start + 1)]
-        self.assertIn("event.kind === 'proper' && event.seat && event.seat.locus", reasoning)
-        self.assertIn("'Seated here by ' + event.seat.locus", reasoning)
+        self.assertNotIn("seat.locus", day_controller)
 
         formulary = FORMULARY_HTML.read_text(encoding="utf-8")
         scripts = [

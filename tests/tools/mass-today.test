@@ -640,10 +640,9 @@ for payload, wanted, count, oratio_count in (
     assert sum(proper["name"] == "Oratio" for proper in selected["propers"]) == oratio_count
 PY
 
-# The postconciliar Good Friday service has no Mass frame; the Easter Vigil has
-# a Eucharist, but its branch-sensitive composite order cannot be represented
-# by the current full-frame contract. Both must suppress rather than borrow the
-# normal Ordinary, and the two different absence meanings must survive JSON.
+# Good Friday is no Mass and the Easter Vigil is more than one: each has an order
+# of its own in the inventory. Both must give that order, never the normal one,
+# and neither may leave the Order out without a word.
 run_tool show --date 2027-03-26 --calendar postconciliar --ordinary --json \
 	>"$sandbox/postconciliar-good-friday.json"
 run_tool show --date 2027-03-27 --calendar postconciliar --ordinary --json \
@@ -656,20 +655,17 @@ import sys
 cases = zip(
     sys.argv[1:],
     ("good-friday", "easter-vigil"),
-    ("none", "unavailable"),
+    ("ritus-initiales/signum-crucis", "symbolum/symbolum-nicaenum"),
+    ("good-friday/bringing-of-the-sacrament", "easter-vigil/at-the-font"),
 )
-for path, key, applicability in cases:
+for path, key, left_out, own in cases:
     day = json.load(open(path, encoding="utf-8"))["days"][0]
     assert day["selected_mass"] == key, day
-    frame = day["ordinary_frame"]
-    assert frame["applicability"] == applicability, frame
-    assert isinstance(frame["basis"], str) and frame["basis"].strip(), frame
-    assert day["ordinary_suppressed"] == {
-        "kind": "ordinary-frame",
-        "applicability": applicability,
-        "basis": frame["basis"],
-    }, day
-    assert "ordinary" not in day, day
+    assert day["ordinary_frame"] == {"applicability": "full"}, day["ordinary_frame"]
+    assert "ordinary_suppressed" not in day, day["ordinary_suppressed"]
+    (frame,) = [one for one in day["ordinary"]["special_mass_frames"] if one["mass"] == key]
+    assert left_out in frame["exclude"], frame["exclude"]
+    assert own in [part["element"]["key"] for part in frame["parts"]], frame["parts"]
 PY
 
 # ---- Absence, placeholders and provenance ---------------------------------

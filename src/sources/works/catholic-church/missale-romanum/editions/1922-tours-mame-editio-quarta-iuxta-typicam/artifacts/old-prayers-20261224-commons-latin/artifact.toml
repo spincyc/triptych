@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.old-prayers-20261224-commons-latin"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of single historical Latin prayers from a book first published before 1931 (1922), public domain in the United States by date of publication. The transcription adds no authorship. The basis covers these historical words only, not a scan, its wrapper or a modern edition."
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Read on the page image. Printed line wraps and division hyphens are joined, stress accents removed, ae and oe ligatures opened and abbreviations printed by the editor expanded in square brackets or as the row states. Spelling, words, order and pointing are kept as printed. Headings, margin sigla, line numbers, note figures and notes are left out."
+retrieved = "2026-12-24"
+notes = "One row for each complete prayer, with the ending as the book prints it. Each row has its own passage record."
+sha256 = "6c25098c9d019d9322981644982fbbb27c883fe031e36978ca4e5bce66b4efb5"
+byte_size = 229
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/old-prayers-20261224-commons-latin/text.tsv"
+encoding = "utf-8"
+indexable = true
