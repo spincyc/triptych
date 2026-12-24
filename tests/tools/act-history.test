@@ -638,7 +638,7 @@ law_data, law_readme = readme(law)
 # reader-facing and cannot be fixed from this end -- `emit` sets
 # gc.writeCommitGraph in the repository it writes and local config does not
 # travel with a clone -- and the lt-hist prohibition binds every emitted slice.
-for name, text in (("roman-holy-week", open_slice), ("latin-missal", withholding_slice), ("code-of-canon-law", law_readme)):
+for name, text in (("roman-holy-week", holy_readme), ("latin-missal", withholding_slice), ("code-of-canon-law", law_readme)):
     for phrase in (
         "git config gc.writeCommitGraph false",
         "LOCAL CONFIG DOES NOT",

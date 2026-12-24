@@ -58,11 +58,14 @@ def expected_file_count() -> int:
     return 84 + 2 * station_count() + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
 
 
+@lru_cache(maxsize=1)
 def station_count() -> int:
-    """The acts of the four slices. The Latin file extends the Holy Week file, whose acts stand in both."""
-    held = {name: len(tomllib.loads((ROOT / f"src/sources/inventories/{name}-acts-v1.toml").read_text(encoding="utf-8"))["acts"])
-            for name in ("canon-law", "roman-holy-week", "latin-missal", "eastern-liturgies")}
-    return sum(held.values()) + held["roman-holy-week"]
+    """The acts of the four slices, as the tool reads them from their files: one file may include or extend another."""
+    loader = importlib.machinery.SourceFileLoader("act_history_count", str(ROOT / "tools/act-history"))
+    tool = importlib.util.module_from_spec(importlib.util.spec_from_loader(loader.name, loader))
+    loader.exec_module(tool)
+    return sum(len(tool.load(ROOT / f"src/sources/inventories/{name}-acts-v1.toml")["acts"])
+               for name in ("canon-law", "roman-holy-week", "latin-missal", "eastern-liturgies"))
 
 
 def mass_paths() -> set[str]:
