@@ -822,7 +822,9 @@ def _source_library_cache_entry(root: Path) -> Path | None:
         return None
     code = code_fingerprint(
         __file__, TRUSTED_REPOSITORY / "tools/source-library", TRUSTED_REPOSITORY / "scripts/_parsed_cache.py")
-    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.jsonl"
+    # An entry points into the record cache, whose keys are made afresh for each Python.
+    python = ".".join(map(str, sys.version_info[:3]))
+    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}-{python}.jsonl"
 
 
 def _read_source_library_cache(

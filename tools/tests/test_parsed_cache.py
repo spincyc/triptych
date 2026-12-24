@@ -103,6 +103,17 @@ class ParsedCacheTests(unittest.TestCase):
             self.assertEqual(self.read()[5]["id"], "passage.5")
         self.assertEqual(self.yaml.parsed, 5)
 
+    def test_one_changed_byte_is_noticed_though_the_entry_still_loads(self):
+        plain = self.read()
+        body = self.entries()[0].read_bytes()
+        for old, new in ((b"passage.577", b"passage.578"), (b"v. 12.", b"v. 13.")):
+            self.assertEqual(body.count(old), 1)
+            self.entries()[0].write_bytes(body.replace(old, new))
+            self.assertEqual(self.read(), plain)
+        self.assertEqual(self.yaml.parsed, 3)
+        self.assertEqual(self.read(), plain)
+        self.assertEqual(self.yaml.parsed, 3, "the entry was put right")
+
     def test_an_entry_cannot_run_code(self):
         self.read()
         seal = self.entries()[0].read_bytes()[: len(cache.FORMAT) + 65]
@@ -112,7 +123,8 @@ class ParsedCacheTests(unittest.TestCase):
             def __reduce__(self):
                 return os.mkdir, (str(mark),)
 
-        self.entries()[0].write_bytes(seal + pickle.dumps(Evil()))
+        evil = pickle.dumps(Evil())
+        self.entries()[0].write_bytes(seal + cache._check(evil) + evil)
         self.assertEqual(self.read()[5]["id"], "passage.5")
         self.assertFalse(mark.exists())
 
@@ -188,8 +200,10 @@ class RecordTests(unittest.TestCase):
 
     def test_a_store_that_is_off_damaged_or_unwritable_only_costs_time(self):
         with mock.patch.dict(os.environ, TRIPTYCH_PARSED_CACHE="off"):
-            found, key = self.records().load(str(self.file))
-        self.assertEqual((found["id"], key), ("passage.one", None))
+            off = self.records()
+            found, key = off.load(str(self.file))
+            self.assertEqual((found["id"], off.keeps(key), off.again(key)), ("passage.one", False, None))
+            self.assertFalse(off.keeps_most([self.file]))
         self.assertFalse((self.root / "build").exists())
         (self.root / "in-the-way").write_text("a file, not a directory")
         with mock.patch.dict(os.environ, TRIPTYCH_PARSED_CACHE=str(self.root / "in-the-way")):
@@ -204,7 +218,8 @@ class RecordTests(unittest.TestCase):
         first = self.records()
         found, key = first.load(str(self.file))
         first.flush()
-        for damage in (b"", b"not compressed", zlib.compress(b"not a record"), zlib.compress(pickle.dumps([1]))):
+        for damage in (b"", b"not compressed", zlib.compress(b"not a record"), zlib.compress(key + pickle.dumps([1])),
+                       zlib.compress(pickle.dumps(found))):
             with self.subTest(damage[:14]):
                 first._open().execute("UPDATE body SET value = ?", (damage,))
                 self.assertIsNone(self.records().again(key))
@@ -223,10 +238,58 @@ class RecordTests(unittest.TestCase):
             def __reduce__(self):
                 return os.mkdir, (str(mark),)
 
-        records._new[key] = zlib.compress(pickle.dumps(Evil()))
+        records._new[key] = zlib.compress(key + pickle.dumps(Evil()))
         self.assertIsNone(records.again(key))
         self.assertEqual(records.load(str(self.file))[0]["id"], "passage.one")
         self.assertFalse(mark.exists())
+
+    def two(self):
+        other = self.root / "two.toml"
+        other.write_text('id = "passage.two"\ntext = "Second"\n', encoding="utf-8")
+        records = self.records()
+        keys = [records.load(str(path))[1] for path in (self.file, other)]
+        records.flush()
+        return records, dict(zip(("passage.one", "passage.two"), zip((self.file, other), keys)))
+
+    def test_a_row_found_under_another_records_key_is_not_taken_for_it(self):
+        for wrong in ("UPDATE place SET id = 3 - id", "UPDATE place SET id = 2"):
+            with self.subTest(wrong):
+                records, held = self.two()
+                records._open().execute(wrong)
+                for name, (path, _) in held.items():
+                    self.assertEqual(self.records().load(str(path))[0]["id"], name)
+                mending = self.records()
+                for path, _ in held.values():
+                    mending.load(str(path))
+                mending.flush()
+                after = self.records()
+                self.assertEqual([after.again(key)["id"] for _, key in held.values()], list(held))
+
+    def test_a_full_store_starts_again(self):
+        records, held = self.two()
+        records.close()
+        (_, first), (path, second) = held.values()
+        with mock.patch.object(cache, "LARGEST", 1):
+            full = self.records()
+            self.assertEqual((full.keeps(first), full.keeps(second)), (False, False))
+            self.assertEqual(full.load(str(path))[0]["id"], "passage.two")
+            full.flush()
+        after = self.records()
+        self.assertEqual((after.keeps(first), after.keeps(second)), (False, True))
+
+    def test_it_is_judged_by_the_files_as_they_are_and_not_by_what_it_once_held(self):
+        paths = [self.root / f"{n}.toml" for n in range(200)]
+        records = self.records()
+        for n, path in enumerate(paths):
+            path.write_text(f'id = "{n}"\n')
+            records.load(str(path))
+        self.assertTrue(records.keeps_most(paths))
+        for path in paths[:100]:
+            path.write_text(path.read_text() + "n = 1\n")
+        self.assertFalse(records.keeps_most(paths))
+        self.assertFalse(records.keeps_most([]))
+        with mock.patch.object(records, "_maker", b"another Python"):
+            self.assertFalse(records.keeps_most(paths[100:]))
 
 
 class ReadAheadTests(unittest.TestCase):
@@ -329,6 +392,24 @@ class LazyRecordTests(unittest.TestCase):
                     self.edition.parents[3], "passage", {"edition.origen.homilies.one": str(self.edition)})
                 self.assertIsNotNone(records.get(self.ids[3]))
                 self.assertEqual(len(list(getattr(records, listing)())), len(self.ids))
+
+    def test_without_a_store_a_record_is_read_again_and_refused_if_its_file_has_changed(self):
+        with mock.patch.dict(os.environ, TRIPTYCH_PARSED_CACHE="off"):
+            store = cache.Records(self.edition)
+        held = cache.Remembered(store)
+        held.RECENT = 1
+        paths = [str(self.edition / f"passages/{n}.toml") for n in range(3)]
+        for one, path in zip(self.ids, paths):
+            data, key = store.load(path)
+            held.put(one, data, path, key)
+        self.assertEqual(held[self.ids[0]]["text"], "words 0")
+        Path(paths[1]).write_text(f'id = "{self.ids[1]}"\ntext = "other"\n')
+        with self.assertRaisesRegex(ValueError, "changed while it was in use"):
+            held[self.ids[1]]
+        Path(paths[2]).unlink()
+        self.assertEqual(held[self.ids[0]]["text"], "words 0")
+        with self.assertRaisesRegex(ValueError, "changed while it was in use"):
+            held[self.ids[2]]
 
     def test_a_record_seen_once_stays_what_it_was_even_if_its_file_changes(self):
         self.assertEqual(self.records[self.ids[0]]["text"], "words 0")
@@ -434,6 +515,10 @@ class LeanTests(unittest.TestCase):
     def test_a_record_that_would_save_nothing_stays_whole(self):
         for data, key in ((dict(self.whole), None), ({"id": "x", "text": "short"}, self.key), ({"id": "x"}, self.key)):
             self.assertIs(cache.Lean.of(data, self.records, key, str(self.path)), data)
+        with mock.patch.dict(os.environ, TRIPTYCH_PARSED_CACHE="off"):
+            store = cache.Records(self.root)
+        data, key = store.load(str(self.path))
+        self.assertIs(cache.Lean.of(data, store, key, str(self.path)), data)
 
 
 if __name__ == "__main__":

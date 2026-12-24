@@ -528,7 +528,7 @@ class SourceLibraryTests(unittest.TestCase):
         kept.close()
         with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": ".scratch/lean"}), patch.multiple(
             SOURCE_LIBRARY, LIBRARY_CACHE_FLOOR=0, PARSED_TOGETHER_FROM=0
-        ):
+        ), patch.object(os, "process_cpu_count", lambda: 1, create=True):  # as the release gates run it
             cold = SOURCE_LIBRARY.load_library(self.root)
             entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
             stored = entry.read_text(encoding="utf-8")

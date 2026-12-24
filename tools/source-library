@@ -1133,7 +1133,7 @@ def _parse_toml_from_cache(library: Library, manifest_paths: list[Path]):
     A passage leaves its text in the cache until something reads it.
     """
     kept = _parsed_cache.Records(library.root)
-    if kept.holds() < len(manifest_paths) * 0.75:
+    if not kept.keeps_most(manifest_paths):
         kept.close()
         return None
 
@@ -1167,9 +1167,11 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
-    if workers > 1 and len(manifest_paths) >= PARSED_TOGETHER_FROM:
-        parsed_stream = _parse_toml_from_cache(library, manifest_paths) or _parse_toml_batch_forked(
-            manifest_paths, workers)
+    if len(manifest_paths) >= PARSED_TOGETHER_FROM:
+        # One processor is no reason to pass the cache by: only the workers need more.
+        parsed_stream = _parse_toml_from_cache(library, manifest_paths)
+        if parsed_stream is None and workers > 1:
+            parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
         for path in manifest_paths:

@@ -117,6 +117,12 @@ class SourceLibraryRecordsKeyTests(unittest.TestCase):
     def test_an_unchanged_tree_keeps_its_key(self) -> None:
         self.assertEqual(self.key(), self.key())
 
+    def test_another_python_has_another_key(self) -> None:
+        """Its entries point to records kept under the version that read them."""
+        before = self.key()
+        with patch.object(sys, "version_info", (3, 99, 0)):
+            self.assertNotEqual(before, self.key())
+
     def test_the_floor_keeps_a_small_tree_out_of_the_cache(self) -> None:
         _proper_latin.SOURCE_LIBRARY_CACHE_FLOOR = 10_000
         self.assertIsNone(self.key())

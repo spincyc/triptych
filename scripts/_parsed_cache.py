@@ -12,8 +12,9 @@ What it promises:
 - The key also covers the parser, its version and Python's, so an upgrade starts afresh.
 - Every call returns new objects. A caller may change what it is given.
 - The cache is only a shortcut. A missing, damaged or unwritable cache means that the
-  file is parsed as before, and a damaged entry can create nothing but plain values
-  and dates.
+  file is parsed as before. Every entry says which bytes it was made from and carries a
+  check of itself, so a changed or misplaced entry is noticed before it is used, and one
+  can create nothing but plain values and dates.
 
 The cache lives in ``build/parsed-cache`` and may be deleted at any time.
 ``TRIPTYCH_PARSED_CACHE=off`` turns it off; any other value names another directory.
@@ -41,7 +42,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
-FORMAT = b"triptych-parsed-yaml/v1\n"
+FORMAT = b"triptych-parsed-yaml/v2\n"
 # A smaller file parses in a few milliseconds and is not worth an entry.
 SMALLEST = 32 * 1024
 _DATES = {("datetime", name) for name in ("date", "datetime", "timedelta", "timezone")}
@@ -87,6 +88,10 @@ def _parse(body: bytes, yaml_mod: Any, loader: Any) -> Any:
     return yaml_mod.load(body.decode("utf-8"), Loader=loader)
 
 
+def _check(kept: Any) -> bytes:
+    return hashlib.sha256(kept).hexdigest().encode() + b"\n"
+
+
 def load_yaml(path: Path, root: Path, yaml_mod: Any) -> Any:
     """Parse ``path`` as YAML, or take the result kept for exactly these bytes."""
     loader = getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader)
@@ -102,7 +107,10 @@ def load_yaml(path: Path, root: Path, yaml_mod: Any) -> Any:
     try:
         with entry.open("rb") as handle:
             if handle.read(len(seal)) == seal:
-                return _Plain(handle).load()
+                check, kept = handle.read(65), handle.read()
+                if check == _check(kept):
+                    return _Plain(io.BytesIO(kept)).load()
+                del kept
     except (OSError, pickle.UnpicklingError, EOFError, AttributeError, ImportError,
             IndexError, KeyError, TypeError, ValueError, MemoryError):
         pass
@@ -117,7 +125,7 @@ def load_yaml(path: Path, root: Path, yaml_mod: Any) -> Any:
         number, name = tempfile.mkstemp(dir=where, prefix=".new-")
         try:
             with os.fdopen(number, "wb") as handle:
-                handle.write(seal)
+                handle.write(seal + _check(held.getbuffer()))
                 handle.write(held.getbuffer())
             os.replace(name, entry)
         except BaseException:
@@ -133,7 +141,9 @@ def load_yaml(path: Path, root: Path, yaml_mod: Any) -> Any:
 # Source records
 # ---------------------------------------------------------------------------
 
-# Past this size nothing more is added; delete the directory to start again.
+# The record of a source that has since changed is never asked for again, and nothing
+# here can tell it from the others. A store of this size, some eight times what the
+# library needs, is emptied and filled afresh.
 LARGEST = 3 * 1024 ** 3
 FIND = "SELECT id, value FROM body WHERE id = (SELECT id FROM place WHERE key = ?)"
 
@@ -217,15 +227,18 @@ class Records:
     The records are compressed and stand in the order they were first read, apart from
     the table that finds them. Kept under their digests, neighbours in a book were
     scattered over the file, and a job on a cold disk waited four times as long for them.
+    Each begins with its own key, so that one found under another's is not taken for it.
     """
 
-    FILE = "records-v2.sqlite"
+    FILE = "records-v3.sqlite"
 
     def __init__(self, root: Path):
         self._where, self._lock = _directory(root), threading.Lock()
         self._pid, self._link, self._full, self._new = 0, None, False, {}
+        # `source-library` writes keys into its own cache: with this, change its LIBRARY_CACHE_VERSION.
         self._maker = f"triptych-parsed-toml/v1 {sys.version_info[:3]}\n".encode()
         self._last: tuple[bytes | None, dict[str, Any]] = (None, {})
+        self._seen: bytes | None = None  # the last record found or kept
 
     def _open(self):
         if self._pid != os.getpid():  # a connection may not cross a fork
@@ -242,11 +255,34 @@ class Records:
                     link.execute("PRAGMA mmap_size=0")  # a mapped cache counts in full against every job
                     link.execute("CREATE TABLE IF NOT EXISTS body (id INTEGER PRIMARY KEY, value BLOB)")
                     link.execute("CREATE TABLE IF NOT EXISTS place (key BLOB PRIMARY KEY, id INTEGER) WITHOUT ROWID")
-                    self._link, self._full = link, place.stat().st_size > LARGEST
+                    self._link, self._full = link, not self._has_room(link)
                 except (OSError, sqlite3.Error):
                     if link is not None:
                         link.close()
         return self._link
+
+    @staticmethod
+    def _has_room(link) -> bool:
+        def used() -> int:
+            pages, free, size = (
+                link.execute(f"PRAGMA {name}").fetchone()[0] for name in ("page_count", "freelist_count", "page_size"))
+            return (pages - free) * size
+
+        if used() <= LARGEST:
+            return True
+        try:
+            link.execute("BEGIN IMMEDIATE")
+            if used() > LARGEST:  # another job may just have emptied it
+                link.execute("DELETE FROM place")
+                link.execute("DELETE FROM body")
+            link.execute("COMMIT")
+            return True
+        except sqlite3.Error:
+            try:
+                link.execute("ROLLBACK")
+            except sqlite3.Error:
+                pass
+            return False
 
     def _flush(self) -> None:
         fresh, self._new = self._new, {}
@@ -255,10 +291,14 @@ class Records:
                 self._link.execute("BEGIN IMMEDIATE")
                 for key, value in fresh.items():
                     held = self._link.execute(FIND, (key,)).fetchone()
-                    if held is None:
+                    if held is not None and held[1] == value:
+                        continue
+                    # A row to which another record points as well is left to that one.
+                    if held is None or self._link.execute(
+                            "SELECT 1 FROM place WHERE id = ? AND key != ?", (held[0], key)).fetchone():
                         new = self._link.execute("INSERT INTO body (value) VALUES (?)", (value,)).lastrowid
                         self._link.execute("INSERT OR REPLACE INTO place VALUES (?, ?)", (key, new))
-                    elif held[1] != value:  # it was damaged, or it would not have been parsed again
+                    else:  # it was damaged, or it would not have been parsed again
                         self._link.execute("UPDATE body SET value = ? WHERE id = ?", (value, held[0]))
                 self._link.execute("COMMIT")
             except sqlite3.Error:
@@ -285,14 +325,23 @@ class Records:
         if link is not None and self._pid == os.getpid():
             link.close()
 
-    def holds(self) -> int:
-        """How many records are kept, for a caller that has a faster way when there are none."""
+    def keeps(self, key: bytes) -> bool:
+        """Whether ``again`` has this record."""
         with self._lock:
             link = self._open()
+            if key == self._seen or key in self._new:
+                return True
             try:
-                return link.execute("SELECT count(*) FROM place").fetchone()[0] if link is not None else 0
+                return link is not None and link.execute(
+                    "SELECT 1 FROM place WHERE key = ?", (key,)).fetchone() is not None
             except sqlite3.Error:
-                return 0
+                return False
+
+    def keeps_most(self, paths: list[Any]) -> bool:
+        """Whether three in four of these files are kept as they now are, judged by a few spread among them."""
+        some = paths[::len(paths) // 64 + 1]
+        bodies = [body for _, body in read_ahead(some) if isinstance(body, bytes)]
+        return 4 * sum(self.keeps(self.key(body)) for body in bodies) >= 3 * len(some) > 0
 
     def again(self, key: bytes | None) -> Any:
         """The record kept under ``key``, as new objects, or None."""
@@ -310,10 +359,16 @@ class Records:
         if held is None:
             return None
         try:
-            found = _Plain(io.BytesIO(zlib.decompress(held))).load()
+            inside = io.BytesIO(zlib.decompress(held))
+            if inside.read(len(key)) != key:
+                return None
+            found = _Plain(inside).load()
         except Exception:  # noqa: BLE001 - whatever a damaged entry raises, the source is parsed
             return None
-        return found if isinstance(found, dict) else None
+        if not isinstance(found, dict):
+            return None
+        self._seen = key
+        return found
 
     def load(self, path: str, body: bytes | OSError | None = None) -> tuple[dict[str, Any] | None, bytes | None]:
         """The record at ``path`` and the key for ``again``; None if it is not valid TOML.
@@ -331,19 +386,22 @@ class Records:
     def key(self, body: bytes) -> bytes:
         return hashlib.sha256(self._maker + body).digest()
 
-    def parse(self, body: bytes) -> tuple[dict[str, Any], bytes | None]:
-        """The record in these bytes and its key; what is wrong with them is raised."""
+    def parse(self, body: bytes) -> tuple[dict[str, Any], bytes]:
+        """The record in these bytes and their key; what is wrong with them is raised.
+
+        The key names the bytes whether or not the record could be kept (see ``keeps``).
+        """
         key = self.key(body)
         found = self.again(key)
         if found is not None:
             return found, key
         found = tomllib.loads(body.decode("utf-8"))
         with self._lock:
-            if self._open() is None or self._full:
-                return found, None
-            self._new[key] = zlib.compress(pickle.dumps(found, protocol=5), 1)
-            if len(self._new) >= 256:
-                self._flush()
+            if self._open() is not None and not self._full:
+                self._new[key] = zlib.compress(key + pickle.dumps(found, protocol=5), 1)
+                self._seen = key
+                if len(self._new) >= 256:
+                    self._flush()
         return found, key
 
 
@@ -376,7 +434,8 @@ class Lean(dict):
     def of(cls, data: dict[str, Any], records: Records, key: bytes | None, path: str) -> dict[str, Any]:
         """``data`` without its long text, or as it is when that would save nothing."""
         long = {name: data[name] for name in LONG if name in data}
-        if key is None or not long or not isinstance(data.get("text"), str) or len(data["text"]) < 96:
+        if (key is None or not long or not isinstance(data.get("text"), str) or len(data["text"]) < 96
+                or not records.keeps(key)):
             return data
         records._last = (key, long)  # whoever checks the new record reads the text at once
         return cls.back({name: LATER if name in long else value for name, value in data.items()}, records, key, path)
@@ -410,7 +469,7 @@ class Lean(dict):
             if found is None or found.get("id") != dict.get(self, "id"):
                 body = Path(self._path).read_bytes()
                 found, key = self._records.parse(body)
-                if self._key != (key or self._records.key(body)):
+                if self._key != key:
                     raise RuntimeError(f"{self._path} changed while its library was in use; run the command again")
             long = {name: found[name] for name in LONG if name in found}
             self._records._last = (self._key, long)
@@ -478,7 +537,9 @@ class Lean(dict):
 class Remembered(Mapping):
     """Records by identity, holding the most recent and fetching the others again.
 
-    A reader must not change a record it is given: the change would be lost.
+    A reader must not change a record it is given: the change would be lost. What is
+    fetched again is what was put here, or it is refused: ``key`` names the bytes of the
+    source that the record was read from.
     """
 
     RECENT = 512
@@ -486,7 +547,7 @@ class Remembered(Mapping):
     def __init__(self, records: Records):
         self._records, self._places, self._recent = records, {}, {}
 
-    def put(self, name: str, data: dict[str, Any], path: str, key: bytes | None) -> None:
+    def put(self, name: str, data: dict[str, Any], path: str, key: bytes) -> None:
         self._places[name] = (path, key)
         self._hold(name, data)
 
@@ -499,9 +560,11 @@ class Remembered(Mapping):
         found = self._recent.get(name)
         if found is None:
             path, key = self._places[name]
-            found = self._records.again(key) or self._records.load(path)[0]
-            if found is None or found.get("id") != name:
-                raise ValueError(f"{path}: changed while it was being read")
+            found = self._records.again(key)
+            if found is None:
+                found, now = self._records.load(path)
+                if found is None or now != key:
+                    raise ValueError(f"{path} changed while it was in use; run the command again")
             self._hold(name, found)
         return found
 
