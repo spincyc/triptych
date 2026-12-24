@@ -2684,3 +2684,23 @@ and online translations without a verified redistribution grant, only
 bibliographic records, acquisition evidence and locators are included.
 The [locator register](src/sources/commentary/acquisitions/2026-12-16-spanish-locators.json)
 distinguishes checked references from provisional heading matches.
+
+### Bede and Rabanus Maurus in Catena Omnia (23 December 2026)
+
+**Ambrose, *De Abraham*, corrected English.** 164 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Ambrose, *De Cain et Abel*, corrected English.** 76 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Ambrose, *Hexameron*, corrected English.** 314 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Ambrose, *De Nabuthae*, corrected English.** 53 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Ambrose, *De paradiso*, corrected English.** 70 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Bede, *Super epistolas catholicas expositio*, corrected English.** 130 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin of 378 comments follows the [Latin Wikisource transcription](https://la.wikisource.org/w/index.php?oldid=263913) of Migne, PL 93, cols. 9A–130C, made from Corpus Corporum. Triptych removed the wiki markup and column marks and did not keep the wiki source, which its contributors license under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Bede, *In principium Genesis*, corrected English.** 143 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Jerome, *Liber quaestionum hebraicarum in Genesim*, corrected English.** 196 passages in which Historical Christian Faith’s machine translation was found wrong were translated again from the Latin for Triptych by Claude (Anthropic AI model, claude-opus-5-6). They are offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.
+
+**Rabanus Maurus, *Expositio in librum Esther*, English.** The English was translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the Latin of PL 109 that is recorded above, and is offered under CC BY 4.0. The Latin is in the public domain in the United States and remains outside Triptych’s CC BY 4.0 grant.

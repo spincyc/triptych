@@ -1,5 +1,47 @@
 schema: triptych-commentary-fragment-loci/v1
 fragments:
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.preface
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+  basis: "PL 109, cols. 635C–636C. Preface to the empress Judith on the whole book: Esther is a type of the Church and Aman of iniquity, and the Greek additions are left without a commentary."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.preface
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.preface
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+  basis: "English of PL 109, cols. 635C–636C. Preface to the empress Judith on the whole book: Esther is a type of the Church and Aman of iniquity, and the Greek additions are left without a commentary."
 - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
@@ -18,10 +60,31 @@ fragments:
     first_verse: 1
     last_chapter: 1
     last_verse: 2
-  basis: The first lemma of caput I covers the 127 provinces and the enthroned king. Rabanus compares the king’s proposed
-    historical identities. The following lemma begins the discussion of Susa separately. The preface excludes the appended
-    Greek additions from this Latin commentary.
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-01-remainder
+  basis: "PL 109, cols. 636C–637A. He quotes 1:1–2 and asks from Josephus and Eusebius which king of the Persians this Assuerus was."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 2
+  basis: "English of PL 109, cols. 636C–637A. He quotes 1:1–2 and asks from Josephus and Eusebius which king of the Persians this Assuerus was."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-2
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -38,12 +101,326 @@ fragments:
     first_chapter: 1
     first_verse: 2
     last_chapter: 1
+    last_verse: 2
+  basis: "PL 109, col. 637A. He quotes “Susan civitas regni ejus exordium fuit” (1:2) and describes the city and its palace."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 2
+    last_chapter: 1
+    last_verse: 2
+  basis: "English of PL 109, col. 637A. He quotes “Susan civitas regni ejus exordium fuit” (1:2) and describes the city and its palace."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
     last_verse: 8
-  basis: 'Caput I remainder (PL 109, 637A–642A) quotes and expounds Esth 1:2b–8: Susa as royal capital, a patristic defense
-    of reading a pagan king''s just deeds typologically of Christ (citing Isa 45, Saul, Jechoniah, Pharaoh, Nebuchadnezzar,
-    and Augustine), and an allegorical exposition of the third year, the seven-day feast, the hangings, cords, pillars, couches,
-    golden cups, wine, and liberty of drinking as Christ''s banquet in the Church.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-02
+  basis: "PL 109, cols. 637B–639B. He quotes the feast of 1:3–8 and defends the reading of a pagan king’s good deeds as a figure of Christ, with examples from Scripture and Augustine."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-3
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 8
+  basis: "English of PL 109, cols. 637B–639B. He quotes the feast of 1:3–8 and defends the reading of a pagan king’s good deeds as a figure of Christ, with examples from Scripture and Augustine."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-3-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 4
+  basis: "PL 109, col. 639B–C. He takes up 1:3–4 again: the feast of the third year is the spiritual banquet that Christ opened in the third age of the world."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-3-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-3-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 4
+  basis: "English of PL 109, col. 639B–C. He takes up 1:3–4 again: the feast of the third year is the spiritual banquet that Christ opened in the third age of the world."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 5
+    last_chapter: 1
+    last_verse: 5
+  basis: "PL 109, col. 639C–D. He quotes the feast of seven days in the court of the garden (1:5) and explains it of this life and of the Church."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-5
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 5
+    last_chapter: 1
+    last_verse: 5
+  basis: "English of PL 109, col. 639C–D. He quotes the feast of seven days in the court of the garden (1:5) and explains it of this life and of the Church."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-6
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
+  basis: "PL 109, cols. 639D–640B. He quotes the hangings, cords and pillars of 1:6 and explains them of wisdom, continence, martyrdom and the firmness of teachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-6
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-6
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
+  basis: "English of PL 109, cols. 639D–640B. He quotes the hangings, cords and pillars of 1:6 and explains them of wisdom, continence, martyrdom and the firmness of teachers."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-6-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
+  basis: "PL 109, col. 640B–D. He quotes the beds of gold and silver on the paved floor (1:6) and explains them of the rest that humility prepares."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-6-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-6-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
+  basis: "English of PL 109, col. 640B–D. He quotes the beds of gold and silver on the paved floor (1:6) and explains them of the rest that humility prepares."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 7
+    last_chapter: 1
+    last_verse: 7
+  basis: "PL 109, cols. 640D–641B. He quotes the golden cups, the changing vessels and the wine of 1:7 and explains them of the Gospel, the Scriptures and the gifts of the Spirit."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-7
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 7
+    last_chapter: 1
+    last_verse: 7
+  basis: "English of PL 109, cols. 640D–641B. He quotes the golden cups, the changing vessels and the wine of 1:7 and explains them of the Gospel, the Scriptures and the gifts of the Spirit."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 8
+    last_chapter: 1
+    last_verse: 8
+  basis: "PL 109, cols. 641B–642A. He takes up 1:8, that nobody was compelled to drink, and explains it of the freedom of grace and of the discretion of preachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-8
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 8
+    last_chapter: 1
+    last_verse: 8
+  basis: "English of PL 109, cols. 641B–642A. He takes up 1:8, that nobody was compelled to drink, and explains it of the freedom of grace and of the discretion of preachers."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-9
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -60,12 +437,212 @@ fragments:
     first_chapter: 1
     first_verse: 9
     last_chapter: 1
+    last_verse: 9
+  basis: "PL 109, col. 642B. He quotes the feast of queen Vasthi for the women (1:9) and explains Vasthi of the Jewish people."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-9
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-9
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 9
+    last_chapter: 1
+    last_verse: 9
+  basis: "English of PL 109, col. 642B. He quotes the feast of queen Vasthi for the women (1:9) and explains Vasthi of the Jewish people."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-10
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 10
+    last_chapter: 1
+    last_verse: 12
+  basis: "PL 109, cols. 642B–643A. He quotes the king’s command and Vasthi’s refusal (1:10–12) and explains the seventh day of the fulness of time."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-10
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-10
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 10
+    last_chapter: 1
+    last_verse: 12
+  basis: "English of PL 109, cols. 642B–643A. He quotes the king’s command and Vasthi’s refusal (1:10–12) and explains the seventh day of the fulness of time."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-10-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 10
+    last_chapter: 1
+    last_verse: 12
+  basis: "PL 109, col. 643A–D. He goes through 1:10–12 a second time: the seven eunuchs are the preachers who call the Jewish people, and Vasthi’s refusal is its unbelief."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-10-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-10-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 10
+    last_chapter: 1
+    last_verse: 12
+  basis: "English of PL 109, col. 643A–D. He goes through 1:10–12 a second time: the seven eunuchs are the preachers who call the Jewish people, and Vasthi’s refusal is its unbelief."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 12
+    last_chapter: 1
     last_verse: 19
-  basis: 'Caput II (PL 109, 642B–645B) quotes and expounds Esth 1:9–19: Vashti''s feast as the Jewish people''s observance
-    in Jerusalem, the seventh day and seven eunuchs as the fullness of time and Spirit-filled preachers, Vashti''s refusal
-    as Israel rejecting the Gospel banquet, and Mamuchan''s sentence as Paul pronouncing the turn to the Gentiles; stops before
-    the royal letters of Esth 1:20–22.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-03
+  basis: "PL 109, cols. 644A–645A. He quotes the counsel of the seven wise men against Vasthi (1:12–19) and explains it of the unbelieving people put away and the nations called in its place."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-12
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 12
+    last_chapter: 1
+    last_verse: 19
+  basis: "English of PL 109, cols. 644A–645A. He quotes the counsel of the seven wise men against Vasthi (1:12–19) and explains it of the unbelieving people put away and the nations called in its place."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.1-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 14
+    last_chapter: 1
+    last_verse: 14
+  additional_extents:
+  - token: Esth
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 19
+  basis: "PL 109, col. 645A–B. He explains why Mamuchan, the last of the seven (1:14), gives the sentence of 1:16–19: he stands for Paul, the last of the apostles."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-16
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.1-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 1
+    first_verse: 14
+    last_chapter: 1
+    last_verse: 14
+  additional_extents:
+  - token: Esth
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 19
+  basis: "English of PL 109, col. 645A–B. He explains why Mamuchan, the last of the seven (1:14), gives the sentence of 1:16–19: he stands for Paul, the last of the apostles."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -82,11 +659,158 @@ fragments:
     first_chapter: 2
     first_verse: 1
     last_chapter: 2
+    last_verse: 4
+  basis: "PL 109, col. 645B–D. He quotes the search for virgins for the king (2:1–4) and explains it of the souls from many nations whom preachers and pastors bring to Christ."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 1
+    last_chapter: 2
+    last_verse: 4
+  basis: "English of PL 109, col. 645B–D. He quotes the search for virgins for the king (2:1–4) and explains it of the souls from many nations whom preachers and pastors bring to Christ."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 5
+    last_chapter: 2
+    last_verse: 9
+  basis: "PL 109, cols. 645D–646D. He quotes 2:5–9 and explains Esther of the Church of the nations, Mardochai of her teachers, above all Paul, and Egeus of her pastors."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-5
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 5
+    last_chapter: 2
+    last_verse: 9
+  basis: "English of PL 109, cols. 645D–646D. He quotes 2:5–9 and explains Esther of the Church of the nations, Mardochai of her teachers, above all Paul, and Egeus of her pastors."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-10
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 10
+    last_chapter: 2
+    last_verse: 10
+  basis: "PL 109, cols. 646D–647A. He quotes Esther’s silence about her people and country (2:10) and explains it of the Church, which has left her old impiety behind."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-10
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-10
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 10
+    last_chapter: 2
+    last_verse: 10
+  basis: "English of PL 109, cols. 646D–647A. He quotes Esther’s silence about her people and country (2:10) and explains it of the Church, which has left her old impiety behind."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 11
+    last_chapter: 2
     last_verse: 11
-  basis: 'Caput III (PL 109, 645C–647C) quotes and expounds Esth 2:1–11: gathering virgins under Hegai (church pastors), Mordecai
-    of Benjamin (Paul and the doctors of the Gentiles) adopting Esther/Edissa (the Gentile Church), her silence about her
-    former people (forgetting idolatry in baptism), and Mordecai''s daily watch at the court.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-04
+  basis: "PL 109, col. 647A–C. He quotes Mardochai’s daily walk before the house of the virgins (2:11) and explains it of the watchful care of teachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-11
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 11
+    last_chapter: 2
+    last_verse: 11
+  basis: "English of PL 109, col. 647A–C. He quotes Mardochai’s daily walk before the house of the virgins (2:11) and explains it of the watchful care of teachers."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-12
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -103,12 +827,284 @@ fragments:
     first_chapter: 2
     first_verse: 12
     last_chapter: 2
+    last_verse: 12
+  basis: "PL 109, cols. 647C–648A. He quotes the twelve months of oil and spices (2:12) and explains them of the preparation for baptism."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-12
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 12
+    last_chapter: 2
+    last_verse: 12
+  basis: "English of PL 109, cols. 647C–648A. He quotes the twelve months of oil and spices (2:12) and explains them of the preparation for baptism."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-13
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 13
+    last_chapter: 2
+    last_verse: 13
+  basis: "PL 109, col. 648A–B. He quotes the adornment of the virgins who go in to the king (2:13) and explains it of the soul that is taught and led to baptism."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-13
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-13
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 13
+    last_chapter: 2
+    last_verse: 13
+  basis: "English of PL 109, col. 648A–B. He quotes the adornment of the virgins who go in to the king (2:13) and explains it of the soul that is taught and led to baptism."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-14
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 14
+    last_chapter: 2
+    last_verse: 14
+  basis: "PL 109, col. 648B–C. He quotes the return in the morning to the second house (2:14) and explains it of those who fall away from the faith."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-14
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-14
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 14
+    last_chapter: 2
+    last_verse: 14
+  basis: "English of PL 109, col. 648B–C. He quotes the return in the morning to the second house (2:14) and explains it of those who fall away from the faith."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 15
+    last_chapter: 2
+    last_verse: 15
+  basis: "PL 109, cols. 648C–649A. He quotes Esther’s turn to go in to the king (2:15) and explains it of the sixth age of the world, when the Church came to Christ from the nations."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-15
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 15
+    last_chapter: 2
+    last_verse: 15
+  basis: "English of PL 109, cols. 648C–649A. He quotes Esther’s turn to go in to the king (2:15) and explains it of the sixth age of the world, when the Church came to Christ from the nations."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 16
+    last_chapter: 2
+    last_verse: 17
+  basis: "PL 109, col. 649A–C. He quotes Esther’s coming to the king in the month Tebeth and her crowning (2:16–17) and explains them of Christ and the Church of the nations."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-16
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 16
+    last_chapter: 2
+    last_verse: 17
+  basis: "English of PL 109, col. 649A–C. He quotes Esther’s coming to the king in the month Tebeth and her crowning (2:16–17) and explains them of Christ and the Church of the nations."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-18
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 18
+    last_chapter: 2
+    last_verse: 18
+  basis: "PL 109, cols. 649C–650A. He quotes the wedding feast, the rest and the gifts of 2:18 and explains them of the union of Christ and the Church, of her sacraments and of the gifts of the Spirit."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-18
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-18
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 18
+    last_chapter: 2
+    last_verse: 18
+  basis: "English of PL 109, cols. 649C–650A. He quotes the wedding feast, the rest and the gifts of 2:18 and explains them of the union of Christ and the Church, of her sacraments and of the gifts of the Spirit."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-19
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 19
+    last_chapter: 2
     last_verse: 20
-  basis: 'Caput IV (PL 109, 647C–650D) quotes and expounds Esth 2:12–20: the twelve months of myrrh and spices as catechetical
-    preparation in faith and virtues, evening/morning entry and the second house, Esther''s entry in Tebeth (January, linked
-    to Epiphany and baptism) in the seventh year, her crowning over Vashti, the wedding feast and rest to the provinces, and
-    the second gathering of virgins with Mordecai at the gate.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-05
+  basis: "PL 109, col. 650B–D. He quotes the second search for virgins and Esther’s obedience (2:19–20) and explains them of the calling of the nations and of the Church’s humility."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-19
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-19
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 19
+    last_chapter: 2
+    last_verse: 20
+  basis: "English of PL 109, col. 650B–D. He quotes the second search for virgins and Esther’s obedience (2:19–20) and explains them of the calling of the nations and of the Church’s humility."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-21
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -125,11 +1121,74 @@ fragments:
     first_chapter: 2
     first_verse: 21
     last_chapter: 2
+    last_verse: 22
+  basis: "PL 109, cols. 650D–651C. He quotes the plot of the two eunuchs and its discovery (2:21–22) and explains the two of the Scribes and Pharisees, or of heretics and schismatics."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-21
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-21
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 22
+  basis: "English of PL 109, cols. 650D–651C. He quotes the plot of the two eunuchs and its discovery (2:21–22) and explains the two of the Scribes and Pharisees, or of heretics and schismatics."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.2-23
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 23
+    last_chapter: 2
     last_verse: 23
-  basis: 'Caput V (PL 109, 650D–652A) quotes and expounds Esth 2:21–23: the two gatekeeping eunuchs Bagathan and Thares as
-    Scribes and Pharisees (or heretics and schismatics) plotting against Christ, exposed by church doctors through the Church,
-    punished on the gibbet, and recorded in the memorial books of the two Testaments.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-06
+  basis: "PL 109, cols. 651C–652A. He quotes the punishment and the record in the chronicles (2:23) and explains the books of remembrance of the two Testaments."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-23
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.2-23
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 2
+    first_verse: 23
+    last_chapter: 2
+    last_verse: 23
+  basis: "English of PL 109, cols. 651C–652A. He quotes the punishment and the record in the chronicles (2:23) and explains the books of remembrance of the two Testaments."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.3-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -146,11 +1205,224 @@ fragments:
     first_chapter: 3
     first_verse: 1
     last_chapter: 3
+    last_verse: 2
+  basis: "PL 109, col. 652A–C. He quotes the raising of Aman and Mardochai’s refusal to bend the knee (3:1–2) and explains Aman of the proud of this world."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 1
+    last_chapter: 3
+    last_verse: 2
+  basis: "English of PL 109, col. 652A–C. He quotes the raising of Aman and Mardochai’s refusal to bend the knee (3:1–2) and explains Aman of the proud of this world."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.3-1-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 1
+    last_chapter: 3
+    last_verse: 2
+  additional_extents:
+  - token: Esth
+    first_chapter: 3
+    first_verse: 6
+    last_chapter: 3
+    last_verse: 6
+  basis: "PL 109, col. 652C–D. He gives a second meaning for Aman the Agagite of 3:1–2: he is the people that killed the prophets, and he plots against the just as in 3:6."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-1-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-1-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 1
+    last_chapter: 3
+    last_verse: 2
+  additional_extents:
+  - token: Esth
+    first_chapter: 3
+    first_verse: 6
+    last_chapter: 3
+    last_verse: 6
+  basis: "English of PL 109, col. 652C–D. He gives a second meaning for Aman the Agagite of 3:1–2: he is the people that killed the prophets, and he plots against the just as in 3:6."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.3-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 8
+    last_chapter: 3
+    last_verse: 11
+  basis: "PL 109, cols. 652D–653B. He quotes Aman’s charge against the Jews, his offer of money and the king’s ring (3:8–11) and explains them of those who sought the death of Christ’s confessors."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-8
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 8
+    last_chapter: 3
+    last_verse: 11
+  basis: "English of PL 109, cols. 652D–653B. He quotes Aman’s charge against the Jews, his offer of money and the king’s ring (3:8–11) and explains them of those who sought the death of Christ’s confessors."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.3-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 7
+    last_chapter: 3
+    last_verse: 7
+  additional_extents:
+  - token: Esth
+    first_chapter: 3
+    first_verse: 13
+    last_chapter: 3
+    last_verse: 13
+  basis: "PL 109, col. 653B–D. He explains why the lot fell on the twelfth month (3:7, 13): it foretells the persecution of the last times."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-7
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 7
+    last_chapter: 3
+    last_verse: 7
+  additional_extents:
+  - token: Esth
+    first_chapter: 3
+    first_verse: 13
+    last_chapter: 3
+    last_verse: 13
+  basis: "English of PL 109, col. 653B–D. He explains why the lot fell on the twelfth month (3:7, 13): it foretells the persecution of the last times."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.3-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 15
+    last_chapter: 3
     last_verse: 15
-  basis: 'Caput VI (PL 109, 652B–653D) quotes and expounds Esth 3:1–15: Haman the Agagite as worldly arrogance and persecutors
-    of Christians, Mordecai refusing idolatrous homage, the ten thousand talents and sealed letters, the lot falling on the
-    twelfth month Adar (last-days persecution), and the edict hung in Susa while the world feasts and the faithful weep.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-07
+  basis: "PL 109, col. 653D. He takes up the edict in Susan, Aman’s feast and the weeping of the Jews (3:15) and explains them by the words of Christ in John 16."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-15
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.3-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 3
+    first_verse: 15
+    last_chapter: 3
+    last_verse: 15
+  basis: "English of PL 109, col. 653D. He takes up the edict in Susan, Aman’s feast and the weeping of the Jews (3:15) and explains them by the words of Christ in John 16."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.4-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -168,17 +1440,73 @@ fragments:
     first_verse: 1
     last_chapter: 4
     last_verse: 2
-  basis: Caput VII (PL 109, 654A–655B) quotes and expounds Esth 4:1–2 (Mordecai in sackcloth and ashes halting at the palace
-    gate, explaining why God permits persecution of the righteous and why mortal corruption cannot enter heaven's court) and
-    skips directly to Esth 4:15–16 (Esther's three-day fast and mutual intercession between teachers and faithful), omitting
-    commentary on Esth 4:3–14.
-  additional_extents:
-  - token: Esth
+  basis: "PL 109, cols. 653D–654D. He quotes Mardochai’s sackcloth, ashes and cry before the palace gate (4:1–2) and explains them of the prayer and penance of the Church’s masters in persecution."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.4-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.4-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 4
+    first_verse: 1
+    last_chapter: 4
+    last_verse: 2
+  basis: "English of PL 109, cols. 653D–654D. He quotes Mardochai’s sackcloth, ashes and cry before the palace gate (4:1–2) and explains them of the prayer and penance of the Church’s masters in persecution."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.4-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
     first_chapter: 4
     first_verse: 15
     last_chapter: 4
     last_verse: 16
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-08
+  basis: "PL 109, cols. 654D–655B. He quotes Esther’s request for a fast of three days (4:15–16) and explains it of the prayer of the Church and her teachers for each other."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.4-15
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.4-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 4
+    first_verse: 15
+    last_chapter: 4
+    last_verse: 16
+  basis: "English of PL 109, cols. 654D–655B. He quotes Esther’s request for a fast of three days (4:15–16) and explains it of the prayer of the Church and her teachers for each other."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.5-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -195,12 +1523,116 @@ fragments:
     first_chapter: 5
     first_verse: 1
     last_chapter: 5
+    last_verse: 4
+  basis: "PL 109, cols. 655B–656B. He quotes Esther’s coming before the king on the third day and the golden sceptre (5:1–4) and explains them of the Church, of Christ and of his cross."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 5
+    first_verse: 1
+    last_chapter: 5
+    last_verse: 4
+  basis: "English of PL 109, cols. 655B–656B. He quotes Esther’s coming before the king on the third day and the golden sceptre (5:1–4) and explains them of the Church, of Christ and of his cross."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.5-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 5
+    first_verse: 5
+    last_chapter: 5
+    last_verse: 5
+  basis: "PL 109, col. 656B–C. He quotes the king’s call to Aman and the first banquet (5:5) and warns those who come to the table of the Lord with malice."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-5
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 5
+    first_verse: 5
+    last_chapter: 5
+    last_verse: 5
+  basis: "English of PL 109, col. 656B–C. He quotes the king’s call to Aman and the first banquet (5:5) and warns those who come to the table of the Lord with malice."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.5-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 5
+    first_verse: 7
+    last_chapter: 5
     last_verse: 8
-  basis: 'Caput VIII (PL 109, 655B–656D) quotes and expounds Esth 5:1–8: Esther robed on the third day (the third age after
-    the Incarnation, Passion, and Resurrection), the extended golden sceptre (Christ''s rule and cross), the invitation of
-    both friends and enemies to the first banquet, and Esther''s deferral until ''tomorrow'' as the patience awaiting the
-    final judgment; does not treat Esth 5:9–14.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-09
+  basis: "PL 109, col. 656C–D. He quotes Esther’s request for a second banquet (5:7–8) and explains the delay of patience and of the last judgment."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-8
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.5-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 5
+    first_verse: 7
+    last_chapter: 5
+    last_verse: 8
+  basis: "English of PL 109, col. 656C–D. He quotes Esther’s request for a second banquet (5:7–8) and explains the delay of patience and of the last judgment."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -217,11 +1649,242 @@ fragments:
     first_chapter: 6
     first_verse: 1
     last_chapter: 6
+    last_verse: 10
+  basis: "PL 109, cols. 656D–657D. He quotes the king’s sleepless night and the reading of the chronicles (6:1–10) and explains how God, who forgets nothing, is said to remember."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 1
+    last_chapter: 6
+    last_verse: 10
+  basis: "English of PL 109, cols. 656D–657D. He quotes the king’s sleepless night and the reading of the chronicles (6:1–10) and explains how God, who forgets nothing, is said to remember."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 2
+    last_chapter: 6
+    last_verse: 3
+  basis: "PL 109, col. 657D. He takes up the reading of Mardochai’s deeds (6:2–3): the works of holy teachers are never forgotten before God."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 2
+    last_chapter: 6
+    last_verse: 3
+  basis: "English of PL 109, col. 657D. He takes up the reading of Mardochai’s deeds (6:2–3): the works of holy teachers are never forgotten before God."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 8
+    last_chapter: 6
+    last_verse: 11
+  basis: "PL 109, col. 658A–B. He takes up the royal apparel, the horse and the crown of 6:8–11 and explains them of the honour that Christ gives to preachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-8
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 8
+    last_chapter: 6
+    last_verse: 11
+  basis: "English of PL 109, col. 658A–B. He takes up the royal apparel, the horse and the crown of 6:8–11 and explains them of the honour that Christ gives to preachers."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 11
+    last_chapter: 6
+    last_verse: 11
+  basis: "PL 109, col. 658B. He explains Aman’s unwilling service to Mardochai (6:11) of persecutors who are compelled to praise the Church."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-11
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 11
+    last_chapter: 6
+    last_verse: 11
+  basis: "English of PL 109, col. 658B. He explains Aman’s unwilling service to Mardochai (6:11) of persecutors who are compelled to praise the Church."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 12
+    last_chapter: 6
     last_verse: 13
-  basis: 'Caput IX (PL 109, 657A–658D) quotes and expounds Esth 6:1–13: the king''s sleeplessness and chronicles as God''s
-    unfailing vigilance and eternal remembrance of the saints, Mordecai robed and mounted on the royal horse (the faithful
-    people) led unwillingly by Haman, and Haman''s mourning and foretold downfall before Zeresh and his counsellors.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-10
+  basis: "PL 109, col. 658B–C. He quotes Aman’s return home and the answer of his wife and friends (6:12–13) and explains the change by the right hand of the Most High."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-12
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 12
+    last_chapter: 6
+    last_verse: 13
+  basis: "English of PL 109, col. 658B–C. He quotes Aman’s return home and the answer of his wife and friends (6:12–13) and explains the change by the right hand of the Most High."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-12-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 12
+    last_chapter: 6
+    last_verse: 13
+  basis: "PL 109, col. 658C–D. He applies the fall of Aman before Mardochai (6:12–13) to the Synagogue and the Church, and to persecutors and confessors."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-12-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-12-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 12
+    last_chapter: 6
+    last_verse: 13
+  basis: "English of PL 109, col. 658C–D. He applies the fall of Aman before Mardochai (6:12–13) to the Synagogue and the Church, and to persecutors and confessors."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.6-14
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -238,12 +1901,338 @@ fragments:
     first_chapter: 6
     first_verse: 14
     last_chapter: 7
+    last_verse: 6
+  basis: "PL 109, cols. 658D–659B. He quotes the second banquet and Esther’s petition (6:14–7:6) and explains it of the eternal supper, from which sinners are shut out."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-14
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.6-14
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 6
+    first_verse: 14
+    last_chapter: 7
+    last_verse: 6
+  basis: "English of PL 109, cols. 658D–659B. He quotes the second banquet and Esther’s petition (6:14–7:6) and explains it of the eternal supper, from which sinners are shut out."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 6
+    last_chapter: 7
+    last_verse: 7
+  basis: "PL 109, col. 659B–C. He takes up the king’s anger, his going into the garden and Aman’s plea to the queen (7:6–7) and explains them of penance that comes too late."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 6
+    last_chapter: 7
+    last_verse: 7
+  basis: "English of PL 109, col. 659B–C. He takes up the king’s anger, his going into the garden and Aman’s plea to the queen (7:6–7) and explains them of penance that comes too late."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-7-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 7
+    last_chapter: 7
+    last_verse: 7
+  basis: "PL 109, col. 659C. He explains Aman’s vain plea (7:7) by the parable of the foolish virgins."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 7
+    last_chapter: 7
+    last_verse: 7
+  basis: "English of PL 109, col. 659C. He explains Aman’s vain plea (7:7) by the parable of the foolish virgins."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-7-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 7
+    last_chapter: 7
+    last_verse: 7
+  basis: "PL 109, col. 659C–D. He explains Aman’s vain plea (7:7) by the words of Wisdom in Proverbs 1, for those who would not hear in time."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7-3
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-7-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 7
+    last_chapter: 7
+    last_verse: 7
+  basis: "English of PL 109, col. 659C–D. He explains Aman’s vain plea (7:7) by the words of Wisdom in Proverbs 1, for those who would not hear in time."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 8
+    last_chapter: 7
+    last_verse: 8
+  basis: "PL 109, cols. 659D–660B. He quotes the king’s return and the covering of Aman’s face (7:8) and explains them of the judgment of sinners."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-8
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-8
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 8
+    last_chapter: 7
+    last_verse: 8
+  basis: "English of PL 109, cols. 659D–660B. He quotes the king’s return and the covering of Aman’s face (7:8) and explains them of the judgment of sinners."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-9
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
     last_verse: 10
-  basis: 'Caput X (PL 109, 658D–660D) quotes and expounds Esth 6:14–7:10: the eunuchs summoning Haman to the second banquet
-    (the final eschatological supper), Esther''s plea and naming of Haman, Haman''s tardy entreaty and covered face as the
-    reprobate''s futile plea at judgment, Harbona (the teachers of the law / Moses) pointing out the fifty-cubit gallows (Pentecost
-    / the Mosaic law judging its own transgressors), and Haman''s hanging.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-11
+  basis: "PL 109, col. 660B. He quotes Harbona’s words and the hanging of Aman (7:9–10) and compares the pit of Proverbs 26."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
+    last_verse: 10
+  basis: "English of PL 109, col. 660B. He quotes Harbona’s words and the hanging of Aman (7:9–10) and compares the pit of Proverbs 26."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-9-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
+    last_verse: 10
+  additional_extents:
+  - token: Esth
+    first_chapter: 5
+    first_verse: 14
+    last_chapter: 5
+    last_verse: 14
+  basis: "PL 109, col. 660B–C. He asks what the fifty cubits of the gibbet mean (7:9), which was made at that height in 5:14, and explains them of the law that was given on the fiftieth day."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
+    last_verse: 10
+  additional_extents:
+  - token: Esth
+    first_chapter: 5
+    first_verse: 14
+    last_chapter: 5
+    last_verse: 14
+  basis: "English of PL 109, col. 660B–C. He asks what the fifty cubits of the gibbet mean (7:9), which was made at that height in 5:14, and explains them of the law that was given on the fiftieth day."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.7-9-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
+    last_verse: 9
+  basis: "PL 109, col. 660C–D. He explains Harbona, who disclosed the gibbet (7:9), of the teachers of the law, whose own reading convicts the unbelieving."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9-3
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.7-9-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 7
+    first_verse: 9
+    last_chapter: 7
+    last_verse: 9
+  basis: "English of PL 109, col. 660C–D. He explains Harbona, who disclosed the gibbet (7:9), of the teachers of the law, whose own reading convicts the unbelieving."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-1
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -260,12 +2249,368 @@ fragments:
     first_chapter: 8
     first_verse: 1
     last_chapter: 8
+    last_verse: 1
+  basis: "PL 109, cols. 660D–661B. He quotes the gift of Aman’s house to Esther (8:1) and explains it of the kingdom that was taken from the former people and given to the Church."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 1
+    last_chapter: 8
+    last_verse: 1
+  basis: "English of PL 109, cols. 660D–661B. He quotes the gift of Aman’s house to Esther (8:1) and explains it of the kingdom that was taken from the former people and given to the Church."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-1-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 1
+    last_chapter: 8
+    last_verse: 2
+  basis: "PL 109, col. 661B–D. He takes up Mardochai’s coming in before the king and the gifts of 8:1–2 and explains them of the reward of teachers and of the spoils of the persecutors."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-1-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-1-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 1
+    last_chapter: 8
+    last_verse: 2
+  basis: "English of PL 109, col. 661B–D. He takes up Mardochai’s coming in before the king and the gifts of 8:1–2 and explains them of the reward of teachers and of the spoils of the persecutors."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 2
+    last_chapter: 8
+    last_verse: 2
+  basis: "PL 109, col. 661D. He quotes “Esther autem constituit Mardochaeum super domum suam” (8:2) and explains it of the faithful under their teachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 2
+    last_chapter: 8
+    last_verse: 2
+  basis: "English of PL 109, col. 661D. He quotes “Esther autem constituit Mardochaeum super domum suam” (8:2) and explains it of the faithful under their teachers."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 3
+    last_chapter: 8
+    last_verse: 8
+  basis: "PL 109, cols. 661D–662C. He quotes Esther’s plea against the letters of Aman and the king’s answer (8:3–8) and explains them of the Church’s prayer and of the seal of the Holy Spirit."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-3
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 3
+    last_chapter: 8
+    last_verse: 8
+  basis: "English of PL 109, cols. 661D–662C. He quotes Esther’s plea against the letters of Aman and the king’s answer (8:3–8) and explains them of the Church’s prayer and of the seal of the Holy Spirit."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-9
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 9
+    last_chapter: 8
+    last_verse: 10
+  basis: "PL 109, cols. 662C–663A. He quotes the letters written in the month Siban to the hundred and twenty-seven provinces (8:9–10) and explains the month, the day and the number."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-9
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-9
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 9
+    last_chapter: 8
+    last_verse: 10
+  basis: "English of PL 109, cols. 662C–663A. He quotes the letters written in the month Siban to the hundred and twenty-seven provinces (8:9–10) and explains the month, the day and the number."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-9-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 9
+    last_chapter: 8
+    last_verse: 10
+  basis: "PL 109, col. 663A–B. He explains why the letters of 8:9–10 went to each people in its own language: they foretell the gift of tongues."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-9-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-9-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 9
+    last_chapter: 8
+    last_verse: 10
+  basis: "English of PL 109, col. 663A–B. He explains why the letters of 8:9–10 went to each people in its own language: they foretell the gift of tongues."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 11
+    last_chapter: 8
+    last_verse: 13
+  basis: "PL 109, cols. 663C–664A. He quotes the leave that the king gave the Jews to stand for their lives (8:11–13) and explains it of the fight against the enemies of the soul, seen and unseen."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-11
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 11
+    last_chapter: 8
+    last_verse: 13
+  basis: "English of PL 109, cols. 663C–664A. He quotes the leave that the king gave the Jews to stand for their lives (8:11–13) and explains it of the fight against the enemies of the soul, seen and unseen."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 12
+    last_chapter: 8
+    last_verse: 12
+  basis: "PL 109, col. 664A–B. He explains the thirteenth day of the twelfth month (8:12) of the last age of the world and of faith in the Trinity."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-12
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-12
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 12
+    last_chapter: 8
+    last_verse: 12
+  basis: "English of PL 109, col. 664A–B. He explains the thirteenth day of the twelfth month (8:12) of the last age of the world and of faith in the Trinity."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-14
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 14
+    last_chapter: 8
     last_verse: 14
-  basis: 'Caput XI (PL 109, 660D–664C) quotes and expounds Esth 8:1–14: Haman''s house given to Esther and the royal ring
-    to Mordecai (transfer of dignity and the seal of faith to the Church and apostles), Esther''s tearful plea, the new letters
-    written on the 23rd of Siban (June) in every script and tongue (Pentecost and the Gospel across 127 provinces), spiritual
-    warfare against vices on 13 Adar, and the edict posted in Susa (quoting Esth 13:9 in support).'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-12
+  basis: "PL 109, col. 664B–C. He quotes the hanging up of the edict in Susan (8:14) and explains it of the rule of the heavenly King over the pride of the world."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-14
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-14
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 14
+    last_chapter: 8
+    last_verse: 14
+  basis: "English of PL 109, col. 664B–C. He quotes the hanging up of the edict in Susan (8:14) and explains it of the rule of the heavenly King over the pride of the world."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-15
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -281,13 +2626,243 @@ fragments:
     token: Esth
     first_chapter: 8
     first_verse: 15
+    last_chapter: 8
+    last_verse: 15
+  basis: "PL 109, col. 664C–D. He quotes Mardochai’s royal apparel and the joy of the city (8:15) and explains them of the heavenly reward of teachers and martyrs."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-15
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-15
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 15
+    last_chapter: 8
+    last_verse: 15
+  basis: "English of PL 109, col. 664C–D. He quotes Mardochai’s royal apparel and the joy of the city (8:15) and explains them of the heavenly reward of teachers and martyrs."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.8-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 16
+    last_chapter: 8
+    last_verse: 17
+  basis: "PL 109, cols. 664D–665B. He quotes the new light and joy of the Jews and the many who joined them (8:16–17) and explains them of the conversion of the nations."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-16
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.8-16
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 8
+    first_verse: 16
+    last_chapter: 8
+    last_verse: 17
+  basis: "English of PL 109, cols. 664D–665B. He quotes the new light and joy of the Jews and the many who joined them (8:16–17) and explains them of the conversion of the nations."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 1
+    last_chapter: 9
+    last_verse: 2
+  basis: "PL 109, col. 665B–D. He quotes the thirteenth day of Adar, when the Jews had the upper hand (9:1–2), and explains it of the victory of the faithful."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 1
+    last_chapter: 9
+    last_verse: 2
+  basis: "English of PL 109, col. 665B–D. He quotes the thirteenth day of Adar, when the Jews had the upper hand (9:1–2), and explains it of the victory of the faithful."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 3
+    last_chapter: 9
+    last_verse: 4
+  basis: "PL 109, cols. 665D–666B. He quotes the honour that the judges and governors paid to the Jews for fear of Mardochai (9:3–4) and explains it by the miracles of the apostles."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-3
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-3
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 3
+    last_chapter: 9
+    last_verse: 4
+  basis: "English of PL 109, cols. 665D–666B. He quotes the honour that the judges and governors paid to the Jews for fear of Mardochai (9:3–4) and explains it by the miracles of the apostles."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 5
+    last_chapter: 9
+    last_verse: 10
+  basis: "PL 109, col. 666B–C. He quotes the slaughter in Susan and the ten sons of Aman (9:5–10) and explains it of those who do no penance and those who break the ten commandments."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-5
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-5
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 5
+    last_chapter: 9
+    last_verse: 10
+  basis: "English of PL 109, col. 666B–C. He quotes the slaughter in Susan and the ten sons of Aman (9:5–10) and explains it of those who do no penance and those who break the ten commandments."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 11
     last_chapter: 9
     last_verse: 16
-  basis: 'Caput XII (PL 109, 664C–667B) quotes and expounds Esth 8:15–9:16: Mordecai''s violet, sky-blue, gold, silk, and
-    purple garments as the reward of doctors and martyrs, the conversion of Gentiles through martyr constancy, the reversal
-    on 13 Adar, the fear of provincial rulers, the slaughter of 500 and 300 in Susa, the hanging of Haman''s ten sons, the
-    75,000 foes overcome across the provinces, and the refusal to touch their spoils.'
-- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-13
+  basis: "PL 109, cols. 666C–667B. He quotes Esther’s request for a second day in Susan (9:11–16) and explains the second slaughter and the goods that nobody touched."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-11
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-11
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 11
+    last_chapter: 9
+    last_verse: 16
+  basis: "English of PL 109, cols. 666C–667B. He quotes Esther’s request for a second day in Susan (9:11–16) and explains the second slaughter and the goods that nobody touched."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-17
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
     author: Rabanus Maurus
@@ -304,11 +2879,241 @@ fragments:
     first_chapter: 9
     first_verse: 17
     last_chapter: 9
+    last_verse: 19
+  basis: "PL 109, cols. 667B–668A. He quotes the days of rest after the slaughter (9:17–19) and explains the fourteenth and the fifteenth day of the rest of souls and of bodies."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-17
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-17
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 17
+    last_chapter: 9
+    last_verse: 19
+  basis: "English of PL 109, cols. 667B–668A. He quotes the days of rest after the slaughter (9:17–19) and explains the fourteenth and the fifteenth day of the rest of souls and of bodies."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-17-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 17
+    last_chapter: 9
+    last_verse: 19
+  basis: "PL 109, col. 668A–B. He explains the numbers fourteen and fifteen in the days of 9:17–19: rest for the soul now, and for soul and body in the resurrection."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-17-2
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-17-2
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 17
+    last_chapter: 9
+    last_verse: 19
+  basis: "English of PL 109, col. 668A–B. He explains the numbers fourteen and fifteen in the days of 9:17–19: rest for the soul now, and for soul and body in the resurrection."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-20
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 20
+    last_chapter: 9
+    last_verse: 23
+  basis: "PL 109, col. 668B–C. He quotes Mardochai’s letters about the two feast days (9:20–23) and explains them of the good works, hope and thanksgiving of the faithful."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-20
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-20
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 20
+    last_chapter: 9
+    last_verse: 23
+  basis: "English of PL 109, col. 668B–C. He quotes Mardochai’s letters about the two feast days (9:20–23) and explains them of the good works, hope and thanksgiving of the faithful."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-24
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 24
+    last_chapter: 9
+    last_verse: 26
+  basis: "PL 109, cols. 668C–669A. He quotes the story of the lots and the letters that undid Aman’s plan (9:24–26) and explains the lot of God’s judgment on the plans of men."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-24
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-24
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 24
+    last_chapter: 9
+    last_verse: 26
+  basis: "English of PL 109, cols. 668C–669A. He quotes the story of the lots and the letters that undid Aman’s plan (9:24–26) and explains the lot of God’s judgment on the plans of men."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-27
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 27
+    last_chapter: 9
+    last_verse: 28
+  basis: "PL 109, col. 669A–C. He quotes the promise to keep the two days for ever (9:27–28) and explains it of the memory of the rest and the resurrection to come."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-27
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-27
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 27
+    last_chapter: 9
+    last_verse: 28
+  basis: "English of PL 109, col. 669A–C. He quotes the promise to keep the two days for ever (9:27–28) and explains it of the memory of the rest and the resurrection to come."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.9-29
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 29
+    last_chapter: 9
     last_verse: 32
-  basis: 'Caput XIII (PL 109, 667B–670A) quotes and expounds Esth 9:17–32: the 14th day of Adar (double seven, souls'' rest
-    before the general judgment) and 15th day (seven plus eight, rest and bodily resurrection), Mordecai''s letter enjoining
-    alms and feasting, the reversal of Haman''s lot (Phurim) under divine providence, perpetual observance across generations,
-    and the second letter exhorting Christian peace, truth, fasting, and prayer.'
+  basis: "PL 109, cols. 669C–670A. He quotes the second letter of Esther and Mardochai (9:29–32) and explains it of Christian peace, of fasting and of prayer."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-29
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.9-29
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 9
+    first_verse: 29
+    last_chapter: 9
+    last_verse: 32
+  basis: "English of PL 109, cols. 669C–670A. He quotes the second letter of Esther and Mardochai (9:29–32) and explains it of Christian peace, of fasting and of prayer."
 - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.caput-14
   work_id: work.rabanus-maurus.expositio-in-librum-esther
   work_alias:
@@ -327,10 +3132,30 @@ fragments:
     first_verse: 1
     last_chapter: 10
     last_verse: 3
-  basis: 'Caput XIV (PL 109, 670B–670D) quotes and expounds Esth 10:1–3: arguing that laying tribute on all the earth and
-    every island of the sea exceeds the historical Persian king and finds its true sense in Christ''s universal dominion (Ps
-    71), and reading Mordecai''s exaltation as the honour of the Church''s doctors seeking peace for all nations. Explicitly
-    concludes where Hebrew Esther ends (excluding Esth 10:4–16:24).'
+  basis: "PL 109, col. 670B–D. He quotes the king’s tribute and the greatness of Mardochai (10:1–3) and explains them of Christ’s rule over the nations and of his preachers."
+  english_versions:
+  - passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.10-1
+    coverage: whole
+    basis: "Translated for Triptych from this Latin passage, whole, by Claude (Anthropic AI model, claude-opus-5-6)."
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-triptych-claude-english.10-1
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’,
+    Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first
+    year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact
+    fingerprint.
+  numbering: vulgate
+  extent:
+    token: Esth
+    first_chapter: 10
+    first_verse: 1
+    last_chapter: 10
+    last_verse: 3
+  basis: "English of PL 109, col. 670B–D. He quotes the king’s tribute and the greatness of Mardochai (10:1–3) and explains them of Christ’s rule over the nations and of his preachers."
 - passage_id: passage.richard-challoner.old-testament-annotations.gutenberg-1581.esth-6-3
   work_id: work.richard-challoner.old-testament-annotations
   no_harvest_alias: The reviewed title groups have no entry for Richard Challoner’s Old Testament annotations.
