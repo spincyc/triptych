@@ -8636,6 +8636,12 @@ christo-rege = "In Masses that appoint the Preface of Christ the King."
 sancto-ioseph = "In Masses that appoint the Preface of St Joseph. Its wording depends on the feast, so the words appear only in Mass by date."
 defunctis = "In Masses that appoint the Preface of the Dead."
 
+# On the page of a Mass that is opened by its name, in the place of the text.
+[undated.choices.preface.mass_by_name]
+text = "This Mass names no Preface of its own. That of the season is said, if there is one; if not, the common Preface."
+common = "Common Preface"
+others = "Prefaces for certain days"
+
 [undated.choices.communicantes]
 open = "common"
 folded = "Communicantes for certain days"
@@ -8648,12 +8654,20 @@ ascensione = "On the Ascension only."
 pentecoste = "From the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
 
+[undated.choices.communicantes.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Communicantes for certain days"
+
 [undated.choices.hanc_igitur]
 open = "common"
 
 [undated.choices.hanc_igitur.when]
 pascha-pentecoste = "From the Easter Vigil to the Saturday after Easter, and from the vigil of Pentecost to the Saturday after it."
 common = "On all other days."
+
+[undated.choices.hanc_igitur.mass_by_name]
+text = "On a few days of the year this prayer has other words. On all other days it is said as follows."
+others = "Hanc igitur for certain days"
 
 # What stands at each seat. The notes put [[lesson_frames]] and its Passion
 # into words.

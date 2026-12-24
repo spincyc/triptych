@@ -375,7 +375,37 @@
     return section;
   }
 
+  /** In a Mass opened by its name, the place of a text that its day decides. */
+  function standInOf(element, file) {
+    return !state.dated && ((file.undated || {}).stand_ins || []).find((row) => row.element === element.key) || null;
+  }
+
+  /** Which texts may come there, with the one that serves most days and the others by their days. */
+  function renderStandIn(element, file, row, context) {
+    const section = T.el('section', 'proper ordinary-element is-prayer is-by-name');
+    const heading = elementHeading(element, chosenLanguage(file)?.lang);
+    if (heading) section.appendChild(heading);
+    section.appendChild(T.el('p', 'notice', row.text));
+    const parts = new Map((file.sections || []).flatMap((one) => one.elements || []).map((one) => [one.key, one]));
+    const draw = (events) => renderSemanticFrame(events, {
+      section: () => null,
+      element: (event) => renderElement(event.element, file, undefined, context),
+      proper: (event) => renderStatement(event.group, draw(event.items),
+        'by-name-' + event.group.elements[0].replace(/\W+/g, '-'), standInFolds)
+    });
+    const drawAll = (keys, groups) => draw(Seating.nestGroups(keys.map((key) =>
+      ({ kind: 'ordinary_element', element: parts.get(key) })), groups));
+    const common = drawAll(row.common_elements, []);
+    section.append(row.common ? renderStatement({ text: row.common, folded: true }, common, null, standInFolds) : common,
+      renderStatement({ text: row.others, folded: true }, drawAll(row.other_elements,
+        file.undated.groups.filter((group) => !group.folded)), null, standInFolds));
+    return section;
+  }
+  const standInFolds = new Set();
+
   function renderElement(element, file, options, context) {
+    const standIn = !options && standInOf(element, file);
+    if (standIn) return renderStandIn(element, file, standIn, context);
     // The kind rides on the class, because how a missal sets an element is
     // decided by what kind of thing it is: a rubric in italic, a head across
     // the measure, a prayer in the reading face. Who says it is on the heading,

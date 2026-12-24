@@ -1077,6 +1077,9 @@ a part with no recorded condition brings its own `basis`. `places` labels the
 seat of each text of the day. `mass-ordinary` refuses a conditional part, an
 option or a seat left unsaid. A stand-in for a day whose appointment is unknown
 is not shown, because no day is asked about. The Day reader ignores the table.
+A Mass opened by its name has no date either. Where its day would decide the
+Preface, the Communicantes or the Hanc igitur, `mass_by_name` of that choice
+says so in words, and `stand_ins` lists the parts to offer there.
 A page seats the places first and leaves parts out afterwards: a seat is found
 from the part beside it.
 

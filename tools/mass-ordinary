@@ -4474,6 +4474,7 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
     not_shown = [key for key, rows in conditions.items()
                  if any(row["kind"] == "unappointed" for row in rows)]
     groups: list[dict] = []
+    stand_ins: list[dict] = []
     unfolded: set[str] = set()
 
     def group(text: str, keys: list[str], **more: object) -> None:
@@ -4516,7 +4517,7 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
         raise SourceError(f"{where} choices must put every appointment variable into words")
     for variable, choice in chosen.items():
         options = [one["id"] for one in appointments[variable]["options"]]
-        if set(choice) - {"open", "folded", "when"} or choice.get("open") not in options or \
+        if set(choice) - {"open", "folded", "when", "mass_by_name"} or choice.get("open") not in options or \
                 sorted(choice.get("when") or {}) != sorted(options):
             raise SourceError(f"{where} choice {variable} must say when each option stands")
         owner: dict[str, str] = {}
@@ -4543,6 +4544,20 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
                     row["kind"] == "appointed" and row["variable"] == variable
                     and choice["open"] not in row["options"] for row in rows)], folded=True)
 
+        # A Mass opened by its name has no day either. In the stand-in's place it
+        # says which texts may come, with the one that serves all other days.
+        places_held = [key for key, rows in conditions.items() if any(
+            row["kind"] == "unappointed" and row["variable"] == variable for row in rows)]
+        by_name = choice.get("mass_by_name") or {}
+        if len(places_held) > 1 or bool(places_held) != bool(by_name) or \
+                by_name and set(by_name) - {"common"} != {"text", "others"}:
+            raise SourceError(f"{where} choice {variable} must say what stands in a Mass opened by its name")
+        if by_name:
+            stand_ins.append({
+                "element": places_held[0],
+                **{field: words(text, f"{variable} {field}") for field, text in by_name.items()},
+                "common_elements": [key for key in order if owner.get(key) == choice["open"]],
+                "other_elements": [key for key in order if owner.get(key, choice["open"]) != choice["open"]]})
 
     # Said by a statement, or standing whichever option the day appoints.
     said = {key for one in groups for key in one["elements"]} | set(not_shown)
@@ -4572,7 +4587,7 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
     extent = words(table["extent"], "extent")
     limits = [words(one, "limit") for one in table.get("limits") or []]
     return {"undated": {"extent": extent, "limits": limits, "groups": groups,
-                        "places": places, "not_shown": not_shown}}
+                        "places": places, "not_shown": not_shown, "stand_ins": stand_ins}}
 
 
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
