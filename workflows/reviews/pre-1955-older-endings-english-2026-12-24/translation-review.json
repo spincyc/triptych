@@ -2,112 +2,22 @@
  "schema": "triptych-original-study-translations/v1",
  "recorded_on": "2026-12-24",
  "calendar": "roman-pre-1955",
- "route": "Nine study translations, taken from the 1962 ledger, and 73 prayers transcribed from printed books.",
+ "route": "Four study translations, taken from the 1962 ledger, and 78 prayers transcribed from printed books.",
  "who_made_and_read": {
   "study_translations": "The petitions were translated for the 1962 Missal and reviewed there; see workflows/reviews/missal-english-completion-2026-10-29/roman-1962/translation-review.json. One agent shortened or changed the endings to match the older missal and read each result against the older Latin.",
-  "printed_translations": "The same agent transcribed the English from the page images and compared the facing Latin with the older Latin. A script compared the words of the 72 Lefebvre prayers with the text layer of the scan.",
-  "independent_review": "None. No second reader, human or agent, has checked these 82 entries."
+  "printed_translations": "The same agent transcribed the English from the page images and compared the facing Latin with the older Latin. A script compared the words of the first 72 Lefebvre prayers with the text layer of the scan.",
+  "independent_review": "On 2026-12-24 a second agent read the first 73 printed prayers blind on the page images. The list it was given had eleven altered words as a control, in these prayers and in 31 Latin texts; it found all eleven, and no other difference in the English. It also read the nine study translations of that time against the Latin and found nothing mistranslated. After that reading five study translations gave way to printed English, Saint Antony's two prayers were taken from Lasance in place of Lefebvre, and two endings became «Through our Lord.». Nobody but the transcriber has read these seven printed prayers. No person has checked any entry."
  },
  "endings": {
-  "Per Dóminum.": "Through the Lord.",
-  "Per Dóminum nostrum.": "Through our Lord.",
-  "Qui vivis.": "you who live.",
-  "Qui vivis et regnas.": "who live and reign."
+  "Per Dóminum.": "Through our Lord.",
+  "Per Dóminum nostrum.": "Through our Lord."
  },
  "counts": {
-  "study": 9,
-  "lefebvre": 72,
-  "lasance": 1
+  "study": 4,
+  "lefebvre": 71,
+  "lasance": 7
  },
  "rows": [
-  {
-   "target": [
-    "s-teresiae-a-iesu-infante-virginis",
-    "main",
-    "Collect",
-    "all",
-    1
-   ],
-   "source_latin_sha256": "7f98b0d04d20269b83af7f0ca5e392e5c26b005549c392999d1e3e1b83abee21",
-   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
-   "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-    "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
-   ],
-   "english_sha256": "2d9a6fdf7b33ed0dce25f7492c02f2e398b0b849bec7d7947d8b2f1ca98ca7aa",
-   "taken_from_1962": {
-    "source_latin_sha256": "af5711fcc13cd77c33978d3406ffa1cb0295a737023cbb6ca95c31531e62c66f",
-    "english_sha256": "f12f93cecac14e3328620bcadd64b8f10bcdc15e0676e3f399eea5b19fee965e"
-   },
-   "change": "The ending only.",
-   "why_not_a_printed_english": "Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
-  },
-  {
-   "target": [
-    "s-teresiae-a-iesu-infante-virginis",
-    "main",
-    "Secret",
-    "all",
-    1
-   ],
-   "source_latin_sha256": "10ddffb4d40ee12a47be7878678586446d9893d6d61e6a18784d0c92661f450f",
-   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
-   "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-    "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
-   ],
-   "english_sha256": "c879a6042781f49e82d7161feb5cb553dce6653eb29dcceb383dac62c4dbb8dc",
-   "taken_from_1962": {
-    "source_latin_sha256": "44ae620a19de8395079129c2c441a1d94df62b63057d618cf37682b000ee32f1",
-    "english_sha256": "9169f6731e03534c4c5116bbedb0fa0b3f0df7da78e60e8fda5e8942f8e55fc3"
-   },
-   "change": "The ending only.",
-   "why_not_a_printed_english": "Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
-  },
-  {
-   "target": [
-    "s-teresiae-a-iesu-infante-virginis",
-    "main",
-    "Postcommunion",
-    "all",
-    1
-   ],
-   "source_latin_sha256": "54ac5237b2e09dd3ccb2f3e82efe898d404d2f3933fd690457d60bd258624a66",
-   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
-   "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-    "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
-   ],
-   "english_sha256": "c35a5654efbc3b9fd04064189a5fcb3b076b2ac017dd9a14e946a70fb0d8fb86",
-   "taken_from_1962": {
-    "source_latin_sha256": "bd156cf03db2181218acba1a033684509dd2867ea60aeedcd169291c1f9e7e15",
-    "english_sha256": "f694252b29f78926ef72f7599fec5de649a14d9e41508ed6bb07db684b5a1b29"
-   },
-   "change": "The ending only.",
-   "why_not_a_printed_english": "Lefebvre has no Mass for this day, and the Latin in Lasance has «beata» where the missal has «sancta»."
-  },
-  {
-   "target": [
-    "comm-ss-gervasii-protasii-martyrum",
-    "main",
-    "Secret",
-    "all",
-    1
-   ],
-   "source_latin_sha256": "a71ac0f62756d1c5a02a7fb0d7c52975403171f835c8d19c9a5d370ea9249266",
-   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
-   "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
-   ],
-   "english_sha256": "3cc603dbc8cb4bff01b560d9d8bf17fbed36bbba033f48fe8052bba596113fb2",
-   "taken_from_1962": {
-    "source_latin_sha256": "61c5935b561740e2c82b40ae4a937be45255fd33fdf1321e1ceda190cefee413",
-    "english_sha256": "4bd8db8eaf0735bb788aedb2b9101a277022bf5ccd98e6a712baa3c035d6d911"
-   },
-   "change": "The ending only.",
-   "why_not_a_printed_english": "Lefebvre sends the reader to a Common that names the martyrs. The missal leaves out the names in this prayer."
-  },
   {
    "target": [
     "comm-s-sabbae-abbatis",
@@ -119,11 +29,11 @@
    "source_latin_sha256": "cfa2a496624772eaa7cde9f51c8a774c2e9195548a50a9014a5c2c794b7cc48b",
    "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
    "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
     "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
     "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
    ],
-   "english_sha256": "3f0e562d60308c11eb52ceb2229293ad66b3e507cb440cbcee30db7ec8d423ce",
+   "english_sha256": "78b414bd0413a1f33ee3a2a82dd11ed5ec26528afb1142b489ce799980e18273",
    "taken_from_1962": {
     "source_latin_sha256": "148a642ee692c936b0b4c839149f324bb749a27d790646ed791cc3f31fd8a5da",
     "english_sha256": "3f233f9f48bdcf938fe7851cdbba47384668dbe1b5cebe9dd0ea59befe5b980e"
@@ -142,7 +52,7 @@
    "source_latin_sha256": "e38a3b3a622347d4f402c40736f420010acbae40f519257a9b54015092057f93",
    "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
    "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
     "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
     "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
    ],
@@ -156,28 +66,6 @@
   },
   {
    "target": [
-    "s-margaritae-mariae-alacoque-virginis",
-    "main",
-    "Collect",
-    "all",
-    1
-   ],
-   "source_latin_sha256": "6209e781d048e1d96972ea1fcfb85ed49f69b035ea48daa89494b7581af435f0",
-   "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
-   "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-    "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
-   ],
-   "english_sha256": "d1285672ddda1f2a4e3c2e43a4d8bf174d9f4304e2d07eba9a92affcdbca7b37",
-   "taken_from_1962": {
-    "source_latin_sha256": "6f1bb0e4d3ddb56e423b325a2fc225b1c520ec998c27a22a90c7be337a44b35b",
-    "english_sha256": "8fa49b6e72294bcd55ae01199f09d1d37046a3fa7d61fa1c57875568adbe39a5"
-   },
-   "change": "The ending only.",
-   "why_not_a_printed_english": "Lefebvre has no Mass for this day, and the Latin in Lasance has only the first of the saint’s two names."
-  },
-  {
-   "target": [
     "s-francisci-borgiae-confessoris",
     "main",
     "Secret",
@@ -187,10 +75,10 @@
    "source_latin_sha256": "c3a8b8e376bfa8f7d54dcdf86a46392f83bfc02b4d10b66ebd06e737b8d8744e",
    "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
    "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
     "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
    ],
-   "english_sha256": "44423b3dcd8358e78b41b79440c18fabdb3aca78865640565a49a31eae29d757",
+   "english_sha256": "278046502cde4c231c02f0f58d082876c1a6575dde903fd5a24b4cb75517ff77",
    "taken_from_1962": {
     "source_latin_sha256": "f64aafc8a077836085f6dd5c33464883b5d17116d39ca3242f920eda4017b71b",
     "english_sha256": "ebb29f6c79c42f2cb668eb523a967ab3eda896630b9120f76a093d27ec8a178c"
@@ -209,7 +97,7 @@
    "source_latin_sha256": "ad3ac23dbeb98e69cbbf411db99ba11e88109feeea28d68c80211d9c0e4a7f16",
    "source_latin_passage_id": "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers",
    "source_latin_publication_source_ids": [
-    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+    "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
     "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
    ],
    "english_sha256": "938f501f4a8ed0bbbb849cdda9efd2cddfcb29561634153db79695c3f86ff6a8",
@@ -1095,32 +983,6 @@
   },
   {
    "target": [
-    "s-antonii-padua-confessoris-ecclesiae-doctoris",
-    "main",
-    "Collect",
-    "all",
-    1
-   ],
-   "book": "Lefebvre (1925)",
-   "printed_page": "1415",
-   "pdf_page": "1451",
-   "english_sha256": "d21d2a018d01b19003a7f27e9e11135417ef39841ca2a1d68c451e18fbbb83c4"
-  },
-  {
-   "target": [
-    "s-antonii-padua-confessoris-ecclesiae-doctoris",
-    "main",
-    "Postcommunion",
-    "all",
-    1
-   ],
-   "book": "Lefebvre (1925)",
-   "printed_page": "1416",
-   "pdf_page": "1452",
-   "english_sha256": "e5c2abe91fd9b3dac90a68e61f1b9f72126417623a0acdbb08b02544182bb875"
-  },
-  {
-   "target": [
     "s-iacobi-apostoli",
     "main",
     "Postcommunion",
@@ -1170,6 +1032,97 @@
    "printed_page": "1607",
    "pdf_page": "1643",
    "english_sha256": "51096508b550f56fd36cca093a897e21c69b893bc19a4ff614f99cfd96325b0b"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1220-1221",
+   "pdf_page": "1215-1216",
+   "english_sha256": "db9cae4228d53992d82105877d709fc2fca7fc40b481a5aeaa7a14773909505d"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1223",
+   "pdf_page": "1218",
+   "english_sha256": "f989ac5f876cb4df8d8989f64eeca29e0099c88da8f49196b3f08649cc945b53"
+  },
+  {
+   "target": [
+    "s-teresiae-a-iesu-infante-virginis",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1223",
+   "pdf_page": "1218",
+   "english_sha256": "7eca4951df15ea269c2117f565b0bc92bea12c358e4736b42c8a3e7c7b701c72"
+  },
+  {
+   "target": [
+    "s-margaritae-mariae-alacoque-virginis",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1239",
+   "pdf_page": "1240",
+   "english_sha256": "7cdfb585712edc3706950bd4682b01e7b5b00f74c992e6b5811c0b7d3baf8509"
+  },
+  {
+   "target": [
+    "s-antonii-padua-confessoris-ecclesiae-doctoris",
+    "main",
+    "Collect",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1046",
+   "pdf_page": "1039",
+   "english_sha256": "5f172995dedbbc62ddb9c1a3a608317bd7947e89d13ece47377087064b3c196d"
+  },
+  {
+   "target": [
+    "s-antonii-padua-confessoris-ecclesiae-doctoris",
+    "main",
+    "Postcommunion",
+    "all",
+    1
+   ],
+   "book": "Lasance (1945)",
+   "printed_page": "1047",
+   "pdf_page": "1040",
+   "english_sha256": "20a54a766389ac940cf8f88ced50a919f1d12f8a063f8b949906e752a0bb54a4"
+  },
+  {
+   "target": [
+    "comm-ss-gervasii-protasii-martyrum",
+    "main",
+    "Secret",
+    "all",
+    1
+   ],
+   "book": "Lefebvre (1925)",
+   "printed_page": "241",
+   "pdf_page": "275",
+   "english_sha256": "09fcc5db62bd465c938aa0648e519a40c98552b56525a2a07437ba5c74814741"
   }
  ]
 }

@@ -271,7 +271,7 @@ masses = [
   "comm-s-thomae-episcopi-martyris",
   "comm-s-silvestri-i-papae-confessoris",
 ]
-evidence_sha256 = "07408162f07eecec5e6f4f2f5b61c3df50aac81cd4f7940a57fddc5d4b0fe90e"
+evidence_sha256 = "a490bc91fbf46c92be7c8fe551ebc1f3e488bf0d39f18f6a042c887774789540"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -283,7 +283,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4"
+artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -316,7 +316,7 @@ page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sanctoral-review-v1.toml"
-sha256 = "be1be9bc857d8e9964f2f251735ec3c352a463ea2ed7e469afa10fae585c0680"
+sha256 = "d96e249fcb8ac55db6cf70ca9ff9e5faed87bf352fc382c785e0b5f59b6773a0"
 
 [[entries]]
 mass = "purificatione-beatae-mariae-virginis"
@@ -25579,6 +25579,62 @@ control_place = "printed p. 655, PDF p. 769, left column, continuing in the righ
 conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum."
 
+[[entries]]
+mass = "ss-ianuarii-episcopi-sociorum-martyrum"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bd88a2926799b70fd97b32ecbf58cc1267415a570ac12add7c0605cef1cedf59"
+text_sha256 = "0d39e805198fbee804183e31fe2d88ae773832da9871714ab087c77b2aa0de7d"
+line = 1449
+evidence = "page-images-read"
+witness_place = "printed p. [13], PDF p. 979, right column"
+control_place = "printed p. [13], PDF p. 891, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "tuórum et N.", read = "tuórum Januárii et Sociórum ejus", basis = "control-page-image" }]
+printed_under = "the third Mass of the Common of Several Martyrs, to which this feast's entry refers"
+note = "The 1922 printing gives the Common's «N. et N.»; Bonn drops the first «N.». The names are filled in as the 1962 text has them."
+
+[[entries]]
+mass = "ss-ianuarii-episcopi-sociorum-martyrum"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "01d6c2376c9d9cabae4923398739d9620d739e25f88366c0dad1dfb1e0033415"
+text_sha256 = "2a2ab530c296e57b11aa69737f5d159428307ac9426ba8b01477be5e069baa60"
+line = 1450
+evidence = "page-images-read"
+witness_place = "printed p. [14], PDF p. 980, right column"
+control_place = "printed p. [14], PDF p. 892, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+printed_under = "the third Mass of the Common of Several Martyrs, to which this feast's entry refers"
+note = "Both printings give the Common's «N. et N.»; the name is filled in as the 1962 text has it."
+
+[[entries]]
+mass = "ss-cornelii-papae-cypriani-episcopi-martyrum"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "38338d123fc18f177746ac09a8651960d22560343e9956d117a92a0eae8d556f"
+text_sha256 = "a9ba9002469a73695442748c0fa66febc2cec6cf4a6a2c05db77d000e58adf8d"
+line = 1451
+evidence = "page-images-read"
+witness_place = "printed p. [10], PDF p. 976, left column"
+control_place = "printed p. [10], PDF p. 888, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "Pontíficum nos", read = "Pontíficum Cornélii et Cypriáni nos", basis = "control-page-image" }]
+printed_under = "the first Mass of the Common of Several Martyrs, to which this feast's entry refers"
+note = "The 1922 printing gives the Common's «N. et N.»; Bonn leaves the place for the names out. The names are filled in as the 1962 text has them."
+
 [[unresolved]]
 mass = "assumptione-beatae-mariae-virginis"
 form_id = "main"
@@ -25767,39 +25823,6 @@ reason = "appointment-not-established"
 detail = "The 1922 Tours missal does not have this prayer. It was first published in Acta Apostolicae Sedis 34 (1942), p. 107, and was read there on the page image. It is withheld: the 1962 calendar publishes this prayer only on its closed list of rights assessments, and that list covers no other calendar. The decree gives the new Mass to every Pope who has the Common (p. 110, no. 1). Bonn sends the reader to this Common (printed p. 758, PDF p. 862)."
 
 [[unresolved]]
-mass = "ss-cornelii-papae-cypriani-episcopi-martyrum"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "38338d123fc18f177746ac09a8651960d22560343e9956d117a92a0eae8d556f"
-reason = "different-words"
-detail = "Bonn prints this prayer without any name or «N.» (PDF p. 976). The 1922 missal prints it with the names of Saints Soter and Cajus."
-
-[[unresolved]]
-mass = "ss-ianuarii-episcopi-sociorum-martyrum"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bd88a2926799b70fd97b32ecbf58cc1267415a570ac12add7c0605cef1cedf59"
-reason = "different-words"
-detail = "Bonn prints «et N.» where two names belong (PDF p. 979). The 1922 missal prints the words with the names of Saints Gervase and Protase."
-
-[[unresolved]]
-mass = "ss-ianuarii-episcopi-sociorum-martyrum"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "01d6c2376c9d9cabae4923398739d9620d739e25f88366c0dad1dfb1e0033415"
-reason = "different-words"
-detail = "Bonn has two names here («N. et N.»). The 1922 missal prints these words without any name (PDF pp. 736-737)."
-
-[[unresolved]]
 mass = "s-margaritae-mariae-alacoque-virginis"
 form_id = "main"
 proper = "Postcommunion"
@@ -25907,7 +25930,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "e2e21cbd685939e6701901a0384eaa9fc3eb2aa65e61404f6d4e4722d7aa79c6"
 reason = "not-in-public-domain-control"
-detail = "In 1922 this feast had another Mass, granted for some places, with the Introit «Salve, sancta parens»."
+detail = "In 1922 this feast had another Mass, granted for some places, with the Introit «Salve, sancta parens». Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-ioannis-bosco-confessoris"
@@ -25918,7 +25941,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "7e994af16c815a0ae0c29c08e5ee03be06c129125949441e95bf3fe911c2e376"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass."
+detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-ioannis-bosco-confessoris"
@@ -25929,7 +25952,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "bb154a390ef5cc9588c3654a2fbef333fdcaf7b03cf023335768e537f6e5aba4"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922. The 1922 Tours missal has these words only as part of a longer verse, in the Mass of St John Baptist de Rossi."
+detail = "The feast was added to the calendar after 1922. The 1922 Tours missal has these words only as part of a longer verse, in the Mass of St John Baptist de Rossi. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-ioannis-bosco-confessoris"
@@ -25940,7 +25963,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "6fe9229c9513b5edab364578f351565733110cf825e75329c39e8e0a3064d21c"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass."
+detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-ioannis-bosco-confessoris"
@@ -25951,7 +25974,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "e883af2a36d5a77eb59ec3a3271f2fdb256d2224e2ce511a1aa09fc2e45b7261"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass."
+detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-roberti-bellarmino-episcopi-confessoris-ecclesiae"
@@ -25962,7 +25985,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "ee9bfdfa57e882b04497f80ce618078d0c9576ef2b302c59b79a99678a47a9c5"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass."
+detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-roberti-bellarmino-episcopi-confessoris-ecclesiae"
@@ -25973,7 +25996,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "cfc637193b9e6c781890d0ad7891fefc16121f10f20ea3d45f1a20090770e53a"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass."
+detail = "The feast was added to the calendar after 1922, and the 1922 Tours missal has no such text in another Mass. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-roberti-bellarmino-episcopi-confessoris-ecclesiae"
@@ -25984,7 +26007,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "1919ec2bc4174692210e2ac484a69bd559fd3e83d71e974380127929d9175388"
 reason = "not-in-public-domain-control"
-detail = "The feast was added to the calendar after 1922. The 1922 Tours missal has these words only as part of the Gospel in the Common of Doctors."
+detail = "The feast was added to the calendar after 1922. The 1922 Tours missal has these words only as part of the Gospel in the Common of Doctors. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "comm-s-donati-episcopi-martyris"
@@ -25995,7 +26018,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "c46574f34717ce44d82a34690a197b75617ee716fb7159344aa9211ffe4cc39b"
 reason = "appointment-not-established"
-detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another."
+detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "comm-s-donati-episcopi-martyris"
@@ -26006,7 +26029,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "103db8047814bffd0f70e1dcf9ae8cc53eef51ff875d6b1bdd56d3ca3b62c6f3"
 reason = "appointment-not-established"
-detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another."
+detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "comm-s-donati-episcopi-martyris"
@@ -26017,7 +26040,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "5ad59afa7dde984d6efa11cc666ccdf2a30dbe201b4cabf287c29be56bf3afe3"
 reason = "appointment-not-established"
-detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another."
+detail = "Bonn gives this chant here, as in 1962. The 1922 Tours missal sends the day to the Mass of St Apollinaris, 23 July, which has another. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."
 
 [[unresolved]]
 mass = "s-margaritae-mariae-alacoque-virginis"
@@ -26028,4 +26051,4 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "5d07c1fb651904ae182fba4a95bb738ecdcab3276114b4b9f3ff7687f018833a"
 reason = "different-words"
-detail = "In 1922 the Mass of this feast, granted for some places, has the same antiphon with another verse: «Exsultávit cor meum in Dómino». Bonn has «Quam dilécta tabernácula tua», as in 1962."
+detail = "In 1922 the Mass of this feast, granted for some places, has the same antiphon with another verse: «Exsultávit cor meum in Dómino». Bonn has «Quam dilécta tabernácula tua», as in 1962. Its row in the Latin provenance ledger publishes it on the 1962 basis, with the Bonn page read for it."

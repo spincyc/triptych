@@ -5962,15 +5962,19 @@ form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "7f98b0d04d20269b83af7f0ca5e392e5c26b005549c392999d1e3e1b83abee21"
-source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
-]
-translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
-translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
-translations = [{lang = "en", rights = "project-created", text = "Lord, you said, \"Unless you become like little children, you will not enter the kingdom of heaven.\" Grant us, we pray, to follow in the footsteps of Saint Thérèse the virgin in humility and simplicity of heart, so that we may attain eternal rewards, you who live."}]
+witness = "lasance-1945"
+printed_page = "1220-1221"
+ia_leaf = 1214
+ia_leaf_range = [1214, 1215]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-collect-source"
+collated = "S. Teresiae a Iesu Infante Virginis. Collect. English and facing Latin, printed pp. 1220-1221, physical PDF pp. 1215-1216."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-collect-english"
+witness_note = "The facing Latin has «beátæ» where the missal has «sanctæ», and the English has «blessed»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "O Lord, Who hast said: Unless ye become as little children, ye shall not enter into the kingdom of heaven, grant unto us, we beseech Thee, so to follow the footsteps of blessed Teresa, virgin, in lowliness and simplicity of heart that we may gain everlasting rewards. Who livest."}]
 
 [[entries]]
 mass = "s-teresiae-a-iesu-infante-virginis"
@@ -5978,15 +5982,19 @@ form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "10ddffb4d40ee12a47be7878678586446d9893d6d61e6a18784d0c92661f450f"
-source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
-]
-translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
-translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beatæ» where the missal has «sanctæ»."
-translations = [{lang = "en", rights = "project-created", text = "Lord, we pray, may the holy prayer of Saint Thérèse, your virgin, win your favor for our sacrifice, so that what is solemnly offered in her honor may be made acceptable by her merits. Through the Lord."}]
+witness = "lasance-1945"
+printed_page = "1223"
+ia_leaf = 1217
+ia_leaf_range = [1217, 1217]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-secret-source"
+collated = "S. Teresiae a Iesu Infante Virginis. Secret. English and facing Latin, printed p. 1223, physical PDF p. 1218."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-secret-english"
+witness_note = "The facing Latin has «beátæ» where the missal has «sanctæ», and the English has «blessed»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "We beseech Thee, O Lord, that the holy intercession of blessed Teresa, Thy virgin, may make our sacrifice agreeable to Thee, so that it may be made acceptable by the merits of her in whose honor it is solemnly offered. Through our Lord."}]
 
 [[entries]]
 mass = "s-teresiae-a-iesu-infante-virginis"
@@ -5994,15 +6002,19 @@ form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "54ac5237b2e09dd3ccb2f3e82efe898d404d2f3933fd690457d60bd258624a66"
-source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-  "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
-]
-translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
-translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has «beata» where the missal has «sancta»."
-translations = [{lang = "en", rights = "project-created", text = "Lord, may the heavenly mystery inflame us with that fire of love by which Saint Thérèse, your virgin, devoted herself to you for humankind as a sacrificial victim of love. Through the Lord."}]
+witness = "lasance-1945"
+printed_page = "1223"
+ia_leaf = 1217
+ia_leaf_range = [1217, 1217]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-postcommunion-source"
+collated = "S. Teresiae a Iesu Infante Virginis. Postcommunion. English and facing Latin, printed p. 1223, physical PDF p. 1218."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-teresiae-a-iesu-infante-virginis-postcommunion-english"
+witness_note = "The facing Latin has «beáta» where the missal has «sancta», and the English has «blessed»."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "May the heavenly mystery, O Lord, enkindle in us that fire of love, whereby the blessed Teresa, Thy virgin, offered herself to Thee as a victim of charity for men. Through our Lord."}]
 
 [[entries]]
 mass = "comm-ss-gervasii-protasii-martyrum"
@@ -6030,15 +6042,19 @@ form_id = "main"
 proper = "Secret"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "a71ac0f62756d1c5a02a7fb0d7c52975403171f835c8d19c9a5d370ea9249266"
-source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
-]
-translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
-translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that names the martyrs. The missal leaves out the names in this prayer."
-translations = [{lang = "en", rights = "project-created", text = "Be appeased, we ask, Lord, by the gifts offered, and through the intercession of your holy Martyrs defend us from every danger. Through our Lord."}]
+witness = "lefebvre-1925"
+printed_page = "241"
+ia_leaf = 274
+ia_leaf_range = [274, 274]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-secret-source"
+collated = "Comm. Ss. Gervasii et Protasii Martyrum. Secret. English and facing Latin, printed p. 241, physical PDF p. 275."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-gervase-secret-english-80afb6e3"
+publication_artifact_sha256 = "80afb6e3abb4938a05e128b29ef1d25df7114b80517728305037af9a827b1e68"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-ss-gervasii-protasii-martyrum-secret-english"
+witness_note = "The entry for SS. Gervase and Protase (printed p. 1425, PDF p. 1461) sends the reader to this Common. The Common prints N. and N. for the names, here also in the Latin, where the missal has no names on this day."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Be appeased, we beseech Thee, by the gifts we offer; and Thy holy Martyrs N. and N. interceding, defend us from all dangers. Through our Lord."}]
 
 [[entries]]
 mass = "comm-ss-gervasii-protasii-martyrum"
@@ -6282,13 +6298,13 @@ occurrence = 1
 source_latin_sha256 = "cfa2a496624772eaa7cde9f51c8a774c2e9195548a50a9014a5c2c794b7cc48b"
 source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
 source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
   "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
   "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
 ]
 translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
 translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
-translations = [{lang = "en", rights = "project-created", text = "Lord, we ask that Saint Sabbas may earnestly plead that the sacrificial offerings placed upon the holy altars may bring us salvation. Through the Lord."}]
+translations = [{lang = "en", rights = "project-created", text = "Lord, we ask that Saint Sabbas may earnestly plead that the sacrificial offerings placed upon the holy altars may bring us salvation. Through our Lord."}]
 
 [[entries]]
 mass = "comm-s-sabbae-abbatis"
@@ -6299,7 +6315,7 @@ occurrence = 1
 source_latin_sha256 = "e38a3b3a622347d4f402c40736f420010acbae40f519257a9b54015092057f93"
 source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
 source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
   "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images",
   "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral",
 ]
@@ -6627,15 +6643,19 @@ form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-source_latin_sha256 = "6209e781d048e1d96972ea1fcfb85ed49f69b035ea48daa89494b7581af435f0"
-source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
-  "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
-]
-translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
-translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre has no Mass for this day, and the Latin in Lasance has only the first of the saint’s two names."
-translations = [{lang = "en", rights = "project-created", text = "Lord Jesus Christ, who wonderfully revealed the unfathomable riches of your Heart to blessed Margaret Mary, virgin, grant us, through her merits and by imitating her, that, loving you in all things and above all things, we may be worthy to have a lasting home in that same Heart of yours: who live and reign."}]
+witness = "lasance-1945"
+printed_page = "1239"
+ia_leaf = 1239
+ia_leaf_range = [1239, 1239]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-margaritae-mariae-alacoque-virginis-collect-source"
+collated = "S. Margaritae Mariae Alacoque Virginis. Collect. English and facing Latin, printed p. 1239, physical PDF p. 1240."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-margaritae-mariae-alacoque-virginis-collect-english"
+witness_note = "The facing Latin and the English leave out Mary from the saint's name."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "O Lord Jesus Christ, Who didst reveal the unsearchable riches of Thy Heart to blessed Margaret, the virgin, grant us, by her merits and our imitation of her that, loving Thee in all things and above all things, we may deserve to have our continual abode in that same Heart of Thine. Who livest."}]
 
 [[entries]]
 mass = "s-margaritae-mariae-alacoque-virginis"
@@ -6882,12 +6902,12 @@ occurrence = 1
 source_latin_sha256 = "c3a8b8e376bfa8f7d54dcdf86a46392f83bfc02b4d10b66ebd06e737b8d8744e"
 source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
 source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
   "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
 ]
 translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
 translation_note = "Our own study translation, as held for the 1962 Missal; only the ending is changed, to match the older missal. Lefebvre sends the reader to a Common that calls the saint an abbot. The missal leaves out that word in this prayer."
-translations = [{lang = "en", rights = "project-created", text = "Lord, we pray, may Saint Francis earnestly ask that the sacrificial offerings placed upon the sacred altars bring us salvation. Through the Lord."}]
+translations = [{lang = "en", rights = "project-created", text = "Lord, we pray, may Saint Francis earnestly ask that the sacrificial offerings placed upon the sacred altars bring us salvation. Through our Lord."}]
 
 [[entries]]
 mass = "s-francisci-borgiae-confessoris"
@@ -6898,7 +6918,7 @@ occurrence = 1
 source_latin_sha256 = "ad3ac23dbeb98e69cbbf411db99ba11e88109feeea28d68c80211d9c0e4a7f16"
 source_latin_passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
 source_latin_publication_source_ids = [
-  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-077425c4",
+  "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-49c39457",
   "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers",
 ]
 translation_review = "workflows/reviews/pre-1955-older-endings-english-2026-12-24/translation-review.json"
@@ -7286,18 +7306,19 @@ form_id = "main"
 proper = "Collect"
 cycle = "all"
 occurrence = 1
-witness = "lefebvre-1925"
-printed_page = "1415"
-ia_leaf = 1450
-ia_leaf_range = [1450, 1450]
-artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
-passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-source"
-collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Collect. English and facing Latin, printed p. 1415, physical PDF p. 1451."
+witness = "lasance-1945"
+printed_page = "1046"
+ia_leaf = 1038
+ia_leaf_range = [1038, 1038]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-source"
+collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Collect. English and facing Latin, printed p. 1046, physical PDF p. 1039."
 collation_result = "confirmed"
-publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
-publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
-publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-english"
-translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May the votive solemnity of blessed Antony, Thy confessor, give joy to Thy Church, O God; that it may be ever defended by spiritual assistance, and deserve to possess eternal joys. Through our Lord."}]
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-collect-english"
+witness_note = "The facing Latin has «atque Doctóris», as the missal has. The Lefebvre missal of 1925 (printed p. 1415) has not."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "May the votive solemnity of Thy blessed confessor and doctor, Anthony, gladden Thy Church, O God, that it may ever be fortified with spiritual aids and deserve eternal joys. Through our Lord."}]
 
 [[entries]]
 mass = "s-antonii-padua-confessoris-ecclesiae-doctoris"
@@ -7305,18 +7326,19 @@ form_id = "main"
 proper = "Postcommunion"
 cycle = "all"
 occurrence = 1
-witness = "lefebvre-1925"
-printed_page = "1416"
-ia_leaf = 1451
-ia_leaf_range = [1451, 1451]
-artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
-passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-source"
-collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed p. 1416, physical PDF p. 1452."
+witness = "lasance-1945"
+printed_page = "1047"
+ia_leaf = 1039
+ia_leaf_range = [1039, 1039]
+artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-source"
+collated = "S. Antonii de Padua Confessoris et Ecclesiae Doctoris. Postcommunion. English and facing Latin, printed p. 1047, physical PDF p. 1040."
 collation_result = "confirmed"
-publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.pre-1955-older-endings-english-a80a58d6"
-publication_artifact_sha256 = "a80a58d6c235707a0759b2b54c70128c41801890b0683db5cb082bde78347c9c"
-publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-english"
-translations = [{lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being filled with divine gifts, we beseech Thee, O Lord, that by the merits and intercession of blessed Antony, Thy confessor, we may experience the effect of the salutary sacrifice. Through our Lord."}]
+publication_artifact_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.pre-1955-saints-english-349c1fbe"
+publication_artifact_sha256 = "349c1fbe924a9de33cac84747029f36516397e01069e226850d8c333f4994eea"
+publication_passage_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.native-1920-s-antonii-padua-confessoris-ecclesiae-doctoris-postcommunion-english"
+witness_note = "The facing Latin has «atque Doctóris», as the missal has. The Lefebvre missal of 1925 (printed p. 1416) has not."
+translations = [{lang = "en", rights = "public-domain", source_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", text = "Filled with Thy divine gifts, O Lord, we beseech Thee, that, by the merits and intercession of blessed Anthony, Thy confessor and doctor, we may experience the effect of the sacrifice of salvation. Through our Lord."}]
 
 [[entries]]
 mass = "s-iacobi-apostoli"
