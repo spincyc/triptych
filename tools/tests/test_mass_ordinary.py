@@ -210,6 +210,10 @@ class OrdinaryStructure(unittest.TestCase):
             ("edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-four-mame-prefaces-la", "la"): 4,
             ("edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-joseph-prefaces-study-en", "en"): 2,
             ("edition.triptych.postconciliar-common-communicantes-study-english-20261030.study-english-20261030", "en"): 1,
+            # 2026-12-24: the forms of the great feasts beside the common ones.
+            ("edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la", "la"): 6,
+            ("edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la", "la"): 1,
+            ("edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224", "en"): 7,
             ("edition.triptych.postconciliar-ordinary-domine-qui-dixisti-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-supplices-study-english-20261030.study-english-20261030", "en"): 1,
@@ -248,7 +252,7 @@ class OrdinaryStructure(unittest.TestCase):
             # languages; its old quiet-prayer and divergence reasons move to
             # the unavailable second alternative, so those counts hold.
             "not-a-text": (28, "unavailable", "not-applicable"),
-            "spanish-misal-restricted": (21, "rights-restricted", "rights-withheld"),
+            "spanish-misal-restricted": (28, "rights-restricted", "rights-withheld"),
             "spanish-outside-ordinary": (7, "unavailable", "outside-layer"),
             "official-exemplar-not-carried": (5, "unavailable", "witness-gap"),
             # 2026-11-14: Lava me and the two Fraction/Perceptio prayers hold
@@ -297,15 +301,16 @@ class OrdinaryStructure(unittest.TestCase):
         # dismissal and Lava me gain both languages, Fraction and Perceptio
         # English. 2026-11-25: 8 historical Prefaces (LA+EN) and QPD Latin
         # communicantes (n. 86) bring totals to 48/80 EN and 45/80 LA.
+        # 2026-12-24: seven forms of the great feasts, held in both languages.
         self.assertEqual((languages["en"]["held"], languages["en"]["elements"]),
-                         (50, 83))
+                         (57, 90))
         self.assertEqual((languages["la"]["held"], languages["la"]["elements"]),
-                         (47, 83))
+                         (54, 90))
         self.assertEqual(languages["en"]["elements"] - languages["en"]["held"], 33)
         self.assertEqual(languages["la"]["elements"] - languages["la"]["held"], 36)
         held_elements = [one for one in elements(file) if one["translations"]]
         wholly_absent = [one for one in elements(file) if not one["translations"]]
-        self.assertEqual((len(held_elements), len(wholly_absent)), (50, 33))
+        self.assertEqual((len(held_elements), len(wholly_absent)), (57, 33))
 
         self.assertEqual({row["lang"] for row in source["witnesses"]}, {"la", "en", "es"})
         self.assertEqual(len({(row["id"], row["lang"]) for row in source["witnesses"]}),
@@ -1100,6 +1105,17 @@ class OrdinaryStructure(unittest.TestCase):
             if {"group": "eucharistic-prayer", "option": "ep-i"}
             in one["alternatives"]
         ]
+        # The forms of the great feasts stand beside the common ones; none is 1861.
+        proper = [one for one in found if one["key"].startswith((
+            "prex-eucharistica/communicantes-", "prex-eucharistica/hanc-igitur-"))]
+        self.assertEqual(len(proper), 7)
+        for prayer in proper:
+            sides = {row["lang"]: row for row in prayer["translations"]}
+            self.assertEqual(set(sides), {"la", "en"}, prayer["key"])
+            self.assertEqual(sides["la"]["collation"], "collated")
+            self.assertEqual((sides["en"]["relation"], sides["en"]["rights"]), ("own", "project-created"))
+            self.assertIn("Not approved", sides["en"]["reading_note"])
+        found = [one for one in found if one not in proper]
         self.assertEqual(len(found), 12)
         for prayer in found:
             english = next((row for row in prayer["translations"] or []
@@ -1115,7 +1131,7 @@ class OrdinaryStructure(unittest.TestCase):
                 self.assertNotIn("target_wording", english)
                 if prayer["key"].endswith("communicantes"):
                     self.assertIn("of the common form", english["reading_note"])
-                    self.assertIn("The forms proper to great feasts are not here", english["reading_note"])
+                    self.assertIn("The great feasts have forms of their own", english["reading_note"])
             else:
                 self.assertEqual((english["relation"], english["collation"]),
                                  ("antecedent", "uncollated"))
@@ -3754,7 +3770,7 @@ process.stdout.write(JSON.stringify({
     def test_partial_language_coverage_keeps_source_qualification_and_gaps(self) -> None:
         """Partial language coverage stays visible and never becomes fallback.
 
-        The 83-element Ordinary holds 50 English and 47 Latin-side readings.
+        The 90-element Ordinary holds 57 English and 54 Latin-side readings.
         The remaining sides keep their typed source limits. Its older Our Father preserves its
         source-only extent. Neither frame silently falls back to another side.
         """
@@ -3766,7 +3782,7 @@ process.stdout.write(JSON.stringify({
         # historical Latin and English (one more held side in each language).
         # 2026-11-14: the paschal dismissal, Lava me, Fraction and Perceptio.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["postconciliar"]], [50, 47, 46])
+            [one["held"] for one in report["languages"]["postconciliar"]], [57, 54, 46])
         # 2026-11-12 Roman Ordinary admissions: the source-appointed prayer
         # over the people adds one cue element held in both languages, and
         # four complete historical Prefaces plus the final blessing gain
@@ -3776,7 +3792,7 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(
             [one["held"] for one in report["languages"]["roman-1962"]], [228, 222, 172])
         self.assertEqual([one["elements"] for one in
-                          report["languages"]["postconciliar"]], [83, 83, 83])
+                          report["languages"]["postconciliar"]], [90, 90, 90])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]

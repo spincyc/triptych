@@ -19,6 +19,9 @@ class PresentMissalDays(unittest.TestCase):
     def test_the_rites_with_an_order_of_their_own_have_it(self):
         self.probe("days")
 
+    def test_the_great_feasts_have_their_own_form_in_the_roman_canon(self):
+        self.probe("canon")
+
 
 if __name__ == "__main__":
     unittest.main()

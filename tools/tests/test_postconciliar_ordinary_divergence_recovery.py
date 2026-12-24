@@ -136,6 +136,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             element
             for element in elements
             if {"group": "eucharistic-prayer", "option": "ep-i"} in element.get("alternatives", [])
+            and not element["key"].startswith(("communicantes-", "hanc-igitur-"))
         ]
         expected = [
             "te-igitur", "memento-domine", "communicantes", "hanc-igitur",
@@ -159,9 +160,8 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         self.assertEqual(by_key["supplices"]["latin"]["witness"],
                          "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam")
         self.assertEqual(by_key["supplices"]["latin"]["collation"], "collated")
-        self.assertIn("conclusion is omitted", by_key["supplices"]["latin"]["reading_note"])
-        self.assertIn("common form only", by_key["communicantes"]["english"]["reading_note"])
-        self.assertIn("Seasonal proper forms remain unfilled",
+        self.assertIn("without its conclusion", by_key["supplices"]["latin"]["reading_note"])
+        self.assertIn("The great feasts have forms of their own",
                       by_key["communicantes"]["english"]["reading_note"])
         self.assertNotIn("english", by_key["qui-pridie"])
         self.assertEqual(
@@ -195,23 +195,24 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         structure = json.loads(STRUCTURE.read_text(encoding="utf-8"))
         # The represented elements include the eight additional prefaces and
         # all four ordinary dismissal formulas. Language coverage counts the
-        # two publisher-only dismissals as missing local wording.
-        self.assertEqual(sum(len(section["elements"]) for section in structure["sections"]), 83)
+        # two publisher-only dismissals as missing local wording. The seven
+        # forms of the great feasts in the Roman Canon hold Latin and English.
+        self.assertEqual(sum(len(section["elements"]) for section in structure["sections"]), 90)
         self.assertEqual(
             structure["language_coverage"],
             [
-                {"absent": 33, "elements": 83, "held": 50, "lang": "en", "missing": 33},
-                {"absent": 36, "elements": 83, "held": 47, "lang": "la", "missing": 36},
-                {"absent": 37, "elements": 83, "held": 46, "lang": "es", "missing": 37},
+                {"absent": 33, "elements": 90, "held": 57, "lang": "en", "missing": 33},
+                {"absent": 36, "elements": 90, "held": 54, "lang": "la", "missing": 36},
+                {"absent": 44, "elements": 90, "held": 46, "lang": "es", "missing": 44},
             ],
         )
         self.assertEqual(
             structure["relation_coverage"],
             [
                 {"collation": "uncollated", "count": 36, "lang": "en", "relation": "antecedent"},
-                {"collation": "not-applicable", "count": 14, "lang": "en", "relation": "own"},
+                {"collation": "not-applicable", "count": 21, "lang": "en", "relation": "own"},
                 {"collation": "uncollated", "count": 46, "lang": "es", "relation": "antecedent"},
-                {"collation": "collated", "count": 47, "lang": "la", "relation": "antecedent"},
+                {"collation": "collated", "count": 54, "lang": "la", "relation": "antecedent"},
             ],
         )
         by_key = {element["key"]: element for section in structure["sections"]

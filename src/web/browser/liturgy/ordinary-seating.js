@@ -670,10 +670,10 @@
         }
         if (value === null) {
           if (condition.or_unappointed === true) continue;
-          // Where the file stands a typed "appointment not established"
-          // element in the appointed place, that element carries the open
-          // state once; every option's row is then simply not shown, rather
-          // than reported again as a separate unresolved element.
+          // Where the file stands an element in the appointed place for a day
+          // that appoints nothing, that element carries the open state once;
+          // every option's row is then simply not shown, rather than reported
+          // again as a separate unresolved element.
           if (appointments.__standIns && appointments.__standIns.has(condition.variable)) {
             return { show: false, unresolved: null };
           }
@@ -819,7 +819,7 @@
     for (const section of (file && file.sections) || []) {
       for (const element of section.elements || []) {
         for (const condition of element.conditions || []) {
-          if (condition.kind === 'unappointed') standIns.add(condition.variable);
+          if (condition.kind === 'unappointed' || condition.or_unappointed === true) standIns.add(condition.variable);
         }
       }
     }

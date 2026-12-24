@@ -5131,6 +5131,9 @@ sections:
           when: evening-before
           locus: "Missale Romanum 2002 (registered secondary digital PDF, artifact p. 103), In Nativitate Domini, Ad Missam in Vigilia: this Mass is used on the evening of 24 December, before or after First Vespers of the Nativity. Normae universales de anno liturgico et de calendario n. 11 (passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text, artifact p. 65): a proper vigil Mass is celebrated on the evening of the preceding day, before or after First Vespers."
         ordinary_appointments:
+          communicantes:
+            option: nativitate-nocte
+            locus: "Missale Romanum 2002 digital PDF p. 104: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; night reading by the direction on p. 313 (in Vigilia et in nocte Nativitatis Domini)."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 104: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -5247,6 +5250,9 @@ sections:
       - id: night
         name: Mass during the Night
         ordinary_appointments:
+          communicantes:
+            option: nativitate-nocte
+            locus: "Missale Romanum 2002 digital PDF p. 105: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; night reading by the direction on p. 313 (in Vigilia et in nocte Nativitatis Domini)."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 105: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -5367,6 +5373,9 @@ sections:
       - id: dawn
         name: Mass at Dawn
         ordinary_appointments:
+          communicantes:
+            option: nativitate
+            locus: "Missale Romanum 2002 digital PDF p. 106: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 106: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -5481,6 +5490,9 @@ sections:
       - id: day
         name: Mass during the Day
         ordinary_appointments:
+          communicantes:
+            option: nativitate
+            locus: "Missale Romanum 2002 digital PDF p. 106: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 106: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -5603,6 +5615,9 @@ sections:
       registry: pc-s06
       season: christmas
       ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 107: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
         preface:
           option: nativity-i
           locus: "Missale Romanum 2002 digital PDF p. 107: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -6119,6 +6134,9 @@ sections:
       registry: pc-s07
       season: christmas
       ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 111: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
         preface:
           option: bvm-i
           locus: "Missale Romanum 2002 digital PDF p. 111: Praefatio I de beata Maria Virgine (Et te in sollemnitate)."
@@ -6413,6 +6431,10 @@ sections:
         celebrated:
           when: evening-before
           locus: "Missale Romanum 2002 (registered secondary digital PDF, artifact p. 112), In Epiphania Domini, Ad Missam in Vigilia: this Mass may be used on the evening of the preceding day, before or after First Vespers of the Epiphany. Normae universales de anno liturgico et de calendario n. 11 (passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text, artifact p. 65): a proper vigil Mass is celebrated on the evening of the preceding day, before or after First Vespers."
+        ordinary_appointments:
+          communicantes:
+            option: epiphania
+            locus: "Missale Romanum 2002 digital PDF p. 316: In sollemnitate Epiphaniae, quando adhibetur Canon romanus, dicitur Communicantes proprium. The page of the Vigil Mass (p. 113) names only the Preface that carries this direction; Ordo Missae n. 86 (p. 349), In Epiphania Domini."
         propers:
         - name: Entrance Antiphon
           incipit: Surge, Ierusalem
@@ -6511,6 +6533,10 @@ sections:
               source_id: edition.catholic-church.missale-romanum.vatican-typica-tertia-2002
       - id: day
         name: Mass during the Day
+        ordinary_appointments:
+          communicantes:
+            option: epiphania
+            locus: "Missale Romanum 2002 digital PDF p. 114: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Epiphania Domini."
         propers:
         - name: Entrance Antiphon
           incipit: Ecce advenit Dominator Dominus
@@ -7688,6 +7714,9 @@ sections:
       registry: 'pc-T-christmas-december-29'
       season: christmas
       ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 108: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
         preface:
           option: nativity-i
           locus: "Missale Romanum 2002 digital PDF p. 108: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -7802,6 +7831,9 @@ sections:
       registry: 'pc-T-christmas-december-30'
       season: christmas
       ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 109: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
         preface:
           option: nativity-i
           locus: "Missale Romanum 2002 digital PDF p. 109: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -7901,6 +7933,9 @@ sections:
       registry: 'pc-T-christmas-december-31'
       season: christmas
       ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 110: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
         preface:
           option: nativity-i
           locus: "Missale Romanum 2002 digital PDF p. 110: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -21985,6 +22020,12 @@ sections:
       registry: pc-s17
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 225 (Dominica Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 225 (Dominica Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF pp. 225-226 (n. 78) and p. 224 (n. 69, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -22389,6 +22430,12 @@ sections:
       registry: pc-s18
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 231 (Dominica II Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 231 (Dominica II Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF pp. 231-232 (Dominica II Paschae, closing the Octave of Easter): explicitly prints Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -23777,6 +23824,10 @@ sections:
         celebrated:
           when: evening-before
           locus: "Missale Romanum 2002 (registered secondary digital PDF, artifact p. 255), In Ascensione Domini, Ad Missam in Vigilia: this Mass is used on the evening of the preceding day, before or after First Vespers of the Ascension. Normae universales de anno liturgico et de calendario n. 11 (passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text, artifact p. 65): a proper vigil Mass is celebrated on the evening of the preceding day, before or after First Vespers."
+        ordinary_appointments:
+          communicantes:
+            option: ascensione
+            locus: "Missale Romanum 2002 digital PDF p. 255: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Ascensione Domini."
         propers:
         - name: Entrance Antiphon
           psalm_numbering: vulgate
@@ -23911,6 +23962,10 @@ sections:
               source_id: edition.catholic-church.missale-romanum.vatican-typica-tertia-2002
       - id: day
         name: Mass during the Day
+        ordinary_appointments:
+          communicantes:
+            option: ascensione
+            locus: "Missale Romanum 2002 digital PDF p. 256: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Ascensione Domini."
         propers:
         - name: Entrance Antiphon
           incipit: Viri Galilaei, quid admiramini
@@ -24399,6 +24454,10 @@ sections:
         celebrated:
           when: evening-before
           locus: "Missale Romanum, editio typica tertia 2002 (registered secondary digital reproduction), Dominica Pentecostes, Ad Missam in Vigilia, artifact PDF p. 265: this Mass is used on the evening of the Saturday, before or after First Vespers of the Sunday (read in its rendered text on 2026-10-19 against a local copy whose sha256 matched the registered record; cited, not quoted beyond its direction); Normae universales de anno liturgico et de calendario n. 11 (passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text, artifact p. 65): a proper vigil Mass is used on the evening of the preceding day; Ordo lectionum Missae 1981 n. 62, artifact p. 95, printed p. 41, the same timing"
+        ordinary_appointments:
+          communicantes:
+            option: pentecoste
+            locus: "Missale Romanum 2002 digital PDF p. 265: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 350), In dominica Pentecostes."
         propers:
         - name: Entrance Antiphon
           incipit: Caritas Dei diffusa est
@@ -24568,6 +24627,9 @@ sections:
       - id: day
         name: Mass during the Day
         ordinary_appointments:
+          communicantes:
+            option: pentecoste
+            locus: "Missale Romanum 2002 digital PDF p. 267: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 350), In dominica Pentecostes."
           preface: {option: pentecost, locus: "Missale Romanum, editio typica tertia 2002 (registered secondary digital reproduction), Dominica Pentecostes, Ad Missam in die, artifact PDF p. 266: 'Praefatio: De mysterio Pentecostes'; read in its rendered text on 2026-10-19 against a local copy whose sha256 matched the registered record; cited, not quoted beyond its direction"}
           dismissal: {option: paschal-double-alleluia, locus: "Missale Romanum, editio typica tertia 2002 (registered secondary digital reproduction), Dominica Pentecostes, Ad Missam in die, artifact PDF p. 267: the people are dismissed with Ite, missa est and a double Alleluia, answered with a doubled Alleluia; read in its rendered text on 2026-10-19 against a local copy whose sha256 matched the registered record; cited, not quoted beyond its direction"}
         propers:
@@ -24751,6 +24813,9 @@ sections:
         # libitum with their psalms and prayers, the Collect after the Gloria and Romans 8:22-27. The rest is that
         # of the Vigil Mass (n. 11) and is not repeated here; the inventory's special frame says so in its place.
         ordinary_appointments:
+          communicantes:
+            option: pentecoste
+            locus: "Missale Romanum 2002 digital PDF p. 265: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 350), In dominica Pentecostes."
           dismissal: {option: paschal-double-alleluia, locus: "Notitiae 44 (2008), Supplementum ad Missam in Vigilia Pentecostes, n. 13, printed p. 384: the people are dismissed with a double Alleluia, answered with a double Alleluia"}
         propers:
         - name: Collect (before the readings)
@@ -25166,6 +25231,12 @@ sections:
       registry: 'pc-T-easter-monday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 226 (Feria II infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 226 (Feria II infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF p. 226 (Feria II infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -25323,6 +25394,12 @@ sections:
       registry: 'pc-T-easter-tuesday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 227 (Feria III infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 227 (Feria III infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF pp. 226-227 (Feria III infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -25446,6 +25523,12 @@ sections:
       registry: 'pc-T-easter-wednesday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 228 (Feria IV infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 228 (Feria IV infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF pp. 227-228 (Feria IV infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -25552,6 +25635,12 @@ sections:
       registry: 'pc-T-easter-thursday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 229 (Feria V infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 229 (Feria V infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF pp. 228-229 (Feria V infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -25663,6 +25752,12 @@ sections:
       registry: 'pc-T-easter-friday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 229 (Feria VI infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 229 (Feria VI infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF p. 229 (Feria VI infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -25773,6 +25868,12 @@ sections:
       registry: 'pc-T-easter-saturday'
       season: easter
       ordinary_appointments:
+        communicantes:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 230 (Sabbato infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 86 (p. 349), day reading by the direction on p. 321."
+        hanc_igitur:
+          option: pascha
+          locus: "Missale Romanum 2002 digital PDF p. 230 (Sabbato infra octavam Paschae): Quando adhibetur Canon romanus, dicuntur Communicantes et Hanc igitur propria; Ordo Missae n. 87 (p. 350)."
         dismissal:
           option: paschal-double-alleluia
           locus: "Missale Romanum 2002 digital PDF p. 230 (Sabbato infra octavam Paschae) with n. 69 (p. 224, Quod servatur per totam octavam Paschae): Ite, missa est, alleluia, alleluia / Deo gratias, alleluia, alleluia."
@@ -57714,6 +57815,10 @@ sections:
       date: 01-06
       rank: Solemnity
       kind: christological
+      ordinary_appointments:
+        communicantes:
+          option: epiphania
+          locus: "Missale Romanum 2002 digital PDF p. 114: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Epiphania Domini."
       propers:
       - name: Entrance Antiphon
         takes_from:
@@ -58371,6 +58476,9 @@ sections:
           when: evening-before
           locus: "Missale Romanum 2002 (registered secondary digital PDF, artifact p. 103), In Nativitate Domini, Ad Missam in Vigilia: this Mass is used on the evening of 24 December, before or after First Vespers of the Nativity. Normae universales de anno liturgico et de calendario n. 11 (passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text, artifact p. 65): a proper vigil Mass is celebrated on the evening of the preceding day, before or after First Vespers."
         ordinary_appointments:
+          communicantes:
+            option: nativitate-nocte
+            locus: "Missale Romanum 2002 digital PDF p. 104: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; night reading by the direction on p. 313 (in Vigilia et in nocte Nativitatis Domini)."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 104: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -58443,6 +58551,9 @@ sections:
       - id: night
         name: Mass during the Night
         ordinary_appointments:
+          communicantes:
+            option: nativitate-nocte
+            locus: "Missale Romanum 2002 digital PDF p. 105: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; night reading by the direction on p. 313 (in Vigilia et in nocte Nativitatis Domini)."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 105: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -58515,6 +58626,9 @@ sections:
       - id: dawn
         name: Mass at Dawn
         ordinary_appointments:
+          communicantes:
+            option: nativitate
+            locus: "Missale Romanum 2002 digital PDF p. 106: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 106: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -58572,6 +58686,9 @@ sections:
       - id: day
         name: Mass during the Day
         ordinary_appointments:
+          communicantes:
+            option: nativitate
+            locus: "Missale Romanum 2002 digital PDF p. 106: Quando adhibetur Canon romanus, dicitur Communicantes proprium; Ordo Missae n. 86 (p. 349), In Nativitate Domini et per octavam; day reading by the direction on p. 313."
           preface:
             option: nativity-i
             locus: "Missale Romanum 2002 digital PDF p. 106: Praefatio de Nativitate, pp. 520-522 (Preface I held here; II-III also permitted)."
@@ -77195,6 +77312,10 @@ sections:
       date: 12-26
       rank: Feast
       kind: sanctoral
+      ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 349, Ordo Missae n. 86: In Nativitate Domini et per octavam; day reading by the direction on p. 313, usque ad diem octavam Nativitatis Domini inclusive."
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the Ordo
         lectionum Missae, editio typica altera 1981, artifact internet-archive-scan-pdf-ed4bc14e,
         at artifact page 373, printed page 319, n. 696. The Ordo prints no De Communi heading
@@ -77305,6 +77426,10 @@ sections:
       date: 12-27
       rank: Feast
       kind: sanctoral
+      ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 349, Ordo Missae n. 86: In Nativitate Domini et per octavam; day reading by the direction on p. 313, usque ad diem octavam Nativitatis Domini inclusive."
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the Ordo
         lectionum Missae, editio typica altera 1981, artifact internet-archive-scan-pdf-ed4bc14e,
         at artifact page 374, printed page 320, n. 697. The Ordo prints no De Communi heading
@@ -77445,6 +77570,10 @@ sections:
       date: 12-28
       rank: Feast
       kind: sanctoral
+      ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 349, Ordo Missae n. 86: In Nativitate Domini et per octavam; day reading by the direction on p. 313, usque ad diem octavam Nativitatis Domini inclusive."
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the Ordo
         lectionum Missae, editio typica altera 1981, artifact internet-archive-scan-pdf-ed4bc14e,
         at artifact page 374, printed page 320, n. 698. The Ordo prints no De Communi heading
@@ -77570,6 +77699,10 @@ sections:
       date: 12-29
       rank: Optional memorial
       kind: sanctoral
+      ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 349, Ordo Missae n. 86: In Nativitate Domini et per octavam; day reading by the direction on p. 313, usque ad diem octavam Nativitatis Domini inclusive."
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the Ordo
         lectionum Missae, editio typica altera 1981, artifact internet-archive-scan-pdf-ed4bc14e,
         at artifact page 374, printed page 320, n. 699. The Ordo heads it De Communi martyrum
@@ -77650,6 +77783,10 @@ sections:
       date: 12-31
       rank: Optional memorial
       kind: sanctoral
+      ordinary_appointments:
+        communicantes:
+          option: nativitate
+          locus: "Missale Romanum 2002 digital PDF p. 349, Ordo Missae n. 86: In Nativitate Domini et per octavam; day reading by the direction on p. 313, usque ad diem octavam Nativitatis Domini inclusive."
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the Ordo
         lectionum Missae, editio typica altera 1981, artifact internet-archive-scan-pdf-ed4bc14e,
         at artifact page 374, printed page 320, n. 700. The Ordo heads it De Communi pastorum
