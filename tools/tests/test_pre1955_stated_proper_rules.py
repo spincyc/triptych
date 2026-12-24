@@ -166,6 +166,24 @@ class StatedProperRules(unittest.TestCase):
                     self.assertEqual(found[0].appointment_identity["mass"], key)
                     self.assertIsNone(found[0].appointment_applicability)
 
+    def test_hermenegild_keeps_his_own_prayers_at_every_season(self):
+        document = C.load_document(ROOT / "src/sources/calendars", TARGET)
+        propers = C.mass_index(document)["s-hermenegildi-martyris"]["propers"]
+        base = C.mass_index(C.load_document(ROOT / "src/sources/calendars", BASE))["s-hermenegildi-martyris"]["propers"]
+        for name in ("Secret", "Postcommunion"):
+            with self.subTest(proper=name):
+                held = [proper for proper in propers if proper["name"] == name]
+                self.assertEqual(len(held), 1)
+                self.assertNotIn("ordinary_disposition", held[0])
+                self.assertEqual(held[0]["text"], next(one["text"] for one in base if one["name"] == name))
+
+    def test_no_inherited_rule_of_a_held_mass_is_left_unread(self):
+        document = C.load_document(ROOT / "src/sources/calendars", TARGET)
+        left = [(key, proper["name"]) for key, mass in C.mass_index(document).items()
+                for form in mass.get("forms") or [mass] for proper in form.get("propers") or []
+                if getattr(proper, "appointment_applicability", None)]
+        self.assertEqual(left, [])
+
 
 if __name__ == "__main__":
     unittest.main()
