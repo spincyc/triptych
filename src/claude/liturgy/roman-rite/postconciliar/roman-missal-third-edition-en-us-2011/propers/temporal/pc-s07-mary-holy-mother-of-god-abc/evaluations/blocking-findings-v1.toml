@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "c3a7f3ae92330242"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 24
+advisory_count = 29
 observation_count = 10
 
 [[stages]]
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 2
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
@@ -296,6 +308,46 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex, line 160"
 problem = "'What could such a child gain from the rite? Nothing, says Bede, because he had no sin to be cleansed.' The question is answered in the next breath, which guidance/editorial.md rules out ('Let emphasis come from content'). This is an isolated instance. The commentary's other questions in its own voice (lines 36, 65, 82, 147, 206, 258 and 277) arise from the text or from an objection, and the paragraph goes on to work them out."
 required_result = "The point is stated directly. For example: 'Bede says that the child had no sin to be cleansed and gained nothing from the rite for himself. He was circumcised to teach in himself that our old nature must be made new ...'"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex:139 (References, 'Chronology sources'); web Markdown line 514"
+problem = "The date appendix cites 'The Catholic Encyclopedia, Volume 9 (1910)' for the place where Luke's Gospel was written. The References entry lists only volumes 3, 4, 6, 7, 8, 11 and 14, so one volume the page relies on is missing from its reference list."
+required_result = "Add volume 9 to the entry: 'vols. 3, 4, 6, 7, 8, 9, 11 and 14'."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-02"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/85-liturgical-resolution.tex:7 ('Celebration'); web Markdown line 542"
+problem = "'GIRM 346 a' is the first use of the abbreviation in the study, and it is expanded only in the next paragraph. guidance/editorial.md asks for GIRM to be expanded on first use."
+required_result = "Expand it at line 7, for example 'The colour is white (General Instruction of the Roman Missal, GIRM, 346 a)', and use the short form in the next paragraph or keep the full title there without introducing the abbreviation again."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-03"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex:99 (References, Chrysostom, Commentary on Galatians); web Markdown line 632"
+problem = "The opening and the 'English' paragraph of the scope appendix say that English without a named translator is the study's own. This entry names no translator, so by that rule the quotation 'Had not we been first made sons, we could not have called Him Father' is claimed as the study's own. It is the published translation, as the 'Reception' paragraph says."
+required_result = "Name the translation in the entry as the neighbouring entry for the Homilies on Hebrews does: 'the Oxford translation revised by Gross Alexander (Nicene and Post-Nicene Fathers, series 1, vol. 13)'. The title page of that volume in the registered text, and the registered edition record, name Alexander as reviser."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-04"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex:140 (References, 'Chronology sources'); web Markdown line 696 and the date appendix"
+problem = "The date appendix repeatedly cites 'Douay Rheims Edition of the Holy Catholic Bible with a Comprehensive Catholic Commentary, William Peter Feeney 2014 Memorial Edition'. The References list the same book only as 'The Holy Bible with the commentary of George Leo Haydock'. Nothing tells a reader that the two names mean one book, so the citation cannot be followed to its entry."
+required_result = "Give the title used in the appendix in the entry, for example: 'Douay Rheims Edition of the Holy Catholic Bible with a Comprehensive Catholic Commentary, William Peter Feeney 2014 Memorial Edition (Fitzwilliam, New Hampshire: Loreto Publications, 2014), the commentary compiled by George Leo Haydock: the introductions to Galatians and Hebrews and the chronological tables'."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-05"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-apparatus.tex:126 (References, Cornelius a Lapide on Luke 2:19); web Markdown line 680"
+problem = "The entry reads 'commentary on Luke 2:19, Latin text' and names no edition, although the study quotes Lapide against Bede from it. The other Latin and Greek entries name an edition, a series volume or a digital corpus."
+required_result = "Name the text that was read. The registered edition record describes it as the Latin of Commentarius in Evangelium secundum Lucam at Lapide.org, based on the Vivès printing (Paris, 1891)."
 
 [[observations]]
 stage = "homily-review"
