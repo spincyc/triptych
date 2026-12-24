@@ -5928,12 +5928,36 @@ sections:
           ref: Matthew 28:1
         notes: >-
           There is no chapter, hymn or versicle. The priest begins this antiphon and the
-          choir goes on. The Magnificat follows with the Gloria Patri, while the altar
-          is censed, and the antiphon is repeated. The 1922 Missal names the canticle
-          without printing it.
+          choir goes on.
         text: |
           Vespere autem sabbati, * quae lucescit in prima sabbati, venit Maria
           Magdalene, et altera Maria, videre sepulchrum, alleluia.
+      - name: Magnificat
+        incipit: Magnificat anima mea Dominum
+        source: mixed
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 1, verse: 46}
+            end: {chapter: 1, verse: 55}
+          ref: Luke 1:46-55
+        notes: >-
+          The choir sings the canticle while the altar is censed, and repeats the
+          antiphon after it. The 1922 Missal names the canticle without printing it; the
+          Bonn printing has it in full.
+        text: |-
+          Magnificat * anima mea Dominum:
+          Et exsultavit spiritus meus * in Deo, salutari meo.
+          Quia respexit humilitatem ancillae suae: * ecce enim, ex hoc beatam me dicent omnes generationes.
+          Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.
+          Et misericordia ejus a progenie in progenies * timentibus eum.
+          Fecit potentiam in brachio suo: * dispersit superbos mente cordis sui.
+          Deposuit potentes de sede, * et exaltavit humiles.
+          Esurientes implevit bonis: * et divites dimisit inanes.
+          Suscepit Israel, puerum suum, * recordatus misericordiae suae.
+          Sicut locutus est ad patres nostros, * Abraham, et semini ejus in saecula.
+          Gloria Patri, et Filio, * et Spiritui Sancto.
+          Sicut erat in principio, et nunc, et semper, * et in saecula saeculorum. Amen.
       - name: Prayer at Vespers
         incipit: Spiritum nobis, Domine, tuae caritatis infunde
         source: composed

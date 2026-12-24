@@ -1,0 +1,29 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-24",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings.",
+    "independent_agent": "A second agent, who had not seen this transcription, typed the Latin and the English from the same page images: the words agree."
+  },
+  "suppression_of_1962_english_removed": [],
+  "suppression_of_1962_english_added": 0,
+  "texts": [
+    {
+      "mass": "easter-vigil",
+      "proper": "Magnificat",
+      "bonn": "printed pp. 268-269, PDF pp. 372-373",
+      "tours": "printed pp. 112-113, PDF pp. 146-147",
+      "text_sha256": "9e81b39d75c5800f60672c0b8dabe966f60e1ec11f0eb44b1fcef97a4edb26f9",
+      "corrected_misprint": "Bonn’s «in progenie» yields to «in progenies», the reading of the 1925 book and of the Vulgate (Luke 1:50). The 1925 page cuts the Gloria Patri short; its words are read whole on printed p. 98 (PDF p. 132) of the same book.",
+      "differences": [
+        "Bonn «Dominum:», Lefebvre «Dominum.»",
+        "Bonn «Deo,», Lefebvre «Deo»",
+        "Bonn «enim,», Lefebvre «enim»",
+        "Bonn «Israel,», Lefebvre «Israel»",
+        "Bonn «suae.», Lefebvre «suae:»"
+      ]
+    }
+  ]
+}
