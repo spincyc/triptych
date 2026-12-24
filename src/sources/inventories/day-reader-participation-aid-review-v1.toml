@@ -204,3 +204,203 @@ that history and explicitly decide, with appropriate advice if needed, whether
 a rewrite, repository replacement, access change, notice, or another remedy is
 required. This record authorizes none of those destructive or external actions.
 """
+
+# ------------------------------------------------------------------------------
+# Dated refreshes of the evidence above.
+#
+# A refresh records what was fetched, read and counted on one day. It completes
+# no review, decides no category, and changes nothing in [decision]. The dated
+# findings under [[evidence]] and the entry points under [surface] stay as they
+# were written on 26 August 2026; what a refresh saw differently is said here.
+# ------------------------------------------------------------------------------
+
+[[refresh]]
+refreshed_on = "2026-12-24"
+review_completed = false
+gate_state = "fail-closed, unchanged"
+occasion = "The maintainer directed publication of the reader branch to `main` on 2026-12-24. The branch changes the Day reader's ordering, Ordinary controls, text coverage and client data routes, which are change triggers of this record."
+overdue = "The review was to begin by 2026-11-15 and to be complete before 2026-11-29. No completion was recorded. The guidelines' stated date of entry into force has passed."
+compared = "Commit fa82dc30d0, the tree of `main`, with commit 9f20dc6326, the head of the branch."
+method = "Each outside page was requested once and hashed as received; no copy is tracked. Counts were taken by script from the tracked inventories of both commits. Page behavior was read in the source and not observed in a browser."
+not_done = [
+  "The Participation Aids web page was refused (HTTP 403) and was not read again. The same section was available in the PDF, whose bytes are unchanged.",
+  "No classification, authentication, imprimatur, concordat cum originali or license was requested, and none was found in this repository.",
+  "No release candidate was built, so the release-verification part of the required evidence is open.",
+  "Git history before fa82dc30d0 was not inventoried again; [history_residual] stands.",
+  "The intended use of the Day reader was not examined afresh.",
+  "The single entries of the source ledgers were counted and their notices compared; their printed sources were not read again.",
+]
+
+[[refresh.retrieval]]
+title = "Guidelines for the Publication of Liturgical Books (web page)"
+url = "https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books"
+retrieved_on = "2026-12-24"
+http_status = 200
+sha256 = "44a26e8c2bcc182cdf4973f706ecc72e92eed463bab598dbaaf61efdb76bbdc9"
+same_bytes = false
+finding = "The hash differs from that of 26 August. The server stamps the page with the time of the request, and no August copy is held, so the difference cannot be located. Every statement this record takes from the page is still there: approval on 15 June 2025, entry into force on 29 November 2026, the definitions of publisher and publications, the publisher's responsibility for permissions, and the review and authentication requirements. The body of the page links to the PDF, the USCCB contact page and the guidelines' own sections; it links to no implementing guidance."
+
+[[refresh.retrieval]]
+title = "Guidelines for the Publication of Liturgical Books, complete 51-page PDF"
+url = "https://www.usccb.org/resources/guidelines-publication-liturgical-books.pdf"
+retrieved_on = "2026-12-24"
+http_status = 200
+sha256 = "daab29993c7764b9f5a8972629a9ee87e45a6fa0b62c9fe0318e85eca8ee4512"
+same_bytes = true
+finding = "Unchanged, paragraphs 40, 52, 55, 57 and 69 included."
+
+[[refresh.retrieval]]
+title = "Guidelines for the Publication of Liturgical Books: C. Participation Aids (web page)"
+url = "https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books/participation-aids"
+retrieved_on = "2026-12-24"
+http_status = 403
+finding = "Refused with a connection-check page. Not requested again. No statement about the present text of this page is made."
+
+[[refresh.retrieval]]
+title = "ICEL Publication Policies, 2013-amended booklet"
+url = "https://www.icelweb.org/PubPolicy.PDF"
+retrieved_on = "2026-12-24"
+http_status = 200
+sha256 = "e2ec59f7d46f0673f40239a1185c7005f955959e0cb5eeb40e5daa55f2a254e7"
+same_bytes = true
+finding = "Unchanged, the Global Computer Networks clause and its six conditions included."
+
+[[refresh.retrieval]]
+title = "ICEL copyright page"
+url = "https://www.icelweb.org/copyright.htm"
+retrieved_on = "2026-12-24"
+http_status = 200
+sha256 = "8327fb75a0aaa9740b51216b1162a1f32a98f3cd9c7c9a47ef951e1c692e08e8"
+same_bytes = true
+finding = "Unchanged against the hash of 26 August in section 16 of the publication policy; the acknowledgement forms are the same."
+
+[refresh.surface]
+additional_entrypoints = ["src/web/browser/liturgy/order-of-mass.html"]
+additional_entrypoints_note = "New on the branch and not named in [surface]. It prints the Order of Mass of one edition without a date, from the same Ordinary data and through the same element renderer as the Day reader. The fail-closed treatment of this record is applied to it in the same way."
+new_presenters = [
+  "src/web/browser/liturgy/order-of-mass.js",
+  "src/web/browser/liturgy/memorial-readings.js",
+]
+compare = "Compare is a mode of the Day reader and was so on `main`. It also requests the rubrics and calendar of the second missal, from the same families of files."
+data_routes = [
+  "Unchanged families: calendar, propers, ordinary and rubrics under src/web/data/structure/, src/web/data/bibles.json, and the chapters of the offered Bibles.",
+  "New file src/web/data/structure/ordinary/editions.json: names and states of editions, read by the Order of Mass page and the list of editions.",
+  "New files src/web/data/structure/ordinary/<edition>.json for six older books: roman-1570, roman-1604, roman-1634, praedicatorum-1553, praedicatorum-1604 and ambrosianum-1712.",
+  "Bible text is packed in groups of ten chapters instead of whole books. The same eight Bibles are offered, each recorded as public domain.",
+]
+copy_and_download = "All data files remain public, stable and downloadable, as on `main`. A change of display was found. On `main` the notice of a qualified text stood open beside the words. On the branch the Read and Missal modes and the Order of Mass page fold it behind a visible line, `About the rights in this text` (for the project's own English, `Our own wording, not approved for Mass`); Study and Compare show it open, and print opens it. Text copied from the page leaves out every notice so folded, whether open or closed; on `main` the notice of a Latin Proper was left out in copying already, that of an Ordinary text was not marked to be left out."
+git_paths = "Of 222 source artifacts added under src/sources/works, 119 tracked ones are recorded as public domain, 57 as project-created and 31 as qualified public domain. The other 15 are registered without their files: 2 public domain, 13 unresolved. Within the branch, 80 source files were added and removed again and stay in its history; they were listed by path, not read one by one."
+
+# Rows are ledger entries that publish words, one per text and language. The
+# pre-1955 missal also takes texts from the 1962 ledger, which are counted there.
+[[refresh.proper_rows]]
+missal = "roman-1962"
+language = "la"
+before = { public-domain = 1426, qualified-nonoriginal-adaptation = 40, qualified-public-domain = 20, project-created = 1 }
+after = { public-domain = 3314, qualified-nonoriginal-adaptation = 40, qualified-public-domain = 45, project-created = 1 }
+
+[[refresh.proper_rows]]
+missal = "roman-1962"
+language = "en"
+before = { public-domain = 1262, qualified-public-domain = 5, project-created = 228 }
+after = { public-domain = 3083, qualified-public-domain = 8, project-created = 317 }
+
+[[refresh.proper_rows]]
+missal = "roman-pre-1955"
+language = "la"
+before = {}
+after = { public-domain = 260, qualified-public-domain = 10 }
+
+[[refresh.proper_rows]]
+missal = "roman-pre-1955"
+language = "en"
+before = { public-domain = 22 }
+after = { public-domain = 284, project-created = 32 }
+
+[[refresh.proper_rows]]
+missal = "postconciliar"
+language = "la"
+before = { public-domain = 427, qualified-nonoriginal-adaptation = 16, qualified-public-domain = 8, project-created = 2 }
+after = { public-domain = 661, qualified-nonoriginal-adaptation = 16, qualified-public-domain = 11, project-created = 2 }
+withheld = "185 removed bodies before, 183 after; the rows hold hashes only."
+
+[[refresh.proper_rows]]
+missal = "postconciliar"
+language = "en"
+before = { public-domain = 110, project-created = 520 }
+after = { public-domain = 213, project-created = 520 }
+withheld = "1169 rows named as unavailable before, 1232 after; 33 of them, in both, name a permission-bound source and carry no words."
+
+[[refresh.proper_rows]]
+missal = "postconciliar, weekdays of January (src/sources/inventories/postconciliar-january-weekday-prayers-v1.toml)"
+language = "la"
+before = { project-created = 1 }
+after = { project-created = 9 }
+note = "These prayers are held outside the ledger above. The Latin rows are the project's transcriptions from books of 1862, 1896 and 1912, each with its notice. One study English is published in both."
+
+# Witnesses are the sources an Ordinary prints words from, one per language.
+[[refresh.ordinary_witnesses]]
+missal = "roman-1962"
+before = { la = { public-domain = 4, project-created = 2, qualified-public-domain = 1 }, en = { public-domain = 4, project-created = 4 }, es = { public-domain = 1, project-created = 1 } }
+after = { la = { public-domain = 5, project-created = 2, qualified-public-domain = 1 }, en = { public-domain = 4, project-created = 5 }, es = { public-domain = 1, project-created = 1 } }
+
+[[refresh.ordinary_witnesses]]
+missal = "roman-pre-1955"
+before = { la = { public-domain = 1 }, en = { public-domain = 3 }, es = { project-created = 1 } }
+after = { la = { public-domain = 6 }, en = { public-domain = 4, project-created = 1 }, es = { public-domain = 1, project-created = 1 } }
+
+[[refresh.ordinary_witnesses]]
+missal = "postconciliar"
+before = { la = { public-domain = 9, project-created = 1, qualified-public-domain = 1 }, en = { public-domain = 4, project-created = 9 }, es = { public-domain = 1, project-created = 1 } }
+after = { la = { public-domain = 9, project-created = 1, qualified-public-domain = 1 }, en = { public-domain = 4, project-created = 9 }, es = { public-domain = 1, project-created = 1 } }
+
+[[refresh.ordinary_witnesses]]
+missal = "the six older books of the Order of Mass page"
+before = {}
+after = { la = { public-domain = 6 } }
+
+[[refresh.qualified]]
+basis = "qualified-public-domain"
+basis_record = "src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml"
+in_use_on_main = true
+notice = "Every row carries the notice its record prescribes, word for word: the 66 Latin rows, the 8 carried English rows, and the 37 study English rows of 1962 over Latin on this basis (15 before). The Ordinary witnesses on this basis, and the project's study English over them, carry it as their acknowledgement."
+newly_published = [
+  "roman-1962, Latin: prayers-bishop-consecration-easter-pentecost, Hanc igitur (Consecrator dicit) and Hanc igitur (Consecratus dicit)",
+  "roman-1962, Latin: prayers-bishop-consecration-easter-pentecost-several, Hanc igitur (Consecrator dicit)",
+  "roman-1962, Latin: prayers-rulers, Collect, Secret and Postcommunion",
+  "roman-1962, Latin: votive-ecclesiastical-perseverance, Collect, Secret and Postcommunion",
+  "roman-1962, Latin: votive-ecclesiastical-vocations, Collect, Secret and Postcommunion",
+  "roman-1962, Latin and carried English: votive-high-priest, Collect, Secret and Postcommunion",
+  "roman-1962, Latin: votive-religious-profession-men, Collect, Secret and Postcommunion",
+  "roman-1962, Latin: votive-religious-profession-women, Collect, Gradual, Secret and Postcommunion",
+  "roman-1962, Latin: votive-religious-vocations, Collect, Secret and Postcommunion",
+  "roman-1962 Ordinary, Latin: two further transcriptions, the rubric at the host and the rubrics of the occasional parts",
+  "roman-pre-1955, Latin: assumptione-beatae-mariae-virginis, Collect and Secret",
+  "roman-pre-1955, Latin: s-alberti-magni-episcopi-confessoris-ecclesiae, Collect, Secret and Postcommunion",
+  "roman-pre-1955, Latin: s-roberti-bellarmino-episcopi-confessoris-ecclesiae, Collect and Postcommunion",
+  "roman-pre-1955, Latin: votive-high-priest, Collect, Secret and Postcommunion",
+  "postconciliar, Latin: assumption-blessed-virgin-mary, Mass during the Day, Prayer over the Offerings",
+  "postconciliar, Latin: saint-leo-great-pope-doctor-church, Prayer over the Offerings and Prayer after Communion",
+]
+note = "The seven pre-1955 texts of the Assumption, Saint Albert and Saint Robert Bellarmine have the same words as 1962 rows that `main` already publishes on this basis. The record rates its own basis as not adjudicated, with medium-low confidence."
+
+[[refresh.qualified]]
+basis = "qualified-nonoriginal-adaptation"
+basis_record = "guidance/liturgical-text-publication-policy.md section 1, and the finite scopes held by scripts/_proper_qualified_latin.py"
+in_use_on_main = true
+notice = "The same 56 rows with the same words as on `main`: 40 of 1962 and 16 postconciliar. Where the ledger row itself has no notice, the data build supplies the notice of its finite scope; page data built earlier on 2026-12-24 for these two missals had one at every such text."
+newly_published = []
+
+[refresh.restricted_material]
+finding = "No row that publishes words, old or new, rests on ICEL, USCCB, CCD, NAB/NABRE or modern Lectionary rights. The rows for the English of the 2010 Missal hold links and hashes and no words."
+titles_of_celebrations = "src/sources/calendars/postconciliar/titles.yaml is new. It names the 2002 Missal as the source of 341 Latin titles, the Calendarium Romanum of 1969 of 253 and the others from later acts of the Holy See; the English titles are the project's. The file names its sources and states no rights basis for the Latin titles."
+new_references_without_text = [
+  "src/sources/inventories/postconciliar-memorial-readings-v1.toml: which readings are proper to a memorial, with places in the Ordo lectionum of 1981.",
+  "src/sources/inventories/postconciliar-psalm-responses-v1.toml: the verse numbers of the psalm responses. Its header says that the numbers are recorded and the wording is not.",
+]
+limit = "This was decided from the recorded source and rights fields, not by comparing the words with those books."
+
+[refresh.tests]
+own_test = "tools/tests/test_day_reader_participation_aid_review.py: 5 of 5 passed."
+rights_surfaces = "tools/tests/test_liturgical_rights_surfaces.py: not completed. Of 51 tests, 24 were tried on the branch with a time limit for each: 8 passed, 11 failed and 5 ran out of time. The other 27, among them all that use the command line, were not finished. The tree of `main` gave the same 11 failures with the same messages. Eight of the 11 stopped because the page data at hand lacked files they read. Three failed on the tracked source records themselves: the false ICEL acclamation candidates, the count of withheld FDLC rows (23 found, 40 expected) and the Palm Sunday procession antiphons."
+limit = "The page data came from earlier builds of the branch, not from a release candidate, and the data beside the tree of `main` was not built from that exact commit. The rights-surface and release-verification tests still have to be run whole against the candidate."
