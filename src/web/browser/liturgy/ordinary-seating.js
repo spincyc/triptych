@@ -2208,7 +2208,8 @@
     const execution = context.execution;
     const nativityVigil = execution.occasion === 'nativity-vigil-on-sunday';
     const privateRosary = execution.occasion === 'private-mass-of-the-rosary';
-    if (nativityVigil || privateRosary) {
+    const ofTheDay = execution.occasion === 'commemorations-of-the-day';
+    if (nativityVigil || privateRosary || ofTheDay) {
       const series = context.series || [];
       const sunday = new Date(context.date + 'T00:00:00Z').getUTCDay() === 0;
       const commemorations = series.slice(1);
@@ -2237,6 +2238,23 @@
           fail('unsupported-oration-context', 'the private Rosary Mass needs Mark and the four martyrs in printed order');
         }
       }
+      if (ofTheDay) {
+        if (JSON.stringify(commemorations.map(function (row) { return row.source_key; })) !==
+            JSON.stringify(execution.commemorated)) {
+          fail('unsupported-oration-context', 'the commemorations of the day lost their admitted order');
+        }
+        // A book that lacks one of these prayers places none: the page names them.
+        const held = [rows].concat(execution.commemorated.map(function (key) {
+          return ((context.owners || []).find(function (owner) { return owner.key === key; }) || {}).rows || [];
+        }));
+        if (!held.every(function (list) { return execution.slots.every(function (slot) {
+          const matches = list.map(properRow).filter(function (row) {
+            return row.proper.name === slot && formIdOf(row.proper) === 'main';
+          });
+          return matches.length === 1 && !matches[0].proper.appointment_applicability &&
+            !matches[0].proper.ordinary_disposition && !matches[0].proper.source_path_relation;
+        }); })) return [];
+      }
       return execution.slots.map(function (slot) {
         function oneSlot(list) {
           const matches = list.map(properRow).filter(function (row) {
@@ -2244,7 +2262,7 @@
           });
           if (matches.length !== 1 || matches[0].proper.appointment_applicability ||
               matches[0].proper.ordinary_disposition || matches[0].proper.source_path_relation ||
-              matches[0].proper.taken_from) {
+              (!ofTheDay && matches[0].proper.taken_from)) {
             fail('oration-source-slot-unbound', 'the dated Mass needs one proper, unqualified main-form ' + slot);
           }
           return matches[0];

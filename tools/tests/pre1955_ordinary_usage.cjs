@@ -217,6 +217,16 @@ if (days) {
   assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'day'), 'epiphania-domini Matthew 2:1-12');
   assert.equal(last('2026-12-25', 'nativitate-domini-octave', 'dawn'), null);
   assert.equal(last('2026-12-27', 'third-day-within-octave-s-ioannis'), 'open');
+  // The prayers of a commemorated Sunday and of the Rogations stand in the Mass,
+  // in order after the day's own.
+  const placed = (date, key) => read(date, key).events.filter(event => event.orationGroups).map(event =>
+    [event.editionSlotLabel, ...event.orationGroups.flatMap(group => group.members.map(one => one.id.split('/')[2]))].join(' '));
+  const slots = owners => ['Collect', 'Secret', 'Postcommunion'].map(slot => slot + ' ' + owners);
+  assert.deepEqual(placed('2026-10-25', 'christ-the-king'), slots('pentecost-22'));
+  assert.deepEqual(placed('2027-04-25', 'litania-maior'), slots('easter-4 rogation-mass'));
+  assert.deepEqual(placed('2028-05-24', 'vigil-of-the-ascension'), slots('rogation-mass'));
+  assert.deepEqual(placed('2028-12-24', 'vigil-nativity-lord'), slots('advent-4'));
+  assert.deepEqual(placed('2027-11-30', 's-andreae-apostoli'), []);
   // Palm Sunday: the note tells the private Mass from the one after the procession.
   const palms = read('2027-03-21', 'palm-sunday');
   const palmGospel = palms.events.find(event => event.id.startsWith('last-gospel/'));

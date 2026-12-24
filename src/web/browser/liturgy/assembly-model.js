@@ -2396,6 +2396,9 @@
     const rosaryRule = (rubrics.commemoration || {}).rosary_private_mass;
     const rosaryOffice = rosaryRule && winner && winner.source === 'index' &&
       winner.key === rosaryRule.principal && monthDay(isoDate) === rosaryRule.month_day;
+    const placed = winner && (rubrics.orations || {}).placed_commemorations;
+    const inTheMass = placed && low.commemorations.some((one) =>
+      placed.natures.includes(one.basis.nature) || placed.masses.includes(candidateOrationKey(one)));
     const ceilings = commemorates
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
@@ -2554,6 +2557,9 @@
       }} : rosaryOffice ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'private-mass-of-the-rosary', principal: rosaryRule.principal,
         commemorated: rosaryRule.ordered, slots: ['Collect', 'Secret', 'Postcommunion'], locus: rosaryRule.locus
+      }} : inTheMass ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: candidateOrationKey(winner),
+        commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus
       }} : {}),
       ceilings: ceilings,
       extras: extras,

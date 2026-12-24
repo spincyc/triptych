@@ -1546,6 +1546,13 @@ orations:
     what: >-
       The Mass's own oration is said under its own conclusion unless another is
       joined to it; commemorations are said under a second conclusion.
+  # When one of these is commemorated, the day's commemorations stand in the Mass
+  # after its own prayers. On other days the page only names them.
+  placed_commemorations:
+    natures: [sunday]
+    masses: [rogation-mass]
+    slots: [Collect, Secret, Postcommunion]
+    locus: Bonn General Rubrics VII.5-8, PDF 39-40; Additions V.1, PDF 54-55
   tracked_by:
   - {slot: Secret, locus: "1920 typical edition, De Orationibus", what: 'as many as there were orations at the beginning of Mass'}
   - {slot: Postcommunion, locus: "1920 typical edition, De Orationibus", what: 'the same number and order'}

@@ -1244,6 +1244,16 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                 or not all(isinstance(litanies[key], str) and litanies[key].strip() for key in ("locus", "what"))):
             problems.append(f"{where}: invalid commemoration of the Litanies")
 
+    placed = (document.get("orations") or {}).get("placed_commemorations")
+    if placed is not None:
+        if (document.get("calendar") != "roman-pre-1955" or not isinstance(placed, dict)
+                or set(placed) != {"natures", "masses", "slots", "locus"}
+                or placed["slots"] != ["Collect", "Secret", "Postcommunion"]
+                or not set(placed["natures"]) <= {basis.get("nature") for basis in document.get("bases") or []}
+                or not all(key in masses for key in placed["masses"])
+                or not isinstance(placed["locus"], str) or not placed["locus"].strip()):
+            problems.append(f"{where}: invalid rule for the commemorations placed in the Mass")
+
     for entry in document.get("mass_choices") or []:
         identifier = entry.get("id")
         if not identifier:
