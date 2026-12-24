@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.present-missal-english-20261224"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only ordinary integer-numbered pages of the 1946 printing of Lasance/Walsh 1945 revised edition (strictly excluding lettered inserts 1168b, 1298a-n, and 1302a-d), under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Line wraps and line-end hyphens are joined; large initials and small capitals are plain letters; citations are left out. The psalm verse and the doxology of the Introit are left out. Words, capitals and pointing are as printed."
+provenance = "One English text read on the page image on 2026-12-24, beside the facing Latin. The reader was an AI agent; no person has read it against the page. The other texts come from the tracked transcription of this printing that was read on its page images: artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-2-commons. No new page reading was made for them. Each text was taken where the facing Latin has the same words as the Latin of the place in the present Missal."
+retrieved = "2026-12-24"
+sha256 = "18483ed2bcc17277ea67bda7dbeeb152ee8376f6116088fb6d72207b7df995c4"
+byte_size = 1008
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/present-missal-english-20261224/text.tsv"
+encoding = "utf-8"
+indexable = true
