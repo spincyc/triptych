@@ -63,14 +63,17 @@ def _fresh_caches(tool, scratch: Path):
         "TRIPTYCH_LIBRARY_CACHE_DIR": str(scratch / "library-cache"),
         "TRIPTYCH_LIBRARY_CACHE": "1",
         "TRIPTYCH_YAML_CACHE": "1",
+        "TRIPTYCH_SOURCE_LIBRARY_CACHE": "1",
         "TRIPTYCH_CONTAINMENT_CACHE": "0",
     }
     prior_env = {key: os.environ.get(key) for key in environment}
     prior_yaml = _calendars._YAML_CACHE
+    prior_library = _proper_latin.SOURCE_LIBRARY_CACHE_DIR
     prior_memory = _proper_latin._SOURCE_LIBRARY_CACHE.copy()
     _proper_latin._SOURCE_LIBRARY_CACHE.clear()
     tool._SOURCE_ARTIFACT_RECORDS = None
     _calendars._YAML_CACHE = scratch / "yaml-cache"
+    _proper_latin.SOURCE_LIBRARY_CACHE_DIR = scratch / "proper-library-cache"
     os.environ.update(environment)
     try:
         with _eucharistic_texts.replay_library(tool.ROOT):
@@ -79,6 +82,7 @@ def _fresh_caches(tool, scratch: Path):
         raise ReplayError(f"independent source library replay failed: {error}") from error
     finally:
         _calendars._YAML_CACHE = prior_yaml
+        _proper_latin.SOURCE_LIBRARY_CACHE_DIR = prior_library
         _proper_latin._SOURCE_LIBRARY_CACHE.clear()
         _proper_latin._SOURCE_LIBRARY_CACHE.update(prior_memory)
         for key, value in prior_env.items():

@@ -127,7 +127,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         cls.library=cls.reader.source_library().load_library(ROOT, check_binding_fingerprints=False)
         if cls.library.errors:
             raise AssertionError(cls.library.errors)
-        cls.sources=cls.reader.source_library().plain_records(cls.library)
+        cls.sources={key:record.data for key,record in cls.library.records.items()}
         cls.calendar_root=ROOT/"src/sources/calendars"
 
     def test_three_calendars_and_exact_Bonn_owners_are_conserved(self):

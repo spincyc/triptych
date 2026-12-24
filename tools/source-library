@@ -13,10 +13,8 @@ import json
 import math
 import os
 import re
-import stat
 import sys
 from collections import defaultdict
-from collections.abc import MutableMapping
 from pathlib import Path, PurePosixPath
 from typing import Any, Iterable, Sequence
 from urllib.parse import urlsplit
@@ -32,7 +30,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from _tooling import prune_cache, tree_fingerprint  # noqa: E402
 import _artifact_store  # noqa: E402
 import _qualified_public_domain  # noqa: E402
-from _source_records import Descriptor, RowIndex, StoredRecords  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -411,9 +408,6 @@ class Library:
     payload_paths: set[Path] = dataclasses.field(default_factory=set)
     external_payloads: dict[str, dict[str, Any]] = dataclasses.field(default_factory=dict)
     errors: list[str] = dataclasses.field(default_factory=list)
-    # Each manifest's mtime and size as read, for the next load to compare.
-    stamps: dict[str, tuple[int, int]] = dataclasses.field(
-        default_factory=dict, compare=False, repr=False)
 
     def relative(self, path: Path) -> str:
         try:
@@ -1083,16 +1077,15 @@ def _parse_toml_batch_forked(
             if pid == 0:
                 code = 0
                 try:
-                    with open(out_file, "wb") as out:
-                        for start in range(0, len(sub), 256):
-                            batch_out: list[tuple[dict[str, Any] | None, str | None]] = []
-                            for p in sub[start : start + 256]:
-                                try:
-                                    with open(p, "rb") as handle:
-                                        batch_out.append((tomllib.loads(handle.read().decode("utf-8")), None))
-                                except (OSError, UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
-                                    batch_out.append((None, f"cannot parse TOML: {error}"))
-                            pickle.dump(batch_out, out, protocol=pickle.HIGHEST_PROTOCOL)
+                    batch_out: list[tuple[dict[str, Any] | None, str | None]] = []
+                    for p in sub:
+                        try:
+                            with open(p, "rb") as handle:
+                                batch_out.append((tomllib.loads(handle.read().decode("utf-8")), None))
+                        except (OSError, UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+                            batch_out.append((None, f"cannot parse TOML: {error}"))
+                    with open(out_file, "wb") as handle:
+                        pickle.dump(batch_out, handle, protocol=pickle.HIGHEST_PROTOCOL)
                 except BaseException:  # noqa: BLE001
                     code = 1
                 finally:
@@ -1114,30 +1107,21 @@ def _parse_toml_batch_forked(
         try:
             for out_file in out_files:
                 with open(out_file, "rb") as handle:
-                    try:
-                        os.unlink(out_file)
-                    except OSError:
-                        pass
-                    while handle.peek(1):
-                        for data, err in pickle.load(handle):
-                            yield (_intern_data(data) if data is not None else None), err
+                    batch = pickle.load(handle)
+                try:
+                    os.unlink(out_file)
+                except OSError:
+                    pass
+                for data, err in batch:
+                    yield (_intern_data(data) if data is not None else None), err
+                del batch
         finally:
             tmp_dir.cleanup()
 
     return stream()
 
 
-def _manifest_stamp(path: Path) -> tuple[int, int] | None:
-    try:
-        found = path.lstat()
-    except OSError:
-        return None
-    return (found.st_mtime_ns, found.st_size) if stat.S_ISREG(found.st_mode) else None
-
-
-def _load_source_records(
-    library: Library, *, scan: _SourceTreeScan | None = None, prior: Path | None = None,
-) -> None:
+def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = None) -> None:
     if not library.source_root.exists():
         library.errors.append(f"{library.relative(library.source_root)}: source root does not exist")
         return
@@ -1149,20 +1133,13 @@ def _load_source_records(
     manifest_paths = _record_manifest_paths(library, scan=scan)
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
-    # Stamped before reading: a manifest rewritten meanwhile is read again next time.
-    library.stamps = {str(path): stamp for path in manifest_paths
-                      if (stamp := _manifest_stamp(path)) is not None}
-    unchanged = _unchanged_manifests(prior, library) if prior is not None else {}
-    unread = [path for path in manifest_paths if str(path) not in unchanged]
     parsed_stream = None
-    if workers > 1 and len(unread) >= 512:
-        parsed_stream = _parse_toml_batch_forked(unread, workers)
+    if workers > 1 and len(manifest_paths) >= 512:
+        parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
         for path in manifest_paths:
-            if (data := unchanged.pop(str(path), None)) is not None:
-                pass
-            elif parsed_stream is not None:
+            if parsed_stream is not None:
                 data, err = next(parsed_stream)
                 if err is not None:
                     library.error(path, err)
@@ -3649,7 +3626,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "9"
+LIBRARY_CACHE_VERSION = "8"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
@@ -3853,128 +3830,45 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
 _CACHE_HEADER = '{"records":{\n'
 
 
-_CACHE_RECORDS_END = b"},\n"
-
-
 def _write_library_cache(handle, library: Library) -> None:
     """Keep one JSON document, with one record per line in manifest order."""
     encode = json.JSONEncoder(separators=(",", ":"), allow_nan=False).encode
-    rows = RowIndex()
     handle.write(_CACHE_HEADER)
     for index, (key, record) in enumerate(library.records.items()):
-        row = _cache_record(record)
-        if (stamp := library.stamps.get(row["path"])) is not None:
-            row["stamp"] = stamp
-        line = ("," if index else "") + encode(key) + ":" + encode(row) + "\n"
-        rows.add(key, line.encode("ascii"))
-        handle.write(line)
+        if index:
+            handle.write(",")
+        handle.write(encode(key) + ":" + encode(_cache_record(record)) + "\n")
     metadata = _library_as_json(library, include_records=False)
     del metadata["records"]
-    metadata["record_index"] = rows.as_json()
-    handle.write(_CACHE_RECORDS_END.decode("ascii") + encode(metadata)[1:])
+    metadata["record_count"] = len(library.records)
+    handle.write("},\n" + encode(metadata)[1:])
 
 
-class _CachedRecords(StoredRecords):
-    """A cached library's records, each rebuilt when it is first asked for."""
-
-    def decode(self, line: bytes) -> tuple[str, Record]:
-        key, row = self.decode_row(line)
-        return key, _restore_record(row)
-
-    @staticmethod
-    def decode_row(line: bytes) -> tuple[str, dict[str, Any]]:
-        ((key, row),) = json.loads(b"{" + line.removeprefix(b",") + b"}").items()
-        if (key != row["record_id"] or key != row["data"]["id"]
-                or row["record_type"] != row["data"]["record_type"]):
-            raise ValueError("mismatched library record")
-        return key, row
-
-
-class _CachedRows(_CachedRecords):
-    decode = staticmethod(_CachedRecords.decode_row)
-
-
-class _CachedData(_CachedRecords):
-    def decode(self, line: bytes) -> tuple[str, dict[str, Any]]:
-        key, row = self.decode_row(line)
-        return key, _cache_record_data(row)
-
-
-def plain_records(library: Library) -> MutableMapping[str, dict[str, Any]]:
-    """Each record's own data, which names its id and type."""
-    if isinstance(library.records, StoredRecords):
-        return library.records.viewed(_CachedData)
-    return {record_id: dict(record.data) for record_id, record in library.records.items()}
-
-
-def _open_library_cache(
-    path: Path, kind: type[_CachedRecords] = _CachedRecords,
-) -> tuple[_CachedRecords, dict[str, Any]]:
-    """The records and the metadata of a complete cache, or `ValueError`."""
-    stored = Descriptor(path)
-    size = os.fstat(stored.number).st_size
-    header = _CACHE_HEADER.encode("ascii")
-    if stored.read(len(header), 0) != header:
+def _read_library_cache(handle) -> Library:
+    """Restore each record before reading the next, bounding the parse buffer."""
+    if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
         raise ValueError("invalid library cache header")
-    # The metadata is the last line, so its start is found from the end.
-    start = size
-    while start:
-        block = max(0, start - (1 << 20))
-        at = stored.read(start - block, block).rfind(b"\n")
-        start = block
-        if at >= 0:
-            start += at + 1
+    records = {}
+    for line in handle:
+        if line == b"},\n":
             break
-    end = start - len(_CACHE_RECORDS_END)
-    if end < len(header) or stored.read(len(_CACHE_RECORDS_END), end) != _CACHE_RECORDS_END:
+        if records:
+            if not line.startswith(b","):
+                raise ValueError("missing library record separator")
+            line = line[1:]
+        item = json.loads(b"{" + line + b"}")
+        if len(item) != 1:
+            raise ValueError("expected one library record")
+        key, row = item.popitem()
+        if (key in records or key != row["record_id"] or key != row["data"]["id"]
+                or row["record_type"] != row["data"]["record_type"]):
+            raise ValueError("duplicate or mismatched library record")
+        records[key] = _restore_record(row)
+    else:
         raise ValueError("truncated library cache")
-    metadata = json.loads("{" + stored.read(size - start, start).decode("ascii"))
-    if "records" in metadata:
-        raise ValueError("inconsistent library cache metadata")
-    return kind(path, stored, metadata.pop("record_index"), len(header), end), metadata
-
-
-def _prior_library_cache(entry: Path, source_root: Path) -> Path | None:
-    """The newest other cache of this same tree, whatever its key."""
-    try:
-        held = sorted(((path.stat().st_mtime_ns, path) for path in
-                       entry.parent.glob(f"{LIBRARY_CACHE_VERSION}-*.json") if path != entry),
-                      reverse=True)
-        for _, path in held:
-            with path.open("rb") as handle:
-                handle.readline()
-                row = json.loads(b"{" + handle.readline() + b"}")
-            if all(Path(one["path"]).is_relative_to(source_root) for one in row.values()):
-                return path
-    except (OSError, ValueError, KeyError, TypeError):
-        pass
-    return None
-
-
-def _unchanged_manifests(prior: Path, library: Library) -> dict[str, dict[str, Any]]:
-    """What an earlier cache read from each manifest that has not changed since.
-
-    Parsing every manifest takes 150 processor seconds, and one edited record
-    used to cost all of it. Mtime and size decide, as they do for the cache's
-    own key, and everything reused is validated again with the rest. A cache
-    that is incomplete or altered anywhere supplies nothing.
-    """
-    unchanged: dict[str, dict[str, Any]] = {}
-    try:
-        rows, _ = _open_library_cache(prior, _CachedRows)
-        for key in rows:
-            row = rows.read(key)
-            stamp = library.stamps.get(row["path"])
-            if stamp is not None and row.get("stamp") == list(stamp):
-                unchanged[row["path"]] = _intern_data(_cache_record_data(row))
-    except (OSError, ValueError, KeyError, TypeError):
-        return {}
-    return unchanged
-
-
-def _read_library_cache(path: Path) -> Library:
-    """Open a cached library without decoding its records."""
-    records, metadata = _open_library_cache(path)
+    metadata = json.loads(b"{" + handle.read())
+    if metadata["record_count"] != len(records) or "records" in metadata:
+        raise ValueError("inconsistent library record count")
     metadata["records"] = {}
     library = _library_from_json(metadata, consume=True)
     library.records = records
@@ -4013,8 +3907,7 @@ def load_library(
     `TRIPTYCH_LIBRARY_CACHE_DIR` selects a dedicated cache directory instead of
     the default `build/source-library`; relative paths resolve beneath *root*.
     For example, `.scratch/source-library` keeps workspace transients in scratch.
-    An empty override retains the default. A cached library decodes a record when
-    it is first asked for, and a changed tree rereads only its changed manifests. `TRIPTYCH_LIBRARY_CACHE=0` disables
+    An empty override retains the default. `TRIPTYCH_LIBRARY_CACHE=0` disables
     caching even when a directory override is set.
 
     Ordinary validation reads retained text and checks exact external delivery
@@ -4039,7 +3932,8 @@ def load_library(
     )
     if entry is not None:
         try:
-            return _read_library_cache(entry)
+            with entry.open("rb") as handle:
+                return _read_library_cache(handle)
         except (OSError, ValueError, KeyError, TypeError):
             pass
 
@@ -4063,10 +3957,7 @@ def load_library(
     if not sources_safe or not publications_safe:
         library.errors.sort()
         return library
-    _load_source_records(
-        library, scan=source_scan,
-        prior=_prior_library_cache(entry, library.source_root) if entry is not None else None,
-    )
+    _load_source_records(library, scan=source_scan)
     if source_scan is not None:
         source_scan.canonical_manifests.clear()
         source_scan.symlink_manifests.clear()
@@ -4115,8 +4006,6 @@ def load_library(
                 # tree, both in active use, so two leaves no spare at all and any
                 # third fingerprint evicts a live entry.
                 prune_cache(entry.parent, keep=4)
-                # Answer from the stored copy, and let the whole graph go.
-                return _read_library_cache(entry)
         except (OSError, TypeError, ValueError, RecursionError):
             if aside is not None:
                 try:

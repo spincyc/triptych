@@ -209,7 +209,7 @@ class LasanceAdventIIIVPhase1Tests(unittest.TestCase):
             ('artifact_page_ranges', [[111, 112]], 'exact IA leaf range'),
             ('states', ['inspected'], 'not inspected and dated verified'),
         ):
-            changed_records = records.copy()
+            changed_records = dict(records)
             changed_records[original['passage_id']] = dict(records[original['passage_id']], **{field: value})
             with self.subTest(field=field), mock.patch.object(
                     propers, '_source_library_records', return_value=(changed_records, trouble)):

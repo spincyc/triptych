@@ -166,7 +166,7 @@ for (const fixture of [before, after]) {
 
     def test_lazy_records_context_does_not_leak_or_load_the_whole_graph(self):
         held = {"artifact.sample": {"id": "artifact.sample"}}
-        with patch.object(latin, "SourceFileLoader", side_effect=AssertionError("full scan")):
+        with patch.object(latin, "_source_library_cache_entry", side_effect=AssertionError("full scan")):
             with latin.reading_records(held):
                 actual, problems = latin._source_library_records(ROOT / "src/sources/calendars")
                 self.assertIs(actual, held)

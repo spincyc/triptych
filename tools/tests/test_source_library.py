@@ -481,53 +481,6 @@ class SourceLibraryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 SOURCE_LIBRARY._library_from_json(held)
 
-    def test_an_edit_rereads_only_the_changed_manifest_and_validates_all(self) -> None:
-        self.add_valid_vertical_fixture("The City offers Sacrifice. " * 5)
-        directory = self.root / ".scratch/source-cache"
-        settings = {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": str(directory)}
-        parse = SOURCE_LIBRARY._read_toml
-
-        def load():
-            read = []
-            with patch.dict(os.environ, settings), patch.object(
-                SOURCE_LIBRARY, "LIBRARY_CACHE_FLOOR", 0
-            ), patch.object(SOURCE_LIBRARY, "_read_toml",
-                            side_effect=lambda library, path: read.append(path) or parse(library, path)):
-                library = SOURCE_LIBRARY.load_library(self.root)
-            manifests = {record.path for record in library.records.values()}
-            return library, [path for path in read if path in manifests]
-
-        def fresh():
-            with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "0"}):
-                return SOURCE_LIBRARY.load_library(self.root)
-
-        first, read = load()
-        self.assertEqual([], first.errors)
-        self.assertEqual(len(first.records), len(read))
-        work = first.records[WORK_ID].path
-        original = work.read_text()
-
-        work.write_text(original + "\n# edited\n")
-        edited, read = load()
-        self.assertEqual([work], read)
-        self.assertEqual(fresh(), edited)
-        self.assertEqual(list(first.records), list(edited.records))
-
-        # The unchanged manifests are judged against the changed one.
-        work.write_text(original.replace(WORK_ID, "work.renamed"))
-        broken, read = load()
-        self.assertEqual([work], read)
-        self.assertNotEqual([], broken.errors)
-        self.assertEqual(fresh(), broken)
-
-        # An altered cache supplies nothing.
-        for held in directory.glob("*.json"):
-            held.write_text(held.read_text().replace("Sacrifice", "sacrifice", 1))
-        work.write_text(original + "\n# edited again\n")
-        repaired, read = load()
-        self.assertEqual(len(first.records), len(read))
-        self.assertEqual(fresh(), repaired)
-
     def test_cache_stream_refuses_missing_duplicate_and_truncated_records(self) -> None:
         self.add_valid_vertical_fixture()
         library = SOURCE_LIBRARY.load_library(self.root)
@@ -535,21 +488,15 @@ class SourceLibraryTests(unittest.TestCase):
         SOURCE_LIBRARY._write_library_cache(stream, library)
         lines = stream.getvalue().encode().splitlines(keepends=True)
         self.assertEqual(len(library.records) + 3, len(lines))
-        path = self.root / ".scratch/library.json"
-        path.parent.mkdir(exist_ok=True)
-        path.write_bytes(b"".join(lines))
-        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(path))
-        self.assertEqual({key: record.data for key, record in library.records.items()},
-                         SOURCE_LIBRARY.plain_records(SOURCE_LIBRARY._read_library_cache(path)))
+        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines))))
         for damage, damaged in {
             "missing": lines[:2] + lines[3:],
             "duplicate": lines[:3] + lines[2:],
             "truncated": lines[:-2],
             "missing comma": lines[:2] + [lines[2][1:]] + lines[3:],
         }.items():
-            path.write_bytes(b"".join(damaged))
             with self.subTest(damage=damage), self.assertRaises(ValueError):
-                SOURCE_LIBRARY._read_library_cache(path)
+                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)))
 
     def test_only_exact_long_joins_are_compacted(self) -> None:
         parts = ["Æternum " * 10, "λόγος" * 8]
