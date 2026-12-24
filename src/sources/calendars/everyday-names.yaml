@@ -3,7 +3,8 @@
 # A reader looks for "wedding"; the Missal of 1962 prints "Missa votiva pro
 # sponsis". Each entry gives everyday words and, for each missal, the Masses
 # they mean: a Mass key, or `kind` for every Mass of that kind, in the order a
-# reader should see them. The words help to find a Mass. They never rename it,
+# reader should see them. The first Mass of a missal answers to the first of
+# another. The words help to find a Mass. They never rename it,
 # and never say which Mass belongs to a day. A word that already stands in the
 # titles needs an entry only to put the right Mass first.
 #
@@ -33,6 +34,10 @@ names:
     roman-1962: [requiem-burial, absolution-body-present]
     roman-pre-1955: [requiem-burial]
     not_here: {postconciliar: weddings-and-funerals}
+  - words: [All Souls, Faithful Departed]
+    roman-1962: [commemoratione-omnium-fidelium-defunctorum]
+    roman-pre-1955: [commemoratione-omnium-fidelium-defunctorum]
+    postconciliar: [commemoration-all-faithful-departed-all-souls]
   - words: [requiem, dead, deceased, departed, defunctorum, pro defunctis]
     roman-1962: [requiem-burial, requiem-daily, commemoratione-omnium-fidelium-defunctorum, requiem-anniversary]
     roman-pre-1955: [requiem-burial, requiem-daily, commemoratione-omnium-fidelium-defunctorum, requiem-anniversary]
@@ -87,8 +92,8 @@ names:
 
   # Our Lord and the year
   - words: [Rorate, Rorate caeli]
-    roman-1962: [missa-de-s-maria-in-sabbato-1, advent-4]
-    roman-pre-1955: [missa-de-s-maria-in-sabbato-1, advent-4]
+    roman-1962: [advent-4, missa-de-s-maria-in-sabbato-1]
+    roman-pre-1955: [advent-4, missa-de-s-maria-in-sabbato-1]
     postconciliar: [advent-4]
   - words: [Gaudete, Gaudete Sunday]
     roman-1962: [advent-3]
@@ -167,7 +172,7 @@ names:
   - words: [Our Lady, Blessed Virgin, Blessed Virgin Mary, Virgin Mary, Blessed Mother, Beatae Mariae Virginis]
     roman-1962: [commune-festorum-bmv, missa-de-s-maria-in-sabbato-1, missa-de-s-maria-in-sabbato-2, missa-de-s-maria-in-sabbato-3, missa-de-s-maria-in-sabbato-4, missa-de-s-maria-in-sabbato-5, {kind: marian}]
     roman-pre-1955: [commune-festorum-bmv, missa-de-s-maria-in-sabbato-1, missa-de-s-maria-in-sabbato-2, missa-de-s-maria-in-sabbato-3, missa-de-s-maria-in-sabbato-4, missa-de-s-maria-in-sabbato-5, {kind: marian}]
-    postconciliar: [{kind: marian}, commune-beatae-mariae-virginis]
+    postconciliar: [commune-beatae-mariae-virginis, {kind: marian}]
   - words: [Assumption]
     roman-1962: [assumptione-beatae-mariae-virginis, vigil-assumption]
     roman-pre-1955: [assumptione-beatae-mariae-virginis, vigil-assumption]
@@ -189,10 +194,6 @@ names:
     roman-1962: [omnium-sanctorum]
     roman-pre-1955: [omnium-sanctorum, vigil-all-saints]
     postconciliar: [all-saints]
-  - words: [All Souls, Day of the Dead, Faithful Departed]
-    roman-1962: [commemoratione-omnium-fidelium-defunctorum]
-    roman-pre-1955: [commemoratione-omnium-fidelium-defunctorum]
-    postconciliar: [commemoration-all-faithful-departed-all-souls]
   - words: [Michaelmas, Archangels]
     roman-1962: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]
     roman-pre-1955: [dedicatione-s-michaelis-archangeli, s-gabrielis-archangeli, s-raphaelis-archangeli]

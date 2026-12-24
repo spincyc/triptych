@@ -91,4 +91,22 @@ assert.deepEqual(held('other'), [
 for (const mass of masses) {
   assert.ok(groups.some((group) => group.sections.some((section) => section.entries.includes(mass))), mass.key);
 }
+// Another missal's Mass: by key, by everyday name, or by one title of one rank.
+const mass = (key, en) => ({ key, name: en, titles: { en } });
+const older = [mass('easter-2', 'Second Sunday after Easter'), mass('lent-1', 'First Sunday of Lent')];
+const newer = [mass('easter-2', 'Second Sunday of Easter'), mass('lent-1', 'First Sunday of Lent'),
+  mass('burial-new', 'Burial'), mass('mark-new', 'Saint Mark, Evangelist'),
+  mass('dominic-new', 'Saint Dominic, Priest')];
+const heldNames = [{ words: ['funeral'], masses: ['burial'], not_here: null }, { words: ['wedding'], masses: ['spouses'], not_here: null }];
+const answered = [{ words: ['funeral'], masses: ['burial-new'], not_here: null }, { words: ['wedding'], masses: [], not_here: absent }];
+const other = (one) => {
+  const { mass: found, notHere } = search.counterpart(one, { names: heldNames }, { names: answered }, newer);
+  return found ? found.key : notHere;
+};
+assert.equal(other(older[1]), 'lent-1');
+assert.equal(other(older[0]), null, 'the second Sunday after Easter is not the Second Sunday of Easter');
+assert.equal(other(mass('burial', 'Mass on the Day of the Burial')), 'burial-new');
+assert.equal(other(mass('spouses', 'Mass for Bride and Bridegroom')), absent);
+assert.equal(other(mass('dominici', 'Saint Dominic, Confessor')), 'dominic-new');
+assert.equal(other(mass('marci', 'Saint Mark, Pope, Confessor')), null, 'a namesake of another rank');
 console.log('proper search name assertions passed');

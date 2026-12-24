@@ -372,6 +372,42 @@
     return name && name.not_here || null;
   }
 
+  const ORDINAL = /^(?:first|second|third|[a-z]+th)\b/;
+  // Words of a saint's title that both missals may put differently.
+  const RANKS = new Set(['confessor', 'priest', 'religious', 'widow', 'deacon', 'virgin', 'and', 'of', 'the', 'church']);
+
+  function titled(mass) {
+    const parts = String(mass.titles && mass.titles.en || mass.name || '').split(',');
+    return { lead: normalized(parts[0]).replace(/^the /, ''),
+      ranks: normalized(parts.slice(1).join(' ')).split(' ').filter(function (word) { return word && !RANKS.has(word); }) };
+  }
+
+  /**
+   * The Mass of another missal that answers to this one: the same key, else the
+   * same everyday name, else one saint or feast of the same title. A Sunday
+   * numbered from another day, and a namesake of another rank, are not it.
+   * `held` and `other` are the two search indexes; `masses` the other's list.
+   */
+  function counterpart(mass, held, other, masses) {
+    const own = titled(mass);
+    const same = masses.find(function (one) { return one.key === mass.key; });
+    if (same) {
+      const lead = titled(same).lead;
+      if (lead === own.lead || !ORDINAL.test(lead) || !ORDINAL.test(own.lead)) return { mass: same, notHere: null };
+    }
+    const name = (held && held.names || []).find(function (one) { return one.masses[0] === mass.key; });
+    const answer = name && named(other, name.words[0]);
+    if (answer) {
+      const meant = answer.not_here ? null : masses.find(function (one) { return one.key === answer.masses[0]; });
+      return { mass: meant || null, notHere: answer.not_here };
+    }
+    const alike = masses.filter(function (one) { return titled(one).lead === own.lead; });
+    const ranks = alike.length === 1 ? titled(alike[0]).ranks : [];
+    const agrees = alike.length === 1 && (!ranks.length || !own.ranks.length ||
+      ranks.some(function (word) { return own.ranks.includes(word); }));
+    return { mass: agrees ? alike[0] : null, notHere: null };
+  }
+
   const HINT = 'Search by title, saint, Bible passage, date, or the first words of a chant or prayer, in English or Latin.';
 
   /* The seasonal index: every Mass of the loaded missal once under its season,
@@ -707,7 +743,7 @@
     return Object.freeze({ clear: clear });
   }
 
-  return Object.freeze({ normalized: normalized, matches: matches, find: find, named: named, notHere: notHere,
+  return Object.freeze({ normalized: normalized, matches: matches, find: find, named: named, notHere: notHere, counterpart: counterpart,
     coverage: coverage, occasion: occasion, seasonalIndex: seasonalIndex, landing: landing, listSeason: listSeason, listNotes: listNotes, listMark: listMark,
     showListNotes: showListNotes, mount: mount });
 });

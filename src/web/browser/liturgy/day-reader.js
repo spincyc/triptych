@@ -730,6 +730,14 @@
   function refreshDetailsAfterOutcome() {
     T.displayMissalWitnessLinks(shellRoot,
       window.TriptychSourceChoiceControls.dayWitnessLinks(T, runtime, sourceProper, resultMass));
+    // The list of Masses opens in the missal and languages of this page.
+    if (Preferences && runtime.normalized) shellRoot.querySelectorAll('.reader-by-name, .reader-ways').forEach(function (node) {
+      const links = node.matches('a') ? [node] : Array.from(node.querySelectorAll('a[href^="index.html"]'));
+      links.forEach(function (link) {
+        link.href = 'index.html';
+        Preferences.carrySetup(link.parentElement, window, runtime.normalized.state);
+      });
+    });
     runtime.detailsLoaded = false;
     place.refill(detailsBody, function () {
       detailsBody.replaceChildren(T.el('p', 'surface-note',
