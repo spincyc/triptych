@@ -1929,7 +1929,8 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
     kalendarium = index.get("kalendarium") or {}
     for mass in index["masses"].values():
         parts = mass.get("date_parts")
-        if not parts:
+        # A rite before a Mass has that Mass's date, but the Mass places the day.
+        if not parts or (index["directory"], mass["key"]) in UNPLACEABLE:
             continue
         month, day = parts
         rule = FIXED_DATE_RULE
