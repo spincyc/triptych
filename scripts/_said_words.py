@@ -159,7 +159,9 @@ def heading_of(name: str, calendar: str, *, borrowed: bool, alone: bool) -> dict
 _NAME = re.compile(r"\bN\b\.?(?:(?:,?\s+(?:et|and)|,)\s+N\b\.?)*")
 _NUMBER = re.compile(r"\s+\((?:intercedentibus beatis N\. et N\.|through the intercession of blessed N\. and N\.)\)")
 _MARTYR = re.compile(r"\s+\((Mart\w+\s+tu\w+\s+atque|(?:Thy|your) Martyrs? and)\)")
-_DOCTOR = re.compile(r"\bbishop \(or (confessor)\)")
+_DOCTOR = re.compile(r"\b(bishop|Pontiff) \(or ([Cc]onfessor)\)")
+# "the blessed abbot N., protect us": the comma belongs to the N., not to a name.
+_ABBOT = re.compile(r"(?<=\babbot )N\.,(?= (?:commend|protect)\b)")
 _FEAST = re.compile(
     r"\b(solemn celebrations?|\w+)\s+\((commemoration(?:em|e)?|memoria[m]?|memory)\)")
 # "In Missis votivis omittantur verba solemni cultu", 1962 PDF 654.
@@ -224,7 +226,7 @@ def saint_of(table: dict, titles: dict, mass: str, proper: str) -> dict | None:
     if not entry:
         return None
     rank = (titles.get(key) or {}).get("la", "")
-    return {"en": entry["en"], "la": entry.get("la") or {}, "several": " and " in entry["en"],
+    return {"en": entry["en"].replace(" and Companions", " and his companions"), "la": entry.get("la") or {}, "several": " and " in entry["en"],
             "martyr": "Martyr" in rank, "bishop": bool(re.search(r"\b(?:Episcop|Pap)", rank))}
 
 
@@ -244,12 +246,13 @@ def prayer_words(text: str, lang: str, saint: dict | None) -> list[dict]:
         for found in _MARTYR.finditer(text):
             add(*found.span(), " " + " ".join(found[1].split()) if saint["martyr"] else "")
         for found in _DOCTOR.finditer(text):
-            add(*found.span(), "bishop" if saint["bishop"] else found[1])
+            add(*found.span(), found[1] if saint["bishop"] else found[2])
         for found in _NAME.finditer(text):
             if any(found.start() in one for one in taken) or bool(re.search(r"\sN\b", found.group())) != saint["several"]:
                 continue
             if lang == "en":
-                add(*found.span(), saint["en"])
+                abbot = _ABBOT.match(text, found.start())
+                add(*(abbot or found).span(), saint["en"])
             elif lang == "la":
                 name = saint["la"].get(latin_case(text[:found.start()], text[found.end():]) or "")
                 if name:

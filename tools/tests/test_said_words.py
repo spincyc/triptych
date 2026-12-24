@@ -99,6 +99,12 @@ class PrayerWords(unittest.TestCase):
         self.assertTrue(prayer(text, BLAISE).endswith("N. Martyrem tuum atque Summum Pontificem"))
         self.assertTrue(prayer(text, BEDE).endswith("N. Summum Pontificem"))
         self.assertEqual(prayer("Thy confessor and bishop (or confessor)", BEDE, "en"), "Thy confessor and confessor")
+        self.assertEqual(prayer("blessed N. Thy Pontiff (or Confessor) and Doctor", BEDE, "en"), "blessed Bede Thy Confessor and Doctor")
+
+    def test_a_name_keeps_only_the_comma_its_sentence_needs(self) -> None:
+        for text, said in (("may the blessed abbot N., protect us", "may the blessed abbot Bede protect us"),
+                           ("May the holy abbot N., we beseech Thee, pray", "May the holy abbot Bede, we beseech Thee, pray")):
+            self.assertEqual(prayer(text, BEDE, "en"), said)
 
     def test_a_feast_said_and_a_feast_commemorated(self) -> None:
         text = "qui hanc solemnitatem (commemorationem) agimus"
