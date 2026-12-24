@@ -1063,7 +1063,7 @@ mass_choices:
     Outside Lent, when a feast occurs, the Vigil Mass is in choir after None.
   when: {with_candidate: vigil-saint-matthias, except_winners: [ash-wednesday]}
   default: null
-  open_because: Bonn gives the priest the choice for a private Mass.
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the Office of the day, takes: principal_mass, locus: 'Bonn PDF 652–653', why: 'The occurring Office supplies its Mass.'}
   - {id: feria, label: Private Mass of the Lenten feria, takes: occurring_feria, locus: 'Bonn PDF 652–653', why: 'When the Lenten feria has its own Mass, it may be chosen privately.'}
@@ -1078,7 +1078,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: duplex-majus-bvm}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1091,7 +1091,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: duplex-majus-apostles}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1104,7 +1104,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: duplex-majus-other}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1117,7 +1117,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: duplex-majus-secondary}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1130,7 +1130,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: duplex}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1143,7 +1143,7 @@ mass_choices:
     either. A collegiate church says both.
   when: {winner_basis: semiduplex}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the feast, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648)', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1156,7 +1156,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-saint-lawrence}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 836-838', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1170,7 +1170,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-saint-bartholomew}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 859', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1184,7 +1184,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-saint-matthew}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 888-890', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1198,7 +1198,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-saints-peter-paul, except_winners: [corpus-christi, sacred-heart, trinity, christ-the-king, octave-day-corpus-christi, within-octave-corpus-christi, within-octave-sacred-heart, octave-day-sacred-heart]}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 762-764', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1212,7 +1212,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-nativity-saint-john-baptist, except_winners: [corpus-christi, sacred-heart, trinity, christ-the-king, octave-day-corpus-christi, within-octave-corpus-christi, within-octave-sacred-heart, octave-day-sacred-heart]}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 756', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1226,7 +1226,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-immaculate-conception}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 595-597', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1240,7 +1240,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-saint-thomas}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 605', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1254,7 +1254,7 @@ mass_choices:
     be of the vigil.
   when: {with_candidate: vigil-of-the-ascension, except_winners: [ss-philippi-iacobi-apostolorum, invention-holy-cross]}
   default: null
-  open_because: "The act leaves the choice to the priest, ad libitum."
+  open_because: At a private Mass the priest is free to choose.
   among:
   - {id: principal, label: Mass of the day, takes: principal_mass, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480', why: 'The feast is the Office of the day. The feria or vigil is commemorated, and its Gospel is read at the end.'}
   - {id: feria, label: Mass of the feria, takes: occurring_feria, locus: 'Divino afflatu X.2 (AAS 3, 1911, pp. 647-648); Bonn PDF 478-480', why: 'A private Mass may be of the feria, with a commemoration of the feast.'}
@@ -1268,7 +1268,7 @@ mass_choices:
     octave.
   when: {winner_basis: greater-feria, with_candidate: within-octave-immaculate-conception}
   default: null
-  open_because: The Missal allows both and orders neither for a private Mass.
+  open_because: At a private Mass the Missal allows either and prefers neither.
   among:
   - {id: principal, label: Mass of the Ember Day, takes: principal_mass, locus: 'Bonn PDF 605', why: 'The one conventual Mass is of the feria.'}
   - {id: octave, label: Mass of the octave, takes: mass, mass: within-octave-immaculate-conception, locus: 'Bonn PDF 605', why: 'A private Mass may be of the octave, with a commemoration of the feria.'}

@@ -846,33 +846,30 @@ mass_choices:
     it would ordinarily be said within the Saturday Mass of Our Lady. This
     rubric adds that its own printed Mass may be said instead. It is the one
     place in this calendar where the book states, in those words, that the Mass
-    may be either of two.
+    may be either of two: dici potest aut ... aut ... Where a rubric does state
+    which is ordinarily said, that one is the default and the page says so.
   when:
     weekday: saturday
     winner_basis: row-27-our-lady-on-saturday
     with_candidate: comm-beatae-mariae-virginis-monte-carmelo
   default: null
-  open_because: >-
-    The rubric offers the two and orders neither - dici potest aut ... aut ... -
-    so this page names both and prefers neither. Where a rubric does state which
-    is ordinarily said, that one is the default and the page says so.
+  open_because: The Missal allows either Mass and prefers neither.
   among:
   - id: de-sancta-maria-in-sabbato
     label: The Mass of Our Lady on Saturday
     takes: office_mass
     locus: RG 78; RGMR 270
     why: >-
-      The Mass of the Office of the day, which RG 78 makes obligatory on this
-      Saturday and RGMR 270 joins to the Mass. This is what would be said if the
-      16 July rubric did not exist.
+      The Mass of the Office of the day, which is ordinarily said on this
+      Saturday.
   - id: propria-de-commemoratione
     label: The proper Mass of the Commemoration of Our Lady of Mount Carmel
     takes: mass
     mass: comm-beatae-mariae-virginis-monte-carmelo
     locus: the Missal's own rubric at 16 July
     why: >-
-      The Missal prints a full formulary for this commemoration, and the rubric
-      at the day permits it to be said as the Mass when 16 July is a Saturday.
+      The Missal prints a Mass of its own for this commemoration and permits it
+      when 16 July is a Saturday.
 - id: seven-sorrows-where-devotions-are-held
   what: The Mass of the Friday of Passion Week, or one of the two festive Masses of
     the Seven Sorrows
@@ -893,49 +890,47 @@ mass_choices:
     feria wins. This boundary was independently checked against RGMR 270,
     301-306 and the proper rubric on 2026-11-12; see
     passage.catholic-church.missale-romanum.vatican-typica-1962.seven-sorrows-festive-mass-scope.
+    The rubric conditions the permission on ubi ... peraguntur, a local fact
+    this repository does not decide and cannot compute, exactly as it decides no
+    particular calendar. So neither Mass is preferred, and the reason is the
+    condition itself and not a silence in the book. The permission concerns two
+    celebrations of the Seven Sorrows formulary. Its applicability when a
+    higher-ranked feast wins has not been established by this bounded review;
+    omitting this particular feria-versus-Seven-Sorrows pair in that case is an
+    evidence boundary, not a universal prohibition. The higher-ranked Office
+    Mass remains the ordinary dated assignment. The winner gate states nothing
+    about the local devotions or the use of either permitted celebration.
   when:
     with_candidate: comm-septem-dolorum-beatae-mariae-virginis
     winner_basis: row-22-lenten-feria
   default: null
   open_because: >-
-    The rubric conditions the permission on ubi ... peraguntur - where the
-    special devotions in honour of the Blessed Virgin Mother of Sorrows are in
-    fact held - and that is a local fact this repository does not decide and
-    cannot compute, exactly as it decides no particular calendar. So the page
-    names both and prefers neither, and the reason is the condition itself and
-    not a silence in the book. The permission concerns two celebrations of
-    the Seven Sorrows formulary. Its applicability when a higher-ranked feast
-    wins has not been established by this bounded review; omitting this
-    particular feria-versus-Seven-Sorrows pair in that case is an evidence
-    boundary, not a universal prohibition. The higher-ranked Office Mass
-    remains the ordinary dated assignment. The winner gate states nothing
-    about the local devotions or the use of either permitted celebration.
+    A festive Mass of the Seven Sorrows may be said where the special devotions
+    in honour of the Mother of Sorrows are held. Whether they are held is a
+    local matter, so neither Mass is preferred here.
   among:
   - id: missa-feriae
     label: The Mass of the Friday of Passion Week
     takes: mass
     mass: passion-friday
     locus: RG 91 row 22; RGMR 270
+    # Named as a mass and not as `takes: office_mass`, because that value means
+    # the Saturday Office of Our Lady's own Mass and nothing else: the only
+    # winner that carries a formulary of kind own is the implied Saturday day,
+    # and an index candidate like this feria carries none, so an office_mass arm
+    # here would resolve to null, leave the choice with one option, and be
+    # dropped by assembly-model.js without a word.
     why: >-
-      The Mass of the day, which the Friday of Passion Week holds as a
-      third-class feria of Passiontide at row 22 when it wins occurrence, with the Seven Sorrows
-      commemorated in it. This is what is said if the devotions are not held.
-      It is named as a mass and not as `takes: office_mass`, because that value
-      means the Saturday Office of Our Lady's own Mass and nothing else - the
-      only winner that carries a formulary of kind own is the implied Saturday
-      day, and an index candidate like this feria carries none, so an
-      office_mass arm here would resolve to null, leave the choice with one
-      option, and be dropped by assembly-model.js without a word.
+      The Mass of the day, with the Seven Sorrows commemorated in it. This is
+      what is said if the devotions are not held.
   - id: missae-festivae-de-septem-doloribus
     label: A festive Mass of the Seven Sorrows
     takes: mass
     mass: comm-septem-dolorum-beatae-mariae-virginis
     locus: the Missal's own rubric at the Friday after Passion Sunday
     why: >-
-      The Missal prints a full formulary for this commemoration at pp. 499-501,
-      and the rubric at the head of the day permits two festive Masses of the
-      Seven Sorrows where the devotions are held. That formulary is the entry
-      comm-septem-dolorum-beatae-mariae-virginis.
+      Where the devotions are held, the Missal permits two festive Masses of the
+      Seven Sorrows. Their texts are printed at pp. 499-501.
 
 # ---------------------------------------------------------------------------
 # Decision three. What becomes of the day that lost.

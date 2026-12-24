@@ -862,6 +862,8 @@
     return { node: section, choice: choice, title: titleText, id: lead.id };
   }
 
+  const officeOfMass = /^(?:Private )?Mass of the (?:feast|day|vigil|(?:Lenten )?feria|Office of the day)$/;
+
   /** One press opens each Mass a day offers; none is preselected. */
   function dayChoiceOptions(T, rows, isForm, choose, language) {
     const options = T.el('div', 'candidate-choice-options');
@@ -871,6 +873,8 @@
       button.dataset.choiceOption = one.id;
       const words = T.el('span', 'candidate-choice-words');
       words.appendChild(isForm ? dayFormTitle(T, one.row) : T.nameNode(one.row.label || one.row.name || one.id, language));
+      // "Mass of the feast" says which kind of Mass; the reader also wants its name.
+      if (!isForm && one.row.name && officeOfMass.test(one.row.label)) words.lastChild.append(': ', T.nameNode(one.row.name, language));
       // Equal Masses carry their reason, never a rank among themselves.
       if (!isForm && one.row.why) words.appendChild(T.el('small', null, one.row.why));
       button.appendChild(words);

@@ -1169,7 +1169,7 @@
 
   function primaryDayChoice(result, branch) {
     const selected = result.request && result.request.selectedReadableFormulary;
-    return (result.unresolvedChoices || []).find(function (one) {
+    const open = (result.unresolvedChoices || []).filter(function (one) {
       if (one.id === 'calendar-formulary' || one.id === 'calendar-reading' || /^proper-form:/.test(one.id)) return true;
       const choice = sourceDayChoice(branch, one.id);
       if (!choice) return false;
@@ -1177,7 +1177,15 @@
       // formulary is being read (St Isidore on Passion Friday, for example).
       return !(selected && result.resolved && result.resolved.formulary === selected.id) ||
         choice.among.some(function (option) { return (option.key || option.id) === selected.id; });
-    }) || null;
+    });
+    // Two rules may meet on one day; the one that allows all their Masses is asked.
+    return open.find(function (one) {
+      return open.every(function (other) {
+        return (other.options || []).every(function (row) {
+          return (one.options || []).some(function (own) { return own.id === row.id; });
+        });
+      });
+    }) || open[0] || null;
   }
 
   function sourceDayChoice(branch, id) {
@@ -1307,7 +1315,8 @@
         if (!readable || readable.state === 'commemorated') {
           throw new Error('a source choice option has no readable Mass identity');
         }
-        return Object.assign({}, readable, { id: id, label: option.label || readable.label,
+        const own = (structure.masses || []).find(function (row) { return row.key === id; });
+        return Object.assign({}, readable, { id: id, label: option.label || readable.label, name: own && own.name,
           why: option.why || null, locus: option.locus || null });
       }) : (branch.readable || []);
     const readable = new Map(offered.map(function (row) {
