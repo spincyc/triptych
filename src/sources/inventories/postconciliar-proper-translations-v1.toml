@@ -28092,18 +28092,6 @@ reason = { kind = "rights-withheld", source_id = "artifact.catholic-church.missa
 note = "U.S. English Roman eMissal, Australian Liturgy (2021) prints Prayer over the Offerings in Thursday of the Sixth Week of Easter. https://rmhealey.com/docs/RMU/#E65. The ICEL translation may be consulted there. No grant for redistribution on the listed project surfaces is recorded."
 
 [[untranslated]]
-mass = "easter-friday"
-form_id = "main"
-proper = "Collect"
-cycle = "all"
-occurrence = 1
-lang = "en"
-extent = "body"
-availability = "unavailable"
-reason = { kind = "rights-withheld", source_id = "artifact.catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314", surfaces = ["corpus-data", "public-git", "command-line", "download"] }
-note = "U.S. English Roman eMissal, Australian Liturgy (2021) prints Collect in Friday within the Octave of Easter. https://rmhealey.com/docs/RMU/#E16. The ICEL translation may be consulted there. No grant for redistribution on the listed project surfaces is recorded."
-
-[[untranslated]]
 mass = "holy-monday"
 form_id = "main"
 proper = "Collect"
@@ -32114,3 +32102,30 @@ lang = "en"
 rights = "project-created"
 text = "Almighty ever-living God, who took up the immaculate Virgin Mary, Mother of your Son, body and soul into heavenly glory, grant, we pray, that, ever intent upon things above, we may merit to become sharers in her glory. Through our Lord."
 notice = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
+
+[[entries]]
+mass = "easter-friday"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+witness_relation = "antecedent"
+relation = "antecedent-printing"
+printed_page = "899"
+ia_leaf = 932
+ia_leaf_range = [932, 932]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-easter-five-verify-easter-friday--main--collect--all--1"
+collated = "The Latin of both seats compared word for word, 2026-12-24; the English page reading is that of the bound passage."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-easter-five-f9abead3"
+publication_artifact_sha256 = "f9abead375cae0ce2bf174868184c502eb52461b094ef1d5f29b0c775788c96d"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-easter-five-publish-easter-friday--main--collect--all--1"
+witness_note = "Historical English from Lefebvre's Daily Missal with Vespers (1925), printed p. 899, for the Collect of Friday in Easter Week, the same prayer with the same conclusion cue as in the present Missal. The English is that book's own, quoted without change. It is not the approved English of the Missal."
+
+[[entries.translations]]
+lang = "en"
+rights = "public-domain"
+source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+text = "O almighty and everlasting God, Who didst bestow the Paschal sacrament in the covenant whereby Thou didst forgive mankind, grant that what we celebrate by this festival we may show forth in our lives. Through our Lord."
