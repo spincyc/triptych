@@ -8,7 +8,7 @@
   },
   "successor": {
     "path": "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v7.json",
-    "sha256": "9e9cc292e4a0c3ad9d9f507dd06d3fb6ba65eb656928578116ac6b5bbf34be8c"
+    "sha256": "847b55b25f3679ce135938d8e9044d43e6350b22a0f0763636401f7a5d1887d9"
   },
   "editorial_display_successor": {
     "predecessor": {
@@ -17,11 +17,11 @@
     },
     "successor": {
       "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/authority-v5.json",
-      "sha256": "0ee479eb39362bdaecafc69467c40dfc076d818fca240a711398873165d1e639"
+      "sha256": "ad432b54d82a4bc62e5253271b72277689b56a8fd63dc23dbe9ab56b21780caf"
     },
     "review": {
       "path": "workflows/reviews/missal-reader-resume-2026-11-12/english-editorial-readings/source-corrections-v7-ending-successor-review.json",
-      "sha256": "f01eb43f84e9a07abf6f86cf8cd79289dfcad326235fd4b854851a8614383919"
+      "sha256": "eb82257ff70b27844b00290e98280e5e8d9420600f65a9308a9d42ef65023742"
     }
   },
   "builder": "workflows/reviews/missal-source-corrections-2026-12-24/oration-conclusions/build_authority_v7.py",
@@ -730,6 +730,29 @@
           "kind": "source-ancestor-record",
           "old": "b98329725812e3ca2fb8b6178ae956a80a3255a1adbf11a101a243809f0e98b3",
           "new": "3c7906938539921c99956aff964b1fb6b254f0c4765760b3ef63acd36ead2550"
+        }
+      ]
+    },
+    {
+      "calendar": "roman-1962",
+      "section": "supplemental_records",
+      "target": [
+        "ash-wednesday",
+        "main",
+        "Oratio super populum",
+        "all",
+        1
+      ],
+      "changes": [
+        {
+          "field": "public.context.source_index",
+          "old": 15,
+          "new": 20
+        },
+        {
+          "field": "public_sha256",
+          "old": "1aeae8c8adbd2e0261791dd37ef4cd040c99560158a0e896ff109528e7dd3e84",
+          "new": "8db9acf64a8f05042303812e9f9ecc3b60e022efa8ec56ba8912e714236be971"
         }
       ]
     }

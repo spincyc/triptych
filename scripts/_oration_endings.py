@@ -20,7 +20,7 @@ METHOD_ID = "roman-1962-rg115-conclusion-execution-20261112"
 PUBLIC_SCHEMA = "triptych-oration-conclusion-source/v1"
 AUTHORITY_PATH = "workflows/reviews/missal-reader-completion-2026-11-12/oration-conclusions/authority-v7.json"
 # This exact authority is activated by its adjacent root-adoption record.
-AUTHORITY_SHA256 = "9e9cc292e4a0c3ad9d9f507dd06d3fb6ba65eb656928578116ac6b5bbf34be8c"
+AUTHORITY_SHA256 = "847b55b25f3679ce135938d8e9044d43e6350b22a0f0763636401f7a5d1887d9"
 SOURCE_ID = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 TABLE_PATH = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/benziger-revised-1945/artifacts/resume-orations-conclusion-table-2026-10-23-7dbb4a25/conclusions.json"
 TABLE_SHA256 = "7dbb4a258065ce0ba7d6d203be9e2593637b1e98dd2c123ffac10355e1bbb934"
