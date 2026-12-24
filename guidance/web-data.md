@@ -1543,6 +1543,8 @@ static-hosting limits:
     (`directions_run_on`). A section that a state carries from the book before it was
     not read in that book, and nothing is said of it. Words supplied where a book
     prints a cue or a leaf is torn are listed in `supplied` and named on the page.
+  - `documents`: the credits of the editions stand in `contributions.json.gz`,
+    which the catalogue names in `contributions_path`; `corpus.json` stays plain.
   - `ordinary`: one packed file per book; its index, `editions.json` and the
     `<calendar>-rites.json` files stay plain.
   - `propers`: 128-bucket `structure/propers/mass-packs/<cal>/<000..127>.json.gz`

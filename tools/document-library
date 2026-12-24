@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
+import _gzip_packs  # noqa: E402
 import _site_chrome  # noqa: E402
 
 from _corpus import (  # noqa: E402
@@ -1205,30 +1206,38 @@ def _serialise(payload: dict) -> str:
     return json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
 
 
+def site_files(slim_corpus: dict, contributions_doc: dict) -> dict[Path, bytes]:
+    """The two files as the site serves them: the ledgers packed, and named so."""
+    packed = CONTRIBUTIONS_RELATIVE.with_name(CONTRIBUTIONS_RELATIVE.name + ".gz")
+    return {
+        STRUCTURE_RELATIVE: _serialise(
+            {**slim_corpus, "contributions_path": packed.as_posix()}).encode("utf-8"),
+        packed: _gzip_packs.gzip_bytes(_serialise(contributions_doc).encode("utf-8")),
+    }
+
+
 def run_structure(arguments: argparse.Namespace) -> dict:
     out = (committed_data_root(ROOT) if arguments.check and arguments.out is None else working_data_root(ROOT) if arguments.out is None else Path(arguments.out))
     if not arguments.check:
         out = assert_working_output(ROOT, out)
     rows, by_key = selected(arguments)
     built = catalogue(rows, by_key)
-    slim_corpus, contributions_doc = split_contributions(built)
+    files = {out / relative: body for relative, body in site_files(*split_contributions(built)).items()}
     target = out / STRUCTURE_RELATIVE
-    contrib_target = out / CONTRIBUTIONS_RELATIVE
-    serialised = _serialise(slim_corpus)
-    contrib_serialised = _serialise(contributions_doc)
     if arguments.check:
-        for path, expected in ((target, serialised), (contrib_target, contrib_serialised)):
+        for path, expected in files.items():
             if not path.is_file():
                 raise CorpusError(f"{path} does not exist; run `document-library structure`")
-            if path.read_text(encoding="utf-8") != expected:
+            if path.read_bytes() != expected:
                 raise CorpusError(
                     f"{path} has drifted from the sources; "
                     "rebuild browser data with `make browser-data-documents`"
                 )
         return {**built["counted"], "current": str(target), "status": "ok"}
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(serialised, encoding="utf-8")
-    contrib_target.write_text(contrib_serialised, encoding="utf-8")
+    for path, body in files.items():
+        path.write_bytes(body)
+    (out / CONTRIBUTIONS_RELATIVE).unlink(missing_ok=True)
     return {**built["counted"], "written": str(target), "status": "ok"}
 
 
