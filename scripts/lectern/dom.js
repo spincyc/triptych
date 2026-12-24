@@ -19,6 +19,7 @@ class Node {
   }
   get firstChild() { return this.childNodes[0] || null; }
   get lastChild() { return this.childNodes[this.childNodes.length - 1] || null; }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
   get children() { return this.childNodes.filter((one) => one.nodeType === 1); }
   get textContent() { return this.childNodes.map((one) => one.textContent).join(''); }
   set textContent(value) {
