@@ -271,12 +271,19 @@ masses = [
   "comm-s-thomae-episcopi-martyris",
   "comm-s-silvestri-i-papae-confessoris",
 ]
-evidence_sha256 = "68533d8af36094b0c92e8b814ad695ed1909b887d791861b91f32f42516ce59c"
-transformations = ["join printed line wraps", "regularize initials", "retain Bonn stress, ligatures, pointing and literal conclusion"]
+evidence_sha256 = "b40998329f11590a5e14c939277a4cc4aec2b16893b8006b72495f88e3dead3a"
+transformations = [
+  "join printed line wraps",
+  "regularize initials",
+  "retain Bonn stress, ligatures, pointing and literal conclusion",
+  "leave out scripture references and rubrics that the base text does not carry",
+  "write the versicle sign as the base text writes it",
+  "space the Paschal-time sign as «T. P.»",
+]
 
 [body]
 passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-d67ced0f"
+artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-baa5a670"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -298,9 +305,18 @@ label = "Tours, Mame, 1922"
 page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-page-images"
 text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sanctoral-text-layers"
 
+[second_control]
+edition_id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact_id = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223"
+artifact_sha256 = "ea5512de9ff8c1cac7b40165a0c881e87191fecbc066566ae8b0d4d675f9e7c2"
+label = "Schott, Das vollständige Römische Meßbuch, second revised edition, Herder 1929"
+
+[second_control.passages]
+page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sanctoral"
+
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sanctoral-review-v1.toml"
-sha256 = "0bf68683cfd6217916f90bf4116c25830378bc04c544a4f2d939ee080f913b62"
+sha256 = "966c98f296bbb03f0b92d6c623d9654d4d5624c7fb6cefd117e68f0516f0dcfe"
 
 [[entries]]
 mass = "purificatione-beatae-mariae-virginis"
@@ -11613,6 +11629,447 @@ conclusion = "Per Dóminum nostrum."
 inherited_conclusion = "Per Dominum."
 spots_read = ["haec"]
 
+[[entries]]
+mass = "septem-dolorum-beatae-mariae-virginis"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5e705b56b91a3f1be8277f9729315172ab42f29b059612d29f02057c7c35c7c1"
+text_sha256 = "e293e356f29d586cc52b9c25fbaa124c37af4eca2f5f717dcc405ff75fec1c01"
+line = 640
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 777, PDF p. 881, right column"
+control_place = "printed p. 714, PDF p. 828, right column, continuing on PDF p. 829"
+second_control_place = "printed p. 1049, PDF p. 1119, left column"
+conclusion = "Qui vivis."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre in unitate."
+readings = { witness = "qui transfixiónem ejus et passiónem venerándo recólimus, gloriósis méritis et précibus ómnium Sanctórum Cruci fidéliter astántium intercedéntibus", control = "qui dolóres ejus venerándo recólimus", second_control = "qui dolóres ejus venerándo recólimus" }
+corrections = [{ printed = "qui transfixiónem ejus et passiónem venerándo recólimus, gloriósis méritis et précibus ómnium Sanctórum Cruci fidéliter astántium intercedéntibus", read = "qui dolóres ejus venerándo recólimus", basis = "two-controls" }]
+note = "Bonn prints here the longer Collect, which the 1922 missal has only in the feast after Passion Sunday."
+second_control_line = 29
+
+[[entries]]
+mass = "beatae-mariae-virginis-a-rosario"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cbf847be295d419274bb665ad284c14f1021ca49fed8be632dddb9b421a00fa5"
+text_sha256 = "6970194c5f88c32755cd5919b6b14b6e8b72109474a1a11b9df0c103e616f7cd"
+line = 641
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 803, PDF p. 907, left column"
+control_place = "printed p. 733, PDF p. 847, left column"
+second_control_place = "printed p. 1079, PDF p. 1149, left column"
+conclusion = "Qui vivis."
+inherited_conclusion = "Qui vivis et regnas cum\nDeo Patre in unitate."
+readings = { witness = "Sacratíssimæ Genetrícis", control = "Sanctíssimæ Genitrícis", second_control = "Sanctíssimæ Genetrícis" }
+corrections = [{ printed = "Sacratíssimæ Genetrícis", read = "Sanctíssimæ Genetrícis", basis = "two-controls" }]
+second_control_line = 30
+
+[[entries]]
+mass = "s-marcelli-i-papae-martyris"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5601a3160a6edda74836bf68173963fd174a335e4a9d27bd3ddb9d6230f16f6c"
+text_sha256 = "b7d31c58c29c162dfd24489317ea35954ffa1e519502688463bf4336c90dab82"
+line = 642
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 506, PDF p. 610, left column"
+control_place = "printed p. 505, PDF p. 619, right column"
+second_control_place = "printed p. 730, PDF p. 800, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "cujus passióne lætámur", control = "cujus passióne lætémur", second_control = "cujus passióne lætámur" }
+second_control_line = 31
+
+[[entries]]
+mass = "s-gabrielis-archangeli"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "56f05e4960a0785f4be4b48de2e9af25afb372a0ab0a7f8e6d95df0c09b6be96"
+text_sha256 = "0ad5d95636ebaf3f3d33005a6f407242a621a6b97fdbf660424bd42867d17d72"
+line = 643
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 567, PDF p. 671, left column"
+control_place = "printed p. 552, PDF p. 666, left column"
+second_control_place = "printed p. 800, PDF p. 870, left column"
+conclusion = "Qui vivis."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre in unitate."
+readings = { witness = "festum (commemoratiónem) ejus", control = "festum ejus", second_control = "festum ejus" }
+corrections = [{ printed = "festum (commemoratiónem) ejus", read = "festum ejus", basis = "two-controls" }]
+variants = [{ inherited = "festum (commemorationem) ejus", witness = "festum ejus" }]
+note = "The words in brackets serve a day when the feast is only commemorated; Bonn and the 1962 book have them."
+second_control_line = 41
+
+[[entries]]
+mass = "s-catharinae-senensis-virginis"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1a5a3e5f9e8b63dd8b5e9c72a9a01af3c101cc3bf87b793cb7baeeb3230a23a0"
+text_sha256 = "298dc97ce0dcce47146bf061d800948370e88291e1a576bc19cc63068672b829"
+line = 644
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 595, PDF p. 699, left column"
+control_place = "printed p. 579, PDF p. 693, right column"
+second_control_place = "printed p. 840, PDF p. 910, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "sollemnitáte lætámur", control = "solemnitáte lætémur", second_control = "sollemnitáte lætémur" }
+corrections = [{ printed = "sollemnitáte lætámur", read = "sollemnitáte lætémur", basis = "two-controls" }]
+second_control_line = 32
+
+[[entries]]
+mass = "s-mariae-magdalenae-paenitentis"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "49c42d5ef2fee305c6c93fdd271a4418d5e7a37f3df48cdb71b27590d1b4dbd5"
+text_sha256 = "adf0a0edff6e6785dfb9807ccac9f61ef99bc3d5155e9d099b393d9868b41104"
+line = 645
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 704, PDF p. 808, left column"
+control_place = "printed p. 664, PDF p. 778, left column"
+second_control_place = "printed p. 971, PDF p. 1041, left column, continuing on PDF p. 1042"
+conclusion = "Qui tecum vivit et regnat."
+inherited_conclusion = "Qui tecum vivit et regnat in unitate."
+readings = { witness = "beátæ Maríæ Magdalénæ", control = "beátæ Magdalénæ", second_control = "beátæ Maríæ Magdalénæ" }
+corrections = [{ printed = "quǽsumus. Dómine", read = "quǽsumus, Dómine", basis = "pointing" }]
+second_control_line = 33
+
+[[entries]]
+mass = "s-ioannis-mariae-vianney-confessoris"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "12105ba3649c6e5b37c48e65fd93475d55706432eb8485f495625e32b20ddcb4"
+text_sha256 = "17d4678a947afafe01ca196f74b28fc252daf3a3f8793811d114b3667b5fa545"
+line = 646
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 733, PDF p. 837, right column"
+second_control_place = "printed p. [265], PDF p. 1479, left column"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per\neundem Dominum."
+note = "The feast entered the calendar after 1922."
+second_control_line = 19
+
+[[entries]]
+mass = "comm-ss-hippolyti-cassiani-martyrum"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ec23d95286c2e0c1615e45197fc41f65bdf283150dd8d3ddce59c241d239c39f"
+text_sha256 = "d3f150b6dd6dcbe5fc19e0578825643ad5b491cae86eee8eda28cf6a4ed90fda"
+line = 647
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 738, PDF p. 842, right column"
+control_place = "printed p. 689, PDF p. 803, left column"
+second_control_place = "printed p. 1009, PDF p. 1079, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "et tuæ testificátio", control = "et tua testificátio", second_control = "et tuæ testificátio" }
+second_control_line = 34
+
+[[entries]]
+mass = "comm-s-eusebii-confessoris"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "15f8ce99b58a51bbe6cd42ba1c7bc549ecd946c76112e135b2a5dccf936c3cf3"
+text_sha256 = "59f048249b009e07e10c317c452e981522764050e8c58b7635d4d0266ff1e479"
+line = 648
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 740, PDF p. 844, left column"
+control_place = "printed p. 690, PDF p. 804, right column"
+second_control_place = "printed p. 1010, PDF p. 1080, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "étiam actiónes imitémur", control = "per ejus ad te exémpla gradiámur", second_control = "per ejus ad te exémpla gradiámur" }
+corrections = [{ printed = "étiam actiónes imitémur", read = "per ejus ad te exémpla gradiámur", basis = "two-controls" }]
+second_control_line = 35
+
+[[entries]]
+mass = "s-ioannis-eudes-confessoris"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a2f2594a4adb8da655d695fa9bc9d255cde6b8500a3c46d234097125c628390c"
+text_sha256 = "2dd91adf02dd9dfade0e1d734432f590a25180547c3bf071efa7a67a947d1dc4"
+line = 649
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 748, PDF p. 852, right column"
+second_control_place = "printed p. [265], PDF p. 1479, left column, continuing on PDF p. 1480"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per\neundem Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et\nregnat in unitate."
+note = "The feast entered the calendar after 1922."
+second_control_line = 20
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "af5711fcc13cd77c33978d3406ffa1cb0295a737023cbb6ca95c31531e62c66f"
+text_sha256 = "7f98b0d04d20269b83af7f0ca5e392e5c26b005549c392999d1e3e1b83abee21"
+line = 650
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 796, PDF p. 900, right column"
+second_control_place = "printed p. [266], PDF p. 1480, left column"
+conclusion = "Qui vivis."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre in unitate."
+note = "The feast entered the calendar after 1922."
+second_control_line = 22
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "44ae620a19de8395079129c2c441a1d94df62b63057d618cf37682b000ee32f1"
+text_sha256 = "10ddffb4d40ee12a47be7878678586446d9893d6d61e6a18784d0c92661f450f"
+line = 651
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 797, PDF p. 901, right column, continuing on PDF p. 902"
+second_control_place = "printed p. [268], PDF p. 1482, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+note = "The feast entered the calendar after 1922."
+second_control_line = 26
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "bd156cf03db2181218acba1a033684509dd2867ea60aeedcd169291c1f9e7e15"
+text_sha256 = "54ac5237b2e09dd3ccb2f3e82efe898d404d2f3933fd690457d60bd258624a66"
+line = 652
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 798, PDF p. 902, left column"
+second_control_place = "printed p. [268], PDF p. 1482, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+note = "The feast entered the calendar after 1922."
+second_control_line = 28
+
+[[entries]]
+mass = "s-ioannis-a-cruce-confessoris-ecclesiae"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6434b8c24e32369497ab4c99386ebb42cc16322972a2af680a2d735f315779bb"
+text_sha256 = "533573ada84742a62d0d33c23f5c6b917db8189b61b0fd302d61dc9c5efed9ac"
+line = 653
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 859, PDF p. 963, left column, continuing in the right column"
+control_place = "printed p. 762, PDF p. 876, right column, continuing on PDF p. 877"
+second_control_place = "printed p. 1138, PDF p. 1208, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per\nDominum nostrum."
+readings = { witness = "Confessórem tuum atque Doctorem", control = "Confessórem tuum perféctæ", second_control = "Confessórem tuum atque Doctórem" }
+note = "John of the Cross was declared a Doctor of the Church in 1926."
+second_control_line = 40
+
+[[entries]]
+mass = "s-andreae-apostoli"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8eb2adef65cba1fe5f0bfc8833326f30b7b78ba7ad1c45273eb8eaa2be9bcf1f"
+text_sha256 = "f1b49164742643e3139ce2af365a8b9f0e5a1e21096bf8a60312d8c7ea4d077e"
+line = 654
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 483, PDF p. 587, left column, continuing in the right column"
+control_place = "printed p. 484, PDF p. 598, right column"
+second_control_place = "printed p. 701, PDF p. 771, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui\ntecum vivit et regnat in unitate."
+readings = { witness = "Andréæ Apóstoli festivitáte", control = "Andréæ festivitáte", second_control = "Andréæ Apóstoli festivitáte" }
+variants = [{ inherited = "beati Andreae festivitate", witness = "beáti Andréæ Apóstoli festivitáte" }]
+second_control_line = 37
+
+[[entries]]
+mass = "comm-s-sabbae-abbatis"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "148a642ee692c936b0b4c839149f324bb749a27d790646ed791cc3f31fd8a5da"
+text_sha256 = "cfa2a496624772eaa7cde9f51c8a774c2e9195548a50a9014a5c2c794b7cc48b"
+line = 655
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 488, PDF p. 592, left column"
+control_place = "printed p. [32], PDF p. 910, right column"
+second_control_place = "printed p. 706, PDF p. 776, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum\nJesum Christum, Filium tuum: Qui tecum."
+readings = { witness = "sanctus Sabbas", control = "sanctus N. Abbas", second_control = "sanctus Sabbas" }
+note = "The 1922 missal sends this Mass to the Common of Abbots, where a letter stands for the name."
+second_control_line = 38
+
+[[entries]]
+mass = "comm-s-sabbae-abbatis"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aa4f312160889b7632924f4cb6b1060a87cd9462dd158898f7ecbc6d829e56ca"
+text_sha256 = "e38a3b3a622347d4f402c40736f420010acbae40f519257a9b54015092057f93"
+line = 656
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 488, PDF p. 592, left column"
+control_place = "printed p. [32], PDF p. 910, right column"
+second_control_place = "printed p. 706, PDF p. 776, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "beátus Sabbas", control = "beátus N. Abbas", second_control = "beátus Sabbas" }
+note = "The 1922 missal sends this Mass to the Common of Abbots, where a letter stands for the name."
+second_control_line = 39
+
+[[entries]]
+mass = "s-luciae-virginis-martyris"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a523fca12e18f0e6e4273c71c5af01dd31a5a09a25bee753e6b1f6fc9cfe1971"
+text_sha256 = "edbf55fc0617ed0dccca2ebd9523a6426d24a773e89429ad33de6b0092410c62"
+line = 657
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 499, PDF p. 603, right column"
+control_place = "printed p. 496, PDF p. 610, right column"
+second_control_place = "printed p. 720, PDF p. 790, left column, continuing on PDF p. 791"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+readings = { witness = "Vírginis tuæ", control = "Vírginis et Mártyris tuæ", second_control = "Vírginis et Mártyris tuæ" }
+corrections = [{ printed = "Vírginis tuæ", read = "Vírginis et Mártyris tuæ", basis = "two-controls" }]
+second_control_line = 36
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "81e3dac582d15b80c339cd6ef927adcec4da3d8bcb614e881eecd972b2c0164d"
+text_sha256 = "4fda0f77ddc6a8188245317baa3d5deac1fb4cbc94264fd8dcc8549b96fa52a7"
+line = 658
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 796, PDF p. 900, right column"
+second_control_place = "printed p. [266], PDF p. 1480, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast entered the calendar after 1922."
+second_control_line = 21
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0fc9428e3451940459f67b7ab3c7879672ca1cbf30a54c014e883a8f4261968d"
+text_sha256 = "73ed094e87c5b86c3afaf99575d7c52ea9f8ef9cfd784692b3787856e86cb56f"
+line = 659
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 797, PDF p. 901, left column"
+second_control_place = "printed p. [267], PDF p. 1481, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast entered the calendar after 1922."
+second_control_line = 23
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5b7ce58c487399e504adb2ead760708cba0f9880b78a0917cb878c9d2a40850c"
+text_sha256 = "f2d7bbfae88f3f920d200712713ac3109c20224cee60c1ed900efefa629646db"
+line = 660
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 797, PDF p. 901, left column"
+second_control_place = "printed p. [267], PDF p. 1481, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast entered the calendar after 1922."
+second_control_line = 24
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "95153ffee0d6476f99fc2638ddad66f8c92e03ef55a3196ce4d8b2c5c2a18d1a"
+text_sha256 = "af0b8c5c558165d65a49f4682dcf238e5d31ed70a096da7616d2be79d37c28cb"
+line = 661
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 797, PDF p. 901, right column"
+second_control_place = "printed p. [268], PDF p. 1482, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast entered the calendar after 1922."
+second_control_line = 25
+
+[[entries]]
+mass = "s-teresiae-a-iesu-infante-virginis"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5700ed9c687f88d2752653b6e5601bf794ccac73ab6ce845d633231daeb69d3c"
+text_sha256 = "e6da9a929e19135b19a1f06ad6061e8aeb7c7390f2f2d8bdf24747bf281a0766"
+line = 662
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 798, PDF p. 902, left column"
+second_control_place = "printed p. [268], PDF p. 1482, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast entered the calendar after 1922."
+second_control_line = 27
+
 [[unresolved]]
 mass = "purificatione-beatae-mariae-virginis"
 form_id = "main"
@@ -11990,17 +12447,6 @@ detail = "Chants, sequences and composite bodies were not compared in this batch
 [[unresolved]]
 mass = "septem-dolorum-beatae-mariae-virginis"
 form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5e705b56b91a3f1be8277f9729315172ab42f29b059612d29f02057c7c35c7c1"
-reason = "different-words"
-detail = "Bonn prints a longer Collect in this Mass. The 1922 missal prints the words of the 1962 text here (PDF pp. 828-829) and has the longer Collect only in the feast of the Seven Dolours after Passion Sunday (PDF p. 675)."
-
-[[unresolved]]
-mass = "septem-dolorum-beatae-mariae-virginis"
-form_id = "main"
 proper = "Gradual"
 course = ""
 cycle = ""
@@ -12076,17 +12522,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "beatae-mariae-virginis-a-rosario"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "cbf847be295d419274bb665ad284c14f1021ca49fed8be632dddb9b421a00fa5"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «Sacratíssimæ» and the 1922 missal prints «Sanctíssimæ», as the 1962 text does."
-
-[[unresolved]]
 mass = "maternitatis-beatae-mariae-virginis"
 form_id = "main"
 proper = "Alleluia"
@@ -12107,17 +12542,6 @@ occurrence = 1
 base_text_sha256 = "e26ba7251680129e9e04187733f30e4601c1479cdc157f20b6d160dbe4007936"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "s-marcelli-i-papae-martyris"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5601a3160a6edda74836bf68173963fd174a335e4a9d27bd3ddb9d6230f16f6c"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «lætámur», as the 1962 text does, and the 1922 missal prints «lætémur»."
 
 [[unresolved]]
 mass = "s-antonii-abbatis"
@@ -12241,17 +12665,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "s-gabrielis-archangeli"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "56f05e4960a0785f4be4b48de2e9af25afb372a0ab0a7f8e6d95df0c09b6be96"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «festum (commemoratiónem) ejus», as the 1962 text does, and the 1922 missal prints «festum ejus»."
-
-[[unresolved]]
 mass = "s-ioannis-damasceni-confessoris-ecclesiae-doctoris"
 form_id = "main"
 proper = "Alleluia (Tempore paschali)"
@@ -12303,19 +12716,8 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "952ca17a02a4a1c466905932f8975f02ae64db6642bdc24d1f339e35c8c12823"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "s-catharinae-senensis-virginis"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1a5a3e5f9e8b63dd8b5e9c72a9a01af3c101cc3bf87b793cb7baeeb3230a23a0"
 reason = "different-words"
-detail = "The two printings disagree. Bonn prints «lætámur», and the 1922 missal prints «lætémur», as the 1962 text does."
+detail = "The 1922 missal does not have this feast. Bonn prints «et fidéles in veritátis confessióne», as the 1962 text does, and the 1929 Schott missal prints «et fidélium mentes in veritátis confessióne» (PDF p. 1211)."
 
 [[unresolved]]
 mass = "ss-nerei-achillei-domitillae-virginis-atque"
@@ -12428,17 +12830,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "s-mariae-magdalenae-paenitentis"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "49c42d5ef2fee305c6c93fdd271a4418d5e7a37f3df48cdb71b27590d1b4dbd5"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «beátæ Maríæ Magdalénæ», as the 1962 text does, and the 1922 missal prints «beátæ Magdalénæ»."
-
-[[unresolved]]
 mass = "s-annae-matris-beatae-mariae-virginis"
 form_id = "main"
 proper = "Introit"
@@ -12472,17 +12863,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "s-ioannis-mariae-vianney-confessoris"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "12105ba3649c6e5b37c48e65fd93475d55706432eb8485f495625e32b20ddcb4"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
 mass = "s-laurentii-martyris"
 form_id = "main"
 proper = "Alleluia"
@@ -12494,28 +12874,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "comm-ss-hippolyti-cassiani-martyrum"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "ec23d95286c2e0c1615e45197fc41f65bdf283150dd8d3ddce59c241d239c39f"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «tuæ testificátio», as the 1962 text does, and the 1922 missal prints «tua testificátio»."
-
-[[unresolved]]
-mass = "comm-s-eusebii-confessoris"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "15f8ce99b58a51bbe6cd42ba1c7bc549ecd946c76112e135b2a5dccf936c3cf3"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «étiam actiónes imitémur» and the 1922 missal prints «per ejus ad te exémpla gradiámur», as the 1962 text does."
-
-[[unresolved]]
 mass = "s-ioachim-patris-beatae-mariae-virginis"
 form_id = "main"
 proper = "Alleluia"
@@ -12525,17 +12883,6 @@ occurrence = 1
 base_text_sha256 = "24c6c7d644c57e5299c12bd67df76072d7fa7f46fbbe9e163e2072d1ef4877b4"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "s-ioannis-eudes-confessoris"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a2f2594a4adb8da655d695fa9bc9d255cde6b8500a3c46d234097125c628390c"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
 
 [[unresolved]]
 mass = "s-bartholomaei-apostoli"
@@ -12646,39 +12993,6 @@ occurrence = 1
 base_text_sha256 = "9a58127790f85750dce7fa2e1414c70b452addbc8d6ca57158169228e4b86f9d"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "af5711fcc13cd77c33978d3406ffa1cb0295a737023cbb6ca95c31531e62c66f"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "44ae620a19de8395079129c2c441a1d94df62b63057d618cf37682b000ee32f1"
-reason = "not-in-public-domain-control"
-detail = "The feast entered the calendar after 1922. The 1922 missal prints these words only for another saint."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "bd156cf03db2181218acba1a033684509dd2867ea60aeedcd169291c1f9e7e15"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
 
 [[unresolved]]
 mass = "s-margaritae-mariae-alacoque-virginis"
@@ -12989,17 +13303,6 @@ reason = "appointment-not-established"
 detail = "No printing of these words was found under this Mass in the Bonn printing."
 
 [[unresolved]]
-mass = "s-ioannis-a-cruce-confessoris-ecclesiae"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "6434b8c24e32369497ab4c99386ebb42cc16322972a2af680a2d735f315779bb"
-reason = "not-in-public-domain-control"
-detail = "John of the Cross was declared a Doctor of the Church in 1926. The 1922 missal prints this prayer without «atque Doctórem», which Bonn has."
-
-[[unresolved]]
 mass = "s-andreae-apostoli"
 form_id = "main"
 proper = "Alleluia"
@@ -13009,39 +13312,6 @@ occurrence = 1
 base_text_sha256 = "204c56ec7bf5219a1e781b0c0243dbadd3b7958beb09aa05c405b5a98e458567"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "s-andreae-apostoli"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8eb2adef65cba1fe5f0bfc8833326f30b7b78ba7ad1c45273eb8eaa2be9bcf1f"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «beáti Andréæ Apóstoli» and the 1922 missal prints «beáti Andréæ», as the 1962 text does."
-
-[[unresolved]]
-mass = "comm-s-sabbae-abbatis"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "148a642ee692c936b0b4c839149f324bb749a27d790646ed791cc3f31fd8a5da"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «sanctus Sabbas», as the 1962 text does. The 1922 missal sends this Mass to the Common of Abbots, which prints «sanctus N. Abbas»."
-
-[[unresolved]]
-mass = "comm-s-sabbae-abbatis"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "aa4f312160889b7632924f4cb6b1060a87cd9462dd158898f7ecbc6d829e56ca"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «beátus Sabbas», as the 1962 text does. The 1922 missal sends this Mass to the Common of Abbots, which prints «beátus N. Abbas»."
 
 [[unresolved]]
 mass = "s-nicolai-episcopi-confessoris"
@@ -13064,17 +13334,6 @@ occurrence = 1
 base_text_sha256 = "8be4980dfd10f7a70ea1e0674d51271639d7f187b2013678d884a52f51d1bef5"
 reason = "not-in-public-domain-control"
 detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "s-luciae-virginis-martyris"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "a523fca12e18f0e6e4273c71c5af01dd31a5a09a25bee753e6b1f6fc9cfe1971"
-reason = "different-words"
-detail = "The two printings disagree. Bonn prints «Vírginis tuæ» and the 1922 missal prints «Vírginis et Mártyris tuæ», as the 1962 text does."
 
 [[unresolved]]
 mass = "s-luciae-virginis-martyris"
@@ -19200,61 +19459,6 @@ course = ""
 cycle = ""
 occurrence = 1
 base_text_sha256 = "52aa3a87ee91fe815e81aa66a00562a591ff2aa55f502ed5977c8ffec598c977"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "81e3dac582d15b80c339cd6ef927adcec4da3d8bcb614e881eecd972b2c0164d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "0fc9428e3451940459f67b7ab3c7879672ca1cbf30a54c014e883a8f4261968d"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5b7ce58c487399e504adb2ead760708cba0f9880b78a0917cb878c9d2a40850c"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "95153ffee0d6476f99fc2638ddad66f8c92e03ef55a3196ce4d8b2c5c2a18d1a"
-reason = "not-collated"
-detail = "This chant or composite body has not been compared with the two printings yet."
-
-[[unresolved]]
-mass = "s-teresiae-a-iesu-infante-virginis"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "5700ed9c687f88d2752653b6e5601bf794ccac73ab6ce845d633231daeb69d3c"
 reason = "not-collated"
 detail = "This chant or composite body has not been compared with the two printings yet."
 

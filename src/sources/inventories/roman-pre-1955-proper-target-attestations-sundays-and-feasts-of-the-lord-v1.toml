@@ -71,7 +71,7 @@ masses = [
   "christ-the-king",
   "last-sunday-after-pentecost",
 ]
-evidence_sha256 = "32fcc1bf1c6a324c7c20c52b7080da66d7cbf4d1282c7dfd8d3985dc65b79039"
+evidence_sha256 = "d3d056d5d5710da2f571f938fe2572f9ca0d7fd8e14b7e43f66dfa52881e240d"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -83,7 +83,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.prayers-b54e5b3a"
+artifact_id = "artifact.triptych.pre-1955-sundays-and-feasts-of-the-lord-latin-projection.editorial-projection-2026-12-23.prayers-7502410f"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -105,9 +105,18 @@ label = "Tours, Mame, 1922"
 page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sundays-and-feasts-of-the-lord-page-images"
 text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-sundays-and-feasts-of-the-lord-text-layers"
 
+[second_control]
+edition_id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact_id = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223"
+artifact_sha256 = "ea5512de9ff8c1cac7b40165a0c881e87191fecbc066566ae8b0d4d675f9e7c2"
+label = "Schott, Das vollständige Römische Meßbuch, second revised edition, Herder 1929"
+
+[second_control.passages]
+page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-sundays-and-feasts-of-the-lord"
+
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sundays-and-feasts-of-the-lord-review-v1.toml"
-sha256 = "de56e23268e2138ebfabd348cb2a3cb11253879e5c44fec2d9fdbb983db6d078"
+sha256 = "73ed912dce9f6e55c9c6613daf1806e57e2963e4debdfb068fd1facca3d20757"
 
 [[entries]]
 mass = "octava-nativitatis-domini"
@@ -8660,6 +8669,283 @@ control_place = "printed p. 479, PDF p. 593, right column"
 conclusion = ""
 inherited_conclusion = ""
 
+[[entries]]
+mass = "advent-4"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "39f3669b7ca31bc02483230b36a900e8a65e8cee6d16d8a47c55bfd6ae94eea7"
+text_sha256 = "19b620ff00162a10df2f3e8f1d6c180df4738e115ddcb064f1fdb78d851e1bf0"
+line = 513
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 15, PDF p. 119, right column"
+control_place = "printed p. 16, PDF p. 130, left column"
+second_control_place = "printed p. 33, PDF p. 103, left column"
+conclusion = "Qui vivis et regnas."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre\nin unitate."
+readings = { witness = "indulgéntiæ tuæ propitiatiónis", control = "indulgéntia tuæ propitiatiónis", second_control = "indulgéntia tuæ propitiatiónis" }
+corrections = [{ printed = "indulgéntiæ tuæ propitiatiónis", read = "indulgéntia tuæ propitiatiónis", basis = "two-controls" }]
+second_control_line = 16
+
+[[entries]]
+mass = "sacred-heart"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c7d00a4a72b472208ac1bc38e4479eb3c80e286b498734de8c024f8f3e4ce59d"
+text_sha256 = "993c6fcfdd2134fa8594c238cc680ee38a3bf83c9a0dbb42230e07cea961a376"
+line = 514
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 423, PDF p. 527, left column"
+second_control_place = "printed p. [269], PDF p. 1483, left column"
+conclusion = "Per eúndem Dóminum nostrum."
+inherited_conclusion = "Per\neundem Dominum."
+note = "The 1922 missal has an older Mass for this feast."
+second_control_line = 2
+
+[[entries]]
+mass = "sacred-heart"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "44ed87c1a9536993d8371d13e421744097960aa62da90162f1f78d3da287dc98"
+text_sha256 = "d7b89505c866902535773411e1c111fa65f5c4b00da6e130d5d2828a283ab462"
+line = 515
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 424, PDF p. 528, right column, continuing on PDF p. 529"
+second_control_place = "printed p. [272], PDF p. 1486, left column"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per eundem Dominum."
+note = "The 1922 missal has an older Mass for this feast."
+second_control_line = 5
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6af5e3a4069557becc63497526bb1e3b76fa5bb0a7eb67f4ec4fb86a27097eb4"
+text_sha256 = "73a8a7c6a5129c1ef1522cd31ef1401045707139ebf2ff10a8045cd08845e971"
+line = 516
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 821, PDF p. 925, left column, continuing in the right column"
+second_control_place = "printed p. 1105, PDF p. 1175, left column"
+conclusion = "Qui tecum vivit et regnat."
+inherited_conclusion = "Qui tecum vivit et\nregnat in unitate."
+corrections = [{ printed = "sempitérneDe us", read = "sempitérne Deus", basis = "control-page-image" }]
+note = "The feast dates from 1925."
+second_control_line = 7
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "406851c5d1ce570d8dd192b412ece7ef1ee85fea81135b2839ba7a22d320e0ff"
+text_sha256 = "03ea8d594608df89da2162666da55882db79f7432372054c61ce46cbfe6c67cc"
+line = 517
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 822, PDF p. 926, right column, continuing on PDF p. 927"
+second_control_place = "printed p. 1107, PDF p. 1177, left column"
+conclusion = "Qui tecum."
+inherited_conclusion = "Qui tecum\nvivit et regnat in unitate."
+note = "The feast dates from 1925."
+second_control_line = 11
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d0615d75979ceaa5f7ca2b366c1b584a2b532ded87b65e5e04533a3cfd8e0b37"
+text_sha256 = "7bef4c4cf655a34d8f0664047a72566601342742aa18c79ed225457a9b716ec6"
+line = 518
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 823, PDF p. 927, left column"
+second_control_place = "printed p. 1108, PDF p. 1178, left column"
+conclusion = "Qui tecum."
+inherited_conclusion = "Qui tecum vivit et regnat in unitate."
+note = "The feast dates from 1925."
+second_control_line = 13
+
+[[entries]]
+mass = "sacred-heart"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e32e1e217f62ac03b72009d49fe5fa1855c2b553f3bd5af7fc00150674327d41"
+text_sha256 = "ed2b08f3f436e1b0a1cb47edd910de882c80a288edc4c7d657f65b5e15f90e4c"
+line = 519
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 423, PDF p. 527, left column"
+second_control_place = "printed p. [269], PDF p. 1483, left column"
+conclusion = ""
+inherited_conclusion = ""
+corrections = [{ printed = "in fame. (T. P. Allelúja, allelúja.) Exsultáte", read = "in fame. Exsultáte", basis = "control-omits" }]
+note = "The 1922 missal has an older Mass for this feast."
+second_control_line = 1
+
+[[entries]]
+mass = "sacred-heart"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7715923158f25954014464b66299b5e237a1fa6cc01cd589a5b4d2e50664e98f"
+text_sha256 = "11e3626a5497289dd1b4bc7c833734faa7a0b1ee536120bac2904b3fe86a7b11"
+line = 520
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 423, PDF p. 527, right column"
+second_control_place = "printed p. [271], PDF p. 1485, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 missal has an older Mass for this feast."
+second_control_line = 3
+
+[[entries]]
+mass = "sacred-heart"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "db3b3aeb01a47be330da6a27110f4551c8320dbb6cc98b2c16719d11038b062c"
+text_sha256 = "cb24a848f49b1f3a3092b27675f0b26a811ba795c926d3545e90701cee0fb93c"
+line = 521
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 424, PDF p. 528, left column"
+second_control_place = "printed p. [271], PDF p. 1485, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The 1922 missal has an older Mass for this feast."
+second_control_line = 4
+
+[[entries]]
+mass = "pentecost-10"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1fb0f524480dede8d28859abe3347c7174d8098875916982c499a1806868d311"
+text_sha256 = "d63c8480f16d8323dfbbb6e65212a97ad13d8025964928b0b81916e0d0e75ef4"
+line = 522
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 437, PDF p. 541, left column"
+control_place = "printed p. 438, PDF p. 552, left column"
+second_control_place = "printed p. 624, PDF p. 694, left column"
+conclusion = ""
+inherited_conclusion = ""
+readings = { witness = "Dum clamárem", control = "Cum clamárem", second_control = "Cum clamárem" }
+corrections = [{ printed = "Dum clamárem", read = "Cum clamárem", basis = "two-controls" }]
+variants = [{ inherited = "Dum clamarem", witness = "Cum clamárem" }]
+second_control_line = 14
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c22cdc598b9f77e68e4aca83225ef5dc6617ca79a0305e0854883ba1c752fa2"
+text_sha256 = "1ea827282b94c5fd7405beae8354b6ee7e15a905ee1007cdefd7b0779d4959b7"
+line = 523
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 821, PDF p. 925, left column"
+second_control_place = "printed p. 1104, PDF p. 1174, left column, continuing on PDF p. 1175"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast dates from 1925."
+second_control_line = 6
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6555fb95d658448213a3f91123ee14bf73d1e6f301597e7f57f430a1522ecf45"
+text_sha256 = "ab2c4774839be9e4479d8acbe7e06ba62b4e1ddca2194a293f9e3a2dd5fba930"
+line = 524
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 822, PDF p. 926, left column"
+second_control_place = "printed p. 1106, PDF p. 1176, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast dates from 1925."
+second_control_line = 8
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2380b85cd77f2f7cfc4408cfda792cb026a0b93ac3d158b183b71c746d132e67"
+text_sha256 = "95244ddbcfa422ecb7fd011e919ffecc01df1c9f4887332635c4a76e31292326"
+line = 525
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 822, PDF p. 926, left column"
+second_control_place = "printed p. 1106, PDF p. 1176, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast dates from 1925."
+second_control_line = 9
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "aaa2d660757b4a37cb5b2c44846d9d18f5a5ea7c73f1c16fb23f522f2df90d0c"
+text_sha256 = "9225a958df5e2b1823b9e8768ad307439c841bac54c5f9164dba4c13c2457d57"
+line = 526
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 822, PDF p. 926, right column"
+second_control_place = "printed p. 1107, PDF p. 1177, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast dates from 1925."
+second_control_line = 10
+
+[[entries]]
+mass = "christ-the-king"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8d11655d9b6fed0073fee332e222f92f973da67ee028a2c0dd6f9ad795d2a03e"
+text_sha256 = "aefa15dd2b4e752b3cdf5a703b754cde6f0acc4d8d873093f7056aaaa68f6de8"
+line = 527
+evidence = "page-images-read-schott-1929"
+witness_place = "printed p. 823, PDF p. 927, left column"
+second_control_place = "printed p. 1108, PDF p. 1178, left column"
+conclusion = ""
+inherited_conclusion = ""
+note = "The feast dates from 1925."
+second_control_line = 12
+
 [[unresolved]]
 mass = "exaltatione-s-crucis"
 form_id = "main"
@@ -8669,7 +8955,7 @@ cycle = ""
 occurrence = 1
 base_text_sha256 = "18060fef847e0615136dba2a6e73b16797e3b944665c4e1475dc8643be33fa79"
 reason = "different-words"
-detail = "Bonn has «ab ómnibus insídiis», as in 1962; the 1922 Tours missal has «ab insídiis». Neither is an evident misprint."
+detail = "Bonn (PDF p. 881) and the 1929 Schott missal (PDF p. 1118) print «ab ómnibus insídiis», as the 1962 text does; the 1922 Tours missal prints «ab insídiis». Two printings agree, so the inherited words stand. The row is held back only because the publication check of the 1962 text (method english-completion-20261029-finite-latin-v1) claims this place in every calendar."
 
 [[unresolved]]
 mass = "advent-1"
@@ -8681,17 +8967,6 @@ occurrence = 1
 base_text_sha256 = "9e3bdf2b62a9048c4261cb60dd9c9e6ae33919ee36a1b9b21d06de0075144115"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "advent-4"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "39f3669b7ca31bc02483230b36a900e8a65e8cee6d16d8a47c55bfd6ae94eea7"
-reason = "different-words"
-detail = "Bonn prints «indulgéntiæ» (PDF p. 119) and the 1922 missal «indulgéntia» (PDF p. 130), as the 1962 text does. The earlier Advent IV review withheld this Collect for that difference, and its decision stands."
 
 [[unresolved]]
 mass = "epiphany-2"
@@ -8736,157 +9011,3 @@ occurrence = 1
 base_text_sha256 = "f390e1c9395bd1b741a58b937fecaeac7354f19739032c489467d1743d95885b"
 reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
-
-[[unresolved]]
-mass = "sacred-heart"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "c7d00a4a72b472208ac1bc38e4479eb3c80e286b498734de8c024f8f3e4ce59d"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "sacred-heart"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "44ed87c1a9536993d8371d13e421744097960aa62da90162f1f78d3da287dc98"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Collect"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "6af5e3a4069557becc63497526bb1e3b76fa5bb0a7eb67f4ec4fb86a27097eb4"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "406851c5d1ce570d8dd192b412ece7ef1ee85fea81135b2839ba7a22d320e0ff"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d0615d75979ceaa5f7ca2b366c1b584a2b532ded87b65e5e04533a3cfd8e0b37"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "sacred-heart"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "e32e1e217f62ac03b72009d49fe5fa1855c2b553f3bd5af7fc00150674327d41"
-reason = "not-in-public-domain-control"
-detail = "The feast has had this Mass only since 1928; the 1922 Tours missal prints another for it."
-
-[[unresolved]]
-mass = "sacred-heart"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "7715923158f25954014464b66299b5e237a1fa6cc01cd589a5b4d2e50664e98f"
-reason = "not-in-public-domain-control"
-detail = "The feast has had this Mass only since 1928; the 1922 Tours missal prints another for it."
-
-[[unresolved]]
-mass = "sacred-heart"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "db3b3aeb01a47be330da6a27110f4551c8320dbb6cc98b2c16719d11038b062c"
-reason = "not-in-public-domain-control"
-detail = "The feast has had this Mass only since 1928; the 1922 Tours missal prints another for it."
-
-[[unresolved]]
-mass = "pentecost-10"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "1fb0f524480dede8d28859abe3347c7174d8098875916982c499a1806868d311"
-reason = "different-words"
-detail = "Bonn opens «Dum clamárem», as in 1962; the 1922 Tours missal opens «Cum clamárem» here, though it prints «Dum» in the same Introit on the Thursday after Ash Wednesday. Neither is an evident misprint."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Introit"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "9c22cdc598b9f77e68e4aca83225ef5dc6617ca79a0305e0854883ba1c752fa2"
-reason = "not-in-public-domain-control"
-detail = "The feast was instituted in 1925; the 1922 Tours missal does not have it."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Gradual"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "6555fb95d658448213a3f91123ee14bf73d1e6f301597e7f57f430a1522ecf45"
-reason = "not-in-public-domain-control"
-detail = "The feast was instituted in 1925; the 1922 Tours missal does not have it."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Alleluia"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "2380b85cd77f2f7cfc4408cfda792cb026a0b93ac3d158b183b71c746d132e67"
-reason = "not-in-public-domain-control"
-detail = "The feast was instituted in 1925; the 1922 Tours missal does not have it."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Offertory"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "aaa2d660757b4a37cb5b2c44846d9d18f5a5ea7c73f1c16fb23f522f2df90d0c"
-reason = "not-in-public-domain-control"
-detail = "The feast was instituted in 1925; the 1922 Tours missal does not have it."
-
-[[unresolved]]
-mass = "christ-the-king"
-form_id = "main"
-proper = "Communion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "8d11655d9b6fed0073fee332e222f92f973da67ee028a2c0dd6f9ad795d2a03e"
-reason = "not-in-public-domain-control"
-detail = "The feast was instituted in 1925; the 1922 Tours missal does not have it."

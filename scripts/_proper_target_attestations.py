@@ -15,6 +15,12 @@ support it, so a machine collation cannot be written down as a page reading.
 Agreement of words is recomputed here on every load; it is not taken from the
 inventory. A stale body, an unknown or repeated owner, a missing review, or a
 class without its evidence refuses the whole batch.
+
+The 1922 printing cannot answer for a Mass that is later than it, nor settle a
+place where it and the witness disagree. A batch may therefore name a second
+control, a later public-domain printing. Two classes of their own rest on it, a
+row that uses it states its place there apart from any 1922 place, and its
+words must stand in the tracked Latin extract that the rights finding covers.
 """
 from __future__ import annotations
 
@@ -43,6 +49,9 @@ COORDINATE = ("mass", "form_id", "proper", "course", "cycle", "occurrence")
 ENTRY_FIELDS = {*COORDINATE, "base_text_sha256", "text_sha256", "line", "evidence",
                 "witness_place", "control_place", "conclusion", "inherited_conclusion"}
 OPTIONAL_ENTRY_FIELDS = {"spots_read", "corrections", "variants", "printed_under", "note"}
+SECOND_CONTROL = "second_control"
+SECOND_CONTROL_FIELDS = {"second_control_place", "second_control_line"}
+PRINTINGS = ("witness", "control", SECOND_CONTROL)
 PLACE = re.compile(r"printed p\. \[?[0-9]+\]?, PDF p\. [0-9]+, (?:left|right) column"
                    r"(?:, continuing on PDF p\. [0-9]+|, continuing in the right column)?")
 UNRESOLVED_FIELDS = {*COORDINATE, "base_text_sha256", "reason", "detail"}
@@ -66,6 +75,11 @@ class Evidence:
     receipt: str        # the review-receipt list that must name the row, if any
     confidence: str
     public: str
+    controls: tuple[str, ...] = ("control",)  # the printings that show the publication basis
+
+    @property
+    def three_printings(self) -> bool:
+        return len(self.controls) > 1
 
 
 EVIDENCE = {
@@ -80,7 +94,17 @@ EVIDENCE = {
         "text_layers", False, "spot_reads", "medium",
         "the typeset text of this printing agrees word for word with machine readings of "
         "the 1922 Tours missal; only the words the machine missed were read on the page image"),
+    "page-images-read-schott-1929": Evidence(
+        "page_images", True, "page_reads", "high",
+        "read on the page images of this printing and of the 1929 Schott missal; "
+        "the 1922 Tours missal does not print this text", (SECOND_CONTROL,)),
+    "page-images-read-three-printings": Evidence(
+        "page_images", True, "page_reads", "high",
+        "read on the page images of this printing, of the 1922 Tours missal and of the 1929 "
+        "Schott missal; where they differ, the text follows the two that agree",
+        ("control", SECOND_CONTROL)),
 }
+READ_IN_FULL = frozenset(name for name, one in EVIDENCE.items() if one.verified)
 
 # Spelling is not wording (guidance/propers-for-agents.md, ruling of 2026-09-03).
 # Letters are folded first (case, accents, ligatures, i/j, u/v, oe/ae); this closed
@@ -259,6 +283,96 @@ def check_witness(table: dict, sources: dict, *, control: bool) -> None:
             raise ValueError("a text-layer passage must be recorded as acquired, not as read")
 
 
+def check_second_control(root: Path, table: dict, sources: dict) -> list[str]:
+    """A later public-domain printing, through a tracked extract of its Latin alone.
+
+    The complete scan of such a book may be closed to republication. The control is
+    therefore the extract, never the scan, and each line of it is one Latin text.
+    """
+    if not isinstance(table, dict) or set(table) != WITNESS_FIELDS:
+        raise ValueError("the second control has missing or unknown fields")
+    artifact = sources.get(table["artifact_id"]) or {}
+    edition = sources.get(table["edition_id"]) or {}
+    if (artifact.get("record_type") != "artifact" or edition.get("record_type") != "edition"
+            or artifact.get("edition_id") != table["edition_id"]
+            or artifact.get("sha256") != table["artifact_sha256"]
+            or "la" not in str(edition.get("language") or "").split("-")):
+        raise ValueError("the second control's artifact identity is not current")
+    if artifact.get("rights_status") != "public-domain" or artifact.get("storage") != "tracked":
+        raise ValueError("the second control must be a tracked public-domain extract")
+    passages = table["passages"]
+    if not isinstance(passages, dict) or set(passages) != {"page_images"}:
+        raise ValueError("the second control may cite only a page-image reading")
+    passage = sources.get(passages["page_images"]) or {}
+    if (passage.get("record_type") != "passage"
+            or passage.get("artifact_id") != table["artifact_id"]
+            or passage.get("artifact_sha256") != table["artifact_sha256"]):
+        raise ValueError("the second control's passage does not belong to its extract")
+    if (not {"inspected", "verified"} <= set(passage.get("states") or [])
+            or not passage.get("verified_on")):
+        raise ValueError("the second control must record its inspected, verified reading")
+    payload = frozen.path_under(root, artifact.get("path")).read_bytes()
+    if frozen.digest(payload) != artifact.get("sha256"):
+        raise ValueError("the second control's extract has changed")
+    lines = payload.decode("utf-8").split("\n")
+    covered = {number for first, last in passage.get("physical_line_ranges") or []
+               for number in range(first, last + 1)}
+    return [line if number in covered else "" for number, line in enumerate(lines, 1)]
+
+
+def check_fields(row: object) -> None:
+    """The fields a row may carry follow from its evidence class."""
+    if not isinstance(row, dict):
+        raise ValueError("an attested row has missing or unknown fields")
+    kind = EVIDENCE.get(row.get("evidence"))
+    required, optional = set(ENTRY_FIELDS), set(OPTIONAL_ENTRY_FIELDS)
+    if kind and SECOND_CONTROL in kind.controls:
+        required |= SECOND_CONTROL_FIELDS
+        if kind.three_printings:
+            required.add("readings")
+        else:
+            required.remove("control_place")
+    if not required <= set(row) or set(row) - required - optional:
+        raise ValueError("an attested row has missing or unknown fields")
+
+
+def check_second_control_words(row: dict, text: str, lines: list[str]) -> None:
+    """The extract holds the attested words; only the length of a conclusion may differ."""
+    number = row["second_control_line"]
+    if type(number) is not int or not 1 <= number <= len(lines) or not lines[number - 1]:
+        raise ValueError("the second control's extract has no such line")
+    held, printed = words(split(text, row["conclusion"])), words(lines[number - 1])
+    if (printed[:len(held)] != held
+            or any(word not in FORMULA_WORDS for word in printed[len(held):])
+            or bool(row["conclusion"]) != bool(printed[len(held):])):
+        raise ValueError("the second control does not print these words")
+
+
+def holds(text: str, reading: str) -> bool:
+    at, wanted = words(text), words(reading)
+    return any(at[n:n + len(wanted)] == wanted for n in range(len(at) - len(wanted) + 1))
+
+
+def check_readings(row: dict, text: str) -> None:
+    """Three readings are on record, and the text follows the two that agree."""
+    readings = row["readings"]
+    if (not isinstance(readings, dict) or set(readings) != set(PRINTINGS)
+            or not all(isinstance(one, str) and words(one) for one in readings.values())):
+        raise ValueError("a row on three printings states the reading of each")
+    found = {name: tuple(words(readings[name])) for name in PRINTINGS}
+    alone = [name for name in PRINTINGS if list(found.values()).count(found[name]) == 1]
+    if len(alone) != 1:
+        raise ValueError("a row on three printings needs two that agree against one")
+    if alone[0] == SECOND_CONTROL:
+        raise ValueError("a reading only the second control has settles nothing")
+    agreed = next(readings[name] for name in PRINTINGS if name != alone[0])
+    if not holds(text, agreed) or holds(text, readings[alone[0]]):
+        raise ValueError("the text must follow the two printings that agree")
+    changed = any(fix.get("basis") == "two-controls" for fix in row.get("corrections") or [])
+    if changed != (alone[0] == "witness"):
+        raise ValueError("a two-controls correction belongs where the witness stands alone")
+
+
 def check_words(row: dict, inherited: str, text: str) -> None:
     held, printed = split(inherited, row["inherited_conclusion"]), split(text, row["conclusion"])
     variants = row.get("variants") or []
@@ -266,7 +380,7 @@ def check_words(row: dict, inherited: str, text: str) -> None:
     if same and variants:
         raise ValueError("a row whose words agree may not claim a variant")
     if not same:
-        if row["evidence"] != "page-images-read" or not variants:
+        if row["evidence"] not in READ_IN_FULL or not variants:
             raise ValueError("different words need stated variants read on both page images")
         at, target = words(held), words(printed)
         for change in variants:
@@ -283,7 +397,7 @@ def check_words(row: dict, inherited: str, text: str) -> None:
             raise ValueError("the stated variants leave a difference in words unexplained")
     if (row["conclusion"] and row["inherited_conclusion"]
             and conclusion_kind(row["conclusion"]) != conclusion_kind(row["inherited_conclusion"])
-            and row["evidence"] != "page-images-read"):
+            and row["evidence"] not in READ_IN_FULL):
         raise ValueError("a different concluding formula must be read on both page images")
 
 
@@ -293,13 +407,16 @@ def check_corrections(row: dict, text: str) -> list[str]:
     for fix in row.get("corrections") or []:
         if (not isinstance(fix, dict) or set(fix) != {"printed", "read", "basis"}
                 or fix["basis"] not in {"control-page-image", "control-omits",
-                                          "control-text", "concluding-formula", "pointing"}
+                                          "control-text", "concluding-formula", "pointing",
+                                          "two-controls"}
                 or fix["printed"] == fix["read"] or fix["read"] not in text):
             raise ValueError("a correction states what is printed, what is read, and its basis")
         if fix["basis"] == "control-page-image" and row["evidence"] == "typeset-and-scan-text":
             raise ValueError("a correction from the control's page image needs a page reading")
-        if fix["basis"] == "control-omits" and row["evidence"] != "page-images-read":
+        if fix["basis"] == "control-omits" and row["evidence"] not in READ_IN_FULL:
             raise ValueError("a word only one printing has must be read on both page images")
+        if fix["basis"] == "two-controls" and not EVIDENCE[row["evidence"]].three_printings:
+            raise ValueError("a two-controls correction needs a reading of three printings")
         if fix["basis"] == "pointing" and words(fix["printed"]) != words(fix["read"]):
             raise ValueError("a pointing correction may not change a word")
         if fix["basis"] == "concluding-formula" and fix["read"] not in row["conclusion"]:
@@ -312,7 +429,7 @@ def check_corrections(row: dict, text: str) -> list[str]:
 def provenance(row: dict, data: dict, form_name: str) -> dict:
     """The ordinary per-text decision row, derived once from the batch and the entry."""
     kind = EVIDENCE[row["evidence"]]
-    witness, control = data["witness"], data["control"]
+    witness = data["witness"]
     fixes = [f"correct {fix['printed']} to {fix['read']} ({fix['basis']})"
              for fix in row.get("corrections") or []]
     method = kind.public[0].upper() + kind.public[1:] + "."
@@ -321,10 +438,18 @@ def provenance(row: dict, data: dict, form_name: str) -> dict:
     if row.get("variants"):
         method += " Different from the 1962 wording: " + "; ".join(
             f"{one['witness']} for {one['inherited']}" for one in row["variants"]) + "."
+    if kind.three_printings:
+        said = row["readings"]
+        method += (f" Bonn prints «{said['witness']}», the 1922 Tours missal «{said['control']}», "
+                   f"the 1929 Schott missal «{said[SECOND_CONTROL]}».")
     if row.get("printed_under"):
         method += " Printed under " + row["printed_under"] + "."
     if row.get("note"):
         method += " " + row["note"]
+    places = {"control": f"Tours Mame 1922, {row.get('control_place')}.",
+              SECOND_CONTROL: f"Schott 1929, {row.get('second_control_place')}."}
+    # Where the 1922 printing stands alone, only the later one shows the words published.
+    basis = "1922" if kind.controls == ("control",) else "1929"
     return {
         "mass": row["mass"], "form": form_name, "proper": row["proper"], "course": row["course"],
         "cycle": row["cycle"], "occurrence": row["occurrence"], "text_sha256": row["text_sha256"],
@@ -340,9 +465,11 @@ def provenance(row: dict, data: dict, form_name: str) -> dict:
         "provenance_confidence": kind.confidence,
         "publication_status": "permitted", "publication_basis": "public-domain",
         "surfaces": ["cli", "corpus-data", "download", "print", "public-git", "web"],
-        "publication_source_ids": [data["body"]["artifact_id"], passages_for(control, kind)],
-        "publication_locator": f"Tours Mame 1922, {row['control_place']}.",
-        "publication_evidence": "The 1922 printing independently supplies these words. " + method,
+        "publication_source_ids": [data["body"]["artifact_id"],
+                                   *(passages_for(data[name], kind) for name in kind.controls)],
+        "publication_locator": " ".join(places[name] for name in kind.controls),
+        "publication_evidence":
+            f"The {basis} printing independently supplies these words. " + method,
     }
 
 
@@ -379,7 +506,7 @@ def check_receipt(root: Path, data: dict) -> dict:
 def load_batch(root: Path, path: Path, calendar: str, document: dict, sources: dict, *,
                row_problems, source_problems) -> tuple[list[dict], set[tuple]]:
     data = tomllib.loads(path.read_text(encoding="utf-8"))
-    if set(data) != TOP_FIELDS:
+    if set(data) - {SECOND_CONTROL} != TOP_FIELDS:
         raise ValueError("attestation batch has missing or unknown top-level fields")
     if (data["schema"] != SCHEMA or calendar != CALENDAR or data["calendar"] != CALENDAR
             or data["base_calendar"] != BASE or document.get("text_from") != BASE
@@ -390,19 +517,20 @@ def load_batch(root: Path, path: Path, calendar: str, document: dict, sources: d
         raise ValueError("an attestation batch must name its Masses once each")
     check_witness(data["witness"], sources, control=False)
     check_witness(data["control"], sources, control=True)
+    second = (check_second_control(root, data[SECOND_CONTROL], sources)
+              if SECOND_CONTROL in data else None)
     lines = body_lines(root, data["body"], sources)
     identifiers = [data["body"]["passage_id"], data["body"]["artifact_id"],
                    *sorted(data["witness"]["passages"].values()),
-                   *sorted(data["control"]["passages"].values())]
+                   *sorted(data["control"]["passages"].values()),
+                   *(sorted(data[SECOND_CONTROL]["passages"].values()) if second is not None else [])]
     if evidence_fingerprint(identifiers, sources) != data["evidence_sha256"]:
         raise ValueError("the attestation evidence graph has changed")
     receipt = check_receipt(root, data)
     held = owners(document, set(masses))
     seen, used, checked = set(), set(), []
     for row in data["entries"]:
-        if (not isinstance(row, dict) or not ENTRY_FIELDS <= set(row)
-                or set(row) - ENTRY_FIELDS - OPTIONAL_ENTRY_FIELDS):
-            raise ValueError("an attested row has missing or unknown fields")
+        check_fields(row)
         identity, name = tuple(row[field] for field in COORDINATE), row_name(row)
         if identity not in held:
             raise ValueError(f"{name}: unknown owner")
@@ -422,16 +550,22 @@ def load_batch(root: Path, path: Path, calendar: str, document: dict, sources: d
             kind = EVIDENCE.get(row["evidence"])
             if kind is None:
                 raise ValueError(f"unknown evidence class {row['evidence']!r}")
-            if not passages_for(data["witness"], kind) or not passages_for(data["control"], kind):
+            if SECOND_CONTROL in kind.controls and second is None:
+                raise ValueError("the evidence class needs a second control in this batch")
+            if not all(passages_for(data[name], kind) for name in ("witness", *kind.controls)):
                 raise ValueError("the evidence class has no source passage in both printings")
             if kind.receipt and name not in receipt[kind.receipt]:
                 raise ValueError(f"the review does not record this row among its {kind.receipt}")
             if bool(row.get("spots_read")) != (kind.receipt == "spot_reads"):
                 raise ValueError("spots_read belongs to the spots-read class, and to it alone")
-            if not all(PLACE.fullmatch(str(row[field])) for field in ("witness_place", "control_place")):
+            if not all(PLACE.fullmatch(str(row[field])) for field in row if field.endswith("_place")):
                 raise ValueError("a printed place names the printed page, PDF page and column")
             check_words(row, owner["text"], text)
             check_corrections(row, text)
+            if SECOND_CONTROL in kind.controls:
+                check_second_control_words(row, text, second)
+            if kind.three_printings:
+                check_readings(row, text)
             decision = provenance(row, data, form_name)
             errors = [*row_problems("target body", decision),
                       *source_problems("target body", decision, sources)]

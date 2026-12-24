@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223"
+edition_id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Bounded Latin printed in the independently identified Herder 1929 second revised Schott/Bihlmeyer missal; United States public domain by expiration of the maximum 95-year publication term at the end of 2024. The exact extents are recorded in src/sources/inventories/christ-the-king-early-witnesses-rights-v1.toml [pre_1955_latin_extension_20261223]. No whole PDF, German, image, layout, watermark or neighboring text is admitted. The underlying words are excluded from Triptych CC BY 4.0."
+provenance = "The registered delivery was rehashed to 4511fa924e0f260185576b220e25f24d4d130b8af64700fb720e0b03f1b07f92 before use. Every text was read in full on the page images at 260 dpi by an independent Claude reading agent that had no expected text before it, and the record was then compared with the images by the collator."
+derived_from = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.facsimile-4511fa92"
+transformation = "Transcribe the Latin column alone. Join line wraps and divided words, write the versicle sign with a stop, write out the shortened «allel.» of one Alleluia, and leave out scripture references and headings. Wording, spelling, accents, pointing, capitals and the conclusion as printed are kept."
+retrieved = "2026-12-23"
+sha256 = "ea5512de9ff8c1cac7b40165a0c881e87191fecbc066566ae8b0d4d675f9e7c2"
+byte_size = 8716
+path = "src/sources/works/anselm-schott/das-vollstandige-romische-messbuch/editions/herder-second-revised-1929/artifacts/pre-1955-latin-20261223/latin.txt"
+encoding = "utf-8"
+indexable = true
+notes = "41 physical lines, one Latin text to a line. The attestation row of each text names its line and its printed place."

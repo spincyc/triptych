@@ -63,7 +63,7 @@ masses = [
   "september-ember-friday",
   "september-ember-saturday",
 ]
-evidence_sha256 = "c293c1694bf317645936f840f5af3a40ac00444a46af13ade72632df8310172d"
+evidence_sha256 = "ab4879afb066b7a2020180ace48fbe91ef88b7855f2ef37b5255958292bc916e"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -75,7 +75,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-weekdays-and-ember-days-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-weekdays-and-ember-days-latin-projection.editorial-projection-2026-12-23.prayers-6c909080"
+artifact_id = "artifact.triptych.pre-1955-weekdays-and-ember-days-latin-projection.editorial-projection-2026-12-23.prayers-15938c52"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -97,9 +97,18 @@ label = "Tours, Mame, 1922"
 page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-weekdays-and-ember-days-page-images"
 text_layers = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-weekdays-and-ember-days-text-layers"
 
+[second_control]
+edition_id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact_id = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223"
+artifact_sha256 = "ea5512de9ff8c1cac7b40165a0c881e87191fecbc066566ae8b0d4d675f9e7c2"
+label = "Schott, Das vollständige Römische Meßbuch, second revised edition, Herder 1929"
+
+[second_control.passages]
+page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.pre-1955-latin-20261223-weekdays-and-ember-days"
+
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-weekdays-and-ember-days-review-v1.toml"
-sha256 = "48560a138759c12b1c63c4fd4ac918fb2ac0314223e0eadd9e9934aef81b0800"
+sha256 = "4cc2da27e1728e0f8aedb4f099c50360f4a60279a928201d44a793abe663addb"
 
 [[entries]]
 mass = "advent-ember-wednesday"
@@ -9343,6 +9352,62 @@ control_place = "printed p. 461, PDF p. 575, right column"
 conclusion = ""
 inherited_conclusion = ""
 
+[[entries]]
+mass = "passion-tuesday"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d8fd4b31f229ec8231a8e1da80097b79c5c887a6b27289a85371fed79a181f80"
+text_sha256 = "dc01f4a923ae66d922d50157f74fe8f236d258afb33d21edb441e715768c16f3"
+line = 545
+evidence = "page-images-read"
+witness_place = "printed p. 161, PDF p. 265, left column"
+control_place = "printed p. 156, PDF p. 270, right column, continuing on PDF p. 271"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "easter-tuesday"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6b5263fb551d6c5b9087c1e584c8b4438a8f8795bc0037d1b67aa11448ceccc8"
+text_sha256 = "074d808fce910bd0f4fbec95cd28011b60586c463a3b78573edabb56a6283baf"
+line = 546
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 373, PDF p. 477, left column"
+control_place = "printed p. 363, PDF p. 477, left column"
+second_control_place = "printed p. 503, PDF p. 573, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+readings = { witness = "preces cum oblatiónibus", control = "preces oblatiónibus", second_control = "preces cum oblatiónibus" }
+second_control_line = 18
+
+[[entries]]
+mass = "holy-wednesday"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d12b77cb7a1e10c7fe868673678cfab5ec3b6effefd59a966a442afe7cf77ac4"
+text_sha256 = "6ac159ffe44493f604cb645b9eeb7c8674255c07be7d316e66026b0ef9c29e6d"
+line = 547
+evidence = "page-images-read-three-printings"
+witness_place = "printed p. 195, PDF p. 299, left column, continuing in the right column"
+control_place = "printed p. 194, PDF p. 308, left column, continuing in the right column"
+second_control_place = "printed p. 351, PDF p. 421, left column, continuing on PDF p. 422"
+conclusion = ""
+inherited_conclusion = ""
+readings = { witness = "Dómine, non secúndum peccáta nostra", control = "Dómine, exáudi oratiónem meam", second_control = "Dómine, exáudi oratiónem meam" }
+corrections = [{ printed = "Dómine, non secúndum peccáta nostra … propter nomen tuum.", read = "Dómine, exáudi oratiónem meam, et clamor meus ad te véniat.", basis = "two-controls" }]
+note = "Bonn prints here the common Tract of the Lenten weekdays."
+second_control_line = 17
+
 [[unresolved]]
 mass = "friday-after-ash-wednesday"
 form_id = "main"
@@ -9410,28 +9475,6 @@ reason = "not-collated"
 detail = "Chants, sequences and composite bodies were not compared in this batch."
 
 [[unresolved]]
-mass = "passion-tuesday"
-form_id = "main"
-proper = "Postcommunion"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d8fd4b31f229ec8231a8e1da80097b79c5c887a6b27289a85371fed79a181f80"
-reason = "not-in-public-domain-control"
-detail = "Bonn prints these words, but the 1922 Tours missal does not have them."
-
-[[unresolved]]
-mass = "easter-tuesday"
-form_id = "main"
-proper = "Secret"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "6b5263fb551d6c5b9087c1e584c8b4438a8f8795bc0037d1b67aa11448ceccc8"
-reason = "not-in-public-domain-control"
-detail = "Read on both page images: Bonn prints preces cum oblationibus, as the 1962 text does; the 1922 printing has no cum."
-
-[[unresolved]]
 mass = "pentecost-ember-saturday"
 form_id = "longer"
 proper = "Third Lesson"
@@ -9452,14 +9495,3 @@ occurrence = 1
 base_text_sha256 = "549ae56671df781349284412691153e94647f50c605a01ab7577d2a3d89481af"
 reason = "appointment-not-established"
 detail = "Both printings give this chant only in the longer form of the Mass, with a single «Allelúja» before the verse; the 1962 shorter form has two."
-
-[[unresolved]]
-mass = "holy-wednesday"
-form_id = "main"
-proper = "Tract"
-course = ""
-cycle = ""
-occurrence = 1
-base_text_sha256 = "d12b77cb7a1e10c7fe868673678cfab5ec3b6effefd59a966a442afe7cf77ac4"
-reason = "different-words"
-detail = "The Bonn printing has the common ferial Tract here, «Dómine, non secúndum peccáta nostra», for which the 1922 Tours missal prints «Dómine, exáudi oratiónem meam», as in 1962."

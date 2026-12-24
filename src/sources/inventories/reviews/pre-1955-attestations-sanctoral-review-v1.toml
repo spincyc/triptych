@@ -3,8 +3,8 @@ batch = "sanctoral"
 disposition = "accepted"
 independent = true
 reviewer = "Independent Claude reading agents, page-image review on 23 December 2026. The collating agent prepared the crops and did not take part in the word readings. The collating agent did part of the reading in full itself, as stated below, because no independent reader was free; the altered texts were marked in a separate key which it opened only afterwards."
-method = "Every word that neither machine reading of the 1922 scan had exactly, and every word that corrects a Bonn misprint, was read on a crop of the 1922 page. Fifty-six of the 1,396 expected words had been altered on purpose; the readers reported all of them. The random sample, every prayer that differs from its 1962 wording, and prayers with a crop that missed its word or a corrected place were read in full on both page images. All of these full readings were made by the collating agent. Fifteen of the 114 texts had been altered on purpose; all fifteen were reported. They also found places where the two printings differ which the word readings had not settled; each of those prayers is now unresolved or has its place corrected. After the corrections, 45 more prayers drawn at random (Python random.Random(20261226)) from the unread prayers of the three later batches, 33 of them in this one, were read in full by the collating agent. Five of the 45 had been altered on purpose and all five were reported; no other difference was found. Then an independent agent read in full every prayer that differs from its 1962 wording, that lacks a bracketed Bonn word, or whose place or damaged words had been settled by the collating agent alone, and every prayer whose 1922 place prints «N.» or another saint's name: 59 of them are recorded for this batch. Eleven of the 79 texts of these two readings had been altered on purpose, and all eleven were reported. The reading also showed that in three prayers one printing or both lack the name or «N.» that the text supplies; those prayers are unresolved. Prayers read in full by the collating agent alone keep their machine class. After the 1962 text of the Postcommunion of Our Lady of Mount Carmel was corrected, the collating agent read the changed word, «concórdes», again on the 1922 page image."
-entries_sha256 = "49d46d7caeb999ba66c06622ae67dc2084f7f4ea207c4c1e9c3118345379e2c7"
+method = "Every word that neither machine reading of the 1922 scan had exactly, and every word that corrects a Bonn misprint, was read on a crop of the 1922 page. Fifty-six of the 1,396 expected words had been altered on purpose; the readers reported all of them. The random sample, every prayer that differs from its 1962 wording, and prayers with a crop that missed its word or a corrected place were read in full on both page images. All of these full readings were made by the collating agent. Fifteen of the 114 texts had been altered on purpose; all fifteen were reported. They also found places where the two printings differ which the word readings had not settled; each of those prayers is now unresolved or has its place corrected. After the corrections, 45 more prayers drawn at random (Python random.Random(20261226)) from the unread prayers of the three later batches, 33 of them in this one, were read in full by the collating agent. Five of the 45 had been altered on purpose and all five were reported; no other difference was found. Then an independent agent read in full every prayer that differs from its 1962 wording, that lacks a bracketed Bonn word, or whose place or damaged words had been settled by the collating agent alone, and every prayer whose 1922 place prints «N.» or another saint's name: 59 of them are recorded for this batch. Eleven of the 79 texts of these two readings had been altered on purpose, and all eleven were reported. The reading also showed that in three prayers one printing or both lack the name or «N.» that the text supplies; those prayers are unresolved. Prayers read in full by the collating agent alone keep their machine class. After the 1962 text of the Postcommunion of Our Lady of Mount Carmel was corrected, the collating agent read the changed word, «concórdes», again on the 1922 page image. The 1929 Schott missal is a second control for the rows whose class names it: Masses later than the 1922 printing, and places where that printing and Bonn differ. Each such text was read in full on the page images by an independent reading agent, which transcribed every printing blind, and then by the collator. Where three printings were read, the text follows the two that agree."
+entries_sha256 = "dec8f17c8f3ee039112eb4982aaa6b4d2c662916e628065ae95ea19b546dfc5a"
 page_reads = [
   "annuntiatio-beatae-mariae-virginis|main|Postcommunion|||1",
   "praesentatione-beatae-mariae-virginis|main|Secret|||1",
@@ -65,6 +65,29 @@ page_reads = [
   "second-day-within-octave-s-stephani|main|Collect|||1",
   "second-day-within-octave-s-stephani|main|Secret|||1",
   "second-day-within-octave-s-stephani|main|Postcommunion|||1",
+  "septem-dolorum-beatae-mariae-virginis|main|Collect|||1",
+  "beatae-mariae-virginis-a-rosario|main|Postcommunion|||1",
+  "s-marcelli-i-papae-martyris|main|Collect|||1",
+  "s-gabrielis-archangeli|main|Collect|||1",
+  "s-catharinae-senensis-virginis|main|Collect|||1",
+  "s-mariae-magdalenae-paenitentis|main|Secret|||1",
+  "s-ioannis-mariae-vianney-confessoris|main|Collect|||1",
+  "comm-ss-hippolyti-cassiani-martyrum|main|Secret|||1",
+  "comm-s-eusebii-confessoris|main|Collect|||1",
+  "s-ioannis-eudes-confessoris|main|Collect|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Collect|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Secret|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Postcommunion|||1",
+  "s-ioannis-a-cruce-confessoris-ecclesiae|main|Collect|||1",
+  "s-andreae-apostoli|main|Postcommunion|||1",
+  "comm-s-sabbae-abbatis|main|Secret|||1",
+  "comm-s-sabbae-abbatis|main|Postcommunion|||1",
+  "s-luciae-virginis-martyris|main|Collect|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Introit|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Gradual|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Alleluia|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Offertory|||1",
+  "s-teresiae-a-iesu-infante-virginis|main|Communion|||1",
 ]
 spot_reads = [
   "purificatione-beatae-mariae-virginis|main|Secret|||1",

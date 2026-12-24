@@ -874,6 +874,8 @@ text artifact, the printed page, image number and column in Bonn and in the
 | `page-images-read` | the whole prayer was read on both page images |
 | `typeset-and-scan-text-spots-read` | Bonn's typeset text and two machine readings of the 1922 scan were compared; each word they did not settle was read on the 1922 page image and is listed |
 | `typeset-and-scan-text` | the same comparison, with every word settled |
+| `page-images-read-schott-1929` | the 1922 missal lacks the text; it was read whole on the page images of Bonn and of the 1929 Schott missal |
+| `page-images-read-three-printings` | the 1922 missal and Bonn differ; the text was read whole on the page images of both and of the 1929 Schott missal |
 
 The class is a claim about method. A machine class may cite only passages
 recorded as `acquired`, and a page class only passages recorded as `verified`,
@@ -887,6 +889,13 @@ variant. Each corrected Bonn misprint is listed with its basis. A stale body,
 an unknown, repeated or missing owner, a changed source graph, or a review that
 does not cover the rows refuses the whole batch.
 
+The last two classes need a second control: a batch's `second_control` table names
+a tracked Latin extract of a later public-domain printing, never its scan. The
+rights finding for that book must list every text taken from it, and nothing but
+its Latin is tracked. Such a row states its place in the later book apart from any
+1922 place. A row on three printings records all three readings; the text follows
+the two that agree, and the reader sees each reading.
+
 Five rules came from errors the page readings caught:
 
 - **Search the scan's text only inside the place named.** One page prints the
@@ -895,7 +904,7 @@ Five rules came from errors the page readings caught:
 - **Agreement of two printings settles nothing where they differ.** When Bonn
   and the 1922 missal disagree and neither word is an evident misprint, the
   prayer stays unresolved, even
-  when one of them has the 1962 word.
+  when one of them has the 1962 word. Only a third printing can settle it.
 - **One scanned letter cannot vouch for two words.** «supérbi sǽculi» passed as
   «supérbis sǽculi». If a neighbour sharing the boundary letter is
   damaged, read both.
