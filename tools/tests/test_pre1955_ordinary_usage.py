@@ -50,6 +50,8 @@ class OlderUsageRules(unittest.TestCase):
             SOURCES / "calendars", "roman-pre-1955", effective=True))
         requiem = self.table(self.source)["requiem"]["masses"]
         self.assertLessEqual({key for key, mass in masses.items() if mass.get("kind") == "requiem"}, set(requiem))
+        # Those taken from the 1962 calendar name no kind; their section tells it.
+        self.assertLessEqual({key for key in masses if key.startswith("requiem-")}, set(requiem))
         self.assertIn("commemoratione-omnium-fidelium-defunctorum", requiem)
         self.assertEqual(len(requiem), len(set(requiem)))
 

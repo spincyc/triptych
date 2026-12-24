@@ -147,8 +147,8 @@ for (const [mass, form, text] of [['advent-ember-saturday', 'longer', 'Benedicá
   const turn = end.translations.find(row => row.lang === 'la').turns.find(row => row.key === 'priest-2').text;
   assert(plain(turn).startsWith(plain(text)) && !/\bvel\b/.test(turn), mass + ': ' + turn);
 }
-// Where the Order has no such direction, the Gloria of the day decides; a Mass
-// opened by its name has no day, and keeps both.
+// Where the Order has no such direction, the Gloria of the day decides. A Mass
+// opened by its name has no day: it keeps both only where the day decides its Gloria.
 const ending = (mass, day, form) => {
   const row = resolve(mass, form, day).shown.map(one => one.element).find(one => one.key === ITE[0]);
   return row.translations.find(side => side.lang === 'en').turns.find(turn => turn.key === 'priest-2').text;
@@ -161,9 +161,35 @@ for (const [expected, mass, day] of [
   ['Go, you are dismissed.', 'pentecost-20', on('2026-10-11', '2026-04-05', 'pentecost-20', 'lesser-sunday', 'sunday', 'sunday')],
   ['Let us bless the Lord.', 'pentecost-20', on('2026-10-12', '2026-04-05', 'pentecost-20', 'simple-feria', 'feria', 'monday', borrowed('pentecost-20'))],
   ['Go, you are dismissed.', 'easter-2', on('2026-04-20', '2026-04-05', 'easter-2', 'simple-feria', 'feria', 'monday', borrowed('easter-2'))],
-  ['Go, you are dismissed, (or) let us bless the Lord.', 'pentecost-20', {}],
+  ['Go, you are dismissed.', 'pentecost-20', {}],
+  ['Let us bless the Lord.', 'vigil-saint-andrew', {}],
+  ['Go, you are dismissed, (or) let us bless the Lord.', 'commune-virginum-1', {}],
+  ['Go, you are dismissed.', 'vigil-of-pentecost', on('2026-05-23', '2026-04-05', 'vigil-of-pentecost', 'vigil-pentecost', 'vigil', 'saturday')],
   ['Go, you are dismissed, alleluia, alleluia.', 'easter-monday', {}]
 ]) assert.equal(ending(mass, day), expected, mass + ' ' + (day.date || 'by name'));
+
+// A Mass opened by its name says its Gloria and Creed as it decides them itself.
+// Where its day does, their place says so: neither is printed or left out unsaid.
+const byName = (file, mass) => {
+  const shown = seating.resolveElements(file, {}, {'proper-rite-context': {calendar: file.calendar, mass, formId: 'main', properRows: []}})
+    .shown.map(row => row.element);
+  return [['praeparatio/gloria-in-excelsis-heading', HYMNS[0]], ['oblatio/credo-heading', HYMNS[1]]].map(([head, text]) =>
+    shown.some(row => row.key === text) ? 'said' : (shown.find(row => row.key === head)?.said || {}).open ? 'day' : 'none').join(' ');
+};
+for (const [expected, ...masses] of [
+  ['none none', 'requiem-burial', 'requiem-man', 'requiem-daily', 'vigil-saint-andrew', 'vigil-saint-james',
+    'vigil-saint-bartholomew', 'vigil-saint-matthew', 'vigil-saints-simon-jude', 'vigil-all-saints', 'vigil-saint-thomas'],
+  ['said none', 'vigil-of-pentecost', 'vigil-of-the-ascension', 'easter-vigil'],
+  ['said said', 'easter-sunday', 'pentecost-20', 's-barnabae-apostoli'],
+  ['said day', 's-antonii-abbatis'], ['none day', 'vigil-nativity-lord'], ['day day', 'commune-virginum-1']
+]) for (const mass of masses) assert.equal(byName(ordinary, mass), expected, mass);
+const later = load(built, 'ordinary/roman-1962.json');
+for (const [expected, ...masses] of [
+  ['said said', 'easter-sunday', 'epiphania-domini', 's-barnabae-apostoli', 'pentecost-20'], ['none said', 'advent-1'],
+  ['said none', 's-antonii-abbatis', 'vigil-of-pentecost'], ['none none', 'requiem-burial', 'september-ember-friday'],
+  ['none day', 'vigil-nativity-lord'], ['day day', 'commune-virginum-1', 'mass-of-the-first-sunday-after-epiphany']
+]) for (const mass of masses) assert.equal(byName(later, mass), expected, '1962 ' + mass);
+for (const file of [ordinary, later]) assert.deepEqual(file.undated.hymns.map(row => row.hymn), ['gloria', 'creed']);
 
 // The evangelist is named, and his first words are a beginning.
 const title = (book, chapter, first, lang = 'en') => seating.appointedFormularyElement(

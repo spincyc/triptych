@@ -231,6 +231,9 @@ import subprocess
 import sys
 import textwrap
 import tomllib
+from datetime import date, timedelta
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1576,6 +1579,8 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
             "pentecost-ember-wednesday", "pentecost-ember-friday", "pentecost-ember-saturday",
             "vigil-nativity-saint-john-baptist", "vigil-saints-peter-paul",
             "vigil-saint-lawrence", "vigil-assumption",
+            # The Vigils of Eastertide have the Gloria, and no Creed.
+            "vigil-of-the-ascension", "vigil-of-pentecost",
             # Holy Thursday has the Gloria, the Creed and the Preface of the Cross.
             "mass-of-the-lords-supper",
             # Holy Saturday has the Gloria and the Easter Preface, and no Creed.
@@ -1714,6 +1719,12 @@ def check_last_gospel(row: dict, masses: dict, name: str) -> None:
         raise SourceError(f"{name}: last Gospel of {row['mass']} is not one held Gospel: {gospel}")
 
 
+def requiem_masses(document: dict) -> set[str]:
+    """The Masses of the Dead of a calendar, by their kind or by the section they stand in."""
+    return {mass["key"] for section, held in document["sections"].items() for mass in held["masses"]
+            if "requiem" in (section, mass.get("kind"))}
+
+
 def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     """What the older book leaves out, and in which Masses, each rule with its place."""
     usage = source.get("ordinary_usage")
@@ -1729,18 +1740,18 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
 
     if not isinstance(usage, dict) or set(usage) != {*groups, "last_gospel"}:
         raise SourceError(f"{name}: ordinary_usage lacks one of the older book's rules")
-    masses = _calendars.mass_index(
-        _calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses = _calendars.mass_index(document)
     result = {}
     for group in groups:
         keys = placed(usage[group], {"masses"}, group)["masses"]
         if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
             raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage {group}")
         result[group] = {"locus": usage[group]["locus"], "masses": list(keys)}
-    # A Mass the calendar files as a Requiem needs no second listing.
+    # A Mass the calendar files as a Requiem needs no second listing. One taken from
+    # the 1962 calendar has no kind of its own: the section it stands in says it.
     requiem = result["requiem"]["masses"]
-    requiem.extend(key for key, mass in sorted(masses.items())
-                   if mass.get("kind") == "requiem" and key not in requiem)
+    requiem.extend(sorted(requiem_masses(document) - set(requiem)))
     last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "open_sundays"}, "last_gospel")
     named = set()
     for pair in [*last["another"], *last["saint_john"]]:
@@ -1782,7 +1793,8 @@ def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: st
     gloria, creed, preface = rule["gloria"], rule["creed"], rule["preface"]
     calendar = sources / "calendars" / source["calendar"]
     bases = {row["id"] for row in _calendars.read_yaml(calendar / "rubrics.yaml")["bases"]}
-    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses, requiem = _calendars.mass_index(document), requiem_masses(document)
     options = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
     nativity, spans = preface["nativity"], preface["running"]
     for what, named, known in (
@@ -1822,9 +1834,74 @@ def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: st
         origin = mass.get("takes_from")
         if (origin.get("mass") if isinstance(origin, dict) else origin) == preface["common"]:
             popes[key] = next(iter(directions(preface["common"])))
-        elif len(prefaces) == 1 and key not in preface["by_octave"] and mass.get("kind") != "requiem":
+        elif len(prefaces) == 1 and key not in preface["by_octave"] and key not in requiem:
             lent[key] = prefaces.pop()
     return {"day_ordinary": {"gloria": gloria, "creed": creed, "preface": {**preface, "masses": lent, "popes": popes}}}
+
+
+def kinds_of_day(sources: Path, calendar: str, name: str) -> tuple[dict[str, dict], list[dict]]:
+    """The kind of day that `calendar-rubrics` gives each Mass, and all the kinds."""
+    loader = SourceFileLoader("_ordinary_calendar_rubrics", str(ROOT / "tools" / "calendar-rubrics"))
+    owner = module_from_spec(spec_from_loader(loader.name, loader))
+    loader.exec_module(owner)
+    root = sources / "calendars"
+    document, masses = owner.load_source(root, calendar), owner.load_masses(root, calendar)
+    native, problems = owner.kalendarium_rules(root, calendar, document, masses, name)
+    assigned, found = owner.assign(document | {"assignment": [*native, *document["assignment"]]}, masses, name)
+    if problems or found:
+        raise SourceError("; ".join([*problems, *found]))
+    bases = {row["id"]: row for row in document["bases"]}
+    return {key: bases[row["basis"]] for key, row in assigned.items()}, document["bases"]
+
+
+def hymns_by_name_table(source: dict, tables: dict, sources: Path, name: str) -> dict:
+    """Whether a Mass itself decides its Gloria and its Creed, when no date is given.
+
+    These are the rules of the day, as far as they need no date. A Mass that a list
+    does not name leaves that hymn to its day: the page says so and offers the words.
+    """
+    rules, days = tables.get("hymn_rules"), tables.get("day_ordinary")
+    if not rules and not days:
+        return {}
+    kinds, bases = kinds_of_day(sources, source["calendar"], name)
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    states: dict[str, dict[str, bool | None]] = {"gloria": {}, "creed": {}}
+    if rules:
+        # A Mass below the Sundays of the second class is never the Mass of a Sunday.
+        sunday = max(row["row"] for row in bases if row["nature"] == "sunday" and row["row"])
+        octaves = [span for span in rules["creed_octave_spans"] if "anchor" not in span]
+        for key, row in rules["primary"].items():
+            if row["use"] != "office":
+                continue
+            day, kind = str(masses[key].get("date") or ""), kinds.get(key) or {}
+            within = day and any(span["from"] <= day or day <= span["to"] for span in octaves)
+            weekday = kind.get("nature") == "feria" or (kind.get("row") or 0) > sunday
+            states["gloria"][key] = row["gloria"]
+            states["creed"][key] = True if row["creed"] or within else False if weekday else None
+    else:
+        gloria, creed = days["gloria"], days["creed"]
+        # Easter falls from 22 March to 25 April.
+        season = [(date(2001, 3, 22) + timedelta(gloria["eastertide"]["from"])).strftime("%m-%d"),
+                  (date(2001, 4, 25) + timedelta(gloria["eastertide"]["to"])).strftime("%m-%d")]
+        for key, kind in kinds.items():
+            day = str(masses[key].get("date") or "")
+            if kind["id"] == "displaced-sunday" or key in gloria["sundays_only"]:
+                pass
+            elif kind["id"] in gloria["eastertide_only"]:
+                states["gloria"][key] = False if day and not season[0] <= day <= season[1] else None
+            elif kind["nature"] in ("sunday", "feast", "day-within-an-octave", "office"):
+                states["gloria"][key] = True
+            if kind["id"] in creed["simple"]:
+                states["creed"][key] = False
+            elif key in creed["masses"] or kind["nature"] == "sunday" and kind["id"] != "displaced-sunday":
+                states["creed"][key] = True
+        # What the Missal prints in a Mass itself holds for every form of it.
+        for key, row in source.get("formulary_ordinary", {}).items():
+            for hymn in states.keys() & row.keys():
+                states[hymn][key] = row[hymn]
+    return {"hymns_by_name": {hymn: {word: sorted(key for key, state in held.items() if state is said)
+                                     for word, said in (("said", True), ("left_out", False))}
+                              for hymn, held in states.items()}}
 
 
 def lesson_cues(source: dict, library: dict, name: str) -> dict:
@@ -4563,7 +4640,7 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
         return value
 
     if not isinstance(table, dict) or not {"extent", "places"} <= set(table) <= {
-            "extent", "limits", "rules", "choices", "places"}:
+            "extent", "limits", "rules", "choices", "places", "hymns"}:
         raise SourceError(f"{where} has missing or unknown fields")
     elements = [element for section in sections for element in section["elements"]]
     conditions = {element["key"]: element["conditions"] or [] for element in elements}
@@ -4682,10 +4759,20 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
                        **({"note": words(row["note"], "place note")} if "note" in row else {})})
     if [row["slot"] for row in table["places"]] != [slot["key"] for slot in slots]:
         raise SourceError(f"{where} places must name every slot once, in the book's order")
+    # A Mass opened by its name may leave the Gloria or the Creed to its day.
+    hymns = []
+    for hymn, row in (table.get("hymns") or {}).items():
+        if (hymn not in ("gloria", "creed") or not isinstance(row, dict)
+                or set(row) != {"heading", "elements", "text", "words"} or not row["elements"]
+                or not {row["heading"], *row["elements"]} <= set(order)):
+            raise SourceError(f"{where} hymn {hymn} needs its heading, its parts and its words")
+        hymns.append({"hymn": hymn, "element": row["heading"], "text": words(row["text"], hymn),
+                      "common": words(row["words"], hymn), "common_elements": row["elements"]})
     extent = words(table["extent"], "extent")
     limits = [words(one, "limit") for one in table.get("limits") or []]
     return {"undated": {"extent": extent, "limits": limits, "groups": groups,
-                        "places": places, "not_shown": not_shown, "stand_ins": stand_ins}}
+                        "places": places, "not_shown": not_shown, "stand_ins": stand_ins,
+                        **({"hymns": hymns} if hymns else {})}}
 
 
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
@@ -4955,6 +5042,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
             )
             if counted:
                 coverage_units.append(element["coverage"])
+    hymns = {**hymn_rule_table(source, sources, name), **day_ordinary_table(source, appointments, sources, name)}
     return {
         "schema": OUT_SCHEMA,
         "calendar": calendar,
@@ -4994,9 +5082,9 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **lesson_cues(source, library, name),
         **reading_note_table(source, sources, name),
         **passion_reading_table(source, sources, sections, name),
-        **hymn_rule_table(source, sources, name),
+        **hymns,
+        **hymns_by_name_table(source, hymns, sources, name),
         **pre_1955_usage_table(source, sources, name),
-        **day_ordinary_table(source, appointments, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
         **formulary_ordinary(source, appointments, name),
         **dismissal_table(source, sources, sections, name),
