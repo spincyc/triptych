@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 import sys
@@ -85,6 +86,22 @@ class CorpusCacheTests(unittest.TestCase):
             self.assertEqual(reader.corpus(library), [])
             derive.assert_called_once_with(library)
             fingerprint.assert_not_called()
+
+    def test_the_words_stay_with_the_record_until_they_are_asked_for(self):
+        record = {"id": "passage.a.b", "locus": "1", "text": "In princípio.", "transcription_segments": ["In", "princípio."]}
+        reading = {"readable": True, "source": "transcription", "text": record["text"]}
+        with patch.object(reader, "reading_of", return_value=reading):
+            passage = reader._corpus_passage(None, record)
+        self.assertEqual(list(passage), ["id", "locus", "reading"])
+        self.assertIs(dict.__getitem__(passage["reading"], "text"), reader._parsed_cache.LATER)
+        self.assertEqual(passage["reading"], reading)
+        self.assertEqual(json.loads(json.dumps(passage)), {"id": "passage.a.b", "locus": "1", "reading": reading})
+        self.assertEqual({**passage["reading"], "rights": "x"}["text"], record["text"])
+
+    def test_lines_read_from_an_artifact_are_kept(self):
+        reading = {"readable": True, "source": "physical-lines", "text": "In princípio."}
+        with patch.object(reader, "reading_of", return_value=reading):
+            self.assertIs(reader._corpus_passage(None, {"id": "passage.a.b"})["reading"], reading)
 
 
 if __name__ == "__main__":

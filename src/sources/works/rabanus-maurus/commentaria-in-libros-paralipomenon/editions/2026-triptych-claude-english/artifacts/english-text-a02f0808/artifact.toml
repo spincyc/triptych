@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-triptych-claude-english.english-text-a02f0808"
+edition_id = "edition.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 109. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "a02f08086f9c7baae4e688dbfcb81810db17bb168f06bce47a4573969b25c383"
+byte_size = 861247
+path = "src/sources/works/rabanus-maurus/commentaria-in-libros-paralipomenon/editions/2026-triptych-claude-english/artifacts/english-text-a02f0808/source.txt"
+indexable = true
+projected_from = ["artifact.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-12-23-migne-pl109-wikisource.latin-text-13f2a67c"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

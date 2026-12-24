@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia.text-647a7c1a"
+edition_id = "edition.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Historical Oxford English translation, printed 1874, beyond the maximum United States publication term (U.S. Copyright Office Circular 15A https://copyright.gov/circs/circ15a.pdf). Only the historical commentary text is retained; library and scanner matter is excluded. No exclusive rights in the historical wording are claimed; this text is excluded from Triptych CC BY authorship."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/CatenaAureaNewEdV6/CatenaAureaNewEdV6_djvu.txt"
+provenance = "Corrected from the retained optical text artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-ia.ocr-109bb1e4 (SHA-256 109bb1e4d903cb17389ccd90e61f98686b83aabea7c71ed2f5f924b4319ba6a2) by the correction record artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia.recipe-49295589. No wording was supplied by a model or taken from a modern electronic edition; one such edition was used to find doubtful places and to choose between stops on which the optical texts divided."
+retrieved = "2026-12-23"
+sha256 = "647a7c1a5b076c78dc1c78ec48ae9586350ae9db3fdef0639e83bc633e139eae"
+byte_size = 1323516
+path = "src/sources/works/thomas-aquinas/catena-aurea-in-ioannem/editions/1874-english-oxford-checked-ia/artifacts/text-647a7c1a/source.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia.recipe-49295589"
+transformation = "Apply the operations stated in artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-checked-ia.recipe-49295589 to the exact optical text. One chapter heading, Gospel verse or named comment per LF line."
+notes = "The volume’s spelling, capitals and names of the Fathers are kept, and its printed errata are not applied. The text has not been compared with the scan on every page."

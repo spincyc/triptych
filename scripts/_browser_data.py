@@ -358,6 +358,9 @@ FAMILIES: tuple[dict[str, Any], ...] = (
         (
             "src/web/browser/catena/catena-model.js",
             "src/sources/inventories/author-standing-v1.toml",
+            "src/sources/inventories/catena-reader-notes-v1.toml",
+            "src/sources/inventories/catena-text-marks-v1.toml",
+            "src/sources/inventories/catena-work-dates-v1.toml",
             "src/sources/inventories/noncommercial-permissions-v1.json",
         ),
         delivery="browser-data",

@@ -602,17 +602,13 @@ changing a source record.
 Tools that need the whole library read it from one disposable entry under
 `build/source-library/`, keyed by the path, mtime and size of each file under
 `src/sources` and the publication trees. After an edit the first process
-rebuilds it, parsing again only the authors whose manifests changed and
-running every validation, while other processes wait instead of building beside
-it. `make source-library` (`make/source-library.mk`) is the producer the
+rebuilds it, taking unchanged records from the store of parsed records
+described below and running every validation, while other processes wait
+instead of building beside it. `make source-library` (`make/source-library.mk`) is the producer the
 library-reading gates depend on: run it once after a batch of source edits and
 before starting several checks by hand. A new gate that loads the library
 belongs in that file's consumer list. In code, use `named_library` for a few
-named records, and pass `defer_text=True` to `load_library` when the answer
-does not need passage text, which is about three quarters of the memory;
-`record_data` returns the exact table for the records that do. Worktrees can
-share one parse store through `TRIPTYCH_LIBRARY_PARSED_DIR`, and
-`TRIPTYCH_LIBRARY_CACHE=0` forces a full, uncached load.
+named records. `TRIPTYCH_LIBRARY_CACHE=0` forces a full, uncached load.
 
 Use hydration only for registered, affirmatively distributable payloads. A proposed
 archive route is not proof that an upload exists: do not claim a remote pack
@@ -779,6 +775,13 @@ review obligation, not permission to copy a new value mechanically.
 Catalog-only leads have no fingerprint because no exact witness has yet been
 reviewed.
 
+A work's `locus_pattern` says which loci its passages and bindings may use.
+Widening it on the record moves the fingerprint of every binding on that work.
+When a division the work really has falls outside the pattern, add it instead
+to `src/sources/inventories/source-locus-patterns-v1.toml`: the `work_id`, a
+`pattern` for the further loci only, and its `basis` in the printed work. A
+locus is valid when either pattern admits it, and no fingerprint moves.
+
 An indexable segment with `physical_line_ranges` is searchable only within
 those ranges of its exact controlling artifact. A segment that has only
 `artifact_page_ranges` is not searchable by the repository's raw-line modes.
@@ -882,6 +885,17 @@ The registered tools separate source identity, reading, migration, and physical 
 | `source-inventory` | the publication-source inventory and its classification review |
 | `source-family-migration` | the reviewed family-migration ledger |
 | `artifact-store` | verify and explicitly hydrate exact binary delivery |
+
+Parsing every record costs minutes of processor time, so the validator, the
+Catena and the audit share one store of parsed records in `build/parsed-cache`.
+It answers only for the exact bytes of a source file read on that call, never
+for its date or size, and every entry is checked before it is used. The TOML
+records are in `records-v3.sqlite` there; `records-v2.sqlite` and `records.sqlite`
+are earlier forms that nothing reads any more and may be removed. A loaded library leaves the text of each passage there
+until a tool asks for it: a tool that walks all the records should read only
+the fields it needs. A store that has grown to 3 GB with the records of
+changed sources is emptied and filled afresh. It may be deleted at any time, and
+`TRIPTYCH_PARSED_CACHE=off` turns it off.
 
 A work is often held only inside another record: a Migne volume, an Opera
 omnia tome, an anthology, a periodical, or a whole-volume layer filed under one

@@ -23,6 +23,7 @@ import _artifact_store
 import _canon
 import _catena
 import _catena_audit
+import _catena_notes
 import _catena_scope
 import _containment
 import _coverage
@@ -43,6 +44,11 @@ PRIORITIES = (
     "resolve-recorded-gap", "acquire-original", "locate-english-expression", "review-author-standing",
     "original-verified-english-gap", "all-requested-expressions-verified", "excluded",
 )
+
+
+# What a passage without a row can be, once it is reviewed, in a work read to its end. A redundant
+# container is a longer cut whose words finer passages of the same edition carry.
+SETTLED = ("no-scripture-commentary", "incidental-citation", "redundant-container")
 
 
 def read_toml(path):
@@ -188,7 +194,7 @@ def reviewed_constituents(root, work_id, library, containers, scope):
 
 
 def expression_progress(root, row, library, edges, non_exegetical, native_reviews=None, *,
-                        containers=(), scope=None, attribution_holds=None):
+                        containers=(), scope=None, attribution_holds=None, withdrawn=None):
     native_reviews = {} if native_reviews is None else native_reviews
     wid, eid, aid = (row[key] for key in ("work_id", "edition_id", "artifact_id"))
     edition = library["editions"].get(eid, {})
@@ -250,7 +256,7 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
     if anthology and scope is None:
         scope = _catena_scope.Scope(root, works=library["works"])
     parts = reviewed_constituents(root, wid, library, containers, scope) if anthology else {}
-    held_authors = attribution_holds or {}
+    held_authors, withdrawn = attribution_holds or {}, withdrawn or {}
     accepted_holds = set()
     passages, evidence, registered_text = {}, {}, set()
     by_locus = defaultdict(list)
@@ -298,6 +304,9 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
             if finding["passage_sha256"] != passage_sha or not finding["basis"].strip():
                 raise ValueError(f"{pid}: stale or unsupported non-exegetical disposition")
             evidence[pid] = finding
+        elif pid not in edges and pid in withdrawn and "verified" in record["states"]:
+            # It was read against its original. The Catena shows a better translation instead.
+            evidence[pid] = {"disposition": "withdrawn-translation", "replaced_by": withdrawn[pid]["replaced_by"]}
         else:
             continue
         if volumes:
@@ -334,6 +343,8 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         "native_admitted": {u: [native_reviews[pid] for pid, _ in ids if pid in native_reviews]
                             for u, ids in by_unit.items() if any(p in native_reviews for p, _ in ids)},
         "non_exegetical": {u: [pid for pid, _ in ids if pid in non_exegetical] for u, ids in by_unit.items() if any(p in non_exegetical for p, _ in ids)},
+        **({"withdrawn": gone} if (gone := {u: [pid for pid, _ in ids if pid in withdrawn] for u, ids in by_unit.items()
+                                            if any(p in withdrawn for p, _ in ids)}) else {}),
         **({"attribution_held": {u: [pid for pid, _ in ids if pid in accepted_holds]
                                   for u, ids in by_unit.items() if any(pid in accepted_holds for pid, _ in ids)}}
            if anthology else {}),
@@ -615,8 +626,9 @@ def report(root=_catena.ROOT, *, book=None, work=None):
     reviews = _catena._load_yaml(root / _catena_audit.REVIEW_PATH)["reviews"]
     attribution_holds = {r["passage_id"]: r for r in reviews if r["disposition"] == "unresolved-author-or-work"}
     non_exegetical = {r["passage_id"]: r for r in reviews
-                      if r["disposition"] in ("no-scripture-commentary", "incidental-citation")}
+                      if r["disposition"] in SETTLED}
     native_reviews = _septuagint.Catalogue(root).native_reviews_by_passage()
+    withdrawn = _catena_notes.load(root).withdrawn
     receipt = read_toml(root / REGISTER)
     if receipt["schema"] != 1:
         raise ValueError(f"{REGISTER}: unsupported schema")
@@ -628,7 +640,7 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         seen_editions.add(eid)
         entry(expression["work_id"])["expressions"].append(expression_progress(
             root, expression, library, edges, non_exegetical, native_reviews, containers=holdings.containers,
-            scope=scope, attribution_holds=attribution_holds))
+            scope=scope, attribution_holds=attribution_holds, withdrawn=withdrawn))
 
     for artifact in library["artifacts"].values():
         if artifact["artifact_type"] == "latin-english-paragraph-concordance":
@@ -742,7 +754,8 @@ def collection_register(root, payload, output):
         "The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the "
         "author’s eligibility still requires review. The original and English columns count works with a complete "
         "edition whose native units and Scripture links have been checked. A work can count in several books. "
-        "The fragment column counts distinct passages with Clementine verse links in each book.", "",
+        "The fragment column counts the held texts with Clementine verse links in each book. "
+        "Each language version of a passage counts separately.", "",
         "Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in the table to read the "
         "work-level evidence, outstanding acquisition actions and recorded translation limits.", "",
     ]

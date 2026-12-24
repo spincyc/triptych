@@ -71,13 +71,22 @@ class CommentaryReaderTests(unittest.TestCase):
              patch.object(_catena, "_paragraph_files", side_effect=AssertionError("all paragraphs")):
             return reader.resolve(path, ROOT, self.index)
 
-    def assert_product(self, path):
+    def assert_product(self, path, unaddressed=()):
+        """The reader's answer is the published file, less the `unaddressed` keys.
+
+        Those say where the site keeps its packed files; this reader opens none.
+        """
         body = self.resolve(path)
         self.assertIsInstance(body, bytes, path)
         if self.data_root is not None:
             built = self.data_root / path
             if built.is_file():
                 expected = built.read_bytes()
+                if unaddressed:
+                    published = json.loads(expected)
+                    for key in unaddressed:
+                        published.pop(key)  # a key that is no longer published fails here
+                    expected = _catena._serialise(published).encode("utf-8")
                 self.assertEqual(len(body), len(expected), path)
                 self.assertEqual(hashlib.sha256(body).hexdigest(), hashlib.sha256(expected).hexdigest(), path)
         return json.loads(body)
@@ -102,7 +111,7 @@ class CommentaryReaderTests(unittest.TestCase):
                     self.assertTrue(all(type(value) is int for value in bounds))
 
     def test_catena_catalog_and_selected_chapters_match_published_bytes(self):
-        self.assert_product("structure/catena/index.json")
+        self.assert_product("structure/catena/index.json", ("chapter_packs", "text_parts", "authors"))
         for folder, chapter in (("01-gen", 1), ("47-matt", 9), ("48-mark", 10), ("21-ps", 50)):
             path = f"structure/catena/{folder}/{chapter:03}.json"
             with self.subTest(path=path):
@@ -128,12 +137,16 @@ class CommentaryReaderTests(unittest.TestCase):
         path = self._sample_passage_path("origen")
         identifier = Path(path).stem
         selected_path = self.index.record_path(identifier)
+        # A linked English version is opened to see that it is in English.
+        linked = {self.index.record_path(link["passage_id"])
+                  for row in _catena.load_edges(ROOT)["fragments"] if row["passage_id"] == identifier
+                  for link in row.get("english_versions") or ()}
         reads = []
         original = self.index.read
 
         def selected(relative):
             reads.append(relative)
-            if "/passages/" in relative and relative != selected_path:
+            if "/passages/" in relative and relative != selected_path and relative not in linked:
                 raise AssertionError(f"unselected passage read: {relative}")
             return original(relative)
 
@@ -177,7 +190,7 @@ class CommentaryReaderTests(unittest.TestCase):
         self.assert_product("structure/catena/scripture/32-dan.json")
 
     def test_paragraphs_retain_printed_and_projected_distinction(self):
-        self.assert_product("structure/paragraphs/index.json")
+        self.assert_product("structure/paragraphs/index.json", ("pack_mode", "pack_prefix", "pack_suffix"))
         kjv = self.assert_product("structure/paragraphs/king-james-version/01-gen/001.json")
         self.assertIn("printed", kjv["breaks"].values())
         self.assertIn("projected", kjv["breaks"].values())
@@ -212,6 +225,14 @@ class CommentaryReaderTests(unittest.TestCase):
         chapters = {path: json.loads(self.resolve(path)) for path in paths}
         from _reader_products import MANIFESTS
         editions = json.loads(self.index.read(MANIFESTS))["bibles.json"]["bibles"]
+        # No chapter is left without a record or with leads alone, and none that
+        # an edition cannot place. The adapter still tells all three apart, so
+        # three chapters stand for them.
+        exodus = next(row for row in catalog["held"] if row["token"] == "Ex")
+        exodus["present"].remove(40)
+        chapters["structure/catena/02-ex/003.json"]["fragments"] = []
+        chapters["structure/catena/21-ps/002.json"]["refusals"] = {editions[0]["id"]: [
+            {"chapter": 2, "verse": None, "kind": "displaced", "note": "The verses are divided differently."}]}
         return {"index": catalog, "chapters": chapters, "editions": editions}
 
     def adapter_density(self, fixture):

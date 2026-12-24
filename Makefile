@@ -527,7 +527,7 @@ check-publication-inventories: check-source-graph
 DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-rights \
 	check-proper-chronology-current check-source-graph check-document-schemas \
 	deployment-calendar-masses check-generated-documents-current \
-	check-artifact-delivery check-snapshot-delivery check-papal-inputs \
+	check-artifact-delivery check-snapshot-delivery check-papal-inputs check-catena \
 	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary \
 	check-site-languages
 
@@ -1250,20 +1250,16 @@ check-catena:
 	else echo "PyYAML missing; skipping catena check"; fi
 
 # `check-catena` proves the scripture edge; these two prove that what the
-# browser is served over it is what the generator produces NOW. `structure`
-# and `paragraphs` write 12,049 hash-bound files under
-# src/web/data/structure/, and nothing gated them: a change to the derivation
-# moved every one of them silently. That is the same defect
-# `check-propers-structure` was added for on 2026-09-03, at four orders of
-# magnitude more files. Both verbs write nothing under `--check`;
+# browser is served over it is what the generator produces NOW. Without them a
+# change to the derivation moves every file it writes and nothing says so, the
+# defect `check-propers-structure` was added for on 2026-09-03. Both verbs
+# write nothing under `--check`;
 # `scripts/_catena.py structure` and `... paragraphs` are what fix a failure.
 #
-# Both read and compare tracked files under `src/` and neither wants a build,
-# so neither belongs in `check-typeset`. They part company on cost, which is
-# measured rather than assumed: `paragraphs --check` compares 5,548 files in
-# 0.8s and is a `check` member; `structure --check` takes 348s over 1,914,
-# because it regenerates the catena to compare and spawns node once per book,
-# so it is in $(EXPENSIVE_SOURCE_CHECKS) and `make check` names it as not run.
+# Neither wants a typeset build, so neither belongs in `check-typeset`. They
+# part company on cost: `paragraphs --check` is quick and is a `check` member;
+# `structure --check` regenerates the whole Catena to compare, so it is in
+# $(EXPENSIVE_SOURCE_CHECKS) and `make check` names it as not run.
 # Guarded on PyYAML for the reason `check-catena` above them is --- the script
 # reads the calendars through it --- and the skip says so rather than
 # reporting a check that did not run.

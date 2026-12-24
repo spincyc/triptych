@@ -351,7 +351,16 @@
     if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
       throw new T.NotFound(passageId + ' is not in ' + target.path);
     }
-    return pack[target.key];
+    // One text is published once: a passage the Catena shows is kept with its
+    // chapter there, and this bucket says where.
+    const path = M.textPartPath(pack[target.key]);
+    if (path === '') return pack[target.key];
+    if (!path) throw new Error('The text location recorded for ' + passageId + ' cannot be used.');
+    const part = await textPacks.load(path);
+    if (!part || typeof part !== 'object' || !Object.prototype.hasOwnProperty.call(part, target.key)) {
+      throw new T.NotFound(passageId + ' is not in ' + path);
+    }
+    return part[target.key];
   }
 
   async function openEdition(work, edition, wantedPassage, canonicalize, nativeKey) {
@@ -1017,10 +1026,10 @@
     } catch (error) {
       return null;
     }
+    const wanted = M.passageEdition(pointer);
     for (const work of spine.works || []) {
-      if (work.id !== pointer.work_id) continue;
       for (const edition of work.editions || []) {
-        if (edition.id === pointer.edition_id) return { work: work, edition: edition };
+        if (edition.id === wanted) return { work: work, edition: edition };
       }
     }
     return null;

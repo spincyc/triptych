@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.rabanus-maurus.enarrationes-in-librum-numerorum.2026-triptych-claude-english.english-text-8bcd5618"
+edition_id = "edition.rabanus-maurus.enarrationes-in-librum-numerorum.2026-triptych-claude-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by Claude (Anthropic AI model, claude-opus-5-6) from the public-domain Latin of Migne, PL 108. Triptych contributors offer it under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "Written by the model while reading each Latin passage. A script then compared passage ids, length and bracketed references with the Latin."
+retrieved = "2026-12-23"
+sha256 = "8bcd5618e55fb3f964ecfc4fafe7386650d969a8341737d235ef928fe50a1686"
+byte_size = 866753
+path = "src/sources/works/rabanus-maurus/enarrationes-in-librum-numerorum/editions/2026-triptych-claude-english/artifacts/english-text-8bcd5618/source.txt"
+indexable = true
+projected_from = ["artifact.rabanus-maurus.enarrationes-in-librum-numerorum.2026-12-23-migne-pl108-wikisource.latin-text-ce3f8146"]
+transformation = "Translate each Latin passage in full, in order, into modern English. The passages follow the order of the Latin, with a blank line between them."
+encoding = "utf-8"

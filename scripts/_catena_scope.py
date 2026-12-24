@@ -75,6 +75,15 @@ class Scope:
             return _decision("unreviewed", "Registry does not establish Catholic communion for this author; a work-specific historical review is required.", person)
         return _decision("eligible", "Author's cited standing record establishes Catholic communion or received patristic standing.", person)
 
+    def shown_name(self, name: str) -> str:
+        """The registry's name for this person, whichever form a record or a harvest has.
+
+        One person has one name everywhere on the page. A name that is not
+        registered is shown as it was given, and is never joined to another.
+        """
+        person = self.registry.for_name(name) if self.registry else None
+        return str(person["name"]) if person else name
+
     def allowed_author(self, name: str) -> bool:
         return self.author_decision(name)["eligible"]
 

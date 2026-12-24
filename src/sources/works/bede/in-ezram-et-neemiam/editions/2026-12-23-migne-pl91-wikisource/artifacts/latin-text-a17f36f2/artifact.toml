@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-ezram-et-neemiam.2026-12-23-migne-pl91-wikisource.latin-text-a17f36f2"
+edition_id = "edition.bede.in-ezram-et-neemiam.2026-12-23-migne-pl91-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s eighth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230929 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "a17f36f2b01e9155d71e8238ba9f202c0e0ce62c762c535b74cb7f77d5991d70"
+byte_size = 338511
+path = "src/sources/works/bede/in-ezram-et-neemiam/editions/2026-12-23-migne-pl91-wikisource/artifacts/latin-text-a17f36f2/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.bede.in-ezram-et-neemiam.2026-12-23-migne-pl91-wikisource.wikitext-delivery-b1f11c3d"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

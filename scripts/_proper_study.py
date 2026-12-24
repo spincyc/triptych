@@ -449,7 +449,7 @@ def _source_library(root: Path, *, metadata_only: bool = False):
         return library_tool, _HELD_LIBRARY[entry]
     _HELD_LIBRARY.clear()
     library = library_tool.load_library(
-        root, check_binding_fingerprints=False, defer_text=True, _cache_entry=entry)
+        root, check_binding_fingerprints=False, _cache_entry=entry)
     if entry is not None:
         _HELD_LIBRARY[entry] = library
     return library_tool, library

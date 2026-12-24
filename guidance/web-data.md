@@ -290,38 +290,121 @@ at once, so it belongs in one coherent change rather than in pieces.
 inside it, never at the shape of one view of it, and everything is collapsed by
 default so the payload is usually never fetched at all.
 
-The catena is the worked example and the measurement is the argument. Its book
-file was 605,923 bytes — 459,992 of prose from thirteen fragments that all sit
-on Genesis 1, and 138,665 of leads about the other forty-nine chapters — and the
-browser fetched the whole of it to render any chapter. A reader on Genesis 40
-downloaded 606 KB to be told nothing is held there. It is now two layers:
+The catena is the worked example and the measurement is the argument. A reader
+wants one chapter, and then a few passages of it, so those are the two cuts:
 
-| Layer | Addressed by | Holds |
+| File under `structure/catena/` | Addressed by | Holds |
 | --- | --- | --- |
-| `<NN-book>/<chapter>.json` | the chapter | who comments here, and what is led to, refused or blocked. **No prose.** |
-| `text/<passage_id>.json` | the fragment | one fragment's words, and the apparatus explaining them |
+| `chapters/<NN-book>/<CCC>.json.gz` | the chapter | who comments here, each English version's opening words, and what is led to, refused or blocked |
+| `parts/<NN-book>/<CCC>-<n>.json.gz` | the passage's home chapter | the words of some passages, and the apparatus explaining them |
 
-Measured on Genesis after the split: the median chapter spine is 2,887 bytes and
-the worst is 15,107; Genesis 40 is 2,745 bytes against 605,923, which is 0.45%
-of what it was. Opening one fragment costs a median 26,925 bytes and at worst
-203,349 — paid only by the reader who opens it.
+`_catena_products.py` makes both cuts and states every limit: a chapter is at
+most 240 KB on the wire and a part at most 256 KB, and the build stops at a file
+over its limit. One file per book was tried first and cost a reader of Psalm 1
+the whole Psalter. Splitting the words from their apparatus was tried too; each
+opened passage then cost two requests into two hashed buckets, most of whose
+contents belonged to other books.
 
-The two addressings are the point, not an inconsistency. A fragment may span
-chapters. Addressed **by** chapter it is *named* under both, which is what the
-page promises; if its text were also *stored* by chapter it would be written
-into both — the multiplication `browser-core.js` forbids, and which
-`guidance/catena.md` Rule 6 forbids a second time, because a fragment cut at a
-boundary attributes to one chapter words written about another. A chapter with
-nothing at all gets no file, and `index.json` lists which chapters have one, so
-the empty commentary case costs no spine request.
+**A passage's words are stored once, in its home chapter:** the first chapter of
+its first recorded extent. A fragment that spans chapters is *named* under every
+one of them, and each row's `part` says where the words are. Writing the text
+into each chapter would be the multiplication `browser-core.js` forbids, and
+cutting it at the boundary would break Rule 6 of `guidance/catena.md`, because a
+fragment cut there attributes to one chapter words written about another.
+Passages stand in a part in reading order and the versions of one passage are
+never divided between two parts, so changing language costs no request.
+`_catena.TextParts` is the only place the part is chosen. The Source
+Library asks it too, and keeps `{"part": <path>}` where it would have kept a
+second copy of the words.
+
+A chapter with nothing at all gets no file, and `index.json` lists which chapters
+have one, so the empty commentary case costs no spine request.
+
+A chapter row carries what a reader needs before opening anything:
+
+- `opening`: the first words of an English version, or of any version that has no
+  English one, at most 180 characters, cut at a word. A number, label or heading
+  printed ahead of the words is passed over; nothing is added. Where a chapter
+  would exceed its limit every opening in it is cut to the same shorter length;
+  only Genesis 1 comes near it.
+- `relation`: `direct`, `passing` or `bookwide`. `bookwide` is an extent over the
+  whole book or more than three chapters. Otherwise the work's own subject
+  decides, once per work: `passing` when this book is not what the work is about.
+- `part`: the text part, without prefix or suffix.
+- `english_versions`: the English passages that render this one, and whether each
+  renders the whole. The evidence for a pairing is apparatus, so it stands with
+  the words, in the part entry's own `english_versions`.
+- on its source, `person`, the author-standing registry's id, and
+  `translation_kind`: `human`, `machine` or `machine-assisted`. An original has
+  none. **A translation without one is a translation whose record does not say
+  who or what made it.** `check-catena` lists those editions, and a page says the
+  same instead of assuming a person.
+- on its source, `date_text`, where there is one: the date of composition in the
+  recorded words (`ca. 366–384`), which is what a page prints. `date` is the first
+  year of it, taken only to sort by.
+- on its source, `first_published`: the year a work was first printed, given only
+  where that is known and may be all that is known. A page prints it as "First
+  published 1614". It is never `date`, and a work with nothing else stands among
+  the undated.
+- on its source, `standing_note` and `quality_note`: a sentence on the author's
+  standing or on the state of this text.
+
+What the source records do not say comes from three files in
+`src/sources/inventories/`, read by `scripts/_catena_notes.py` and nowhere else. A
+row on anything not held stops the build.
+
+| File | Holds | Becomes |
+| --- | --- | --- |
+| `catena-reader-notes-v1.toml` | `[[authors]]` with `person_id`, `works`, `note`; `[[editions]]` with `edition_id`, `note` | `standing_note`, `quality_note` |
+| `catena-work-dates-v1.toml` | `[[works]]` with `work_id`, `kind`, `display`, `sort_year`, `basis`, `source` | `composition`: `date` and `date_text`, where neither the work nor the text is dated. `first-publication`: `first_published` |
+| `catena-text-marks-v1.toml` | `[unpaired]`, translations whose original was withdrawn; `[headings]`, a publisher's heading set over an author's words | `quality_note`, while that original is not published; the heading is left out of the published words |
+| the same file | `[[misprints]]` with `passage_id`, `note`, `basis`: a misprint of the original that would mislead a reader, on the translation | `quality_note` |
+| the same file | `[[withdrawn]]` with `passage_id`, `replaced_by`, `reason`: a wrong translation and the one shown instead | `withdrawn` in the file of each chapter where the second stands: a saved link to the first opens the second and gives the reason. The first has no row in `fragment-loci`, the second has one, and the build stops if it is otherwise |
+
+One person has one name on the page, the registry's `name`, whichever form a work
+record or a harvest cites. Names are joined only where the registry lists both forms
+for one person; a caution that a record sets beside a name ("under whose name the
+fragments are printed") is said in `catena-reader-notes-v1.toml` instead.
+
+Leaving out a heading is the one way in which published words differ from the
+source record. The record keeps the heading, each one is listed in full, and the
+build stops if a passage does not begin with the heading listed for it. The Source
+Library's projection leaves out the same headings, so both show one text.
+
+The chapter's `passages` counts its passages with the versions of one counted
+once; `fragments` holds a row for each version. Only a `whole` link joins rows into
+one passage. A version tied by `excerpt` is shown under every original it serves,
+never joins them, and is not counted as a passage of its own when at least one of
+its originals is in the chapter. `passages_of` in `scripts/_catena_products.py`
+holds this rule for the chapters, the index and `authors.json.gz`, and
+`catena-passages.js` for the page; a test compares them on the built files.
+
+`authors.json.gz` lists every author held, by registry id, with each work's date
+or none, its kind, the books and chapters where it is held, and how many of its
+passages have a human or a machine English version. Counts there are of passages,
+not of versions.
 
 Scripture has a separate, complete addressing layer:
 `structure/catena/scripture/<canon.path>.json`, discovered through the Catena
 index's `scripture` prefix. `python3 scripts/_catena.py structure` writes one
 file per canonical book with schema `triptych-catena-scripture/v1`, its `token`,
 and every chapter under `chapters`. Each chapter is an ordinary Vulgate-numbered citation with
-precomputed addressing loci, edition departures, and refusals. It carries no
-verse text and exists even where the commentary spine holds nothing.
+precomputed addressing loci, edition departures, verse links, and refusals. It
+carries no verse text and exists even where the commentary spine holds nothing.
+
+`links` says which canonical verses each printed verse carries. Its key is an
+edition ID, and `*` answers for every edition without an entry of its own. The
+value is `"identity"`, where the printed and canonical numbers are the same, or a
+list of runs. A run gives the printed `chapter`, `first` and `last`, `book` when
+it is another book, and `canonical: [first, last]`. Where the two lengths are
+equal the run is in step; where they differ, each printed verse in it carries
+every canonical verse named. King James Psalm 3:7, for one, carries canonical
+7 and 8. **A printed verse in no run has no established correspondence**, and is
+shown without a link. An edition listed in `refused` has no `links` entry and must
+not take the one under `*`. Every highlight, count and address on the page is
+keyed by the canonical verse, and the page prints the edition's own number.
+`scripts/_catena_alignment.py` makes the table; the rule is in
+[Catena](catena.md#2-the-anchor-is-canonical-the-display-is-projected).
 
 The browser and terminal reader fetch this book file lazily and read the
 edition's native ranges in their recorded order, including splits across
@@ -334,15 +417,43 @@ only select the loci already computed for that edition.
 
 The trade is real and is stated on the page rather than hidden: text that has
 not been fetched is not in the document, so the browser's own find-in-page
-cannot reach it. That is why each fragment's length is printed beside its name —
-a reader chooses what to open knowing how long it is.
+cannot reach it. That is why the page prints the opening words of every passage it
+lists, and why the commentary has a search of its own.
 
 Each Catena book entry in `held` includes `commentary_chapters` in canonical
 order. Only chapters with admitted excerpts appear. Each row gives the chapter
-number, its fragment count and the count in English. A cross-chapter passage
-counts once in each chapter where it can be read. The separate `present` list
-continues to address every chapter spine, including those with research only.
-Both readers can locate a readable chapter without fetching its text.
+number, its count of versions (`fragments`) and of passages (`passages`), and
+the count of versions in English. A cross-chapter passage counts once in each
+chapter where it can be read. The separate `present` list continues to address
+every chapter spine, including those with research only. The terminal reader lists
+the readable chapters from it without fetching their text.
+
+**Commentary search is one more product of the same build.**
+`scripts/_catena_search.py` reads the chapters and text parts just written, and
+nothing else, and writes `structure/catena/search/`:
+
+- `index.json`: the first word of each word file, and how many documents there are;
+- `documents.json.gz`: what ranking and filtering need, for every document;
+- `documents/<nn>.json.gz`: passage ids, text parts and verses, in runs;
+- `words/<nnn>.json.gz`: the words in alphabetical runs, with every place each stands.
+
+A passage the rights gate kept back is in no part, so it cannot be found here. An
+English version is searched as its own document; a passage with no English is
+searched in the language it has. One result is one passage, shown in its best
+version; an excerpt that serves several originals is a result of its own.
+
+`index.json` carries a digest of the exact chapters and parts it was made from.
+`structure` therefore makes the index last, and removes the old one before it
+starts. `--no-search` and `--book` leave it out for development and leave no old
+one behind. `tools/public-alpha` refuses an artifact whose index is missing or was
+made from other files, and `structure --check` rebuilds it and compares bytes. The
+index may take 290 files and 28 MB. A word file is about 90 KB, so that a search for
+two words costs a reader about 270 KB with the tables. The forms of one word are never
+divided, because a search for it needs them all: "God" alone takes 230 KB. A larger
+corpus makes heavier word files, never more of them, and both limits are met at about
+the same size. The build stops there:
+raising it is a decision about the [site's budget](#packed-jsongz-transport-data-origin-seam-and-artifact-budgets),
+not a repair.
 
 A Catena text payload may additionally carry `snippets`, reviewed internal
 Scripture links governed by [Catena](catena.md#verse-specific-excerpts-within-a-held-passage--2026-11-08).
@@ -1251,21 +1362,25 @@ static-hosting limits:
 - **Pack layout:** Top-level manifests (`bibles.json`,
   `structure/<family>/index.json`, `structure/act-history/<slice>.json`) remain
   plain `.json` and declare their pack transport metadata (`text_packs`,
-  `edition_packs`, `apparatus_packs`, `book_packs`, `unit_packs`, `mass_packs`,
+  `edition_packs`, `chapter_packs`, `text_parts`, `unit_packs`, `mass_packs`,
   `pack_mode`, `chapter_pack_mode`). Indexed Lectern and `?data=fixture` omit
   pack descriptors so browser models fall back transparently to single logical
   `.json` paths.
   - `paragraphs`: per-edition `structure/paragraphs/<edition>.json.gz` (7 packs).
-  - `sources`: 512 hash buckets `structure/sources/text-packs/<000..511>.json.gz`,
+  - `sources`: 256 hash buckets `structure/sources/text-packs/<000..255>.json.gz`,
     256 hash buckets `structure/sources/edition-packs/<000..255>.json.gz` (with
     repeated artifact metadata folded onto `artifacts[]`), and gzipped
-    `catalogue/*.json.gz` shards. Within each text bucket, the writer orders
-    entries by language and then passage ID so gzip can reuse nearby phrases.
-    Readers still look up each passage by its ID.
-  - `catena`: per-book `structure/catena/books/<NN-book>.json.gz` and 128
-    textless apparatus buckets `structure/catena/apparatus-packs/<000..127>.json.gz`;
-    canonical passage `text` is read from `sources`'s shared `text-packs` and
-    cross-family referential integrity is verified by `tools/public-alpha verify`.
+    `catalogue/*.json.gz` shards. A passage the Catena shows is held in its bucket
+    as `{"part": "structure/catena/parts/…"}`, and the reader follows that path
+    with the same passage ID. Within each text bucket, the writer orders entries
+    by language and then passage ID, pointers last, so gzip can reuse nearby
+    phrases. Readers still look up each passage by its ID.
+  - `catena`: chapter shards `structure/catena/chapters/<NN-book>/<CCC>.json.gz`,
+    text parts `structure/catena/parts/<NN-book>/<CCC>-<n>.json.gz`, and
+    `structure/catena/authors.json.gz`, as set out under
+    [Fragmentation](#fragmentation-chapter-addressed-spine-content-addressed-payload).
+    `tools/public-alpha verify` proves that every row reaches its words and that
+    every pointer in `sources` names the part that holds them.
   - `act-history`: 64-bucket `code-of-canon-law/unit-packs/<00..63>.json.gz`
     (1-bucket packs for smaller slices) plus gzipped `catalogue.json.gz`,
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
@@ -1295,5 +1410,24 @@ static-hosting limits:
     400 MB / fail >= 600 MB; file count warn >= 12,000 / fail >= 20,000; single
     file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and
     `SHA256SUMS` < 5 MB each.
+  - Commentary search (`scripts/_catena_search.py`, asserted by the build and by
+    `tools/public-alpha`): 290 files and 28 MB.
+
+    Measured on 2026-12-23 over the whole published site, with the checker's own
+    functions (MB = 1,000,000 bytes):
+
+    | | Files | Uncompressed | `tar.gz` |
+    | --- | ---: | ---: | ---: |
+    | Commentary as book packs, no search | 8,989 | 801.8 MB | 520.2 MB |
+    | Commentary as chapters and text parts, no search | 11,433 | 795.9 MB | 515.3 MB |
+    | The same with search | 11,592 | 818.2 MB | 537.6 MB |
+    | With the texts added since, on 2026-12-24 | 11,746 | 838.6 MB | about 557 MB |
+
+    The last row is the first with the commentary and Source Library data of that
+    day in place of the old. It leaves 11 MB under the uncompressed limit, which is
+    the site limit nearest to being met.
+
+    Search is 24.9 MB of it, for 62,227 documents, about 0.4 KB each. Its own limit
+    of 28 MB leaves room for about 7,500 more.
   - All privacy, quarantine, and liturgical rights scanners decompress
     `.json.gz` payloads and `native-tex/source-packs/*.bin` before inspection.

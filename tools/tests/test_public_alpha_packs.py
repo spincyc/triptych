@@ -189,36 +189,54 @@ class PublicAlphaPacksTest(unittest.TestCase):
         with self.assertRaisesRegex(self.tool.ReleaseError, "permission-scoped rights"):
             self.tool.web_data_files()
 
-    def test_catena_apparatus_pack_requires_matching_sources_text_pack_entry(self) -> None:
+    def replaced(self, data: Path, relative: str, body: object) -> Path:
+        """A copy of a data root with one plain file changed."""
+        import shutil
+        copy = Path(tempfile.mkdtemp(dir=self.root)) / "browse"
+        shutil.copytree(data, copy)
+        (copy / relative).write_text(json.dumps(body), encoding="utf-8")
+        return copy
+
+    def test_a_catena_index_without_a_word_index_is_refused(self) -> None:
+        data = self.root / "only-an-index"
+        self.assertEqual(self.tool._verify_catena_search(data), [])
+        (data / "structure/catena").mkdir(parents=True)
+        (data / "structure/catena/index.json").write_text("{}")
+        self.assertEqual(self.tool._verify_catena_search(data), ["structure/catena/search/index.json is missing"])
+
+    def test_every_catena_passage_has_its_words_once_where_both_pages_look(self) -> None:
         passage_id = "passage.augustine.confessions.test.1"
-        apparatus_bucket = bucket_name(passage_id, 128)
-        text_bucket = bucket_name(passage_id, 512)
+        chapter = "structure/catena/chapters/01-gen/001.json.gz"
+        part = "structure/catena/parts/01-gen/001-1.json.gz"
+        bucket = f"structure/sources/text-packs/{bucket_name(passage_id, 256)}.json.gz"
         self.write_json("src/web/data/structure/catena/index.json", {
-            "apparatus_packs": {
-                "schema": "triptych-hash-packs/v1",
-                "buckets": 128,
-                "prefix": "structure/catena/apparatus-packs/",
-                "suffix": ".json.gz",
-            },
-            "text_packs": {
-                "schema": "triptych-hash-packs/v1",
-                "buckets": 512,
-                "prefix": "structure/sources/text-packs/",
-                "suffix": ".json.gz",
-            },
+            "chapter_digits": 3,
+            "chapter_packs": {"schema": "triptych-catena-chapter-packs/v1",
+                              "prefix": "structure/catena/chapters/", "suffix": ".json.gz"},
+            "text_parts": {"schema": "triptych-catena-text-parts/v1",
+                           "prefix": "structure/catena/parts/", "suffix": ".json.gz"},
             "canon": [],
+            "held": [{"token": "Gen", "path": "structure/catena/01-gen/", "present": [1]}],
         })
-        self.write_gz_json(
-            f"src/web/data/structure/catena/apparatus-packs/{apparatus_bucket}.json.gz",
-            {passage_id: {"id": passage_id, "acknowledgement": "test"}},
-        )
-        self.write_gz_json(
-            f"src/web/data/structure/sources/text-packs/{text_bucket}.json.gz",
-            {passage_id: {"id": passage_id, "text": "In principio fecit Deus"}},
-        )
+        self.write_json("src/web/data/structure/sources/index.json", {
+            "text_packs": {"schema": "triptych-hash-packs/v1", "buckets": 256,
+                           "prefix": "structure/sources/text-packs/", "suffix": ".json.gz"},
+        })
+        row = {"id": passage_id, "part": "01-gen/001-1"}
+        words = {"id": passage_id, "text": "In principio fecit Deus", "acknowledgement": "test"}
+        sound = {chapter: {"fragments": [row]}, part: {passage_id: words}, bucket: {passage_id: {"part": part}}}
+        for relative, body in sound.items():
+            self.write_gz_json(f"src/web/data/{relative}", body)
         output = self.root / "assembled"
         with mock.patch.object(self.tool, "web_browser_pages", return_value={}):
             self.tool.assemble_web_data(output, True, {})
+        # The word index has its own tests, on a real build; here, that its fault is a fault of the artifact.
+        search = mock.patch.object(self.tool, "_verify_catena_search", return_value=["the index is stale"])
+        with search:
+            self.assertEqual(self.tool.verify_web_data(output), ["the index is stale"])
+        search = mock.patch.object(self.tool, "_verify_catena_search", return_value=[])
+        search.start()
+        self.addCleanup(search.stop)
         import _gzip_packs
         inspect_pack = mock.Mock()
         with self.tool.held_repository_inputs():
@@ -226,40 +244,58 @@ class PublicAlphaPacksTest(unittest.TestCase):
             with mock.patch.object(_gzip_packs, "gunzip_bytes", wraps=_gzip_packs.gunzip_bytes) as read:
                 self.assertEqual(self.tool.verify_web_data(output, inspect_pack=inspect_pack), [])
             compressed_reads = [call for call in read.call_args_list if _gzip_packs.is_gzip(call.args[0])]
-            self.assertEqual(len(compressed_reads), 2)
-            self.assertEqual(inspect_pack.call_count, 2)
-            self.assertEqual({call.args[0] for call in inspect_pack.call_args_list}, {
-                f"browse/structure/catena/apparatus-packs/{apparatus_bucket}.json.gz",
-                f"browse/structure/sources/text-packs/{text_bucket}.json.gz",
-            })
+            self.assertEqual(len(compressed_reads), 3)
+            self.assertEqual({call.args[0] for call in inspect_pack.call_args_list},
+                             {f"browse/{relative}" for relative in sound})
+
+        def errors_with(relative, body):
+            path = output / "browse" / relative
+            held = path.read_bytes()
+            path.write_bytes(body) if isinstance(body, bytes) else write_gzip_json(path, body)
+            try:
+                return self.tool.verify_web_data(output)
+            finally:
+                path.write_bytes(held)
 
         # Reusing the Catena join's JSON cannot bypass Scripture validation.
-        source_pack = output / f"browse/structure/sources/text-packs/{text_bucket}.json.gz"
-        write_gzip_json(source_pack, {passage_id: {
-            "text": "In principio", "token": "Gen", "loci": {"vulgate": [{"chapter": 0}]},
-        }})
-        errors = self.tool.verify_web_data(output)
+        errors = errors_with(part, {passage_id: {
+            **words, "token": "Gen", "loci": {"vulgate": [{"chapter": 0}]}}})
         self.assertTrue(any("invalid chapter for Gen" in error for error in errors), errors)
         for invalid in (gzip_bytes(b'{"bad": "\xff"}'), gzip_bytes(b'{"bad":'), gzip_bytes(b"{}")[:-1]):
-            source_pack.write_bytes(invalid)
-            errors = self.tool.verify_web_data(output)
-            self.assertTrue(any("cannot read" in error and source_pack.name in error for error in errors), errors)
+            errors = errors_with(part, invalid)
+            self.assertTrue(any("cannot read" in error and "001-1.json.gz" in error for error in errors), errors)
 
-        # Removing the passage text from sources breaks cross-family verification.
-        write_gzip_json(
-            output / f"browse/structure/sources/text-packs/{text_bucket}.json.gz",
-            {},
-        )
-        errors = self.tool.verify_web_data(output)
-        self.assertTrue(any("absent from sources text packs" in err and passage_id in err for err in errors), errors)
+        for told, relative, body in (
+            ("hold passages without words", part, {passage_id: {**words, "text": " "}}),
+            ("name a text part that does not hold them", part, {}),
+            ("name a text part that does not hold them", chapter, {"fragments": [{**row, "part": "01-gen/001-2"}]}),
+            ("hold passages no chapter shows", chapter, {"fragments": []}),
+            ("sources text packs do not point to", bucket, {}),
+            ("sources text packs do not point to", bucket, {passage_id: words}),
+            ("point to a part that does not hold the passage", bucket, {passage_id: {"part": part + "x"}}),
+            ("neither words nor a pointer", bucket, {passage_id: {"part": part}, "passage.other": {"id": "x"}}),
+        ):
+            with self.subTest(told=told, relative=relative):
+                errors = errors_with(relative, body)
+                self.assertTrue(any(told in error for error in errors), errors)
 
-        # Duplicating canonical text inside catena apparatus packs is refused.
-        write_gzip_json(
-            output / f"browse/structure/catena/apparatus-packs/{apparatus_bucket}.json.gz",
-            {passage_id: {"id": passage_id, "text": "duplicated text"}},
-        )
+        # An index that names no place for the chapters or the words says so, whatever else it names.
+        for relative, name in (("structure/catena/index.json", "chapter_packs"), ("structure/catena/index.json", "text_parts"),
+                               ("structure/sources/index.json", "text_packs")):
+            index = json.loads((output / "browse" / relative).read_bytes())
+            del index[name]
+            with self.subTest(lost=name):
+                self.assertIn(f"{relative}: missing {name} descriptor",
+                              self.tool._verify_catena_text_parts(self.replaced(output / "browse", relative, index)))
+        old = self.replaced(output / "browse", "structure/catena/index.json", {"canon": [], "held": [], "text_packs": {}})
+        self.assertEqual(self.tool._verify_catena_text_parts(old),
+                         ["structure/catena/index.json: missing chapter_packs descriptor"])
+
+        missing = output / "browse" / chapter
+        missing.rename(missing.with_name("002.json.gz"))
         errors = self.tool.verify_web_data(output)
-        self.assertTrue(any("must not duplicate canonical passage text" in err for err in errors), errors)
+        self.assertTrue(any("chapter shards missing" in error for error in errors), errors)
+        self.assertTrue(any("the index does not record" in error for error in errors), errors)
 
     def test_unpublishable_edition_under_books_is_rejected(self) -> None:
         output = self.root / "assembled-unpub"

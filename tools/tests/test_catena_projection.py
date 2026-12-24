@@ -110,9 +110,10 @@ class ChapterProjectionTests(unittest.TestCase):
                 with self.subTest(chapter=chapter, edition=reader.id):
                     self.assertEqual(len(selected), len(set(selected)))
 
-    def test_whole_psalm_keeps_existing_edition_refusals(self) -> None:
+    def test_psalms_once_refused_whole_are_shown(self) -> None:
+        # One verse of each is divided differently; the rest never was in doubt.
         for chapter in (42, 92):
-            self.assertIn("catholic-public-domain-version", self.chapter("Ps", chapter)["refused"])
+            self.assertNotIn("catholic-public-domain-version", self.chapter("Ps", chapter).get("refused", {}))
 
     def test_identity_chapter_and_empty_commentary_chapter_are_present(self) -> None:
         chapter = self.chapter("Gen", 40)
@@ -128,31 +129,31 @@ class ChapterProjectionTests(unittest.TestCase):
             {"book": "Bel", "chapter": 1, "first": 1, "last": 1},
         ])
 
-    def test_reordered_daniel_runs_are_not_coalesced(self) -> None:
-        reader, bible = next(pair for pair in self.editions if pair[0].id == "king-james-version")
-        loci, problem = _catena._native_scripture_loci(
-            reader, bible, "Dan", [{"chapter": 3, "first": 53, "last": 60}],
-        )
-        self.assertEqual(problem, "")
-        song = [locus for locus in loci if locus.get("book") == "SgThree"]
-        self.assertGreater(len(song), 3)
-        starts = [locus["first"] for locus in song]
+    def test_a_reordered_song_is_read_as_printed_and_linked_by_what_it_says(self) -> None:
+        song = [locus for locus in self.native("Dan", 3, "king-james-version") if locus.get("book") == "SgThree"]
+        self.assertEqual([(locus["first"], locus["last"]) for locus in song], [(1, 68)])
+        runs = [run for run in self.chapter("Dan", 3)["links"]["king-james-version"] if run.get("book") == "SgThree"]
+        starts = [run["canonical"][0] for run in runs]
         self.assertTrue(any(left > right for left, right in zip(starts, starts[1:])))
 
-    def test_absent_and_unrecorded_verses_refuse_whole_chapter(self) -> None:
-        self.assertIn("king-james-version", self.chapter("Dan", 14)["refused"])
-        self.assertIn("king-james-version", self.chapter("Dan", 3)["refused"])
-        self.assertIn("no verse-level correspondence", self.chapter("Ecclus", 1)["refused"]["king-james-version"])
-        self.assertIn("revised-version-1895", self.chapter("Acts", 8)["refused"])
+    def test_absent_and_unrecorded_verses_do_not_refuse_the_whole_chapter(self) -> None:
+        for token, chapter, edition in (
+            ("Dan", 14, "king-james-version"), ("Dan", 3, "king-james-version"),
+            ("Ecclus", 1, "king-james-version"), ("Acts", 8, "revised-version-1895"),
+        ):
+            with self.subTest(token=token, chapter=chapter):
+                self.assertTrue(self.native(token, chapter, edition))
+                self.assertNotEqual(self.chapter(token, chapter)["links"][edition], "identity")
 
     def test_unestablished_esther_correspondence_is_not_identity(self) -> None:
-        self.assertIn("king-james-version", self.chapter("Esth", 15)["refused"])
+        self.assertIn("world-english-bible-catholic", self.chapter("Esth", 15)["refused"])
+        self.assertNotEqual(self.chapter("Esth", 15)["links"].get("king-james-version", "identity"), "identity")
 
-    def test_unrecorded_longer_native_chapter_is_not_silently_truncated(self) -> None:
-        problem = self.chapter("Mark", 9)["refused"]["king-james-version"]
-        self.assertIn("1-49", problem)
-        self.assertIn("1-50", problem)
-        self.assertIn("no chapter correspondence", problem)
+    def test_longer_native_chapter_is_not_silently_truncated(self) -> None:
+        # King James Mark 9:1 is the Vulgate's 8:39, and is read there.
+        self.assertEqual(self.native("Mark", 9, "king-james-version"), [{"chapter": 9, "first": 2, "last": 50}])
+        self.assertEqual(self.native("Mark", 8, "king-james-version"), [
+            {"chapter": 8, "first": 1, "last": 38}, {"chapter": 9, "first": 1, "last": 1}])
 
 
 class PassageControllerTests(unittest.TestCase):

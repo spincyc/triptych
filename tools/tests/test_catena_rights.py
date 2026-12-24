@@ -51,21 +51,18 @@ class RequiredCommentaryNoticeTests(CatenaFixture):
         directory, files, _ = _catena._structure_files(self.root, self.root / "out")
         self.assertFalse(any(path.parent == directory / "text" for path in files))
         index = json.loads(files[directory / "index.json"])
-        app_spec = index["apparatus_packs"]
-        bucket = _gzip_packs.bucket_name(self.passage_id, app_spec["buckets"])
-        app_pack = _gzip_packs.loads_json_or_gz(files[directory / "apparatus-packs" / f"{bucket}.json.gz"])
-        payload = app_pack[self.passage_id]
         folder = next(book["path"] for book in index["canon"] if book["token"] == "Gen")
-        book_pack = _gzip_packs.loads_json_or_gz(files[directory / "books" / f"{folder}.json.gz"])
-        spine = book_pack["chapters"][f"{1:0{index['chapter_digits']}d}"]
+        name = f"{folder}/{1:0{index['chapter_digits']}d}.json.gz"
+        spine = _gzip_packs.loads_json_or_gz(files[directory / "chapters" / name])
+        row = next(row for row in spine["fragments"] if row["id"] == self.passage_id)
+        payload = _gzip_packs.loads_json_or_gz(files[directory / "parts" / f"{row['part']}.json.gz"])[self.passage_id]
         return payload, spine
 
     def test_public_domain_words_and_metadata_gain_no_optional_notice(self) -> None:
         row = self.row()
         self.assertNotIn("acknowledgement", row)
         payload, spine = self.files()
-        self.assertNotIn("text", payload)
-        self.assertEqual(set(payload), {"id", "basis", "date_basis", "source_record"})
+        self.assertEqual(set(payload), {"id", "text", "basis", "date_basis", "source_record"})
         self.assertEqual(payload["source_record"]["artifact_id"], self.artifact_id)
         self.assertNotIn("acknowledgement", json.dumps(spine))
 
@@ -82,7 +79,7 @@ class RequiredCommentaryNoticeTests(CatenaFixture):
         self.artifact()
         row = self.row()
         payload, spine = self.files()
-        self.assertNotIn("text", payload)
+        self.assertTrue(payload["text"])
         self.assertEqual(payload["acknowledgement"], NOTICE)
         self.assertEqual(payload["basis"], row["basis"])
         self.assertNotIn(NOTICE, json.dumps(spine))

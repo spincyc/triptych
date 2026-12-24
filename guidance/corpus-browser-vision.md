@@ -289,7 +289,9 @@ accent, ink, wash, pale, row and line colours and the two section marks. No
 page forks a stylesheet for its identity. Since 2026-11-16 an instrument's
 title is set as a catalogue's is — small capitals in the reading face, a short
 rule in the section accent beneath, and the page mark set apart at the right —
-at an instrument's smaller size. The page mark is one of its section's two
+at an instrument's smaller size. Commentary is the exception: once a chapter is open
+its title is the chapter, because that is what the reader came for, and the page's
+name stands small beside it. The page mark is one of its section's two
 marks (Commentary's is now ✦ and History's ❦, formerly § and →), and the
 instrument wears its section's colour throughout: History's map and panels
 take the section's green instead of the brown `history.css` once forced on
@@ -344,7 +346,7 @@ bar is an open band — the section's rule above, a hairline below — at every
 width rather than a card on a desktop. Panels, notices and work cards keep
 their section rule but share `--radius`. An instrument retunes a size or a
 column, never these roles. The same look covers History's year controls,
-Commentary's verse-focus buttons and the Source Library's result pager; a
+Commentary's reference box and the Source Library's result pager; a
 checkbox stays the platform's box in the section accent beside its name,
 never a control-sized field.
 

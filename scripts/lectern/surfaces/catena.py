@@ -233,6 +233,30 @@ def _paired_versions(fragment: dict) -> list[dict]:
     return fragment.get("sourceVersions") or fragment.get("englishVersions", [])
 
 
+def _written(fragment: dict) -> str:
+    """When it was written, in the recorded words where there are any: "c. 190–215"."""
+    return str(fragment.get("date_text") or fragment.get("date") or "")
+
+
+def _machine(*fragments: dict) -> str:
+    """Said of translations when a machine made, or helped to make, every one of them."""
+    kinds = {fragment.get("translation_kind") or "" for fragment in fragments}
+    return "" if not kinds or kinds - {"machine", "machine-assisted"} else min(kinds)
+
+
+def _cautions(fragment: dict, seen: set[str]) -> Ink | None:
+    """What a reader should know before the words: of the author, of who made the translation, of the text."""
+    said = Ink()
+    for note, style in ((fragment.get("standing_note"), "$text-muted"), (fragment.get("credit"), "bold"),
+                        (fragment.get("quality_note"), "$warning")):
+        if note and note not in seen:
+            seen.add(note)
+            if said.parts:
+                said.line()
+            said(note if note[-1] in ".!?" else note + ".", style)
+    return said if said.parts else None
+
+
 class EnglishPick(Pick):
     """Choose among linked versions with clean spacing and first option highlighted."""
 
@@ -1125,7 +1149,7 @@ class Catena(Surface):
         runs: list[list[int]] = []
         last = None
         for position, fragment in enumerate(fragments):
-            key = (fragment["author"], fragment["date"], fragment.get("composition_date_status"))
+            key = (fragment["author"], fragment["date"], _written(fragment), fragment.get("composition_date_status"))
             if fragment["author"] and runs and key == last:
                 runs[-1].append(position)
             else:
@@ -1180,19 +1204,21 @@ class Catena(Surface):
             row(" ↔", "$warning")
         if show_author and fragment.get("author"):
             row("  ")(fragment["author"], "bold $catena-color")
-            if fragment.get("date"):
-                row(f" {fragment['date']}", "$text-muted")
+            if _written(fragment):
+                row(f" {_written(fragment)}", "$text-muted")
         if not shared_work and fragment.get("work"):
             row("  ")(fragment["work"], "italic")
         row.line()(indent + "  ")
         # Build crisp tail: compact [en] / [+en] indicator + word count; locator takes remaining width.
         badges = []
+        made = _machine(fragment)
         if fragment.get("language") == "en" and not fragment.get("text_refused"):
-            badges.append("[en + source]" if fragment.get("sourceVersions") else "[en]")
+            badges.append(f"[en{' ' + made if made else ''}{' + source' if fragment.get('sourceVersions') else ''}]")
         elif fragment.get("englishVersions"):
-            badges.append("[+en]")
+            made = _machine(*(version["fragment"] for version in fragment["englishVersions"]))
+            badges.append(f"[+en {made}]" if made else "[+en]")
         elif fragment.get("chip"):
-            badges.append(fragment["chip"])
+            badges.append(f"{fragment['chip']} ({made})" if made else fragment["chip"])
         words_str = f"{fragment['text_words']:,} w" if fragment.get("text_words") else ""
         tail_parts = [part for part in (words_str, " ".join(badges)) if part]
         tail = " · ".join(tail_parts)
@@ -1281,8 +1307,8 @@ class Catena(Surface):
                 shared_work = next(iter(works)) if len(works) == 1 else ""
                 heading = Ink()("▾ " if opened else "▸ ", "bold $catena-color")
                 heading(first["author"] or first["work"], "bold $catena-color")
-                if first["date"]:
-                    heading(f"  {first['date']}", "bold")
+                if _written(first):
+                    heading(f"  {_written(first)}", "bold")
                 # Hoist shared work title onto the opened header so fragment rows stay crisp
                 # without leaking work titles onto collapsed multi-author rows.
                 if opened and shared_work and first["author"]:
@@ -1477,10 +1503,12 @@ class Catena(Surface):
 
         # 1. Compact 2-line top header so prose starts immediately even at 60x16.
         head = Ink()(fragment["author"], "bold $catena-color")
-        if fragment["date"]:
-            head(f" · {fragment['date']}", "bold")
+        if _written(fragment):
+            head(f" · {_written(fragment)}", "bold")
         elif fragment.get("composition_date_status") == "unestablished":
             head(" · undated", "bold $warning")
+        if fragment.get("first_published"):
+            head(f" · first published {fragment['first_published']}", "$text-muted")
         head(" · ")(fragment["extent"], "bold")
         if fragment.get("spans"):
             head(" ↔", "$warning")
@@ -1507,6 +1535,9 @@ class Catena(Surface):
 
         # 3. Commentary prose (structured blocks with blank-line separation).
         prose_items: list[tuple[Ink, str, bool]] = []
+        cautions = _cautions(fragment, seen_notes)
+        if cautions is not None:
+            prose_items.append((cautions, "reader-block", False))
         said = body.get("said")
         if body.get("missing"):
             prose_items.append((
@@ -1548,7 +1579,7 @@ class Catena(Surface):
         english_items: list[tuple[Ink, str, bool]] = []
         if english_version is not None and english_body is not None:
             target = english_version["fragment"]
-            eng_seen: set[str] = set()
+            eng_seen = {fragment.get("standing_note") or ""}  # of the author, so said once for both
             divider = Ink()("── " + self.version_label(english_version) + " ──", "bold $catena-color")
             english_items.append((divider, "reader-english-divider", False))
 
@@ -1564,6 +1595,9 @@ class Catena(Surface):
                 eng_seen.add(link_basis)
                 e_head.line()(link_basis, "italic $text-muted")
             english_items.append((e_head, "reader-block", False))
+            e_cautions = _cautions(target, eng_seen)
+            if e_cautions is not None:
+                english_items.append((e_cautions, "reader-block", False))
 
             # English Licence ABOVE English prose (Rule 9).
             if english_body.get("acknowledgement_broken"):
@@ -1611,7 +1645,7 @@ class Catena(Surface):
             e_app = Ink()
             if target.get("edition"):
                 e_app("Edition — ", "bold").line(target["edition"])
-            if target.get("translators"):
+            if target.get("translators") and not target.get("credit"):
                 e_app("Translated by ", "bold").line(", ".join(target["translators"]))
             e_basis = (english_body.get("basis") or "").strip()
             if e_basis and e_basis not in eng_seen:
@@ -1633,7 +1667,7 @@ class Catena(Surface):
             apparatus.line("Composition date not established", "bold $warning")
         if fragment.get("edition"):
             apparatus("Edition — ", "bold").line(fragment["edition"])
-        if fragment.get("translators"):
+        if fragment.get("translators") and not fragment.get("credit"):
             apparatus("Translated by ", "bold").line(", ".join(fragment["translators"]))
         body_basis = (body.get("basis") or "").strip()
         if body_basis and body_basis not in seen_notes:
@@ -1881,17 +1915,21 @@ class Catena(Surface):
     def english_offer(versions: list[dict]) -> str:
         if versions and versions[0]["fragment"].get("language") not in (None, "en"):
             return "Source language available"
+        made = _machine(*(version["fragment"] for version in versions))
+        made = f" · {made} translation" if made else ""
         if any(version["coverage"] == "whole" for version in versions):
-            return "English version available"
+            return "English version available" + made
         if len(versions) == 1:
-            return f"English excerpt · {versions[0]['fragment']['extent']}"
-        return f"{len(versions)} English excerpts available"
+            return f"English excerpt · {versions[0]['fragment']['extent']}" + made
+        return f"{len(versions)} English excerpts available" + made
 
     @staticmethod
     def version_label(version: dict) -> str:
         if version["fragment"].get("language") not in (None, "en"):
             return version["label"].split(" · ", 1)[0]
-        return "English version · whole passage" if version["coverage"] == "whole" else "English version · excerpt"
+        made = _machine(version["fragment"])
+        return ("English version · whole passage" if version["coverage"] == "whole" else "English version · excerpt") + (
+            f" · {made} translation" if made else "")
 
     def choose_english(self, state: _ReadingState, versions: list[dict], *, zoomed: bool = False) -> None:
         def answered(value: str | None) -> None:

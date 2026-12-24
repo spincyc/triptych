@@ -555,7 +555,7 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
         # Two-sided contract check: every key emitted is recognised by catena.js.
         catena_source = (BROWSER / "catena/catena.js").read_text(encoding="utf-8")
         for key in ("book", "chapter", "bible"):
-            self.assertIn(f"'{key}'", catena_source)
+            self.assertIn(f"take('{key}')", catena_source)
 
     def test_m1_psalm_superscriptions_match_titles_only(self) -> None:
         jobs = {}

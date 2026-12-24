@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from _tooling import prune_cache, tree_fingerprint  # noqa: E402
 import _artifact_store  # noqa: E402
+import _parsed_cache  # noqa: E402
 import _qualified_public_domain  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
@@ -417,56 +418,6 @@ class Binding:
     data: dict[str, Any]
 
 
-class _WithheldText:
-    """Stands where passage text was left on disk; any use of it is refused.
-
-    A missing key or a None would let a caller conclude that the passage has no
-    text. This value is neither, and it cannot be printed, compared by content,
-    iterated or serialized into an answer.
-    """
-
-    __slots__ = ()
-
-    def _refuse(self, *_args: Any, **_kwargs: Any) -> Any:
-        raise SourceLibraryQueryError(
-            "passage text was deferred; read it with record_data(library, record)"
-        )
-
-    __str__ = __format__ = __iter__ = __len__ = __getitem__ = __contains__ = _refuse
-    __bool__ = __add__ = __radd__ = __eq__ = __ne__ = _refuse
-    __hash__ = object.__hash__
-
-    def __repr__(self) -> str:
-        return "<passage text deferred>"
-
-
-_WITHHELD_TEXT = _WithheldText()
-_DEFERRED_FIELDS = ("text", "transcription_segments")
-
-
-class _DeferredText:
-    """Exact passage rows, read back from the open cache entry when asked for.
-
-    The descriptor stays open, so an entry pruned or replaced while the library
-    is in use still answers with the bytes that library was loaded from.
-    """
-
-    def __init__(self, handle) -> None:
-        self._descriptor = os.dup(handle.fileno())
-        self.spans: dict[str, tuple[int, int]] = {}
-
-    def __del__(self) -> None:
-        with contextlib.suppress(AttributeError, OSError):
-            os.close(self._descriptor)
-
-    def data(self, record_id: str) -> dict[str, Any]:
-        offset, length = self.spans[record_id]
-        key, row = _cache_row(os.pread(self._descriptor, length, offset))
-        if key != record_id:
-            raise SourceLibraryQueryError(f"deferred passage row is not {record_id}")
-        return _cache_record_data(row)
-
-
 @dataclasses.dataclass
 class Library:
     """Loaded records, bindings, and deterministic validation errors."""
@@ -479,10 +430,7 @@ class Library:
     payload_paths: set[Path] = dataclasses.field(default_factory=set)
     external_payloads: dict[str, dict[str, Any]] = dataclasses.field(default_factory=dict)
     errors: list[str] = dataclasses.field(default_factory=list)
-    # Set only by `load_library(..., defer_text=True)`.
-    deferred_text: _DeferredText | None = dataclasses.field(
-        default=None, compare=False, repr=False
-    )
+
 
     def relative(self, path: Path) -> str:
         try:
@@ -1196,195 +1144,36 @@ def _parse_toml_batch_forked(
     return stream()
 
 
-def _read_manifest(path: str) -> tuple[bytes, str | None]:
-    try:
-        with open(path, "rb") as handle:
-            return handle.read(), None
-    except OSError as error:
-        return b"", f"cannot parse TOML: {error}"
+PARSED_TOGETHER_FROM = 512
 
 
-def _parse_manifest(body: bytes) -> tuple[dict[str, Any] | None, str | None]:
-    try:
-        return tomllib.loads(body.decode("utf-8")), None
-    except (UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
-        return None, f"cannot parse TOML: {error}"
+def _parse_toml_from_cache(library: Library, manifest_paths: list[Path]):
+    """The same records out of the cache the Catena keeps, or None while it holds few of them.
 
-
-class _ParsedRecords:
-    """TOML parses remembered by content, one file per author directory.
-
-    Parsing is two thirds of a whole load, and one edited record used to repeat
-    it for all 170,000. A parse is named by the digest of the texts it was made
-    from, so checkouts may share a directory. Texts are read again only where a
-    file's size, inode, modification or change time moved; the last of these an
-    edit cannot leave alone. Validation always runs over the result.
-    `TRIPTYCH_LIBRARY_PARSED_DIR` moves the store from
-    `build/source-library/parsed`; `TRIPTYCH_LIBRARY_CACHE=0` turns it off.
+    The cache answers for the exact bytes just read. It costs a fraction of the
+    parsing and needs no worker processes, each of which held its share of the library.
+    A passage leaves its text in the cache until something reads it.
     """
+    kept = _parsed_cache.Records(library.root)
+    if not kept.keeps_most(manifest_paths):
+        kept.close()
+        return None
 
-    VERSION = b"1"
-    KEEP_DAYS = 14
-    # A file changed this recently may change again within one clock tick.
-    SETTLED_SECONDS = 1.0
-
-    def __init__(self, directory: Path | None) -> None:
-        self.directory = directory
-
-    @classmethod
-    def beneath(cls, root: Path) -> "_ParsedRecords":
-        if os.environ.get("TRIPTYCH_LIBRARY_CACHE") == "0":
-            return cls(None)
-        override = os.environ.get("TRIPTYCH_LIBRARY_PARSED_DIR") or "build/source-library/parsed"
-        return cls(root / override)
-
-    @classmethod
-    def key(cls, bodies: Sequence[tuple[bytes, str | None]]) -> str:
-        digest = hashlib.sha256(cls.VERSION)
-        for body, error in bodies:
-            digest.update(b"!" if error else b"=")
-            digest.update(hashlib.sha256(error.encode("utf-8") if error else body).digest())
-        return digest.hexdigest()
-
-    def name(self, paths: Sequence[str]) -> str:
-        """The key of these manifests' texts, read only if a stamp has moved."""
-        import time
-
-        digest, newest = hashlib.sha256(self.VERSION), 0.0
+    def stream():
         try:
-            for path in paths:
-                stamp = os.stat(path)
-                newest = max(newest, stamp.st_ctime)
-                digest.update(f"{path}\0{stamp.st_size}\0{stamp.st_ino}\0"
-                              f"{stamp.st_mtime_ns}\0{stamp.st_ctime_ns}\0".encode("utf-8", "surrogateescape"))
-        except OSError:
-            return self.key([_read_manifest(path) for path in paths])
-        note = self.directory / f"{digest.hexdigest()}.key"
-        try:
-            key = note.read_text(encoding="ascii")
-            if re.fullmatch(r"[0-9a-f]{64}", key):
-                os.utime(note)
-                return key
-        except (OSError, UnicodeError):
-            pass
-        settled = newest < time.time() - self.SETTLED_SECONDS
-        key = self.key([_read_manifest(path) for path in paths])
-        if settled:
-            aside = note.with_suffix(f".{os.getpid()}.tmp")
-            try:
-                self.directory.mkdir(parents=True, exist_ok=True)
-                aside.write_text(key, encoding="ascii")
-                os.replace(aside, note)
-            except OSError:
-                pass
-        return key
-
-    def holds(self, key: str) -> bool:
-        return self.directory is not None and (self.directory / f"{key}.pickle").is_file()
-
-    def read(self, key: str, count: int) -> list[tuple[dict[str, Any] | None, str | None]] | None:
-        import pickle
-
-        class Plain(pickle.Unpickler):
-            """TOML yields plain values and four date types; nothing else loads."""
-
-            def find_class(self, module, name):
-                if module == "datetime" and name in {"date", "datetime", "time", "timedelta", "timezone"}:
-                    return getattr(dt, name)
-                raise pickle.UnpicklingError(f"unexpected {module}.{name}")
-
-        if self.directory is None:
-            return None
-        path = self.directory / f"{key}.pickle"
-        try:
-            with path.open("rb") as handle:
-                rows = Plain(handle).load()
-            if not isinstance(rows, list) or len(rows) != count:
-                return None
-            os.utime(path)
-            return rows
-        except (OSError, EOFError, ValueError, TypeError, LookupError, AttributeError, ImportError, pickle.UnpicklingError):
-            return None
-
-    def write(self, key: str, rows: list[tuple[dict[str, Any] | None, str | None]]) -> None:
-        import pickle
-
-        if self.directory is None:
-            return
-        aside = self.directory / f"{key}.{os.getpid()}.tmp"
-        try:
-            self.directory.mkdir(parents=True, exist_ok=True)
-            with aside.open("wb") as handle:
-                pickle.dump(rows, handle, protocol=pickle.HIGHEST_PROTOCOL)
-            os.replace(aside, self.directory / f"{key}.pickle")
-        except (OSError, pickle.PicklingError, RecursionError):
-            try:
-                aside.unlink(missing_ok=True)
-            except OSError:
-                pass
-
-    def prune(self) -> None:
-        """Drop parses no load has used for a fortnight."""
-        if self.directory is None:
-            return
-        import time
-
-        oldest = time.time() - self.KEEP_DAYS * 86400
-        try:
-            with os.scandir(self.directory) as listing:
-                stale = [entry.path for entry in listing if entry.stat().st_mtime < oldest]
-            for path in stale:
-                os.unlink(path)
-        except OSError:
-            pass
-
-
-def _parsed_manifests(
-    store: _ParsedRecords, source_root: Path, manifest_paths: Sequence[Path], workers: int
-) -> Iterable[tuple[dict[str, Any] | None, str | None]]:
-    """Each manifest's data or error, in order, holding one author at a time."""
-    import itertools
-    import threading
-
-    prefix = len(str(source_root)) + 1
-
-    def author(path: str) -> str:
-        parts = path[prefix:].split(os.sep, 2)
-        return parts[1] if parts[0] == "works" and len(parts) > 2 else ""
-
-    def fill(paths: list[str]) -> list[tuple[dict[str, Any] | None, str | None]]:
-        # Keyed by the bytes parsed here, which may be newer than those looked up.
-        bodies = [_read_manifest(path) for path in paths]
-        rows = [(None, error) if error else _parse_manifest(body) for body, error in bodies]
-        store.write(store.key(bodies), rows)
-        return rows
-
-    groups = [list(paths) for _, paths in itertools.groupby(map(str, manifest_paths), key=author)]
-    keys = [store.name(paths) for paths in groups]
-    missing = [paths for key, paths in zip(keys, groups) if not store.holds(key)]
-    # A first load has everything to parse. Forked workers fill the store and
-    # hand nothing back, so no two processes hold the library at once.
-    if (workers > 1 and sum(map(len, missing)) >= 512
-            and hasattr(os, "fork") and threading.active_count() == 1):
-        missing.sort(key=len, reverse=True)
-        count = min(workers, 4, len(missing))
-        pids = []
-        for worker in range(count):
-            pid = os.fork()
-            if pid == 0:
+            for path, body in _parsed_cache.read_ahead(map(str, manifest_paths)):
                 try:
-                    for paths in missing[worker::count]:
-                        fill(paths)
-                finally:
-                    os._exit(0)
-            pids.append(pid)
-        for pid in pids:
-            os.waitpid(pid, 0)
-    for key, paths in zip(keys, groups):
-        rows = store.read(key, len(paths))
-        for data, error in fill(paths) if rows is None else rows:
-            yield (None if data is None else _intern_data(data)), error
-    store.prune()
+                    if isinstance(body, OSError):
+                        raise body
+                    data, key = kept.parse(body)
+                except (OSError, UnicodeError, tomllib.TOMLDecodeError, RecursionError) as error:
+                    yield None, f"cannot parse TOML: {error}"
+                else:
+                    yield _parsed_cache.Lean.of(_intern_data(data), kept, key, path), None
+        finally:
+            kept.close()  # what is asked for later opens it again
+
+    return stream()
 
 
 def _admit_record(library: Library, path: Path, data: dict[str, Any]) -> Record | None:
@@ -1484,12 +1273,10 @@ def _load_source_records(library: Library, *, scan: _SourceTreeScan | None = Non
     counter = getattr(os, "process_cpu_count", None) or os.cpu_count
     workers = min(8, (counter() if callable(counter) else None) or 4)
     parsed_stream = None
-    # A sandbox library is a handful of manifests; see `LIBRARY_CACHE_FLOOR`.
-    if len(manifest_paths) >= 512:
-        store = _ParsedRecords.beneath(library.root)
-        if store.directory is not None:
-            parsed_stream = _parsed_manifests(store, library.source_root, manifest_paths, workers)
-        elif workers > 1:
+    if len(manifest_paths) >= PARSED_TOGETHER_FROM:
+        # One processor is no reason to pass the cache by: only the workers need more.
+        parsed_stream = _parse_toml_from_cache(library, manifest_paths)
+        if parsed_stream is None and workers > 1:
             parsed_stream = _parse_toml_batch_forked(manifest_paths, workers)
 
     try:
@@ -1890,14 +1677,6 @@ def _corpus_snapshot(library: Library, members: Sequence[str]) -> str | None:
     return f"sha256:{hashlib.sha256(payload).hexdigest()}"
 
 
-def record_data(library: Library, record: Record) -> dict[str, Any]:
-    """The record's complete table, including text a deferred load left on disk."""
-    deferred = library.deferred_text
-    if deferred is None or record.record_id not in deferred.spans:
-        return record.data
-    return deferred.data(record.record_id)
-
-
 def source_fingerprint(
     library: Library,
     source_id: str,
@@ -1927,7 +1706,7 @@ def source_fingerprint(
         if expanded:
             payload = json.dumps(
                 {
-                    "record": record_data(library, record),
+                    "record": record.data,
                     "dependencies": [
                         {"id": dependency, "fingerprint": _cache[dependency]}
                         for dependency in dependencies
@@ -3707,7 +3486,57 @@ def _work_for_source(library: Library, source_id: str) -> Record | None:
     return works[0] if len(works) == 1 else None
 
 
+LOCUS_PATTERNS_RELATIVE = Path("src/sources/inventories/source-locus-patterns-v1.toml")
+LOCUS_PATTERNS_SCHEMA = "triptych-source-locus-patterns/v1"
+
+
+def _additional_locus_patterns(library: Library) -> dict[str, str]:
+    """Reviewed loci of a work beyond its own pattern, by work id.
+
+    Kept beside the work record, whose fingerprint reviewed bindings pin.
+    """
+    path = library.root / LOCUS_PATTERNS_RELATIVE
+    if not path.is_file():
+        return {}
+    data = _read_toml(library, path)
+    if data is None:
+        return {}
+    rows = data.get("patterns")
+    if data.get("schema") != LOCUS_PATTERNS_SCHEMA or not isinstance(rows, list):
+        library.error(path, f"needs schema {LOCUS_PATTERNS_SCHEMA} and a patterns array")
+        return {}
+    patterns: dict[str, str] = {}
+    for ordinal, row in enumerate(rows, start=1):
+        label = f"patterns[{ordinal}]"
+        if not isinstance(row, dict) or set(row) != {"work_id", "pattern", "basis"} or not all(
+            _is_string(value) for value in row.values()
+        ):
+            library.error(path, f"{label} needs exactly work_id, pattern and basis, each a nonempty string")
+            continue
+        work = library.records.get(row["work_id"])
+        if work is None or not _is_string(work.data.get("locus_pattern")):
+            library.error(path, f"{label}: {row['work_id']} is not a work with a locus_pattern")
+        elif row["work_id"] in patterns:
+            library.error(path, f"{label} repeats {row['work_id']}")
+        elif len(row["pattern"]) > 512:
+            library.error(path, f"{label}.pattern must not exceed 512 characters")
+        else:
+            try:
+                re.compile(row["pattern"])
+            except (re.error, OverflowError, RecursionError) as error:
+                library.error(path, f"{label} has an invalid pattern: {error}")
+            else:
+                patterns[row["work_id"]] = row["pattern"]
+    return patterns
+
+
+def _locus_refused(additional: dict[str, str], work: Record, pattern: str, locus: str) -> bool:
+    more = additional.get(work.record_id)
+    return re.fullmatch(pattern, locus) is None and (more is None or re.fullmatch(more, locus) is None)
+
+
 def _validate_loci(library: Library) -> None:
+    additional = _additional_locus_patterns(library)
     for record in sorted(library.records.values(), key=lambda item: item.record_id):
         if record.record_type not in {"segment", "passage"}:
             continue
@@ -3716,7 +3545,7 @@ def _validate_loci(library: Library) -> None:
             pattern = work.data.get("locus_pattern") if work else None
             if _is_string(pattern) and _is_string(record.data.get("locus")):
                 try:
-                    if re.fullmatch(pattern, record.data["locus"]) is None:
+                    if _locus_refused(additional, work, pattern, record.data["locus"]):
                         library.error(record.path, f"locus does not match {work.record_id} locus_pattern: "
                                                    f"{record.data['locus']} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -3742,10 +3571,10 @@ def _validate_loci(library: Library) -> None:
             elif "verified_on" in record.data:
                 library.error(record.path, "verified_on requires the verified state")
 
-    _validate_binding_loci(library)
+    _validate_binding_loci(library, additional)
 
 
-def _validate_binding_loci(library: Library) -> None:
+def _validate_binding_loci(library: Library, additional: dict[str, str]) -> None:
     for binding in library.bindings:
         loci = binding.data.get("loci", [])
         if not isinstance(loci, list):
@@ -3757,7 +3586,7 @@ def _validate_binding_loci(library: Library) -> None:
         for locus in loci:
             if _is_string(locus):
                 try:
-                    if re.fullmatch(pattern, locus) is None:
+                    if _locus_refused(additional, work, pattern, locus):
                         library.error(binding.path, f"bindings[{binding.ordinal}] locus does not match "
                                       f"{work.record_id}: {locus} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
@@ -4000,7 +3829,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "8"
+LIBRARY_CACHE_VERSION = "10"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
@@ -4019,7 +3848,8 @@ def _library_cache_entry(root: Path, check_binding_fingerprints: bool) -> Path |
     pub_fp, pub_count = tree_fingerprint(pub_roots, prune_names=frozenset({"evaluations"})) if pub_roots else ("", 0)
     if src_count + pub_count < LIBRARY_CACHE_FLOOR:
         return None
-    fingerprint = hashlib.sha256(f"{src_fp}\0{pub_fp}".encode("ascii")).hexdigest()
+    # The record cache, where the passages' text stays, begins afresh with each Python.
+    fingerprint = hashlib.sha256(f"{src_fp}\0{pub_fp}\0{sys.version_info[:3]}".encode("ascii")).hexdigest()
     # The flag changes which validations run, so it changes the errors and must
     # be part of the identity rather than an unrecorded assumption.
     suffix = "fp" if check_binding_fingerprints else "nofp"
@@ -4050,6 +3880,11 @@ def _cache_record(record: Record) -> dict[str, Any]:
         "record_id": record.record_id,
         "data": record.data,
     }
+    held = record.data.stored() if isinstance(record.data, _parsed_cache.Lean) else None
+    if held is not None:
+        # The record cache has the text, under a digest of the manifest it came from.
+        row["data"], row["text_in_record_cache"], _path = held
+        return row
     text = record.data.get("text")
     # Short strings can cost less than storing a digest. The validator permits
     # whitespace variation, but a cache must preserve every character.
@@ -4062,8 +3897,10 @@ def _cache_record(record: Record) -> dict[str, Any]:
     return row
 
 
-def _cache_record_data(row: dict[str, Any]) -> dict[str, Any]:
+def _cache_record_data(row: dict[str, Any], records: _parsed_cache.Records) -> dict[str, Any]:
     data = row["data"]
+    if "text_in_record_cache" in row:
+        return _parsed_cache.Lean.restored(data, records, row["text_in_record_cache"], row["path"])
     if "joined_text_sha256" not in row:
         if "text" in data and data["text"] is None:
             raise ValueError("missing passage text digest")
@@ -4129,12 +3966,14 @@ def _library_roundtrips_json(library: Library) -> bool:
     ):
         return False
     for record_id, record in library.records.items():
+        # Text left in the record cache does not pass through JSON.
+        held = record.data.stored() if isinstance(record.data, _parsed_cache.Lean) else None
         if not (
             type(record_id) is str
             and isinstance(record.path, Path)
             and type(record.record_type) is str
             and type(record.record_id) is str
-            and _is_json_exact(record.data)
+            and _is_json_exact(record.data if held is None else held[0])
         ):
             return False
     for binding in library.bindings:
@@ -4150,12 +3989,13 @@ def _library_roundtrips_json(library: Library) -> bool:
     return True
 
 
-def _restore_record(row: dict[str, Any]) -> Record:
+def _restore_record(row: dict[str, Any], records: _parsed_cache.Records) -> Record:
+    row["data"] = _intern_data(row["data"])
     return Record(
         path=Path(row["path"]),
         record_type=sys.intern(row["record_type"]),
         record_id=row["record_id"],
-        data=_intern_data(_cache_record_data(row)),
+        data=_cache_record_data(row, records),
     )
 
 
@@ -4163,18 +4003,19 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
     """Rebuild the library the projection came from."""
     raw_records = held["records"]
     records: dict[str, Record] = {}
+    texts = _parsed_cache.Records(Path(held["root"]))
     if consume:
         # Release each row as we rebuild it, preserving manifest order for
         # passages with the same locus. popitem() would reverse that order.
         for record_id in tuple(raw_records):
-            records[record_id] = _restore_record(raw_records.pop(record_id))
+            records[record_id] = _restore_record(raw_records.pop(record_id), texts)
     else:
         for record_id, row in raw_records.items():
             records[record_id] = Record(
                 path=Path(row["path"]),
                 record_type=sys.intern(row["record_type"]),
                 record_id=row["record_id"],
-                data=_cache_record_data(row),
+                data=_cache_record_data(row, texts),
             )
     bindings = [
         Binding(
@@ -4204,27 +4045,18 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
 _CACHE_HEADER = '{"records":{\n'
 
 
-def _write_library_cache(handle, library: Library) -> dict[str, tuple[int, int]]:
-    """Keep one JSON document, with one record per line in manifest order.
-
-    Returns where each transcribed passage landed. The encoder writes ASCII, so
-    a character count is a byte count.
-    """
+def _write_library_cache(handle, library: Library) -> None:
+    """Keep one JSON document, with one record per line in manifest order."""
     encode = json.JSONEncoder(separators=(",", ":"), allow_nan=False).encode
     handle.write(_CACHE_HEADER)
-    offset = len(_CACHE_HEADER)
-    spans: dict[str, tuple[int, int]] = {}
     for index, (key, record) in enumerate(library.records.items()):
-        line = ("," if index else "") + encode(key) + ":" + encode(_cache_record(record)) + "\n"
-        handle.write(line)
-        if "transcription_segments" in record.data:
-            spans[key] = (offset, len(line))
-        offset += len(line)
+        if index:
+            handle.write(",")
+        handle.write(encode(key) + ":" + encode(_cache_record(record)) + "\n")
     metadata = _library_as_json(library, include_records=False)
     del metadata["records"]
     metadata["record_count"] = len(library.records)
     handle.write("},\n" + encode(metadata)[1:])
-    return spans
 
 
 def _cache_row(line: bytes) -> tuple[str, dict[str, Any]]:
@@ -4236,14 +4068,13 @@ def _cache_row(line: bytes) -> tuple[str, dict[str, Any]]:
 
 
 def _cache_rows(handle):
-    """Yield every (id, row, offset, length), then the metadata as (None, ...).
+    """Yield every (id, row), then the metadata as (None, metadata).
 
     Every reader goes through this walk, so a missing, repeated, mismatched or
     truncated record is refused however little of the entry the caller wanted.
     """
     if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
         raise ValueError("invalid library cache header")
-    offset = len(_CACHE_HEADER)
     seen: set[str] = set()
     for line in handle:
         if line == b"},\n":
@@ -4255,35 +4086,28 @@ def _cache_rows(handle):
                 or row["record_type"] != row["data"]["record_type"]):
             raise ValueError("duplicate or mismatched library record")
         seen.add(key)
-        yield key, row, offset, len(line)
-        offset += len(line)
+        yield key, row
     else:
         raise ValueError("truncated library cache")
     metadata = json.loads(b"{" + handle.read())
     if metadata["record_count"] != len(seen) or "records" in metadata:
         raise ValueError("inconsistent library record count")
-    yield None, metadata, offset, 0
+    yield None, metadata
 
 
-def _read_library_cache(handle, *, deferred: _DeferredText | None = None) -> Library:
+def _read_library_cache(handle, root: Path) -> Library:
     """Restore each record before reading the next, bounding the parse buffer."""
+    texts = _parsed_cache.Records(root)
     records: dict[str, Record] = {}
     with _collector_paused():
-        for key, row, offset, length in _cache_rows(handle):
+        for key, row in _cache_rows(handle):
             if key is None:
                 metadata = row
                 break
-            if deferred is not None and "transcription_segments" in row["data"]:
-                deferred.spans[key] = (offset, length)
-                row.pop("joined_text_sha256", None)
-                for name in _DEFERRED_FIELDS:
-                    if name in row["data"]:
-                        row["data"][name] = _WITHHELD_TEXT
-            records[key] = _restore_record(row)
+            records[key] = _restore_record(row, texts)
         metadata["records"] = {}
         library = _library_from_json(metadata, consume=True)
     library.records = records
-    library.deferred_text = deferred
     return library
 
 
@@ -4306,13 +4130,11 @@ def _collector_paused():
 _CACHE_READ_ERRORS = (OSError, ValueError, KeyError, TypeError, AttributeError, IndexError)
 
 
-def _open_library_cache(entry: Path, *, defer_text: bool = False) -> Library | None:
+def _open_library_cache(entry: Path, root: Path) -> Library | None:
     """The library *entry* holds, or None where it is absent or unreadable."""
     try:
         with entry.open("rb") as handle:
-            return _read_library_cache(
-                handle, deferred=_DeferredText(handle) if defer_text else None
-            )
+            return _read_library_cache(handle, root)
     except _CACHE_READ_ERRORS:
         return None
 
@@ -4330,7 +4152,7 @@ def _cached_summary(entry: Path) -> _LibrarySummary | None:
     counts: dict[str, int] = defaultdict(int)
     try:
         with entry.open("rb") as handle, _collector_paused():
-            for key, row, _offset, _length in _cache_rows(handle):
+            for key, row in _cache_rows(handle):
                 if key is None:
                     return _LibrarySummary(
                         counts,
@@ -4377,7 +4199,7 @@ def _sole_builder(entry: Path):
 
 
 def _sibling_library(
-    entry: Path, check_binding_fingerprints: bool, *, defer_text: bool
+    entry: Path, root: Path, check_binding_fingerprints: bool
 ) -> Library | None:
     """Answer from this same tree's other validation mode, where that is exact.
 
@@ -4387,7 +4209,7 @@ def _sibling_library(
     """
     stem = entry.name.removesuffix("-fp.json").removesuffix("-nofp.json")
     other = entry.with_name(f"{stem}-{'nofp' if check_binding_fingerprints else 'fp'}.json")
-    library = _open_library_cache(other, defer_text=defer_text)
+    library = _open_library_cache(other, root)
     if library is None:
         return None
     if check_binding_fingerprints:
@@ -4404,7 +4226,7 @@ def _sibling_library(
     return library
 
 
-def _store_library(entry: Path, library: Library, *, defer_text: bool) -> None:
+def _store_library(entry: Path, library: Library) -> None:
     """Keep *library* under *entry* when JSON holds it exactly."""
     aside: Path | None = None
     try:
@@ -4415,21 +4237,9 @@ def _store_library(entry: Path, library: Library, *, defer_text: bool) -> None:
         # half-written entry read by a sibling is a wrong answer.
         aside = entry.with_suffix(f".{os.getpid()}.tmp")
         with aside.open("w", encoding="utf-8") as handle:
-            spans = _write_library_cache(handle, library)
-        if defer_text:
-            with aside.open("rb") as handle:
-                deferred = _DeferredText(handle)
+            _write_library_cache(handle, library)
         os.replace(aside, entry)
         aside = None
-        if defer_text:
-            # A miss hands back the same kind of library a hit does.
-            deferred.spans = spans
-            for record_id in spans:
-                data = library.records[record_id].data
-                for name in _DEFERRED_FIELDS:
-                    if name in data:
-                        data[name] = _WITHHELD_TEXT
-            library.deferred_text = deferred
         # Four, not two: this cache keeps a `-fp` and a `-nofp` name per
         # tree, both in active use, so two leaves no spare at all and any
         # third fingerprint evicts a live entry.
@@ -4449,7 +4259,6 @@ def load_library(
     check_binding_fingerprints: bool = True,
     check_external_bytes: bool = False,
     fetch: bool = False,
-    defer_text: bool = False,
     _cache_entry: object = _UNSET_CACHE_ENTRY,
 ) -> Library:
     """Load and validate the source graph rooted at *root*.
@@ -4457,16 +4266,9 @@ def load_library(
     The result is cached on disk under ignored `build/`, keyed by a stat
     fingerprint of the trees it reads, because every tool that answers any
     question about a source asks for it in a fresh process. After an edit, one
-    process builds the new entry while others wait for it, and `_ParsedRecords`
-    parses only the authors whose manifests changed; every validation still
-    runs over the whole graph. For the 173,000 manifests held in December 2026
-    a build from nothing measured 276 CPU seconds.
-
-    `defer_text=True` leaves passage `text` and `transcription_segments`, about
-    three quarters of the library's memory, in the cache entry. Those fields
-    then refuse use; `record_data` reads the exact table back and
-    `source_fingerprint` already does. It changes nothing where no entry can be
-    kept.
+    process builds the new entry while others wait for it, and takes unchanged
+    records from `_parsed_cache`; every validation still runs over the whole
+    graph.
 
     A cached library is written only when it survives its own round trip ---
     `_library_from_json(_library_as_json(library)) == library`, compared with
@@ -4509,22 +4311,19 @@ def load_library(
             check_external_bytes=check_external_bytes,
             fetch=fetch,
         )
-    library = _open_library_cache(entry, defer_text=defer_text)
+    library = _open_library_cache(entry, root)
     if library is not None:
         return library
     with _sole_builder(entry):
         # Another process may have built it while this one waited.
-        library = _open_library_cache(entry, defer_text=defer_text)
-        if library is not None:
-            return library
-        library = _sibling_library(
-            entry, check_binding_fingerprints, defer_text=defer_text
-        )
+        library = _open_library_cache(entry, root)
+        if library is None:
+            library = _sibling_library(entry, root, check_binding_fingerprints)
         if library is None:
             library = _build_library(
-                root, check_binding_fingerprints=check_binding_fingerprints, entry=entry
+                root, check_binding_fingerprints=check_binding_fingerprints
             )
-            _store_library(entry, library, defer_text=defer_text)
+            _store_library(entry, library)
     return library
 
 
@@ -4534,16 +4333,14 @@ def _build_library(
     check_binding_fingerprints: bool,
     check_external_bytes: bool = False,
     fetch: bool = False,
-    entry: Path | None = None,
 ) -> Library:
-    """Load and validate every record, reusing parses an earlier *entry* holds."""
+    """Load and validate every record, whatever cache entry may exist."""
     with _collector_paused():
         return _build_library_from_sources(
             root,
             check_binding_fingerprints=check_binding_fingerprints,
             check_external_bytes=check_external_bytes,
             fetch=fetch,
-            entry=entry,
         )
 
 
@@ -4553,7 +4350,6 @@ def _build_library_from_sources(
     check_binding_fingerprints: bool,
     check_external_bytes: bool,
     fetch: bool,
-    entry: Path | None,
 ) -> Library:
     library = Library(
         root=root,
@@ -4640,7 +4436,10 @@ def load_bound_library(root: Path, bindings_path: Path) -> Library:
     try:
         _load_bindings_under_root(library, owner, only=path)
         _validate_binding_targets(library)
-        _validate_binding_loci(library)
+        held = len(library.errors)
+        additional = _additional_locus_patterns(library)
+        del library.errors[held:]  # that file's own faults are for the whole validation
+        _validate_binding_loci(library, additional)
         _validate_search_receipts(library)
         _validate_binding_fingerprints(library)
     except WholeLibraryRequired:
@@ -4889,7 +4688,7 @@ def _print_rows(rows: Sequence[dict[str, Any]], output_format: str, fields: Sequ
 
 
 def _validated_library(args: argparse.Namespace) -> Library | None:
-    library = load_library(Path(args.root), defer_text=True)
+    library = load_library(Path(args.root))
     if library.errors:
         _print_errors(library)
         return None
@@ -4974,7 +4773,6 @@ def command_fingerprint(args: argparse.Namespace) -> int:
     library = load_library(
         Path(args.root),
         check_binding_fingerprints=False,
-        defer_text=True,
     )
     if library.errors:
         _print_errors(library)
