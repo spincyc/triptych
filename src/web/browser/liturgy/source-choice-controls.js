@@ -184,6 +184,15 @@
       return node;
     }
 
+    // A Mass the reader puts together lists its readings (reading-choices.js).
+    const Lists = root.TriptychReadingChoices;
+    if (Lists && !study && Lists.fits(live, input.properOf)) {
+      return Lists.render(input, { live: live, shown: shown, show: show, fill: fill, basis: basis,
+        button: choiceButton, place: function (option) {
+          return citedPlace(option.events[0], input.properOf(option.events[0]));
+        } });
+    }
+
     if (shown) {
       wrapper.classList.add('is-settled');
       if (shown.omission) {
@@ -345,6 +354,7 @@
       if (at) at.before(wrapper);
       else input.root.appendChild(wrapper);
     });
+    if (root.TriptychReadingChoices) root.TriptychReadingChoices.attachOverview(input);
   }
 
   /** The source paths as one set of radio buttons. The terminal reader reads this control back. */
@@ -1781,6 +1791,7 @@
   }
 
   function attachPartialReading(T, fragment, contents, result, mass, editionName, prefix) {
+    if (root.TriptychReadingChoices) root.TriptychReadingChoices.attachNotes(T, fragment, mass);
     const reading = result.partialReading;
     if (!reading) return;
     const intro = T.el('section', 'candidate-choice');

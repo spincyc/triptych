@@ -102,6 +102,10 @@ TAKES_FROM = "takes_from"
 # Masses and the Orationes diversae. Like a Common their entries have neither a
 # season nor a date; unlike a Common they are complete in themselves.
 CHOSEN_KINDS = ("requiem", "votive", "occasional-prayers")
+# What a reader must know before choosing in such a Mass: when it may be used, or
+# that the book offers more than stands here. Each note is one plain sentence with
+# the place in the book that says so. A section's notes stand on all its Masses.
+READER_NOTES = "reader_notes"
 COMMON_SETS = "common_sets"
 # In a Common set: two of its options are one prayer, printed with and without
 # the words said only in one place. Fields: src/sources/calendars/README.md.
@@ -2167,6 +2171,18 @@ def _state_recension_rules(document: dict, base: dict, base_name: str) -> None:
 
 PART_TITLES = "part_titles"
 PART_TITLE_SOURCES = frozenset({"heading", "running-head", "rubric"})
+
+
+def reader_notes(owner: dict) -> list[dict[str, str]]:
+    """The plain notes a section or a Mass carries, each with its place in the book."""
+    held = owner.get(READER_NOTES, [])
+    if not isinstance(held, list) or (READER_NOTES in owner and not held):
+        raise ValueError(f"{READER_NOTES} must be a nonempty list")
+    for note in held:
+        if (not isinstance(note, dict) or set(note) != {"words", "locus"}
+                or not all(isinstance(value, str) and value.strip() for value in note.values())):
+            raise ValueError(f"{READER_NOTES}: each note has its words and its locus")
+    return [dict(note) for note in held]
 
 
 def part_titles(mass: dict) -> dict[str, dict[str, str]]:

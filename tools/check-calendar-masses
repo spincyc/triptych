@@ -49,6 +49,8 @@ from _calendars import (
     mass_index,
     preceding_services,
     part_titles,
+    READER_NOTES,
+    reader_notes,
     partition,
     proper_family,
     read_yaml,
@@ -343,6 +345,7 @@ MASS_FIELDS = frozenset(
         "propers",
         PROPER_SOURCE_PATHS,
         "rank",
+        READER_NOTES,
         "registry",
         "season",
         TAKES_FROM,
@@ -2169,6 +2172,7 @@ def check_entry(
         return None
     try:
         part_titles(entry)
+        reader_notes(entry)
     except ValueError as error:
         problems.append(f"{where}: {error}")
     unknown = field_names(set(entry) - MASS_FIELDS)
@@ -2839,11 +2843,15 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
         if not isinstance(section, dict):
             problems.append(f"{where} must be a mapping")
             continue
-        unknown = field_names(set(section) - {"kind", "label", "masses"})
+        unknown = field_names(set(section) - {"kind", "label", "masses", READER_NOTES})
         if unknown:
             problems.append(
                 f"{where} carries unknown field(s) {', '.join(unknown)}"
             )
+        try:
+            reader_notes(section)
+        except ValueError as error:
+            problems.append(f"{where}: {error}")
         kind = section.get("kind")
         if kind not in (*KINDS, COMMON_KIND, *CHOSEN_KINDS, WEEKDAY_ORATIONS_KIND):
             problems.append(
