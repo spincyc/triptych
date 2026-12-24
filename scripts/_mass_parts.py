@@ -876,11 +876,20 @@ def unplaced(use: Mapping[str, object], records: Records, cited: set[str]) -> li
     return sorted(out, key=lambda one: (one["year"] is None, one["year"] or 0))
 
 
+def families(records: Records) -> dict[str, dict]:
+    """The family and the place of every tradition. One without them would be missing from the list of Churches."""
+    import _eucharistic_history as history
+    held = tomllib.loads((records.root / history.TAXONOMY_PATH).read_text(encoding="utf-8"))["traditions"]
+    if lost := sorted(set(records.traditions) - set(held)):
+        raise MassPartsError(f"{history.TAXONOMY_PATH}: no family for {lost[0]!r}" + (f" and {len(lost) - 1} more" if lost[1:] else ""))
+    return held
+
+
 def churches(data: Mapping[str, object], records: Records, payloads: Iterable[Mapping[str, object]]) -> dict:
     """One line for every Church, order and diocese we have a dated book for."""
     import _eucharistic_history as history
-    taxonomy = tomllib.loads((records.root / history.TAXONOMY_PATH).read_text(encoding="utf-8"))["traditions"]
-    families = {row["id"]: row["label"] for row in history.RITE_FAMILIES}
+    taxonomy = families(records)
+    labels = {row["id"]: row["label"] for row in history.RITE_FAMILIES}
     regions = {row["id"]: row["label"] for row in history.GEOGRAPHIC_REGIONS}
     read = {stage for payload in payloads for stage in payload.get("stage_ids", [])}
     names: dict[str, list[str]] = {}
@@ -893,7 +902,7 @@ def churches(data: Mapping[str, object], records: Records, payloads: Iterable[Ma
         events = [one for one in held if is_church_event(one)]
         held = [one for one in held if not is_church_event(one)]  # a decree on a diocese is not a book of the Mass
         years = sorted(year for one in held for year in (one["start_year"], one["end_year"]) if year is not None)
-        place = taxonomy.get(identifier, {})
+        place = taxonomy[identifier]
         rows.append({
             "id": identifier, "label": re.sub(r"(?: manuscript)? witness(?:es)?$", "", row["label"]), "about": row["scope"], "family": place.get("rite_family", ""),
             "region": regions.get(place.get("region"), ""), "place": place.get("subregion", ""),
@@ -907,7 +916,7 @@ def churches(data: Mapping[str, object], records: Records, payloads: Iterable[Ma
     unknown = set(data.get("for_comparison", [])) - set(records.traditions)
     if unknown:
         raise MassPartsError(f"for_comparison: no tradition {sorted(unknown)[0]!r}")
-    return {"schema": SCHEMA, "families": [{"id": key, "label": label} for key, label in families.items()], "churches": rows}
+    return {"schema": SCHEMA, "families": [{"id": key, "label": label} for key, label in labels.items()], "churches": rows}
 
 
 # ------------------------------------------------------------------ connections
@@ -1337,6 +1346,7 @@ def main(argv: list[str] | None = None) -> int:
         rows = check_rows(data, records)
         if args.command == "check":
             project(data, records)  # every event, name and story finds its record
+            families(records)
         if args.command != "suggest":
             print(f"{len(rows)} rows in {len(data['uses'])} uses agree with their records")
             return 0
