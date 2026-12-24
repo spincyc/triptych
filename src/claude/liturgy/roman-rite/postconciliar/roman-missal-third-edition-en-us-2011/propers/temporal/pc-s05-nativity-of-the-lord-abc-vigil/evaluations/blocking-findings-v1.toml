@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "73fdef372529b9c5"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 12
-observation_count = 0
+advisory_count = 17
+observation_count = 2
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "73fdef372529b9c5"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 2
 
 [[advisories]]
 stage = "homily-review"
@@ -200,3 +212,53 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex, lines 226-230"
 problem = "After naming John, Peter, the centurion and Joseph, the paragraph ends: 'if Bernard is right about Joseph, each of these men thinks himself unworthy to be near Christ and is given a service close to him.' As written, that includes the centurion. Neither source gives him a service. Chrysostom (Homilies on Matthew 3) says that he became worthy and was admired above all the Jews, and Bernard (Super Missus est 2.14) says only that he kept the Lord from his house. The expansive study says it of two men only, John in the second reading and Joseph in the Gospel (sections/30-joseph-the-just.tex, lines 175-178). The shortening has widened the claim."
 required_result = "Limit the sentence to the two men of whom it is true, for example: 'Neither of them puts John and Joseph side by side; but if Bernard is right about Joseph, both men think themselves unworthy to be near Christ, and both are given a service close to him.'"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Page lines 487, 527 and 537: 'Communion Antiphon: Is. 40:5' in the date table, in 'Evidence for each date' and in 'As under Communion Antiphon: Is. 40:5'. Owner: the shared chronology generator (scripts/_proper_chronology.py, rows split from one element)."
+problem = "The Missal cites this verse with 'Cf.' because the antiphon adapts it, and research/chronology-inputs.toml records ref = 'Cf. Isaiah 40:5', kind = 'adaptation'. The generated appendix drops the 'Cf.' in all three places, while the Entrance Antiphon row keeps it ('Cf. Ex. 16:6-7'). A reader comparing the two rows would take Isaiah 40:5 for quoted wording. The page states the relation correctly where the antiphon is printed, and its note at line 640 says which verse the Missal cites, so no one who reads the study is misled for long."
+required_result = "When one element's citations split into separate rows, each row keeps the 'Cf.' of its own citation, in the table, the evidence heading and the cross-reference."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "Page line 523, the Responsorial Psalm entry in 'Evidence for each date'. Owner: the shared chronology record (src/sources/chronology/orientation.yaml, the label at line 1517) and the generator (scripts/_proper_chronology_page.py, line 733)."
+problem = "The entry prints 'Place: a captive may lament the fall, or David may speak as Ethan the Ezrahite. The occasion is unknown. The dates are for the fall.' None of that is a place. The generator writes 'Place:' before any setting label that has no context label, and this record's label describes the speaker and occasion. The statement itself is sound and its sources are cited."
+required_result = "The sentence stands under a word that fits it, such as 'Occasion:', or the record separates occasion from place, so that 'Place:' introduces only places."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "Page lines 485 and 521: 'Responsorial Psalm: Ps. 89:4-5, 16-17, 27, 29, Ps. 89:2a (Heb.; Vg. 88)'. Owner: the shared chronology generator."
+problem = "Verse 2a is the people's response, and research/chronology-inputs.toml records it with kind = 'response'. The row prints it as one more verse out of order after 29, with nothing to say why. The three-document profile asks that response roles be named explicitly, as the Gospel rows name the longer and shorter forms. The page does identify the response where the psalm is printed."
+required_result = "The row and the evidence heading name verse 2a as the response."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-004"
+severity = "advisory"
+location = "Page lines 547, 553, 559, 565, 571 and 577, the event entries for Matthew 1:1-15, 1:16, 1:17, 1:18-21, 1:22-23 and 1:24. Owner: the shared chronology generator (scripts/_proper_chronology_page.py, line 132)."
+problem = "Six entries end 'No date: no date for this has yet been drawn from the sources.' The words 'has yet' report how far the project's research has got, not what the sources say, and the sentence repeats its own label. It is honest and leads no one to a wrong date."
+required_result = "The entry says plainly, once, that this study gives no date for the event, without reporting the state of the research."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-005"
+severity = "advisory"
+location = "Page lines 748 and 750, References, 'Chronology sources'; source sections/90-apparatus.tex lines 150 and 151. Owner: the study source."
+problem = "The list is narrower than the evidence it serves. It gives Haydock's notes 'on Exodus 16 and Psalm 70, for the years of the world', but line 523 also cites that edition at Ps. 88:1-51, for the psalm's speaker and occasion. The evidence names the edition only by its long title (Douay Rheims Edition of the Holy Catholic Bible with a Comprehensive Catholic Commentary, William Peter Feeney 2014 Memorial Edition), which the list never connects with Haydock. The New American Bible entry names the introductions to Isaiah and the Psalms, but line 531 also cites the introduction to the Song of Songs."
+required_result = "The Haydock entry adds Psalm 88 with its use and gives the title under which the evidence cites the edition; the New American Bible entry adds the introduction to the Song of Songs."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 21 and 23; source sections/00-opening.tex lines 16 to 22"
+note = "The TeX sets the notice about the Douay-Rheims text in small type with a space after it. On the page it is an ordinary paragraph, so 'The Church sings that promise' seems at first to follow from the notice instead of from the Exodus passage before it. No words are lost."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 529, 535 and 541, the Isaiah entries in 'Evidence for each date'"
+note = "The generator joins the place to the description with only a semicolon, as in 'rejoices at her redemption; Judah and Jerusalem', so the last words read as a loose end. This belongs to the shared generator."
