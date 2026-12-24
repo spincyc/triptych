@@ -883,10 +883,12 @@ ordinary_frame:
   basis: The source identifies this service as a liturgical action, not a Mass.
 ```
 
-`applicability: none` means there is no Mass frame to borrow, as on Good
-Friday. `applicability: unavailable` means the rite includes a Mass but the
-repository has not modeled a frame that can seat it honestly, as when a Vigil,
-its specialized Mass boundary, and a following Hour remain one bundled entry.
+`applicability: none` means there is no Mass frame to borrow, as for the
+Absolution or a set of prayers said in another Mass. `applicability:
+unavailable` means the rite includes a Mass but the repository has not modeled
+a frame that can seat it honestly, as when a Vigil, its specialized Mass
+boundary, and a following Hour remain one bundled entry. A rite whose order is
+known takes neither: declare it in the Ordinary inventory as described below.
 Both explicit states require a nonempty source-grounded `basis`; consumers fail
 closed and suppress the generic Ordinary. Do not mark a Mass `none` merely
 because blessings, processions, extra lessons, or another exceptional Proper
@@ -908,6 +910,28 @@ individual Mass and form. A seat selects each Proper by name and, for a
 repeated name, its one-based occurrence. An opening group may precede
 the first Ordinary section heading. The producer validates the groups
 against the authored formulary and the available Ordinary elements.
+
+The postconciliar Missal's Palm Sunday, Chrism Mass, Evening Mass of the Lord's
+Supper, Celebration of the Passion, Easter Vigil, extended Vigil of Pentecost,
+Ash Wednesday and 2 February are declared the same way. A frame may also carry:
+
+- `[[special_mass_frames.parts]]`: a part of the rite that the common Order
+  does not have, with `key`, `name`, exactly one of `before` and `after` (an
+  element of the common Order, said that day or not), and optionally
+  `direction`, `latin_incipit`, `missal_number`, `speaker`, `kind` and
+  `alternatives`. Its address is `<mass>/<key>`, and a seat may use it as
+  `anchor`. A part whose text is not carried states all three of
+  `absent_latin`, `absent_english` and `absent_spanish` with the inventory's own
+  reasons; a part that is an action states none.
+- `[[special_mass_frames.sections]]`: the rite's own divisions, each with `key`,
+  `name`, `first` and `last`, where the common headings do not fit it.
+- `[special_mass_frames.directions]`: one plain sentence for an element, shown
+  under its heading on that day.
+
+Where the book makes a part depend on the place (baptisms or none, the washing
+of feet or none, three ways to enter on Palm Sunday), every branch stands with
+its condition in the `direction`; none is dropped silently. Directions are this
+project's own short statements of what the rubrics order, not their words.
 
 ## A formulary may appoint the Ordinary's variables
 
@@ -1010,6 +1034,8 @@ structure is built, and a reader says what the day or the Mass settles:
   Vigil to the end of Eastertide, with no label and no brackets. On other days
   it is not there.
 - "Ps. 64, 2-3." inside a chant: a printed label, never part of the words.
+- "V. Glory." or "℣. Gloria Patri." at the end of an Introit: the whole Gloria
+  Patri. An Introit without it, as in Passiontide, gets none.
 - `N.` in a prayer: the saint of the Mass, in the case the sentence asks for.
 - `(Martyrem tuum atque)` and "bishop (or confessor)": settled by the Latin
   title of the Mass.

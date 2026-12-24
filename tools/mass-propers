@@ -1040,7 +1040,7 @@ def public_ordinary_frame(value: object) -> dict:
 
     if not isinstance(value, dict):
         raise ValueError("ordinary_frame must be an exact mapping")
-    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis"})
+    unknown = sorted(str(key) for key in value if key not in {"applicability", "basis", "public_note"})
     if unknown:
         raise ValueError(
             "ordinary_frame carries unknown field(s) " + ", ".join(unknown)
@@ -1059,9 +1059,14 @@ def public_ordinary_frame(value: object) -> dict:
         )
     if "basis" in value and (not isinstance(basis, str) or not basis.strip()):
         raise ValueError("ordinary_frame.basis must be a nonempty string")
+    note = value.get("public_note")
+    if "public_note" in value and (not isinstance(note, str) or not note.strip()):
+        raise ValueError("ordinary_frame.public_note must be a nonempty string")
     projected = {"applicability": applicability}
     if "basis" in value:
         projected["basis"] = basis
+    if "public_note" in value:
+        projected["public_note"] = note
     return projected
 
 

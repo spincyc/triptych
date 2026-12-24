@@ -52,6 +52,16 @@
   text-underline-offset: 0.2em;
 }
 
+/* The first words of a prayer's ending, as the book prints them: a tap opens the rest. */
+.prayer-ending {
+  cursor: pointer;
+  text-decoration: underline dotted 1px;
+  text-underline-offset: 0.2em;
+}
+.prayer-ending[aria-expanded="true"] { text-decoration: none; }
+.prayer-ending:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media print { .prayer-ending { text-decoration: none; } }
+
 /* A cycle-varying proper keeps each year apart, on the page as in the data: a
    merged list is one the reader cannot tell apart. */
 .cycle {

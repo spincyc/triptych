@@ -156,7 +156,7 @@ class GeneratedDataTests(unittest.TestCase):
         rules, places, choices = table["rules"], table["places"], table["choices"]
         recorded = next(one for one in rules if "elements" in one and "basis" not in one)
         inferred = next(one for one in rules if "basis" in one)
-        note = next(one for one in rules if one.get("unfolded"))
+        note = next(one for one in rules if "praefatio/sanctus-post-praefationem" in one.get("elements", ()))
         preface = choices["preface"]
         without = lambda rule: [one for one in rules if one is not rule]  # noqa: E731
         for change, words in (
@@ -173,11 +173,24 @@ class GeneratedDataTests(unittest.TestCase):
             ({"places": [{"slot": places[0]["slot"]}, *places[1:]]}, "needs a slot with a label"),
             ({"choices": {k: v for k, v in choices.items() if k != "preface"}}, "every appointment variable"),
             ({"choices": choices | {"preface": preface | {"when": {"communis": "x"}}}}, "when each option stands"),
+            ({"choices": choices | {"preface": preface | {"mass_by_name": {"text": "x"}}}}, "a Mass opened by its name"),
             ({"later": 1}, "missing or unknown fields"),
         ):
             with self.subTest(words=words, change=str(change)[:60]), \
                     self.assertRaisesRegex(tool.SourceError, words):
                 self.undated(tool, "roman-1962", **change)
+
+    def test_a_mass_opened_by_name_has_words_and_texts_for_what_its_day_decides(self) -> None:
+        for calendar in sorted(UNDATED):
+            table = json.loads((self.data / f"{calendar}.json").read_text(encoding="utf-8"))["undated"]
+            stands = {row["element"]: row for row in table["stand_ins"]}
+            with self.subTest(calendar=calendar):
+                self.assertLessEqual(set(stands), set(table["not_shown"]))
+                preface = next(row for row in stands.values() if "praefatio/praefatio-communis" in row["common_elements"])
+                self.assertIn("praefatio/praefatio-de-ss-trinitate", preface["other_elements"])
+                for row in stands.values():
+                    self.assertTrue(row["text"] and row["others"] and row["common_elements"])
+                    self.assertFalse(set(row["common_elements"]) & set(row["other_elements"]))
 
     @unittest.skipUnless(NODE, "node is not installed")
     def test_every_part_a_date_decides_carries_its_statement(self) -> None:

@@ -214,8 +214,8 @@ try {
 
   await visit(day+'&mode=study&ordinary=1&ordinary-lang=en'+paired,DAY);
   assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-event .text-pair,.text-pair').length>0`));
-  assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-facts').length>0`));
-  assertions.push('Study with Ordinary retains both held language bodies and source apparatus');
+  assert.ok(await evaluate(cdp,`document.querySelectorAll('.study-event .study-sentence').length>0`));
+  assertions.push('Study with Ordinary retains both held language bodies and the notes on their sources');
 
   const compare='#missal=roman-1962&type=seasonal&mass=advent-1&bible=douay-rheims&orations=en&mode=compare&compare=oration-language&peer-orations=la';
   await visit(compare+paired);

@@ -62,8 +62,11 @@ class NormalAlternativeSeats(unittest.TestCase):
         self.assertEqual(result["failures"], 0)
         self.assertGreater(result["full_forms"], 0)
         self.assertGreater(result["nonfull_forms"], 0)
+        # These have an order of their own, which seats their texts by name.
+        own_order = {frame["mass"]: frame for frame in self.ordinary["special_mass_frames"]}
         for mass in ("palm-sunday", "good-friday", "easter-vigil"):
-            self.assertNotEqual(O.effective_ordinary_frame(self.index[mass], None, mass)["applicability"], "full")
+            self.assertEqual(O.effective_ordinary_frame(self.index[mass], None, mass)["applicability"], "full")
+            self.assertTrue(own_order[mass]["seats"], mass)
         for label in ("Blessing of Branches", "Prayer", "Prayer after the First Reading", "Responsorial Psalm (alternative after the First Reading)"):
             self.assertEqual(O.proper_slot(self.ordinary["slots"], label), -1)
 

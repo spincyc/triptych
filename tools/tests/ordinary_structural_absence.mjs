@@ -55,10 +55,10 @@ for (const lang of ['en', 'la']) for (const display of ['selected', 'latin-and-s
     assert.equal(node.querySelectorAll('.notice').length, both ? 2 : 1);
     if (both || lang === 'en') assert.ok(node.textContent.includes('Not translated here yet.'));
     if (both || lang === 'la') assert.ok(node.textContent.includes('The Latin text may not be published here.'));
-    assert.doesNotMatch(node.textContent, /No printed source of this quiet prayer|New target wording/);
+    assert.doesNotMatch(node.textContent, /No printed source of this quiet prayer|New words of this Missal/);
     const why = render(unavailable, ordinary, lang, display, true).textContent;
-    if (both || lang === 'en') assert.ok(why.includes('No printed source of this quiet prayer is held here'));
-    if (both || lang === 'la') assert.ok(why.includes('New target wording has no publication basis here'));
+    if (both || lang === 'en') assert.ok(why.includes('We have no printed source of this quiet prayer'));
+    if (both || lang === 'la') assert.ok(why.includes('New words of this Missal, which may not be shown'));
     assert.ok(node.textContent.includes(unavailable.latin_incipit));
   });
   check('a text of the day is named as missing in Latin too ' + state, () => {

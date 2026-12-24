@@ -17,6 +17,7 @@ claim of complete target identity. Concise source qualifications accompany held 
 bodies; their full evidence remains in the source notes. Proper texts belong to \
 the day's formulary, and locally composed words have no fixed body to supply.
 """
+public_note = "For study, not for use at the altar. The approved English of 2011 and the Latin of the present Missal are under copyright and are not shown. What stands here are older Latin prayers which the present Order of Mass took over or resembles, with old English translations or our own for study. Whether an older text agrees with the present Missal is said where it is known. Where there is no text, the page says why. No copy of the 2008 altar Missal was at hand."
 
 derived_from = """
 The order, the numbering, the Latin incipits, the speakers and the conditions \
@@ -61,7 +62,7 @@ not_decided_here = [
   "Which Eucharistic Prayer a priest should use. The Missal offers four and the choice is his; the option this file marks default is simply the first the Missal prints.",
   "Whether the Latin editio typica itself may be republished. This inventory records an independent historical-source basis only for its named joined words. Unfilled elements retain their individual witness, wording, model or publication-surface limits. No source verification transfers the controlling book's authority, and no approved English is published by this frame.",
   "The Prefaces, of which the Missal prints fifty; they are proper to the day and belong to the propers layer, not to the invariant frame.",
-  "Where a proper stands that this file does not seat. The chants of the Paschal Triduum and the whole of the Good Friday liturgy are left unplaced; a page reading this file must show them in the Missal's own order beside the proper they follow rather than invent a seat for them.",
+  "Where a proper stands that neither the slots nor a special Mass frame of this file seat. A page reading this file must show it in the Missal's own order beside the proper it follows rather than invent a seat for it.",
   "Whether elements carried here at the `uncollated` grade are word-identical with the editio typica. They are carried because the words themselves are attested in a public-domain witness this project has read at a named leaf, never because an older text has been silently relabelled as the target. That is not an established identity and it is not written down as one. At the Pax the study quotes the target versicle but does not establish the response at n. 127; eight Roman Canon children each name the untested extent or configuration that keeps the complete older row uncollated; and the other six state their own exact evidence bounds beside their words. The repository's verified 2002 Ordo evidence plus the official bounded 2008 variation list does not by itself establish all those identities; settling them requires the missing word-level comparisons.",
   "Whether an antecedent witness's spelling should ever be brought toward the controlling edition's. It is not, anywhere here. The 1861 column prints justum for iustum, Jesu for Iesu, the ae- and oe-ligatures, Et expecto for Et exspecto, and at least one plain misprint - nodie for hodie - and every one remains in that source artifact. The In spiritu humilitatis selection now names the independently collated 1862 Pustet source; no 1861 artifact byte is repaired. Smoothing them would manufacture a target witness this project has not established; carrying them silently under a heading naming the editio typica would attribute a lay printer's misprints to the Holy See. Naming them is the only honest third option and it is what this file does.",
 ]
@@ -91,6 +92,8 @@ not_decided_here = [
 id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 lang = "la"
 label = "Antecedent Latin (NOT the Missale Romanum's text): the facing Latin column of The Roman Missal translated into the English language for the use of the laity, first revised edition (Philadelphia: Eugene Cummiskey, 1861)"
+public_label = "The Roman Missal for the Laity (Cummiskey, 1861), Latin column"
+public_note = "Not the Latin of the present Missal, which is under copyright and cannot be shown. These are the older prayers which this Order of Mass took over, as a hand missal for the laity printed them in 1861, with its own spelling and misprints. Whether they agree with the present Missal is not always established. Not for recitation."
 rights = "public-domain"
 caution = "NOT the Latin of the Missale Romanum. The controlling 2008 Latin is a work of the Holy See, is under copyright, is not distributable on this surface, and is not served under this witness; no element here claims that the 1861 words are that book's text. The repository does hold and has read a verified 2002 Ordo witness and the official bounded 2008 variation list, but that evidence does not establish every antecedent identity. What is here is the facing Latin column of an 1861 Philadelphia lay hand missal - never an altar book, never an approved liturgical translation, and pre-1955 in its rubrics and its discipline - which prints the ancient prayers this Order of Mass received. It is joined element by element, and only where an element's Latin is that ancient prayer; where the reform composed, recast or rearranged, nothing is carried and the element says why. Its orthography and its misprints are its own and are carried as printed: justum for iustum, Jesu for Iesu, Et expecto for Et exspecto, the ae- and oe-ligatures, and nodie for hodie in its In spiritu humilitatis row are the 1861 printer's and not the Holy See's. That row remains in the source artifact; the current selection of this prayer independently names Pustet 1862. Every element carrying Latin states beside its own words which prayer of that book it is, at which printed page and Internet Archive leaf, which accidents it carries, and whether its identity with the controlling edition has been established or is so far only asserted. Nothing here may be used for recitation."
 artifacts = [
@@ -117,6 +120,8 @@ artifacts = [
 id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 lang = "en"
 label = "Historical English antecedent (NOT the approved Roman Missal English): The Roman Missal translated into the English language for the use of the laity (Philadelphia: Eugene Cummiskey, 1861)"
+public_label = "The Roman Missal for the Laity (Cummiskey, 1861)"
+public_note = "The English of a hand missal for the laity of 1861, not the approved English of 2011. It has not been compared with the approved English. Not for recitation."
 rights = "public-domain"
 caution = "The English of an 1861 lay hand missal, not the approved 2011 English and never an altar book. It supplies only explicitly joined historical antecedents beside the older Latin already carried here. Its own spelling, printed cues, abbreviations, speaker allocation and optional-text configuration are preserved; the historical Our Father has an additional priest Amen and the Agnus Dei retains continuation asterisks. Every English body remains uncollated against approved target English. Nothing here may be used for recitation."
 artifacts = [
@@ -178,6 +183,8 @@ artifacts = [
 id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
 lang = "la"
 label = "Historical Latin antecedent (Mame, 1922), not the controlling 2008 Missal"
+public_label = "Missale Romanum (Tours: Mame, 1922)"
+public_note = "An older book, not the 2008 Missal. Not for recitation."
 rights = "public-domain"
 caution = "A checked historical printing of the ancient prayer, with source spelling and explicit bounded source selection. It is not an authenticated complete 2008 target witness and is not a text for recitation."
 artifacts = [
@@ -192,6 +199,8 @@ artifacts = [
 id = "edition.triptych.postconciliar-ordinary-supplices-study-english-20261030.study-english-20261030"
 lang = "en"
 label = "Triptych study English of the historical Supplices body (not approved liturgical English)"
+public_label = "Our own study translation of the Supplices"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "New AI-authored study English from the independently checked public-domain 1922 prayer-body prefix, without its separate old conclusion. No approved English or human review is claimed. Not approved for liturgical use or recitation."
 artifacts = ["artifact.triptych.postconciliar-ordinary-supplices-study-english-20261030.study-english-20261030.supplices-body-study-en"]
@@ -200,6 +209,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-supplices-study-english-2
 id = "edition.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888"
 lang = "la"
 label = "Historical Latin antecedent (NOT the controlling Missal): Roman Breviary, Pustet, 1888"
+public_label = "Roman Breviary (Regensburg: Pustet, 1888)"
+public_note = "It gives the Apostles’ Creed, without its accents. An older book, not the 2008 Missal. Not for recitation."
 rights = "public-domain"
 caution = "The complete ancient Apostles Creed from an 1888 Roman Breviary, not the controlling 2008 Missal. Acute accents are explicitly omitted in this normalized study transcription; source ligatures, j, capitals and punctuation remain. Source verification does not establish authenticated complete2008 identity or permission to recite from this finding aid."
 artifacts = ["artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.english-completion-20261029-ordinary-apostles-latin"]
@@ -208,6 +219,8 @@ artifacts = ["artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-h
 id = "edition.catholic-church.breviarium-romanum.blackwood-bute-winter-1908"
 lang = "en"
 label = "Historical English antecedent (NOT approved Missal English): Bute Roman Breviary, 1908"
+public_label = "The Roman Breviary (Bute, 1908)"
+public_note = "It gives the Apostles’ Creed. Not the approved English of 2011, and not for recitation."
 rights = "public-domain"
 caution = "The complete historical human English of the Apostles Creed in Bute's 1908 Roman Breviary, not approved2011 Roman Missal English. Source wording, capitals, pronouns, pointing and complete Amen ending remain; typographic small capitals are represented as uppercase. This study witness does not clear or replace the approved English and is not for recitation."
 artifacts = ["artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.english-completion-20261029-ordinary-apostles-english"]
@@ -216,6 +229,8 @@ artifacts = ["artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-
 id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
 lang = "la"
 label = "Historical Ambrosian Latin (Milan,1712), not a controlling2008 exemplar"
+public_label = "Ambrosian Missal (Milan, 1712)"
+public_note = "An old invitation to the sign of peace, from a different rite. An older book, not the 2008 Missal. Not for recitation."
 rights = "public-domain"
 caution = "An independently checked complete old invitation, from a different rite. No old response, rubrics or assignment is transferred. No complete2008 collation or recitation authority is claimed."
 artifacts = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.english-completion-20261030-peace-invitation-la"]
@@ -224,6 +239,8 @@ artifacts = ["artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturi
 id = "edition.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030"
 lang = "en"
 label = "Triptych study English of the historical peace invitation (not approved liturgical English)"
+public_label = "Our own study translation of the invitation to the sign of peace"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "New AI-authored English from the independently checked1712 invitation only. Not approved for liturgical use or recitation; no human review is claimed."
 artifacts = ["artifact.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030.peace-invitation-study-en"]
@@ -232,6 +249,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-peace-invitation-study-en
 id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
 lang = "la"
 label = "Historical Latin antecedent: Clementine Vulgate (eBible latVUC), not the controlling 2008 Missal"
+public_label = "Clementine Vulgate"
+public_note = "An older book, not the 2008 Missal. Not for recitation."
 rights = "public-domain"
 caution = "Independently identified historical source wording with explicit selections and source spelling. This is not an authenticated complete 2008 target witness or approved liturgical English, and is not for recitation."
 artifacts = ["artifact.catholic-church.vulgata-clementina.ebible-latvuc.english-completion-20261030-ordinary-greeting-trinitarian-la", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.english-completion-20261030-ordinary-greeting-grace-peace-la", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.english-completion-20261030-ordinary-greeting-bishop-la", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.english-completion-20261030-ordinary-beati-ad-cenam-la"]
@@ -240,6 +259,8 @@ artifacts = ["artifact.catholic-church.vulgata-clementina.ebible-latvuc.english-
 id = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
 lang = "en"
 label = "Triptych study English of ancient source fragments (not approved liturgical English)"
+public_label = "Our own study translation of older Latin texts"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "New AI-authored study English from the individually identified public-domain source spans. Not approved for liturgical use or recitation; no human review is claimed."
 artifacts = ["artifact.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030.ancient-frames-study-en"]
@@ -248,6 +269,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-ancient-frames-study-engl
 id = "edition.triptych.postconciliar-kyrie-greek-study-arrangement.study-arrangement-20261124"
 lang = "la"
 label = "Greek of the Latin edition · sixfold study arrangement from Cummiskey (1861)"
+public_label = "The Kyrie in six turns, from Cummiskey’s missal of 1861"
+public_note = "The words stand on pp. xviii–xix of the old book; the six turns are those of the present Mass."
 rights = "project-created"
 caution = "Greek in Latin characters from printed pp. xviii–xix. The historical words and modern six-turn arrangement have separate sources."
 artifacts = ["artifact.triptych.postconciliar-kyrie-greek-study-arrangement.study-arrangement-20261124.sixfold-greek"]
@@ -256,6 +279,8 @@ artifacts = ["artifact.triptych.postconciliar-kyrie-greek-study-arrangement.stud
 id = "edition.triptych.english-completion-20261030-kyrie-sixfold-study-arrangement.study-arrangement-20261030"
 lang = "en"
 label = "Triptych sixfold study arrangement of 1861 Kyrie glosses (not approved English)"
+public_label = "The English of the Kyrie in six turns, from Cummiskey’s missal of 1861"
+public_note = "The old Mass has nine invocations and does not print this arrangement. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "Six study utterances arranged from two exact historical English glosses. The 1861 Mass itself is ninefold and does not print this complete arrangement. Its older P./R. actors are not inherited. This is not approved English or a text for recitation."
 artifacts = ["artifact.triptych.english-completion-20261030-kyrie-sixfold-study-arrangement.study-arrangement-20261030.sixfold-english-gloss-arrangement"]
@@ -264,6 +289,8 @@ artifacts = ["artifact.triptych.english-completion-20261030-kyrie-sixfold-study-
 id = "edition.triptych.postconciliar-ordinary-domine-qui-dixisti-study-english-20261030.study-english-20261030"
 lang = "en"
 label = "Triptych study English with explicit communal revision (not approved liturgical English)"
+public_label = "Our own study translation of an older prayer in the plural"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "New AI-authored study English of a checked old main prayer, one explicit communal possessive revision and a separately witnessed ancient short conclusion. Not approved for liturgical use or recitation; no human review or complete2008target grade is claimed."
 artifacts = ["artifact.triptych.postconciliar-ordinary-domine-qui-dixisti-study-english-20261030.study-english-20261030.domine-qui-dixisti-study-en"]
@@ -274,12 +301,16 @@ lang = "en"
 rights = "project-created"
 artifacts = ["artifact.triptych.postconciliar-common-communicantes-study-english-20261030.study-english-20261030.common-full-names-conclusion-omitted-study-en"]
 label = "Triptych study English of common Communicantes (not approved Missal English)"
+public_label = "Our own study translation of the Communicantes"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 caution = "Common form only, with full saints list and omitted conclusion; seasonal proper forms remain unfilled. New AI-authored study English from the separately identified source body and exact Joseph clause. No approved translation, human review, whole2008 identity or recitation authority is claimed."
 
 [[witnesses]]
 id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 lang = "en"
 label = "Complete historical English (Lasance, 1945), not approved postconciliar Missal English"
+public_label = "The New Roman Missal (Lasance and Walsh, 1945)"
+public_note = "It gives the English of the Agnus Dei. Not the approved English of 2011, and not for recitation."
 rights = "public-domain"
 caution = "An independently checked historical English witness of the complete printed threefold Agnus Dei. The old source actor and ceremonial context are not assigned to the postconciliar setting. No approved translation, authenticated complete2008 identity or recitation authority is claimed."
 artifacts = [
@@ -293,19 +324,19 @@ artifacts = [
 
 [[absences]]
 key = "approved-english-publication-restriction"
-label = "Approved English text is not published here"
+label = "The approved English may not be shown"
 kind = "rights-withheld"
 what = "The approved English text is ICEL's and its exact official source remains registered as restricted provenance. ICEL's standing permission may support a qualifying free, noncommercial website display under all six stated conditions, but it does not authorize this tracked corpus, public Git, downloadable data, or PDFs. No text join or turn metadata is retained on those public surfaces unless a separate distribution basis is recorded."
 
 [[absences]]
 key = "official-exemplar-not-carried"
-label = "The official exemplar has no tracked text payload here"
+label = "The official text of this part is not here"
 kind = "witness-gap"
 what = "Sixteen modelled elements have registered official exemplars but no tracked payload this generator may join to them: Penitential Act I, the twelve source-grounded children of Eucharistic Prayer I, and Eucharistic Prayers II-IV. These are five fixed formulary spans represented at their received boundaries, not sixteen independent source acquisitions. This is a payload and currentness gap, not a claim that the words are unavailable at their official source. The registered exemplars remain remote artifacts, and the Prayer II-IV witnesses predate the 2013 insertion of Saint Joseph. A later import must establish the exact target state and its per-surface distribution basis before any words enter this public corpus. Until then each element records the registered exemplar without pretending it has been transcribed, updated, or cleared for Git distribution."
 
 [[absences]]
 key = "proper-text-outside-ordinary"
-label = "The appointed text belongs to the day’s formulary"
+label = "The text belongs to the Mass of the day"
 kind = "outside-layer"
 what = "Six variable texts do not belong to this invariant frame: the Collect, Responsorial Psalm, Alleluia or Lenten acclamation, Prayer over the Offerings, Preface, and Prayer after Communion. Their assignments and any text this project may serve belong to the Propers and Scripture layers. Empty Ordinary elements preserve their seats in the Order of Mass; they do not assert that the appointed text is missing from the day or from the rite."
 
@@ -317,13 +348,13 @@ what = "Three frame elements have no invariant recitation for this layer to carr
 
 [[absences]]
 key = "element-spans-mixed-availability"
-label = "Parts of this element have different text availability"
+label = "Only some of the words of this part may be shown"
 kind = "model-gap"
 what = "Three elements combine parts with different availability and cannot honestly be represented by one undivided text block: the prayers over the bread and chalice combine a Priest's prayer with the people's response, and the Communion element combines the Priest's private Communion, the public distribution formula, and intervening actions. The available official excerpts do not supply one complete tracked payload for any of these composite spans. Carrying only a public response would make a partial element look complete; the elements must be split at the Missal's own boundaries before their independently sourced parts can be served."
 
 [[absences]]
 key = "priest-prayer-said-quietly"
-label = "No exact exemplar of this quiet prayer is held here"
+label = "We have no printed source of this quiet prayer"
 kind = "no-exemplar"
 what = "This absence applies to quiet-prayer bodies whose exact approved-English exemplar is not held here: the mingling of water and wine at n.24, washing of hands at n.28, commingling at n.129, and the second private-preparation alternative at n.131. An independently held historical witness may supply a separately qualified study body without supplying or clearing approved2011 English. In spiritu humilitatis, purification and the first private-preparation petition now have such historical English joins, and since 2026-11-14 the commingling at n.129 and the second private-preparation alternative at n.131 carry project study English over their abridged public-domain antecedents, so this key no longer reaches them; their exact source extents and remaining controlling2008 limits are stated on the respective elements. No source-body coverage claim establishes complete target fidelity or liturgical approval."
 
@@ -337,31 +368,31 @@ what = "This absence applies to quiet-prayer bodies whose exact approved-English
 
 [[absences]]
 key = "editio-typica-new-matter"
-label = "New target wording has no publication basis here"
+label = "New words of this Missal, which may not be shown"
 kind = "rights-withheld"
 what = "The reform's own new matter, and this is the class for which the rights refusal is the true reason. The Latin of the postconciliar Missal is a work of the Holy See, first published in 1969, revised in 1975 and 2002, with the emended reprint of 2008; it is a post-1929 foreign work, protected in the United States, and this project has established no distribution basis for it. For the elements still assigned this reason no public-domain antecedent establishes the wording either, so nothing may be carried from an older book instead. This repository's tracked study of this Order of Mass states, at the loci its endnotes give, that the two Penitential Act forms II and III are new compositions in their present arrangement; that the two Benedictus es prayers over the bread and the chalice are new compositions which replaced the medieval offertory prayers Suscipe sancte Pater and Offerimus tibi Domine; that Prayers II, III and IV are twentieth-century compositions, Prayer II being an adaptation which does not print the ancient anaphora it is built on; and that the acclamation after the consecration is wholly new. Four further examples are recastings of ancient matter, where the older prayer is public domain and is NOT this element's text: Qui pridie adds quod pro vobis tradetur, removes mysterium fidei from the chalice form, and replaces the older concluding command; the mingling formula is a shortened form of a Roman Christmas collect and the older witness carries an opening clause and a full conclusion the Missal deleted, as visually controlled by passage.catholic-church.missale-romanum.pustet-ratisbon-1862.ordo-missae-leaf-303; the invitation to Communion is the older Ecce Agnus Dei joined to the beatitude of Revelation 19:9, which the study places among the substantially changed; and the two-word Communion formula with the communicant's Amen replaces the longer formula the older Order gave the priest alone. What is refused is the Missal's own composed or recast wording. Nothing here refuses the ancient prayers underneath the recastings, which are public domain and are not what these elements print."
 
 [[absences]]
 key = "antecedent-diverges-at-named-words"
-label = "The older witness differs at the target words"
+label = "The older book has different words here"
 kind = "rights-withheld"
 what = "Four elements have public-domain antecedents in the 1861 Cummiskey hand missal and the 1862 Pustet altar book, but those antecedents are NOT the target elements' words. The target's altered wording is Holy See post-1929 matter for which this project has established no distribution basis. At the prayer for peace the target quotation reads peccata nostra where both antecedents read peccata mea. The target quotation stops at digneris inside a running sentence, and its passage record reports no ending: whether the target carries the antecedents' qui vivis conclusion is UNTESTED, not an established omission. At the private preparation the target names Perceptio Corporis et Sanguinis tui where both antecedents read Perceptio Corporis tui; the Missale Moguntinum of 1482 (fol. 122v) prints et sanguinis but reads ad iudicium for the target's in iudicium and carries a relative clause and conclusion the target drops (2026-11-14); the first alternative prayer's body is separately untested. At the fraction (n. 129) the target prints the 1862 formula (printed p. 262) without et consecratio and without its Amen: an abridgment, not the same words (2026-11-14). At Libera nos the verified target passage record reports that the intercession of the saints is absent and exspectantes beatam spem et adventum Salvatoris nostri Iesu Christi is added, while both antecedents print the older form. The 1862 readings are controlled by passage.catholic-church.missale-romanum.pustet-ratisbon-1862.ordo-missae-leaf-347, passage.catholic-church.missale-romanum.pustet-ratisbon-1862.ordo-missae-leaf-348, and passage.catholic-church.missale-romanum.pustet-ratisbon-1862.ordo-missae-leaf-349. No further witness of the older text can establish the target's changed wording, and none of the antecedent bodies is carried here."
 
 [[absences]]
 key = "element-spans-mixed-matter"
-label = "This element mixes inherited and changed wording"
+label = "This part mixes older and new words"
 kind = "model-gap"
 what = "Several elements combine inherited and changed matter inside a boundary whose complete target configuration an older witness cannot express. The Greeting carries four forms, of which the 1861 holds one; Penitential Act I carries an invitation the witness lacks and a Confiteor printed there only by incipit; the Gospel dialogue differs in both announcement and conclusion; the Blessing carries simple, solemn or prayer-over-the-people, and pontifical regimes. The four dismissals at n. 144 now have separate source dispositions. Inside Eucharistic Prayer I, Communicantes adds Saint Joseph, makes part of its saints list optional, and has proper forms the antecedent lacks; Supplices reads target perferri against antecedent praeferri and makes its older conclusion optional. Each remains text-free until its target-owned and inherited parts can be modelled without silently editing the antecedent. Libera nos is not in this class because its ancient embolism itself differs; the Pax is already split at nn. 127 and 128."
 
 [[absences]]
 key = "not-a-text"
-label = "This structural element has no words of its own"
+label = "This part has no words of its own"
 kind = "not-applicable"
 what = "These twelve elements carry no words of their own at this layer, so nothing is withheld and nothing is missing; the key exists because calling their emptiness a rights refusal would turn a modelling fact into a claim that the rite omits something. Eight are frame markers for an action or a chant - the entrance and the veneration of the altar, the first and second readings, the responsorial psalm, the Alleluia or Lenten acclamation, the homily, the universal prayer whose n. 20 is one line and no formulary, and the veneration and departure - and six of the twelve carry no Latin incipit at all. Four are propers of the day, whose text belongs to the propers layer and not to this invariant frame: the Collect, the Prayer over the Offerings, the Preface, and the Prayer after Communion. The Prefaces are the one row here with mixed matter underneath: the constitution's own two categories are taken from the more ancient tradition of the Roman Church or newly composed, the two must not be conflated in either direction, and whoever opens that corpus must classify prayer by prayer rather than treat it as one thing."
 
 [[absences]]
 key = "appointed-text-printed-with-formulary"
-label = "The appointed text is printed with the day’s formulary"
+label = "The text stands with the Mass of the day"
 kind = "rights-unresolved"
 what = "A text the day's formulary itself appoints and prints, not the invariant frame: on Pentecost Sunday, Mass during the Day, the Missal directs 'Praefatio: De mysterio Pentecostes' and prints that Preface with the formulary (artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944, artifact PDF p. 266), and directs the deacon or priest to dismiss the people with the paschal Ite, missa est with a double Alleluia and its doubled response (artifact PDF p. 267); read in the artifact's rendered text on 2026-10-19 against a local copy whose sha256 matched the record. The registered artifact is restricted, no public-domain antecedent has been collated against either text, and whether this surface may publish their words has not been established. Nothing is invented in their place and no other Preface or dismissal is shown instead. Since 2026-11-14 the dismissal's words are carried at dimissio-appointed from the word-exact 1862 Pustet (printed p. 212) with the Lasance 1946 English of identical Latin; only the Pentecost Preface remains under this key. The alternative dismissal formula that the 2008 Variationes add for this formulary (Notitiae 44, entry for Missal p. 448) is new matter and is not carried."
 
@@ -431,7 +462,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Source seq3 is split before its terminal Amen, with its entire source text retained. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 1) & 2008 Variationes (p. 372): word-exact (capitals/pointing only)."
 [sections.elements.english]
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
@@ -440,7 +471,7 @@ elements = ["signum-crucis"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Cummiskey, 1861); this is not approved postconciliar English. The source’s older wording and spelling are retained."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older wording and spelling are kept."
 note = "The1861 source assigns the original whole block to the priest. The target priest/people division is separately evidenced, not misattributed to the source. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -474,7 +505,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 2) & 2008 Variationes (p. 372): word-exact (Jesu/Iesu orthography only)."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
@@ -482,7 +513,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-ancient-frames-study-englis
 elements = ["greeting-trinitarian"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English from the specified ancient source fragment. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of an older Latin text. Not approved for liturgical use or recitation."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -506,7 +537,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 2) & 2008 Variationes (p. 372): word-exact (Jesu/Iesu orthography only)."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
@@ -514,7 +545,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-ancient-frames-study-englis
 elements = ["greeting-grace-peace"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English from the specified ancient source fragment. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of an older Latin text. Not approved for liturgical use or recitation."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -538,7 +569,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 2) & 2008 Variationes (p. 372): word-exact (printed P. speaker label only)."
 [sections.elements.english]
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
@@ -547,7 +578,7 @@ elements = ["greeting-lord"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Cummiskey, 1861); this is not approved postconciliar English. The source’s older wording and spelling are retained."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older wording and spelling are kept."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -571,7 +602,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical scriptural greeting from John 20:19. Bishop-only form; no complete authenticated2008 collation is claimed."
+reading_note = "The greeting of John 20:19, for a bishop only. It has not been compared with the 2008 altar Missal."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 2) & 2008 Variationes (p. 372): word-exact."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
@@ -579,7 +610,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-ancient-frames-study-englis
 elements = ["greeting-bishop"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English from John 20:19. Bishop-only form; not approved for liturgical use or recitation."
+reading_note = "Our own study translation of John 20:19, for a bishop only; not approved for liturgical use or recitation."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -602,7 +633,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 303 (n. 2) & 2008 Variationes (p. 372): word-exact (printed R. speaker label only)."
 [sections.elements.english]
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
@@ -611,7 +642,7 @@ elements = ["greeting-response"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Cummiskey, 1861); this is not approved postconciliar English. The source’s older wording and spelling are retained."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older wording and spelling are kept."
 note = "Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -671,7 +702,7 @@ relation = "antecedent"
 collation = "collated"
 target_wording = "word-exact"
 collation_finding = "The six Cummiskey-derived invocations agree word for word and in order with the registered 2002 Latin Ordinary n. 7, Biblioteca Clerus glj.htm#b41 (printed p. 509) and secondary digital PDF p. 305. The comparison ignores stress accents and printed commas. Notitiae 44 (2008), printed p. 372, lists the Ordo Missae changes beginning at n. 19 and makes no change to n. 7. IGMR 52 permits extra repetitions in performance. This finding covers the six Greek utterances of n. 7 only."
-reading_note = "Greek in Latin characters. Sixfold study arrangement of the Cummiskey 1861 invocations, printed pp. xviii–xix."
+reading_note = "Greek in Latin letters (Cummiskey, 1861, pp. xviii–xix), put in the six turns of the present Mass."
 note = "The 1861 book supplies the words. Ordo Missae n. 7 supplies the six printed versicle and response boundaries. IGMR 52 describes the usual twofold repetition and permits more in performance. The historical speaker letters do not identify modern actors."
 
 [sections.elements.english]
@@ -681,7 +712,7 @@ elements = ["kyrie-sixfold"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Sixfold Triptych study arrangement of the exact 1861 English glosses; not a verbatim 1861 Mass body or approved Missal English."
+reading_note = "The English of the 1861 book, put in the six turns of the present Mass; the book itself has nine. Not approved for liturgical use."
 note = "Six project utterances repeat the two exact 1861 gloss phrases in K, K, C, C, K, K order. The older Mass prints nine Greek calls and one English gloss per set; that source body is not pasted or relabelled here. The 2002 n. 7 sixfold pattern supplies structural comparison evidence only. Printed V./R. boundaries support the declared dialogue roles. No older P./R. actor or priest/cantor allocation is imported. Complete authenticated 2008 fidelity and approved English remain unestablished. This is study material, not a text for recitation."
 
 [[sections.elements]]
@@ -702,7 +733,7 @@ note = "Said on Sundays outside Advent and Lent, on solemnities and feasts, and 
 # thing.
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source abbreviation H. Ghost is retained."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s abbreviation “H. Ghost” is kept."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-praeparatio-en"
 elements = ["gloria-in-excelsis"]
@@ -835,7 +866,7 @@ note = "Said on Sundays and solemnities, with a bow prescribed at et homo factus
 # downstream.
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source spelling and AND WAS MADE MAN.* footnote cue remain unchanged; its footnote is not part of this prayer body."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s spelling and the asterisk at AND WAS MADE MAN are kept; its footnote is not."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en"
 elements = ["credo-in-unum-deum", "et-in-unum-dominum", "et-in-spiritum-sanctum"]
@@ -901,7 +932,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin antecedent (1888 Roman Breviary), not the controlling Missal. Acute accents are omitted; the source ligatures, j and pointing are retained."
+reading_note = "Latin of the Roman Breviary of 1888, not of the present Missal. The accents are left out; the rest of its spelling is kept."
 note = "The complete Apostles Creed on printed p. 1, original whole-PDF artifact p. 55, IA leaf n54, verified on a retained complete source-page derivative. This explicitly normalized historical-source transcription omits acute accents while retaining source words, ligatures, j, capitalization and punctuation, including lowercase sanctorum. The old opening agrees with the explicit2008 correction; the complete body was compared lexically with the secondary2002 reproduction. That evidence is bounded and does not establish identity with an authenticated complete2008 Missal; the target relation remains uncollated. The controlling2008 body is not carried here. 2026-11-25 visual collation against 2002 PDF p. 308 (n. 19) & 2008 Variationes (Notitiae 503-504, artifact p. 54 / printed p. 372, which restores Credo in Deum fixing 2002's Credo in unum Deum): word-exact to the 2008 emended target (orthographic coel/cael, j/i, capitals/pointing only)."
 [sections.elements.english]
 witness = "edition.catholic-church.breviarium-romanum.blackwood-bute-winter-1908"
@@ -910,7 +941,7 @@ elements = ["symbolum-apostolicum"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Complete historical English (Bute, 1908), not approved Roman Missal English. Source wording, capitals, pointing and Amen remain."
+reading_note = "Historical English (Bute, 1908), not the approved 2011 translation. The book’s wording, capitals and punctuation are kept."
 note = "Complete historical human English of the Apostles Creed, Bute Roman Breviary1908 printed p. 2, original whole-PDF artifact p. 86, IA leaf n85, opening left-column paragraph through Amen. A retained complete source-page derivative controls the text. Printed line wraps and line-end hyphens are joined, the drop I is an ordinary I, small-cap BELIEVE and JESUS are uppercase, and spaces before punctuation are closed. Wording, pronouns, source capitals, punctuation and the complete Amen ending remain; the following rubric, versicles, Psalm and footnotes are excluded. This is a complete historical antecedent, not approved2011 English or a claim of target2008 fidelity. The separate approved-English publication restriction remains."
 
 [[sections.elements]]
@@ -974,7 +1005,7 @@ absent_english = "priest-prayer-said-quietly"
 # would let a reader take `nodie` for the editio typica's reading.
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The complete older English prayer is retained without an added Amen."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older prayer is given as printed, without an Amen."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en"
 elements = ["in-spiritu-humilitatis"]
@@ -992,7 +1023,7 @@ relation = "antecedent"
 collation = "collated"
 target_wording = "word-exact"
 collation_finding = "passage.holy-see.notitiae.volume-58-number-599-2022.desiderio-desideravi-60-in-spiritu-2008-quotation; workflows/reviews/missal-english-completion-2026-10-29/postconciliar/ordinary-in-spiritu-2008-source-admission-2026-11-12.json"
-reading_note = "Latin from Pustet (1862), collated word for word to the complete prayer expressly cited from the 2008 Missal in Desiderio desideravi. Source punctuation is retained; this is not a complete liturgical edition."
+reading_note = "Latin of the Missal of 1862 (Pustet), word for word the prayer that Desiderio desideravi quotes from the 2008 Missal. The older punctuation is kept."
 note = "The Latin is independently transcribed from Pustet, Ratisbon 1862, printed p. 218 / complete PDF p. 304 / IA n 303. It reads hodie and contains no Amen. Stress accents are removed, physical wrapping joined and initial small capitals rendered in sentence case; all source words, word order and punctuation remain. The whole prayer agrees word for word, apart from those display conventions and punctuation, with the official Latin Desiderio desideravi 60 quotation, Notitiae 2022 printed p. 53 / PDF p. 55, note 20 expressly citing Missale Romanum (2008), p. 515. The comparison establishes this one complete prayer’s wording, not a complete 2008 exemplar, modern rubrics, chant, liturgical approval or approved English. Cummiskey 1861 remains a separate source: its literal nodie is preserved in its original artifact and in the prior source-selection receipt; no Cummiskey byte is repaired or attributed to Pustet. Historical English retains its existing, independently identified Cummiskey witness and its own uncollated status."
 
 [[sections.elements]]
@@ -1002,8 +1033,8 @@ note = "The Latin is independently transcribed from Pustet, Ratisbon 1862, print
 "name" = "The washing of hands"
 "latin_incipit" = "Lava me, Domine, ab iniquitate mea"
 "missal_number" = "n. 28"
-"latin" = {"witness" = "edition.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript", "artifact" = "artifact.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript.lava-me-la-20261112", "elements" = ["lava-me"], "column" = "latin", "relation" = "antecedent", "collation" = "collated", "target_wording" = "word-exact", "collation_finding" = "passage.holy-see.notitiae.volume-58-number-599-2022.desiderio-desideravi-60-lava-me-2008-quotation; workflows/reviews/missal-english-completion-2026-10-29/postconciliar/ordinary-lava-me-2008-source-admission-2026-11-12.json", "reading_note" = "Latin from a fourteenth-century antiphon, collated word for word to the complete prayer expressly cited from the 2008 Missal in Desiderio desideravi. Source punctuation and capitalization are retained.", "note" = "Independent complete historical wording from Wrocław University Library R 503, folio 49r, first antiphon at Lauds. The Quinquagesima occasion is assigned by the Cantus discovery record and is not independently established by the acquired opening. The entire twelve-word antiphon is directly read from the native image, including domine and excluding the separate Euouae cadence vowels. Consonantal u/v and line wrapping are normalized; no words, punctuation, Amen or conclusion are added. All words and their order agree with the official Latin Desiderio desideravi 60 quotation, Notitiae 2022 printed p.53 / PDF p.55, note 21 explicitly citing Missale Romanum (2008), p.515. This verifies only the prayer words, not surrounding rubrics, chant, approved English, a full 2008 book or transfer of the medieval Lauds appointment to the Mass."}
-"english" = {"witness" = "edition.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112", "artifact" = "artifact.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112.lava-me-study-en", "elements" = ["lava-me"], "column" = "english", "relation" = "own", "reading_note" = "Triptych study translation from the complete medieval Latin prayer. Not the approved 2011 English or a text approved for liturgical use.", "note" = "New independently authored English from Wrocław R503 folio49r. The paired first-person cleansing petitions and the address to the Lord are rendered completely; no response or conclusion is added. Exact current-Latin collation does not turn this project translation into approved English. Source, semantics and finite publication basis are recorded in workflows/reviews/missal-english-completion-2026-10-29/postconciliar/ordinary-lava-me-2008-source-admission-2026-11-12.json."}
+"latin" = {"witness" = "edition.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript", "artifact" = "artifact.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript.lava-me-la-20261112", "elements" = ["lava-me"], "column" = "latin", "relation" = "antecedent", "collation" = "collated", "target_wording" = "word-exact", "collation_finding" = "passage.holy-see.notitiae.volume-58-number-599-2022.desiderio-desideravi-60-lava-me-2008-quotation; workflows/reviews/missal-english-completion-2026-10-29/postconciliar/ordinary-lava-me-2008-source-admission-2026-11-12.json", "reading_note" = "Latin of a fourteenth-century antiphon, word for word the prayer that Desiderio desideravi quotes from the 2008 Missal. The older punctuation and capitals are kept.", "note" = "Independent complete historical wording from Wrocław University Library R 503, folio 49r, first antiphon at Lauds. The Quinquagesima occasion is assigned by the Cantus discovery record and is not independently established by the acquired opening. The entire twelve-word antiphon is directly read from the native image, including domine and excluding the separate Euouae cadence vowels. Consonantal u/v and line wrapping are normalized; no words, punctuation, Amen or conclusion are added. All words and their order agree with the official Latin Desiderio desideravi 60 quotation, Notitiae 2022 printed p.53 / PDF p.55, note 21 explicitly citing Missale Romanum (2008), p.515. This verifies only the prayer words, not surrounding rubrics, chant, approved English, a full 2008 book or transfer of the medieval Lauds appointment to the Mass."}
+"english" = {"witness" = "edition.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112", "artifact" = "artifact.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112.lava-me-study-en", "elements" = ["lava-me"], "column" = "english", "relation" = "own", "reading_note" = "Our own study translation of the medieval Latin prayer. Not the approved 2011 English or a text approved for liturgical use.", "note" = "New independently authored English from Wrocław R503 folio49r. The paired first-person cleansing petitions and the address to the Lord are rendered completely; no response or conclusion is added. Exact current-Latin collation does not turn this project translation into approved English. Source, semantics and finite publication basis are recorded in workflows/reviews/missal-english-completion-2026-10-29/postconciliar/ordinary-lava-me-2008-source-admission-2026-11-12.json."}
 
 [[sections.elements]]
 key = "orate-fratres"
@@ -1035,7 +1066,7 @@ english_turns = [
 ]
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source answer retains R.; displayed speakers follow the separately checked target rubrics."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s sign R. is kept; who speaks is shown as the present Missal has it."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en"
 elements = ["orate-fratres", "suscipiat-dominus"]
@@ -1118,7 +1149,7 @@ english_turns = [
 ]
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source response It is meet and just and all printed cues remain unchanged."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s answer “It is meet and just” and its signs are kept."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided"
 elements = ["sursum-corda"]
@@ -1171,7 +1202,7 @@ kind = "prayer"
 speaker = "priest"
 name = "The Preface of the Mystery of Pentecost"
 latin_incipit = "Praefatio: De mysterio Pentecostes"
-missal_number = "proper to the formulary"
+missal_number = "in the Mass of the day"
 absent_english = "approved-english-publication-restriction"
 absent_latin = "appointed-text-printed-with-formulary"
 note = "Appointed by the formulary of Pentecost Sunday, Mass during the Day, and printed with it (2002 artifact PDF p. 266). Its text is not carried here."
@@ -1183,7 +1214,7 @@ kind = "prayer"
 speaker = "priest"
 name = "Preface — Christ, King of the Universe"
 latin_incipit = "Vere dignum et iustum est ... Qui Unigenitum Filium tuum, Dominum nostrum Iesum Christum, Sacerdotem aeternum et universorum Regem"
-missal_number = "proper to the formulary (p. 302)"
+missal_number = "in the Mass of the day (p. 302)"
 conditions = [{ kind = "appointed", variable = "preface", options = ["christ-the-king"], basis = "Appointed by the Solemnity of Our Lord Jesus Christ, King of the Universe (Missale Romanum 2002 digital PDF p. 302)." }]
 note = "Latin collated word-exact from the pre-1931 Schott 1929 witness against 2002 digital PDF p. 302; historical English from Lasance 1945 (not approved 2011 English)."
 
@@ -1196,7 +1227,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Schott, 1929), collated word-exact to 2002 PDF p. 302 (orthography/pointing only). Complete 2008 exemplar not authenticated."
+reading_note = "Latin of 1929 (Schott), word for word as in the 2002 Missal, but for spelling and punctuation. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Pre-1931 Schott 1929 Latin body agrees word-for-word with Missale Romanum 2002 digital PDF p. 302 (only orthographic justum/iustum, Jesum/Iesum, subjectis/subiectis, majestati/maiestati, justitiae/iustitiae, and punctuation). The bounded 2008 Variationes list (Notitiae 503-504, p. 372) names no lexical change here."
 
 [sections.elements.english]
@@ -1228,7 +1259,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Mame, 1922), collated word-exact to 2002 n. 35 (p. 313). Complete 2008 exemplar not authenticated."
+reading_note = "Latin of the Missal of 1922 (Mame), word for word as in the 2002 Missal. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Visually transcribed from Mame 1922 printed p. 329 / artifact p. 443; agrees word-for-word with Missale Romanum 2002 n. 35 (p. 313) apart from orthographic justum/iustum, accents, and pointing. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1260,7 +1291,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Mame, 1922), collated word-exact to 2002 n. 42 (p. 318). Complete 2008 exemplar not authenticated."
+reading_note = "Latin of the Missal of 1922 (Mame), word for word as in the 2002 Missal. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Visually transcribed from Mame 1922 printed p. 331 / artifact p. 445; agrees word-for-word with Missale Romanum 2002 n. 42 (p. 318) apart from orthographic j/i, accents, and pointing. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1279,7 +1310,7 @@ kind = "prayer"
 speaker = "priest"
 name = "Preface — Victory of the Glorious Cross (Exaltation of the Holy Cross)"
 latin_incipit = "Vere dignum et iustum est ... Qui salutem humani generis in ligno crucis constituisti"
-missal_number = "proper to the formulary (pp. 493-494)"
+missal_number = "in the Mass of the day (pp. 493-494)"
 conditions = [{ kind = "appointed", variable = "preface", options = ["exaltation-cross"], basis = "Appointed on the Feast of the Exaltation of the Holy Cross, 14 September (Missale Romanum 2002 digital PDF pp. 493-494; 2002 notes Passion Preface I may also be used)." }]
 note = "Latin collated word-exact from Mame 1922 printed pp. 331-332 against 2002 pp. 493-494; historical English from Lasance 1945 (not approved 2011 English). Note: 2002 Preface I of the Passion (n. 43, p. 319) is a separate postconciliar composition."
 
@@ -1292,7 +1323,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Mame, 1922), collated word-exact to 2002 pp. 493-494. Complete 2008 exemplar not authenticated."
+reading_note = "Latin of the Missal of 1922 (Mame), word for word as in the 2002 Missal. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Visually transcribed from Mame 1922 printed pp. 331-332 / artifact pp. 445-446; agrees word-for-word with Missale Romanum 2002 Exaltation of the Holy Cross (pp. 493-494) apart from orthographic j/i, capitals, accents, and pointing. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1324,7 +1355,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Mame, 1922), collated word-exact to 2002 n. 78 (p. 344). Complete 2008 exemplar not authenticated."
+reading_note = "Latin of the Missal of 1922 (Mame), word for word as in the 2002 Missal. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Tracked Mame 1922 Latin body agrees word-for-word with Missale Romanum 2002 n. 78 (p. 344); only orthographic spelling differences (justum/iustum, conditio/condicio, hujus/huius, accents/pointing). Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1356,7 +1387,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin (Mame, 1922), collated word-exact to 2002 n. 62 (pp. 332-333), with variable occasion slot ***. Complete 2008 exemplar not authenticated."
+reading_note = "Latin of the Missal of 1922 (Mame), word for word as in the 2002 Missal. The asterisks stand where the feast is named. The 2008 altar Missal was not at hand."
 note = "COLLATED WORD-EXACT TO 2002. Visually transcribed from Mame 1922 printed pp. 336-337 / artifact pp. 450-451; agrees word-for-word with Missale Romanum 2002 n. 62 (pp. 332-333), where both editions print a variable occasion slot (*** in Mame, ... in 2002) after Et te in. Only orthographic j/i, accents, and pointing differ. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1366,7 +1397,7 @@ elements = ["praefatio-de-beata-maria-virgine"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Lasance, 1945), not the approved 2011 translation. Preserves Lasance's . . . occasion blank."
+reading_note = "Historical English (Lasance, 1945), not the approved 2011 translation. The dots stand where the book leaves room for the feast."
 note = "HISTORICAL ENGLISH ANTECEDENT, NOT THE APPROVED ENGLISH OF THIS MISSAL. Lasance 1945 public-domain human translation of the identical Latin Marian Preface. Uncollated against the approved 2011 English; not for recitation."
 
 [[sections.elements]]
@@ -1375,7 +1406,7 @@ kind = "prayer"
 speaker = "priest"
 name = "Preface of Saint Joseph (19 March Solemnity)"
 latin_incipit = "Vere dignum et iustum est ... Et te in sollemnitate beati Ioseph"
-missal_number = "proper to the formulary (pp. 433-434)"
+missal_number = "in the Mass of the day (pp. 433-434)"
 conditions = [{ kind = "appointed", variable = "preface", options = ["saint-joseph-solemnity"], basis = "Appointed on 19 March, Solemnity of Saint Joseph, Spouse of the Blessed Virgin Mary (Missale Romanum 2002 digital PDF pp. 433-434)." }]
 note = "Historical 1922 Mame Latin prints Festivitate (Veneratione) where 2002 p. 433 appoints sollemnitate; every other word agrees. Paired with original Triptych study English rendering the March 19 solemnity wording."
 
@@ -1387,7 +1418,7 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
-reading_note = "Historical Latin (Mame, 1922), collated to 2002 pp. 433-434: source prints Festivitate (Veneratione) where 2002 reads sollemnitate; all other words agree."
+reading_note = "Latin of the Missal of 1922 (Mame). It has Festivitate (Veneratione) where the 2002 Missal has sollemnitate; all other words agree."
 note = "COLLATED WITH ONE OCCASION-WORD DIVERGENCE. Tracked Mame 1922 printed p. 337 Latin agrees word-for-word with 2002 digital PDF pp. 433-434 except at the single occasion noun: Mame prints * Festivitate (Veneratione) where 2002 prints sollemnitate. Source wording is carried unmodified without target_wording = word-exact. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1396,7 +1427,7 @@ artifact = "artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-
 elements = ["praefatio-saint-joseph-solemnity"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English for the 19 March Solemnity of Saint Joseph Preface (on the solemnity of blessed Joseph). Not approved 2011 liturgical English."
+reading_note = "Our own study translation of the Preface of Saint Joseph for 19 March. Not the approved 2011 translation."
 note = "Original project-created study English over the 1922 Mame Latin body with the appointed March 19 occasion noun (solemnity). Not approved liturgical English or for recitation."
 
 [[sections.elements]]
@@ -1405,7 +1436,7 @@ kind = "prayer"
 speaker = "priest"
 name = "Preface of Saint Joseph (1 May Memorial)"
 latin_incipit = "Vere dignum et iustum est ... Et te in commemoratione beati Ioseph"
-missal_number = "proper to the formulary (p. 442)"
+missal_number = "in the Mass of the day (p. 442)"
 conditions = [{ kind = "appointed", variable = "preface", options = ["saint-joseph-commemoration"], basis = "Appointed on 1 May, Optional Memorial of Saint Joseph the Worker (Missale Romanum 2002 digital PDF p. 442)." }]
 note = "Historical 1922 Mame Latin prints Festivitate (Veneratione) where 2002 p. 442 appoints commemoratione; every other word agrees. Paired with original Triptych study English rendering the May 1 commemoration wording."
 
@@ -1417,7 +1448,7 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
-reading_note = "Historical Latin (Mame, 1922), collated to 2002 p. 442: source prints Festivitate (Veneratione) where 2002 reads commemoratione; all other words agree."
+reading_note = "Latin of the Missal of 1922 (Mame). It has Festivitate (Veneratione) where the 2002 Missal has commemoratione; all other words agree."
 note = "COLLATED WITH ONE OCCASION-WORD DIVERGENCE. Tracked Mame 1922 printed p. 337 Latin agrees word-for-word with 2002 digital PDF p. 442 except at the single occasion noun: Mame prints * Festivitate (Veneratione) where 2002 prints commemoratione. Source wording is carried unmodified without target_wording = word-exact. Bounded 2008 Variationes (p. 372) names no lexical change."
 
 [sections.elements.english]
@@ -1426,7 +1457,7 @@ artifact = "artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-
 elements = ["praefatio-saint-joseph-commemoration"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English for the 1 May Memorial of Saint Joseph the Worker Preface (on the commemoration of blessed Joseph). Not approved 2011 liturgical English."
+reading_note = "Our own study translation of the Preface of Saint Joseph for 1 May. Not the approved 2011 translation."
 note = "Original project-created study English over the 1922 Mame Latin body with the appointed May 1 occasion noun (commemoration). Not approved liturgical English or for recitation."
 
 [[sections.elements]]
@@ -1440,7 +1471,7 @@ absent_english = "approved-english-publication-restriction"
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source forms Sabaoth, thy glory and cometh remain unchanged."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s forms Sabaoth, thy glory and cometh are kept."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en"
 elements = ["sanctus"]
@@ -1491,7 +1522,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The source placeholders N. our pope N. our Bishop remain unfilled."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. N. stands where the names of the pope and the bishop are said."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["te-igitur", "te-igitur-cultoribus"]
@@ -1522,7 +1553,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The two older prayer blocks retain their source punctuation and commemoration break."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older book prints it as two prayers, with the pause for the names."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["memento-domine", "et-omnium-circumstantium"]
@@ -1558,7 +1589,7 @@ artifact = "artifact.triptych.postconciliar-common-communicantes-study-english-2
 elements = ["communicantes-common-full-names-conclusion-omitted"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English: common form only, full saints list, conclusion omitted. Seasonal proper forms remain unfilled. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of the common form, with all the saints and without the conclusion. The forms proper to great feasts are not here. Not approved for liturgical use or recitation."
 note = "SOURCE-ONLY COMMON FORM; UNCOLLATED to complete controlling2008 wording. Fresh project English from the complete historical Mame common body and the separately authorized exact Joseph clause, with every source name retained and the whole older conclusion excluded. It is not an English witness of any seasonal proper Communicantes, an approved translation, or an appointment ruling. The clause short-phrase basis supplies no English permission; this English has the independent project-created study-translation route."
 
 [sections.elements.latin]
@@ -1569,7 +1600,7 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
-reading_note = "Qualified-public-domain Latin: common form (1922 Mame body + 13 Nov 1962 Saint Joseph insertion, AAS 54 p. 873), full saints list, optional closing formula omitted per 2002 nn. 32/86. Seasonal proper forms remain unfilled."
+reading_note = "The common form in the Latin of 1922 (Mame), with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. All the saints are given, without the conclusion, which the 2002 Missal makes optional. The forms proper to great feasts are not here."
 note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002 BODY. Common Communicantes body through muniamur auxilio., incorporating the Saint Joseph insertion first published by the Sacred Congregation of Rites on 13 November 1962 (AAS 54, p. 873; reprinted 1962 typical edition n. 1090). Collated visually against Missale Romanum 2002 digital PDF pp. 348-349 (n. 86): every word of the common body agrees (2002 places Iacobi through Damiani and the closing formula Per Christum Dominum nostrum. Amen. in red optional parentheses per n. 32). The optional closing formula is omitted here to match the carried study English side and avoid the 1962 eundem variant. Bounded 2008 Variationes (Notitiae 503-504, p. 372) names no lexical change here."
 
 [[sections.elements]]
@@ -1584,7 +1615,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The older common form and mandatory conclusion remain; the target makes the conclusion optional and has a separate Easter form."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older common form has its conclusion, which the present Missal makes optional; for Easter that Missal has a form of its own."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["hanc-igitur"]
@@ -1615,7 +1646,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The complete older English prayer is retained; the separate Latin collation does not establish approved English identity."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older prayer is given whole."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["quam-oblationem"]
@@ -1706,7 +1737,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The complete older English body is retained; the bounded Latin comparison leaves internal target extents uncollated."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older prayer is given whole; its Latin has been compared with the present Missal only in part."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["unde-et-memores"]
@@ -1737,7 +1768,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The complete older English body is retained; the target comparison establishes only bounded Latin extents."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older prayer is given whole; its Latin has been compared with the present Missal only in part."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["supra-quae"]
@@ -1773,7 +1804,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-supplices-study-english-202
 elements = ["supplices-body"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study translation from the1922 prayer body, with its separate conclusion omitted. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of the prayer as printed in 1922, without its conclusion. Not approved for liturgical use or recitation."
 note = "New English from the checked public-domain1922 source body only. No English witness or approval is claimed; the separate old conclusion is outside the joined prefix. The secondary2002 n.94 permits omission of its parenthesised conclusion, but this source comparison does not establish a complete authenticated2008 edition state."
 
 [sections.elements.latin]
@@ -1784,7 +1815,7 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
-reading_note = "Historical Latin prayer body (Mame,1922). Its separate conclusion is omitted here; this is not a complete authenticated2008 collation."
+reading_note = "Latin of the Missal of 1922 (Mame), without its conclusion. It has not been compared with the 2008 altar Missal."
 note = "The checked1922 Mame source prints perferri, correcting the earlier different-witness blocker. Its complete source prayer body through repleamur agrees lexically with the registered secondary2002 n.94 after declared spelling/typographic normalization. The full older conclusion remains separately retained. The selected prefix corresponds to the conclusion-omitted form which the2002 source permits; complete controlling2008 wording and marks remain unestablished. 2026-11-25 visual collation against 2002 PDF pp. 352-353 (n. 94) & 2008 Variationes (p. 372): Mame 1922 body agrees word-for-word through repleamur. (including perferri), but omits the optional parenthesized closing formula (Per Christum Dominum nostrum. Amen.) printed at 2002 p. 353 (omissible per n. 32); therefore collated without target_wording = word-exact."
 [[sections.elements]]
 key = "memento-etiam"
@@ -1798,7 +1829,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The source mandatory conclusion and Amen remain; the target makes that conclusion optional."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. The older conclusion and its Amen are kept; the present Missal makes the conclusion optional."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["memento-etiam", "ipsis-domine"]
@@ -1828,7 +1859,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The source full saints list and its Marcelline and Cecily remain; the target makes part of that list optional."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. All the saints are given, with the book’s Marcelline and Cecily; the present Missal makes some of the names optional."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["nobis-quoque"]
@@ -1859,7 +1890,7 @@ alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. English of the older Roman Canon, not a translation of postconciliar Eucharistic Prayer I. The older English body remains unchanged; no complete target wording identity is established."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. It translates the older Roman Canon, not Eucharistic Prayer I of the present Missal. Whether the older words agree throughout with the present Missal is not established."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
 elements = ["per-quem"]
@@ -1909,7 +1940,7 @@ english_turns = [
 ]
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The source honour and printed P./R. marks remain; displayed speakers follow the separately checked target boundary."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s spelling and its signs P. and R. are kept; who speaks is shown as the present Missal has it."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en-turn-divided-2026-10-20"
 elements = ["per-ipsum", "per-omnia-saecula"]
@@ -1992,7 +2023,7 @@ note = "The Roman Rite does not say the prayer continuously: the doxology follow
 # until the model can distinguish an excess source fragment from a target turn.
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. SOURCE-ONLY DIVISION AND ENDING: the older priest/server split and additional priest Amen remain. The target assigns the prayer to priest and people and proceeds to the embolism without this Amen."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older book divides the prayer between priest and server and ends it with an Amen. In the present Mass priest and people say it together, and “Deliver us, Lord” follows without that Amen."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en"
 elements = ["praeceptis-salutaribus", "pater-noster"]
@@ -2075,7 +2106,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-domine-qui-dixisti-study-en
 elements = ["domine-qui-dixisti-priest", "domine-qui-dixisti-amen"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study translation. The older prayer’s “my sins” becomes “our sins,” followed by a separately witnessed ancient short conclusion. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of an older prayer, with “our sins” for “my sins” and a short old conclusion. Not approved for liturgical use or recitation."
 note = "New study English from the whole checked1922 old petition, with the substantive mea-to-nostra communal revision expressly declared and the complete ancient short conclusion independently witnessed at Mameoriginal1022. Modern priest/people boundaries are separately read at secondary2002 n126, original367. Root finite section1(6) adoption in workflows/reviews/missal-english-completion-2026-10-29/ordinary/domine-rights-adoption.json (SHA-256 6bfe83b76107281005c660733522e4c077f52b225b79418b04bf9fcd07f98381), not a blanket ancient-word claim, governs the minimal revised expression; no complete controlling2008 collation, approved English or human review is claimed."
 
 [[sections.elements]]
@@ -2100,7 +2131,7 @@ english_turns = [
 ]
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older two source turns and their printed P./R. cues remain; their wording is not approved target English."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The book’s two turns and its signs P. and R. are kept."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-communio-en-turn-divided"
 elements = ["pax-domini"]
@@ -2155,7 +2186,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Ambrosian invitation (Milan,1712). Its separate source response is omitted here; no complete authenticated2008 collation is claimed."
+reading_note = "An old Ambrosian invitation (Milan, 1712), without its answer. It has not been compared with the 2008 altar Missal."
 note = "The complete historical invitation on printed155, original193, is selected literally. Its separate Deo-gratias response and Ambrosian conditions remain source context and are not imported. Secondary2002 n128, original367, independently establishes the modern conditional invitation and has the same three words apart from its tonic accent. This is historical source wording, not a complete controlling2008 exemplar. 2026-11-25 visual collation against 2002 PDF p. 367 (n. 128) & 2008 Variationes (p. 372): word-exact."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030"
@@ -2163,7 +2194,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-peace-invitation-study-engl
 elements = ["offerte-vobis-pacem"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English of a historical Ambrosian invitation (1712). Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of an old Ambrosian invitation (1712). Not approved for liturgical use or recitation."
 note = "New English directly from the checked public-domain three-word1712 source invitation. Its old response and rubrics are outside the selected body. The modern assignment and conditional use have a separate secondary2002 source; no approved English or human review is claimed."
 
 [[sections.elements]]
@@ -2203,7 +2234,7 @@ elements = ["agnus-dei"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Complete threefold historical English (Lasance, 1945), not approved Missal English. The source words remain unchanged; its priest actor is not imported into this setting."
+reading_note = "Historical English (Lasance, 1945), not the approved 2011 translation. In the older book the priest says it."
 note = "The exact three independently checked Lasance English invocations, source seq4201–4203, replace the abbreviated Cummiskey English rendering for this element only. The historical source artifacts remain immutable, including the Cummiskey three-asterisk body and the separate Latin column. Full older Latin at Mame1922 artifact464/printed350 and secondary2002 n130 artifact367 establish the same printed threefold wording; this is not an authenticated whole2008 collation. The modern chant/cantor/people performance allocation and additional permitted repetitions are not inferred from the older source priest labels."
 
 [sections.elements.latin]
@@ -2243,7 +2274,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Exact historical source petition (Cummiskey, 1861), ending at its printed colon. The separate old conclusion is excluded and retained in source apparatus. Not approved Missal English or a complete2008 collation."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older conclusion of the prayer is left out."
 note = "The complete source-contiguous petition on printed p. xli, original PDF p.52, IA n51, is carried verbatim through its colon. The parent source and separate derivative conclusion remain unchanged and retained. Fresh secondary2002 n.131 inspection on artifact pp.367-368 establishes that this first alternative ends with the petition, omitting the older relative conclusion and Amen. Lexical comparison allows only source spelling and pointing differences. This does not authenticate complete2008 wording or approved2011 English; the source relation remains uncollated to that controlling edition. 2026-11-25 visual collation against 2002 PDF pp. 367-368 (n. 131) & 2008 Variationes (p. 372): word-exact (Jesu/Iesu, co-operante/cooperante, sacro-sanctum/sacrosanctum, nunquam/numquam, trailing colon only)."
 [sections.elements.english]
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
@@ -2252,7 +2283,7 @@ elements = ["domine-fili-dei-vivi-petition"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Exact historical source petition (Cummiskey, 1861), ending at its printed colon. The separate old conclusion is excluded and retained in source apparatus. Not approved Missal English or a complete2008 collation."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older conclusion of the prayer is left out."
 note = "The complete source-contiguous petition on printed p. xli, original PDF p.52, IA n51, is carried verbatim through its colon. The parent source and separate derivative conclusion remain unchanged and retained. Fresh secondary2002 n.131 inspection on artifact pp.367-368 establishes that this first alternative ends with the petition, omitting the older relative conclusion and Amen. Lexical comparison allows only source spelling and pointing differences. This does not authenticate complete2008 wording or approved2011 English; the source relation remains uncollated to that controlling edition."
 
 [[sections.elements]]
@@ -2305,7 +2336,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Complete directly checked1922 source sentence; plural peccata and both ecce words are retained. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 368 (n. 132) & 2008 Variationes (p. 372): word-exact."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
@@ -2313,7 +2344,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-ancient-frames-study-englis
 elements = ["ecce-agnus"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English from the specified ancient source fragment. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of an older Latin text. Not approved for liturgical use or recitation."
 note = "Complete directly checked1922 source sentence; plural peccata and both ecce words are retained. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -2336,7 +2367,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical biblical blessing (Apoc19:9), with source nuptiarum ('of the wedding') omitted. No complete authenticated2008 collation."
+reading_note = "The words of Revelation 19:9, without nuptiarum (“of the wedding”). They have not been compared with the 2008 altar Missal."
 note = "Source Apoc19:9 quoted blessing, with only nuptiarum omitted. The source cœnam ligature and semicolon remain; this does not relabel the whole verse as a target quotation. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 368 (n. 132) & 2008 Variationes (p. 372): word-exact (coenam/cenam ligature and trailing semicolon only)."
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030"
@@ -2344,7 +2375,7 @@ artifact = "artifact.triptych.postconciliar-ordinary-ancient-frames-study-englis
 elements = ["beati-ad-cenam"]
 column = "english"
 relation = "own"
-reading_note = "Triptych study English from the specified ancient source fragment. Not approved for liturgical use or recitation. The Revelation source’s “of the wedding” is expressly omitted."
+reading_note = "Our own study translation of an older Latin text. Not approved for liturgical use or recitation. The words “of the wedding” in the Bible verse are left out."
 note = "Source Apoc19:9 quoted blessing, with only nuptiarum omitted. The source cœnam ligature and semicolon remain; this does not relabel the whole verse as a target quotation. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -2367,7 +2398,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
-reading_note = "Historical Latin source wording; no complete authenticated2008 collation is claimed."
+reading_note = "An older Latin text. It has not been compared with the 2008 altar Missal."
 note = "Only the source prayer row18 is joined; its separate older threefold rubric is not joined. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state. 2026-11-25 visual collation against 2002 PDF p. 368 (n. 132) & 2008 Variationes (p. 372): word-exact (pointing only)."
 [sections.elements.english]
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
@@ -2376,7 +2407,7 @@ elements = ["domine-non-sum-dignus"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Cummiskey, 1861); this is not approved postconciliar English. The source’s older wording and spelling are retained. The separate older threefold instruction is not joined."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older wording and spelling are kept. The older book has it said three times."
 note = "Complete source prayer row18, word for word. Its once-only priest-and-people assignment comes from target n132, not the older priest-only source rubric. Independent secondary2002 target images supply only this proposed placement and speaker mapping. They do not supply published source wording or establish a complete authenticated2008 edition state."
 
 [[sections.elements]]
@@ -2400,7 +2431,7 @@ absent_english = "priest-prayer-said-quietly"
 
 
 [sections.elements.english]
-reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The complete older English prayer remains unchanged; its Latin collation does not establish approved English identity."
+reading_note = "Historical English (Cummiskey, 1861), not the approved 2011 translation. The older prayer is given whole."
 witness = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 artifact = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-conclusio-en"
 elements = ["quod-ore-sumpsimus"]
@@ -2482,7 +2513,7 @@ relation = "antecedent"
 collation = "collated"
 target_wording = "word-exact"
 collation_finding = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144. Compared on 2026-11-30 with the registered 2002 secondary PDF p. 370 and Notitiae 44 (2008), p. 372, n. 144. Spoken words agree, allowing stress accents, punctuation and historical cue signs."
-reading_note = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144."
+reading_note = "Latin of the Missal of 1922 (Mame, p. 352). Both lines agree with the present Order of Mass, no. 144."
 note = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144."
 
 [sections.elements.english]
@@ -2492,7 +2523,7 @@ elements = ["ite-missa-est", "deo-gratias"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Lasance 1946, printed p. 793. Historical English for the first dismissal and response. The approved English is available at the linked CBCEW comparison, p. 12."
+reading_note = "Historical English (Lasance, 1946, p. 793), not the approved translation, which can be read by the link (p. 12)."
 note = "Lasance 1946, printed p. 793. Historical English for the first dismissal and response. The approved English is available at the linked CBCEW comparison, p. 12."
 
 [[sections.elements]]
@@ -2544,7 +2575,7 @@ relation = "antecedent"
 collation = "collated"
 target_wording = "word-exact"
 collation_finding = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal. Compared on 2026-11-30 with the registered 2002 secondary PDF p. 370 and Notitiae 44 (2008), p. 372, n. 144. Spoken words agree, allowing stress accents, punctuation and historical cue signs."
-reading_note = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal."
+reading_note = "Latin of the Missal of 1922 (Mame), put together from two places: James 2:16 on p. 740 and the answer on p. 352. The three words of the Bible are one of the dismissals added in 2008."
 note = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal."
 
 [sections.elements.english]
@@ -2554,7 +2585,7 @@ elements = ["ite-in-pace", "deo-gratias"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical study selection from Lasance 1946. The three words from James 2:16 on p. 1245 and the response on p. 793 come from separate passages. The approved English is available at the linked CBCEW comparison, p. 12."
+reading_note = "Historical English put together from two places (Lasance, 1946): James 2:16 on p. 1245 and the answer on p. 793. Not the approved translation, which can be read by the link (p. 12)."
 note = "Historical study selection from Lasance 1946. The three words from James 2:16 on p. 1245 and the response on p. 793 come from separate passages. The approved English is available at the linked CBCEW comparison, p. 12."
 
 [[sections.elements]]
@@ -2563,7 +2594,7 @@ kind = "dialogue"
 speaker = "all"
 name = "The paschal Dismissal, with a double Alleluia"
 latin_incipit = "Ite, missa est, alleluia, alleluia"
-missal_number = "n. 144, as the formulary appoints it"
+missal_number = "n. 144, in the Masses that have it"
 note = "Appointed by the formulary of Pentecost Sunday, Mass during the Day, with its doubled response (2002 artifact PDF p. 267). The 2008 Variationes add an alternative dismissal formula for this formulary (Notitiae 44, entry for Missal p. 448); that new alternative is not carried."
 conditions = [{ kind = "appointed", variable = "dismissal", options = ["paschal-double-alleluia"], basis = "Stands throughout the Octave of Easter (Easter Sunday through the Second Sunday of Easter, per 2002 nn. 69 & 78, pp. 224-232) and on Pentecost Sunday, Mass during the Day (p. 267)." }]
 turns_basis = "Secondary 2002 Missal, Pentecost Sunday, Mass during the Day, artifact PDF p. 267, read in its text layer and on the rendered page on 2026-11-14: 'Ad populum dimittendum, diaconus vel, eo absente, ipse sacerdos cantat vel dicit' introduces the dismissal, and the answer carries R. Speakers and the response role only; no word of that artifact is carried here."
@@ -2585,7 +2616,7 @@ relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.dimissio-paschalis-la-20261114; compared on 2026-11-14 with the secondary 2002 Missal, Pentecost Sunday, Mass during the Day (restricted target; its identity stays in the source-study record)"
 target_wording = "word-exact"
-reading_note = "Latin from Pustet (1862), word for word as the 2002 Missal prints this paschal dismissal. Not the alternative formula the 2008 Variationes add."
+reading_note = "Latin of the Missal of 1862 (Pustet), word for word as the 2002 Missal prints this Easter dismissal."
 note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. The Holy Saturday dismissal of the 1862 Pustet, printed p. 212, artifact PDF p. 298, read on the page image on 2026-11-14 with its chant syllables joined: Ite missa est, alleluja, alleluja. R. Deo gratias, alleluja, alleluja. The 2002 Missal prints the same words for Pentecost Sunday, Mass during the Day (artifact p. 267); the differences are j/i, accents and the 2002 comma after Ite. This verifies the 2002 option only; the 2008 Variationes add an alternative with no public-domain witness, which is not carried."
 
 [sections.elements.english]
@@ -2595,7 +2626,7 @@ elements = ["dimissio-paschalis"]
 column = "english"
 relation = "antecedent"
 collation = "uncollated"
-reading_note = "Historical English (Lasance, 1946), not the approved 2011 translation; it renders Latin identical with this dismissal."
+reading_note = "Historical English (Lasance, 1946), not the approved 2011 translation. Its Latin is the same as that of this dismissal."
 note = "HISTORICAL ENGLISH ANTECEDENT, NOT THE APPROVED ENGLISH OF THIS MISSAL. Lasance's New Roman Missal, 1946 printing of the 1945 revision, printed p. 537, artifact PDF p. 547 (Holy Saturday), read on the page image on 2026-11-14; its facing Latin 'Ite Missa est, alleluja, alleluja. Deo gratias, alleluja, alleluja.' is word-identical with the 2002 Missal's paschal dismissal, and this English renders it. The versicle sign is not carried; the response sign is carried as R. UNCOLLATED as English: no identity with approved English is claimed. Not for recitation."
 
 [[sections.elements]]
@@ -2715,6 +2746,7 @@ src/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/
 The first is marked as the display default only because it is the first form the \
 Missal prints; that is not a preference or an appointment for a day.
 """
+public_note = "The Missal prints three forms (Order of Mass nos. 4–6), and one is used. Unless you choose, the first is shown because the Missal prints it first; that is no preference."
 
 [[variants.options]]
 id = "pa-i"
@@ -2742,6 +2774,7 @@ The Nicene Creed is marked as the display default because it is the principal \
 form printed first; the marker does not appoint a Creed on a day when none is \
 said.
 """
+public_note = "The Missal prints the Nicene Creed (no. 18) and allows the Apostles’ Creed (no. 19) in its place, especially in Lent and Easter Time. Unless you choose, the Nicene Creed is shown."
 
 [[variants.options]]
 id = "creed-nicene"
@@ -2764,6 +2797,7 @@ belongs to this missal alone. The option marked default here is the first the \
 Missal itself prints. That is the only order this project can state without \
 preferring one prayer over another, and it is not a recommendation.
 """
+public_note = "The Missal prints four Eucharistic Prayers and the priest chooses among them. The first may always be used; the Missal says where the fourth may not. Unless you choose, the first is shown because the Missal prints it first; that is no preference."
 
 [[variants.options]]
 id = "ep-i"
@@ -2789,6 +2823,7 @@ default = false
 group = "salutatio-form"
 name = "Opening greeting"
 what = "The three ordinary greetings printed at Ordo Missae n.2 are alternatives, followed by one common response. The first printed form is only the display default. The bishop-only greeting is a nondefault option shown only by explicit selection of that named form; no date or formulary infers a bishop's presence."
+public_note = "The Missal prints three greetings (Order of Mass no. 2), and one is used. Unless you choose, the first is shown. The greeting for a bishop is shown only if you choose it."
 
 [[variants.options]]
 id = "greeting-trinitarian"
@@ -2816,6 +2851,7 @@ default = false
 group = "private-preparation"
 name = "Priest's private preparation"
 what = "Secondary digital2002 Ordo Missae n.131, artifact pp.367-368, prints two quiet prayers separated by Vel. This is an explicit alternative, not two cumulative prayers. The first printed alternative is only the display default; complete authenticated2008 collation is not asserted."
+public_note = "The Missal prints two quiet prayers (Order of Mass no. 131), and the priest says one of them. Unless you choose, the first is shown."
 
 [[variants.options]]
 id = "preparation-domine"
@@ -2831,6 +2867,8 @@ default = false
 id = "edition.catholic-church.missale-romanum.pustet-ratisbon-1862"
 lang = "la"
 label = "Historical Latin, Pustet 1862; each selected text collated to its target"
+public_label = "Missale Romanum (Regensburg: Pustet, 1862)"
+public_note = "It gives the In spiritu humilitatis, which agrees with the 2008 Missal as the Holy See quotes it (Desiderio desideravi 60, note 20), and the Ite, missa est of Easter, which agrees with the 2002 Missal. The accents of the first are left out."
 rights = "public-domain"
 caution = "The independent 1862 Pustet printing supplies two selected texts. In spiritu humilitatis: its complete words agree with the 2008 Missal quotation expressly identified by the Holy See in Desiderio desideravi 60, note 20; stress accents removed. The paschal Ite, missa est with its doubled response: word for word as the 2002 Missal prints it for Pentecost Sunday; stress accents kept. Source punctuation is retained. This verifies only the named texts, not a complete Ordinary, modern rubrics or an authorized altar book."
 artifacts = ["artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.in-spiritu-humilitatis-la-20261112", "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.dimissio-paschalis-la-20261114"]
@@ -2839,6 +2877,8 @@ artifacts = ["artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.in-s
 id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
 lang = "en"
 label = "Historical English (Lasance, 1946 printing of the 1945 revision), not approved postconciliar Missal English"
+public_label = "The New Roman Missal (Lasance and Walsh, 1945, printed 1946)"
+public_note = "It gives the English of the dismissals. Not the approved English of 2011, and not for recitation."
 rights = "public-domain"
 caution = "Historical English of the paschal and ordinary dismissals. The short peace option joins separately located biblical and Ordinary words. Not an approved translation and not for recitation; the old book's ceremonial context is not transferred."
 artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.dimissio-paschalis-en-20261114", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-dismissal-source-lines"]
@@ -2847,6 +2887,8 @@ artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revi
 id = "edition.triptych.postconciliar-ordinary-fraction-perceptio-study-english-20261114.study-english-20261114"
 lang = "en"
 label = "Triptych study English of the fraction formula and the Perceptio prayer (not approved liturgical English)"
+public_label = "Our own study translation of the prayer at the breaking of the bread and of the Perceptio"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "New AI-authored study English of two quiet prayers whose 2002 Latin abridges an independently dated public-domain antecedent (Pustet 1862; Missale Moguntinum 1482). Not approved for liturgical use or recitation; no human review is claimed."
 artifacts = ["artifact.triptych.postconciliar-ordinary-fraction-perceptio-study-english-20261114.study-english-20261114.fraction-perceptio-study-en"]
@@ -2856,6 +2898,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-fraction-perceptio-study-
 "id" = "edition.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript"
 "lang" = "la"
 "label" = "Medieval Latin, Wrocław R 503; this prayer collated to an explicit 2008 Missal quotation"
+public_label = "An antiphoner in Wrocław (R 503), written about 1375–1400"
+public_note = "It gives the whole prayer, which agrees with the 2008 Missal as the Holy See quotes it (Desiderio desideravi 60, note 21). The old book sings it at Lauds and prints no punctuation."
 "rights" = "public-domain"
 "caution" = "The complete medieval antiphon supplies the words; its Lauds setting remains distinct from the current Mass appointment. The whole wording agrees with the prayer expressly cited from the 2008 Missal in Desiderio desideravi 60, note 21. Medieval u/v is normalized, while lower-case domine and absence of punctuation are retained. This is a finite study witness, not a complete liturgical edition."
 "artifacts" = ["artifact.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript.lava-me-la-20261112"]
@@ -2864,6 +2908,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-fraction-perceptio-study-
 "id" = "edition.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112"
 "lang" = "en"
 "label" = "Triptych study English of the complete medieval Lava me prayer"
+public_label = "Our own study translation of the Lava me"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 "rights" = "project-created"
 "caution" = "New study translation from the independently checked medieval Latin. Not the approved 2011 English, not approved for liturgical use or recitation, and not human-reviewed."
 "artifacts" = ["artifact.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112.lava-me-study-en"]
@@ -2872,6 +2918,8 @@ artifacts = ["artifact.triptych.postconciliar-ordinary-fraction-perceptio-study-
 id = "edition.triptych.postconciliar-coldrev-2026-11-25-ordinary-qpd.2026-11-25-communicantes-qpd"
 lang = "la"
 label = "Common Communicantes Latin (1922 Mame body with 1962 Saint Joseph insertion, qualified-public-domain)"
+public_label = "The Communicantes: Tours Missal of 1922, with Saint Joseph’s name from the 1962 Missal"
+public_note = "Published on a qualified basis, not as plain public domain; the notice beside the words says why. The name was added on 13 November 1962 (AAS 54, p. 873). Not a copy of the 2008 altar Missal, and not for recitation."
 rights = "qualified-public-domain"
 acknowledgement = "Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission."
 caution = "Published on a qualified basis, never as plain public domain: the notice printed with these words says why. Carries the common Communicantes body incorporating the Saint Joseph insertion promulgated on 13 November 1962 (AAS 54, p. 873; 1962 typical edition n. 1090), with full saints list and the optional closing formula omitted to match the English study side and 2002 nn. 32/86. Not an authenticated 2008 altar Missal and not for recitation."
@@ -2881,6 +2929,8 @@ artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-ordinary-qpd.20
 id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
 lang = "la"
 label = "Historical Latin Preface (Schott, Herder 1929), collated word-exact to 2002"
+public_label = "The Roman Missal in Latin and German, by Schott and Bihlmeyer (Freiburg: Herder, 1929)"
+public_note = "It gives the Preface of Christ the King, which agrees word for word with the 2002 Missal. Not the 2008 altar Missal, and not for recitation."
 rights = "public-domain"
 caution = "Pre-1931 U.S. public-domain Latin printing of the Preface of Christ the King (Herder, 1929), collated word-for-word against 2002 digital PDF p. 302. Retains source spelling and pointing. Not an authenticated 2008 exemplar or text for recitation."
 artifacts = ["artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-two-prefaces-latin-20261112"]
@@ -2889,6 +2939,8 @@ artifacts = ["artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 id = "edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-four-mame-prefaces-la"
 lang = "la"
 label = "Historical Latin Prefaces (Mame, 1922 visual transcription), collated word-exact to 2002"
+public_label = "Missale Romanum (Tours: Mame, 1922)"
+public_note = "It gives four Prefaces, which agree word for word with the 2002 Missal. Not the 2008 altar Missal, and not for recitation."
 rights = "public-domain"
 caution = "Visual page-image transcriptions of four pre-1931 public-domain Prefaces from Missale Romanum (Tours: Mame, 1922) — Nativity I, Lent IV, Exaltation of the Holy Cross, and BVM I — collated word-for-word against the secondary 2002 digital PDF. Retains Mame spelling, ligatures, punctuation, and *** occasion slot; not an authenticated 2008 exemplar or text for recitation."
 artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-four-mame-prefaces-la.coldrev-pc-four-mame-prefaces-la-0da0e3c3"]
@@ -2897,6 +2949,8 @@ artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-1
 id = "edition.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-joseph-prefaces-study-en"
 lang = "en"
 label = "Triptych study English of the appointed Saint Joseph Prefaces (not approved liturgical English)"
+public_label = "Our own study translation of the Prefaces of Saint Joseph"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
 rights = "project-created"
 caution = "Original AI-authored project study English over the 1922 Mame Latin Preface of Saint Joseph with the March 19 solemnity and May 1 commemoration occasion nouns. Not approved 2011 liturgical English and not for recitation."
 artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-joseph-prefaces-study-en.coldrev-pc-joseph-prefaces-study-en-d3ae8e17"]
@@ -2905,6 +2959,7 @@ artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-1
 group = "dismissal-form"
 name = "Dismissal formula"
 what = "Ordo Missae n. 144 gives one dismissal followed by the people's response. Notitiae 44 (2008), p. 372, records three additional formulas in this order. The display defaults to the first printed option. An appointed paschal dismissal has its own formulas."
+public_note = "The Missal gives one dismissal (Order of Mass no. 144); three more were added in 2008 (Notitiae 44, p. 372). Unless you choose, the first is shown. The dismissal with the double alleluia at Easter has its own words."
 options = [
   { id = "dismissal-mass-ended", name = "First formula", default = true },
   { id = "dismissal-gospel", name = "Proclamation of the Gospel", default = false },
@@ -3344,27 +3399,96 @@ elements = [
   "ritus-conclusionis/recessus",
 ]
 
+# ---------------------------------------------------------------- special rites
+#
+# The rites of the great days, from the rubrics of the 2002 Missal. A frame
+# leaves out what the rite leaves out, seats the day's own chants and prayers,
+# and names in its place every part that the common Order does not have. The
+# directions are this project's own short account of what is done, never the
+# Missal's words. A part whose words are not held says so in the page's usual
+# sentence. Where the Missal prints several ways of doing a thing, the page
+# gives them all, each with its condition.
+
 [[special_mass_frames]]
 mass = "ash-wednesday"
 form_id = "main"
 locus = "Missale Romanum 2002, Feria IV Cinerum, PDF pp. 123–125. Blessing and imposition after the homily replace the Penitential Act. The Missal passes from the greeting to the Collect, and from the distribution to the Universal Prayer, without the Creed."
 exclude = ["ritus-initiales/gloria-in-excelsis", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum"]
-exclude_ranges = [{first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie"}]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+]
+
+[[special_mass_frames.parts]]
+key = "blessing-of-ashes"
+name = "The blessing of the ashes"
+after = "liturgia-verbi/homilia"
+kind = "prayer"
+speaker = "priest"
+direction = "After the homily the priest invites all to pray and keeps a short silence. He then says one of two prayers and sprinkles the ashes with holy water."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "giving-of-ashes"
+name = "The giving of the ashes"
+after = "liturgia-verbi/homilia"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest puts ashes on all who come to him, and says to each one of two sentences."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
 
 [[special_mass_frames.seats]]
 id = "chants-at-imposition"
-anchor = "liturgia-verbi/homilia"
+anchor = "ash-wednesday/giving-of-ashes"
 where = "after"
-propers = ["Antiphon at the Distribution of Ashes 1", "Antiphon at the Distribution of Ashes 2", "Antiphon at the Distribution of Ashes 3", "Responsory at the Distribution of Ashes"]
-note = "After the homily the priest invites prayer, keeps a short silence, blesses the ashes using one of two prayers, and sprinkles them. These chants accompany the imposition of ashes. Another suitable chant may be sung. The priest then washes his hands and proceeds to the Universal Prayer."
+propers = [
+  "Antiphon at the Distribution of Ashes 1",
+  "Antiphon at the Distribution of Ashes 2",
+  "Antiphon at the Distribution of Ashes 3",
+  "Responsory at the Distribution of Ashes",
+]
+note = "These chants, or another suitable chant, are sung while the ashes are given. The priest then washes his hands, and the Universal Prayer follows."
+
+[[special_mass_frames.sections]]
+key = "ash-wednesday/ashes"
+name = "The Ashes and the Universal Prayer"
+first = "ash-wednesday/blessing-of-ashes"
+last = "symbolum/oratio-universalis"
 
 [[special_mass_frames]]
 mass = "presentation-lord"
 form_id = "main"
 locus = "Missale Romanum 2002, In Praesentatione Domini, nos. 1–11, PDF pp. 422–425. The Procession begins outside the destination church. The Solemn Entrance starts at the door or inside the church. Both use the same order for lighting, greeting, blessing, procession, entrance chant, altar veneration, Gloria and Collect."
 exclude = ["ritus-initiales/introitus"]
-exclude_ranges = [{first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie"}]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+]
 include = ["ritus-initiales/gloria-in-excelsis"]
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+after = "ritus-initiales/greeting-response"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says in a few words what is celebrated today. The Missal has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "blessing-of-candles"
+name = "The blessing of the candles"
+after = "ritus-initiales/greeting-response"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says one of two prayers and sprinkles the candles with holy water."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
 
 [[special_mass_frames.seats]]
 id = "lighting-the-candles"
@@ -3375,10 +3499,14 @@ note = "The people light their candles before the Sign of the Cross and greeting
 
 [[special_mass_frames.seats]]
 id = "procession-with-candles"
-anchor = "ritus-initiales/gloria-in-excelsis"
-where = "before"
-propers = ["Procession Chant 1 with Canticle", "Procession Chant 2", "Another Suitable Chant during the Procession"]
-note = "After the greeting and address the priest uses one of the two blessing prayers and sprinkles the candles. Following the invitation, the people carry their lighted candles in procession, singing one of the two printed chants or another suitable chant."
+anchor = "presentation-lord/blessing-of-candles"
+where = "after"
+propers = [
+  "Procession Chant 1 with Canticle",
+  "Procession Chant 2",
+  "Another Suitable Chant during the Procession",
+]
+note = "After an invitation the people carry their lighted candles in procession, singing one of the two printed chants or another suitable chant."
 
 [[special_mass_frames.seats]]
 id = "entrance-after-procession"
@@ -3387,9 +3515,851 @@ where = "before"
 propers = ["Entrance Antiphon"]
 note = "The Mass entrance chant accompanies entry into the church. At the altar the priest venerates it and may incense it, then goes to the chair for the Gloria and Collect."
 
+[[special_mass_frames]]
+mass = "palm-sunday"
+form_id = "main"
+locus = "Missale Romanum 2002, Dominica in Palmis de Passione Domini, nos. 1–27, PDF pp. 164–174. Three forms of the entrance (nos. 2–18). After the procession or the solemn entrance the Mass begins with the Collect, the Kyrie being free (nos. 11, 15, 19). The Passion has no candles, incense, greeting or signing of the book (no. 21); the Creed and the Universal Prayer follow (no. 22)."
+exclude = ["ritus-initiales/introitus", "ritus-initiales/gloria-in-excelsis", "liturgia-verbi/evangelium"]
+
+[special_mass_frames.directions]
+"ritus-initiales/actus-paenitentialis-i" = "At the simple entrance only."
+"ritus-initiales/actus-paenitentialis-ii" = "At the simple entrance only."
+"ritus-initiales/actus-paenitentialis-iii" = "At the simple entrance only."
+"ritus-initiales/kyrie" = "At the simple entrance the Kyrie is said as usual. After the procession or the solemn entrance it may be left out."
+"liturgia-verbi/homilia" = "A short homily may follow the Passion. A time of silence may also be kept."
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the Lord’s Passion."
+
+[[special_mass_frames.parts]]
+key = "forms"
+name = "Three ways to begin"
+before = "ritus-initiales/signum-crucis"
+missal_number = "nn. 2–18"
+direction = "The Mass begins in one of three ways: with a procession to the church, with a solemn entrance inside the church, or with the simple entrance. The first two use what stands under this heading. The simple entrance stands after it."
+
+[[special_mass_frames.parts]]
+key = "entrance-homily"
+name = "A short homily"
+after = "ritus-initiales/greeting-response"
+missal_number = "n. 8"
+direction = "A short homily may be given here."
+
+[[special_mass_frames.parts]]
+key = "at-the-altar"
+name = "At the altar"
+after = "ritus-initiales/greeting-response"
+missal_number = "nn. 11, 15"
+direction = "The priest venerates the altar and may incense it. The other opening rites are left out, and the Mass goes on with the Collect. The Kyrie may be said first."
+
+[[special_mass_frames.parts]]
+key = "simple-entrance"
+name = "The simple entrance"
+after = "ritus-initiales/greeting-response"
+missal_number = "nn. 16–18"
+direction = "Where there is neither a procession nor a solemn entrance, the Mass begins here. The Sign of the Cross and the greeting, given above, follow the Entrance Antiphon."
+
+[[special_mass_frames.seats]]
+id = "palm-gathering"
+anchor = "palm-sunday/forms"
+where = "after"
+propers = ["Antiphon at the Commemoration of the Lord's Entrance"]
+note = "The people gather with branches in their hands. This or another suitable chant is sung as the priest comes to them."
+
+[[special_mass_frames.seats]]
+id = "palm-address"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = ["Address before the Blessing of Branches"]
+note = "The priest uses these or similar words."
+
+[[special_mass_frames.seats]]
+id = "palm-blessing"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = [{ name = "Blessing of Branches", occurrence = 1 }, { name = "Blessing of Branches", occurrence = 2 }]
+note = "The priest says one of the two prayers and sprinkles the branches with holy water in silence."
+
+[[special_mass_frames.seats]]
+id = "palm-entrance-gospel"
+anchor = "ritus-initiales/greeting-response"
+where = "after"
+propers = [{ name = "Gospel of the Lord's Entrance into Jerusalem", occurrence = 1 }, { name = "Gospel of the Lord's Entrance into Jerusalem", occurrence = 2 }]
+note = "This Gospel is read in the usual way. Incense may be used."
+
+[[special_mass_frames.seats]]
+id = "palm-invitation"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = ["Invitation to the Procession"]
+note = "The priest, the deacon or another minister may use these or similar words."
+
+[[special_mass_frames.seats]]
+id = "palm-procession"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = [
+  "Procession Antiphon 1",
+  "Procession Antiphon 2",
+  "Hymn to Christ the King",
+]
+note = "These or other suitable chants in honour of Christ the King are sung on the way to the church."
+
+[[special_mass_frames.seats]]
+id = "palm-entry"
+anchor = "palm-sunday/entrance-homily"
+where = "after"
+propers = ["Responsory at the Entrance into the Church"]
+note = "This or another chant about the Lord’s entrance is sung as the procession enters the church. At the solemn entrance it is sung as the priest goes to the altar."
+
+[[special_mass_frames.seats]]
+id = "palm-simple-entrance"
+anchor = "palm-sunday/simple-entrance"
+where = "after"
+propers = ["Entrance Antiphon"]
+
+[[special_mass_frames.seats]]
+id = "palm-passion"
+anchor = "liturgia-verbi/homilia"
+where = "before"
+propers = ["Passion of the Lord", "Passion of the Lord (shorter form)"]
+note = "The Passion is read without candles or incense, without the greeting and without signing the book. A deacon reads it or, where there is none, the priest. Lay readers may take part, the words of Christ being kept for the priest where possible."
+
+[[special_mass_frames.sections]]
+key = "palm-sunday/commemoration"
+name = "The Commemoration of the Lord’s Entrance"
+first = "palm-sunday/forms"
+last = "palm-sunday/at-the-altar"
+
+[[special_mass_frames]]
+mass = "chrism-mass"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria V Hebdomadae Sanctae, Ad Missam chrismatis, nos. 1–14, PDF pp. 177–180. Gloria (no. 6); the priests renew their promises after the homily (nos. 8–9); Universal Prayer without the Creed (no. 10). The oil of the sick is blessed before the end of the Eucharistic Prayer, the other oils after Communion, or all after the Liturgy of the Word (no. 5)."
+exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum"]
+seats = []
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the priesthood of Christ and the ministry of priests."
+
+[[special_mass_frames.parts]]
+key = "renewal-of-promises"
+name = "The renewal of priestly promises"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 9"
+kind = "dialogue"
+direction = "The bishop asks the priests to renew the promises of their ordination, and asks the people to pray for them and for him."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "oils-together"
+name = "The blessing of the oils after the readings"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 5"
+direction = "For pastoral reasons the bishop may bless all the oils here, and not at the places given below."
+
+[[special_mass_frames.parts]]
+key = "oil-of-the-sick"
+name = "The blessing of the oil of the sick"
+before = "prex-eucharistica/per-quem"
+missal_number = "n. 5"
+direction = "The bishop blesses the oil of the sick here, before the end of the Eucharistic Prayer. The text is in the book of the bishop’s rites."
+
+[[special_mass_frames.parts]]
+key = "chrism"
+name = "The blessing of the oil of catechumens and of the chrism"
+after = "ritus-communionis/post-communionem"
+missal_number = "n. 5"
+direction = "The bishop blesses these oils here, after Communion. The texts are in the book of the bishop’s rites."
+
+[[special_mass_frames.sections]]
+key = "chrism-mass/promises"
+name = "The Priestly Promises and the Universal Prayer"
+first = "chrism-mass/renewal-of-promises"
+last = "symbolum/oratio-universalis"
+
+[[special_mass_frames]]
+mass = "mass-of-the-lords-supper"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria V in Cena Domini, Ad Missam vespertinam, nos. 1–44, PDF pp. 181–190. Gloria with bells (no. 7); washing of feet where a pastoral reason suggests it (nos. 10–12); Universal Prayer without the Creed (no. 13); own forms in the Roman Canon (nos. 17–23); transfer of the Sacrament after the Prayer after Communion (nos. 37–41), or the usual end of Mass where the Passion is not celebrated next day in the same church (no. 44)."
+exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur", "prex-eucharistica/qui-pridie"]
+exclude_ranges = [
+  { first = "ritus-conclusionis/benedictio", last = "ritus-conclusionis/recessus" },
+]
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"ritus-initiales/gloria-in-excelsis" = "The bells are rung during the Gloria. They are then silent until the Gloria of the Easter Vigil, unless the bishop has decided otherwise."
+"prex-eucharistica/praefatio" = "Today’s Preface is that of the sacrifice and the sacrament of Christ, the first of the Eucharist."
+
+[[special_mass_frames.parts]]
+key = "washing-of-feet"
+name = "The washing of feet"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 10–13"
+direction = "Where there is good reason for it, the washing of feet follows the homily. The priest pours water over the feet of those who have been chosen, and dries them. Where it does not take place, the Universal Prayer follows at once."
+
+[[special_mass_frames.parts]]
+key = "communicantes"
+name = "Eucharistic Prayer I — Communicantes"
+before = "prex-eucharistica/communicantes"
+missal_number = "n. 20"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "hanc-igitur"
+name = "Eucharistic Prayer I — Hanc igitur"
+before = "prex-eucharistica/hanc-igitur"
+missal_number = "n. 21"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Hanc igitur oblationem servitutis nostrae"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "qui-pridie"
+name = "Eucharistic Prayer I — Qui pridie"
+before = "prex-eucharistica/qui-pridie"
+missal_number = "n. 23"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Qui, pridie quam pro nostra omniumque salute pateretur"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "On this evening the Roman Canon has its own form of this prayer."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "transfer"
+name = "The procession to the place of repose"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 37–38"
+direction = "There is no blessing and no dismissal. The priest incenses the Blessed Sacrament, takes a white humeral veil, and carries the Sacrament through the church to the place of repose, with cross, candles and incense."
+
+[[special_mass_frames.parts]]
+key = "silent-adoration"
+name = "Silent prayer and departure"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 40–41"
+direction = "All pray in silence for a while. The priest and the ministers genuflect and leave. Later the altar is stripped."
+
+[[special_mass_frames.parts]]
+key = "usual-ending"
+name = "Where Good Friday is not celebrated in the same church"
+after = "ritus-communionis/post-communionem"
+missal_number = "n. 44"
+direction = "There is no transfer. The Mass ends as usual, with the blessing and the dismissal, and the Blessed Sacrament is put in the tabernacle."
+
+[[special_mass_frames.seats]]
+id = "maundy-washing"
+anchor = "mass-of-the-lords-supper/washing-of-feet"
+where = "after"
+propers = [
+  "Washing of Feet, Antiphon 1",
+  "Washing of Feet, Antiphon 2",
+  "Washing of Feet, Antiphon 3",
+  "Washing of Feet, Antiphon 4",
+  "Washing of Feet, Antiphon 5",
+  "Washing of Feet, Antiphon 6",
+  "Washing of Feet, Antiphon 7",
+]
+note = "Some of these antiphons, or other suitable chants, are sung during the washing."
+
+[[special_mass_frames.seats]]
+id = "maundy-gifts"
+anchor = "praeparatio-donorum/benedictus-es-panem"
+where = "before"
+propers = ["Antiphon at the Presentation of the Gifts"]
+note = "The people may bring gifts for the poor with the bread and wine. This or another suitable chant is sung meanwhile."
+
+[[special_mass_frames.seats]]
+id = "maundy-transfer"
+anchor = "mass-of-the-lords-supper/transfer"
+where = "after"
+propers = ["Hymn at the Transfer of the Blessed Sacrament"]
+note = "This hymn without its last two stanzas, or another chant of the Eucharist, is sung during the procession."
+
+[[special_mass_frames.seats]]
+id = "maundy-repose"
+anchor = "mass-of-the-lords-supper/transfer"
+where = "after"
+propers = ["Chant at the Place of Reposition"]
+note = "The Blessed Sacrament is set in the tabernacle and incensed while this or another chant of the Eucharist is sung. The tabernacle is then closed."
+
+[[special_mass_frames.sections]]
+key = "mass-of-the-lords-supper/washing"
+name = "The Washing of Feet and the Universal Prayer"
+first = "mass-of-the-lords-supper/washing-of-feet"
+last = "symbolum/oratio-universalis"
+
+[[special_mass_frames.sections]]
+key = "mass-of-the-lords-supper/reposition"
+name = "The Transfer of the Blessed Sacrament"
+first = "mass-of-the-lords-supper/transfer"
+last = "mass-of-the-lords-supper/usual-ending"
+
+[[special_mass_frames]]
+mass = "good-friday"
+form_id = "main"
+locus = "Missale Romanum 2002, Feria VI in Passione Domini, nos. 4–32, PDF pp. 191–203. The celebration is not a Mass. It takes from the Order of Mass the readings and, in its third part, the Our Father with its embolism, Ecce Agnus Dei, Domine non sum dignus and Communion (nos. 22–30). It has no prayer or sign of peace, no fraction, no Agnus Dei, no blessing with the Sign of the Cross and no dismissal."
+exclude = ["liturgia-verbi/evangelium", "ritus-communionis/purificatio"]
+exclude_ranges = [
+  { first = "ritus-initiales/introitus", last = "ritus-initiales/collecta" },
+  { first = "symbolum/symbolum-nicaenum", last = "symbolum/oratio-universalis" },
+  { first = "praeparatio-donorum/benedictus-es-panem", last = "praeparatio-donorum/super-oblata" },
+  { first = "prex-eucharistica/praefationis-dialogus", last = "prex-eucharistica/doxologia" },
+  { first = "ritus-communionis/domine-iesu-christe-qui-dixisti", last = "ritus-communionis/perceptio-corporis-et-sanguinis" },
+  { first = "ritus-conclusionis/benedictio", last = "ritus-conclusionis/recessus" },
+]
+
+[special_mass_frames.directions]
+"liturgia-verbi/homilia" = "A short homily follows the Passion. At its end the people may be invited to pray for a while."
+"ritus-communionis/libera-nos" = "The priest says this prayer alone, and the people answer as at Mass."
+"ritus-communionis/ecce-agnus-dei" = "There is no prayer or sign of peace, no breaking of the bread and no Agnus Dei."
+
+[[special_mass_frames.parts]]
+key = "silent-entrance"
+name = "The silent entrance"
+before = "liturgia-verbi/lectio-prima"
+missal_number = "nn. 5–6"
+direction = "The priest and the deacon, in red vestments, go to the altar in silence and lie face down or kneel. All kneel and pray in silence. The priest then goes to the chair and says one of two prayers, without “Let us pray”."
+
+[[special_mass_frames.parts]]
+key = "intercessions"
+name = "The Solemn Intercessions"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 11–13"
+direction = "The deacon or a lay minister gives each intention. All pray in silence, kneeling or standing, and the priest says the prayer. In grave public need the bishop may add an intention."
+
+[[special_mass_frames.parts]]
+key = "showing"
+name = "The showing of the Cross"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 15–16"
+direction = "This is done in one of two ways. Either the veiled Cross is brought to the altar and uncovered in three stages, or the Cross without a veil is carried through the church and lifted up three times. Each time these words are sung, and all kneel and adore in silence."
+
+[[special_mass_frames.parts]]
+key = "adoration-of-the-cross"
+name = "The adoration of the Cross"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 17–20"
+direction = "The priest, the clergy and the people come one by one and honour the Cross by genuflecting or by another sign, such as a kiss."
+
+[[special_mass_frames.parts]]
+key = "bringing-of-the-sacrament"
+name = "The Blessed Sacrament is brought to the altar"
+before = "ritus-communionis/pater-noster"
+missal_number = "n. 22"
+direction = "A cloth is spread on the altar. The deacon or the priest brings the Blessed Sacrament from the place of repose while all stand in silence."
+
+[[special_mass_frames.parts]]
+key = "quiet-prayer"
+name = "The priest’s quiet prayer"
+after = "ritus-communionis/libera-nos"
+missal_number = "n. 25"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Perceptio Corporis tui, Domine Iesu Christe"
+absent_latin = "antecedent-diverges-at-named-words"
+absent_english = "priest-prayer-said-quietly"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "departure"
+name = "The departure in silence"
+after = "ritus-communionis/post-communionem"
+missal_number = "nn. 32–33"
+direction = "All genuflect to the Cross and leave in silence. Later the altar is stripped."
+
+[[special_mass_frames.seats]]
+id = "friday-opening-prayer"
+anchor = "good-friday/silent-entrance"
+where = "after"
+propers = ["Prayer", "Prayer (alternative)"]
+
+[[special_mass_frames.seats]]
+id = "friday-chant-before-gospel"
+anchor = "liturgia-verbi/acclamatio-ante-evangelium"
+where = "after"
+propers = ["Chant before the Gospel"]
+
+[[special_mass_frames.seats]]
+id = "friday-passion"
+anchor = "liturgia-verbi/homilia"
+where = "before"
+propers = ["Passion"]
+note = "The Passion is read as on Palm Sunday: without candles or incense, without the greeting and without signing the book."
+
+[[special_mass_frames.seats]]
+id = "friday-intercessions"
+anchor = "good-friday/intercessions"
+where = "after"
+propers = [
+  "Solemn Intercession I: For Holy Church",
+  "Solemn Intercession II: For the Pope",
+  "Solemn Intercession III: For all orders and degrees of the faithful",
+  "Solemn Intercession IV: For catechumens",
+  "Solemn Intercession V: For the unity of Christians",
+  "Solemn Intercession VI: For the Jewish people",
+  "Solemn Intercession VII: For those who do not believe in Christ",
+  "Solemn Intercession VIII: For those who do not believe in God",
+  "Solemn Intercession IX: For those in public office",
+  "Solemn Intercession X: For those in tribulation",
+]
+
+[[special_mass_frames.seats]]
+id = "friday-showing"
+anchor = "good-friday/showing"
+where = "after"
+propers = ["Showing of the Holy Cross"]
+
+[[special_mass_frames.seats]]
+id = "friday-adoration"
+anchor = "good-friday/adoration-of-the-cross"
+where = "after"
+propers = [
+  "Antiphon at the Adoration of the Holy Cross",
+  "Improperia",
+  "Hymn at the Adoration of the Holy Cross",
+]
+note = "These or other suitable chants are sung during the adoration."
+
+[[special_mass_frames.seats]]
+id = "friday-communion-psalm"
+anchor = "ritus-communionis/communio"
+where = "after"
+propers = ["Psalm during Communion"]
+note = "This psalm or another suitable chant may be sung during Communion."
+
+[[special_mass_frames.seats]]
+id = "friday-prayer-over-the-people"
+anchor = "ritus-communionis/post-communionem"
+where = "after"
+propers = ["Prayer over the People"]
+note = "The deacon or the priest may first invite the people to bow for the blessing."
+
+[[special_mass_frames.sections]]
+key = "good-friday/opening"
+name = "The Entrance"
+first = "good-friday/silent-entrance"
+last = "good-friday/silent-entrance"
+
+[[special_mass_frames.sections]]
+key = "good-friday/cross"
+name = "The Adoration of the Holy Cross"
+first = "good-friday/showing"
+last = "good-friday/adoration-of-the-cross"
+
+[[special_mass_frames.sections]]
+key = "good-friday/communion"
+name = "Holy Communion"
+first = "good-friday/bringing-of-the-sacrament"
+last = "good-friday/departure"
+
+[[special_mass_frames]]
+mass = "easter-vigil"
+form_id = "main"
+locus = "Missale Romanum 2002, Vigilia paschalis in nocte sancta, nos. 7–69, PDF pp. 205–224. Lucernarium (nos. 8–19); Liturgy of the Word with seven readings from the Old Testament, Gloria, Collect, Epistle, Alleluia and Gospel (nos. 20–36); Baptismal Liturgy with its branches (nos. 37–58), without the Creed; Eucharist (nos. 59–69). Own forms in the Roman Canon: Ordo Missae nos. 86–87, PDF pp. 349–350."
+exclude = ["ritus-initiales/introitus", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur"]
+exclude_ranges = [
+  { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
+  { first = "liturgia-verbi/lectio-prima", last = "liturgia-verbi/acclamatio-ante-evangelium" },
+]
+include = ["ritus-initiales/gloria-in-excelsis"]
+
+[special_mass_frames.directions]
+"ritus-initiales/gloria-in-excelsis" = "After the last reading from the Old Testament, with its psalm and its prayer, the candles of the altar are lit. The priest begins the Gloria, and the bells are rung."
+"liturgia-verbi/evangelium" = "Incense is carried at the Gospel, but no candles."
+"liturgia-verbi/homilia" = "The homily is not left out, even if it is short."
+"symbolum/oratio-universalis" = "There is no Creed. The newly baptized take part in this prayer for the first time."
+"praeparatio-donorum/benedictus-es-panem" = "The bread and wine are brought by the newly baptized or, for small children, by their parents or godparents."
+"prex-eucharistica/praefatio" = "Tonight’s Preface is the first of Easter, with its words for this night."
+"ritus-communionis/ecce-agnus-dei" = "The priest may first say a few words to the newly baptized about their first Communion."
+
+[[special_mass_frames.parts]]
+key = "gathering"
+name = "At the fire"
+before = "ritus-initiales/signum-crucis"
+missal_number = "nn. 7–8, 13"
+direction = "The church is dark. The people gather outside, where a fire has been prepared, and hold candles that are not yet lit. Where a fire outside is not possible, all this is done at the church door."
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+after = "ritus-initiales/greeting-response"
+missal_number = "n. 9"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest says in a few words what this night is. The Missal has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "readings"
+name = "Nine readings"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "nn. 20–23"
+direction = "There are seven readings from the Old Testament, then the Epistle and the Gospel. All are read where possible. For grave reasons there may be fewer, but at least three from the Old Testament, and the reading of the crossing of the Red Sea is never left out. After each reading come its psalm and its prayer. A time of silence may take the place of the psalm."
+
+[[special_mass_frames.parts]]
+key = "address-before-the-readings"
+name = "The address before the readings"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "n. 22"
+kind = "prayer"
+speaker = "priest"
+direction = "All sit down. The priest uses the text of the Missal or similar words."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "alleluia"
+name = "The Alleluia"
+before = "liturgia-verbi/evangelium"
+missal_number = "n. 34"
+direction = "All stand. The priest sings Alleluia three times, each time on a higher note, and all repeat it. The psalm follows, and the people answer Alleluia."
+
+[[special_mass_frames.parts]]
+key = "at-the-font"
+name = "At the font"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 37–42, 54"
+direction = "The priest goes to the font or, if the people cannot see it, to a vessel of water before the altar. Those to be baptized are called forward with their godparents. What follows depends on the place. With baptisms, everything is used but the Blessing of Water. Without baptisms, where the font is blessed, the Prayer after the Litany and the baptisms are left out too. With neither, the rite begins at the Blessing of Water."
+
+[[special_mass_frames.parts]]
+key = "address-at-the-font"
+name = "The address at the font"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 40"
+kind = "prayer"
+speaker = "priest"
+direction = "The Missal has one text for a night with baptisms, and another for the blessing of the font without baptisms."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "baptisms"
+name = "The baptisms"
+after = "liturgia-verbi/homilia"
+missal_number = "nn. 48–52"
+direction = "If there are baptisms, they take place here, with the texts of the books for the baptism of adults and of children. The adults, and the parents and godparents of the children, renounce sin and profess the faith. After the baptism the children are anointed with chrism, and all the newly baptized receive a white garment and a lighted candle."
+
+[[special_mass_frames.parts]]
+key = "confirmation"
+name = "Confirmation"
+after = "liturgia-verbi/homilia"
+missal_number = "n. 53"
+direction = "Adults who have been baptized are confirmed at once, by the bishop or by the priest who baptized them."
+
+[[special_mass_frames.parts]]
+key = "remembering-the-baptized"
+name = "For the newly baptized"
+after = "prex-eucharistica/sanctus"
+missal_number = "n. 63"
+direction = "If there were baptisms, the newly baptized and their godparents are remembered in the Eucharistic Prayer. Each prayer has its own words for this."
+
+[[special_mass_frames.parts]]
+key = "communicantes"
+name = "Eucharistic Prayer I — Communicantes"
+before = "prex-eucharistica/communicantes"
+missal_number = "Order of Mass, n. 86"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Communicantes, et noctem sacratissimam celebrantes"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "hanc-igitur"
+name = "Eucharistic Prayer I — Hanc igitur"
+before = "prex-eucharistica/hanc-igitur"
+missal_number = "Order of Mass, n. 87"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Hanc igitur oblationem servitutis nostrae"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
+absent_latin = "official-exemplar-not-carried"
+absent_english = "official-exemplar-not-carried"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.seats]]
+id = "vigil-fire"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Blessing of the Fire"]
+
+[[special_mass_frames.seats]]
+id = "vigil-candle"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Inscription of the Paschal Candle"]
+note = "The priest cuts a cross, the letters Alpha and Omega and the numbers of the year into the paschal candle, and says these words."
+
+[[special_mass_frames.seats]]
+id = "vigil-grains"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Insertion of the Grains of Incense"]
+note = "Five grains of incense may then be set into the candle in the form of a cross. This may be left out."
+
+[[special_mass_frames.seats]]
+id = "vigil-lighting"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Lighting of the Paschal Candle"]
+note = "The priest lights the candle from the new fire."
+
+[[special_mass_frames.seats]]
+id = "vigil-procession"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Acclamation in the Procession"]
+note = "The deacon carries the candle into the church and sings this three times: at the door, in the middle of the church and before the altar. The people light their candles from it. The lights of the church are then lit, but not the candles of the altar."
+
+[[special_mass_frames.seats]]
+id = "vigil-exsultet"
+anchor = "easter-vigil/address"
+where = "after"
+propers = ["Easter Proclamation (Exsultet)"]
+note = "The deacon or, where there is none, the priest or a singer proclaims it. All stand with lighted candles. It has a longer and a shorter form."
+
+[[special_mass_frames.seats]]
+id = "vigil-old-testament"
+anchor = "easter-vigil/address-before-the-readings"
+where = "after"
+propers = [
+  "First Reading",
+  "First Reading (shorter form)",
+  { name = "Responsorial Psalm", occurrence = 1 },
+  "Responsorial Psalm (alternative after the First Reading)",
+  "Prayer after the First Reading",
+  "Prayer after the First Reading (alternative)",
+  "Second Reading",
+  "Second Reading (shorter form)",
+  { name = "Responsorial Psalm", occurrence = 2 },
+  "Prayer after the Second Reading",
+  "Third Reading",
+  { name = "Canticle", occurrence = 1 },
+  "Prayer after the Third Reading",
+  "Prayer after the Third Reading (alternative)",
+  "Fourth Reading",
+  { name = "Responsorial Psalm", occurrence = 3 },
+  "Prayer after the Fourth Reading",
+  "Fifth Reading",
+  { name = "Canticle", occurrence = 2 },
+  "Prayer after the Fifth Reading",
+  "Sixth Reading",
+  { name = "Responsorial Psalm", occurrence = 4 },
+  "Prayer after the Sixth Reading",
+  "Seventh Reading",
+  { name = "Responsorial Psalm", occurrence = 5 },
+  "Prayer after the Seventh Reading",
+  "Prayer after the Seventh Reading (alternative)",
+]
+
+[[special_mass_frames.seats]]
+id = "vigil-epistle"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Epistle"]
+
+[[special_mass_frames.seats]]
+id = "vigil-alleluia-psalm"
+anchor = "easter-vigil/alleluia"
+where = "after"
+propers = [{ name = "Responsorial Psalm", occurrence = 6 }]
+
+[[special_mass_frames.seats]]
+id = "vigil-litany"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Litany of the Saints"]
+note = "Two singers sing the litany, and all stand and answer. Names of other saints may be added, above all those of the church, of the place and of those to be baptized. It is left out if there are no baptisms and the font is not blessed."
+
+[[special_mass_frames.seats]]
+id = "vigil-prayer-after-the-litany"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Prayer after the Litany"]
+note = "If there are baptisms."
+
+[[special_mass_frames.seats]]
+id = "vigil-baptismal-water"
+anchor = "easter-vigil/address-at-the-font"
+where = "after"
+propers = ["Blessing of Baptismal Water", "Acclamation after the Blessing of Baptismal Water"]
+note = "If there are baptisms or the font is blessed. The paschal candle may be lowered into the water."
+
+[[special_mass_frames.seats]]
+id = "vigil-blessing-of-water"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Blessing of Water"]
+note = "If there are no baptisms and the font is not blessed."
+
+[[special_mass_frames.seats]]
+id = "vigil-promises"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Renewal of Baptismal Promises"]
+note = "All stand with lighted candles and renew the promises of their baptism."
+
+[[special_mass_frames.seats]]
+id = "vigil-sprinkling"
+anchor = "easter-vigil/confirmation"
+where = "after"
+propers = ["Antiphon at the Sprinkling"]
+note = "The priest sprinkles the people with the blessed water while this or another chant about baptism is sung."
+
+[[special_mass_frames.seats]]
+id = "vigil-solemn-blessing"
+anchor = "ritus-conclusionis/benedictio"
+where = "after"
+propers = ["Solemn Blessing"]
+note = "The last blessing in the books for baptism may be used in its place."
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/light"
+name = "The Service of Light"
+first = "easter-vigil/gathering"
+last = "easter-vigil/address"
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/word"
+name = "The Liturgy of the Word"
+first = "easter-vigil/readings"
+last = "liturgia-verbi/homilia"
+
+[[special_mass_frames.sections]]
+key = "easter-vigil/baptism"
+name = "The Baptismal Liturgy"
+first = "easter-vigil/at-the-font"
+last = "symbolum/oratio-universalis"
+
 # Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
 # recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
 # section/element address. The hash pins both selections and their scope.
+
+[[special_mass_frames]]
+mass = "pentecost"
+form_id = "extended-vigil"
+locus = "Variationes et additiones in Missale Romanum, Notitiae 44 (2008), Supplementum ad Missam in Vigilia Pentecostes, pp. 380–384, nn. 1–13. The opening with First Vespers or without (nn. 2–3); readings with their psalms and prayers (nn. 4–8); Gloria and Collect (nn. 9–10); the Apostle, and the Mass goes on as usual (n. 11); the Magnificat after Communion where Vespers are joined (n. 12); dismissal (n. 13)."
+exclude = []
+exclude_ranges = [
+  { first = "liturgia-verbi/lectio-prima", last = "liturgia-verbi/lectio-secunda" },
+]
+
+[special_mass_frames.directions]
+"ritus-initiales/actus-paenitentialis-i" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/actus-paenitentialis-ii" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/actus-paenitentialis-iii" = "Where Vespers come first there is no Penitential Act."
+"ritus-initiales/kyrie" = "Where Vespers come first the Kyrie may be left out."
+"ritus-initiales/gloria-in-excelsis" = "The priest begins the Gloria after the last of these readings and its prayer."
+
+[[special_mass_frames.parts]]
+key = "opening"
+name = "With Vespers or without"
+before = "ritus-initiales/introitus"
+missal_number = "nn. 2–3"
+direction = "This Mass may begin in the usual way. It may also follow First Vespers at once: then it begins with the opening verse of Vespers and the hymn Veni, creator Spiritus, or with the Entrance Antiphon, the procession and the greeting. The psalms of Vespers follow, and after them the Collect."
+
+[[special_mass_frames.parts]]
+key = "address"
+name = "The address"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "n. 3"
+kind = "prayer"
+speaker = "priest"
+direction = "The priest may say a few words about this vigil. The book has a text for this."
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+absent_spanish = "spanish-misal-restricted"
+
+[[special_mass_frames.parts]]
+key = "readings"
+name = "The readings of the vigil"
+before = "ritus-initiales/gloria-in-excelsis"
+missal_number = "nn. 4–8"
+direction = "The Lectionary offers four readings and leaves their use free. After each come its psalm and its prayer. A time of silence may take the place of the psalm."
+
+[[special_mass_frames.parts]]
+key = "rest-of-the-mass"
+name = "The rest of the Mass"
+before = "liturgia-verbi/acclamatio-ante-evangelium"
+missal_number = "n. 11"
+direction = "From here the Mass goes on as usual. Its Alleluia, Gospel and other prayers and chants are those of the Vigil Mass in its simple form."
+
+[[special_mass_frames.parts]]
+key = "magnificat"
+name = "The Magnificat"
+after = "ritus-communionis/communio"
+missal_number = "n. 12"
+direction = "Where Vespers were joined to the Mass, the Magnificat with its antiphon is sung after Communion."
+
+[[special_mass_frames.seats]]
+id = "pentecost-first-collect"
+anchor = "ritus-initiales/kyrie"
+where = "after"
+propers = ["Collect (before the readings)"]
+
+[[special_mass_frames.seats]]
+id = "pentecost-old-testament"
+anchor = "pentecost/readings"
+where = "after"
+propers = [
+  "First Reading",
+  "Responsorial Psalm after the First Reading",
+  "Prayer after the First Reading",
+  "Second Reading",
+  { name = "Responsorial Psalm after the Second Reading", occurrence = 1 },
+  { name = "Responsorial Psalm after the Second Reading", occurrence = 2 },
+  "Prayer after the Second Reading",
+  "Third Reading",
+  "Responsorial Psalm after the Third Reading",
+  { name = "Prayer after the Third Reading", occurrence = 1 },
+  { name = "Prayer after the Third Reading", occurrence = 2 },
+  { name = "Prayer after the Third Reading", occurrence = 3 },
+  "Fourth Reading",
+  "Responsorial Psalm after the Fourth Reading",
+  "Prayer after the Fourth Reading",
+]
+
+[[special_mass_frames.seats]]
+id = "pentecost-collect"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Collect (after Gloria)"]
+
+[[special_mass_frames.seats]]
+id = "pentecost-apostle"
+anchor = "ritus-initiales/collecta"
+where = "after"
+propers = ["Reading from the Apostle"]
+
+[[special_mass_frames.sections]]
+key = "pentecost/word"
+name = "The Liturgy of the Word"
+first = "pentecost/address"
+last = "liturgia-verbi/homilia"
 
 [[absences]]
 key = "spanish-misal-restricted"

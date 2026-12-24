@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import tomllib
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -55,6 +56,32 @@ class ChantWords(unittest.TestCase):
         always = chant("Verba prima, alleluia.", "First words. (P. T. Alleluia.)")
         self.assertEqual(on(always, "2026-09-03")[1], "First words. Alleluia.")
         self.assertEqual(on(always, None)[1], "First words. Alleluia.")
+
+    def test_the_gloria_patri_of_an_introit_is_said_whole(self) -> None:
+        for name, latin, english, whole in (
+            ("Introit", "Verba. ℣. Gloria Patri.", "Words. V. Glory.", True),
+            ("Introit (Tempore paschali)", "Verba. V. Gloria\nPatri.", "Words. ℣. Glory be to the Father.", True),
+            ("Introit", "Verba. ℣. Glória Patri.", "Words. V. Glory be to the Father.", True),
+            ("Introit", "Verba.", "Give glory. Words.", False),
+            ("Gradual", "Verba. ℣. Gloria Patri.", "Words. V. Glory.", False),
+        ):
+            with self.subTest(name=name, latin=latin):
+                proper = chant(latin, english, name)
+                self.assertEqual((proper["text"], proper["translations"][0]["text"]), (latin, english))
+                self.assertEqual([text.count("Amen.") for text in on(proper, None)], [int(whole)] * 2)
+                if whole:
+                    self.assertTrue(on(proper, EASTER)[1].endswith("℣. " + W.GLORIA_PATRI["en"])
+                                    or on(proper, EASTER)[1].endswith("V. " + W.GLORIA_PATRI["en"]))
+
+    def test_the_gloria_patri_is_the_one_the_books_print(self) -> None:
+        ledger = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml").read_text())
+        advent = next(row for row in ledger["entries"] if (row["mass"], row["proper"]) == ("advent-1", "Introit"))
+        self.assertTrue(advent["translations"][0]["text"].endswith("V. " + W.GLORIA_PATRI["en"]))
+        texts = " ".join(path.read_text(encoding="utf-8") for path in sorted(
+            (ROOT / "src/sources/works/catholic-church/missale-romanum/editions").glob("1922-tours-mame*/artifacts/*ordinary*/text.tsv")))
+        if not texts:
+            self.skipTest("the works are not in this checkout")
+        self.assertIn(W.GLORIA_PATRI["la"], W.folded(texts))
 
     def test_a_psalm_label_is_no_part_of_the_chant(self) -> None:
         proper = chant("Requiem dona eis. Ps. 64, 2–3. Te decet hymnus.", "Give rest. Ps. A hymn becometh Thee.")

@@ -30,10 +30,17 @@
     const appointments = results.map(result => new Set((result?.events || []).flatMap(event =>
       (byId.get(event.id)?.conditions || []).filter(row => row.kind === 'appointed' && !row.or_unappointed)
         .map(row => row.variable))));
+    // A rite that leaves out every part of a choice offers no such choice.
+    const omitted = results.map(result => {
+      const frame = result && result.resolved && specialMassFrame(file, {calendar: file.calendar,
+        mass: result.resolved.formulary, formId: result.resolved.form || 'main'});
+      return frame ? frame.exclude : [];
+    });
     return groups.filter(group => {
       const owners = elements.filter(element => (element.alternatives || []).some(row => row.group === group.group) ||
         (group.options || []).some(row => row.id === element.variant));
-      return !owners.length || appointments.some(appointed => owners.some(element =>
+      return !owners.length || appointments.some((appointed, index) => owners.some(element =>
+        !omitted[index].includes(element.key) &&
         !(element.conditions || []).some(row => row.kind === 'unappointed' && appointed.has(row.variable))));
     });
   }
@@ -748,7 +755,7 @@
   }
 
   /**
-   * The older book's Creed and Preface for the Mass said on a settled day, from
+   * The older book's Gloria, Creed and Preface for the Mass said on a settled day, from
    * its rite and the days commemorated in the order of their prayers. Null where
    * the calendar does not say that this Mass is the one said.
    */
@@ -773,6 +780,12 @@
     const said = !creed.simple.includes(day.basis) &&
       (office.weekday === 'sunday' || [day].concat(others).some(hasCreed));
 
+    // A feria that takes a Sunday's Mass has the Gloria in Eastertide only; so has a vigil.
+    const hymn = rule.gloria;
+    const gloria = !hymn ? null : borrowed || hymn.eastertide_only.includes(day.basis) ? spanCovers(hymn.eastertide, context)
+      : hymn.sundays_only.includes(day.key) ? office.weekday === 'sunday'
+        : ['sunday', 'feast', 'day-within-an-octave', 'office'].includes(day.nature) ? true : null;
+
     const prefaceOf = one => one.nature === 'advent-feria' ? null
       : rubric.octaves[one.key] || rubric.masses[one.key] || null;
     const own = borrowed ? null : (context.appointments || {}).preface || prefaceOf(day) || rubric.popes[day.key] || null;
@@ -784,7 +797,7 @@
       !(advent && option === rubric.not_in_advent);
     const running = rubric.running.map(span => spanCovers(span, context) ? span.option : null);
     return {
-      borrowed: borrowed, creed: said,
+      borrowed: borrowed, creed: said, gloria: gloria,
       preface: nativity ? rubric.nativity.option : own ||
         others.map(prefaceOf).concat(running).find(admitted) ||
         (day.nature === 'sunday' ? rubric.sunday : rubric.default)
@@ -821,12 +834,13 @@
       // alternative Vigil reading has neither the Sunday nor the weekday rule.
       const use = ['sunday-nativity-vigil', 'weekday-nativity-vigil'].includes(rite.officeUsage)
         ? rule[rite.officeUsage] : null;
-      hymns = {creed: use ? use.creed : null};
+      hymns = {gloria: rule.gloria, creed: use ? use.creed : null};
       held.preface = use ? use.preface : null;
     }
     const day = hymns ? null : dayOrdinary(file, predicates);
     if (day) {
       hymns = {creed: day.creed};
+      if (day.gloria !== null) hymns.gloria = day.gloria;
       held.preface = day.preface;
     }
     const use = formularyOrdinary(file, rite);
@@ -857,6 +871,31 @@
     if (!context || context.calendar !== file.calendar) return null;
     return (file.special_mass_frames || []).find(frame => frame.mass === context.mass &&
       frame.form_id === context.formId) || null;
+  }
+
+  /** Every part of the Order as one Mass orders it, said or not: the common
+   *  parts, those that this Mass alone has, and the divisions it is read in. */
+  function framedElements(file, special) {
+    const parts = special && special.parts || [];
+    const divisions = special && special.sections || [];
+    const rows = [];
+    let division = null;
+    const add = (section, element, own) => {
+      division = divisions.find((one) => one.first === element.key) || division;
+      rows.push({section: division || section, element, own});
+      if (division && division.last === element.key) division = null;
+    };
+    for (const section of file.sections || []) {
+      for (const element of section.elements || []) {
+        const beside = (where) => parts.forEach((part) => {
+          if (part.anchor === element.key && part.where === where) add(section, part.element, true);
+        });
+        beside('before');
+        add(section, element, false);
+        beside('after');
+      }
+    }
+    return rows;
   }
 
   /** An element, or a proper with a text of its own, as it is said on this day,
@@ -894,27 +933,110 @@
       !named.some((row) => row.start <= mark.index && mark.index < row.end));
   }
 
-  /** One element as this Mass has it on this day; `day` holds the date and the year's anchors. */
-  function appointedFormularyElement(element, file, rite, day) {
-    element = withoutUnsaidWords(element, day);
-    if (element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
-    const direction = formularyOrdinary(file, rite);
-    if (!direction || !direction.dismissal) return element;
-    if (!['ite', 'benedicamus'].includes(direction.dismissal)) {
-      throw new Error('Unknown appointed dismissal');
-    }
-    const translations = element.translations.map(side => {
-      const turn = side.turns.find(row => row.key === 'priest-2');
-      const separator = {en: ', (or) ', es: ' (o bien) '}[side.lang] || ' (vel) ';
-      const phrases = turn && turn.text.split(separator);
-      if (!phrases || phrases.length !== 2 || !side.text.includes(turn.text)) {
+  /** The books name the evangelist before his Gospel, and say Initium where he begins. */
+  const EVANGELISTS = {
+    Matthew: {la: 'Matthæum', es: 'san Mateo'}, Mark: {la: 'Marcum', es: 'san Marcos'},
+    Luke: {la: 'Lucam', es: 'san Lucas'}, John: {la: 'Joannem', es: 'san Juan'}
+  };
+  const GOSPEL_TITLE = 'oblatio/dominus-vobiscum-ante-evangelium';
+
+  /** The one evangelist of this Mass's Gospel, or null where the choice is open. */
+  function gospelOf(rite) {
+    const loci = ((rite && rite.properRows) || []).map((row, index) => properRow(row, index).proper)
+      .filter(proper => proper && /^Gospel(?: \((?:vel|alterum)|$)/.test(proper.name || ''))
+      .map(proper => (proper.citations || [])[0]);
+    if (!loci.length || loci.some(one => !one || one.book !== loci[0].book) || !EVANGELISTS[loci[0].book]) return null;
+    const begins = loci.map(one => {
+      const verse = ((one.loci || {}).vulgate || [])[0] || {};
+      return verse.chapter === 1 && verse.first === (one.book === 'Luke' ? 5 : 1);
+    });
+    return begins.some(one => one !== begins[0]) ? null : {book: loci[0].book, begins: begins[0]};
+  }
+
+  /**
+   * How this Mass is dismissed: by its own direction, else by the book's rule.
+   * The older book follows the Gloria; the 1962 book says Ite except before a
+   * procession, which these pages cannot know. Null where that leaves it open.
+   */
+  function dismissalOf(file, rite, hymns) {
+    const own = formularyOrdinary(file, rite);
+    const rule = file.dismissal;
+    const known = rule && rite && rite.calendar === file.calendar && rite.mass;
+    const alleluia = Boolean(known) && rule.alleluia.includes(rite.mass);
+    const gloria = hymns ? hymns.gloria : undefined;
+    const words = own && own.dismissal ? own.dismissal
+      : !known || rule.open.includes(rite.mass) ? null
+        : alleluia || rule.rule === 'ite' ? 'ite'
+          : gloria === true ? 'ite' : gloria === false ? 'benedicamus' : null;
+    if (words && !['ite', 'benedicamus'].includes(words)) throw new Error('Unknown appointed dismissal');
+    return words && {words, alleluia};
+  }
+
+  /** What this Mass itself decides in words the Order of Mass prints open. */
+  function saidIn(element, file, rite, hymns) {
+    if (element.key === GOSPEL_TITLE) return gospelOf(rite);
+    if (element.key === 'conclusio/dominus-vobiscum-ite-missa-est') return dismissalOf(file, rite, hymns);
+    return null;
+  }
+
+  function withTurns(element, words) {
+    return {...element, translations: element.translations.map(side => {
+      const turns = (side.turns || []).map(turn => {
+        const text = words(turn, side.lang);
+        return text === undefined || text === turn.text ? turn : {...turn, text};
+      });
+      return turns.reduce((held, turn, index) => {
+        const printed = side.turns[index].text;
+        if (turn.text === printed) return held;
+        const at = held.text.lastIndexOf(printed);
+        if (at < 0) throw new Error('A spoken turn is not part of its text');
+        return {...held, turns, text: held.text.slice(0, at) + turn.text + held.text.slice(at + printed.length)};
+      }, side);
+    })};
+  }
+
+  function namedGospel(element, gospel) {
+    const name = EVANGELISTS[gospel.book];
+    return withTurns(element, (turn, lang) => {
+      if (turn.key !== 'priest-2') return undefined;
+      if (lang === 'la') return (gospel.begins ? 'Initium' : 'Sequentia') + ' sancti Evangelii secundum ' + name.la + '.';
+      if (lang === 'es') {
+        return turn.text.replace('Continuación (o comienzo)', gospel.begins ? 'Comienzo' : 'Continuación')
+          .replace(/según….*$/, 'según ' + name.es + '.');
+      }
+      return turn.text.replace('The following (or the beginning)', gospel.begins ? 'The beginning' : 'The following')
+        .replace('St. N.', 'St. ' + gospel.book + '.');
+    });
+  }
+
+  function withDismissal(element, dismissal) {
+    const separators = {en: ', (or) ', es: ' (o bien) '};
+    const tail = lang => lang === 'es' ? ', aleluya, aleluya.' : ', alleluia, alleluia.';
+    return withTurns(element, (turn, lang) => {
+      if (turn.key === 'server-2') return dismissal.alleluia ? turn.text.replace(/\.$/, tail(lang)) : undefined;
+      if (turn.key !== 'priest-2') return undefined;
+      const phrases = turn.text.split(separators[lang] || ' (vel) ');
+      // A book that prints one dismissal has the words of the Ite.
+      if (phrases.length > 2 || phrases.length === 1 && dismissal.words !== 'ite') {
         throw new Error('The appointed dismissal must select one of the two printed alternatives');
       }
-      const text = direction.dismissal === 'ite' ? phrases[0] + '.' : phrases[1][0].toUpperCase() + phrases[1].slice(1);
-      return {...side, text: side.text.replace(turn.text, text),
-        turns: side.turns.map(row => row === turn ? {...row, text} : row)};
+      const text = dismissal.words === 'benedicamus' ? phrases[1][0].toUpperCase() + phrases[1].slice(1)
+        : phrases[0].replace(/\.$/, '') + '.';
+      return dismissal.alleluia ? text.replace(/\.$/, tail(lang)) : text;
     });
-    return {...element, translations};
+  }
+
+  /** One element as this Mass has it on this day; `day` holds the date and the year's
+   *  anchors, `said` what `resolveElements` found this Mass to decide. */
+  function appointedFormularyElement(element, file, rite, day, said) {
+    element = withoutUnsaidWords(element, day);
+    const special = specialMassFrame(file, rite);
+    if (special && special.directions && Object.hasOwn(special.directions, element.key)) {
+      element = {...element, direction: special.directions[element.key]};
+    }
+    const decided = said === undefined ? saidIn(element, file, rite) : said;
+    if (!decided) return element;
+    return {...(decided.words ? withDismissal(element, decided) : namedGospel(element, decided)), said: decided};
   }
 
   function resolveElements(file, wanted, predicates) {
@@ -924,25 +1046,27 @@
     const lesson = lessonFrameFor(file, rite);
     const shown = [];
     const unresolved = [];
-    for (const section of file.sections || []) {
-      for (const element of section.elements || []) {
-        if (lesson && !lesson.gloria && (element.key === 'praeparatio/gloria-in-excelsis-heading' ||
-            element.key === 'praeparatio/gloria-in-excelsis')) continue;
-        const resolution = elementResolution(
-          element, file, selected, predicates, appointed);
-        if (resolution.show) {
-          if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
-            shown.push({section, element: appointed.__passion.request});
-          }
-          shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
-            predicates && predicates['appointment-context']) });
-        } else if (resolution.unresolved) {
-          unresolved.push({
-            section: section.key,
-            element: element.key,
-            condition: resolution.unresolved
-          });
+    for (const {section, element, own} of framedElements(file, appointed.__special)) {
+      if (own) {
+        if (alternativeShows(element, file, selected)) shown.push({section, element});
+        continue;
+      }
+      if (lesson && !lesson.gloria && (element.key === 'praeparatio/gloria-in-excelsis-heading' ||
+          element.key === 'praeparatio/gloria-in-excelsis')) continue;
+      const resolution = elementResolution(
+        element, file, selected, predicates, appointed);
+      if (resolution.show) {
+        if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
+          shown.push({section, element: appointed.__passion.request});
         }
+        shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
+          predicates && predicates['appointment-context'], saidIn(element, file, rite, appointed.__hymns)) });
+      } else if (resolution.unresolved) {
+        unresolved.push({
+          section: section.key,
+          element: element.key,
+          condition: resolution.unresolved
+        });
       }
     }
     return {
@@ -2207,9 +2331,8 @@
         delete proper.ordinary_disposition;
       }
     });
-    const shown = (file.sections || []).flatMap((section) =>
-      (section.elements || []).map((element) => ({section, element})));
     const riteContext = {calendar: supplied.calendar, mass: supplied.mass, formId: supplied.form_id, properRows: copies};
+    const shown = framedElements(file, specialMassFrame(file, riteContext));
     properRitesFor(file, riteContext);
     const seating = supplied.full ? seats(file, shown, riteContext) : null;
     const units = properUnits(copies, seating, (proper) => placeholders.has(proper), prepared.selections);
@@ -2267,6 +2390,8 @@
           if (owned(sourceIndex) && !memberIndices.has(sourceIndex)) return [];
           if (!owned(sourceIndex)) return [{proper, sourceIndex}];
           const copy = Object.assign({}, proper);
+          // The copy stands where its Mass seats the original.
+          if (seating && seating.byProper.has(proper)) seating.byProper.set(copy, seating.byProper.get(proper));
           if (copy.ordinary_disposition && copy.ordinary_disposition.kind === 'alternative') delete copy.ordinary_disposition;
           if (placeholders.has(proper)) placeholders.add(copy);
           return [{proper: copy, sourceIndex}];
@@ -2310,6 +2435,17 @@
     return count;
   }
 
+  /**
+   * A section as this Mass names it. Some are called after a part that not every
+   * Mass has, the prayers at the foot of the altar or the last Gospel; the source
+   * gives the name for the others.
+   */
+  function namedSection(section, shown) {
+    const without = section.name_without;
+    return !without || shown.some((one) => one.element.key === without.element)
+      ? section : Object.assign({}, section, {name: without.name});
+  }
+
   /** The seated frame in reading order, before either renderer presents it. */
   function massEvents(shown, placed) {
     const events = [];
@@ -2342,7 +2478,7 @@
         const opening = closingRows(bucket);
         for (const row of bucket.slice(0, opening)) proper(row, 'seated');
         current = shown[index].section;
-        events.push({ kind: 'begin_section', section: current });
+        events.push({ kind: 'begin_section', section: namedSection(current, shown) });
         for (const row of bucket.slice(opening)) proper(row, 'seated');
       } else {
         for (const row of bucket) proper(row, 'seated');
@@ -2471,6 +2607,25 @@
     }).filter(Boolean);
   }
 
+  /** The Collects of memorials, each of which may take the place of the day's own. */
+  function memorialCollectPlan(rows, context, fail) {
+    const execution = context.execution;
+    const first = (context.series || [])[0];
+    const memorials = first && first.alternatives || [];
+    if (execution.scope !== 'dated-mass-of-office' || context.mainKey !== execution.principal || !memorials.length) {
+      fail('unsupported-oration-context', 'the Collect of a memorial needs the day whose Collect it replaces');
+    }
+    const own = firstPrayer(rows.map(properRow), 'Collect');
+    return !own ? [] : [{sourceIndex: own.sourceIndex, slot: 'Collect', groups: memorials.map(function (one) {
+      const owner = (context.owners || []).find(function (row) { return row.key === one.source_key; });
+      const row = owner && firstPrayer(appointedRows(owner, context), 'Collect');
+      return {kind: 'commemoration', alternative: true, count: 1, position: 1, slot: 'Collect', locus: one.locus,
+        placement_locus: one.locus, ending: 'said', of_name: one.of_name, absent: row ? null : 'not-held',
+        members: row ? [{key: one.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: one.of_name}] : [],
+        execution: {state: 'source-wording', unresolved: [], basis: one.locus}};
+    })}];
+  }
+
   /**
    * Locate source-owned orations in an already admitted Day series. This does
    * not admit a commemoration, select a Mass, alter words, or supply endings.
@@ -2484,6 +2639,7 @@
       throw error;
     }
     const execution = context.execution;
+    if (execution.occasion === 'collect-of-a-memorial') return memorialCollectPlan(rows, context, fail);
     const nativityVigil = execution.occasion === 'nativity-vigil-on-sunday';
     const privateRosary = execution.occasion === 'private-mass-of-the-rosary';
     const ofTheDay = execution.occasion === 'commemorations-of-the-day';
@@ -2689,6 +2845,7 @@
   return {
     variantGroupsOf: variantGroupsOf,
     availableVariantGroups: availableVariantGroups,
+    specialMassFrame: specialMassFrame,
     variantGroupOf: variantGroupOf,
     chosenOption: chosenOption,
     selectionMap: selectionMap,

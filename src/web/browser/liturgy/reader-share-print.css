@@ -66,14 +66,6 @@
     margin-bottom: 0.06in;
     font-size: 11pt;
   }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts {
-    row-gap: 0;
-  }
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dt,
-  .reader-instrument[data-reader-mode="study"] .reader-document .study-facts dd {
-    padding-block: 0;
-    line-height: 1.25;
-  }
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-pair,
   .reader-instrument[data-reader-mode="compare"] .reader-document .compare-calendar-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -257,6 +249,10 @@
     width: min(100%, var(--instrument-measure));
     margin-inline: auto;
   }
+  /* A direction keeps the edge of what it belongs to: the text in the middle,
+     or the columns when it stands for a part that has no text of its own. */
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > .rite-direction { max-width: var(--instrument-measure); }
+  .reader-instrument .reader-document:has(.text-pair) .proper.ordinary-element:not(:has(.text-pair)) > .rite-direction { margin-inline: 0; }
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed-note,

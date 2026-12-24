@@ -83,7 +83,7 @@ const document = {
   createTextNode(value) { return new Node('#text', '', String(value)); }
 };
 const T = { el(tag, className, value) { return new Node(tag, className, value); },
-  titleText(row) { return row.name || row; },
+  titleText(row) { return row.name || row; }, rulePlace(value) { return String(value || ""); }, plainNote(value) { return String(value || ""); },
   nameNode(name) { return new Node('#text', '', name); },
   titleNode(tag, row, className) { return new Node(tag, className, T.titleText(row)); } };
 const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
@@ -255,10 +255,10 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn('data-mode="missal"', source)
         self.assertIn('data-mode="study"', source)
         self.assertEqual(source.count('aria-disabled="true" disabled'), 0)
-        self.assertIn("Continuous reading of the appointed texts.", source)
-        self.assertIn("Continuous Ordinary with appointed propers in place.", source)
-        self.assertIn("<strong>Study</strong><span>Expanded notes and apparatus.</span>", source)
-        self.assertIn("<strong>Compare</strong><span>Parallel editions and recensions.</span>", source)
+        self.assertIn("The prayers and readings of the Mass.", source)
+        self.assertIn("The whole Mass, with the day’s texts in their places.", source)
+        self.assertIn("<strong>Study</strong><span>With notes on where each text comes from.</span>", source)
+        self.assertIn("<strong>Compare</strong><span>Two missals side by side.</span>", source)
         self.assertIn('data-mode="compare"', source)
         self.assertIn('id="compare-setup"', source)
 
@@ -275,25 +275,18 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertIn("async function validateExplicitVariants", source)
         self.assertIn("structure.variants", source)
         for token in (
-            "function reasoningApparatus(branch, rubrics, structure, result, ordinary)",
-            "Model.placeWord(rubrics)",
-            "REASONING_SOURCE_WORDS[winner.source]",
-            "longDate(loser.destination, Model.weekdayOf(loser.destination))",
-            "if (winner.formulary.latin)",
-            "if (choice.latin)",
-            "function appendProperReasoning(body, branch, rubrics, structure, result)",
-            "function appendOrdinaryReasoning(body, result, ordinary)",
-            "ordinary.slots_derived_from",
-            "event.seat.locus",
-            "if (winner.rowLabel)",
-            "winner.why && winner.why !== winner.rowLabel",
+            "function reasoningApparatus(branch, rubrics)",
+            "longDate(lost.destination, Model.weekdayOf(lost.destination))",
+            "T.rulePlace(locus)",
             "winner.locus",
-            "(branch.candidates || [])",
-            "branch.ceilings && branch.ceilings.low_mass",
+            "branch.candidates || []",
             "rubrics.mass_category",
             "Boolean(normalized.state.apparatus && normalized.state.apparatus.why)",
         ):
             self.assertIn(token, source)
+        # The records of the project stay in the data, not in the explanation.
+        for technical in ("slots_derived_from", "event.seat.locus", "ordinary.derived_from", "rowLabel"):
+            self.assertNotIn(technical, source)
         self.assertNotIn("day.html", source)
         self.assertNotIn("Open this selection in the current Day reader", source)
         self.assertIn("window.dayReaderDebug.legacy = normalized.legacy", source)
@@ -382,7 +375,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
-            "['Mass form', state.form ||",
+            "['Form', form && window.TriptychSourceChoiceControls.dayFormLabel(form)]",
         ):
             self.assertIn(token, source)
         self.assertIn(

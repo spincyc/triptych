@@ -2676,8 +2676,8 @@ withheld_frames:
   basis: >-
     The older Missal prints one form of each Ember Saturday, the longer (Bonn
     PDF 115-118, 205-208, 507-511 and 559-563; Tours 1922 PDF 125-129, 207-211,
-    524-528 and 570-574). The shorter form belongs to the 1962 edition, so this
-    recension's Ordinary has no order for it.
+    524-528 and 570-574). The shorter form belongs to the 1962 edition, so the
+    older Order of Mass has no place for it.
   absent_from_book: true
   forms:
   - {mass: advent-ember-saturday, form_id: shorter, proper: Lesson, occurrence: 1}
@@ -2891,7 +2891,7 @@ sections:
         applicability: none
         basis: >-
           This is the blessing and imposition of ashes before the Mass of Ash
-          Wednesday, not a Mass formulary to be seated in the Ordo Missae.
+          Wednesday. It is not itself a Mass.
       departure: added
       basis: >-
         The inherited entry for Ash Wednesday holds this rite in front of the
@@ -3327,6 +3327,9 @@ sections:
           witness and the later composite's 1951-1954 body at
           roman-holy-week-acts-v1.toml under `palmis.benedictio.*` and
           `palmis.distributio.*`.
+        public_note: >-
+          This is the blessing and distribution of palms before the Mass. It
+          is not itself a Mass, though it has its own Preface and Sanctus.
       departure: added
       act: maxima-redemptionis-1955
       basis: >-
@@ -4507,6 +4510,9 @@ sections:
           pustet-1862 31916, and its known
           unit-level differences are recorded at roman-holy-week-acts-v1.toml
           under `parasceve.*`.
+        public_note: >-
+          Good Friday has no Mass of the usual kind. This is the service of
+          the day, as the older Missal gives it.
       departure: replaced
       act: editio-typica-1962
       basis: >-
@@ -6218,8 +6224,7 @@ sections:
         applicability: none
         basis: >-
           These are the Prophecies, the blessing of the font and the litany
-          before the Mass of the Vigil, not a Mass formulary to be seated in the
-          Ordo Missae.
+          before the Mass of the Vigil. They are not themselves a Mass.
       departure: added
       basis: >-
         The inherited entry for the Vigil of Pentecost holds the Mass alone. The
@@ -6583,7 +6588,7 @@ sections:
         applicability: none
         basis: >-
           This is the blessing of candles and the procession before the Mass of
-          the Purification, not a Mass formulary to be seated in the Ordo Missae.
+          the Purification. It is not itself a Mass.
       departure: replaced
       act: editio-typica-1962
       basis: >-

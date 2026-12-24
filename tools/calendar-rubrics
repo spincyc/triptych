@@ -1194,6 +1194,15 @@ def check_commemoration_rules(document: dict, masses: dict[str, dict],
         return isinstance(entry, dict) and all(
             isinstance(entry.get(field), str) and entry[field].strip() for field in fields)
 
+    collect = rule.get("surviving_qualification")
+    if collect is not None:
+        if not said(collect, "locus", "what"):
+            problems.append(f"{where}: the Collect of a memorial needs a locus and a rule")
+        for field in ("applies_when_winner_basis", "applies_when_loser_basis"):
+            named = collect.get(field) if isinstance(collect, dict) else None
+            if not isinstance(named, list) or not named or not set(named) <= set(basis_index):
+                problems.append(f"{where}: the Collect of a memorial needs known classes in {field!r}")
+
     restricted = rule.get("restricted")
     if restricted is not None:
         if not said(restricted, "locus", "private_note") or not isinstance(restricted.get("rules"), list):

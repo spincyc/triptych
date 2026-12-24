@@ -7,6 +7,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
 import test from 'node:test';
+import vm from 'node:vm';
 
 const require = createRequire(import.meta.url);
 const ROOT = resolve(import.meta.dirname, '../..');
@@ -45,6 +46,14 @@ class Node {
     return child;
   }
 }
+
+/** The reader's own words for a book and a page, from the shared script. */
+const Core = (() => {
+  const window = {location: {search: '', href: 'https://example.test/'}};
+  vm.runInNewContext(readFileSync(resolve(ROOT, 'src/web/browser/shared/browser-core.js'), 'utf8'),
+    {window, console, URL, URLSearchParams});
+  return window.Triptych;
+})();
 
 globalThis.document = {createDocumentFragment() { return new Node('fragment'); }};
 globalThis.Triptych = {el(tag, className, value) {
@@ -95,11 +104,11 @@ test('Day Study attaches calendar context before the unchanged source event sequ
   assert.equal(rendered.contents, source.contents);
   assert.equal(rendered.fragment.children[1], first);
   assert.equal(rendered.semanticIds[0], 'branch/universal/' + result.events[0].id);
-  assert.match(textOf(rendered.fragment.children[0]), /Calendar result/);
+  assert.match(textOf(rendered.fragment.children[0]), /On Sunday,? 2 August 2026 this calendar appoints /);
   assert.match(textOf(first), new RegExp(originalText));
   assert.equal(first.dataset.semanticLocation, 'branch/universal/' + result.events[0].id);
   assert.equal(first.children[0].tag, 'aside');
-  assert.match(textOf(first.children[0]), /Source record/);
+  assert.match(textOf(first.children[0]), /^Study notes for /);
 });
 
 test('Study expands the attributed source readings alongside the affected prayer', () => {
@@ -111,17 +120,9 @@ test('Study expands the attributed source readings alongside the affected prayer
   assert.equal(comparison.open, true);
 });
 
-/** The visible words of a note, without its folded record. */
-function spokenOf(node) {
-  return node.tag === 'details' ? '' : node.textContent + node.children.map(spokenOf).join(' ');
-}
+function spokenOf(node) { return node.textContent + node.children.map(spokenOf).join(' '); }
 
-function recordOf(node) {
-  if (node.tag === 'details' && /study-record/.test(node.className)) return textOf(node);
-  return node.children.map(recordOf).join('');
-}
-
-test('each Proper note speaks in sentences and folds every identifier into its record', () => {
+test('each Proper note speaks in sentences and names no record', () => {
   const event = (id, label, selected) => ({
     id: 'proper/roman-1962/advent-2/' + id, kind: 'proper', editionSlotLabel: label,
     semanticSlot: {state: 'mapped', identity: {id: label.toLowerCase()}}, selected,
@@ -149,13 +150,14 @@ test('each Proper note speaks in sentences and folds every identifier into its r
           vulgate: [{chapter: 79, first: 2, last: 2}], hebrew: [{chapter: 80, first: 1, last: 1}]}}]},
       {name: 'Collect', coverage: unit('la', 'available', 'exact-target', 'collated'),
         latin: {provenance: {verification_locator: 'printed p. 3, no. 9; artifact PDF p. 84',
-          source_id: 'passage.latin-collect'}}},
+          source_id: 'passage.latin-collect',
+          transformations: ['remove stress accents', 'join printed line wraps', 'correct Dómium to Dóminum (concluding-formula)']}}},
       {name: 'Secret', coverage: unit('en', 'not-publishable', 'unresolved', 'unresolved')},
       {name: 'Postcommunion', coverage: unit('en', 'available', 'historical-antecedent', 'unresolved'),
         translations: [{source_id: 'hand-missal', source_label: 'A Hand Missal (1945 printing)', rights: 'public-domain'}]}
     ]}]};
   const helpers = {titleText: row => row.name || row.label, missalLabel: row => row.edition, languageName: code => ({en: 'English', la: 'Latin'}[code]),
-    missalWitnessLinks: mass => mass.missal_witness_links};
+    missalWitnessLinks: mass => mass.missal_witness_links, plainNote: Core.plainNote, bookLabel: Core.bookLabel};
   Object.assign(Triptych, helpers);
   try {
     const rendered = Study.attach({result, ...readingOf(result), structure,
@@ -167,21 +169,17 @@ test('each Proper note speaks in sentences and folds every identifier into its r
     assert.match(said[0], /Taken from Isaiah 30:30 and Psalm 79:2, in the Vulgate numbering\. In the Hebrew numbering this is Psalm 80:1\./);
     assert.match(said[0], /words shown are those of the Douay-Rheims \(Challoner\)/);
     assert.match(said[0], /See this Mass on the printed page: /);
-    assert.match(said[1], /text of the Roman Missal, 1962 typical edition, compared with the printed page \(printed p\. 3, no\. 9; PDF p\. 84\)/);
-    assert.match(said[1], /See it on the printed page: +Missale Romanum \(1962\), Latin facsimile, Collect \(PDF p\. 84\)/);
+    assert.match(said[1], /text of the Roman Missal, 1962 typical edition, compared with the printed page \(p\. 3, no\. 9; page 84 of the scan\)/);
+    assert.match(said[1], /In the Latin here accents are left out\. +The printed “Dómium” is corrected to “Dóminum”\./);
+    assert.match(said[1], /See it on the printed page: +Missale Romanum \(1962\), Collect \(page 84 of the scan\)/);
+    assert.match(said[1], /More about the source: +its entry in the Source Library/);
     assert.match(said[2], /protected by its publisher’s rights/);
     assert.match(said[3], /taken from A Hand Missal\. It is a historical translation/);
-    said.forEach((text, at) => {
-      assert.doesNotMatch(text, /proper\/|proper-structure|rights-restricted|passage\.|artifact/);
-      const record = recordOf(notes[at]);
-      for (const fact of [result.events[at].id, 'proper-structure: roman-1962/advent-2/00' + (at + 1)]) {
-        assert.ok(record.includes(fact), fact);
-      }
+    said.concat(textOf(overview)).forEach((text) => {
+      assert.doesNotMatch(text, /proper\/|proper-structure|proper-original|rights-restricted|passage\.|artifact|record|join printed/);
     });
-    assert.match(recordOf(notes[2]), /rights-restricted/);
-    assert.match(recordOf(notes[1]), /passage\.latin-collect/);
+    notes.forEach((note, at) => assert.equal(note.dataset.studyEventId, result.events[at].id));
     assert.match(textOf(overview), /2 texts cannot be printed here in Latin because the wording is protected\./);
-    assert.match(textOf(overview), /proper-original:la/);
   } finally {
     Object.keys(helpers).forEach(name => { delete Triptych[name]; });
   }
@@ -192,7 +190,7 @@ test('Propers Study names its date-independent boundary without a calendar resul
   const rendered = Study.attach({result, ...readingOf(result)});
   assert.deepEqual(rendered.semanticIds, result.events.map((one) => one.id));
   assert.match(textOf(rendered.fragment.children[0]), /opened by its name, not by a date/);
-  assert.doesNotMatch(textOf(rendered.fragment.children[0]), /Calendar result/);
+  assert.doesNotMatch(textOf(rendered.fragment.children[0]), /this calendar appoints/);
   assert.match(textOf(rendered.fragment), /HELD SOURCE BODY/);
 });
 
@@ -213,14 +211,16 @@ test('unavailable bodies never enter Study while rights, absence, seat, and sour
     options: [{id: 'one'}, {id: 'two'}], sourceHooks: []});
   const projected = Study.project(result);
   assert.ok(!('text' in projected.events[1].selected));
+  assert.equal(projected.events[1].selected.rights, 'rights-restricted');
+  assert.equal(projected.events[1].selected.reason, 'translation-missing');
+  assert.equal(projected.events[1].seat.basis, 'explicit source placement');
   const rendered = Study.attach({result, ...readingOf(result)});
   const output = textOf(rendered.fragment);
   assert.doesNotMatch(output, /PROTECTED WORDS MUST NOT ESCAPE/);
-  assert.match(output, /rights-restricted/);
-  assert.match(output, /translation-missing/);
-  assert.match(output, /explicit source placement/);
-  assert.match(output, /specific witness restriction/);
-  assert.match(output, /two source options/);
+  assert.match(output, /The en wording is protected by its publisher’s rights, so it cannot be printed here\./);
+  assert.match(output, /does not say exactly where in the Mass this belongs/);
+  assert.match(output, /Choices left open/);
+  assert.doesNotMatch(output, /rights-restricted|translation-missing|explicit source|witness restriction|source options/);
   assert.deepEqual(rendered.semanticIds, result.events.map((one) => one.id));
 });
 
@@ -248,7 +248,7 @@ test('unrendered source placeholders and unresolved choice context do not invent
   const rendered = Study.attach({result, fragment, contents});
   assert.deepEqual(rendered.semanticIds, []);
   assert.deepEqual(rendered.contents, []);
-  assert.match(textOf(fragment), /Unresolved choices/);
+  assert.match(textOf(fragment), /Choices left open/);
   assert.doesNotMatch(textOf(fragment), /HELD SOURCE BODY/);
 });
 
@@ -275,7 +275,7 @@ test('Ordinary division Study apparatus follows its heading without nesting head
 });
 
 
-test('Ordinary source events receive Study facts without adding Contents destinations', () => {
+test('Ordinary source events receive Study notes without adding Contents destinations', () => {
   const result = fixture('day-roman-1962-2026-08-02');
   const source = readingOf(result);
   result.events[1].kind = 'ordinary-element';
@@ -286,7 +286,23 @@ test('Ordinary source events receive Study facts without adding Contents destina
   assert.deepEqual(rendered.contents.map(one => one.id), ids);
   assert.equal(ordinary.children[0].tag, 'aside');
   assert.equal(ordinary.children[0].dataset.studyEventId, result.events[1].id);
-  assert.match(textOf(ordinary.children[0]), /ordinary-element/);
+  assert.doesNotMatch(textOf(ordinary.children[0]), /ordinary-element/);
+});
+
+test('a part of the Order of Mass says when it is left out, and a part with nothing to say stays unseen', () => {
+  const result = fixture('day-roman-1962-2026-08-02');
+  const source = readingOf(result);
+  result.events[0].kind = 'ordinary-section';
+  result.events[1].kind = 'ordinary-element';
+  Object.assign(Triptych, {ordinaryElementIndex: () => new Map([[result.events[1].id, {kind: 'text', name: 'Psalm 42',
+    conditions: [{kind: 'include-when-any', predicates: ['1962-psalm-42'], basis: 'as transcribed in ordinary.toml:12'}]}]])});
+  try { Study.attach({result, ordinary: {}, ...source}); } finally { delete Triptych.ordinaryElementIndex; }
+  const said = textOf(source.contents[1].element.children[0]);
+  assert.match(said, /Left out in Masses for the dead, in the Masses of the season from Passion Sunday to Holy Thursday/);
+  assert.doesNotMatch(said, /toml|1962-psalm-42/);
+  const silent = source.contents[0].element.children[0];
+  assert.equal(silent.hidden, true);
+  assert.equal(textOf(silent), '');
 });
 
 test('a part the book leaves unnamed is named by what it is, never by its identifier', () => {
@@ -305,6 +321,6 @@ test('a part the book leaves unnamed is named by what it is, never by its identi
     } finally { delete Triptych.ordinaryElementIndex; }
     const heading = textOf(host.children[0]);
     assert.ok(heading.startsWith('Study notes for ' + words), heading.slice(0, 80));
-    assert.ok(heading.includes(event.id), 'the identifier stays in the record');
+    assert.ok(!heading.includes(event.id), 'the identifier is not on the page');
   }
 });

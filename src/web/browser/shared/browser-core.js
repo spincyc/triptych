@@ -684,6 +684,105 @@ window.Triptych = (function () {
   }
 
   /** Format structured JSON or raw archival locators into clean citation prose. */
+  const RULE_BOOKS = [
+    [/^RGMR\s+/, 'General Rubrics of the Missal'],
+    [/^RG\s+/, 'General Rubrics'],
+    [/^NUALC\s+/, 'Universal Norms on the Liturgical Year'],
+    [/^IGMR\s+/, 'General Instruction of the Roman Missal'],
+    [/^1920 typical edition,\s+(?:Rubricae generales,\s+)?/, 'Roman Missal 1920,'],
+    [/^(?:DA|Divino afflatu),?\s+(?:Titulus\s+)?(?=[IVX])/, 'Divino afflatu (1911), Title'],
+    [/^(?:ADA|Abhinc duos annos),?\s+(?:Titulus\s+)?(?=[IVX])/, 'Abhinc duos annos (1913), Title'],
+    [/^ADA,\s+/, 'Abhinc duos annos (1913),'],
+    [/^(?:Bonn )?General Rubrics\s+(?=[IVX])/, 'General Rubrics of the Missal'],
+    [/^(?:Bonn )?Additions\s+(?=[IVX])/, 'Additions and Variations in the Rubrics of the Missal'],
+    [/^Desclée, Breviarium Romanum, Pars Verna \(approved 1942\)/, 'the tables of the Roman Breviary (Desclée, 1942)']
+  ];
+
+  /**
+   * Where a rule stands, in words a reader can look up. The records also name
+   * scanned files and their leaves; those stay in the records.
+   */
+  function rulePlace(raw) {
+    const books = [];
+    let last = null;
+    String(raw || '').split(/;\s*/).forEach(function (part) {
+      let text = part.trim().replace(/, which .*$/, '');
+      // A leaf of the scanned Missal says where only by its printed page.
+      if (/^(?:Bonn|Tours|PDF|artifact)\b/.test(text) && !RULE_BOOKS.some(function (row) { return row[0].test(text); })) {
+        const pages = (text.match(/\bprinted (?:pp?\. )?\d+[^);,]*/g) || []).map(function (one) {
+          return one.replace(/^printed (?:pp?\. )?/, '').trim();
+        });
+        if (!pages.length) return;
+        text = (/^Tours/.test(text) ? 'Roman Missal (Tours, 1922), ' : 'Roman Missal, ') +
+          (pages.length > 1 || /\D/.test(pages[0]) ? 'pp. ' : 'p. ') + pages.join(', ');
+      }
+      let book = RULE_BOOKS.find(function (row) { return row[0].test(text); });
+      if (book) text = text.replace(book[0], '');
+      else if (last && /^(?:Titulus )?(?:[IVX]+\b|\d+(?:-\d+)?(?: [a-z])?$)/.test(text)) {
+        book = last;
+        text = text.replace(/^Titulus /, '');
+      }
+      last = book || null;
+      text = text.replace(/\(the table has no[^)]*\)/g, '').replace(/\s*\(printed (pp?\. [^)]*)\)/g, ', $1')
+        .replace(/,?\s*(?:and\s+)?(?:artifact |facsimile )*\b(?:PDF|artifact)(?: pp?\.)?\s*\d[\d–-]*(?:(?:, | and )\d[\d–-]*(?! [A-Z]))*/g, '')
+        .replace(/\b(?:row|table) (\d+)/g, '(no. $1)').replace(/\bprinted (?=pp?\.)/g, '')
+        .replace(/, nos\. \d[\d, –-]*$/, '').replace(/\s+/g, ' ').replace(/^[\s,]+|[\s,.]+$/g, '');
+      if (!book && (!text || /\b(?:PDF|artifact|records?|raw|lines?|rows?|unit|column|sources?|formular(?:y|ies))\b|_|`/i.test(text))) return;
+      const name = book ? book[1] : '';
+      const held = name && books.find(function (row) { return row.name === name; });
+      if (!held) books.push({ name: name, at: text ? [text] : [] });
+      else if (text && held.at.indexOf(text) < 0) held.at.push(text);
+    });
+    return books.map(function (row) {
+      const at = row.at.join(', ');
+      return row.name + (row.name && /^[a-z]/.test(at) ? ', ' : ' ') + at;
+    }).map(function (text) { return text.trim(); }).join('; ');
+  }
+
+  // Words of the project's records, which say nothing to a reader of a Missal.
+  const RECORD_WORDS = new RegExp('[_`{}]|\\b[a-z]+[-a-z0-9]*\\.[a-z][-a-z0-9.]{6,}|\\b(?:artifact|raw|lines?|units?|witness(?:es)?|' +
+    'formular(?:y|ies)|frames?|seated|unseated|represented|transcri\\w+|collat\\w+|OCR|hash|records?|recorded|corpus|slots?|' +
+    'registered|dpi|verified|unverified|review(?:ed)?|coordinator|source-\\w+|typed|inventory|disposition\\w*|paragraph\\d|' +
+    'module|modeled|composite|producer|lane|held|PDF|pdf|delta|payload|bodies|markers?|cues|wrapper|patch|resident|[Ss]ource-local|' +
+    'target-?\\d*|exact-?\\w* material|binds?|evidence|attest\\w*|inspected|this project\\W|quarantine|campaign|adoption|' +
+    'remediation|receipt|refusal\\w*|audit|uncollated|authenticated|owner|\\w+clearance|\\w+completeness|fidelity|' +
+    'correspondence|lexical|projection|bounded|publication route)\\b|\\b\\d{4}-\\d\\d-\\d\\d\\b|[a-z]\\d{2,}|\\d(?:st|nd|rd|th)?/');
+
+  /**
+   * A note of the records in plain words: scanned leaves are named as pages of
+   * the scan, and a sentence that speaks of the records themselves is left out.
+   * What remains is the source's own words; nothing is put in their place.
+   */
+  function plainNote(raw) {
+    const text = String(raw || '')
+      .replace(/\b(?:Held )?1962 (?:CMAA )?(?:facsimile|control)\b,?/g, 'Roman Missal 1962,')
+      .replace(/\b(?:registered |held |CMAA |digital |Latin )*facsimile,? /g, '').replace(/ https?:\/\/\S+/g, '')
+      .replace(/\bThe controlling (?=1962|2002)/g, 'The ').replace(/\bdigital PDF(?: artifact)?\b/g, 'PDF')
+      .replace(/, [a-z0-9-]+\/[a-z0-9-]+(?=,)|, occurrence \d+/g, '').replace(/\bsecondary-2002 /g, 'Missal of 2002, ')
+      .replace(/\b(?:artifact|facsimile)(?: digital)? PDF\b/g, 'PDF').replace(/\bartifact (?=(?:pp?\.|pages?) ?\d)/g, 'PDF ')
+      .replace(/,? ?\braw (?:text page )?lines? [\d–-]+/g, '').replace(/\bas printed, /g, '')
+      .replace(/\s*\((?:marginal number )?read on the page image\)/g, '')
+      .replace(/^Source formulary: /, '').replace(/\b(?:Mass )?formular(y|ies)\b/g, function (_word, end) {
+        return end === 'y' ? 'Mass' : 'Masses';
+      }).replace(/\s*\((?:\d{4} )?witness\)/g, '').replace(/\bDated entry \(\d\d-\d\d\) referring/g, 'The entry of the day, referring')
+      .replace(/ for ot (\d+)/g, ' for week $1 in Ordinary Time')
+      .replace(/\(printed (\[?\d+\]?)\)/g, '(p. $1)').replace(/\(printed (?=\[?\d)/g, '(pp. ').replace(/\/ printed (?=p)/g, '/ ')
+      .replace(/\b[Pp]rinted (?=pp?\.)/g, '').replace(/\bprinted (?=[[\d])/g, '')
+      .replace(/\bPDF (?:digital )?(?:(pp?)\. ?|pages? )?([\d][\d*]*)((?:[–-]| and |, )\d[\d*]*)*/g, function (whole) {
+        const pages = whole.replace(/^\D+/, '');
+        return (/\D/.test(pages.replace(/\*/g, '')) ? 'pages ' : 'page ') + pages + ' of the scan';
+      });
+    return text.split(/(?<=[a-z0-9»)”\]*]{2}[.;])\s+(?=\S)/).filter(function (part) {
+      return part.trim() && !RECORD_WORDS.test(part);
+    }).join(' ').replace(/\s+/g, ' ').replace(/ of the scan \/ /g, ' of the scan, ').replace(/\. (?=pp?\. ?[[\d*])/g, ', ').replace(/\. (?=\(page)/g, ' ')
+      .replace(/^[\s,;.]+|[\s,;]+$/g, '');
+  }
+
+  /** The name of a book, without what the records say of the copy that was read. */
+  function bookLabel(label) {
+    return cleanWitnessDisplayLabel(label).replace(/, (?:Latin facsimile|pre-reform Latin witness|digital reproduction|historical Latin chant)$/, '');
+  }
+
   function formatLocator(raw) {
     if (raw === null || raw === undefined) return '';
     let text = String(raw).replace(/Cummiskey,(\d{4})/g, 'Cummiskey, $1').trim();
@@ -781,7 +880,7 @@ window.Triptych = (function () {
       .replace(/\(re-sourced[^)]*\)|, read on its page images|\s*Collated \d{4}-\d\d-\d\d\.?|; page-image collation \d{4}-\d\d-\d\d| on \d{4}-\d\d-\d\d$/g, '')
       .replace(/^complete(?=\d)| wording$|\.$/g, '').replace(/reimpressio, conformed state c\. /, 'reprint of the Missal as it stood about ')
       .replace(/([a-z])(\d{4})/g, '$1 $2').replace(/(\d{4})([A-Z])/g, '$1 $2').replace(/\s+/g, ' ').trim();
-    const place = formatLocator(provenance.verification_locator);
+    const place = plainNote(formatLocator(provenance.verification_locator));
     return 'Latin source: ' + [ours ? 'edited by Triptych' + (book ? ' from ' + book : '') : book, place]
       .filter(Boolean).join(' · ');
   }
@@ -1856,6 +1955,7 @@ window.Triptych = (function () {
     'The Lessons and the Offertory': 'Las lecturas y el ofertorio', 'The Prefaces': 'Los prefacios',
     'The Canon of the Mass': 'Canon de la misa', 'The Communion': 'La comunión',
     'The Ablutions and the Last Gospel': 'Las abluciones y el último Evangelio',
+    'The Beginning of Mass': 'Comienzo de la misa', 'The Ablutions and the End of Mass': 'Las abluciones y el final de la misa',
     'The Introductory Rites': 'Ritos iniciales', 'The Liturgy of the Word': 'Liturgia de la Palabra',
     'The Creed and the Universal Prayer': 'Credo y oración universal',
     'The Preparation of the Gifts': 'Preparación de los dones', 'The Eucharistic Prayer': 'Plegaria eucarística',
@@ -2201,16 +2301,16 @@ window.Triptych = (function () {
         : entry.available_targets >= entry.targets ? ''
           : ' — ' + entry.available_targets + ' de ' + entry.targets + ' textos disponibles');
     return languageName(entry.lang) + (!Number.isInteger(entry.targets)
-      ? ' — coverage not assessed'
-      : entry.targets === 0 ? ' — no composed texts represented'
+      ? ' — texts not counted'
+      : entry.targets === 0 ? ' — no texts'
         : entry.available_targets >= entry.targets ? ''
-          : ' — ' + entry.available_targets + ' of ' + entry.targets + ' represented texts available');
+          : ' — ' + entry.available_targets + ' of ' + entry.targets + ' texts');
   }
 
   /** Compact select-option label so dropdowns stay readable without truncation. */
   function orationOptionLabel(entry) {
     const name = languageName(entry.lang);
-    if (!Number.isInteger(entry.targets)) return name + ' (unassessed)';
+    if (!Number.isInteger(entry.targets)) return name;
     if (entry.targets === 0) return name + ' (no texts)';
     if (entry.available_targets >= entry.targets) return name;
     return name + ' (' + entry.available_targets.toLocaleString('en-US') + '/' +
@@ -2218,10 +2318,10 @@ window.Triptych = (function () {
   }
 
   const COVERAGE_RELATIONSHIPS = Object.freeze({
-    'exact-target': 'Missal text',
-    'historical-antecedent': 'older translation',
-    'study-translation': 'study translation',
-    'bible-reconstruction': 'Bible reconstruction',
+    'exact-target': 'in the Missal’s own words',
+    'historical-antecedent': 'from an older translation',
+    'study-translation': 'from our own study translation',
+    'bible-reconstruction': 'from the Bible',
     'unresolved': 'not compared with this Missal'
   });
 
@@ -2307,9 +2407,8 @@ window.Triptych = (function () {
     const selected = new Set((events || []).filter(function (event) {
       return event.kind === 'ordinary-element';
     }).map(function (event) { return event.id.slice('ordinary-element/'.length); }));
-    return (ordinary && ordinary.sections || []).flatMap(function (section) {
-      return (section.elements || []).filter(function (element) { return selected.has(element.key); });
-    });
+    return ordinary ? Array.from(ordinaryElementIndex(ordinary).values())
+      .filter(function (element) { return selected.has(element.key); }) : [];
   }
 
   function selectedOrdinaryCoverageUnits(result, ordinary) {
@@ -2420,8 +2519,26 @@ window.Triptych = (function () {
     return String(label || '')
       .replace(/\s*\(Internet Archive delivery locator[^)]*\)/gi, '')
       .replace(/Cummiskey,(\d{4})/g, 'Cummiskey, $1')
+      // The name of the book stays; what the records say of the copy does not.
+      .replace(/^(?:Antecedent English \([^)]*\)|Historical antecedent English|Historical English): /, '')
+      .replace(/, revised 1945 expression, (?:title-dated|actual) 1946 Benziger printing/, ', 1945 revision, printed 1946 (Benziger)')
+      .replace(/; separately identified page-image witness$/, '')
+      .replace(/: English carried over Holy See Latin of 1931-1975 admitted on the qualified-public-domain basis$/, ', for Latin texts of 1931–1975')
+      .replace(/(Lefebvre) O\.S\.B\.; [^)]*catalogue-supported 1925; English prayer translator unnamed/, '$1, about 1925; translator not named')
+      .replace(/ · qualified source basis$/, ', from Latin published on a qualified basis')
       .replace(/\s{2,}/g, ' ')
       .trim();
+  }
+
+  const RIGHTS_WORDS = Object.freeze({
+    'public-domain': 'In the public domain',
+    'qualified-public-domain': 'Published on a qualified basis',
+    'project-created': 'Our own work'
+  });
+
+  /** The standing of a text's rights, in words. */
+  function rightsWords(value) {
+    return value ? RIGHTS_WORDS[value] || titleCase(String(value).replace(/-/g, ' ')) : null;
   }
 
   function coverageWitnesses(report, language) {
@@ -2431,71 +2548,57 @@ window.Triptych = (function () {
       const complete = Number.isInteger(row.occurrences) && row.occurrences > 0 &&
         witness.available >= row.occurrences;
       const rel = witness.relationships && witness.relationships.length ? witness.relationships.map(function (value) {
-        return COVERAGE_RELATIONSHIPS[value] || value;
-      }).join(', ') : '';
+        return COVERAGE_RELATIONSHIPS[value];
+      }).filter(Boolean).join(', ') : '';
       const suffix = complete
         ? (rel ? ' — ' + rel : '')
-        : ' — ' + witness.available + ' of ' + row.occurrences + ' uses' + (rel ? '; ' + rel : '');
+        : ' — ' + witness.available + ' of ' + row.occurrences + ' texts' + (rel ? '; ' + rel : '');
       return Object.assign({}, witness, { label: displayLabel + suffix });
     });
   }
 
-  function coverageSummaryText(report, language, witnessId, component) {
-    const row = report && (report.languages || []).find(function (entry) { return entry.lang === language; });
-    const label = component || 'Proper';
-    if (!row || !(report.counts && report.counts.occurrences)) {
-      return label + ' text coverage has not been assessed for this selection.';
-    }
-    const witness = witnessId && (row.witnesses || []).find(function (entry) {
-      return entry.id === witnessId || (entry.aliases || []).indexOf(witnessId) >= 0;
-    });
-    const parts = [label + ' coverage in ' + languageName(language) + ': ' + row.available_targets + ' of ' +
-      row.targets + ' represented distinct texts available (' + row.available + ' of ' + row.occurrences + ' uses).'];
-    if (!row.occurrences) parts.splice(0, 1, 'This represented selection has no composed ' + label.toLowerCase() + ' bodies.');
-    if (witnessId) parts.push('Selected witness: ' + (witness ? witness.label : witnessId) + ' — ' +
-      (witness ? witness.available : 0) + ' of ' + row.occurrences + ' uses; gaps remain explicit.');
-    parts.push(row.exact_target + ' uses have this Missal’s own wording.');
-    if (witness) parts.push('Witness relationship: ' + (witness.relationships || []).map(function (value) {
-      return COVERAGE_RELATIONSHIPS[value] || value;
-    }).join(', ') + '; publication basis: ' + (witness.publication_bases || []).join(', ') + '.');
-    const relationships = Object.keys(row.relationships || {}).filter(function (value) {
-      return value !== 'exact-target' && row.relationships[value] > 0;
-    });
-    if (relationships.length) parts.push(relationships.map(function (value) {
-      return row.relationships[value] + ' ' + (COVERAGE_RELATIONSHIPS[value] || value);
-    }).join('; ') + '.');
-    const counts = bibleUseCounts(row);
-    if (counts.reconstructions) parts.push(counts.reconstructions +
-      ' Scripture uses are Bible reconstructions, which do not establish exact Missal wording.');
-    if (counts.beside) parts.push(counts.beside +
-      ' Missal texts also show their cited passages in the selected Bible, which are not the Missal’s wording.');
-    return parts.join(' ');
-  }
-
+  /** How many of a Mass's own texts are here, and what stands in place of the others. */
   function coverageNoticeText(report, language, witnessId, component) {
     const row = report && (report.languages || []).find(function (entry) { return entry.lang === language; });
-    if (!row || !(report.counts && report.counts.occurrences)) {
-      return (component || 'Proper') + ' coverage not assessed for this selection.';
-    }
+    if (!row || !(report.counts && report.counts.occurrences)) return '';
     const witness = witnessId && (row.witnesses || []).find(function (entry) {
       return entry.id === witnessId || (entry.aliases || []).indexOf(witnessId) >= 0;
     });
-    const available = witnessId ? witness ? witness.available : 0 : row.available;
-    const texts = witnessId ? witness ? witness.available_targets : 0 : row.available_targets;
-    if (!row.occurrences) return row.scripture_occurrences +
-      ' Bible reconstructions; exact Missal wording is not established.';
-    const parts = [languageName(language) + ' ' + (component || 'Propers') + ': ' + texts + '/' + row.targets +
-      ' represented texts, ' + available + '/' + row.occurrences + ' uses available' +
-      (witnessId ? ' from the selected witness' : '') + '.'];
-    if (witnessId ? !witness || available < row.occurrences ||
-        (witness.relationships || []).some(function (value) { return value !== 'exact-target'; })
-      : row.exact_target < row.occurrences) parts.push('Not all of it is this Missal’s own wording.');
     const counts = bibleUseCounts(row);
-    if (counts.reconstructions) parts.push(counts.reconstructions +
-      (counts.reconstructions === 1 ? ' Bible reconstruction.' : ' Bible reconstructions.'));
-    if (counts.beside) parts.push(counts.beside +
-      (counts.beside === 1 ? ' cited Bible passage beside Missal texts.' : ' cited Bible passages beside Missal texts.'));
-    return parts.join(' ');
+    const bible = counts.reconstructions && (counts.reconstructions === 1 ? '1 text is' : counts.reconstructions + ' texts are') +
+      ' taken from the chosen Bible, not from the Missal.';
+    if (!row.occurrences) return bible || '';
+    // A text said twice is one text, except where one book is asked for it at each place.
+    const total = witnessId ? row.occurrences : row.targets;
+    const here = witnessId ? witness ? witness.available : 0 : row.available_targets;
+    const whole = component === 'Ordinary' ? 'of the Order of Mass' : 'proper to this Mass';
+    const where = ' here in ' + languageName(language) + (witnessId ? ', in the version you chose.' : '.');
+    const own = witnessId ? witness && here === total &&
+      (witness.relationships || []).every(function (value) { return value === 'exact-target'; })
+      : row.exact_target >= row.occurrences;
+    return [
+      here >= total ? (total === 1 ? 'The one text ' : 'All ' + total + ' texts ') + whole + (total === 1 ? ' is' : ' are') + where
+        : here ? here + ' of ' + total + ' texts ' + whole + (here === 1 ? ' is' : ' are') + where
+          : 'None of the ' + total + ' texts ' + whole + ' is' + where,
+      here && !own && 'Not all of it is this Missal’s own wording.',
+      bible
+    ].filter(Boolean).join(' ');
+  }
+
+  /** The same for the Sources panel, with the kinds of wording counted. */
+  function coverageSummaryText(report, language, witnessId, component) {
+    const row = report && (report.languages || []).find(function (entry) { return entry.lang === language; });
+    const notice = coverageNoticeText(report, language, witnessId, component);
+    if (!notice || !row.occurrences) return notice;
+    const kinds = Object.keys(row.relationships || {}).filter(function (value) { return row.relationships[value] > 0; });
+    const counts = bibleUseCounts(row);
+    return [notice,
+      kinds.length > 1 && kinds.map(function (value) {
+        return row.relationships[value] + ' ' + (COVERAGE_RELATIONSHIPS[value] || 'of another kind');
+      }).join(', ') + '.',
+      counts.beside && 'Beside ' + (counts.beside === 1 ? '1 text' : counts.beside + ' texts') +
+        ' the cited passage of the chosen Bible is also shown.'
+    ].filter(Boolean).join(' ');
   }
 
   /** Show the full or compact designator supplied by the source registry. */
@@ -2560,10 +2663,10 @@ window.Triptych = (function () {
   function publishedPrayerLink(witness, passage) {
     const inPublisher = witness.url.startsWith('https://rmhealey.com/docs/RMU/#');
     const label = inPublisher ? 'Read in the U.S. English Missal'
-      : passage && witness.edition_label ? witness.edition_label : 'Read the published English prayer';
+      : passage && witness.edition_label ? bookLabel(witness.edition_label) : 'Read the published English prayer';
     const link = el('a', 'published-prayer-link', label);
     pointTo(link, witness.url);
-    link.title = [witness.edition_label, witness.locus].filter(Boolean).join(' · ');
+    link.title = [bookLabel(witness.edition_label), plainNote(witness.locus)].filter(Boolean).join(' · ');
     // Keep a normal link for other editions, modified clicks and readers without dialogs.
     if (!inPublisher) return link;
     link.addEventListener('click', function (event) {
@@ -2583,7 +2686,7 @@ window.Triptych = (function () {
       close.addEventListener('click', () => dialog.close());
       header.append(el('strong', null, 'U.S. English Roman Missal'), publisher, close);
       const frame = el('iframe');
-      frame.title = witness.locus;
+      frame.title = plainNote(witness.locus) || 'U.S. English Roman Missal';
       frame.setAttribute('sandbox', '');
       frame.referrerPolicy = 'no-referrer';
       frame.src = witness.url;
@@ -2613,7 +2716,7 @@ window.Triptych = (function () {
       if (!link || seen.has(link.url)) continue;
       seen.add(link.url);
       const languages = (link.languages || [link.language]).map(languageName).join(' and ');
-      const anchor = el('a', null, languages + ' · ' + link.edition_label + ' · ' + link.locus);
+      const anchor = el('a', null, [languages, bookLabel(link.edition_label), plainNote(link.locus)].filter(Boolean).join(' · '));
       pointTo(anchor, link.url);
       host.appendChild(anchor);
     }
@@ -2653,7 +2756,7 @@ window.Triptych = (function () {
     const link = el('a', 'january-missal-source', source.label + ' ' +
       (source.phase === 'before-epiphany' ? 'before' : 'after') + ' Epiphany · Latin Missal (2002)');
     pointTo(link, source.latin_url);
-    link.title = prayer.latin_locus;
+    link.title = plainNote(prayer.latin_locus);
     section.appendChild(link);
     if (languages.includes('en') && (source.english_prayer_roles || []).includes(prayer.role)) {
       section.appendChild(publishedPrayerLink({url: source.english_prayer_url, locus: source.english_prayer_locus}));
@@ -2670,7 +2773,19 @@ window.Triptych = (function () {
       const request = frame.passion && frame.passion.request;
       if (request) elements.set(request.key, request);
     }
+    for (const frame of ordinary.special_mass_frames || []) {
+      for (const part of frame.parts || []) elements.set(part.element.key, part.element);
+    }
     return elements;
+  }
+
+  /** The divisions of the Order, and those that single Masses have of their own. */
+  function ordinarySectionIndex(ordinary) {
+    const sections = new Map((ordinary && ordinary.sections || []).map((one) => [one.key, one]));
+    for (const frame of ordinary && ordinary.special_mass_frames || []) {
+      for (const one of frame.sections || []) sections.set(one.key, one);
+    }
+    return sections;
   }
 
   function typedUnplacedSeat(event) {
@@ -2716,9 +2831,9 @@ window.Triptych = (function () {
   function riteOpeningLink(mass, form) {
     const opening = missalWitnessLinks(mass, form).find(link => link.rite_opening);
     if (!opening) return null;
-    const link = el('a', 'missal-rite-source', 'Read the complete rite in the ' + opening.edition_label);
+    const link = el('a', 'missal-rite-source', 'Read the complete rite in the ' + bookLabel(opening.edition_label));
     pointTo(link, opening.url);
-    link.title = opening.locus;
+    link.title = plainNote(opening.locus);
     return link;
   }
 
@@ -2733,7 +2848,11 @@ window.Triptych = (function () {
     const basis = el('details', 'composed-note missal-frame-basis');
     basis.appendChild(el('summary', null, disposition.applicability === 'none'
       ? (prayersOnly ? 'About these prayers' : 'About this ceremony') : 'Why only the Propers appear here'));
-    basis.appendChild(el('p', null, disposition.basis));
+    // The record's own reasons speak of the project; only its plain note is shown.
+    const own = (mass && mass.forms || []).find(function (one) { return one.id === form && one.ordinary_frame; });
+    const said = ((own || mass || {}).ordinary_frame || {}).public_note || plainNote(disposition.basis);
+    if (!said) return section;
+    basis.appendChild(el('p', null, said));
     section.appendChild(basis);
     return section;
   }
@@ -2755,10 +2874,6 @@ window.Triptych = (function () {
    */
   function recensionContext(structure, mass, editionName) {
     const name = typeof editionName === 'function' ? editionName : function (id) { return id; };
-    const label = function (value) {
-      const held = typeof value === 'string' ? value.trim() : '';
-      return held ? held.charAt(0).toUpperCase() + held.slice(1) : null;
-    };
     const boundaries = structure && Array.isArray(structure.stands_before)
       ? structure.stands_before.filter(function (id) {
         return typeof id === 'string' && id;
@@ -2766,10 +2881,6 @@ window.Triptych = (function () {
     const candidate = structure && structure.recension_coverage;
     const coverage = candidate && typeof candidate === 'object' && !Array.isArray(candidate)
       ? candidate : null;
-    const domains = coverage && coverage.domains && typeof coverage.domains === 'object'
-      ? coverage.domains : {};
-    const properDomain = domains.propers && typeof domains.propers === 'object'
-      ? domains.propers : {};
     const inheritance = coverage && coverage.inheritance &&
       typeof coverage.inheritance === 'object' ? coverage.inheritance : {};
     const stamp = mass && mass.recension && typeof mass.recension === 'object'
@@ -2781,33 +2892,16 @@ window.Triptych = (function () {
       return row && typeof row === 'object' && typeof row.kind === 'string' && row.kind;
     }) : [];
     const coverageStatus = coverage && coverage.status || null;
-    const properStatus = properDomain.state || null;
-    const inheritanceStatus = inheritance.status || null;
     const inheritanceSource = inheritance.source_calendar || null;
-    const coverageLabel = [
-      coverageStatus && label(coverageStatus) + ' finding aid',
-      properStatus && 'Propers: ' + label(properStatus),
-      coverage && coverage.as_of && 'as of ' + coverage.as_of
-    ].filter(Boolean).join(' · ') || null;
-    const notice = [
-      coverageStatus && 'This edition surface is a ' + coverageStatus +
-        ' finding aid; recension coverage is dated ' + (coverage.as_of || 'without an as-of date') + '.',
-      properStatus && 'Proper wording coverage is ' + properStatus + '.',
-      inheritanceStatus && 'Inherited material' +
-        (inheritanceSource ? ' from ' + name(inheritanceSource) : '') +
-        ' remains ' + inheritanceStatus + '.'
-    ].filter(Boolean).join(' ') || null;
+    // The Mass itself says where its words come from; the list says what is still missing.
+    const notice = mass ? sourceId &&
+      'This Mass is given as in the ' + name(sourceId) + '. Its wording has not been fully compared with this missal.'
+      : [coverageStatus === 'partial' && 'Not every Mass of this missal is listed yet.',
+        inheritanceSource && 'Many are given as in the ' + name(inheritanceSource) +
+          ', and their wording has not been fully compared with this missal.'].filter(Boolean).join(' ');
     return {
-      coverage: coverageLabel,
-      coverageAsOf: coverage && coverage.as_of || null,
-      coverageBasis: properDomain.basis || null,
-      inheritanceBasis: inheritance.basis || null,
-      notice: notice,
-      textSource: sourceId
-        ? name(sourceId) + ' · inherited ' + (inheritanceStatus || 'uncollated')
-        : (stamp && stamp.stated === true
-          ? 'Departure stated by this recension; no other calendar supplies this formulary'
-          : null),
+      notice: notice || null,
+      textSource: sourceId ? name(sourceId) : null,
       departure: stamp && stamp.kind || null,
       departureAct: stamp && stamp.act || null,
       departureBasis: stamp && stamp.basis || null,
@@ -3945,6 +4039,66 @@ window.Triptych = (function () {
         (present(publication.first_publication_body) ? ' · ' + publication.first_publication_body : '') : null};
   }
 
+  /*
+   * The older missals end most prayers with the first words of the ending. A tap
+   * on them opens the whole, in the wording of the table in the Lasance missal of
+   * 1945 (its conclusions.json; test_prayer_endings holds the two together).
+   */
+  const PRAYER_ENDINGS = [
+    { la: /Per\s+D[oó]minum(?:\s+nostrum(?:\s+Jesum\s+Christum)?)?\.$/, en: /(?:Through (?:our|the) Lord|Thro')\.$/i,
+      whole: { la: 'Per Dominum nostrum Jesum Christum filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Through Our Lord Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Per\s+e[uú][mn]dem\s+D[oó]minum(?:\s+nostrum)?\.$/, en: /Thro(?:ugh|') the same(?: (?:our )?Lord)?\.$/i,
+      whole: { la: 'Per eumdem Dominum nostrum Jesum Christum, filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Through the same Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Qui\s+tecum(?:\s+vivit(?:\s+et\s+regnat(?:\s+in\s+unit[aá]te)?)?)?\.$/, en: /Who with Thee(?: liveth(?: and reigneth)?)?\.$/i,
+      whole: { la: 'Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end.' } },
+    { la: /Qui\s+vivis(?:\s+et\s+regnas(?:\s+cum\s+Deo\s+Patre(?:\s+in\s+unit[aá]te)?)?)?\.$/, en: /Who livest(?: and reignest)?\.$/i,
+      whole: { la: 'Qui vivis et regnas, cum Deo Patre in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum.',
+        en: 'Who livest and reignest, with God the Father, in the unity of the Holy Ghost, God, world without end.' } }
+  ];
+
+  /**
+   * The ending a text prints short, or null. English takes the table's English only
+   * where it too says "Thee", and where the Latin, if held, names the same ending.
+   */
+  function shortEnding(text, language, latin) {
+    const body = String(text).trimEnd();
+    const row = PRAYER_ENDINGS.find(function (one) { return one[language] && one[language].test(body); });
+    if (!row || language === 'en' && (!/\b(?:Thee|Thou|Thy|Thine)\b/i.test(body) ||
+        latin && !row.la.test(String(latin).trimEnd()))) return null;
+    return { start: body.search(row[language]), whole: row.whole[language] };
+  }
+
+  /** Let the short ending of a composed prayer open the whole one, and close it again. */
+  function openableEnding(node, text, language, latin) {
+    const ending = shortEnding(text, language, latin);
+    let tail = node;
+    while (tail && tail.nodeType !== 3) tail = tail.lastChild;
+    const cue = ending && String(text).trimEnd().slice(ending.start);
+    if (!cue || !tail || !tail.nodeValue.trimEnd().endsWith(cue)) return;
+    tail.nodeValue = tail.nodeValue.trimEnd().slice(0, -cue.length);
+    const button = el('span', 'prayer-ending', cue);
+    button.setAttribute('role', 'button');
+    button.tabIndex = 0;
+    button.title = 'Show the whole ending';
+    button.setAttribute('aria-expanded', 'false');
+    function toggle() {
+      const open = button.getAttribute('aria-expanded') === 'false';
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = open ? ending.whole : cue;
+      button.title = open ? 'Show it as the book prints it' : 'Show the whole ending';
+    }
+    button.addEventListener('click', toggle);
+    button.addEventListener('keydown', function (event) {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      toggle();
+    });
+    tail.parentNode.appendChild(button);
+  }
+
   /**
    * The versions of one text where several books hold it and the reader has
    * named none, in the order the inventory records: the maintainer chose Caswall
@@ -3999,7 +4153,7 @@ window.Triptych = (function () {
     const study = shown && shownLang === SOURCE_LANGUAGE ? latinStudyPresentation(owner) : null;
     if (shown) {
       const bodySource = owner.source || parentSource;
-      let kind = bodySource === 'mixed' ? 'Missal text' : 'Composed text — not scripture';
+      let kind = bodySource === 'mixed' ? 'Missal text' : 'Prayer';
       if (bodySource === 'scripture') {
         const coverage = unitCoverageOf(owner);
         const language = coverage && (coverage.languages || []).find(function (row) { return row.lang === shownLang; });
@@ -4021,6 +4175,7 @@ window.Triptych = (function () {
       if (shownLang === SOURCE_LANGUAGE && asked !== SOURCE_LANGUAGE) {
         composed.setAttribute('data-unit-original', SOURCE_LANGUAGE);
       }
+      openableEnding(composed, shown, shownLang, latinHeld && owner.text);
       container.appendChild(composed);
       const qualified = shownLang === SOURCE_LANGUAGE ? latinQualifiedPresentation(owner) : null;
       if (qualified) {
@@ -4054,9 +4209,12 @@ window.Triptych = (function () {
           latinProvenance.relationship === 'exact-transcription') {
         const qualification = owner.latin && owner.latin.note || owner.notes;
         if (typeof qualification === 'string' && qualification.trim()) {
-          const note = el('p', 'composed-note latin-source-qualification', qualification);
-          note.lang = 'en';
-          container.appendChild(note);
+          // A remark on the text is shown whole or not at all; the source line stands either way.
+          if (!RECORD_WORDS.test(qualification)) {
+            const note = el('p', 'composed-note latin-source-qualification', qualification);
+            note.lang = 'en';
+            container.appendChild(note);
+          }
           if (latinProvenance.source_date || latinProvenance.source_id) {
             container.appendChild(el('p', 'composed-note latin-source-credit', latinSourceLine(latinProvenance)));
           }
@@ -4609,6 +4767,30 @@ window.Triptych = (function () {
   }
 
   /**
+   * After the psalm verse of an Introit the antiphon is said again (1962 rubrics,
+   * n. 427): a direction says so. Where the book prints the Gloria Patri by its
+   * first words only, the notes on the text give what it prints.
+   */
+  function appendRepeatedAntiphon(section, proper, held) {
+    const line = el('p', 'rite-direction', SPANISH ? 'Se repite la antífona.' : 'The antiphon is repeated.');
+    const cues = [proper].concat(proper.translations || []).filter(function (side) {
+      const lang = side === proper ? SOURCE_LANGUAGE : side.lang;
+      return lang === held.orations || lang === SOURCE_LANGUAGE && held.textDisplay === 'latin-and-selected';
+    }).flatMap(function (side) {
+      return (side.conditional_spans || []).filter(function (span) { return span.cue === 'gloria-patri'; });
+    }).map(function (span) { return '“' + span.text.replace(/\s+/g, ' ') + '”'; });
+    const texts = section.querySelectorAll('.text-pair, .composed');
+    const last = Array.from(texts).filter(function (one) { return !one.parentElement.closest('.text-pair'); }).pop();
+    if (last) last.after(line);
+    else section.appendChild(line);
+    if (!cues.length) return;
+    const note = el('p', 'composed-note printed-cue-note', (SPANISH
+      ? 'El libro imprime el Gloria Patri solo con sus primeras palabras: '
+      : 'The book prints the Gloria Patri by its first words only: ') + Array.from(new Set(cues)).join(' · '));
+    line.after(note);
+  }
+
+  /**
    * One proper, with its text.
    *
    *   options.numbering  the numbering the structure file's references are in
@@ -4675,13 +4857,14 @@ window.Triptych = (function () {
       const parts = noteParts(frameNote.text);
       if (parts.direction) section.appendChild(el('p', 'rite-direction', parts.direction));
       if (parts.remark) section.appendChild(el('p', 'composed-note', parts.remark));
-      if (parts.page || frameNote.url) {
-        const note = el('p', 'composed-note printed-page-note', parts.page);
+      const page = plainNote(parts.page);
+      if (page || frameNote.url) {
+        const note = el('p', 'composed-note printed-page-note', page);
         if (frameNote.url) {
-          note.append(parts.page ? ' ' : '');
+          note.append(page ? ' ' : '');
           const link = el('a', 'missal-rite-source', 'View the printed page');
           pointTo(link, frameNote.url);
-          if (consultation) link.title = consultation.edition_label + ' · ' + consultation.locus;
+          if (consultation) link.title = [bookLabel(consultation.edition_label), plainNote(consultation.locus)].filter(Boolean).join(' · ');
           note.appendChild(link);
         }
         section.appendChild(note);
@@ -4697,7 +4880,7 @@ window.Triptych = (function () {
         rubric.lang = lang;
         const line = el('p', 'composed-note');
         const locus = direction.locus || (proper.conditional_spans || [{}])[0].locus;
-        if (locus) line.title = locus;
+        if (locus) line.title = plainNote(locus);
         line.appendChild(rubric);
         section.appendChild(line);
       }
@@ -4707,7 +4890,7 @@ window.Triptych = (function () {
       const langs = held.textDisplay === 'latin-and-selected' && held.orations !== 'la'
         ? ['la', held.orations] : [held.orations || 'la'];
       const group = el('div', 'lesson-preparation');
-      group.title = cue.cueLocus;
+      group.title = plainNote(cue.cueLocus);
       for (const lang of langs) {
         if (!cue.opening[lang]) continue;
         const line = el('p', 'composed lesson-cue');
@@ -4761,9 +4944,11 @@ window.Triptych = (function () {
     } else if (proper.incipit && proper.source === 'composed') {
       section.appendChild(
         el('p', 'composed-note',
-          'Composed text — not scripture. The corpus carries its incipit only.')
+          'Only the first words of this prayer are given here.')
       );
     }
+
+    if (missalTextShown && /^Introit\b/.test(proper.name || '')) appendRepeatedAntiphon(section, proper, held);
 
     if (held.orations === 'en' && proper.published_english_source &&
         (!hasOrationState || held.textDisplay !== 'latin-and-selected')) {
@@ -4798,7 +4983,7 @@ window.Triptych = (function () {
         text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);
         const scan = el('a', null, 'View the printed page');
         pointTo(scan, witness.url);
-        scan.title = witness.locus;
+        scan.title = plainNote(witness.locus);
         paragraph.append(text, document.createTextNode(' · '), scan);
         note.appendChild(paragraph);
       }
@@ -4815,13 +5000,13 @@ window.Triptych = (function () {
     if ((proper.witness_readings || []).length) {
       const note = el('details', 'witness-readings');
       note.open = held.orations === 'la' || held.textDisplay === 'latin-and-selected';
-      note.appendChild(el('summary', null, 'Compare two Latin witnesses'));
+      note.appendChild(el('summary', null, 'Compare two Latin printings'));
       const list = el('ul');
       proper.witness_readings.forEach(function (witness) {
         const item = el('li');
         const link = el('a', null, witness.edition_label);
         pointTo(link, witness.url);
-        link.title = witness.locus;
+        link.title = plainNote(witness.locus);
         const reading = el('span', null, witness.reading);
         reading.lang = 'la';
         item.append(link, document.createTextNode(' · '), reading);
@@ -4834,7 +5019,7 @@ window.Triptych = (function () {
       const witness = proper.published_latin_source;
       const link = el('a', 'published-latin-link', 'Read the published Latin text');
       pointTo(link, witness.url);
-      link.title = [witness.edition_label, witness.locus].filter(Boolean).join(' · ');
+      link.title = [bookLabel(witness.edition_label), plainNote(witness.locus)].filter(Boolean).join(' · ');
       link.dataset.publishedLatinProper = proper.name;
       section.appendChild(link);
     }
@@ -4849,7 +5034,7 @@ window.Triptych = (function () {
           if (latin) {
             const link = el('a', 'published-latin-link', 'Read the Latin Mass texts');
             pointTo(link, latin.url);
-            link.title = latin.edition_label + ' · ' + latin.locus;
+            link.title = [bookLabel(latin.edition_label), plainNote(latin.locus)].filter(Boolean).join(' · ');
             section.appendChild(link);
           }
         }
@@ -5430,7 +5615,7 @@ window.Triptych = (function () {
     return 'This Missal’s ' + (prayers ? 'own prayers' : 'other texts') + [
       closed.length ? ' may not be published here in ' + listed(closed, 'or') : '',
       pending.length ? ' are not given here in ' + listed(pending, 'or') + ' yet' : ''
-    ].filter(Boolean).join(' and') + '; at each stands where it can be read.';
+    ].filter(Boolean).join(' and') + '. Each has a link to a place where it can be read.';
   }
 
   /** Where the page's words come from: said once at its head, marked at each unit. */
@@ -5598,8 +5783,12 @@ window.Triptych = (function () {
     });
     foldSourceNotes(root);
     root.querySelectorAll('[data-publication-basis]').forEach(function (note) {
-      if (!PROJECT_NOTICE_BASES.has(note.getAttribute('data-publication-basis'))) return;
-      foldNote(note, 'publication-note', SPANISH ? 'Nota de publicación' : 'Publication note', !reading);
+      const basis = note.getAttribute('data-publication-basis');
+      if (!PROJECT_NOTICE_BASES.has(basis)) return;
+      // The words of the notice are the rights record's own; only its heading is ours.
+      foldNote(note, 'publication-note', basis === 'project-created'
+        ? (SPANISH ? 'Traducción propia' : 'Our own wording, not approved for Mass')
+        : (SPANISH ? 'Derechos de este texto' : 'About the rights in this text'), !reading);
     });
     // A note that the Missal prints no such text here warns before the words.
     // Any other note follows them, and names the witness when it changes.
@@ -5815,12 +6004,15 @@ window.Triptych = (function () {
     orationLanguageLabel: orationLanguageLabel,
     orationOptionLabel: orationOptionLabel,
     formatLocator: formatLocator,
+    rulePlace: rulePlace,
+    plainNote: plainNote,
+    bookLabel: bookLabel,
     coverageUnitsOf: coverageUnitsOf,
     selectedCoverageUnits: selectedCoverageUnits,
     selectedOrdinaryCoverageUnits: selectedOrdinaryCoverageUnits,
     ordinaryWitnessLinks: ordinaryWitnessLinks,
     summarizeCoverage: summarizeCoverage,
-    coverageWitnesses: coverageWitnesses,
+    coverageWitnesses: coverageWitnesses, rightsWords: rightsWords,
     executionWitnesses: executionWitnesses,
     coverageSummaryText: coverageSummaryText,
     coverageNoticeText: coverageNoticeText,
@@ -5832,7 +6024,7 @@ window.Triptych = (function () {
     publishedPrayerLink: publishedPrayerLink,
     renderJanuaryPrayer: renderJanuaryPrayer,
     displayMissalWitnessLinks: displayMissalWitnessLinks,
-    ordinaryElementIndex: ordinaryElementIndex,
+    ordinaryElementIndex: ordinaryElementIndex, ordinarySectionIndex: ordinarySectionIndex,
     typedUnplacedSeat: typedUnplacedSeat,
     decorateUnplacedProper: decorateUnplacedProper,
     properChoiceLabel: properChoiceLabel,
@@ -5850,6 +6042,7 @@ window.Triptych = (function () {
     composedBody: composedBody,
     textSide: textSide,
     renderProper: renderProper,
+    shortEnding: shortEnding,
     orationContextText: orationContextText,
     uncompiledNote: uncompiledNote,
     composeReading: composeReading,

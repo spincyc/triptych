@@ -35,41 +35,6 @@
   };
 
   /* ------------------------------------------------------------------------
-   * The margin
-   *
-   * A margin is a `<details>` so that it works with no script at all and so
-   * that on a narrow screen it is one line the reader may open, sitting AFTER
-   * the text it annotates rather than before it. Stacking it above the text is
-   * what the wide layout is there to avoid, and a narrow screen must not undo
-   * that by another route.
-   *
-   * On a wide screen the disclosure is opened and its summary hidden, so it
-   * reads as a marginal note and not as a control. That is done here rather
-   * than in CSS because `details` hides its own content when it is closed, and
-   * no stylesheet can overrule that.
-   * --------------------------------------------------------------------- */
-
-  function margin(summaryText) {
-    const node = document.createElement('details');
-    node.className = 'margin';
-    const summary = document.createElement('summary');
-    summary.className = 'margin-summary';
-    summary.textContent = summaryText;
-    node.appendChild(summary);
-    return node;
-  }
-
-  /** An annotated block: the text, and the margin beside it. */
-  function annotated(body, note) {
-    const node = T.el('div', 'annotated');
-    const text = T.el('div', 'annotated-text');
-    text.appendChild(body);
-    node.appendChild(text);
-    if (note) node.appendChild(note);
-    return node;
-  }
-
-  /* ------------------------------------------------------------------------
    * The Ordinary
    *
    * The unvarying frame the day's propers are set into — literally so: with the
@@ -142,7 +107,7 @@
   // none where the label already says everything the kind would add: that the
   // rite prints nothing here, or that the text stands in the day's formulary.
   const ABSENCE_KIND_PROSE = Object.freeze({
-    'witness-gap': 'not in this source edition',
+    'witness-gap': 'not in the book used here',
     'model-gap': 'not yet settled here',
     'rights': 'withheld for copyright',
     'rights-withheld': 'withheld for copyright',
@@ -154,8 +119,8 @@
   // Two recorded labels speak of exemplars and payloads. The record keeps them;
   // the page says the same fact in a reader's words.
   const ABSENCE_LABEL_PROSE = Object.freeze({
-    'official-exemplar-not-carried': 'The official text of this part is not held here',
-    'priest-prayer-said-quietly': 'No printed source of this quiet prayer is held here'
+    'official-exemplar-not-carried': 'The official text of this part is not here',
+    'priest-prayer-said-quietly': 'We have no printed source of this quiet prayer'
   });
 
   /** The plain clause for a kind; '' where the reason's own label suffices. */
@@ -166,11 +131,10 @@
 
   function absenceWord(file, key) {
     if (!key) {
-      return 'This Ordinary holds none here and records no reason, which is a ' +
-        'defect in its source rather than a silence about the rite.';
+      return 'We cannot say why it is missing.';
     }
     const found = (file.absences || []).find((one) => one.key === key);
-    if (!found) return 'The reason for this absence is not recorded.';
+    if (!found) return 'We cannot say why it is missing.';
     const detail = absenceKindWord(String(found.kind || 'unavailable'));
     return absenceLabel(found).replace(/\.\s*$/, '') + (detail ? ' — ' + detail : '') + '.';
   }
@@ -199,8 +163,8 @@
       return note;
     }
     const words = applicability ? (applicability.state === 'unresolved'
-      ? 'Whether the text held here belongs to this Mass is not settled.'
-      : 'The text held here belongs to another Mass.')
+      ? 'It is not settled whether this text belongs to this Mass.'
+      : 'This text belongs to another Mass.')
       : absenceSentence(file, lang, key);
     // The recorded reason stands once in the preamble, and here where asked for.
     return T.el('p', 'notice', words + (state.why && !applicability ? ' ' + absenceWord(file, key) : ''));
@@ -225,6 +189,15 @@
     const key = element.absent && element.absent.latin;
     const found = key && (file.absences || []).find((one) => one.key === key);
     return !!found && found.kind === 'not-applicable';
+  }
+
+  /**
+   * Whether a language is left out here without a word. The Missal prints no
+   * Latin for what a hand missal adds, and "About this Order of Mass" says so
+   * once, with the number of such parts.
+   */
+  function saidInPreamble(element, file, lang) {
+    return lang === 'la' && !state.why && missalPrintsNothing(element, file) && element.absent.latin !== 'not-a-text';
   }
 
   function hasNoOrdinaryWords(element, file, lang) {
@@ -346,6 +319,7 @@
     const section = T.el('section', 'proper ordinary-element is-' + element.kind);
     const heading = elementHeading(element, language.lang);
     if (heading) section.appendChild(heading);
+    if (element.direction) section.appendChild(T.el('p', 'rite-direction', element.direction));
     if (hasNoOrdinaryWords(element, file, 'la') && element.latin_incipit && element.latin_incipit !== element.name) {
       const incipit = T.el('p', 'proper-incipit', element.latin_incipit);
       incipit.lang = 'la';
@@ -368,14 +342,44 @@
         selected: selected, suppressHeading: true, suppressIncipit: lang !== 'la' });
       side.appendChild(body);
       if (raw && witness && !raw.reading_note) side.appendChild(T.el('p', 'composed-note ordinary-reading-source',
-        (lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness.label || raw.source_id)));
+        (lang === 'es' ? 'Fuente · ' : 'Source: ') + witnessName(witness)));
       pair.appendChild(side);
     }
     section.appendChild(pair);
     return section;
   }
 
+  /** In a Mass opened by its name, the place of a text that its day decides. */
+  function standInOf(element, file) {
+    return !state.dated && ((file.undated || {}).stand_ins || []).find((row) => row.element === element.key) || null;
+  }
+
+  /** Which texts may come there, with the one that serves most days and the others by their days. */
+  function renderStandIn(element, file, row, context) {
+    const section = T.el('section', 'proper ordinary-element is-prayer is-by-name');
+    const heading = elementHeading(element, chosenLanguage(file)?.lang);
+    if (heading) section.appendChild(heading);
+    section.appendChild(T.el('p', 'notice', row.text));
+    const parts = new Map((file.sections || []).flatMap((one) => one.elements || []).map((one) => [one.key, one]));
+    const draw = (events) => renderSemanticFrame(events, {
+      section: () => null,
+      element: (event) => renderElement(event.element, file, undefined, context),
+      proper: (event) => renderStatement(event.group, draw(event.items),
+        'by-name-' + event.group.elements[0].replace(/\W+/g, '-'), standInFolds)
+    });
+    const drawAll = (keys, groups) => draw(Seating.nestGroups(keys.map((key) =>
+      ({ kind: 'ordinary_element', element: parts.get(key) })), groups));
+    const common = drawAll(row.common_elements, []);
+    section.append(row.common ? renderStatement({ text: row.common, folded: true }, common, null, standInFolds) : common,
+      renderStatement({ text: row.others, folded: true }, drawAll(row.other_elements,
+        file.undated.groups.filter((group) => !group.folded)), null, standInFolds));
+    return section;
+  }
+  const standInFolds = new Set();
+
   function renderElement(element, file, options, context) {
+    const standIn = !options && standInOf(element, file);
+    if (standIn) return renderStandIn(element, file, standIn, context);
     // The kind rides on the class, because how a missal sets an element is
     // decided by what kind of thing it is: a rubric in italic, a head across
     // the measure, a prayer in the reading face. Who says it is on the heading,
@@ -386,13 +390,17 @@
     const showLatin = !options && requested?.lang === 'es' && translations.some(row => row.lang === 'la') &&
       !translations.some(row => row.lang === 'es') && !hasNoOrdinaryWords(element, file, 'es');
     if (!options && (state.textDisplay === 'latin-and-selected' || showLatin) && requested && requested.lang !== 'la' &&
-        !['la', requested.lang].every((lang) => hasNoOrdinaryWords(element, file, lang))) {
+        !['la', requested.lang].every((lang) => hasNoOrdinaryWords(element, file, lang)) &&
+        !(saidInPreamble(element, file, 'la') && translations.some((row) => row.lang === requested.lang))) {
       return renderPairedElement(element, file, requested, context);
     }
     const section = T.el('section', (options ? 'text-side-body is-' : 'proper ordinary-element is-') + element.kind);
 
     const heading = explicit.suppressHeading ? null : elementHeading(element, requested?.lang);
     if (heading) section.appendChild(heading);
+    if (element.direction && !explicit.suppressHeading) {
+      section.appendChild(T.el('p', 'rite-direction', element.direction));
+    }
 
     const language = explicit.language ? { lang: explicit.language } : chosenLanguage(file);
     const guarded = language && translations.some((one) => one.lang === language.lang &&
@@ -417,7 +425,7 @@
         if (missalPrintsNothing(element, file)) note.setAttribute('data-no-counterpart', '');
         section.appendChild(note);
       }
-      // No label above the words. "Composed text — not scripture" is true of
+      // No label above the words. One word for the kind of text is true of
       // every element of an Ordinary, so saying it 195 times said nothing 194
       // of those times; what distinguishes a rubric from a prayer here is how
       // it is set, which is what distinguishes them in the book.
@@ -442,7 +450,7 @@
       const witness = witnessNote(file, held.source_id, held.lang);
       if (held.reading_note && held.source_id) {
         const source = T.el('p', 'composed-note ordinary-reading-source',
-          (held.lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness && witness.label || held.source_id));
+          (held.lang === 'es' ? 'Fuente · ' : 'Source: ') + witnessName(witness));
         source.lang = noteLanguage;
         section.appendChild(source);
       }
@@ -527,6 +535,10 @@
       if (!options && language && one.lang !== language.lang &&
           state.textDisplay !== 'latin-and-selected' &&
           !hasNoOrdinaryWords(element, file, language.lang)) continue;
+      if (saidInPreamble(element, file, one.lang)) {
+        if (anywhere && !held) section.hidden = true;
+        continue;
+      }
       const absenceKey = (element.absent || {})[one.absent];
       const foundAbsence = absenceKey && (file.absences || []).find((row) => row.key === absenceKey);
       const notice = ordinaryAbsence(file, one.lang, absenceKey);
@@ -568,10 +580,13 @@
    * opening the page to follow the Mass met about three thousand characters
    * before a word of any prayer. What the reader must see is the standing —
    * what this book is, whose English it is, on what condition, and what is
-   * withheld and how much of it. How the file was arrived at is apparatus: it
-   * goes in the margin with the rest of the reasoning, where the same toggle
-   * governs it as governs everything else of that kind.
+   * withheld and how much of it. How the file was arrived at stays in the file.
    */
+  /** The name of a book as the page prints it; the record's own label may say more of the copy. */
+  function witnessName(witness) {
+    return witness && (witness.public_label || T.bookLabel(witness.label)) || 'not named';
+  }
+
   function ordinaryPreamble(file, events) {
     const body = T.el('div', 'mass-head');
     const language = chosenLanguage(file);
@@ -581,7 +596,7 @@
     // What is said of a language is for those who read it; Latin stands beside each.
     const read = (lang) => !lang || !language || lang === 'la' || lang === language.lang;
 
-    body.appendChild(T.el('p', 'row-meta', file.advisory));
+    body.appendChild(T.el('p', 'row-meta', file.public_note || T.plainNote(file.advisory)));
 
     // One line per witness, carrying its label and the caution it travels
     // under. The label used to be printed twice — once as "Translation: …" and
@@ -590,7 +605,8 @@
     for (const witness of file.translations || []) {
       if (!witness.label || !read(witness.lang)) continue;
       body.appendChild(T.el('p', 'row-meta',
-        witness.label + (witness.caution ? ' — ' + witness.caution : '')));
+        [witnessName(witness), witness.public_note || !witness.public_label && T.plainNote(witness.caution)]
+          .filter(Boolean).join(' — ')));
     }
 
     // What this Ordinary withholds, said once, with how many elements each
@@ -617,30 +633,13 @@
       const chosen = chosenOption(file, group);
       if (chosen) {
         body.appendChild(T.el('p', 'row-meta',
-          group.name + ': ' + chosen.name + '. ' + group.what));
+          group.name + ': ' + chosen.name + '. ' + (group.public_note || T.plainNote(group.what))));
       }
     }
 
     const wrapper = T.el('details', 'text-note ordinary-preamble');
-    wrapper.append(T.el('summary', null, 'About this Order of Mass and its books'), annotated(body, ordinaryMargin(file)));
+    wrapper.append(T.el('summary', null, 'About this Order of Mass and its books'), body);
     return wrapper;
-  }
-
-  /** How this frame was arrived at: apparatus, and behind the same toggle. */
-  function ordinaryMargin(file) {
-    const node = margin('Ordinary resolution');
-    if (file.derived_from || file.slots_derived_from) {
-      const notes = T.el('details', 'edition-transcription-notes');
-      notes.appendChild(T.el('summary', null, 'Edition & transcription notes'));
-      if (file.derived_from) notes.appendChild(T.el('p', 'margin-why', file.derived_from));
-      // Where the seats came from. A page that sets one book's propers into
-      // another book's frame owes the reader that sentence.
-      if (file.slots_derived_from) {
-        notes.appendChild(T.el('p', 'margin-why', file.slots_derived_from));
-      }
-      node.appendChild(notes);
-    }
-    return node;
   }
 
   /**
@@ -701,7 +700,7 @@
       : String(event.id || '').replace(/^ordinary-element\//, '');
     if (!node || !seated.has(key) || typeof node.querySelector !== 'function') return;
     const own = node.nodeType === 11 ? node.querySelector('.ordinary-element') : node;
-    if (!own || own.querySelector('.composed, .text-pair .text-side[data-text-availability="held"]')) return;
+    if (!own || own.querySelector('.composed, .rite-direction, .text-pair .text-side[data-text-availability="held"]')) return;
     const reasons = Array.from(own.querySelectorAll('.notice'));
     if (reasons.some((one) => !['outside-layer', 'not-applicable']
       .includes(one.getAttribute('data-absence-kind')))) return;

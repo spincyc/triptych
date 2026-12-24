@@ -50,10 +50,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("internal candidate", html)
         self.assertNotIn("W3 candidate", html)
         for description in (
-            "Continuous reading of the appointed texts.",
-            "Continuous Ordinary with appointed propers in place.",
-            "Expanded notes and apparatus.",
-            "Translations, Bible editions, languages or readings for one Mass.",
+            "The prayers and readings of the Mass.",
+            "The whole Mass, with its own texts in their places.",
+            "With notes on where each text comes from.",
+            "One Mass in two translations, Bibles, languages or readings.",
         ):
             self.assertEqual(html.count(description), 1)
         self.assertNotIn("prototypes/reader-shell", html)
@@ -246,7 +246,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertIn("event.selected.kind === 'cycle-alternatives'", source)
         self.assertIn("event.selected.alternatives.forEach", source)
         self.assertIn("cycle: alternative.cycle", source)
-        self.assertIn("Several cycles are held. They remain separate", source)
+        self.assertIn("The texts of several years are here. All are shown", source)
         self.assertIn("Adapters.adaptPropers", source)
         self.assertNotIn("alternatives.join", source)
         self.assertNotIn("Object.keys(proper.cycles)[0]", source)
@@ -271,10 +271,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(source.count('aria-disabled="true"'), 0)
         self.assertEqual(source.count(' disabled>'), 0)
         for name, description in (
-            ("Read", "Continuous reading of the appointed texts."),
-            ("Missal", "Continuous Ordinary with appointed propers in place."),
-            ("Study", "Expanded notes and apparatus."),
-            ("Compare", "Translations, Bible editions, languages or readings for one Mass."),
+            ("Read", "The prayers and readings of the Mass."),
+            ("Missal", "The whole Mass, with its own texts in their places."),
+            ("Study", "With notes on where each text comes from."),
+            ("Compare", "One Mass in two translations, Bibles, languages or readings."),
         ):
             self.assertIn(f"<strong>{name}</strong><span>{description}</span>", source)
 
@@ -340,10 +340,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "selectedForm && 'Form: '",
             "function translationWitnessRow(structure, id)",
             "versionLabel(state) + ': '",
-            "'Rights: ' + rightsLabel(witness.rights)",
+            "'Rights: ' + T.rightsWords(witness.rights)",
             "['Mass form', selectedForm",
             "[versionLabel(state), witnessId",
-            "['Translation rights', witness",
+            "['Rights in the translation', witness",
         ):
             self.assertIn(token, source)
         self.assertIn("ProperEvents.renderFormChoice(result, mass)", source)
@@ -367,31 +367,18 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "function recensionContext(structure, mass)",
             "function recensionContext(structure, mass, editionName)",
             "structure.recension_coverage",
-            "coverage.domains",
-            "domains.propers",
             "coverage.inheritance",
-            "coverage.as_of",
             "inheritance.source_calendar",
-            "inheritance.status",
             "mass.recension",
             "structure.stands_before",
             "stamp.text_from",
-            "stamp.stated === true",
             "stamp.kind",
             "stamp.act",
             "stamp.also",
-            "row.act",
-            "'Historical boundary — stands before: ' + recension.boundaryLabel",
-            "act ? ' · Act-history station: ' + act : ''",
-            "station(recension.departureAct)",
-            "'Recension coverage: ' + recension.coverage",
-            "'Proper text source: ' + recension.textSource",
-            "['Recension coverage', recension",
-            "['Proper recension basis', recension",
-            "['Proper text source', recension",
-            "['Inheritance basis', recension",
-            "['Historical boundary — stands before', recension",
-            "['Departure act-history station', recension",
+            "'Text from the ' + recension.textSource",
+            "['Texts taken from', recension",
+            "['How this Mass differs from the later missal', recensionDifferences(recension)",
+            "['Changed by', recension",
             "reason.kind === 'partial-recension'",
         ):
             self.assertIn(token, source)

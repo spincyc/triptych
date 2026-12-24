@@ -199,10 +199,11 @@ try {
     hosts: document.querySelectorAll('#reader-document [data-semantic-event-id]').length,
     duplicate: document.querySelectorAll('.study-event[data-semantic-event-id]').length,
     first: document.querySelector('.study-event')?.textContent })`);
-  assert.match(apparatus.calendar, /2026-11-22/);
+  assert.match(apparatus.calendar, /22 November 2026/);
   assert.ok(apparatus.events > 0 && apparatus.events <= apparatus.hosts);
   assert.equal(apparatus.duplicate, 0);
-  assert.match(apparatus.first, /Event|Witness|Source record/);
+  assert.match(apparatus.first, /^Study notes for /);
+  assert.doesNotMatch(apparatus.first, /Source record|Record details|proper\/|passage\./);
   checks += 1;
 
   const first = source[0][0];

@@ -203,8 +203,8 @@ class ReaderCoverageTests(unittest.TestCase):
         self.assertEqual(node(op="summary", units=units), coverage.summarize(units, "selection"))
         data = structure(rows)
         labels = node(op="labels", structure=data)
-        self.assertIn("0 of 3 represented texts available", labels["languages"][0])
-        self.assertIn("2 of 3 represented texts available", labels["languages"][1])
+        self.assertIn("0 of 3 texts", labels["languages"][0])
+        self.assertIn("2 of 3 texts", labels["languages"][1])
         self.assertEqual({row["id"] for row in labels["witnesses"]}, {"edition.a", "project-created"})
         self.assertNotIn("as printed", json.dumps(labels))
 
@@ -215,10 +215,10 @@ class ReaderCoverageTests(unittest.TestCase):
             {"lang": "en", "targets": 3, "available_targets": 0},
             {"lang": "en"}])
         self.assertEqual(labels, [
-            "Latin — no composed texts represented",
+            "Latin — no texts",
             "Latin",
-            "English — 0 of 3 represented texts available",
-            "English — coverage not assessed"])
+            "English — 0 of 3 texts",
+            "English — texts not counted"])
 
     def test_partial_explicit_witness_keeps_other_units_absent(self):
         data = structure([proper("one", "one", [translation()]),
@@ -341,7 +341,7 @@ class ReaderCoverageTests(unittest.TestCase):
         for entrance in ("day", "propers"):
             self.assertEqual({row["id"] for row in result[entrance]["choices"]},
                              {"edition.a", "project-created"})
-            self.assertTrue(all("1 of 2 uses" in row["label"] for row in result[entrance]["choices"]))
+            self.assertTrue(all("1 of 2 texts" in row["label"] for row in result[entrance]["choices"]))
 
     def test_mixed_scripture_and_available_exact_witness_do_not_inflate_counts(self):
         first = translation()
@@ -407,9 +407,9 @@ class ReaderCoverageTests(unittest.TestCase):
 
     def test_missing_report_and_zero_units_make_no_completion_claim(self):
         labels = node(op="labels", structure={"translations": [{"lang": "en"}]})
-        self.assertTrue(all("coverage not assessed" in row for row in labels["languages"]))
+        self.assertTrue(all("texts not counted" in row for row in labels["languages"]))
         empty = {"coverage": coverage.summarize([], "calendar")}
-        self.assertIn("not been assessed", node(op="labels", structure=empty)["notice"])
+        self.assertEqual(node(op="labels", structure=empty)["notice"], "")
 
 
     # C2 claim-local truth (G9, G10, G12): each rendered unit says what it is.
