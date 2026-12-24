@@ -285,6 +285,15 @@ class Chooser(unittest.TestCase):
         with self.assertRaisesRegex(parts.MassPartsError, "its group is not in `groups`"):
             parts.in_groups({**data, "groups": ["Roman"]}, uses)
 
+    def test_a_church_of_today_rests_on_an_event(self):
+        uses = [constructed_page("east", (512, "creed", "added", "The Creed is said."))]
+        row = {"name": "Eastern Church", "group": "Roman", "at": "east/512", "today": "The book of 512."}
+        made, = parts.in_communion({"churches": [row]}, uses)
+        self.assertEqual((made["use"], made["at"]), ("east", "512.creed"))
+        for rows, words in (([{**row, "at": "east/600"}], "no event"), ([row, row], "stands twice"), ([{**row, "today": ""}], "today is required")):
+            with self.subTest(words=words), self.assertRaisesRegex(parts.MassPartsError, words):
+                parts.in_communion({"churches": rows}, uses)
+
 
 class Threads(unittest.TestCase):
     """Stories and themes are told in the sentences of the rows, and add none."""

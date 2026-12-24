@@ -758,7 +758,25 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
         "schema": SCHEMA, "form": mass.FORM_ID, "default_use": data["default_use"],
         "states": [{key: limits[one][key] for key in ("id", "label") } for one in limits],
         "uses": out_uses, "stories": stories(data, out_uses), "themes": themes(data, out_uses), "names": [_names(records, row) for row in data.get("names", [])],
+        "in_communion": in_communion(data, out_uses),
     }
+
+
+def in_communion(data: Mapping[str, object], uses: Iterable[Mapping[str, object]]) -> list[dict]:
+    """The Churches in communion with Rome, each with the Mass it has today and the event that bears this out."""
+    events = {f"{use['id']}/{event['id']}": (use, event) for use in uses for event in use["events"]}
+    rows, seen = [], set()
+    for row in data.get("churches", []):
+        if missing := [field for field in ("name", "group", "at", "today") if not row.get(field)]:
+            raise MassPartsError(f"church {row.get('name')!r}: {missing[0]} is required")
+        if row["at"] not in events:
+            raise MassPartsError(f"church {row['name']!r}: no event {row['at']!r}")
+        if row["name"] in seen or (data.get("groups") and row["group"] not in data["groups"]):
+            raise MassPartsError(f"church {row['name']!r}: it stands twice, or its group is not in `groups`")
+        seen.add(row["name"])
+        use, event = events[row["at"]]
+        rows.append({"name": row["name"], "group": row["group"], "today": row["today"], "use": use["id"], "at": f"{event['id']}.{event['changes'][0]['part']}"})
+    return rows
 
 
 def in_groups(data: Mapping[str, object], uses: list[dict]) -> list[dict]:
@@ -1228,7 +1246,7 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     made = compare_books(data, evolution, states, payloads, directions)
     parts = project(data, records, evolution=evolution, states=states, shelves_=made, strict=False)
     catalogue = _load(built, "catalogue.json")
-    told, across = parts.pop("stories"), parts.pop("themes")
+    told, across, communion = parts.pop("stories"), parts.pop("themes"), parts.pop("in_communion")
     titles = {row["id"]: row.get("title") or row["source_record"].get("title") or row["id"] for row in catalogue["entries"]}
     for use in parts["uses"]:
         file = _write(built / "mass-parts" / f"{use['id']}.json", use, compressed)
@@ -1245,7 +1263,7 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
                       "reads": reads[use["id"]], "part_names": {part["id"]: part["name"] for part in use["parts"]}}
                      for use in parts["uses"]]
     out = {"parts": _write(built / "mass-parts.json", parts, compressed),
-           "churches": _write(built / "mass-churches.json", churches(data, records, payloads.values()), compressed)}
+           "churches": _write(built / "mass-churches.json", {**churches(data, records, payloads.values()), "in_communion": communion}, compressed)}
     names = {text: book["name"] for shelf in made.values() for book in shelf["books"] for text in book["natives"]}
     index = []
     labels = {row["path"]: row for row in data.get("prayers", [])}

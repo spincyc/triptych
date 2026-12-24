@@ -1015,7 +1015,7 @@ window.MassPages = (function () {
     let box = null, field = null;
 
     function draw(state) {
-      heading('Find your Church', 'Every Church, rite, diocese and religious order whose Mass books we have dated so far.');
+      heading('Find your Church', 'The Churches in communion with Rome today, and every rite, diocese and religious order whose Mass books we have dated so far.');
       if (!box) {
         box = E('div', { class: 'mass-found' });
         field = E('input', { type: 'search', placeholder: 'Ukrainian, Maronite, Sarum…', maxlength: 120, autocomplete: 'off', oninput: function () {
@@ -1045,11 +1045,17 @@ window.MassPages = (function () {
         return { label: family.label, rows: own, top: Math.max.apply(null, own.map(function (one) { return one.row.for_comparison ? 0 : one.rank; }).concat([0])) };
       }).filter(function (one) { return one.rows.length; });
       if (query.trim() && best > 1) families.sort(function (a, b) { return b.top - a.top; });
+      // First the Churches themselves, with the Mass each has today; then the books.
+      const today = data.in_communion.filter(function (one) { return !query.trim() || ranked(query, one.name, [one.group, uses.get(one.use).title].join(' ')); });
+      if (today.length) box.append(E('h2', {}, query.trim() ? 'The Mass today' : 'The ' + today.length + ' Churches in communion with Rome, and their Mass today'), E('ul', { class: 'mass-churches' }, today.map(function (one) {
+        return E('li', {}, E('a', { class: 'mass-church', href: address('time', { use: one.use === index.default_use ? '' : one.use, at: one.at }) }, one.name), E('p', { class: 'mass-today' }, one.today));
+      })));
+      if (today.length && !query.trim()) box.append(E('h2', {}, 'Every use we have dated, by rite'));
       families.forEach(function (family) {
-        box.append(E('h2', {}, family.label), E('ul', { class: 'mass-churches' }, family.rows.map(entry)));
+        box.append(E(today.length && !query.trim() ? 'h3' : 'h2', {}, family.label), E('ul', { class: 'mass-churches' }, family.rows.map(entry)));
       });
-      if (!hits.length) box.append(E('p', { class: 'mass-head' }, 'Nothing here is called “' + query.trim() + '”.'), E('p', {}, 'Try a country, a city or an older name.'));
-      T.statusLine(hits.length + ' found');
+      if (!hits.length && !today.length) box.append(E('p', { class: 'mass-head' }, 'Nothing here is called “' + query.trim() + '”.'), E('p', {}, 'Try a country, a city or an older name.'));
+      T.statusLine(hits.length + today.length + ' found');
     }
     function entry(hit) {
       const row = hit.row, use = hit.use;
