@@ -404,3 +404,46 @@ limit = "This was decided from the recorded source and rights fields, not by com
 own_test = "tools/tests/test_day_reader_participation_aid_review.py: 5 of 5 passed."
 rights_surfaces = "tools/tests/test_liturgical_rights_surfaces.py: not completed. Of 51 tests, 24 were tried on the branch with a time limit for each: 8 passed, 11 failed and 5 ran out of time. The other 27, among them all that use the command line, were not finished. The tree of `main` gave the same 11 failures with the same messages. Eight of the 11 stopped because the page data at hand lacked files they read. Three failed on the tracked source records themselves: the false ICEL acclamation candidates, the count of withheld FDLC rows (23 found, 40 expected) and the Palm Sunday procession antiphons."
 limit = "The page data came from earlier builds of the branch, not from a release candidate, and the data beside the tree of `main` was not built from that exact commit. The rights-surface and release-verification tests still have to be run whole against the candidate."
+
+[[refresh]]
+refreshed_on = "2026-12-24"
+review_completed = false
+gate_state = "fail-closed, unchanged"
+occasion = "The branch was merged with `main` and corrected after the entry above was written. This entry gives the differences only."
+compared = "Commit 9f20dc6326, counted above, with the merged state 63d75b6668. `main` had moved to 83628fcc23."
+corrected = [
+  "The notice of a text on a qualified basis stands open again beside its words in Read, Missal and the Order of Mass, as holy-see-twenty-year-term-rights-v1.toml asks. Only the project's own `not approved for Mass` line stays folded. In copied text the notice of an Ordinary text is included again; that of a Latin Proper is left out, as on `main`.",
+  "The Latin titles read in the 2002 Missal, 350 with the nine votive Masses, are held in titles.yaml under a source marked withheld and are not published. Whether they may be is for the maintainer to decide. Titles from the Calendarium Romanum of 1969 and from later acts are published, one to a celebration.",
+]
+not_done = [
+  "Every point listed under not_done in the entry above still stands, the release verification included until it is run on the candidate.",
+]
+
+[[refresh.proper_rows]]
+missal = "postconciliar"
+language = "la"
+before = { public-domain = 661, qualified-nonoriginal-adaptation = 16, qualified-public-domain = 11, project-created = 2 }
+after = { public-domain = 662, qualified-nonoriginal-adaptation = 16, qualified-public-domain = 11, project-created = 2 }
+
+[[refresh.proper_rows]]
+missal = "postconciliar"
+language = "en"
+before = { public-domain = 213, project-created = 520 }
+after = { public-domain = 225, project-created = 601 }
+
+[[refresh.proper_rows]]
+missal = "postconciliar, weekdays of January"
+language = "en"
+before = { project-created = 1 }
+after = { project-created = 9 }
+
+[[refresh.ordinary_witnesses]]
+missal = "postconciliar"
+before = { la = { public-domain = 9, project-created = 1, qualified-public-domain = 1 }, en = { public-domain = 4, project-created = 9 } }
+after = { la = { public-domain = 10, project-created = 1, qualified-public-domain = 2 }, en = { public-domain = 4, project-created = 10 } }
+note = "New are the proper Communicantes and Hanc igitur of the great feasts in Eucharistic Prayer I. The Communicantes are on the qualified basis for the clause of Saint Joseph alone, which `main` already publishes on it; the other words are from books of 1922 and earlier."
+
+[[refresh.proper_rows]]
+missal = "roman-1962 and roman-pre-1955"
+language = "la and en"
+unchanged = true

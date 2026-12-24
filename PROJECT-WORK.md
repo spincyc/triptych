@@ -56,6 +56,8 @@ opening words of its place.
 - Whether the check `_finite_20261029_claims` may let through the twenty prayers
   of 1932–1950 whose wording is that of an older text.
 - Near matches between the 2002 Missal and older books, for a decision on words.
+- Whether the Latin day titles read in the 2002 Missal, 350 of them, may be
+  published. Until then the present Missal shows the English title there.
 
 **Open, for later work.** Written-out endings for prayers without a recorded one;
 Spanish for the older Missals' Propers; accents in some 230 older texts; sixteen
