@@ -215,7 +215,20 @@ attests an evening celebration, an Ascension arrangement or previous reading
 use. See the [source contract](../src/sources/calendars/README.md#correlated-source-paths).
 
 Day Compare fixes the state's civil date and a named territorial context, then
-resolves each edition side independently before comparing semantic units.
+resolves each edition side independently before comparing semantic units. Every
+part of both Masses has a row, in the order each book says them. Parts with the
+same known slot share a row; a part with no known slot shares one only with a
+part of the same printed name (`printed-name-only`), and otherwise stands alone.
+That is a place on the page and claims no relation between the texts. A choice
+the book leaves open inside a Mass shows all its texts. Where a side has several
+Masses on the day, or a Mass several forms, the page asks which one to compare.
+`mass` and `form` name it for the first missal, `peer-mass` and `peer-form` for
+the second; a second Mass that missal does not offer on the date refuses. The
+last two are valid only in Compare, and go with a change of date, place or
+either missal. A `territory` that divides neither calendar on the date, as after
+stepping away from a transferred feast, is settled by the observance in force
+and the address is corrected; a name neither calendar knows refuses. When a
+comparison cannot be opened, the page that stands puts its own address back.
 Propers Compare fixes corresponding edition-qualified formularies and rejects
 a civil-date anchor.
 
@@ -272,7 +285,7 @@ The v1 inventory is:
 
 | Route | Hash keys | Query keys |
 | --- | --- | --- |
-| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`, `corpus-christi`, `memorials`, and manifest-declared Ordinary variant keys | `data` |
+| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, `sprinkling`, `low-mass-prayers`, `epiphany`, `ascension`, `corpus-christi`, `memorials`, `peer-mass`, `peer-form`, and manifest-declared Ordinary variant keys | `data` |
 | Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The Order of Mass page (`order-of-mass.html`) names no date and no Mass, so it is

@@ -68,7 +68,8 @@
     'date', 'missal', 'bible', 'orations', 'why', 'ordinary',
     'ordinary-lang', 'rubrics', 'mass', 'form', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
     'compare', 'peer-missal', 'territory', 'proper-choices', 'oration-mass', 'oration-territory',
-    'source-notes', 'sprinkling', 'low-mass-prayers', 'epiphany', 'ascension', 'corpus-christi', 'memorials'
+    'source-notes', 'sprinkling', 'low-mass-prayers', 'epiphany', 'ascension', 'corpus-christi', 'memorials',
+    'peer-mass', 'peer-form'
   ]);
   // What the reader keeps where the calendar leaves it to the place or to the
   // celebrant. The first value is the calendar's own.
@@ -1570,7 +1571,9 @@
     // names the second side and comparison anchor with these additive keys.
     const comparisonKeys = parsed.entrance === 'day'
       ? ['compare', 'peer-missal', 'territory'] : ['compare', 'peer-orations', 'peer-cycle', 'peer-alternative', 'peer-witness', 'peer-bible'];
-    const compared = comparisonKeys.filter(function (key) {
+    // Where the second book has several Masses on the day, these name the one read.
+    const peerReading = parsed.entrance === 'day' ? ['peer-mass', 'peer-form'] : [];
+    const compared = comparisonKeys.concat(peerReading).filter(function (key) {
       return has(parsed.recognized, key);
     });
     if (state.requestedMode === 'compare' && (parsed.unknown || []).some(function (row) {
@@ -1605,6 +1608,12 @@
           ));
         }
       });
+      peerReading.forEach(function (key) {
+        if (has(parsed.recognized, key) && (!nonempty(parsed.recognized[key]) || !has(parsed.recognized, 'peer-mass'))) {
+          errors.push(issue('invalid-comparison-peer', key,
+            'the peer Mass and its form need stable identities, and a form needs its Mass', 'url'));
+        }
+      });
       if (errors.length === 0 && parsed.entrance === 'day') {
         const peer = parsed.recognized['peer-missal'];
         const territory = parsed.recognized.territory;
@@ -1632,6 +1641,10 @@
               } }
             ]
           };
+          if (has(parsed.recognized, 'peer-mass')) {
+            state.comparison.sides[1].selectedReadableFormulary = { id: parsed.recognized['peer-mass'] };
+          }
+          if (has(parsed.recognized, 'peer-form')) state.comparison.sides[1].form = parsed.recognized['peer-form'];
         }
       } else if (errors.length === 0) {
         const peer = parsed.recognized['peer-orations'];
@@ -1801,6 +1814,9 @@
         pairs.push(['compare', state.comparison.dimension]);
         pairs.push(['peer-missal', state.comparison.sides[1].edition.id]);
         pairs.push(['territory', state.comparison.anchor.territorialContext]);
+        const second = state.comparison.sides[1];
+        if (second.selectedReadableFormulary) pairs.push(['peer-mass', second.selectedReadableFormulary.id]);
+        if (second.form) pairs.push(['peer-form', second.form]);
       }
       if (state.requestedMode && ['read', 'missal'].indexOf(state.requestedMode) < 0) {
         pairs.push(['ordinary', state.options.ordinary ? '1' : '0']);

@@ -26,6 +26,8 @@ const rendered = [];
 globalThis.document = { createDocumentFragment() { return new Node('fragment'); } };
 globalThis.Triptych = {
   el(tag, className, value) { return new Node(tag, className, value); },
+  titleText(row) { return row.name; },
+  titleNode(tag, row, className) { return new Node(tag, className, row.name); },
   renderProper(proper, _bible, _fragments, options) {
     rendered.push({proper, options});
     return new Node('section', 'proper', proper.text);
@@ -165,4 +167,26 @@ test('view refuses mismatched side evidence, duplicate slots, and a held text wi
   const missingSource = input();
   missingSource.view.units[0].sides[0].event.sourceHooks = [];
   assert.throws(() => View.render(missingSource), /source structure hook/);
+});
+
+test('Day sets out an open choice whole, and says where a part has another place', () => {
+  const open = input();
+  const [collect, gradual] = open.view.units;
+  const held = collect.sides[0].event;
+  open.sides[0].mass.propers.push({name: 'Collect', text: 'other'});
+  const other = Object.assign(structuredClone(held), {id: 'proper/roman-1962/mass/002',
+    sourceHooks: [{kind: 'proper-structure', id: 'roman-1962/mass/002'}]});
+  Object.assign(collect, {key: 'collect', label: 'Collect'});
+  collect.sides[0] = {id: 'roman-1962', status: 'choice-open', event: {id: 'proper-choice/collect',
+    kind: 'proper-choice', options: [{id: 'first', events: [held]}, {id: 'second', events: [other]}]}};
+  Object.assign(gradual, {key: 'proper/roman-1962/mass/001', label: 'Sequence', semanticSlot: null,
+    relation: 'printed-name-only'});
+  gradual.sides[1].elsewhere = true;
+  rendered.length = 0;
+  const result = View.render(open);
+  assert.deepEqual(result.contents.slice(1).map((one) => [one.id, one.label]),
+    [['compare/proper/collect', 'Collect'], ['compare/part/proper/roman-1962/mass/001', 'Sequence']]);
+  assert.match(textOf(result.fragment), /One of these is used\./);
+  assert.deepEqual(rendered.slice(0, 2).map((one) => one.proper.text), ['held', 'other']);
+  assert.match(textOf(result.fragment), /Its Sequence has another place in this Mass\./);
 });

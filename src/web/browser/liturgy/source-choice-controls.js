@@ -2330,6 +2330,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, choiceOptionName: choiceOptionName, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

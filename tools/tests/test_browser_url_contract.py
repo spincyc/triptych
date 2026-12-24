@@ -151,6 +151,9 @@ READER_PROPERS_ADDITIONS = ["text-display", "scripture-companion", "ordinary-lan
 # 2026-12-24: what the calendar leaves to the place or the celebrant is the day's too.
 READER_DAY_DISCLOSURE_KEYS = ["source-notes", "sprinkling", "low-mass-prayers",
                               "epiphany", "ascension", "corpus-christi", "memorials"]
+# 2026-12-24: Compare names the Mass it reads in the second missal, where that
+# missal has several on the day.
+READER_DAY_PEER_KEYS = ["peer-mass", "peer-form"]
 READER_PROPERS_DISCLOSURE_KEYS = ["rubrics", "source-notes"]
 READER_PROPERS_VARIANT_KEYS = ["penitential-act", "creed", "eucharistic-prayer"]
 
@@ -1430,7 +1433,7 @@ class FrozenInventoryTest(unittest.TestCase):
     self.assertEqual(sorted(rows), ["Day", "Propers"])
     self.assertEqual(rows["Day"][0],
                      FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
-                     READER_DAY_DISCLOSURE_KEYS)
+                     READER_DAY_DISCLOSURE_KEYS + READER_DAY_PEER_KEYS)
     self.assertIn("manifest-declared Ordinary variant keys", self.guidance)
     self.assertEqual(rows["Day"][1], ["data"])
     self.assertEqual(rows["Propers"][0], FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +
@@ -1442,7 +1445,7 @@ class FrozenInventoryTest(unittest.TestCase):
     inventory = probe(probe="urlInventory")
     self.assertEqual(inventory["day"]["hash"],
                      FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
-                     READER_DAY_DISCLOSURE_KEYS + FROZEN_DAY_VARIANT_KEYS)
+                     READER_DAY_DISCLOSURE_KEYS + READER_DAY_PEER_KEYS + FROZEN_DAY_VARIANT_KEYS)
     self.assertEqual(inventory["day"]["query"], ["data"])
     self.assertEqual(inventory["propers"]["hash"],
                      FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +

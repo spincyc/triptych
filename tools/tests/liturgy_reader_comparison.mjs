@@ -162,15 +162,11 @@ test('mismatched anchors and unsupported correspondence fail closed', () => {
   assert.throws(() => Comparison.compare(mixed), /same edition, form, formulary, Bible/);
 });
 
-test('duplicate, unmapped, and unresolved Proper choices cannot be paired by position', () => {
+test('the same part twice, or a choice without texts, cannot be paired by position', () => {
   const spec = fixture('day-2026-11-22');
   const duplicate = dayInput(spec);
   duplicate.sides[0].result.events.push(clone(duplicate.sides[0].result.events[0]));
   assert.throws(() => Comparison.compare(duplicate), /duplicate Proper slot/);
-
-  const unmapped = dayInput(spec);
-  unmapped.sides[0].result.events[0].semanticSlot = { state: 'edition-local-unmapped' };
-  assert.throws(() => Comparison.compare(unmapped), /unmapped or unsupported Proper slot/);
 
   const choice = dayInput(spec);
   choice.sides[0].result.events[0].kind = 'proper-choice';
@@ -179,4 +175,66 @@ test('duplicate, unmapped, and unresolved Proper choices cannot be paired by pos
   const open = dayInput(spec);
   open.sides[0].result.unresolvedChoices.push({ id: 'unresolved' });
   assert.throws(() => Comparison.compare(open), /choices that remain unresolved/);
+});
+
+test('a part with no known slot has a row of its own, beside its namesake where there is one', () => {
+  const spec = fixture('day-2026-11-22');
+  const input = dayInput(spec);
+  const [left, right] = input.sides.map((side) => side.result.events);
+  const sequence = (event, id) => Object.assign(clone(event), { id, editionSlotLabel: 'Sequence',
+    heading: null, semanticSlot: { state: 'edition-local-unmapped' } });
+  const at = (events) => events.findIndex((event) => event.semanticSlot.identity?.id === 'gospel');
+  left.splice(at(left), 0, sequence(left[0], 'proper/left/sequence'));
+  const alone = Comparison.compare(input);
+  const row = alone.units.find((unit) => unit.label === 'Sequence');
+  assert.equal(row.relation, 'printed-name-only');
+  assert.equal(row.semanticSlot, null);
+  assert.equal(row.sides[1].status, 'no-event-in-selected-formulary');
+  assert.equal(alone.units.findIndex((unit) => unit === row) + 1,
+    alone.units.findIndex((unit) => unit.semanticSlot === 'gospel'));
+  assert.equal(alone.units.length, spec.expected.unitCount + 1);
+
+  right.splice(at(right), 0, sequence(right[0], 'proper/right/sequence'));
+  const both = Comparison.compare(input).units.filter((unit) => unit.label === 'Sequence');
+  assert.equal(both.length, 1);
+  assert.ok(both[0].sides.every((cell) => cell.event));
+});
+
+test('a part said twice in one Mass is not called missing beside its second place', () => {
+  const input = dayInput(fixture('day-2026-11-22'));
+  const events = input.sides[0].result.events;
+  const collect = events.find((event) => event.semanticSlot.identity.id === 'collect');
+  events.push(Object.assign(clone(collect), { id: collect.id + '-again' }));
+  const rows = Comparison.compare(input).units.filter((unit) => unit.semanticSlot === 'collect');
+  assert.deepEqual(rows.map((row) => row.key), ['collect', 'collect/2']);
+  assert.equal(rows[1].sides[1].elsewhere, true);
+});
+
+test('a choice left open inside a Mass is set out, and a choice made is followed', () => {
+  const input = dayInput(fixture('day-2026-11-22'));
+  const result = input.sides[0].result;
+  const at = result.events.findIndex((event) => event.semanticSlot.identity.id === 'collect');
+  const member = result.events[at];
+  const choice = { id: 'proper-choice/collect', kind: 'proper-choice', group: 'collect',
+    selection: { state: 'required' }, options: [{ id: 'first', events: [member] },
+      { id: 'second', events: [Object.assign(clone(member), { id: 'proper/other' })] }] };
+  result.events[at] = choice;
+  result.unresolvedChoices.push({ id: choice.id, kind: 'unresolved-authorized-choice' });
+  const cell = () => Comparison.compare(input).units.find((unit) => unit.semanticSlot === 'collect').sides[0];
+  assert.equal(cell().status, 'choice-open');
+  assert.equal(cell().event, choice);
+  choice.selection = { state: 'selected', option: 'second' };
+  result.unresolvedChoices.pop();
+  assert.equal(cell().event.id, 'proper/other');
+  assert.equal(cell().others, choice);
+});
+
+test('a calendar that keeps the day alike everywhere stands beside one that divides it', () => {
+  const input = dayInput(fixture('day-2026-11-22'));
+  input.comparison = clone(input.comparison);
+  input.comparison.anchor.territorialContext = 'epiphany-january-6';
+  input.sides[0].result.request.calendar.territory = { id: 'epiphany-january-6' };
+  assert.ok(Comparison.compare(input).units.length);
+  input.sides[1].result.request.calendar.territory = { id: 'epiphany-transferred-to-sunday' };
+  assert.throws(() => Comparison.compare(input), /independently resolve the anchored calendar/);
 });

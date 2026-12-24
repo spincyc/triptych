@@ -189,7 +189,7 @@ try {
   const source = await evaluate(cdp, `({
     hash: location.hash, loads: dayReaderDebug.loads,
     comparison: dayReaderDebug.state.comparison,
-    ordinary: Object.keys(dayReaderDebug.loads).filter((key) => key.startsWith('structure/ordinary/') && !key.endsWith('/index.json'))
+    ordinary: Object.keys(dayReaderDebug.loads).filter((key) => key.startsWith('structure/ordinary/') && !key.endsWith('/index.json') && !key.endsWith('-rites.json'))
   })`);
   assert.match(source.hash, /compare=recension&peer-missal=postconciliar&territory=universal/);
   assert.equal(source.comparison.anchor.territorialContext, 'universal');
@@ -236,11 +236,10 @@ try {
     'territory choices');
   setup = await evaluate(cdp, `({ peer: document.querySelector('#reader-compare-peer').value,
     territory: document.querySelector('#reader-compare-territory').value })`);
-  assert.deepEqual(setup, { peer: 'postconciliar', territory: '' });
-  await evaluate(cdp, `(() => {
-    document.querySelector('#reader-compare-territory').value = 'universal';
-    document.querySelector('#compare-setup').requestSubmit();
-  })()`);
+  // Both calendars keep this day alike everywhere, so there is no place to ask about.
+  assert.deepEqual(setup, { peer: 'postconciliar', territory: 'universal' });
+  assert.equal(await evaluate(cdp, `document.querySelector('#reader-compare-territory').getClientRects().length`), 0);
+  await evaluate(cdp, `document.querySelector('#compare-setup').requestSubmit()`);
   await waitFor(cdp, `dayReaderDebug.ready && dayReaderDebug.mode === 'compare'`,
     'explicit Compare setup');
   assert.match(await evaluate(cdp, 'location.hash'), /peer-missal=postconciliar&territory=universal/);

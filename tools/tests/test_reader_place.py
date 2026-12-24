@@ -252,6 +252,45 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         self.assertEqual(seen["retried"]["date"], "Friday 1 January 2027")
         self.assertIsNone(seen["retried"]["notice"])
 
+    def test_compare_that_does_not_open_leaves_the_address_of_the_page_that_stands(self):
+        compare = ("date=2026-12-06&missal=postconciliar&mode=compare&compare=recension"
+                   "&peer-missal=roman-1962&territory=universal")
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            {"do": "network", "urls": ["*reader-comparison.js*"]},
+            act(f"location.hash = {json.dumps(compare)}; true"),
+            wait("document.querySelector('.reader-notice button')"), wait(READY), act(STATE, "failed"),
+            {"do": "network", "urls": []},
+            *doing(click(".reader-notice button"), "retried"),
+            act("document.querySelectorAll('.compare-unit').length", "units"),
+        ])
+        self.same_reading(seen["before"], seen["failed"], place=False)
+        self.assertIn("could not be opened. The site did not send a usable answer.", seen["failed"]["notice"])
+        self.assertIsNone(seen["retried"]["notice"])
+        self.assertIn("mode=compare", seen["retried"]["hash"])
+        self.assertEqual(seen["units"], len(PARTS))
+
+    def test_compare_asks_which_mass_where_a_book_has_several(self):
+        seen = play([
+            *opening(DAY + "#date=2026-12-25&missal=postconciliar&mode=compare&compare=recension"
+                     "&peer-missal=roman-1962&territory=universal", "open"),
+            act("[...document.querySelectorAll('.compare-choices [data-compare-side]')]"
+                ".map(n => n.querySelectorAll('.candidate-choice-option').length)", "offers"),
+            *doing("document.querySelectorAll('.compare-choices [data-choice-option=dawn]')[1].click()", "one"),
+            *doing(click(".compare-choices [data-choice-option=night]"), "both"),
+            act("document.querySelectorAll('.compare-unit').length", "units"),
+            *doing(click("#next-date"), "next"),
+        ])
+        self.assertEqual(seen["open"]["outcome"], "unresolved")
+        self.assertEqual(seen["offers"], [3, 3])
+        self.assertIn("peer-mass=nativity&peer-form=dawn", seen["one"]["hash"])
+        self.assertNotRegex(seen["one"]["hash"], "&mass=")
+        self.assertEqual((seen["both"]["outcome"], seen["units"]), ("ready", len(PARTS)))
+        self.assertIn("&mass=nativity&form=night", seen["both"]["hash"])
+        # The Mass of one day is no choice for the next.
+        self.assertNotRegex(seen["next"]["hash"], "peer-mass|peer-form|&mass=")
+        self.assertEqual(seen["next"]["outcome"], "ready")
+
     def test_an_unpublished_year_is_said_in_plain_words(self):
         seen = play(opening(DAY + "#date=2015-05-05&missal=postconciliar", "refused"))["refused"]
         self.assertIn("has not been published here for 2015", seen["reading"])

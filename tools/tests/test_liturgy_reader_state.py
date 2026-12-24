@@ -1102,7 +1102,7 @@ class ContractTests(unittest.TestCase):
              "ordinary-lang", "rubrics", "mass", "form", "translation-witness",
              "mode", "location", "text-display", "scripture-companion", "compare", "peer-missal", "territory", "proper-choices",
              "oration-mass", "oration-territory", "source-notes", "sprinkling", "low-mass-prayers",
-             "epiphany", "ascension", "corpus-christi", "memorials", "eucharistic-prayer"],
+             "epiphany", "ascension", "corpus-christi", "memorials", "peer-mass", "peer-form", "eucharistic-prayer"],
         )
         self.assertEqual(
             propers["hash"],
@@ -1307,6 +1307,26 @@ class UrlContractTests(unittest.TestCase):
         self.assertIn("ordinary=0", result["serialized"])
         self.assertEqual(result["serialized"], result["reserialized"])
         self.assertEqual(result["renormalized"]["state"], state)
+
+        chosen = node_call({
+            "op": "url", "entrance": "day", "context": context,
+            "hash": result["serialized"] + "&peer-mass=christ-the-king&peer-form=night",
+            "defaults": {"date": "2026-11-22", "missal": "roman-1962",
+                         "bible": "douay-rheims", "orations": "la"},
+        })
+        self.assertTrue(chosen["normalized"]["ok"], chosen["normalized"]["errors"])
+        self.assertEqual(chosen["normalized"]["state"]["comparison"]["sides"][1], {
+            "id": "postconciliar", "edition": {"id": "postconciliar"}, "calendar": {"id": "postconciliar"},
+            "selectedReadableFormulary": {"id": "christ-the-king"}, "form": "night"})
+        self.assertNotIn("selectedReadableFormulary", chosen["normalized"]["state"])
+        self.assertIn("territory=universal&peer-mass=christ-the-king&peer-form=night", chosen["serialized"])
+        self.assertEqual(chosen["serialized"], chosen["reserialized"])
+        for stray in (result["serialized"] + "&peer-form=night",
+                      "#date=2026-11-22&missal=roman-1962&peer-mass=christ-the-king"):
+            refused = node_call({"op": "url", "entrance": "day", "context": context, "hash": stray,
+                                 "defaults": {"date": "2026-11-22", "missal": "roman-1962",
+                                              "bible": "douay-rheims", "orations": "la"}})
+            self.assertFalse(refused["normalized"]["ok"], stray)
 
         territorial = node_call({
             "op": "url", "entrance": "day", "context": context,
