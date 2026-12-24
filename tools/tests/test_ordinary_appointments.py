@@ -494,6 +494,8 @@ class OrdinaryAppointments(unittest.TestCase):
             maundy_inventory,
             "src/sources/works/triptych/english-completion-20261029-ordinary-joseph/editions/"
             "2026-10-29-study-english/artifacts/continuation-study-en-b83d0df3/artifact.toml",
+            "src/sources/works/triptych/postconciliar-canon-proper-forms-20261224/editions/"
+            "2026-12-24-communicantes-la/artifacts/communicantes-la-305c4a52/artifact.toml",
             "src/sources/works/triptych/postconciliar-common-communicantes-study-english-20261030/editions/"
             "2026-10-30-study-english/artifacts/common-full-names-conclusion-omitted-study-en/artifact.toml",
             "src/sources/works/triptych/postconciliar-common-communicantes-study-english-20261030/work.toml",

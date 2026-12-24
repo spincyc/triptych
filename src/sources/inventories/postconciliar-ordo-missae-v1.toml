@@ -303,7 +303,17 @@ artifacts = ["artifact.triptych.postconciliar-common-communicantes-study-english
 label = "Triptych study English of common Communicantes (not approved Missal English)"
 public_label = "Our own study translation of the Communicantes"
 public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
-caution = "Common form only, with full saints list and omitted conclusion; seasonal proper forms remain unfilled. New AI-authored study English from the separately identified source body and exact Joseph clause. No approved translation, human review, whole2008 identity or recitation authority is claimed."
+caution = "Common form only, with full saints list and omitted conclusion; the seasonal proper forms are held apart. New AI-authored study English from the separately identified source body and exact Joseph clause. No approved translation, human review, whole2008 identity or recitation authority is claimed."
+
+[[witnesses]]
+id = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+lang = "en"
+rights = "project-created"
+artifacts = ["artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"]
+label = "Triptych study English of the proper Communicantes and Hanc igitur (not approved Missal English)"
+public_label = "Our own study translation of the Communicantes and Hanc igitur of the great feasts"
+public_note = "Written by an AI for study and reviewed by no human being. Not approved for liturgical use, and not for recitation."
+caution = "New AI-authored study English of ten Latin texts taken from older books. No approved translation, human review, complete 2008 identity or recitation authority is claimed."
 
 [[witnesses]]
 id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
@@ -399,9 +409,12 @@ what = "A text the day's formulary itself appoints and prints, not the invariant
 # ---------------------------------------------------------------- appointments
 #
 # Variables a DAY appoints (C2 gap G5, 2026-10-19). The formulary's own printed
-# direction is the mass index's `ordinary_appointments`. Neither variable has a
-# default: a day whose formulary records no appointment shows the generic
-# element, which carries no text and names the Missal's own range of options.
+# direction is the mass index's `ordinary_appointments`. The Preface and the
+# dismissal have no default: a day whose formulary records no appointment shows
+# the generic element, which carries no text and names the Missal's own range of
+# options. The Communicantes and Hanc igitur have one, the common form that the
+# Order of Mass prints; their own headings give the two octaves as spans, for any
+# Mass of those days, and the movable feasts name their form at the Mass itself.
 
 [[appointments]]
 variable = "preface"
@@ -425,6 +438,40 @@ name = "The Dismissal"
 what = "Which dismissal the day's formulary appoints, where it prints one. Recorded for the paschal dismissal with a double Alleluia throughout the Octave of Easter (Easter Sunday through the Second Sunday of Easter, per 2002 Missal nn. 69 and 78, pp. 224-232) and on Pentecost Sunday, Mass during the Day (p. 267)."
 options = [
   { id = "paschal-double-alleluia", name = "Ite, missa est, with a double Alleluia" },
+]
+
+[[appointments]]
+variable = "communicantes"
+name = "The Communicantes"
+what = "Which form of the Communicantes the Roman Canon has on this day (Order of Mass, n. 86). Holy Thursday and the Easter Vigil have theirs in their own order."
+default = "common"
+default_basis = "Missale Romanum 2002, Ordo Missae n. 86 (digital PDF pp. 348-350): the common form, and proper forms only for the days that the headings name."
+options = [
+  { id = "common", name = "The common form" },
+  { id = "nativitate-nocte", name = "The form for Christmas, with the words for the night" },
+  { id = "nativitate", name = "The form for Christmas and its octave" },
+  { id = "epiphania", name = "The form for the Epiphany" },
+  { id = "pascha", name = "The form for Easter and its octave" },
+  { id = "ascensione", name = "The form for the Ascension" },
+  { id = "pentecoste", name = "The form for Pentecost" },
+]
+spans = [
+  { option = "nativitate", from = "12-25", to = "01-01", locus = "Missale Romanum 2002 digital PDF p. 349, n. 86: In Nativitate Domini et per octavam; p. 313: the day reading from the Mass at Dawn to the octave day inclusive." },
+  { option = "pascha", anchor = "easter", from = 0, to = 7, locus = "Missale Romanum 2002 digital PDF p. 349, n. 86: A Missa Vigiliae paschalis usque ad dominicam II Paschae; p. 321: the day reading after the Easter Vigil." },
+]
+
+[[appointments]]
+variable = "hanc_igitur"
+name = "The Hanc igitur"
+what = "Which form of the Hanc igitur the Roman Canon has on this day (Order of Mass, n. 87). Holy Thursday and the Easter Vigil have theirs in their own order."
+default = "common"
+default_basis = "Missale Romanum 2002, Ordo Missae n. 87 (digital PDF p. 350): the common form, and a proper form only from the Easter Vigil to the Second Sunday of Easter."
+options = [
+  { id = "common", name = "The common form" },
+  { id = "pascha", name = "The form for Easter and its octave" },
+]
+spans = [
+  { option = "pascha", anchor = "easter", from = 0, to = 7, locus = "Missale Romanum 2002 digital PDF p. 350, n. 87: A Missa Vigiliae paschalis usque ad dominicam II Paschae; p. 321: the day reading after the Easter Vigil." },
 ]
 
 # ================================================================ A. Ritus initiales
@@ -1581,7 +1628,8 @@ latin_incipit = "Communicantes, et memoriam venerantes"
 missal_number = "n. 86"
 absent_english = "official-exemplar-not-carried"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
-note = "Both Latin (qualified-public-domain: 1922 Mame body with the 13 November 1962 Saint Joseph insertion, AAS 54 p. 873 / 1962 n. 1090) and study English carry the common form only, with full saints list and the optional parenthesized closing formula omitted per 2002 nn. 32 and 86. Seasonal proper Communicantes forms remain unfilled; complete 2008 authentication is not asserted."
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["common"], or_unappointed = true, basis = "The common form of n. 86, said on every day that has no form of its own. A Mass that has its own names it, so without a date this is the form of the others." }]
+note = "Both Latin (qualified-public-domain: 1922 Mame body with the 13 November 1962 Saint Joseph insertion, AAS 54 p. 873 / 1962 n. 1090) and study English carry the common form only, with full saints list and the optional parenthesized closing formula omitted per 2002 nn. 32 and 86. The proper Communicantes forms are elements of their own; complete 2008 authentication is not asserted."
 
 [sections.elements.english]
 witness = "edition.triptych.postconciliar-common-communicantes-study-english-20261030.study-english-20261030"
@@ -1589,7 +1637,7 @@ artifact = "artifact.triptych.postconciliar-common-communicantes-study-english-2
 elements = ["communicantes-common-full-names-conclusion-omitted"]
 column = "english"
 relation = "own"
-reading_note = "Our own study translation of the common form, with all the saints and without the conclusion. The forms proper to great feasts are not here. Not approved for liturgical use or recitation."
+reading_note = "Our own study translation of the common form, with all the saints and without the conclusion. The great feasts have forms of their own. Not approved for liturgical use or recitation."
 note = "SOURCE-ONLY COMMON FORM; UNCOLLATED to complete controlling2008 wording. Fresh project English from the complete historical Mame common body and the separately authorized exact Joseph clause, with every source name retained and the whole older conclusion excluded. It is not an English witness of any seasonal proper Communicantes, an approved translation, or an appointment ruling. The clause short-phrase basis supplies no English permission; this English has the independent project-created study-translation route."
 
 [sections.elements.latin]
@@ -1600,8 +1648,188 @@ column = "latin"
 relation = "antecedent"
 collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
-reading_note = "The common form in the Latin of 1922 (Mame), with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. All the saints are given, without the conclusion, which the 2002 Missal makes optional. The forms proper to great feasts are not here."
+reading_note = "The common form in the Latin of 1922 (Mame), with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. All the saints are given, without the conclusion, which the 2002 Missal makes optional. The great feasts have forms of their own."
 note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002 BODY. Common Communicantes body through muniamur auxilio., incorporating the Saint Joseph insertion first published by the Sacred Congregation of Rites on 13 November 1962 (AAS 54, p. 873; reprinted 1962 typical edition n. 1090). Collated visually against Missale Romanum 2002 digital PDF pp. 348-349 (n. 86): every word of the common body agrees (2002 places Iacobi through Damiani and the closing formula Per Christum Dominum nostrum. Amen. in red optional parentheses per n. 32). The optional closing formula is omitted here to match the carried study English side and avoid the 1962 eundem variant. Bounded 2008 Variationes (Notitiae 503-504, p. 372) names no lexical change here."
+
+[[sections.elements]]
+key = "communicantes-nativitate-nocte"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for Christmas Night"
+latin_incipit = "Communicantes, et noctem sacratissimam celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["nativitate-nocte"], basis = "Said at the Vigil Mass and the Mass during the Night (Missale Romanum 2002 digital PDF p. 313, and pp. 104-105)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-nativitate-nocte"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Christmas, with the words for the night, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-nativitate-nocte"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Christmas, with the words for the night. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
+[[sections.elements]]
+key = "communicantes-nativitate"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for Christmas and its Octave"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["nativitate"], basis = "Said from the Mass at Dawn to the octave day inclusive (Missale Romanum 2002 digital PDF pp. 313 and 349)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-nativitate"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Christmas and its octave, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-nativitate"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Christmas and its octave. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
+[[sections.elements]]
+key = "communicantes-epiphania"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for the Epiphany"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["epiphania"], basis = "Said on the Solemnity of the Epiphany (Missale Romanum 2002 digital PDF pp. 114, 316 and 349)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-epiphania"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for the Epiphany, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-epiphania"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for the Epiphany. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
+[[sections.elements]]
+key = "communicantes-pascha"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for Easter and its Octave"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["pascha"], basis = "Said to the Second Sunday of Easter inclusive (Missale Romanum 2002 digital PDF pp. 225-231, 321 and 349-350)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-pascha"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Easter and its octave, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-pascha"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Easter and its octave. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
+[[sections.elements]]
+key = "communicantes-ascensione"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for the Ascension"
+latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["ascensione"], basis = "Said on the Ascension of the Lord (Missale Romanum 2002 digital PDF pp. 255-256, 324 and 349)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-ascensione"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for the Ascension, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-ascensione"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for the Ascension. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
+[[sections.elements]]
+key = "communicantes-pentecoste"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Communicantes for Pentecost"
+latin_incipit = "Communicantes, et diem sacratissimum Pentecostes celebrantes"
+missal_number = "n. 86"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "communicantes", options = ["pentecoste"], basis = "Said on Pentecost Sunday, also at its Vigil Mass (Missale Romanum 2002 digital PDF pp. 265, 267 and 350)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-pentecoste"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Pentecost. Its beginning, as far as “sed et memoriam”, is from an old Roman sacramentary (Patrologia Latina 78, column 112), because the Missals of 1922 and 1962 have another word there. The rest is from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. Communicantes to memoriam from Migne PL 78, col. 112B, which has in igneis linguis; venerantes to Iesu Christi from Mame 1922 printed p. 334, which there reads innumeris linguis and is not followed for that word; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-pentecoste"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Pentecost. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
 
 [[sections.elements]]
 key = "hanc-igitur"
@@ -1612,6 +1840,7 @@ latin_incipit = "Hanc igitur oblationem servitutis nostrae"
 missal_number = "n. 87"
 absent_english = "official-exemplar-not-carried"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "hanc_igitur", options = ["common"], or_unappointed = true, basis = "The common form of n. 87, said on every day that has no form of its own. A Mass that has its own names it, so without a date this is the form of the others." }]
 
 
 [sections.elements.english]
@@ -1634,6 +1863,37 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.coldrev-pc-ordo-collation-20261125"
 target_wording = "word-exact"
 note = "ANTECEDENT, NOT THE CONTROLLING EDITION. The 1861 Cummiskey Latin column prints this block across pp. xxxiv-xxxv, leaves 44-45, with an em rule before italic Amen. The target passage records an optional parenthesised conclusion and a proper Easter form, but the study quotes no complete n. 87 text. The literal older row is carried as an uncollated antecedent and does not claim the target's configuration or wording. 2026-11-25 visual collation against 2002 PDF p. 350 (n. 87) & 2008 Variationes (p. 372): word-exact over all printed words (2002 parenthesizes the optional closing formula per n. 32; jubeas/iubeas orthography only)."
+[[sections.elements]]
+key = "hanc-igitur-pascha"
+kind = "prayer"
+speaker = "priest"
+name = "Eucharistic Prayer I — Hanc igitur for Easter and its Octave"
+latin_incipit = "Hanc igitur oblationem servitutis nostrae"
+missal_number = "n. 87"
+alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
+conditions = [{ kind = "appointed", variable = "hanc_igitur", options = ["pascha"], basis = "Said to the Second Sunday of Easter inclusive (Missale Romanum 2002 digital PDF pp. 225-231, 321 and 349-350)." }]
+
+[sections.elements.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la.hanc-igitur-la-a7f0cfe8"
+elements = ["hanc-igitur-pascha"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+target_wording = "word-exact"
+reading_note = "The form for Easter and its octave, from the Tours Missal of 1922. The words are those of the 2002 Missal, which makes the conclusion optional."
+note = "ANTECEDENT, NOT THE CONTROLLING EDITION. Mame 1922, compared word for word with the 2002 page: every word agrees. No complete 2008 identity is claimed."
+
+[sections.elements.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["hanc-igitur-pascha"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Easter and its octave. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
+
 [[sections.elements]]
 key = "quam-oblationem"
 kind = "prayer"
@@ -2926,6 +3186,27 @@ caution = "Published on a qualified basis, never as plain public domain: the not
 artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-ordinary-qpd.2026-11-25-communicantes-qpd.coldrev-pc-communicantes-qpd-8a7ce0a2"]
 
 [[witnesses]]
+id = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+lang = "la"
+label = "Proper Communicantes Latin (1922 Mame and Migne PL 78, with the 1962 Saint Joseph insertion, qualified-public-domain)"
+public_label = "The Communicantes of the great feasts: Tours Missal of 1922, for Pentecost also Patrologia Latina 78, with Saint Joseph’s name from the 1962 Missal"
+public_note = "Published on a qualified basis, not as plain public domain; the notice beside the words says why. The name was added on 13 November 1962 (AAS 54, p. 873). Not a copy of the 2008 altar Missal, and not for recitation."
+rights = "qualified-public-domain"
+acknowledgement = "Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission."
+caution = "Published on a qualified basis, never as plain public domain: the notice printed with these words says why. Each proper head is joined to the common continuation with the Saint Joseph insertion of 13 November 1962 (AAS 54, p. 873), and the optional closing formula is omitted. For Pentecost, Communicantes to memoriam is from Migne PL 78, col. 112. Not an authenticated 2008 altar Missal and not for recitation."
+artifacts = ["artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"]
+
+[[witnesses]]
+id = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la"
+lang = "la"
+label = "Proper Hanc igitur Latin (Mame, 1922), collated to 2002"
+public_label = "The Hanc igitur of Holy Thursday and Easter: Tours Missal of 1922"
+public_note = "It agrees word for word with the 2002 Missal. Not the 2008 altar Missal, and not for recitation."
+rights = "public-domain"
+caution = "Public-domain Latin printed before 1931, collated word for word against 2002 n. 87 and the Mass of the Lord's Supper n. 21. For Holy Thursday the closing formula is omitted, because 1922 has one word more there. Not an authenticated 2008 exemplar or text for recitation."
+artifacts = ["artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la.hanc-igitur-la-a7f0cfe8"]
+
+[[witnesses]]
 id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
 lang = "la"
 label = "Historical Latin Preface (Schott, Herder 1929), collated word-exact to 2002"
@@ -3682,8 +3963,9 @@ last = "symbolum/oratio-universalis"
 mass = "mass-of-the-lords-supper"
 form_id = "main"
 locus = "Missale Romanum 2002, Feria V in Cena Domini, Ad Missam vespertinam, nos. 1–44, PDF pp. 181–190. Gloria with bells (no. 7); washing of feet where a pastoral reason suggests it (nos. 10–12); Universal Prayer without the Creed (no. 13); own forms in the Roman Canon (nos. 17–23); transfer of the Sacrament after the Prayer after Communion (nos. 37–41), or the usual end of Mass where the Passion is not celebrated next day in the same church (no. 44)."
-exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur", "prex-eucharistica/qui-pridie"]
+exclude = ["symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/qui-pridie"]
 exclude_ranges = [
+  { first = "prex-eucharistica/communicantes", last = "prex-eucharistica/hanc-igitur-pascha" },
   { first = "ritus-conclusionis/benedictio", last = "ritus-conclusionis/recessus" },
 ]
 include = ["ritus-initiales/gloria-in-excelsis"]
@@ -3709,9 +3991,27 @@ speaker = "priest"
 latin_incipit = "Communicantes, et diem sacratissimum celebrantes"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 direction = "On this evening the Roman Canon has its own form of this prayer."
-absent_latin = "official-exemplar-not-carried"
-absent_english = "official-exemplar-not-carried"
 absent_spanish = "spanish-misal-restricted"
+
+[special_mass_frames.parts.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-cena-domini"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Holy Thursday, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[special_mass_frames.parts.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-cena-domini"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Holy Thursday. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
 
 [[special_mass_frames.parts]]
 key = "hanc-igitur"
@@ -3723,9 +4023,27 @@ speaker = "priest"
 latin_incipit = "Hanc igitur oblationem servitutis nostrae"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 direction = "On this evening the Roman Canon has its own form of this prayer."
-absent_latin = "official-exemplar-not-carried"
-absent_english = "official-exemplar-not-carried"
 absent_spanish = "spanish-misal-restricted"
+
+[special_mass_frames.parts.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la.hanc-igitur-la-a7f0cfe8"
+elements = ["hanc-igitur-cena-domini"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Holy Thursday, from the Tours Missal of 1922. The words are those of the 2002 Missal. The conclusion, which that Missal makes optional, is left out, because the older book has one word more there."
+note = "ANTECEDENT, NOT THE CONTROLLING EDITION. Mame 1922, compared word for word with the 2002 page: every word agrees as far as the text is given. The conclusion is omitted: 1922 has Per eumdem Christum, 2002 Per Christum in brackets. No complete 2008 identity is claimed."
+
+[special_mass_frames.parts.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["hanc-igitur-cena-domini"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Holy Thursday. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
 
 [[special_mass_frames.parts]]
 key = "qui-pridie"
@@ -3972,10 +4290,11 @@ last = "good-friday/departure"
 mass = "easter-vigil"
 form_id = "main"
 locus = "Missale Romanum 2002, Vigilia paschalis in nocte sancta, nos. 7–69, PDF pp. 205–224. Lucernarium (nos. 8–19); Liturgy of the Word with seven readings from the Old Testament, Gloria, Collect, Epistle, Alleluia and Gospel (nos. 20–36); Baptismal Liturgy with its branches (nos. 37–58), without the Creed; Eucharist (nos. 59–69). Own forms in the Roman Canon: Ordo Missae nos. 86–87, PDF pp. 349–350."
-exclude = ["ritus-initiales/introitus", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum", "prex-eucharistica/communicantes", "prex-eucharistica/hanc-igitur"]
+exclude = ["ritus-initiales/introitus", "symbolum/symbolum-nicaenum", "symbolum/symbolum-apostolicum"]
 exclude_ranges = [
   { first = "ritus-initiales/actus-paenitentialis-i", last = "ritus-initiales/kyrie" },
   { first = "liturgia-verbi/lectio-prima", last = "liturgia-verbi/acclamatio-ante-evangelium" },
+  { first = "prex-eucharistica/communicantes", last = "prex-eucharistica/hanc-igitur-pascha" },
 ]
 include = ["ritus-initiales/gloria-in-excelsis"]
 
@@ -4083,9 +4402,27 @@ speaker = "priest"
 latin_incipit = "Communicantes, et noctem sacratissimam celebrantes"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
-absent_latin = "official-exemplar-not-carried"
-absent_english = "official-exemplar-not-carried"
 absent_spanish = "spanish-misal-restricted"
+
+[special_mass_frames.parts.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+elements = ["communicantes-pascha-nocte"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+reading_note = "The form for Easter, with the words for the night, from the Tours Missal of 1922, with Saint Joseph’s name as added on 13 November 1962 (AAS 54, p. 873), published on a qualified basis. The words are those of the 2002 Missal. All the saints are given, without the conclusion, which that Missal makes optional."
+note = "QUALIFIED-PUBLIC-DOMAIN, COLLATED TO 2002. The proper head from Mame 1922; from sed et beati Ioseph the common continuation with the insertion of 13 November 1962. Compared word for word with the 2002 page: every word agrees as far as the text is given. The optional closing formula is omitted, as in the common form. No complete 2008 identity is claimed."
+
+[special_mass_frames.parts.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["communicantes-pascha-nocte"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Easter, with the words for the night. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
 
 [[special_mass_frames.parts]]
 key = "hanc-igitur"
@@ -4097,9 +4434,28 @@ speaker = "priest"
 latin_incipit = "Hanc igitur oblationem servitutis nostrae"
 alternatives = [{ group = "eucharistic-prayer", option = "ep-i" }]
 direction = "From the Easter Vigil to the Second Sunday of Easter the Roman Canon has its own form of this prayer."
-absent_latin = "official-exemplar-not-carried"
-absent_english = "official-exemplar-not-carried"
 absent_spanish = "spanish-misal-restricted"
+
+[special_mass_frames.parts.latin]
+witness = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la.hanc-igitur-la-a7f0cfe8"
+elements = ["hanc-igitur-pascha"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.canon-proper-forms-collation-20261224"
+target_wording = "word-exact"
+reading_note = "The form for Easter and its octave, from the Tours Missal of 1922. The words are those of the 2002 Missal, which makes the conclusion optional."
+note = "ANTECEDENT, NOT THE CONTROLLING EDITION. Mame 1922, compared word for word with the 2002 page: every word agrees. No complete 2008 identity is claimed."
+
+[special_mass_frames.parts.english]
+witness = "edition.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224"
+artifact = "artifact.triptych.postconciliar-canon-proper-forms-study-english-20261224.study-english-20261224.proper-forms-study-en-f3d4ed25"
+elements = ["hanc-igitur-pascha"]
+column = "english"
+relation = "own"
+reading_note = "Our own study translation of the form for Easter and its octave. Not approved for liturgical use or recitation."
+note = "New project study English of the Latin beside it, in the wording of the study English of the common form. Not an approved translation."
 
 [[special_mass_frames.seats]]
 id = "vigil-fire"
@@ -4394,6 +4750,13 @@ spanish-misal-restricted = [
   "praeparatio-donorum/commixtio",
   "praeparatio-donorum/benedictus-es-vinum",
   "prex-eucharistica/communicantes",
+  "prex-eucharistica/communicantes-nativitate-nocte",
+  "prex-eucharistica/communicantes-nativitate",
+  "prex-eucharistica/communicantes-epiphania",
+  "prex-eucharistica/communicantes-pascha",
+  "prex-eucharistica/communicantes-ascensione",
+  "prex-eucharistica/communicantes-pentecoste",
+  "prex-eucharistica/hanc-igitur-pascha",
   "prex-eucharistica/qui-pridie",
   "prex-eucharistica/prex-eucharistica-ii",
   "prex-eucharistica/prex-eucharistica-iii",

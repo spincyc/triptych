@@ -14,11 +14,11 @@ const structure = load('propers/postconciliar'), rubrics = load('rubrics/postcon
 const ordinary = load('ordinary/postconciliar');
 const fixture = readProductJSON(root, 'tools/tests/fixtures/liturgy-reader-state/v1/day-postconciliar-2026-11-29.json');
 
-function read(date, mass, form) {
+function read(date, mass, form, territory) {
   const request = JSON.parse(JSON.stringify(fixture.requested));
   delete request.selectedReadableFormulary;
   Object.assign(request, { civilDate: date, requestedMode: 'missal' }, mass ? { selectedReadableFormulary: { id: mass } } : {},
-    form ? { form } : {});
+    form ? { form } : {}, territory ? { calendar: { id: 'postconciliar', territory: { id: territory } } } : {});
   request.options = { ordinary: true, legitimate: {} };
   const derived = M.derive({ date, year: load('calendar/postconciliar/' + date.slice(0, 4)), rubrics });
   return { branch: derived.options[0], result: A.adaptDay({ request, derived, structure, ordinary }) };
@@ -99,6 +99,63 @@ const parts = {
       assert.ok(element.direction || absent.some(one => one !== 'not-a-text') ||
         frame.seats.some(seat => seat.anchor === element.key), element.key + ' is a bare name');
     }));
+  },
+  canon() {
+    const elements = new Map(ordinary.sections.flatMap(one => one.elements)
+      .concat(ordinary.special_mass_frames.flatMap(one => (one.parts || []).map(part => part.element))).map(one => [one.key, one]));
+    const said = result => result.events.map(one => one.id.replace(/^ordinary-element\//, ''))
+      .filter(one => /\/(?:communicantes|hanc-igitur)/.test(one)).map(one => one.replace(/^prex-eucharistica\//, ''));
+    const words = (key, lang) => {
+      const element = elements.get(key) || elements.get('prex-eucharistica/' + key);
+      return element.translations.find(one => one.lang === lang).text;
+    };
+    const COMMON = ['communicantes', 'hanc-igitur'];
+    const own = name => ['communicantes-' + name, 'hanc-igitur'];
+    const EASTER = ['communicantes-pascha', 'hanc-igitur-pascha'];
+    [['2026-12-25', own('nativitate-nocte'), 'nativity', 'vigil'], ['2026-12-25', own('nativitate-nocte'), 'nativity', 'night'],
+      ['2026-12-25', own('nativitate'), 'nativity', 'dawn'], ['2026-12-25', own('nativitate'), 'nativity', 'day'],
+      ['2026-12-26', own('nativitate')], ['2026-12-27', own('nativitate')], ['2026-12-28', own('nativitate')],
+      ['2026-12-29', own('nativitate')], ['2026-12-29', own('nativitate'), 'saint-thomas-becket-bishop-martyr'],
+      ['2027-01-01', own('nativitate')], ['2027-01-02', COMMON], ['2026-12-23', COMMON],
+      ['2027-01-03', own('epiphania'), 'epiphany', 'day', 'epiphany-transferred-to-sunday'],
+      ['2027-01-06', own('epiphania'), 'epiphany', 'vigil', 'epiphany-january-6'], ['2027-01-06', own('epiphania'), 'epiphany', 'day', 'epiphany-january-6'],
+      ['2027-01-07', COMMON, 'christmas-january-7', null, 'epiphany-january-6'],
+      ['2026-04-05', EASTER], ['2026-04-10', EASTER], ['2026-04-12', EASTER], ['2026-04-13', COMMON, 'easter-2-monday'],
+      ['2026-05-14', own('ascensione'), 'ascension', 'day', 'ascension-thursday'], ['2026-05-14', own('ascensione'), 'ascension', 'vigil', 'ascension-thursday'],
+      ['2026-05-17', own('ascensione'), 'ascension', 'day', 'ascension-transferred-to-sunday'],
+      ['2026-05-24', own('pentecoste'), 'pentecost', 'vigil'], ['2026-05-24', own('pentecoste'), 'pentecost', 'extended-vigil'],
+      ['2026-05-24', own('pentecoste'), 'pentecost', 'day'],
+      ['2026-05-25', COMMON], ['2026-07-05', COMMON],
+      ['2026-04-02', ['mass-of-the-lords-supper/communicantes', 'mass-of-the-lords-supper/hanc-igitur'], 'mass-of-the-lords-supper'],
+      ['2026-04-04', ['easter-vigil/communicantes', 'easter-vigil/hanc-igitur'], 'easter-vigil']
+    ].forEach(([date, wanted, mass, form, territory]) =>
+      assert.deepEqual(said(read(date, mass, form, territory).result), wanted, [date, mass, form].join(' ')));
+
+    // A Mass opened by its name has no date: it has its own form, and any other the common one.
+    const named = appointments => {
+      const held = S.resolveElements(ordinary, {}, { 'appointment-context': { appointments } });
+      assert.ok(!held.unresolved.some(one => /communicantes|hanc-igitur/.test(one.element)));
+      return held.shown.map(one => one.element.key.replace(/^prex-eucharistica\//, '')).filter(one => /^(?:communicantes|hanc-igitur)/.test(one));
+    };
+    assert.deepEqual(named({}), COMMON);
+    assert.deepEqual(named({ communicantes: 'epiphania' }), own('epiphania'));
+
+    // Each form is one whole prayer, with the word for the night or for the day and never both.
+    const tail = text => text.slice(text.indexOf('sed et beati Ioseph'));
+    [...elements.keys()].filter(one => /communicantes/.test(one)).forEach(key => {
+      const text = words(key, 'la');
+      assert.ok(text.startsWith('Communicantes, et '), key);
+      assert.equal(tail(text), tail(words('communicantes', 'la')), key);
+      assert.equal(text.split('memoriam venerantes').length, 2, key);
+      const night = /nocte$|^easter-vigil/.test(key);
+      assert.equal(/noctem sacratissimam/.test(text), night, key);
+      assert.equal(/most holy night/.test(words(key, 'en')), night, key);
+      if (night) assert.ok(!/diem sacratissimum/.test(text), key);
+    });
+    // The tongues of this Missal are of fire; the older books count them.
+    assert.match(words('communicantes-pentecoste', 'la'), /in igneis linguis apparuit/);
+    assert.ok(!/innumeris/.test(words('communicantes-pentecoste', 'la')));
+    assert.match(words('hanc-igitur-pascha', 'la'), /quos regenerare dignatus es ex aqua et Spiritu Sancto/);
   }
 };
 parts[part]();

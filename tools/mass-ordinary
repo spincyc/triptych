@@ -1998,6 +1998,7 @@ PART_PLACES = ("before", "after")
 PART_FIELDS = {
     "key", "name", "kind", "speaker", "latin_incipit", "missal_number", "direction",
     "alternatives", "absent_latin", "absent_english", "absent_spanish", *PART_PLACES,
+    *(SIDE_BLOCKS[language["lang"]] for language in FRAME_LANGUAGES),
 }
 
 
@@ -2007,26 +2008,30 @@ def special_frame_parts(row: dict, keys: list[str], build, absences: dict, where
     A part is an element like any other, built and checked by the same code. It
     stands before or after one element of the common Order, whether or not that
     element is said at this Mass. A part that names no absence has no words of
-    its own; one whose words the book prints and this project does not hold
-    names the reason for each language.
+    its own; one whose words the book prints has, for each language, the text
+    that this project holds or the reason why it holds none.
     """
     declared = row.get("parts", [])
     if not isinstance(declared, list):
         raise SourceError(f"{where}: malformed special Mass frame parts")
     sides = [language["absent"] for language in LANGUAGES]
+    texts = {language["absent"]: SIDE_BLOCKS[language["lang"]] for language in FRAME_LANGUAGES}
     parts = []
     for entry in declared:
         place = [side for side in PART_PLACES if isinstance(entry, dict) and side in entry]
-        withheld = [side for side in sides if isinstance(entry, dict) and "absent_" + side in entry]
+        printed = [side for side in sides if isinstance(entry, dict)
+                   and ("absent_" + side in entry or texts.get(side) in entry)]
         if (len(place) != 1 or set(entry) - PART_FIELDS or entry[place[0]] not in keys
-                or withheld and withheld != sides
+                or printed and printed != sides
+                or any("absent_" + side in entry and texts.get(side) in entry for side in sides)
                 or any(not isinstance(entry.get(field), str) or not entry[field].strip()
                        for field in {"key", "name"} | (entry.keys() & {"direction", "missal_number"}))):
             raise SourceError(f"{where}: invalid special Mass frame part {entry!r}")
         if entry.get("absent_spanish", "not-a-text") not in absences:
             raise SourceError(f"{where}: unknown absence at special Mass frame part {entry['key']}")
         element = build({"key": row["mass"], "elements": [
-            {"kind": "prayer" if withheld else "rubric", **{"absent_" + side: "not-a-text" for side in sides}}
+            {"kind": "prayer" if printed else "rubric",
+             **{"absent_" + side: "not-a-text" for side in sides if not printed}}
             | {key: value for key, value in entry.items() if key not in ("direction", *PART_PLACES)}
         ]})[0]
         element["absent"]["spanish"] = entry.get("absent_spanish", "not-a-text")
@@ -5796,7 +5801,7 @@ def render_ordinary(
             for section in one["sections"]
             for element in section["elements"]
             for condition in element.get("conditions") or []
-            if condition.get("kind") == "unappointed"
+            if condition.get("kind") == "unappointed" or condition.get("or_unappointed") is True
         }
         notices = witness_notices(one)
         absence_labels = {row["key"]: row["label"] for row in one.get("absences", [])}
