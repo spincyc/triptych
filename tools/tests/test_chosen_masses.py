@@ -112,6 +112,20 @@ class ChosenMassTests(unittest.TestCase):
         self.assertLessEqual(week, set(self.masses["roman-pre-1955"]))
         self.assertNotIn("votive-sacred-heart", self.masses["roman-pre-1955"])
 
+    def test_the_votive_masses_for_various_needs(self):
+        both = {"votive-" + key for key in (
+            "pope-election", "pope-coronation", "bishop-anniversary", "propagation-faith", "defense-church",
+            "unity-church", "war", "peace", "mortality", "remission-sins", "travellers", "sick", "sick-one",
+            "sick-dying", "good-death", "any-necessity")}
+        later = {"votive-" + key for key in (
+            "religious-profession-men", "religious-profession-women", "ecclesiastical-vocations",
+            "ecclesiastical-perseverance", "religious-vocations", "sick-dying-several")}
+        self.assertLessEqual(both | later, set(self.masses["roman-1962"]))
+        self.assertLessEqual(both, set(self.masses["roman-pre-1955"]))
+        self.assertFalse(later & set(self.masses["roman-pre-1955"]))
+        self.assertEqual(self.masses["roman-pre-1955"]["votive-defense-church"]["name"], "Missa contra paganos")
+        self.assertEqual(self.masses["roman-pre-1955"]["votive-unity-church"]["name"], "Missa ad tollendum schisma")
+
     def test_season_chants_of_a_votive_mass_are_offered_one_at_a_time(self):
         for name, masses in self.masses.items():
             for key, mass in masses.items():

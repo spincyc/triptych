@@ -1618,6 +1618,18 @@ recension_coverage:
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-votive-masses-for-needs
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-votive-masses-for-needs-v1.toml
+    basis: >-
+      An independent reader read each of the 44 inherited prayers in full on the page
+      images of both printings, from typed texts with five altered words, and reported all
+      five. The collating agent read them on the 1922 images and compared them by script
+      with the typeset text of Bonn. The chants were not compared.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: bonn-holy-week-scripture
     domains: [propers]
     grade: page-image-collated
@@ -2515,6 +2527,8 @@ attested_appointments:
     preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1041, printed p. [75], Praefatio de Cruce; expected-target row roman-pre-1955:body:votive-cross:preface-referral:1"}
   votive-passion:
     preface: {option: sancta-cruce, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1043, printed p. [77], Praefatio de Cruce; expected-target row roman-pre-1955:body:votive-passion:preface-referral:1"}
+  votive-pope-coronation:
+    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae votivae, artifact p. 1048, printed p. [82], Praefatio de Apostolis; expected-target row roman-pre-1955:body:votive-pope-coronation:preface-referral:1"}
 withheld_frames:
   basis: >-
     The 1962 edition independently places the Lenten prayer over the people
@@ -9474,3 +9488,105 @@ sections:
         Neither Bonn (PDF 1025-1044) nor Tours 1922 (PDF 938-954) prints a Mass of the
         Sacred Heart among the votive Masses for the days of the week. Both give it on the
         feast.
+    - key: votive-pope-coronation
+      name: In die Creationis et Coronationis Papae et in eorum dierum Anniversario
+      departure: renamed
+      basis: >-
+        Bonn PDF 1046-1048 prints this title. Tours 1922 PDF 957 prints it with a small
+        letter in anniversario. The older books have the Mass for the day of the election
+        too.
+
+    - key: votive-bishop-anniversary
+      name: In Anniversario Electionis et Consecrationis Episcopi
+      departure: renamed
+      basis: >-
+        Bonn PDF 1049-1050 prints this title; Tours 1922 PDF 960 prints In anniversario
+        Elect. et Consecr. Episcopi.
+
+    - key: votive-religious-profession-men
+      name: In die professionis religiosorum
+      registry: 1962-M-votive-religious-profession-men
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1044-1076) nor Tours 1922 (PDF 955-987) prints this Mass among
+        the votive Masses for various needs.
+
+    - key: votive-religious-profession-women
+      name: In die professionis religiosarum
+      registry: 1962-M-votive-religious-profession-women
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1044-1076) nor Tours 1922 (PDF 955-987) prints this Mass among
+        the votive Masses for various needs.
+
+    - key: votive-ecclesiastical-vocations
+      name: Ad vocationes ecclesiasticas petendas
+      registry: 1962-M-votive-ecclesiastical-vocations
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1044-1076) nor Tours 1922 (PDF 955-987) prints this Mass among
+        the votive Masses for various needs.
+
+    - key: votive-ecclesiastical-perseverance
+      name: Ad vocationes ecclesiasticas servandas
+      registry: 1962-M-votive-ecclesiastical-perseverance
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1044-1076) nor Tours 1922 (PDF 955-987) prints this Mass among
+        the votive Masses for various needs.
+
+    - key: votive-religious-vocations
+      name: Ad vocationes religiosas petendas et fovendas
+      registry: 1962-M-votive-religious-vocations
+      kind: votive
+      departure: absent
+      basis: >-
+        Neither Bonn (PDF 1044-1076) nor Tours 1922 (PDF 955-987) prints this Mass among
+        the votive Masses for various needs.
+
+    - key: votive-defense-church
+      name: Missa contra paganos
+      departure: renamed
+      basis: >-
+        Bonn PDF 1056-1058 and Tours 1922 PDF 967-969 print this title over the same
+        words. The 1962 book calls the Mass Pro Ecclesiae defensione.
+
+    - key: votive-unity-church
+      name: Missa ad tollendum schisma
+      departure: renamed
+      basis: >-
+        Bonn PDF 1058-1060 and Tours 1922 PDF 969-972 print this title over the same
+        words. The 1962 book calls the Mass Pro Ecclesiae unitate.
+
+    - key: votive-mortality
+      name: Missa pro vitanda mortalitate
+      departure: renamed
+      basis: >-
+        Bonn PDF 1063-1065 and Tours 1922 PDF 975-977 print this title.
+
+    - key: votive-travellers
+      name: Missa pro peregrinantibus et iter agentibus
+      departure: renamed
+      basis: >-
+        Bonn PDF 1067-1069 and Tours 1922 PDF 979-981 print this title, without the
+        refugees that the 1962 book adds.
+
+    - key: votive-sick-one
+      name: Pro uno infirmo
+      departure: renamed
+      basis: >-
+        Bonn PDF 1070-1072 prints the three prayers in the singular under these words.
+        Tours 1922 PDF 981 only directs the priest to say the prayer in the singular.
+
+    - key: votive-sick-dying-several
+      name: "Pro infirmo, qui proximus est morti: eadem oratio in plurali"
+      registry: 1962-M-votive-sick-dying-several
+      kind: votive
+      departure: absent
+      basis: >-
+        Bonn (PDF 1070-1072) and Tours 1922 (PDF 983) print the prayers for a sick person
+        near death in the singular only.

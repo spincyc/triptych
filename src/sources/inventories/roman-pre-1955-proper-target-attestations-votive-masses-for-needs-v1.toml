@@ -1,0 +1,1331 @@
+schema = "triptych-proper-target-attestations/v1"
+calendar = "roman-pre-1955"
+base_calendar = "roman-1962"
+batch = "votive-masses-for-needs"
+collated_on = "2026-12-23"
+masses = [
+  "votive-pope-election",
+  "votive-pope-coronation",
+  "votive-bishop-anniversary",
+  "votive-propagation-faith",
+  "votive-defense-church",
+  "votive-unity-church",
+  "votive-war",
+  "votive-peace",
+  "votive-mortality",
+  "votive-remission-sins",
+  "votive-travellers",
+  "votive-sick",
+  "votive-sick-one",
+  "votive-sick-dying",
+  "votive-good-death",
+  "votive-any-necessity",
+]
+evidence_sha256 = "c7902730007b4114c16105abebc8ef165141abc4d49277038bbf91df63077052"
+transformations = ["join printed line wraps", "regularize initials", "retain Bonn stress, ligatures, pointing and literal conclusion"]
+
+[body]
+passage_id = "passage.triptych.pre-1955-votive-masses-for-needs-latin-projection.editorial-projection-2026-12-23.all-prayers"
+artifact_id = "artifact.triptych.pre-1955-votive-masses-for-needs-latin-projection.editorial-projection-2026-12-23.prayers-5d76c2fc"
+
+[witness]
+edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+artifact_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+artifact_sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+label = "Bonn 2004 reimpressio of a conformed edition of about 1954"
+
+[witness.passages]
+page_images = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.attested-votive-masses-for-needs-page-images"
+
+[control]
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+artifact_sha256 = "9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005"
+label = "Tours, Mame, 1922"
+
+[control.passages]
+page_images = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.attested-votive-masses-for-needs-page-images"
+
+[review]
+path = "src/sources/inventories/reviews/pre-1955-attestations-votive-masses-for-needs-review-v1.toml"
+sha256 = "3727f39ec89361b5d3218cf52a6eae5a137e41137b050e810c0fff5ed7da10af"
+
+[[entries]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "fe9987b493cd8ff4ea7e5b929240f81b43c0fd95cb11adc9a1231d2158c6368c"
+text_sha256 = "71bf0f0a82b79d4e9db5963e565dfa135b88a3b85a5136873c5b41828ea35e78"
+line = 1
+evidence = "page-images-read"
+witness_place = "printed p. [78], PDF p. 1044, left column"
+control_place = "printed p. [77], PDF p. 955, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "baaeac9162a2694ddc1e8ed66cfcebcb065693c557e5079f9b24f6ee4c023913"
+text_sha256 = "87f1fcd8600b71d6e3c9181465ef17c5231c02aeeec709ab69121c730fcc3695"
+line = 2
+evidence = "page-images-read"
+witness_place = "printed p. [79], PDF p. 1045, right column, continuing on PDF p. 1046"
+control_place = "printed p. [78], PDF p. 956, right column, continuing on PDF p. 957"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "38c829362344a988fe0dc755b0fd7568fd8691605b708972cc36c9c8b6118072"
+text_sha256 = "e4f3f78ebc4a65abb9c501eb14225379d0860062805650c3486d71cbd9af283e"
+line = 3
+evidence = "page-images-read"
+witness_place = "printed p. [80], PDF p. 1046, left column"
+control_place = "printed p. [79], PDF p. 957, left column"
+conclusion = "Qui vivis et regnas."
+inherited_conclusion = "Qui vivis et regnas cum Deo Patre in unitate."
+
+[[entries]]
+mass = "votive-pope-coronation"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "52ce37a7d8dc27bb18c83e4bdf24cff7c3eed36a1133af9d08ed2c6c867abc7a"
+text_sha256 = "7d2d42d9affc4d7d2d63b8151baa1b5adc0e57f4fa7bf39fb798023413e04e5b"
+line = 4
+evidence = "page-images-read"
+witness_place = "printed p. [80], PDF p. 1046, right column"
+control_place = "printed p. [79], PDF p. 957, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium\ntuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-pope-coronation"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ef094fd41218ea3df54fa96cf43f47cca267c44f6cc700ff0c5617e5a2c098df"
+text_sha256 = "fdf23e795439488e542b5801f0f12cee5335423278b63c56fbd57bec2c1ae273"
+line = 5
+evidence = "page-images-read"
+witness_place = "printed p. [81], PDF p. 1047, right column"
+control_place = "printed p. [81], PDF p. 959, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-pope-coronation"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e579192225e603344c502e8ecdc2c7ea6c477286d9e862fd7a04b9772b6bc750"
+text_sha256 = "82dc240f6d41f3b125f8ade0e674387eb0cf4b37353c633420e0d8a8680e3fa4"
+line = 6
+evidence = "page-images-read"
+witness_place = "printed p. [82], PDF p. 1048, left column"
+control_place = "printed p. [81], PDF p. 959, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium\ntuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-bishop-anniversary"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c8bc00381fb21834928b0f1d44b16c42010178ec58c7ef29193693b7a98697cd"
+text_sha256 = "f9254ea8dc3dde489c2425071e881ecc11222f1089f144bffba44f545a15c1e9"
+line = 7
+evidence = "page-images-read"
+witness_place = "printed p. [83], PDF p. 1049, left column"
+control_place = "printed p. [82], PDF p. 960, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "votive-bishop-anniversary"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2a9fdcd2bc108deb1e50d7bcacf0dc0480a4c83d9be8ebd556f55b0203a85155"
+text_sha256 = "80d6cb99f8095a6136fb56cf37c1d1805023b0aab4f1dd55cb203132650ef286"
+line = 8
+evidence = "page-images-read"
+witness_place = "printed p. [84], PDF p. 1050, left column"
+control_place = "printed p. [83], PDF p. 961, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-bishop-anniversary"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cbf7a2c6bee39ac5540078b2c629171f3c3faa57cae417f2861c8b240e26cb30"
+text_sha256 = "faba64be10be2c62bd16fb78c84225bdb47bec409d3f0884f6e213f566ac0df9"
+line = 9
+evidence = "page-images-read"
+witness_place = "printed p. [84], PDF p. 1050, right column"
+control_place = "printed p. [83], PDF p. 961, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "795f5d06381ce230949c6ec1c1ab5bcc6a439aca3aba4821199ebf918142aeb9"
+text_sha256 = "6c13ec2f03351d4fcaadb701fd1c2cfff7052b5f2c0cd04849fc506443a03a64"
+line = 10
+evidence = "page-images-read"
+witness_place = "printed p. [88], PDF p. 1054, left column"
+control_place = "printed p. [87], PDF p. 965, right column"
+conclusion = "Qui tecum vivit."
+inherited_conclusion = "Qui tecum vivit et regnat."
+
+[[entries]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d54c51baea3e29373e197dfeef0f46e0a1e600679d5f052e4d5c56d8fbfae690"
+text_sha256 = "e1166b76d13e24ec7aceaaf52fedb507f49430d28f9183dc02791afeef629757"
+line = 11
+evidence = "page-images-read"
+witness_place = "printed p. [89], PDF p. 1055, right column"
+control_place = "printed p. [89], PDF p. 967, left column"
+conclusion = "Per eúndem Dóminum."
+inherited_conclusion = "Per eundem Dominum."
+
+[[entries]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c4ae23d0510a03c5ae94e266907d20a6cd212aae10c6be3662208f75004720c6"
+text_sha256 = "727c7d8fcc727af4b14b935f6a307af0d910413f05ac7a0dfb39975583603efa"
+line = 12
+evidence = "page-images-read"
+witness_place = "printed p. [90], PDF p. 1056, right column"
+control_place = "printed p. [90], PDF p. 968, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3aa09650674db042ab4f6a5f1cd4a3d3f353ff7e11104b4d7c10c027b8d9b7c3"
+text_sha256 = "5e3ee5b842c272e7ff328e5fe42d4f4792a3ac6bc4eaf6b2ee5bc5c877cb2c12"
+line = 13
+evidence = "page-images-read"
+witness_place = "printed p. [92], PDF p. 1058, left column"
+control_place = "printed p. [91], PDF p. 969, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a3e271043cf4c69ad8416078d7ed0442d8018c947774892a31592127448cc3fd"
+text_sha256 = "36248c49c249a6371666c843f24300038bbaf88479d65aa5b66241382952dce2"
+line = 14
+evidence = "page-images-read"
+witness_place = "printed p. [92], PDF p. 1058, left column"
+control_place = "printed p. [91], PDF p. 969, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3c85ee4156b3a8a7b6a036fea9c033df2040ff9b6eda4a18ee650397c740e01e"
+text_sha256 = "a098e045bb5ea0edd72b657ca6d5b47670ece22245fe06037ae6a871793c0a60"
+line = 15
+evidence = "page-images-read"
+witness_place = "printed p. [92], PDF p. 1058, right column"
+control_place = "printed p. [92], PDF p. 970, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7c4c42fd13c5db5d966d1d9b342cfb706a55683ffc0c0db016fadd03491f782a"
+text_sha256 = "219adacb2241fd8ff215ebf2a9ea1d4cb59c25598ec62f0fe4ca3917de94833d"
+line = 16
+evidence = "page-images-read"
+witness_place = "printed p. [94], PDF p. 1060, left column"
+control_place = "printed p. [93], PDF p. 971, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum."
+
+[[entries]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3ebf6e6930a1ecf40a740365bf7fe93f2ae63a96298a07c3bb0d6b7de49d81f4"
+text_sha256 = "86d00d9230190858c6e63323ebdacc5ceb0e3bf42abbf914df8a85b282c7037f"
+line = 17
+evidence = "page-images-read"
+witness_place = "printed p. [94], PDF p. 1060, left column"
+control_place = "printed p. [94], PDF p. 972, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-war"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2fbd352a828e9b84b6827539ffbe8d610b00e9825647401ce7e64b832ed8640a"
+text_sha256 = "122fc94ba1b09e0e4c4a3732b5ec8d76622af840322930b9d896cd6ee2153b35"
+line = 18
+evidence = "page-images-read"
+witness_place = "printed p. [94], PDF p. 1060, right column"
+control_place = "printed p. [94], PDF p. 972, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-war"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a752ef45ce0f30abca1a833f2577ac65456bcfd25ca06a87139e2d29bbd36009"
+text_sha256 = "29a19d4a06c448b9180177b770607824fb6d6d40c83439c7bddc9f58aa299185"
+line = 19
+evidence = "page-images-read"
+witness_place = "printed p. [96], PDF p. 1062, left column"
+control_place = "printed p. [95], PDF p. 973, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum\nnostrum."
+
+[[entries]]
+mass = "votive-war"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ec87851de9623b5e4ac606012711f70ca2f13ef017224fd72331eeb9356ed40b"
+text_sha256 = "bd249cd7e77c54eb55a48e9021eca9505042f14c64ea05a3641d5798bc744112"
+line = 20
+evidence = "page-images-read"
+witness_place = "printed p. [96], PDF p. 1062, left column"
+control_place = "printed p. [95], PDF p. 973, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-peace"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "725d38da76f0f4e26dcc68b0435d489ff0fc9213e2ddfa6e6843e23a84853ae6"
+text_sha256 = "1048db344f30ada612c95d373a3f011ee84dce4c50b4eb7cd3554e0cf57541ef"
+line = 21
+evidence = "page-images-read"
+witness_place = "printed p. [96], PDF p. 1062, left column, continuing in the right column"
+control_place = "printed p. [96], PDF p. 974, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-peace"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e27f26687f2a398bc3ce44a99248410c59323f6ec5c9ba7f41bfff67c7680e87"
+text_sha256 = "564f9b4d69b96dd1f2ca91729c2e6ac5eee4c7499d24453fb06c4aa0422df1ea"
+line = 22
+evidence = "page-images-read"
+witness_place = "printed p. [97], PDF p. 1063, right column"
+control_place = "printed p. [97], PDF p. 975, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum."
+
+[[entries]]
+mass = "votive-peace"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2da7a25299186cd2addd8ba24597277d1fafd48a13ebe3beb9a7b30e408baf3b"
+text_sha256 = "e91ec9ce4434805f9a261a432ef96010f2db619a722716ed69350e6666a50ead"
+line = 23
+evidence = "page-images-read"
+witness_place = "printed p. [97], PDF p. 1063, right column"
+control_place = "printed p. [97], PDF p. 975, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "66cf7c6de36a77ba7a6120b1c44fa76c6e8d4f3d9a094064f8fcb5ba9b5cb40d"
+text_sha256 = "f05dfd5a8f609ace5b6e65782c03a44a702742035f24b5d5622cc36deb149ace"
+line = 24
+evidence = "page-images-read"
+witness_place = "printed p. [98], PDF p. 1064, left column"
+control_place = "printed p. [97], PDF p. 975, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "44f7b8d6745514643a791cfb8027682e1043db35997d56f33cef16f62ad55a8a"
+text_sha256 = "110654f9d8a7d599b77e2f894eb0ab7690b469d356032e32f3110b63aaed3644"
+line = 25
+evidence = "page-images-read"
+witness_place = "printed p. [99], PDF p. 1065, right column"
+control_place = "printed p. [99], PDF p. 977, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5e675b41354d9fc6eab37bc59d7c5ada6e38ef19dea791a001ecc73659363b38"
+text_sha256 = "4aed2fd769492bbc870c65633c54ec90f68f26b222a77755b859e92d1dda7198"
+line = 26
+evidence = "page-images-read"
+witness_place = "printed p. [99], PDF p. 1065, right column"
+control_place = "printed p. [99], PDF p. 977, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "750244010b9cc9316c4eb435e218e43a511c883787decf77d0131e8ad722d5ae"
+text_sha256 = "6126d83860e30c3dcf50fa2d958af049606831538df250aef9006f707c7ebf08"
+line = 27
+evidence = "page-images-read"
+witness_place = "printed p. [100], PDF p. 1066, left column"
+control_place = "printed p. [100], PDF p. 978, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4cff2f545b80b111bc4028245f0f7f455e005e15e4d493d3e48307b42413b667"
+text_sha256 = "5c26df9995a26750372a8248c6d4f8422d796f458fdea9c7b09097a4b5b777da"
+line = 28
+evidence = "page-images-read"
+witness_place = "printed p. [101], PDF p. 1067, left column"
+control_place = "printed p. [101], PDF p. 979, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0ab0c2cb8bbec0d71e46c24d480fb54d9cdafe8310a8bdf61d8f4c9645b9282f"
+text_sha256 = "55731a4e873f174254d88be9dbc56ae02c8a9d349a76eb965bf0dfd5d862ef79"
+line = 29
+evidence = "page-images-read"
+witness_place = "printed p. [101], PDF p. 1067, right column"
+control_place = "printed p. [101], PDF p. 979, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5b79df9d05dbcb1a40ff99d798c26b243a3b7e9159d387d6d245343412cc6a6c"
+text_sha256 = "2caefec955128b53d507715c089a22a5092e01dc5076cbf0d8f1328ef0851c1f"
+line = 30
+evidence = "page-images-read"
+witness_place = "printed p. [101], PDF p. 1067, right column"
+control_place = "printed p. [101], PDF p. 979, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "097f73206cb3d4da5f0bdfccc3714b432e9d85aa7a7229b1995c7ad613e854e8"
+text_sha256 = "dd382f6f11a9e20c406189c0982172fc40f810acae3d18879477fdf0632fa789"
+line = 31
+evidence = "page-images-read"
+witness_place = "printed p. [103], PDF p. 1069, left column, continuing in the right column"
+control_place = "printed p. [103], PDF p. 981, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "7ef43fcfe8027624cb5945b52226c00471eb61ea0cda6986253d377d221b89da"
+text_sha256 = "8f09754b6afe595d4263add5d0976db989157199e850ce857fe870d0933b4887"
+line = 32
+evidence = "page-images-read"
+witness_place = "printed p. [103], PDF p. 1069, right column"
+control_place = "printed p. [103], PDF p. 981, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f0c3824d26554af36eacd25e19ce6baf4e65685fc2281b15c92cc1b8bcb52cff"
+text_sha256 = "bc0ce00e8040aeb899b8514f05c196e93d2c9b38bb0a32ffa3688d63d6c505c5"
+line = 33
+evidence = "page-images-read"
+witness_place = "printed p. [103], PDF p. 1069, right column, continuing on PDF p. 1070"
+control_place = "printed p. [103], PDF p. 981, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9cac12182dbccb74f6b829f2e60837b453694fe98d3f2baf6d39f0f2a0a3f619"
+text_sha256 = "3532d5002b8ad51c699aea55353600d8463690bcd2adbf2773bff604b14bf28e"
+line = 34
+evidence = "page-images-read"
+witness_place = "printed p. [105], PDF p. 1071, right column"
+control_place = "printed p. [104], PDF p. 982, right column, continuing on PDF p. 983"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4c32b1dee56d13e3a452599c48bb55f415f160776a539dc0fb74e1398ead0e00"
+text_sha256 = "69e4ae0ab88dfd85e0e6c4bb0702517025b519e7228e485016be3b402b4a4488"
+line = 35
+evidence = "page-images-read"
+witness_place = "printed p. [106], PDF p. 1072, left column"
+control_place = "printed p. [105], PDF p. 983, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum\nChristum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-sick-dying"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2843b1f8a88e4db9a87ad6cedd972ecaaf8a87953f9ae66fe14cbcb861c5e07b"
+text_sha256 = "ac2915cb6cbfa2b50401d0ea327eec0cbfa1d61ee82ebb2d8dc2d6fff6443c25"
+line = 36
+evidence = "page-images-read"
+witness_place = "printed p. [104], PDF p. 1070, left column"
+control_place = "printed p. [105], PDF p. 983, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+note = "Tours prints the words for a man only; the forms for a woman in brackets are in Bonn. Every other word agrees."
+
+[[entries]]
+mass = "votive-sick-dying"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6b8c903059022dd80b1c6003a729aef7b7a131109e4926652ebff4cfe95a3c61"
+text_sha256 = "ab1dcf46fd5f70c0e4e2ee7f0f6aa5e791aa114541b21369d1bcb5fcda2010de"
+line = 37
+evidence = "page-images-read"
+witness_place = "printed p. [105], PDF p. 1071, right column"
+control_place = "printed p. [105], PDF p. 983, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+variants = [{ inherited = "famulo tuo (famula tua)", witness = "fámulo (-a) tuo (-a)" }]
+note = "Tours prints the words for a man only; the forms for a woman in brackets are in Bonn. Every other word agrees."
+
+[[entries]]
+mass = "votive-sick-dying"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e046c91e94963c095018e2425fa786e44d8e137f72b319121368a00e1c5f0fbc"
+text_sha256 = "5b8cac84b73dbf5da55dbd65207dec97089189b0ec13ae7efaa53402ea32004b"
+line = 38
+evidence = "page-images-read"
+witness_place = "printed p. [106], PDF p. 1072, left column"
+control_place = "printed p. [105], PDF p. 983, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+note = "Tours prints the words for a man only; the forms for a woman in brackets are in Bonn. Every other word agrees."
+
+[[entries]]
+mass = "votive-good-death"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2cd790436dc637acc249fe132d46a6845b5b31e6acc085b74f1e2fa0b26bf761"
+text_sha256 = "d46606d4b52317f48fc01bc3a83bd3cd5bc74424cf422bbdaea4108b072fef61"
+line = 39
+evidence = "page-images-read"
+witness_place = "printed p. [106], PDF p. 1072, right column"
+control_place = "printed p. [105], PDF p. 983, right column, continuing on PDF p. 984"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-good-death"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ab7ae42778a5842469a41a079b46d632bca975f4bd4b4f3dd4fc338a6ba1fdaf"
+text_sha256 = "96b9db2b88a3a404b15bde891f4ff86b64df1a967cb9404f23356c49658d6036"
+line = 40
+evidence = "page-images-read"
+witness_place = "printed p. [107], PDF p. 1073, right column"
+control_place = "printed p. [107], PDF p. 985, left column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-good-death"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3fbd36bf093d5faff801c81301b5a1f5ce7228dcf9ad6777d019ff75d1b4ceb0"
+text_sha256 = "c9d9a6ade906d3ef4486cf47ff81086a9189c5ec8444c02fb7744b9b0f5b9c9e"
+line = 41
+evidence = "page-images-read"
+witness_place = "printed p. [108], PDF p. 1074, left column"
+control_place = "printed p. [107], PDF p. 985, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "votive-any-necessity"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "70bddc259b3558789ba1dfb88c9670a86dfaa93b8a4baeca216667f5947b82c5"
+text_sha256 = "8424aca3ac9a74077b303f1245fbc6ff42ab60e5f3b67e78d6614d3400e79706"
+line = 42
+evidence = "page-images-read"
+witness_place = "printed p. [108], PDF p. 1074, left column"
+control_place = "printed p. [107], PDF p. 985, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per\nDominum."
+
+[[entries]]
+mass = "votive-any-necessity"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c97b48318c3cd31ac8968ec47b3f93aeccd00f3e2b797b062f943cdd46426a2b"
+text_sha256 = "82e888cd84e2ebed84715fc497ab37beced41a664332d2f6e66d750fac08d1a0"
+line = 43
+evidence = "page-images-read"
+witness_place = "printed p. [109], PDF p. 1075, right column"
+control_place = "printed p. [108], PDF p. 986, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum, Filium tuum: Qui\ntecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "votive-any-necessity"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "eb2b67a4a66dcb4a232a50310097be79ac1d186cf1d250c51a676d16ec1b75d8"
+text_sha256 = "a59a0d630ba9d82fad04317be9378ad05d46de72916a6e99432eab373cedc6fa"
+line = 44
+evidence = "page-images-read"
+witness_place = "printed p. [109], PDF p. 1075, right column"
+control_place = "printed p. [108], PDF p. 986, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum\nJesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ecd0fed1d887c1683299d7045dfbfc488b38e179927611dacba27e96ce062189"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "96f8e3aab5eb2912074824150fc719ebbd43315a17aac377cb00d89f3df665dc"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e0c040ac5dbf5cbb5d0841dd308b5fe209658d6bd87e45ea17c12a5c39867a07"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "54b4f2ca8ca32895cd68b1cfd727f60235bbd83079afc150d5990e7c0e4fc9f2"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2fcfecb50eed2dbcd2036214f56bccc517537da6794ecd20a8958a954759af98"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3105d398680d1a35ee200aed3710969f47921313e62323b74b6868fe6d967db1"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-election"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "19f952206f8b0e66c9fde947e49e5dcbc299af85258bcfb683d0fcf4d21b833a"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-pope-coronation"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "ba99142518db66934fe6ab2ea837ef4d83162f3393c29979a174eb9d537f2775"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5047a0019f34ec05dea106e30f47f0a7848338d00ef2fd4fe559b4a1dd8830af"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5f1961d1fcabae050e9953efe6d14b26e0f0094a10c925cbe037ae36b49dbb35"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "48fd9d8a92f0794d1ee5a28544428c11ec05ef6076f00dba48e97a3ebc8aa055"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d8d9775a019da4ec4eee72ec17dcdef94dc66697674576be7322e87d1716c1d3"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f6c7555329e5bcb2cb76a3171be96756bca5533acee810f2f8f302d185e29c6"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c342d6476264161576274beb02dfde4e3d0d9dd2660c30f3c99ae4802c4649e1"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-propagation-faith"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f1feb2451926e42d20b8f464f31b1f2e5bdae77bcce7bd4c9888f94c23eb9c29"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c23fc28f48321386e358fce3d847e9bf8e8fb56dfe0971fde8aeb2eafe53a61f"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9c9b4b9392e830a926aa2879ea522d413d249ae76b8ff2469476e5617858c23f"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-defense-church"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e90f329cc59b9eb2a4b510c874e3707bbd34697c772a4915ddc59d22e2d8f28c"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d8cea68c135c4b2d0e0672f959077ad7d72452b0b8083b6fe178ec71a1102a12"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "a41854829ba29773eeedb6e7aa4aedf4a01245e1835402b674f2bb3e318dd165"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "97a0065908daa58e42820c202e0087f969517d54956e0d440309bb31718f69b9"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0048de37953bee2bf16f3bcf324165e22ab827c4a765bfacec94e8da51694820"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9f4f34e5baab8c6599a4caf62a0236eacc0cc82a46b6ef42073a901496d0f52d"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b7ead972943560026b72c108773796a3af9b67773d299f515b386822fd61d9e5"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-unity-church"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1caca91fd3246b5678f0646208002106b5f804648fec6fb947bf0bcda8250647"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-war"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "48f5bcb44ef8c93a7b007023dacf81c41e5688a967e19703ade5c5c4db8a8d61"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-war"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "888a26d3e260b765514e1a29a5210c95ac4941d4e25bac013122ada793ec4fcd"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-war"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "be7c3d10f9ae561327c743fdee7d9a091c1f6920a80e84481d12f2a5c37ac66a"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-peace"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "209a0f270df37cdb7bd5aa0f98b52fbe17f93a16ae70a8fdc8ef3d310c7c88ce"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "15e44694dcb488a15a1b0a98a19e36997fd1ffd7844d2bf178c62216b9c43bf6"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d480b79c70366e48666b7610b686cab8e05011ea106a9f0e6d23c181558c25ac"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "826bef355d55d42d5a438e0ef104968b9601682a72928dca8d508f88165066df"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1dcc398515135081a5334aa298554697e8b197220afebcb351e1f89bc198e690"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-mortality"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "18deb057190b359b3cf94d8bff4f58dde07e4068b32a2ff2e5b23b74d4e15026"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "48de6b0bead89950b55526fdcd75c28b1999ed4c86ce1eb1b0f8c27dc1c84726"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c59978636c980ab0fcd4c0edbac733d3b73dcbaf861beb20c81992323f1f3842"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "2eae879f514d9b188afddb9d655e1f5036ff535d32b1db12aa77c8b5352155c0"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-remission-sins"
+form_id = "main"
+proper = "Communion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "99ec5c2c79e4e0f5adeae4acd7e600e3a36bfeaa2445abb0ea3ce4521c79089b"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "5ea1e08b4bc4d89b2d12de64a1e42360fc768cd3c4bfcbc09e9d411048a3d716"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "0f3a0cb66de3f73ada32f6660b06ae9f19b47d591d69791770a690064eae6787"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "74036e5a983429dd94b386940b7cbbb97974d7238b3ae8da6ee32875601feb79"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-travellers"
+form_id = "main"
+proper = "Offertory"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cb5b0d38ff98fc5f9ad8fa226b1b867e1afe071179949722e450307d03a5f1b1"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Gradual"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1f14bc727b47ca3b549578891920098f300f6eb151fa3331af2369478ab90934"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Tract"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "1b2ecf2394c5419ec422ee381020b995e6594f6a8c09fb8aaa3c687d995c78db"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-sick"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f7a7a45149c83c4db7101bba6ed8483c24d1c3c7787de9aa81070e4fd22f53f4"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-sick-one"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "96d79ba1d9fcb3eb93c18bf3f2f21260a2f88ec859e97824c9b9b68a9a33a34d"
+reason = "not-in-public-domain-control"
+detail = "Tours prints this prayer in the plural only and directs the priest to say it in the singular for one sick person. Bonn, PDF pp. 1070-1072, prints the singular out."
+
+[[unresolved]]
+mass = "votive-sick-one"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "110e9cd5cebcd14ab5065ed029aade76d8e7302d5d416b094a85a81746ead360"
+reason = "not-in-public-domain-control"
+detail = "Tours prints this prayer in the plural only and directs the priest to say it in the singular for one sick person. Bonn, PDF pp. 1070-1072, prints the singular out."
+
+[[unresolved]]
+mass = "votive-sick-one"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c91068bf621337e5b52e90f188077aa0e4bd7f0dcd29c188ac227090b5b062da"
+reason = "not-in-public-domain-control"
+detail = "Tours prints this prayer in the plural only and directs the priest to say it in the singular for one sick person. Bonn, PDF pp. 1070-1072, prints the singular out."
+
+[[unresolved]]
+mass = "votive-good-death"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cc2ee416122700b6a07642a754da0a11dad233d26ae31f8db72447c1a0734e83"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-good-death"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e45e724ea836b82648c69f5715fa2437850dfe6184dadf0e04674f326d630c3f"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-any-necessity"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "71739974dfb7f8dadde5d911bce877fc71fd061b3f5670bcd5ac4e4f3a283017"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
+
+[[unresolved]]
+mass = "votive-any-necessity"
+form_id = "main"
+proper = "Alleluia (Tempore paschali)"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cedbdbe3969cecb44f6bd87c3be83aa0e380f6fd64e00ae9395af568a10332ac"
+reason = "not-collated"
+detail = "Chants are not part of this batch. Only the prayers of the Mass were attested."
