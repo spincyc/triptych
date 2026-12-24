@@ -743,7 +743,7 @@ def rights_safe_copy(value):
     if not isinstance(value, dict):
         return value
     copied = {key: rights_safe_copy(item) for key, item in value.items()
-              if key != "_target_witness_context"}
+              if key not in ("_target_witness_context", "_same_words_as_sha256")}
     if isinstance(value.get("translations"), list):
         copied["translations"] = publishable_translations(value)
         unavailable = unavailable_translation_states(value)
@@ -3750,13 +3750,19 @@ def body_absence_kinds(
 
 
 def study_translation_matches_body(entry: dict, proper: dict) -> bool:
-    """A descendant may not inherit bound English over a different Latin body."""
+    """A descendant may not inherit bound English over a different Latin body.
+
+    A book that prints the same words in its own spelling is not a different
+    body; the loader of its attested texts says so for each one.
+    """
 
     if not STUDY_TRANSLATION_SOURCE_FIELDS & set(entry):
         return True
-    text = proper.get("text")
-    return (isinstance(text, str) and hashlib.sha256(text.encode("utf-8")).hexdigest()
-            == entry.get("source_latin_sha256"))
+    text, expected = proper.get("text"), entry.get("source_latin_sha256")
+    if not isinstance(text, str) or not expected:
+        return False
+    return (hashlib.sha256(text.encode("utf-8")).hexdigest() == expected
+            or proper.get("_same_words_as_sha256") == expected)
 
 
 def translation_answers(entry: dict, proper: dict, language: str) -> bool:

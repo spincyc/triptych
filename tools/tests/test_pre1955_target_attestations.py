@@ -149,9 +149,14 @@ class AttestationTests(unittest.TestCase):
         before, after = list(latin.body_owners(self.doc)), list(latin.body_owners(changed))
         self.assertEqual([one[0] for one in before], [one[0] for one in after])
         self.assertEqual({one[0].mass for one, other in zip(before, after) if one != other}, set(MASSES))
+        held = attested.owners(changed, set(MASSES))
         for row in rows:
             self.assertIn("1922", row["context"]["evidence"])
             self.assertEqual(row["provenance"]["publication_basis"], "public-domain")
+            owner = held[tuple(row[field] for field in attested.COORDINATE)][0]
+            self.assertEqual(owner["_same_words_as_sha256"], row["base_text_sha256"])
+            self.assertEqual(attested.public_context(owner["_target_witness_context"]),
+                             attested.public_context(row["context"]))
 
     def test_pending_review_releases_nothing(self):
         self.receipt.update(disposition="pending", independent=False, reviewer="")
@@ -398,6 +403,11 @@ class PublicEvidenceTests(unittest.TestCase):
         loader.exec_module(tool)
         proper = {"name": "Collect", "source": "composed", "text": "Fixture.",
                   "latin": self.record(self.public()), "translations": []}
+        study = {"source_latin_sha256": "a" * 64}
+        self.assertFalse(tool.study_translation_matches_body(study, proper))
+        spelled = {**proper, "_same_words_as_sha256": "a" * 64}
+        self.assertTrue(tool.study_translation_matches_body(study, spelled))
+        self.assertNotIn("_same_words_as_sha256", tool.rights_safe_copy(spelled))
         note = tool.select_texts(proper, "la")[0][2]
         self.assertIn("the page images were not read for this prayer", note)
         self.assertIn("its use on this civil date is unverified", note)

@@ -671,9 +671,13 @@ def apply(document: dict, rows: list[dict], *, copied: bool = False) -> dict:
     held = owners(result, {row["mass"] for row in rows})
     for row in rows:
         owner = held[tuple(row[field] for field in COORDINATE)][0]
+        old = owner.get("text")
+        if isinstance(old, str) and words(old) == words(row["text"]):
+            # English made from the inherited text still answers these words.
+            owner["_same_words_as_sha256"] = hashlib.sha256(old.encode("utf-8")).hexdigest()
         structure = owner.get("text_structure")
-        if structure and isinstance(owner.get("text"), str) and owner["text"] != row["text"]:
-            moved = moved_structure(structure, owner["text"], row["text"])
+        if structure and isinstance(old, str) and old != row["text"]:
+            moved = moved_structure(structure, old, row["text"])
             if moved:
                 owner["text_structure"] = moved
             elif not structure.get("actions"):
