@@ -3098,6 +3098,54 @@ inspection_status = "inspected"
 inspection = "Read earlier for this site: holding-library manuscript catalogue: 390-folio mixed codex, Office ff. 7–232, Missal ff. 233–384v, f. 385 later Corpus Christi, calendar altered from Saint-Victor to Trinitarian use."
 checked_on = "2026-12-08"
 
+[[sources]]
+id = "missions-rites1-book"
+title = "Decreta authentica Congregationis Sacrorum Rituum, vol. I (Rome, 1898)"
+url = "https://archive.org/details/decretaauthentic0001sacr"
+inspection_status = "inspected"
+inspection = "Nos. 1093 (p. 225) and 1588 (pp. 331–332) were read in the machine text of the scan."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "missions-salazar-book"
+title = "E. H. Blair and J. A. Robertson, The Philippine Islands, vol. 39: Vicente de Salazar on Archbishop Pardo"
+url = "https://gutenberg.org/files/28899/28899-h/28899-h.htm"
+inspection_status = "inspected"
+inspection = "Pp. 246–247 were read in the English translation."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "missions-prop1-book"
+title = "Collectanea S. Congregationis de Propaganda Fide, vol. I (Rome, 1907)"
+url = "https://archive.org/details/collectaneascong01unse"
+inspection_status = "inspected"
+inspection = "Read on page images: pp. 70, 234, 267 and 644. Read in the machine text of the scan: pp. 54, 60, 91, 266, 277, 307, 390–391, 429–430 and 645."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "missions-sichuan-1803-book"
+title = "Synodus Vicariatus Sutchuensis habita anno 1803 (Rome, 1822)"
+url = "https://commons.wikimedia.org/wiki/File:Synodus_Vicariatus_Sutchuensis.pdf"
+inspection_status = "inspected"
+inspection = "Pp. 28, 30–31 and 38–39 were read in the text layer of the scan."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "missions-prop2-book"
+title = "Collectanea S. Congregationis de Propaganda Fide, vol. II (Rome, 1907)"
+url = "https://archive.org/details/collectaneascong02unse"
+inspection_status = "inspected"
+inspection = "Read on page images: pp. 137 and 187. Read in the machine text of the scan: pp. 131, 195, 416 and 423–424."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "missions-trans-oceanum"
+title = "Leo XIII, letter Trans Oceanum, 18 April 1897"
+url = "https://www.vatican.va/holy_father/leo_xiii/apost_letters/documents/hf_l-xiii_apl_18970418_trans-oceanum_lt.html"
+inspection_status = "inspected"
+inspection = "The Latin text was read whole."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -5118,6 +5166,78 @@ basis = "Described in the library’s catalogue."
 limitations = "The manuscript was not opened."
 evidence = [
   { source_id = "rel-src-trinitarian-bnf-lat1022", locus = "contents and use labels" },
+]
+
+[[entities]]
+id = "missions-dawn-ruling-seville-1677"
+label = "The ruling of 1677 on the dawn Masses at Seville"
+kind = "textual-tradition"
+family = "Roman"
+scope = "Customs at Mass in Seville."
+basis = "No. 1588 in the printed decrees."
+limitations = "Only the printed text was read."
+evidence = [
+  { source_id = "missions-rites1-book", locus = "no. 1588, pp. 331–332" },
+]
+
+[[entities]]
+id = "missions-dawn-ban-manila-1680"
+label = "The ban on the dawn Masses at Manila, 1680"
+kind = "textual-tradition"
+family = "Roman"
+scope = "The Masses before Christmas in the archdiocese of Manila."
+basis = "The history by Vicente de Salazar."
+limitations = "The archbishop’s order was not seen."
+evidence = [
+  { source_id = "missions-salazar-book", locus = "pp. 246–247" },
+]
+
+[[entities]]
+id = "missions-hat-leave-1673"
+label = "The leave of 1673 for the hat at Mass in China"
+kind = "textual-tradition"
+family = "Roman"
+scope = "A covered head at Mass."
+basis = "No. 206 in the printed rulings."
+limitations = "Only the printed text was read."
+evidence = [
+  { source_id = "missions-prop1-book", locus = "p. 70, no. 206" },
+]
+
+[[entities]]
+id = "missions-sichuan-veil-1803"
+label = "The rule on the veil in the synod of Sichuan, 1803"
+kind = "textual-tradition"
+family = "Roman"
+scope = "Women at Communion."
+basis = "Chapter IV, no. VIII."
+limitations = "A rule, not a proof of use."
+evidence = [
+  { source_id = "missions-sichuan-1803-book", locus = "p. 31" },
+]
+
+[[entities]]
+id = "missions-china-instruction-1883"
+label = "The instruction to the bishops of China, 1883"
+kind = "textual-tradition"
+family = "Roman"
+scope = "The veil of women and the hat of priests."
+basis = "No. 1606 in the printed rulings."
+limitations = "Only nos. XV and XVI were studied."
+evidence = [
+  { source_id = "missions-prop2-book", locus = "pp. 187 and 195" },
+]
+
+[[entities]]
+id = "missions-all-souls-america-1897"
+label = "Three Masses on All Souls’ Day in Latin America, 1897"
+kind = "textual-tradition"
+family = "Roman"
+scope = "2 November only."
+basis = "No. VII of the letter Trans Oceanum."
+limitations = "The leave was for thirty years."
+evidence = [
+  { source_id = "missions-trans-oceanum", locus = "no. VII" },
 ]
 
 [[relationships]]
@@ -8627,6 +8747,76 @@ limitations = "Both orders may have taken them from a third book. Other Missals 
 evidence = [
   { source_id = "rel-osa-1491-pages", locus = "scan image 211" },
   { source_id = "rel-teutonic-1499-pages", locus = "scan image 303" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "missions-seville-to-manila"
+kind = "reception"
+label = "A ruling for Seville is applied at Manila"
+from = "eucharistic-books:entity:missions-dawn-ruling-seville-1677"
+to = "eucharistic-books:entity:missions-dawn-ban-manila-1680"
+certainty = "sourced"
+scope = "The Masses before Christmas."
+basis = "Salazar says that the archbishop acted on the ruling of 16 January 1677."
+limitations = "One witness."
+evidence = [
+  { source_id = "missions-salazar-book", locus = "pp. 246–247" },
+  { source_id = "missions-rites1-book", locus = "no. 1588, pp. 331–332" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "missions-hat-1615-to-1673"
+kind = "reception"
+label = "The leave for the hat is given to more missionaries"
+from = "western:china-paul-v-faculty-1615"
+to = "eucharistic-books:entity:missions-hat-leave-1673"
+certainty = "sourced"
+scope = "A covered head at Mass in China."
+basis = "The answer of 1673 grants the hat in the form set by Paul V."
+limitations = "The request for Chinese books was not granted."
+evidence = [
+  { source_id = "missions-prop1-book", locus = "p. 70, no. 206 and note 1" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "missions-sichuan-to-1883"
+kind = "reception"
+label = "A rule of Sichuan is recommended to all China"
+from = "eucharistic-books:entity:missions-sichuan-veil-1803"
+to = "eucharistic-books:entity:missions-china-instruction-1883"
+certainty = "sourced"
+scope = "The veil of women at confession and Communion."
+basis = "The instruction names the old synod of Sichuan as the source."
+limitations = "Whether the other bishops followed was not studied."
+evidence = [
+  { source_id = "missions-prop2-book", locus = "p. 195, no. XV" },
+  { source_id = "missions-sichuan-1803-book", locus = "p. 31" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "missions-all-souls-1748-to-1897"
+kind = "reception"
+label = "The three Masses of All Souls’ Day in Latin America"
+from = "eucharistic-books:entity:spain-portugal-all-souls-1748"
+to = "eucharistic-books:entity:missions-all-souls-america-1897"
+certainty = "sourced"
+scope = "Masses on 2 November."
+basis = "The letter of 1897 names that of Benedict XIV of 26 August 1748 as its rule."
+limitations = "What was in use in America between the two is not shown."
+evidence = [
+  { source_id = "missions-trans-oceanum", locus = "no. VII" },
 ]
 comparison_ids = []
 git_ancestry = false

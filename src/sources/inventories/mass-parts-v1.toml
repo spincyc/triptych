@@ -29919,7 +29919,7 @@ change = 0
 use = "language"
 part = "whole"
 state = "added"
-says = "The Jesuit Ludovico Buglio prints the Roman Missal in Chinese at Beijing. Rome does not renew the permission in 1680 and rejects all use of Chinese in 1755. We found no sign that Mass was said from the book."
+says = "The Jesuit Ludovico Buglio prints the Roman Missal in Chinese at Beijing. In 1680 Rome does not renew the leave. In 1755 it rebukes a missionary there for Mass in Chinese on great feasts. We do not know if his book was ever used at the altar."
 pin = "4450ebd1ab27"
 transition = "languages-missions:china-1615-to-1670"
 change = 0
@@ -30167,9 +30167,9 @@ id = "local-forms"
 title = "Local forms"
 called = "the Roman Mass in its local forms"
 group = "By language and place"
-about = "What bishops in Mexico, Peru, India, Brazil, Switzerland, Australia and the Amazon asked for, allowed or forbade in the Roman Mass. Congo and the ordinariates have their own pages."
+about = "What bishops in India, Japan, Brazil, Mexico, Switzerland, Australia and the Amazon have asked for or allowed in the Roman Mass since 1965, and the rules of Rome for such forms. Earlier centuries, Congo and the ordinariates have pages of their own."
 open = "1969.gestures"
-traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-india-adaptations", "global-mission-brazil-eucharistic-prayer", "global-mission-broome-australia", "global-mission-chiapas-adaptations", "languages-missions:country-prayers", "languages-missions:amazon"]
+traditions = ["global-mission-india-adaptations", "global-mission-brazil-eucharistic-prayer", "global-mission-broome-australia", "global-mission-chiapas-adaptations", "languages-missions:country-prayers", "languages-missions:amazon", "global-mission-japan-nagasaki-control", "missions-2026-12:mission-rules"]
 
 [[uses.parts]]
 id = "offerings"
@@ -30202,54 +30202,9 @@ name = "Music and movement"
 group = "The whole book"
 
 [[uses.parts]]
-id = "feasts"
-name = "Feasts"
-group = "The whole book"
-
-[[uses.parts]]
 id = "book"
 name = "The Missal"
 group = "The whole book"
-
-# ---- Local forms, 1555
-
-[[events]]
-use = "local-forms"
-id = "1555"
-title = "The first council of Mexico"
-stages = ["languages-missions:mexico-1555"]
-
-# ---- Local forms, 1565
-
-[[events]]
-use = "local-forms"
-id = "1565"
-title = "The second council of Mexico"
-stages = ["languages-missions:mexico-1565"]
-
-# ---- Local forms, 1583
-
-[[events]]
-use = "local-forms"
-id = "1583"
-title = "The council of Lima"
-stages = ["global-mission-regional-2026-11:lima-council-1583-enactment"]
-
-# ---- Local forms, 1585
-
-[[events]]
-use = "local-forms"
-id = "1585"
-title = "The third council of Mexico"
-stages = ["global-mission-regional-2026-11:mexico-council-1585"]
-
-# ---- Local forms, 1754
-
-[[events]]
-use = "local-forms"
-id = "1754"
-title = "Our Lady of Guadalupe"
-stages = ["global-mission-regional-2026-11:mexico-guadalupe-1754"]
 
 # ---- Local forms, 1969
 
@@ -30314,69 +30269,6 @@ use = "local-forms"
 id = "2024-chiapas"
 title = "Five peoples of Chiapas"
 stages = ["global-mission-regional-2026-11:chiapas-2024"]
-
-[[changes]]
-use = "local-forms"
-part = "music"
-state = "rubric"
-says = "The bishops find that far too many Indians sing and play in church. Trumpets must be silent there, and every village is to get an organ."
-pin = "a1384b6728c4"
-transition = "languages-missions:rome-to-mexico-1555"
-change = 0
-
-[[changes]]
-use = "local-forms"
-part = "people"
-state = "removed"
-says = "In some villages without a priest Indians had held a “dry Mass”, a Mass without the consecration. This is forbidden."
-pin = "4eca5e983814"
-transition = "languages-missions:rome-to-mexico-1555"
-change = 1
-
-[[changes]]
-use = "local-forms"
-part = "book"
-state = "rubric"
-says = "Every church of the province is to follow the Missal of Seville until the new one promised at the Council of Trent arrives."
-pin = "43ee9da8016d"
-transition = "languages-missions:1555-to-1565"
-change = 0
-
-[[changes]]
-use = "local-forms"
-part = "book"
-state = "rubric"
-says = "In Peru nothing may be added to the pope’s Missal, taken out of it or changed."
-pin = "122070c5ee76"
-transition = "languages-missions:1570-to-lima-1583"
-change = 0
-
-[[changes]]
-use = "local-forms"
-part = "peace"
-state = "rubric"
-says = "The kiss of peace may not be given to a lay man with the paten, the plate for the host, nor carried to a woman by a minister in holy orders."
-pin = "2663cd6de796"
-transition = "languages-missions:1570-to-lima-1583"
-change = 1
-
-[[changes]]
-use = "local-forms"
-part = "book"
-state = "replaced"
-says = "Mexico is to say Mass by the Roman Missal of 1570. Until then the council of 1565 had named the Missal of Seville; a Missal of the Roman kind had also been printed there in 1561."
-pin = "1e9eebb20294"
-transition = "global-mission-regional-2026-11:mexico1561-to-mexico1585"
-change = 0
-
-[[changes]]
-use = "local-forms"
-part = "feasts"
-state = "added"
-says = "Our Lady of Guadalupe has her own Mass on 12 December in New Spain. One of its chants says that flowers have appeared in our land."
-pin = "7fd131df00a5"
-transition = "languages-missions:1585-to-guadalupe"
-change = 0
 
 [[changes]]
 use = "local-forms"
@@ -30485,6 +30377,1191 @@ says = "After communion the people may sway gently to music as they give thanks.
 pin = "3aad8d296509"
 transition = "languages-missions:2002-to-chiapas"
 change = 2
+
+# ---- Local forms, 1965
+
+[[events]]
+use = "local-forms"
+id = "1965"
+title = "A bow in Japan"
+stages = ["missions-2026-12:japan-1965"]
+
+# ---- Local forms, 1994
+
+[[events]]
+use = "local-forms"
+id = "1994"
+title = "Rome’s rules for local forms"
+stages = ["missions-2026-12:inculturation-1994-stage"]
+
+[[changes]]
+use = "local-forms"
+part = "gestures"
+state = "replaced"
+says = "The bishops of Japan have done away with the bending of the knee and put a bow in its place, a priest reports in 1965. The bow is the older sign of respect in Japan."
+pin = "2e7b8b901b22"
+transition = "missions-2026-12:to-japan-1965"
+change = 0
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "rubric"
+says = "Rome says that local forms of the Mass are not meant to become new rites. They stay within the Roman rite. Bishops may decide only within set limits, and deeper changes need Rome’s consent."
+pin = "2130d3f5e741"
+transition = "missions-2026-12:to-inculturation-1994"
+change = 1
+
+[[changes]]
+use = "local-forms"
+part = "gestures"
+state = "rubric"
+says = "Clapping, swaying and dance steps may have a place at Mass among peoples who move in this way when they sing, Rome says. The condition is that it is the prayer of all and not a show."
+pin = "0b3cdc69b25d"
+transition = "missions-2026-12:to-inculturation-1994"
+change = 0
+
+# ============================================================================
+# Asia, Africa and the Americas
+# ============================================================================
+
+[[uses]]
+id = "missions"
+title = "Asia, Africa and the Americas"
+called = "the Latin Mass in Asia, Africa and the Americas"
+group = "By language and place"
+about = "The Latin Mass outside Europe up to the Second Vatican Council: what missionaries and their people did, and what bishops and Rome allowed, refused or took back. Later local forms and the Mass of Congo have pages of their own, and the page on language tells more of Mass in Chinese."
+open = "1615.head"
+traditions = ["global-mission-new-spain-roman", "global-mission-peru-lima-roman", "global-mission-japan-nagasaki-control", "global-mission-china-roman", "missions-2026-12:nine-masses", "missions-2026-12:mission-rules", "missions-2026-12:first-nations", "global-mission-philippines-adaptations", "missions-2026-12:africa", "global-mission-quebec-roman", "missions-2026-12:guarani", "missions-2026-12:united-states", "missions-2026-12:asia", "missions-2026-12:latin-america"]
+
+[[uses.parts]]
+id = "gospel"
+name = "Gospel and sermon"
+group = "Word"
+
+[[uses.parts]]
+id = "gifts"
+name = "Offerings of the people"
+group = "Offering"
+
+[[uses.parts]]
+id = "vessels"
+name = "Wine, cups and cloths"
+group = "Offering"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Communion"
+
+[[uses.parts]]
+id = "book"
+name = "Which book is used"
+group = "The whole book"
+
+[[uses.parts]]
+id = "language"
+name = "Language of the priest"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "Songs and prayers of the people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "music"
+name = "Music"
+group = "The whole book"
+
+[[uses.parts]]
+id = "people"
+name = "Tasks of lay people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "head"
+name = "Covered or bare head"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rules"
+name = "Rules for the priest"
+group = "The whole book"
+
+[[uses.parts]]
+id = "place"
+name = "Where Mass is said"
+group = "The whole book"
+
+[[uses.parts]]
+id = "dawn"
+name = "Dawn Masses before Christmas"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and days"
+group = "The whole book"
+
+# ---- Asia, Africa and the Americas, 1536
+
+[[events]]
+use = "missions"
+id = "1536"
+title = "The friars in New Spain"
+stages = ["missions-2026-12:new-spain-1541"]
+
+# ---- Asia, Africa and the Americas, 1546
+
+[[events]]
+use = "missions"
+id = "1546"
+title = "Who may receive Communion"
+stages = ["missions-2026-12:mexico-1546"]
+
+# ---- Asia, Africa and the Americas, 1605
+
+[[events]]
+use = "missions"
+id = "1605"
+title = "A handbook printed at Nagasaki"
+stages = ["global-mission-regional-2026-11:japan-manuale-1605"]
+
+# ---- Asia, Africa and the Americas, 1615
+
+[[events]]
+use = "missions"
+id = "1615"
+title = "A hat for Mass in China"
+stages = ["global-mission-regional-2026-11:china-faculty-1615"]
+
+# ---- Asia, Africa and the Americas, 1629
+
+[[events]]
+use = "missions"
+id = "1629"
+title = "What the hat looked like"
+stages = ["missions-2026-12:aleni-1629"]
+
+# ---- Asia, Africa and the Americas, 1658
+
+[[events]]
+use = "missions"
+id = "1658"
+title = "Nine Masses of Mary in the Azores"
+stages = ["missions-2026-12:azores-1658"]
+
+# ---- Asia, Africa and the Americas, 1666
+
+[[events]]
+use = "missions"
+id = "1666"
+title = "Mass in the houses of the sick"
+stages = ["missions-2026-12:sick-1666"]
+
+# ---- Asia, Africa and the Americas, 1669
+
+[[events]]
+use = "missions"
+id = "1669"
+title = "An altar for the road"
+stages = ["missions-2026-12:altar-1669"]
+
+# ---- Asia, Africa and the Americas, 1673
+
+[[events]]
+use = "missions"
+id = "1673"
+title = "Rome answers China again"
+stages = ["missions-2026-12:china-1673"]
+
+# ---- Asia, Africa and the Americas, 1676
+
+[[events]]
+use = "missions"
+id = "1676"
+title = "Choirs at Lorette"
+stages = ["missions-2026-12:lorette-1676"]
+
+# ---- Asia, Africa and the Americas, 1677-seville
+
+[[events]]
+use = "missions"
+id = "1677-seville"
+title = "An answer to Seville"
+stages = ["missions-2026-12:seville-1677"]
+
+# ---- Asia, Africa and the Americas, 1677
+
+[[events]]
+use = "missions"
+id = "1677"
+title = "Sunday Mass by the St Lawrence"
+stages = ["missions-2026-12:sault-1677"]
+
+# ---- Asia, Africa and the Americas, 1680
+
+[[events]]
+use = "missions"
+id = "1680"
+title = "The dawn Masses stop at Manila"
+stages = ["missions-2026-12:manila-1680"]
+
+# ---- Asia, Africa and the Americas, 1682
+
+[[events]]
+use = "missions"
+id = "1682"
+title = "Mass before the count of Soyo"
+stages = ["missions-2026-12:soyo-1682"]
+
+# ---- Asia, Africa and the Americas, 1703
+
+[[events]]
+use = "missions"
+id = "1703"
+title = "Sunday Mass in New France"
+stages = ["global-mission-regional-2026-11:quebec-rituel-1703"]
+
+# ---- Asia, Africa and the Americas, 1706
+
+[[events]]
+use = "missions"
+id = "1706"
+title = "Wine from raisins"
+stages = ["missions-2026-12:ethiopia-1706"]
+
+# ---- Asia, Africa and the Americas, 1722
+
+[[events]]
+use = "missions"
+id = "1722"
+title = "Abenaki prayers at Mass"
+stages = ["missions-2026-12:abenaki-1722"]
+
+# ---- Asia, Africa and the Americas, 1753
+
+[[events]]
+use = "missions"
+id = "1753"
+title = "A Mass to Chinese music"
+stages = ["missions-2026-12:beijing-1753"]
+
+# ---- Asia, Africa and the Americas, 1755
+
+[[events]]
+use = "missions"
+id = "1755"
+title = "A rebuke for Beijing"
+stages = ["missions-2026-12:china-1755"]
+
+# ---- Asia, Africa and the Americas, 1759-china
+
+[[events]]
+use = "missions"
+id = "1759-china"
+title = "What the people may say aloud"
+stages = ["missions-2026-12:china-1759"]
+
+# ---- Asia, Africa and the Americas, 1759-guarani
+
+[[events]]
+use = "missions"
+id = "1759-guarani"
+title = "Mass in the Guaraní towns"
+stages = ["missions-2026-12:guarani-1759"]
+
+# ---- Asia, Africa and the Americas, 1760
+
+[[events]]
+use = "missions"
+id = "1760"
+title = "Cotton for linen"
+stages = ["missions-2026-12:cotton-1760"]
+
+# ---- Asia, Africa and the Americas, 1771
+
+[[events]]
+use = "missions"
+id = "1771"
+title = "The fourth council of Mexico"
+stages = ["missions-2026-12:mexico-1771"]
+
+# ---- Asia, Africa and the Americas, 1773
+
+[[events]]
+use = "missions"
+id = "1773"
+title = "A custom that goes on"
+stages = ["missions-2026-12:china-1773"]
+
+# ---- Asia, Africa and the Americas, 1791
+
+[[events]]
+use = "missions"
+id = "1791"
+title = "The first synod at Baltimore"
+stages = ["missions-2026-12:us-1791"]
+
+# ---- Asia, Africa and the Americas, 1797
+
+[[events]]
+use = "missions"
+id = "1797"
+title = "Cups of tin in Sichuan"
+stages = ["missions-2026-12:tin-1797"]
+
+# ---- Asia, Africa and the Americas, 1803
+
+[[events]]
+use = "missions"
+id = "1803"
+title = "The synod of Sichuan"
+stages = ["missions-2026-12:sichuan-1803"]
+
+# ---- Asia, Africa and the Americas, 1818
+
+[[events]]
+use = "missions"
+id = "1818"
+title = "A leave for Siam"
+stages = ["missions-2026-12:siam-1818"]
+
+# ---- Asia, Africa and the Americas, 1851
+
+[[events]]
+use = "missions"
+id = "1851"
+title = "The first council of Quebec"
+stages = ["global-mission-regional-2026-11:quebec-council-1851"]
+
+# ---- Asia, Africa and the Americas, 1859
+
+[[events]]
+use = "missions"
+id = "1859"
+title = "The hat begins to go"
+stages = ["missions-2026-12:china-1859"]
+
+# ---- Asia, Africa and the Americas, 1866
+
+[[events]]
+use = "missions"
+id = "1866"
+title = "The second council of Baltimore"
+stages = ["missions-2026-12:us-1866"]
+
+# ---- Asia, Africa and the Americas, 1870
+
+[[events]]
+use = "missions"
+id = "1870"
+title = "French songs at Mass in Quebec"
+stages = ["missions-2026-12:quebec-1870"]
+
+# ---- Asia, Africa and the Americas, 1873
+
+[[events]]
+use = "missions"
+id = "1873"
+title = "A melody that no book has"
+stages = ["missions-2026-12:mexico-1873"]
+
+# ---- Asia, Africa and the Americas, 1878
+
+[[events]]
+use = "missions"
+id = "1878"
+title = "A Mohawk choir book"
+stages = ["missions-2026-12:mohawk-1878"]
+
+# ---- Asia, Africa and the Americas, 1879
+
+[[events]]
+use = "missions"
+id = "1879"
+title = "No to songs in Madagascar"
+stages = ["missions-2026-12:madagascar-1879"]
+
+# ---- Asia, Africa and the Americas, 1880
+
+[[events]]
+use = "missions"
+id = "1880"
+title = "The hat may not come back"
+stages = ["missions-2026-12:china-1880"]
+
+# ---- Asia, Africa and the Americas, 1883
+
+[[events]]
+use = "missions"
+id = "1883"
+title = "Rome softens its ruling"
+stages = ["missions-2026-12:china-1883"]
+
+# ---- Asia, Africa and the Americas, 1884
+
+[[events]]
+use = "missions"
+id = "1884"
+title = "The third council of Baltimore"
+stages = ["missions-2026-12:us-1884"]
+
+# ---- Asia, Africa and the Americas, 1897
+
+[[events]]
+use = "missions"
+id = "1897"
+title = "Leaves for Latin America"
+stages = ["missions-2026-12:america-1897"]
+
+# ---- Asia, Africa and the Americas, 1902
+
+[[events]]
+use = "missions"
+id = "1902"
+title = "Mass on a ship"
+stages = ["missions-2026-12:ship-1902"]
+
+# ---- Asia, Africa and the Americas, 1910
+
+[[events]]
+use = "missions"
+id = "1910"
+title = "Incense without a deacon"
+stages = ["missions-2026-12:america-1910-stage"]
+
+# ---- Asia, Africa and the Americas, 1958
+
+[[events]]
+use = "missions"
+id = "1958"
+title = "Local music in the missions"
+stages = ["missions-2026-12:music-1958-stage"]
+
+# ---- Asia, Africa and the Americas, 1961
+
+[[events]]
+use = "missions"
+id = "1961"
+title = "Mohawk song at Kahnawake"
+stages = ["missions-2026-12:kahnawake-1961"]
+
+# ---- Asia, Africa and the Americas, 1965
+
+[[events]]
+use = "missions"
+id = "1965"
+title = "Two prayers side by side"
+stages = ["missions-2026-12:asia-1965"]
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "first"
+says = "In Holy Week of 1539 many of the new Christians of Tlaxcala in New Spain receive Communion, a friar writes in a letter."
+pin = "be9dd1d612cc"
+transition = "missions-2026-12:to-new-spain-1541"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "first"
+says = "A singer of Tlaxcala in New Spain has written a whole sung Mass, and good singers from Castile praise it. Where there is no organ, sets of flutes play instead."
+pin = "48ad558c8dc3"
+transition = "missions-2026-12:to-new-spain-1541"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "first"
+says = "A friar in New Spain, Motolinia, writes that the crowds did not fit into the churches. Chapels were built in the open courtyards, so that all could hear Mass there on Sundays and feasts."
+pin = "19932c42b5ff"
+transition = "missions-2026-12:to-new-spain-1541"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "At first native Christians in New Spain were refused Communion as beginners in the faith, a note of 1769 says. A meeting with five bishops in 1546 orders that only those who are not yet well taught may be refused."
+pin = "dc0ea1009222"
+transition = "missions-2026-12:to-mexico-1546"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "A priest who must say more than one Mass on a day may not drink the water with which he rinses his fingers until the last Mass, says a handbook printed at Nagasaki. If he drinks it, he may say no more Masses that day."
+pin = "5562a065661c"
+transition = "missions-2026-12:to-nagasaki-1605"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "rubric"
+says = "On a ship no priest may say Mass, says a handbook printed at Nagasaki in Japan. By custom he may hold a “dry Mass” there for the people: they hear its prayers and readings, but no bread and wine are consecrated."
+pin = "0cd69934351e"
+transition = "missions-2026-12:to-nagasaki-1605"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "rubric"
+says = "Pope Paul V allows priests in China to cover their head at Mass. The hat must be one kept for Mass, in the colour of the vestments; if that is too hard, the hat used for preaching. Jesuits had said that the bare head was a hindrance."
+pin = "d7d6d16c8437"
+transition = "missions-2026-12:to-hat-1615"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "first"
+says = "The Jesuit Giulio Aleni describes in Chinese the hat that a priest wears at Mass in China. It is black, square on top and round below, with strings at the corners and two long ribbons at the back."
+pin = "6bab2e5599bc"
+transition = "missions-2026-12:to-aleni-1629"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "rubric"
+says = "The Azores ask Rome about their old custom of nine Masses of Mary before Christmas. Rome allows them to be sung, even on a Sunday, if the people come in number and the Mass of the day is said as well."
+pin = "6e5750f0ae37"
+transition = "missions-2026-12:to-azores-1658"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "rubric"
+says = "Missionaries may not say Mass in the houses of the sick, Rome answers. There is one exception: when a dying person could not receive Communion in any other way, not even if it were brought in secret."
+pin = "a92690195bc3"
+transition = "missions-2026-12:to-sick-1666"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "rubric"
+says = "Pope Clement IX allows the missionaries sent to China to say Mass on a small altar that they carry with them: on the journey there and back, and in places where no church is open."
+pin = "95287bd2a722"
+transition = "missions-2026-12:to-altar-1669"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "language"
+state = "rubric"
+says = "The bishops sent to China ask Rome for a Missal in Chinese, so that priests of the country can say Mass in their own tongue. Rome grants nothing."
+pin = "d15a16a32c62"
+transition = "missions-2026-12:to-china-1673"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "rubric"
+says = "Rome lets the bishops it has sent to China, and not only the Jesuits, cover their head at Mass as Pope Paul V had allowed in 1615."
+pin = "835b54e90e7c"
+transition = "missions-2026-12:to-china-1673"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "At Lorette near Quebec, men and women of the Wendat (Huron) people form choirs that sing during Mass, a missionary writes. Hymns of the Church have been put into their language."
+pin = "1abafaabcba6"
+transition = "missions-2026-12:to-lorette-1676"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "rubric"
+says = "At Seville lay people sing comic songs at nine Masses at daybreak before Christmas. A priest complains, and Rome orders this and other customs there to be abolished. The ruling later reached the Philippines."
+pin = "e2dd6c95634e"
+transition = "missions-2026-12:to-seville-1677"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "In the Iroquois mission near Montreal the people sing through nearly the whole Sunday Mass. The men stand on one side and the women on the other, and the two choirs take turns."
+pin = "9a02d6b806a6"
+transition = "missions-2026-12:to-sault-1677"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "people"
+state = "first"
+says = "In the Iroquois mission near Montreal a leader from among the people sometimes gives the sermon at Mass at the priest’s wish. After it he starts the Creed in their own language, to a church melody."
+pin = "9da4752198db"
+transition = "missions-2026-12:to-sault-1677"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "removed"
+says = "The ruling for Seville arrives in the Philippines in 1680, and Archbishop Pardo forbids the Masses before Christmas in the archdiocese of Manila. A historian says that they stopped while he lived and came back later, with fewer abuses."
+pin = "fdc282e98713"
+transition = "missions-2026-12:to-manila-1680"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "gospel"
+state = "first"
+says = "At Mass in Soyo in Kongo the count is handed a burning torch while the Gospel is read. A page holds it for him until after the priest’s Communion. When the Gospel is over, the count is given the book to kiss."
+pin = "79b6c79b75bf"
+transition = "missions-2026-12:to-soyo-1682"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "end"
+state = "first"
+says = "When Mass is over in Soyo in Kongo, the count goes to the altar and kneels. The priest lays his hands on his head and says a blessing over him."
+pin = "096139509537"
+transition = "missions-2026-12:to-soyo-1682"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "people"
+state = "first"
+says = "About eighteen churches in Soyo in Kongo have few priests. On holidays, in place of Mass, the people sing a litany, a prayer of short calls and answers. Someone brought up in the friars’ house explains the faith."
+pin = "a207e4ba170d"
+transition = "missions-2026-12:to-soyo-1682"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "gospel"
+state = "rubric"
+says = "The bishop of Quebec wants a talk in French right after the Gospel each Sunday. It has prayers for the Church and the king, and all say the Our Father, the Hail Mary, the Creed and the Ten Commandments together."
+pin = "6733988c74cf"
+transition = "missions-2026-12:to-quebec-1703"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "gifts"
+state = "rubric"
+says = "The bishop’s book for New France tells how the people should bring their offering. They come to the rail after the Creed: clergy, the lord of the place, men and boys, women and girls. The poor must be let in like the rich."
+pin = "78e9bbd97e13"
+transition = "missions-2026-12:to-quebec-1703"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "gifts"
+state = "rubric"
+says = "The bishop’s book for New France orders people to take turns in bringing bread to Sunday Mass. It is blessed but not consecrated, and shared as a sign of unity. No one should be given a larger piece than others."
+pin = "c9ac8e62f527"
+transition = "missions-2026-12:to-quebec-1703"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "peace"
+state = "rubric"
+says = "Those who come forward with an offering at Mass in New France are to kiss an object called the “instrument of peace”. The bishop’s book says that it shows that they have made peace with God and with their neighbour."
+pin = "26308d22b3fe"
+transition = "missions-2026-12:to-quebec-1703"
+change = 3
+
+[[changes]]
+use = "missions"
+part = "vessels"
+state = "rubric"
+says = "May wine made from raisins be used at Mass? For Ethiopia Rome answers yes, as long as colour and taste show that it is true wine."
+pin = "ad9e7b5c7ee7"
+transition = "missions-2026-12:to-ethiopia-1706"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "At Norridgewock the Abenaki say prayers aloud together while the priest says Mass. The missionary Sébastien Rasles wrote them, to help the people follow what happens at the altar."
+pin = "f1c86ca80a73"
+transition = "missions-2026-12:to-abenaki-1722"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "A missionary gives one verse of a Latin hymn to the Sacrament, “O salutaris Hostia”, in Abenaki, Algonquin, Huron and Illinois. The hymn, he says, is usually sung when the priest raises the host."
+pin = "c63c46a505c5"
+transition = "missions-2026-12:to-abenaki-1722"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "first"
+says = "In a church in Beijing the friar Sigismondo Meinardi teaches eight boys to sing the Mass to Chinese music. Other Christians play Chinese instruments. He writes that Mass was sung in this way several times before a big crowd."
+pin = "b6d7235ce6fb"
+transition = "missions-2026-12:to-beijing-1753"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "language"
+state = "rubric"
+says = "Rome rebukes a missionary at Beijing, because he has let Mass be celebrated in Chinese on great feasts. It forbids this for the future. The letter does not say who he was or which book was used."
+pin = "4fc92499cade"
+transition = "missions-2026-12:to-china-1755"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "Prayers and songs in Chinese are not to be mixed into the Mass, Rome writes to a missionary at Beijing."
+pin = "e41e5c9460b9"
+transition = "missions-2026-12:to-china-1755"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "In China the people sing or say prayers aloud in their own language during Mass. Rome orders that these must not be the prayers that the priest, the server or the choir say in Latin, as if the people took their place."
+pin = "e9de43a01d96"
+transition = "missions-2026-12:to-china-1759"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "first"
+says = "Each of the Jesuits’ Guaraní towns in Paraguay has trained singers and players for church, a book of 1759 says. They play organ, lute, spinet, cello and trumpet, and they have made nearly all the instruments themselves."
+pin = "398153167b94"
+transition = "missions-2026-12:to-guarani-1759"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "first"
+says = "In the Guaraní towns of Paraguay led by Jesuits, all must come to Mass each morning unless they have a good reason, a book of 1759 says. On Saturday a Mass of Mary is sung. On Monday the people walk in procession to a chapel for a sung Mass for the dead."
+pin = "6f8247e9b191"
+transition = "missions-2026-12:to-guarani-1759"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "vessels"
+state = "rubric"
+says = "The cloth under the host and chalice at Mass is of linen, but linen is scarce in China and the East Indies. Pope Clement XIII allows all priests there to use cotton in its place. Silk is not allowed."
+pin = "d1a928de2cca"
+transition = "missions-2026-12:to-cotton-1760"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "In some parish churches of New Spain the organ plays in place of the Gloria and the Creed on Sundays. The bishops order that the choir must sing every verse of both."
+pin = "ef0a33e51fa0"
+transition = "missions-2026-12:to-mexico-1771"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "Priests in New Spain should not take snuff, smoke or chew tobacco before they say Mass. An earlier council had forbidden it, but the bishops say that this was not enough."
+pin = "49d96a7f72a6"
+transition = "missions-2026-12:to-mexico-1771"
+change = 3
+
+[[changes]]
+use = "missions"
+part = "dawn"
+state = "rubric"
+says = "The bishops of New Spain order that no Mass may begin before dawn or after midday without a special leave. This is to hold even for the early Masses before Christmas called “Misas de Aguinaldo”: people must wait for daybreak."
+pin = "62d50f4c8ae8"
+transition = "missions-2026-12:to-mexico-1771"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "rubric"
+says = "A priest in New Spain may say three Masses on All Souls’ Day, by a leave of the pope. On feasts he may say two, for villages far apart that have no other priest. The bishops forbid a third."
+pin = "c7b3fbf019b0"
+transition = "missions-2026-12:to-mexico-1771"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "Christians in China are used to singing the Gloria and the Creed in Chinese during Mass. Rome sends its earlier letters again. It will bear the custom only if each person says these prayers quietly and alone."
+pin = "76afd8bde256"
+transition = "missions-2026-12:to-china-1773"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "gospel"
+state = "rubric"
+says = "In the United States a church meeting at Baltimore orders that after the Latin Gospel the priest shall pray for all people and for the Republic. He then reads the day’s Gospel in the people’s language and gives a sermon."
+pin = "1fd1aff7ddad"
+transition = "missions-2026-12:to-us-1791"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "end"
+state = "rubric"
+says = "Where a church in the United States has only one priest, he is to stay after Mass while all say prayers aloud in their own language: the Our Father, the Hail Mary, the Creed, and prayers of faith, hope and love."
+pin = "82722919396c"
+transition = "missions-2026-12:to-us-1791"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "vessels"
+state = "rubric"
+says = "Chalices often break on the rough roads of Sichuan in China, and the missions are too poor to have new ones gilded. Rome allows the missionaries there to say Mass with cups and plates of tin, even without gold inside."
+pin = "ca143a37b407"
+transition = "missions-2026-12:to-tin-1797"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "first"
+says = "In Sichuan in China the faithful see a priest barely once or twice a year, a church meeting says. It asks the missionaries to be all the more ready to give them Communion when they come."
+pin = "c3f7fd3136f3"
+transition = "missions-2026-12:to-sichuan-1803"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "The bishop and missionaries of Sichuan in China rule that no woman may come to Communion without the veil that was usual there. It covered the greater part of the face."
+pin = "9073e730584c"
+transition = "missions-2026-12:to-sichuan-1803"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "A priest in Sichuan in China must read the Mass from the book and may not say it by heart, for fear of mistakes. The Chinese priests are also to practise the ceremonies once or twice a year."
+pin = "4b7e9ba9e636"
+transition = "missions-2026-12:to-sichuan-1803"
+change = 2
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "The bishop in Siam has too few people who can sing in Latin. He asks that the Litany of the Saints, a long prayer sung on Holy Saturday, may be sung in the people’s language. Rome refuses."
+pin = "6dbb59174ff0"
+transition = "missions-2026-12:to-siam-1818"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "rubric"
+says = "The long Latin readings of Holy Saturday are hard for the native priests of Siam. Their bishop asks Rome that they may be left out. Rome allows it for one priest only."
+pin = "b7b1707b4b68"
+transition = "missions-2026-12:to-siam-1818"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "The bishops of the province of Quebec order all their churches to keep the Roman Missal. This was no new Mass: they say that Quebec had taken the Roman book long before."
+pin = "34ecbfbaad9b"
+transition = "missions-2026-12:to-quebec-1851"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "rubric"
+says = "Rome would like priests in China to go back step by step to saying Mass with a bare head, where this is easy. It gives no order. Where a mission has already given up the hat, Rome does not approve of bringing it back."
+pin = "4e3b01fde55f"
+transition = "missions-2026-12:to-china-1859"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "Some priests in the United States are said to leave the altar during Mass and walk round the church, asking each person for money. The bishops call this shameful and forbid it."
+pin = "9f8d078ee19b"
+transition = "missions-2026-12:to-us-1866"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "Songs in the people’s language are usual at solemn Mass across the province of Quebec, a bishop reports. His warning has not stopped them. Rome tells him to end the custom slowly and with care, so as not to offend the people."
+pin = "11b36c28aa4d"
+transition = "missions-2026-12:to-quebec-1870"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "All over Mexico, an archbishop reports, priests sing their part of the Mass to a traditional melody that is in no book and that each sings in his own way. Rome calls it a corruption and orders the Roman plainsong instead."
+pin = "ccd8a9263511"
+transition = "missions-2026-12:to-mexico-1873"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "In three Mohawk villages of Canada the choir sings at church services in Mohawk. A missionary writes in the preface to their song book that Rome has given leave for this. We have not found the leave itself."
+pin = "e02e6f8f7a51"
+transition = "missions-2026-12:to-mohawk-1878"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "rubric"
+says = "May people in Madagascar sing in their own language at a sung Mass, if the main songs stay in Latin? Rome answers no and forbids it at all services. Outside the services they may go on singing."
+pin = "ae6235fc42d9"
+transition = "missions-2026-12:to-madagascar-1879"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "rubric"
+says = "Some priests in China still cover their head at Mass, others no longer do. Where the hat has gone, Rome rules, it may not come back; where it is still worn, the bishops are to let it disappear little by little."
+pin = "6099d7568ac9"
+transition = "missions-2026-12:to-china-1880"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "In some parts of China women must cover their head with a veil for confession and Communion, by an old rule of Sichuan. Rome wants the other bishops of China to bring in the same custom little by little."
+pin = "07f2e7f7af67"
+transition = "missions-2026-12:to-china-1883"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "head"
+state = "rubric"
+says = "Several bishops tell Rome that the hat at Mass is very hard to end, since a covered head is a sign of respect in China. Rome answers that its ruling must not be read too strictly: the hat should go only where conditions allow."
+pin = "7641bab86f79"
+transition = "missions-2026-12:to-china-1883"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "gospel"
+state = "rubric"
+says = "At each Mass on Sundays and great feasts, even the early ones, priests in the United States are to read the day’s Gospel in the people’s language. If time allows, they add five minutes of teaching. The bishops order this."
+pin = "599800b52032"
+transition = "missions-2026-12:to-us-1884"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "communion"
+state = "rubric"
+says = "Catholics must receive Communion at least once around Easter. For Latin America Pope Leo XIII makes this time longer for thirty years: from the third Sunday before Lent until a week after the feast of Corpus Christi, about two months after Easter."
+pin = "50ae85b18faa"
+transition = "missions-2026-12:to-america-1897"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "rubric"
+says = "Pope Leo XIII allows every priest in Latin America to say three Masses on All Souls’ Day, for the next thirty years. For the first he may take the usual gift of money; the other two are for all the dead."
+pin = "4dc59ff30efd"
+transition = "missions-2026-12:to-america-1897"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "place"
+state = "rubric"
+says = "A missionary may say Mass on a ship only with a special leave from Rome. The sea must be so calm that nothing can spill from the chalice. A second priest should help if there is one, and Mass may not be said in a cabin."
+pin = "d4de73dd8015"
+transition = "missions-2026-12:to-ship-1902"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "rules"
+state = "rubric"
+says = "Incense may be used at a sung Mass on Sundays and great feasts even when a priest has no deacon to help him. Pope Pius X gives this leave to Latin America and the Philippines for ten years."
+pin = "2c692a2187bc"
+transition = "missions-2026-12:to-america-1910"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "Where a people has a rich music of its own, missionaries should try with care to use it in worship, Rome says. It thinks above all of prayers outside the Mass."
+pin = "a17e065301ee"
+transition = "missions-2026-12:to-music-1958"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "At the Sunday high Mass at Kahnawake near Montreal the choir sings its parts in Mohawk, both the songs that change and those that stay the same. Only the answers to the priest are sung in Latin."
+pin = "c975caf0ff6a"
+transition = "missions-2026-12:to-kahnawake-1961"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "songs"
+state = "first"
+says = "In many older churches of Hong Kong, Taiwan, Japan and Korea the people chant prayers in their own language from start to end, while the priest says the Latin Mass. A silent Mass is almost unknown there, a priest reports."
+pin = "59f84a9b9cc6"
+transition = "missions-2026-12:to-asia-1965"
+change = 0
+
+# ---- Asia, Africa and the Americas, 1555
+
+[[events]]
+use = "missions"
+id = "1555"
+title = "The first council of Mexico"
+stages = ["languages-missions:mexico-1555"]
+
+# ---- Asia, Africa and the Americas, 1565
+
+[[events]]
+use = "missions"
+id = "1565"
+title = "The second council of Mexico"
+stages = ["languages-missions:mexico-1565"]
+
+# ---- Asia, Africa and the Americas, 1583
+
+[[events]]
+use = "missions"
+id = "1583"
+title = "The council of Lima"
+stages = ["global-mission-regional-2026-11:lima-council-1583-enactment"]
+
+# ---- Asia, Africa and the Americas, 1585
+
+[[events]]
+use = "missions"
+id = "1585"
+title = "The third council of Mexico"
+stages = ["global-mission-regional-2026-11:mexico-council-1585"]
+
+# ---- Asia, Africa and the Americas, 1754
+
+[[events]]
+use = "missions"
+id = "1754"
+title = "Our Lady of Guadalupe"
+stages = ["global-mission-regional-2026-11:mexico-guadalupe-1754"]
+
+[[changes]]
+use = "missions"
+part = "music"
+state = "rubric"
+says = "The bishops find that far too many Indians sing and play in church. Trumpets must be silent there, and every village is to get an organ."
+pin = "a1384b6728c4"
+transition = "languages-missions:rome-to-mexico-1555"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "people"
+state = "removed"
+says = "In some villages without a priest Indians had held a “dry Mass”, a Mass without the consecration. This is forbidden."
+pin = "4eca5e983814"
+transition = "languages-missions:rome-to-mexico-1555"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "Every church of the province is to follow the Missal of Seville until the new one promised at the Council of Trent arrives."
+pin = "43ee9da8016d"
+transition = "languages-missions:1555-to-1565"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "rubric"
+says = "In Peru nothing may be added to the pope’s Missal, taken out of it or changed."
+pin = "122070c5ee76"
+transition = "languages-missions:1570-to-lima-1583"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "peace"
+state = "rubric"
+says = "The kiss of peace may not be given to a lay man with the paten, the plate for the host, nor carried to a woman by a minister in holy orders."
+pin = "2663cd6de796"
+transition = "languages-missions:1570-to-lima-1583"
+change = 1
+
+[[changes]]
+use = "missions"
+part = "book"
+state = "replaced"
+says = "Mexico is to say Mass by the Roman Missal of 1570. Until then the council of 1565 had named the Missal of Seville; a Missal of the Roman kind had also been printed there in 1561."
+pin = "1e9eebb20294"
+transition = "global-mission-regional-2026-11:mexico1561-to-mexico1585"
+change = 0
+
+[[changes]]
+use = "missions"
+part = "feasts"
+state = "added"
+says = "Our Lady of Guadalupe has her own Mass on 12 December in New Spain. One of its chants says that flowers have appeared in our land."
+pin = "7fd131df00a5"
+transition = "languages-missions:1585-to-guadalupe"
+change = 0
 
 # --------------------------------------------------------------------------
 # Names people use for a Church or a book. They are search words, not claims.
@@ -32487,7 +33564,7 @@ also = [
 id = "gifts"
 title = "Bread and wine are made ready"
 about = "What is brought, who prepares it, and what the priest says over it."
-parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray", "incense", "secret", "entrances", "bread", "ambrosian/offering", "italy/offering"]
+parts = ["offertory", "offerings", "gifts", "preparation", "cup", "hands", "pray", "incense", "secret", "entrances", "bread", "ambrosian/offering", "italy/offering", "vessels"]
 
 [[themes]]
 id = "great-prayer"
@@ -32572,7 +33649,7 @@ parts = ["book", "order", "mass", "liturgy", "who", "where"]
 id = "feasts"
 title = "Feasts and the calendar"
 about = "Feasts that come, move and go, and the prayers of the day."
-parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead", "dead", "sundays", "saints-prayer", "needs"]
+parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead", "dead", "sundays", "saints-prayer", "needs", "dawn"]
 
 [[themes]]
 id = "holy-week"
@@ -32584,7 +33661,7 @@ parts = ["holyweek", "goodfriday", "easter", "presanctified"]
 id = "gestures"
 title = "Directions and gestures"
 about = "What priest and people do: standing, kneeling, moving, and the rules printed for them."
-parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar"]
+parts = ["directions", "rubrics", "rules", "gestures", "movement", "people", "deacon", "private", "colours", "masses", "friars/altar", "canons-knights/altar", "benedictine/altar", "gilbertine/altar", "head", "place"]
 
 [[stories]]
 id = "people-prayer"
@@ -32843,12 +33920,13 @@ steps = [
 [[stories]]
 id = "music-and-movement"
 title = "May the people move and play at Mass?"
-one_sentence = "In 1555 the bishops of Mexico silenced the trumpets of Indian players in church; in 1988 Rome approved a Mass for Zaire in which the ministers dance, and in 2024 gentle swaying for five peoples of Mexico."
+one_sentence = "In 1555 the bishops of Mexico silenced the trumpets of Indian players in church; in 1988 Rome approved a Mass for Zaire in which the ministers dance, in 1994 it accepted dance steps where a people prays in this way, and in 2024 gentle swaying for five peoples of Mexico."
 certainty = "Each step has its own source. They belong to different countries, and nothing shows that one led to the next."
 steps = [
-  { at = "local-forms/1555.music" },
+  { at = "missions/1555.music" },
   { at = "local-forms/1969.gestures" },
   { at = "zaire/1988.movement" },
+  { at = "local-forms/1994.gestures" },
   { at = "local-forms/2024-chiapas.music" },
 ]
 
@@ -33154,7 +34232,7 @@ steps = [
   { at = "roman/150.rubrics" },
   { at = "roman/1502.communion", says = "The server brings" },
   { at = "roman/1570.communion", says = "The directions we compared" },
-  { at = "local-forms/1583.peace" },
+  { at = "missions/1583.peace" },
   { at = "roman/1969.communion", says = "All may be invited" },
 ]
 
@@ -33197,12 +34275,13 @@ steps = [
 [[stories]]
 id = "dry-mass"
 title = "A Mass without the consecration"
-one_sentence = "In 1502 a “dry Mass” was said for the people on ships and before the sick; a council in Mexico in 1555 forbade it in villages without a priest."
-certainty = "Both are read in the sources. That the custom of the villages came from the ships is not said anywhere."
+one_sentence = "In 1502 a “dry Mass” was said for the people on ships and before the sick; a council in Mexico in 1555 forbade it in villages without a priest, and a handbook printed at Nagasaki in 1605 still allows it on ships."
+certainty = "Each step is read in the sources. That the custom of the villages came from the ships is not said anywhere."
 theme = "consecration"
 steps = [
   { at = "roman/1502.canon", says = "On ships" },
-  { at = "local-forms/1555.people", says = "In some villages" },
+  { at = "missions/1555.people", says = "In some villages" },
+  { at = "missions/1605.place" },
 ]
 
 [[stories]]
@@ -33403,11 +34482,13 @@ steps = [
 [[stories]]
 id = "three-masses"
 title = "Three Masses on All Souls’ Day"
-one_sentence = "A custom of one Spanish kingdom was given to Spain and Portugal in 1748, and to every priest of the Latin Church in 1915."
-certainty = "The two grants are certain. How the custom began in Aragon is not known."
+one_sentence = "A custom of one Spanish kingdom was given to Spain and Portugal in 1748, to Latin America for thirty years in 1897, and to every priest of the Latin Church in 1915."
+certainty = "The three grants are certain. How the custom began in Aragon is not known."
 steps = [
   { at = "iberia/1748.dead", says = "On 2 November" },
   { at = "iberia/1748.dead", says = "Pope Benedict XIV" },
+  { at = "missions/1771.feasts" },
+  { at = "missions/1897.feasts" },
   { at = "iberia/1915.dead" },
 ]
 
@@ -33778,4 +34859,60 @@ steps = [
   { at = "sacramentaries/812.sundays" },
   { at = "sacramentaries/830.sundays", says = "Sixteen Sundays of the supplement" },
   { at = "sacramentaries/1474.sundays" },
+]
+
+[[stories]]
+id = "hat-at-mass"
+title = "A hat at Mass in China"
+one_sentence = "In 1615 the pope allowed priests in China to cover their head at Mass. From 1859 Rome wished the custom to fade, but in 1883 it told the bishops not to be too strict."
+certainty = "The rulings were read in a printed collection of Rome. Only one witness here, of 1629, tells what the hat looked like. When it was last worn is not known here."
+steps = [
+  { at = "missions/1615.head" },
+  { at = "missions/1629.head" },
+  { at = "missions/1673.head" },
+  { at = "missions/1859.head" },
+  { at = "missions/1880.head" },
+  { at = "missions/1883.head" },
+]
+
+[[stories]]
+id = "songs-beside-the-latin"
+title = "The people’s own songs at a Latin Mass"
+one_sentence = "Letters tell how First Nations of North America sang or prayed aloud at Mass from 1676 on. Rome set limits to such songs in China from 1755 and in Quebec in 1870, and forbade them at services in Madagascar in 1879."
+certainty = "Each step has its own source. The places are far apart, and nothing shows that one led to another. A leave from Rome for the Mohawk villages is claimed in 1878, but it was not found."
+steps = [
+  { at = "missions/1676.songs" },
+  { at = "missions/1677.songs" },
+  { at = "missions/1722.songs", says = "At Norridgewock" },
+  { at = "missions/1755.songs" },
+  { at = "missions/1759-china.songs" },
+  { at = "missions/1773.songs" },
+  { at = "missions/1870.songs" },
+  { at = "missions/1878.songs" },
+  { at = "missions/1879.songs" },
+  { at = "missions/1961.songs" },
+]
+
+[[stories]]
+id = "mass-with-what-there-was"
+title = "Mass far from the workshops of Europe"
+one_sentence = "Rome allowed an altar to carry on the road to China, raisin wine in Ethiopia, cotton cloths in China and the East Indies, and tin cups in Sichuan."
+certainty = "The four leaves are certain. Whether and how often they were used is not shown."
+steps = [
+  { at = "missions/1669.place" },
+  { at = "missions/1706.vessels" },
+  { at = "missions/1760.vessels" },
+  { at = "missions/1797.vessels" },
+]
+
+[[stories]]
+id = "dawn-masses-before-christmas"
+title = "Dawn Masses before Christmas"
+one_sentence = "Rome allowed nine Masses of Mary before Christmas in the Azores in 1658. In 1677 it struck at abuses in Seville, and the archbishop of Manila used that ruling to forbid such Masses. In 1771 the bishops of New Spain ordered people to wait for daybreak."
+certainty = "The rulings were read. What happened at Manila is told by one historian. How the Masses were allowed again in the Philippines was not traced."
+steps = [
+  { at = "missions/1658.dawn" },
+  { at = "missions/1677-seville.dawn" },
+  { at = "missions/1680.dawn" },
+  { at = "missions/1771.dawn" },
 ]
