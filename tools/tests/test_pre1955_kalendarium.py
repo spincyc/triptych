@@ -129,6 +129,50 @@ class ResolvedDays(unittest.TestCase):
         self.assertIn(("implied:rogation-monday", "commemorated"),
                       {(row["id"], row["disposition"]) for row in feast["losers"]})
 
+    def prayers(self, stamps, kind="low_mass"):
+        return {day: [row["source_key"] for row in branch["orations"][kind]]
+                for day, (branch,) in self.older.derive(list(stamps)).items()}
+
+    def test_every_litany_day_commemorates_the_rogations(self):
+        # Bonn PDF 477-478, 692 and 694; Additions V.1, PDF 55.
+        expected = {
+            "2026-04-25": ["litania-maior", "rogation-mass"],
+            "2027-04-25": ["litania-maior", "easter-4", "rogation-mass"],
+            "2025-04-25": ["easter-friday", "rogation-mass"],
+            "2038-04-27": ["easter-tuesday", "rogation-mass"],
+            "2095-04-25": ["easter-monday", "rogation-mass"],
+            "2027-05-03": ["invention-holy-cross", "rogation-mass", "comm-ss-alexandri-eventii-theoduli-martyrum"],
+            "2025-05-27": ["s-bedae-venerabilis-confessoris-ecclesiae-doctoris", "rogation-mass",
+                           "comm-s-ioannis-i-papae-martyris"],
+            "2027-05-05": ["s-pii-v-papae-confessoris", "vigil-of-the-ascension", "rogation-mass"],
+            "2028-05-24": ["vigil-of-the-ascension", "rogation-mass"],
+            "2026-05-11": ["rogation-mass"],
+        }
+        for kind in ("low_mass", "sung_non_conventual"):
+            self.assertEqual(self.prayers(expected, kind), expected, kind)
+
+    def test_easter_monday_keeps_its_litanies_only_in_the_older_book(self):
+        # Bonn PDF 477 and 692 move them from Easter Sunday alone; RG 80 from both.
+        self.assertEqual(days.Anchors(2095, True).greater_litanies, date(2095, 4, 25))
+        self.assertEqual(days.Anchors(2095).greater_litanies, date(2095, 4, 26))
+        self.assertEqual(days.Anchors(2038, True).greater_litanies, date(2038, 4, 27))
+
+    def test_christmas_eve_on_a_sunday_commemorates_the_sunday(self):
+        # Bonn PDF 120-121, printed pp. 16-17.
+        for kind in ("low_mass", "sung_non_conventual"):
+            found = self.prayers(["2023-12-24", "2028-12-24", "2027-12-24"], kind)
+            for day in ("2023-12-24", "2028-12-24"):
+                self.assertEqual(found[day], ["vigil-nativity-lord", "advent-4"])
+            self.assertEqual(found["2027-12-24"], ["vigil-nativity-lord"])
+
+    def test_a_commemorated_advent_feria_has_its_sundays_prayers(self):
+        # Bonn PDF 108, printed p. 4: "similiter sumuntur Orationes de Dominica".
+        self.assertEqual(self.prayers(["2027-11-30", "2027-12-13", "2027-12-21"]), {
+            "2027-11-30": ["s-andreae-apostoli", "advent-1"],
+            "2027-12-13": ["s-luciae-virginis-martyris", "within-octave-immaculate-conception", "advent-3"],
+            "2027-12-21": ["s-thomae-apostoli", "advent-4"],
+        })
+
     def test_september_ember_days_follow_the_exaltation(self):
         for civil_year in range(2020, 2037):
             wednesday = date(civil_year, 9, 15)

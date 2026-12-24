@@ -1502,6 +1502,20 @@
     return rule;
   }
 
+  /**
+   * The older book commemorates the Litanies in every Mass of their days. Their
+   * own Mass is a further Mass, never a competitor, so it is added here. A day
+   * that has the Mass, or the feria with its prayers, already has them.
+   */
+  function litanyCommemoration(rubrics, winner, candidates) {
+    const rule = (rubrics.commemoration || {}).litanies;
+    if (!rule || !winner || candidateFormularyKey(winner) === rule.mass ||
+        candidates.some((one) => one.impliedBy && one.impliedBy.id === rule.feria)) return [];
+    return candidates.filter((one) => one.key === rule.mass && one.source === 'index').map((one) =>
+      Object.assign({}, one, {properAdmission: true, afterRow: rule.after_row,
+        basis: Object.assign({}, one.basis, {why: rule.what, commemoration_locus: rule.locus})}));
+  }
+
   // The older Office table gives these four ferias the whole Office. Its
   // secondary rulings depend on the earlier feast grade and, for simple
   // feasts at solemn Mass, on the commemoration at first Vespers.
@@ -1630,6 +1644,7 @@
     const privateRosary = rosary && winner && winner.source === 'index' &&
       winner.key === rosary.principal && monthDay(isoDate) === rosary.month_day;
     for (const loser of remaining) {
+      if (loser.afterRow != null) { eligible.push(loser); continue; }
       if (privateRosary && loser.source === 'implied' && loser.basis.nature === 'office') {
         out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
         continue;
@@ -1667,7 +1682,7 @@
       const proper = nativityVigilCommemoration(rubrics, winner, loser, isoDate);
       if (proper) {
         eligible.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
-          {why: proper.what, commemoration_locus: proper.locus}), properCommemoration: proper}));
+          {why: proper.what, commemoration_locus: proper.locus}), properCommemoration: proper, properAdmission: true}));
         continue;
       }
       const bar = excluded(rubrics, winner, loser);
@@ -1688,12 +1703,13 @@
     // row of its own — a commemoration the calendar inscribes — has no place in
     // the table and goes last.
     const LAST = Number.MAX_SAFE_INTEGER;
+    const place = (one) => one.afterRow != null ? one.afterRow + 0.5 : one.row == null ? LAST : one.row;
     eligible.sort(function (a, b) {
       if (Boolean(a.beforeOthers) !== Boolean(b.beforeOthers)) return a.beforeOthers ? -1 : 1;
       const seasonal = (b.basis.de_tempore ? 1 : 0) - (a.basis.de_tempore ? 1 : 0);
       if (seasonal) return seasonal;
       if (a.properOrder != null && b.properOrder != null) return a.properOrder - b.properOrder;
-      return (a.row == null ? LAST : a.row) - (b.row == null ? LAST : b.row);
+      return place(a) - place(b);
     });
 
     const order = (rubrics.commemoration && rubrics.commemoration.order) || {};
@@ -1706,7 +1722,7 @@
       const privileged = loser.basis.commemoration === 'privileged';
       if (loser.properAdmission) {
         admitted.push(loser);
-        out.push({candidate: loser, id: loser.id, disposition: 'commemorated', kind: 'ordinary',
+        out.push({candidate: loser, id: loser.id, disposition: 'commemorated', kind: privileged ? 'privileged' : 'ordinary',
           locus: loser.basis.commemoration_locus, why: loser.basis.why});
         continue;
       }
@@ -1752,7 +1768,7 @@
         disposition: 'commemorated',
         kind: privileged ? 'privileged' : 'ordinary',
         locus: loser.basis.commemoration_locus || (rubrics.commemoration.privileged || {}).locus || null,
-        why: loser.properCommemoration ? loser.properCommemoration.what : privileged
+        why: privileged
           ? 'a privileged commemoration, made in every Mass'
           : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass'
       });
@@ -1771,7 +1787,7 @@
       // The ceiling that applied, whether or not it refused anything: "how many
       // collects, and why" is the question this page exists to answer, and the
       // answer is this rule even on a day where nothing was turned away.
-      ceiling: ceiling && !withVigil && !privateRosary
+      ceiling: ceiling && !withVigil && !privateRosary && !(ceiling.max === 0 && admitted.length)
         ? {
             clause: ceiling.clause || null,
             max: ceiling.max,
@@ -2324,7 +2340,7 @@
     }
     let winner = ranked.winner;
     const losers = (ranked.contest || []).filter((one) => one !== winner)
-      .concat(ranked.aside || []);
+      .concat(ranked.aside || [], litanyCommemoration(rubrics, winner, effectiveCandidates));
 
     const pairs = inseparablePairs(rubrics);
     let low = winner ? disposeWithInseparable(rubrics, winner, losers, owner, isoDate, false, remarks, pairs,
@@ -2607,9 +2623,10 @@
         // RGMR 270: the Mass agrees with the Office of the day. A day with a
         // Mass of its own — the Office of Our Lady on Saturday — takes that
         // one; every other implied day keeps its row and borrows a formulary.
-        // The independently reviewed recovery concerns the 1962 ferial
-        // appointment. Other recensions retain their existing source context.
-        const ferial = rubrics.calendar === 'roman-1962'
+        // The 1920 book takes a commemorated feria's prayers from the same Mass
+        // ("similiter sumuntur Orationes de Dominica", Bonn PDF 108).
+        const ferial = rubrics.calendar === 'roman-1962' ||
+          (rubrics.calendar === 'roman-pre-1955' && implied.basis.commemoration !== 'none')
           ? indexedFerialFormularies(year, rubrics, isoDate).filter(keep) : takes;
         if (ferial.length > 1) {
           throw new Error('an implied day has more than one source-appointed ferial formulary');

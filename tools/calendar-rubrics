@@ -1234,6 +1234,16 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                            for key in ("locus", "vigil_why", "companion_why"))):
             problems.append(f"{where}: invalid St Matthias Vigil commemoration rule")
 
+    litanies = (document.get("commemoration") or {}).get("litanies")
+    if litanies is not None:
+        rows = {row.get("row") for row in (document.get("precedence") or {}).get("rows") or []}
+        if (document.get("calendar") != "roman-pre-1955" or not isinstance(litanies, dict)
+                or set(litanies) != {"mass", "feria", "after_row", "locus", "what"}
+                or litanies["mass"] not in masses or litanies["after_row"] not in rows
+                or litanies["feria"] not in {entry.get("id") for entry in document.get("implied") or []}
+                or not all(isinstance(litanies[key], str) and litanies[key].strip() for key in ("locus", "what"))):
+            problems.append(f"{where}: invalid commemoration of the Litanies")
+
     for entry in document.get("mass_choices") or []:
         identifier = entry.get("id")
         if not identifier:

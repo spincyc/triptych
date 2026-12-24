@@ -1409,7 +1409,7 @@ commemoration:
       The older books set no number. The Mass takes every commemoration made at
       Lauds. Three exceptions follow, and the first two are applied here.
     rules:
-    - {clause: a, when_class: I-solemn, max: 0, privileged_only: true, what: 'The Triduum, Palm Sunday, the Vigils of the Nativity and of Pentecost, and Sunday to Tuesday of Easter and Pentecost admit no commemoration.'}
+    - {clause: a, when_class: I-solemn, max: 0, privileged_only: true, what: 'The Triduum, Palm Sunday, the Vigils of the Nativity and of Pentecost, and Sunday to Tuesday of Easter and Pentecost admit no commemoration, except the Sunday on which Christmas Eve falls and the Litanies.'}
     - {clause: b, when_class: I-domini, max: 9, privileged_only: true, what: 'Under a primary first-class double of the Lord nothing is done of an occurring feast, vigil or common octave. The Sunday is commemorated.'}
     - {clause: c, when_class: [I, II, III, IV], max: 9, privileged_only: false, what: 'On every other day each occurring Office is commemorated.'}
     private_masses_only:
@@ -1461,6 +1461,16 @@ commemoration:
     prayer_locus: >-
       Bonn PDF 119–120, Advent IV proper prayers; PDF 121–122, Nativity Vigil;
       General Rubrics VII.7–8, PDF 40, and Ritus servandus V.2, VII.7 and XI.1–2.
+  litanies:
+    mass: rogation-mass
+    feria: rogation-monday
+    after_row: 28
+    locus: Bonn PDF 477–478 (printed pp. 373–374), 692 and 694 (printed pp. 588 and 590); Additions V.1, PDF 55
+    what: >-
+      On 25 April and on the three days before the Ascension every private Mass
+      commemorates the Rogations, except a Mass for the dead. So does a sung or
+      conventual Mass, unless another is sung or said in choir of the Rogations.
+      On Wednesday the Vigil of the Ascension is commemorated first.
   exclusions:
     locus: DA, Titulus VI
     list:

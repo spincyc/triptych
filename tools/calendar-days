@@ -528,7 +528,7 @@ def weekday_cycle(ending: int) -> str:
 class Anchors:
     """Every movable anchor of the liturgical year ending in `ending`."""
 
-    def __init__(self, ending: int) -> None:
+    def __init__(self, ending: int, earlier: bool = False) -> None:
         self.ending = ending
         self.easter = gregorian_easter(ending)
         self.septuagesima = self.easter - timedelta(days=63)
@@ -548,9 +548,10 @@ class Anchors:
         self.christmas = date(ending - 1, 12, 25)
         # RG 80 fixes both the Greater Litanies' ordinary date and its sole
         # universal transfer. Keep one computed date for placement and for the
-        # distinct privileged commemoration in the Mass (RG 81; 109 f).
+        # distinct privileged commemoration in the Mass (RG 81; 109 f). The
+        # earlier book moves them from Easter Sunday alone (Bonn PDF 477 and 692).
         self.greater_litanies = date(ending, 4, 25)
-        if self.greater_litanies in (self.easter, self.easter + timedelta(days=1)):
+        if self.greater_litanies in (self.easter, *(() if earlier else (self.easter + timedelta(days=1),))):
             self.greater_litanies = self.easter + timedelta(days=2)
 
     def as_json(self) -> dict:
@@ -587,7 +588,7 @@ class Year:
         self.calendar = calendar
         self.ending = ending
         self.known = known
-        self.anchors = Anchors(ending)
+        self.anchors = Anchors(ending, calendar == "roman-pre-1955")
         self.placements: dict[date, list[dict]] = {}
         self.seasons: list[tuple[date, date, str]] = []
         self.weeks: dict[date, int] = {}
@@ -1021,6 +1022,9 @@ def build_1962(
         year.put(
             litania_maior,
             "rogation-mass",
+            "the greater Litanies: 25 April falls on Easter Sunday, so they keep the following "
+            "Tuesday, which is Easter +2"
+            if earlier else
             "the greater Litanies: 25 April falls on Easter Sunday or Easter "
             "Monday, so they keep the following Tuesday, which is Easter +2",
         )
