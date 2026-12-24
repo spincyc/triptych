@@ -61,7 +61,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 211 | 179 | 32 | 0 | 102 | 95 | 5714 |
+| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 212 | 180 | 32 | 0 | 102 | 95 | 5715 |
 | Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 96 | 60 | 36 | 0 | 32 | 28 | 1181 |
 | Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 183 | 149 | 34 | 0 | 75 | 71 | 3808 |
 | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 172 | 141 | 31 | 0 | 85 | 75 | 4050 |

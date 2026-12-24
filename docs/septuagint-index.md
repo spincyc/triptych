@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 449 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **94,352 distinct fragments** across **73 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **94,353 distinct fragments** across **73 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -144,7 +144,7 @@ The locators identify the passage a witness cites or discusses.
 
 | Book | Held Catena fragments |
 | --- | ---: |
-| Matthew (`Matt`) | 5,714 |
+| Matthew (`Matt`) | 5,715 |
 | Mark (`Mark`) | 1,181 |
 | Luke (`Luke`) | 3,808 |
 | John (`John`) | 4,050 |
