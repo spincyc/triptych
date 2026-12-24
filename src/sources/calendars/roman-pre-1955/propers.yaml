@@ -71,25 +71,6 @@ proper_appointment_facts:
       Bonn PDF 669, printed 565. The March feast appoints a Gradual and
       Tract. When celebrated in Eastertide, it substitutes the two verses
       of its own Alleluia. The separate votive Mass is identified on PDF 670.
-  roman-pre-1955-january-martyr-chant-regime:
-    edition: roman-pre-1955
-    values: [advent, regular, tract, paschal]
-    season_values:
-      advent: null
-      christmastide: regular
-      epiphanytide: regular
-      septuagesima: null
-      lent: null
-      passiontide: null
-      triduum: null
-      paschaltide: null
-      after-pentecost: null
-    basis: >-
-      Bonn c. 1954, PDF 152 and 163, appoints the indicated one-martyr
-      Commons for the two January commemorations. The regular Gradual and
-      Alleluia on PDF 969 and 971 apply on their January dates. Neither
-      date can enter Septuagesima. Other seasonal uses of these formularies
-      and every question concerning the Common's alternate Epistle remain open.
   roman-pre-1955-common-chant-regime:
     edition: roman-pre-1955
     values: [advent, regular, tract, paschal]
@@ -267,35 +248,6 @@ attested_common_chants:
     Tract: [tract]
     Alleluia (Tempore paschali): [paschal]
   commons:
-    commune-unius-martyris-1:
-      fact: roman-pre-1955-january-martyr-chant-regime
-      basis: >-
-        Bonn c. 1954, PDF 163 and 969, printed pp. 59 and [3]. Hyginus
-        refers to Statuit. Gradual Inveni David, usual Alleluia Tu es sacerdos,
-        and the separately rubricated post-Septuagesima Tract Desiderium
-        are identified on the Common page. Seasonal execution here covers
-        the normal January date of this formulary.
-      verses:
-        Gradual: {refs: ['Psalms 88:21-23'], text_sha256: b63b8bd49a23fccdc45783d007cdd659dafca0e2d04e5ca116899a10d61999b1}
-        Alleluia: {refs: ['Psalms 109:4'], text_sha256: 98b94b3cfec29ea4a06f042c36c4d29066e756aeb4cc7b849fec3496a8f51965}
-        Tract: {refs: ['Psalms 20:3-4'], text_sha256: 10fface104eca39db715d1305f8fc14c21a06afb0a3bd4c0d49f3a273a2a631d}
-      referrals:
-        comm-s-hygini-papae-martyris: {date: "01-11", page: 163}
-    commune-unius-martyris-2:
-      fact: roman-pre-1955-january-martyr-chant-regime
-      basis: >-
-        Bonn c. 1954, PDF 152, 970-971, printed pp. 48, [4]-[5].
-        Telesphorus refers to Sacerdotes Dei. Gradual Gloria et honore,
-        usual Alleluia Hic est sacerdos and the separately rubricated
-        post-Septuagesima Tract Beatus vir are identified on the Common
-        page. The guard checks the composed Alleluia's resident wording;
-        the appointment grants no new text publication.
-      verses:
-        Gradual: {refs: ['Psalms 8:6-7'], text_sha256: ab1cbacaa3c909e5e17569f595fbbdb50115bac28b8fbf72f8d62b336897a7ae}
-        Alleluia: {refs: [], text_sha256: 5b8d34963dd1739949a0933d110cbefd33977b552741d89a66b3c5ec97cc70b2}
-        Tract: {refs: ['Psalms 111:1-3'], text_sha256: fc95cf3accefbb41a6671d17ef2fde51f035af20855cab5fb3ee8f02ee89527d}
-      referrals:
-        comm-s-telesphori-papae-martyris: {date: "01-05", page: 152}
     commune-summorum-pontificum:
       basis: >-
         Bonn c. 1954, 28th conformed edition, reprint 2004, PDF 1022-1023,
@@ -1564,10 +1516,8 @@ recension_coverage:
       state: partial
       basis: >-
         The conformed printing verifies the post-Epistle chants for the dated
-        referrals listed under nine Commons. Hyginus and Telesphorus use
-        different martyr Commons, with evidence limited to their January
-        chant appointments. The remaining Common material retains its
-        inherited wording and individual source qualifications.
+        referrals listed under eight Commons. The remaining Common material retains
+        its inherited wording and individual source qualifications.
     ordinary:
       state: partial
       basis: >-
@@ -1961,26 +1911,28 @@ conventions:
 
 open_collation_items:
 - >-
-  BONN KEEPS OLDER TEXTS ON SOME DAYS OF POPES, AND THREE ENTRIES HERE FOLLOW IT.
-  The Congregation of Rites added the Common of Supreme Pontiffs, Si diligis me, by
-  its decree of 9 January 1942. The Benziger altar missal of New York, approved on
-  8 December 1942 as conformed to that decree
-  [edition.catholic-church.missale-romanum.unidentified-pre-1955-witness-ia-1947],
-  gives that Mass and its three prayers to Telesphorus (printed pp. 36-37), Hyginus
-  (p. 44), Mark (pp. 752-754) and, with the older Collect, Pius V (p. 568); and it
-  gives Silverius (p. 612) and Clement (pp. 801-803) the prayers, Gradual, Gospel,
-  Offertory and Communion of that Common. Its text layer says the same of Peter
-  Celestine, Gregory VII and Zephyrinus. The Bonn reprint names the new Common on
-  most days of Popes, and in these places prints what the 1922 Tours missal prints -
-  Telesphorus and Hyginus have the Masses of one Martyr (PDF 152 and 163); Mark
-  (PDF 907) and Clement (PDF 961-962) have older prayers; Silverius (PDF 753) has the
-  Epistle Jude 17-21; Pius V, Peter Celestine and Gregory VII (PDF 710, 724 and 727)
-  have the Secret and Postcommunion of the first Common of Confessor Bishops. This
-  calendar inherits the later appointment for Pius V, Peter Celestine, Gregory VII,
-  Silverius, Zephyrinus and Clement, and states the older one for Telesphorus,
-  Hyginus and Mark. The two are not the same state of the book, and which of them this
-  calendar should hold is not decided here. The nine days were compared on 2026-12-23
-  by one reader.
+  BONN KEEPS OLDER TEXTS ON SOME DAYS OF POPES. THIS CALENDAR DOES NOT FOLLOW IT THERE.
+  Decided on 2026-12-23, as an editorial decision. The Congregation of Rites added
+  the Common of Supreme Pontiffs, Si diligis me, by its decree of 9 January 1942.
+  This calendar shows the Missal as it stood about 1954, and by then the decree had
+  long applied. So all nine days below have the later appointment, and none has
+  Bonn's older one.
+  The source for it is the Benziger altar missal of New York, approved on 8 December
+  1942 as conformed to that decree
+  [edition.catholic-church.missale-romanum.unidentified-pre-1955-witness-ia-1947].
+  It gives the Mass Si diligis me and its three prayers to Telesphorus (printed
+  pp. 36-37), Hyginus (p. 44), Mark (pp. 752-754) and, with the older Collect, Pius V
+  (p. 568); and it gives Silverius (p. 612) and Clement (pp. 801-803) the prayers,
+  Gradual, Gospel, Offertory and Communion of that Common. Its text layer says the
+  same of Peter Celestine, Gregory VII and Zephyrinus; those pages were not read.
+  THE DIFFERENCE BETWEEN THE PRINTINGS STAYS ON RECORD. The Bonn reprint names the new
+  Common on most days of Popes, and in these places prints what the 1922 Tours missal
+  prints - Telesphorus and Hyginus have the Masses of one Martyr (PDF 152 and 163);
+  Mark (PDF 907) and Clement (PDF 961-962) have older prayers; Silverius (PDF 753) has
+  the Epistle Jude 17-21; Pius V, Peter Celestine and Gregory VII (PDF 710, 724 and
+  727) have the Secret and Postcommunion of the first Common of Confessor Bishops;
+  Zephyrinus (PDF 862) has only the referral to the new Common. The nine days were
+  compared on 2026-12-23 by one reader.
 - The 1955 reform and the 1962 typical edition are NOT DISTINGUISHED by the
   evidence behind this file, and that is its largest open question. The act
   history reads the post-reform state entirely from a 1962 printing, so every
@@ -2833,20 +2785,20 @@ sections:
       kind: seasonal
       departure: added
       basis: >-
-        Bonn PDF 26 and 150–152. This Vigil has its own Gospel and separate prayers for Telesphorus and Our Lady. The common prayer and chant positions cited individually below also occur in the Sunday Mass within the Nativity octave (PDF 137–139).
+        Bonn PDF 26 and 150–152. This Vigil has its own Gospel and separate prayers for Telesphorus and Our Lady. The three for Telesphorus follow the decree of 9 January 1942, as the Benziger altar missal of 1942 prints them (pp. 36–37); Bonn still prints the older ones. The common prayer and chant positions cited individually below also occur in the Sunday Mass within the Nativity octave (PDF 137–139).
       propers:
       - name: Introit
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Collect
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Collect (S. Telesphori)
-        source: composed
-        consultation_page: 150
-        notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text: |
-          Deus, qui nos beati Telesphori Martyris tui atque Pontificis annua sollemnitate
-          laetificas: concede propitius; ut, cujus natalicia colimus, de ejusdem etiam
-          protectione gaudeamus. (Per Dominum.)
+        notes: >-
+          The Vigil commemorates St. Telesphorus with the Collect of the Common of
+          Supreme Pontiffs. It names him as Martyr and Supreme Pontiff, "per beatum
+          Telesphorum Martyrem tuum atque Summum Pontificem". Its ending stands in
+          brackets, because the prayer of Our Lady follows. Bonn PDF 150 prints an
+          older prayer here.
+        takes_from: {mass: commune-summorum-pontificum, proper: Collect, citation: "Benziger altar missal, New York 1942, printed p. 36, conformed to the decree of 9 January 1942."}
       - name: Collect (De S. Maria)
         source: composed
         consultation_page: 150
@@ -2875,12 +2827,11 @@ sections:
       - name: Secret
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Secret (S. Telesphori)
-        source: composed
-        consultation_page: 152
-        notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text: |
-          Munera tibi, Domine, dicata sanctifica: et, intercedente beato Telesphoro Martyre
-          tuo atque Pontifice, per eadem nos placatus intende. (Per Dominum.)
+        notes: >-
+          The Vigil commemorates St. Telesphorus with the Secret of the Common of
+          Supreme Pontiffs. Its ending stands in brackets, because the prayer of Our
+          Lady follows. Bonn PDF 152 prints an older prayer here.
+        takes_from: {mass: commune-summorum-pontificum, proper: Secret, citation: "Benziger altar missal, New York 1942, printed p. 37, conformed to the decree of 9 January 1942."}
       - name: Secret (De S. Maria)
         source: composed
         consultation_page: 152
@@ -2894,13 +2845,11 @@ sections:
       - name: Postcommunion
         takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
       - name: Postcommunion (S. Telesphori)
-        source: composed
-        consultation_page: 152
-        notes: The Vigil names St. Telesphorus. In the historical English Common, N. stands for his name.
-        text: |
-          Refecti participatione muneris sacri, quaesumus, Domine, Deus noster: ut, cujus
-          exsequimur cultum, intercedente beato Telesphoro Martyre tuo atque Pontifice,
-          sentiamus effectum. (Per Dominum nostrum.)
+        notes: >-
+          The Vigil commemorates St. Telesphorus with the Postcommunion of the Common of
+          Supreme Pontiffs. Its ending stands in brackets, because the prayer of Our
+          Lady follows. Bonn PDF 152 prints an older prayer here.
+        takes_from: {mass: commune-summorum-pontificum, proper: Postcommunion, citation: "Benziger altar missal, New York 1942, printed p. 37, conformed to the decree of 9 January 1942."}
       - name: Postcommunion (De S. Maria)
         source: composed
         consultation_page: 152
@@ -7255,36 +7204,28 @@ sections:
         Vigil Mass after None. The change establishes the feast and grade.
 
     - key: comm-s-telesphori-papae-martyris
+      departure: renamed
       name: Pro S. Telesphoro Papa et Martyre
-      registry: '1962-01-05'
-      date: 01-05
-      rank: Comm.
-      kind: sanctoral
-      departure: replaced
       basis: >-
-        The dated entry for 5 January in the Bonn printing (PDF 152, printed
-        p. 48) appoints Sacerdotes Dei, second Mass for one martyr. Its Introit
-        opens on PDF 970, printed [4]. This is the Mass referral. The prayers
-        for the commemoration within the Epiphany Vigil are printed separately.
-      takes_from:
-        mass: commune-unius-martyris-2
-        citation: Bonn, PDF 152 and 970–972, printed p. 48 and [4]–[6].
+        The Mass is Si diligis me, with the three prayers of that Common of Supreme
+        Pontiffs, added by the decree of 9 January 1942. The Benziger altar missal of
+        New York, conformed to that decree in 1942, refers to it on printed p. 37.
+        It prints the prayers in the Vigil of the Epiphany (pp. 36-37), with the Collect
+        in the form for a Martyr, "per beatum Telesphorum Martyrem tuum atque Summum
+        Pontificem". Bonn (PDF 152, printed p. 48) still appoints Sacerdotes Dei, the
+        second Mass of one Martyr. The heading is the one printed in both.
 
     - key: comm-s-hygini-papae-martyris
+      departure: renamed
       name: Pro S. Hygino Papa et Martyre
-      registry: '1962-01-11'
-      date: 01-11
-      rank: Comm.
-      kind: sanctoral
-      departure: replaced
       basis: >-
-        The dated entry for 11 January in the Bonn printing (PDF 163, printed
-        p. 59) appoints Statuit, first Mass for one martyr. The Common begins
-        on PDF 969, printed [3]. The dated entry also prints the three
-        commemoration prayers with Hyginus named.
-      takes_from:
-        mass: commune-unius-martyris-1
-        citation: Bonn, PDF 163 and 969–970, printed p. 59 and [3]–[4].
+        The Mass is Si diligis me, with the three prayers of that Common of Supreme
+        Pontiffs, added by the decree of 9 January 1942. The Benziger altar missal of
+        New York, conformed to that decree in 1942, refers to it on printed p. 44
+        and prints the prayers there, with the Collect in the form for a Martyr, "per
+        beatum Hyginum Martyrem tuum atque Summum Pontificem". Bonn (PDF 163, printed
+        p. 59) still appoints Statuit, the first Mass of one Martyr, with older prayers.
+        The heading is the one printed in both.
 
     - key: comm-s-pii-i-papae-martyris
       name: S. Pii I Papae et Martyris
@@ -7334,44 +7275,17 @@ sections:
         https://www.vatican.va/archive/aas/documents/AAS-52-1960-ocr.pdf#page=707
 
     - key: comm-s-marci-papae-confessoris
+      departure: renamed
       name: Pro S. Marco Papa et Confessore
-      registry: '1920-10-07-comm-s-marci-papae-confessoris'
-      date: '10-07'
-      rank: Comm.
-      kind: sanctoral
-      departure: replaced
       basis: >-
-        Bonn PDF 905–907 directs a commemoration of Mark in the private Mass
-        of the Rosary. His own dated entry refers to the Common of Supreme
-        Pontiffs for the Mass and expressly excepts the three prayers printed
-        on PDF 907. The words of a generic papal oration do not fill those slots.
-      takes_from:
-        mass: commune-summorum-pontificum
-        citation: Bonn PDF 907 refers to Si diligis me and appoints its own three orations.
-        common_sets:
-          orations: {state: selected, option: c1-singular}
-      propers:
-      - name: Collect
-        source: composed
-        consultation_page: 907
-        notes: The dated Collect for Mark in Bonn, printed p. 803.
-        text: |
-          Exaudi, Domine, preces nostras: et, interveniente beato Marco Confessore tuo atque
-          Pontifice, indulgentiam nobis tribue placatus et pacem. Per Dominum.
-      - name: Secret
-        source: composed
-        consultation_page: 907
-        notes: The dated Secret for Mark in Bonn, printed p. 803.
-        text: |
-          Accepta tibi sit, Domine, sacratae plebis oblatio pro tuorum honore Sanctorum:
-          quorum se meritis de tribulatione percepisse cognoscit auxilium. Per Dominum.
-      - name: Postcommunion
-        source: composed
-        consultation_page: 907
-        notes: The dated Postcommunion for Mark in Bonn, printed p. 803.
-        text: |
-          Da, quaesumus, Domine, fidelibus populis Sanctorum tuorum semper veneratione
-          laetari: et eorum perpetua supplicatione muniri. Per Dominum.
+        The Mass is Si diligis me, with the three prayers of that Common of Supreme
+        Pontiffs, added by the decree of 9 January 1942. The Benziger altar missal of
+        New York, conformed to that decree in 1942, refers to it on printed p. 754.
+        It prints the prayers in the Mass of the Rosary (pp. 752-754), for private
+        Masses only. Mark was not a Martyr, so the Collect has "per beatum Marcum Summum
+        Pontificem" without "Martyrem tuum atque". Bonn (PDF 907, printed p. 803) refers
+        to the same Mass and still prints three older prayers. The heading is the one
+        printed in both.
 
     - key: s-birgittae-viduae
       name: S. Birgittae Viduae
