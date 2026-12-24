@@ -4627,8 +4627,9 @@ sections:
         Vespers rather than Lauds [roman-holy-week-acts-v1.toml, units
         sabbato.prophetiae.01 through .12, sabbato.missa.* and
         sabbato.vesperae.*]. Bonn PDF 345–358 and 370–371 supply the twelve
-        prophecies and both Mass readings. Other parts of the service remain
-        untranscribed.
+        prophecies and both Mass readings. Tours 1922 and Bonn supply the
+        blessing of the new fire and the Paschal candle. Other parts of the
+        service remain untranscribed.
       also:
       - departure: moved
         act: maxima-redemptionis-1955
@@ -4669,6 +4670,130 @@ sections:
           reform created, got nothing, and wrote down an absence; the words were
           on the page the whole time, in another slot.
       propers:
+      - name: Blessing of the New Fire
+        incipit: Deus, qui per Filium tuum, angularem
+        source: composed
+        consultation_page: 335
+        notes: >-
+          After None the priest, in a violet cope, blesses the new fire outside the
+          church door. It has been struck from flint. The altar candles stay unlit until
+          the Mass begins.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Deus, qui per Filium tuum, angularem scilicet lapidem, claritatis tuae ignem fidelibus contulisti: productum e silice, nostris profuturum usibus, novum hunc ignem sancti ✠ fica: et concede nobis, ita per haec festa paschalia caelestibus desideriis inflammari; ut ad perpetuae claritatis, puris mentibus, valeamus festa pertingere. Per eundem Christum, Dominum nostrum. ℟. Amen.
+        text_structure:
+          text_sha256: 07f444d922feca203263e169565ecb0c41722a3172b43e4c1f27349e925d7b6b
+          checked: Tours 1922 PDF p. 340 and Bonn PDF p. 335, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Deus, qui"}
+      - name: Second Prayer over the New Fire
+        incipit: Domine Deus, Pater omnipotens, lumen indeficiens
+        source: composed
+        consultation_page: 335
+        text: |
+          Oremus. Domine Deus, Pater omnipotens, lumen indeficiens, qui es conditor
+          omnium luminum: bene ✠ dic hoc lumen, quod a te sanctificatum atque benedictum
+          est, qui illuminasti omnem mundum: ut ab eo lumine accendamur, atque
+          illuminemur igne claritatis tuae: et sicut illuminasti Moysen exeuntem de
+          Aegypto, ita illumines corda, et sensus nostros; ut ad vitam et lucem aeternam
+          pervenire mereamur. Per Christum, Dominum nostrum. ℟. Amen.
+      - name: Third Prayer over the New Fire
+        incipit: Domine sancte, Pater omnipotens
+        source: composed
+        consultation_page: 335
+        text: |
+          Oremus. Domine sancte, Pater omnipotens, aeterne Deus: benedicentibus nobis
+          hunc ignem in nomine tuo, et unigeniti Filii tui, Dei ac Domini nostri Jesu
+          Christi, et Spiritus Sancti, cooperari digneris; et adjuva nos contra ignita
+          tela inimici, et illustra gratia caelesti: Qui vivis et regnas cum eodem
+          Unigenito tuo, et Spiritu Sancto, Deus: per omnia saecula saeculorum. ℟. Amen.
+      - name: Blessing of the Grains of Incense
+        incipit: Veniat, quaesumus, omnipotens Deus
+        source: composed
+        consultation_page: 335
+        notes: >-
+          The five grains will be set in the Paschal candle. The priest sprinkles the
+          grains and the fire three times with holy water, saying «Asperges me, Domine»
+          without the psalm, and censes them three times. Meanwhile every light in the
+          church is put out.
+        text: |
+          Veniat, quaesumus, omnipotens Deus, super hoc incensum larga tuae bene ✠
+          dictionis infusio: et hunc nocturnum splendorem invisibilis regenerator
+          accende; ut non solum sacrificium, quod hac nocte litatum est, arcana luminis
+          tui admixtione refulgeat; sed in quocumque loco ex hujus sanctificationis
+          mysterio aliquid fuerit deportatum, expulsa diabolicae fraudis nequitia,
+          virtus tuae majestatis assistat. Per Christum, Dominum nostrum. ℟. Amen.
+      - name: Lumen Christi
+        incipit: Lumen Christi
+        source: composed
+        consultation_page: 336
+        notes: >-
+          The deacon, in a white dalmatic, carries a reed with three candles at its top.
+          One candle is lit from the new fire at the door, one in the middle of the
+          church and one before the altar. Each time all but the subdeacon with the
+          cross genuflect, and he sings these words on a higher note.
+        text: |
+          ℣. Lumen Christi. ℟. Deo gratias.
+      - name: Blessing of the Deacon
+        incipit: Dominus sit in corde tuo
+        source: composed
+        consultation_page: 336
+        notes: >-
+          The deacon asks this blessing of the priest, as before a Gospel.
+        text: |
+          Dominus sit in corde tuo et in labiis tuis: ut digne et competenter annunties
+          suum paschale praeconium: In nomine Patris, et Filii, ✠ et Spiritus Sancti.
+          Amen.
+      - name: Exsultet (Praeconium paschale)
+        incipit: Exsultet jam Angelica turba caelorum
+        source: composed
+        consultation_page: 336
+        notes: >-
+          The deacon sings this standing at the lectern, while all stand as at the
+          Gospel. The five grains go into the candle in the form of a cross: one above,
+          three across and one below. Lefebvre’s hand missal of 1925 prints the petition
+          for the Emperor in brackets.
+        text: |-
+          Exsultet jam Angelica turba caelorum: exsultent divina mysteria: et pro tanti Regis victoria tuba insonet salutaris. Gaudeat et tellus tantis irradiata fulgoribus: et aeterni Regis splendore illustrata, totius orbis se sentiat amisisse caliginem. Laetetur et mater Ecclesia, tanti luminis adornata fulgoribus: et magnis populorum vocibus haec aula resultet. Quapropter astantes vos, fratres carissimi, ad tam miram hujus sancti luminis claritatem, una mecum, quaeso, Dei omnipotentis misericordiam invocate. Ut, qui me non meis meritis intra Levitarum numerum dignatus est aggregare: luminis sui claritatem infundens, Cerei hujus laudem implere perficiat. Per Dominum nostrum Jesum Christum, Filium suum: qui cum eo vivit et regnat in unitate Spiritus Sancti Deus: Per omnia saecula saeculorum. ℟. Amen.
+
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo. ℣. Sursum corda. ℟. Habemus ad Dominum. ℣. Gratias agamus Domino Deo nostro. ℟. Dignum et justum est.
+
+          Vere dignum et justum est, invisibilem Deum Patrem omnipotentem Filiumque ejus unigenitum, Dominum nostrum Jesum Christum, toto cordis ac mentis affectu et vocis ministerio personare. Qui pro nobis aeterno Patri Adae debitum solvit: et veteris piaculi cautionem pio cruore detersit. Haec sunt enim festa paschalia, in quibus verus ille Agnus occiditur, cujus sanguine postes fidelium consecrantur. Haec nox est, in qua primum patres nostros, filios Israel eductos de Aegypto, Mare Rubrum sicco vestigio transire fecisti. Haec igitur nox est, quae peccatorum tenebras columnae illuminatione purgavit. Haec nox est, quae hodie per universum mundum in Christo credentes, a vitiis saeculi et caligine peccatorum segregatos, reddit gratiae, sociat sanctitati. Haec nox est, in qua, destructis vinculis mortis, Christus ab inferis victor ascendit. Nihil enim nobis nasci profuit, nisi redimi profuisset. O mira circa nos tuae pietatis dignatio! O inaestimabilis dilectio caritatis: ut servum redimeres, Filium tradidisti! O certe necessarium Adae peccatum, quod Christi morte deletum est! O felix culpa, quae talem ac tantum meruit habere Redemptorem! O vere beata nox, quae sola meruit scire tempus et horam, in qua Christus ab inferis resurrexit! Haec nox est, de qua scriptum est: Et nox sicut dies illuminabitur: Et nox illuminatio mea in deliciis meis. Hujus igitur sanctificatio noctis fugat scelera, culpas lavat: et reddit innocentiam lapsis et maestis laetitiam. Fugat odia, concordiam parat et curvat imperia.
+
+          Hic Diaconus infigit quinque grana incensi benedicti in Cereo in modum crucis, hoc ordine: 1, 4 2 5, 3.
+
+          In hujus igitur noctis gratia, suscipe, sancte Pater, incensi hujus sacrificium vespertinum: quod tibi in hac Cerei oblatione sollemni, per ministrorum manus de operibus apum, sacrosancta reddit Ecclesia. Sed jam columnae hujus praeconia novimus, quam in honorem Dei rutilans ignis accendit.
+
+          Hic Diaconus accendit Cereum cum una ex tribus candelis in arundine positis.
+
+          Qui licet sit divisus in partes, mutuati tamen luminis detrimenta non novit. Alitur enim liquantibus ceris, quas in substantiam pretiosae hujus lampadis apis mater eduxit.
+
+          Hic accenduntur lampades.
+
+          O vere beata nox, quae exspoliavit Aegyptios, ditavit Hebraeos! Nox, in qua terrenis caelestia, humanis divina junguntur.
+
+          Oramus ergo te, Domine: ut Cereus iste in honorem tui nominis consecratus, ad noctis hujus caliginem destruendam, indeficiens perseveret. Et in odorem suavitatis acceptus, supernis luminaribus misceatur. Flammas ejus lucifer matutinus inveniat. Ille, inquam, lucifer, qui nescit occasum. Ille, qui regressus ab inferis, humano generi serenus illuxit. Precamur ergo te, Domine: ut nos famulos tuos, omnemque clerum, et devotissimum populum: una cum beatissimo Papa nostro N., et Antistite nostro N., quiete temporum concessa, in his paschalibus gaudiis, assidua protectione regere, gubernare et conservare digneris. Respice etiam ad devotissimum Si non est coronatus, dicatur: electum Imperatorem nostrum N., cujus tu, Deus, desiderii vota praenoscens, ineffabili pietatis et misericordiae tuae munere, tranquillum perpetuae pacis accommoda: et caelestem victoriam cum omni populo suo. Per eundem Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus: per omnia saecula saeculorum. ℟. Amen.
+        text_structure:
+          text_sha256: 831282329bfba7fdf30f814e220de8fc8c8271fe5af406a558d8a744d737fdec
+          checked: Tours 1922 PDF p. 342-352 and Bonn PDF p. 336-345, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Exsultet jam Angelica"}
+          - {offset: 805, opens: "℣. Dominus vobiscum."}
+          - {offset: 952, opens: "Vere dignum et"}
+          - {offset: 2467, opens: "Hic Diaconus infigit"}
+          - {offset: 2572, opens: "In hujus igitur"}
+          - {offset: 2865, opens: "Hic Diaconus accendit"}
+          - {offset: 2943, opens: "Qui licet sit"}
+          - {offset: 3116, opens: "Hic accenduntur lampades."}
+          - {offset: 3143, opens: "O vere beata"}
+          - {offset: 3266, opens: "Oramus ergo te,"}
+          actions:
+          - {kind: "rubric", offset: 2467, text: "Hic Diaconus infigit quinque grana incensi benedicti in Cereo in modum crucis, hoc ordine: 1, 4 2 5, 3."}
+          - {kind: "rubric", offset: 2865, text: "Hic Diaconus accendit Cereum cum una ex tribus candelis in arundine positis."}
+          - {kind: "rubric", offset: 3116, text: "Hic accenduntur lampades."}
+          - {kind: "rubric", offset: 3911, text: "Si non est coronatus, dicatur:"}
       - name: First Prophecy
         source: scripture
         verses:
@@ -4835,6 +4960,7 @@ sections:
           source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
 
 # --- the octaves of the temporal cycle ---
+
     - key: within-octave-nativity
       name: Infra Octavam Nativitatis Domini
       registry: '1920-within-octave-nativity'

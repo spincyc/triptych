@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.pre-1955-holy-saturday-fire-and-candle-latin-projection.editorial-projection-2026-12-23.prayers-b07d1f90"
+edition_id = "edition.triptych.pre-1955-holy-saturday-fire-and-candle-latin-projection.editorial-projection-2026-12-23"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text are printed in the public-domain Tours Mame 1922 missal in the same rite."
+provenance = "One agent read every text in full on the page images of both printings. No second reading is recorded here. No text was taken from an uncorrected machine reading."
+retrieved = "2026-12-23"
+sha256 = "b07d1f90fc2392410eb9d63b9ab1c315088025adea5108c1210c24738c4f7a51"
+byte_size = 6233
+path = "src/sources/works/triptych/pre-1955-holy-saturday-fire-and-candle-latin-projection/editions/2026-12-23-editorial-projection/artifacts/prayers-b07d1f90/prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep Bonn’s pointing, spelling and printed conclusion. No abbreviated conclusion is expanded."
+indexable = true
+encoding = "utf-8"

@@ -56,7 +56,7 @@ BONN_DIR = MISSAL / "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
 BONN_SHA = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
 SAME = (("eumdem", "eundem"), ("eamdem", "eandem"), ("solemn", "sollemn"), ("quatuor", "quattuor"),
         ("foecund", "fecund"), ("genitric", "genetric"), ("quotidian", "cotidian"),
-        ("praeli", "proeli"), ("inclyt", "inclit"), ("intellig", "intelleg"))
+        ("praeli", "proeli"), ("inclyt", "inclit"), ("intellig", "intelleg"), ("adstant", "astant"))
 ENDING = {"nostrum", "vivit", "et", "regnat", "cum", "deo", "patre", "in", "unitate", "ejusdem"}  # words one book prints of an ending and the other leaves out
 SAME_WORDS = {"pene": "paene", "alleluja": "alleluia"}
 PARENT = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
