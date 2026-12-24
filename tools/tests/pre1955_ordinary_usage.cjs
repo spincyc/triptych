@@ -271,6 +271,30 @@ if (days) {
   assert(!day('2026-02-24', 's-matthiae-apostoli')(OVER));
   assert(day('2027-05-03', 'rogation-mass')(john));
 
+  // Masses with several lessons: which prayers have "Flectamus genua", and what
+  // stands between the Kyrie and the lesson before the Gospel.
+  const lessons = (date, key, form) => {
+    const events = read(date, key, form).events;
+    const at = id => events.findIndex(event => event.id === 'ordinary-element/' + id);
+    const part = event => {
+      if (event.kind === 'ordinary-element') {
+        return {'praeparatio/gloria-in-excelsis': 'Gloria', 'praeparatio/dominus-vobiscum-post-gloriam': 'greeting'}[
+          event.id.replace('ordinary-element/', '')];
+      }
+      const cue = event.seat && event.seat.lessonPreparation;
+      const more = event.orationGroups && event.orationGroups.length ? '+' : '';
+      return event.kind === 'proper' ? event.editionSlotLabel + (cue ? cue.kneel ? ' (kneel)' : ' (Oremus)' : '') + more : null;
+    };
+    return events.slice(at('praeparatio/kyrie-eleison-repetitio') + 1, at('oblatio/rubrica-munda-cor-meum')).map(part).filter(Boolean);
+  };
+  assert.deepEqual(lessons('2026-02-25', 'lent-1-ember-wednesday'), ['Collect (kneel)', 'First Lesson', 'First Gradual',
+    'greeting', 'Oratio (Oremus)+', 'Second Lesson', 'Tract']);
+  const saturday = lessons('2026-02-28', 'lent-1-ember-saturday', 'longer');
+  assert.equal(saturday.filter(one => one.endsWith('(kneel)')).length, 5);
+  assert.deepEqual(saturday.slice(-6), ['Fifth Lesson', 'Hymn (Benedictus es)', 'greeting', 'Oratio (Oremus)+', 'Epistle', 'Tract']);
+  assert.deepEqual(lessons('2026-05-30', 'pentecost-ember-saturday', 'longer').slice(-8), ['Fifth Lesson', 'Fifth Alleluia',
+    'Gloria', 'greeting', 'Oratio (Oremus)+', 'Epistle', 'Tract', 'Sequence']);
+
   // Another Gospel stands after the blessing with its own identity, and the
   // place is no longer open. St John is never beside it.
   const last = (date, key, form) => {

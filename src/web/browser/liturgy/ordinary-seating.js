@@ -938,7 +938,7 @@
     });
     if (!rows.length) return null;
     const frame = rows[0];
-    if (rows.length !== 1 || file.calendar !== 'roman-1962' || context.calendar !== file.calendar ||
+    if (rows.length !== 1 || !['roman-1962', 'roman-pre-1955'].includes(file.calendar) || context.calendar !== file.calendar ||
         !Array.isArray(frame.preliminary) || !frame.preliminary.length || !Array.isArray(frame.chants) ||
         !['kneel-rise', 'oremus'].includes(frame.preparation) || typeof frame.gloria !== 'boolean' ||
         !frame.locus) throw new Error('Ordinary lesson frame lacks an exact source declaration');
@@ -971,6 +971,7 @@
     const lesson = lessonFrameFor(file, context);
     const slots = (file.slots || []).slice();
     const preparation = new WeakMap();
+    const frameNotes = new WeakMap();
     const passion = passionFor(file, context);
     if (passion && !passion.substitute) {
       for (const [key, anchor] of [['graduale', passion.chant_before], ['evangelium', passion.reading_after]]) {
@@ -1013,12 +1014,22 @@
           preparation.set(row, {opening: cues.oremus, kneel: kneeling ? cues.kneel : null,
             silence: kneeling ? file.lesson_frame_note : null, rise: kneeling ? cues.rise : null,
             locus: lesson.locus, cueLocus: file.lesson_frame_cue_locus});
+          if (!index && kneeling && file.lesson_frame_solemn_note) {
+            frameNotes.set(row, {text: file.lesson_frame_solemn_note, url: null, locus: file.lesson_frame_cue_locus});
+          }
         }
       });
     }
     const special = specialMassFrame(file, context);
     const namedSeats = new Map();
-    const frameNotes = new WeakMap();
+    if (context && context.calendar === file.calendar) {
+      for (const one of (file.reading_notes || []).filter(row =>
+        row.mass === context.mass && row.form_id === context.formId)) {
+        const held = context.properRows.map((row, index) => properRow(row, index).proper)
+          .filter(proper => proper.name === one.proper)[one.occurrence - 1];
+        if (held) frameNotes.set(held, {text: one.note, url: null, locus: one.locus});
+      }
+    }
     if (special) {
       const sourceRows = context.properRows.map((row, index) => properRow(row, index).proper);
       for (const seat of special.seats) {

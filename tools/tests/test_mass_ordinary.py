@@ -1468,8 +1468,10 @@ class OrdinaryTool(unittest.TestCase):
                 self.assertEqual(row["preparation"], "oremus" if row["gloria"] else "kneel-rise")
                 mass = inherited[row["mass"]]
                 form = next((f for f in mass.get("forms", []) if f["id"] == row["form_id"]), None)
+                # The older book has its own rows since 2026-12-24, and no shorter form.
                 self.assertEqual(tool.effective_ordinary_frame(mass, form, row["mass"])["applicability"],
-                                 "unavailable")
+                                 "unavailable" if row["form_id"] == "shorter" or row["mass"] == "holy-wednesday"
+                                 else "full")
         first = frames[0]
         with self.assertRaisesRegex(tool.SourceError, "complete Proper order"):
             tool.lesson_frame_table({**inventory, "lesson_frames": [

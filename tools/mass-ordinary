@@ -206,9 +206,12 @@ And the slots must run forward through the elements in the order they are
 declared, which makes the file's own order readable as the order of the rite
 and catches a slot moved without its neighbours.
 
+A Mass with several lessons, such as an Ember Saturday, repeats those names. Its
+`lesson_frames` row states the whole order from the Kyrie to the Gospel, and each
+edition states its own.
+
 What is NOT declared is as deliberate as what is. A proper the missal does not
-place --- an Ember Saturday's later chants, the whole of Good Friday --- gets no
-slot, and a page must show it in the missal's own order rather than seat it
+place --- the whole of Good Friday --- gets no slot, and a page must show it in the missal's own order rather than seat it
 somewhere plausible. That is the refusal this layer owes: a seat invented for a
 proper resolves cleanly, reads correctly, and is wrong.
 """
@@ -447,7 +450,7 @@ ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
 ORDINARY_ONLY_REQUIRED = ("extent", "not_included")
 CALENDAR_ONLY_FIELDS = (
     "slots", "slots_derived_from", "appointments", "proper_rites", "lesson_frames",
-    "special_mass_frames", "undated",
+    "lesson_frame_cues", "reading_notes", "special_mass_frames", "undated",
 )
 NOT_INCLUDED_KINDS = ("changes-by-day", "not-prepared")
 SLOT_SIDES = ("before", "after")
@@ -1814,7 +1817,7 @@ def lesson_cues(source: dict, library: dict, name: str) -> dict:
         return {}
     control = source.get("lesson_frame_cues")
     fields = {"artifact_id", "locus", "editorial_note_la", "editorial_note_en"}
-    if (not source.get("lesson_frames") or not isinstance(control, dict) or set(control) != fields
+    if (not source.get("lesson_frames") or not isinstance(control, dict) or set(control) - {"solemn_note"} != fields
             or not all(isinstance(value, str) and value.strip() for value in control.values())):
         raise SourceError(f"{name}: lesson frames require a sourced bilingual cue table")
     record = library.get(control["artifact_id"], {})
@@ -1829,7 +1832,42 @@ def lesson_cues(source: dict, library: dict, name: str) -> dict:
                               for row in rows},
         "lesson_frame_note": {"la": control["editorial_note_la"], "en": control["editorial_note_en"]},
         "lesson_frame_cue_locus": control["locus"],
+        **({"lesson_frame_solemn_note": control["solemn_note"]} if "solemn_note" in control else {}),
     }
+
+
+def reading_note_table(source: dict, sources: Path, name: str) -> dict:
+    """Join the book's directions inside a reading or chant to their exact Proper rows."""
+    if "reading_notes" not in source:
+        return {}
+    notes = source["reading_notes"]
+    if source.get("calendar") != "roman-pre-1955" or not isinstance(notes, list) or not notes:
+        raise SourceError(f"{name}: reading_notes belongs to the older Missal")
+    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"]))
+    seen = set()
+    for row in notes:
+        if not isinstance(row, dict) or set(row) != {"mass", "form_id", "proper", "occurrence", "note", "locus"}:
+            raise SourceError(f"{name}: a reading note requires its exact source fields")
+        try:
+            _calendars.validate_appointment_coordinate(
+                {field: row[field] for field in ("mass", "form_id", "proper", "occurrence")})
+        except ValueError as error:
+            raise SourceError(f"{name}: reading note: {error}") from error
+        address = row["mass"], row["form_id"], row["proper"], row["occurrence"]
+        if not all(isinstance(row[field], str) and row[field].strip() for field in ("note", "locus")):
+            raise SourceError(f"{name}: reading note {address} lacks its words or its place in the book")
+        names = proper_names(masses.get(row["mass"], {}), row["form_id"])
+        if address in seen or names.count(row["proper"]) < row["occurrence"]:
+            raise SourceError(f"{name}: reading note {address} names a repeated or unheld Proper")
+        seen.add(address)
+    return {"reading_notes": notes}
+
+
+def proper_names(mass: dict, form_id: str) -> list[str]:
+    """The names of one form's Propers, in the order the book prints them."""
+    holder = mass if form_id == "main" and not mass.get("forms") else next(
+        (form for form in mass.get("forms", []) if form["id"] == form_id), {})
+    return [proper["name"] for proper in holder.get("propers", [])]
 
 
 def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
@@ -1837,15 +1875,17 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
     if "lesson_frames" not in source:
         return []
     frames = source["lesson_frames"]
-    if source["calendar"] != "roman-1962" or not isinstance(frames, list) or not frames:
-        raise SourceError(f"{name}: lesson_frames requires 1962 source declarations")
-    document = _calendars.load_document(sources / "calendars", "roman-1962", effective=False)
+    calendar = source["calendar"]
+    if calendar not in FERIAL_FRAME_CALENDARS or not isinstance(frames, list) or not frames:
+        raise SourceError(f"{name}: lesson_frames requires the declarations of an edition that has them")
+    later = calendar == "roman-1962"
+    document = _calendars.load_document(sources / "calendars", calendar)
     masses = _calendars.mass_index(document)
     fields = {"mass", "form_id", "locus", "preliminary", "collect", "reading", "chants",
               "gloria", "preparation"}
     seen = set()
     for frame in frames:
-        if not isinstance(frame, dict) or set(frame) not in (fields, fields | {"passion"}):
+        if not isinstance(frame, dict) or set(frame) not in ((fields, fields | {"passion"}) if later else (fields,)):
             raise SourceError(f"{name}: lesson frame requires its exact source fields")
         if not all(isinstance(frame[k], str) and frame[k].strip()
                    for k in ("mass", "form_id", "locus", "collect", "reading")):
@@ -1865,7 +1905,7 @@ def lesson_frame_table(source: dict, sources: Path, name: str) -> list[dict]:
             (form for form in mass.get("forms", []) if form["id"] == address[1]), {})
         names = [proper["name"] for proper in holder.get("propers", [])]
         passion = frame.get("passion")
-        if "passion" in frame or address == ("holy-wednesday", "main"):
+        if later and ("passion" in frame or address == ("holy-wednesday", "main")):
             if (address != ("holy-wednesday", "main") or not isinstance(passion, dict)
                     or set(passion) != {"proper", "locus", "chant_before", "reading_after", "omit", "appointments"}
                     or passion["proper"] != "Passion according to Luke" or not passion["locus"]
@@ -4724,6 +4764,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"special_mass_frames": special_frames} if special_frames else {}),
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
+        **reading_note_table(source, sources, name),
         **hymn_rule_table(source, sources, name),
         **pre_1955_usage_table(source, sources, name),
         **day_ordinary_table(source, appointments, sources, name),

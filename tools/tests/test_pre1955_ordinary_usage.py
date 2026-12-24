@@ -84,6 +84,38 @@ class OlderUsageRules(unittest.TestCase):
             with self.subTest(path=path, words=words), self.assertRaisesRegex(self.tool.SourceError, words):
                 self.table(change(path, value))
 
+    def test_masses_with_several_lessons_follow_this_book(self) -> None:
+        frames = self.tool.lesson_frame_table(self.source, SOURCES, "demo")
+        later = {(row["mass"], row["form_id"]): row for row in
+                 self.tool.lesson_frame_table(inventory("roman-1962"), SOURCES, "demo")}
+        self.assertNotIn("shorter", {row["form_id"] for row in frames})
+        for row in frames:
+            with self.subTest(mass=row["mass"]):
+                self.assertTrue("Bonn PDF" in row["locus"] and "Tours 1922 PDF" in row["locus"])
+                # The parts stand in one order in both books. The ceremonies are each book's own.
+                other = later[row["mass"], row["form_id"]]
+                for field in ("preliminary", "collect", "reading", "chants", "gloria", "preparation"):
+                    self.assertEqual(row[field], other[field])
+        cues = self.source["lesson_frame_cues"]
+        self.assertIn("sine mora surgens", cues["editorial_note_la"])
+        self.assertNotIn("silence", cues["editorial_note_en"])
+        for change, words in (({"preliminary": frames[0]["preliminary"][:-1]}, "complete Proper order"),
+                              ({"mass": "no-such-mass"}, "unknown lesson frame"),
+                              ({"passion": {}}, "exact source fields")):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.tool.lesson_frame_table({**self.source, "lesson_frames": [frames[0] | change]}, SOURCES, "demo")
+
+    def test_a_note_in_a_reading_names_one_held_part(self) -> None:
+        notes = self.tool.reading_note_table(self.source, SOURCES, "demo")["reading_notes"]
+        self.assertEqual(self.tool.reading_note_table(inventory("roman-1962"), SOURCES, "demo"), {})
+        for change, words in (({"proper": "No such part"}, "unheld Proper"), ({"occurrence": 2}, "unheld Proper"),
+                              ({"note": " "}, "lacks its words"), ({"locus": ""}, "lacks its words"),
+                              ({"form_id": "shorter-still"}, "unheld Proper"), ({"extra": 1}, "exact source fields")):
+            with self.subTest(change=change), self.assertRaisesRegex(self.tool.SourceError, words):
+                self.tool.reading_note_table({**self.source, "reading_notes": [notes[0] | change]}, SOURCES, "demo")
+        with self.assertRaisesRegex(self.tool.SourceError, "repeated"):
+            self.tool.reading_note_table({**self.source, "reading_notes": [notes[0], notes[0]]}, SOURCES, "demo")
+
     def day(self, change=None) -> dict:
         source = deepcopy(self.source)
         if change:
