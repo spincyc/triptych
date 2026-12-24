@@ -578,7 +578,7 @@
     resetBrowseSurface();
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
     replaceReading(place.refusal({ errors, load, heading,
-      explanation: 'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.' }));
+      explanation: 'Some part of it is not known here. Nothing else was put in its place.' }));
     T.showTitle(title, 'Selection unavailable');
     typeLine.textContent = '';
     metaLine.textContent = 'Propers · this link cannot be opened';

@@ -356,7 +356,10 @@
           item.appendChild(T.el('p', 'compare-calendar-meta', 'The calendar leaves this day open.'));
         } else if (row.formulary && row.formulary !== row.winner) {
           item.appendChild(T.el('p', 'compare-calendar-meta',
-            'The day itself is ' + humanSlug(row.winner) + ', which takes its texts from this Mass.'));
+            /^implied:.*(?:feria|weekday)/.test(row.winner)
+              ? 'The day itself is a weekday without a Mass of its own. It takes its texts from this Mass.'
+              : 'The day itself is ' + humanSlug(row.winner.replace(/^implied:/, '')) +
+                ', which takes its texts from this Mass.'));
         }
         list.appendChild(item);
       });

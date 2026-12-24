@@ -1228,7 +1228,7 @@ module.exports = function liturgy(realm) {
         T.languageName(state.orations) + ' orations',
       // day-compare.js:224-226
       notice: unavailable
-        ? 'Some appointed text is unavailable on a compared side; each unavailable slot is identified below.' : '',
+        ? 'Some texts are not here in one of the two missals. Each is named below.' : '',
       blocks: realm.dom.read(built.rendered.fragment),
       request: asked,
       lead: realm.dom.read(built.rendered.fragment.firstChild),

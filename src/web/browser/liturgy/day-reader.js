@@ -610,7 +610,8 @@
     }
     const state = runtime.normalized && runtime.normalized.state;
     if (runtime.compareView) {
-      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T });
+      DayCompare.populateDetails({ body: detailsBody, view: runtime.compareView, T: T,
+        longDate: function (iso) { return longDate(iso, Model.weekdayOf(iso)); } });
       runtime.detailsLoaded = true;
       window.dayReaderDebug.detailsBuilds += 1;
       return;
@@ -915,7 +916,9 @@
 
   /** The day's own rank, and the Mass it takes where it has none. */
   function reasoningWinner(winner, rubrics) {
-    const kind = reasoningRank(winner) ? ' Its rank: ' + reasoningRank(winner) + '.' : '';
+    const rank = reasoningRank(winner);
+    // The Office of Our Lady on Saturday is its own rank.
+    const kind = rank && !String(winner.name).toLowerCase().endsWith(rank.toLowerCase()) ? ' Its rank: ' + rank + '.' : '';
     const rows = [reasoningParagraph(winner.name, ' has this day.' + kind +
       (winner.arrivedFrom ? ' It was moved here from ' +
         longDate(winner.arrivedFrom, Model.weekdayOf(winner.arrivedFrom)) + '.' : '') +
@@ -955,7 +958,7 @@
     });
     const sung = branch.orations && branch.orations.sung_non_conventual;
     const texts = {
-      commemorated: (entry ? ' is made today' : falls + (lower ? ', and' : ' and') + ' is commemorated') +
+      commemorated: (entry ? ' is commemorated today' : falls + (lower ? ', and' : ' and') + ' is commemorated') +
         '. Its prayers follow those of the Mass.' +
         (oration && oration.private_only ? reasoningSentence(oration.private_only)
           : oration && branch.sungDiffers && sung && !sung.some(function (one) { return one.of === oration.of; })
@@ -2335,7 +2338,7 @@
         outcomeClass: 'unrenderable',
         preserveSelection: Boolean(runtime.normalized),
         load: error,
-        explanation: 'The requested mode is valid, but the reader could not obtain a required production resource and did not substitute another one.'
+        explanation: 'Part of this page could not be loaded. Nothing else was put in its place.'
       });
     } finally {
       if (serial === runtime.serial) {

@@ -1653,7 +1653,7 @@ async function runAssertions(cdp, base) {
 
   await test('invalid state fails closed while Why preserves the rendered Mass and adds subordinate reasoning', async () => {
     await navigateCandidate(cdp, base, STATES.invalid);
-    assert.match(await evaluate(cdp, 'document.querySelector("#reader-document").innerText'), /did not substitute/);
+    assert.match(await evaluate(cdp, 'document.querySelector("#reader-document").innerText'), /Nothing else was put in its place/);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.semantic'), null);
     await navigateCandidate(cdp, base, STATES.why);
     const value = await evaluate(cdp, `(() => {
@@ -1709,7 +1709,7 @@ async function runAssertions(cdp, base) {
     assert.match(await why(STATES.whyTransferred), /It is kept on Monday 8 April 2024 instead\./);
     assert.match(await why(STATES.whySundayOmission), /Left out today: Comm\. S\. Hygini/);
     assert.match(await why(STATES.whyCommemoration), /Its prayers follow those of the Mass\..*\(General Rubrics/);
-    assert.match(await why(STATES.whyCompleteOrationSlots), /Comm\. S\. Mauri .* is made today\. Its prayers follow/);
+    assert.match(await why(STATES.whyCompleteOrationSlots), /Comm\. S\. Mauri .* is commemorated today\. Its prayers follow/);
     assert.doesNotMatch(await why(STATES.postWhy), /Eucharistic Prayer|prex-|IGMR/);
   });
 

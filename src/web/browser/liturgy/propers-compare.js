@@ -243,10 +243,10 @@
     const box = input.reading.querySelector('.candidate-failure');
     if (!box) return;
     const heading = box.querySelector('h2');
-    if (heading) heading.textContent = 'Resolve choices before comparing';
+    if (heading) heading.textContent = 'Choose first, then compare';
     const T = root.Triptych;
     const actions = T.el('div', 'compare-recovery-actions');
-    const back = T.el('button', 'candidate-choice-apply', 'Return to Read to resolve choices');
+    const back = T.el('button', 'candidate-choice-apply', 'Choose in Read');
     back.type = 'button';
     back.addEventListener('click', function () {
       input.navigate({ mode: 'read' }, URL_KEYS, { location: { kind: 'top', id: null }, focus: 'title' });
