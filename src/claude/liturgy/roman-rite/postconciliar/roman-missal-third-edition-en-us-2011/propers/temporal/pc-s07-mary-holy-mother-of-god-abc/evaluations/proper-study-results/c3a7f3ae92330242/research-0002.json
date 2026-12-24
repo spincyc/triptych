@@ -1,0 +1,127 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-10",
+      "note": "Explanation 5-6 is binding 164. Explanations 3 (v. 4) and 4 (v. 5, sung) are bindings 162 and 163, so Bellarmine is out of the 'Held, not read' entry, and the psalm row says what he has at vv. 5-7. Section 5 item 6 keeps the claim. The disposition rows are owed by source registration.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": {
+    "accidental_exposure": "none",
+    "advisories": {
+      "RES-11": "Scope section 5 item 6 now gives Hilary's sense: the earth is our human body, and its fruit, the knowledge of God that Adam lost, appeared first in the Lord, who took an earthly body without sin. Augustine's sense at the same verse was made more exact, and Theodoret, Eusebius, Didymus and the Expositiones were checked there and named.",
+      "RES-12": "Scope section 9 names the censures in the rows of Origen, Theodoret and Didymus, and says what Theodoret's concerns and that his exegesis is not what was condemned."
+    },
+    "checks": [
+      "packet SHA-256: matches",
+      "source-library validate --bindings: valid, 172 bindings",
+      "_proper_study.py check --phase research --mode source (authority, orientation-v4, 2027-01-01): exit 0",
+      "proper-chronology record and annotations --check: current",
+      "_proper_study.py source-dispositions: exit 1, omits bindings 162-172, as expected until registration",
+      "check-content-preflight: exit 1 only for references-used and unquoted-not-quoted, because no References section is written yet; the other checks pass",
+      "git diff --check on the leaf: clean"
+    ],
+    "checks_owed": [
+      "source-dispositions after registration",
+      "document-types: not run; the leaf has no publication.toml"
+    ],
+    "class_check": {
+      "found_and_repaired": [
+        "Aquinas, ST III.37.1 ad 2, where he cites Origen: reported in the Gospel row, not bound; now 165.",
+        "Ambrosiaster, Quaest. 11, Alcuin on Gn 27, and Cyril on Jn 6:5-9: scope section 6 said what they use the priestly blessing for, from search output only; now read and bound, 166-168.",
+        "Payne Smith's notes to Cyril's sermons, and Robertson's on Athanasius's Letter 59: reported without a locus; now 169 and 170.",
+        "Pages of the 2002 Missal and the 2027 calendar on which context.md rests but which bindings 1 and 5 do not list: read again and bound, 171 and 172.",
+        "Section 6 said that Lapide quotes Gregory in two places seen only in search output; the statement is removed."
+      ],
+      "method": [
+        "Every author named in scope.md, interpretations.md and propers/verified.md was gone through by hand against the 161 bindings and their loci; context.md and the manifest were read for the same defect.",
+        "A script took every quoted phrase in the three records and looked for it in the text of the bound passages and, for bound artifacts, in the declared lines. Every phrase quoted from an author was found in a binding of his, except where the source is restricted and keeps no bytes (Aquinas on Galatians and Hebrews, Marialis cultus, Sedulius) or the optical text or an editorial bracket breaks the match (Theophilus, Hilary); those were compared by hand with the binding's context. The restricted pages were not fetched again.",
+        "Each 'Held, not read' entry of scope sections 3 and 8 was compared with the statements. Only the Bellarmine entry named something the record reports."
+      ],
+      "worth_knowing": "Cyril, on Jn 6:5, sets Numbers 6:26 beside Christ's lifting up his eyes on the crowd. It is the one place found where a Father joins a verse of the first reading to an act of Christ. It is in scope sections 3, 5.4 and 6 and in no reading, because this repair was not to rework the readings."
+    },
+    "downloads": "The 2002 Missal PDF and the 2027 USCCB calendar PDF, both restricted, were fetched from their recorded URLs, matched to their registered SHA-256, read and deleted. Nothing is kept.",
+    "limits": [
+      "Cyril on Jn 6:5-9 was read around the quotation, not whole.",
+      "Bellarmine was read in O'Sullivan's abridged English only; the passage record says that the abridgment of 5-6 leaves out Augustine's application to good works.",
+      "Robertson's note and table were read in the optical text."
+    ],
+    "observations": [
+      "Scope section 3, antiphon (b) row: Gregory, Or. 38.2, now also has the verse of the light.",
+      "Scope section 1: the second witness of the psalm's title is now the Expositiones printed under Athanasius's name."
+    ],
+    "records_changed": [
+      "research/source-bindings.toml (162-172 appended; 1-161 untouched)",
+      "research/scope.md"
+    ],
+    "records_unchanged": "interpretations.md, context.md, propers/verified.md, instance/manifest.md, the chronology files and review-dependencies.toml. The chronology pins no file that changed, so it was not regenerated.",
+    "refused_fetches": "none",
+    "registration_owes": {
+      "new_rows": [
+        {
+          "binding": 162,
+          "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-3",
+          "suggested": "direct-exegesis; admitted; edge at Ps 66:4 exists; not used in a reading"
+        },
+        {
+          "binding": 163,
+          "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-4",
+          "suggested": "direct-exegesis; admitted; edge at Ps 66:5 exists; not used in a reading"
+        },
+        {
+          "binding": 164,
+          "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-66-explanation-5-6",
+          "suggested": "direct-exegesis; admitted; edge at Ps 66:6-7 exists; use: scope section 5 item 6 and the negative about Mary; not used in a reading"
+        },
+        {
+          "binding": 165,
+          "source_id": "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2",
+          "suggested": "admitted; edge at Lk 2:21 with Col 2:11 exists; use: Aquinas cites Origen's homily (scope section 3, Gospel row)"
+        },
+        {
+          "binding": 166,
+          "source_id": "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-03-john-06-05-09",
+          "suggested": "admitted; edge at Jn 6:5-9 exists and does not record Num 6:26, which he quotes; read around the quotation; not used in a reading"
+        },
+        {
+          "binding": 167,
+          "source_id": "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-011",
+          "suggested": "analogue; edge at Gn 27:1-33 exists and does not record Num 6:27"
+        },
+        {
+          "binding": 168,
+          "source_id": "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.228",
+          "suggested": "analogue; edge at Gn 27:33 exists and does not record Num 6:27"
+        },
+        {
+          "binding": 169,
+          "source_id": "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336",
+          "suggested": "not commentary: a translator's notes on his text"
+        },
+        {
+          "binding": 170,
+          "source_id": "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba",
+          "suggested": "not commentary: an editor's notes on translator and date"
+        },
+        {
+          "binding": 171,
+          "source_id": "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944",
+          "suggested": "not commentary: official control; restricted"
+        },
+        {
+          "binding": 172,
+          "source_id": "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57",
+          "suggested": "not commentary: calendar control; restricted"
+        }
+      ],
+      "new_source_records": "none; every passage and artifact is already registered",
+      "renewed_rows": []
+    },
+    "tool_or_shared_defects": []
+  },
+  "stage": "research",
+  "summary": "RES-10 is repaired: Bellarmine's explanation 5-6 on Psalm 66 is read and bound, and so are explanations 3 and 4, so nothing of his on this psalm is left unread. The two advisories and two observations are cleared. A check of the whole record for the same defect found a few more passages reported without a binding; they are read and bound. Eleven bindings were appended (162-172); the readings are unchanged."
+}

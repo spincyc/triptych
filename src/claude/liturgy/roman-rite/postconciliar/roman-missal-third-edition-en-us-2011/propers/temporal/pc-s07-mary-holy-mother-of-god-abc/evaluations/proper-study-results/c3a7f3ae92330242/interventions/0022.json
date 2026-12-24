@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "generate-web",
+  "text": "Between build-artifacts 0 and its submission the driver returned the result to its worker, because web-edition.toml had no reviewed date. The web review's seal binds that date, so it could not be left to installation. The worker reviewed the declaration, added the date and reran its checks; the four review seals were identical before and after. The driver then committed the source records and the guide, moved six unfinished sibling guides out of the checkout because repository-wide checks fail on a leaf without a web declaration, and ran the strict source projection and its check by hand before the artifact gate. The generate-web worker received the dispatch envelope and host notes for its stage.",
+  "timestamp": "2026-12-24T11:19:48Z"
+}

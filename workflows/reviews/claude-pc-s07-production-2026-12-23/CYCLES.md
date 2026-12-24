@@ -8,11 +8,11 @@ date 2027-01-01, audience "adult parish assembly", research handoff
 
 Terminal disposition **ACCEPTED**, with no escalations: 32 packets,
 32 submitted results and 25 recorded interventions. The engine's
-own record belongs in the leaf under
-`evaluations/proper-study-results/c3a7f3ae92330242/`. It is not there yet: the
-archive tool refuses it for the reason given in the last table below. This file
-is the driver's account of why the run went round, which the run directory does
-not state.
+own record is in the leaf under
+`evaluations/proper-study-results/c3a7f3ae92330242/`. The archive tool at first
+refused it, for the reason given in the last table below. This file is the
+driver's account of why the run went round, which the run directory does not
+state.
 
 The Mass is Lectionary no. 18 under the 2011 Missal and the United States
 calendar, on Friday, 1 January 2027: Numbers 6:22-27; Psalm 67; Galatians 4:4-7;
@@ -41,8 +41,8 @@ and the author's production record.
 | `a50f336800` | The installation: inspection record, production audit, three release records, catalog cell and marker. |
 | `415eb519be` | The Claude cell of the Spanish catalog links the English guide beside the planned tag. |
 
-This record is committed on its own; the run archive follows when the tool admits
-it.
+This record was committed on its own; the run archive followed once the tool
+admitted it.
 
 ## Where the rounds went
 
@@ -165,7 +165,7 @@ Worth a first revision, in this order:
 | `docs/catena-collection.md` and the generated inventories no longer count the new passages and edges. | source-registration 2 | Refreshed once per push. |
 | `research/context.md` does not list Galatians 4:6 and Psalm 67:5 among the differences between the study text and the proclaimed text; the study states both correctly. | author-study 0-1 | Sealed research record; for a revision. |
 | `scripts/_proper_study.py source-dispositions` without `--mode source` fails on a Git-ignored PDF this checkout lacks. | research 1 | Host payload; the run's checks use source mode. |
-| `tools/proper-study-run-archive` refuses this run. The admitted Catena edge of Ambrose on Psalm 38 describes the Greek word as `'palaestae'/wrestling`, and the privacy check takes the slash after the closing quotation mark for the start of a machine path. The text stands in the review inputs of research-review 1 and 2, whose bytes are sealed. It is the only refusal: a scratch trial that exempted a whole quoted word followed by one plain word archived all 32 results and 32 packets. | the driver, after acceptance | Tooling. |
+| `tools/proper-study-run-archive` refused this run. The admitted Catena edge of Ambrose on Psalm 38 describes the Greek word as `'palaestae'/wrestling`, and the privacy check takes the slash after the closing quotation mark for the start of a machine path. The text stands in the review inputs of research-review 1 and 2, whose bytes are sealed. It is the only refusal: a scratch trial that exempted a whole quoted word followed by one plain word archived all 32 results and 32 packets. The tool now accepts a quoted word joined to its one-word gloss, and the run was archived with that version. | the driver, after acceptance | Tooling. |
 | `scripts/_site_parity.py` adds nothing for a `<br>`, so a Spanish cell written `Años A, B y C<br>Previsto` is read as `CPrevisto` and refused. The colon form passes. | install-publication 0 | Tooling. |
 | `tools/web-edition check --leaf` reads the declaration of every leaf before it selects one, and stops on any unfinished guide without `web-edition.toml`. | build-artifacts 0 | Tooling. |
 
