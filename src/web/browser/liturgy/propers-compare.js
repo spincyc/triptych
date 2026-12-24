@@ -429,11 +429,11 @@
         note.textContent = 'Choose two different translations.'; return;
       }
       if (alternatives && (!alternative.value || !peerAlternative.value || alternative.value === peerAlternative.value)) {
-        note.textContent = 'Choose two different source reading alternatives.';
+        note.textContent = 'Choose two different readings.';
         return;
       }
       if (!alternatives && !witnesses && !bibles && (cycles ? !primary.value || !peer.value || primary.value === peer.value : !select.value)) {
-        note.textContent = cycles ? 'Choose two different held cycles.' : 'Choose another oration language.';
+        note.textContent = cycles ? 'Choose two different years.' : 'Choose another language for the prayers.';
         return;
       }
       const captured = input.readerShell.captureSemanticLocation();

@@ -1927,9 +1927,9 @@
     });
     const base = T.titleText(mass) + (mark ? ' ' + mark : '');
     if (!coverage) return base;
-    if (!Number.isInteger(coverage.targets) || coverage.targets === 0) return base + ' (no composed texts)';
+    if (!Number.isInteger(coverage.targets) || coverage.targets === 0) return base + ' (no prayers here)';
     if (coverage.available_targets >= coverage.targets) return base;
-    return base + ' (' + coverage.available_targets + '/' + coverage.targets + ')';
+    return base + ' (' + coverage.available_targets + ' of ' + coverage.targets + ' texts)';
   }
 
   /** The printed witnesses behind every text the rendered Day shows. */

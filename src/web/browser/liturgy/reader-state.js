@@ -1741,7 +1741,7 @@
         } else if (parsed.recognized.compare !== 'oration-language') {
           errors.push(issue(
             'comparison-dimension', 'compare',
-            'Propers Compare supports oration language, held cycles, or reading alternatives', 'url'
+            'Compare sets side by side two languages, two years or two readings', 'url'
           ));
         } else if (!valuesOf(missalContext.orationLanguages).includes(peer) ||
                    peer === state.languages.orations) {

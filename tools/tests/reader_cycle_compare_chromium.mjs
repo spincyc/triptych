@@ -227,7 +227,7 @@ try {
   await select('#reader-compare-cycle', 'A'); await select('#reader-compare-peer-cycle', 'A');
   await click('#compare-setup .surface-apply');
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.requestedMode'), 'read');
-  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different held cycles/);
+  assert.match(await evaluate(cdp, 'document.getElementById("compare-setup-note").textContent'), /different years/);
   await select('#reader-compare-peer-cycle', 'C'); await click('#compare-setup .surface-apply');
   await ready();
   assert.equal(await evaluate(cdp, 'propersReaderDebug.state.comparison.sides[1].cycle'), 'C');

@@ -227,6 +227,7 @@
         ? T.titleCase(cleaned)
         : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
     }
+
     const spoken = input.view.sides[0].result.request && input.view.sides[0].result.request.languages;
     function partName(label) {
       return typeof T.massPartName === 'function' ? T.massPartName(label, spoken && spoken.orations) : label;
@@ -294,6 +295,7 @@
         closedText(column, 'Or: ' + optionName(choice, option, side), choice, option, side, index, unit);
       });
     }
+
     const fragment = root.document.createDocumentFragment();
     const contents = [];
     const intro = T.el('section', 'compare-intro');

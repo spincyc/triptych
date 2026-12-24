@@ -2150,7 +2150,7 @@ async function assertions(cdp, base) {
     const labels = form.formularyLabels.concat(form.orationLabels);
     assert.ok(!labels.some(label => /\b0 of 0\b|0\/0/.test(label)), JSON.stringify(labels));
     assert.equal(form.formularyLabel,
-      'Monday of the First Week in Ordinary Time (no composed texts)');
+      'Monday of the First Week in Ordinary Time (no prayers here)');
     await escape(cdp);
   });
 
