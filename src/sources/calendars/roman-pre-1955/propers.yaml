@@ -4628,7 +4628,8 @@ sections:
         sabbato.prophetiae.01 through .12, sabbato.missa.* and
         sabbato.vesperae.*]. Bonn PDF 345–358 and 370–371 supply the twelve
         prophecies and both Mass readings. Tours 1922 and Bonn supply the
-        blessing of the new fire and the Paschal candle. Other parts of the
+        blessing of the new fire and the Paschal candle, and the Tracts and
+        prayers of the Prophecies. Other parts of the
         service remain untranscribed.
       also:
       - departure: moved
@@ -4804,6 +4805,24 @@ sections:
           ref: Genesis 1:1-2:2
         notes: >-
           Bonn conformed missal, PDF 345–346.
+      - name: Oration after the First Prophecy
+        incipit: Deus, qui mirabiliter creasti hominem
+        source: composed
+        consultation_page: 347
+        notes: >-
+          The priest says «Oremus», the deacon «Flectamus genua» and the subdeacon
+          «Levate». They do so after every Prophecy but the last. No one answers «Deo
+          gratias» to the Prophecies.
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, qui mirabiliter creasti hominem et mirabilius redemisti: da nobis, quaesumus, contra oblectamenta peccati, mentis ratione persistere; ut mereamur ad aeterna gaudia pervenire. Per Dominum.
+        text_structure:
+          text_sha256: 78e95f086b715aa8a1016240cddf17b9a721c5b8bfe6083c7659728b242f2f4e
+          checked: Tours 1922 PDF p. 354 and Bonn PDF p. 347, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, qui mirabiliter"}
       - name: Second Prophecy
         source: scripture
         verses:
@@ -4829,6 +4848,20 @@ sections:
           chapters. Its opening about Noe is the second sentence of Genesis 5:31 in the
           resident Clementine and Challoner texts and verse 32 in the American 1899 Douay.
           Bible text includes the surrounding words of part-verses.
+      - name: Oration after the Second Prophecy
+        incipit: Deus, incommutabilis virtus
+        source: composed
+        consultation_page: 349
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, incommutabilis virtus et lumen aeternum: respice propitius ad totius Ecclesiae tuae mirabile sacramentum, et opus salutis humanae, perpetuae dispositionis effectu, tranquillius operare; totusque mundus experiatur et videat, dejecta erigi, inveterata renovari, et per ipsum redire omnia in integrum, a quo sumpsere principium: Dominum nostrum Jesum Christum, Filium tuum: Qui tecum.
+        text_structure:
+          text_sha256: 01843dfe405b5278d9abe5bf2d5e904bbc2b887a3fba555c6b49939571d2673e
+          checked: Tours 1922 PDF p. 357 and Bonn PDF p. 349, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, incommutabilis virtus"}
       - name: Third Prophecy
         source: scripture
         verses:
@@ -4839,6 +4872,20 @@ sections:
           ref: Genesis 22:1-19
         notes: >-
           Bonn conformed missal, PDF 349–350.
+      - name: Oration after the Third Prophecy
+        incipit: Deus, fidelium Pater summe
+        source: composed
+        consultation_page: 350
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, fidelium Pater summe, qui in toto orbe terrarum, promissionis tuae filios diffusa adoptionis gratia multiplicas: et per paschale sacramentum, Abraham puerum tuum universarum, sicut jurasti, gentium efficis patrem; da populis tuis digne ad gratiam tuae vocationis introire. Per Dominum.
+        text_structure:
+          text_sha256: 2704971c921b856628337112eec34d56cb2e34857417704d11fb2eedeec8d594
+          checked: Tours 1922 PDF p. 358 and Bonn PDF p. 350, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, fidelium Pater"}
       - name: Fourth Prophecy
         source: scripture
         verses:
@@ -4850,6 +4897,45 @@ sections:
         notes: >-
           Bonn conformed missal, PDF 350–351. The lesson ends as Moses and the children of
           Israel begin their song. The Tract follows on the page.
+      - name: Tract
+        incipit: Cantemus Domino
+        source: scripture
+        consultation_page: 351
+        verses:
+        - book: Exodus
+          ranges:
+          - begin: {chapter: 15, verse: 1}
+            end: {chapter: 15, verse: 3}
+          ref: Exodus 15:1-3
+        notes: >-
+          The Prophecy ends as Moses and the children of Israel begin this song.
+        text: |-
+          Cantemus Domino: gloriose enim honorificatus est: equum et ascensorem projecit in mare: adjutor et protector factus est mihi in salutem.
+
+          ℣. Hic Deus meus, et honorificabo eum: Deus patris mei, et exaltabo eum.
+
+          ℣. Dominus conterens bella: Dominus nomen est illi.
+        text_structure:
+          text_sha256: 92129f48ff3491c9e25b363d85732933fac8576a836b38da813615a0a1c90bde
+          checked: Tours 1922 PDF p. 359 and Bonn PDF p. 351, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Cantemus Domino: gloriose"}
+          - {offset: 138, opens: "℣. Hic Deus"}
+          - {offset: 212, opens: "℣. Dominus conterens"}
+      - name: Oration after the Fourth Prophecy
+        incipit: Deus, cujus antiqua miracula
+        source: composed
+        consultation_page: 351
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, cujus antiqua miracula etiam nostris saeculis coruscare sentimus: dum, quod uni populo, a persecutione Aegyptiaca liberando, dexterae tuae potentia contulisti, id in salutem gentium per aquam regenerationis operaris: praesta; ut in Abrahae filios et in israeliticam dignitatem, totius mundi transeat plenitudo. Per Dominum.
+        text_structure:
+          text_sha256: f747febbd35227aede6bf867a794528c22fe7c5cfc1ac4b17b6c808d504bff52
+          checked: Tours 1922 PDF p. 359 and Bonn PDF p. 351, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, cujus antiqua"}
       - name: Fifth Prophecy
         source: scripture
         verses:
@@ -4861,6 +4947,20 @@ sections:
         notes: >-
           Bonn conformed missal, PDF 351–352. The reading opens with the inheritance of the
           servants of the Lord, in the second part of Isaiah 54:17.
+      - name: Oration after the Fifth Prophecy
+        incipit: Omnipotens sempiterne Deus, multiplica
+        source: composed
+        consultation_page: 352
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Omnipotens sempiterne Deus, multiplica in honorem nominis tui, quod patrum fidei spopondisti: et promissionis filios sacra adoptione dilata; ut, quod priores Sancti non dubitaverunt futurum, Ecclesia tua magna jam ex parte cognoscat impletum. Per Dominum.
+        text_structure:
+          text_sha256: 9db8b1c274b894f8cc41cf6db7db74583735390df93bf6052c960a900be047a8
+          checked: Tours 1922 PDF p. 360 and Bonn PDF p. 352, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Omnipotens sempiterne Deus,"}
       - name: Sixth Prophecy
         source: scripture
         verses:
@@ -4871,6 +4971,20 @@ sections:
           ref: Baruch 3:9-38
         notes: >-
           Bonn conformed missal, PDF 352–353.
+      - name: Oration after the Sixth Prophecy
+        incipit: Deus, qui Ecclesiam tuam semper
+        source: composed
+        consultation_page: 353
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, qui Ecclesiam tuam semper gentium vocatione multiplicas: concede propitius; ut, quos aqua baptismatis abluis, continua protectione tuearis. Per Dominum.
+        text_structure:
+          text_sha256: f22933adbedfea56f5161206173ae5e845359464f48ff83f5a0da67af1a9c2bd
+          checked: Tours 1922 PDF p. 361 and Bonn PDF p. 353, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, qui Ecclesiam"}
       - name: Seventh Prophecy
         source: scripture
         verses:
@@ -4881,6 +4995,20 @@ sections:
           ref: Ezekiel 37:1-14
         notes: >-
           Bonn conformed missal, PDF 353–354.
+      - name: Oration after the Seventh Prophecy
+        incipit: Deus, qui nos ad celebrandum
+        source: composed
+        consultation_page: 354
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, qui nos ad celebrandum paschale sacramentum utriusque Testamenti paginis instruis: da nobis intellegere misericordiam tuam; ut ex perceptione praesentium munerum firma sit exspectatio futurorum. Per Dominum.
+        text_structure:
+          text_sha256: 7aea28fc33a0aa55834deade529477e00e56419bb50a08da6fc9763637deba96
+          checked: Tours 1922 PDF p. 362 and Bonn PDF p. 354, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, qui nos"}
       - name: Eighth Prophecy
         source: scripture
         verses:
@@ -4891,6 +5019,45 @@ sections:
           ref: Isaiah 4:1-6
         notes: >-
           Bonn conformed missal, PDF 354.
+      - name: Tract
+        incipit: Vinea facta est dilecto
+        source: scripture
+        consultation_page: 354
+        verses:
+        - book: Isaiah
+          ranges:
+          - begin: {chapter: 5, verse: 1}
+            end: {chapter: 5, verse: 2}
+          - begin: {chapter: 5, verse: 7}
+            end: {chapter: 5, verse: 7}
+          ref: Isaiah 5:1-2, 7
+        text: |-
+          Vinea facta est dilecto in cornu, in loco uberi.
+
+          ℣. Et maceriam circumdedit, et circumfodit: et plantavit vineam Sorec, et aedificavit turrim in medio ejus.
+
+          ℣. Et torcular fodit in ea: vinea enim Domini Sabaoth domus Israel est.
+        text_structure:
+          text_sha256: 3bba6d61c65aecb29695e2cee9dda9bf45dcbf614e84d4f87a589d8c04da309f
+          checked: Tours 1922 PDF p. 363 and Bonn PDF p. 354, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Vinea facta est"}
+          - {offset: 50, opens: "℣. Et maceriam"}
+          - {offset: 159, opens: "℣. Et torcular"}
+      - name: Oration after the Eighth Prophecy
+        incipit: Deus, qui in omnibus Ecclesiae tuae filiis
+        source: composed
+        consultation_page: 354
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, qui in omnibus Ecclesiae tuae filiis, sanctorum Prophetarum voce manifestasti, in omni loco dominationis tuae, satorem te bonorum seminum, et electorum palmitum esse cultorem: tribue populis tuis, qui et vinearum apud te nomine censentur et segetum; ut, spinarum et tribulorum squalore resecato, digna efficiantur fruge fecundi. Per Dominum.
+        text_structure:
+          text_sha256: a7de89c9d99e7c8a5e4a7894a5b68272c23235ffa7817368db9c42c546c84ff4
+          checked: Tours 1922 PDF p. 363 and Bonn PDF p. 354-355, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, qui in"}
       - name: Ninth Prophecy
         source: scripture
         verses:
@@ -4901,6 +5068,20 @@ sections:
           ref: Exodus 12:1-11
         notes: >-
           Bonn conformed missal, PDF 355.
+      - name: Oration after the Ninth Prophecy
+        incipit: Omnipotens sempiterne Deus, qui in omnium
+        source: composed
+        consultation_page: 355
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Omnipotens sempiterne Deus, qui in omnium operum tuorum dispensatione mirabilis es: intellegant redempti tui, non fuisse excellentius, quod initio factus est mundus, quam quod in fine saeculorum Pascha nostrum immolatus est Christus: Qui tecum.
+        text_structure:
+          text_sha256: b82ea5cc419de2d6085c97c983ff1613cb110ba88b634e48b5a1d14a86578784
+          checked: Tours 1922 PDF p. 364 and Bonn PDF p. 355, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Omnipotens sempiterne Deus,"}
       - name: Tenth Prophecy
         source: scripture
         verses:
@@ -4911,6 +5092,20 @@ sections:
           ref: Jonah 3:1-10
         notes: >-
           Bonn conformed missal, PDF 355–356.
+      - name: Oration after the Tenth Prophecy
+        incipit: Deus, qui diversitatem gentium
+        source: composed
+        consultation_page: 356
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, qui diversitatem gentium in confessione tui nominis adunasti: da nobis et velle et posse, quae praecipis; ut, populo ad aeternitatem vocato, una sit fides mentium et pietas actionum. Per Dominum.
+        text_structure:
+          text_sha256: ea26bad6c2b59f636fd8f4f959e93f8772c3a0931ae8c8dd56b02c69a8cedc71
+          checked: Tours 1922 PDF p. 365 and Bonn PDF p. 356, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, qui diversitatem"}
       - name: Eleventh Prophecy
         source: scripture
         verses:
@@ -4921,6 +5116,49 @@ sections:
           ref: Deuteronomy 31:22-30
         notes: >-
           Bonn conformed missal, PDF 356–357.
+      - name: Tract
+        incipit: Attende, caelum, et loquar
+        source: scripture
+        consultation_page: 357
+        verses:
+        - book: Deuteronomy
+          ranges:
+          - begin: {chapter: 32, verse: 1}
+            end: {chapter: 32, verse: 4}
+          ref: Deuteronomy 32:1-4
+        text: |-
+          Attende, caelum, et loquar: et audiat terra verba ex ore meo.
+
+          ℣. Exspectetur sicut pluvia eloquium meum: et descendant sicut ros verba mea.
+
+          ℣. Sicut imber super gramen et sicut nix super faenum: quia nomen Domini invocabo.
+
+          ℣. Date magnitudinem Deo nostro: Deus, vera opera ejus, et omnes viae ejus judicia.
+
+          ℣. Deus fidelis, in quo non est iniquitas: justus et sanctus Dominus.
+        text_structure:
+          text_sha256: 36e561ee197719d3cd3b7cfd362e5e6beadb203cdd6f2ca483c2caf3613faacc
+          checked: Tours 1922 PDF p. 365 and Bonn PDF p. 357, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Attende, caelum, et"}
+          - {offset: 63, opens: "℣. Exspectetur sicut"}
+          - {offset: 142, opens: "℣. Sicut imber"}
+          - {offset: 226, opens: "℣. Date magnitudinem"}
+          - {offset: 311, opens: "℣. Deus fidelis,"}
+      - name: Oration after the Eleventh Prophecy
+        incipit: Deus, celsitudo humilium
+        source: composed
+        consultation_page: 357
+        text: |-
+          Oremus. Flectamus genua. ℟. Levate.
+
+          Deus, celsitudo humilium et fortitudo rectorum, qui per sanctum Moysen, puerum tuum, ita erudire populum tuum sacri carminis tui decantatione voluisti, ut illa legis iteratio fieret etiam nostra directio: excita in omnem justificatarum gentium plenitudinem potentiam tuam, et da laetitiam, mitigando terrorem; ut, omnium peccatis tua remissione deletis, quod denuntiatum est in ultionem, transeat in salutem. Per Dominum.
+        text_structure:
+          text_sha256: a78961e8d28cbe8a2352f42430bc71b6e23949192a9a2a0b6533bb940a97009b
+          checked: Tours 1922 PDF p. 365-366 and Bonn PDF p. 357, read on the page images on 2026-12-23; paragraphs and directions as printed.
+          stanzas:
+          - {offset: 0, opens: "Oremus. Flectamus genua."}
+          - {offset: 37, opens: "Deus, celsitudo humilium"}
       - name: Twelfth Prophecy
         source: scripture
         verses:
@@ -4931,6 +5169,17 @@ sections:
           ref: Daniel 3:1-24
         notes: >-
           Bonn conformed missal, PDF 357–358.
+      - name: Oration after the Twelfth Prophecy
+        incipit: Omnipotens sempiterne Deus, spes unica
+        source: composed
+        consultation_page: 358
+        notes: >-
+          Here the deacon does not say «Flectamus genua».
+        text: |
+          Oremus. Omnipotens sempiterne Deus, spes unica mundi, qui Prophetarum tuorum
+          praeconio praesentium temporum declarasti mysteria: auge populi tui vota
+          placatus; quia in nullo fidelium, nisi ex tua inspiratione, proveniunt
+          quarumlibet incrementa virtutum. Per Dominum.
       - name: Epistle
         source: scripture
         verses:
