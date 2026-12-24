@@ -154,7 +154,7 @@ test('each Proper note speaks in sentences and folds every identifier into its r
       {name: 'Postcommunion', coverage: unit('en', 'available', 'historical-antecedent', 'unresolved'),
         translations: [{source_id: 'hand-missal', source_label: 'A Hand Missal (1945 printing)', rights: 'public-domain'}]}
     ]}]};
-  const helpers = {missalLabel: row => row.edition, languageName: code => ({en: 'English', la: 'Latin'}[code]),
+  const helpers = {titleText: row => row.name || row.label, missalLabel: row => row.edition, languageName: code => ({en: 'English', la: 'Latin'}[code]),
     missalWitnessLinks: mass => mass.missal_witness_links};
   Object.assign(Triptych, helpers);
   try {

@@ -2219,7 +2219,7 @@
       throw new Error('the production semantic stream duplicated an appointed Proper');
     }
     fragment.appendChild(frame);
-    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary));
+    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary, result.events));
   }
 
   function renderOrdinaryChoice(group, selected, prefix, ordinary, state, structure, sectionKey) {

@@ -2309,7 +2309,7 @@ class ParityTests(unittest.TestCase):
         # C2 G11/G12: the bare phrase hid the typed reason; every absence now
         # carries one of the five typed states from the unit coverage record.
         self.assertNotIn("'Latin text unavailable'", browser_source)
-        self.assertIn("const ABSENCE_REASONS = Object.freeze({", browser_source)
+        self.assertIn("function absenceSentence(lang, availability, spanish)", browser_source)
         self.assertNotIn("or Latin body is held", browser_source)
         self.assertNotIn("Latin body is unavailable for public display", browser_source)
 

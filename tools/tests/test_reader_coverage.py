@@ -423,7 +423,7 @@ class ReaderCoverageTests(unittest.TestCase):
         claims = self.by_class(render(scripture, "la"), "unit-claim")
         self.assertEqual(len(claims), 1)
         self.assertEqual(claims[0]["attrs"]["data-unit-claim"], "bible-reconstruction")
-        self.assertIn("Missal wording not established", claims[0]["text"])
+        self.assertIn("the Missal’s own wording may differ", claims[0]["text"])
         mixed = {"name": "Alleluia", "source": "mixed", "text": "Fixture Latin body",
                  "latin": {"withheld": False}, "citations": [CITATION],
                  "coverage": unit_record(scripture_component={
@@ -451,9 +451,7 @@ class ReaderCoverageTests(unittest.TestCase):
         self.assertIn("Fixture Latin body", composed[0]["text"])
         note = self.by_class(rows, "unit-absence")[0]
         self.assertEqual(note["attrs"]["data-unit-absence"], "en:not-publishable")
-        self.assertIn("English translation unavailable: not publishable here", note["text"])
-        self.assertIn("rights restricted", note["text"])
-        self.assertIn("The Latin original is shown.", note["text"])
+        self.assertEqual(note["text"], "The English text may not be published here. The Latin original is shown.")
         witness = dict(restricted, unavailable_translations=[],
                        translations=[translation("edition.b", "Other witness words")],
                        coverage=unit_record(en=("available", "historical-antecedent")))
@@ -479,7 +477,7 @@ class ReaderCoverageTests(unittest.TestCase):
                 claim = self.by_class(rows, "unit-claim")
                 self.assertEqual(len(claim), 1)
                 self.assertEqual(claim[0]["attrs"]["data-unit-claim"], "bible-reconstruction")
-                self.assertIn("Missal wording not established", claim[0]["text"])
+                self.assertIn("the Missal’s own wording may differ", claim[0]["text"])
 
     def test_spanish_mixed_unit_keeps_latin_gap_and_citation_separate(self):
         mixed = {"name": "Alleluia", "source": "mixed", "text": "Fixture Latin body",
@@ -525,9 +523,9 @@ class ReaderCoverageTests(unittest.TestCase):
                 for language in ("en", "la"):
                     note = self.by_class(render(body, language), "unit-absence")[0]
                     self.assertNotIn("No English or Latin body is held here", note["text"])
-                    self.assertIn("Latin text unavailable: " +
-                                  {"unresolved": "not resolved", "not-sourced": "not yet sourced",
-                                   "not-publishable": "not publishable here"}[la], note["text"])
+                    self.assertIn({"unresolved": "The Latin is not given here yet.",
+                                   "not-sourced": "The Latin is not given here yet.",
+                                   "not-publishable": "The Latin text may not be published here."}[la], note["text"])
                     if language == "en":
                         self.assertEqual(note["attrs"]["data-unit-absence"], f"en:{en} la:{la}")
                     else:

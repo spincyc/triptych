@@ -269,7 +269,7 @@ class LiturgyAdapterTests(unittest.TestCase):
         })
         collect = next(event for event in view["rows"][0]["events"] if event.get("slot") == "Collect")
         said = [" ".join(run["text"] for run in block["runs"]) for block in collect["blocks"]]
-        self.assertTrue(any("No English text is available from the selected witness" in line for line in said), said)
+        self.assertTrue(any("The chosen book does not have this text in English" in line for line in said), said)
         self.assertTrue(any("The Latin original is shown." in line for line in said), said)
         self.assertTrue(any("Sancti nominis tui" in line for line in said), said)
 
@@ -608,7 +608,7 @@ class DrawingTests(unittest.TestCase):
     def test_the_day_says_what_the_page_says(self) -> None:
         drawn = self.snapshot("--surface", "day", "--date", "2026-10-22", "--calendar", "roman-1962")
         self.assertIn("a feria after Pentecost", drawn)
-        self.assertIn("Bible reconstruction", drawn)
+        self.assertIn("Set from the Bible", drawn)
 
     def test_the_chain_arrives_with_every_author_closed(self) -> None:
         closed = self.snapshot("--surface", "catena", "--ref", "Gen 1")

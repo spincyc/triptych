@@ -1302,6 +1302,14 @@ class CrossInstrumentLinkTest(unittest.TestCase):
         self.assertLessEqual(set(arriving), sources_read)
         self.assertEqual(sources_written, {*arriving, "native"})
 
+  def test_the_note_on_a_translation_opens_its_edition_in_the_source_library(self):
+    line = "link.href = '../sources/#edition=' + encodeURIComponent(source);"
+    self.assertIn(line, text_of("shared/browser-core.js"))
+    edition = "edition.new-roman-missal.lasance-walsh.1945"
+    arriving = probe(probe="core", hash="#edition=" + edition)["read"]
+    self.assertEqual(arriving, {"edition": edition})
+    self.assertLessEqual(set(arriving), set(hash_keys_read_by("sources/sources.js")))
+
   def test_every_cross_entrance_deep_link_has_its_two_sided_contract_above(self):
     """Another link needs its own two-sided test; this catches its arrival.
 
@@ -1323,6 +1331,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
       "liturgy/reader-workspace.js",
       "liturgy/reader-workspace.js",
       "liturgy/source-choice-controls.js",
+      "shared/browser-core.js",
       "shared/browser-core.js",
       "sources/sources.js",
       "sources/sources.js",

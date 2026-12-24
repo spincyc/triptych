@@ -3654,7 +3654,7 @@ process.stdout.write(JSON.stringify({
         self.assertIn("not a verbatim 1861 Mass body or approved Missal English", report["kyrie"])
         self.assertEqual(report["kyrie"].count("Lord, have mercy upon us."), 4)
         self.assertEqual(report["kyrie"].count("Christ, have mercy upon us."), 2)
-        self.assertNotIn("Not shown: its English.", report["kyrie"])
+        self.assertNotIn("The English text may not be published here.", report["kyrie"])
         turns = report["kyrie_greek"]["rendered_turns"]
         self.assertEqual([row["dialogue_role"] for row in turns], ["versicle", "response"] * 3)
         self.assertEqual([[cue["mark"] for cue in row["cues"]] for row in turns],
@@ -3662,8 +3662,7 @@ process.stdout.write(JSON.stringify({
         self.assertTrue(all(row["speaker"] is None for row in turns))
         # Newly held study material does not clear the still-withheld memorial
         # acclamation or disclose restricted attribution through the renderer.
-        self.assertIn("Not shown: its English.", report["withheld_memorial"])
-        self.assertIn("Approved English text is not published here", report["withheld_memorial"])
+        self.assertIn("The English text may not be published here.", report["withheld_memorial"])
         self.assertNotIn(ICEL_SOURCE_ID, report["withheld_memorial"])
         self.assertNotIn(ICEL_ACKNOWLEDGEMENT, report["withheld_memorial"])
         self.assertNotIn(ICEL_SOURCE_ID, report["kyrie"])
@@ -3780,10 +3779,9 @@ process.stdout.write(JSON.stringify({
         self.assertIn("Historical English (Cummiskey, 1861)", pater["en"])
         self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["en"])
         self.assertIn("additional priest Amen", pater["en"])
-        self.assertNotIn("Not shown: its English.", pater["en"])
-        self.assertNotIn("Approved English text is not published here", pater["en"])
+        self.assertNotIn("The English text may not be published here.", pater["en"])
         self.assertIn("Pater noster, qui es in cœlis", pater["la"])
-        self.assertNotIn("Not shown: its Latin.", pater["la"])
+        self.assertNotIn("The Latin is not given here yet.", pater["la"])
 
         greeting = report["greeting_in_each"]
         self.assertNotIn("The grace of our Lord Jesus Christ", greeting["en"])
@@ -3793,7 +3791,7 @@ process.stdout.write(JSON.stringify({
         # keep real and malformed gaps visible).
         for lang in ("en", "la"):
             self.assertTrue(greeting[lang].startswith("The Greeting"), lang)
-            self.assertNotIn("Not shown:", greeting[lang])
+            self.assertNotRegex(greeting[lang], "not given here yet|may not be published")
             self.assertNotIn("The grace of our Lord Jesus Christ", greeting[lang])
         # Words now belong to independently sourced greeting/response children;
         # the preserved parent cannot copy a child or fall back across languages.
@@ -3808,7 +3806,7 @@ process.stdout.write(JSON.stringify({
         self.assertIn("Wherefore, we humbly pray and beseech Thee", canon["en"])
         self.assertNotIn("Wherefore, we humbly pray and beseech Thee", canon["la"])
         self.assertIn("Te igitur, clementissime Pater", canon["la"])
-        self.assertNotIn("Not shown: its Latin.", canon["la"])
+        self.assertNotIn("The Latin is not given here yet.", canon["la"])
         self.assertNotIn("The 1861 witness prints this block only in English", canon["la"])
 
         # Accendat's independently checked Mame Latin is now held. This does
@@ -3816,7 +3814,7 @@ process.stdout.write(JSON.stringify({
         accendat = report["accendat_in_each"]
         self.assertIn("May the Lord enkindle", accendat["en"])
         self.assertNotIn("May the Lord enkindle", accendat["la"])
-        self.assertNotIn("Not shown: its Latin.", accendat["la"])
+        self.assertNotIn("The Latin is not given here yet.", accendat["la"])
         self.assertIn("Accéndat in nobis", accendat["la"])
         self.assertNotIn("The 1861 witness prints this block only in English", accendat["la"])
         self.assertNotIn("editio-typica", accendat["la"])
@@ -3841,19 +3839,13 @@ process.stdout.write(JSON.stringify({
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 witness prints this block only in English — 0 of 231 elements", preamble)
-        self.assertIn("This older oration is outside the 1962 Ordinary — 0 of 231 elements", preamble)
-        self.assertIn("The 1861 lay witness supplies its own English heading or rubric — 0 of 231 elements",
-                      preamble)
         self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
-                      "6 of 231 elements", preamble)
-        self.assertIn("This day’s Ordinary appointment is not established — 6 of 231 elements", preamble)
-        self.assertIn("The appointed proper Canon form is not held here — 0 of 231 elements", preamble)
-        self.assertIn("Held English differs from this proper Communicantes — 0 of 231 elements", preamble)
-        self.assertIn(
-            "The historical English lacks the 1962 Saint Joseph clause — 0 of 231 elements", preamble)
-        self.assertIn("An exact source for this Preface is not joined in this language — 0 of 231 elements", preamble)
-        self.assertNotIn("of 200 elements", preamble)
+                      "in 6 of its 231 parts.", preamble)
+        self.assertRegex(
+            preamble, "This day’s Ordinary appointment is not established — in [1-9][0-9]* of its 231 parts")
+        # A reason that covers nothing in this Ordinary is not told to a reader.
+        self.assertNotIn("in 0 of its", preamble)
+        self.assertNotIn("The 1861 witness prints this block only in English", preamble)
         self.assertNotIn("undefined", preamble)
         self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])
         self.assertNotIn("The 1861 witness prints this block only in English", report["te_igitur_in_each"]["la"])

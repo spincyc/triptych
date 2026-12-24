@@ -155,10 +155,6 @@
     'official-exemplar-not-carried': 'The official text of this part is not held here',
     'priest-prayer-said-quietly': 'No printed source of this quiet prayer is held here'
   });
-  const ABSENCE_STATE_PROSE = Object.freeze({
-    'rights-restricted': 'withheld for copyright',
-    'unresolved': 'not yet settled'
-  });
 
   /** The plain clause for a kind; '' where the reason's own label suffices. */
   function absenceKindWord(kind) {
@@ -200,11 +196,24 @@
       note.lang = 'es';
       return note;
     }
-    const reason = applicability ? (applicability.state === 'unresolved'
-      ? 'Whether the text held here belongs to this Mass is not established.'
-      : 'The text held here belongs to a different Mass.')
-      : absenceWord(file, key);
-    return T.notice('its ' + T.languageName(lang) + '. ' + reason);
+    const words = applicability ? (applicability.state === 'unresolved'
+      ? 'Whether the text held here belongs to this Mass is not settled.'
+      : 'The text held here belongs to another Mass.')
+      : absenceSentence(file, lang, key);
+    // The recorded reason stands once in the preamble, and here where asked for.
+    return T.el('p', 'notice', words + (state.why && !applicability ? ' ' + absenceWord(file, key) : ''));
+  }
+
+  /** What is true of an Ordinary text that is not here, in the words the Propers use. */
+  function absenceSentence(file, lang, key) {
+    const found = (file.absences || []).find((one) => one.key === key);
+    if (!found) return absenceWord(file, key);
+    if (key === 'appointment-not-established') return 'Which text is said on this day is not settled here.';
+    if (found.kind === 'outside-layer' || key === 'appointed-text-printed-with-formulary') {
+      return 'This text changes with the day and is not given here yet.';
+    }
+    if (found.kind === 'not-applicable') return absenceLabel(found).replace(/\.\s*$/, '') + '.';
+    return T.absenceSentence(lang, /^rights/.test(found.kind) ? 'not-publishable' : 'unresolved');
   }
 
   /** Whether the record says the Missal itself prints no text at this place. */
@@ -504,6 +513,8 @@
     const anywhere = translations.length > 0;
     for (const one of languagesOf(file)) {
       if (options || (guarded && one.lang === language.lang)) continue;
+      // A gap concerns those who read the language, and Latin concerns them all.
+      if (language && one.lang !== language.lang && one.lang !== 'la') continue;
       if (hasNoOrdinaryWords(element, file, one.lang)) continue;
       if (translations.some((row) => row.lang === one.lang)) continue;
       if (anywhere && (!language || one.lang !== language.lang)) continue;
@@ -544,14 +555,14 @@
    * goes in the margin with the rest of the reasoning, where the same toggle
    * governs it as governs everything else of that kind.
    */
-  function ordinaryPreamble(file) {
+  function ordinaryPreamble(file, events) {
     const body = T.el('div', 'mass-head');
     const language = chosenLanguage(file);
-    body.appendChild(T.el('p', 'entry-meta', [
-      file.capability === 'ordinary-only' ? file.edition : file.edition_short || file.edition,
-      file.capability === 'ordinary-only' ? null : 'the frame the appointed propers are set into',
+    body.appendChild(T.el('p', 'entry-meta', [file.edition,
       language ? 'read in ' + T.languageName(language.lang) : null
     ].filter(Boolean).join(' · ')));
+    // What is said of a language is for those who read it; Latin stands beside each.
+    const read = (lang) => !lang || !language || lang === 'la' || lang === language.lang;
 
     body.appendChild(T.el('p', 'row-meta', file.advisory));
 
@@ -560,7 +571,7 @@
     // again at the head of its own caution — which is one fact in two places
     // and the first step towards two facts.
     for (const witness of file.translations || []) {
-      if (!witness.label) continue;
+      if (!witness.label || !read(witness.lang)) continue;
       body.appendChild(T.el('p', 'row-meta',
         witness.label + (witness.caution ? ' — ' + witness.caution : '')));
     }
@@ -568,14 +579,20 @@
     // What this Ordinary withholds, said once, with how many elements each
     // reason covers. Every element that is silent names one of these, so the
     // account is on the page exactly once and every silence points at it.
+    const parts = events && new Set(events.map((one) => one.id));
     for (const absence of file.absences || []) {
+      // A page of one Mass answers for the parts it has.
+      if (parts && !(file.sections || []).some((section) => (section.elements || []).some((one) =>
+        parts.has('ordinary-element/' + one.key) && Object.values(one.absent || {}).includes(absence.key)))) continue;
+      const rows = (file.language_absences || []).filter((one) => one.key === absence.key);
+      const count = rows.length ? Math.max(0, ...rows.filter((one) => read(one.lang)).map((one) => one.count)) : absence.count;
+      if (count === 0) continue;
       const line = T.el('p', 'row-meta ordinary-absence');
       line.appendChild(T.el('span', 'ordinary-absence-key', absenceLabel(absence)));
-      const words = [absenceKindWord(String(absence.kind || 'unavailable')),
-        ABSENCE_STATE_PROSE[absence.state] || '']
-        .filter((word, index, all) => word && all.indexOf(word) === index);
+      // The label says why, but for the rights.
+      const rights = /^rights/.test(absence.kind) ? ' · ' + absenceKindWord(absence.kind) : '';
       line.appendChild(document.createTextNode(
-        ' — ' + [absence.count + ' of ' + frameSize(file) + ' elements'].concat(words).join(' · ') + '.'));
+        ' — in ' + count + ' of its ' + frameSize(file) + ' parts' + rights + '.'));
       body.appendChild(line);
     }
 

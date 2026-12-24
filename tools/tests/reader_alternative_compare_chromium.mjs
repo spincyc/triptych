@@ -174,7 +174,7 @@ try {
     assert.match(value.notice, /Separate source choices remain open: Presentation Candle Lighting, Presentation Procession Chant/);
     assert.equal(value.semantic.calendarResults, null);
     assert.match(value.cells[0], /Luke 2:22-40/); assert.match(value.cells[1], /Luke 2:22-32/);
-    assert.ok(value.cells.every(text => /Bible reconstruction/.test(text)));
+    assert.ok(value.cells.every(text => /Set from the Bible/.test(text)));
     assert.deepEqual(value.contents, value.semantic.units.map(unit => 'compare/proper/' + unit.semanticSlot));
     projections.push(value.semantic);
   }
@@ -205,7 +205,7 @@ try {
   const text = execFileSync('/usr/bin/pdftotext', [pdfPath, '-'], { encoding: 'utf8' });
   assert.match(text, /The Presentation of the Lord/); assert.match(text, /postconciliar/);
   assert.match(text, /Longer reading/); assert.match(text, /Shorter reading/);
-  assert.match(text, /Luke 2:22-40/); assert.match(text, /Luke 2:22-32/); assert.match(text, /Bible reconstruction/);
+  assert.match(text, /Luke 2:22-40/); assert.match(text, /Luke 2:22-32/); assert.match(text, /Set from the Bible/);
   assert.match(text, /proper-choice-option|presentation-lord/);
   assert.doesNotMatch(text, /Share link|Compare this Mass|Primary reading alternative/);
   await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });

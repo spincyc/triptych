@@ -168,7 +168,7 @@ try {
     const collect=await evaluate(cdp,`(()=>{const n=[...document.querySelectorAll('#reader-document .proper')].find(n=>n.querySelector(':scope > .proper-name')?.textContent.startsWith('Collect'));return {languages:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textLanguage),widths:[...n.querySelectorAll('.text-side')].map(s=>s.getBoundingClientRect().width),sources:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textSourceId),relationship:[...n.querySelectorAll('.text-side')].map(s=>s.dataset.textRelationship),sideways:[...n.querySelectorAll('.text-side')].map(s=>s.getBoundingClientRect().left)}})()`);
     assert.deepEqual(collect.languages,['la','en']);assert.ok(collect.widths.every(n=>n>450),JSON.stringify(collect));assert.ok(collect.sideways[1]>collect.sideways[0]);assert.ok(collect.sources.every(Boolean));assert.deepEqual(collect.relationship,['exact-target','historical-antecedent']);
     const lesson=await evaluate(cdp,`(()=>{const n=[...document.querySelectorAll('#reader-document .proper')].find(n=>n.querySelector(':scope > .proper-name')?.textContent.startsWith('Lesson'));return [...n.querySelectorAll('.text-side')].map(s=>({text:s.textContent,bodies:s.querySelectorAll('.composed').length}))})()`);
-    assert.equal(lesson[0].bodies,1);assert.equal(lesson[1].bodies,0);assert.match(lesson[1].text,/English translation unavailable/);
+    assert.equal(lesson[0].bodies,1);assert.equal(lesson[1].bodies,0);assert.match(lesson[1].text,/Not translated here yet|English text may not be published here/);
     assert.equal(await evaluate(cdp,`document.documentElement.scrollWidth>document.documentElement.clientWidth+1`),false);
     assert.deepEqual(await evaluate(cdp,`[getComputedStyle(document.querySelector('.reader-actions')).display,getComputedStyle(document.querySelector('.reader-workspace-bar')).position]`),['none','sticky'],'one toolbar at 72rem and above');
   }
@@ -221,7 +221,7 @@ try {
   await visit(compare+paired);
   const comparison=await evaluate(cdp,`({state:propersReaderDebug.state, sides:[...document.querySelectorAll('[data-semantic-event-id="compare/proper/collect"] > .compare-pair > .compare-side')].map(n=>({status:n.dataset.compareStatus,pairs:n.querySelectorAll('.text-pair').length,latin:n.querySelectorAll('[data-text-language="la"] .composed').length,missing:n.querySelector('.unit-absence')?.textContent}))})`);
   assert.equal(comparison.state.comparison.dimension,'oration-language');assert.deepEqual(comparison.state.comparison.sides.map(s=>s.languages.orations),['en','la']);
-  assert.equal(comparison.sides[0].status,'text-unavailable');assert.equal(comparison.sides[0].pairs,1);assert.equal(comparison.sides[0].latin,1);assert.match(comparison.sides[0].missing,/English translation unavailable/);assert.equal(comparison.sides[1].pairs,0);
+  assert.equal(comparison.sides[0].status,'text-unavailable');assert.equal(comparison.sides[0].pairs,1);assert.equal(comparison.sides[0].latin,1);assert.match(comparison.sides[0].missing,/Not translated here yet|English text may not be published here/);assert.equal(comparison.sides[1].pairs,0);
   assertions.push('Compare retains its selected language axis and unavailable primary status while held Latin remains visible; selected Latin is not duplicated');
 
   await cdp.send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
@@ -232,7 +232,7 @@ try {
   await cdp.send('Emulation.setEmulatedMedia',{media:'print'});
   const pdf=await cdp.send('Page.printToPDF',{printBackground:true,preferCSSPageSize:true});const pdfPath=resolve(SCRATCH,'pentecost-latin-accompaniment.pdf');await writeFile(pdfPath,Buffer.from(pdf.data,'base64'));
   const text=execFileSync('/usr/bin/pdftotext',[pdfPath,'-'],{encoding:'utf8'});await writeFile(resolve(SCRATCH,'pentecost-latin-accompaniment.txt'),text);
-  assert.match(text,/Pentecost/);assert.match(text,/Latin alongside translated prayers/);assert.match(text,/English translation unavailable/);assert.match(text,/historical antecedent/);assert.match(text,/Latin source/);assert.match(text,/Cummiskey/);assert.doesNotMatch(text,/Show Latin alongside|Share link/);
+  assert.match(text,/Pentecost/);assert.match(text,/Latin alongside translated prayers/);assert.match(text,/Not translated here yet|English text may not be published here/);assert.match(text,/historical antecedent/);assert.match(text,/Latin source/);assert.match(text,/Cummiskey/);assert.doesNotMatch(text,/Show Latin alongside|Share link/);
   await cdp.send('Emulation.setEmulatedMedia',{media:'screen'});
   const screenshot=await cdp.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});await writeFile(resolve(SCRATCH,'paired-read-1440.png'),Buffer.from(screenshot.data,'base64'));
   assertions.push('print preserves both language bodies independent source qualifications and gaps while hiding the presentation control');

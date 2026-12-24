@@ -131,10 +131,10 @@ function frame(seats) {
 }
 const [seated, withheld] = frame(['rites/collect', 'word/reading']);
 assert.equal(seated.hasAttribute('data-seated-proper'), true);
-assert.ok(seated.textContent.includes('belongs to the day’s formulary.'));
+assert.ok(seated.textContent.includes('This text changes with the day and is not given here yet.'));
 assert.ok(seated.textContent.includes('The Collect'));
 assert.equal(withheld.hasAttribute('data-seated-proper'), false);
-assert.ok(withheld.textContent.includes('not published here — withheld for copyright.'));
+assert.ok(withheld.textContent.includes('The English text may not be published here.'));
 const [alone] = frame([]);
 assert.equal(alone.hasAttribute('data-seated-proper'), false);
 for (const node of [seated, withheld, alone]) {

@@ -159,20 +159,20 @@ try {
     await waitFor(cdp,`window.dayReaderDebug?.ready && dayReaderDebug.state?.civilDate==='${date}' && dayReaderDebug.state?.requestedMode==='${mode}' && document.getElementById('reader-document').getAttribute('aria-busy')==='false'`,'RG110 '+date+' '+mode);
     const result=await evaluate(cdp,`({outcome:dayReaderDebug.outcome,notes:document.querySelectorAll('#reader-document .inseparable-oration-note').length,groups:document.querySelectorAll('#reader-document .inseparable-oration-group').length,text:document.getElementById('reader-document').textContent,semantics:dayReaderDebug.semantic})`);
     assert.equal(result.outcome,'ready',JSON.stringify(result));assert.equal(result.notes,3);assert.equal(result.groups,3);
-    assert.match(result.text,/These two prayers count as one/);
-    if(date !== '2026-06-30') assert.ok(result.text.includes('Pauli') && result.text.includes('Petro')); else assert.match(result.text,/unavailable/);
+    assert.match(result.text,/These two prayers are said under one ending/);
+    if(date !== '2026-06-30') assert.ok(result.text.includes('Pauli') && result.text.includes('Petro')); else assert.match(result.text,/not given here yet|may not be published here|Not translated here yet/);
     report.push({date,mode,outcome:result.outcome,notes:result.notes});
   }
   await cdp.send('Page.navigate',{url:origin+DAY+'?data=/src/web/data#date=2027-02-22&missal=roman-1962&bible=douay-rheims&orations=en&mode=read'});
   await waitFor(cdp,`window.dayReaderDebug?.ready && document.getElementById('reader-document').getAttribute('aria-busy')==='false'`,'English group');
   const english=await evaluate(cdp,`({notes:document.querySelectorAll('.inseparable-oration-note').length,text:document.getElementById('reader-document').textContent})`);
-  assert.equal(english.notes,3);assert.match(english.text,/English translation unavailable/);assert.match(english.text,/Paul/);
+  assert.equal(english.notes,3);assert.match(english.text,/Not translated here yet|English text may not be published here/);assert.match(english.text,/Paul/);
 
   for (const [date,lang,peer] of [['2026-06-30','en','roman-pre-1955']]) {
     await cdp.send('Page.navigate',{url:origin+DAY+'?data=/src/web/data#date='+date+'&missal=roman-1962&bible=douay-rheims&orations='+lang+'&mode=compare&compare=recension&peer-missal='+peer+'&territory=universal&ordinary=0'});
     await waitFor(cdp,`window.dayReaderDebug?.ready && dayReaderDebug.state?.civilDate==='${date}' && dayReaderDebug.state?.requestedMode==='compare' && document.getElementById('reader-document').getAttribute('aria-busy')==='false'`,'Compare '+date);
     const compared=await evaluate(cdp,`({outcome:dayReaderDebug.outcome,notes:document.querySelectorAll('#reader-document .inseparable-oration-note').length,text:document.getElementById('reader-document').textContent})`);
-    assert.equal(compared.outcome,'ready');assert.equal(compared.notes,3);if(lang==='en') assert.match(compared.text,/English translation unavailable/);assert.match(compared.text,/Paul/);
+    assert.equal(compared.outcome,'ready');assert.equal(compared.notes,3);if(lang==='en') assert.match(compared.text,/Not translated here yet|English text may not be published here/);assert.match(compared.text,/Paul/);
     report.push({date,mode:'compare',notes:compared.notes});
   }
 

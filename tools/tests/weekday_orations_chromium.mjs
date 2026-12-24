@@ -228,7 +228,7 @@ try {
   const latinBoundary = (await properEvents()).filter(event => event.id.includes('/ot-34/'));
   assert.equal(latinBoundary.filter(event => event.selected.text).length, 1);
   assert.equal(latinBoundary.filter(event => event.selected.missing).length, 2);
-  assert.ok(await evaluate(cdp, 'document.querySelector("#reader-document").textContent.includes("unavailable")'));
+  assert.ok(await evaluate(cdp, 'document.querySelector("#reader-document").textContent.includes("The Latin is not given here yet.")'));
   for (const width of [393,320]) {
     await cdp.send('Emulation.setDeviceMetricsOverride', {width,height:844,deviceScaleFactor:1,mobile:false});
     assert.ok(await evaluate(cdp, 'document.documentElement.scrollWidth <= innerWidth'), 'no narrow viewport overflow');

@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BROWSER = ROOT / "src/web/browser"
 CHROME = os.environ.get("TRIPTYCH_CHROME") or shutil.which("chromium") or shutil.which("google-chrome")
 
-FULL_CLAIM = "Bible reconstruction · Missal wording not established"
+FULL_CLAIM = "Set from the Bible · the Missal’s own wording may differ"
 NOTICE = "Published on a qualified basis (publication policy priority 6). Not adjudicated."
 EDITION = "Clementine Vulgate (Latin) — vulgate numbering · Gallican psalter"
 RECASTS = (("Gradual", "Psalm 25:1-3", "Ps 24:1-3 in this edition's Vulgate numbering"),
@@ -60,7 +60,7 @@ def page(mode: str) -> str:
                 pair("TE igitur, clementíssime Pater, bene ✠ dicas.", "WE BESEECH Thee, most clement Father.")),
         element("a/named", "Sanctus, Sanctus, Sanctus Dominus",
                 pair("Sanctus, Sanctus, Sanctus Dominus Deus.", "Holy, Holy, Holy.")),
-        element("a/absent", "Oremus te rogamus", '<p class="notice">Not shown: its Latin.</p>'),
+        element("a/absent", "Oremus te rogamus", '<p class="notice">The Latin is not given here yet.</p>'),
         element("canon/forma", "Hoc est enim", pair("HOC EST ENIM CORPUS MEUM.", "For this is My Body"), "form"),
         element("a/study", "The greeting", '<div class="text-pair">' + side("la", exact[0], "Salve.", exact[1]) +
                 side("en", "Triptych study translation", "Hail.", "study-translation", "project-created") + "</div>"),

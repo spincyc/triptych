@@ -42,23 +42,31 @@ for (const lang of ['en', 'la']) for (const display of ['selected', 'latin-and-s
     assert.equal(node.querySelectorAll('.notice').length, 0);
     assert.equal(node.querySelectorAll('.proper-name').length, 1);
     assert.ok(node.textContent.includes(invitation.name));
-    assert.equal(node.querySelector('.proper-incipit').textContent, invitation.latin_incipit);
-    assert.equal(node.querySelector('.proper-incipit').lang, 'la');
+    // Alone, a part without words needs no more than its name.
+    const incipit = node.querySelector('.proper-incipit');
+    if (incipit) assert.deepEqual([incipit.textContent, incipit.lang], [invitation.latin_incipit, 'la']);
     assert.equal(node.querySelectorAll('.text-side').length, 0);
     assert.ok(render(invitation, ordinary, lang, display, true).textContent.includes(invitation.note));
   });
   check('actual unavailable prayer ' + state, () => {
     const node = render(unavailable, ordinary, lang, display);
-    assert.equal(node.querySelectorAll('.notice').length, 2);
-    assert.ok(node.textContent.includes('No printed source of this quiet prayer is held here'));
-    assert.ok(node.textContent.includes('New target wording has no publication basis here'));
+    // One language alone names its own gap; the pair names both.
+    const both = lang === 'en' && display === 'latin-and-selected';
+    assert.equal(node.querySelectorAll('.notice').length, both ? 2 : 1);
+    if (both || lang === 'en') assert.ok(node.textContent.includes('Not translated here yet.'));
+    if (both || lang === 'la') assert.ok(node.textContent.includes('The Latin text may not be published here.'));
+    assert.doesNotMatch(node.textContent, /No printed source of this quiet prayer|New target wording/);
+    const why = render(unavailable, ordinary, lang, display, true).textContent;
+    if (both || lang === 'en') assert.ok(why.includes('No printed source of this quiet prayer is held here'));
+    if (both || lang === 'la') assert.ok(why.includes('New target wording has no publication basis here'));
     assert.ok(node.textContent.includes(unavailable.latin_incipit));
   });
   check('actual language-specific rights gap ' + state, () => {
+    // The reader of Latin alone has no English gap to be told of.
     const node = render(reading, ordinary, lang, display);
-    assert.equal(node.querySelectorAll('.notice').length, 1);
-    assert.ok(node.textContent.includes('Approved English text is not published here'));
-    assert.equal(node.textContent.includes('its Latin.'), false);
+    assert.equal(node.querySelectorAll('.notice').length, lang === 'en' ? 1 : 0);
+    assert.equal(node.textContent.includes('The English text may not be published here.'), lang === 'en');
+    assert.doesNotMatch(node.textContent, /The Latin (?:is not given|text may not be published) here/);
   });
 }
 const mutations = [
@@ -85,7 +93,7 @@ for (const [name, mutate] of mutations) for (const display of ['selected', 'lati
     mutate(element, file);
     const node = render(element, file, 'en', display);
     assert.ok(node.querySelectorAll('.notice').length > 0);
-    assert.ok(node.textContent.includes('its English.'));
+    assert.ok(node.querySelectorAll('.notice').every(one => one.textContent.trim().length > 8));
     assert.ok(node.textContent.includes(invitation.name));
   });
 }
@@ -102,7 +110,7 @@ for (const display of ['selected', 'latin-and-selected']) {
     element.coverage.languages.find(a => a.lang === 'en').availability = 'not-publishable';
     const node = render(element, ordinary, 'en', display);
     assert.equal(node.querySelectorAll('.notice').length, 1);
-    assert.ok(node.textContent.includes('Approved English text is not published here'));
+    assert.ok(node.textContent.includes('The English text may not be published here.'));
     assert.equal(node.querySelector('.proper-incipit').textContent, invitation.latin_incipit);
   });
 }

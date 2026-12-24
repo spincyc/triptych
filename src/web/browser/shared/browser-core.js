@@ -1465,16 +1465,18 @@ window.Triptych = (function () {
   }
 
   // The projection records precise reasons for a refused conversion in
-  // English. Keep that evidence with the Spanish explanation, in its language.
+  // English. The reader is told what is true first; the record stays folded.
   function citationProblem(block, reason, recorded) {
-    if (!SPANISH || !recorded) {
+    if (!recorded) {
       block.appendChild(notice(reason));
       return;
     }
-    block.appendChild(notice('No se pudo precisar el pasaje exacto en esta edición. ' +
-      'Prueben con otra traducción.'));
+    block.appendChild(notice(SPANISH ? 'No se pudo precisar el pasaje exacto en esta edición. ' +
+      'Prueben con otra traducción.'
+      : 'the exact verses could not be placed in this Bible, which numbers them differently. ' +
+        'Another translation may have them.'));
     const details = el('details', 'fold');
-    details.appendChild(el('summary', 'fold-summary', 'Motivo de la dificultad (en inglés)'));
+    details.appendChild(el('summary', 'fold-summary', SPANISH ? 'Motivo de la dificultad (en inglés)' : 'The recorded reason'));
     const text = el('p', 'fold-body', reason);
     text.lang = 'en';
     details.appendChild(text);
@@ -2451,6 +2453,9 @@ window.Triptych = (function () {
     if (!row || typeof row !== 'object') return 'Missal edition';
     const short = row.edition_short || row.short;
     const label = row.label !== (row.id || row.calendar) ? row.label : null;
+    // The Roman Missal goes by its year where there is no room for the whole name.
+    const year = compact && /^Roman Missal, .*\b(\d{4})\b[^,\d]*$/.exec(row.edition || '');
+    if (year) return 'Roman Missal (' + year[1] + ')';
     // A selector row keeps the short form as its label beside the full edition.
     return (compact ? short || label || row.edition : row.edition || short || label) || 'Missal edition';
   }
@@ -2582,8 +2587,7 @@ window.Triptych = (function () {
       } else {
         const note = el('p', 'composed-note unit-absence', language === 'es'
           ? 'Oración no disponible en español. Consulte el Misal en latín.'
-          : language === 'la' ? 'Read the Latin wording in the linked Missal.'
-            : languageName(language) + ' wording is unavailable here.');
+          : absenceSentence(language, 'unresolved'));
         if (language === 'es') note.lang = 'es';
         note.setAttribute('data-unit-absence', language + ':unavailable');
         side.appendChild(note);
@@ -3496,21 +3500,22 @@ window.Triptych = (function () {
    * `_missal_coverage.absence` derives that value from.
    * --------------------------------------------------------------------- */
 
-  const ABSENCE_REASONS = Object.freeze({
-    'inapplicable': 'not part of this rite or branch',
-    'absent-in-witness': 'not present in this witness',
-    'not-sourced': 'not yet sourced',
-    'not-publishable': 'not publishable here',
-    'unresolved': 'not resolved'
-  });
+  const ABSENCES = Object.freeze(['inapplicable', 'absent-in-witness', 'not-sourced', 'not-publishable', 'unresolved']);
 
-  const SPANISH_ABSENCE_REASONS = Object.freeze({
-    'inapplicable': 'No corresponde a este rito u opción.',
-    'absent-in-witness': 'La fuente seleccionada no lo contiene.',
-    'not-sourced': 'Todavía no se ha documentado una fuente.',
-    'not-publishable': 'Los derechos de publicación impiden mostrarlo aquí.',
-    'unresolved': 'Su disponibilidad sigue sin determinarse.'
-  });
+  /** What is true of a text that is not here, in one sentence for its reader. */
+  function absenceSentence(lang, availability, spanish) {
+    const latin = lang === SOURCE_LANGUAGE;
+    if (spanish) return {
+      'inapplicable': 'Este texto no corresponde a esta Misa.',
+      'absent-in-witness': 'El libro elegido no trae este texto en ' + (latin ? 'latín.' : 'español.'),
+      'not-publishable': 'El texto en ' + (latin ? 'latín' : 'español') + ' no puede publicarse aquí.'
+    }[availability] || (latin ? 'El latín todavía no se da aquí.' : 'Todavía no está traducido aquí.');
+    return {
+      'inapplicable': 'This text is not part of this Mass.',
+      'absent-in-witness': 'The chosen book does not have this text in ' + languageName(lang) + '.',
+      'not-publishable': 'The ' + languageName(lang) + ' text may not be published here.'
+    }[availability] || (latin ? 'The Latin is not given here yet.' : 'Not translated here yet.');
+  }
 
   function unitCoverageOf(owner) {
     const unit = owner && owner.coverage;
@@ -3521,7 +3526,7 @@ window.Triptych = (function () {
   function typedAvailability(owner, lang) {
     const unit = unitCoverageOf(owner);
     const entry = unit && (unit.languages || []).find(function (row) { return row.lang === lang; });
-    if (entry && Object.prototype.hasOwnProperty.call(ABSENCE_REASONS, entry.availability)) {
+    if (entry && ABSENCES.indexOf(entry.availability) >= 0) {
       return entry.availability;
     }
     if (lang === SOURCE_LANGUAGE) {
@@ -3536,20 +3541,16 @@ window.Triptych = (function () {
     return rows.length ? 'unresolved' : 'not-sourced';
   }
 
-  /** "English translation unavailable: not publishable here (…)." */
-  function absenceClause(owner, lang, scope) {
+  /** One absent language of a unit: its typed reason, and the sentence for the page. */
+  function absenceClause(owner, lang, spanish) {
     const availability = typedAvailability(owner, lang);
-    if (lang === SOURCE_LANGUAGE && availability === 'unresolved' &&
-        (owner.historical_sources || []).some(witness => witness.text)) {
-      return {lang, availability, text: 'The target printing’s Latin wording remains unverified for local display.'};
-    }
-    const subject = lang === SOURCE_LANGUAGE ? 'Latin text' : languageName(lang) + ' translation';
+    const older = !spanish && lang === SOURCE_LANGUAGE && availability === 'unresolved' &&
+      (owner.historical_sources || []).some(witness => witness.text);
     return {
       lang: lang,
       availability: availability,
-      text: subject + ' unavailable' + (scope ? ' ' + scope : '') + ': ' +
-        ABSENCE_REASONS[availability] +
-        (availability === 'not-publishable' ? ' (its use is rights restricted)' : '') + '.'
+      text: older ? 'The Missal’s own Latin is not given here yet; an older printing stands in its place.'
+        : absenceSentence(lang, availability, spanish)
     };
   }
 
@@ -3576,7 +3577,7 @@ window.Triptych = (function () {
   function reconstructionMarker(spanish) {
     const node = el('p', 'unit-claim', spanish
       ? 'Texto bíblico para el estudio · Puede diferir del Misal y del Leccionario.'
-      : 'Bible reconstruction · Missal wording not established');
+      : 'Set from the Bible · the Missal’s own wording may differ');
     if (spanish) node.lang = 'es';
     node.setAttribute('data-unit-claim', 'bible-reconstruction');
     return node;
@@ -4020,12 +4021,10 @@ window.Triptych = (function () {
     const absences = [];
     const spanish = asked === 'es';
     function clause(lang) {
-      const one = absenceClause(owner, lang, scope);
-      sentences.push(spanish ? 'Texto del Misal no disponible en ' + (lang === 'es' ? 'español' : 'latín') +
-        (scope ? ' para este ciclo' : '') + '. ' + SPANISH_ABSENCE_REASONS[one.availability] : one.text);
+      const one = absenceClause(owner, lang, spanish);
+      sentences.push(one.text);
       absences.push(one.lang + ':' + one.availability);
     }
-    const unit = scope ? 'cycle' : 'Proper';
     if (asked === SOURCE_LANGUAGE) {
       clause(SOURCE_LANGUAGE);
     } else if (oration.reason === 'conflicting-witness') {
@@ -4036,9 +4035,7 @@ window.Triptych = (function () {
         : 'Several ' + languageName(asked) +
         ' translations are held. Choose a witness before reading one.');
     } else if (oration.reason === 'absent-in-witness') {
-      sentences.push(spanish ? 'La fuente seleccionada no contiene este texto en español.'
-        : 'No ' + languageName(asked) +
-        ' text is available from the selected witness for this ' + unit + '.');
+      sentences.push(absenceSentence(asked, 'absent-in-witness', spanish));
       absences.push(asked + ':absent-in-witness');
     } else {
       clause(asked);
@@ -4348,7 +4345,7 @@ window.Triptych = (function () {
     const originalResult = renderSingleOrationState(originalSide, owner,
       Object.assign({}, held, { orations: SOURCE_LANGUAGE, translationWitness: null }), scope, parentSource);
     if (!originalResult.shown && !originalResult.missing) {
-      const absence = absenceClause(owner, SOURCE_LANGUAGE, scope);
+      const absence = absenceClause(owner, SOURCE_LANGUAGE);
       const note = el('p', 'composed-note unit-absence', absence.text);
       note.setAttribute('data-unit-absence', SOURCE_LANGUAGE + ':' + absence.availability);
       originalSide.appendChild(note);
@@ -5273,6 +5270,36 @@ window.Triptych = (function () {
       (unapproved ? ', not approved for liturgical use.' : '.');
   }
 
+  /**
+   * Texts of the Missal that are not here but have a link to where they stand.
+   * The page says so once; at the text the link is enough.
+   */
+  function elsewhereSentence(root) {
+    const closed = [];
+    const pending = [];
+    let prayers = true;
+    root.querySelectorAll('.proper').forEach(function (proper) {
+      const absences = Array.from(proper.querySelectorAll('.unit-absence[data-unit-absence]:not([lang="es"])'));
+      if (!absences.length || proper.querySelector('.composed, .passage') || proper.querySelector('.proper') ||
+          !proper.querySelector('.published-prayer-link, .published-latin-link, .january-missal-source')) return;
+      absences.forEach(function (note) {
+        note.getAttribute('data-unit-absence').split(' ').forEach(function (one) {
+          const pair = one.split(':');
+          const list = pair[1] === 'not-publishable' ? closed : pending;
+          const name = languageName(pair[0]);
+          if (list.indexOf(name) < 0) list.push(name);
+        });
+        (note.closest('.text-pair') || note.closest('.text-side') || note).setAttribute('data-said-above', '');
+      });
+      prayers = prayers && /Collect|Prayer/.test(partOf(proper.firstElementChild));
+    });
+    if (!closed.length && !pending.length) return '';
+    return 'This Missal’s ' + (prayers ? 'own prayers' : 'other texts') + [
+      closed.length ? ' may not be published here in ' + listed(closed, 'or') : '',
+      pending.length ? ' are not given here in ' + listed(pending, 'or') + ' yet' : ''
+    ].filter(Boolean).join(' and') + '; the link at each leads to where it can be read.';
+  }
+
   /** Where the page's words come from: said once at its head, marked at each unit. */
   function composeSources(root) {
     const names = [];
@@ -5311,6 +5338,8 @@ window.Triptych = (function () {
     }
     const books = booksSentence(root, spanish);
     if (books) said.push(books);
+    const elsewhere = elsewhereSentence(root);
+    if (elsewhere) said.push(elsewhere);
     const lines = sourceLines(root, spanish).concat(scriptureEditions(root));
     const ordinary = ordinaryNotes(root, spanish);
     if (!said.length && !lines.length && !ordinary.length) return;
@@ -5679,7 +5708,7 @@ window.Triptych = (function () {
     recensionContext: recensionContext,
     safeHref: safeHref,
     pointTo: pointTo,
-    absenceReasons: ABSENCE_REASONS,
+    absenceSentence: absenceSentence,
     orationFor: orationFor,
     versicled: versicled,
     ordinaryText: ordinaryText,

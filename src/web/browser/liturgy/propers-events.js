@@ -359,7 +359,7 @@
       else target.before(choice);
     });
     fragment.appendChild(frame);
-    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary));
+    fragment.appendChild(OrdinaryRenderer.ordinaryPreamble(ordinary, result.events));
   }
 
     function renderMissal(input) {

@@ -279,7 +279,7 @@
     if (!proper || proper.name !== event.label) return null;
     const cycle = event.selected && event.selected.cycle;
     const owner = cycle && ((proper.cycles || {})[cycle] || (proper.weekday_cycles || {})[cycle]) || proper;
-    return { mass: mass, proper: proper, owner: owner };
+    return { mass: mass, proper: proper, owner: owner, numbering: structure.numbering };
   }
 
   function passage(book, loci) {
@@ -298,10 +298,12 @@
       return references.length ? 'Taken from ' + joined(references) + '.' : null;
     }
     const numbered = held.find(function (one) { return one.numbering === 'vulgate' || one.numbering === 'hebrew'; });
-    const numbering = numbered && numbered.numbering;
+    // A citation that names no numbering is in its Missal's own.
+    const own = source && source.numbering;
+    const numbering = numbered ? numbered.numbering : own;
     const renumbered = held.filter(function (one) {
       const loci = one.loci || {};
-      return !one.unresolved && one.numbering === numbering && loci.vulgate && loci.hebrew &&
+      return !one.unresolved && (one.numbering || own) === numbering && loci.vulgate && loci.hebrew &&
         JSON.stringify(loci.vulgate) !== JSON.stringify(loci.hebrew);
     });
     let text = 'Taken from ' + joined(held.map(function (one) { return one.ref; }));
