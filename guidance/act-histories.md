@@ -44,7 +44,7 @@ in the document that asked it.
 | generator | `tools/act-history` (`check`, `graph`, `structure`, `plate`, `commonality`, `emit`) |
 | generated repository | `build/act-history/roman-holy-week`, untracked |
 | corpus read | seven Internet Archive OCR text layers at `~/git/lt-hist` |
-| size | 12 acts, 2 lines, 9 witnesses, 4 masses, 38 base units, 42 departures |
+| size | 13 acts, 2 lines, 9 witnesses, 4 masses, 39 base units, 44 departures |
 
 The generated repository is a build artifact, like a PDF. Regenerating it
 rewrites every hash and that is expected. The record is the source encoding.
@@ -786,7 +786,7 @@ match what follows, because a report that quietly grows to fit a later finding
 stops being evidence of what was known when.
 
 The wider slice is `src/sources/inventories/latin-missal-acts-v1.toml`. It
-**extends** the Holy Week file rather than copying it, and brings the two to 217
+**extends** the Holy Week file rather than copying it, and brings the two to 218
 stations on twenty lines: the Tridentine acts that stand before Quo primum,
 the Roman line down to the emended reprint of 2008, the acts governing which
 missal may be used, the whole Order of Mass and Roman Canon as base units with
@@ -794,7 +794,7 @@ what each act changed in them, and the lines for the uses and the order rites.
 
 | | |
 | --- | --- |
-| stations | 217 — 150 promulgated, 67 printed |
+| stations | 218 — 151 promulgated, 67 printed |
 | lines | 20, with 25 roots |
 | edges | 193 — line-order 91, act-states-it 43, use-continuity 35, attributed 16, book-states-it 8 |
 | witnesses | 133 |
@@ -1232,7 +1232,7 @@ does — which is §9's status disclaimer, discharged by naming the three.
 ### One more restatement, found while landing this
 
 This document's own "What was built" table, at the top, carries a hand-typed
-`size` row — *12 acts, 2 lines, N witnesses…* — beside a `check` that computes
+`size` row — *13 acts, 2 lines, N witnesses…* — beside a `check` that computes
 exactly those numbers, with nothing comparing the two. A concurrent lane added a
 witness and the row went stale the moment it landed; it has been corrected here,
 **by hand, which is the defect repeating rather than being fixed.** It is the
