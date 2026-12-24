@@ -1109,8 +1109,25 @@ def sidecar_problems(
                 )
             elif isinstance(text, str) and row.get("text_sha256") != text_sha256(text):
                 problems.append(f"{path}: stale text hash for {key.label()}")
-        for key in sorted(set(records) - set(expected)):
-            problems.append(f"{path}: orphan entry for {key.label()}")
+        extra = sorted(set(records) - set(expected))
+        inherited: dict[LatinKey, str] = {}
+        if extra and document.get(_calendars.RECENSION_BASE):
+            # A recension may answer for a body it inherits. The row must name
+            # the exact bytes it inherits; anything else is still an orphan.
+            try:
+                resolved = _calendars.load_document(
+                    calendar_path.parent.parent, calendar)
+            except Exception as error:
+                problems.append(f"{calendar_path}: cannot resolve inherited Latin: {error}")
+            else:
+                inherited = {key: text_sha256(text)
+                             for key, text, _ in body_owners(resolved) if isinstance(text, str)}
+        for key in extra:
+            if key not in inherited:
+                problems.append(f"{path}: orphan entry for {key.label()}")
+            elif (records[key].get("text_sha256") != inherited[key]
+                    or records[key].get("body_status") == REMOVED_BODY_STATUS):
+                problems.append(f"{path}: stale text hash for inherited {key.label()}")
         _, trouble = target_overrides(calendar_path.parent.parent, calendar)
         problems.extend(trouble)
     return problems
