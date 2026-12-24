@@ -438,7 +438,7 @@ async function testCalendarChoices(cdp, base) {
     assert.equal(held.eventCount, 0);
     assert.equal(held.choice, 'calendar-formulary');
     assert.deepEqual(held.options, options);
-    assert.deepEqual(held.contents, ['Choose a formulary']);
+    assert.deepEqual(held.contents, ['Masses for this day']);
     assert.equal(held.fallbackUnits, 0);
     assert.equal(held.formularyControlHidden, true);
   }
@@ -542,7 +542,7 @@ async function testProperForms(cdp, base) {
   assert.equal(held.options.includes('main'), false);
   assert.equal(held.eventCount, 0);
   assert.equal(held.fallbackUnits, 0);
-  assert.deepEqual(held.contents, ['Choose a Mass form']);
+  assert.deepEqual(held.contents, ['Forms of this Mass']);
 
   const ax = await cdp.send('Accessibility.getFullAXTree');
   const formNames = ax.nodes.filter((node) => node.role?.value === 'button')
@@ -736,7 +736,7 @@ async function testColdRead(cdp, base) {
   await navigate(cdp, base, state({ date: '2026-08-02', mass: 'ot-18' }));
   const defaults = await snapshot(cdp);
   assert.equal(defaults.outcome, 'unresolved');
-  assert.ok(defaults.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(defaults.contents.includes('Communion Antiphon'));
   assert.equal(new URLSearchParams(defaults.hash.slice(1)).get('ordinary-lang'), null);
 
   await navigate(cdp, base, state({
@@ -745,7 +745,7 @@ async function testColdRead(cdp, base) {
   }));
   const held = await snapshot(cdp);
   assert.equal(held.outcome, 'unresolved');
-  assert.ok(held.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(held.contents.includes('Communion Antiphon'));
   assert.deepEqual(held.ordinaryLoads, ['structure/ordinary/postconciliar.json']);
   assert.equal(held.ordinaryPresentations, 0);
   const params = new URLSearchParams(held.hash.slice(1));
@@ -855,7 +855,7 @@ async function testConditionedOrdinaryGroups(cdp, base) {
   ]);
   assert.ok(!held.semanticLocations.some((id) =>
     id.endsWith('ordinary-element/prex-eucharistica/prex-eucharistica-iv')));
-  assert.match(held.metadata, /Eucharistic Prayer: IV \(applicability unresolved\)/);
+  assert.match(held.metadata, /Eucharistic Prayer: IV \(not settled for this day\)/);
 
   await click(cdp, '[data-option-group="eucharistic-prayer"] input[value="ep-ii"]');
   await waitFor(cdp,
@@ -976,8 +976,8 @@ async function testTranslationWitnesses(cdp, base) {
     const el = document.querySelector('.ws-witness-chip');
     return el ? { hidden: el.hidden, unresolved: el.classList.contains('is-unresolved'), text: el.textContent.trim() } : null;
   })()`);
-  assert.ok(chipState && chipState.hidden === false && chipState.unresolved === true && chipState.text.includes('6'),
-    'translation witness config chip should advertise 6 unresolved witnesses: ' + JSON.stringify(chipState));
+  assert.ok(chipState && chipState.hidden === false && chipState.unresolved === false && chipState.text.includes('English'),
+    'the edition button stays calm, whichever books the texts come from: ' + JSON.stringify(chipState));
   await click(cdp, '.ws-witness-chip');
   const popoverIds = await evaluate(cdp, `[...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')].map(el => el.dataset.translationWitness)`);
   assert.deepEqual([...new Set(popoverIds)].sort(), Object.keys(allSoulsEnglishRoles).sort());
@@ -1025,7 +1025,7 @@ async function testSemanticLocations(cdp, base) {
   await navigate(cdp, base, baseState);
   const initial = await snapshot(cdp);
   assert.equal(initial.outcome, 'unresolved');
-  assert.ok(initial.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(initial.contents.includes('Communion Antiphon'));
   assert.ok(initial.semanticLocations.length > 0);
   const location = initial.semanticLocations[0];
 
@@ -1065,7 +1065,7 @@ async function testStudyModeContract(cdp, base) {
   }));
   const studyOrdinary = await snapshot(cdp);
   assert.equal(studyOrdinary.outcome, 'unresolved');
-  assert.ok(studyOrdinary.contents.includes('Source Proper choice: Communion Antiphon'));
+  assert.ok(studyOrdinary.contents.includes('Communion Antiphon'));
   assert.ok(studyOrdinary.semanticLocations.some(id => id.startsWith('ordinary-element/')));
   assert.ok(await evaluate(cdp, `Boolean(document.querySelector('.study-overview') &&
     document.querySelector('[data-study-event-id^="ordinary-element/"]'))`));

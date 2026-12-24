@@ -64,6 +64,7 @@ class Node {
   }
   appendChild(child) { this.children.push(child); return child; }
   addEventListener(name, callback) { this.listeners[name] = callback; }
+  setAttribute() {}
   querySelector(selector) {
     const held = all(this).filter((node) => node.tagName === 'INPUT');
     if (selector.includes(':checked')) return held.find((node) => node.checked) || null;
@@ -83,11 +84,13 @@ const document = {
 };
 const T = { el(tag, className, value) { return new Node(tag, className, value); },
   titleText(row) { return row.name || row; },
+  nameNode(name) { return new Node('#text', '', name); },
   titleNode(tag, row, className) { return new Node(tag, className, T.titleText(row)); } };
 const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
 const navigations = [];
 const readerShell = { close(value) { this.closed = value; } };
 function navigate(updates, removals, state) { navigations.push({updates, removals, state}); }
+const runtime = {normalized: {state: {languages: {orations: 'en'}}}};
 eval(source.slice(start, end));
 
 function properResult(ids) {
@@ -374,13 +377,10 @@ class DayReaderIntegrationTests(unittest.TestCase):
         source = text(DAY_JS)
         for token in (
             "one.id === 'calendar-formulary' || one.id === 'calendar-reading' || /^proper-form:/.test(one.id)",
-            "section.dataset.unresolvedChoice = choice.id",
-            "section.tabIndex = -1",
-            "const fieldset = T.el('fieldset')",
-            "window.TriptychSourceChoiceControls.dayChoiceOptions(T,",
+            "window.TriptychSourceChoiceControls.dayChoiceSection(T,",
             "optionIds.indexOf('main') >= 0",
             "source choice options do not match the readable identities",
-            "readDaySelection(branch, properForm ? result.resolved.formulary : id, properForm ? id : null)",
+            "readDaySelection(branch, properForm ? mass.key : id, properForm ? id : null)",
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
             "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
@@ -391,7 +391,9 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "if (readable.length > 1 && runtime.result && runtime.result.resolved &&",
             text(DATE_CONTROLS_JS),
         )
-        for token in ("button.type = 'button'", "button.dataset.choiceOption = one.id",
+        for token in ("section.dataset.unresolvedChoice = choice.id", "section.tabIndex = -1",
+                      "const fieldset = T.el('fieldset')", "fieldset.appendChild(dayChoiceOptions(T,",
+                      "button.type = 'button'", "button.dataset.choiceOption = one.id",
                       "button.addEventListener('click', function () { choose(one.id); });"):
             self.assertIn(token, text(DATE_CONTROLS_JS))
         self.assertIn("'No default selected'", source)
@@ -677,8 +679,8 @@ console.log(JSON.stringify({cases,negatives,settled}));
         # proper-rite Ordinary loading, cross-owner Proper lookup, rubrics and
         # sourced-conclusion pass-through (~0.9 KB). Reconciled with main's
         # indexed Day loading the controller is 135,611 B. Keep a concrete
-        # 136 KiB ceiling; moving the two choice-form builders beside
-        # source-choice-controls.js is the next trim if this tightens again.
+        # 136 KiB ceiling. The page that offers several Masses is drawn beside
+        # the other choices in source-choice-controls.js.
         self.assertLess(DAY_JS.stat().st_size, 136 * 1024)
 
     def test_chromium_evidence_distinguishes_commit_from_visual_settlement(self) -> None:

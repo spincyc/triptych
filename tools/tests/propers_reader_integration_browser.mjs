@@ -847,7 +847,7 @@ async function assertions(cdp, base) {
     // Held bodies do not establish target fidelity or exact Scripture wording.
     assert.equal(value.noticeHidden, false);
     assert.match(value.notice, /represented texts/);
-    assert.equal(/Exact target wording remains incomplete/.test(value.notice),
+    assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
     assert.match(value.notice, /Bible reconstructions/);
     assert.deepEqual(value.semantic.coverage.map(row => [row.scope, row.completeness]),
@@ -1353,7 +1353,7 @@ async function assertions(cdp, base) {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      note: 'The source appoints one of these alternatives here. None is selected; the option groups below are not cumulative.'
+      note: 'One of these is used.'
     });
     assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/020'));
     assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/023'));

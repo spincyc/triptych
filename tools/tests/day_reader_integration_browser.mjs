@@ -1546,7 +1546,7 @@ async function runAssertions(cdp, base) {
     // Scripture fragments; C1 keeps that qualification visible.
     assert.equal(value.noticeHidden, false);
     assert.match(value.notice, /represented texts/);
-    assert.equal(/Exact target wording remains incomplete/.test(value.notice),
+    assert.equal(/Not all of it is this Missal’s own wording/.test(value.notice),
       await latinExactIncomplete(cdp, 'roman-1962'), value.notice);
     assert.match(value.notice, /Bible reconstructions/);
     assert.equal(value.events.length, 10);
@@ -1632,7 +1632,7 @@ async function runAssertions(cdp, base) {
     assert.equal(unavailable.note, 'Latin text unavailable: ' + ABSENCE_WORDS[typed[1]] +
       (typed[1] === 'not-publishable' ? ' (its use is rights restricted)' : '') + '.');
     assert.ok(unavailable.sectionText.startsWith('Collect ' + unavailable.note));
-    assert.match(unavailable.sectionText, /Read the Latin formulary/);
+    assert.match(unavailable.sectionText, /Read the Latin Mass texts/);
   });
 
   await test('explicit readable formulary and material coverage remain explicit', async () => {
@@ -2052,7 +2052,7 @@ async function runAssertions(cdp, base) {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      prompt: 'Choose a source option', selected: null
+      prompt: 'Choose one', selected: null
     });
 
     await navigateCandidate(cdp, base, STATES.romanEmberLongerMissal);
@@ -2464,7 +2464,7 @@ async function runAssertions(cdp, base) {
   });
 
   await test('failed transitions cannot expose prior selection state', async () => {
-    const stalePattern = /Tenth Sunday|2026-08-02|Missale Romanum|pentecost-10|Universal|proper-structure|Resolved Day result/i;
+    const stalePattern = /Tenth Sunday|2026-08-02|Missale Romanum|pentecost-10|Universal|proper-structure|The day/i;
     await navigateCandidate(cdp, base, STATES.roman);
     await transitionHash(cdp, STATES.invalid);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'invalid');
@@ -2577,7 +2577,7 @@ async function runAssertions(cdp, base) {
       const loading = await evaluate(cdp,
         `document.querySelector('[data-reader-details]').textContent`);
       assert.match(loading, /still loading/);
-      assert.doesNotMatch(loading, /Territorial result\s+Universal/);
+      assert.doesNotMatch(loading, /Region\s+The whole Church/);
       gate.release();
       await gate.served;
       await waitFor(cdp,
@@ -2591,9 +2591,9 @@ async function runAssertions(cdp, base) {
       })`);
       assert.equal(committed.open, true);
       assert.match(committed.text, /epiphany-january-6; epiphany-transferred-to-sunday/);
-      assert.match(committed.text, /rendered territorial results alongside a branch-local formulary choice/i);
+      assert.match(committed.text, /shown for one region; for another it is still to be chosen/i);
       assert.deepEqual(committed.headings,
-        ['Selection', 'Reader outcome', 'Related reader', 'Elsewhere in Triptych']);
+        ['Selection', 'What is still open', 'Related reader', 'Elsewhere in Triptych']);
       await escape(cdp);
     } finally {
       gate.release();
@@ -2896,9 +2896,9 @@ async function runAssertions(cdp, base) {
     assert.equal(value.outcome, 'unresolved');
     assert.deepEqual(value.choices, ['proper-choice/postconciliar/pentecost/day/entrance-antiphon']);
     const details = await detailsText(cdp);
-    assert.doesNotMatch(details, /no formulary outcome has been selected/i);
-    assert.ok(details.includes('Selected formulary: ' + value.name + '; form: ' + value.form + '.'), details);
-    assert.match(details, /Still to be chosen: Source Proper choice: Entrance Antiphon \(Spiritus Domini or Caritas Dei\)\. No option is selected silently\./);
+    assert.doesNotMatch(details, /No Mass has been chosen yet/i);
+    assert.ok(details.includes('Mass shown: ' + value.name + '; form: ' + value.form + '.'), details);
+    assert.match(details, /Still to be chosen: Entrance Antiphon \(Spiritus Domini or Caritas Dei\)\./);
     assert.match(details, /Pentecost Sunday/);
   });
 
@@ -3036,7 +3036,7 @@ async function runAssertions(cdp, base) {
     const links = await evaluate(cdp, `[...document.querySelectorAll('[data-reader-details] a')]
       .map(row => ({ label: row.textContent.trim(), pathname: new URL(row.href).pathname }))`);
     assert.deepEqual(links.map(row => row.label), [
-      'Open this formulary in Propers', 'Browse the Propers',
+      'Open this Mass in Propers', 'Browse the Propers',
       'The Story of Salvation', 'Catena Commentary', 'How the Missal Changed',
       'The Source Library', 'The Code, Canon by Canon', 'Every Document'
     ]);
@@ -3051,7 +3051,7 @@ async function runAssertions(cdp, base) {
     assert.deepEqual(await evaluate(cdp,
       `[...document.querySelectorAll('[data-reader-details] .details-section > h3')]
         .map(row => row.textContent.trim())`), [
-      'Selection', 'Resolved Day result', 'Related reader', 'Elsewhere in Triptych'
+      'Selection', 'The day', 'Related reader', 'Elsewhere in Triptych'
     ]);
     assert.equal(await evaluate(cdp, `document.querySelectorAll('.reader-actions [data-reader-action]').length`), 4);
     await escape(cdp);

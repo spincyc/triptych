@@ -254,8 +254,7 @@
     else resetDateSurface();
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
     replaceReading(place.refusal({ errors: errors, load: held.load, heading: held.heading,
-      explanation: held.explanation || 'The reader rejected the explicit state and did not ' +
-        'substitute another edition, date, Bible, language, locality, or formulary.' }));
+      explanation: held.explanation || 'Some part of it is not known here. Nothing else was put in its place.' }));
     T.showTitle(title, 'Selection unavailable');
     document.title = 'Selection unavailable — Day — Triptych';
     dateLine.textContent = '';
@@ -624,9 +623,9 @@
       ['Date', state.civilDate],
       ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal && missal.qualification],
-      ['Territorial result', runtime.branches.length > 1
-        ? runtime.branches.map(function (row) { return row.branch.option; }).join('; ')
-        : (runtime.branch && runtime.branch.option || 'Universal')],
+      ['Region', runtime.branches.length > 1
+        ? runtime.branches.map(function (row) { return window.TriptychSourceChoiceControls.regionWords(T, row.branch.option); }).join('; ')
+        : window.TriptychSourceChoiceControls.regionWords(T, runtime.branch && runtime.branch.option)],
       ['Scripture', bible && bible.label || state.bible.id],
       ['Prayers', humanLanguage(state.languages.orations)],
       ['Mode', modeLabel(runtime.mode)],
@@ -656,7 +655,7 @@
     if (runtime.result && runtime.result.resolved && (runtime.outcome === 'ready' ||
         (runtime.outcome === 'unresolved' && runtime.result.resolved.formulary))) {
       const calendar = T.el('section', 'details-section');
-      calendar.appendChild(T.el('h3', null, 'Resolved Day result'));
+      calendar.appendChild(T.el('h3', null, 'The day'));
       const winner = runtime.branch && runtime.branch.winner;
       calendar.appendChild(definitionList([
         ['Celebration', winner && window.TriptychReaderPlace.displayName(winner.name)],
@@ -672,25 +671,25 @@
     }
     if (runtime.outcome !== 'ready') {
       const outcome = T.el('section', 'details-section');
-      outcome.appendChild(T.el('h3', null, 'Reader outcome'));
+      outcome.appendChild(T.el('h3', null, 'What is still open'));
       const ordinaryUnresolved = runtime.branches.some(function (row) {
         return row.result && (row.result.ordinaryUnresolved || []).length;
       });
       const selected = selectedOutcomeMessage(runtime.result);
       const open = ordinaryUnresolved
-        ? 'Some Ordinary elements have unresolved applicability, so their text is not shown.'
+        ? 'Some texts of the Order of Mass are not shown, because it is not settled whether they are said on this day.'
         : runtime.branches.length > 1 && runtime.branches.some(function (row) {
           return row.result && row.result.resolved && !(row.result.unresolvedChoices || []).length;
         })
-        ? 'The current request has rendered territorial results alongside a branch-local formulary choice that remains unresolved.'
+        ? 'The Mass is shown for one region; for another it is still to be chosen.'
         : selected ? null
-        : 'The current request is validated, but no formulary outcome has been selected.';
+        : 'No Mass has been chosen yet.';
       const messages = {
-        deferred: 'An active request is valid and preserved, but is not yet rendered.',
+        deferred: 'This selection is kept, but not shown yet.',
         unresolved: [selected, open].filter(Boolean).join(' '),
-        unrenderable: 'The current request is valid, but its semantic document cannot be rendered from the available production resources.'
+        unrenderable: 'This page cannot be built from the texts held here.'
       };
-      outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not resolved.'));
+      outcome.appendChild(T.el('p', 'surface-note', messages[runtime.outcome] || 'This selection is not settled.'));
       detailsBody.appendChild(outcome);
     }
     const resolvedMass = resultMass(runtime.result);
@@ -703,7 +702,7 @@
       if (runtime.result.resolved && runtime.result.resolved.form && runtime.result.resolved.form !== 'main') {
         pParams.set('form', runtime.result.resolved.form);
       }
-      propersLinks.push({ label: 'Open this formulary in Propers', href: 'index.html#' + pParams.toString() });
+      propersLinks.push({ label: 'Open this Mass in Propers', href: 'index.html#' + pParams.toString() });
     }
     propersLinks.push({ label: 'Browse the Propers', href: 'index.html' });
     const related = window.TriptychSourceChoiceControls.detailsLinkSection(T, 'Related reader', propersLinks);
@@ -728,9 +727,9 @@
     });
     const selected = result.request && result.request.selectedReadableFormulary;
     return (resolved.standing === 'unresolved' && !selected
-      ? 'Readable formulary: ' : 'Selected formulary: ') + T.titleText(mass) +
+      ? 'Mass that can be read: ' : 'Mass shown: ') + T.titleText(mass) +
       (resolved.form ? '; form: ' + (form ? form.name : resolved.form) : '') + '.' +
-      (open.length ? ' Still to be chosen: ' + open.join('; ') + '. No option is selected silently.' : '');
+      (open.length ? ' Still to be chosen: ' + open.join('; ') + '.' : '');
   }
 
   function refreshDetailsAfterOutcome() {
@@ -798,7 +797,7 @@
         });
       });
       const status = shown ? '' : unresolved
-        ? ' (applicability unresolved)' : ' (not appointed)';
+        ? ' (not settled for this day)' : ' (not appointed)';
       return group.name + ': ' + chosen.name + status;
     }).join('; ');
   }
@@ -1074,8 +1073,7 @@
       }
       if (winner.territorial) {
         body.appendChild(reasoningParagraph(
-          'This result holds only under the source-defined territorial branch “' +
-          winner.territorial + '”.'));
+          window.TriptychSourceChoiceControls.regionWords(T, winner.territorial) + '.'));
       }
       if (winner.formulary && winner.formulary.kind === 'own') {
         if (winner.formulary.why) {
@@ -1184,7 +1182,7 @@
   function failedBranchDocument(branch, prefix, error) {
     const fragment = document.createDocumentFragment();
     const section = T.el('section', 'candidate-failure');
-    section.appendChild(T.el('h3', null, 'This territorial result cannot be rendered'));
+    section.appendChild(T.el('h3', null, 'The Mass for this region cannot be shown'));
     section.appendChild(T.el('p', null,
       String(error && error.message || error) +
       ' No locality, formulary, or liturgical text was substituted.'));
@@ -1196,7 +1194,7 @@
       contents: [],
       bible: bibleRow(runtime.normalized.state.bible.id),
       uncompiled: null,
-      notice: 'One held territorial result cannot be rendered from the available production resources.',
+      notice: 'The Mass for one region cannot be shown from the texts held here.',
       prefix: prefix,
       error: String(error && error.message || error)
     };
@@ -1347,7 +1345,8 @@
         if (!readable || readable.state === 'commemorated') {
           throw new Error('a source choice option has no readable Mass identity');
         }
-        return Object.assign({}, readable, { id: id, label: option.label || readable.label });
+        return Object.assign({}, readable, { id: id, label: option.label || readable.label,
+          why: option.why || null, locus: option.locus || null });
       }) : (branch.readable || []);
     const readable = new Map(offered.map(function (row) {
       return [properForm ? row.id : row.key || row.id, row];
@@ -1361,55 +1360,18 @@
       throw new Error('source choice options do not match the readable identities');
     }
 
-    const readingChoice = choice.kind === 'unresolved-reading-choice';
-    const titleText = readingChoice ? 'Choose a formulary to read' :
-      properForm ? 'Choose a Mass form' : 'Choose a formulary';
-    const section = T.el('section', 'candidate-choice ' +
-      (properForm ? 'proper-form-choice' : 'calendar-formulary-choice'));
-    section.dataset.unresolvedChoice = choice.id;
-    section.tabIndex = -1;
-    const heading = T.el('h2', null, titleText);
-    const baseId = properForm ? 'proper-form-choice' : 'calendar-formulary-choice';
-    heading.id = prefix
-      ? baseId + '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-')
-      : baseId;
-    section.appendChild(heading);
-    if (!properForm) section.appendChild(T.el('p', 'candidate-choice-reason', choice.reason));
-    const locus = (choice.sourceHooks || []).find(function (one) {
-      return one.kind === 'locus';
+    return window.TriptychSourceChoiceControls.dayChoiceSection(T, {
+      choice: choice, offered: offered, readable: readable, properForm: properForm,
+      suffix: prefix ? '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-') : '',
+      others: !properForm && !sourceChoice ? [] : (branch.readable || []).filter(function (row) {
+        return properForm ? row.key !== mass.key : !readable.has(row.key);
+      }),
+      language: runtime.normalized.state.languages.orations,
+      read: function (id) {
+        readDaySelection(branch, properForm ? mass.key : id, properForm ? id : null);
+      },
+      readOther: function (id) { readDaySelection(branch, id, null); }
     });
-    if (locus) section.appendChild(T.el('p', 'candidate-choice-locus', locus.id));
-
-    const form = T.el('div', 'candidate-choice-form');
-    form.dataset.choice = choice.id;
-    const fieldset = T.el('fieldset');
-    fieldset.appendChild(T.el('legend', properForm ? 'visually-hidden' : null,
-      readingChoice ? 'Readable formularies while calendar precedence is unsettled' :
-        properForm ? 'Mass forms' : 'Authorized formularies for this date'));
-    fieldset.appendChild(window.TriptychSourceChoiceControls.dayChoiceOptions(T,
-      choice.options.map(function (option) { return { id: option.id, row: readable.get(option.id) }; }),
-      properForm, function (id) {
-        readDaySelection(branch, properForm ? result.resolved.formulary : id, properForm ? id : null);
-      }));
-    form.appendChild(fieldset);
-    section.appendChild(form);
-    const otherReadings = (properForm || sourceChoice) && (branch.readable || []).filter(function (row) {
-      return properForm ? row.key !== mass.key : !readable.has(row.key);
-    });
-    if (otherReadings && otherReadings.length) {
-      const additional = T.el('details', 'candidate-other-readings');
-      additional.appendChild(T.el('summary', null, 'Other formularies to read'));
-      otherReadings.forEach(function (row) {
-        const button = T.el('button', 'candidate-choice-apply', window.TriptychSourceChoiceControls.readableLabel(row));
-        button.type = 'button';
-        button.addEventListener('click', function () {
-          readDaySelection(branch, row.key, null);
-        });
-        additional.appendChild(button);
-      });
-      section.appendChild(additional);
-    }
-    return { node: section, choice: choice, title: titleText, id: heading.id };
   }
 
   function unresolvedBranchDocument(result, branch, structure, prefix) {
@@ -1459,7 +1421,12 @@
       result.resolved && (assembled.structure.masses || []).find(function (row) {
         return row.key === result.resolved.formulary;
       });
-    const named = T.showTitle(title, resolvedMass || documentChoice.title);
+    // The page is still the day's, whichever of its Masses is opened.
+    const winner = branch.winner;
+    const kept = winner && (winner.key && (assembled.structure.masses || []).find(function (row) {
+      return row.key === winner.key;
+    }) || winner.name);
+    const named = T.showTitle(title, resolvedMass || kept || documentChoice.title);
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     dayIdentity.update({ canStep: true, derived: assembled.derived, branch: branch, result: result, multiple: false });
     commitOutcomePresentation({
@@ -1469,7 +1436,7 @@
       metadata: [
         missal && (missal.edition || missal.label),
         documentChoice.choice.options.length + (documentChoice.choice.kind === 'unresolved-reading-choice'
-          ? ' readable formularies' : ' authorized options'),
+          ? ' Masses' : ' choices'),
         'No default selected'
       ].filter(Boolean).join(' · ')
     });
@@ -1545,14 +1512,14 @@
             'h2', 'h4', prefix, result, eventOrdinal, false
           );
           exposeReaderLocus(choice,
-            branchLocus ? branchLocus + ' · Source alternatives' : 'Source alternatives',
+            branchLocus ? branchLocus + ' · Propers' : 'Propers',
             T.properChoiceLabel(event));
           documentFragment.appendChild(choice);
           contents.push({
             id: prefix + event.id,
             label: T.properChoiceLabel(event),
             element: choice,
-            group: 'Proper choices'
+            group: 'Proper of the Mass'
           });
           return;
         }
@@ -1563,7 +1530,7 @@
           fragments, state, 'h2', prefix, result);
         const unplaced = T.typedUnplacedSeat(event);
         const region = unplaced && event.seat.region === 'before-frame'
-          ? 'Before Ordinary frame' : (unplaced ? 'After Ordinary frame' : 'Propers');
+          ? 'Before Mass' : (unplaced ? 'After Mass' : 'Propers');
         const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         exposeReaderLocus(section, branchLocus ? branchLocus + ' · ' + region : region, label);
         documentFragment.appendChild(section);
@@ -1571,7 +1538,7 @@
           id: prefix + event.id,
           label: label,
           element: section,
-          group: unplaced ? 'Exceptional source-order propers' : 'Proper of the Mass'
+          group: unplaced ? 'Outside the Order of Mass' : 'Proper of the Mass'
         });
       });
     }
@@ -1619,8 +1586,8 @@
 
   function branchHeading(branch, ordinal) {
     const heading = T.el('header', 'territorial-branch-heading');
-    const identity = T.titleCase(String(branch.option || 'universal').replace(/-/g, ' '));
-    heading.appendChild(T.el('p', 'territorial-branch-label', 'Territorial branch · ' + identity));
+    const identity = window.TriptychSourceChoiceControls.regionWords(T, branch.option);
+    heading.appendChild(T.el('p', 'territorial-branch-label', identity));
     const resultTitle = T.el('h2', null,
       T.titleText(branch.winner && branch.winner.name || 'Branch result unavailable'));
     resultTitle.id = 'territorial-branch-' + String(ordinal + 1).padStart(2, '0');
@@ -1735,7 +1702,7 @@
     });
     const metadata = [
       missal && (missal.edition || missal.label),
-      multiple ? rows.length + ' source-defined territorial results' : (rows[0].branch.option || 'Universal'),
+      multiple ? rows.length + ' regions' : window.TriptychSourceChoiceControls.regionWords(T, rows[0].branch.option),
       bible && bible.label,
       humanLanguage(state.languages.orations) + ' orations'
     ];
@@ -1764,7 +1731,7 @@
     const firstResult = rows.map(function (row) { return row.result; }).find(Boolean) || null;
     if (uncompiled.length) {
       coverageNotice.textContent = withRecensionNotice(firstResult, multiple
-        ? 'One or more held territorial results are not fully compiled; each available portion remains identified.'
+        ? 'Not all texts of these Masses are held yet; each part that is held is shown.'
         : uncompiled[0].textContent);
       coverageNotice.hidden = false;
     } else {
@@ -1942,13 +1909,14 @@
           rubrics: runtime.rubrics,
           structure: structure, ordinary: runtime.ordinary });
       },
-      renderMember: function (member) {
+      properOf: function (member) { return sourceProper(member, structure); },
+      renderMember: function (member, own) {
         const proper = sourceProper(member, structure);
         if (!proper || T.isPlaceholder(proper)) {
           throw new Error('Proper choice member has no production Proper at ' + member.id);
         }
         return renderProperMaterial(member, proper, structure, bible, fragments, state,
-          memberHeading, prefix, result, event);
+          own || memberHeading, prefix, result, event);
       }
     });
   }
@@ -1989,14 +1957,14 @@
           'h2', 'h4', prefix, result, eventOrdinal, false
         );
         exposeReaderLocus(choice,
-          branchLocus ? branchLocus + ' · Unframed source rite' : 'Unframed source rite',
+          branchLocus ? branchLocus + ' · Propers' : 'Propers',
           T.properChoiceLabel(event));
         fragment.appendChild(choice);
         contents.push({
           id: prefix + event.id,
           label: T.properChoiceLabel(event),
           element: choice,
-          group: 'Proper choices'
+          group: 'Proper of the Mass'
         });
         (event.options || []).forEach(function (option) {
           (option.events || []).forEach(function (member) { properIds.push(member.id); });
@@ -2016,7 +1984,7 @@
           event, proper, eventOrdinal, structure, bible, fragments,
           state, 'h2', prefix, result
         ),
-        branchLocus ? branchLocus + ' · Unframed source rite' : 'Unframed source rite',
+        branchLocus ? branchLocus + ' · Propers' : 'Propers',
         label
       );
       fragment.appendChild(node);
@@ -2025,7 +1993,7 @@
         label: label,
         element: node,
         group: T.typedUnplacedSeat(event)
-          ? 'Exceptional source-order propers' : 'Appointed propers'
+          ? 'Outside the Order of Mass' : 'Appointed propers'
       });
       properIds.push(event.id);
     });
@@ -2221,7 +2189,7 @@
             id: prefix + choiceEvent.id,
             label: T.properChoiceLabel(choiceEvent),
             element: node,
-            group: currentDivision || 'Proper choices'
+            group: currentDivision || 'Proper of the Mass'
           });
           return node;
         }
@@ -2233,7 +2201,7 @@
         const seatedSection = sections.get(anchor.split('/')[0]);
         const unplaced = T.typedUnplacedSeat(event);
         const unplacedDivision = unplaced && event.seat.region === 'before-frame'
-          ? 'Before the Ordinary frame' : (unplaced ? 'After the Ordinary frame' : null);
+          ? 'Before Mass' : (unplaced ? 'After Mass' : null);
         const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
@@ -2245,7 +2213,7 @@
           id: prefix + event.id,
           label: label,
           element: node,
-          group: unplaced ? 'Exceptional source-order propers' : (currentDivision || 'Appointed propers')
+          group: unplaced ? 'Outside the Order of Mass' : (currentDivision || 'Appointed propers')
         });
         return node;
       }
@@ -2351,7 +2319,7 @@
       });
       label.appendChild(input);
       label.appendChild(document.createTextNode(option.name + (
-        applicability === 'unresolved' ? ' — applicability unresolved' :
+        applicability === 'unresolved' ? ' — not settled for this day' :
           applicability === 'inapplicable' ? ' — not appointed here' : ''
       )));
       options.appendChild(label);
@@ -2359,7 +2327,7 @@
     fieldset.appendChild(options);
     if (selectedApplicability === 'unresolved') {
       const notice = T.el('p', 'ordinary-choice-note',
-        'This selected option has unresolved applicability here, so its text is not shown.');
+        'It is not settled whether this is said on this day, so its text is not shown.');
       notice.dataset.ordinaryApplicability = 'unresolved';
       fieldset.appendChild(notice);
     }
