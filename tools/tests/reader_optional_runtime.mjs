@@ -209,7 +209,7 @@ test('Day Compare can initialize before shared modules and build using their lat
   const built=await day.build({state:request,derived,isCurrent:()=>true,
     load:async()=>({}),Model:{derive:()=>derived},
     structures:{primary:{masses:[{key:'held'}]},peer:{masses:[{key:'held'}]}},
-    Adapters:{adaptDay({request}){return {request,resolved:{edition:request.edition.id,formulary:'held'}};}},
+    Adapters:{dayPageRequest:state=>state,adaptDayPage({request}){return {request,resolved:{edition:request.edition.id,formulary:'held'}};}},
     bibles:[{id:'fixed'}],missals:[],T:{citationsOf:()=>[],fetchFragments:async()=>({fragments:new Map()})}});
   assert.equal(built.view,view); assert.equal(built.rendered,rendered);
   assert.equal(compared.sides.length,2); assert.equal(presented.sides.length,2);

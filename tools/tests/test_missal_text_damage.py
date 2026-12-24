@@ -36,7 +36,12 @@ THROUGH_EN = re.compile(r"\b(?:Through our Lord|Thro['’])\.?[^.]*\s*\Z")
 ORATIONS = re.compile(r"Collect|Secret|Postcommunion|Oratio|Prayer|Blessing")
 
 # Lasance 1945, p. 874: "Through our Lord." beside "Per eúmdem Dóminum." in the facing Latin.
-WITNESS_CONCLUSION = {("comm-s-canuti-regis-martyris", "main", "Collect")}
+# The printing of 1946 does the same on pp. 1495 and 828.
+WITNESS_CONCLUSION = {
+    ("comm-s-canuti-regis-martyris", "main", "Collect"),
+    ("prayers-saints-intercession", "main", "Collect"),
+    ("prayers-saints-intercession-other", "main", "Collect"),
+}
 # The Palm Sunday responsory is study English, and its Latin repeats its respond with a cue.
 WITNESS_ET_CETERA = {("palm-sunday", "main", "Responsory at the Entrance into the Church")}
 # A head that the common continuation completes.
@@ -46,6 +51,9 @@ ORDINARY_STOP_INSIDE = {
     ("roman-1962", "oblatio/rubrica-incensatio-altaris"), ("roman-1962", "oblatio/rubrica-lavabo"),
     ("roman-pre-1955", "oblatio/rubrica-incensatio-altaris"), ("roman-pre-1955", "oblatio/rubrica-lavabo"),
     ("roman-pre-1955", "oblatio/rubrica-collecta-concede"),
+    # "Ps. cxvii." and "etc. ut infra", as printed.
+    ("roman-1962", "aspersio/vidi-aquam"), ("roman-pre-1955", "aspersio/vidi-aquam"),
+    ("roman-pre-1955", "aspersio/rubrica-aspersio"),
 }
 ORDINARY_ET_CETERA = {
     ("roman-pre-1955", "conclusio/et-famulos"), ("roman-pre-1955", "conclusio/rubrica-postcommunio-paschalis"),

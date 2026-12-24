@@ -3179,9 +3179,14 @@ class _MissalBibliography:
                                           any(target["role"] in roles and target["occurrence"] == occurrences[place]
                                               for target in link["proper_targets"])]
                             if field == "source_consultation":
+                                # A borrowed part carries the note of the Mass it is taken from.
+                                owners = [(key, proper.get("name"))]
+                                if donor and donor.get("mass") in source_masses:
+                                    owners.append((donor["mass"], donor.get("proper")))
                                 appointments = [(p["notes"], f"#page={p['consultation_page']}")
-                                                for p in source_masses[key].get("propers", [])
-                                                if p.get("name") == proper.get("name") and "consultation_page" in p]
+                                                for owner_key, name in owners
+                                                for p in source_masses[owner_key].get("propers", [])
+                                                if p.get("name") == name and "consultation_page" in p]
                                 if not any(proper[field].get("note") == note and proper[field]["url"].endswith(page)
                                            for note, page in appointments):
                                     raise ValueError("unregistered Proper consultation note")

@@ -105,6 +105,7 @@ class CommonOrdinaryGate(unittest.TestCase):
         # A bounded in-memory projection of the actual Common source, using
         # the canonical producer and all its referenced terminal owners.
         cls.source.pop('citation_divergences', None)
+        cls.source.pop('citation_recensions', None)
         # The finite dated execution sources validate non-Common hosts outside
         # this projection; their own tests own them. The source-controlled
         # oration-conclusion supplement likewise resolves its ferial hosts

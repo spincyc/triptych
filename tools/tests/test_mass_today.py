@@ -115,7 +115,8 @@ class DatedFormState(unittest.TestCase):
             "losers": [{"id": "b", "disposition": "commemorated"}, {"id": "c", "disposition": "commemorated"},
                        {"id": "d", "disposition": "omitted"}]}
         self.assertEqual(today.ordinary_predicate_context_for(day, mass, "2026-12-25")["office"]["commemorated"],
-                         [{"key": "advent-4", "nature": "sunday"}])
+                         [{"key": "advent-4", "basis": None, "nature": "sunday"},
+                          {"key": None, "basis": None, "nature": "feria"}])
 
     def test_owned_form_and_verified_bible_reach_both_day_adapters(self):
         bible = {"id": "clementine-vulgate", "numbering": "vulgate"}

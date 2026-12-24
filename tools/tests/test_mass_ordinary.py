@@ -1553,7 +1553,8 @@ for (const key of ['rubrica-munda-cor-meum', 'dominus-vobiscum-ante-evangelium',
 const request = shown.find(row => row.element.key === 'oblatio/iube-domine-benedicere').element;
 assert.equal(request.speaker, 'priest');
 assert.deepEqual(Object.fromEntries(request.translations.map(row => [row.lang, row.text])),
-  {la: 'Jube Dómine benedícere.', en: 'Vouchsafe, O Lord, to bless me.'});
+  {la: 'Jube Dómine benedícere.', en: 'Vouchsafe, O Lord, to bless me.',
+   es: 'Dígnate, Señor, darme tu bendición.'});
 assert(!S.shownElements(ordinary).some(row => row.element.key === request.key));
 """
         completed = subprocess.run(
@@ -1833,10 +1834,8 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
                                if (one.get("ordinary_disposition") or {}).get("group") == group
                                and one["ordinary_disposition"]["option"] == "paschal")
                     row["name"] = ("Communion" if role == "mixed-seat"
-                                   else role + " (Tempore paschali)")
-                    message = ("anchored Proper group must share one established semantic seat"
-                               if role == "mixed-seat" else
-                               "alternative Proper group must share one usable semantic Ordinary seat")
+                                   else role + " Tempore paschali")
+                    message = "anchored Proper group must share one established semantic seat"
                     with self.assertRaisesRegex(tool.SourceError, message):
                         tool.check_appointment_seating(ordinary, [bad], facts)
 
@@ -1852,7 +1851,8 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
                 "full": True, "propers": mass["propers"]}
         slot = next(row for row in ordinary["slots"] if row["key"] == "offertorium")
         self.assertEqual(slot["propers"], ["Offertory"])
-        self.assertFalse(slot["qualified"], "the native seat must not admit arbitrary qualifiers")
+        # A votive Mass's form for Eastertide is said at this place too.
+        self.assertTrue(slot["qualified"])
         summary = {"mass": mass["key"], "form_id": "main", "candidates": 12,
                    "conditional_rows": 1, "choice_groups": 2, "diagnostics": []}
         self.assertEqual(tool.check_appointment_seating(
@@ -1890,6 +1890,13 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
         form = {"mass": mass["key"], "form_id": "main",
                 "where": "roman-pre-1955/" + mass["key"] + "/main",
                 "full": True, "propers": mass["propers"]}
+        # The older book states this rule itself now; the fixture carries it
+        # over from the other book again.
+        for row in mass["propers"][7:9]:
+            row["appointment_applicability"] = {
+                "state": "unresolved", "reason": "foreign-source-applicability",
+                "source_edition": "roman-1962", "target_edition": "roman-pre-1955",
+                "basis": "Fixture: a rule of the other book."}
         before = deepcopy(mass)
         summary = tool.check_appointment_seating(
             ordinary, [form], payload.get("proper_appointment_facts", {}))[0]
@@ -1995,7 +2002,7 @@ process.stdin.on('end', () => {
             self.assertEqual(tool.check_appointment_seating(
                 ordinary, [form], facts)[0]["candidates"], len(form["propers"]))
             for name, message in [
-                ("Offertory (Tempore paschali)", "share one usable semantic Ordinary seat"),
+                ("Offertory Tempore paschali", "share one established semantic seat"),
                 ("Communion", "share one established semantic seat"),
             ]:
                 with self.subTest(applicability=state, corruption=name):
@@ -2093,6 +2100,8 @@ process.stdin.on('end', () => {
         library = tool.artifact_records(ROOT / "src" / "sources")
         counts = Counter()
         for section in source["sections"]:
+            if "artifact" not in section:
+                continue  # a rite the 1861 lay book does not print
             english = {
                 row["element_key"] for row in tool.payload_rows(library[section["artifact"]])
             }
@@ -3431,7 +3440,8 @@ process.stdout.write(JSON.stringify({
         # praefatio/rubrica-nota-asterisci, conclusio/rubrica-communio), and the
         # Missal's rubrics for the Creed, the Host, the Chalice, the Secret and
         # the Preface entered. Every other event keeps its order.
-        self.assertEqual(len(sequence), 175)
+        # Re-pinned 2026-12-24: only the Deo gratias after the Epistle is new.
+        self.assertEqual(len(sequence), 176)
         self.assertEqual(
             digest,
             "32ffe34a463f2a240bef3a63396b0c97a4092f67087b8c643f8063fae6c2a693",
@@ -3607,7 +3617,7 @@ process.stdout.write(JSON.stringify({
             # incense rubric's Requiem qualification and English attribution.
             # The current witnesses changed only the Sanctus, Communicantes and final dismissal rows.
             "pentecost_10_text": (
-                175,
+                176,
                 "1111b5fc68efb9c88c61a17aefbad949b1f6dbed580b751009784fd9f074aecc",
             ),
             # Re-pinned 2026-10-19 (C4 step 2), diffed against HEAD 1107fdc1a:
@@ -3677,8 +3687,8 @@ process.stdout.write(JSON.stringify({
     def test_the_page_states_what_it_withholds(self) -> None:
         report = self.run_harness()
         self.assertNotIn("Lord, have mercy.", report["kyrie"])
-        self.assertIn("Sixfold Triptych study arrangement", report["kyrie"])
-        self.assertIn("not a verbatim 1861 Mass body or approved Missal English", report["kyrie"])
+        self.assertIn("The English of the 1861 book, put in the six turns of the present Mass", report["kyrie"])
+        self.assertIn("Not approved for liturgical use.", report["kyrie"])
         self.assertEqual(report["kyrie"].count("Lord, have mercy upon us."), 4)
         self.assertEqual(report["kyrie"].count("Christ, have mercy upon us."), 2)
         self.assertNotIn("The English text may not be published here.", report["kyrie"])
@@ -3790,7 +3800,7 @@ process.stdout.write(JSON.stringify({
         # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
         # (qualified basis) give 52 more elements Latin.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["roman-1962"]], [228, 222, 172])
+            [one["held"] for one in report["languages"]["roman-1962"]], [229, 223, 173])
         self.assertEqual([one["elements"] for one in
                           report["languages"]["postconciliar"]], [90, 90, 90])
         # Chrism supplies one newly held side in each language. The two scoped
@@ -3862,14 +3872,15 @@ process.stdout.write(JSON.stringify({
         but one own-English row. Since 2026-12-23 the seven rows that only point
         to pages of the 1861 book are excluded and six rows of its apparatus
         remain; five rubrics that only the Missal prints make 202 elements, and the
-        parts that belong only to some Masses make 231.
+        parts that belong only to some Masses, and the Deo gratias after the Epistle,
+        make 232.
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
         self.assertIn("A note of the 1861 hand missal; the Missal prints no Latin here — "
-                      "in 6 of its 231 parts.", preamble)
+                      "in 6 of its 232 parts.", preamble)
         self.assertRegex(
-            preamble, "It is not settled whether this part is used on this day — in [1-9][0-9]* of its 231 parts")
+            preamble, "It is not settled whether this part is used on this day — in [1-9][0-9]* of its 232 parts")
         # A reason that covers nothing in this Ordinary is not told to a reader.
         self.assertNotIn("in 0 of its", preamble)
         self.assertNotIn("The book of 1861 has this only in English", preamble)
@@ -4514,7 +4525,7 @@ class ReadingContentsPage(unittest.TestCase):
             (
                 FORMULARY_HTML,
                 '<script src="propers-reader.js"></script>',
-                "Formulary contents",
+                "Contents of this Mass",
             ),
         )
         for path, page_script, accessible_name in cases:
@@ -4628,7 +4639,9 @@ function node(tag) {
       : this.parentElement && this.parentElement.closest(selectors); },
     setAttribute(k, v) { this.attrs[k] = v; },
     hasAttribute(k) { return Object.hasOwn(this.attrs, k); },
-    querySelectorAll() { return []; }, addEventListener() {},
+    querySelector() { return null; }, querySelectorAll() { return []; }, addEventListener() {},
+    append(...rows) { rows.forEach(row => this.appendChild(typeof row === 'string' ? document.createTextNode(row) : row)); },
+    prepend(...rows) { rows.forEach(row => { row.parentElement = this; }); this.children.unshift(...rows); },
     text() { let o = this.textContent || '';
       for (const c of this.children) o += (c.text ? c.text() : String(c.data || '')); return o; },
     receivedText() {

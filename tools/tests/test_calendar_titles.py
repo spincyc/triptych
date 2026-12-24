@@ -140,6 +140,8 @@ class ReaderDataTitleTests(unittest.TestCase):
         for calendar in CALENDARS:
             titles: dict = {}
             for mass in read_json(f"structure/propers/{calendar}.json", ROOT)["masses"]:
+                if mass["kind"] in {"votive", "occasional-prayers"}:
+                    continue  # no day of the calendar names one
                 titles.setdefault(mass["name"], []).append(mass["titles"])
             self.assertEqual([name for name, held in titles.items()
                               if any(one != held[0] for one in held)], [], calendar)

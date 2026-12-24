@@ -53,7 +53,7 @@ if (check === 'study') {
 }
 
 if (check === 'source_link') {
-  const key = 'comm-s-marci-papae-confessoris';
+  const key = 'invention-holy-cross';
   const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, Payload.DEFAULT_PACK_BUCKETS) + '.json.gz';
   let earlier;
   try { earlier = readProductJSON(root, packRel)[key]; }
@@ -62,7 +62,7 @@ if (check === 'source_link') {
   }
   const owner = earlier.mass.propers.find(row => row.name === 'Collect');
   const published = owner.published_english_source;
-  assert.match(published.url, /#page=1729$/);
+  assert.match(published.url, /#page=1399$/);
   for (const [orations, textDisplay] of [['en', 'selected'], ['en', 'latin-and-selected'], ['la', 'selected']]) {
     const node = T.renderProper(owner,
       {}, null, {orations, textDisplay, translationWitness: witness});
