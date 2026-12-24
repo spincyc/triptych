@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-23"
+audited_on = "2026-12-24"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 91
-source_surface_file_count = 4091
-snapshot = "sha256:251ca815fd1ed4378ffa3d86b374e8439e801f82afa7fab93e0ce11cf83244c5"
+publication_count = 92
+source_surface_file_count = 4170
+snapshot = "sha256:c7846d37b5f97a4fdbd12872e70a5ec71b765f61bc0f0e949222be3ecf87358b"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -495,6 +495,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
 relationship = "local"
 
 [[documents]]
@@ -8209,6 +8220,480 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-
 sha256 = "f7f367bb8c9b728fd778018d4cb5a639f44170cee4bf753d33ab9ce86c3a5dbc"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/blocking-findings-v1.toml"
+sha256 = "50c174a0b71c309af8d14a632d0133712ab8db62fcedbd34a2736d5fb4ac7a63"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/artifact-gates-0000.txt"
+sha256 = "e6518a5b8886972470c68575fe479651aab1f1b443d5486a6f601567201f12be"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/author-study-0000.txt"
+sha256 = "80162b5e605bee8d5557c76dfe8b747647ca5a0e687b8e51536342ac0bbd0629"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/author-study-0001.txt"
+sha256 = "c5430c6a27ada06f4b89cca2e2e96d2159976399c8fb4acb98d2d561141a29f6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/author-study-0002.txt"
+sha256 = "dd7ed351c88c79b6b7518f859709dce8d31e961a362e71507633885cf54906ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/build-artifacts-0000.txt"
+sha256 = "bb6be79adc82dca6bebbcc6a4d112d7feecfe78adbd74e3e1ad0babac01f4fab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/derive-homily-0000.txt"
+sha256 = "ca2d2ac0c53a18a345f11d62402e6dd36d760fd0e32d4cd15ae687f26f4fde71"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/derive-homily-0001.txt"
+sha256 = "f0961887fb6fb4d6032600b7cda7661c516f9ce3dd0bd1fc9a4512b31ddd5209"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/derive-synthesis-0000.txt"
+sha256 = "db2f09374197a72c150cf07a2b9fcc91ef03cd386395c99ab2293c6a1a89658f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/generate-web-0000.txt"
+sha256 = "976b96efcdd36782329071b88a65ec21e5744074985c71c3efd1d2c45412d837"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/homily-preflight-0000.txt"
+sha256 = "1ad692a48418f30a7967520d162cf1c7cb3a86f4f2f8c1a79ec6b8f51f4c3bf0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/homily-preflight-0001.txt"
+sha256 = "8b275d9278057ec2835fcaf378e19fe1cb5a8f1b9977977eb46ebac99ff2a056"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/homily-review-0000.txt"
+sha256 = "fd4f43981ae33bd5c5805583d065c218807ddae5b83376b47eb1b041dbf234f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/homily-review-0001.txt"
+sha256 = "73ad6fd67ee843a199ef706aee6f4e2b708621e1c928862b4986bfcc735fcf90"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/install-publication-0000.txt"
+sha256 = "b1a079568da04e923a2960679b8a9e40b3554a53ba1e147131ac61fc9eb13ca0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/publication-gates-0000.txt"
+sha256 = "c27dbadeff8e7648c681c6ab3aa50f22871b61758c52bc87b7c802cc0b657b8d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-0000.txt"
+sha256 = "a4b22268ceb77a8d02a4f999b686bddc5c279197626216bc138861b6989748b2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-0001.txt"
+sha256 = "c640644be64a5e0f413a8bfe74ece82f803a25291a408feea7154b1b80327813"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-0002.txt"
+sha256 = "4668d08d78ede7b5923be0fa1231b0fbe227e0d5f4090e4a76c64cc8cece48b4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-0003.txt"
+sha256 = "b5449bd3be659e90b63b09a92726c52b32704cfc034d13c6ce7be76f520d4a0b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-preflight-0000.txt"
+sha256 = "a7f91dbd74e2952f5a5671ad117e6c81a29e4c459304ead500c6de67941925d7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-preflight-0001.txt"
+sha256 = "f8dd0d293cc72c5370d149d8f09b4d13f223b64cb53bf2f38bd8b9880ea93cea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-preflight-0002.txt"
+sha256 = "d9f86ae3479a1a1c747ce51a4af02040ce58d1e2e90c872195d3e66e4210a331"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-preflight-0003.txt"
+sha256 = "31a51b6b028fd5e14a2d4685561cedfe6f35ab8cbbbb1e30435ae9901118d3bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-review-0000.txt"
+sha256 = "dbc6d5b8bc13950d8dd41431780d92f31d115faa9cc4a64f27d3a5851f721b80"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-review-0001.txt"
+sha256 = "ab9db35c801c9bc369f53fe01eb2504e90235d669348fe4254acf9b3dc03f80f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-review-0002.txt"
+sha256 = "a32df2560621ee3ce6712141cdc3e52246b354d11e34fcd035d1a1d0787698db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/research-review-0003.txt"
+sha256 = "f051dcf940e5c8a15ccb7b45eb4087eabc4bef4ab52921ab82b7531505d8c900"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/resolve-context-0000.txt"
+sha256 = "3bc212e7372c1ac80bc651773b898bcc4ff01dcb2a066a2a61a964452b3d9316"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/scope-gate-0000.txt"
+sha256 = "64dd9431602d799bfdb814a718036c7aa69430fea5487c513f2fc7293f61ff2a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/source-registration-0000.txt"
+sha256 = "b2ea4113a4e5faa2927e7b652eb77ee067c55d95e60e32d429228cec32eaca97"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/source-registration-0001.txt"
+sha256 = "3c1e4bbe17bd2bb07e5642463b54698259c83993bf9edfdc1e85b3978e065c83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/source-registration-0002.txt"
+sha256 = "57f4017b2b6bcf6d88c1eb6ebf68bd22c5bfcb3eb4da24064a8b157158080ec5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/source-registration-0003.txt"
+sha256 = "cc05ad7b384ce462911d2f454d48f5d4fb98426bcfbe3860f61a2579830e3103"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-preflight-0000.txt"
+sha256 = "139558698223e8b9fc91b9036eaee273b2347faa0f5a83f10655ca766ac3a682"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-preflight-0001.txt"
+sha256 = "35ef1853bfdfb82f74fc5288890fc668723411ab564d48a80eb52facad335f83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-preflight-0002.txt"
+sha256 = "25059fe995cb2ef78ef0b52a791e161b24bd30a4f8efce7c45eb2d2dade625d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-review-0000.txt"
+sha256 = "9c8c40517ac8b7869fdecf2e15902e4f52011cad972ce82f93f0c26132eded9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-review-0001.txt"
+sha256 = "c530c913ce42fc33fd5b7f0b8ad439773aef17153fea52f25392b956949047ca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/study-review-0002.txt"
+sha256 = "4790f78f8b1407392853ee147f320562770127101cffa5f8c164016662d1def6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/synthesis-preflight-0000.txt"
+sha256 = "2d2269fce79fb19f6ba173ea937106ddcc190ce717bab65792153503df5e920e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/synthesis-review-0000.txt"
+sha256 = "aa3c805361830a93ce0aabce4e263caa8a51c63ddc72859943219bb6685e0f8c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/packets/web-review-0000.txt"
+sha256 = "f3638f7c923ee96eb244ff7ddad72d8bc2306a0e9cc1a511a265e7004b66718b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/record.md"
+sha256 = "7eddda4c663db906d8452bcbef92478bdc7aaf754be882aba2adb49b6304b594"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location-page.tex"
+sha256 = "9ab44f77d295816044a753899ac58c40ecb6be6292ffd9e5652f17622a17d12b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location.tex"
+sha256 = "8339d75ae4dc9bb61c02f555cab414e1a171824122c752693ae4ffc56a88cb1e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/homily.tex"
+sha256 = "e56876bea1443022440bcabdbd6cf79a28cf31c659399ca2ba467a1d26179254"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/main.tex"
+sha256 = "620bfaed8f69dca7c000659777d58968fec85b84551d30dc5fb639b28263bc2f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/proper-components.toml"
+sha256 = "8da3970945045dd925495c5fc135dedc89bf4ca8abdafe9fff2a1d15646c08ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/retrieved.txt"
+sha256 = "c77d832035209eecfe74aa3afb8a12d83eb1298d03667427612b1cc49836c35e"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/verified.md"
+sha256 = "0d1b5d7f50c39360ac767175063de0525d18ca3c4d8a9656c9795f6e5769bba6"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/publication.toml"
+sha256 = "18909bd2dcbf30cfff5cba10d200221ceaf5d6bd0db852168d37b15cf1431d7a"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-annotations.tex"
+sha256 = "be68a641ba487bb6c6ffea148b190146014a8a6fe2f7df74b54f8ca1c0ef1ba6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-table.tex"
+sha256 = "92546a96aa4a98290b4a64ae216fde3861919e39535ede8ff914f450a4096182"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology.toml"
+sha256 = "a712f06ad7982e269521ec45d246a05c65162e3694ce448d3e669cbd92130f9d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/context.md"
+sha256 = "fa1990534d38a3eb7a6094b836b2070cabf64192820d9de009e224e75ea4270c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md"
+sha256 = "2060cfaaa4c12261be7bbad6f5c3e102ceaadccc55a0474f5be94be85c43cede"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md"
+sha256 = "101e9a01256eb85ca49d4d6a2681e93ecdbcd7fece5ea754e74135fd26776402"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/review-dependencies.toml"
+sha256 = "d714dd0d8dadc52bacf5ce893750b1cd7860b2c79ae66fdfb66fa5f828c92c48"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md"
+sha256 = "7c7d1aad2850407c8e14993d640dd558eee3cde0b8391551764b5369b78fba04"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml"
+sha256 = "29e1869b6d53e757dfb3f3acc541edf3732ef587a8e6ba469c45a55c0bebd0e9"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-dispositions.toml"
+sha256 = "0391dd2c89650a0ce2235fb7efb51a1eba0e0f80efcfc01eb6a88957e2dec5b6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/00-opening.tex"
+sha256 = "c7b5b72dad19173bea8d8dd704874fb2e8f73b47934f812d052c126113f3503a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/05-appointed-texts.tex"
+sha256 = "23ad86eb30050aa269d151246aed50968749ee84c8e93d0834fa18e4ad974de9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/10-each-element.tex"
+sha256 = "7d5315cd1aa4f4f7bd97384f008d6233fdeaef800c656012e8de351ad09e6380"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/20-today-and-morning.tex"
+sha256 = "b77a16b6dd644038c1a33642c0f42d92473e4718c4da6308fc253840cb401ffe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/30-just-man-and-the-name.tex"
+sha256 = "b93ce2984d8c59cea428cc657ed077137bf62afc831031a808064a7230f2780e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/40-son-of-david-king-of-glory.tex"
+sha256 = "1aed34b94c9a329492f6c42e11658229ce052f2649b37eab2c78d95a7bb44dce"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/50-comparison.tex"
+sha256 = "b2471785253e6126a4d9c875c8b1be685ee6aa51602f724a69656fdc4b07defe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/90-apparatus.tex"
+sha256 = "676a2b73e90564585a66a84377872c9da10732ac4a16c1b3b8dc5fd0f821b08c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/01-inventory.tex"
+sha256 = "1a3723011b7c0eb56171ab5a67b124bac12bda15a68a79d70a03fe5340e3bf48"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/02-overview.tex"
+sha256 = "afe44f781af8e3d2eefe5783be862a5efc8add7d8b9e38bb223051aa605367e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/04-themes.tex"
+sha256 = "f70e390dbfd5e4a1031a49f734d7c094b61bd68174fa87b4d75a62c194c4a5b8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/10-commentary.tex"
+sha256 = "1cfc48fda3c05b593080687ddce79fe93c0f7a8b4482476ac61bd5c1f297798e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/concise/90-apparatus.tex"
+sha256 = "8ec4f40b8774871e82e6af24e351dffa160bedd6962eff3ea38d51e86bfe7bed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-homily.tex"
+sha256 = "4d2d3a40db5170d40c453d36bac98d01afc4fa852a13b8237446564486d5946a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-note.tex"
+sha256 = "fd66003f965dd52cd12e0432587a94690b557067b6d99b0542bc31c5a0fec3e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/synthesis.tex"
+sha256 = "bafc095fbf519fe8bf8c6bac4dce9346a2b68f7544458f6b9ef35a15f715cfea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/web-edition.toml"
+sha256 = "6ab9f9eb174461097612d434e153aa4abf626156463bd0b674818f99e0ac1f42"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost/format.tex"
