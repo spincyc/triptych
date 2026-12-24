@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.rabanus-maurus.expositio-in-librum-judith.2026-12-23-migne-pl109-wikisource.latin-text-6eb7ee24"
+edition_id = "edition.rabanus-maurus.expositio-in-librum-judith.2026-12-23-migne-pl109-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Rabanus Maurus’s ninth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230915 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "6eb7ee24b9d24f3020ac8627021f297f62519c7311415d52a8fd46687fa0bb25"
+byte_size = 149660
+path = "src/sources/works/rabanus-maurus/expositio-in-librum-judith/editions/2026-12-23-migne-pl109-wikisource/artifacts/latin-text-6eb7ee24/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.rabanus-maurus.expositio-in-librum-judith.2026-12-23-migne-pl109-wikisource.wikitext-delivery-6d9e0864"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-12-23-migne-pl109-wikisource.latin-text-13f2a67c"
+edition_id = "edition.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-12-23-migne-pl109-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Rabanus Maurus’s ninth-century Latin and Migne’s nineteenth-century printing are in the public domain in the United States. This text keeps the printed Latin only. No right in the modern wiki markup is claimed."
+rights_jurisdiction = "United States"
+provenance = "Made by script from revision 230914 of the Latin Wikisource page. No word was corrected."
+retrieved = "2026-12-23"
+sha256 = "13f2a67c279cf9f9234b539a1e3bcb05a2f740b663c6f02bdaef6beb240592e7"
+byte_size = 757948
+path = "src/sources/works/rabanus-maurus/commentaria-in-libros-paralipomenon/editions/2026-12-23-migne-pl109-wikisource/artifacts/latin-text-13f2a67c/source.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.rabanus-maurus.commentaria-in-libros-paralipomenon.2026-12-23-migne-pl109-wikisource.wikitext-delivery-484b95ae"
+transformation = "Remove wiki templates, links, headings’ marks, categories, tags and the volume line. Take out Migne’s column marks, which the passage records give. Normalize whitespace and put each paragraph on one line, with a blank line between paragraphs."
