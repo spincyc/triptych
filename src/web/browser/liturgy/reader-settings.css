@@ -210,6 +210,7 @@
   html[data-reader-spacing="compact"] .reader-instrument .reader-document .proper { margin-bottom: clamp(1.5rem, 3vw, 2.1rem); }
 
   html[data-reader-languages="stacked"] .reader-instrument .text-pair { grid-template-columns: minmax(0, 1fr); }
+  html[data-reader-languages="stacked"] .reader-instrument[data-reader-mode] .text-pair.in-step { --stacked: 1; }
   html[data-reader-languages="stacked"] .reader-instrument .text-pair > .text-side + .text-side {
     padding-left: 0;
     border-left: 0;
@@ -221,6 +222,16 @@
   }
   html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .text-pair > .text-side + .text-side {
     padding-left: clamp(0.6rem, 2vw, 1.25rem);
+    border-left: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
+  }
+  html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .text-pair.in-step { --stacked: 0; }
+  html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .in-step > .text-side + .text-side .citation > * {
+    padding-left: clamp(0.6rem, 2vw, 1.25rem);
+  }
+  html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .reader-document .in-step > .text-side + .text-side .passage {
+    align-self: stretch;
+    margin-top: 0;
+    padding-top: 0.8rem;
     border-left: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
   }
 }

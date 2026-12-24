@@ -246,6 +246,25 @@ test('whole psalms cross-chapter and segmented citations preserve independent lo
   }
 });
 
+test('a long reading begins lines at the same verses in both columns and keeps every verse in its own order',async()=>{
+  const span=[{chapter:18,first:1,last:null},{chapter:19,first:null,last:42}];
+  const passion={ref:'John 18:1-19:42',book:'John',token:'John',loci:{vulgate:span,'hebrew-unnumbered-titles':span}};
+  const {node,loaded,T}=await renderedCitation(passion);
+  const verses=side=>classes(side,'verse-num').map(one=>one.textContent);
+  const lines=side=>classes(side,'passage').map(one=>verses(one));
+  const [original,selected]=classes(node,'scripture-side');
+  assert.equal(classes(node,'in-step').length,1);
+  assert.ok(lines(original).length>10); assert.deepEqual(lines(original),lines(selected));
+  assert.deepEqual(verses(original),verses(T.renderCitation(passion,latin,loaded.companion.fragments,'vulgate',{showRef:false})));
+  assert.equal(classes((await renderedCitation(simple)).node,'in-step').length,0);
+  // One verse short on one side, and nothing is said to correspond.
+  const short=new Map(loaded.fragments); const held=short.get('John|19');
+  const rest={...held.verses}; delete rest[42]; short.set('John|19',{...held,verses:rest});
+  const apart=T.renderProper(citationProper(passion),english,{...loaded,fragments:short},{numbering:'vulgate'});
+  assert.equal(classes(apart,'in-step').length,0);
+  assert.equal(classes(classes(apart,'scripture-side')[0],'passage').length,2);
+});
+
 test('mixed composed/Scripture and cycle owners keep one heading primary event source hooks and coverage',async()=>{
   const request={...descriptor.state,textDisplay:'latin-and-selected'};
   const before=Adapters.adaptPropers({request:plain.state,structure});

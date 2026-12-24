@@ -1242,6 +1242,16 @@ window.Triptych = (function () {
       (first === last ? String(first) : first + '-' + last) + ' in ' + where;
   }
 
+  /** The verses a chapter holds of one locus, in ascending order. */
+  function versesWithin(fragment, locus) {
+    const first = bound(locus.first, -Infinity);
+    const last = bound(locus.last, Infinity);
+    return Object.keys(fragment.verses)
+      .map(Number)
+      .filter((n) => Number.isFinite(n) && n >= first && n <= last)
+      .sort((a, b) => a - b);
+  }
+
   /**
    * Render one locus out of an already-fetched chapter.
    *
@@ -1268,10 +1278,7 @@ window.Triptych = (function () {
     // Absent bounds are infinities, never zero: see `bound` above.
     const first = bound(locus.first, -Infinity);
     const last = bound(locus.last, Infinity);
-    const numbers = Object.keys(fragment.verses)
-      .map(Number)
-      .filter((n) => Number.isFinite(n) && n >= first && n <= last)
-      .sort((a, b) => a - b);
+    const numbers = versesWithin(fragment, locus);
 
     if (!numbers.length) {
       out.appendChild(notice(SPANISH
@@ -4488,10 +4495,56 @@ window.Triptych = (function () {
     };
   }
 
+  /* A reading longer than LONG_READING letters runs apart beside its translation; a
+     line is common to both columns after no fewer than COMMON_LINE letters. */
+  const LONG_READING = 1500;
+  const COMMON_LINE = 350;
+
+  /**
+   * The verses at which both columns of a long reading begin a line together:
+   * where each edition has just ended a sentence. Nothing is matched by its
+   * words, so there are none unless both print the same verses of the same
+   * chapters.
+   */
+  function commonLines(citation, sides) {
+    const loci = sides.map((side) => editionLoci(citation, side.bible).loci);
+    if (!loci[0] || JSON.stringify(loci[0]) !== JSON.stringify(loci[1])) return null;
+    const lines = new Map();
+    let letters = 0;
+    let since = 0;
+    let chapter = null;
+    let ended = false;
+    for (const locus of loci[0]) {
+      const key = locus.book + '|' + locus.chapter;
+      const held = sides.map((side) => side.fragments.get(key));
+      if (!held.every((fragment) => fragment && fragment.ok)) return null;
+      const numbers = versesWithin(held[0], locus);
+      if (String(numbers) !== String(versesWithin(held[1], locus))) return null;
+      if (key !== chapter) since = 0;
+      chapter = key;
+      if (!lines.has(key)) lines.set(key, {});
+      for (const number of numbers) {
+        if (ended && since >= COMMON_LINE) {
+          lines.get(key)[number] = 'common';
+          since = 0;
+        }
+        const words = held.map((fragment) => String(fragment.verses[number] || '').trim());
+        since += Math.max(words[0].length, words[1].length);
+        letters += Math.max(words[0].length, words[1].length);
+        ended = words.every((text) => /[.?!][^\p{L}\p{N}]*$/u.test(text));
+      }
+    }
+    return letters > LONG_READING ? lines : null;
+  }
+
   function renderScriptureCitation(citation, bible, fragments, numbering, options, companion) {
     if (!companion) return renderCitation(citation, bible, fragments, numbering, options);
     const sameEdition = companion.bible.id === bible.id;
     const pair = el('div', sameEdition ? 'scripture-single' : 'text-pair scripture-pair');
+    const lines = sameEdition ? null
+      : commonLines(citation, [companion, { bible: bible, fragments: fragments }]);
+    const shown = lines ? Object.assign({}, options, { paragraphs: lines }) : options;
+    const columns = [];
     function side(edition, chapters) {
       const node = textSide(edition.language, { sourceId: edition.id, rights: edition.rights });
       node.classList.add('scripture-side');
@@ -4501,7 +4554,7 @@ window.Triptych = (function () {
       const label = el('p', 'text-side-label scripture-edition', bibleMeta(edition).join(' · '));
       node.appendChild(label);
       const body = el('div', 'text-side-body');
-      body.appendChild(renderCitation(citation, edition, chapters, numbering, options));
+      columns.push(body.appendChild(renderCitation(citation, edition, chapters, numbering, shown)));
       node.appendChild(body);
       return node;
     }
@@ -4509,6 +4562,12 @@ window.Triptych = (function () {
     // side remain in that edition's own order and are never zipped together.
     pair.appendChild(side(companion.bible, companion.fragments));
     if (!sameEdition) pair.appendChild(side(bible, fragments));
+    // The style sheet sets the numbered parts of the two columns side by side.
+    if (lines && columns[0].children.length === columns[1].children.length) {
+      pair.classList.add('in-step');
+      columns.forEach((column) => Array.from(column.children)
+        .forEach((part, index) => part.setAttribute('style', '--step: ' + (index + 3))));
+    }
     return pair;
   }
 

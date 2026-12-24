@@ -174,6 +174,24 @@
 .reader-instrument .text-side .unit-claim {
   margin-top: 0.35rem;
 }
+/* A long reading whose two columns begin lines together (renderScriptureCitation):
+   part 3 of one side stands beside part 3 of the other, or right above it. */
+.reader-instrument[data-reader-mode] .reader-document .text-pair.in-step { row-gap: 0; }
+.reader-instrument .text-pair.in-step { --stacked: 1; }
+.reader-instrument .in-step :is(.text-side, .text-side-body, .citation) { display: contents; }
+.reader-instrument .in-step > .text-side { --second: 0; }
+.reader-instrument .in-step > .text-side + .text-side { --second: 1; }
+.reader-instrument .in-step .text-side-label { --step: 1; }
+.reader-instrument .in-step .scripture-edition { --step: 2; }
+.reader-instrument .in-step :is(.text-side-label, .citation > *) {
+  grid-column: calc(1 + var(--second) * (1 - var(--stacked)));
+  grid-row: calc(var(--step) * (1 + var(--stacked)) + var(--second) * var(--stacked));
+}
+/* One above the other, the two share one chapter number. */
+.reader-instrument .in-step > .text-side + .text-side .chapter-mark {
+  grid-row: calc(var(--step) * (1 + var(--stacked)));
+  opacity: calc(1 - var(--stacked));
+}
 /* A narrow page hangs the cue of a whole prayer where it hangs the cue of a
    turn, so both languages keep one left edge. */
 @media screen and (max-width: 52rem) {
@@ -267,6 +285,7 @@
     column-gap: 3rem;
     align-items: start;
   }
+  .reader-instrument:not([data-reader-mode="compare"]) .text-pair.in-step { --stacked: 0; }
   .reader-instrument[data-reader-mode="compare"] .text-pair { grid-template-columns: minmax(0, 1fr); }
   .reader-instrument[data-reader-mode="compare"] .text-pair > .text-side + .text-side {
     padding-left: 0;
@@ -289,6 +308,7 @@
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]) .text-pair > .text-side + .text-side {
     margin-top: 0;
   }
+  .reader-instrument[data-reader-mode] .reader-document .text-pair.in-step { --stacked: 0; }
   /* A prayer and a turn hang their cues in one column, on the text's baseline. */
   .reader-instrument .reader-document .text-side .composed:has(> .speaker-tag.is-opening-cue) { padding-inline-start: 0.36in; }
   .reader-instrument .reader-document .text-side .composed > .speaker-tag.is-opening-cue {
