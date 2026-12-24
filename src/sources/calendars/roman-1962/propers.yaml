@@ -50621,6 +50621,26 @@ sections:
           Clamaverunt justi, et Dominus exaudivit eos: et ex omnibus tribulationibus
           eorum liberavit eos. Benedicam Dominum in omni tempore: semper laus ejus in
           ore meo. ℣. Gloria Patri.
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-introit
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Introit
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Collect
         source: composed
         notes: >-
@@ -50667,6 +50687,20 @@ sections:
           Clamaverunt justi, et Dominus exaudivit eos: et ex omnibus tribulationibus
           eorum liberavit eos. ℣. Juxta est Dominus his, qui tribulato sunt corde: et
           humiles spiritu salvabit.
+        ordinary_disposition:
+          kind: conditional
+          group: marcellinus-gradual
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Alleluia
         source: mixed
         verses:
@@ -50687,6 +50721,25 @@ sections:
         text: |
           Alleluia, alleluia. ℣. Ego vos elegi de mundo, ut eatis, et fructum
           afferatis; et fructus vester maneat. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-post-epistle
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
       - name: Gospel
         source: scripture
         verses:
@@ -50699,6 +50752,26 @@ sections:
               chapter: 21
               verse: 19
           ref: Luke 21:9-19
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-gospel
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Gospel
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Offertory
         source: mixed
         verses:
@@ -50718,6 +50791,26 @@ sections:
           text-layer line 56060; Lasance/Walsh, revised 1945, text-layer line 123269.
         text: |
           Laetamini in Domino et exsultate, justi: et gloriamini, omnes recti corde.
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-offertory
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Offertory
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Secret
         source: composed
         notes: >-
@@ -50761,6 +50854,26 @@ sections:
         text: |
           Justorum animae in manu Dei sunt, et non tanget illos tormentum malitiae:
           visi sunt oculis insipientium mori: illi autem sunt in pace.
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-communion
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Communion
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Postcommunion
         source: composed
         notes: >-
@@ -50773,6 +50886,165 @@ sections:
           Sacro munere satiati, supplices te, Domine, deprecamur: ut, quod debitae
           servitutis celebramus officio, salvationis tuae sentiamus augmentum. Per
           Dominum.
+      - name: Introit
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Introit
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-introit
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Introit
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Alleluia
+        source: mixed
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 16}
+            end: {chapter: 15, verse: 16}
+          ref: John 15:16
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 115, verse: 15}
+            end: {chapter: 115, verse: 15}
+          ref: Psalms 115:15
+        notes: >-
+          Printed p. 543, no. 2710; artifact PDF p. 624, read on the page image on 2026-12-23.
+          Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of the
+          public-domain Mame Tours 1922, printed p. 609 (artifact PDF p. 723).
+        text: |
+          Alleluia, alleluia. ℣. Ego vos elegi de mundo, ut eatis, et fructum
+          afferatis; et fructus vester maneat. Alleluia. ℣. Pretiosa in conspectu
+          Domini mors Sanctorum ejus. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-post-epistle
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Gospel
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Gospel
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-gospel
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Gospel
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Gospel (alterum in Communi Martyrum tempore paschali)
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Gospel (alterum in Communi Martyrum tempore paschali)
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-gospel
+          option: paschal-extra
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Gospel
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Offertory
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Offertory
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-offertory
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Offertory
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Communion
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Communion
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: marcellinus-communion
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 542-543 (artifact pp. 623-624): the
+            Mass Clamaverunt stands under Extra tempus paschale; after no. 2709, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Epistola ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2710.
+          anchor:
+            mass: comm-ss-marcellini-petri-atque-erasmi
+            form_id: main
+            proper: Communion
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
     - key: s-francisci-caracciolo-confessoris
       name: S. Francisci Caracciolo Confessoris
       registry: '1962-06-04'
@@ -51318,6 +51590,26 @@ sections:
           Sapientiam Sanctorum narrent populi, et laudes eorum nuntiet ecclesia:
           nomina autem eorum vivent in saeculum saeculi. Exsultate, justi, in Domino:
           rectos decet collaudatio. ℣. Gloria Patri.
+        ordinary_disposition:
+          kind: alternative
+          group: primus-introit
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Introit
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Collect
         source: composed
         notes: >-
@@ -51342,6 +51634,27 @@ sections:
               chapter: 5
               verse: 20
           ref: Wisdom 5:16-20
+        ordinary_disposition:
+          kind: alternative
+          group: primus-first-reading
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Lesson
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
+          seat: reading-1
       - name: Gradual
         source: mixed
         verses:
@@ -51368,6 +51681,46 @@ sections:
           Confitebuntur caeli mirabilia tua, Domine: etenim veritatem tuam in ecclesia
           sanctorum. ℣. Misericordias tuas, Domine, in aeternum cantabo: in
           generatione et progenie.
+        ordinary_disposition:
+          kind: conditional
+          group: primus-gradual
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
+      - name: Alleluia
+        takes_from:
+          mass: ss-ioannis-pauli-martyrum
+          proper: Alleluia
+          citation: >-
+            Missale Romanum 1962, printed p. 547 (PDF p. 628), no. 2740. This day prints the same
+            complete chant.
+        ordinary_disposition:
+          kind: alternative
+          group: primus-post-epistle
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
       - name: Gospel
         source: scripture
         verses:
@@ -51399,6 +51752,26 @@ sections:
         text: |
           Mirabilis Deus in Sanctis suis: Deus Israel, ipse dabit virtutem, et
           fortitudinem plebi suae: benedictus Deus, alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: primus-offertory
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Offertory
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Secret
         source: composed
         notes: >-
@@ -51431,6 +51804,26 @@ sections:
         text: |
           Ego vos elegi de mundo, ut eatis, et fructum afferatis; et fructus vester
           maneat.
+        ordinary_disposition:
+          kind: alternative
+          group: primus-communion
+          option: non-paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Communion
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
+            - tract
       - name: Postcommunion
         source: composed
         notes: >-
@@ -51442,6 +51835,132 @@ sections:
           Quaesumus, omnipotens Deus: ut sanctorum Martyrum tuorum Primi et Feliciani
           caelestibus mysteriis celebrata solemnitas, indulgentiam nobis tuae
           propitiationis acquirat. Per Dominum nostrum.
+      - name: Introit
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Introit
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: primus-introit
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Introit
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Lesson
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Epistle
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: primus-first-reading
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Lesson
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+          seat: reading-1
+      - name: Alleluia
+        source: composed
+        notes: >-
+          Printed p. 548, no. 2746; artifact PDF p. 629, read on the page image on 2026-12-23.
+          Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of the
+          public-domain Mame Tours 1922, printed p. 613 (artifact PDF p. 727). The 1922 printing
+          spells inclyta.
+        text: |
+          Alleluia, alleluia. ℣. Haec est vera fraternitas, quae vicit mundi crimina:
+          Christum secuta est, inclita tenens regna caelestia. Alleluia. ℣. Te
+          Martyrum candidatus laudat exercitus, Domine. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: primus-post-epistle
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Offertory
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Offertory
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: primus-offertory
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Offertory
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
+      - name: Communion
+        takes_from:
+          mass: commune-martyrum-tempore-paschali-2
+          proper: Communion
+          citation: >-
+            Tempore paschali, Missa Sancti tui, de Communi Martyrum II loco [17]
+        ordinary_disposition:
+          kind: alternative
+          group: primus-communion
+          option: paschal
+          basis: >-
+            Missale Romanum, editio typica 1962, printed pp. 547-548 (artifact pp. 628-629): the
+            Mass Sapientiam stands under Extra tempus paschale; after no. 2745, Tempore paschali,
+            Missa Sancti tui, de Communi Martyrum II loco [17], cum orationibus et Evangelio ut in
+            Missa praecedenti, et post Epistolam dicitur the double Alleluia no. 2746.
+          anchor:
+            mass: comm-ss-primi-feliciani-martyrum
+            form_id: main
+            proper: Communion
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - paschal
     - key: s-margaritae-reginae-viduae
       name: S. Margaritae Reginae, Viduae
       registry: '1962-06-10'
@@ -54984,6 +55503,39 @@ sections:
           Et hoc oro, ut caritas vestra magis ac magis abundet in scientia et in omni
           sensu. ℣. Ut probetis potiora, ut sitis sinceri, et sine offensa in diem
           Christi.
+      - name: Alleluia
+        source: mixed
+        verses:
+        - book: Philippians
+          ranges:
+          - begin: {chapter: 1, verse: 11}
+            end: {chapter: 1, verse: 11}
+          ref: Philippians 1:11
+        notes: >-
+          Printed p. 579, no. 2988; artifact PDF p. 660, read on the page image on 2026-12-23.
+          Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of the
+          public-domain Mame Tours 1922, printed p. 649 (artifact PDF p. 763).
+        text: |
+          Alleluia, alleluia. ℣. Repleti fructu justitiae per Jesum Christum, in
+          gloriam et laudem Dei. Alleluia.
+        ordinary_disposition:
+          kind: alternative
+          group: zaccaria-post-epistle
+          option: alleluia
+          basis: >-
+            Missale Romanum, editio typica 1962, printed p. 579 (artifact p. 660), nos. 2987-2989:
+            Graduale; Alleluia, alleluia. V. Repleti fructu; In Missis votivis post Septuagesimam,
+            omissis Alleluia et versu sequenti, dicitur Tractus.
+          anchor:
+            mass: s-antonii-mariae-zaccaria-confessoris
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - advent
+            - regular
       - name: Tract
         source: mixed
         verses:
@@ -55013,6 +55565,23 @@ sections:
           probatus est: sed quem Deus commendat. ℣. Mihi autem absit gloriari, nisi in
           Cruce Domini nostri Jesu Christi: per quem mihi mundus crucifixus est, et
           ego mundo. ℣. Mihi vivere Christus est, et mori lucrum.
+        ordinary_disposition:
+          kind: alternative
+          group: zaccaria-post-epistle
+          option: tract
+          basis: >-
+            Missale Romanum, editio typica 1962, printed p. 579 (artifact p. 660), nos. 2987-2989:
+            Graduale; Alleluia, alleluia. V. Repleti fructu; In Missis votivis post Septuagesimam,
+            omissis Alleluia et versu sequenti, dicitur Tractus.
+          anchor:
+            mass: s-antonii-mariae-zaccaria-confessoris
+            form_id: main
+            proper: Alleluia
+            occurrence: 1
+          when:
+            fact: roman-1962-common-chant-regime
+            in:
+            - tract
       - name: Gospel
         source: scripture
         verses:
@@ -55703,6 +56272,17 @@ sections:
       date: 07-12
       rank: Comm.
       kind: sanctoral
+      notes: >-
+        The Missal gives this day the third Mass of the Common of several Martyrs, with its own
+        three prayers, nos. 3038-3040, all marked P. Read on 2026-12-23 on the page image of the
+        CMAA facsimile of the controlling edition, printed p. 585 (PDF p. 666). Until that date the
+        Secret and the Postcommunion were missing here, and those of the Common stood in their
+        place. Each prayer's public-domain witness is in its row of
+        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml.
+      takes_from:
+        mass: commune-plurimorum-martyrum-3
+        citation: >-
+          Missa Salus autem, de Communi plurimorum Martyrum III loco [12], cum orationibus ut infra
       propers:
       - name: Collect
         source: composed
@@ -55719,27 +56299,28 @@ sections:
           Praesta, quaesumus, Domine: ut, sicut nos sanctorum Martyrum tuorum Naboris
           et Felicis natalicia celebranda non deserunt; ita jugiter suffragiis
           comitentur. Per Dominum.
-      notes: 'The Missal does not print a formulary for this day: it prints a directive, and this entry
-        carries the directive rather than a copy. Read on 2026-08-08 from the embedded text layer of the
-        CMAA facsimile at the day''s own heading, joined to the Common by the BRACKETED NUMBER the Missal
-        itself prints -- Commune plurimorum Martyrum extra tempus paschale, Missa III: Salus autem justorum
-        -- which is unambiguous where the Introit incipit is not, two Commons sharing `Os iusti` and two
-        more sharing `Me exspectaverunt`. The Missal prints the day''s own Collect and this pass read
-        it, but the facsimile sets each oration under a drop capital that the text layer
-        renders as wreckage and glues marginal section numbers to the words -- `Cyrilluui`, `quivere earn`,
-        `Ecclesise2517` -- so what this pass read was not of publishable quality and was not recorded. The Collect
-        slot now carries a published Latin body collated to the controlling 1962 edition, while every
-        other slot is the Common''s, which is what the Missal
-        appoints. This pass''s reading of the directive was not visually collated. The day''s own Collect was read on 2026-08-08
-        from the PAGE IMAGE of leaf n570 of Internet Archive item bub_gb_E7sPAAAAIAAJ, the Pustet Ratisbon
-        1862 printing the source library already tracks as public domain, and not from any optical text
-        layer -- that printing''s own OCR corrupts roughly one word in three. The body now published
-        is not quoted from that 1862 reading: it is collated to the controlling 1962 edition, on the
-        public-domain witness its row in
-        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml names.'
-      takes_from:
-        mass: commune-plurimorum-martyrum-3
-        citation: 'Commune plurimorum Martyrum extra tempus paschale, Missa III: Salus autem justorum'
+      - name: Secret
+        source: composed
+        notes: >-
+          Printed p. 585, no. 3039, marked P; artifact PDF p. 666, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 655 (artifact PDF p. 769). The 1922 printing
+          has no comma after et and ends with Per.
+        text: |
+          Munera plebis tuae, quaesumus, Domine, sanctorum Martyrum tuorum Naboris et
+          Felicis fiant grata suffragiis: et, quorum triumphis tuo nomini offeruntur,
+          ipsorum digna perficiantur et meritis. Per Dominum.
+      - name: Postcommunion
+        source: composed
+        notes: >-
+          Printed p. 585, no. 3040, marked P; artifact PDF p. 666, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 655 (artifact PDF p. 769). The 1922 printing
+          spells Natalitiis.
+        text: |
+          Nataliciis Sanctorum tuorum, quaesumus, Domine: ut, sacramenti munere
+          vegetati, bonis, quibus per tuam gratiam nunc fovemur, perfruamur aeternis.
+          Per Dominum.
     - key: s-bonaventurae-episcopi-confessoris-ecclesiae-doctoris
       name: S. Bonaventurae Episcopi, Confessoris et Ecclesiae Doctoris
       registry: '1962-07-14'
@@ -61121,6 +61702,17 @@ sections:
       date: 08-22
       rank: Comm.
       kind: sanctoral
+      notes: >-
+        The Missal gives this day the third Mass of the Common of several Martyrs, with its own
+        three prayers, nos. 3438-3440, all marked P. Read on 2026-12-23 on the page image of the
+        CMAA facsimile of the controlling edition, printed pp. 634-635 (PDF pp. 715-716). Until that
+        date the Secret and the Postcommunion were missing here, and those of the Common stood in
+        their place. Each prayer's public-domain witness is in its row of
+        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml.
+      takes_from:
+        mass: commune-plurimorum-martyrum-3
+        citation: >-
+          Missa Salus autem, de Communi plurimorum Martyrum III loco [12], cum orationibus ut infra
       propers:
       - name: Collect
         source: composed
@@ -61135,27 +61727,28 @@ sections:
           Auxilium tuum nobis, Domine, quaesumus, placatus impende: et,
           intercedentibus beatis Martyribus tuis Timotheo, Hippolyto et Symphoriano,
           dexteram super nos tuae propitiationis extende. Per Dominum.
-      notes: 'The Missal does not print a formulary for this day: it prints a directive, and this entry
-        carries the directive rather than a copy. Read on 2026-08-08 from the embedded text layer of the
-        CMAA facsimile at the day''s own heading, joined to the Common by the BRACKETED NUMBER the Missal
-        itself prints -- Commune plurimorum Martyrum extra tempus paschale, Missa III: Salus autem justorum
-        -- which is unambiguous where the Introit incipit is not, two Commons sharing `Os iusti` and two
-        more sharing `Me exspectaverunt`. The Missal prints the day''s own Collect and this pass read
-        it, but the facsimile sets each oration under a drop capital that the text layer
-        renders as wreckage and glues marginal section numbers to the words -- `Cyrilluui`, `quivere earn`,
-        `Ecclesise2517` -- so what this pass read was not of publishable quality and was not recorded. The Collect
-        slot now carries a published Latin body collated to the controlling 1962 edition, while every
-        other slot is the Common''s, which is what the Missal
-        appoints. This pass''s reading of the directive was not visually collated. The day''s own Collect was read on 2026-08-08
-        from the PAGE IMAGE of leaf n610 of Internet Archive item bub_gb_E7sPAAAAIAAJ, the Pustet Ratisbon
-        1862 printing the source library already tracks as public domain, and not from any optical text
-        layer -- that printing''s own OCR corrupts roughly one word in three. The body now published
-        is not quoted from that 1862 reading: it is collated to the controlling 1962 edition, on the
-        public-domain witness its row in
-        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml names.'
-      takes_from:
-        mass: commune-plurimorum-martyrum-3
-        citation: 'Commune plurimorum Martyrum extra tempus paschale, Missa III: Salus autem justorum'
+      - name: Secret
+        source: composed
+        notes: >-
+          Printed p. 634, no. 3439, marked P; artifact PDF p. 715, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 697 (artifact PDF p. 811).
+        text: |
+          Accepta tibi sit, Domine, sacratae plebis oblatio pro tuorum honore
+          Sanctorum: quorum se meritis de tribulatione percepisse cognoscit auxilium.
+          Per Dominum.
+      - name: Postcommunion
+        source: composed
+        notes: >-
+          Printed p. 635, no. 3440, marked P; artifact PDF p. 716, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 697 (artifact PDF p. 811). The 1922 printing
+          ends with Per Dominum nostrum.
+        text: |
+          Divini muneris largitate satiati, quaesumus, Domine Deus noster: ut,
+          intercedentibus sanctis Martyribus tuis Timotheo, Hippolyto et Symphoriano,
+          in ejus semper participatione vivamus. Per Dominum nostrum Jesum Christum,
+          Filium tuum: Qui tecum vivit et regnat in unitate.
     - key: s-philippi-benitii-confessoris
       name: S. Philippi Benitii Confessoris
       registry: '1962-08-23'
@@ -64307,6 +64900,19 @@ sections:
       date: 09-22
       rank: III
       kind: sanctoral
+      notes: >-
+        The Missal gives this day the first Mass of the Common of a Confessor Bishop, with its own
+        three prayers, nos. 3690, 3692 and 3694, all marked P. The Secret and the Postcommunion are
+        those of the second Mass of that Common with the name filled in. Read on 2026-12-23 on the
+        page image of the CMAA facsimile of the controlling edition, printed pp. 665-666 (PDF pp.
+        746-747). Until that date they were missing here, and those of the first Mass stood in their
+        place. The Missal prints [20] for the page of the Common, which begins at [19]. Each
+        prayer's public-domain witness is in its row of
+        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml.
+      takes_from:
+        mass: commune-confessoris-pontificis-1
+        citation: >-
+          Missa Statuit, de Communi Confessoris Pontificis I loco [20], cum orationibus ut infra
       propers:
       - name: Collect
         source: composed
@@ -64322,22 +64928,31 @@ sections:
           virtute decorasti: quaesumus; ut, ejus intercessione, in omnes qui te
           deprecantur, divitias misericordiae tuae benignus effundas. Per Dominum
           nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
-      takes_from:
-        mass: commune-confessoris-pontificis-1
-        citation: Missa Statuit, de Communi Confessoris Pontificis I loco [20], cum
-          orationibus ut infra
-      notes: 'Read on 2026-08-08 from the embedded text layer of the CMAA facsimile of the controlling edition,
-        at this day''s own heading, and that reading was not visually collated; the facsimile sets
-        each oration under a drop capital that the text layer renders as
-        wreckage, so it transcribed no oration. The Collect now carries a published Latin body
-        collated to the controlling 1962 edition. Every citation
-        was re-parsed against the repository''s own canonical book list before it was written. The day''s
-        own Collect was read on 2026-08-08 from the PAGE IMAGE of leaf n631 of Internet Archive item bub_gb_E7sPAAAAIAAJ,
-        the Pustet Ratisbon 1862 printing the source library already tracks as public domain, and not from
-        any optical text layer -- that printing''s own OCR corrupts roughly one word in three. The
-        body now published is not quoted from that 1862 reading: it is collated to the controlling
-        1962 edition, on the public-domain witness its row in
-        src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml names.'
+      - name: Secret
+        source: composed
+        notes: >-
+          Printed p. 666, no. 3692, marked P; artifact PDF p. 747, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 24* (artifact PDF p. 902). The 1922 printing
+          gives this day the Secret Sancti Thomae of the Common, printed p. 722 (artifact PDF p.
+          836), where the saint is N.; it ends with Per Dominum nostrum Jesum Christum Filium tuum.
+        text: |
+          Sancti Thomae Confessoris tui atque Pontificis, quaesumus, Domine, annua
+          solemnitas pietati tuae nos reddat acceptos: ut, per haec piae placationis
+          officia, et illum beata retributio comitetur, et nobis gratiae tuae dona
+          conciliet. Per Dominum.
+      - name: Postcommunion
+        source: composed
+        notes: >-
+          Printed p. 666, no. 3694, marked P; artifact PDF p. 747, read on the page image on
+          2026-12-23. Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of
+          the public-domain Mame Tours 1922, printed p. 24* (artifact PDF p. 902). The 1922 printing
+          sends this day to this prayer of the Common, printed p. 722 (artifact PDF p. 836), where
+          the saint is N.
+        text: |
+          Deus, fidelium remunerator animarum: praesta; ut beati Thomae Confessoris
+          tui atque Pontificis, cujus venerandam celebramus festivitatem, precibus
+          indulgentiam consequamur. Per Dominum.
     - key: comm-ss-mauritii-sociorum-martyrum
       name: Comm. Ss. Mauritii et Sociorum Martyrum
       registry: '1962-09-22-comm'
@@ -65490,6 +66105,15 @@ sections:
         text: |
           Os justi meditabitur sapientiam, et lingua ejus loquetur judicium. ℣. Lex
           Dei ejus in corde ipsius: et non supplantabuntur gressus ejus.
+      - name: Alleluia
+        source: composed
+        notes: >-
+          Printed p. 676, no. 3773; artifact PDF p. 757, read on the page image on 2026-12-23.
+          Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of the
+          public-domain Mame Tours 1922, printed p. 729 (artifact PDF p. 843).
+        text: |
+          Alleluia, alleluia. ℣. Franciscus pauper et humilis caelum dives ingreditur,
+          hymnis caelestibus honoratur. Alleluia.
       - name: Gospel
         source: scripture
         verses:
@@ -73461,6 +74085,22 @@ sections:
       rank: Comm.
       kind: sanctoral
       propers:
+      - name: Introit
+        source: mixed
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 32, verse: 1}
+            end: {chapter: 32, verse: 1}
+          ref: Psalms 32:1
+        notes: >-
+          Printed p. 30, no. 206; artifact PDF p. 111, read on the page image on 2026-12-23.
+          Preexisting material under 17 U.S.C. 103(b), corroborated on the page image of the
+          public-domain Mame Tours 1922, printed p. 34 (artifact PDF p. 148).
+        text: |
+          Gaudeamus omnes in Domino, diem festum celebrantes sub honore beati Thomae
+          Martyris: de cujus passione gaudent Angeli, et collaudant Filium Dei.
+          Exsultate, justi, in Domino: rectos decet collaudatio. ℣. Gloria Patri.
       - name: "Collect"
         source: composed
         notes: >-

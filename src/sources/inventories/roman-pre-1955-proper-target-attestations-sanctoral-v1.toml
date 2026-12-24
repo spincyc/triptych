@@ -271,7 +271,7 @@ masses = [
   "comm-s-thomae-episcopi-martyris",
   "comm-s-silvestri-i-papae-confessoris",
 ]
-evidence_sha256 = "5aa0d73f20a481c564865c12adda7322b9872a22bfcb8900aa71c8606f130929"
+evidence_sha256 = "5a5152c269595337ae1bfd80e52b913c20545241369dea070ef2f1acad3bbfe1"
 transformations = [
   "join printed line wraps",
   "regularize initials",
@@ -283,7 +283,7 @@ transformations = [
 
 [body]
 passage_id = "passage.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.all-prayers"
-artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-e041fc96"
+artifact_id = "artifact.triptych.pre-1955-sanctoral-latin-projection.editorial-projection-2026-12-23.prayers-ae499f6f"
 
 [witness]
 edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
@@ -316,7 +316,7 @@ page_images = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-s
 
 [review]
 path = "src/sources/inventories/reviews/pre-1955-attestations-sanctoral-review-v1.toml"
-sha256 = "8e10d38c38a122c71eba1605db95946151146c081c34348dee0a919270ff8afe"
+sha256 = "59e3543ba12ec3748afa33b9934b12e336b0ab0e94866c97ae1993436be91a1a"
 
 [[entries]]
 mass = "purificatione-beatae-mariae-virginis"
@@ -25365,6 +25365,185 @@ witness_place = "printed p. 37, PDF p. 141, left column"
 control_place = "printed p. 35, PDF p. 149, right column"
 conclusion = ""
 inherited_conclusion = ""
+
+[[entries]]
+mass = "s-francisci-confessoris"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "70e5fce16ca676bc0c63b8c4483eefb6019f43179075e479807ecf2420423871"
+text_sha256 = "2fabfeb04f6af80cfec32c60d0db55ba18f7514b5fa9141c790022bcba31abd6"
+line = 1436
+evidence = "page-images-read"
+witness_place = "printed p. 798, PDF p. 902, right column"
+control_place = "printed p. 729, PDF p. 843, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "comm-ss-marcellini-petri-atque-erasmi"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 2
+base_text_sha256 = "4f4d87fdabf86c1d68d814accd44aeb36f9d3678179561f9696cb361ef7e1bfc"
+text_sha256 = "c95f7bb08616db583a676a717c5cbc9ad72f67bfcaacee5e77610dea6aa453c8"
+line = 1437
+evidence = "page-images-read"
+witness_place = "printed p. 631, PDF p. 735, left column"
+control_place = "printed p. 609, PDF p. 723, left column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "comm-ss-primi-feliciani-martyrum"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "85bc40ccf295c958e7ba1def9ad73c421186a030751af93057fff275384ad53a"
+text_sha256 = "334f41a87fb466d3ef6bd6791422d13d61a978a52f5435c16607d2531bb65e8e"
+line = 1438
+evidence = "page-images-read"
+witness_place = "printed p. 636, PDF p. 740, left column"
+control_place = "printed p. 613, PDF p. 727, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "s-thomae-villanova-episcopi-confessoris"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b3f9d390fffe043f2f59a425288bee7ee74f318f18c53bb3d95a86d959220e9b"
+text_sha256 = "63c6121c351076e96223ce82eac0b79c3b8c05c3434f2b7e8bd0882dcd10e49d"
+line = 1439
+evidence = "page-images-read"
+witness_place = "printed p. 787, PDF p. 891, right column, continuing on PDF p. 892"
+control_place = "printed p. [24], PDF p. 902, left column, continuing in the right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+note = "The 1922 printing sends this day to its Common, where the prayer has N. for the name of the saint."
+
+[[entries]]
+mass = "s-thomae-villanova-episcopi-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "55ba962dbbe01c0f174a8bb45cfd3dc97b23a18df6e94f600414dc9b7a56d6b2"
+text_sha256 = "74218b8ac34bfaf047069df1ae77f3ec1fd2b195cb26b1d148c2f90e2b39426a"
+line = 1440
+evidence = "page-images-read"
+witness_place = "printed p. 788, PDF p. 892, left column"
+control_place = "printed p. [24], PDF p. 902, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+note = "The 1922 printing sends this day to its Common, where the prayer has N. for the name of the saint."
+
+[[entries]]
+mass = "comm-s-thomae-episcopi-martyris"
+form_id = "main"
+proper = "Introit"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "97ad6d6407f59bedf27541d8bfa7ff59d5286f897a46a6271bbdfd91fad6e556"
+text_sha256 = "6ff5fdd5f32230da32efe1537c5edbec3a0bde9c75a28c439ed6184fc49c39b5"
+line = 1441
+evidence = "page-images-read"
+witness_place = "printed p. 35, PDF p. 139, right column"
+control_place = "printed p. 34, PDF p. 148, left column, continuing in the right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "comm-ss-timothei-sociorum-martyrum"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "8bb5053f890faaf48c65987a87742c3e47ad2ab77cb7c3477f27c20308cfa63d"
+text_sha256 = "cb80332f3b305dbcc20f22a753cacf3742ba449db90ea5a13c3e7c0e7a58bb8f"
+line = 1442
+evidence = "page-images-read"
+witness_place = "printed p. 754, PDF p. 858, left column"
+control_place = "printed p. 697, PDF p. 811, right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
+
+[[entries]]
+mass = "comm-ss-timothei-sociorum-martyrum"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "c7fb32501fcd339ab49aa994f5ebf39af7531845ffda16a0d1ef89ab7ae572ef"
+text_sha256 = "e49d2129d4b2d67b0aee3310366f6f7a376bc6e44ea8cba8e540891b9e7901f4"
+line = 1443
+evidence = "page-images-read"
+witness_place = "printed p. 754, PDF p. 858, left column"
+control_place = "printed p. 697, PDF p. 811, right column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum nostrum Jesum Christum,\nFilium tuum: Qui tecum vivit et regnat in unitate."
+
+[[entries]]
+mass = "s-antonii-mariae-zaccaria-confessoris"
+form_id = "main"
+proper = "Alleluia"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9f55da173f10d33e525405ca5f9fe1ad67e7d2ebc7552c9137dc6d86528c9235"
+text_sha256 = "b540f46dee6d07b8a7a52297c68e04974704aed32d5ecbef71f1dd8fc6fab16b"
+line = 1444
+evidence = "page-images-read"
+witness_place = "printed p. 680, PDF p. 784, left column"
+control_place = "printed p. 649, PDF p. 763, right column"
+conclusion = ""
+inherited_conclusion = ""
+
+[[entries]]
+mass = "comm-ss-naboris-felicis-martyrum"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "97d8e2c2c64fe62d5ab2c3656af9a51cd13bdaa0f33293df3907366994305bbb"
+text_sha256 = "bd2ede947c6814f765b12f19e8c781286eecdc2cf5c9258cd80fba41d26aab55"
+line = 1445
+evidence = "page-images-read"
+witness_place = "printed p. 688, PDF p. 792, right column, continuing on PDF p. 793"
+control_place = "printed p. 655, PDF p. 769, left column"
+conclusion = "Per Dóminum."
+inherited_conclusion = "Per Dominum."
+corrections = [{ printed = "sanetórum", read = "sanctórum", basis = "control-page-image" }]
+
+[[entries]]
+mass = "comm-ss-naboris-felicis-martyrum"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "d181d8e71dbfa8a8b5b13812c3d0abd33b9fa5a49f597e9c90b22802f6267e02"
+text_sha256 = "28f8eb31816fae34a7ef4ef6baef67075561f70f8aaf82c83f7cd661b497551d"
+line = 1446
+evidence = "page-images-read"
+witness_place = "printed p. 689, PDF p. 793, left column"
+control_place = "printed p. 655, PDF p. 769, left column, continuing in the right column"
+conclusion = "Per Dóminum nostrum."
+inherited_conclusion = "Per Dominum."
 
 [[unresolved]]
 mass = "assumptione-beatae-mariae-virginis"

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.own-texts-of-eight-saints-english"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only ordinary integer-numbered pages of the 1946 printing of the Lasance/Walsh 1945 revised edition, without its lettered inserts, under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Join printed line wraps and line-end hyphenation; set ornamental initials and small capitals as ordinary letters; render the barred versicle sign as V.; omit printed scripture citations. Words, capitals and pointing are as printed. A corrected slip of the printer is named in the ledger entry."
+provenance = "11 English texts of propers, each read in full on the page images of the identified 1946 facsimile by one Claude agent on 2026-12-23. The text layer gave the first draft and is not a reading. No second independent reading is recorded here."
+retrieved = "2026-12-23"
+sha256 = "45375c4e63ad22ec5b4b96a947fcd79529ad5081d8894be147af6eb9f1462e6b"
+byte_size = 3136
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/own-texts-of-eight-saints-english/text.tsv"
+encoding = "utf-8"
+indexable = true
