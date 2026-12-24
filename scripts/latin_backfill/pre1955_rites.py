@@ -347,16 +347,16 @@ def land_english(name: str, title: str, witness: str, rows: list, second: str) -
         printed = f"Printed p. {span(row['printed'])}; artifact PDF p. {span(row['pdf'])} (IA leaf {span(leaf)})."
         page = f"{label}-pdf-{span(row['pdf'])}-verify"
         one = f"{label}-{row['mass']}--main--{slug(row['proper'])}--{occurrence}-publish"
-        locus = (printed, printed) if w["free_locus"] else (f"{row['mass']}-pdf-{span(row['pdf'])}", f"{row['mass']}-{slug(row['proper'])}")
+        locus = printed if w["free_locus"] else f"{row['mass']}-pdf-{span(row['pdf'])}"  # the two passages of a text name one place
         common = (("schema", 2), ("record_type", "passage"))
         if page not in pages:
             pages.add(page)
             write(top / "passages" / f"{page}.toml", *common, ("id", f"passage.{stem}.{page}"), ("edition_id", edition),
-                  ("artifact_id", scan), ("artifact_sha256", w["sha"]), ("locus", locus[0]), ("artifact_page_ranges", [row["pdf"]]),
+                  ("artifact_id", scan), ("artifact_sha256", w["sha"]), ("locus", locus), ("artifact_page_ranges", [row["pdf"]]),
                   ("states", STATES), ("verified_on", DATE),
                   ("context", f"{printed} The texts taken from this place were read in full on the page image; the ledger entries that name this passage say which."))
         write(top / "passages" / f"{one}.toml", *common, ("id", f"passage.{stem}.{one}"), ("edition_id", edition),
-              ("artifact_id", artifact), ("artifact_sha256", digest), ("locus", locus[1]), ("physical_line_ranges", [[number, number]]),
+              ("artifact_id", artifact), ("artifact_sha256", digest), ("locus", locus), ("physical_line_ranges", [[number, number]]),
               ("states", STATES), ("verified_on", DATE), ("context", f"{printed} Single TSV body row for {row['mass']} {row['proper']}."),
               ("notes", "Historical public-domain English witness, not an approved liturgical translation."))
         note = " ".join([*row.get("notes", ())] or ["The facing Latin has the words of the 1922 Tours missal."])
