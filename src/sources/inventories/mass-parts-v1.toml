@@ -3494,6 +3494,15 @@ stages = ["byzantine-stages:suprasl1758"]
 
 [[changes]]
 use = "ruthenian"
+part = "directions"
+state = "rubric"
+says = "The title says for whom the book is made: priests who say the Liturgy by themselves without singing, or on a journey."
+pin = "76967708a574"
+transition = "eastern-expansion-2026-11:belarusian-suprasl1727-to-suprasl1758"
+change = 0
+
+[[changes]]
+use = "ruthenian"
 part = "feasts"
 state = "added"
 says = "The book gathers prayers for feasts and devotions, among them the Holy Eucharist, the Passion, the Rosary and Saint Francis."
@@ -8537,7 +8546,7 @@ open = "1677.creed"
 traditions = [
   "armenian-eucharistic-stages:catholic",
   "armenian-eucharistic-stages:lviv",
-  "armenian-eucharistic-stages:ancestral",
+  "armenian-eucharistic-stages:ancestral", "armenian-eucharistic-stages:medieval-union",
 ]
 texts = "armenian"
 
@@ -8633,6 +8642,65 @@ says = "The anaphora of Saint Athanasius is the usual one. Earlier it was an old
 pin = "e09d6508c1bc"
 transition = "armenian-eucharistic-stages:basil-to-xosrov"
 change = 0
+
+# ---- Armenian, the acts of union
+
+[[events]]
+use = "armenian"
+id = "1307"
+title = "Council of Sis"
+stages = ["armenian-eucharistic-stages:sis1307"]
+
+[[changes]]
+use = "armenian"
+part = "opening"
+state = "reworded"
+says = "“Holy God” keeps the words “who was crucified for us”, but “Christ” is put before them. So they speak of him alone, not of the Trinity. Pope Gregory VII had asked for them to be left out."
+pin = "bdc62edbc760"
+transition = "armenian-eucharistic-stages:before-sis-to-1307"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "rubric"
+says = "A little water is to be mixed with the wine, which the Armenians had used unmixed. The order could be carried out only in the city of Sis, and a later council was again for wine alone."
+pin = "e680f04e9ebd"
+transition = "armenian-eucharistic-stages:before-sis-to-1307"
+change = 1
+
+[[events]]
+use = "armenian"
+id = "1439"
+title = "Council of Florence: union with the Armenians"
+stages = ["armenian-eucharistic-stages:florence1439"]
+
+[[changes]]
+use = "armenian"
+part = "creed"
+state = "rubric"
+says = "The council orders the Creed to be said at Mass with “and the Son”: the Holy Spirit proceeds from the Father and the Son. No Armenian book is known to say that it follows this order."
+pin = "f9dbb598dd7e"
+transition = "armenian-eucharistic-stages:sis-to-florence"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "rubric"
+says = "Bread with yeast and bread without are both good for the Eucharist. Each priest keeps the custom of his own Church. A little water is to be mixed with the wine."
+pin = "9039bffaf2b3"
+transition = "armenian-eucharistic-stages:sis-to-florence"
+change = 1
+
+[[changes]]
+use = "armenian"
+part = "calendar"
+state = "rubric"
+says = "Christmas, the Annunciation, the birth of John the Baptist and three other feasts are to be kept on the Roman dates."
+pin = "ac78ef11ae91"
+transition = "armenian-eucharistic-stages:sis-to-florence"
+change = 2
 
 # ---- Armenian, 1513
 
@@ -9061,6 +9129,21 @@ title = "Saint Basil’s prayer in Coptic"
 stages = ["eastern-origins-2026-12:sahidic-basil"]
 
 # ---- Coptic Catholic, gabriel-v
+
+[[events]]
+use = "coptic"
+id = "mark"
+title = "Greek books of the Liturgy of Saint Mark"
+stages = ["alexandrian-stages-greek-mark-rossano"]
+
+[[changes]]
+use = "coptic"
+part = "anaphora"
+state = "added"
+says = "In Greek books of the Middle Ages the prayer of Saint Mark has “Holy, holy, holy”, the words of Jesus and the calling down of the Spirit. The oldest piece of it, a papyrus leaf at Strasbourg, has none of these. Perhaps a second leaf is lost."
+pin = "3d9a2be8f4ff"
+transition = "alexandrian-stages-strasbourg-to-greek-mark"
+change = 0
 
 [[events]]
 use = "coptic"
@@ -17915,6 +17998,41 @@ transition = "eastern-thin-2026-12:ro-1931-to-1996-words"
 change = 0
 why = "Nothing changed: the words are those of 1931, and that row tells them."
 
+[[set_aside]]
+transition = "eastern-expansion-2026-11:belarusian-vilnius1617-to-suprasl1727"
+change = 0
+why = "The pope’s name and “and the Son” were in print at Vilnius in 1692 already; they are told there."
+
+[[set_aside]]
+transition = "global-mission-regional-2026-11:roman2002-to-chiapas2024"
+change = 0
+why = "Told from another link to the same book."
+
+[[set_aside]]
+transition = "global-mission-regional-2026-11:roman2002-to-chiapas2024"
+change = 1
+why = "Told from another link to the same book."
+
+[[set_aside]]
+transition = "global-mission-regional-2026-11:roman1970-to-india1969"
+change = 0
+why = "Told from another link to the same permission."
+
+[[set_aside]]
+transition = "global-mission-regional-2026-11:roman1970-to-india1969"
+change = 1
+why = "Told from another link to the same permission."
+
+[[set_aside]]
+transition = "chaldean-east-syriac:mosul1901-to-mosul1936"
+change = 0
+why = "The record names two lines of the anaphora but not what the words mean, so nothing can be told to a reader."
+
+[[set_aside]]
+transition = "latin-uses:dominican-1603-1604-witnesses"
+change = 0
+why = "The texts of both books are compared on this page and show it."
+
 [[uses]]
 id = "ordinariates"
 title = "Ordinariates (Anglican heritage)"
@@ -21519,7 +21637,7 @@ steps = [
 [[stories]]
 id = "holy-god"
 title = "“Holy God”: one hymn in many rites"
-one_sentence = "First heard of in 451, it was soon sung in Persia, Gaul and Armenia; Antioch added words to it, which Syriac and Coptic Catholics left out and an English book of 2023 has."
+one_sentence = "First heard of in 451, it was soon sung in Persia, Gaul and Armenia; Antioch added “who was crucified for us”. Armenians kept these words at the union of 1307, Syriac and Coptic Catholics left them out, and an English book of 2023 has them."
 certainty = "Each step has its own source. When the Catholics left the added words out is not known, nor whether the Syro-Malankara Church ever did."
 theme = "songs"
 steps = [
@@ -21528,6 +21646,7 @@ steps = [
   { at = "chaldean/540.opening" },
   { at = "gaul/720.holy-god" },
   { at = "armenian/stepanos.opening", says = "A psalm" },
+  { at = "armenian/1307.opening" },
   { at = "coptic/1882.holy-god" },
   { at = "syriac/1888.opening" },
   { at = "malankara/2023.holy-god" },

@@ -2505,6 +2505,74 @@
       "historical_parentage": "established"
     },
     {
+      "id": "armenian-eucharistic-stages:sis-to-florence",
+      "from_stage": "armenian-eucharistic-stages:sis1307",
+      "to_stage": "armenian-eucharistic-stages:florence1439",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The bull of union with the Armenians asks again for water in the wine and the Roman dates, lets each Church keep its own bread, and adds “and the Son” to the Creed at Mass.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The articles of Sis do not order the words “and the Son” for the Creed at Mass.",
+          "after": "The Creed with “and the Son” is to be sung or read at Mass, at least on Sundays and greater feasts.",
+          "locus_before": "Balgy 1878, pp. 70–71",
+          "locus_after": "Council of Florence, session 8, 22 November 1439, section on the Creed",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:florence-armenians-1439",
+              "locus": "Session 8, sections on the Creed, the Eucharist and the feasts",
+              "claim": "Orders the Creed with these words to be sung or read at Mass."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Sis orders a little water in the wine. Of the bread its articles read here say nothing.",
+          "after": "A little water is to be mixed with the wine. Bread with yeast and bread without are both valid; each priest keeps the custom of his own Church.",
+          "locus_before": "Balgy 1878, p. 71, article VI",
+          "locus_after": "Council of Florence, session 8, 22 November 1439, section on the Eucharist",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:florence-armenians-1439",
+              "locus": "Session 8, sections on the Creed, the Eucharist and the feasts",
+              "claim": "States both rules."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "Sis orders the Annunciation on 25 March, Christmas on 25 December and the Purification on 2 February.",
+          "after": "The Annunciation, the birth of John the Baptist, Christmas, the Circumcision, the Epiphany and the Presentation are to be kept on the Roman dates.",
+          "locus_before": "Balgy 1878, pp. 70–71",
+          "locus_after": "Council of Florence, session 8, 22 November 1439, section on the feasts",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:florence-armenians-1439",
+              "locus": "Session 8, sections on the Creed, the Eucharist and the feasts",
+              "claim": "Names the feasts and their dates."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:florence-armenians-1439",
+          "locus": "Session 8, sections on the Creed, the Eucharist and the feasts",
+          "claim": "The bull states each of these terms."
+        }
+      ],
+      "limitations": "A decree of union does not show what any parish then did. No Armenian book is known here that says it follows this decree. The bull was read in an English translation.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
       "id": "armenian-eucharistic-stages:lviv-before-to-theatine",
       "from_stage": "armenian-eucharistic-stages:lviv-before-union",
       "to_stage": "armenian-eucharistic-stages:lviv-theatine-1664-1681",
