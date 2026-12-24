@@ -60,6 +60,7 @@ POSTCONCILIAR_EXCEPTIONAL_ORDINARY_FRAMES = {
 }
 ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES = {
     "mass-of-the-lords-supper": "full",
+    "blessing-of-candles": "none",
     "good-friday": "none",
     "easter-vigil": "full",
 }

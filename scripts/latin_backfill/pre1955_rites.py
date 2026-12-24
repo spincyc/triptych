@@ -322,8 +322,12 @@ def transcript(rows: list[list]) -> str:
     return table.getvalue()
 
 
-def land_english(name: str, title: str, witness: str, rows: list, second: str) -> list[str]:
-    """One transcription of a witness, its passages, and the ledger entries that quote it."""
+def land_english(name: str, title: str, witness: str, rows: list, second: str, *, date: str = DATE,
+                 rite: str = "the rites before 1955", cut: str = "", default_note: str = "The facing Latin has the words of the 1922 Tours missal.") -> list[str]:
+    """One transcription of a witness, its passages, and the ledger entries that quote it.
+
+    `cut` says which printed words the transcription leaves out, where it leaves any out.
+    """
     w = WITNESSES[witness]
     stem, edition, top, scan = w["stem"], f"edition.{w['stem']}", w["folder"], w["scan"]
     label = f"{name}-en"
@@ -336,9 +340,9 @@ def land_english(name: str, title: str, witness: str, rows: list, second: str) -
           ("artifact_type", "normalized-text"), ("media_type", "text/tab-separated-values; charset=utf-8"), ("storage", "tracked"),
           ("rights_status", "public-domain"), ("rights_jurisdiction", "United States"), ("rights_basis", w["rights"]),
           ("derived_from", scan),
-          ("transformation", "Join printed line wraps and line-end hyphenation; set ornamental initials, small capitals and italic words as ordinary letters; write the versicle sign as V. and the response sign as R.; close up spaces before punctuation; omit printed scripture citations and page references. Words, capitals and pointing are as printed. \\n marks the end of a verse line or, doubled, of a paragraph."),
-          ("provenance", f"{len(rows)} English texts of the rites before 1955 ({title}), each read in full on the page images of the identified facsimile by one agent on {DATE}. {second}"),
-          ("retrieved", DATE), ("sha256", digest), ("byte_size", len(data)),
+          ("transformation", "Join printed line wraps and line-end hyphenation; set ornamental initials, small capitals and italic words as ordinary letters; write the versicle sign as V. and the response sign as R.; close up spaces before punctuation; omit printed scripture citations and page references. Words, capitals and pointing are as printed. \\n marks the end of a verse line or, doubled, of a paragraph." + (f" {cut}" if cut else "")),
+          ("provenance", f"{len(rows)} English texts of {rite} ({title}), each read in full on the page images of the identified facsimile by one agent on {date}. {second}"),
+          ("retrieved", date), ("sha256", digest), ("byte_size", len(data)),
           ("path", str((folder / "text.tsv").relative_to(ROOT))), ("encoding", "utf-8"), ("indexable", True))
     entries, pages = [], set()
     for number, row in enumerate(rows, 2):
@@ -353,19 +357,19 @@ def land_english(name: str, title: str, witness: str, rows: list, second: str) -
             pages.add(page)
             write(top / "passages" / f"{page}.toml", *common, ("id", f"passage.{stem}.{page}"), ("edition_id", edition),
                   ("artifact_id", scan), ("artifact_sha256", w["sha"]), ("locus", locus), ("artifact_page_ranges", [row["pdf"]]),
-                  ("states", STATES), ("verified_on", DATE),
+                  ("states", STATES), ("verified_on", date),
                   ("context", f"{printed} The texts taken from this place were read in full on the page image; the ledger entries that name this passage say which."))
         write(top / "passages" / f"{one}.toml", *common, ("id", f"passage.{stem}.{one}"), ("edition_id", edition),
               ("artifact_id", artifact), ("artifact_sha256", digest), ("locus", locus), ("physical_line_ranges", [[number, number]]),
-              ("states", STATES), ("verified_on", DATE), ("context", f"{printed} Single TSV body row for {row['mass']} {row['proper']}."),
+              ("states", STATES), ("verified_on", date), ("context", f"{printed} Single TSV body row for {row['mass']} {row['proper']}."),
               ("notes", "Historical public-domain English witness, not an approved liturgical translation."))
-        note = " ".join([*row.get("notes", ())] or ["The facing Latin has the words of the 1922 Tours missal."])
+        note = " ".join([*row.get("notes", ())] or [default_note])
         structure = row.get("text_structure")
         entries.append("[[entries]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in (
             ("mass", row["mass"]), ("form_id", "main"), ("proper", row["proper"]), ("cycle", "all"), ("occurrence", occurrence),
             ("witness", witness), ("printed_page", span(row["printed"])), ("ia_leaf", leaf[0]), ("ia_leaf_range", leaf),
             ("artifact_id", scan), ("passage_id", f"passage.{stem}.{page}"),
-            ("collated", f"English and facing Latin read in full on the page image (printed p. {span(row['printed'])}, PDF p. {span(row['pdf'])}) on {DATE}."),
+            ("collated", f"English and facing Latin read in full on the page image (printed p. {span(row['printed'])}, PDF p. {span(row['pdf'])}) on {date}."),
             ("collation_result", "confirmed"), ("publication_artifact_id", artifact), ("publication_artifact_sha256", digest),
             ("publication_passage_id", f"passage.{stem}.{one}"), ("witness_note", note)))
             + "\n[[entries.translations]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in (

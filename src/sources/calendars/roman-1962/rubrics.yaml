@@ -552,6 +552,8 @@ assignment:
     eius locum tenet festum Sanctae Familiae - and the formulary at printed p. 40 is headed
     Haec Missa dicenda est diebus ferialibus huius hebdomadae, so it is said on the ferias
     after that Sunday and never displaces a celebration.'}
+- {basis: alternative-formulary, keys: [blessing-of-candles], note: 'The blessing of
+    candles and the procession come before the Mass of 2 February and do not compete for the day.'}
 - {basis: additional-mass, keys: [rogation-mass], note: 'RG 81 and RG 88 confine both
     Litany observances to the Mass, nothing being done about either in the Office, so
     the day keeps whatever identity it would otherwise have and this formulary is a
@@ -1448,6 +1450,7 @@ colours:
   - {keys: [chrism-mass, mass-of-the-lords-supper], uses: [{colour: white}], rule: 'RG 122'}
   - {keys: [rogation-mass], uses: [{colour: violet}], rule: 'RG 130 a'}
   - {keys: [purificatione-beatae-mariae-virginis], uses: [{colour: white, part: 'Blessing and procession of candles, and Mass'}], rule: 'RG 120 b'}
+  - {keys: [blessing-of-candles], uses: [{colour: white}], rule: 'RG 120 b', note: 'The Missal names a white cope for the blessing (printed p. 464, PDF p. 545).'}
   - {key_matches: '^(vigil-of-pentecost|pentecost|pentecost-(ember-)?(monday|tuesday|wednesday|thursday|friday|saturday))$', uses: [{colour: red}], rule: 'RG 123'}
   - {key_matches: '^(advent-|septuagesima$|sexagesima$|quinquagesima$|ash-wednesday$|(thursday|friday|saturday)-after-ash-wednesday$|lent-|passion-|holy-(monday|tuesday|wednesday)$|vigil-nativity-lord$)', uses: [{colour: violet}], rule: 'RG 128 a-b'}
   - {key_matches: '^september-ember-', uses: [{colour: violet}], rule: 'RG 128 c'}

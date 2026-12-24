@@ -1549,7 +1549,6 @@ class FindingAidCoverageTests(unittest.TestCase):
             "vigil-saint-matthias", "blessing-of-palms",
             "blessing-of-ashes",
             "vigil-of-pentecost-rites",
-            "blessing-of-candles",
             # The octaves, vigils and feasts of the Bonn Kalendarium and Proprium.
             "cathedrae-s-petri-apostoli-romae", "comm-s-pauli-apostoli-ad-vincula",
             "comm-s-pauli-apostoli-romae", "comm-s-vitalis-martyris",
@@ -1579,12 +1578,13 @@ class FindingAidCoverageTests(unittest.TestCase):
         self.assertEqual({key for key, kind in departures.items() if kind == "added"}, restored)
         self.assertEqual({key for key, kind in departures.items() if kind == "absent"}, absent)
         self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
+        self.assertEqual(departures["blessing-of-candles"], "replaced")
         # The 1962 entry for 25 April joins the Greater Litanies to Mark. The earlier
         # entry names Mark alone; the Litanies are the separate Rogation Mass.
         self.assertEqual(departures["litania-maior"], "renamed")
         self.assertEqual(recension["effective_celebrations"],
                          rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent) - 1)
-        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
+        self.assertEqual(rows["roman-1962"]["effective_celebrations"], 493)
         self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
         self.assertLess(
             recension["represented_proper_records"],

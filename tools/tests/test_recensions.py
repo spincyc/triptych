@@ -885,8 +885,21 @@ class TrackedRecensionTest(unittest.TestCase):
                                   preceding_service=relation | change)})
             with self.subTest(change=change), self.assertRaisesRegex(ValueError, "preceding_service"):
                 _calendars.preceding_services(bad, edition)
-        self.assertEqual(_calendars.preceding_services(
-            _calendars.mass_index(_calendars.load_document(self.root, "roman-1962")), "roman-1962"), {})
+
+    def test_each_book_puts_its_own_blessing_of_candles_before_the_mass(self):
+        """Both books hold the rite, in different words; each names its own page of it."""
+        candlemas, rites = "purificatione-beatae-mariae-virginis", {}
+        for edition, page in (("roman-1962", "PDF p. 547"), ("roman-pre-1955", "Bonn PDF 635–638")):
+            masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
+            relation = _calendars.preceding_services(masses, edition)[candlemas]
+            self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-candles", "main"))
+            self.assertIn(page, relation["basis"])
+            rites[edition] = {row["name"]: row["text"] for row in masses["blessing-of-candles"]["propers"]}
+        self.assertEqual(set(rites["roman-pre-1955"]) - set(rites["roman-1962"]), {"Antiphon after the Distribution"})
+        self.assertEqual(list(rites["roman-1962"]),
+                         [name for name in rites["roman-pre-1955"] if name != "Antiphon after the Distribution"])
+        self.assertIn("Flectamus genua", rites["roman-pre-1955"]["Prayer after the Distribution"])
+        self.assertNotIn("Flectamus genua", rites["roman-1962"]["Prayer after the Distribution"])
 
     def test_the_rites_of_the_older_book_stand_before_their_inherited_masses(self):
         edition = "roman-pre-1955"
@@ -938,7 +951,7 @@ class TrackedRecensionTest(unittest.TestCase):
         headed = {
             "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
                                "vigil-of-pentecost-rites": 3, "blessing-of-candles": 2, "blessing-of-ashes": 1},
-            "roman-1962": {"good-friday": 4, "easter-vigil": 8},
+            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3},
         }
         for calendar, expected in headed.items():
             masses = _calendars.mass_index(_calendars.load_document(self.root, calendar))

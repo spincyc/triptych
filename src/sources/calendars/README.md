@@ -288,6 +288,11 @@ The rows belong to the Mass and not to the Proper, so a text borrowed through
 `takes_from` does not bring the heading of its own rite with it. Only `la` and
 `en` are published, as `part_title` on the Proper.
 
+A rite that comes before a Mass is an entry of its own, with `ordinary_frame`
+`none`. Where one calendar states both, the Mass names the rite in
+`preceding_service`. A recension that inherits the Mass names it on the rite
+instead, in `precedes`; the base's `preceding_service` then gives way.
+
 A service that names the inherited Mass it `precedes` may also carry
 `precedes.takes`, a list of Propers which the base calendar holds inside that
 Mass and this book prints in the service. They then stand only in the service.

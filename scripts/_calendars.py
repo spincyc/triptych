@@ -2142,6 +2142,10 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
         if key:
             stated[key] = mass
     taken = _taken_by_services(stated)
+    # Masses that a service stated here precedes: the base's own reference to
+    # its form of the service gives way to that statement.
+    preceded = {row.get("mass") for service in stated.values()
+                if isinstance(row := service.get("precedes"), dict)}
 
     merged: dict[str, dict] = {}
     for section, body in sorted((base.get("sections") or {}).items()):
@@ -2155,6 +2159,8 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
             inherited_mass = _without_inherited_proper_appointments(mass, base_name, calendar)
             if key in taken:
                 inherited_mass = _without_taken(inherited_mass, *taken[key])
+            if key in preceded:
+                inherited_mass = {field: value for field, value in inherited_mass.items() if field != "preceding_service"}
             departure = stated.pop(key, None)
             if departure is None:
                 # A multi-hop recension must retain the calendar in which the

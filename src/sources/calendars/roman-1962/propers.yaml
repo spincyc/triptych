@@ -32192,6 +32192,17 @@ sections:
       date: 02-02
       rank: II
       kind: marian
+      preceding_service:
+        mass: blessing-of-candles
+        form_id: main
+        label: Blessing of Candles and Procession
+        basis: >-
+          Missale Romanum 1962, printed p. 466, PDF p. 547, De Missa: after the
+          procession the celebrant and the ministers put on the vestments for the
+          Mass. In the Mass that follows the blessing, the psalm Judica me with its
+          antiphon, the confession with the absolution, the versicles after it and the
+          prayers Aufer a nobis and Oramus te, Domine are left out. The candles are
+          held at the Gospel and during the whole Canon.
       ordinary_appointments:
         preface: {option: nativitate, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 549 / printed p. 468, raw page-local line 19; Praefatio de Natiyitate; expected-target row roman-1962:sanctoral-form:p545-l13:preface:p549-l19"}
       notes: The scripture-bearing propers are recorded by their printed citations, and the orations the Missal prints
@@ -32204,7 +32215,7 @@ sections:
         is 648fdb8f, and every other citation on this entry was measured against the same image at the same time and agreed.
         So this entry no longer stands on a text layer alone. The uncited Alleluia at no. 2111 is carried as an unavailable
         composed appointment; no biblical reference is inferred for it. The blessing of candles and the procession that
-        precede the Mass, nos. 2090-2106, are ritual texts and are out of this index's scope.
+        precede the Mass, nos. 2095-2106, are the entry `blessing-of-candles`.
       propers:
       - name: Introit
         source: mixed
@@ -32416,6 +32427,222 @@ sections:
           Quaesumus, Domine Deus noster: ut sacrosancta mysteria, quae pro
           reparationis nostrae munimine contulisti, intercedente beata Maria semper
           Virgine, et praesens nobis remedium esse facias, et futurum. Per Dominum.
+    - key: blessing-of-candles
+      name: De Benedictione Candelarum
+      registry: '1962-02-02-blessing-of-candles'
+      date: 02-02
+      rank: II
+      kind: marian
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          This is the blessing of candles and the procession before the Mass of the
+          Purification, not a Mass formulary to be seated in the Ordo Missae.
+      notes: >-
+        Missale Romanum 1962, printed pp. 464-466, nos. 2095-2106, PDF pp. 545-547.
+        The whole rite was read on the page images on 2026-12-24 and stands here in
+        its printed order. The rank is the one printed at the head of the day.
+      part_titles:
+      - {before: First Blessing Prayer, la: 'De benedictione candelarum', en: 'The Blessing of the Candles', from: heading, at: '1962 typical edition, printed p. 464, PDF 545'}
+      - {before: Antiphon and Canticle at the Distribution, la: 'De distributione candelarum', en: 'The Distribution of the Candles', from: heading, at: '1962 typical edition, printed p. 465, PDF 546'}
+      - {before: Dismissal for the Procession, la: 'De processione', en: 'The Procession', from: heading, at: '1962 typical edition, printed p. 466, PDF 547'}
+      propers:
+      - name: First Blessing Prayer
+        incipit: Domine, sancte Pater, omnipotens aeterne Deus
+        source: composed
+        notes: >-
+          The priest wears a white cope, or goes without a chasuble, and the ministers
+          dress likewise. The candles lie in the middle before the altar or at its
+          Epistle side. The priest stands there facing the altar and says the five
+          prayers with joined hands, in the ferial tone.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Domine, sancte Pater, omnipotens aeterne Deus, qui omnia ex nihilo creasti, et jussu tuo per opera apum hunc liquorem ad perfectionem cerei venire fecisti: et qui hodierna die petitionem justi Simeonis implesti: te humiliter deprecamur; ut has candelas ad usus hominum, et sanitatem corporum et animarum, sive in terra sive in aquis, per invocationem tui sanctissimi nominis, et per intercessionem beatae Mariae semper Virginis, cujus hodie festa devote celebrantur, et per preces omnium Sanctorum tuorum, bene✠dicere et sancti✠ficare digneris: et hujus plebis tuae, quae illas honorifice in manibus desiderat portare, teque cantando laudare, exaudias voces de caelo sancto tuo et de sede majestatis tuae: et propitius sis omnibus clamantibus ad te, quos redemisti pretioso Sanguine Filii tui: Qui tecum vivit et regnat in saecula saeculorum. ℟. Amen.
+        text_structure:
+          text_sha256: 9cb13c21e1b070cc0371f1466094d379d02922751035a600b94a3818a178f82f
+          checked: "1962 typical edition, printed p. 464, PDF p. 545, read on the page image on 2026-12-24; paragraphs and directions as printed."
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Domine, sancte"}
+      - name: Second Blessing Prayer
+        incipit: Omnipotens sempiterne Deus, qui hodierna die
+        source: composed
+        text: |
+          Oremus. Omnipotens sempiterne Deus, qui hodierna die Unigenitum tuum ulnis
+          sancti Simeonis in templo sancto tuo suscipiendum praesentasti: tuam supplices
+          deprecamur clementiam; ut has candelas, quas nos famuli tui, in tui nominis
+          magnificentiam suscipientes, gestare cupimus luce accensas, bene✠dicere, et
+          sancti✠ficare, atque lumine supernae benedictionis accendere digneris:
+          quatenus eas tibi Domino Deo nostro offerendo digni, et sancto igne
+          dulcissimae caritatis tuae succensi, in templo sancto gloriae tuae
+          repraesentari mereamur. Per eundem Christum Dominum nostrum. ℟. Amen.
+      - name: Third Blessing Prayer
+        incipit: Domine Jesu Christe, lux vera
+        source: composed
+        text: |
+          Oremus. Domine Jesu Christe, lux vera, quae illuminas omnem hominem venientem
+          in hunc mundum: effunde bene✠dictionem tuam super hos cereos, et sancti✠fica
+          eos lumine gratiae tuae, et concede propitius; ut, sicut haec luminaria igne
+          visibili accensa nocturnas depellunt tenebras; ita corda nostra invisibili
+          igne, id est, Sancti Spiritus splendore illustrata, omnium vitiorum caecitate
+          careant: ut, purgato mentis oculo, ea cernere possimus, quae tibi sunt
+          placita, et nostrae saluti utilia; quatenus, post hujus saeculi caliginosa
+          discrimina, ad lucem indeficientem pervenire mereamur. Per te, Christe Jesu,
+          Salvator mundi, qui in Trinitate perfecta vivis et regnas in saecula
+          saeculorum. ℟. Amen.
+      - name: Fourth Blessing Prayer
+        incipit: Omnipotens sempiterne Deus, qui per Moysen
+        source: composed
+        text: |
+          Oremus. Omnipotens sempiterne Deus, qui per Moysen famulum tuum purissimum
+          olei liquorem ad luminaria ante conspectum tuum jugiter concinnanda praeparari
+          jussisti: bene✠dictionis tuae gratiam super hos cereos benignus infunde;
+          quatenus sic administrent lumen exterius, ut, te donante, lumen Spiritus tui
+          nostris non desit mentibus interius. Per Christum Dominum nostrum. ℟. Amen.
+      - name: Fifth Blessing Prayer
+        incipit: Domine Jesu Christe, qui hodierna die
+        source: composed
+        notes: >-
+          After this prayer the celebrant puts incense in the thurible. He sprinkles the
+          candles three times with holy water, saying the antiphon Asperges me without
+          chant and without psalm, and incenses them three times.
+        text: |
+          Oremus. Domine Jesu Christe, qui hodierna die, in nostrae carnis substantia
+          inter homines apparens, a parentibus in templo es praesentatus: quem Simeon
+          venerabilis senex, lumine Spiritus tui irradiatus, agnovit, suscepit et
+          benedixit: praesta propitius; ut, ejusdem Spiritus Sancti gratia illuminati
+          atque edocti, te veraciter agnoscamus et fideliter diligamus: Qui vivis et
+          regnas in saecula saeculorum. ℟. Amen.
+      - name: Antiphon and Canticle at the Distribution
+        incipit: Lumen ad revelationem gentium
+        source: mixed
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 2, verse: 32}
+            end: {chapter: 2, verse: 32}
+          ref: Luke 2:32
+        - book: Luke
+          ranges:
+          - begin: {chapter: 2, verse: 29}
+            end: {chapter: 2, verse: 31}
+          ref: Luke 2:29-31
+        notes: >-
+          The worthiest of the clergy goes to the altar and gives the celebrant a
+          candle; the celebrant does not genuflect. Then the celebrant stands in the
+          middle before the altar, facing the people, and gives out the candles: first
+          to the one who gave him his own, then to the deacon and subdeacon, the other
+          clergy in order, and last the laity. All genuflect, except prelates. The choir
+          sings from the beginning of the distribution, and repeats these verses until
+          it ends.
+        text: |-
+          Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+
+          Nunc dimittis servum tuum, Domine, * secundum verbum tuum in pace. Et repetitur ant.: Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+
+          Quia viderunt oculi mei * salutare tuum. Et repetitur ant.: Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+
+          Quod parasti * ante faciem omnium populorum. Et repetitur ant.: Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+
+          Quae si non sufficiant, repetantur quousque distributio finiatur; et clauditur cum Gloria Patri, et Filio, * et Spiritui Sancto. Et repetitur ant.: Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+
+          Sicut erat in principio, et nunc, et semper, * et in saecula saeculorum. Amen. Et repetitur ant.: Lumen ad revelationem gentium: et gloriam plebis tuae Israel.
+        text_structure:
+          text_sha256: 8a3c3821ce196569f193b37e290b17e24c9f18b9c88d662750e2cbb79fb3eda1
+          checked: "1962 typical edition, printed p. 465-466, PDF p. 546-547, read on the page image on 2026-12-24; paragraphs and directions as printed."
+          stanzas:
+          - {offset: 0, opens: "Lumen ad revelationem"}
+          - {offset: 63, opens: "Nunc dimittis servum"}
+          - {offset: 212, opens: "Quia viderunt oculi"}
+          - {offset: 335, opens: "Quod parasti *"}
+          - {offset: 462, opens: "Quae si non"}
+          - {offset: 673, opens: "Sicut erat in"}
+          actions:
+          - {kind: "rubric", offset: 130, text: "Et repetitur ant.:"}
+          - {kind: "rubric", offset: 253, text: "Et repetitur ant.:"}
+          - {kind: "rubric", offset: 380, text: "Et repetitur ant.:"}
+          - {kind: "rubric", offset: 462, text: "Quae si non sufficiant, repetantur quousque distributio finiatur; et clauditur cum"}
+          - {kind: "rubric", offset: 591, text: "Et repetitur ant.:"}
+          - {kind: "rubric", offset: 752, text: "Et repetitur ant.:"}
+      - name: Prayer after the Distribution
+        incipit: Exaudi, quaesumus, Domine, plebem tuam
+        source: composed
+        notes: >-
+          Said when the distribution and the chant are finished.
+        text: |-
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+
+          Oremus. Exaudi, quaesumus, Domine, plebem tuam: et, quae extrinsecus annua tribuis devotione venerari, interius assequi gratiae tuae luce concede. Per Christum Dominum nostrum. ℟. Amen.
+        text_structure:
+          text_sha256: 5feb90455cb00b0c2c44d628cb7d638f82efd72828032fddaf99db3c3af84364
+          checked: "1962 typical edition, printed p. 466, PDF p. 547, read on the page image on 2026-12-24; paragraphs and directions as printed."
+          stanzas:
+          - {offset: 0, opens: "℣. Dominus vobiscum."}
+          - {offset: 45, opens: "Oremus. Exaudi, quaesumus,"}
+      - name: Dismissal for the Procession
+        incipit: Procedamus in pace
+        source: composed
+        notes: >-
+          The celebrant first puts incense in the thurible. The deacon turns to the
+          people and says the first words; the choir answers. The thurifer goes first,
+          then the subdeacon with the cross between two acolytes with lighted candles,
+          the clergy in order, and last the celebrant with the deacon at his left. All
+          carry lighted candles.
+        text: |
+          ℣. Procedamus in pace. ℟. In nomine Christi. Amen.
+      - name: First Processional Antiphon
+        incipit: Adorna thalamum tuum, Sion
+        source: composed
+        notes: >-
+          Sung during the procession.
+        text: |
+          Adorna thalamum tuum, Sion, et suscipe Regem Christum: amplectere Mariam, quae
+          est caelestis porta: ipsa enim portat Regem gloriae novi luminis: subsistit
+          Virgo, adducens manibus Filium ante luciferum genitum: quem accipiens Simeon
+          in ulnas suas, praedicavit populis, Dominum eum esse vitae et mortis, et
+          Salvatorem mundi.
+      - name: Second Processional Antiphon
+        incipit: Responsum accepit Simeon
+        source: mixed
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 2, verse: 26}
+            end: {chapter: 2, verse: 29}
+          ref: Luke 2:26-29
+        notes: >-
+          Sung during the procession.
+        text: |-
+          Responsum accepit Simeon a Spiritu Sancto, non visurum se mortem, nisi videret Christum Domini: et cum inducerent Puerum in templum, accepit eum in ulnas suas, et benedixit Deum, et dixit: Nunc dimittis servum tuum, Domine, in pace.
+
+          ℣. Cum inducerent puerum Jesum parentes ejus, ut facerent secundum consuetudinem legis pro eo, ipse accepit eum in ulnas suas.
+        text_structure:
+          text_sha256: da66b2ca4097473ad6305f06347fa48df0fa79a87344c7198dd1649b75e9567d
+          checked: "1962 typical edition, printed p. 466, PDF p. 547, read on the page image on 2026-12-24; paragraphs and directions as printed."
+          stanzas:
+          - {offset: 0, opens: "Responsum accepit Simeon"}
+          - {offset: 234, opens: "℣. Cum inducerent"}
+      - name: Responsory at the Entry
+        incipit: Obtulerunt pro eo Domino
+        source: composed
+        notes: >-
+          Sung as the procession enters the church. Where the sacred ministers are
+          lacking, the blessing and the procession may be held in the simple form, even
+          without chant, if at least three servers assist the celebrant.
+        text: |-
+          ℟. Obtulerunt pro eo Domino par turturum, aut duos pullos columbarum: * Sicut scriptum est in lege Domini.
+
+          ℣. Postquam impleti sunt dies purgationis Mariae secundum legem Moysi, tulerunt Jesum in Jerusalem, ut sisterent eum Domino. Sicut scriptum est in lege Domini.
+
+          ℣. Gloria Patri, et Filio, et Spiritui Sancto. Sicut scriptum est in lege Domini.
+        text_structure:
+          text_sha256: 3086641b1b9173dc096d4f928cb62b731478a8bdbed1fd012fc59db99ba51f48
+          checked: "1962 typical edition, printed p. 466, PDF p. 547, read on the page image on 2026-12-24; paragraphs and directions as printed."
+          stanzas:
+          - {offset: 0, opens: "℟. Obtulerunt pro"}
+          - {offset: 108, opens: "℣. Postquam impleti"}
+          - {offset: 269, opens: "℣. Gloria Patri,"}
     - key: apparitione-beatae-mariae-virginis-immaculatae
       name: In Apparitione Beatae Mariae Virginis Immaculatae
       registry: '1962-02-11'
