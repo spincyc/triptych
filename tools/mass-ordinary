@@ -442,6 +442,9 @@ RESTRICTED_WITNESS_FIELDS = {
     "id", "lang", "state", "label", "acknowledgement", "caution", "artifacts"
 }
 
+# What the reader's page says of a witness, in place of the record's own terms.
+PUBLIC_WORDS = ("public_label", "public_note")
+
 REQUIRED_TOP = ("schema", "calendar", "title", "advisory", "derived_from", "sections")
 ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
 # An ordinary-only edition (`capability` in the designator registry) has no
@@ -524,7 +527,7 @@ INCIPIT_MARKER_FIELDS = {"element", "printed_marker"}
 # complete context vocabulary this layer currently knows how to publish; a new
 # liturgical rule therefore needs a reviewed schema addition, not a prose
 # string a browser would have to interpret.
-VARIANT_FIELDS = {"group", "name", "what", "options"}
+VARIANT_FIELDS = {"group", "name", "what", "public_note", "options"}
 VARIANT_OPTION_FIELDS = {"id", "name", "default"}
 ALTERNATIVE_FIELDS = {"group", "option"}
 CONDITION_FIELDS = {
@@ -4658,6 +4661,8 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 "lang": entry["lang"],
                 "source_id": identifier,
                 "label": entry.get("label") or identifier,
+                # The page prints these; the label and the caution are the record's.
+                **{field: entry[field] for field in PUBLIC_WORDS if entry.get(field)},
                 "rights": entry["rights"],
                 "acknowledgement": entry.get("acknowledgement") or None,
                 "caution": entry.get("caution") or None,
@@ -4771,6 +4776,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **ordinary_only,
         "title": source["title"],
         "advisory": source["advisory"],
+        **({"public_note": source["public_note"]} if source.get("public_note") else {}),
         "derived_from": source["derived_from"],
         "slots_derived_from": source.get("slots_derived_from") or None,
         "absences": absence_rows,

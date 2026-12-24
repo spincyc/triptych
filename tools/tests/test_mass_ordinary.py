@@ -3807,7 +3807,7 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("Wherefore, we humbly pray and beseech Thee", canon["la"])
         self.assertIn("Te igitur, clementissime Pater", canon["la"])
         self.assertNotIn("The Latin is not given here yet.", canon["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", canon["la"])
+        self.assertNotIn("The book of 1861 has this only in English", canon["la"])
 
         # Accendat's independently checked Mame Latin is now held. This does
         # not turn the old Cummiskey column into a witness for those words.
@@ -3816,7 +3816,7 @@ process.stdout.write(JSON.stringify({
         self.assertNotIn("May the Lord enkindle", accendat["la"])
         self.assertNotIn("The Latin is not given here yet.", accendat["la"])
         self.assertIn("Accéndat in nobis", accendat["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", accendat["la"])
+        self.assertNotIn("The book of 1861 has this only in English", accendat["la"])
         self.assertNotIn("editio-typica", accendat["la"])
 
     def test_the_reason_is_stated_once_and_referred_to_after_that(self) -> None:
@@ -3839,16 +3839,16 @@ process.stdout.write(JSON.stringify({
         """
         report = self.run_harness()
         preamble = report["preamble_1962"]
-        self.assertIn("The 1861 lay missal's own apparatus; the Missal prints no Latin here — "
+        self.assertIn("A note of the 1861 hand missal; the Missal prints no Latin here — "
                       "in 6 of its 231 parts.", preamble)
         self.assertRegex(
-            preamble, "This day’s Ordinary appointment is not established — in [1-9][0-9]* of its 231 parts")
+            preamble, "It is not settled whether this part is used on this day — in [1-9][0-9]* of its 231 parts")
         # A reason that covers nothing in this Ordinary is not told to a reader.
         self.assertNotIn("in 0 of its", preamble)
-        self.assertNotIn("The 1861 witness prints this block only in English", preamble)
+        self.assertNotIn("The book of 1861 has this only in English", preamble)
         self.assertNotIn("undefined", preamble)
-        self.assertNotIn("The 1861 witness prints this block only in English", report["accendat_in_each"]["la"])
-        self.assertNotIn("The 1861 witness prints this block only in English", report["te_igitur_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["accendat_in_each"]["la"])
+        self.assertNotIn("The book of 1861 has this only in English", report["te_igitur_in_each"]["la"])
 
     def test_the_speaker_is_named_and_a_name_is_not_a_mark(self) -> None:
         """Who is speaking, in words, and never a ℣ standing over a response.

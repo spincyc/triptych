@@ -35,41 +35,6 @@
   };
 
   /* ------------------------------------------------------------------------
-   * The margin
-   *
-   * A margin is a `<details>` so that it works with no script at all and so
-   * that on a narrow screen it is one line the reader may open, sitting AFTER
-   * the text it annotates rather than before it. Stacking it above the text is
-   * what the wide layout is there to avoid, and a narrow screen must not undo
-   * that by another route.
-   *
-   * On a wide screen the disclosure is opened and its summary hidden, so it
-   * reads as a marginal note and not as a control. That is done here rather
-   * than in CSS because `details` hides its own content when it is closed, and
-   * no stylesheet can overrule that.
-   * --------------------------------------------------------------------- */
-
-  function margin(summaryText) {
-    const node = document.createElement('details');
-    node.className = 'margin';
-    const summary = document.createElement('summary');
-    summary.className = 'margin-summary';
-    summary.textContent = summaryText;
-    node.appendChild(summary);
-    return node;
-  }
-
-  /** An annotated block: the text, and the margin beside it. */
-  function annotated(body, note) {
-    const node = T.el('div', 'annotated');
-    const text = T.el('div', 'annotated-text');
-    text.appendChild(body);
-    node.appendChild(text);
-    if (note) node.appendChild(note);
-    return node;
-  }
-
-  /* ------------------------------------------------------------------------
    * The Ordinary
    *
    * The unvarying frame the day's propers are set into — literally so: with the
@@ -142,7 +107,7 @@
   // none where the label already says everything the kind would add: that the
   // rite prints nothing here, or that the text stands in the day's formulary.
   const ABSENCE_KIND_PROSE = Object.freeze({
-    'witness-gap': 'not in this source edition',
+    'witness-gap': 'not in the book used here',
     'model-gap': 'not yet settled here',
     'rights': 'withheld for copyright',
     'rights-withheld': 'withheld for copyright',
@@ -154,8 +119,8 @@
   // Two recorded labels speak of exemplars and payloads. The record keeps them;
   // the page says the same fact in a reader's words.
   const ABSENCE_LABEL_PROSE = Object.freeze({
-    'official-exemplar-not-carried': 'The official text of this part is not held here',
-    'priest-prayer-said-quietly': 'No printed source of this quiet prayer is held here'
+    'official-exemplar-not-carried': 'The official text of this part is not here',
+    'priest-prayer-said-quietly': 'We have no printed source of this quiet prayer'
   });
 
   /** The plain clause for a kind; '' where the reason's own label suffices. */
@@ -166,11 +131,10 @@
 
   function absenceWord(file, key) {
     if (!key) {
-      return 'This Ordinary holds none here and records no reason, which is a ' +
-        'defect in its source rather than a silence about the rite.';
+      return 'We cannot say why it is missing.';
     }
     const found = (file.absences || []).find((one) => one.key === key);
-    if (!found) return 'The reason for this absence is not recorded.';
+    if (!found) return 'We cannot say why it is missing.';
     const detail = absenceKindWord(String(found.kind || 'unavailable'));
     return absenceLabel(found).replace(/\.\s*$/, '') + (detail ? ' — ' + detail : '') + '.';
   }
@@ -199,8 +163,8 @@
       return note;
     }
     const words = applicability ? (applicability.state === 'unresolved'
-      ? 'Whether the text held here belongs to this Mass is not settled.'
-      : 'The text held here belongs to another Mass.')
+      ? 'It is not settled whether this text belongs to this Mass.'
+      : 'This text belongs to another Mass.')
       : absenceSentence(file, lang, key);
     // The recorded reason stands once in the preamble, and here where asked for.
     return T.el('p', 'notice', words + (state.why && !applicability ? ' ' + absenceWord(file, key) : ''));
@@ -368,7 +332,7 @@
         selected: selected, suppressHeading: true, suppressIncipit: lang !== 'la' });
       side.appendChild(body);
       if (raw && witness && !raw.reading_note) side.appendChild(T.el('p', 'composed-note ordinary-reading-source',
-        (lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness.label || raw.source_id)));
+        (lang === 'es' ? 'Fuente · ' : 'Source: ') + witnessName(witness)));
       pair.appendChild(side);
     }
     section.appendChild(pair);
@@ -442,7 +406,7 @@
       const witness = witnessNote(file, held.source_id, held.lang);
       if (held.reading_note && held.source_id) {
         const source = T.el('p', 'composed-note ordinary-reading-source',
-          (held.lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness && witness.label || held.source_id));
+          (held.lang === 'es' ? 'Fuente · ' : 'Source: ') + witnessName(witness));
         source.lang = noteLanguage;
         section.appendChild(source);
       }
@@ -568,10 +532,13 @@
    * opening the page to follow the Mass met about three thousand characters
    * before a word of any prayer. What the reader must see is the standing —
    * what this book is, whose English it is, on what condition, and what is
-   * withheld and how much of it. How the file was arrived at is apparatus: it
-   * goes in the margin with the rest of the reasoning, where the same toggle
-   * governs it as governs everything else of that kind.
+   * withheld and how much of it. How the file was arrived at stays in the file.
    */
+  /** The name of a book as the page prints it; the record's own label may say more of the copy. */
+  function witnessName(witness) {
+    return witness && (witness.public_label || T.bookLabel(witness.label)) || 'not named';
+  }
+
   function ordinaryPreamble(file, events) {
     const body = T.el('div', 'mass-head');
     const language = chosenLanguage(file);
@@ -581,7 +548,7 @@
     // What is said of a language is for those who read it; Latin stands beside each.
     const read = (lang) => !lang || !language || lang === 'la' || lang === language.lang;
 
-    body.appendChild(T.el('p', 'row-meta', file.advisory));
+    body.appendChild(T.el('p', 'row-meta', file.public_note || T.plainNote(file.advisory)));
 
     // One line per witness, carrying its label and the caution it travels
     // under. The label used to be printed twice — once as "Translation: …" and
@@ -590,7 +557,8 @@
     for (const witness of file.translations || []) {
       if (!witness.label || !read(witness.lang)) continue;
       body.appendChild(T.el('p', 'row-meta',
-        witness.label + (witness.caution ? ' — ' + witness.caution : '')));
+        [witnessName(witness), witness.public_note || !witness.public_label && T.plainNote(witness.caution)]
+          .filter(Boolean).join(' — ')));
     }
 
     // What this Ordinary withholds, said once, with how many elements each
@@ -617,30 +585,13 @@
       const chosen = chosenOption(file, group);
       if (chosen) {
         body.appendChild(T.el('p', 'row-meta',
-          group.name + ': ' + chosen.name + '. ' + group.what));
+          group.name + ': ' + chosen.name + '. ' + (group.public_note || T.plainNote(group.what))));
       }
     }
 
     const wrapper = T.el('details', 'text-note ordinary-preamble');
-    wrapper.append(T.el('summary', null, 'About this Order of Mass and its books'), annotated(body, ordinaryMargin(file)));
+    wrapper.append(T.el('summary', null, 'About this Order of Mass and its books'), body);
     return wrapper;
-  }
-
-  /** How this frame was arrived at: apparatus, and behind the same toggle. */
-  function ordinaryMargin(file) {
-    const node = margin('Ordinary resolution');
-    if (file.derived_from || file.slots_derived_from) {
-      const notes = T.el('details', 'edition-transcription-notes');
-      notes.appendChild(T.el('summary', null, 'Edition & transcription notes'));
-      if (file.derived_from) notes.appendChild(T.el('p', 'margin-why', file.derived_from));
-      // Where the seats came from. A page that sets one book's propers into
-      // another book's frame owes the reader that sentence.
-      if (file.slots_derived_from) {
-        notes.appendChild(T.el('p', 'margin-why', file.slots_derived_from));
-      }
-      node.appendChild(notes);
-    }
-    return node;
   }
 
   /**
