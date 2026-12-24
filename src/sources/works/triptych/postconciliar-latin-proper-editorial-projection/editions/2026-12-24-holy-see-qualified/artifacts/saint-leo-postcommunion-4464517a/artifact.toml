@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.postconciliar-latin-proper-editorial-projection.2026-12-24-holy-see-qualified.saint-leo-postcommunion-4464517a"
+edition_id = "edition.triptych.postconciliar-latin-proper-editorial-projection.2026-12-24-holy-see-qualified"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "qualified-public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Admitted under src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml: Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission. First Holy See publication: Acta Apostolicae Sedis 34 (1942), no. 4 of 13 April 1942, p. 108: Sacred Congregation of Rites, Common of one or several Popes, Postcommunion. The bytes are a project transcription of the earlier Holy See wording. The 2002 Missal is only a text-free comparison and is neither source nor carrier."
+sha256 = "4464517af587399c1611be8e2457c7cc0704ae64b8f9ecf51bce9dd9bec60a53"
+byte_size = 202
+path = "src/sources/works/triptych/postconciliar-latin-proper-editorial-projection/editions/2026-12-24-holy-see-qualified/artifacts/saint-leo-postcommunion-4464517a/latin.txt"
+retrieved = "2026-12-24"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.holy-see.acta-apostolicae-sedis.volume-34-1942.ia-issue-4-facsimile-55e40f1e"]
+provenance = "Read on the page image of the facsimile of Acta Apostolicae Sedis 34 (1942), no. 4 of 13 April 1942, printed p. 108, PDF p. 24, Postcommunion. The words were compared one by one with the 2002 target."
+transformation = "Remove stress accents, open ligatures and join line wraps; follow the target's capitalization, pointing and spelling (i for j). The source's own cue Per Dominum. is not the target's cue; the cue Per Christum. is supplied at the length the target prints it from Missale Romanum (Ratisbon: Pustet, 1862), printed p. 180 (passage.catholic-church.missale-romanum.pustet-ratisbon-1862.lent4-short-conclusion-20261112)."
