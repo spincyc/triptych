@@ -2,14 +2,14 @@
  "schema": "triptych-original-study-translations/v1",
  "recorded_on": "2026-12-24",
  "calendar": "roman-pre-1955",
- "route": "25 study translations that follow a printed English, and 7 prayers transcribed from a printed book.",
+ "route": "28 study translations that follow a printed English, and 7 prayers transcribed from a printed book.",
  "who_made_and_read": {
   "study_translations": "An AI agent, not a person, took each text from the English named in its row and changed it only where the older Latin differs. It read each result against that Latin.",
   "printed_translations": "The same agent transcribed the English from the page images and compared the facing Latin with the older Latin.",
   "independent_review": "None. No second reader, human or agent, has checked these entries."
  },
  "counts": {
-  "study": 25,
+  "study": 28,
   "lefebvre": 7
  },
  "rows": [
@@ -542,6 +542,57 @@
    ],
    "english_sha256": "6f483f3fc3cab12668dc7b8f7e2bb92f8d621f374b33acd7b5abe7d6c821097a",
    "change": "Follows the English of Lefebvre, Daily Missal with Vespers (1925), for Easter Day, printed pp. 60-61, with the rest from pp. 59-60. Only «day» is changed to «night», as his page for Holy Saturday (printed p. 868) directs in Latin."
+  },
+  {
+   "target": [
+    "absolution-over-the-bier",
+    "main",
+    "Versicles in the Sacristy",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "7a62c61b952956c11512f235d542b2214a70c21ae4be97a3187aa9b6088ab6e6",
+   "source_latin_passage_id": "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3",
+    "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"
+   ],
+   "english_sha256": "919d3803b5c54bb5fc6e6ad1626727efb47d6079f2a78ef1c8f6e45304c44987",
+   "change": "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), for the same versicles at the bier, printed p. 1509. Only the plural is kept, and the words «Our Father» stand as on his p. 1523."
+  },
+  {
+   "target": [
+    "absolution-over-the-bier",
+    "main",
+    "Prayer in the Sacristy",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "76dd6bc1a8a72caad669fde6054eebf77a92185bfca9f63f5ea2e2ae1fd067b7",
+   "source_latin_passage_id": "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3",
+    "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"
+   ],
+   "english_sha256": "6f859fe1b03cc268c387b9d1b527fe70bc4d705e29f8b6bb11c1c87015d065c0",
+   "change": "Follows the English of Cummiskey, The Roman Missal for the Laity (1861), for the first Mass of All Souls, printed p. 518. Changed are «servants departed» to «servants and handmaids», «their sins» to «all their sins», the ending, and the capital of «Thy»."
+  },
+  {
+   "target": [
+    "absolution-over-the-bier",
+    "main",
+    "Closing Versicles",
+    "all",
+    1
+   ],
+   "source_latin_sha256": "a0931004c46373dc07ce6603ca1002a551ec65c675db347e5c44192c1a4da762",
+   "source_latin_passage_id": "passage.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.all-prayers",
+   "source_latin_publication_source_ids": [
+    "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-own-masses-for-the-dead-latin-2b651ec3",
+    "artifact.triptych.pre-1955-own-masses-for-the-dead-latin-projection.editorial-projection-2026-12-23.prayers-5f62d4b7"
+   ],
+   "english_sha256": "57a4379fd1994fef40daf89fedb549629ed228e408ba1ddf98320cd3d8dfc83e",
+   "change": "Follows the English of Lasance, The New Roman Missal (1945, printing of 1946), for the same versicles at the bier, printed p. 1524, in the plural."
   }
  ],
  "printed": [
