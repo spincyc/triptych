@@ -1719,6 +1719,12 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
     usage = source.get("ordinary_usage")
     if usage is None or source["calendar"] != "roman-pre-1955":
         return {}
+def requiem_masses(document: dict) -> set[str]:
+    """The Masses of the Dead of a calendar, by their kind or by the section they stand in."""
+    return {mass["key"] for section, held in document["sections"].items() for mass in held["masses"]
+            if "requiem" in (section, mass.get("kind"))}
+
+
     groups = ("requiem", "passiontide", "no_agnus_dei")
 
     def placed(row: object, fields: set[str], what: str) -> dict:
@@ -1729,18 +1735,18 @@ def pre_1955_usage_table(source: dict, sources: Path, name: str) -> dict:
 
     if not isinstance(usage, dict) or set(usage) != {*groups, "last_gospel"}:
         raise SourceError(f"{name}: ordinary_usage lacks one of the older book's rules")
-    masses = _calendars.mass_index(
-        _calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses = _calendars.mass_index(document)
     result = {}
     for group in groups:
         keys = placed(usage[group], {"masses"}, group)["masses"]
         if not isinstance(keys, list) or not keys or len(set(keys)) != len(keys) or not set(keys) <= masses.keys():
             raise SourceError(f"{name}: unknown or repeated Mass in ordinary_usage {group}")
         result[group] = {"locus": usage[group]["locus"], "masses": list(keys)}
-    # A Mass the calendar files as a Requiem needs no second listing.
+    # A Mass the calendar files as a Requiem needs no second listing. One taken from
+    # the 1962 calendar has no kind of its own: the section it stands in says it.
     requiem = result["requiem"]["masses"]
-    requiem.extend(key for key, mass in sorted(masses.items())
-                   if mass.get("kind") == "requiem" and key not in requiem)
+    requiem.extend(sorted(requiem_masses(document) - set(requiem)))
     last = placed(usage["last_gospel"], {"another", "saint_john", "commemorated", "note", "open_sundays"}, "last_gospel")
     named = set()
     for pair in [*last["another"], *last["saint_john"]]:
@@ -1782,7 +1788,8 @@ def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: st
     gloria, creed, preface = rule["gloria"], rule["creed"], rule["preface"]
     calendar = sources / "calendars" / source["calendar"]
     bases = {row["id"] for row in _calendars.read_yaml(calendar / "rubrics.yaml")["bases"]}
-    masses = _calendars.mass_index(_calendars.load_document(sources / "calendars", source["calendar"], effective=True))
+    document = _calendars.load_document(sources / "calendars", source["calendar"], effective=True)
+    masses, requiem = _calendars.mass_index(document), requiem_masses(document)
     options = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
     nativity, spans = preface["nativity"], preface["running"]
     for what, named, known in (
@@ -1822,7 +1829,7 @@ def day_ordinary_table(source: dict, appointments: dict, sources: Path, name: st
         origin = mass.get("takes_from")
         if (origin.get("mass") if isinstance(origin, dict) else origin) == preface["common"]:
             popes[key] = next(iter(directions(preface["common"])))
-        elif len(prefaces) == 1 and key not in preface["by_octave"] and mass.get("kind") != "requiem":
+        elif len(prefaces) == 1 and key not in preface["by_octave"] and key not in requiem:
             lent[key] = prefaces.pop()
     return {"day_ordinary": {"gloria": gloria, "creed": creed, "preface": {**preface, "masses": lent, "popes": popes}}}
 
