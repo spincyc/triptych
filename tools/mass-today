@@ -2997,7 +2997,7 @@ def render_expanded_mass(
                 if member["key"] == mass.get("key") and member["sourceIndex"] == event["sourceIndex"]:
                     continue
                 aside(("Or: " if group.get("alternative") else "") + str(member.get("of_name") or member["key"])
-                      + "; conclusion group " + str(group["conclusion_group"]))
+                      + ("; conclusion group " + str(group["conclusion_group"]) if group.get("conclusion_group") else ""))
                 pour([(member["proper"], seat)], executed.get(event_id(member["key"], member["sourceIndex"])),
                      commemorated=group["kind"] == "commemoration")
             if group.get("name_note") and "N." in json.dumps([member["proper"] for member in group["members"]]):
@@ -3206,6 +3206,8 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
                 word = (
                     "an authorized option; select explicitly with --mass"
                     if day.get("choice_required") and mass["standing"] == "option"
+                    else "NOT said today; only its Collect may be taken into the Mass above"
+                    if getattr(mass, "_source_readable", {}).get("collect_only")
                     else STANDING_WORDS.get(mass["standing"], mass["standing"])
                 )
                 mark = f"  — {word}" if word else ""

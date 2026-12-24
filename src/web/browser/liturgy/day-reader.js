@@ -1603,7 +1603,7 @@
     dateLine.textContent = longDate(assembled.derived.date, assembled.derived.weekday);
     const selected = result && result.request.selectedReadableFormulary && result.resolved;
     if (selected && selected.standing && ['said', 'option'].indexOf(selected.standing) < 0) {
-      dateLine.textContent += ' · ' + T.titleCase(selected.standing);
+      dateLine.textContent += ' · ' + window.TriptychSourceChoiceControls.standingLabel(selected.standing);
     }
     const colour = dayColour(row, selected, assembled);
     runtime.colour = colour || null;

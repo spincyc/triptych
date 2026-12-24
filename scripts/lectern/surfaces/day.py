@@ -101,10 +101,32 @@ def standing_words(standing: str) -> str:
         "option": "Optional celebration",
         "unresolved": "Calendar standing unresolved",
         "additional": "Additional Mass",
-        "displaced": "Displaced celebration",
+        "displaced": "Not said on this day",
         "commemorated": "Commemorated",
     }
     return mapping.get(standing, standing.replace("-", " ").capitalize())
+
+
+def collect_note(row: dict) -> str:
+    """A memorial that may give this day its Collect, and nothing else (GIRM 355 a)."""
+    branch = row.get("branch") or {}
+    orations = (branch.get("orations") or {}).get("all") or [{}]
+    memorials = orations[0].get("alternatives") or []
+    day = next((one for one in branch.get("readable") or [] if one.get("state") == "said"), None)
+    shown = (row.get("resolved") or {}).get("formulary")
+    if not memorials or not day:
+        return ""
+    if any(one["source_key"] == shown for one in memorials):
+        return (f"This Mass is not said today. The Mass is that of the day: {day['label']}. "
+                "Only the Collect of the memorial may be said in it.")
+    if shown != day["key"]:
+        return ""
+    names = "; ".join(one["of_name"] for one in memorials)
+    if len(memorials) > 1:
+        return (f"One of these may be commemorated today: {names}. "
+                "Then the Collect of the memorial may take the place of the day’s.")
+    return (f"{names}{',' if ',' in names else ''} may be commemorated today: "
+            "the Collect of the memorial may take the place of the day’s.")
 
 
 def _trim(text: str, limit: int) -> str:
@@ -772,7 +794,8 @@ class Day(MissalSurface):
                     celebration_items.append(((calendar, row.get("option"), ident, option["id"], row),
                                               f"{prefix}{missal.option_label(choice, option, context)}   ({reason})"))
             resolved = self.resolved_key(row)
-            readable = (row.get("branch") or {}).get("readable") or []
+            readable = [one for one in (row.get("branch") or {}).get("readable") or []
+                        if not one.get("collect_only") or one["key"] == resolved]
             primary = row.get("primaryDayChoice")
             primary_options = {option["id"] for choice in row.get("unresolvedChoices") or []
                                if choice["id"] == primary for option in choice["options"]}
@@ -1433,6 +1456,9 @@ class Day(MissalSurface):
             if row.get("failed"):
                 ink.line(row["failed"], "italic $warning")
                 continue
+            note = collect_note(row)
+            if note:
+                ink.line(note, "italic $text-muted")
             resolved = row.get("resolved") or {}
             form_name = missal.selected_form(row)
             if form_name:
@@ -1443,7 +1469,7 @@ class Day(MissalSurface):
                     ink.line(standing_words(resolved["standing"]), "bold $warning")
                 missal.formulary_gap(ink, row)
                 readable = [one for one in (row.get("branch") or {}).get("readable") or []
-                            if one["key"] != self.resolved_key(row)]
+                            if one["key"] != self.resolved_key(row) and not one.get("collect_only")]
                 if readable:
                     ink("Other formularies to read", "bold").line("  [s]", "bold $hotkey")
                     for option in readable:

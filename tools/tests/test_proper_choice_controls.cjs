@@ -441,7 +441,7 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
     'formularyGapDocument', 'formularyGapSection', 'formularyOptionLabel', 'januaryPrayerChooser',
     'nameKept', 'parseWitnessOptionLabel', 'partialReadingDescription', 'precedingServiceHref', 'projectSemanticResult',
     'properChoiceRemovals', 'readableLabel', 'regionWords', 'renderProperChoice', 'renderTranslationWitnessChoice',
-    'replaceReading', 'shortWitnessTitle', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
+    'replaceReading', 'shortWitnessTitle', 'standingLabel', 'syncPropers', 'votiveChantChooser', 'weekdayOrationControl',
     'withheldPositions'
   ]);
   function snapshot(node) {

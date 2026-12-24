@@ -2471,6 +2471,25 @@
     }).filter(Boolean);
   }
 
+  /** The Collects of memorials, each of which may take the place of the day's own. */
+  function memorialCollectPlan(rows, context, fail) {
+    const execution = context.execution;
+    const first = (context.series || [])[0];
+    const memorials = first && first.alternatives || [];
+    if (execution.scope !== 'dated-mass-of-office' || context.mainKey !== execution.principal || !memorials.length) {
+      fail('unsupported-oration-context', 'the Collect of a memorial needs the day whose Collect it replaces');
+    }
+    const own = firstPrayer(rows.map(properRow), 'Collect');
+    return !own ? [] : [{sourceIndex: own.sourceIndex, slot: 'Collect', groups: memorials.map(function (one) {
+      const owner = (context.owners || []).find(function (row) { return row.key === one.source_key; });
+      const row = owner && firstPrayer(appointedRows(owner, context), 'Collect');
+      return {kind: 'commemoration', alternative: true, count: 1, position: 1, slot: 'Collect', locus: one.locus,
+        placement_locus: one.locus, ending: 'said', of_name: one.of_name, absent: row ? null : 'not-held',
+        members: row ? [{key: one.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: one.of_name}] : [],
+        execution: {state: 'source-wording', unresolved: [], basis: one.locus}};
+    })}];
+  }
+
   /**
    * Locate source-owned orations in an already admitted Day series. This does
    * not admit a commemoration, select a Mass, alter words, or supply endings.
@@ -2484,6 +2503,7 @@
       throw error;
     }
     const execution = context.execution;
+    if (execution.occasion === 'collect-of-a-memorial') return memorialCollectPlan(rows, context, fail);
     const nativityVigil = execution.occasion === 'nativity-vigil-on-sunday';
     const privateRosary = execution.occasion === 'private-mass-of-the-rosary';
     const ofTheDay = execution.occasion === 'commemorations-of-the-day';

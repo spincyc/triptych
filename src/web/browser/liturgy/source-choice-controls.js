@@ -796,8 +796,15 @@
 
   const dayStanding = {
     said: 'Mass of the day', option: 'May also be said', additional: 'Additional Mass',
-    commemorated: 'Commemorated', displaced: 'Displaced', unresolved: 'Order not settled'
+    commemorated: 'Commemorated', displaced: 'Not said on this day', unresolved: 'Order not settled'
   };
+
+  /** The Masses this day offers, with the one shown. A memorial that gives only its Collect is not one of them. */
+  function offeredMasses(branch, shown) {
+    return (branch && branch.readable || []).filter(function (row) { return !row.collect_only || row.key === shown; });
+  }
+
+  function standingLabel(state) { return dayStanding[state] || root.Triptych.titleCase(state); }
 
   function readableLabel(row) {
     return root.Triptych.titleText(row.label || row) + (row.state ? ' · ' + (dayStanding[row.state] || row.state) : '');
@@ -846,10 +853,11 @@
       loci.forEach(function (words) { sources.appendChild(T.el('p', null, words)); });
       section.appendChild(sources);
     }
-    if (input.others.length) {
+    const others = input.others.filter(function (row) { return !row.collect_only; });
+    if (others.length) {
       const additional = T.el('details', 'candidate-other-readings');
       additional.appendChild(T.el('summary', null, 'Other Masses of this day'));
-      input.others.forEach(function (row) {
+      others.forEach(function (row) {
         const button = T.el('button', 'candidate-choice-apply', readableLabel(row));
         button.type = 'button';
         button.addEventListener('click', function () {
@@ -953,6 +961,41 @@
     return note;
   }
 
+  /** A memorial that may give this day its Collect, and nothing else (GIRM 355 a). */
+  function collectNote(T, held) {
+    const branch = held.branch || {};
+    const shown = held.result && held.result.resolved && held.result.resolved.formulary;
+    const orations = branch.orations && branch.orations.all || [];
+    const memorials = orations[0] && orations[0].alternatives || [];
+    const named = function (name) { return T.nameNode(name, held.state && held.state.languages.orations); };
+    const day = (branch.readable || []).find(function (row) { return row.state === 'said'; });
+    if (!memorials.length || !day) return null;
+    if (memorials.some(function (one) { return one.source_key === shown; })) {
+      const other = T.el('p', null, 'This Mass is not said today. The Mass is that of the day: ');
+      other.append(sameDay({ mass: null }, named(day.label)), '. Only the Collect of the memorial may be said in it.');
+      return other;
+    }
+    if (shown !== day.key) return null;
+    const note = T.el('p', null, memorials.length > 1 ? 'One of these may be commemorated today: ' : '');
+    memorials.forEach(function (one, index) {
+      if (index) note.append('; ');
+      note.append(named(one.of_name));
+    });
+    const link = root.document.createElement('a');
+    link.href = Preferences.addressWith(root.location, { location: null });
+    link.textContent = 'the Collect of the memorial';
+    link.addEventListener('click', function (event) {
+      const prayer = root.document.querySelector('#reader-document .commemorated-oration');
+      if (!prayer) return;
+      event.preventDefault();
+      prayer.tabIndex = -1;
+      prayer.scrollIntoView({ block: 'start', behavior: 'auto' });
+      prayer.focus({ preventScroll: true });
+    });
+    note.append(memorials.length > 1 ? '. Then ' : (/,/.test(note.textContent) ? ',' : '') + ' may be commemorated today: ', link, ' may take the place of the day’s.');
+    return note;
+  }
+
   /** The Vigil Mass of tomorrow's feast, which is said on this day's evening. */
   function eveningNote(T, held) {
     const evening = held.evening;
@@ -970,7 +1013,7 @@
 
   /** Keep each territorial branch’s readable Masses and the current Mass’s forms together. */
   function dayReadingSelector(T, branch, mass, resolved, choose) {
-    const readable = branch.readable || [];
+    const readable = offeredMasses(branch, mass.key);
     const forms = T.bookForms(mass, resolved.form);
     const form = forms.find(one => one.id === resolved.form);
     const otherForms = form && forms.length > 1;
@@ -1295,7 +1338,8 @@
       bibleSelect.value = state.bible.id;
       fillLanguages(orationsSelect, runtime.structure, state.languages.orations);
       delete orationsSelect.dataset.draft;
-      const readable = (runtime.branch && runtime.branch.readable) || [];
+      const readable = offeredMasses(runtime.branch,
+        runtime.result && runtime.result.resolved && runtime.result.resolved.formulary);
       // Do not let a native select preselect a coequal formulary.
       if (readable.length > 1 && runtime.result && runtime.result.resolved &&
           runtime.mode !== 'compare') {
@@ -1383,7 +1427,7 @@
           const forms = T.bookForms(bMass, row.result.resolved.form);
           const selectedForm = forms.find(function (one) { return one.id === row.result.resolved.form; }) || null;
           const otherForms = Boolean(selectedForm && forms.length > 1);
-          const bReadable = row.branch.readable || [];
+          const bReadable = offeredMasses(row.branch, row.result.resolved.formulary);
           const canReturn = Boolean(state.selectedReadableFormulary &&
             row.result.resolved.standing !== 'said' &&
             !bReadable.some(function (entry) { return entry.state === 'said'; }));
@@ -1640,7 +1684,7 @@
       chips.forEach(function (chip) { bar.appendChild(chip); });
       bar.hidden = !chips.length;
       notes.replaceChildren();
-      [regionNote(T, held), memorialNote(T, held), eveningNote(T, held)].forEach(function (note) { if (note) notes.appendChild(note); });
+      [regionNote(T, held), memorialNote(T, held), collectNote(T, held), eveningNote(T, held)].forEach(function (note) { if (note) notes.appendChild(note); });
       notes.hidden = !notes.firstChild;
     }
 
@@ -1855,7 +1899,7 @@
         button('Return to the calendar day', null);
       }
     } else {
-      (branch.readable || []).forEach(row => button('Read ' + readableLabel(row), row.key));
+      offeredMasses(branch).forEach(row => button('Read ' + readableLabel(row), row.key));
     }
     fragment.appendChild(section);
     return { branch, result, prefix, fragment, bible,
@@ -2330,6 +2374,6 @@
     weekdayOrationControl: weekdayOrationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult,
-    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, nameKept: nameKept, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
+    dayChoiceOptions: dayChoiceOptions, dayChoiceSection: dayChoiceSection, regionWords: regionWords, nameKept: nameKept, standingLabel: standingLabel, dayWitnessLinks: dayWitnessLinks, definitionList: definitionList,
     detailsLinkSection: detailsLinkSection, detailsElsewhere: detailsElsewhere });
 }));

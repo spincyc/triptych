@@ -832,13 +832,15 @@ commemoration:
     year, and no oration of it is added to the Mass that displaced it.
   surviving_qualification:
     locus: NUALC 59 table 12; IGMR 355 a
+    applies_when_winner_basis: [place-9-privileged-weekday]
+    applies_when_loser_basis: [place-10-obligatory-memorial, place-12-optional-memorial]
+    # What the older system called a commemoration has shrunk to this. It puts
+    # one Collect in the place of another; it never adds a second.
     what: >-
-      On the weekdays of Advent from 17 December, on the days within the Octave
-      of the Nativity, and on the weekdays of Lent, the Mass is of the occurring
-      liturgical day, but the Collect may be taken from a memorial inscribed that
-      day in the General Roman Calendar - Ash Wednesday and the weekdays of Holy
-      Week excepted. This is the postconciliar residue of what the older system
-      called a commemoration. It substitutes one collect; it never adds a second.
+      On the weekdays from 17 December, on the days within the Octave of the
+      Nativity and on the weekdays of Lent the Mass is of the day, but its Collect
+      may be that of a memorial inscribed on that day in the General Roman
+      Calendar. Ash Wednesday and the weekdays of Holy Week are excepted.
     is_a_second_collect: false
 
 # ---------------------------------------------------------------------------
@@ -1134,6 +1136,38 @@ worked_cases:
     winner: lent-1-monday
     winner_row: 9
     reduced: [saint-polycarp-bishop-martyr]
+    orations: 1
+    settled: true
+- id: an-optional-memorial-on-a-weekday-of-lent
+  source: NUALC 59 table 12; IGMR 355 a
+  date: '2026-03-17'
+  why: >-
+    Place 12 against place 9. The weekday wins, and the Collect of the memorial
+    may be taken in its Mass; no other part of the memorial's Mass is said.
+  expect:
+    winner: lent-4-tuesday
+    winner_row: 9
+    reduced: [saint-patrick-bishop]
+    orations: 1
+    settled: true
+- id: an-optional-memorial-after-17-december
+  source: NUALC 59 table 12; IGMR 355 a
+  date: '2026-12-21'
+  why: The weekdays from 17 December have the same place as those of Lent.
+  expect:
+    winner: advent-december-21
+    winner_row: 9
+    reduced: [saint-peter-canisius-priest-doctor-church]
+    orations: 1
+    settled: true
+- id: no-commemoration-on-ash-wednesday
+  source: IGMR 355 a
+  date: '2026-02-18'
+  why: IGMR 355 a excepts Ash Wednesday and the weekdays of Holy Week.
+  expect:
+    winner: ash-wednesday
+    winner_row: 2
+    reduced: []
     orations: 1
     settled: true
 
