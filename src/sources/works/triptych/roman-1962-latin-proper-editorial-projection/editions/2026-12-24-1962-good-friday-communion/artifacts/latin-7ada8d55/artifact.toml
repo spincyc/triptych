@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-24-1962-good-friday-communion.latin-7ada8d55"
+edition_id = "edition.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-24-1962-good-friday-communion"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_jurisdiction = "United States"
+rights_basis = "The words of every body stand in public-domain printings, the Mame Tours missal of 1922 and, for the two prayers of absolution, the Pustet Rituale of 1872; the 1962 edition gains no right in the older words (17 U.S.C. 103(b)). Triptych releases its editorial transcription under CC BY 4.0."
+retrieved = "2026-12-24"
+sha256 = "7ada8d5577a9501b99674b77c78294f987c81c530da5eb68ba479374ac1c168a"
+byte_size = 2378
+path = "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-12-24-1962-good-friday-communion/artifacts/latin-7ada8d55/latin.txt"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.internet-archive-pdf-b21a0f45", "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"]
+provenance = "Each text was read in full by one Claude agent on the page images of the 1962 facsimile (artifact PDF pp. 261-262). The words were taken from the tracked public-domain transcriptions and compared with the text layer of those pages word by word; the pointing was read on the page images. No second reader has gone over them."
+transformation = "join printed line wraps; remove stress accents; expand printed ae/oe ligatures to ae/oe; normalise consonantal i to the calendar's j orthography; apply the target printing's punctuation; omit marginal numbers, the asterisks of the Our Father and the directions, apart from non signat se; write the response sign for the printed direction that all answer. Paragraphs and bodies are divided by one empty line."
