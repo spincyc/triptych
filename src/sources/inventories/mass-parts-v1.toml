@@ -9701,7 +9701,7 @@ id = "dominican"
 title = "Dominican"
 called = "the Dominican Mass"
 group = "Religious orders"
-about = "The Mass of the Order of Preachers."
+about = "The Mass of the Order of Preachers, made one for the whole Order in 1256 and given up for the Roman Missal in 1969."
 open = "1603.canon"
 traditions = ["dominican"]
 texts = "dominican"
@@ -9710,6 +9710,16 @@ texts = "dominican"
 id = "start"
 name = "Prayers at the start"
 group = "Opening"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+group = "Offering"
 
 [[uses.parts]]
 id = "preface"
@@ -9723,6 +9733,11 @@ original = "Canon Missae"
 lang = "la"
 group = "Eucharistic Prayer"
 units = ["canon/*"]
+
+[[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "pater"
@@ -10009,6 +10024,156 @@ transition = "western-uses-orders-2026-11:dominican-1604-to-1933"
 change = 0
 names = "blessing and last Gospel printed"
 
+# ---- Dominican, 1245
+
+[[events]]
+use = "dominican"
+id = "1245"
+title = "Four friars are sent to work"
+stages = ["orders-lyon:dominican-friars-1245"]
+
+# ---- Dominican, 1256
+
+[[events]]
+use = "dominican"
+id = "1256"
+title = "Humbert of Romans makes the Mass one"
+stages = ["western-uses-orders-2026-11:dominican-1256-prototype"]
+acts = ["latin-missal/praedicatorum-capitulum-1256"]
+
+# ---- Dominican, 1267
+
+[[events]]
+use = "dominican"
+id = "1267"
+title = "Pope Clement IV protects the books"
+stages = ["western-orders-2026-12:dominican-1267-consurgit"]
+acts = ["latin-missal/praedicatorum-consurgit-1267"]
+
+# ---- Dominican, 1551
+
+[[events]]
+use = "dominican"
+id = "1551"
+title = "The cup is shown to the people"
+stages = ["orders-lyon:dominican-cup-shown"]
+
+# ---- Dominican, 1589
+
+[[events]]
+use = "dominican"
+id = "1589"
+title = "The last Gospel comes in"
+stages = ["orders-lyon:dominican-1589-chapter"]
+
+[[changes]]
+use = "dominican"
+part = "book"
+state = "first"
+says = "Four friars, from France, England, Lombardy and Germany, are told to make the prayer books of all houses agree in words and music. What the Order used before is disputed."
+pin = "c3305b8b2a8e"
+transition = "orders-lyon:haymo-to-friars"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "book"
+state = "replaced"
+says = "Humbert of Romans, the head of the Order, puts all the books in order once more. From 1256 every house must follow them."
+pin = "07922f48f484"
+transition = "orders-lyon:friars-to-humbert"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "start"
+state = "first"
+says = "The priest begins with “Give thanks to the Lord, for he is good” and then confesses his sins. The psalm “Judge me, God” is not said."
+pin = "39fc01cc56ed"
+transition = "orders-lyon:friars-to-humbert"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "cup"
+state = "first"
+says = "At a sung Mass the wine and water are poured between the first reading and the Gospel, while the priest sits and watches."
+pin = "dd1e45daa37e"
+transition = "orders-lyon:friars-to-humbert"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "offertory"
+state = "first"
+says = "The priest lifts the cup and the bread together and says one prayer for both: “Receive, holy Trinity”."
+pin = "57e020931711"
+transition = "orders-lyon:friars-to-humbert"
+change = 3
+
+[[changes]]
+use = "dominican"
+part = "raising"
+state = "first"
+says = "As soon as the host is consecrated, the priest lifts it so that those behind him can see it. The cup is not shown."
+pin = "cd074737a5d8"
+transition = "orders-lyon:friars-to-humbert"
+change = 4
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "first"
+says = "After the consecration the priest prays with his arms stretched out wide."
+pin = "5e6063e94134"
+transition = "orders-lyon:friars-to-humbert"
+change = 5
+
+[[changes]]
+use = "dominican"
+part = "communion"
+state = "first"
+says = "The priest says to each friar: “May the body of our Lord Jesus Christ keep you for eternal life.” Then each drinks a little wine that has not been consecrated."
+pin = "2729faaa790e"
+transition = "orders-lyon:friars-to-humbert"
+change = 6
+
+[[changes]]
+use = "dominican"
+part = "end"
+state = "first"
+says = "The priest blesses the people only where this is the custom of the country and people from outside expect it. There is no last Gospel."
+pin = "84dedf686679"
+transition = "orders-lyon:friars-to-humbert"
+change = 7
+
+[[changes]]
+use = "dominican"
+part = "book"
+state = "rubric"
+says = "Pope Clement IV confirms the books of the Order. From now on nobody may change them without leave from Rome."
+pin = "b63f2e7f8a5f"
+transition = "orders-lyon:humbert-to-clement"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "raising"
+state = "added"
+says = "In the second half of the sixteenth century the priest begins to lift the cup for all to see. Until then only the host had been shown."
+pin = "55a83c186d1b"
+transition = "orders-lyon:venice-to-cup"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "end"
+state = "added"
+says = "Every priest must now say the beginning of John’s Gospel at the end of Mass. Before, the Order had not done so."
+pin = "2e64c1f43f88"
+transition = "orders-lyon:salamanca-to-1589"
+change = 0
+
 # ============================================================================
 # Cistercian
 # ============================================================================
@@ -10018,7 +10183,7 @@ id = "cistercian"
 title = "Cistercian"
 called = "the Cistercian Mass"
 group = "Religious orders"
-about = "The Mass of the Cistercian Order as it drew closer to the Roman Missal."
+about = "The Mass of the Cistercian Order, from its first customs in the twelfth century to the Roman ceremonies of 1618 and the Roman Missal of our time."
 open = "1657.offertory"
 traditions = ["cistercian"]
 texts = "cistercian"
@@ -10034,6 +10199,11 @@ group = "Opening"
 id = "readings"
 name = "Readings"
 group = "Word"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
 
 [[uses.parts]]
 id = "offertory"
@@ -10060,12 +10230,27 @@ group = "Eucharistic Prayer"
 units = ["canon-of-the-season/*"]
 
 [[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
 id = "pater"
 name = "Our Father"
 original = "Pater noster"
 lang = "la"
 group = "Communion"
 units = ["communion/*"]
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
 
 [[uses.parts]]
 id = "holyweek"
@@ -10075,6 +10260,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "calendar"
 name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Cistercian, 1606
@@ -10219,6 +10414,224 @@ pin = "e46640779255"
 transition = "cistercian-1606-1657-revision"
 change = 5
 
+# ---- Cistercian, 1119
+
+[[events]]
+use = "cistercian"
+id = "1119"
+title = "The customs of Cîteaux"
+stages = ["orders-lyon:cistercian-customs"]
+
+# ---- Cistercian, 1210
+
+[[events]]
+use = "cistercian"
+id = "1210"
+title = "The monks bow at the lifting"
+stages = ["orders-lyon:cistercian-1210-bow"]
+
+# ---- Cistercian, 1232
+
+[[events]]
+use = "cistercian"
+id = "1232"
+title = "The host is shown"
+stages = ["orders-lyon:cistercian-1232-host"]
+
+# ---- Cistercian, 1261
+
+[[events]]
+use = "cistercian"
+id = "1261"
+title = "The cup is taken from the community"
+stages = ["orders-lyon:cistercian-1261-cup"]
+
+# ---- Cistercian, 1437
+
+[[events]]
+use = "cistercian"
+id = "1437"
+title = "The last helpers lose the cup"
+stages = ["orders-lyon:cistercian-1437-chapter"]
+
+# ---- Cistercian, 1444
+
+[[events]]
+use = "cistercian"
+id = "1444"
+title = "The cup is shown"
+stages = ["orders-lyon:cistercian-1444-cup"]
+
+# ---- Cistercian, 1618
+
+[[events]]
+use = "cistercian"
+id = "1618"
+title = "The chapter takes Rome’s ceremonies"
+stages = ["orders-lyon:cistercian-1618-chapter"]
+
+# ---- Cistercian, 1971
+
+[[events]]
+use = "cistercian"
+id = "1971"
+title = "The Roman Missal, with four customs kept"
+stages = ["western-orders-2026-12:cistercian-1965-1971-roman-adoption"]
+acts = ["latin-missal/cisterciense-cdw-1971"]
+
+[[changes]]
+use = "cistercian"
+part = "book"
+state = "first"
+says = "The Cistercians want one and the same Mass in all their houses, and write down its rules. The first form is put at about 1119. A model copy made about 1185 survives."
+pin = "fee463fac5e9"
+transition = "orders-lyon:rome-to-customs"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "confession"
+state = "first"
+says = "The priest prays before the altar, bowed low, and kisses it. Then he and his helpers confess their sins to each other below the step."
+pin = "e6a6eef9a99a"
+transition = "orders-lyon:rome-to-customs"
+change = 1
+
+[[changes]]
+use = "cistercian"
+part = "cup"
+state = "first"
+says = "The bread and the wine are made ready before the first reading. The priest himself pours the water into the wine."
+pin = "0d460ae01d5b"
+transition = "orders-lyon:rome-to-customs"
+change = 2
+
+[[changes]]
+use = "cistercian"
+part = "offertory"
+state = "first"
+says = "The deacon hands over the cup and the bread together, and the priest puts both down at once. Then he bows and prays; the rule gives no words."
+pin = "2579ae59c04e"
+transition = "orders-lyon:rome-to-customs"
+change = 3
+
+[[changes]]
+use = "cistercian"
+part = "raising"
+state = "first"
+says = "The priest lifts the host a little before he says “This is my body”, and then lays it down. The rule does not tell him to show it afterwards."
+pin = "34c99c051c36"
+transition = "orders-lyon:rome-to-customs"
+change = 4
+
+[[changes]]
+use = "cistercian"
+part = "communion"
+state = "first"
+says = "After the priest, others receive the host and then drink from the cup. When there are several, they use a tube."
+pin = "4fdee56d2962"
+transition = "orders-lyon:rome-to-customs"
+change = 5
+
+[[changes]]
+use = "cistercian"
+part = "end"
+state = "first"
+says = "After the dismissal the priest prays alone and kisses the altar. No blessing of the people and no last Gospel are named."
+pin = "1cc6bf00e166"
+transition = "orders-lyon:rome-to-customs"
+change = 6
+
+[[changes]]
+use = "cistercian"
+part = "raising"
+state = "added"
+says = "When the host is lifted, all the monks go down to the ground. They stay there until the cup has been consecrated."
+pin = "924d40f5a690"
+transition = "orders-lyon:customs-to-1210"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "raising"
+state = "rubric"
+says = "The host is now lifted after the words “This is my body”, so that it can be seen."
+pin = "f6d4e9480d2e"
+transition = "orders-lyon:1210-to-1232"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "communion"
+state = "removed"
+says = "Monks, lay brothers and nuns may no longer drink from the cup, because of “the dangers”. Only the priest and his helpers at the altar keep it."
+pin = "9fb263a1a436"
+transition = "orders-lyon:1232-to-1261"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "communion"
+state = "removed"
+says = "The priest’s helpers may no longer drink from the cup. Only the priest who says the Mass does."
+pin = "bc6ded2141a2"
+transition = "orders-lyon:1261-to-1437"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "raising"
+state = "rubric"
+says = "All the monks must kneel as soon as the host is lifted. People had been shocked to see them standing."
+pin = "1b6d972f2a16"
+transition = "orders-lyon:1261-to-1437"
+change = 1
+
+[[changes]]
+use = "cistercian"
+part = "raising"
+state = "added"
+says = "The cup is now lifted for all to see, like the host."
+pin = "a0c8d7be5623"
+transition = "orders-lyon:1437-to-1444"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "rubrics"
+state = "replaced"
+says = "Every Mass must now be said with Rome’s ceremonies. Almost all the gestures of the old Cistercian customs are given up."
+pin = "b293a11bfc51"
+transition = "orders-lyon:1617-to-1618"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "confession"
+state = "added"
+says = "The priest says the psalm “Judge me, God” before the confession, as at Rome."
+pin = "3978cc146381"
+transition = "orders-lyon:1617-to-1618"
+change = 1
+
+[[changes]]
+use = "cistercian"
+part = "book"
+state = "replaced"
+says = "The Cistercians give up their own Missal for the new Roman one."
+pin = "88f6b3b86632"
+transition = "orders-lyon:1871-to-roman-missal"
+change = 0
+
+[[changes]]
+use = "cistercian"
+part = "rubrics"
+state = "rubric"
+says = "Rome lets the monks keep a few customs of their own. One is a deep bow where others go down on one knee. Another is to make the cup ready before the priest goes to the altar."
+pin = "2ced4d8b7a05"
+transition = "orders-lyon:1871-to-roman-missal"
+change = 1
+
 # ============================================================================
 # Carthusian
 # ============================================================================
@@ -10228,7 +10641,7 @@ id = "carthusian"
 title = "Carthusian"
 called = "the Carthusian Mass"
 group = "Religious orders"
-about = "The Mass of the Carthusian monks."
+about = "The Mass of the Carthusian monks. It grew from the use of Lyon in the late eleventh century and has kept its short prayers, its silence and its end without a blessing."
 open = "1627.offertory"
 traditions = ["carthusian"]
 
@@ -10243,13 +10656,53 @@ name = "Creed"
 group = "Word"
 
 [[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
 id = "offertory"
 name = "Offertory"
 group = "Offering"
 
 [[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "The Canon"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of the Mass"
+group = "The whole book"
+
+[[uses.parts]]
 id = "prayers"
 name = "Prayers and prefaces"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Carthusian, 1627
@@ -10308,6 +10761,243 @@ state = "reworded"
 transition = "western-uses-orders-2026-11:carthusian-1981-to-2021-provisional"
 change = 0
 
+# ---- Carthusian, 1127
+
+[[events]]
+use = "carthusian"
+id = "1127"
+title = "Prior Guigo writes down the customs"
+stages = ["western-orders-2026-12:carthusian-1127-guigo"]
+acts = ["latin-missal/cartusiense-guigo-1133"]
+
+# ---- Carthusian, 1222
+
+[[events]]
+use = "carthusian"
+id = "1222"
+title = "The statutes of Prior Jancelin"
+stages = ["orders-lyon:carthusian-jancelin-1222"]
+
+# ---- Carthusian, 1259
+
+[[events]]
+use = "carthusian"
+id = "1259"
+title = "The old statutes describe the whole Mass"
+stages = ["orders-lyon:carthusian-statutes-1259"]
+
+# ---- Carthusian, 1500
+
+[[events]]
+use = "carthusian"
+id = "1500"
+title = "An English charterhouse"
+stages = ["orders-lyon:charterhouse-1500"]
+
+# ---- Carthusian, 1582
+
+[[events]]
+use = "carthusian"
+id = "1582"
+title = "The Ordinary of 1582"
+stages = ["latin-uses:carthusian-1582"]
+
+# ---- Carthusian, 1687
+
+[[events]]
+use = "carthusian"
+id = "1687"
+title = "Rome looks through the books"
+stages = ["orders-lyon:carthusian-1687-congregation"]
+
+# ---- Carthusian, 2021
+
+[[events]]
+use = "carthusian"
+id = "2021"
+title = "The Missal of 2021"
+stages = ["orders-lyon:carthusian-2021"]
+
+[[changes]]
+use = "carthusian"
+part = "book"
+state = "first"
+says = "The first Carthusians settle near Grenoble in 1084 and take over the Mass of that region, which followed the use of Lyon. This is what later scholars conclude; no Mass book of these first monks was found."
+pin = "7b46a6edd4de"
+transition = "orders-lyon:lyon-to-guigo"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "chant"
+state = "removed"
+says = "Prior Guigo takes out nearly all songs whose words are not from the Bible, and all added poems. A hermit, he explains, cannot spend much time on learning chant."
+pin = "090a2c672935"
+transition = "orders-lyon:agobard-to-guigo"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "rubrics"
+state = "first"
+says = "Mass is seldom sung in the Charterhouse, because the monks seek silence and solitude above all."
+pin = "598422e8fbc9"
+transition = "orders-lyon:rome-to-guigo"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "opening"
+state = "first"
+says = "The monks confess their sins before Mass begins. The customs name this only in passing and do not give the words."
+pin = "f33e19078117"
+transition = "orders-lyon:rome-to-guigo"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "communion"
+state = "first"
+says = "On the greatest feasts all the monks receive Communion, also from the cup. They drink through a tube of gold or silver."
+pin = "0ced04e18bd6"
+transition = "orders-lyon:rome-to-guigo"
+change = 2
+
+[[changes]]
+use = "carthusian"
+part = "raising"
+state = "first"
+says = "The host is lifted at the consecration, and the monks bow down to the ground. Their older customs do not speak of it."
+pin = "9208c17e5775"
+transition = "orders-lyon:guigo-to-jancelin"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "opening"
+state = "first"
+says = "The priest makes the confession at one corner of the altar, with his face to his seat. It begins with the verse “Set a guard, Lord, over my mouth”."
+pin = "3da71e78fef1"
+transition = "orders-lyon:jancelin-to-1259"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "cup"
+state = "first"
+says = "The deacon pours water into the wine. The priest says: “From the side of our Lord Jesus Christ came out blood and water for the forgiveness of sins.”"
+pin = "ab81349c9591"
+transition = "orders-lyon:jancelin-to-1259"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "first"
+says = "The priest lifts the cup and the bread together and says one short prayer for both, “In a humble spirit”."
+pin = "4350d8038f44"
+transition = "orders-lyon:jancelin-to-1259"
+change = 2
+
+[[changes]]
+use = "carthusian"
+part = "raising"
+state = "rubric"
+says = "The host is lifted high enough to be seen. The cup is lifted only a little."
+pin = "97824394327f"
+transition = "orders-lyon:jancelin-to-1259"
+change = 3
+
+[[changes]]
+use = "carthusian"
+part = "communion"
+state = "removed"
+says = "Only the priest drinks from the cup. Nothing is kept for the deacon, and the tube for drinking is no longer used."
+pin = "278f69eaa93e"
+transition = "orders-lyon:jancelin-to-1259"
+change = 4
+
+[[changes]]
+use = "carthusian"
+part = "end"
+state = "first"
+says = "Mass ends with a silent prayer of the priest. There is no blessing and no last Gospel."
+pin = "f215d7a0f162"
+transition = "orders-lyon:jancelin-to-1259"
+change = 5
+
+[[changes]]
+use = "carthusian"
+part = "chant"
+state = "first"
+says = "The choir sings “Lamb of God” after Communion, not before it."
+pin = "a4c3851f4984"
+transition = "orders-lyon:guigo-to-1259-chant"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "end"
+state = "added"
+says = "In an English charterhouse the priest says the beginning of John’s Gospel to himself while he folds the altar cloth. This was a local custom, not the rule of the Order."
+pin = "8a17056b7796"
+transition = "orders-lyon:statutes-to-charterhouse"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "canon"
+state = "first"
+says = "The priest spreads both hands over the bread and the cup at the words “This offering, therefore”."
+pin = "85e1894d0e7d"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "reworded"
+says = "Rome changes a few words of the prayer over the bread and the cup. “That it may be received by you today” becomes “in your sight today”."
+pin = "b41c831d2747"
+transition = "orders-lyon:missal-1679-to-1687"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "opening"
+state = "replaced"
+says = "All the monks say the short confession together. The old verse “Set a guard, Lord, over my mouth” is gone."
+pin = "3b14c199178a"
+transition = "orders-lyon:missal-1883-to-2021"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "canon"
+state = "added"
+says = "Other great prayers from the Roman Missal may take the place of the old Canon. Unless several priests celebrate together, the prayer is said so that no one hears the words."
+pin = "86889c588ea7"
+transition = "orders-lyon:missal-1883-to-2021"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "communion"
+state = "added"
+says = "The monks may drink from the cup again."
+pin = "3ceddc84fe45"
+transition = "orders-lyon:missal-1883-to-2021"
+change = 2
+
+[[changes]]
+use = "carthusian"
+part = "chant"
+state = "moved"
+says = "“Lamb of God” is sung three times before Communion. Part of it had been sung after Communion."
+pin = "a37748acca8a"
+transition = "orders-lyon:missal-1883-to-2021"
+change = 3
+
 # ============================================================================
 # Carmelite
 # ============================================================================
@@ -10317,9 +11007,44 @@ id = "carmelite"
 title = "Carmelite"
 called = "the Carmelite Mass"
 group = "Religious orders"
-about = "The Mass of the Carmelites of the ancient observance."
+about = "The Mass of the Carmelites of the ancient observance. It began with the use of Jerusalem, took much from the Dominicans, and ended in 1972."
 open = "1621.calendar"
 traditions = ["carmelite"]
+
+[[uses.parts]]
+id = "opening"
+name = "Prayers at the start"
+group = "Opening"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Prayers before Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "chant"
+name = "Sequences"
+group = "The whole book"
 
 [[uses.parts]]
 id = "feasts"
@@ -10329,6 +11054,11 @@ group = "The whole book"
 [[uses.parts]]
 id = "calendar"
 name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Carmelite, 1621
@@ -10375,6 +11105,270 @@ pin = "314c13d3fc6e"
 transition = "western-orders-2026-12:carmelite-1621-to-1866-savini"
 change = 0
 
+# ---- Carmelite, 1210
+
+[[events]]
+use = "carmelite"
+id = "1210"
+title = "The hermits of Mount Carmel"
+stages = ["orders-lyon:carmelite-hermits"]
+
+# ---- Carmelite, 1262
+
+[[events]]
+use = "carmelite"
+id = "1262"
+title = "The rule book now in Dublin"
+stages = ["orders-lyon:carmelite-dublin-ordinal"]
+
+# ---- Carmelite, 1312
+
+[[events]]
+use = "carmelite"
+id = "1312"
+title = "Sibert de Beka’s rule book"
+stages = ["western-uses-orders-2026-11:carmelite-1312-sibert"]
+acts = ["latin-missal/carmelitarum-sibert-1312"]
+
+# ---- Carmelite, 1328
+
+[[events]]
+use = "carmelite"
+id = "1328"
+title = "“Hail, holy Queen”"
+stages = ["orders-lyon:carmelite-salve-1328"]
+
+# ---- Carmelite, 1539
+
+[[events]]
+use = "carmelite"
+id = "1539"
+title = "The chapter of Vicenza"
+stages = ["orders-lyon:carmelite-vicenza-1539"]
+
+# ---- Carmelite, 1551
+
+[[events]]
+use = "carmelite"
+id = "1551"
+title = "Prior General Audet cuts the sequences"
+stages = ["orders-lyon:carmelite-audet-1551"]
+
+# ---- Carmelite, 1574
+
+[[events]]
+use = "carmelite"
+id = "1574"
+title = "The Missal of Venice"
+stages = ["latin-uses:carmelite-1574"]
+acts = ["latin-missal/carmelitarum-venetiis-1574"]
+
+# ---- Carmelite, 1587
+
+[[events]]
+use = "carmelite"
+id = "1587"
+title = "The reform approved by Rome"
+stages = ["western-orders-2026-12:carmelite-1584-1587-reform"]
+acts = ["latin-missal/carmelitarum-gregorius-xiii-1584"]
+
+# ---- Carmelite, 1680
+
+[[events]]
+use = "carmelite"
+id = "1680"
+title = "Elijah enters the confession"
+stages = ["orders-lyon:carmelite-elijah-1680"]
+
+# ---- Carmelite, 1972
+
+[[events]]
+use = "carmelite"
+id = "1972"
+title = "The Roman Missal is taken over"
+stages = ["western-orders-2026-12:carmelite-1972-roman-adoption"]
+acts = ["latin-missal/carmelitarum-cdw-1972"]
+
+[[changes]]
+use = "carmelite"
+part = "book"
+state = "first"
+says = "The first Carmelites, hermits on Mount Carmel, follow the use of the church of the Holy Sepulchre in Jerusalem. French clergy had brought it there, and it is close to that of Paris."
+pin = "22d2c57c9089"
+transition = "orders-lyon:rome-to-hermits"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "book"
+state = "replaced"
+says = "Now friars in Europe, the Carmelites take their directions for Mass almost word for word from the Dominicans. Who decided this, and when, is not recorded."
+pin = "32670da8f96f"
+transition = "orders-lyon:hermits-to-dublin"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "book"
+state = "replaced"
+says = "Sibert de Beka writes a new rule book and the general chapter in London makes it binding. It claims to restore the use of Jerusalem, but much of the Dominican Mass remains."
+pin = "c90059e23b52"
+transition = "orders-lyon:dublin-to-sibert"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "feasts"
+state = "first"
+says = "On ordinary Sundays from Easter to Advent the main Mass is the Mass of Easter Day. The Sunday’s own Mass is sung early in the morning."
+pin = "10dd72f411f6"
+transition = "orders-lyon:hermits-to-sibert-sundays"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "end"
+state = "added"
+says = "In Lombardy the friars are told to say “Hail, holy Queen”, the Salve Regina, after the blessing and before the beginning of John’s Gospel. By 1362 the whole Order must say it."
+pin = "6c3f1eb81587"
+transition = "orders-lyon:sibert-to-salve"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "feasts"
+state = "moved"
+says = "The Sunday’s own Mass becomes the main Mass again. The Mass of Easter, which had held that place, moves to the early morning."
+pin = "41198e6ebdd3"
+transition = "orders-lyon:sibert-to-vicenza"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "chant"
+state = "removed"
+says = "The head of the Order does away with the sequences, long poems sung before the Gospel. Only four or five are left. His reason is not known."
+pin = "346b49e2e070"
+transition = "orders-lyon:sibert-to-audet"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "feasts"
+state = "removed"
+says = "The early Mass of Easter on ordinary Sundays is given up."
+pin = "24de71b4d2a4"
+transition = "orders-lyon:vicenza-to-1574"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "cup"
+state = "first"
+says = "At a sung Mass the cup is made ready after the first reading, while the priest sits and watches."
+pin = "fa2dbcfcc0b6"
+transition = "orders-lyon:sibert-to-1574"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "offertory"
+state = "first"
+says = "The priest lifts the cup and the bread together and says one prayer for both, “Receive, holy Trinity”."
+pin = "0401ff478fa0"
+transition = "orders-lyon:sibert-to-1574"
+change = 1
+
+[[changes]]
+use = "carmelite"
+part = "raising"
+state = "first"
+says = "The priest bows, without kneeling, and lifts the host for all to see. The cup is lifted only a little."
+pin = "34c458b8f79d"
+transition = "orders-lyon:sibert-to-1574"
+change = 2
+
+[[changes]]
+use = "carmelite"
+part = "communion"
+state = "replaced"
+says = "The old prayer before Communion, “Hail, salvation of the world”, gives way to a Roman one."
+pin = "43e1d67ecf59"
+transition = "orders-lyon:sibert-to-1574"
+change = 3
+
+[[changes]]
+use = "carmelite"
+part = "end"
+state = "first"
+says = "The priest gives a blessing only where this is the custom of the country. The rule book of 1312 already said so."
+pin = "815c89a2d5d1"
+transition = "orders-lyon:sibert-to-1574"
+change = 4
+
+[[changes]]
+use = "carmelite"
+part = "raising"
+state = "rubric"
+says = "The priest kneels after each consecration and lifts the cup as high as the host, as at Rome."
+pin = "2187a3263737"
+transition = "orders-lyon:1574-to-1587"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "communion"
+state = "added"
+says = "The old prayer “Hail, salvation of the world” comes back, as the last of three prayers before Communion."
+pin = "dedb0b44d80f"
+transition = "orders-lyon:1574-to-1587"
+change = 1
+
+[[changes]]
+use = "carmelite"
+part = "opening"
+state = "first"
+says = "The priest says the psalm “Judge me, God” quietly on his way to the altar. The prayers there begin with “Give thanks to the Lord, for he is good”."
+pin = "86ee810fb2b4"
+transition = "orders-lyon:1574-to-1621-order"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "cup"
+state = "first"
+says = "At a Mass without singing the priest makes the cup ready before the Mass begins."
+pin = "64514d51b723"
+transition = "orders-lyon:1574-to-1621-order"
+change = 1
+
+[[changes]]
+use = "carmelite"
+part = "end"
+state = "rubric"
+says = "The priest gives the blessing at every Mass except one for the dead. In 1574 it had depended on the custom of the country."
+pin = "e8feb5288789"
+transition = "orders-lyon:1574-to-1621-order"
+change = 2
+
+[[changes]]
+use = "carmelite"
+part = "opening"
+state = "added"
+says = "The prophet Elijah, whom the Carmelites call their father, is now named in the confession."
+pin = "0471c5f8e840"
+transition = "orders-lyon:1621-to-1680"
+change = 0
+
+[[changes]]
+use = "carmelite"
+part = "book"
+state = "replaced"
+says = "The Carmelites give up their own Missal for the Roman one. Older friars may keep the old book when they say Mass without a congregation."
+pin = "8745a34f99b2"
+transition = "orders-lyon:1935-to-roman-missal"
+change = 0
+
 [[set_aside]]
 transition = "western-orders-2026-12:carmelite-1866-to-1935-doswald"
 change = 0
@@ -10389,14 +11383,44 @@ id = "premonstratensian"
 title = "Premonstratensian"
 called = "the Premonstratensian Mass"
 group = "Religious orders"
-about = "The Mass of the canons of Prémontré."
+about = "The Mass of the canons of Prémontré. Its old order was given up for the Roman one in 1622; some old ceremonies stayed or came back."
 open = "1622.communion"
 traditions = ["premonstratensian"]
+
+[[uses.parts]]
+id = "opening"
+name = "Prayers at the start"
+group = "Opening"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "raising"
+name = "Showing the host and the cup"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "The Canon"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "communion"
 name = "From the Our Father to Communion"
 group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
 
 [[uses.parts]]
 id = "chant"
@@ -10406,6 +11430,16 @@ group = "The whole book"
 [[uses.parts]]
 id = "feasts"
 name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Directions and rules"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
 group = "The whole book"
 
 # ---- Premonstratensian, 1622
@@ -10476,6 +11510,210 @@ use = "premonstratensian"
 part = "feasts"
 state = "added"
 transition = "western-uses-orders-2026-11:premon-1890-to-1936-provisional"
+change = 0
+
+# ---- Premonstratensian, 1130
+
+[[events]]
+use = "premonstratensian"
+id = "1130"
+title = "The same books for all houses"
+stages = ["orders-lyon:premon-1130-books"]
+
+# ---- Premonstratensian, 1485
+
+[[events]]
+use = "premonstratensian"
+id = "1485"
+title = "The old rule book is printed"
+stages = ["orders-lyon:premon-ordinary-1485"]
+
+# ---- Premonstratensian, 1578
+
+[[events]]
+use = "premonstratensian"
+id = "1578"
+title = "The last Missal before the Roman reform"
+stages = ["canonical-orders:premon-1578-embolism"]
+acts = ["latin-missal/praemonstratense-parisiis-1578"]
+
+# ---- Premonstratensian, 1949
+
+[[events]]
+use = "premonstratensian"
+id = "1949"
+title = "A new rule book"
+stages = ["orders-lyon:premon-ordinary-1949"]
+
+[[changes]]
+use = "premonstratensian"
+part = "book"
+state = "added"
+says = "Every house of the Order must have the same books. What stood in these first books is not known, for none has survived."
+pin = "61647e326e1e"
+transition = "orders-lyon:rome-to-premon"
+change = 0
+
+[[changes]]
+use = "premonstratensian"
+part = "book"
+state = "first"
+says = "Where this Mass came from is disputed. Scholars have named the Cistercians, the Rhineland, and the church of the Holy Sepulchre in Jerusalem."
+pin = "27391fc5e295"
+transition = "orders-lyon:rome-to-premon"
+change = 1
+
+[[changes]]
+use = "premonstratensian"
+part = "opening"
+state = "first"
+says = "The priest and his helpers confess their sins together, bowed before the altar. Then he kisses the Gospel book."
+pin = "e5b98bb075cd"
+transition = "orders-lyon:books-to-ordinary"
+change = 0
+
+[[changes]]
+use = "premonstratensian"
+part = "cup"
+state = "first"
+says = "The cup is filled early, with wine only. The deacon adds the water later, just before it is offered."
+pin = "5a8ad26f6c77"
+transition = "orders-lyon:books-to-ordinary"
+change = 1
+
+[[changes]]
+use = "premonstratensian"
+part = "offertory"
+state = "first"
+says = "The deacon hands over the bread and then the cup. The priest bows and says one prayer for both, “Receive, holy Trinity”."
+pin = "dfaa4729442d"
+transition = "orders-lyon:books-to-ordinary"
+change = 2
+
+[[changes]]
+use = "premonstratensian"
+part = "raising"
+state = "first"
+says = "The host is lifted so that those standing by can see it, and a bell is rung. The cup is lifted only a little."
+pin = "dcb9e97f86f5"
+transition = "orders-lyon:books-to-ordinary"
+change = 3
+
+[[changes]]
+use = "premonstratensian"
+part = "canon"
+state = "first"
+says = "After the consecration the priest spreads his arms wide, to recall Christ on the cross."
+pin = "25bf95264692"
+transition = "orders-lyon:books-to-ordinary"
+change = 4
+
+[[changes]]
+use = "premonstratensian"
+part = "communion"
+state = "first"
+says = "At Christmas, Easter and Pentecost the whole community drinks from the cup through a silver tube. The rule was printed about 1485, but by then it was probably no longer kept."
+pin = "90e234c91468"
+transition = "orders-lyon:books-to-ordinary"
+change = 5
+
+[[changes]]
+use = "premonstratensian"
+part = "end"
+state = "first"
+says = "Mass ends with a prayer that the priest says alone. No blessing and no last Gospel are named."
+pin = "bef13a3abedf"
+transition = "orders-lyon:books-to-ordinary"
+change = 6
+
+[[changes]]
+use = "premonstratensian"
+part = "opening"
+state = "added"
+says = "The priest says a verse of the psalm “Judge me, God” before the confession, not the whole psalm."
+pin = "77e0ab3d3924"
+transition = "orders-lyon:ordinary-to-1578"
+change = 0
+
+[[changes]]
+use = "premonstratensian"
+part = "cup"
+state = "added"
+says = "When water is mixed with the wine, the priest speaks of the blood and water that came from the side of Christ."
+pin = "aace747eb61d"
+transition = "orders-lyon:ordinary-to-1578"
+change = 1
+
+[[changes]]
+use = "premonstratensian"
+part = "offertory"
+state = "added"
+says = "The priest takes up the bread and the cup together with the words “I will take the bread of heaven and the cup of salvation”. The one prayer for both follows."
+pin = "25473b739e3a"
+transition = "orders-lyon:ordinary-to-1578"
+change = 2
+
+[[changes]]
+use = "premonstratensian"
+part = "raising"
+state = "first"
+says = "At “our daily bread” in the Our Father the priest shows the host once more, so that Christ may be adored. The Missal calls this the custom of the mother house, Prémontré."
+pin = "91e0a77c691a"
+transition = "orders-lyon:ordinary-to-1578"
+change = 3
+
+[[changes]]
+use = "premonstratensian"
+part = "end"
+state = "added"
+says = "The priest reads a Gospel after Mass, usually the beginning of John. No blessing is printed."
+pin = "bb829fc6248c"
+transition = "orders-lyon:ordinary-to-1578"
+change = 4
+
+[[changes]]
+use = "premonstratensian"
+part = "opening"
+state = "replaced"
+says = "The Roman opening is taken over, with the whole psalm “Judge me, God”. The confession also names Saint Augustine and Saint Norbert."
+pin = "74373043681d"
+transition = "orders-lyon:1578-to-1622-order"
+change = 0
+
+[[changes]]
+use = "premonstratensian"
+part = "offertory"
+state = "replaced"
+says = "The bread and the cup are offered one after the other, each with the Roman prayer. The old way of offering both together ends."
+pin = "6ca294dbcf4d"
+transition = "orders-lyon:1578-to-1622-order"
+change = 1
+
+[[changes]]
+use = "premonstratensian"
+part = "cup"
+state = "moved"
+says = "The wine and water are poured after the bread has been offered. Before, the cup was ready first."
+pin = "3b4580ade45d"
+transition = "orders-lyon:1578-to-1622-order"
+change = 2
+
+[[changes]]
+use = "premonstratensian"
+part = "end"
+state = "added"
+says = "The priest blesses the people once at the end, except at a Mass for the dead."
+pin = "e6961fd2057d"
+transition = "orders-lyon:1578-to-1622-order"
+change = 3
+
+[[changes]]
+use = "premonstratensian"
+part = "rubrics"
+state = "rubric"
+says = "A new rule book brings back some old ceremonies of the Order. The arms spread wide after the consecration do not return: they were thought too strange for a public church."
+pin = "205e92809451"
+transition = "orders-lyon:1936-to-1949"
 change = 0
 
 # ============================================================================
@@ -11005,9 +12243,39 @@ id = "lyon"
 title = "Lyon"
 called = "the Mass of Lyon"
 group = "Other Latin rites"
-about = "The Mass of the Church of Lyon."
+about = "The Mass of the Church of Lyon. It goes back to the Roman books of Charlemagne’s time. In 2020 it was sung in one church of the city; what has been allowed since 2021 is not known here."
 open = "1866.book"
 traditions = ["lyon-romano-lugdunense"]
+
+[[uses.parts]]
+id = "opening"
+name = "Prayers at the start"
+group = "Opening"
+
+[[uses.parts]]
+id = "cup"
+name = "Preparing the cup"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "pater"
+name = "Our Father"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "End of Mass"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "chant"
+name = "Songs of the Mass"
+group = "The whole book"
 
 [[uses.parts]]
 id = "feasts"
@@ -11095,6 +12363,174 @@ says = "New fruits are blessed on Saint James’s day, and grapes at the Transfi
 pin = "6936e0278c1a"
 transition = "regional-variants:lyon-1866-to-1902"
 change = 0
+
+# ---- Lyon, 814
+
+[[events]]
+use = "lyon"
+id = "814"
+title = "Bishop Leidrad’s reform"
+stages = ["orders-lyon:lyon-leidrad"]
+
+# ---- Lyon, 840
+
+[[events]]
+use = "lyon"
+id = "840"
+title = "Archbishop Agobard and the chant book"
+stages = ["orders-lyon:lyon-agobard"]
+
+# ---- Lyon, 1487
+
+[[events]]
+use = "lyon"
+id = "1487"
+title = "The first printed Missal"
+stages = ["regional-variants:lyon-1487"]
+acts = ["latin-missal/lugdunense-1487"]
+
+# ---- Lyon, 1718
+
+[[events]]
+use = "lyon"
+id = "1718"
+title = "A visitor in the cathedral"
+stages = ["orders-lyon:lyon-journey-1718"]
+
+[[changes]]
+use = "lyon"
+part = "chant"
+state = "replaced"
+says = "Bishop Leidrad tells Charlemagne that Lyon now sings as the emperor’s palace does. A cleric from Metz had helped him."
+pin = "7f6640a3fcc1"
+transition = "orders-lyon:admonition-to-leidrad"
+change = 0
+
+[[changes]]
+use = "lyon"
+part = "book"
+state = "first"
+says = "The use of Lyon goes back to the Roman books of Charlemagne’s time. An old story traces it to Saint Irenaeus and Saint John instead; later scholars do not accept this."
+pin = "ea45d47930be"
+transition = "orders-lyon:admonition-to-leidrad"
+change = 1
+
+[[changes]]
+use = "lyon"
+part = "chant"
+state = "removed"
+says = "Archbishop Agobard cuts out of the chant book whatever is not taken from the Bible. His examples are songs of the daily prayer; whether the songs of the Mass were changed too is not said."
+pin = "3373250e7d64"
+transition = "orders-lyon:leidrad-to-agobard"
+change = 0
+
+[[changes]]
+use = "lyon"
+part = "opening"
+state = "first"
+says = "The priest prays “Set a guard, Lord, over my mouth” and “Give thanks to the Lord, for he is good”. Then he confesses his sins."
+pin = "ed2a067690d9"
+transition = "orders-lyon:leidrad-to-1487"
+change = 0
+
+[[changes]]
+use = "lyon"
+part = "cup"
+state = "first"
+says = "It seems that the wine and water were poured at the start of Mass. The words recall the blood and water that came from the side of Christ."
+pin = "203a64ccf4b6"
+transition = "orders-lyon:leidrad-to-1487"
+change = 1
+
+[[changes]]
+use = "lyon"
+part = "offertory"
+state = "first"
+says = "The priest offers the cup with the prayer “In a humble spirit”. The Missal names no prayer for the bread; a manuscript of the thirteenth century has one for each."
+pin = "b309a6499517"
+transition = "orders-lyon:leidrad-to-1487"
+change = 2
+
+[[changes]]
+use = "lyon"
+part = "offertory"
+state = "first"
+says = "The bread and the cup are offered together with one prayer. The visitor adds that Carthusians, Carmelites and Dominicans do the same."
+pin = "dc7be1194d0d"
+transition = "orders-lyon:1620-to-journey"
+change = 0
+
+[[changes]]
+use = "lyon"
+part = "pater"
+state = "first"
+says = "In the Our Father the priest raises the host and the cup at the word “heaven” and lowers them at “earth”."
+pin = "1b8294b1ca85"
+transition = "orders-lyon:1620-to-journey"
+change = 1
+
+[[changes]]
+use = "lyon"
+part = "pater"
+state = "first"
+says = "The prayer that follows the Our Father, “Deliver us, Lord”, is sung aloud."
+pin = "b95a475f2cc2"
+transition = "orders-lyon:1620-to-journey"
+change = 2
+
+[[changes]]
+use = "lyon"
+part = "chant"
+state = "first"
+says = "The cathedral has no organ and no singing in several parts."
+pin = "03df727238e8"
+transition = "orders-lyon:1620-to-journey"
+change = 3
+
+[[changes]]
+use = "lyon"
+part = "end"
+state = "first"
+says = "In the cathedral no last Gospel is said at the altar, though the Missal prints one."
+pin = "867df978d750"
+transition = "orders-lyon:1620-to-journey"
+change = 4
+
+[[changes]]
+use = "lyon"
+part = "opening"
+state = "reworded"
+says = "The Roman confession and two Roman prayers come in. “Set a guard, Lord, over my mouth” stays, and the whole psalm “Judge me, God” is not taken over."
+pin = "c9f89c5c72cf"
+transition = "orders-lyon:1620-to-1737-order"
+change = 0
+
+[[changes]]
+use = "lyon"
+part = "cup"
+state = "moved"
+says = "The wine and water are poured at the offertory. Before, this seems to have been done at the start of Mass."
+pin = "46225140f19f"
+transition = "orders-lyon:1620-to-1737-order"
+change = 1
+
+[[changes]]
+use = "lyon"
+part = "offertory"
+state = "reworded"
+says = "The Missal now says that bread and cup are offered together. It gives two prayers, one of them, “This offering”, proper to Lyon."
+pin = "671a85290eb8"
+transition = "orders-lyon:1620-to-1737-order"
+change = 2
+
+[[changes]]
+use = "lyon"
+part = "offertory"
+state = "added"
+says = "At a sung Mass the deacon tells the priest: “Offer to God a sacrifice of praise.” The Dominicans had said the same words since the thirteenth century."
+pin = "68e4a768b879"
+transition = "orders-lyon:1620-to-1737-order"
+change = 3
 
 # ============================================================================
 # Glagolitic
@@ -15286,6 +16722,11 @@ transition = "hispanic-gallican:gregory-to-letters"
 change = 11
 why = "Nothing changed: the prayers of the Missale Gothicum already have the kiss of peace at this place, and that row tells it."
 
+[[set_aside]]
+transition = "orders-lyon:missal-1883-to-2021"
+change = 4
+why = "Nothing changed: Mass has ended with a silent prayer and without a blessing since the statutes of 1259, and that row tells it."
+
 [[uses]]
 id = "ordinariates"
 title = "Ordinariates (Anglican heritage)"
@@ -18572,4 +20013,88 @@ steps = [
   { at = "ireland/800.canon" },
   { at = "ireland/830.canon" },
   { at = "ireland/1125.canon" },
+]
+
+[[stories]]
+id = "one-offering"
+title = "Bread and cup offered together, with one prayer"
+one_sentence = "Carthusians, Dominicans, Premonstratensians, Carmelites and Lyon lifted the bread and the cup together with one prayer; two orders gave this up for the Roman way in the seventeenth century."
+certainty = "Each step was read in a book of that use, except Lyon, where a visitor describes it. Who began it is not known; the likeness does not show that one took it from another."
+steps = [
+  { at = "dominican/1256.offertory" },
+  { at = "carthusian/1259.offertory" },
+  { at = "premonstratensian/1485.offertory" },
+  { at = "carmelite/1574.offertory" },
+  { at = "lyon/1718.offertory" },
+  { at = "premonstratensian/1622.offertory" },
+  { at = "cistercian/1657.offertory", says = "Rome’s offertory" },
+]
+
+[[stories]]
+id = "monks-cup"
+title = "The monks lose the cup"
+one_sentence = "In the twelfth century monks drank from the cup through a tube; by 1437 only the priest did; in 2021 the Carthusians may drink from it again."
+certainty = "The rules are certain. How soon each house followed them is not known."
+steps = [
+  { at = "carthusian/1127.communion" },
+  { at = "cistercian/1119.communion" },
+  { at = "carthusian/1259.communion" },
+  { at = "cistercian/1261.communion" },
+  { at = "cistercian/1437.communion" },
+  { at = "carthusian/2021.communion" },
+]
+
+[[stories]]
+id = "host-and-cup-shown"
+title = "First the host is shown, the cup much later"
+one_sentence = "The orders began to show the host in the thirteenth century; most of them showed the cup only from the fifteenth or sixteenth on."
+certainty = "The Cistercian orders of 1210 to 1437 were read. That of 1444 and the Dominican date rest on later scholars."
+steps = [
+  { at = "cistercian/1119.raising" },
+  { at = "cistercian/1210.raising" },
+  { at = "carthusian/1222.raising" },
+  { at = "cistercian/1232.raising" },
+  { at = "dominican/1256.raising" },
+  { at = "cistercian/1444.raising" },
+  { at = "dominican/1551.raising" },
+  { at = "carmelite/1587.raising" },
+]
+
+[[stories]]
+id = "end-of-mass-orders"
+title = "A blessing and a Gospel at the end"
+one_sentence = "The oldest rules of the orders end the Mass without a last Gospel, and mostly without a blessing; most orders added both later. The Carthusians did not."
+certainty = "The older rules do not name them. That is not proof that no priest did it."
+steps = [
+  { at = "cistercian/1119.end" },
+  { at = "dominican/1256.end" },
+  { at = "carthusian/1259.end" },
+  { at = "carmelite/1574.end" },
+  { at = "premonstratensian/1578.end" },
+  { at = "dominican/1589.end" },
+  { at = "premonstratensian/1622.end" },
+]
+
+[[stories]]
+id = "lyon-to-charterhouse"
+title = "From Charlemagne’s palace to the Charterhouse"
+one_sentence = "Lyon took its singing from Charlemagne’s palace, its archbishop allowed only words of the Bible, and the Carthusians took over both the Mass and the rule."
+certainty = "Leidrad and Agobard say what they did. That the Carthusians followed them is the judgement of later scholars, who point to words that Guigo shares with Agobard."
+steps = [
+  { at = "lyon/814.chant" },
+  { at = "lyon/840.chant" },
+  { at = "carthusian/1127.book" },
+  { at = "carthusian/1127.chant" },
+]
+
+[[stories]]
+id = "carmelite-origins"
+title = "The Carmelites and their Mass: Jerusalem, the Dominicans, Rome"
+one_sentence = "They began with the use of Jerusalem, took over the Mass of the Dominicans, wanted to go back to Jerusalem, and in 1972 took the Roman Missal."
+certainty = "The likeness to the Dominican rules is close and certain. Who decided on the change, and when, is not recorded."
+steps = [
+  { at = "carmelite/1210.book" },
+  { at = "carmelite/1262.book" },
+  { at = "carmelite/1312.book" },
+  { at = "carmelite/1972.book" },
 ]

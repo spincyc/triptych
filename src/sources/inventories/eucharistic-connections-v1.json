@@ -494,6 +494,39 @@
       "certainty": "The quotations and the book were compared by Férotin in 1912, not again here.",
       "what_would_change_our_mind": "A proof that the letter was changed later to agree with the book.",
       "note": "The quarrel is told in the row of 794 on the page of Spain."
+    },
+    {
+      "id": "ol-chain-palace-charterhouse",
+      "title": "From Charlemagne’s palace to the Charterhouse",
+      "one_sentence": "Around 810 Bishop Leidrad brought the singing of the emperor’s palace to Lyon; in 1084 the first Carthusians settled in the region of Lyon and took over its Mass.",
+      "links": [
+        "ol-palace-to-lyon",
+        "ol-lyon-to-carthusian"
+      ],
+      "certainty": "The first step is told by Leidrad himself, for the singing. The second is the judgement of later scholars.",
+      "what_would_change_our_mind": "A Carthusian Mass book from before 1200 that agrees with Cluny or another church more than with Lyon."
+    },
+    {
+      "id": "ol-chain-bible-words",
+      "title": "Only words of the Bible may be sung",
+      "one_sentence": "Archbishop Agobard of Lyon laid down this rule before 840; about 1127 Guigo applied it to the Carthusian chant books.",
+      "links": [
+        "ol-agobard-to-guigo"
+      ],
+      "certainty": "Agobard’s rule was read. That Guigo took it from him is said by a Carthusian writer, who points to words that both use.",
+      "what_would_change_our_mind": "The Latin of Guigo’s preface, if its words turn out to be common phrases of the time."
+    },
+    {
+      "id": "ol-chain-carmelite",
+      "title": "Jerusalem and the Dominicans in the Carmelite Mass",
+      "one_sentence": "The Carmelite rule book of the later thirteenth century copies the Dominican directions; Sibert’s book of 1312 returns to Jerusalem in name, and keeps much of the Dominican Mass.",
+      "links": [
+        "ol-dominican-to-dublin",
+        "ol-dublin-to-sibert",
+        "holy-sepulchre-carmelite-reception"
+      ],
+      "certainty": "The likeness is close enough to show borrowing. How it came about is not recorded.",
+      "what_would_change_our_mind": "A Carmelite or Jerusalem book from before 1256 with the same directions."
     }
   ],
   "parallels": [
@@ -2098,6 +2131,81 @@
         }
       ],
       "note": "The three texts differ only in spelling and endings. Neale and Forbes print two other Roman prayers that each have a part of this one."
+    },
+    {
+      "id": "ol-par-water",
+      "title": "Blood and water from the side of Christ",
+      "relationship_ids": [
+        "ol-lyon-to-carthusian"
+      ],
+      "witnesses": [
+        {
+          "key": "carthusian",
+          "label": "Carthusian statutes, 1259",
+          "language": "la",
+          "locus": "first part, chapter 43, section 25",
+          "source_id": "rel-statutes-1510",
+          "read_from": "page image"
+        },
+        {
+          "key": "lyon",
+          "label": "Old Missals of Lyon, as quoted in 1859",
+          "language": "la",
+          "locus": "de Conny, pp. 89–90",
+          "source_id": "rel-conny-1859",
+          "read_from": "page text of the scan"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "carthusian": "De latere domini nostri iesu christi exiuit sanguis et aqua",
+            "lyon": "De latere Domini nostri Jesu Christi exivit sanguis et aqua"
+          },
+          "english": "From the side of our Lord Jesus Christ came out blood and water"
+        },
+        {
+          "text": {
+            "carthusian": "in remissionem peccatorum",
+            "lyon": "pro redemptione mundi, tempore passionis"
+          },
+          "english": "for the forgiveness of sins (Lyon: for the redemption of the world, at the time of the passion)"
+        }
+      ]
+    },
+    {
+      "id": "ol-par-immola",
+      "title": "What the deacon says at the offertory",
+      "relationship_ids": [
+        "ol-dominican-lyon-immola"
+      ],
+      "witnesses": [
+        {
+          "key": "dominican",
+          "label": "Dominican Order of Mass, thirteenth century",
+          "language": "la",
+          "locus": "Legg, p. 77",
+          "source_id": "rel-legg-tracts",
+          "read_from": "page text of the scan"
+        },
+        {
+          "key": "lyon",
+          "label": "Lyon Missals from 1737 on, as quoted in 1859",
+          "language": "la",
+          "locus": "de Conny, p. 91",
+          "source_id": "rel-conny-1859",
+          "read_from": "page text of the scan"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "dominican": "Immola deo sacrificium laudis et redde altissimo uota tua",
+            "lyon": "Immola Deo sacrificium laudis et redde altissimo vota tua"
+          },
+          "english": "Offer to God a sacrifice of praise, and pay your vows to the Most High"
+        }
+      ]
     }
   ],
   "families": [
