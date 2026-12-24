@@ -371,7 +371,7 @@
       const cycleOption = dimension.querySelector('[value="lectionary-cycle"]');
       cycleOption.disabled = cycles.length < 2;
       [primary, peer].forEach(function (control) {
-        control.replaceChildren(new Option('Choose a held cycle', ''));
+        control.replaceChildren(new Option('Choose a year', ''));
         cycles.forEach(function (cycle) { control.appendChild(new Option(input.T.cycleLabel(cycle), cycle)); });
       });
       const alternatives = heldAlternatives(input.runtime.result);

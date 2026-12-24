@@ -307,11 +307,11 @@
 
   function outcomeMetadata(mode, outcomeClass) {
     const labels = {
-      loading: 'selection loading',
-      invalid: 'explicit state rejected',
-      deferred: 'valid state deferred',
-      unresolved: 'valid state unresolved',
-      unrenderable: 'valid selection unrenderable'
+      loading: 'loading',
+      invalid: 'this link cannot be opened',
+      deferred: 'not ready yet',
+      unresolved: 'not settled',
+      unrenderable: 'cannot be shown'
     };
     return ['Day', modeLabel(mode), labels[outcomeClass] || outcomeClass]
       .filter(Boolean).join(' · ');
@@ -643,7 +643,7 @@
     const selection = T.el('section', 'details-section');
     selection.appendChild(T.el('h3', null, 'On this page'));
     selection.appendChild(definitionList([
-      ['Date', state.civilDate],
+      ['Date', longDate(state.civilDate, Model.weekdayOf(state.civilDate))],
       ['Missal', T.missalLabel(missal)],
       ['About this missal', missal && missal.qualification],
       ['Region', window.TriptychSourceChoiceControls.regionWords(T, runtime.branch && runtime.branch.option)],

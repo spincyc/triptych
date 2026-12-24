@@ -780,7 +780,7 @@ window.Triptych = (function () {
 
   /** The name of a book, without what the records say of the copy that was read. */
   function bookLabel(label) {
-    return String(label || '').replace(/, (?:Latin facsimile|pre-reform Latin witness|digital reproduction|historical Latin chant)$/, '');
+    return cleanWitnessDisplayLabel(label).replace(/, (?:Latin facsimile|pre-reform Latin witness|digital reproduction|historical Latin chant)$/, '');
   }
 
   function formatLocator(raw) {
@@ -2519,8 +2519,26 @@ window.Triptych = (function () {
     return String(label || '')
       .replace(/\s*\(Internet Archive delivery locator[^)]*\)/gi, '')
       .replace(/Cummiskey,(\d{4})/g, 'Cummiskey, $1')
+      // The name of the book stays; what the records say of the copy does not.
+      .replace(/^(?:Antecedent English \([^)]*\)|Historical antecedent English|Historical English): /, '')
+      .replace(/, revised 1945 expression, (?:title-dated|actual) 1946 Benziger printing/, ', 1945 revision, printed 1946 (Benziger)')
+      .replace(/; separately identified page-image witness$/, '')
+      .replace(/: English carried over Holy See Latin of 1931-1975 admitted on the qualified-public-domain basis$/, ', for Latin texts of 1931–1975')
+      .replace(/(Lefebvre) O\.S\.B\.; [^)]*catalogue-supported 1925; English prayer translator unnamed/, '$1, about 1925; translator not named')
+      .replace(/ · qualified source basis$/, ', from Latin published on a qualified basis')
       .replace(/\s{2,}/g, ' ')
       .trim();
+  }
+
+  const RIGHTS_WORDS = Object.freeze({
+    'public-domain': 'In the public domain',
+    'qualified-public-domain': 'Published on a qualified basis',
+    'project-created': 'Our own work'
+  });
+
+  /** The standing of a text's rights, in words. */
+  function rightsWords(value) {
+    return value ? RIGHTS_WORDS[value] || titleCase(String(value).replace(/-/g, ' ')) : null;
   }
 
   function coverageWitnesses(report, language) {
@@ -5895,7 +5913,7 @@ window.Triptych = (function () {
     selectedOrdinaryCoverageUnits: selectedOrdinaryCoverageUnits,
     ordinaryWitnessLinks: ordinaryWitnessLinks,
     summarizeCoverage: summarizeCoverage,
-    coverageWitnesses: coverageWitnesses,
+    coverageWitnesses: coverageWitnesses, rightsWords: rightsWords,
     executionWitnesses: executionWitnesses,
     coverageSummaryText: coverageSummaryText,
     coverageNoticeText: coverageNoticeText,

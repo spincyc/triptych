@@ -27,6 +27,7 @@ globalThis.document = { createDocumentFragment() { return new Node('fragment'); 
 globalThis.Triptych = {
   el(tag, className, value) { return new Node(tag, className, value); },
   titleText(row) { return row.name; },
+  rightsWords(value) { return value; },
   titleNode(tag, row, className) { return new Node(tag, className, row.name); },
   renderProper(proper, _bible, _fragments, options) {
     rendered.push({proper, options});

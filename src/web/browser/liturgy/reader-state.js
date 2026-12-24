@@ -1620,7 +1620,7 @@
         if (parsed.recognized.compare !== 'recension') {
           errors.push(issue(
             'comparison-dimension', 'compare',
-            'Day Compare currently supports recension only', 'url'
+            'Only two missals can be compared for a day', 'url'
           ));
         } else if (!knownId(context.missals, peer) || peer === missal) {
           errors.push(issue(

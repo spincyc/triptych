@@ -71,7 +71,7 @@
     wrapper.appendChild(T.el(held.heading || 'h2', null,
       T.massPartName(event.heading || event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
     wrapper.appendChild(T.el('p', 'cycle-choice-note',
-      'Several cycles are held. They remain separate below until one is chosen.'));
+      'The texts of several years are here. All are shown below until you choose one.'));
     const controls = T.el('div', 'cycle-choice-controls');
     controls.setAttribute('role', 'group');
     controls.setAttribute('aria-label', 'Choose a cycle for ' + (event.editionSlotLabel || proper.name || 'this Proper'));

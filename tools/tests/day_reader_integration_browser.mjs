@@ -1715,11 +1715,11 @@ async function runAssertions(cdp, base) {
 
   await test('fresh and transitioned outcomes commit identical deterministic mode chrome', async () => {
     const cases = [
-      ['invalid Eucharistic Prayer', STATES.invalidPrayer, 'missal', 'invalid', 'invalid', /explicit state rejected/i],
+      ['invalid Eucharistic Prayer', STATES.invalidPrayer, 'missal', 'invalid', 'invalid', /this link cannot be opened/i],
       ['typed before-frame rite', STATES.ashBeforeFrame, 'missal', 'unresolved', 'unresolved', /1962/],
       ['Why apparatus', STATES.why, 'missal', 'ready', 'ready', /1962/],
       ['one regional branch', STATES.territorialCorpus, 'read', 'unresolved', 'unresolved', /Tenth Sunday in Ordinary Time|Dominica X per annum/],
-      ['invalid Ordinary value', STATES.invalidOrdinary, null, 'invalid', 'invalid', /Mode unavailable.*explicit state rejected/i],
+      ['invalid Ordinary value', STATES.invalidOrdinary, null, 'invalid', 'invalid', /Mode unavailable.*this link cannot be opened/i],
       ['ready Read', STATES.roman, 'read', 'ready', 'ready', /1962/],
       ['ready Missal', STATES.romanMissal, 'missal', 'ready', 'ready', /1962/]
     ];
@@ -1782,7 +1782,7 @@ async function runAssertions(cdp, base) {
       ]);
       assert.equal(direct.title, 'Selection unavailable');
       assert.equal(direct.date, '');
-      assert.match(direct.metadata, /Mode unavailable.*explicit state rejected/i);
+      assert.match(direct.metadata, /Mode unavailable.*this link cannot be opened/i);
       assert.deepEqual(direct.events, []);
       assert.deepEqual(direct.contents, []);
       assert.equal(direct.state, null);
@@ -2104,8 +2104,8 @@ async function runAssertions(cdp, base) {
       if (is1962) {
         assert.equal(day.ids.indexOf('ordinary-element/canon/communicantes-pentecoste') + 1,
           day.ids.indexOf('ordinary-element/canon/communicantes-continuatio'));
-        assert.doesNotMatch(day.text, /The appointed proper Canon form is not held here — not in this source edition/);
-        assert.doesNotMatch(day.text, /Held English lacks the 1962 Saint Joseph clause — not in this source edition/);
+        assert.doesNotMatch(day.text, /The proper form of the Canon for this day is not here/);
+        assert.doesNotMatch(day.text, /The old English does not name Saint Joseph/);
         const continuation = await evaluate(cdp,
           `dayReaderDebug.semantic.events.find(row => row.id === 'ordinary-element/canon/communicantes-continuatio').selected`);
         assert.equal(continuation.availability, 'held');
@@ -2129,7 +2129,7 @@ async function runAssertions(cdp, base) {
         assert.match(preface.note[0], /vigil of Pentecost/);
         assert.ok(preface.opening > 40, JSON.stringify(preface));
       } else {
-        assert.doesNotMatch(day.text, /The appointed proper Canon form is not held here — not in this source edition/);
+        assert.doesNotMatch(day.text, /The proper form of the Canon for this day is not here/);
         const properCanon = await evaluate(cdp,
           `dayReaderDebug.semantic.events.find(row => row.id === 'ordinary-element/canon/communicantes-pentecoste').selected`);
         assert.equal(properCanon.availability, 'held');
@@ -2155,12 +2155,12 @@ async function runAssertions(cdp, base) {
     assert.match(unavailableLatin, /Sacerdos paratus cum ingreditur ad altare/);
     // 2026-10-19 (C2 G6): both not-in-the-1962-ordo orations are excluded,
     // so that reason no longer stands at any emitted element.
-    assert.doesNotMatch(unavailableLatin, /This older oration is outside the 1962 Ordinary — not in this source edition/);
+    assert.doesNotMatch(unavailableLatin, /This older prayer is not in the 1962 Order of Mass/);
     // 2026-10-19 (C2 Preface directions): the Sunday's printed Trinity
     // Preface is appointed, so no typed "appointment not established" stands.
-    assert.doesNotMatch(unavailableLatin, /This day’s Ordinary appointment is not established — appointment not yet modeled/);
+    assert.doesNotMatch(unavailableLatin, /It is not settled whether this part is used on this day/);
     assert.match(unavailableLatin, /Qui cum unigenito Filio tuo/);
-    assert.match(unavailableLatin, /1861 lay missal.s own apparatus/);
+    assert.match(unavailableLatin, /A note of the 1861 hand missal/);
     assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
     await navigateCandidate(cdp, base, STATES.partial);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');

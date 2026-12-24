@@ -189,18 +189,18 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertIn("Choose a Mass form  [s]", _text(app, styles=False))
             await pilot.press("s")
             self.assertEqual([label for _, label in app.screen.options],
-                             ["First formulary", "Second formulary", "Third formulary"])
+                             ["First Mass", "Second Mass", "Third Mass"])
             self.assertIsNone(app.screen.query_one(OptionList).highlighted)
             await pilot.press("home", "down", "enter")
             await self.settle(app, pilot)
-            self.assertIn("Second formulary  [s] change form", _text(app, styles=False))
+            self.assertIn("Second Mass  [s] change form", _text(app, styles=False))
             await pilot.press("s")
             self.assertEqual([label for _, label in app.screen.options],
-                             ["First formulary", "Second formulary (selected)", "Third formulary"])
+                             ["First Mass", "Second Mass (selected)", "Third Mass"])
             await pilot.press("escape", "f")
             await self.settle(app, pilot)
             listing = app.query_one("#propers-list", OptionList)
-            self.assertIn("Second formulary", str(listing.highlighted_option.prompt))
+            self.assertIn("Second Mass", str(listing.highlighted_option.prompt))
 
     async def test_christmas_form_change_discards_only_the_previous_forms_proper_choice(self) -> None:
         from textual.widgets import OptionList

@@ -161,7 +161,7 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("function failedBranchDocument(branch, prefix, error)", source)
         self.assertIn("if (branchFailures === rendered.length)", source)
         self.assertIn("throw branchErrors[0]", source)
-        self.assertIn("invalid: 'explicit state rejected'", source)
+        self.assertIn("invalid: 'this link cannot be opened'", source)
         self.assertNotIn("Read candidate limitation", source)
 
     def test_accessible_continuous_and_print_presentation_is_bounded(self) -> None:

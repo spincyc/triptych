@@ -246,7 +246,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertIn("event.selected.kind === 'cycle-alternatives'", source)
         self.assertIn("event.selected.alternatives.forEach", source)
         self.assertIn("cycle: alternative.cycle", source)
-        self.assertIn("Several cycles are held. They remain separate", source)
+        self.assertIn("The texts of several years are here. All are shown", source)
         self.assertIn("Adapters.adaptPropers", source)
         self.assertNotIn("alternatives.join", source)
         self.assertNotIn("Object.keys(proper.cycles)[0]", source)
@@ -340,7 +340,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "selectedForm && 'Form: '",
             "function translationWitnessRow(structure, id)",
             "versionLabel(state) + ': '",
-            "'Rights: ' + rightsLabel(witness.rights)",
+            "'Rights: ' + T.rightsWords(witness.rights)",
             "['Mass form', selectedForm",
             "[versionLabel(state), witnessId",
             "['Rights in the translation', witness",

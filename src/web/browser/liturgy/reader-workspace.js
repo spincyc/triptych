@@ -1096,7 +1096,7 @@
         const bits = [];
         if (item.countText) bits.push(item.countText);
         if (item.detail) bits.push(item.detail);
-        else if (item.rights) bits.push(humanRights(item.rights));
+        else if (item.rights) bits.push(win.Triptych.rightsWords(item.rights));
         meta.textContent = bits.join(' · ');
         if (bits.length) card.appendChild(meta);
 
@@ -1785,7 +1785,7 @@
       const active = snap.witnesses.active;
       const rows = [
         ['Translation', active.title || active.shortTitle],
-        ['Translation rights', active.rights ? humanRights(active.rights) : null],
+        ['Translation rights', win.Triptych.rightsWords(active.rights)],
         ['About this translation', active.note || null]
       ].filter(function (pair) { return Boolean(pair[1]); });
       let cursor = insertAfter;

@@ -253,10 +253,6 @@
     ) || null : null;
   }
 
-  function rightsLabel(value) {
-    return value ? T.titleCase(String(value).replace(/-/g, ' ')) : null;
-  }
-
   /** Shared with Day, so both entrances state the same recension caveat. */
   function recensionContext(structure, mass) {
     return T.recensionContext(structure, mass, editionName);
@@ -585,7 +581,7 @@
       explanation: 'The reader did not substitute another missal, type, formulary, Bible, language, cycle, alternative, or witness.' }));
     T.showTitle(title, 'Selection unavailable');
     typeLine.textContent = '';
-    metaLine.textContent = 'Propers · explicit state rejected';
+    metaLine.textContent = 'Propers · this link cannot be opened';
     coverageNotice.hidden = true;
     document.title = 'Selection unavailable — Propers — Triptych';
     window.propersReaderDebug.error = (errors || []).map(function (row) {
@@ -934,8 +930,8 @@
       cycle
     ].filter(Boolean).join(' · ');
     setSourceContext([
-      witnessId && versionLabel(state) + ': ' + (witness && witness.label || witnessId),
-      witness && witness.rights && 'Rights: ' + rightsLabel(witness.rights),
+      witnessId && versionLabel(state) + ': ' + (witness && T.bookLabel(witness.label) || 'not named'),
+      witness && witness.rights && 'Rights: ' + T.rightsWords(witness.rights),
       ...recensionLines(recension)
     ]);
     const notice = result.partialReading ? null : coverageMessage(result, mass, runtime.structure);
@@ -1193,7 +1189,7 @@
         });
       }
     });
-    return cycles.length ? 'Choice unresolved: ' + cycles.map(T.cycleLabel).join(', ') : 'Not applicable';
+    return cycles.length ? 'Not chosen yet: ' + cycles.map(T.cycleLabel).join(', ') : 'Not applicable';
   }
 
   function coverageSummary(result, mass, structure) {
@@ -1241,7 +1237,7 @@
       ['Scripture', bible?.label || state.bible.id],
       ['Prayers', T.languageName(state.languages.orations)],
       [versionLabel(state), witnessId && (witness?.public_label || witness?.label || 'Not known')],
-      ['Rights in the translation', witness && rightsLabel(witness.rights)],
+      ['Rights in the translation', witness && T.rightsWords(witness.rights)],
       ['About this translation', witness && (witness.public_note || T.plainNote(witness.caution))],
       ['Cycle', runtime.result ? cycleSummary(runtime.result, state) : 'Not selected'],
       ['Texts taken from', recension?.textSource],
@@ -1334,7 +1330,7 @@
       readerShell.setContents([]);
       T.showTitle(title, 'Loading the Mass…');
       typeLine.textContent = '';
-      metaLine.textContent = 'Propers · selection loading';
+      metaLine.textContent = 'Propers · loading';
       document.title = 'Propers — Triptych';
       coverageNotice.textContent = '';
       coverageNotice.hidden = true;

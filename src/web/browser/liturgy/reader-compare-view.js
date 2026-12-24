@@ -318,7 +318,7 @@
     if (projected.dimension === 'bible-edition') sides.forEach(function (side) {
       intro.appendChild(T.el('p', 'compare-evidence',
         'Bible: ' + (side.bible.label || side.bible.id) + ' · ' + side.bible.edition + ' · ' +
-        T.numberingLabel(side.bible) + ' · Rights: ' + side.bible.rights));
+        T.numberingLabel(side.bible) + ' · Rights: ' + T.rightsWords(side.bible.rights)));
     });
     if (['translation-witness', 'bible-edition'].includes(projected.dimension)) {
       const formId = input.view.sides[0].result.resolved.form || 'main';
@@ -397,7 +397,7 @@
           column.appendChild(T.el('p', 'compare-evidence',
             ((cell.bibleCitations || []).length ? '' : 'No Bible passage in this part · ') + T.numberingLabel(side.bible) +
             (side.bible.psalter ? ' · ' + side.bible.psalter + ' psalter' : '') +
-            ' · ' + T.languageName(side.bible.language) + ' · Rights: ' + side.bible.rights));
+            ' · ' + T.languageName(side.bible.language) + ' · Rights: ' + T.rightsWords(side.bible.rights)));
           const refused = (cell.bibleCitations || []).filter(function (citation) { return citation.state === 'refused'; });
           column.dataset.bibleCitations = !(cell.bibleCitations || []).length ? 'not-scriptural' : refused.length ? 'refused' : 'resolved';
           if (refused.length) column.appendChild(T.el('p', 'compare-status',
