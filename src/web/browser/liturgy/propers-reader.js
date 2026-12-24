@@ -886,6 +886,11 @@
     if (votiveChooser) fragment.appendChild(votiveChooser);
     const januaryChooser = Choices.januaryPrayerChooser({T: T, mass: mass, state: state});
     if (januaryChooser) fragment.prepend(januaryChooser);
+    const before = mass.preceding_service && runtime.structure.masses.find(function (one) {
+      return one.key === mass.preceding_service.mass;
+    });
+    Choices.attachServiceLinks(T, fragment, mass, runtime.structure, state, before && {
+      calendar: runtime.structure.calendar, kind: before.kind, mass: before.key, label: mass.preceding_service.label });
     Choices.attachMemorialPrayers({T: T, root: fragment, mass: mass,
       structure: runtime.structure, state: state, bible: bible, fragments: held, load: load, bibles: runtime.bibles});
     const properOf = function (event) { return mass.propers[sourceIndex(event)]; };

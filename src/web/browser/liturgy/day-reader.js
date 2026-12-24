@@ -1526,15 +1526,7 @@
 
     window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
       id => T.missalLabel(missalRow(id)), prefix);
-    if (result.precedingService) {
-      const service = result.precedingService;
-      const link = T.el('a', null, 'Open the preceding ' + service.label);
-      link.dataset.precedingService = service.mass;
-      link.href = window.TriptychSourceChoiceControls.precedingServiceHref(service, state);
-      const line = T.el('p', 'missal-rite-source');
-      line.appendChild(link);
-      documentFragment.prepend(line);
-    }
+    window.TriptychSourceChoiceControls.attachServiceLinks(T, documentFragment, mass, structure, state, result.precedingService);
 
     const notice = result.partialReading ? null : coverageMessage(result);
     return {

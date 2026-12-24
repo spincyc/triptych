@@ -341,7 +341,7 @@ async function testPrecedingPalmService(cdp, base) {
         .map(node => node.value || node.dataset.dayAppointment)
     }))()`);
     assert.equal(host.links, 1, mode);
-    assert.equal(host.label, 'Open the preceding Blessing and Procession of Palms');
+    assert.equal(host.label, 'Blessing and Procession of Palms');
     assert.ok(!host.candidates.includes(service));
     await click(cdp, control);
     await waitFor(cdp, `window.propersReaderDebug?.ready && propersReaderDebug.outcome === 'ready' &&
@@ -357,6 +357,15 @@ async function testPrecedingPalmService(cdp, base) {
       ['roman-pre-1955', 'seasonal', service, mode], 'the reader keeps the mode');
     assert.deepEqual(destination.readings, Array.from({length: 27},
       (_, index) => 'proper/roman-pre-1955/blessing-of-palms/' + String(index + 1).padStart(3, '0')));
+    // The blessing leads on to its Mass, which stands after the last text.
+    const onward = await evaluate(cdp, `(() => {
+      const link = document.querySelector('a[data-following-mass="palm-sunday"]');
+      const texts = [...document.querySelectorAll('#reader-document [data-semantic-event-id]')];
+      return { hash: Object.fromEntries(new URL(link.href).hash.slice(1).split('&').map(row => row.split('='))),
+        after: texts.every(node => node.compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING) };
+    })()`);
+    assert.deepEqual([onward.hash.missal, onward.hash.mass, onward.hash.mode, onward.after],
+      ['roman-pre-1955', 'palm-sunday', mode, true]);
     await evaluate(cdp, 'history.back(); true');
     await waitFor(cdp, `location.href === ${JSON.stringify(host.href)} && window.dayReaderDebug?.ready &&
       document.querySelectorAll('${control}').length === 1`, 'return to Palm Sunday Mass');
