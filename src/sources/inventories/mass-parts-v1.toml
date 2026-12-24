@@ -20722,14 +20722,43 @@ pin = "b579700046ad"
 transition = "sources-of-1970:paris-books-end-step"
 change = 0
 
+# ============================================================================
+# How the Roman Missal came to be
+# ============================================================================
+
 [[uses]]
 id = "sacramentaries"
-title = "The first Mass books"
-called = "the Mass in the oldest Roman and Frankish books"
+title = "How the Roman Missal came to be"
+called = "the Mass in the old Roman Mass books"
 group = "Roman"
-about = "Sacramentaries of the eighth and ninth centuries, before the Missal as we know it."
-open = "830.feasts"
-traditions = ["early-western-frankish-gelasian", "early-western-gregorian"]
+about = "How the prayers of the Roman Mass were gathered into one book: from the first collections through the books of Charlemagne’s time to the first printed Missal of 1474."
+open = "1474.prayers"
+traditions = ["early-western-frankish-gelasian", "early-western-gregorian", "early-roman-books-2026-12:roman-book", "early-western-roman-libelli", "early-western-old-gelasian", "western-collations-2026-12:roman-first-plenary-missals", "western-collations-2026-12:lateran-basilica"]
+
+[[uses.parts]]
+id = "collect"
+name = "Opening prayer"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings and songs"
+group = "Word"
+
+[[uses.parts]]
+id = "preface"
+name = "Preface"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "over-people"
+name = "Prayer over the people"
+group = "Conclusion"
 
 [[uses.parts]]
 id = "feasts"
@@ -20744,6 +20773,31 @@ group = "The whole book"
 [[uses.parts]]
 id = "book"
 name = "The altar book"
+group = "The whole book"
+
+[[uses.parts]]
+id = "prayers"
+name = "Where the prayers come from"
+group = "The whole book"
+
+[[uses.parts]]
+id = "sundays"
+name = "Ordinary Sundays"
+group = "The whole book"
+
+[[uses.parts]]
+id = "holyweek"
+name = "Good Friday"
+group = "The whole book"
+
+[[uses.parts]]
+id = "saints-prayer"
+name = "The prayer of All Saints"
+group = "The whole book"
+
+[[uses.parts]]
+id = "needs"
+name = "Masses for needs and for free days"
 group = "The whole book"
 
 # ---- The first Mass books, 780
@@ -20778,7 +20832,7 @@ change = 1
 use = "sacramentaries"
 id = "800"
 title = "The Sacramentary of Saint Gall 348"
-stages = ["early-western-round2-stgall348"]
+stages = ["early-western-round2-stgall348", "early-roman-books-2026-12:st-gall"]
 
 [[changes]]
 use = "sacramentaries"
@@ -20795,7 +20849,7 @@ change = 0
 use = "sacramentaries"
 id = "830"
 title = "The pope’s book with a Frankish supplement"
-stages = ["early-western-round2-gregorian-ottob313"]
+stages = ["early-western-round2-gregorian-ottob313", "early-roman-books-2026-12:supplement"]
 
 [[changes]]
 use = "sacramentaries"
@@ -20830,6 +20884,905 @@ state = "added"
 says = "The supplement follows the pope’s book, without the note “Hucusque” (“up to this point”) that introduces it in other copies."
 pin = "2a40648b30ca"
 transition = "early-western-round2-hadrianum-to-reg337"
+change = 0
+
+# ---- How the Roman Missal came to be, 496
+
+[[events]]
+use = "sacramentaries"
+id = "496"
+title = "A pope is said to write prayers for Mass"
+stages = ["early-roman-books-2026-12:gelasius-prayers"]
+
+# ---- How the Roman Missal came to be, 600
+
+[[events]]
+use = "sacramentaries"
+id = "600"
+title = "The Verona collection of Mass prayers"
+stages = ["early-roman-books-2026-12:verona", "early-western-round2-veronense"]
+
+# ---- How the Roman Missal came to be, 750
+
+[[events]]
+use = "sacramentaries"
+id = "750"
+title = "The Old Gelasian book"
+stages = ["early-roman-books-2026-12:old-gelasian", "early-western-round2-old-gelasian"]
+
+# ---- How the Roman Missal came to be, 804
+
+[[events]]
+use = "sacramentaries"
+id = "804"
+title = "Alcuin sends out Masses for the days of the week"
+stages = ["early-roman-books-2026-12:alcuin-votive-masses"]
+
+# ---- How the Roman Missal came to be, 812
+
+[[events]]
+use = "sacramentaries"
+id = "812"
+title = "The pope’s own book, as copied at Cambrai"
+stages = ["early-roman-books-2026-12:popes-book", "early-western-round2-cambrai"]
+
+# ---- How the Roman Missal came to be, 850
+
+[[events]]
+use = "sacramentaries"
+id = "850"
+title = "Pages added to the book of Saint Gall"
+stages = ["early-roman-books-2026-12:st-gall-leaves"]
+
+# ---- How the Roman Missal came to be, 1000
+
+[[events]]
+use = "sacramentaries"
+id = "1000"
+title = "The first books with everything in one volume"
+stages = ["early-roman-books-2026-12:full-missals", "western-collations-2026-12:first-plenary-missals"]
+
+# ---- How the Roman Missal came to be, 1100
+
+[[events]]
+use = "sacramentaries"
+id = "1100"
+title = "The old Mass book of the Lateran"
+stages = ["early-roman-books-2026-12:lateran", "western-collations-2026-12:lateran-missal"]
+
+# ---- How the Roman Missal came to be, 1474
+
+[[events]]
+use = "sacramentaries"
+id = "1474"
+title = "The first printed Roman Missal"
+stages = ["early-roman-books-2026-12:missal-1474"]
+
+# ---- How the Roman Missal came to be, 1485
+
+[[events]]
+use = "sacramentaries"
+id = "1485"
+title = "What printers add to the Missal"
+stages = ["early-roman-books-2026-12:prints-1485"]
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "first"
+says = "Pope Gelasius I is said to have written prefaces and prayers for Mass “in careful language”. A Roman book begun about 530 tells it. It does not say which prayers are his."
+pin = "07bc01efdb72"
+transition = "early-roman-books-2026-12:justin-to-gelasius"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "first"
+says = "This is a private collection, not the book of a church. Small groups of Masses were copied one after another in the order of the months. The beginning is lost; what is left starts in April."
+pin = "9dbc82379a05"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "first"
+says = "The collection holds about a thousand prayers. We compared them with five later books. At least two in five come back in one of them, and about one in six is in the printed Missal of 1474."
+pin = "89ac22f0f4ca"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "first"
+says = "One feast has many Masses to choose from: 28 for the apostles Peter and Paul, 14 for Saint Lawrence, 8 for the martyrs John and Paul."
+pin = "e5d985841156"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "first"
+says = "The preface changes from Mass to Mass. We counted 271. Only 49 of them were found again in the later books compared, and only one in the printed Missal of 1474."
+pin = "395084413723"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "first"
+says = "The great prayer over the bread and wine, the Canon, is not written out. The book gives only short pieces that change with the feast."
+pin = "d169dd43cf51"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "first"
+says = "At Pentecost water, honey and milk are blessed for the newly baptised, inside the great prayer over the bread and wine. The prayer recalls the land “flowing with milk and honey”."
+pin = "60166066bc5d"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "first"
+says = "Some prayers speak of danger from enemies. One asks God to overcome “the enemies of the Roman name and the foes of the Catholic faith”."
+pin = "07fb8c40bcb7"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 6
+
+[[changes]]
+use = "sacramentaries"
+part = "saints-prayer"
+state = "first"
+says = "In June, among the Masses of Saints Peter and Paul, one prayer thanks God “who let us honour the merits of all the apostles in one feast”."
+pin = "2821b9bd0cf7"
+transition = "early-roman-books-2026-12:gelasius-to-verona"
+change = 7
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "replaced"
+says = "The book has three parts: the seasons from Christmas Eve to Pentecost, then the saints with Advent, then ordinary Sundays and Masses for many needs."
+pin = "e3340d190569"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "replaced"
+says = "As a rule each feast has one Mass. The Verona collection had many to choose from."
+pin = "c1ce854cd3dd"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "first"
+says = "Four feasts of Mary have a Mass: 2 February, 25 March, 15 August and 8 September. The Verona collection has none for the two that fall in its months."
+pin = "f0bae633b64b"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "replaced"
+says = "The book has 55 different prefaces, by our own count in a printed index. The Verona collection has 271."
+pin = "c4dd51170e76"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "first"
+says = "On the Sunday after Pentecost the preface praises the Trinity: one God and one Lord, “not in the oneness of a single person”. The Missal of 1474 has the same preface on Trinity Sunday."
+pin = "43368673e0a8"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "first"
+says = "The Canon, the great prayer over the bread and wine, is written out in full. The scholar Ebner wrote in 1896 that this is the oldest surviving Roman book of prayers that has it."
+pin = "ad8217359fcc"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "first"
+says = "The Canon prays for the pope and for the local bishop. Saints honoured in Gaul, such as Denis, Hilary and Martin, stand beside the Roman ones."
+pin = "afd1df885ec4"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 6
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "rubric"
+says = "The book directs that after the greeting of peace the people be told of coming fast days, tests for baptism or saints’ days, and be asked to pray for the sick. Then the priest receives Communion with the clergy and all the people."
+pin = "d55bcc61c3f2"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 7
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "first"
+says = "On Ascension Day the book has a blessing of new beans shortly before the end of the great prayer over the bread and wine."
+pin = "c5c65b635808"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 8
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "first"
+says = "On the Thursday before Easter the book puts the blessing of the oil for the sick inside the great prayer, near its end."
+pin = "67b9443cb298"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 9
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "added"
+says = "Sixteen Masses are headed simply “for Sundays”. They have no date and no number."
+pin = "930978608413"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 10
+
+[[changes]]
+use = "sacramentaries"
+part = "holyweek"
+state = "first"
+says = "On Good Friday there are nine prayers for everyone: from the Church, pope and bishop to heretics, Jews and pagans. The ruler may be an emperor or a king, his realm “Roman or Frankish”."
+pin = "d7be4e490e0c"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 11
+
+[[changes]]
+use = "sacramentaries"
+part = "over-people"
+state = "first"
+says = "Many Masses, at Christmas, in Lent and after Easter, end with a prayer called “Over the people”."
+pin = "7198121873c9"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 12
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "added"
+says = "There are Masses for travellers, for rain and for fair weather, for sick cattle, for weddings, for childless women, in war, against bad judges, for the sick and for the dead."
+pin = "5ff9fd0dee61"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 13
+
+[[changes]]
+use = "sacramentaries"
+part = "saints-prayer"
+state = "moved"
+says = "The prayer on “the merits of all the apostles in one feast” stands here among the evening prayers after Saints Peter and Paul."
+pin = "08658448536e"
+transition = "early-roman-books-2026-12:verona-to-old-gelasian"
+change = 14
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "added"
+says = "At the foot of the page with the Canon someone wrote: “Remember, Lord, your servant Bishop Remedius.” He was bishop of Chur, in the Alps."
+pin = "21008ed1e2c3"
+transition = "early-roman-books-2026-12:old-gelasian-to-st-gall"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "first"
+says = "In the Mass of Easter night a lamb is blessed inside the great prayer. The blessing recalls Noah and the lamb that Moses and his people ate, and asks good things for all who eat of it."
+pin = "9ced239b2d3c"
+transition = "early-roman-books-2026-12:old-gelasian-to-st-gall"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "replaced"
+says = "The time after Pentecost is counted in weeks, up to the twenty-seventh, with Masses for the weeks. In the Old Gelasian book the Sundays have no number."
+pin = "fc0357e57952"
+transition = "early-roman-books-2026-12:old-gelasian-to-st-gall"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "added"
+says = "Alcuin, the teacher of Charlemagne, tells the monks of Fulda that he sends them Masses to choose from on any day: of the Trinity, of wisdom, for tears of repentance, for perfect love, to the angels, to all the saints, to Mary."
+pin = "8a6c55e278a4"
+transition = "early-roman-books-2026-12:old-gelasian-to-alcuin"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "added"
+says = "In the book of Masses printed under Alcuin’s name each day of the week has its Mass: the Trinity on Sunday, the Cross on Friday, Mary on Saturday. Its editors say that others changed and enlarged the book."
+pin = "1e2c46f02fc6"
+transition = "early-roman-books-2026-12:old-gelasian-to-alcuin"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "first"
+says = "The preface of the Cross, “who placed the salvation of mankind on the wood of the Cross”, stands in the Friday Mass. The scholar Westwell thinks that others soon added the prefaces to Alcuin’s Masses."
+pin = "04c5393a82f5"
+transition = "early-roman-books-2026-12:old-gelasian-to-alcuin"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "added"
+says = "The title says that Pope Gregory I put the book out and that it was copied from the one in the pope’s own library. Ebner thinks that Pope Hadrian I wrote this title when he sent the book to Charlemagne."
+pin = "78ec460e2869"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "first"
+says = "The monk Walafrid, who died in 849, tells it so: Gelasius is said to have gathered prayers by himself and by others. Many were unclear, and nobody knew who wrote them. So Gregory I kept the sound ones."
+pin = "5e15256aaef9"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "moved"
+says = "The Canon stands at the very front, after a short list of the parts of the Mass. In the Old Gelasian book it comes in the third part."
+pin = "1cf8378bbbae"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "moved"
+says = "Seasons and saints follow each other by date in one row. For many days the church of Rome is named where the pope says Mass."
+pin = "f3d5c8c0a919"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "removed"
+says = "The ordinary Sundays after Epiphany, after the Easter week and after Pentecost have no Mass of their own."
+pin = "a44f771f7bb4"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "replaced"
+says = "There are only 14 prefaces, counting the one for every day. The Old Gelasian book has 55."
+pin = "da913c1ee532"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "removed"
+says = "The Canon prays for the pope only. The local bishop and the saints of Gaul, who stand in the Old Gelasian book, are not named."
+pin = "c2a08fa7d38e"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 6
+
+[[changes]]
+use = "sacramentaries"
+part = "holyweek"
+state = "reworded"
+says = "On Good Friday the second prayer names only the pope, not the bishop. The prayer for the ruler names only the emperor, not a king."
+pin = "18ddd5e286af"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 7
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "replaced"
+says = "Early in August, on the feast of Pope Sixtus II, the book blesses new grapes inside the great prayer. The Old Gelasian book blesses beans there on Ascension Day."
+pin = "9bd63cb9b59c"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 8
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "rubric"
+says = "The book directs that on the Thursday before Easter oil be taken from the small flasks that the people offer. The pope and all the priests are to bless it, inside the great prayer."
+pin = "e672946ad754"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 9
+
+[[changes]]
+use = "sacramentaries"
+part = "over-people"
+state = "replaced"
+says = "The prayer “Over the people” stands on weekdays of Lent. The Old Gelasian book has it in many seasons."
+pin = "77d233b7e137"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 10
+
+[[changes]]
+use = "sacramentaries"
+part = "collect"
+state = "replaced"
+says = "As a rule there is one opening prayer. Most Sunday Masses of the Old Gelasian book have two."
+pin = "73dc834c65a3"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 11
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "On 1 November the martyr Caesarius has a Mass. There is no feast of All Saints."
+pin = "ebf7014e280c"
+transition = "early-roman-books-2026-12:old-gelasian-to-popes-book"
+change = 12
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "added"
+says = "Twenty-four Sundays after Pentecost have their own Masses, and so have the Sundays after Christmas, Epiphany and Easter."
+pin = "bd11d44f4659"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "added"
+says = "The foreword warns that not all of the older part is Gregory’s. It names Masses of Mary’s birth and Assumption and some in Lent, and says that a small sign stands before them."
+pin = "3b58fce0d584"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "rubric"
+says = "The prefaces come at the end of the book. The foreword asks that only those sing them who like and understand them."
+pin = "758c0c14d41e"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "added"
+says = "One copy of the supplement has a collection of 72 prefaces, another one of about 215. This is our own count in the printed edition."
+pin = "c66fca789808"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "added"
+says = "The Frankish collections of prefaces have those of Lent, of Mary and of the Trinity that the Missal of 1474 has too. The one of Mary begins there in other words."
+pin = "10e9b8d642f5"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "added"
+says = "In the copy from Paris the Canon prays also for the bishop and for all who hold the true faith. The words “for whom we offer to you” are put before “who offer to you”."
+pin = "328134177e9d"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "added"
+says = "In the copy from Paris the Canon has a prayer for the dead: “Remember also, Lord, your servants who have gone before us with the sign of faith.” The copy made at Cambrai does not have it."
+pin = "a55d305bea74"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 6
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "added"
+says = "There are prayers for the rooms of a monastery: dining room, dormitory, cellar, writing room, guest house, sick room, granary, bakery and kitchen."
+pin = "89ec4bf75bcf"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 7
+
+[[changes]]
+use = "sacramentaries"
+part = "readings"
+state = "added"
+says = "In the copy from Paris another scribe wrote the first words of the songs in the margins, at about the same time."
+pin = "5697d970fd5a"
+transition = "early-roman-books-2026-12:popes-book-to-supplement"
+change = 8
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "moved"
+says = "Sixteen Sundays of the supplement, the sixth to the twenty-first after Pentecost, have the Sunday Masses of the Old Gelasian book in the same order. In one of them the opening prayer is a different one."
+pin = "985d56e6bcd7"
+transition = "early-roman-books-2026-12:old-gelasian-to-supplement"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "moved"
+says = "At least 216 of the 342 prayers in the supplement, more than three in five, are also in the Old Gelasian book. Only 92 are in the pope’s own book."
+pin = "d2f819facb17"
+transition = "early-roman-books-2026-12:old-gelasian-to-supplement"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "moved"
+says = "The blessing of grapes or beans stands among the blessings at the end of the book. It is outside the great prayer and has an ending of its own. The blessing of August stays in the pope’s part of the book."
+pin = "91c7622f3e29"
+transition = "early-roman-books-2026-12:old-gelasian-to-supplement"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "rubric"
+says = "The maker of the supplement gives no name, and says that whoever wants only Gregory’s book may leave the rest. Scholars once thought of Alcuin; the usual name today is Benedict of Aniane, about 810–815."
+pin = "4e41baf98be3"
+transition = "early-roman-books-2026-12:popes-book-to-supplement-maker"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "All Saints has a Mass on 1 November and one on the day before. The editor dates these pages to 840–860 or later in the century. In the older part of the book 1 November belongs to the martyr Caesarius."
+pin = "1cb44aeba7f6"
+transition = "early-roman-books-2026-12:st-gall-to-leaves"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "added"
+says = "Masses of Mary, of all the saints and of the Trinity stand on pages written no later than about 830. Those of Mary and of the Trinity have nearly the same prayers as the ones printed among Alcuin’s works."
+pin = "74b3b081de2f"
+transition = "early-roman-books-2026-12:st-gall-to-leaves"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "saints-prayer"
+state = "reworded"
+says = "The old prayer of the apostles now serves for All Saints. “The merits of all the apostles” has become “the merits of all your saints”."
+pin = "135c5d1ad4b6"
+transition = "early-roman-books-2026-12:old-gelasian-to-leaves"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "readings"
+state = "first"
+says = "Prayers, readings and songs stand together in one book, the full Missal. The scholar Ebner knew none older than the tenth century."
+pin = "87e9ccc81462"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "readings"
+state = "added"
+says = "As a rule the songs were joined to the prayers first, then the Gospel, then the Epistle. Ebner gives the reason: the priest said the songs himself, while others went on reading the Epistle."
+pin = "5d0a2efd5983"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "first"
+says = "Small booklets held everything for one or a few private Masses on ordinary weekdays. Ebner thinks that they showed the way to the full Missal."
+pin = "0f115e38075c"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "first"
+says = "In 845 or 850 the church of Vieil-Saint-Remy near Reims owned a “Missal with Gospels, readings and songs in one volume”. Ebner takes it for separate books bound together."
+pin = "27baeba60eb8"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "canon"
+state = "moved"
+says = "From the eleventh century the Canon moves from the front of the book to the middle, before Easter. Ebner’s guess is that the book lies open best there."
+pin = "f2facd3675ab"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "replaced"
+says = "The full Missal came slowly. New books with only the priest’s prayers were still made in the twelfth century. From the thirteenth it is the rule, with few exceptions, when the Missal of the pope’s court decided the matter."
+pin = "57db72990f01"
+transition = "early-roman-books-2026-12:supplement-to-full-missals"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "replaced"
+says = "This book has eleven prefaces, counting the one for every day: Christmas, Epiphany, Lent, Easter, Ascension, Pentecost, Trinity, Cross, Mary and the apostles. The Missal of 1474 has the same ones."
+pin = "22c19f68d01d"
+transition = "early-roman-books-2026-12:supplement-to-lateran"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "rubric"
+says = "A letter under the name of Pope Pelagius II, who lived in the sixth century, allows only nine special prefaces. It is held to be false, probably of the eleventh century. The preface of Mary came to these nine late in that century."
+pin = "138c8b53af89"
+transition = "early-roman-books-2026-12:supplement-to-lateran-decree"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "moved"
+says = "The preface of the Cross, printed in the Friday Mass among Alcuin’s works, is one of only eleven prefaces in this book."
+pin = "d2ea9b7dc16a"
+transition = "early-roman-books-2026-12:alcuin-to-lateran"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "The Trinity has a Sunday of its own. The Mass stands in the book after the twenty-fourth Sunday after Pentecost. Its opening prayer is that of the Trinity Mass printed among Alcuin’s works."
+pin = "16db0de9589b"
+transition = "early-roman-books-2026-12:alcuin-to-lateran"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "rubric"
+says = "A pope named Alexander, of the eleventh or twelfth century, answers that the Roman order sets no special day for the Trinity, since every Sunday honours it. This book of the Lateran has such a Mass all the same."
+pin = "6d53ae819fd9"
+transition = "early-roman-books-2026-12:alcuin-to-lateran"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "All Saints has a Mass on the day and on the day before. The martyr Caesarius, who had 1 November to himself in the pope’s old book, still has a prayer."
+pin = "cda09e1716ea"
+transition = "early-roman-books-2026-12:st-gall-leaves-to-lateran"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "readings"
+state = "added"
+says = "The Gospels stand in this book of prayers. The Epistles and the songs were added at the end by a later hand."
+pin = "3bb50c606427"
+transition = "early-roman-books-2026-12:full-missals-to-lateran"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "moved"
+says = "About three of every four prayers in the pope’s own book of Charlemagne’s time are still here: at least 559 of 758, by our own count."
+pin = "9685c20ae404"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "prayers"
+state = "moved"
+says = "We looked for the oldest book that has each of the 970 prayers. For 549 it is the pope’s book, for 104 its supplement, for 115 the Old Gelasian book, for 32 the books of Saint Gall or Verona. For 170 we found none."
+pin = "c7f504ee6036"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "moved"
+says = "The year begins with the First Sunday of Advent. The saints have a row of their own, which begins with the eve of Saint Andrew at the end of November."
+pin = "ce9c2552375b"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "holyweek"
+state = "reworded"
+says = "The nine prayers of Good Friday are those of the pope’s old book. We found one more word, “adunare” (“unite”), in the prayer for the Church."
+pin = "b06cec83c5ef"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "over-people"
+state = "rubric"
+says = "The book gives a prayer over the people on weekdays of Lent, as the pope’s old book does."
+pin = "fac1a14e3ac2"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "removed"
+says = "The book has no blessing of grapes, neither on the feast of Saint Sixtus nor inside the Canon. One blessing of new fruits is printed at the end of the book."
+pin = "9fe0dd2ecb37"
+transition = "early-roman-books-2026-12:popes-book-to-1474"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "sundays"
+state = "moved"
+says = "The third Sunday Mass of the Frankish supplement is missing here. So the third to the twenty-second Sunday after Pentecost have the prayers that the supplement gives one week later."
+pin = "11b6b56f461b"
+transition = "early-roman-books-2026-12:supplement-to-1474"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "moved"
+says = "The Masses of the Trinity, the Holy Spirit, the Cross and Mary, for days without a feast, have prayers that also stand among Alcuin’s works. We found 24 such prayers that the main parts of the older Roman books do not have."
+pin = "6fe192fb71f9"
+transition = "early-roman-books-2026-12:alcuin-to-1474"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "saints-prayer"
+state = "rubric"
+says = "The opening prayer of All Saints has the same words as on the pages added to the book of Saint Gall in the ninth century."
+pin = "714e6a78bed0"
+transition = "early-roman-books-2026-12:st-gall-leaves-to-1474"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "book"
+state = "first"
+says = "The printer, Antonio Zarotto of Parma, says in a verse that he is the first to print Missals. He finished the book at Milan on 6 December 1474. Its title names the custom of the Roman court."
+pin = "b4db2c2df965"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "Corpus Christi has a Mass, with the prayer “O God, who under a wonderful sacrament left us the memory of your Passion” and the song “Lauda Sion”."
+pin = "ee5f81111264"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "Saints of the later Middle Ages have their days: Francis, Dominic, Anthony of Padua, Clare and the bishop Louis."
+pin = "aa90ae8e2d58"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "feasts"
+state = "added"
+says = "The Transfiguration has a Mass, but outside the year’s row: it stands with other extra Masses at the end of the book. The old Lateran book does not name the feast."
+pin = "f0f18dcfa74b"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 3
+
+[[changes]]
+use = "sacramentaries"
+part = "preface"
+state = "rubric"
+says = "The book gives the preface of the Trinity for Trinity Sunday. For other Sundays without a preface of their own it directs the common one."
+pin = "d1d95c9e28db"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 4
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "added"
+says = "The last text in the book blesses a small religious habit, which a boy or girl puts on because of a vow."
+pin = "92357e4385a5"
+transition = "early-roman-books-2026-12:lateran-to-1474"
+change = 5
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "added"
+says = "A Missal of 1485 and several later ones have blessings for the Easter table: lamb, meat, cheese and eggs, and bread. Grapes or figs, new fruits and houses have blessings too."
+pin = "816fbc597b8b"
+transition = "early-roman-books-2026-12:missal-1474-to-prints"
+change = 0
+
+[[changes]]
+use = "sacramentaries"
+part = "needs"
+state = "added"
+says = "New Masses for free days are printed. One against the plague, from 1485, names Pope Clement VI as its maker. Those of the Five Wounds of Christ and of the archangel Raphael follow from 1505."
+pin = "42dbd82ccb08"
+transition = "early-roman-books-2026-12:missal-1474-to-prints"
+change = 1
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "added"
+says = "A Missal of 1558 has blessings for a new ship and a new house, and a prayer against storms and hail."
+pin = "afde71116574"
+transition = "early-roman-books-2026-12:missal-1474-to-prints"
+change = 2
+
+[[changes]]
+use = "sacramentaries"
+part = "rubrics"
+state = "moved"
+says = "A Venice Missal of 1505 blesses the Easter lamb with the prayer “God, creator of all flesh, who gave Noah …”. The book of Saint Gall has it about 700 years earlier, inside the Canon."
+pin = "f2c0740a5b41"
+transition = "early-roman-books-2026-12:st-gall-to-prints"
 change = 0
 
 # ============================================================================
@@ -31586,7 +32539,7 @@ parts = ["communion", "blessing", "post", "chalice", "receiving"]
 id = "end"
 title = "How Mass ends"
 about = "The blessing, the dismissal, the last Gospel and the last prayers."
-parts = ["end", "dismissal", "closing", "last", "mozarabic/bread"]
+parts = ["end", "dismissal", "closing", "last", "mozarabic/bread", "over-people"]
 
 [[themes]]
 id = "language"
@@ -31619,7 +32572,7 @@ parts = ["book", "order", "mass", "liturgy", "who", "where"]
 id = "feasts"
 title = "Feasts and the calendar"
 about = "Feasts that come, move and go, and the prayers of the day."
-parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead", "dead"]
+parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts", "rorate", "marian", "iberia/dead", "dead", "sundays", "saints-prayer", "needs"]
 
 [[themes]]
 id = "holy-week"
@@ -32767,4 +33720,62 @@ steps = [
   { at = "carmelite/1621.cup" },
   { at = "premonstratensian/1622.cup" },
   { at = "cistercian/1971.rubrics", says = "Rome lets the monks" },
+]
+
+[[stories]]
+id = "hundreds-of-prefaces"
+title = "From hundreds of prefaces to eleven, and back to many"
+one_sentence = "The Verona collection has 271 prefaces, the pope’s book of Charlemagne’s time 14, and an old Lateran book eleven, like the Missal of 1474. Since 1919 new ones have been added."
+certainty = "The old books were counted for this page, in printed editions. Other books of the same time have other numbers."
+steps = [
+  { at = "sacramentaries/600.preface" },
+  { at = "sacramentaries/750.preface", says = "The book has 55" },
+  { at = "sacramentaries/812.preface" },
+  { at = "sacramentaries/830.preface", says = "One copy of the supplement" },
+  { at = "sacramentaries/1100.preface", says = "This book has eleven" },
+  { at = "roman/1919.preface", says = "Two prefaces are added" },
+  { at = "roman/1970.preface" },
+  { at = "roman/2020-prefaces.preface", says = "Three of the seven" },
+]
+
+[[stories]]
+id = "apostles-to-all-saints"
+title = "A prayer for the apostles becomes the prayer of All Saints"
+one_sentence = "A prayer in the Verona collection speaks of “all the apostles”. On pages written in the ninth century it speaks of “all your saints” and opens the Mass of All Saints, as in the Missal of 1474."
+certainty = "The words are read at each step. That Alcuin made the Masses of All Saints is the view of scholars."
+steps = [
+  { at = "sacramentaries/600.saints-prayer" },
+  { at = "sacramentaries/750.saints-prayer" },
+  { at = "sacramentaries/850.saints-prayer" },
+  { at = "sacramentaries/1474.saints-prayer" },
+]
+
+[[stories]]
+id = "food-in-the-great-prayer"
+title = "Milk and honey, beans, grapes and a lamb"
+one_sentence = "Several old Mass books bless food inside the great prayer over the bread and wine. Other books have such blessings at the end of the book or at the common table."
+certainty = "Each step is read in its own book. The steps do not form one line: each church had its own custom."
+steps = [
+  { at = "sacramentaries/600.rubrics" },
+  { at = "sacramentaries/750.rubrics", says = "On Ascension Day" },
+  { at = "sacramentaries/800.rubrics" },
+  { at = "sacramentaries/812.rubrics", says = "Early in August" },
+  { at = "sacramentaries/830.rubrics", says = "The blessing of grapes" },
+  { at = "esztergom/pray-codex.easter", says = "The Easter lamb" },
+  { at = "sacramentaries/1474.rubrics", says = "The book has no blessing" },
+  { at = "mainz/1482.grapes" },
+  { at = "sacramentaries/1485.rubrics", says = "A Venice Missal" },
+  { at = "lyon/1902.feasts", says = "New fruits" },
+]
+
+[[stories]]
+id = "sixteen-sundays"
+title = "Sixteen Sundays, missing and found again"
+one_sentence = "Sixteen Sunday Masses of the Old Gelasian book are missing in the pope’s own book. The Frankish supplement has them in the same order, and so has the first printed Missal."
+certainty = "The opening prayers were compared one by one for this page. In one of the sixteen Masses the prayer was changed."
+steps = [
+  { at = "sacramentaries/750.sundays" },
+  { at = "sacramentaries/812.sundays" },
+  { at = "sacramentaries/830.sundays", says = "Sixteen Sundays of the supplement" },
+  { at = "sacramentaries/1474.sundays" },
 ]
