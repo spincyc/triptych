@@ -2661,6 +2661,7 @@
 
   dateForm.addEventListener('submit', function (event) {
     event.preventDefault();
+    if (!dateControls.whole()) return;
     const previous = runtime.normalized && runtime.normalized.state;
     const hasFormControl = massFormField && !massFormField.hidden;
     const resolved = runtime.result && runtime.result.resolved;

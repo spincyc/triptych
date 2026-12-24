@@ -204,6 +204,27 @@ class ReaderKeepsThePageTest(unittest.TestCase):
                     self.assertEqual(seen["fragment"][part], seen["before"][part], part)
                 self.assertNotIn("main-content", seen["fragment"]["hash"])
 
+    def test_a_date_is_typed_whole_and_opens_on_enter(self):
+        def typed(digits: str) -> list[dict]:
+            return [{"do": "key", "key": one, "code": "Digit" + one, "text": one,
+                     "virtualKeyCode": 48 + int(one)} for one in digits]
+        enter = {"do": "key", "key": "Enter", "code": "Enter", "text": "\r", "virtualKeyCode": 13}
+        field = ("(() => { const at = document.getElementById('reader-date');"
+                 " return [at.value, dayReaderDebug.renders, document.querySelector('dialog[open]')?.id]; })()")
+        seen = play([
+            *opening(DAY + "#" + ADVENT, "before"),
+            act(click("[data-reader-action=date]") + "; document.getElementById('reader-date').focus(); true"),
+            act(field, "open"), *typed("12132026"), act(field, "typed"),
+            act("window.before = dayReaderDebug.renders; true"), enter,
+            wait(f"{READY} && dayReaderDebug.renders > window.before"), act(STATE, "after"),
+            act(click("[data-reader-action=date]") + "; document.getElementById('reader-date').focus(); true"),
+            *typed("122420"), enter, pause(), act(field, "short"),
+        ])
+        self.assertEqual(seen["typed"], ["2026-12-13", seen["open"][1], "date-surface"])
+        self.assertEqual(seen["after"]["date"], "Sunday 13 December 2026")
+        # Half a year is no date to open.
+        self.assertEqual(seen["short"][1:], [seen["after"]["renders"], "date-surface"])
+
     def test_quick_steps_each_count(self):
         """Five steps, four of them asked for while the new year is still loading."""
         seen = play([

@@ -160,6 +160,7 @@ function replayApply(scenario) {
     manifests: {ordinaryIndex: read(base + 'ordinary/index.json')}
   };
   const dateInput = {value: scenario.date};
+  const dateControls = {whole: () => true};
   const missalSelect = {value: scenario.missal};
   const bibleSelect = {value: scenario.bible};
   const orationsSelect = {value: scenario.orations};
