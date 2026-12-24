@@ -45,7 +45,7 @@
       "limitations": "A survey. For many statements it relies on Lengeling, Peters and Kirch, whose books were not opened. In copyright, so it is reported and not quoted."
     },
     {
-      "id": "central-orders-2026-12:trier-1498",
+      "id": "central-orders-2026-12:trier-1498-book",
       "title": "Missale Trevirense (Cologne: Quentell, 1 June 1498), copy of the Cathedral Library in Cologne, Inc.d.151",
       "url": "https://digital.dombibliothek-koeln.de/ddbkhd/content/pageview/68984",
       "kind": "primary-book",
@@ -55,7 +55,7 @@
       "limitations": "The day of printing is the catalogue’s. The other pages were not read."
     },
     {
-      "id": "central-orders-2026-12:trier-1608",
+      "id": "central-orders-2026-12:trier-1608-book",
       "title": "Missale Trevirense of Archbishop Lothar von Metternich (1608), Rhineland-Palatinate digital library",
       "url": "https://www.dilibri.de/rlbdfg/content/titleinfo/300557",
       "kind": "primary-book",
@@ -75,7 +75,7 @@
       "limitations": "Used only for the date 1 January 1888."
     },
     {
-      "id": "central-orders-2026-12:cologne-1494",
+      "id": "central-orders-2026-12:cologne-1494-book",
       "title": "Missale Coloniense, 1494 (Weale–Bohatta 289), Bavarian State Library (MDZ bsb00032044)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032044",
       "kind": "primary-book",
@@ -105,7 +105,7 @@
       "limitations": "The Missals of 1602 and 1698 were not opened, so for them this study is the only witness. In copyright, so it is reported and not quoted."
     },
     {
-      "id": "central-orders-2026-12:constance-1603",
+      "id": "central-orders-2026-12:constance-1603-book",
       "title": "Missale Constantiense ad Romani formam et normam revocatum (1603), Bavarian State Library (MDZ bsb10869678)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10869678",
       "kind": "primary-book",
@@ -115,7 +115,7 @@
       "limitations": "Read in machine text, not on the page images."
     },
     {
-      "id": "central-orders-2026-12:passau-1491",
+      "id": "central-orders-2026-12:passau-1491-book",
       "title": "Missale Pataviense, 1491, Bavarian State Library (MDZ bsb00032993)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032993",
       "kind": "primary-book",
@@ -217,12 +217,12 @@
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "image 12",
           "claim": "The archbishop’s letter: the need, his consent, and the ordinal of Trier as the model."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 260–266 and 294–300",
           "claim": "The opening, the preparation of the cup before the Gospel, the offertory and the prayers at Communion."
         }
@@ -283,7 +283,7 @@
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "archbishop’s letter; pp. 215–222 and 262–267",
           "claim": "The order to use only this Missal, and its Order of Mass."
         },
@@ -377,7 +377,7 @@
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:cologne-1494",
+          "source_id": "central-orders-2026-12:cologne-1494-book",
           "locus": "images 328–335 and 375–382",
           "claim": "The opening, the cup, the offertory and the prayers at Communion."
         }
@@ -424,10 +424,11 @@
       "scope": "The Cologne Missal adapted to Roman ceremonial.",
       "components": [
         "ordinary",
+        "propers",
         "rubrics",
         "calendar",
-        "chant",
-        "lectionary"
+        "lectionary",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "No copy opened",
@@ -481,8 +482,9 @@
       "status": "documented",
       "scope": "The last Missal of Cologne’s own use.",
       "components": [
-        "calendar",
+        "ordinary",
         "rubrics",
+        "calendar",
         "chant"
       ],
       "witness_ids": [],
@@ -510,7 +512,8 @@
       "status": "documented",
       "scope": "Men to be ordained in the archdiocese of Cologne.",
       "components": [
-        "ordinary"
+        "ordinary",
+        "propers"
       ],
       "witness_ids": [],
       "witness_label": "No copy opened",
@@ -566,7 +569,8 @@
       "scope": "The Missal before the reform of 1632.",
       "components": [
         "ordinary",
-        "propers"
+        "propers",
+        "calendar"
       ],
       "witness_ids": [],
       "witness_label": "No copy opened",
@@ -777,12 +781,12 @@
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:constance-1603",
+          "source_id": "central-orders-2026-12:constance-1603-book",
           "locus": "title and preface, images 7–12",
           "claim": "The Roman form, the pope’s approval, and the order to use only this book."
         },
         {
-          "source_id": "central-orders-2026-12:constance-1603",
+          "source_id": "central-orders-2026-12:constance-1603-book",
           "locus": "pp. 213–218 (images 273–278)",
           "claim": "The Roman Order of Mass."
         }
@@ -809,7 +813,7 @@
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:passau-1491",
+          "source_id": "central-orders-2026-12:passau-1491-book",
           "locus": "images 328–329",
           "claim": "The opening and the offertory."
         }
@@ -916,7 +920,9 @@
       "scope": "A late printing of the Missal for all who follow the Rule of Benedict.",
       "components": [
         "ordinary",
-        "rubrics"
+        "propers",
+        "rubrics",
+        "calendar"
       ],
       "witness_ids": [],
       "witness_label": "Jagiellonian Library, Kraków",
@@ -984,12 +990,12 @@
           "locus_after": "Pp. 220–221",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 263–264",
               "claim": "The cup before the Gospel."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "pp. 220–221",
               "claim": "The cup at the offertory."
             }
@@ -1003,12 +1009,12 @@
           "locus_after": "Pp. 220–221",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 265–266",
               "claim": "The two prayers that ask God to make the bread the Body and the wine the Blood of Christ."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "pp. 220–221",
               "claim": "The two Roman prayers."
             }
@@ -1022,12 +1028,12 @@
           "locus_after": "P. 221",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 265–266",
               "claim": "No washing of hands."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "p. 221",
               "claim": "The psalm “Lavabo”."
             }
@@ -1041,12 +1047,12 @@
           "locus_after": "P. 221",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "image 266",
               "claim": "“omnium sanctorum tuorum qui tibi placuerunt ab initio mundi”."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "p. 221",
               "claim": "The Roman form of the prayer."
             }
@@ -1060,12 +1066,12 @@
           "locus_after": "P. 222",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "image 266",
               "claim": "Pray for me, a sinner, brothers and sisters."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "p. 222",
               "claim": "Pray, brothers, with the Roman answer."
             }
@@ -1079,12 +1085,12 @@
           "locus_after": "Pp. 262–264",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 294–300",
               "claim": "The prayer and both greetings."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "pp. 262–264",
               "claim": "The Roman prayers."
             }
@@ -1098,12 +1104,12 @@
           "locus_after": "P. 263",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 294–300",
               "claim": "The words do not occur."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "p. 263",
               "claim": "The words, three times."
             }
@@ -1117,12 +1123,12 @@
           "locus_after": "Pp. 263–264",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 294–300",
               "claim": "May the Body profit me for the forgiveness of all my sins."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "pp. 263–264",
               "claim": "May the Body keep my soul."
             }
@@ -1136,12 +1142,12 @@
           "locus_after": "P. 267",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:trier-1498",
+              "source_id": "central-orders-2026-12:trier-1498-book",
               "locus": "images 298–300",
               "claim": "The end of Mass has no Gospel."
             },
             {
-              "source_id": "central-orders-2026-12:trier-1608",
+              "source_id": "central-orders-2026-12:trier-1608-book",
               "locus": "p. 267",
               "claim": "The last Gospel."
             }
@@ -1150,62 +1156,62 @@
       ],
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 263–264",
           "claim": "The cup before the Gospel."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "pp. 220–221",
           "claim": "The cup at the offertory."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 265–266",
           "claim": "The two prayers that ask God to make the bread the Body and the wine the Blood of Christ."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "p. 221",
           "claim": "The psalm “Lavabo”."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "image 266",
           "claim": "“omnium sanctorum tuorum qui tibi placuerunt ab initio mundi”."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "p. 222",
           "claim": "Pray, brothers, with the Roman answer."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 294–300",
           "claim": "The prayer and both greetings."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "pp. 262–264",
           "claim": "The Roman prayers."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "p. 263",
           "claim": "The words, three times."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "pp. 263–264",
           "claim": "May the Body keep my soul."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1498",
+          "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 298–300",
           "claim": "The end of Mass has no Gospel."
         },
         {
-          "source_id": "central-orders-2026-12:trier-1608",
+          "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "p. 267",
           "claim": "The last Gospel."
         }
@@ -1381,7 +1387,7 @@
           "locus_after": "Heinz, p. 339",
           "evidence": [
             {
-              "source_id": "central-orders-2026-12:cologne-1494",
+              "source_id": "central-orders-2026-12:cologne-1494-book",
               "locus": "images 334–335",
               "claim": "The offertory as printed in 1494."
             },
@@ -1395,7 +1401,7 @@
       ],
       "evidence": [
         {
-          "source_id": "central-orders-2026-12:cologne-1494",
+          "source_id": "central-orders-2026-12:cologne-1494-book",
           "locus": "images 334–335",
           "claim": "The offertory as printed in 1494."
         },
@@ -2038,7 +2044,7 @@
       "to_stage": "central-orders-2026-12:augsburg-1597",
       "kind": "reception",
       "status": "documented",
-      "evidence_level": "primary-description",
+      "evidence_level": "scholarly-description",
       "summary": "The diocese takes the Roman Missal.",
       "components": [
         "ordinary",

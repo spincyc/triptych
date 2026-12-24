@@ -138,7 +138,8 @@
       "status": "documented",
       "scope": "A primer with the common prayers, printed at the Oriental press in Vienna.",
       "components": [
-        "ordinary"
+        "ordinary",
+        "rubrics"
       ],
       "witness_ids": [],
       "witness_label": "Primer (Bukvar), Vienna 1770",
@@ -418,14 +419,16 @@
       "tradition_id": "eastern-local-round2:grottaferrata",
       "label": "How the monks of Grottaferrata celebrated before the reform",
       "date_label": "Before 1881",
-      "start_year": null,
+      "start_year": 1881,
       "end_year": 1881,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "Customs taken over from the Roman Mass.",
       "components": [
         "ordinary",
-        "rubrics"
+        "anaphoras",
+        "rubrics",
+        "lectionary"
       ],
       "witness_ids": [],
       "witness_label": "Fortescue 1923, p. 182 n. 2",
@@ -507,12 +510,13 @@
       "label": "The Russian service books that Catholics of Russian use had before 1940",
       "date_label": "Before 1940; the printing is not known",
       "start_year": null,
-      "end_year": 1940,
+      "end_year": null,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "Service books of the Russian Church, as Raes speaks of them.",
       "components": [
         "ordinary",
+        "anaphoras",
         "rubrics"
       ],
       "witness_ids": [],
@@ -1316,7 +1320,7 @@
       "to_stage": "byzantine-depth-2026-12:pittsburgh-1964-1965-english",
       "kind": "reception",
       "status": "documented",
-      "evidence_level": "primary-description",
+      "evidence_level": "scholarly-description",
       "summary": "English takes its place beside Church Slavonic.",
       "components": [
         "ordinary"
@@ -1683,7 +1687,8 @@
       "components": [
         "ordinary",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "lectionary"
       ],
       "changes": [
         {
@@ -1701,7 +1706,7 @@
           ]
         },
         {
-          "component": "propers",
+          "component": "lectionary",
           "before": "The epistle and the gospel are read in Greek and then again in Latin, with the Roman greeting and collect before them.",
           "after": "All customs against the Greek rite are abolished, the Latin readings among them.",
           "locus_before": "Fortescue, p. 182 n. 2",

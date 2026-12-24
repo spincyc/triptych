@@ -288,6 +288,7 @@
       "status": "documented",
       "scope": "The Paris Missal in use before 1738, printed with a French translation for the people.",
       "components": [
+        "anaphoras",
         "propers",
         "lectionary"
       ],
@@ -396,7 +397,7 @@
       "to_stage": "french-local-round2:paris-1685-harlay",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "primary-description",
+      "evidence_level": "scholarly-description",
       "summary": "What Archbishop Harlay changed, from his own letter of 13 November 1684 and from Guéranger’s list.",
       "components": [
         "lectionary",
@@ -557,7 +558,7 @@
       "to_stage": "french-local-round2:paris1738",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "text-collated",
+      "evidence_level": "scholarly-description",
       "summary": "The Missal of Archbishop Vintimille. A great many prayers, sung texts and prefaces are new to Paris; most readings stay.",
       "components": [
         "anaphoras",
@@ -772,7 +773,7 @@
       "text_inheritance": false
     },
     {
-      "id": "sources-of-1970:paris-books-spread",
+      "id": "sources-of-1970:paris-books-spread-step",
       "from_stage": "french-local-round2:paris1738",
       "to_stage": "sources-of-1970:paris-books-spread",
       "kind": "reception",
@@ -867,7 +868,7 @@
       "text_inheritance": false
     },
     {
-      "id": "sources-of-1970:paris-books-end",
+      "id": "sources-of-1970:paris-books-end-step",
       "from_stage": "french-local-round2:paris-1856-1873-roman-return",
       "to_stage": "sources-of-1970:paris-books-end",
       "kind": "reception",
@@ -1131,7 +1132,7 @@
       "to_stage": "roman-stages-1969-1970",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "text-collated",
+      "evidence_level": "scholarly-description",
       "summary": "Where the prayers of the new Missal come from, by the list of Antoine Dumas, one of its makers, and by single comparisons.",
       "components": [
         "anaphoras",
