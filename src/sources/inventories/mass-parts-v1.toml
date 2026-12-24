@@ -5004,7 +5004,7 @@ change = 10
 use = "greek"
 part = "institution"
 state = "added"
-says = "The words of Christ stand in capital letters, and the choir’s “Amen” is printed after them. The Venetian book of 1745 has neither."
+says = "The words of Christ stand in capital letters, and the choir’s “Amen” is printed after them. The Venetian book of 1745 has neither; the Roman book of 1526 already had the “Amen”."
 pin = "cc3c66beb78b"
 transition = "byzantine-small-2026-12:greek-venice-1745-to-rome-1754"
 change = 0
@@ -6490,7 +6490,7 @@ change = 1
 use = "hungarian"
 part = "songs"
 state = "added"
-says = "This is the first Hungarian collection made so that the people can sing the Liturgy. The prayer book of 1825 was meant chiefly for private use. A Slavonic book of the same kind comes out only later, in 1864 or 1866."
+says = "This is the first Hungarian collection made so that the people can sing the Liturgy. The prayer book of 1825 was meant chiefly for private use. In the diocese of Mukachevo a Slavonic book of the same kind comes out only later, in 1864 or 1866."
 pin = "0a1a76481edf"
 transition = "byzantine-small-2026-12:prayerbook-1825-to-roskovics-singing"
 change = 0
@@ -7904,7 +7904,7 @@ change = 1
 use = "russian"
 part = "communion"
 state = "rubric"
-says = "A child is to receive Baptism, Confirmation and Communion together."
+says = "Baptism is given by dipping into water, and Confirmation and Communion follow it at once."
 pin = "954a742f57a2"
 transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
 change = 2
@@ -8315,7 +8315,7 @@ id = "georgian"
 title = "Georgian"
 called = "the Divine Liturgy of the Georgian Catholics of the Byzantine rite"
 group = "Byzantine"
-about = "A small group of Catholics in Georgia prayed the Byzantine Liturgy in their own language until 1848. Later a community of Georgian priests at Constantinople kept a part of it. They never were a Church of their own, and we have not found one of their books."
+about = "Some Catholics in Georgia prayed the Byzantine Liturgy in their own language until 1848. Later a community of Georgian priests at Constantinople kept a part of it. They never were a Church of their own, and we have not found one of their books."
 open = "1848.liturgy"
 traditions = ["eastern-expansion-2026-11:georgian-byzantine"]
 
@@ -8943,7 +8943,7 @@ change = 2
 [[changes]]
 use = "chaldean"
 part = "bread"
-state = "replaced"
+state = "first"
 says = "Catholic Chaldeans use thin bread without yeast, in the shape of hosts. The Church of the East uses cakes made with yeast."
 pin = "d4fe68964a3d"
 transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
@@ -8970,7 +8970,7 @@ change = 2
 [[changes]]
 use = "chaldean"
 part = "communion"
-state = "replaced"
+state = "first"
 says = "Catholic Chaldeans receive the bread dipped in the wine. In the Church of the East clergy and people receive the bread and the wine one after the other."
 pin = "6fb729ba4e0c"
 transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
@@ -8979,7 +8979,7 @@ change = 3
 [[changes]]
 use = "chaldean"
 part = "rules"
-state = "replaced"
+state = "first"
 says = "Among Catholic Chaldeans every priest says a Mass alone, and there is Mass every day. The rules of the Church of the East allow a church only one Mass a day, except in great need."
 pin = "98fef124976c"
 transition = "oriental-depth-2026-12:east-1850-to-chaldeans-1850"
@@ -9025,7 +9025,7 @@ change = 0
 use = "chaldean"
 part = "communion"
 state = "removed"
-says = "Among Catholic Chaldeans lay people almost never drink from the cup any more. By the custom of the rite they receive a piece of the bread first and then drink from the cup."
+says = "By the custom of the rite, people receive a piece of the bread first and then drink from the cup. Catholic Chaldeans have almost given up the drinking, a historian writes in 1952. About 1850 a visitor had told that they received the bread dipped in the wine."
 pin = "4a1649031053"
 transition = "oriental-depth-2026-12:chaldeans-1850-to-1952"
 change = 1
@@ -10633,7 +10633,7 @@ stages = ["oriental-depth-2026-12:beit-botin-794"]
 [[events]]
 use = "syriac"
 id = "818"
-title = "A synod makes the words free"
+title = "A synod leaves the words free again"
 stages = ["oriental-depth-2026-12:callinicum-818"]
 
 # ---- Syriac Catholic, bar-salibi
@@ -10684,8 +10684,8 @@ change = 3
 use = "syriac"
 part = "fraction"
 state = "first"
-says = "Some priests say “We break the heavenly bread” when they break the consecrated bread. Patriarch George finds these words in none of the great prayers, but neither orders nor forbids them."
-pin = "099d63b55e62"
+says = "Some priests say “We break the heavenly bread” when they break the consecrated bread. Patriarch George thinks the words wrong and finds them in none of the great prayers. He neither orders nor forbids them, so that nobody has a reason to split the Church."
+pin = "456d2c5d155f"
 transition = "oriental-depth-2026-12:george-arabs-to-patriarch-george"
 change = 0
 
@@ -10738,8 +10738,8 @@ change = 1
 use = "syriac"
 part = "naming"
 state = "rubric"
-says = "Deacons often leave out the prayer for kings in the Mass of Saint James. It should be said, Moses bar Kepha writes, because there are still Christian kings, among them those of the Ethiopians and the Iberians."
-pin = "d35fc8cc4079"
+says = "Deacons often leave out the prayer for kings in the Mass of Saint James. It should be said, Moses bar Kepha writes, because there are still Christian kings, among them those of the Ethiopians and of the Iberians in the Caucasus."
+pin = "ef6a72d7ceda"
 transition = "oriental-depth-2026-12:george-arabs-to-moses-more"
 change = 2
 
@@ -10747,8 +10747,8 @@ change = 2
 use = "syriac"
 part = "readings"
 state = "first"
-says = "The readings follow in this order: Prophets, Acts, Paul, Gospel. After the Gospel there is a procession through the church, with lights, incense, fans and a cross."
-pin = "beb5d47459d1"
+says = "The readings follow in this order: Prophets, Acts, Paul, Gospel. Dionysius also tells of a procession through the church, with lights, incense, fans and a cross. One sentence puts it after the Gospel, another says that the Gospel is read after it."
+pin = "853b4a300f8a"
 transition = "oriental-depth-2026-12:moses-to-bar-salibi"
 change = 0
 
@@ -10774,7 +10774,7 @@ change = 2
 use = "syriac"
 part = "naming"
 state = "removed"
-says = "The Book of Life, a list of names of the saints and the dead, is no longer read anywhere. In the 9th century it could still be read at the altar."
+says = "The Book of Life, a list of names of the saints and the dead, is no longer read anywhere, Dionysius writes. In the 9th century it could still be read at the altar. A copy made for Aleppo in 1648 says that it is read on Sundays and feasts."
 pin = "52bea37da05e"
 transition = "oriental-depth-2026-12:moses-to-bar-salibi"
 change = 3
@@ -10827,7 +10827,7 @@ change = 8
 [[changes]]
 use = "syriac"
 part = "opening"
-state = "removed"
+state = "first"
 says = "“Holy God, Holy Mighty, Holy Immortal” is printed without the words “who was crucified for us”. The Syrian Orthodox sing these words."
 pin = "a7815ae6e323"
 transition = "oriental-depth-2026-12:syrian-orthodox-to-1843"
@@ -12304,8 +12304,8 @@ change = 2
 use = "coptic"
 part = "communion"
 state = "rubric"
-says = "Lower clergy and lay people receive pieces of the bread that lie in the cup. The deacon gives them with a spoon."
-pin = "e2d2e9ea90b9"
+says = "Lower clergy receive the bread dipped in the wine from the priest, says the order as it is quoted. The scholar Renaudot adds that lay people receive in this way too, and that the deacon gives the pieces from the cup with a spoon."
+pin = "230524c0b196"
 transition = "oriental-depth-2026-12:ibn-kabar-to-gabriel-v"
 change = 3
 
@@ -13012,7 +13012,7 @@ change = 0
 use = "geez"
 part = "creed"
 state = "rubric"
-says = "The manuscripts have the Creed without “and the Son”. These words stand only in the book printed at Rome in 1548. Otherwise the Creed is nearly the same in all."
+says = "The manuscripts have the Creed without “and the Son”. Among the texts that Samuel Mercer compared, only the book printed at Rome in 1548 has these words. Otherwise the Creed is nearly the same in all."
 pin = "e624affe2095"
 transition = "oriental-depth-2026-12:1670-to-1914"
 change = 1
@@ -40683,7 +40683,7 @@ steps = [
 [[stories]]
 id = "hungarian-language"
 title = "How the Hungarian language came into the Byzantine Liturgy"
-one_sentence = "A teacher made the first full Hungarian text in 1795; Rome forbade the language a century later, asked for Greek in 1912 and thought of Church Slavonic about 1922; in 1965 a bishop sang the Liturgy in Hungarian in Saint Peter’s."
+one_sentence = "A teacher made the first full Hungarian text in 1795; Rome forbade the language a century later and asked for Greek in 1912; about 1922 a cardinal there proposed Church Slavonic, but nothing came of it; in 1965 a bishop sang the Liturgy in Hungarian in Saint Peter’s."
 certainty = "Each step has its own source. We found no Roman decree that approves the Hungarian book."
 steps = [
   { at = "hungarian/1795.language" },
@@ -41522,7 +41522,7 @@ steps = [
 [[stories]]
 id = "people-receive-east"
 title = "How the people receive, council by council"
-one_sentence = "Babies lose Communion in one Eastern Catholic Church after another, and Maronites and Armenians lose the cup; the Melkites keep both bread and wine, and Russian Catholics in 1917 want babies to receive at their Baptism."
+one_sentence = "Babies lose Communion in one Eastern Catholic Church after another, and Maronites and Armenians lose the cup; the Melkites keep both bread and wine, and Russian Catholics in 1917 want Confirmation and Communion to follow Baptism."
 certainty = "The rules are known from the acts or from a historian’s account of them. The Ruthenian bishops themselves wrote that the East had always given Communion to babies. How fast people obeyed is mostly not told."
 steps = [
   { at = "maronite/1580.communion" },
@@ -41537,7 +41537,7 @@ steps = [
   { at = "armenian/1911.communion" },
   { at = "melkite/1909.communion", says = "Babies may not" },
   { at = "melkite/1909.communion", says = "People who dislike" },
-  { at = "russian/1917.communion", says = "A child is" },
+  { at = "russian/1917.communion", says = "Baptism is given" },
   { at = "slovak/1971.communion" },
 ]
 
@@ -41878,7 +41878,7 @@ steps = [
 [[stories]]
 id = "bow-before-consecration"
 title = "May people bow to bread that is not yet consecrated?"
-one_sentence = "Ruthenian bishops in 1720 and Melkite bishops in 1751 forbade people to worship the bread and wine as they are carried to the altar; Benedict XIV told the Greeks in 1756 to leave the custom and teach what it means."
+one_sentence = "Ruthenian bishops in 1720 and Melkite bishops in 1751 forbade people to worship the bread and wine as they are carried to the altar; Benedict XIV told the Greeks in 1756 that the custom may stay and that priests must teach what it means."
 certainty = "The two synods are known from their acts and the letter of 1756 from an English translation. None of them tells whether people obeyed."
 steps = [
   { at = "ruthenian/zamosc.entrances" },
@@ -41890,7 +41890,7 @@ steps = [
 id = "peoples-book-first"
 title = "The people get their own language first"
 one_sentence = "The Gospels in Hungarian and the Liturgy in Bulgarian and Slovak were printed for the people decades before the altar books recorded here."
-certainty = "Each book is known from a study, a review or a catalogue. Earlier altar books may have existed that we do not know. In Hungary the book “for school and private use” was read in church as well."
+certainty = "Each book is known from a study, a review or a catalogue. Earlier altar books may have existed that we do not know. In Hungary the book “for school and private use” was read in church as well, and the Liturgy itself was printed in Hungarian in the same year, 1882."
 steps = [
   { at = "hungarian/1882.readings", says = "The Epistles and Gospels" },
   { at = "bulgarian/1907.language" },
@@ -41921,8 +41921,8 @@ steps = [
 [[stories]]
 id = "heavenly-bread-quarrel"
 title = "A few words that divided a Church"
-one_sentence = "Syrian priests quarrelled for a generation over the words “We break the heavenly bread”; two synods left them free, a later teacher rejected them, and the Catholic Missal of 1922 prints them."
-certainty = "The patriarch’s letter and the synods are known from a chronicle of the 12th century. How the words lived on between about 1170 and 1922 is not known here."
+one_sentence = "From about 785 Syrian priests quarrelled over the words “We break the heavenly bread”; two synods left them free, yet one group stayed apart until the 12th century, a later teacher rejected them, and the Catholic Missal of 1922 prints them."
+certainty = "The patriarch’s letter and the synods are known from a chronicle of the 12th century. The same chronicle tells that about 1178 a group near Tagrit was still separate because of these words. How the words lived on from then until 1922 is not known here."
 steps = [
   { at = "syriac/785.fraction" },
   { at = "syriac/794.fraction" },
