@@ -5,7 +5,62 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-22.
+Last reconciled: 2026-12-24.
+
+## Missal reader: three Missals, one reader, 24 December 2026
+
+The workspace branch `feature/missal-reader` was reconciled with `main` and
+prepared for publication on the maintainer's direction of 24 December 2026.
+Commit messages carry the detail; this entry records the state and what is open.
+
+**The page.**
+- One toolbar, one Settings panel, a remembered place, and recovery when a
+  file fails to load. A Mass is fetched alone, not in a pack of thirty.
+- Read, Missal, Study and Compare use a reader's words. Sources, rights and
+  collation notes stand once, or in Study.
+- A Mass can be found by its everyday name, opened without a date, and joined
+  by links to the blessing before it. Compare opens on every day.
+- The Order of Mass has its own page for every rite held here.
+- A real choice of the Missal is asked, never made for the reader. A
+  source-defined principal Mass opens by itself.
+- The short ending of a prayer opens the whole one.
+
+**The pre-1955 Missal.** Holy Week from the Bonn printing; candles, ashes and
+palms; the twelve Prophecies; commemorations, second and third prayers and the
+last Gospel; the Creed and Preface by what is commemorated; the Commons, the
+votive Masses, the Masses for the dead and the Nuptial Mass.
+
+**The 1962 Missal.** Its own sung Propers with old English; an English text for
+every text shown; blessing of candles; the occasional prayers; the Good Friday
+Communion rite.
+
+**The present Missal.** Latin from older printings where the words agree; English
+for the prayers that had Latin only; the great days in the order of their rites;
+a memorial in Lent gives only its Collect. The approved English of the Missal
+and of the Lectionary stays out (G21).
+
+**How texts were checked.** Latin was read against page images, and a second AI
+agent read samples or whole batches with planted errors; the records say which.
+Study English was made and reviewed by AI agents only. No human has reviewed it.
+
+**A fault found and repaired on the branch.** Sixteen Communion Antiphons of the
+present Missal had received another antiphon's words. They never reached `main`.
+`tools/check-calendar-masses` now refuses a text that contradicts the recorded
+opening words of its place.
+
+**Open, for the maintainer.**
+- The participation-aid review was due by 29 November 2026 and is not complete.
+  Its evidence was refreshed on 24 December 2026; the fail-closed gate stands.
+- Whether complete lists of the 1981 Lectionary's reading references may be held
+  for weddings, funerals, other special Masses and the remaining Commons.
+- Whether the check `_finite_20261029_claims` may let through the twenty prayers
+  of 1932–1950 whose wording is that of an older text.
+- Near matches between the 2002 Missal and older books, for a decision on words.
+
+**Open, for later work.** Written-out endings for prayers without a recorded one;
+Spanish for the older Missals' Propers; accents in some 230 older texts; sixteen
+unresolved saints' chants of 1962; texts of a wedding anniversary; an independent
+reading of the 1570 Canon.
 
 ## From the Epiphany Vigil to the First Sunday of Lent in 2027
 

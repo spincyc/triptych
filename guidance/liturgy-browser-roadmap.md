@@ -545,10 +545,16 @@ regression before the next begins:
        know whether another sung or conventual Mass is said that day.
      - The 1962 Cena Domini proper Communicantes and Hanc igitur need an
        Ordinary option.
-     - Postconciliar Preface appointments are not yet recorded.
+     - Postconciliar Preface appointments are recorded only for the days with
+       a Preface held here; elsewhere the page names the place as open.
    - Placing a vigil on the preceding civil date needs `calendar-days` support.
-   - The postconciliar proper Communicantes for Eucharistic Prayer I is not
-     modelled.
+   - The postconciliar proper Communicantes and Hanc igitur of Eucharistic
+     Prayer I stand on Christmas and its octave, the Epiphany, Holy Thursday,
+     the Easter Vigil and octave, the Ascension and Pentecost (2026-12-24).
+     Latin from the 1922 Tours printing and Migne, compared with the 2002
+     pages; study English.
+   - The great days of the present Missal have an order of their own
+     (`special_mass_frames` with parts, sections and directions; 2026-12-24).
    - The 1861 book's *Et famulos*, which neither the 1922 nor the Bonn printing
      has, stands on the pre-1955 Order of Mass page and in no Mass: the inventory
      says so for the page, the terminal and `mass-today` (2026-12-24).
@@ -713,7 +719,9 @@ consumed calendar, CLI or model inputs change.
 The existing [participation-aid review record](../src/sources/inventories/day-reader-participation-aid-review-v1.toml)
 requires review to begin by **2026-11-15** and complete before **2026-11-29**.
 Refresh its evidence before a proposed affected release; this plan records the
-existing dependency and supplies no new rights clearance.
+existing dependency and supplies no new rights clearance. The evidence was
+refreshed on 2026-12-24 for the publication the maintainer directed; the review
+itself is not complete and the gate stays closed.
 
 ##### 1962 Pentecost complete-text plan, 2026-10-19
 

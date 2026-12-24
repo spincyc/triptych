@@ -15,3 +15,13 @@ basis = "The exposition of Psalm 118 runs past a hundred sections in the Oxford 
 work_id = "work.gregory-the-great.moralia-in-iob"
 pattern = '(?:[1-9]|[1-2][0-9]|3[0-5])\.[6-9][0-9](?:\.[1-9][0-9]*)?|(?:Epistle|Preface)(?:\.[1-9][0-9]*)?'
 basis = "Books 9, 15 and 16 have more than fifty-nine chapters. The letter to Leander and the Preface stand before Book 1 and are cited by name."
+
+[[patterns]]
+work_id = "work.catholic-church.rituale-romanum"
+pattern = '(?:exsequiarum-ordo|communio-fidelium-(?:misereatur|indulgentiam))'
+basis = "The order of funerals and the two prayers of the absolution at the Communion of the faithful are cited by name."
+
+[[patterns]]
+work_id = "work.gaspar-lefebvre.daily-missal-with-vespers"
+pattern = '[a-z0-9-]+/(?:introit|gradual|alleluia|tract|offertory|communion)'
+basis = "The Missal prints the sung texts of a Mass beside its three prayers, and they are cited in the same way: the Mass, then the name of the text."
