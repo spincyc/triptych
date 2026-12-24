@@ -30,10 +30,17 @@
     const appointments = results.map(result => new Set((result?.events || []).flatMap(event =>
       (byId.get(event.id)?.conditions || []).filter(row => row.kind === 'appointed' && !row.or_unappointed)
         .map(row => row.variable))));
+    // A rite that leaves out every part of a choice offers no such choice.
+    const omitted = results.map(result => {
+      const frame = result && result.resolved && specialMassFrame(file, {calendar: file.calendar,
+        mass: result.resolved.formulary, formId: result.resolved.form || 'main'});
+      return frame ? frame.exclude : [];
+    });
     return groups.filter(group => {
       const owners = elements.filter(element => (element.alternatives || []).some(row => row.group === group.group) ||
         (group.options || []).some(row => row.id === element.variant));
-      return !owners.length || appointments.some(appointed => owners.some(element =>
+      return !owners.length || appointments.some((appointed, index) => owners.some(element =>
+        !omitted[index].includes(element.key) &&
         !(element.conditions || []).some(row => row.kind === 'unappointed' && appointed.has(row.variable))));
     });
   }
@@ -859,6 +866,31 @@
       frame.form_id === context.formId) || null;
   }
 
+  /** Every part of the Order as one Mass orders it, said or not: the common
+   *  parts, those that this Mass alone has, and the divisions it is read in. */
+  function framedElements(file, special) {
+    const parts = special && special.parts || [];
+    const divisions = special && special.sections || [];
+    const rows = [];
+    let division = null;
+    const add = (section, element, own) => {
+      division = divisions.find((one) => one.first === element.key) || division;
+      rows.push({section: division || section, element, own});
+      if (division && division.last === element.key) division = null;
+    };
+    for (const section of file.sections || []) {
+      for (const element of section.elements || []) {
+        const beside = (where) => parts.forEach((part) => {
+          if (part.anchor === element.key && part.where === where) add(section, part.element, true);
+        });
+        beside('before');
+        add(section, element, false);
+        beside('after');
+      }
+    }
+    return rows;
+  }
+
   /** An element, or a proper with a text of its own, as it is said on this day,
    *  or as far as its Mass alone decides without one. `scripts/_said_words.py`
    *  states what each span means; `without_unsaid_words` is the Python twin. */
@@ -897,6 +929,10 @@
   /** One element as this Mass has it on this day; `day` holds the date and the year's anchors. */
   function appointedFormularyElement(element, file, rite, day) {
     element = withoutUnsaidWords(element, day);
+    const special = specialMassFrame(file, rite);
+    if (special && special.directions && Object.hasOwn(special.directions, element.key)) {
+      element = {...element, direction: special.directions[element.key]};
+    }
     if (element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
     const direction = formularyOrdinary(file, rite);
     if (!direction || !direction.dismissal) return element;
@@ -924,25 +960,27 @@
     const lesson = lessonFrameFor(file, rite);
     const shown = [];
     const unresolved = [];
-    for (const section of file.sections || []) {
-      for (const element of section.elements || []) {
-        if (lesson && !lesson.gloria && (element.key === 'praeparatio/gloria-in-excelsis-heading' ||
-            element.key === 'praeparatio/gloria-in-excelsis')) continue;
-        const resolution = elementResolution(
-          element, file, selected, predicates, appointed);
-        if (resolution.show) {
-          if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
-            shown.push({section, element: appointed.__passion.request});
-          }
-          shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
-            predicates && predicates['appointment-context']) });
-        } else if (resolution.unresolved) {
-          unresolved.push({
-            section: section.key,
-            element: element.key,
-            condition: resolution.unresolved
-          });
+    for (const {section, element, own} of framedElements(file, appointed.__special)) {
+      if (own) {
+        if (alternativeShows(element, file, selected)) shown.push({section, element});
+        continue;
+      }
+      if (lesson && !lesson.gloria && (element.key === 'praeparatio/gloria-in-excelsis-heading' ||
+          element.key === 'praeparatio/gloria-in-excelsis')) continue;
+      const resolution = elementResolution(
+        element, file, selected, predicates, appointed);
+      if (resolution.show) {
+        if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
+          shown.push({section, element: appointed.__passion.request});
         }
+        shown.push({ section: section, element: appointedFormularyElement(element, file, rite,
+          predicates && predicates['appointment-context']) });
+      } else if (resolution.unresolved) {
+        unresolved.push({
+          section: section.key,
+          element: element.key,
+          condition: resolution.unresolved
+        });
       }
     }
     return {
@@ -2207,9 +2245,8 @@
         delete proper.ordinary_disposition;
       }
     });
-    const shown = (file.sections || []).flatMap((section) =>
-      (section.elements || []).map((element) => ({section, element})));
     const riteContext = {calendar: supplied.calendar, mass: supplied.mass, formId: supplied.form_id, properRows: copies};
+    const shown = framedElements(file, specialMassFrame(file, riteContext));
     properRitesFor(file, riteContext);
     const seating = supplied.full ? seats(file, shown, riteContext) : null;
     const units = properUnits(copies, seating, (proper) => placeholders.has(proper), prepared.selections);
@@ -2267,6 +2304,8 @@
           if (owned(sourceIndex) && !memberIndices.has(sourceIndex)) return [];
           if (!owned(sourceIndex)) return [{proper, sourceIndex}];
           const copy = Object.assign({}, proper);
+          // The copy stands where its Mass seats the original.
+          if (seating && seating.byProper.has(proper)) seating.byProper.set(copy, seating.byProper.get(proper));
           if (copy.ordinary_disposition && copy.ordinary_disposition.kind === 'alternative') delete copy.ordinary_disposition;
           if (placeholders.has(proper)) placeholders.add(copy);
           return [{proper: copy, sourceIndex}];
@@ -2709,6 +2748,7 @@
   return {
     variantGroupsOf: variantGroupsOf,
     availableVariantGroups: availableVariantGroups,
+    specialMassFrame: specialMassFrame,
     variantGroupOf: variantGroupOf,
     chosenOption: chosenOption,
     selectionMap: selectionMap,

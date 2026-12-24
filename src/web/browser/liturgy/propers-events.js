@@ -255,11 +255,8 @@
       ordinaryLang: state.languages.ordinary, textDisplay: state.textDisplay || 'selected',
       variants: state.options.legitimate || {}, why: false
     });
-    const sections = new Map();
+    const sections = T.ordinarySectionIndex(ordinary);
     const elements = T.ordinaryElementIndex(ordinary);
-    (ordinary.sections || []).forEach(function (section) {
-      sections.set(section.key, section);
-    });
     const ordinals = new Map((result.events || []).map(function (event, index) {
       return [event.id, index];
     }));

@@ -2304,9 +2304,8 @@ window.Triptych = (function () {
     const selected = new Set((events || []).filter(function (event) {
       return event.kind === 'ordinary-element';
     }).map(function (event) { return event.id.slice('ordinary-element/'.length); }));
-    return (ordinary && ordinary.sections || []).flatMap(function (section) {
-      return (section.elements || []).filter(function (element) { return selected.has(element.key); });
-    });
+    return ordinary ? Array.from(ordinaryElementIndex(ordinary).values())
+      .filter(function (element) { return selected.has(element.key); }) : [];
   }
 
   function selectedOrdinaryCoverageUnits(result, ordinary) {
@@ -2667,7 +2666,19 @@ window.Triptych = (function () {
       const request = frame.passion && frame.passion.request;
       if (request) elements.set(request.key, request);
     }
+    for (const frame of ordinary.special_mass_frames || []) {
+      for (const part of frame.parts || []) elements.set(part.element.key, part.element);
+    }
     return elements;
+  }
+
+  /** The divisions of the Order, and those that single Masses have of their own. */
+  function ordinarySectionIndex(ordinary) {
+    const sections = new Map((ordinary && ordinary.sections || []).map((one) => [one.key, one]));
+    for (const frame of ordinary && ordinary.special_mass_frames || []) {
+      for (const one of frame.sections || []) sections.set(one.key, one);
+    }
+    return sections;
   }
 
   function typedUnplacedSeat(event) {
@@ -5814,7 +5825,7 @@ window.Triptych = (function () {
     publishedPrayerLink: publishedPrayerLink,
     renderJanuaryPrayer: renderJanuaryPrayer,
     displayMissalWitnessLinks: displayMissalWitnessLinks,
-    ordinaryElementIndex: ordinaryElementIndex,
+    ordinaryElementIndex: ordinaryElementIndex, ordinarySectionIndex: ordinarySectionIndex,
     typedUnplacedSeat: typedUnplacedSeat,
     decorateUnplacedProper: decorateUnplacedProper,
     properChoiceLabel: properChoiceLabel,

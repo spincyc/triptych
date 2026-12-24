@@ -458,7 +458,7 @@ def ordinary_element(ink: Ink, event: dict, ordinary: dict | None, *, rubrics: b
     filtered = []
     for block in event["blocks"]:
         bclasses = block.get("classes", [])
-        if not rubrics and ("is-action" in bclasses or "ordinary-head-rubric" in bclasses):
+        if not rubrics and {"is-action", "ordinary-head-rubric", "rite-direction"} & set(bclasses):
             continue
         if (outer_loci and block.get("pair") is not None and block.get("tag", "").startswith("h")
                 and _block_plain(block) in outer_loci):

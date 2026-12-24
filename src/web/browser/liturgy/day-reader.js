@@ -1950,11 +1950,15 @@
     });
 
     const groups = ordinaryVariantGroups(ordinary, [result]);
-    const sections = new Map();
+    const sections = T.ordinarySectionIndex(ordinary);
     const elements = T.ordinaryElementIndex(ordinary);
+    const rite = {
+      calendar: state.edition.id, mass: result.resolved.formulary,
+      formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+    };
+    const ownDivisions = (window.OrdinarySeating.specialMassFrame(ordinary, rite) || {}).sections;
     const groupSections = new Map();
     (ordinary.sections || []).forEach(function (section) {
-      sections.set(section.key, section);
       (section.elements || []).forEach(function (element) {
         groups.forEach(function (group) {
           const owns = (element.alternatives || []).some(function (alternative) {
@@ -2009,10 +2013,7 @@
         const ordinal = ordinals.get(event.id);
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
-        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
-          calendar: state.edition.id, mass: result.resolved.formulary,
-          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
-        }, {
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, rite, {
           date: runtime.derived.date,
           anchors: runtime.derived.liturgicalYear && runtime.derived.liturgicalYear.anchors || null
         });
@@ -2091,7 +2092,7 @@
           throw new Error('semantic Proper event has no production Proper at ' + event.id);
         }
         const anchor = event.seat && event.seat.anchor || '';
-        const seatedSection = sections.get(anchor.split('/')[0]);
+        const seatedSection = !ownDivisions && sections.get(anchor.split('/')[0]);
         const unplaced = T.typedUnplacedSeat(event);
         const unplacedDivision = unplaced && event.seat.region === 'before-frame'
           ? 'Before Mass' : (unplaced ? 'After Mass' : null);

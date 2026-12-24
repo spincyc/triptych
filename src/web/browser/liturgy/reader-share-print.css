@@ -254,6 +254,10 @@
     width: min(100%, var(--instrument-measure));
     margin-inline: auto;
   }
+  /* A direction keeps the edge of what it belongs to: the text in the middle,
+     or the columns when it stands for a part that has no text of its own. */
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > .rite-direction { max-width: var(--instrument-measure); }
+  .reader-instrument .reader-document:has(.text-pair) .proper.ordinary-element:not(:has(.text-pair)) > .rite-direction { margin-inline: 0; }
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.text-pair) .proper > .composed-note,

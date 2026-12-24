@@ -346,6 +346,7 @@
     const section = T.el('section', 'proper ordinary-element is-' + element.kind);
     const heading = elementHeading(element, language.lang);
     if (heading) section.appendChild(heading);
+    if (element.direction) section.appendChild(T.el('p', 'rite-direction', element.direction));
     if (hasNoOrdinaryWords(element, file, 'la') && element.latin_incipit && element.latin_incipit !== element.name) {
       const incipit = T.el('p', 'proper-incipit', element.latin_incipit);
       incipit.lang = 'la';
@@ -393,6 +394,9 @@
 
     const heading = explicit.suppressHeading ? null : elementHeading(element, requested?.lang);
     if (heading) section.appendChild(heading);
+    if (element.direction && !explicit.suppressHeading) {
+      section.appendChild(T.el('p', 'rite-direction', element.direction));
+    }
 
     const language = explicit.language ? { lang: explicit.language } : chosenLanguage(file);
     const guarded = language && translations.some((one) => one.lang === language.lang &&
@@ -688,7 +692,7 @@
       : String(event.id || '').replace(/^ordinary-element\//, '');
     if (!node || !seated.has(key) || typeof node.querySelector !== 'function') return;
     const own = node.nodeType === 11 ? node.querySelector('.ordinary-element') : node;
-    if (!own || own.querySelector('.composed, .text-pair .text-side[data-text-availability="held"]')) return;
+    if (!own || own.querySelector('.composed, .rite-direction, .text-pair .text-side[data-text-availability="held"]')) return;
     const reasons = Array.from(own.querySelectorAll('.notice'));
     if (reasons.some((one) => !['outside-layer', 'not-applicable']
       .includes(one.getAttribute('data-absence-kind')))) return;

@@ -254,6 +254,9 @@ def element_lines(
         lines.append("")
 
     body = indent + "  "
+    if element.get("direction") and show_rubrics:
+        # What is done at this Mass, in the project's own words, never the book's.
+        lines.extend(style.note(line) for line in wrap(f"[ {element['direction']} ]", body))
     if held:
         if selected is None:
             lines.append(body + style.note(f"[{scope_note(lang, applicability)}]"))
@@ -297,6 +300,8 @@ def element_lines(
         lines.append("")
         lines.append(indent + style.note(f"[{kind or 'element'}]"))
     reason = (element.get("absent") or {}).get(absence_side(lang))
+    if reason == "not-a-text" and element.get("direction"):
+        return lines
     if lang == "es":
         label = {
             "not-a-text": "Este elemento no tiene texto fijo.",

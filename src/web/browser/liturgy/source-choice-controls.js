@@ -172,10 +172,16 @@
         location: input.location, focus: input.focus
       });
     }
+    const noted = new Set();
     function fill(node, option, heading, plain) {
       node.dataset.properChoiceOption = option.id;
       node.dataset.choiceStatus = selected === option.id ? 'selected' : (selected ? 'not-selected' : 'available');
-      (option.events || []).forEach(function (member) {
+      (option.events || []).forEach(function (one) {
+        // What the book says of the place is said once, not at each of its texts.
+        const note = one.seat && one.seat.frameNote;
+        const member = note && noted.has(note.text)
+          ? Object.assign({}, one, { seat: Object.assign({}, one.seat, { frameNote: null }) }) : one;
+        if (note) noted.add(note.text);
         const rendered = input.renderMember(plain ? plainlyHeaded(member) : member, heading);
         rendered.classList.add('proper-choice-member');
         rendered.dataset.properChoiceMemberEvent = member.id;

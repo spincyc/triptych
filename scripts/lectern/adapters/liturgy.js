@@ -398,7 +398,7 @@ module.exports = function liturgy(realm) {
       T.citationsOf({ propers: (mass.propers || []).concat(lastGospel) }), state, bibles()) : null;
     const elements = T.ordinaryElementIndex(ordinary || {});
     const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
-    const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
+    const sections = T.ordinarySectionIndex(ordinary);
     const groups = Seating.occasionGroups(ordinary);
     const out = [];
     for (const event of result.events || []) {
