@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la.communicantes-la-305c4a52"
+edition_id = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-communicantes-la"
+artifact_type = "editorial-projection"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "qualified-public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Admitted under src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml: Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission. First Holy See publication of the words that name Saint Joseph: Sacred Congregation of Rites, decree of 13 November 1962, Acta Apostolicae Sedis 54 (1962), p. 873, reprinted in the typical edition of 1962 with every proper form (printed p. 305). The decision at src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml [the_joseph_clause] reaches these words in the proper forms also. Every other word stands in books first published before 1931: the Tours Missal of 1922 and, for Pentecost, Migne PL 78. No edition of 1970, 2002 or 2008 supplies any word."
+sha256 = "305c4a52c8c958c01ff3f74319ac11144b25039e71d39d7862bec56a838bf623"
+byte_size = 9460
+retrieved = "2026-12-24"
+path = "src/sources/works/triptych/postconciliar-canon-proper-forms-20261224/editions/2026-12-24-communicantes-la/artifacts/communicantes-la-305c4a52/text.tsv"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b", "artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.canon-proper-forms-651e3482", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-holy-thursday-latin-3ecb542b", "artifact.jacques-paul-migne.patrologia-latina-volume-78.latin-migne-pl-78.canon-proper-forms-20261224-latin", "artifact.triptych.postconciliar-coldrev-2026-11-25-ordinary-qpd.2026-11-25-communicantes-qpd.coldrev-pc-communicantes-qpd-8a7ce0a2"]
+provenance = "Put together by program from the held rows named here; no Latin was typed again. The pages of 1922 were read on the image once more (artifact pp. 317, 443-444, 446-449 of the scan with SHA-256 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005), and Migne on the image of its leaf. The result was compared word for word with the pages of 2002, which serve as a control only."
+transformation = "Join each proper head to the common continuation from sed et beati Ioseph to muniamur auxilio, as the books direct. Where a head prints night and day side by side, give each reading by itself. For Pentecost take Communicantes to memoriam from Migne and venerantes to Iesu Christi from 1922, with the capitals of 1922. Leave out the optional conclusion. i is written for j, ligatures are opened, stress accents left out, and Genetricis written for the Genitricis of 1922, as in the common form."

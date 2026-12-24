@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la.hanc-igitur-la-a7f0cfe8"
+edition_id = "edition.triptych.postconciliar-canon-proper-forms-20261224.2026-12-24-hanc-igitur-la"
+artifact_type = "editorial-projection"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Two ancient prayers as printed in the Missale Romanum of Tours (Mame, 1922), published before 1931 and in the public domain in the United States. The changes of spelling add no authorship. No later edition supplies any word."
+sha256 = "a7f0cfe84c8b8228cd7899c3c71caf6d8e1e1dcb90921225001941efc8fe5ced"
+byte_size = 1386
+retrieved = "2026-12-24"
+path = "src/sources/works/triptych/postconciliar-canon-proper-forms-20261224/editions/2026-12-24-hanc-igitur-la/artifacts/hanc-igitur-la-a7f0cfe8/text.tsv"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.canon-proper-forms-651e3482", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.pre-1955-holy-thursday-latin-3ecb542b", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+provenance = "Put together by program from the held rows named here; no Latin was typed again. The pages of 1922 were read on the image once more, and the result was compared word for word with the pages of 2002, which serve as a control only."
+transformation = "Join the body and the conclusion of the Easter prayer and leave out the direction between them. Leave out the conclusion of Holy Thursday, which has one word more than 2002. Follow the pointing of the held rows. i is written for j, ligatures are opened, stress accents left out, as in the common Communicantes."
