@@ -21422,11 +21422,18 @@ steps = [
 [[stories]]
 id = "own-missal"
 title = "Dioceses close their own Missals"
-one_sentence = "In 1570 Rome let Missals at least two hundred years old stay; over three centuries bishops gave them up, some at once and some only around 1900."
-certainty = "The dates are those of the orders. In most places the change took years, and both Missals were in use side by side."
+one_sentence = "Once most dioceses had a Mass book of their own. In 1570 Rome let those at least two hundred years old stay; one after another, bishops gave them up, some at once and some only around 1900."
+certainty = "Each step has a source; for Venice in 1456 and Zagreb in 1689 only later accounts were read. In most places the change took years, and both Missals were in use side by side."
+theme = "which-book"
 steps = [
+  { at = "aquileia/1456.book" },
+  { at = "aquileia/1596.book" },
   { at = "augsburg/1597.book" },
+  { at = "esztergom/1630.book" },
+  { at = "esztergom/1689.book" },
   { at = "mainz/1698.order" },
+  { at = "esztergom/1788.book" },
+  { at = "aquileia/1807.book" },
   { at = "cologne/1852.book" },
   { at = "paris/1856.book" },
   { at = "trier/1888.book" },
@@ -21551,20 +21558,6 @@ steps = [
   { at = "local-forms/1969.gestures" },
   { at = "zaire/1988.movement" },
   { at = "local-forms/2024-chiapas.music" },
-]
-
-[[stories]]
-id = "own-missal-ends"
-title = "How dioceses gave up their own Missal"
-one_sentence = "Between 1456 and 1807 Venice, Aquileia, Hungary and Zagreb each took the Roman Missal, at different times and for different reasons."
-certainty = "Each step has a source. For Venice in 1456 and Zagreb in 1689 only later accounts were read. In 1630 the Hungarian bishops said that nobody had forced them."
-steps = [
-  { at = "aquileia/1456.book" },
-  { at = "aquileia/1596.book" },
-  { at = "esztergom/1630.book" },
-  { at = "esztergom/1689.book" },
-  { at = "esztergom/1788.book" },
-  { at = "aquileia/1807.book" },
 ]
 
 [[stories]]
