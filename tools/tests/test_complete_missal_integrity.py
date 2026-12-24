@@ -18,6 +18,8 @@ import sys
 import tempfile
 import time
 import unittest
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -45,6 +47,16 @@ def run_tpt(*arguments: str) -> subprocess.CompletedProcess[str]:
         check=False,
         timeout=COMMAND_TIMEOUT_SECONDS,
     )
+
+
+def calendar_checker():
+    """The calendar check as a module, for rules that hold in one calendar only."""
+
+    loader = SourceFileLoader("_integrity_calendar_checker", str(ROOT / "tools/check-calendar-masses"))
+    module = module_from_spec(spec_from_loader(loader.name, loader))
+    sys.modules[loader.name] = module
+    loader.exec_module(module)
+    return module
 
 
 def duplicate_values(values: list[str]) -> list[str]:
@@ -490,6 +502,57 @@ sections:
                 payload = json.loads(finished.stdout)
                 self.assertEqual(payload.get("status"), "ok")
                 self.assertEqual(payload.get("problems"), [])
+
+    COMMUNION_PAIR = """\
+    - key: ot-18
+      name: Eighteenth Sunday in Ordinary Time
+      registry: "01"
+      season: ordinary-time
+      propers:
+      - name: Communion Antiphon
+        incipit: Panem de caelo dedisti nobis
+        source: composed
+        text: Panem de caelo dedisti nobis, Domine.
+      - name: Communion Antiphon (alternative)
+        incipit: Ego sum panis vitae
+        source: composed
+        text: "{second}"
+"""
+
+    def test_second_antiphon_may_not_repeat_the_first(self) -> None:
+        finished = self.check_fixture(
+            self.COMMUNION_PAIR.format(second="PANEM de caelo dedisti nobis Domine")
+        )
+        self.assertEqual(finished.returncode, 1, finished.stdout)
+        diagnostic = "\n".join(json.loads(finished.stdout)["problems"])
+        self.assertIn("ot-18/main/Communion Antiphon (alternative)", diagnostic)
+        self.assertIn("duplicate normalized Proper body", diagnostic)
+
+        finished = self.check_fixture(
+            self.COMMUNION_PAIR.format(second="Ego sum panis vitae, dicit Dominus.")
+        )
+        self.assertEqual(finished.returncode, 0, finished.stdout)
+
+    def test_text_must_hold_the_opening_words_of_its_own_place(self) -> None:
+        checker = calendar_checker()
+        cases = (
+            ("words of another place", "Panem de caelo dedisti nobis, Domine.", 1),
+            ("its own words", "Ego sum panis vitæ, dicit Dóminus.", 0),
+            ("its own words after a sign", "R. Ego sum panis vitae.", 0),
+        )
+        for label, text, refusals in cases:
+            with self.subTest(label=label):
+                proper = {
+                    "name": "Communion Antiphon (alternative)",
+                    "incipit": "Ego sum panis vitae",
+                    "source": "composed",
+                    "text": text,
+                }
+                problems: list[str] = []
+                checker.check_proper("ot-18", proper, problems, calendar="postconciliar")
+                self.assertEqual(len(problems), refusals, problems)
+                if refusals:
+                    self.assertIn("recorded opening words 'Ego sum panis vitae'", problems[0])
 
     def test_invalid_inputs_are_typed_json_failures(self) -> None:
         cases = (
