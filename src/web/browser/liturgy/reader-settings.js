@@ -370,13 +370,15 @@
       ['corpus-christi', 'Corpus Christi', [['thursday', 'Thursday'], ['sunday', 'Sunday']]],
       ['memorials', 'Optional memorials', [['weekday', 'Weekday'], ['memorial', 'Memorial'], ['ask', 'Ask']]]
     ].map(function (one) {
-      return Object.assign(choiceRow(calendar, 'settings-' + one[0], one[1], one[2], function (value) {
-        observe(one[0], value, value === one[2][0][0]);
-      }), { key: one[0], first: one[2][0][0] });
+      const held = choiceRow(calendar, 'settings-' + one[0], one[1], one[2], function (value) { observe(one[0], value); });
+      const here = el('p', 'surface-note');
+      here.id = 'settings-' + one[0] + '-here';
+      held.row.appendChild(here);
+      return Object.assign(held, { key: one[0], first: one[2][0][0], here: here });
     });
     if (calendar) calendar.appendChild(el('p', 'surface-note',
       'What opens on the days your place or your parish may keep differently. The other Mass stays one link away.'));
-    function observe(key, value, own) {
+    function observe(key, value) {
       // Only a day that turns on the choice opens anew; another keeps its address.
       const turns = ((debug().observances || {}).today || []).indexOf(key) >= 0;
       navigate(turns ? { [key]: own ? null : value } : {}, { saved: { [key]: value }, place: turns ? false : undefined,
@@ -630,7 +632,17 @@
       if (calendar) calendar.hidden = !offered.length;
       observances.forEach(function (one) {
         one.row.hidden = offered.indexOf(one.key) < 0;
-        one.set((state && state.observance || {})[one.key] || Preferences.read(win)[one.key] || one.first);
+        // The control is the saved choice. A page may have come with another.
+        // A Mass named in the address outranks its word on memorials.
+        const saved = Preferences.read(win)[one.key] || one.first;
+        const named = one.key === 'memorials' && state && state.selectedReadableFormulary;
+        const here = !named && (state && state.observance || {})[one.key] || saved;
+        one.set(saved);
+        one.here.hidden = here === saved;
+        one.here.textContent = here === saved ? ''
+          : 'On this page: ' + one.texts.get(here).textContent + ', because its address says so.';
+        if (here === saved) one.row.removeAttribute('aria-describedby');
+        else one.row.setAttribute('aria-describedby', one.here.id);
       });
       if (why) {
         why.input.checked = apparatus.why === true;

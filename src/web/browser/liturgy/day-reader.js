@@ -2308,7 +2308,8 @@
         today: Adapters.observances(assembled.derived, true) };
 
       const normalized = Contract.normalizeLegacy(Contract.withObservances(parsed,
-        Preferences ? Preferences.read(window) : {}, Adapters.observances(assembled.derived, true)), {
+        Preferences ? Preferences.read(window) : {}, Adapters.observances(assembled.derived, true),
+        assembled.derived.options), {
         context: assembled.context,
         remembered: remembered,
         defaults: Object.assign({

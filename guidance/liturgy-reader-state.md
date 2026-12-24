@@ -338,11 +338,24 @@ hold these parts.
 On Day, four keys say what the reader keeps where the present calendar leaves it
 to the place or to the celebrant: `epiphany` (`january-6` or `sunday`),
 `ascension` and `corpus-christi` (`thursday` or `sunday`), and `memorials`
-(`weekday`, `memorial` or `ask`). The first value of each is the calendar's own
-and is what an absent key means; serialization leaves it out. State holds them
-as `observance`. They choose which Mass opens on a day where the calendar gives
-more than one, and the page names the other with a link. An explicit `mass`
-outranks them. They never change the calendar result and never infer a place.
+(`weekday`, `memorial` or `ask`). The first value of each is the calendar's own.
+State holds them as `observance`. They choose which Mass opens on a day where the
+calendar gives more than one, and the page names the other with a link. They
+never change the calendar result and never infer a place.
+
+`withObservances` settles them once the day is derived:
+
+- On a day that turns on a key, the canonical address always carries the value in
+  force, the calendar's own one too. On any other day the key is dropped. A step
+  between two days that both turn on it therefore keeps it.
+- An address without the key that names a `mass`, `form`, `location` or another
+  key of one Mass is read with the value under which that Mass is the day's, else
+  with the calendar's own. The saved setting never fills it. An address that names
+  only the day is read with the saved setting, else with the calendar's own.
+- A Mass or territory held by one arrangement of a feast alone outranks a
+  contrary `epiphany`, `ascension` or `corpus-christi`, and the address is
+  corrected. An explicit `mass` outranks `memorials`, which stays as written: it
+  says what the next such day opens.
 
 - The three days are published as two territorial branches. The setting opens
   one of them; without it the page opens the day the General Roman Calendar
@@ -377,7 +390,8 @@ Ordinary variants and every Compare key are never remembered.
   use. A remembered `mode` yields to an explicit `mode`, `ordinary` or
   `compare`; remembered Latin accompaniment yields to an explicit `orations`,
   and a remembered companion to an explicit `bible`. The committed URL then
-  spells the complete selection, as before.
+  spells the complete selection, as before. The four observance keys are filled
+  later, by `withObservances`.
 - **Writing it.** A choice is saved when the reader makes it, from any control,
   and only for the keys that differ from what the page shows. Opening, sharing
   or stepping from a link saves nothing. Changing one thing on someone else's

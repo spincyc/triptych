@@ -50,6 +50,7 @@
 /* A legend is laid out by its fieldset, not by the grid. */
 .reader-instrument .settings-choice > legend { float: left; }
 .reader-instrument .settings-choice > .settings-segments { grid-column: 2; }
+.reader-instrument .settings-choice > .surface-note { grid-column: 1 / -1; margin-top: 0.3rem; }
 .reader-instrument .settings-value {
   margin: 0;
   color: var(--instrument-ink);

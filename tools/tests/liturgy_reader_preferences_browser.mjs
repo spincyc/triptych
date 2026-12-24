@@ -317,6 +317,25 @@ try {
     ['roman-1962', 'douay-rheims', 'la']);
   checks += 1;
 
+  // A saved observance leaves another's address alone, and changes on any day.
+  const observed = (date, extra) => hash({ date, missal: 'postconciliar', bible: 'douay-rheims', orations: 'en', ...extra });
+  await evaluate(cdp, `localStorage.setItem(${JSON.stringify(PREFERENCES_KEY)}, '{"epiphany":"sunday"}')`);
+  row = await visit(cdp, base, DAY, observed('2026-01-06'));
+  assert.equal(row.state.observance.epiphany, 'sunday');
+  row = await visit(cdp, base, DAY, observed('2026-01-06', { epiphany: 'january-6' }));
+  assert.equal(row.state.observance.epiphany, 'january-6');
+  await evaluate(cdp, `document.querySelector('[data-reader-settings-open]').click()`);
+  const observance = () => evaluate(cdp, `[document.querySelector('input[name=settings-epiphany]:checked').value,
+    document.querySelector('#settings-epiphany-here').textContent]`);
+  assert.deepEqual(await observance(), ['sunday', 'On this page: 6 January, because its address says so.']);
+  row = await visit(cdp, base, DAY, observed('2026-01-16', { epiphany: 'sunday' }));
+  assert.equal(await evaluate(cdp, 'location.hash.includes("epiphany=")'), false);
+  await evaluate(cdp, `document.querySelector('[data-reader-settings-open]').click();
+    document.querySelector('#settings-epiphany-january-6').click()`);
+  assert.deepEqual(await observance(), ['january-6', '']);
+  await evaluate(cdp, 'localStorage.clear()');
+  checks += 1;
+
   const denied = await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `
     Storage.prototype.getItem = () => { throw new Error('blocked'); };
     Storage.prototype.setItem = () => { throw new Error('blocked'); };

@@ -82,6 +82,32 @@ test('what the reader keeps on a regional or free day fills only a day that turn
     .recognized.ascension, 'thursday');
 });
 
+test('an address says how its day is kept, and a saved observance never reinterprets a Mass it names', () => {
+  const epiphany = ['january-6', 'transferred-to-sunday'].map((kept, index) => ({ option: 'epiphany-' + kept,
+    winner: { key: ['epiphany', 'christmas-january-8'][index] }, readable: [{ key: ['epiphany', 'christmas-january-8'][index] }] }));
+  const free = [{ option: null, readable: [{ key: 'hilary' }, { key: 'weekday' }],
+    choice: { among: [{ key: 'hilary' }, { key: 'weekday', underlying: true }] } }];
+  const saved = { epiphany: 'sunday', memorials: 'memorial' };
+  const read = (hash, key, options) => Contract.withObservances(Contract.parseLegacy('day', '#' + hash), saved, [key], options);
+  const kept = hash => read(hash, 'epiphany', epiphany).recognized.epiphany;
+  const place = 'location=proper/postconciliar/';
+  assert.equal(kept('date=2026-01-06'), 'sunday');
+  assert.equal(kept('date=2026-01-06&epiphany=january-6'), 'january-6');
+  assert.equal(kept('mass=epiphany'), 'january-6');
+  assert.equal(kept('mass=epiphany&epiphany=sunday'), 'january-6');
+  assert.equal(kept('mass=christmas-january-8'), 'sunday');
+  assert.equal(kept('location=territory/epiphany-transferred-to-sunday/proper/postconciliar/christmas-january-8/001'), 'sunday');
+  assert.equal(kept('form=day'), 'january-6');
+  assert.equal(read(place + 'weekday/002', 'memorials', free).recognized.memorials, 'weekday');
+  assert.equal(read('mass=hilary', 'memorials', free).recognized.memorials, 'memorial');
+  assert.equal(read('date=2026-01-13', 'memorials', free).recognized.memorials, 'memorial');
+  assert.deepEqual(read('date=2026-01-06', 'epiphany', epiphany).remembered, ['epiphany']);
+  // Another day drops what it does not turn on, but still refuses a word it does not know.
+  const other = hash => Contract.withObservances(Contract.parseLegacy('day', hash), saved, [], []).recognized;
+  assert.deepEqual(other('#date=2026-01-16&epiphany=sunday'), { date: '2026-01-16' });
+  assert.equal(other('#date=2026-01-16&epiphany=banana').epiphany, 'banana');
+});
+
 test('stepping, choosing a Mass, and passing modes save nothing', () => {
   const win = browser();
   Preferences.rememberChange(win, { date: '2026-12-26', mass: 'x', form: 'y', location: 'z', territory: 'us' }, page());

@@ -71,7 +71,7 @@
     'source-notes', 'sprinkling', 'low-mass-prayers', 'epiphany', 'ascension', 'corpus-christi', 'memorials'
   ]);
   // What the reader keeps where the calendar leaves it to the place or to the
-  // celebrant. The first value is the calendar's own and is never spelled out.
+  // celebrant. The first value is the calendar's own.
   const OBSERVANCES = Object.freeze({
     epiphany: Object.freeze(['january-6', 'sunday']), ascension: Object.freeze(['thursday', 'sunday']),
     'corpus-christi': Object.freeze(['thursday', 'sunday']), memorials: Object.freeze(['weekday', 'memorial', 'ask'])
@@ -1218,24 +1218,75 @@
     return filled;
   }
 
+  // An address with one of these was made for one Mass, and a saved observance
+  // may not open another under it.
+  const MASS_KEYS = Object.freeze(['mass', 'form', 'location', 'territory', 'proper-choices',
+    'translation-witness', 'oration-mass', 'oration-territory']);
+
   /**
-   * The saved observances this day asks about. They are filled once the day is
-   * derived, so that no other day's address carries them.
+   * The observance under which the Mass or place an address names is the day's,
+   * or null. `sole` says that no other observance has it at all.
    */
-  function withObservances(parsed, remembered, keys) {
-    const filled = Object.assign({}, parsed, {
-      recognized: Object.assign({}, parsed.recognized), remembered: (parsed.remembered || []).slice()
+  function namedObservance(key, asked, options) {
+    const at = /^(?:territory\/([^/]+)\/)?(?:proper(?:-choice|-condition)?\/[^/]+\/([^/]+)\/)?/.exec(asked.location || '');
+    const mass = asked.mass || at[2];
+    if (key === 'memorials') {
+      const among = options.map(function (one) { return one.choice && one.choice.among || []; }).find(function (rows) {
+        return rows.some(function (row) { return row.underlying; }) && rows.some(function (row) { return row.key === mass; });
+      });
+      if (!among) return null;
+      const free = among.filter(function (row) { return !row.underlying; });
+      if (!free.some(function (row) { return row.key === mass; })) return { value: 'weekday' };
+      return free.length === 1 ? { value: 'memorial' } : null;
+    }
+    const kept = options.filter(function (one) { return String(one.option || '').indexOf(key + '-') === 0; });
+    function only(test) {
+      const found = kept.filter(test);
+      return found.length === 1 ? found[0] : null;
+    }
+    const region = asked.territory || asked['oration-territory'] || at[1];
+    const sole = only(function (one) { return one.option === region; }) || only(function (one) {
+      return (one.readable || []).some(function (row) { return row.key === mass; });
     });
-    (keys || []).forEach(function (key) {
-      const saved = object(remembered) ? remembered[key] : null;
-      if (has(filled.recognized, key) || !has(OBSERVANCES, key) || OBSERVANCES[key].indexOf(saved) < 1) return;
-      filled.recognized[key] = saved;
-      filled.remembered.push(key);
+    const named = sole || only(function (one) { return Boolean(mass) && Boolean(one.winner) && one.winner.key === mass; });
+    return named ? { sole: Boolean(sole),
+      value: /-transferred-to-sunday$/.test(named.option) ? 'sunday' : OBSERVANCES[key][0] } : null;
+  }
+
+  /**
+   * The observances in force on this day, once it is derived. `keys` are those it
+   * turns on: its address carries each of them, and no other day's carries any.
+   * An address without one that names a Mass, a form or a place means that Mass.
+   * One that names only the day means the day as this reader keeps it.
+   */
+  function withObservances(parsed, remembered, keys, options) {
+    const asked = parsed.recognized;
+    const filled = Object.assign({}, parsed, {
+      recognized: Object.assign({}, asked), remembered: (parsed.remembered || []).slice(), defaulted: []
+    });
+    const saved = object(remembered) && !MASS_KEYS.some(function (key) { return nonempty(asked[key]); }) ? remembered : {};
+    Object.keys(OBSERVANCES).forEach(function (key) {
+      const valid = function (value) { return OBSERVANCES[key].indexOf(value) >= 0; };
+      if ((keys || []).indexOf(key) < 0) {
+        if (valid(asked[key])) delete filled.recognized[key];
+        return;
+      }
+      const named = namedObservance(key, asked, options || []);
+      if (has(asked, key)) {
+        // The Mass outranks a word beside it that would not open it.
+        if (valid(asked[key]) && named && named.sole) filled.recognized[key] = named.value;
+        return;
+      }
+      filled.recognized[key] = named ? named.value : valid(saved[key]) ? saved[key] : OBSERVANCES[key][0];
+      if (!named) (valid(saved[key]) ? filled.remembered : filled.defaulted).push(key);
     });
     return filled;
   }
 
   function sourceValue(parsed, remembered, defaults, key) {
+    if (valuesOf(parsed.defaulted).indexOf(key) >= 0) {
+      return { value: parsed.recognized[key], source: 'repository-default', explicit: false };
+    }
     if (has(parsed.recognized, key)) {
       return valuesOf(parsed.remembered).indexOf(key) >= 0
         ? { value: parsed.recognized[key], source: 'remembered', explicit: false }
