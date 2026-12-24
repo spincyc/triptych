@@ -1908,9 +1908,15 @@
     if (!branch.oration_execution) branch.oration_execution = {
       scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day',
       principal: branch.orations.low_mass[0].source_key, commemorated: [], slots: placed.slots, locus: placed.locus,
-      lessons: placed.multiple_lessons
+      lessons: placed.multiple_lessons, ...printedPrayers(placed, branch.orations.low_mass[0].source_key)
     };
     return branch;
+  }
+
+  /** The names under which a Mass itself prints the prayers of its commemorations. */
+  function printedPrayers(placed, mass) {
+    const printed = placed.printed && placed.printed.masses[mass];
+    return printed ? {printed: printed} : {};
   }
 
   /** Whether the prayer for the dead is added: see `dead` in the rules. */
@@ -2690,7 +2696,7 @@
       }} : placed && low.commemorations.length ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: candidateOrationKey(winner),
         commemorated: low.commemorations.map(candidateOrationKey), slots: placed.slots, locus: placed.locus,
-        lessons: placed.multiple_lessons
+        lessons: placed.multiple_lessons, ...printedPrayers(placed, candidateOrationKey(winner))
       }} : {}),
       ceilings: ceilings,
       extras: extras,

@@ -3060,6 +3060,7 @@
       })
     });
     const byIndex = new Map(plan.map(function (one) { return [one.sourceIndex, one]; }));
+    const moved = new Set(plan.flatMap(function (one) { return one.moved || []; }));
     function attach(event) {
       if (event.kind === 'proper-choice') {
         return Object.assign({}, event, {options: event.options.map(function (option) {
@@ -3077,6 +3078,7 @@
             member.proper, member.sourceIndex, owner, request, structure, 'day',
             event.seat, semanticSlot({name: group.slot}));
           projected.of_name = member.of_name;
+          if (member.saint) projected.saint = member.saint;
           if (member.applicability) projected.sourceHooks.push({
             kind: 'proper-appointment', id: JSON.stringify(member.applicability)
           });
@@ -3099,7 +3101,7 @@
           return group.members;
         }))).concat(groups.map(function (group) { return {kind: 'locus', id: group.locus}; }))});
     }
-    return events.map(attach);
+    return events.filter(function (event) { return event.kind !== 'proper' || !moved.has(indexFor(event)); }).map(attach);
   }
 
   function conclusionCoverageTarget(calendar, target) {

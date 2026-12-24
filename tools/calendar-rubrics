@@ -1230,11 +1230,17 @@ def check_commemoration_rules(document: dict, masses: dict[str, dict],
     if placed is not None:
         parts = {"ending": ("locus",), "repeated": ("locus",), "multiple_lessons": ("locus", "prayer_name")}
         if (document.get("calendar") != "roman-pre-1955" or not said(placed, "locus")
-                or set(placed) != {"slots", "locus", *parts}
+                or set(placed) - {"printed"} != {"slots", "locus", *parts}
                 or placed["slots"] != ["Collect", "Secret", "Postcommunion"]
                 or not all(said(placed[part], *fields) and set(placed[part]) == set(fields)
                            for part, fields in parts.items())):
             problems.append(f"{where}: invalid rule for the commemorations placed in the Mass")
+        printed = placed.get("printed")
+        if printed is not None and (not said(printed, "locus") or set(printed) != {"locus", "masses"} or not all(
+                mass in masses and names and all(key in masses and isinstance(name, str) and name.strip()
+                                                 for key, name in names.items())
+                for mass, names in printed["masses"].items())):
+            problems.append(f"{where}: invalid list of commemorations that a Mass prints itself")
 
     seasonal = (document.get("orations") or {}).get("seasonal")
     if seasonal is not None:

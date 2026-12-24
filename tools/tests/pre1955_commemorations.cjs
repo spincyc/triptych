@@ -26,7 +26,8 @@ const plan = (main, others, more = {}) => {
     series: [main.key, ...keys].map((key, index) => ({source_key: key, of_name: key, position: index + 1,
       ...(more.private === key ? {private_only: 'private only'} : {})})),
     execution: {scope: 'dated-mass-of-office', occasion: 'commemorations-of-the-day', principal: main.key,
-      commemorated: keys, slots: SLOTS, locus: 'a place', lessons: {locus: 'another place', prayer_name: 'Oratio'}}
+      commemorated: keys, slots: SLOTS, locus: 'a place', lessons: {locus: 'another place', prayer_name: 'Oratio'},
+      ...(more.printed ? {printed: more.printed} : {})}
   });
 };
 const feast = mass('feast', {Collect: 'one', Secret: 'two', Postcommunion: 'three'});
@@ -56,6 +57,15 @@ const octave = mass('octave', {Collect: 'seven', Secret: 'eight', Postcommunion:
 {
   const [collect] = plan(feast, [mass('saint', {Collect: 'One.', Secret: 'five', Postcommunion: 'six'})]);
   assert.deepEqual(collect.groups.map(one => one.absent), ['said-already']);
+}
+// A Mass that prints a commemoration's prayer itself has that one, once.
+{
+  const vigil = mass('vigil', {Collect: 'one', 'Collect (Saint)': 'own', Secret: 'two', Postcommunion: 'three'});
+  const [collect, secret] = plan(vigil, [saint, octave], {printed: {saint: 'Saint'}});
+  assert.deepEqual(collect.groups.map(one => [one.members[0].key, one.members[0].sourceIndex, one.members[0].saint]),
+    [['vigil', 1, 'saint'], ['octave', 0, undefined]]);
+  assert.deepEqual(collect.moved, [1]);
+  assert.deepEqual([secret.groups[0].members[0].key, secret.moved], ['saint', undefined]);
 }
 // After several lessons the prayers follow the last one before the Epistle.
 {
@@ -154,9 +164,14 @@ for (const [date, key, expected, form] of [
   ['2026-09-19', 'september-ember-saturday', 'ss-ianuarii-episcopi-sociorum-martyrum,vigil-saint-matthew', 'longer'],
   // Second-class double: a simple feast at private Masses only, and no octave.
   ['1951-08-22', 'immaculati-cordis-beatae-mariae-virginis', 'comm-ss-timothei-sociorum-martyrum (private)'],
+  ['2026-10-07', 'beatae-mariae-virginis-a-rosario',
+    'comm-s-marci-papae-confessoris (private),comm-ss-sergii-bacchi-marcelli-apuleii (private)'],
+  // This Vigil prints the prayers of Telesphorus and of Our Lady itself.
+  ['2026-01-05', 'vigil-epiphany', 'vigil-epiphany,vigil-epiphany'],
   ['1951-11-02', 'commemoratione-omnium-fidelium-defunctorum', null],
   ['2027-03-26', 'good-friday', null]
 ]) assert.equal(placed(date, key, form), expected, date + ' ' + key);
+assert(!read('2026-01-05', 'vigil-epiphany').events.some(event => /\((?:S\. Telesphori|De S\. Maria)\)$/.test(event.editionSlotLabel)));
 
 // The page says the saint's name where the book prints N., and what is missing.
 const dom = require(root + '/scripts/lectern/dom.js');

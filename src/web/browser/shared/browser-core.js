@@ -4733,6 +4733,7 @@ window.Triptych = (function () {
         });
         const proper = owner && owner.propers[Number(hook.id.slice(hook.id.lastIndexOf('/') + 1)) - 1];
         if (!proper) throw new Error('inseparable prayer has no exact production owner: ' + member.id);
+        const named = member.saint && structure.masses.find(function (one) { return one.key === member.saint; }) || owner;
         const level = Number(String(options.heading || 'h3').slice(1)) || 3;
         const rendered = renderProper(proper, bible, fragments, Object.assign({}, options, {
           orationGroups: null, executionSource: member.executionSource || null, nameExecution: member.nameExecution || null,
@@ -4746,7 +4747,7 @@ window.Triptych = (function () {
         wrapper.appendChild(rendered);
         if (group.kind === 'seasonal') {
           if (group.name_note && /\bN\b/.test(rendered.textContent)) wrapper.appendChild(el('p', 'composed-note', group.name_note));
-        } else if (group.ending && nameTheSaint(rendered, saintNames(owner.titles && owner.titles.en || titleOf(member.of_name).text))) {
+        } else if (group.ending && nameTheSaint(rendered, saintNames(named.titles && named.titles.en || titleOf(member.of_name).text))) {
           wrapper.appendChild(el('p', 'composed-note', SPANISH ? 'En lugar de N. se dice el nombre del santo.'
             : 'In place of N. the name of the saint is said.'));
         }

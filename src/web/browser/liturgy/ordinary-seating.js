@@ -2356,7 +2356,8 @@
 
   /**
    * The commemorations of an older Mass, each after the prayers before it. A
-   * prayer that is not held, or was already said, is named in its place.
+   * prayer that is not held, or was already said, is named in its place. Rows
+   * of the Mass itself that stand among them are `moved` from their own place.
    */
   function commemorationPlan(rows, context, fail) {
     const execution = context.execution;
@@ -2391,6 +2392,7 @@
       const anchor = slot === 'Collect' && later || first;
       if (!anchor) return null;
       const said = new Set([prayerIdentity(first.proper)]);
+      const moved = [];
       const groups = series.slice(1).flatMap(function (unit, index) {
         // Where the priest may take either of two prayers, both stand.
         return [unit].concat(unit.or ? [Object.assign({}, unit, {name_note: null}, unit.or, {alternative: true})] : [])
@@ -2399,8 +2401,11 @@
       function place(unit, index) {
         const owner = (context.owners || []).find(function (one) { return one.key === unit.source_key; });
         const held = owner ? appointedRows(owner, context) : [];
-        const row = unit.prayer ? held.find(function (one) { return one.proper.name === slot + ' (' + unit.prayer + ')'; })
-          : firstPrayer(held, slot);
+        const name = context.mainKey === execution.principal && execution.printed && execution.printed[unit.source_key];
+        const own = name && mass.find(function (one) { return one.proper.name === slot + ' (' + name + ')'; });
+        if (own) moved.push(own.sourceIndex);
+        const row = own || (unit.prayer ? held.find(function (one) { return one.proper.name === slot + ' (' + unit.prayer + ')'; })
+          : firstPrayer(held, slot));
         const identity = row && prayerIdentity(row.proper);
         const absent = unit.free ? 'free' : !row ? 'not-held' : identity && said.has(identity) ? 'said-already' : null;
         said.add(identity);
@@ -2411,10 +2416,11 @@
           locus: execution.locus, placement_locus: anchor === later ? execution.lessons.locus : execution.locus,
           slot: slot, conclusion_group: 2, conclusion_final: last, ending: last ? 'said' : 'not-said',
           of_name: unit.of_name, private_only: unit.private_only || null, absent: absent,
-          members: absent ? [] : [{key: unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: unit.of_name}],
+          members: absent ? [] : [{key: own ? context.mainKey : unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper,
+            of_name: unit.of_name, ...(own ? {saint: unit.source_key} : {})}],
           execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
       }
-      return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups};
+      return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups, ...(moved.length ? {moved: moved} : {})};
     }).filter(Boolean);
   }
 

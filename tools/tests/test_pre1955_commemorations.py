@@ -61,6 +61,9 @@ class OlderCommemorations(unittest.TestCase):
         def ending(document):
             document["orations"]["placed_commemorations"]["ending"] = {}
 
+        def printed(document):
+            document["orations"]["placed_commemorations"]["printed"]["masses"]["no-such-mass"] = {}
+
         def season(document):
             document["orations"]["seasonal"]["periods"][0]["prayers"] = ["no-such-prayer"]
 
@@ -75,7 +78,8 @@ class OlderCommemorations(unittest.TestCase):
 
         for change, words in ((season, "unknown prayer"), (prayer, "unknown Mass"), (place, "no place in the book"),
                               (when, "needs dates"), (restricted, "unknown one"), (both, "either rows or keys"), (order, "names a row twice"),
-                              (companion, "do not match"), (ending, "placed in the Mass")):
+                              (companion, "do not match"), (ending, "placed in the Mass"),
+                              (printed, "prints itself")):
             with self.subTest(change=change.__name__):
                 document = deepcopy(self.document)
                 change(document)

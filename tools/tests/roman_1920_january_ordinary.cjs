@@ -47,12 +47,12 @@ for (let yearNumber = 2027; yearNumber <= 2036; yearNumber++) {
     }
     if (key === 'octave-holy-innocents') assert(includes('conclusio/dominus-vobiscum-ite-missa-est'), date);
     if (key === 'vigil-epiphany') {
-      const properRoles = result.events.filter(e => e.kind === 'proper').map(e => e.editionSlotLabel);
+      // Its own prayers of Telesphorus and of Our Lady follow the first, each once.
       for (const role of ['Collect', 'Secret', 'Postcommunion']) {
-        const start = properRoles.indexOf(role);
-        assert(start >= 0, date + ' ' + role);
-        assert.deepEqual(properRoles.slice(start, start + 3),
-          [role, role + ' (S. Telesphori)', role + ' (De S. Maria)'], date + ' ' + role);
+        const own = result.events.filter(e => e.kind === 'proper' && e.editionSlotLabel.startsWith(role));
+        assert.deepEqual(own.map(e => e.editionSlotLabel), [role], date);
+        assert.deepEqual(own[0].orationGroups.map(group => group.members[0].editionSlotLabel),
+          [role + ' (S. Telesphori)', role + ' (De S. Maria)'], date + ' ' + role);
       }
     }
     seen.add(key);
