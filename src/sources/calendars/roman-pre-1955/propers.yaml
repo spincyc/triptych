@@ -1426,6 +1426,43 @@ stated_proper_rules:
   - {proper: Alleluia, occurrence: 1, in: [regular]}
   - {proper: Tract, occurrence: 1, in: [tract]}
 
+# Antiphons printed with a closing Alleluia which Bonn c. 1954 directs to be
+# left out after Septuagesima. The 1962 table is not inherited. `la` is the
+# direction as this book words it correctly; `printed` keeps its misprints, of
+# which "emittitur" (is uttered) for "omittitur" (is left out) reverses the sense.
+# Bonn takes the Masses of Ss. Tiburtius and Susanna (PDF 841) and of
+# St Januarius (PDF 888) from the Common on PDF 980. Mame 1922 prints these
+# antiphons with their Alleluia and without the direction (PDF 141, 149, 157,
+# 608, 887, 889, 891, 892, 925).
+unsaid_closing_alleluias:
+  unsaid: {anchor: easter, from: -63, to: -1}  # Septuagesima to Holy Saturday
+  locus: Missale Romanum, Bonn c. 1954
+  directions:
+  - la: "Post Septuagesimam, in fine sequentis Offertorii Alleluja omittitur."
+    en: After Septuagesima the Alleluia at the end of the following Offertory is omitted.
+    es: Después de Septuagésima se omite el Aleluya al final del Ofertorio siguiente.
+    places:
+    - {mass: commune-unius-martyris-4, form_id: main, proper: Offertory, occurrence: 1, page: 975, printed: "Post Septuagesimam in fine sequentis Offertorii Alleluja emittitur."}
+    - {mass: commune-plurimorum-martyrum-1, form_id: main, proper: Offertory, occurrence: 1, page: 977, printed: "Post Septuagesimam in fine sequentis Offertorii Alleluja emittitur."}
+    - {mass: commune-plurimorum-martyrum-2, form_id: main, proper: Offertory, occurrence: 1, page: 978, printed: "Post Septuagesimam in fine sequenti Offertorii Alleluja emittitur."}
+    - {mass: commune-plurimorum-martyrum-3, form_id: main, proper: Offertory, occurrence: 1, page: 980, printed: "Post Septuagesimam in fine sequentis Offertorii Alleluja emittitur."}
+    - {mass: comm-ss-tiburtii-susannae-virginis-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 980, printed: "Post Septuagesimam in fine sequentis Offertorii Alleluja emittitur."}
+    - {mass: ss-ianuarii-episcopi-sociorum-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 980, printed: "Post Septuagesimam in fine sequentis Offertorii Alleluja emittitur."}
+    - {mass: commune-dedicationis-ecclesiae, form_id: main, proper: Offertory, occurrence: 1, page: 1011}
+  - la: In Missis votivis post Septuagesimam in fine sequentis Offertorii Alleluja omittitur.
+    en: In votive Masses after Septuagesima, the Alleluia at the end of the following Offertory is omitted.
+    es: En las Misas votivas después de Septuagésima se omite el Aleluya al final del Ofertorio siguiente.
+    places:
+    - {mass: second-day-within-octave-s-stephani, form_id: main, proper: Offertory, occurrence: 1, page: 132}
+    - {mass: comm-s-thomae-episcopi-martyris, form_id: main, proper: Offertory, occurrence: 1, page: 140}
+    - {mass: most-holy-name-of-jesus, form_id: main, proper: Offertory, occurrence: 1, page: 149, printed: "In Missis votivis post Septuasesimam in fine sequentis Offerorii Alleluja omittitur."}
+    - {mass: conceptione-immaculata-beatae-mariae-virginis, form_id: main, proper: Offertory, occurrence: 1, page: 600, printed: "In Missis votivis post Sepluagesimam in fine sequentis Offertorii Alleluja omittitur."}
+  - la: In Missis votivis post Septuagesimam in fine sequentis Communionis Alleluja omittitur.
+    en: In votive Masses after Septuagesima, the Alleluia at the end of the following Communion is omitted.
+    es: En las Misas votivas después de Septuagésima se omite el Aleluya al final de la Comunión siguiente.
+    places:
+    - {mass: most-holy-name-of-jesus, form_id: main, proper: Communion, occurrence: 1, page: 149}
+
 # The two earlier printings place one chant between the Epistle and Gospel
 # of the major and minor Litanies. The four later alternatives have no seat.
 replaced_chant_groups:

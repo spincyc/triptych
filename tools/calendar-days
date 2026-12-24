@@ -58,6 +58,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+from _calendars import gregorian_easter  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -473,23 +474,6 @@ OT_GOVERNOR_RULE = (
 ADVENT_THIRD_WEEK_WEEKDAYS = 5
 
 # ---------------------------------------------------------------- computus
-
-
-def gregorian_easter(year: int) -> date:
-    """Easter by the Gregorian computus: the Sunday after the first
-    ecclesiastical full moon falling on or after March 21."""
-    a = year % 19
-    b, c = divmod(year, 100)
-    d, e = divmod(b, 4)
-    f = (b + 8) // 25
-    g = (b - f + 1) // 3
-    h = (19 * a + b - d - g + 15) % 30
-    i, k = divmod(c, 4)
-    lunar = (32 + 2 * e + 2 * i - h - k) % 7
-    m = (a + 11 * h + 22 * lunar) // 451
-    month = (h + lunar - 7 * m + 114) // 31
-    day = ((h + lunar - 7 * m + 114) % 31) + 1
-    return date(year, month, day)
 
 
 def sunday_on_or_before(when: date) -> date:

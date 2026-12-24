@@ -4392,6 +4392,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
     """
     document = load_calendar(root, calendar)
     owner_masses = _calendars.mass_index(document)
+    unsaid_alleluias = _calendars.unsaid_alleluia_rules(document)
     selected = None
     source_keys = None
     if mass_keys is not None:
@@ -4523,6 +4524,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 STRUCTURE_SURFACES, owner_masses=owner_masses,
             )
             carried = apply_appointed_latin_ending(carried, taken_from)
+            carried = _calendars.state_unsaid_alleluia(
+                carried, unsaid_alleluias, mass, current_form_id, identity)
 
             # Each citation is read under its own numbering, by the one rule
             # `numbered_proper_entries` states: a cycle's, else its proper's,
@@ -4738,6 +4741,10 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                         carried[_calendars.ORDINARY_DISPOSITION]
                     )
                 )
+            if _calendars.UNSAID_RUBRIC in carried:
+                built_proper[_calendars.UNSAID_RUBRIC] = carried[_calendars.UNSAID_RUBRIC]
+                if built_proper.get("text"):
+                    built_proper["conditional_spans"] = carried["conditional_spans"]
             if "appointment_identity" in carried:
                 built_proper["appointment_identity"] = _calendars.validate_appointment_coordinate(carried["appointment_identity"])
             if _calendars.SOURCE_PATH_RELATION in carried:
@@ -6580,6 +6587,7 @@ def run_show_one(arguments: argparse.Namespace) -> dict:
         arguments.calendar, Path(arguments.root)
     )
     latin_records, _ = publication_records(Path(arguments.root), arguments.calendar)
+    unsaid_alleluias = _calendars.unsaid_alleluia_rules(document)
     merged = []
     absences: list[dict[str, str]] = []
     for form, proper, taken_from in arguments.appointed:
@@ -6600,6 +6608,8 @@ def run_show_one(arguments: argparse.Namespace) -> dict:
             document, key, identity, carried, latin_records, CLI_SURFACES,
         )
         carried = apply_appointed_latin_ending(carried, taken_from)
+        carried = _calendars.state_unsaid_alleluia(
+            carried, unsaid_alleluias, payload["mass"], form_id_for_label(payload["mass"], form), identity)
         # Distinguishes a proper nobody has looked at from one deliberately
         # left without English, which is the distinction the `untranslated`
         # ledger exists to record; the structure pass writes the same key.
@@ -6849,6 +6859,11 @@ def render_reading(
                   + (f", {taken_from['proper']}" if taken_from.get("proper") else "")
                   + ")")
         texts = select_texts(proper, lang, witness, availability)
+        # This view has no date, so the antiphon stands as printed with the
+        # book's own direction; `mass-today` applies the direction.
+        rubric = proper.get(_calendars.UNSAID_RUBRIC) or {}
+        if rubric.get(lang):
+            print("\n".join(wrap(rubric[lang], "  ")))
         def print_selected_texts():
             for body, attribution, note in texts:
                 if body:

@@ -135,6 +135,7 @@
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null,
       frameNote: event.seat && event.seat.frameNote,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
+      unsaid: event.unsaid || null,
       orationGroups: event.orationGroups || null, orationContext: event.orationContext || null, eventId: event.id, structure: runtime.structure
     });
     if (translationChoice) {

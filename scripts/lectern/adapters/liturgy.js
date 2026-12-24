@@ -282,6 +282,7 @@ module.exports = function liturgy(realm) {
       frameNote: event.seat && event.seat.frameNote,
       partName: event.of_name && event.editionSlotLabel, partOf: event.of_name || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
+      unsaid: event.unsaid || null,
       orationGroups: event.orationGroups || null, executionSource: event.executionSource || null, nameExecution: event.nameExecution || null,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null, orationContext: event.orationContext || null, eventId: event.id, structure: owner,
     });

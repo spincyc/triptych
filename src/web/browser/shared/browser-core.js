@@ -4363,6 +4363,10 @@ window.Triptych = (function () {
     const companion = bundle && bundle.companion;
     if (bundle) fragments = bundle.fragments;
     const held = options || {};
+    // The adapter leaves out the words unsaid on the day, or gives the book's
+    // rubric about them where no day is known.
+    const unsaid = held.unsaid || {};
+    if (unsaid.proper) proper = unsaid.proper;
     const numbering = held.numbering || null;
     const level = held.heading || 'h3';
     const under = 'h' + Math.min(6, Number(String(level).slice(1) || 3) + 1);
@@ -4406,6 +4410,19 @@ window.Triptych = (function () {
         note.appendChild(link);
       }
       section.appendChild(note);
+    }
+    if (unsaid.rubric) {
+      const wanted = held.orations || SOURCE_LANGUAGE;
+      const langs = held.textDisplay === 'latin-and-selected' && wanted !== SOURCE_LANGUAGE
+        ? [SOURCE_LANGUAGE, wanted] : [wanted];
+      for (const lang of langs) {
+        const rubric = el('i', 'inline-rubric', unsaid.rubric[lang]);
+        rubric.lang = lang;
+        const line = el('p', 'composed-note');
+        if (proper.conditional_spans) line.title = proper.conditional_spans[0].locus;
+        line.appendChild(rubric);
+        section.appendChild(line);
+      }
     }
     const cue = held.lessonPreparation;
     if (cue) {

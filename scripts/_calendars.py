@@ -1274,10 +1274,13 @@ def load_document(
         raise ValueError(f"calendar recension inheritance cycle: {cycle}")
     document = _with_designation(root, calendar, _read(root / calendar / MASS_INDEX))
     base_name = document.get(RECENSION_BASE)
-    if not effective or not isinstance(base_name, str) or not base_name:
+    if not effective:
         return document
-    base = load_document(root, base_name, effective=True, _chain=(*_chain, calendar))
-    return _withhold_inherited_frames(_apply_departures(document, base, base_name))
+    if isinstance(base_name, str) and base_name:
+        base = load_document(root, base_name, effective=True, _chain=(*_chain, calendar))
+        document = _withhold_inherited_frames(_apply_departures(document, base, base_name))
+    unsaid_alleluia_rules(document)
+    return document
 
 
 def _with_designation(root: Path, calendar: str, document: dict) -> dict:
@@ -1286,6 +1289,143 @@ def _with_designation(root: Path, calendar: str, document: dict) -> dict:
     if identity is None:
         return document
     return {**document, **{field: identity[field] for field in INDEX_OWNED}}
+
+
+# A book may end an antiphon in an Alleluia and direct that it be left unsaid on
+# some days. The antiphon is held as printed; this table holds the direction, and
+# the published text gets the `unsaid` span the Order of Mass uses for its own
+# closing words. A recension states its own table and never inherits its base's.
+UNSAID_ALLELUIAS = "unsaid_closing_alleluias"
+UNSAID_RUBRIC = "unsaid_rubric"
+_CLOSING_ALLELUIA = re.compile(r"(?is)^(?P<words>.*\w)(?P<stop>[,.])(?P<alleluia>\s+all?el[uú][ijy]a\.\s*)$")
+
+
+def closing_alleluia_span(text: str) -> dict:
+    """The one Alleluia that closes `text`, and the stop its removal needs, or a refusal."""
+    found = _CLOSING_ALLELUIA.match(text)
+    if not found or re.search(r"(?i)all?el[uú][ijy]a$", found["words"]):
+        raise ValueError(f"the text does not close in one plain Alleluia: …{text[-60:]!r}")
+    if found["stop"] == ".":
+        return {"text": found["alleluia"]}
+    return {"text": found["stop"] + found["alleluia"], "close": "."}
+
+
+def unsaid_alleluia_rules(document: dict) -> dict[tuple[str, str, str, int], dict]:
+    """The book's directions to leave out a closing Alleluia, by the place that prints them."""
+    field = UNSAID_ALLELUIAS
+    if field not in document:
+        return {}
+    table = document[field]
+    if not isinstance(table, dict) or set(table) != {"unsaid", "locus", "directions"}:
+        raise ValueError(f"{field} requires exactly unsaid, locus and directions")
+    days, locus = table["unsaid"], table["locus"]
+    if (not isinstance(days, dict) or set(days) != {"anchor", "from", "to"} or days["anchor"] != "easter"
+            or type(days["from"]) is not int or type(days["to"]) is not int or days["from"] > days["to"]):
+        raise ValueError(f"{field}.unsaid requires days counted from easter")
+    if not isinstance(locus, str) or not locus.strip() or not isinstance(table["directions"], list):
+        raise ValueError(f"{field} requires a locus and a list of directions")
+    masses, rules = mass_index(document), {}
+    for entry in table["directions"]:
+        if (not isinstance(entry, dict) or set(entry) != {"la", "en", "es", "places"}
+                or any(not isinstance(entry[lang], str) or not entry[lang].strip() for lang in ("la", "en", "es"))
+                or not isinstance(entry["places"], list) or not entry["places"]):
+            raise ValueError(f"{field}: a direction requires la, en, es and places")
+        for place in entry["places"]:
+            fields = {"mass", "form_id", "proper", "occurrence", "page"}
+            if (not isinstance(place, dict) or set(place) - {"printed"} != fields
+                    or type(place["page"]) is not int or place["page"] < 1
+                    or "printed" in place and (not isinstance(place["printed"], str) or not place["printed"].strip())):
+                raise ValueError(f"{field}: a place requires mass, form_id, proper, occurrence and page")
+            coord = validate_appointment_coordinate({name: place[name] for name in fields - {"page"}})
+            token = (coord["mass"], coord["form_id"], coord["proper"], coord["occurrence"])
+            rows = _form_rows(masses.get(coord["mass"], {}), coord["form_id"]) or []
+            index = _row_index(rows, coord["proper"], coord["occurrence"])
+            row = rows[index] if index >= 0 else {}
+            # A Mass may print its own direction over a text it takes from another.
+            taken = row.get(TAKES_FROM)
+            if taken and coord["occurrence"] == 1 and not taken.get("form"):
+                rows = _form_rows(masses.get(taken["mass"], {}), "main") or []
+                index = _row_index(rows, taken.get("proper") or coord["proper"], 1)
+                row = rows[index] if index >= 0 else {}
+            if token in rules or not row or TAKES_FROM in row:
+                raise ValueError(f"{field}: no single held text at {token}")
+            try:
+                closing_alleluia_span(str(row.get("text") or ""))
+            except ValueError as error:
+                raise ValueError(f"{field}: {token}: {error}") from error
+            rules[token] = {"unsaid": dict(days), "locus": f"{locus}, PDF {place['page']}",
+                            "rubric": {lang: entry[lang] for lang in ("la", "en", "es")}}
+    return rules
+
+
+def state_unsaid_alleluia(
+    proper: dict, rules: dict, mass: dict, form_id: str, owner: tuple[str, str, str, int]
+) -> dict:
+    """Mark the closing Alleluia of a published text, in every language, with its days.
+
+    The Mass that prints the antiphon, this one or the one it is taken from,
+    may direct this over words held in a third; `owner` is where they are held.
+    """
+    name = str(proper.get("name") or "")
+    printing, reference = (mass["key"], form_id, name, 1), reference_of(mass)
+    if reference and not any(row.get("name") == name for row in _form_rows(mass, form_id) or []):
+        printing = (reference.get("mass"), reference.get("form") or "main", name, 1)
+    rule = rules.get(printing) or rules.get(owner)
+    if not rule:
+        return proper
+
+    def marked(side: dict) -> dict:
+        if not side.get("text"):
+            return side
+        if "text_structure" in side:
+            raise ValueError("a text with recorded stanzas or actions cannot lose its closing Alleluia")
+        return {**side, "conditional_spans": [
+            {**closing_alleluia_span(side["text"]), "unsaid": rule["unsaid"], "locus": rule["locus"]}]}
+
+    result = {**marked(proper), UNSAID_RUBRIC: rule["rubric"]}
+    if proper.get("translations"):
+        result["translations"] = [marked(one) for one in proper["translations"]]
+    return result
+
+
+def gregorian_easter(year: int) -> calendar_date:
+    """Easter by the Gregorian computus: the Sunday after the first
+    ecclesiastical full moon falling on or after March 21."""
+    a = year % 19
+    b, c = divmod(year, 100)
+    d, e = divmod(b, 4)
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    lunar = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * lunar) // 451
+    month = (h + lunar - 7 * m + 114) // 31
+    day = ((h + lunar - 7 * m + 114) % 31) + 1
+    return calendar_date(year, month, day)
+
+
+def without_unsaid_words(proper: dict, date: str) -> dict:
+    """The proper as said on `date`; `withoutUnsaidWords` in ordinary-seating.js is its twin."""
+    if UNSAID_RUBRIC not in proper:
+        return proper
+    said_on = calendar_date.fromisoformat(date)
+    offset = (said_on - gregorian_easter(said_on.year)).days
+
+    def said(side: dict) -> dict:
+        for span in side.get("conditional_spans") or []:
+            if "unsaid" in span and span["unsaid"]["from"] <= offset <= span["unsaid"]["to"]:
+                return {**side, "text": side["text"].removesuffix(span["text"]).rstrip() + span.get("close", "")}
+        return side
+
+    result = said(proper)
+    if proper.get("translations"):
+        result = {**result, "translations": [said(one) for one in proper["translations"]]}
+    if result.get("text") != proper.get("text") and (proper.get("latin") or {}).get("text_sha256"):
+        latin = proper["latin"]
+        result["latin"] = {**latin, "source_text_sha256": latin["text_sha256"],
+                           "text_sha256": hashlib.sha256(result["text"].encode()).hexdigest()}
+    return result
 
 
 # A recension inherits a formulary's words through `text_from`, not a seat its

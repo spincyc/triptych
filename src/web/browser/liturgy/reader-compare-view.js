@@ -368,7 +368,7 @@
             orations: input.view.sides[index].result.request.languages.orations,
             textDisplay: input.view.sides[index].result.request.textDisplay,
             translationWitness: input.view.sides[index].result.request.languages.translationWitness || null,
-            heading: 'h4', cycle: selected.cycle || null,
+            heading: 'h4', cycle: selected.cycle || null, unsaid: cell.event.unsaid || null,
             orationGroups: cell.event.orationGroups || null, orationContext: cell.event.orationContext || null,
             eventId: cell.event.id, structure: side.structure
           });

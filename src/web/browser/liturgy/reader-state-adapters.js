@@ -808,6 +808,17 @@
     return offer ? Object.assign(event, {sourceLocalActorOffer: offer}) : event;
   }
 
+  /* An antiphon whose closing Alleluia its book leaves unsaid on some days. A
+   * dated Mass has it as said that day, in every language. A view with no date
+   * has it as printed, with the book's rubric to show beside it.
+   */
+  function saidProper(proper, date, anchors) {
+    if (!proper.unsaid_rubric) return {proper: proper, unsaid: null};
+    if (!date) return {proper: proper, unsaid: {rubric: proper.unsaid_rubric}};
+    const said = Seating.withoutUnsaidWords(proper, {date: date, anchors: anchors});
+    return {proper: said, unsaid: said === proper ? null : {proper: said}};
+  }
+
   function ordinaryTranslationApplicability(scope, context) {
     const keys = scope && typeof scope === 'object' && !Array.isArray(scope) ? Object.keys(scope).sort() : [];
     const id = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -1295,8 +1306,10 @@
       }
       const rite = riteBindings.get(row.proper);
       if (rite) semantic = {state: 'mapped', identity: {id: rite.semanticRole}};
-      const event = projectProper(row.proper, source ? source.sourceProperIndex : row.sourceIndex,
+      const said = saidProper(row.proper, dayContext && dayContext.date, dayContext && dayContext.anchors);
+      const event = projectProper(said.proper, source ? source.sourceProperIndex : row.sourceIndex,
         owner || mass, request, structure, cycleMode, seat, semantic);
+      if (said.unsaid) event.unsaid = said.unsaid;
       return rite ? Object.assign({}, event, {properRite: rite}) : event;
     }
     const prepared = prepareAppointments(mass, properRows, request, structure, dayContext);
@@ -2724,7 +2737,7 @@
           occasions: request.apparatus || {},
           anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(mass, formSelection.form, branch.winner)
-        }), {date: derived.date, season: branchSeason(branch, derived), formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
+        }), {date: derived.date, anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null, season: branchSeason(branch, derived), formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
           calendar: derived.calendar, entrance: request.entrance, branch: branch, readable: readable,
           mass: mass, formId: formSelection.id || 'main'
         }}, input.ordinary
@@ -3851,7 +3864,8 @@
       const proper = selector && selector.family !== null
         ? Object.assign({}, rawProper, rawProper[selector.family][selector.cycle]) : rawProper;
       if (!rawGenerated) throw new Error('mass-today has no raw source row for admitted appointment');
-      const selected = cliMaterial(proper, adaptedRequest, generatedProper);
+      const selected = cliMaterial(proper, adaptedRequest,
+        saidProper(generatedProper, input.derived.date, input.derived.liturgicalYear && input.derived.liturgicalYear.anchors).proper);
       if (dedicationSelection && held.sourceMass === dedicationSelection.target.mass && generatedProper.name === dedicationSelection.proper) {
         semanticSlotOverride = semanticSlot({name: 'Secret'});
       }

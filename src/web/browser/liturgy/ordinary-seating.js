@@ -800,13 +800,18 @@
       frame.form_id === context.formId) || null;
   }
 
-  /** The element without the words a rubric leaves out on this date. */
+  /** An element, or a proper with a text of its own, without the words a rubric
+   *  leaves out on this date. `close` is the stop the remaining words then need. */
   function withoutUnsaidWords(element, day) {
-    const cut = (side) => (side.conditional_spans || []).find((span) =>
-      span.unsaid && day && spanCovers(span.unsaid, day) === true);
-    if (!(element.translations || []).some(cut)) return element;
-    return {...element, translations: element.translations.map((side) => cut(side)
-      ? {...side, text: side.text.slice(0, -cut(side).text.length).trimEnd()} : side)};
+    const cut = (side) => {
+      const span = (side.conditional_spans || []).find((one) =>
+        one.unsaid && day && spanCovers(one.unsaid, day) === true);
+      return span ? {...side, text: side.text.slice(0, -span.text.length).trimEnd() + (span.close || '')} : side;
+    };
+    const held = cut(element);
+    const sides = element.translations || [];
+    const translations = sides.map(cut);
+    return translations.every((side, index) => side === sides[index]) ? held : {...held, translations};
   }
 
   /** One element as this Mass has it on this day; `day` holds the date and the year's anchors. */
@@ -2560,6 +2565,7 @@
     conditionsShow: conditionsShow,
     resolveElements: resolveElements,
     appointedFormularyElement: appointedFormularyElement,
+    withoutUnsaidWords: withoutUnsaidWords,
     occasionGroups: occasionGroups,
     nestGroups: nestGroups,
     elementShows: elementShows,

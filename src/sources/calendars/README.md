@@ -961,6 +961,36 @@ Compare the two books again, then take the new value from the message.
 
 A dated span in the Ordinary inventory may name a `weekday`.
 
+## A closing Alleluia may be left unsaid after Septuagesima
+
+Some antiphons end in an Alleluia which the book itself directs to be left out
+after Septuagesima. The antiphon is held as printed. A calendar's
+`unsaid_closing_alleluias` holds the direction:
+
+```yaml
+unsaid_closing_alleluias:
+  unsaid: {anchor: easter, from: -63, to: -1}
+  locus: "the book"
+  directions:
+  - la: "the direction in the book's words"
+    en: "..."
+    es: "..."
+    places:
+    - {mass: commune-unius-martyris-4, form_id: main, proper: Offertory, occurrence: 1, page: 817}
+```
+
+Each place is where the book prints the direction, and `page` is the PDF page.
+`printed` keeps a misprint of the book that `la` corrects. A Mass that takes the
+antiphon from a listed place follows it. The English and Spanish directions are
+the project's. A recension states its own table and does not inherit its base's.
+
+The structure marks the closing words of the Latin and of each translation with
+the `unsaid` span of the Order of Mass inventories. A dated Mass leaves them out
+on those days. A view with no date shows the antiphon as printed, under the
+direction. Loading stops if the antiphon does not close in one plain Alleluia,
+so one printed `(T. P. Alleluia.)` cannot be listed. Building the structure
+stops if a translation of it does not.
+
 ## A form may be celebrated on the evening before
 
 ```yaml

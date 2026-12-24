@@ -900,6 +900,7 @@ def propers_of(
     lectionary: dict | None = None,
     *,
     payload: dict | None = None,
+    date: str | None = None,
 ) -> dict:
     """One Mass's propers as APPOINTED, with placeholders separated out.
 
@@ -988,6 +989,8 @@ def propers_of(
         if not isinstance(row, dict) or not isinstance(row.get("proper"), dict):
             continue
         proper = copy.deepcopy(row["proper"]) if mass.get("proper_source_paths") else dict(row["proper"])
+        if date:
+            proper = _calendars.without_unsaid_words(proper, date)
         ordinary_source_rows[source_index] = copy.deepcopy(row["proper"])
         selected_cycle = None
         if _calendars.SOURCE_PATH_RELATION not in proper:
@@ -1582,6 +1585,7 @@ def run_show(arguments: argparse.Namespace) -> dict:
                     arguments,
                     day.get("lectionary"),
                     payload=proper_payloads.get(key),
+                    date=when,
                 )
             )
             entry._oration_source_rows = entry.pop("_oration_source_rows", [])

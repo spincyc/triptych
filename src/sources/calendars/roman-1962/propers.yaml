@@ -607,6 +607,62 @@ open_collation_items:
   Postcommunion slots now stand as composed Propers with an unavailable
   text_status and a witness-gap reason; the note remains a record of unheld
   wording, not a substitute for the structural appointment
+# Antiphons printed with a closing Alleluia which the book itself directs to be
+# left out after Septuagesima. Each direction stands in the book beside the
+# antiphon, was read on the page image, and keeps the commas it is printed with.
+# Rubricae generales n. 478 (PDF 31) and the heading of the Proprium Sanctorum
+# (PDF 509) set the same limit for the Offertory "a Septuagesima ad Pascha".
+# The votive Mass of the Holy Ghost prints the direction (PDF 866) beside its
+# Communion too. It is not listed: the English held there has one Alleluia more
+# in the middle and one more at the end, so leaving out the last is not enough.
+# src/sources/calendars/README.md describes the fields.
+unsaid_closing_alleluias:
+  unsaid: {anchor: easter, from: -63, to: -1}  # Septuagesima to Holy Saturday
+  locus: Missale Romanum 1962, registered CMAA facsimile
+  directions:
+  - la: Post Septuagesimam in fine sequentis antiphonae Alleluia omittitur.
+    en: After Septuagesima the Alleluia at the end of the following antiphon is omitted.
+    es: Después de Septuagésima se omite el Aleluya al final de la antífona siguiente.
+    places:
+    - {mass: commune-unius-martyris-4, form_id: main, proper: Offertory, occurrence: 1, page: 817}
+    - {mass: commune-plurimorum-martyrum-1, form_id: main, proper: Offertory, occurrence: 1, page: 819}
+    - {mass: commune-plurimorum-martyrum-2, form_id: main, proper: Offertory, occurrence: 1, page: 820}
+    - {mass: commune-plurimorum-martyrum-3, form_id: main, proper: Offertory, occurrence: 1, page: 821}
+    - {mass: commune-dedicationis-ecclesiae, form_id: main, proper: Offertory, occurrence: 1, page: 848}
+  - la: "Post Septuagesimam, in fine sequentis antiphonae Alleluia omittitur."
+    en: After Septuagesima the Alleluia at the end of the following antiphon is omitted.
+    es: Después de Septuagésima se omite el Aleluya al final de la antífona siguiente.
+    places:
+    - {mass: votive-holy-spirit, form_id: main, proper: Offertory, occurrence: 1, page: 866}
+  - la: "In Missis votivis post Septuagesimam, in fine sequentis antiphonae Alleluia omittitur."
+    en: In votive Masses after Septuagesima, the Alleluia at the end of the following antiphon is omitted.
+    es: En las Misas votivas después de Septuagésima se omite el Aleluya al final de la antífona siguiente.
+    places:
+    - {mass: second-day-within-octave-s-stephani, form_id: main, proper: Offertory, occurrence: 1, page: 105}
+    - {mass: comm-s-thomae-episcopi-martyris, form_id: main, proper: Offertory, occurrence: 1, page: 112}
+    - {mass: most-holy-name-of-jesus, form_id: main, proper: Offertory, occurrence: 1, page: 116}
+    - {mass: most-holy-name-of-jesus, form_id: main, proper: Communion, occurrence: 1, page: 116}
+    - {mass: comm-ss-primi-feliciani-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 628}
+    - {mass: comm-ss-dionysii-episcopi-rustici-eleutherii, form_id: main, proper: Offertory, occurrence: 1, page: 765}
+    - {mass: comm-ss-chrysanthi-dariae-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 780}
+    - {mass: comm-ss-vitalis-agricolae-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 792}
+    - {mass: comm-ss-quatuor-coronatorum-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 793}
+  - la: In Missis votivis post Septuagesimam in fine sequentis antiphonae Alleluia omittitur.
+    en: In votive Masses after Septuagesima, the Alleluia at the end of the following antiphon is omitted.
+    es: En las Misas votivas después de Septuagésima se omite el Aleluya al final de la antífona siguiente.
+    places:
+    - {mass: comm-ss-processi-martiniani-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 658}
+    - {mass: ss-nazarii-celsi-martyrum-victoris-i, form_id: main, proper: Offertory, occurrence: 1, page: 686}
+    - {mass: comm-ss-machabaeorum-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 691}
+    - {mass: comm-ss-tiburtii-susannae-virginis-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 705}
+  - la: "In Missis votivis post Septuagesimam, in fine sequentis antiphonae, Alleluia omittitur."
+    en: In votive Masses after Septuagesima, the Alleluia at the end of the following antiphon is omitted.
+    es: En las Misas votivas después de Septuagésima se omite el Aleluya al final de la antífona siguiente.
+    places:
+    - {mass: conceptione-immaculata-beatae-mariae-virginis, form_id: main, proper: Offertory, occurrence: 1, page: 519}
+    - {mass: ss-ianuarii-episcopi-sociorum-martyrum, form_id: main, proper: Offertory, occurrence: 1, page: 744}
+    - {mass: s-matthaei-apostoli-evangelistae, form_id: main, proper: Offertory, occurrence: 1, page: 746}
+    - {mass: dedicatione-s-michaelis-archangeli, form_id: main, proper: Offertory, occurrence: 1, page: 752}
 proper_order_exceptions:
 - mass: advent-ember-saturday
   form: Longer form (forma missae longior)
