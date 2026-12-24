@@ -14,6 +14,8 @@ import _calendars
 FIELDS = {"mass", "psalm", "response", "cycle", "adapted", "number", "counted", "targets", "source"}
 REQUIRED = {"mass", "psalm", "response"}
 TARGETS = ("vulgate", "hebrew")
+# Psalms with one number everywhere and no title to count: only their verse divisions differ.
+SAME_NUMBER_UNTITLED = {1, 2, 148, 149, 150}
 
 
 def psalm_slots(document: dict) -> dict[tuple[str, str, str], None]:
@@ -78,14 +80,18 @@ def load(path: Path, document: dict, canon, records: dict | None = None) -> dict
             raise ValueError(f"{where}: {key} is not an appointed psalm, or is given twice")
         entry = canon.parse_citation(row["response"])
         psalm = entry["book"] == "Psalms"
+        targets = {name: canon.parse_citation(ref) for name, ref in (row.get("targets") or {}).items()}
         if "counted" in row and not psalm or "targets" in row and (
-                psalm or tuple(sorted(row["targets"], reverse=True)) != TARGETS):
-            raise ValueError(f"{where}: {key} counts a psalm, or names both numberings of another book")
+                "counted" in row or tuple(sorted(targets, reverse=True)) != TARGETS or psalm and any(
+                    named["book"] != "Psalms" or span["begin"]["chapter"] not in SAME_NUMBER_UNTITLED
+                    for named in (entry, *targets.values()) for span in named["ranges"])):
+            raise ValueError(f"{where}: {key} counts a psalm, or names both numberings of another book "
+                             "or of a psalm with one number and no title")
         rows[key] = {
             "entry": entry,
             "adapted": bool(row.get("adapted")),
             "counted": canon.parse_citation(row["counted"]) if "counted" in row else None,
-            "targets": {name: canon.parse_citation(ref) for name, ref in (row.get("targets") or {}).items()},
+            "targets": targets,
             "number": row.get("number"),
         }
     absent = set()

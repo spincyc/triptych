@@ -96,6 +96,19 @@ class PsalmResponses(unittest.TestCase):
         sight = self.served("easter-7-saturday", "Psalm 11:4, 5, 7")
         self.assertEqual(sight["loci"]["vulgate"], [{"chapter": 10, "first": 8, "last": 8}])
 
+    def test_a_psalm_whose_verses_are_divided_otherwise_names_both(self) -> None:
+        glory = self.served("easter-6-wednesday", "Psalm 148:1-2, 11-12ab, 12c-14a, 14bcd")
+        self.assertEqual((glory["ref"], glory["adapted"]), ("Psalm 148:13c", True))
+        self.assertEqual(glory["loci"]["vulgate"], [{"chapter": 148, "first": 14, "last": 14}])
+        for key in ("hebrew", "hebrew-unnumbered-titles"):
+            self.assertEqual(glory["loci"][key], [{"chapter": 148, "first": 13, "last": 13}])
+        text = FILE.read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / FILE.name
+            path.write_text(text.replace("vulgate = \"Psalm 148:14\"", "vulgate = \"Psalm 51:14\""), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                responses.load(path, self.document, self.canon)
+
     def test_a_stale_or_missing_row_is_refused(self) -> None:
         text = FILE.read_text(encoding="utf-8")
         first = next(line for line in text.splitlines() if line.startswith('  { mass = "advent-1"'))

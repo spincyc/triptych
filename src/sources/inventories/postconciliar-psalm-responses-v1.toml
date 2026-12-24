@@ -12,6 +12,8 @@
 # `adapted` marks a number the book prints with "cf.". `counted` and `targets` give the
 # same words' place where a numbering differs: `counted` for a psalm, in the
 # concordance's count, and `targets` for another book, by the Bibles' numbering.
+# `targets` also serves a psalm with one number and no title, where Bibles divide its
+# verses differently (Psalm 148:13 and 14).
 # Only the first response printed is given; "vel: Alleluia" is not recorded.
 # `source` names one of the entries at the end, for a number read outside the book.
 schema = 1
@@ -211,6 +213,7 @@ response = [
   { mass = "easter-5-saturday", psalm = "Psalm 100:2, 3, 5", response = "Psalm 100:2a" },
   { mass = "easter-6-monday", psalm = "Psalm 149:1-2, 3-4, 5-6a, 9b", response = "Psalm 149:4a" },
   { mass = "easter-6-tuesday", psalm = "Psalm 138:1-2a, 2bc-3, 7c-8", response = "Psalm 138:7c" },
+  { mass = "easter-6-wednesday", psalm = "Psalm 148:1-2, 11-12ab, 12c-14a, 14bcd", response = "Psalm 148:13c", adapted = true, targets = { vulgate = "Psalm 148:14", hebrew = "Psalm 148:13" }, source = "aelf-psalm-148" },
   { mass = "easter-6-thursday", psalm = "Psalm 98:1, 2-3ab, 3cd-4", response = "Psalm 98:2b", adapted = true },
   { mass = "easter-6-friday", psalm = "Psalm 47:2-3, 4-5, 6-7", response = "Psalm 47:8a" },
   { mass = "easter-6-saturday", psalm = "Psalm 47:2-3, 8-9, 10", response = "Psalm 47:8a" },
@@ -938,12 +941,6 @@ psalms = [
   { mass = "ot-19-thursday", cycle = "I", psalm = "Psalm 114:1-2, 3-4, 5-6" },
 ]
 
-[[absent]]
-reason = "The book gives no verse number. The French bishops' list gives cf. Psalm 148:13c, whose words are verse 14 in Bibles numbered like the Vulgate, and a row for a psalm cannot say that."
-psalms = [
-  { mass = "easter-6-wednesday", psalm = "Psalm 148:1-2, 11-12ab, 12c-14a, 14bcd" },
-]
-
 # Where a row names a `source`, its number was read there and not at the Mass in
 # the 1981 book. `artifact` is a registered source. `url` is a page that is not.
 [[source]]
@@ -980,6 +977,12 @@ locus = "The annex numbers the response 1. The bishops of England and Wales publ
 id = "john-paul-ii"
 artifact = "artifact.catholic-church.roman-calendar-john-paul-ii-additions-2011.2011-official-latin-annex.official-html-55c01b1f"
 locus = "The annex numbers the response 3. The bishops of England and Wales publish the same number."
+
+[[source]]
+id = "aelf-psalm-148"
+url = "https://api.aelf.org/v1/messes/2026-05-13/romain"
+retrieved = "2026-12-23"
+locus = "The French-speaking bishops' list for Wednesday of the sixth week of Easter gives cf. 148, 13c. Those words, his glory above heaven and earth, end verse 13 in Bibles numbered like the Hebrew and begin verse 14 in the Vulgate and the Douay-Rheims."
 
 [[source]]
 id = "aelf-psalm-136"
