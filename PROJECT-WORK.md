@@ -12523,6 +12523,34 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Cold review, rebuilt page and research, 23 and 24 December 2026: local commits only.**
+The maintainer asked for a rebase on `main`, a cold review of the whole timeline,
+deep research across every rite in communion with Rome, and Git diffs that show how
+the Mass changed; later the same day, for lighter jobs and for no tests, builds or
+site-wide tools while research was under way. The
+[report](workflows/reviews/missal-preeminence-2026-12-23/REPORT.md) holds the
+findings, the checks, the open points and the decisions left to the maintainer.
+
+- **Page.** History opens on one table: each reform across the parts of the Mass,
+  with the words that changed. Three more pages compare two books, find a Church's
+  books and follow one prayer from rite to rite. 2,467 sentences on 66 pages each
+  name their record; 100 stories join them across rites.
+- **Records.** 70 dossiers hold 370 traditions, 1,736 stages (79 provisional), 1,534
+  transitions and 551 declared gaps; 287 typed relationships; 219 Latin and 235
+  Eastern acts; 71 checked texts in the timeline. No Missal is transcribed whole.
+- **Git history.** `ORDO-MISSAE.txt` in the generated repository changes at twelve
+  acts from 1570 to 1970. The build stops when a state and the act graph credit
+  different acts.
+- **Independent checks.** Seven checks by AI models that had not written the
+  sentences, and one comparison of `docs/catholic-rites-history.md` with the
+  records; every finding was corrected or reworded. No person has read them.
+- **Not pushed.** `origin/feature/missal-timeline` holds 36 older commits that this
+  line replaces, so an ordinary push is refused. Five offline evidence packs (0030
+  to 0034) lie only in the workspace and must be uploaded before it is removed.
+
+The full project remains **in progress**: whole-book texts, the declared gaps and the
+withheld words of 1955 to 1969 stay open.
+
 **Cold review, all-six-tradition native constituents, Visual Diff Studio & `main` reconciliation, 25 November 2026.**
 The [cold review report](workflows/reviews/missal-cold-review-2026-11-25/REPORT.md)
 documents the cold review and deduplicated reconciliation onto `462f311014`,

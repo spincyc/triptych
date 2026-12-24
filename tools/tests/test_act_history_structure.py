@@ -50,13 +50,31 @@ def comparison_paths() -> set[str]:
 
 
 def expected_file_count() -> int:
-    # The four tracked slices (canon-law, roman-holy-week, latin-missal, and
-    # eastern-liturgies) emit 988 compacted files (4 spines, 4 units.json.gz,
-    # 67 unit-packs, 454 states, 454 stations, 1 search.json, 4 search shards);
-    # coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
-    # plain edition-cross-references.json, one gzipped file per comparison, and
-    # one gzipped file per bound native constituent.
-    return 992 + len(comparison_paths()) + len(native_text_paths())
+    # Each act of the four tracked slices has one state and one station. Beside them
+    # stand 80 compacted files (4 spines, 4 units.json.gz, 67 unit-packs, 1 search.json,
+    # 4 search shards); coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
+    # plain edition-cross-references.json, one gzipped file per comparison with one
+    # for the source files they share, and one gzipped file per bound native constituent.
+    return 85 + 2 * station_count() + len(comparison_paths()) + len(native_text_paths()) + len(mass_paths())
+
+
+@lru_cache(maxsize=1)
+def station_count() -> int:
+    """The acts of the four slices, as the tool reads them from their files: one file may include or extend another."""
+    loader = importlib.machinery.SourceFileLoader("act_history_count", str(ROOT / "tools/act-history"))
+    tool = importlib.util.module_from_spec(importlib.util.spec_from_loader(loader.name, loader))
+    loader.exec_module(tool)
+    return sum(len(tool.load(ROOT / f"src/sources/inventories/{name}-acts-v1.toml")["acts"])
+               for name in ("canon-law", "roman-holy-week", "latin-missal", "eastern-liturgies"))
+
+
+def mass_paths() -> set[str]:
+    """The pages about the parts of the Mass: four files, then one for each use, each shelf of books and each theme."""
+    held = tomllib.loads((ROOT / "src/sources/inventories/mass-parts-v1.toml").read_text(encoding="utf-8"))
+    return {f"mass-{name}.json.gz" for name in ("parts", "churches", "texts", "links")} | {
+        f"mass-parts/{row['id']}.json.gz" for row in held["uses"]} | {
+        f"mass-texts/{row['id']}.json.gz" for row in held["shelves"]} | {
+        f"mass-themes/{row['id']}.json.gz" for row in held.get("themes", [])}
 
 
 def native_text_paths() -> set[str]:
@@ -153,6 +171,10 @@ class ActHistoryStructureTests(unittest.TestCase):
         manifest = json.loads((projected / "index.json").read_text())
         self.assertEqual(manifest.get("catalogue_path"), "catalogue.json.gz")
         self.assertEqual(manifest.get("stage_history_path"), "stage-history.json.gz")
+        self.assertEqual({f"mass_{name}_path": f"mass-{name}.json.gz" for name in ("parts", "churches", "texts", "links")},
+                         {key: value for key, value in manifest.items() if key.startswith("mass_")})
+        self.assertEqual(mass_paths(), {path.relative_to(projected).as_posix() for path in projected.rglob("mass-*/*")}
+                         | {path.name for path in projected.glob("mass-*.json.gz")})
         self.assertTrue((projected / "catalogue.json.gz").is_file())
         self.assertTrue((projected / "stage-history.json.gz").is_file())
         self.assertTrue(is_gzip((projected / "catalogue.json.gz").read_bytes()))
@@ -181,8 +203,15 @@ class ActHistoryStructureTests(unittest.TestCase):
                 self.assertEqual(binding["text_binding_sha256"], native["binding_sha256"])
                 self.assertIn(stage["id"], native["stage_ids"])
                 self.assertTrue(native["units"])
+        shared = read_json_or_gz(projected / "comparison-inputs.json.gz")
+        stamped = [row["path"] for row in shared["files"]]
+        self.assertEqual(stamped, sorted(set(stamped)))
         for declaration in catalogue["comparisons"]:
             comparison = read_json_or_gz(projected / declaration["projection_path"])
+            place = comparison["input_set"]
+            self.assertEqual(place["path"], "comparison-inputs.json.gz")
+            self.assertGreater(place["count"], 0)
+            self.assertEqual(place["count"], sum(end - first for first, end in shared["sets"][place["set"]]))
             self.assertEqual(comparison["id"], declaration["id"])
             self.assertFalse(comparison["historical_ancestry_claimed"])
             self.assertTrue(comparison["left"]["members"])

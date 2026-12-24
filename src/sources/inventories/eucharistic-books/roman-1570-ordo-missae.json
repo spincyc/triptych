@@ -1,0 +1,2008 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "roman-1570-ordo-missae",
+  "title": "Rome 1570: the Order of Mass outside the Canon",
+  "scope": "The Order of Mass outside the strict Canon in the Missal printed at Rome, heirs of Bartolomeo Faletti, Joannes Variscus and associates, 1570: printed pp. 233-239, 277, 286-287 and 289-292, from the red opening rubric on p. 233 col. 2 to the notated dismissals on p. 292. It has 81 units, with prayers and red rubrics on separate lines. The strict Canon of this printing is the separate checked book roman-1570-canon-missae. It stands between unit ordo.praefatio.sanctus and unit ordo.communio.praeceptis-salutaribus and is not repeated here. Pages 278 and 279 are missing from the photographs of this copy; no unit depends on them. Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (roman-ordo-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "roman-stages-1570"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-1570-rome-faletti-varisco"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The strict Canon, from Te igitur to Per omnia saecula saeculorum, Amen, with its title and rubrics (separate checked book roman-1570-canon-missae)",
+    "The prefaces themselves, the rubrics that assign them, and the repetitions of the preface dialogue; the dialogue is read once, under the solemn tone of the Christmas preface",
+    "The second printing of Per omnia saecula, Oremus and Pater noster under the simple tone; its opening rubric is kept as a unit",
+    "All propers, calendar, lectionary, general rubrics, Ritus servandus and other matter outside these pages",
+    "Running heads, page numbers, signatures, catchwords, ornaments, plates and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1570 Rome publication",
+    "start_year": 1570,
+    "end_year": 1570,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.colophon-1570",
+        "locus": "Archive opening 332 retained PNG, original MDLXX colophon"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/roman-1570-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/roman-1570-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "rome-1570-ordo-openings",
+      "edition_id": "edition.catholic-church.missale-romanum.rome-faletti-varisco-1570",
+      "artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "scope_pages": [
+        [
+          1,
+          9
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile",
+          "locus": "Page file pp. 1-9 = printed pp. 233-239, 277, 286-287 and 289-292; from the red opening rubric on p. 233 col. 2 to the notated dismissals on p. 292"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.rubrica-ingressus",
+      "slot": "rubrica-ingressus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-ingressus"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-ingressus",
+      "text_sha256": "718357cf915403a5191917ca778fa3a39471564190fbe369436f3a717b0066b3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-in-nomine-patris",
+      "text_sha256": "1a6ed1b651724d8dd89fe5150c186dfa9cd7e6ff4b7380ad692f430ee2bca234",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-antiphona-introibo",
+      "text_sha256": "30db5b4a1c2f5a3d66389db89aff0def1784ce32b9d200e362b94523edad2e6a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.psalmus-iudica-me",
+      "slot": "psalmus-iudica-me",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "psalmus-iudica-me"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-psalmus-iudica-me",
+      "text_sha256": "18732e3f9a6edb31c3934db0334cbe54790c7de55ecf76c6e95834fa9961871e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-psalmus-omittitur",
+      "slot": "rubrica-psalmus-iudica-me-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-psalmus-iudica-me-omittitur"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-psalmus-iudica-me-omittitur",
+      "text_sha256": "2f38f6eac873a2d549d53e2b9550c5d6c58d1c8f21bff5a3b8593be8a9bbd745",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo-repetita",
+      "slot": "antiphona-introibo-repetita",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo-repetita"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-antiphona-introibo-repetita",
+      "text_sha256": "ab342d1155b18a42a834d01c1d02432a521f045c3d7be7cbf56334fa243b46eb",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "b884d318e6c74488064ab9a5f9cd591c1606e0ca0e047765cce2590d911ced8e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-confiteor",
+      "text_sha256": "80818b3a6c06b77b8a14428d5f1ec517526be7ca9114145d6f5771018e9c22e2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-misereatur-tui",
+      "text_sha256": "483eeffaed95900fccb6dba5f0192a235c7328fec484df6c803d2da5fdf98790",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confiteor-ministrorum",
+      "slot": "rubrica-confiteor-ministrorum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confiteor-ministrorum"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-confiteor-ministrorum",
+      "text_sha256": "34705154adb8fa5f2b8de49e59d88fc67ec804a4c7b70e06b619d9659da8f486",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "dd88c99f11138fa9e3821ba360b4edc8f9b2cc6475974a901d9e5684d8ae3241",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-indulgentiam",
+      "text_sha256": "91c62a862d43b66c99fe70a64e0d0be9c1c55d09abf379607e170b6e94553c44",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculi-deus-tu-conversus",
+      "slot": "versiculi-deus-tu-conversus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculi-deus-tu-conversus"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-versiculi-deus-tu-conversus",
+      "text_sha256": "07a2e71007ab37b796202a4f4938dac737560f414c0ff3f75dd5f30f8acbfc6b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "e076f08380fc22a9abe0481164a7a902add1ba7fb5ec4ccb47d732e3fa01a788",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-oratio-oramus-te",
+      "text_sha256": "b3015aeddc31475032c0dd6eb64fb94e4ee67a00f4b30d702d3b7e7da52f23c6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-illo-benedicaris",
+      "slot": "oratio-ab-illo-benedicaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-ab-illo-benedicaris"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-oratio-ab-illo-benedicaris",
+      "text_sha256": "bcc749f3acb37b7c39ca2a9bef721669562c947ea4e4505d1af51e8bfd2b6bdc",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensatio-dirigatur",
+      "slot": "incensatio-ad-introitum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "incensatio-ad-introitum"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-incensatio-ad-introitum",
+      "text_sha256": "b1d185740920aca3ab739686e8384801bc87a088f4b03e281a8ae3db660a33df",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "9783a67ae525b2a44598f6c2dedfe0536fe7a6627023494a678de83bc7f52a37",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie",
+      "slot": "kyrie",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-kyrie",
+      "text_sha256": "5bc1fdf31bc8de4e7ba2bdb9c6795ff305182284c446cbdd0584516f43a32a08",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-gloria",
+      "text_sha256": "9ff2b916b96c46d18bf635d79db1d8d926de757977047bfa1ad3ab7f5add42c6",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "26d997fe3116d58ff050344213cbc2479edafc2639580f41eba139652266bdb1",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-gloria",
+      "text_sha256": "ad4fd823082d935b70a218457c1d673d320f84bc3c2c1c8f2b1041b286472350",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria-marianum",
+      "slot": "rubrica-gloria-sine-tropis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria-sine-tropis"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-gloria-sine-tropis",
+      "text_sha256": "84f9f267e7df569ed2bc35a25ff4da9beab191ca319c8a56247e524cd9541959",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "11cce4fd7f0b611aee30bf0c5414d40b338483675d6b35250e443857618e78f8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praeparatio-rubrica-lectiones",
+      "text_sha256": "86b146242d090990f7c6c356cec6d2719dc42b30f84a25e70aa834f9c27fdf66",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-munda-cor-meum",
+      "text_sha256": "20b1132e0d7a19e2de9e25b1221fa9610fca5b62f8f614b0a23193c92b681cb3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-iube-domne-benedicere",
+      "text_sha256": "5c1772ac04699addc7f769cd490fdee3268b5549c89e12d4dff5fd855be0b473",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sollemne",
+      "slot": "rubrica-evangelium-sollemne",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sollemne"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-rubrica-evangelium-sollemne",
+      "text_sha256": "3451dc54d824bedf282db29862ccb449b45aa0eb0b098543976fa98314f72b68",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.per-evangelica-dicta",
+      "slot": "per-evangelica-dicta",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "per-evangelica-dicta"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-per-evangelica-dicta",
+      "text_sha256": "8a7c30c8040d38bd71fe16147e364efd286b2f5f0ad422327205fd2383df3314",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-sine-ministris",
+      "slot": "rubrica-evangelium-sine-ministris",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-sine-ministris"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-rubrica-evangelium-sine-ministris",
+      "text_sha256": "d1d7acdcd944d874a04c1073e7b6d771662c399e4b503d391818f0682481dc1c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-defunctorum",
+      "slot": "rubrica-evangelium-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-defunctorum"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-rubrica-evangelium-defunctorum",
+      "text_sha256": "c0409465049e93d3ff3579578b6781d45190101f5a8410b6c381a76e8467420d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-rubrica-credo",
+      "text_sha256": "74be618c82c0092c5c9d8bd7fdf43fb04ed5f2a0504806b3e5ed12162f7f7146",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-evangelium-credo",
+      "text_sha256": "f00b874afcc6e45cc1bf4115d62db4deb8edf6980dba6f9143b0d71e7131dd1e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.dominus-vobiscum-ad-offertorium",
+      "slot": "dominus-vobiscum-ad-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "dominus-vobiscum-ad-offertorium"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-dominus-vobiscum-ad-offertorium",
+      "text_sha256": "7a84aafbca5163f82e60d4a0364de447a3b0c394eadfced7b2bd273309824d8a",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancte-pater",
+      "slot": "oratio-suscipe-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancte-pater"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-suscipe-sancte-pater",
+      "text_sha256": "7bcfedd33f9d932c0f4179e64965779e5a8fffbaa5543782f0bab2d3aaaaa2b8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.deus-qui-humanae-substantiae",
+      "slot": "oratio-deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-deus-qui-humanae-substantiae"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-deus-qui-humanae-substantiae",
+      "text_sha256": "df984abb3b5af6af578ed5b81b46ec4b9d3516a0090ad9c54e2e3912e70c8807",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-aqua-defunctorum",
+      "slot": "rubrica-aqua-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-aqua-defunctorum"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-rubrica-aqua-defunctorum",
+      "text_sha256": "0f9c0c932d68424f38166d20383fa1b3b4cd8db74e4dd65a5cf3f48228752922",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.offerimus-tibi-calicem",
+      "slot": "oratio-offerimus-tibi-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-offerimus-tibi-calicem"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-offerimus-tibi-calicem",
+      "text_sha256": "d6b721dc14d70c653189a883d658f87381a5b6cedd3e3d1b991bb5cce92bfbdd",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "d9653ffef55859f5dd125bd9ca79610b4611fd7ae15dd99b46ce2cbe24e9a539",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.veni-sanctificator",
+      "slot": "oratio-veni-sanctificator",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-veni-sanctificator"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-veni-sanctificator",
+      "text_sha256": "c78e7f9c97db8d240b99d4f02fd46d55c307d6d463df854c4f118cd847ed8824",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-per-intercessionem",
+      "text_sha256": "539ab961b220153218b7a0a968a57671038835b2b626c8467aa5c075e519c79f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-incensum-istud",
+      "text_sha256": "a9d14f9ccc84179dcf2d1e833ca1dfd11dcdeb8c5334618cb953f2a4f857268e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-psalmus-dirigatur",
+      "text_sha256": "c8d1a734ac5aaee7311ffe618203697597ae778dfc163622401b520f363dbdd9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.accendat-in-nobis",
+      "slot": "oratio-accendat-in-nobis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-accendat-in-nobis"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-accendat-in-nobis",
+      "text_sha256": "2a6adcd6ad9b2091e216336ee21e966453df95fc1be5ca0a624197c8b2b9ceee",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.lavabo",
+      "slot": "psalmus-lavabo",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-lavabo"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-psalmus-lavabo",
+      "text_sha256": "3a2a83a09da82e73be1a026497b23cd9b94b2403df68366f7a9ec398a3fe14c5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-lavabo-gloria-omittitur",
+      "slot": "rubrica-lavabo-gloria-omittitur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-lavabo-gloria-omittitur"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-rubrica-lavabo-gloria-omittitur",
+      "text_sha256": "e781c2b4cd72221097172c627c48231ad116daf4eaad31787ebcb84c581b49b3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "849cab6bc7b43917e1701851cc896e9739f13d2c905a0e5ff79ef8e3fac96b52",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-orate-fratres",
+      "text_sha256": "d02262df5a94360eee769bb6770a8193c61b37e26c3e3c1d849b80d5303eb9a2",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipiat-dominus",
+      "slot": "suscipiat-dominus",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipiat-dominus"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-suscipiat-dominus",
+      "text_sha256": "39d29cf79b48c11471c2b688b30086239b95f510bfa6263055e46005d45f852d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-secretae",
+      "slot": "rubrica-secretae",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-secretae"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-offertorium-rubrica-secretae",
+      "text_sha256": "5e3564b40c615ff9384b067360466e969dc33afb348f9ed017a2d8d15b36e123",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praefatio-rubrica-praefatio",
+      "text_sha256": "1b514d0a25048a8d3f2e76d4b240a2ed85579d7c1de0e34c03769ddb066a7da8",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "2fc421c184bee4e0c4c38626842d38c2a78867137813d0b141e83dcc81f49448",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-praefatio-sanctus",
+      "text_sha256": "90877642384d4dfc77b9d662f0c16f905e105572d61c3df12ea7df7ac4569ee9",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f638a84d18dde0de0c851018c4375ff5203bbdb25edcf3b2adc02ace164d60aa",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-pater-noster",
+      "text_sha256": "d97c6f6a64237f3e886a0e7d24d6dd10b62b7cfe844b91f3d583333b6afdac94",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "4115c29e59532da73229b6f89ec956dd6f80924f7cd44a41c87bf50b3580239f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-libera-nos",
+      "text_sha256": "b24b5c47b76ad58865929e5b01f988fb33139d22871586fbf287b0c9a484c1e5",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-pax-domini",
+      "text_sha256": "1f29ad49579c79bd8d107446c136fc4b677c3fc2583bd0a6274ddce378091369",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-haec-commixtio",
+      "text_sha256": "f8cae3749904149017f14029f6b9f20b2ab01920af7742ca3befcd6329e14b0b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-agnus-dei",
+      "text_sha256": "96a4bbfff289680c1021502ef947e36ce8c010c3aebe52a05bea2a061d761983",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-agnus-defunctorum",
+      "slot": "rubrica-agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-agnus-dei-defunctorum"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-rubrica-agnus-dei-defunctorum",
+      "text_sha256": "743b4f30bb3570907bfc4e818b2af66c136d337ef6fcbcb23e285d21e7759635",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "01e430355121aa6da5d8119d99d14049a68f6ac684480727f6d3d6e8d9ce1f79",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-pax-tecum",
+      "text_sha256": "5bfdc9dbab930d30b7b845d780a3220ac40b6b4b64607abcc347d5f6a2a3343f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-pax-defunctorum",
+      "slot": "rubrica-pax-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-pax-defunctorum"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-rubrica-pax-defunctorum",
+      "text_sha256": "2977f1c44066e89351bf2e9b14f3e556534daa83ab11d3a10a8344d8488d9408",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "369f78c78f1b866ea9499e3564cca3c664b51ac515825039b4be45299166a797",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.perceptio",
+      "slot": "oratio-perceptio-corporis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-perceptio-corporis"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-oratio-perceptio-corporis",
+      "text_sha256": "e7a2f35b51a797d4bdeeedf35ef5b98429ea731e4bfa32f37a8dc94e1d49c99e",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-panem-caelestem",
+      "text_sha256": "53039fa81c88bd7f55445ac72276505c9478288fb879231a39635f790575c0b4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-domine-non-sum-dignus",
+      "text_sha256": "3a3d7cfabb749be1b9fcf19b270009af7f2e551097b3625cec2bd9b22136fda3",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-corpus-domini",
+      "text_sha256": "d51e8ae90d8a0cb695ac730a66fb2766aba47792b1b4b07e18cde088bdd1bdee",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-quid-retribuam",
+      "text_sha256": "6476732baadb248f5449ac80238b8a8461012e39d52b13f7865caff3383d238b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-domini",
+      "slot": "sanguis-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-domini"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-sanguis-domini",
+      "text_sha256": "e95c34c8bfd7780c3543344f46b305c6d519bc8d7153757e9f33512bbeb35a7b",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-rubrica-communio-populi",
+      "text_sha256": "b649f1e8093c7efdb6c4d0ba83b4df195fc7dbdd049450e926a827a9c1e7eee4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "7f5c6fb59b033ef863f13515b4d7a9bf29b0d22d9dbf153282bae82bbf5dd7d4",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum",
+      "slot": "corpus-tuum-domine",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-domine"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-communio-corpus-tuum-domine",
+      "text_sha256": "c98f3bce65c06606eed68c3ce4bbe6067264edf19ad0ac1e282f97c152a8690c",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-dimissio",
+      "text_sha256": "95bec80e521c662badd45ab47d37110afd8b40687a985fbf59fc1e002d67ee3d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "f2c5ca99954a1d71d92dd586b31eaad63502f09b9ffeaecc35bf0525fefecf5d",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-benedictio-finalis",
+      "text_sha256": "f6a539f015e931244d425c8dc4459476524e933d0f4ff18c2c810f0cfd316625",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-ultimum-evangelium",
+      "text_sha256": "961e18c1266ba79b3e0b7a649591c3956db5cb75ba8d09ba12411ba1befe8ace",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-gratiarum-actio",
+      "slot": "rubrica-gratiarum-actio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-gratiarum-actio"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-rubrica-gratiarum-actio",
+      "text_sha256": "935543958329eb419513b2c7f5555a1f9def4010997833f76cbbeba2c01c2a4f",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.gratiarum-actio",
+      "slot": "gratiarum-actio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "gratiarum-actio"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          8,
+          9
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-gratiarum-actio",
+      "text_sha256": "38c5fb102537dc8324999d8b54d6b41f1627db4249680fb3691e291b5d970f52",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "rome-1570-ordo-openings",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "b13099aca15731b96d9756a76cc9d83409396444306572aa50bd14f55e4f7f98",
+      "verified_against_artifact_id": "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.ordo-facsimile-2d2f7e53",
+      "verified_against_artifact_sha256": "2d2f7e53f9e2078ca9aa9be51a17102dc84f5485e4a45871a64b9e6b48dd4088"
+    }
+  ]
+}

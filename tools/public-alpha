@@ -7596,8 +7596,10 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     ),
     "history/index.html": (
         "browse/structure/act-history/index.json",
-        "browse/structure/act-history/stage-history.json.gz",
-        "browse/structure/act-history/stage-history.json",
+        "browse/structure/act-history/mass-parts.json.gz",
+        "browse/structure/act-history/mass-parts.json",
+        "browse/structure/act-history/mass-parts/roman.json.gz",
+        "browse/structure/act-history/mass-parts/roman.json",
     ),
     "texts/index.html": (
         "browse/structure/documents/corpus.json",

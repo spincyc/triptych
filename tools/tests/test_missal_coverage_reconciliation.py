@@ -149,7 +149,8 @@ class ReconciliationTests(unittest.TestCase):
                               chronology_kind="publication", chronology_certainty="constructed fixture")
 
     def refresh_fixture_snapshot(self):
-        # Only fixture setup updates pins. The tool is never allowed to do so.
+        # Only fixture setup updates pins here. The audit never does; --refresh is
+        # the tool's one explicit writing mode and has its own tests below.
         self.coverage["inputs"] = [REPORT.history.fingerprint(self.root, self.root / path)
                                    for path in [REPORT.history.DEFAULT_SOURCE,
                                                 *(spec[0] for spec in REPORT.INVENTORIES.values())]]
@@ -360,6 +361,73 @@ class ReconciliationTests(unittest.TestCase):
                          (second.returncode, second.stdout, second.stderr))
         self.assertEqual(before, self.filesystem_state())
         self.assertFalse((self.root / "build").exists())
+
+    def refreshed(self, *arguments):
+        result = subprocess.run([sys.executable, "-B", str(TOOL), "--root", str(self.root), "--refresh", "--json", *arguments],
+                                capture_output=True, text=True, check=False)
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+        self.coverage = json.loads((self.root / REPORT.COVERAGE).read_text())
+        return json.loads(result.stdout)
+
+    def dossier(self, stages):
+        self.write(REPORT.stages_owner.DIRECTORY + "/fixture.json", json.dumps({
+            "dossier_id": "fixture-stages", "title": "Constructed dossier",
+            "traditions": [{"id": "fixture-tradition", "label": "Constructed tradition"}],
+            "stages": [{"id": key, "tradition_id": tradition, "witness_ids": witnesses, "status": status,
+                        "text_coverage": "not-transcribed"} for key, tradition, witnesses, status in stages]}))
+
+    def test_refresh_makes_a_stale_audit_pass_and_then_changes_nothing(self):
+        self.chronology(1870, 1890)
+        self.witness(1900, 1900)
+        self.write_inventory()
+        self.coverage["count_semantics"]["eastern_candidates"] = 99
+        self.write_coverage()
+        self.assertEqual(1, self.cli().returncode)
+        report = self.refreshed("--checked-on", "2026-12-23")
+        self.assertEqual("refreshed", report["status"])
+        self.assertIn("count_semantics.eastern_candidates", report["changes"])
+        self.assertIn("eastern_church_coverage[church].witnesses[candidate].start_year", report["changes"])
+        self.assertEqual("2026-12-23", self.coverage["checked_on"])
+        result = self.cli()
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+        before = self.filesystem_state()
+        self.assertEqual({"v": 1, "status": "current", "changes": []}, self.refreshed("--checked-on", "2030-01-01"))
+        self.assertEqual(before, self.filesystem_state())
+
+    def test_refresh_keeps_authored_decisions_and_cannot_hide_a_bad_reference(self):
+        row = self.coverage["eastern_church_coverage"][0]
+        row["candidate_ids"] = ["missing"]
+        row["missing_stage_chain"] = "authored research"
+        self.coverage["count_semantics"]["presentation_groups"] = 7
+        self.write_coverage()
+        self.refreshed()
+        kept = self.coverage["eastern_church_coverage"][0]
+        self.assertEqual(["missing"], kept["candidate_ids"])
+        self.assertEqual("authored research", kept["missing_stage_chain"])
+        self.assertEqual("unmapped", kept["dossier_coverage"]["status"])
+        self.assertTrue({"unknown-candidate", "stale-membership"} <= self.codes(json.loads(self.cli().stdout)))
+
+    def test_refresh_selects_stages_only_through_what_the_row_declares(self):
+        self.dossier([("by-witness", "elsewhere", ["eastern:candidate"], "documented"),
+                      ("by-tradition", "fixture-tradition", [], "provisional"),
+                      ("unrelated", "elsewhere", ["western:candidate"], "documented")])
+        row = self.coverage["eastern_church_coverage"][0]
+        row["canonical_tradition_ids"] = ["fixture-tradition"]
+        row["dossier_coverage"].update(dossier_ids=["retired-dossier"], stage_ids=["retired-stage"])
+        self.write_coverage()
+        self.refreshed()
+        detail = self.coverage["eastern_church_coverage"][0]["dossier_coverage"]
+        self.assertEqual((["by-witness"], ["by-tradition"], ["fixture-stages"], {"not-transcribed": 2}),
+                         (detail["stage_ids"], detail["provisional_stage_ids"], detail["dossier_ids"], detail["text_coverage_counts"]))
+        self.assertEqual([("dossier:fixture-stages", REPORT.stages_owner.DIRECTORY + "/fixture.json")],
+                         [(entry["id"], entry["path"]) for entry in self.coverage["inputs"] if "id" in entry])
+        self.assertEqual((2, 1), (self.coverage["dossier_snapshot"][0]["documented_stage_count"],
+                                  self.coverage["dossier_snapshot"][0]["provisional_stage_count"]))
+
+    def test_checked_on_is_refused_outside_refresh(self):
+        with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit) as refused:
+            REPORT.main(["--root", str(self.root), "--checked-on", "2026-12-23"])
+        self.assertEqual(2, refused.exception.code)
 
 
 if __name__ == "__main__":

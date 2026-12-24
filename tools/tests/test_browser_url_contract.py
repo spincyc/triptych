@@ -58,10 +58,11 @@ NODE = shutil.which("node")
 # Every key each instrument reads out of the hash.
 HISTORY_VIEW_HASH_KEYS = {
   "map": ["station", "unit"],
-  "catalogue": ["family", "q", "record"],
+  # The first three choose a record; the rest name an open comparison and what is shown of it.
+  "catalogue": ["family", "q", "record", "group", "find", "compare", "show", "spell", "changed"],
   "timeline": [
     "tradition", "start", "end", "stage", "transition", "leads", "presentation",
-    "rite", "region", "subregion", "q", "text", "pin", "lens",
+    "rite", "region", "subregion", "q", "text", "pin", "lens", "by", "open", "events",
   ],
 }
 
@@ -71,6 +72,10 @@ RECOGNISED_HASH_KEYS = {
   "catena/catena.js": ["at", "bible", "book", "chapter", "find", "layout", "only", "order",
                        "ref", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
+  # The four pages of the Mass share this file; `MassPagesAddressTest` says which page owns which key.
+  "history/mass.js": [
+    "at", "books", "chain", "events", "family", "from", "part", "prayer", "q", "rite", "rubrics", "spell", "step", "story", "text", "theme", "to", "use",
+  ],
   "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
   "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics", "source-notes"],
   "scripture/plan.js": ["period", "reading", "tier"],
@@ -88,6 +93,7 @@ RECOGNISED_HASH_KEYS = {
 WRITTEN_HASH_KEYS = {
   "history/history.js": [["station", "unit"], ["station", "unit"],
                          ["family", "q", "record"], ["family", "q"]],
+  "history/mass.js": [],
   "law/law.js": [],
   "sources/sources.js": [
     ["edition", "passage", "native"],
@@ -99,6 +105,7 @@ WRITTEN_HASH_KEYS = {
 
 COMPUTED_HASH_WRITERS = {
   "history/history.js": ["timelinePairs(current)", "timelinePairs(state)"],
+  "history/mass.js": ["pairsOf(page, state)"],
   "law/law.js": ["pairs"],
   "scripture/track.js": ["hashPairs()"],
   # catena.js numbers its history entries, so that Back can return a reader to
@@ -689,6 +696,46 @@ class RecognisedHashKeysTest(unittest.TestCase):
 
 
 @needs_node
+class MassPagesAddressTest(unittest.TestCase):
+  """Which addresses open the pages of the Mass, executed from `history/mass.js`.
+
+  They are the front of a reader that already had four views and years of links
+  into them. The rule: a bare address, or one with a key only these pages use,
+  is theirs. Every address that named a view, a stage or a station is not.
+  """
+
+  def ask(self, expression: str):
+    script = ("const window = globalThis; window.Triptych = {}; window.location = {pathname: '/history/', search: '?data=fixture&view=map&slice=x'};"
+              + text_of("history/mass.js") + f"\nprocess.stdout.write(JSON.stringify({expression}));")
+    run = subprocess.run([NODE, "-e", script], capture_output=True, text=True, timeout=60)
+    self.assertEqual(run.returncode, 0, run.stderr)
+    return json.loads(run.stdout)
+
+  def test_only_new_addresses_open_the_new_pages(self):
+    cases = {
+      ("", ""): "time", ("", "use=maronite"): "time", ("", "at=1955.holyweek"): "time", ("", "part=canon&from=1900"): "time",
+      ("books", ""): "books", ("churches", "q=sarum"): "churches", ("connections", "chain=x"): "connections",
+      # every address of the older views stays with them
+      ("timeline", ""): None, ("map", ""): None, ("overview", ""): None, ("catalogue", "q=paris"): None,
+      ("", "stage=roman-stages-1604"): None, ("", "transition=t"): None, ("", "tradition=maronite"): None,
+      ("", "station=praedicatorum-venetiis-1484"): None, ("", "family=roman"): None, ("", "record=r"): None,
+      ("", "lens=atlas&start=1500"): None,
+      # Church events are a switch of both: alone or beside the year line's keys it opens nothing new.
+      ("", "use=ruthenian&events=0"): "time", ("", "part=creed&events=1"): "time", ("", "events=0"): "time",
+      ("", "tradition=byzantine-ruthenian&events=0"): None, ("timeline", "events=0"): None,
+    }
+    rows = [[view, held] for view, held in cases]
+    got = self.ask(f"{json.dumps(rows)}.map(([view, held]) => window.MassPages.wanted(view, new URLSearchParams(held)))")
+    self.assertEqual(dict(zip(cases, got)), cases)
+
+  def test_an_address_keeps_the_data_root_and_leaves_out_what_was_not_chosen(self):
+    got = self.ask("[window.MassPages.address('time', {}), window.MassPages.address('time', {use: 'maronite', part: ''}),"
+                   " window.MassPages.address('books', {books: 'roman/1570,roman/1604', prayer: 'canon/te-igitur'})]")
+    self.assertEqual(got, ["?data=fixture", "?data=fixture#use=maronite",
+                           "?data=fixture&view=books#books=roman%2F1570%2Croman%2F1604&prayer=canon%2Fte-igitur"])
+
+
+@needs_node
 class WrittenHashKeysTest(unittest.TestCase):
   """The keys each instrument writes, evaluated rather than matched.
 
@@ -866,19 +913,27 @@ class HistoryViewURLTest(unittest.TestCase):
     state=dict(tradition="Roman / recension",start=1450,end=2050,leads=True,stage="roman:1962",transition=None)
     answer=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[state])
     self.assertEqual([p[0] for p in answer["returned"]],
-                     ["tradition","start","end","leads","stage","transition","presentation",
-                      "rite","region","subregion","q","text","pin","lens"])
+                     ["tradition","start","end","leads","events","stage","transition","presentation",
+                      "rite","region","subregion","q","text","pin","lens","by","open"])
     routed=probe(probe="core",hash="#station=old&unit=old",search="?view=timeline&data=fixture",writes=[answer["returned"]])
     self.assertEqual(routed["read"],dict(tradition="Roman / recension",start="1450",end="2050",leads="1",stage="roman:1962"))
     self.assertEqual(routed["search"],"?view=timeline&data=fixture")
     discovery=dict(tradition="all",start=None,end=None,leads=False,stage=None,transition=None,
                    rite="byzantine",region="rome-italy",subregion="Calabria & Sicily",q="greek",text=True,
-                   pin=["roman-stages-pian","ambrosian-milan"],lens="atlas")
+                   pin=["roman-stages-pian","ambrosian-milan"],lens="atlas",by="region",open=["rome-italy","gaul"])
     disc_pairs=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[discovery])
     disc_routed=probe(probe="core",search="?view=timeline",writes=[disc_pairs["returned"]])
     self.assertEqual(disc_routed["read"],dict(tradition="all",rite="byzantine",region="rome-italy",
                                               subregion="Calabria & Sicily",q="greek",text="1",
-                                              pin="roman-stages-pian,ambrosian-milan",lens="atlas"))
+                                              pin="roman-stages-pian,ambrosian-milan",lens="atlas",
+                                              by="region",open="rome-italy,gaul"))
+    # Church events are shown unless the link says otherwise.
+    quiet=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[dict(discovery,events="0")])
+    self.assertEqual(dict(p for p in quiet["returned"] if p[1])["events"],"0")
+    self.assertNotIn("events",dict(p for p in disc_pairs["returned"] if p[1]))
+    # Under a filter every group is open by default, so "all closed" has to be said.
+    closed=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[dict(discovery,open=[])])
+    self.assertEqual(dict(p for p in closed["returned"] if p[1])["open"],"none")
 
   def test_timeline_controller_restores_decoded_window_and_ignores_old_map_keys(self):
     from tools.tests.test_history_catalogue import TimelineControllerTests
@@ -904,7 +959,7 @@ class HistoryViewURLTest(unittest.TestCase):
                      "#family=Roman+%2F+local&q=M%C3%A9mento+%26+prayer&record=western%3Aexample")
     read = probe(probe="core", hash=answer["returned"])["read"]
     self.assertEqual(read, {"family": "Roman / local", "q": "Mémento & prayer", "record": "western:example"})
-    self.assertEqual(list(read), HISTORY_VIEW_HASH_KEYS["catalogue"])
+    self.assertEqual(list(read), HISTORY_VIEW_HASH_KEYS["catalogue"][:3])
 
   def test_catalogue_selection_and_filter_writers_use_real_router_and_clear_old_state(self):
     query = "?view=catalogue&slice=latin-missal&data=fixture"

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.greek-catholic-church.liturgikon.1692-1695-vilnius-suprasl.chrysostom-facsimile-21df01a7"
+edition_id = "edition.greek-catholic-church.liturgikon.1692-1695-vilnius-suprasl"
+artifact_type = "facsimile-pdf-derivative"
+media_type = "application/pdf"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Vilnius 1692 printing is public domain in the United States by publication date (published abroad before the pre-1931 line derived for 2026). The scan is a faithful mechanical reproduction that adds no original authorship (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191 (S.D.N.Y. 1999)); the item page and its metadata state no licence or rights. It is a different file, of a different copy, from the scan of the National Library of Ukraine that this edition records as restricted; nothing is taken from that scan, and only nine of the 666 images are kept here. Mechanical extraction, resampling and a faithful bounded reading add no separately claimed rights. Excluded from the Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/1692_20250315"
+provenance = "9 complete page images from the exact retained page-image package: the title leaf, then the leaves of the reading. PDF 1 = image 7 (title page), sha256 e78fa11042a74f7e983b10168e54bf4153318fea6f4a5d5983fa588fd074db7c; PDF 2 = image 219 (f. 92r), sha256 52fc3360e760e2b0951c693ec736ed13f538bc4a82e454e989db68857997f960; PDF 3 = image 220 (f. 92v), sha256 3cf410d00a4a0210ec0172e9ed8e4b6c666dd5d102a4eb332943013b1bd2a294; PDF 4 = image 221 (f. 93r), sha256 cd7350ce568b2a64ed465fd0f124b624de992ecc1f31f0f28eaa57946fc72398; PDF 5 = image 223 (f. 94r), sha256 13c870948c1ace4fe373b37e43aaf6022f3317f03f10d3240c76bb8c95113e4d; PDF 6 = image 224 (f. 94v), sha256 db151f9e09fa460d026558107d6c688118fc389199346cb2903f90f84429d02a; PDF 7 = image 225 (f. 95r), sha256 28870d3670bcb514d6897ec3fdb4ef85f0bd849a0bf786295ad224bdaa11313c; PDF 8 = image 228 (f. 96v), sha256 20954562af7b4c55dede0dcfc1819eb0eed61a7a372047b279bb050e5012edc0; PDF 9 = image 229 (f. 97r), sha256 cd1c9681e7d380b536055c5ee20529bd317561e9391fae29b82c76b3c7fd5fdd."
+retrieved = "2026-12-23"
+sha256 = "21df01a73ee145f79b1c810929f5d4a43be9f14f1c9832c5f0722f1ce92af036"
+byte_size = 3897587
+path = "src/sources/works/greek-catholic-church/liturgikon/editions/1692-1695-vilnius-suprasl/artifacts/chrysostom-facsimile-21df01a7/chrysostom-pages.pdf"
+indexable = false
+page_count = 9
+derived_from = "artifact.greek-catholic-church.liturgikon.1692-1695-vilnius-suprasl.chrysostom-pages-76b9aea0"
+transformation = "ImageMagick decoded each exact package member, reduced it to at most 2400 pixels on the long side, stripped metadata and wrote it as a quality-82 JPEG; a deterministic writer put one JPEG on each PDF page in package order. Colour is kept, because red and black ink distinguish rubrics from spoken words. JPEG is lossy; the exact provider images remain in the parent package. No crop, page omission, OCR or editorial text."

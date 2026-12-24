@@ -15,7 +15,10 @@ from urllib.parse import urlsplit
 SCHEMA = "triptych-eucharistic-stages/v1"
 DIRECTORY = "src/sources/inventories/eucharistic-stages"
 TABLES = ("traditions", "sources", "stages", "transitions", "gaps")
-COMPONENTS = {"ordinary", "anaphoras", "propers", "rubrics", "calendar", "lectionary", "chant"}
+MASS_COMPONENTS = {"ordinary", "anaphoras", "propers", "rubrics", "calendar", "lectionary", "chant"}
+# An act of Church government (an eparchy erected, a union, a bishop named) that changes no part of the Mass.
+GOVERNANCE = "governance"
+COMPONENTS = MASS_COMPONENTS | {GOVERNANCE}
 KINDS = {"primary-book", "primary-act", "official-retrospective", "critical-edition",
          "scholarship", "institutional-catalogue"}
 PRIMARY_KINDS = {"primary-book", "primary-act", "official-retrospective", "critical-edition"}
@@ -88,6 +91,8 @@ def component_list(row: dict, context: str) -> list[str]:
     result = strings(row, "components", context, nonempty=True)
     if set(result) - COMPONENTS:
         raise StageError(f"{context}: unsupported component")
+    if GOVERNANCE in result and len(result) > 1:
+        raise StageError(f"{context}: governance stands alone; name the parts of the Mass instead")
     return result
 
 
@@ -377,7 +382,7 @@ def load(root: Path, *, catalogue_ids: set[str], comparisons: dict[str, dict], f
             raise StageError(f"{context}: bibliography alone cannot document substantive revision")
         for change in changes:
             fields(change, "component before after locus_before locus_after evidence", context + " change")
-            if choice(change, "component", COMPONENTS, context) not in components:
+            if choice(change, "component", MASS_COMPONENTS, context) not in components:
                 raise StageError(f"{context}: change component outside declared scope")
             if status == "documented":
                 for endpoint in ("from_stage", "to_stage"):

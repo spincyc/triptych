@@ -1,0 +1,4089 @@
+# Which checked texts stand behind the `mass/*` refs of the derived Git
+# repository, in what order, and what each step changed.
+#
+# A state names an act station or a dated printed book, and the native books
+# (src/sources/inventories/eucharistic-books/) that hold its checked words. No
+# liturgical wording is written here, and no diff: both are computed.
+#
+#   change   the commit subject, in plain words. It is a claim.
+#   shows    the words that claim stands on, `+added` or `-removed`. The build
+#            fails if the computed diff does not contain them.
+#   parent   an earlier state of the use. It needs a parentage receipt for every
+#            book of the state, or, for an act that amends a text, the act graph.
+#   spans    for an act whose book is not read here: its changes alone, set into
+#            the carried words of the parent. `status` is `omitted`, `moved`,
+#            `kept` (words an earlier state of the line already has; with
+#            `stands_after` a prayer that had gone comes back), `bracketed`
+#            (words that may now be left out), `withheld` or `published`. New
+#            words after 1930 are `withheld` unless the span holds a recorded
+#            rights basis. `[withheld]` in an anchor means the notice of an
+#            earlier act.
+#   date     the act's own date. With `date_role = "printed"` it is the book's,
+#            and with "in-force" the day the change took effect. A manuscript
+#            has a `date_label` and stands at the last year it allows.
+#   slots    where two books divide one prayer differently, the printed units
+#            that make up each compared prayer.
+#   printed_under   the act a later printing stands below, without credit for
+#            what changed. Not together with `act`.
+#   carries  sections this book was not read for, kept from the parent.
+#   not_drawn       what the act changed that this form cannot show.
+#   cues     prayers of which the book prints only the first or last words. The
+#            gap comes `after` and/or `before` printed words; `prints` is the
+#            short form that stands for the rest, such as `P. e. x.`. The rest is
+#            written out from the nearest state that has it, or from `words_of`,
+#            up to `ends_with`, `without` the directions named. `directed` quotes
+#            the rubric for a prayer the book orders and does not print. Every
+#            such place is named in the commit and in the README.
+#   bounded  true for a book read in some sections only. It has no parent and no
+#            child, and is compared in those sections alone.
+#
+# A state may have neither `act` nor `printed_under`: a book, and no act known.
+#
+# A use may also say:
+#
+#   sections        the parts of the Mass in the order they are said.
+#   not_followed    a unit whose move nobody can trace. It is left out of every
+#            state, so that it never looks deleted.
+#   no_commit       acts that change when something is said, or a part not read.
+#            Where the act graph describes the change, it gives the reason.
+#   agrees_with     the act graph's own list of changes, `slice/book`. The build
+#            stops where a state and that list name different acts, or where the
+#            list has a change that no state shows.
+#   slice_units     units of that list which these books print inside another.
+#   tip      the state `mass/<use>` ends at, where two states share a parent.
+#   on_act_commits  the act commits carry the text of their state too.
+schema_version = 1
+record_type = "mass-text-evolution"
+id = "mass-text-evolution"
+title = "How the Mass changed: checked states and their order"
+recorded_on = "2026-12-23"
+default_use = "roman"
+
+[comparison_form]
+id = "mass-comparison-form/v1"
+signed_words = [
+  "benedixit", "benedictam", "benedicis", "benedicere", "benedic", "adscriptam", "ratam", "corpus",
+  "sanguis", "sanguinem", "sanctificas", "vivificas", "sanctum", "ipsum", "ipso", "patri", "vobiscum",
+  "benedictione", "calicem", "spiritus", "panem", "sanctifica", "pater", "filius",
+  "благословивъ", "преломивъ", "ѡсвѧтивъ",
+  "benedictum", "omnipotenti", "domini", "semper", "digneris", "dona", "munera",
+  "filii", "imperium", "patris", "benedicaris", "immaculatam", "perpetuitas", "potestas", "puram", "sancta", "sanctam",
+]
+
+[comparison_form.abbreviations]
+virg = "virginis"
+"commemor." = "commemoratio"
+"χορ." = "χορός"
+
+# A letter alone is read out only in the phrase that settles it: `S.` is also the priest's mark.
+[[comparison_form.divisions]]
+from = "s ioannis"
+to = "sancti ioannis"
+
+[[comparison_form.divisions]]
+from = "s repetit"
+to = "sacerdos repetit"
+
+[[comparison_form.divisions]]
+from = "ministri ℟"
+to = "ministri respondent"
+
+[[comparison_form.divisions]]
+from = "evang s io"
+to = "evangelio sancti ioannis"
+
+[[comparison_form.divisions]]
+from = "b mariae"
+to = "beatae mariae"
+
+[[comparison_form.divisions]]
+from = "ss innocentium"
+to = "sanctorum innocentium"
+
+[[comparison_form.divisions]]
+from = "nec non"
+to = "necnon"
+
+[[comparison_form.divisions]]
+from = "imprimis"
+to = "in primis"
+
+[[comparison_form.divisions]]
+from = "inprimis"
+to = "in primis"
+
+[[comparison_form.divisions]]
+from = "post quam"
+to = "postquam"
+
+[[comparison_form.divisions]]
+from = "postea quam"
+to = "posteaquam"
+
+[[comparison_form.divisions]]
+from = "վասն զի"
+to = "վասնզի"
+
+[[comparison_form.divisions]]
+from = "ܪܚܡܥܠܝܢ"
+to = "ܪܚܡ ܥܠܝܢ"
+
+[[comparison_form.spellings]]
+form = "circumstantium"
+variants = ["circunstantium"]
+
+[[comparison_form.spellings]]
+form = "caelestem"
+variants = ["celestem", "coelestem"]
+
+[[comparison_form.spellings]]
+form = "fratres"
+variants = ["frates"]
+why = "a misprint in the Rome 1570 Orate fratres"
+
+[[comparison_form.spellings]]
+form = "exspecto"
+variants = ["expecto"]
+
+[[comparison_form.spellings]]
+form = "caritatis"
+variants = ["charitatis"]
+
+[[comparison_form.spellings]]
+form = "circumstantes"
+variants = ["circunstantes"]
+
+[[comparison_form.spellings]]
+form = "circumstantibus"
+variants = ["circunstantibus"]
+
+[[comparison_form.spellings]]
+form = "circumstantiae"
+variants = ["circunstantiae"]
+
+[[comparison_form.spellings]]
+form = "circumdabo"
+variants = ["circundabo"]
+
+[[comparison_form.spellings]]
+form = "numquam"
+variants = ["nunquam"]
+
+[[comparison_form.spellings]]
+form = "utrumque"
+variants = ["utrunque"]
+
+[[comparison_form.spellings]]
+form = "nuntiare"
+variants = ["nunciare"]
+
+[[comparison_form.spellings]]
+form = "annuntiem"
+variants = ["annunciem"]
+
+[[comparison_form.spellings]]
+form = "annunties"
+variants = ["annuncies"]
+
+[[comparison_form.spellings]]
+form = "pronuntians"
+variants = ["pronuncians"]
+
+[[comparison_form.spellings]]
+form = "solemnis"
+variants = ["sollemnis"]
+
+[[comparison_form.spellings]]
+form = "solemni"
+variants = ["sollemni"]
+
+[[comparison_form.spellings]]
+form = "solemnibus"
+variants = ["sollemnibus"]
+
+[[comparison_form.spellings]]
+form = "solemniter"
+variants = ["sollemniter"]
+
+[[comparison_form.spellings]]
+form = "hosanna"
+variants = ["osanna"]
+why = "one Hebrew word, with or without its written breathing"
+
+[[comparison_form.spellings]]
+form = "Xysti"
+variants = ["Xisti", "Sixti", "Syxti"]
+why = "one name, two spellings"
+
+[[comparison_form.spellings]]
+form = "eumdem"
+variants = ["eundem"]
+
+[[comparison_form.spellings]]
+form = "eamdem"
+variants = ["eandem"]
+
+[[comparison_form.spellings]]
+form = "adscriptam"
+variants = ["ascriptam", "asscriptam"]
+
+[[comparison_form.spellings]]
+form = "caelum"
+variants = ["coelum", "celum"]
+
+[[comparison_form.spellings]]
+form = "caelos"
+variants = ["coelos", "celos"]
+
+[[comparison_form.spellings]]
+form = "caeli"
+variants = ["coeli", "celi"]
+
+[[comparison_form.spellings]]
+form = "caelo"
+variants = ["coelo", "celo"]
+
+[[comparison_form.spellings]]
+form = "caelis"
+variants = ["coelis", "celis"]
+
+[[comparison_form.spellings]]
+form = "caelesti"
+variants = ["coelesti", "celesti"]
+
+[[comparison_form.spellings]]
+form = "coenatum"
+variants = ["caenatum", "cenatum"]
+
+[[comparison_form.spellings]]
+form = "coenavit"
+variants = ["caenavit", "cenavit"]
+
+[[comparison_form.spellings]]
+form = "quotiescumque"
+variants = ["quotiescunque", "quotienscumque", "quotienscunque"]
+
+[[comparison_form.spellings]]
+form = "Melchisedech"
+variants = ["Melchisedec"]
+
+[[comparison_form.spellings]]
+form = "Matthia"
+variants = ["Mathia"]
+
+[[comparison_form.spellings]]
+form = "Caecilia"
+variants = ["Cecilia"]
+
+[[comparison_form.spellings]]
+form = "saecula"
+variants = ["secula"]
+
+[[comparison_form.spellings]]
+form = "saeculorum"
+variants = ["seculorum"]
+
+[[comparison_form.spellings]]
+form = "saeculum"
+variants = ["seculum"]
+
+[[comparison_form.spellings]]
+form = "saeculi"
+variants = ["seculi"]
+
+[[comparison_form.spellings]]
+form = "Thaddaei"
+variants = ["Thadaei", "Tadei", "Thadei", "Taddei"]
+
+[[comparison_form.spellings]]
+form = "Bartholomaei"
+variants = ["Bartholomei"]
+
+[[comparison_form.spellings]]
+form = "Matthaei"
+variants = ["Mathei", "Matthei"]
+
+[[comparison_form.spellings]]
+form = "Cypriani"
+variants = ["Cipriani"]
+
+[[comparison_form.spellings]]
+form = "Chrysogoni"
+variants = ["Grisogoni", "Crysogoni", "Crisogoni"]
+
+[[comparison_form.spellings]]
+form = "Agatha"
+variants = ["Agata"]
+
+[[comparison_form.spellings]]
+form = "Ioannis"
+variants = ["Iohannis", "Iohanis"]
+
+[[comparison_form.spellings]]
+form = "Ioanne"
+variants = ["Iohanne"]
+
+[[comparison_form.spellings]]
+form = "Simonis"
+variants = ["Symonis"]
+
+[[comparison_form.spellings]]
+form = "Ignatio"
+variants = ["Ignacio"]
+
+[[comparison_form.spellings]]
+form = "mysterium"
+variants = ["misterium"]
+
+[[comparison_form.spellings]]
+form = "martyrum"
+variants = ["martirum"]
+
+[[comparison_form.spellings]]
+form = "martyribus"
+variants = ["martiribus"]
+
+[[comparison_form.spellings]]
+form = "Iesum"
+variants = ["Ihesum"]
+
+[[comparison_form.spellings]]
+form = "Iesu"
+variants = ["Ihesu"]
+
+[[comparison_form.spellings]]
+form = "propitio"
+variants = ["propicio"]
+
+[[comparison_form.spellings]]
+form = "immaculatam"
+variants = ["imaculatam", "inmaculatam"]
+
+[[comparison_form.spellings]]
+form = "damnatione"
+variants = ["dampnatione"]
+
+[[comparison_form.spellings]]
+form = "somno"
+variants = ["sompno"]
+
+[[comparison_form.spellings]]
+form = "catholica"
+variants = ["katholica"]
+
+[[comparison_form.spellings]]
+form = "catholicae"
+variants = ["katholicae"]
+
+[[comparison_form.spellings]]
+form = "ecclesia"
+variants = ["aecclesia"]
+
+[[comparison_form.spellings]]
+form = "famularumque"
+variants = ["famularunque"]
+
+[[comparison_form.spellings]]
+form = "genitricis"
+variants = ["genetricis"]
+
+[[comparison_form.spellings]]
+form = "incolumitatis"
+variants = ["incolomitatis"]
+
+[[comparison_form.spellings]]
+form = "sublime"
+variants = ["sullime"]
+
+[[comparison_form.spellings]]
+form = "tentationem"
+variants = ["temptationem"]
+
+[[comparison_form.spellings]]
+form = "locutus"
+variants = ["loquutus"]
+
+[[comparison_form.spellings]]
+form = "homousion"
+variants = ["omousion"]
+
+[[comparison_form.spellings]]
+form = "symbolum"
+variants = ["simbolum"]
+
+[[comparison_form.spellings]]
+form = "presbyter"
+variants = ["presbiter"]
+
+[[comparison_form.spellings]]
+form = "annuntiabitis"
+variants = ["annunciabitis"]
+
+[[comparison_form.spellings]]
+form = "λάβετε"
+variants = ["λαβετε"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "φάγετε"
+variants = ["φαγετε"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "τοῦτο"
+variants = ["τουτο"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "σῶμα"
+variants = ["σωμα"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "κλώμενον"
+variants = ["κλωμενον"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "εἰς"
+variants = ["εις"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "ἄφεσιν"
+variants = ["αφεσιν"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "ἁμαρτιῶν"
+variants = ["αμαρτιων"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "πίετε"
+variants = ["πιετε"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "αὐτοῦ"
+variants = ["αυτου"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "πάντες"
+variants = ["παντες"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "αἷμα"
+variants = ["αιμα"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "τῆς"
+variants = ["της"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "καινῆς"
+variants = ["καινης"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "διαθήκης"
+variants = ["διαθηκης"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "καί"
+variants = ["και"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "πολλῶν"
+variants = ["πολλων"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "ἐκχυνόμενον"
+variants = ["εκχυνομενον"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "δοξάζειν"
+variants = ["δοξαζειν"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "πάλιν"
+variants = ["παλιν"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "φῶς"
+variants = ["φως"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "σεμνότητι"
+variants = ["σεμνοτητι"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "ἐξ"
+variants = ["εξ"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "τό"
+variants = ["το"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "ὑμῶν"
+variants = ["υμων"]
+why = "printed without its accents"
+
+[[comparison_form.spellings]]
+form = "quatuor"
+variants = ["quattuor"]
+
+[[comparison_form.spellings]]
+form = "κρίμα"
+variants = ["κρῖμα"]
+why = "accent"
+
+[[comparison_form.spellings]]
+form = "πανάγιον"
+variants = ["παναγιόν"]
+why = "accent"
+
+[[comparison_form.spellings]]
+form = "ὑπέρ"
+variants = ["ὑπερ", "υπερ"]
+why = "accent"
+
+[[comparison_form.spellings]]
+form = "σοι"
+variants = ["σοί"]
+why = "accent"
+
+[[comparison_form.spellings]]
+form = "χερουβίμ"
+variants = ["χερουβείμ"]
+why = "spelling"
+
+[[comparison_form.spellings]]
+form = "σεραφίμ"
+variants = ["σεραφείμ"]
+why = "spelling"
+
+[[comparison_form.spellings]]
+form = "ἔδωκε"
+variants = ["ἔδωκεν"]
+why = "movable nu"
+
+[[comparison_form.spellings]]
+form = "ἐστί"
+variants = ["ἐστίν", "εστι"]
+why = "movable nu; also printed without its accent"
+
+[[comparison_form.spellings]]
+form = "ἀποτίθησι"
+variants = ["ἀποτίθησιν"]
+why = "movable nu"
+
+[[comparison_form.spellings]]
+form = "որդւոյ"
+variants = ["որդոյ"]
+
+[[comparison_form.spellings]]
+form = "հոգւոյն"
+variants = ["հոգոյն"]
+
+[[comparison_form.spellings]]
+form = "սերոբէսն"
+variants = ["սերովբէսն", "սերոբօէսն"]
+
+[[comparison_form.spellings]]
+form = "քերոբէսն"
+variants = ["քերովբէսն"]
+
+[[comparison_form.spellings]]
+form = "մեզ"
+variants = ["մէզ"]
+
+[[comparison_form.spellings]]
+form = "երկրպագանելով"
+variants = ["երկիրպագանելով"]
+
+[[comparison_form.spellings]]
+form = "զքէն"
+variants = ["ըզքէն"]
+
+[[comparison_form.spellings]]
+form = "սփոփեցեր"
+variants = ["ըսփոփեցեր"]
+
+[[comparison_form.spellings]]
+form = "սպասաւորս"
+variants = ["ըսպասաւորս"]
+
+[[comparison_form.spellings]]
+form = "ܐܪܙܐ"
+variants = ["ܪܐܙܐ"]
+
+[[comparison_form.spellings]]
+form = "ܕܕܝܬܝܩܝ"
+variants = ["ܕܕܝܬܩܝ"]
+
+[[comparison_form.spellings]]
+form = "ܬܫܒܘܚܬܗ"
+variants = ["ܬܫܒܚܬܗ"]
+
+[[comparison_form.spellings]]
+form = "ܦܪܘܣܟܘܡܝܢ"
+variants = ["ܦܪܘܣܟܘܡܢ"]
+
+[[comparison_form.spellings]]
+form = "ܐܪܬܘܕܘܟܣܘ"
+variants = ["ܐܪܬܕܘܟܣܘ"]
+[[comparison_form.spellings]]
+form = "peccatoribus"
+variants = ["pecatoribus"]
+
+[[comparison_form.spellings]]
+form = "ܩܕܝܫܐ"
+variants = ["ܩܕ"]
+why = "cut short at a line end in 1843"
+
+[[comparison_form.e_for_ae]]
+books = [
+  "bremen-1511-canon-missae",
+  "gilbertine-woolley-1921-canon-missae",
+  "gregorian-wilson-1915-canon-missae",
+  "liege-1499-canon-missae",
+  "paris-1481-canon-missae",
+  "tarazona-1500-canon-missae",
+  "dominican-1550-canon",
+]
+words = [
+  "perpetuae", "praecipue",
+  "aeternae", "aeterna", "aeterno", "aeterni", "haec", "quae", "catholicae", "apostolicae",
+  "suae", "tuae", "nostrae", "cunctae", "gloriosae", "Mariae", "Andreae", "Thomae", "Cosmae",
+  "familiae", "quaesumus", "praeclarum", "praeclarae", "beatae", "patriarchae", "Abrahae",
+  "divinae", "praecesserunt", "aestimator", "veniae", "praestas", "vitae",
+]
+
+[[comparison_form.e_for_ae]]
+books = [
+  "mozarabic-1500-benedictio-panis",
+  "mozarabic-1500-ordo-missae",
+  "mozarabic-1755-benedictio-panis",
+  "mozarabic-1755-ordo-missae",
+]
+words = [
+  "praecipue",
+  "aeterne", "aeterni", "haec", "quae", "tuae", "praeter", "ecclesiae", "terrae", "substantiae",
+  "factae", "praestante", "praestas", "aequaliter", "praesta", "praeceptionis", "praebe",
+  "animae",
+]
+
+# Church Slavonic, Ruthenian books. The rules for letters are in the code; these are single words, mostly
+# the old spellings of Vilnius 1617 (исплънь, кръвь). In 1617 миръ is once printed for міръ, the world
+# (p. 112): that place is left as a difference.
+[[comparison_form.divisions]]
+from = "по семъ"
+to = "посемъ"
+
+[[comparison_form.divisions]]
+from = "мили сѧ"
+to = "милисѧ"
+
+[[comparison_form.divisions]]
+from = "молим ти сѧ"
+to = "молимтисѧ"
+
+[[comparison_form.divisions]]
+from = "пꙋть шествꙋющихъ"
+to = "пꙋтешествꙋющихъ"
+
+[[comparison_form.divisions]]
+from = "ѡс анна"
+to = "ѡсанна"
+
+[[comparison_form.divisions]]
+from = "присно дѣвѣ"
+to = "приснодѣвѣ"
+
+[[comparison_form.divisions]]
+from = "право правѧщихъ"
+to = "правоправѧщихъ"
+
+[[comparison_form.divisions]]
+from = "въ истиннꙋ"
+to = "воистиннꙋ"
+
+[[comparison_form.spellings]]
+form = "исполнъ"
+variants = ["исплънъ"]
+
+[[comparison_form.spellings]]
+form = "исполнивъ"
+variants = ["исплънивъ"]
+
+[[comparison_form.spellings]]
+form = "исполненіе"
+variants = ["исплъненіе"]
+
+[[comparison_form.spellings]]
+form = "кровь"
+variants = ["кръвь"]
+
+[[comparison_form.spellings]]
+form = "безкровнꙋю"
+variants = ["безкръвнꙋю"]
+
+[[comparison_form.spellings]]
+form = "жертва"
+variants = ["жрътва"]
+
+[[comparison_form.spellings]]
+form = "дерзновеніе"
+variants = ["дръзновеніе"]
+
+[[comparison_form.spellings]]
+form = "долгоденствꙋюща"
+variants = ["длъгоденьствꙋюща"]
+
+[[comparison_form.spellings]]
+form = "отверзи"
+variants = ["ѡтвръзи"]
+
+[[comparison_form.spellings]]
+form = "совершаемъ"
+variants = ["съвръшаемъ"]
+
+[[comparison_form.spellings]]
+form = "вседержителѧ"
+variants = ["въседръжителѧ"]
+
+[[comparison_form.spellings]]
+form = "державною"
+variants = ["дръжавъною"]
+
+[[comparison_form.spellings]]
+form = "держащаго"
+variants = ["дръжащаго"]
+
+[[comparison_form.spellings]]
+form = "воплотившасѧ"
+variants = ["въплътившасѧ"]
+
+[[comparison_form.spellings]]
+form = "смотреніе"
+variants = ["съмотреніе"]
+
+[[comparison_form.spellings]]
+form = "спокланѧема"
+variants = ["съпокланѧема"]
+
+[[comparison_form.spellings]]
+form = "спребываѧй"
+variants = ["съпребываѧй"]
+
+[[comparison_form.spellings]]
+form = "взывающе"
+variants = ["възывающе"]
+
+[[comparison_form.spellings]]
+form = "здѣ"
+variants = ["зде"]
+
+[[comparison_form.spellings]]
+form = "нынѣ"
+variants = ["нинѣ"]
+
+[[comparison_form.spellings]]
+form = "трезвѣніе"
+variants = ["трезвеніе"]
+
+[[comparison_form.spellings]]
+form = "пресвѵтерства"
+variants = ["презвѵтерства"]
+
+[[comparison_form.spellings]]
+form = "низпосли"
+variants = ["ниспосли"]
+
+[[comparison_form.spellings]]
+form = "іерей"
+variants = ["іереѵ"]
+
+[[comparison_form.spellings]]
+form = "пꙋтешествꙋющихъ"
+variants = ["пꙋтшествꙋющихъ"]
+
+[[comparison_form.spellings]]
+form = "персехъ"
+variants = ["персихъ"]
+
+[[comparison_form.spellings]]
+form = "пріиди"
+variants = ["прійди"]
+
+[[comparison_form.spellings]]
+form = "пріими"
+variants = ["прійми"]
+
+[[comparison_form.spellings]]
+form = "пріидеши"
+variants = ["прійдеши"]
+
+[[comparison_form.spellings]]
+form = "безсмертномꙋ"
+variants = ["бесъмертномоу"]
+
+[[comparison_form.spellings]]
+form = "беззаконіѧ"
+variants = ["безакѡніа"]
+
+[[comparison_form.spellings]]
+form = "оумиленіемъ"
+variants = ["оумыленіемь"]
+
+[[comparison_form.spellings]]
+form = "іерей"
+variants = ["іереи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "божій"
+variants = ["божіи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "всей"
+variants = ["всеи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "каѳоличестѣй"
+variants = ["каѳоличестѣи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "первый"
+variants = ["первыи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "пришедый"
+variants = ["пришедыи"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "тайнѣй"
+variants = ["таинѣй"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "достойно"
+variants = ["достоино"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.spellings]]
+form = "разбойникъ"
+variants = ["разбоиникъ"]
+books = ["byzantine-slavonic-1617-chrysostom"]
+why = "this book often prints й without its mark"
+
+[[comparison_form.e_for_ae]]
+books = ["roman-1474-ordo-missae"]
+words = [
+  "hostiae", "inhaerere", "laetificat", "laetabitur", "bonae", "aquae", "praeparatum", "adhaereat", "apostolicae",
+  "baptistae", "beatae", "catholicae", "caelestis", "Cosmae", "cunctae", "ecclesiae", "aeterna", "aeternam",
+  "aeternae", "aeterni", "aeterno", "familiae", "gloriosae", "haec", "humanae", "malitiae", "Mariae",
+  "meae", "misericordiae", "nostrae", "perpetuae", "praeceptis", "praecesserunt", "praeclarae", "praeclarum", "praesentibus",
+  "praesta", "praestas", "praeteritis", "prophetae", "quae", "quaesumus", "reliquiae", "substantiae", "suae",
+  "terrae", "Thomae", "tuae", "veniae", "vitae", "Andreae", "divinae", "sanctae", "praesumo",
+  "capellae", "celebraturae",
+]
+
+[[comparison_form.e_for_ae]]
+books = ["dominican-1484-ordo-missae"]
+words = [
+  "bonae", "laetificat", "praesentibus", "Andreae", "apostolicae", "beatae", "catholicae", "caelestis", "Cosmae",
+  "cunctae", "aeterna", "aeternam", "aeternae", "aeterni", "aeterno", "familiae", "gloriosae", "haec",
+  "Mariae", "meae", "misericordiae", "nostrae", "patriarchae", "Abrahae", "perpetuae", "praeceptis", "praecesserunt",
+  "praeclarae", "praeclarum", "praeparatio", "praesta", "praestas", "praeteritis", "quae", "quaesumus", "suae",
+  "terrae", "Thomae", "tuae", "veniae", "vitae", "divinae", "sanctae", "aestimator",
+]
+
+[[comparison_form.e_for_ae]]
+books = ["dominican-1553-ordo-missae"]
+words = [
+  "haec", "quaesumus",
+]
+
+[[comparison_form.e_for_ae]]
+books = ["krakow-1532-ordo-missae"]
+words = [
+  "hostiae", "praefationem", "dictae", "sanctissimae", "primae", "ultimae", "secundae", "bonae", "praeparatum",
+  "laetificat", "almae", "adhaereat", "apostolicae", "aquae", "baptistae", "beatae", "catholicae", "caelestis",
+  "Cosmae", "cunctae", "ecclesiae", "aeterna", "aeternam", "aeternae", "aeterni", "aeterno", "familiae",
+  "gloriosae", "gloriae", "haec", "humanae", "malitiae", "Mariae", "meae", "misericordiae", "nostrae",
+  "patriarchae", "perpetuae", "praecedentibus", "praeceptis", "praecesserunt", "praeclarae", "praeclarum", "praefatione", "praesentem",
+  "praesentibus", "praesta", "praestas", "praesumo", "praeteritis", "quae", "quaesumus", "quaeso", "reliquiae",
+  "substantiae", "suae", "terrae", "Thomae", "tuae", "venerandae", "veniae", "vitae", "Andreae",
+  "divinae", "sanctae", "aestimator", "inhaerere", "romanae",
+]
+
+[[comparison_form.divisions]]
+from = "omnipotens aeternae"
+to = "omnipotens aeterne"
+why = "a book that writes e for ae; the word is a vocative here"
+
+[[comparison_form.divisions]]
+from = "sanctae pater"
+to = "sancte pater"
+why = "as above"
+
+[[comparison_form.divisions]]
+from = "sanctae spiritus"
+to = "sancte spiritus"
+why = "as above"
+
+[[comparison_form.divisions]]
+from = "b dominico"
+to = "beato dominico"
+
+[[comparison_form.divisions]]
+from = "b virgine"
+to = "beata virgine"
+
+[[comparison_form.divisions]]
+from = "in numerabilibus"
+to = "innumerabilibus"
+
+[[comparison_form.divisions]]
+from = "spirituisancto"
+to = "spiritui sancto"
+
+[[comparison_form.divisions]]
+from = "spiritusancto"
+to = "spiritu sancto"
+
+[[comparison_form.divisions]]
+from = "spiritumsanctum"
+to = "spiritum sanctum"
+
+[[comparison_form.divisions]]
+from = "spiritussancti"
+to = "spiritus sancti"
+
+[[comparison_form.divisions]]
+from = "sanctospiritu"
+to = "sancto spiritu"
+
+[[comparison_form.divisions]]
+from = "sanctespiritus"
+to = "sancte spiritus"
+
+[[comparison_form.spellings]]
+form = "mihi"
+variants = ["michi"]
+
+[[comparison_form.spellings]]
+form = "mihique"
+variants = ["michique"]
+
+[[comparison_form.spellings]]
+form = "hosanna"
+variants = ["osana"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Isaiae"
+variants = ["ysaie"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "thuribulum"
+variants = ["turribulum"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "thuribulo"
+variants = ["turribulo"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "circumstantes"
+variants = ["circonstantes"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "circumstantiae"
+variants = ["circumstantie"]
+books = ["roman-1474-ordo-missae", "krakow-1532-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "orthodoxis"
+variants = ["ortodoxis"]
+books = ["roman-1474-ordo-missae", "dominican-1484-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Philippi"
+variants = ["filippi"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Bartholomaei"
+variants = ["bartolomei"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "patriarchae"
+variants = ["patriarce"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Abrahae"
+variants = ["abrae"]
+books = ["roman-1474-ordo-missae", "krakow-1532-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "aestimator"
+variants = ["extimator"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Marcellino"
+variants = ["marcelino"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Pilato"
+variants = ["pillato"]
+books = ["roman-1474-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "quotidianum"
+variants = ["quottidianum"]
+books = ["dominican-1484-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "malitiae"
+variants = ["malicie"]
+books = ["krakow-1532-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "sabaoth"
+variants = ["sabbaoth"]
+books = ["dominican-1553-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "coena"
+variants = ["caena"]
+books = ["dominican-1553-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "coenam"
+variants = ["caenam"]
+books = ["dominican-1553-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "ostium"
+variants = ["hostium"]
+books = ["roman-1474-ordo-missae"]
+why = "ostium circumstantiae in Dirigatur; the genitive of hostis stands in no unit of this book"
+
+[[comparison_form.spellings]]
+form = "peccata"
+variants = ["pecata"]
+books = ["roman-1474-ordo-missae"]
+why = "a misprint in Oramus te"
+
+[[comparison_form.spellings]]
+form = "consubstantialem"
+variants = ["comsubstantialem"]
+books = ["roman-1474-ordo-missae"]
+why = "a misprint in the Creed"
+
+[[comparison_form.spellings]]
+form = "domine"
+variants = ["domiue"]
+books = ["roman-1474-ordo-missae"]
+why = "a turned n in Dirigatur"
+
+[[comparison_form.spellings]]
+form = "sanctorum"
+variants = ["sanetorum"]
+books = ["roman-1474-ordo-missae"]
+why = "a misprint in Suscipe sancta Trinitas"
+
+[[comparison_form.spellings]]
+form = "indignus"
+variants = ["indignns"]
+books = ["roman-1474-ordo-missae"]
+why = "a misprint in Placeat"
+
+[[comparison_form.spellings]]
+form = "conspectu"
+variants = ["conspeectu"]
+books = ["roman-1474-ordo-missae"]
+why = "a misprint in Supplices"
+
+[[comparison_form.spellings]]
+form = "conspectu"
+variants = ["consepectu"]
+books = ["dominican-1484-ordo-missae"]
+why = "a misprint in Supplices"
+
+[[comparison_form.spellings]]
+form = "venerabiles"
+variants = ["veeverabiles", "verabiles"]
+books = ["dominican-1484-ordo-missae"]
+why = "misprints in Qui pridie and Simili modo"
+
+[[comparison_form.spellings]]
+form = "accipiens"
+variants = ["accipipiens"]
+books = ["dominican-1484-ordo-missae"]
+why = "a misprint in Simili modo"
+
+[[comparison_form.spellings]]
+form = "aeternam"
+variants = ["eternem"]
+books = ["dominican-1484-ordo-missae"]
+why = "a misprint in Hec sacrosancta"
+
+[[comparison_form.spellings]]
+form = "solemnis"
+variants = ["solennis"]
+
+[[comparison_form.spellings]]
+form = "solemniter"
+variants = ["solenniter"]
+
+[[comparison_form.e_for_ae]]
+books = ["mainz-1458-canon-missae"]
+words = [
+  "bonae", "caelestis", "almae", "Mariae", "caeli", "terrae", "caelis", "quaesumus", "praesta",
+  "aeternae", "praeparatum", "nostrae", "perpetuae", "baptistae", "praeclarum", "aeterni", "haec",
+  "beatae", "caelos", "gloriosae", "praeclarae", "tuae", "vitae", "quae", "patriarchae", "Abrahae",
+  "divinae", "caelesti", "praecesserunt", "aestimator", "veniae", "praestas", "praeceptis", "caelo", "praesentibus",
+  "praeteritis", "misericordiae", "hostiae", "aeternam", "ecclesiae", "sanctae", "adhaereat", "meae", "animae",
+  "caelum", "beatissimae",
+]
+
+[[comparison_form.e_for_ae]]
+books = ["krakow-1484-ordo-missae"]
+words = [
+  "aeternae", "praeparatum", "quae", "venerandae", "beatae", "gloriosae", "Mariae", "reliquiae", "sanctae",
+  "quaesumus", "caeli", "haec", "catholicae", "apostolicae", "suae", "aeterno", "Andreae", "Thomae",
+  "Bartholomaei", "Thadaei", "Cosmae", "tuae", "nostrae", "cunctae", "familiae", "aeterna",
+  "praeclarum", "aeterni", "caelos", "praeclarae", "vitae", "perpetuae", "patriarchae", "Abrahae", "divinae",
+  "praesta", "caelesti", "praecesserunt", "aestimator", "veniae", "praestas", "praeceptis", "caelis", "caelo",
+  "praeteritis", "praesentibus", "misericordiae", "aeternam", "praeparatio", "quaeso", "ecclesiae", "adhaereat", "meae",
+  "animae", "caelum",
+]
+
+[[comparison_form.spellings]]
+form = "Christum"
+variants = ["cristum"]
+books = ["krakow-1484-ordo-missae"]
+why = "printed in full once, in Te igitur"
+
+[[comparison_form.spellings]]
+form = "gratias"
+variants = ["gracias"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "gratia"
+variants = ["gracia"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "gratiarum"
+variants = ["graciarum"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "perceptio"
+variants = ["percepcio"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "Pilato"
+variants = ["pylato"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "Pontio"
+variants = ["poncio"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "praeparatio"
+variants = ["preparacio"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "condemnationem"
+variants = ["condempnationem"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "consubstantialem"
+variants = ["consubstancialem"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "institutione"
+variants = ["institucione"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "miserationum"
+variants = ["miseracionum"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "oblationem"
+variants = ["oblacionem"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "rationabilem"
+variants = ["racionabilem"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "tertia"
+variants = ["tercia"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "consortium"
+variants = ["consorcium"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "catholicam"
+variants = ["katholicam"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "obtulit"
+variants = ["optulit"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "quotiescumque"
+variants = ["quocienscunque"]
+books = ["mainz-1458-canon-missae"]
+
+[[comparison_form.spellings]]
+form = "propitius"
+variants = ["propicius"]
+books = ["mainz-1458-canon-missae", "krakow-1484-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "propitiabile"
+variants = ["propiciabile"]
+books = ["mainz-1458-canon-missae", "krakow-1484-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Alexandro"
+variants = ["allexandro"]
+books = ["krakow-1484-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "mortuorum"
+variants = ["motuorum"]
+books = ["krakow-1484-ordo-missae"]
+why = "a misprint in a direction"
+
+# Spellings, crosses and word divisions of the books of Milan, England and Burchard (archive 0034)
+
+[[comparison_form.e_for_ae]]
+books = ["sarum-crawford-ordo-missae"]
+words = [
+  "missae", "divinae", "tuae", "beatae", "gloriosae", "mariae", "perpetuae", "praeparatum", "aeternam",
+  "aequum", "caelorumque", "caelestis", "gloriae", "quaesumus", "haec", "quae", "catholicae", "apostolicae",
+  "suae", "aeterno", "andreae", "thomae", "cosmae", "nostrae", "cunctae", "familiae", "aeterna",
+  "praeclarum", "aeterni", "praeclarae", "vitae", "patriarchae", "abrahae", "praecesserunt", "aestimator", "veniae",
+  "praestas", "aequale", "praeceptis", "praeteritis", "praesentibus", "misericordiae", "ecclesiae", "praeter", "quaeso",
+  "animae", "meae", "praesta", "aeternae",
+]
+
+[[comparison_form.e_for_ae]]
+books = ["burchard-1502-ordo-missae"]
+words = [
+  "dextrae", "laetificat", "missae", "quae", "epiphaniae", "beatae", "mariae", "baptistae", "apostolicae",
+  "aeternam", "laetabitur", "quaesumus", "praedicta", "reliquiae", "epistolae", "bonae", "caelestis", "dominicae",
+  "dicendae", "gloriosae", "collectae", "hebdomadae", "octavae", "quadragesimae", "aliae", "duae", "prophetae",
+  "terrae", "haec", "evangelistae", "hostiae", "aquae", "humanae", "substantiae", "nostrae", "divinae",
+  "tuae", "praeparatum", "gloriae", "ecclesiae", "suae", "dictae", "aequum", "caelorumque", "patriarchae",
+  "praeesse", "catholicae", "aeterno", "andreae", "thomae", "cosmae", "cunctae", "familiae", "aeterna",
+  "sinistrae", "praeclarum", "aeterni", "praeclarae", "vitae", "perpetuae", "abrahae", "praecesserunt", "aestimator",
+  "veniae", "praestas", "praeceptis", "praeteritis", "praesentibus", "misericordiae", "inhaerere", "praesumo", "adhaereat",
+  "praesta", "meae", "praelato", "tenebrae", "gratiae", "aeternae", "sanctae",
+]
+
+[[comparison_form.divisions]]
+from = "o sana"
+to = "hosanna"
+
+[[comparison_form.divisions]]
+from = "cum substantialem"
+to = "consubstantialem"
+
+[[comparison_form.divisions]]
+from = "de hinc"
+to = "dehinc"
+
+[[comparison_form.divisions]]
+from = "kyrieleyson"
+to = "kyrie eleison"
+
+[[comparison_form.divisions]]
+from = "kyrieleison"
+to = "kyrie eleison"
+
+[[comparison_form.divisions]]
+from = "christeleison"
+to = "christe eleison"
+
+[[comparison_form.divisions]]
+from = "kyrieeleison"
+to = "kyrie eleison"
+
+[[comparison_form.divisions]]
+from = "christeeleison"
+to = "christe eleison"
+
+[[comparison_form.divisions]]
+from = "eo dem"
+to = "eodem"
+
+[[comparison_form.divisions]]
+from = "ky ky ky"
+to = "kyrie eleison kyrie eleison kyrie eleison"
+
+[[comparison_form.divisions]]
+from = "kyr kyr kyr"
+to = "kyrie eleison kyrie eleison kyrie eleison"
+
+[[comparison_form.spellings]]
+form = "christi"
+variants = ["cristi"]
+books = ["ambrosian-1902-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Chrysogoni"
+variants = ["Chrisogoni"]
+books = ["ambrosian-1640-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "felicitate"
+variants = ["faelicitate"]
+books = ["ambrosian-1640-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "caelestis"
+variants = ["coelestis"]
+books = ["ambrosian-1712-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "sacrificium"
+variants = ["sacrifihcium"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "tollis"
+variants = ["tolis"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "Matthaei"
+variants = ["Mattaei"]
+books = ["ambrosian-biasca-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "eleison"
+variants = ["eleyson"]
+books = ["york-printed-ordo-missae", "hereford-1502-ordo-missae", "burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "condemnationem"
+variants = ["condempnacionem"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "consortium"
+variants = ["consorcium"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "damnatione"
+variants = ["dampnacione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "devotio"
+variants = ["devocio"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "etiam"
+variants = ["eciam"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "gratia"
+variants = ["gracia"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "gratias"
+variants = ["gracias"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "hymnum"
+variants = ["ymnum"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "institutione"
+variants = ["institucione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Laurentii"
+variants = ["laurencii"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "miserationum"
+variants = ["miseracionum"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "oblationem"
+variants = ["oblacionem"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "oratio"
+variants = ["oracio"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "orationem"
+variants = ["oracionem"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "orationes"
+variants = ["oraciones"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "participatione"
+variants = ["participacione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "perturbatione"
+variants = ["perturbacione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "praeparatio"
+variants = ["preparacio"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "propitiabile"
+variants = ["propiciabile"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "propitius"
+variants = ["propicius"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "rationabilem"
+variants = ["racionabilem"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "redemptione"
+variants = ["redempcione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "tertio"
+variants = ["tercio"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "totius"
+variants = ["tocius"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "poena"
+variants = ["pena"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "annuntiabitis"
+variants = ["adnuntiabitis"]
+books = ["ambrosian-biasca-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Eusebii"
+variants = ["Eusebi"]
+books = ["ambrosian-biasca-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Sabina"
+variants = ["Savina"]
+books = ["ambrosian-biasca-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Calimeri"
+variants = ["Calimerii"]
+books = ["ambrosian-1712-ordo-missae", "ambrosian-1902-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "eleemosynas"
+variants = ["eleemosinas"]
+books = ["ambrosian-1640-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "felicis"
+variants = ["faelicis"]
+books = ["ambrosian-1640-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Adiutorium"
+variants = ["Adiutorum"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "Sacerdos"
+variants = ["Sacerdoe"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "signum"
+variants = ["sigum"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "iunctis"
+variants = ["innctis"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "extendens"
+variants = ["extendes", "exstendens"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "misprints"
+
+[[comparison_form.spellings]]
+form = "illuminat"
+variants = ["illumitat"]
+books = ["ambrosian-1902-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "tanquam"
+variants = ["tamquam"]
+books = ["ambrosian-1902-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "alleluia"
+variants = ["halleluiah"]
+books = ["ambrosian-1640-ordo-missae", "ambrosian-1712-ordo-missae", "ambrosian-1902-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "alleluia"
+variants = ["alleluya"]
+books = ["york-printed-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "sed"
+variants = ["set"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "incarnationis"
+variants = ["incarnacionis"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "initio"
+variants = ["inicio"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "immensitate"
+variants = ["inmensitate"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "sacerdos"
+variants = ["secerdos"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "acceptabile"
+variants = ["acceptale"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "circumstantium"
+variants = ["circumastancium"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "obtuli"
+variants = ["optuli"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "obtulit"
+variants = ["optulit"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "percutiat"
+variants = ["percuciat"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "quotiescumque"
+variants = ["quocienscumque"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "tentationem"
+variants = ["temptacionem"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "mysteriis"
+variants = ["misteriis"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "quotidianum"
+variants = ["cotidianum"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "benedictione"
+variants = ["benediccione"]
+books = ["sarum-crawford-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "coepta"
+variants = ["caepta"]
+books = ["york-printed-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "graduale"
+variants = ["gradale"]
+books = ["york-printed-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "testamenti"
+variants = ["testmenti"]
+books = ["york-printed-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "genitrice"
+variants = ["genetrice"]
+books = ["york-printed-ordo-missae", "hereford-1502-ordo-missae", "burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "quotidianum"
+variants = ["quottidianum"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "cithara"
+variants = ["cythara"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "eleison"
+variants = ["eleis"]
+books = ["ambrosian-1712-ordo-missae"]
+why = "shortened in the book"
+
+[[comparison_form.spellings]]
+form = "eleison"
+variants = ["el"]
+books = ["ambrosian-1640-ordo-missae"]
+why = "shortened in the book"
+
+[[comparison_form.spellings]]
+form = "suscipiatur"
+variants = ["sucipiatur"]
+books = ["hereford-1502-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "sanctificans"
+variants = ["santificans"]
+books = ["hereford-1502-ordo-missae"]
+why = "a misprint"
+
+[[comparison_form.spellings]]
+form = "circumstantium"
+variants = ["circumastantium"]
+books = ["burchard-1502-ordo-missae"]
+why = "a slip of type"
+
+[[comparison_form.spellings]]
+form = "negligentiis"
+variants = ["neglegentiis"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Cornelii"
+variants = ["corneli"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Laurentii"
+variants = ["laurenti"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Isaiae"
+variants = ["Esaye"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "miserere"
+variants = ["miseerre"]
+books = ["burchard-1502-ordo-missae"]
+why = "a slip of type"
+
+[[comparison_form.spellings]]
+form = "praefatio"
+variants = ["prephatio"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "praefatione"
+variants = ["prephatione"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "praefationem"
+variants = ["prephationem"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Ioannem"
+variants = ["iohannem"]
+books = ["burchard-1502-ordo-missae"]
+
+[[comparison_form.spellings]]
+form = "Ioanni"
+variants = ["iohanni"]
+books = ["burchard-1502-ordo-missae"]
+
+# ------------------------------------------------------------------ the uses
+
+[[uses]]
+id = "roman"
+title = "The Roman Mass, from 1570"
+on_act_commits = true
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+about = """
+The Order of Mass of the Roman Missal as each act of the popes left it, beginning with the book of
+Pius V. It runs from the sign of the cross to the Last Gospel, read on the page in the printings of
+1570, 1604, 1635 and 1922. From 1956 on, each state takes the text before it and applies what one act
+changed. The proper Prefaces are not here.
+"""
+
+# Which act changed what is said once, in the act graph. A state that says otherwise stops the build.
+agrees_with = "latin-missal/ordo-missae"
+
+# Units of the act graph that these books print inside another unit.
+[uses.slice_units]
+"ordo.canon.consecratio-panis" = "canon/qui-pridie"
+"ordo.canon.consecratio-calicis" = "canon/simili-modo"
+"ordo.canon.haec-quotiescumque" = "canon/simili-modo"
+"ordo.canon.mysterium-fidei" = "canon/simili-modo"
+"ordo.canon.rubrica-ostensio-calicis" = "canon/simili-modo"
+"ordo.canon.rubrica-memento-defunctorum" = "canon/memento-defunctorum"
+"ordo.praeparatio.incensatio-dirigatur" = "praeparatio/incensatio-ad-introitum"
+"ordo.canon.per-ipsum" = ["canon/per-quem", "canon/per-ipsum", "canon/concluding-response"]
+"ordo.conclusio.dimissio" = ["conclusio/dimissio", "conclusio/dimissio-cantus"]
+"ordo.conclusio.rubrica-dimissio" = ["conclusio/dimissio", "conclusio/dimissio-cantus"]
+"ordo.conclusio.rubrica-ultimum-evangelium" = "conclusio/ultimum-evangelium"
+
+[[uses.not_followed]]
+unit = "conclusio/gratiarum-actio"
+reason = "1570 prints the thanksgiving here; the later books send the priest to the front of the Missal, which was not read, so this is a move that cannot be followed and not a removal"
+
+[[uses.states]]
+id = "1570"
+date = "1570-07-14"
+act = "latin-missal/quo-primum-1570"
+texts = ["roman-1570-canon-missae", { id = "roman-1570-ordo-missae", section_from = "native-path" }]
+change = "Pius V issues one Missal; this is its Order of Mass"
+
+[[uses.states.cues]]
+unit = "conclusio/ultimum-evangelium"
+after = "in principio erat verbum"
+ends_with = "plenum gratiae et veritatis"
+without = ["genuflectit dicens", "et surgens prosequitur"]
+
+[[uses.states]]
+id = "1604"
+date = "1604-07-07"
+act = "latin-missal/cum-sanctissimum-1604"
+parent = "1570"
+texts = ["roman-1604-canon-missae", { id = "roman-1604-ordo-missae", section_from = "native-path" }]
+change = "Clement VIII gives one last blessing for three, trims several prayers, and rewrites the gestures"
+detail = """
+Before the communion the priest now says "Perceptio corporis tui", where 1570 has "corporis et
+sanguinis tui", and asks to hold "always" to the commandments. In the Libera nos, "et sanctis" becomes
+"cum beatis". He incenses the altar at the Introit in silence, where 1570 has the psalm Dirigatur. Psalm
+42 is left out in Passiontide too, and not only at Masses for the dead. The last blessing has one cross
+and an Amen, where 1570 prints three crosses.
+"""
+shows = [
+  "+semel tantum benedicens", "-et sanguinis", "+semper", "-et sanctis", "+cum beatis",
+  "-dirigatur domine oratio mea", "+a dominica passionis usque ad sabbatum sanctum exclusive",
+  "-extensas", "+expansas", "+inter indices et pollices", "+seipsum signat",
+]
+
+[[uses.states.cues]]
+unit = "conclusio/ultimum-evangelium"
+after = "in principio erat verbum"
+ends_with = "plenum gratiae et veritatis"
+without = ["genuflectit dicens", "et surgens prosequitur"]
+
+[[uses.states]]
+id = "1634"
+date = "1634-09-02"
+act = "latin-missal/si-quid-est-1634"
+parent = "1604"
+texts = ["roman-1635-canon-missae", { id = "roman-1635-ordo-missae", section_from = "native-path" }]
+change = "Urban VIII has the priest bow his head as he prays for the dead; the Order now prints his kiss of the paten"
+detail = """
+Only rubrics change. No word of a spoken prayer does. The kiss of the paten was not new: the directions
+at the front of the Missal of 1604 already had it (Ritus celebrandi X, 2).
+"""
+shows = ["+et eam osculatur", "+et caput inclinat"]
+
+[[uses.states.cues]]
+unit = "conclusio/ultimum-evangelium"
+after = "in principio erat verbum"
+ends_with = "plenum gratiae et veritatis"
+without = ["genuflectit dicens", "et surgens prosequitur"]
+
+[[uses.states]]
+id = "1922"
+date = "1922"
+parent = "1634"
+printed_under = "latin-missal/editio-typica-1920"
+texts = [{ id = "roman-1922-ordo-missae", section_from = "native-path" }]
+carries = ["canon"]
+change = "By this printing the communion rubrics are rewritten; who ordered it is not known"
+detail = """
+These changes fell between the books of 1635 and 1922, and this commit credits no act with them. The
+Desclee Missal of 1889 still prints the 1634 wording at most of the communion rubrics, so those changed
+after 1889. It already has "Deus" in the Lavabo.
+"""
+shows = ["+deus", "+patenam osculatur", "+intelligibili voce", "+tribus vicibus"]
+
+[[uses.states]]
+id = "1956"
+date = "1956-01-01"
+date_role = "in-force"
+act = "latin-missal/de-rubricis-simpliciorem-1955"
+parent = "1922"
+change = "Pius XII lets almost no other Gospel take the place of the Last Gospel"
+detail = """
+The decree of 23 March 1955 took force on 1 January 1956. One rubric changes. No prayer does.
+"""
+shows = ["-vel si aliud evangelium legendum sit"]
+
+[[uses.states.spans]]
+unit = "conclusio/ultimum-evangelium"
+status = "withheld"
+citation = "Decree De rubricis ad simpliciorem formam redigendis, 23 March 1955, title V n. 9, AAS 47 (1955) 224"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "vel si aliud evangelium legendum sit sequentia sancti evangelii etc"
+
+[[uses.states]]
+id = "1961"
+date = "1961-01-01"
+date_role = "in-force"
+act = "latin-missal/codex-rubricarum-1960"
+parent = "1956"
+change = "John XXIII sets new rules for Psalm 42, the dismissal, the blessing and the Last Gospel"
+detail = """
+The Code of Rubrics took force on 1 January 1961. It says when each of these is left out or said in another
+form. No prayer changes its words.
+"""
+shows = ["-omittitur psalmus iudica me", "-pro missae qualitate vel", "-in missis defunctorum non datur benedictio"]
+
+[[uses.states.spans]]
+unit = "praeparatio/rubrica-psalmus-iudica-me-omittitur"
+status = "withheld"
+citation = "Code of Rubrics, 1960, nn. 424-425, AAS 52 (1960) 669"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "*"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "withheld"
+citation = "Code of Rubrics, 1960, nn. 507-508, AAS 52 (1960) 680-681"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "pro missae qualitate vel"
+
+[[uses.states.spans]]
+unit = "conclusio/ultimum-evangelium"
+status = "withheld"
+citation = "Code of Rubrics, 1960, nn. 509-510, AAS 52 (1960) 681"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "[withheld]"
+
+[[uses.states.spans]]
+unit = "conclusio/rubrica-conclusio-defunctorum"
+status = "withheld"
+citation = "Code of Rubrics, 1960, n. 508, AAS 52 (1960) 681"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "*"
+
+[[uses.states]]
+id = "1962-joseph"
+date = "1962-12-08"
+date_role = "in-force"
+act = "latin-missal/sancti-ioseph-canoni-1962"
+parent = "1961"
+change = "John XXIII adds Saint Joseph to the saints named in the Canon"
+detail = """
+The decree changes the Communicantes alone, and took force on 8 December 1962. The Canon around it was
+last read in the printing of 1635, the rest of the Order in that of 1922.
+"""
+shows = ["+beati ioseph eiusdem virginis sponsi et"]
+
+[[uses.states.spans]]
+unit = "canon/communicantes"
+status = "published"
+citation = "Sacred Congregation of Rites, 13 November 1962, AAS 54 (1962) 873"
+after = "genitricis Dei et Domini nostri Iesu Christi sed et"
+text = "beati Ioseph, eiusdem Virginis Sponsi, et"
+publication_basis = "qualified-public-domain"
+publication_authority = "src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml"
+notice = "Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission."
+first_publication = "Acta Apostolicae Sedis 54 (1962), p. 873"
+first_publication_year = 1962
+first_publication_imprint = "Acta Apostolicae Sedis"
+first_publication_body = "Sacred Congregation of Rites"
+us_formality = "published-abroad-without-us-notice"
+provenance_status = "collated"
+relationship = "exact-transcription"
+
+[[uses.states]]
+id = "1965"
+date = "1965-03-07"
+date_role = "in-force"
+act = "latin-missal/inter-oecumenici-1964"
+parent = "1962-joseph"
+change = "Psalm 42 and the Last Gospel are no longer said"
+detail = """
+The instruction of 26 September 1964 took force on 7 March 1965. It is the source here; the Order of Mass
+printed in 1965 was not read. The antiphon Introibo is said once, as it always was when the psalm was left out.
+The signs of the cross at Per ipsum go.
+"""
+shows = ["-iudica me deus et discerne causam meam", "-in principio erat verbum", "-bis signat inter calicem et pectus"]
+not_drawn = [
+  "the prayer after the Our Father is said aloud",
+  "the people say the Our Father with the priest",
+]
+
+[[uses.states.spans]]
+unit = "praeparatio/psalmus-iudica-me"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+
+[[uses.states.spans]]
+unit = "praeparatio/antiphona-introibo-repetita"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+
+[[uses.states.spans]]
+unit = "praeparatio/rubrica-psalmus-iudica-me-omittitur"
+status = "withheld"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "*"
+
+[[uses.states.spans]]
+unit = "offertorium/rubrica-secretae"
+status = "withheld"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+reason = "a new rule; no rights basis for printing its words is recorded"
+after = "subiungit orationes secretas"
+
+[[uses.states.spans]]
+unit = "canon/per-quem"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+omits = "signat cum hostia ter a labio ad labium calicis"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "per ipsum"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "et cum ipso"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "et in ipso"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "deo patri"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "spiritus"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+omits = "bis signat inter calicem et pectus"
+
+[[uses.states.spans]]
+unit = "canon/per-ipsum"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+omits = "genuflectit surgit"
+
+[[uses.states.spans]]
+unit = "canon/concluding-response"
+status = "kept"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+after = "℟ amen"
+text = "genuflectit surgit"
+
+[[uses.states.spans]]
+unit = "conclusio/ultimum-evangelium"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+
+[[uses.states.spans]]
+unit = "conclusio/rubrica-gratiarum-actio"
+status = "omitted"
+citation = "Instruction Inter Oecumenici, 26 September 1964, n. 48, AAS 56 (1964) 888"
+omits = "finito evangelio sancti ioannis"
+
+[[uses.states]]
+id = "1967"
+date = "1967-06-29"
+date_role = "in-force"
+act = "latin-missal/tres-abhinc-annos-1967"
+parent = "1965"
+change = "One cross is left over the offerings in the Canon, the blessing comes before the dismissal, and Requiescant in pace goes"
+detail = """
+The instruction of 4 May 1967 took force on 29 June 1967. It takes signs away and moves what is said. It brings
+no new prayer.
+"""
+shows = ["~conclusio/benedictio-finalis", "-requiescant in pace", "-genuflexus adorat surgit"]
+not_drawn = [
+  "the prayer after the Our Father is finished, with its Amen, before the bread is broken",
+  "the Placeat is said silently on the way to the sacristy",
+]
+
+[[uses.states.spans]]
+unit = "canon/te-igitur"
+status = "kept"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+replaces = "ter super oblata haec ✠ dona haec ✠ munera haec ✠ sancta sacrificia"
+text = "super oblata ✠ haec dona haec munera haec sancta sacrificia"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "signat ter super oblata"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "signat semel super hostiam et semel super calicem"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "benedictam"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "adscriptam"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "ratam"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "corpus"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/quam-oblationem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "et sanguis"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/qui-pridie"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "signat super hostiam"
+
+[[uses.states.spans]]
+unit = "canon/qui-pridie"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "benedixit"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/qui-pridie"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 7 b, AAS 59 (1967) 444"
+omits = "genuflexus adorat surgit"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "dextera signat super eum"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "benedixit"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 7 b, AAS 59 (1967) 444"
+omits = "genuflexus adorat surgit"
+
+[[uses.states.spans]]
+unit = "canon/unde-et-memores"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "et signat ter super hostiam et calicem simul"
+
+[[uses.states.spans]]
+unit = "canon/unde-et-memores"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "signat semel super hostiam et semel super calicem"
+
+[[uses.states.spans]]
+unit = "canon/unde-et-memores"
+status = "kept"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+replaces = "hostiam ✠ puram hostiam ✠ sanctam hostiam ✠ immaculatam"
+text = "hostiam puram hostiam sanctam hostiam immaculatam"
+
+[[uses.states.spans]]
+unit = "canon/unde-et-memores"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "panem"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/unde-et-memores"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "et calicem"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/supplices"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "et signat semel super hostiam et semel super calicem"
+
+[[uses.states.spans]]
+unit = "canon/supplices"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "corpus"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/supplices"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "et sanguinem"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-quem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+omits = "signat ter super hostiam et calicem simul dicens"
+
+[[uses.states.spans]]
+unit = "canon/per-quem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "sanctificas"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-quem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "vivificas"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "canon/per-quem"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 11 b, AAS 59 (1967) 445"
+after = "benedicis"
+omits = "✠"
+
+[[uses.states.spans]]
+unit = "conclusio/benedictio-finalis"
+status = "moved"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 16, AAS 59 (1967) 446"
+stands_before = "conclusio/dimissio"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "withheld"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 16, AAS 59 (1967) 446"
+reason = "a new rule; no rights basis for printing its words is recorded"
+replaces = "[withheld]"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 16, AAS 59 (1967) 446"
+omits = "in missis defunctorum dicit … amen"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio-cantus"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 16, AAS 59 (1967) 446"
+omits = "xii in missis defunctorum requiescant in pace"
+
+[[uses.states.spans]]
+unit = "conclusio/rubrica-conclusio-defunctorum"
+status = "omitted"
+citation = "Instruction Tres abhinc annos, 4 May 1967, n. 16, AAS 59 (1967) 446"
+
+[[uses.states]]
+id = "1968"
+date = "1968-08-15"
+date_role = "in-force"
+act = "latin-missal/preces-eucharisticae-1968"
+parent = "1967"
+change = "Three new Eucharistic Prayers stand beside the Roman Canon"
+detail = """
+They could be used from 15 August 1968. The Roman Canon is untouched.
+"""
+
+[[uses.states.spans]]
+unit = "canon/acclamatio-populi"
+status = "withheld"
+citation = "Decree of 23 May 1968, Notitiae 4 (1968) 156, 168-179"
+reason = "words first published in 1968; the rights record has not admitted them"
+stands_after = "canon/concluding-response"
+
+[[uses.states.spans]]
+unit = "canon/prex-eucharistica-iv"
+status = "withheld"
+citation = "Decree of 23 May 1968, Notitiae 4 (1968) 156, 168-179"
+reason = "words first published in 1968; the rights record has not admitted them"
+stands_after = "canon/concluding-response"
+
+[[uses.states.spans]]
+unit = "canon/prex-eucharistica-iii"
+status = "withheld"
+citation = "Decree of 23 May 1968, Notitiae 4 (1968) 156, 168-179"
+reason = "words first published in 1968; the rights record has not admitted them"
+stands_after = "canon/concluding-response"
+
+[[uses.states.spans]]
+unit = "canon/prex-eucharistica-ii"
+status = "withheld"
+citation = "Decree of 23 May 1968, Notitiae 4 (1968) 156, 168-179"
+reason = "words first published in 1968; the rights record has not admitted them"
+stands_after = "canon/concluding-response"
+
+[[uses.states]]
+id = "1969"
+date = "1969-11-30"
+date_role = "in-force"
+act = "latin-missal/missale-romanum-1969"
+parent = "1968"
+change = "Paul VI changes the words of consecration"
+detail = """
+Words are added over the bread. Mysterium fidei leaves the words over the chalice, and the priest says it
+afterwards. The closing command is new. The constitution took force on 30 November 1969.
+"""
+shows = ["-mysterium fidei", "+mysterium fidei", "-haec quotiescumque feceritis in mei memoriam facietis"]
+
+[[uses.states.spans]]
+unit = "canon/qui-pridie"
+status = "withheld"
+citation = "Apostolic Constitution Missale Romanum, 3 April 1969, AAS 61 (1969) 219"
+reason = "words first published in 1969; the rights record has not admitted them"
+after = "hoc est enim corpus meum"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "omitted"
+citation = "Apostolic Constitution Missale Romanum, 3 April 1969, AAS 61 (1969) 219-220"
+omits = "mysterium fidei"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "withheld"
+citation = "Apostolic Constitution Missale Romanum, 3 April 1969, AAS 61 (1969) 219"
+reason = "words first published in 1969; the rights record has not admitted them"
+replaces = "haec quotiescumque feceritis in mei memoriam facietis"
+
+[[uses.states.spans]]
+unit = "canon/simili-modo"
+status = "kept"
+citation = "Apostolic Constitution Missale Romanum, 3 April 1969, AAS 61 (1969) 219-220"
+after = "deponit cooperit et iterum adorat"
+text = "mysterium fidei"
+
+[[uses.states]]
+id = "1969-order"
+date = "1969-11-30"
+date_role = "in-force"
+act = "latin-missal/ordo-missae-typica-1969"
+parent = "1969"
+change = "The new Order of Mass drops many prayers and recasts the confession, the offertory and the communion"
+detail = """
+This Order was published on 6 April 1969 and in force from 30 November 1969. That printing was not read. The words
+here were read in the Missal of 1970; the Holy See listed what that book changed in the Order of 1969 (Notitiae 6
+(1970), pp. 192-193), and nothing shown here is on the list except Quod ore sumpsimus. One confession said by all
+replaces two. At the prayer Perceptio the Blood is named again, as it was in 1570 and not since 1604. Brackets
+stand around names and endings that may now be left out.
+"""
+shows = ["-aufer a nobis", "-suscipe sancte pater", "-veni sanctificator", "-suscipe sancta trinitas", "-placeat tibi sancta trinitas", "-quod ore sumpsimus", "-et consecratio", "+et sanguinis", "~communio/oratio-domine-qui-dixisti"]
+not_drawn = [
+  "the priest says either Domine Iesu Christe, Fili Dei vivi or Perceptio, and no longer both",
+  "rubrics, and prayers not named above, are carried from the state before and were not compared with the book of 1970, except these, found the same: Orate fratres, In spiritu humilitatis, Agnus Dei, Gloria and Credo",
+]
+
+[[uses.states.spans]]
+unit = "praeparatio/salutatio-populi"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_after = "praeparatio/in-nomine-patris"
+
+[[uses.states.spans]]
+unit = "praeparatio/antiphona-introibo"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/adiutorium-nostrum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/rubrica-psalmus-iudica-me-omittitur"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/invitatio-ad-actum-paenitentialem"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_before = "praeparatio/confiteor"
+
+[[uses.states.spans]]
+unit = "praeparatio/confiteor"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "*"
+
+[[uses.states.spans]]
+unit = "praeparatio/misereatur-tui"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/rubrica-confiteor-ministrorum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/misereatur-vestri"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "*"
+
+[[uses.states.spans]]
+unit = "praeparatio/indulgentiam"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/versiculi-deus-tu-conversus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/oratio-aufer-a-nobis"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/oratio-oramus-te"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/oratio-ab-illo-benedicaris"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+
+[[uses.states.spans]]
+unit = "praeparatio/kyrie"
+status = "kept"
+citation = "Missale Romanum, editio typica, 1970, pp. 385-386"
+replaces = "*"
+text = "Kyrie eleison ℟ Kyrie eleison ℣ Christe eleison ℟ Christe eleison ℣ Kyrie eleison ℟ Kyrie eleison"
+
+[[uses.states.spans]]
+unit = "evangelium/munda-cor-meum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 388 n. 11"
+omits = "qui labia Isaiae … dignare mundare"
+
+[[uses.states.spans]]
+unit = "evangelium/munda-cor-meum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 388 n. 11"
+omits = "per christum … amen"
+
+[[uses.states.spans]]
+unit = "offertorium/benedictus-es-super-panem"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 390 n. 19"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_after = "offertorium/oratio-suscipe-sancte-pater"
+
+[[uses.states.spans]]
+unit = "offertorium/benedictus-es-super-vinum"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, pp. 390-391 n. 21"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_after = "offertorium/oratio-offerimus-tibi-calicem"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-suscipe-sancte-pater"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-deus-qui-humanae-substantiae"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390 n. 20"
+omits = "deus qui humanae substantiae … da nobis"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-deus-qui-humanae-substantiae"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 390 n. 20"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "eius divinitatis esse consortes … amen"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-offerimus-tibi-calicem"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-veni-sanctificator"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-per-intercessionem"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-incensum-istud"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/psalmus-dirigatur"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-accendat-in-nobis"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 390"
+
+[[uses.states.spans]]
+unit = "offertorium/psalmus-lavabo"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 391 n. 24"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "ps 25 6 12 … amen"
+
+[[uses.states.spans]]
+unit = "offertorium/rubrica-lavabo-gloria-omittitur"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 391"
+
+[[uses.states.spans]]
+unit = "offertorium/oratio-suscipe-sancta-trinitas"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 391"
+
+[[uses.states.spans]]
+unit = "offertorium/suscipiat-dominus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 391 n. 25"
+omits = "vel meis"
+
+[[uses.states.spans]]
+unit = "offertorium/suscipiat-dominus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 391 n. 25"
+omits = "sacerdos submissa voce dicit amen"
+
+[[uses.states.spans]]
+unit = "praefatio/dialogus-praefationis"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 392 n. 27"
+omits = "per omnia saecula saeculorum ℟ amen"
+
+[[uses.states.spans]]
+unit = "canon/communicantes"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 448 n. 82"
+omits = "eumdem"
+
+[[uses.states.spans]]
+unit = "canon/communicantes"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 448 n. 82"
+words = "iacobi … damiani"
+after = "petri et pauli andreae"
+
+[[uses.states.spans]]
+unit = "canon/communicantes"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 448 n. 82"
+words = "per christum dominum nostrum amen"
+
+[[uses.states.spans]]
+unit = "canon/hanc-igitur"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 450 n. 88"
+words = "per christum dominum nostrum amen"
+
+[[uses.states.spans]]
+unit = "canon/supplices"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 453 n. 96"
+omits = "eumdem"
+
+[[uses.states.spans]]
+unit = "canon/supplices"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 453 n. 96"
+words = "per christum dominum nostrum amen"
+
+[[uses.states.spans]]
+unit = "canon/memento-defunctorum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 454 n. 97"
+omits = "eumdem"
+
+[[uses.states.spans]]
+unit = "canon/memento-defunctorum"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 454 n. 97"
+words = "per christum dominum nostrum amen"
+
+[[uses.states.spans]]
+unit = "canon/memento-defunctorum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 454 n. 97"
+omits = "et caput inclinat"
+
+[[uses.states.spans]]
+unit = "canon/nobis-quoque"
+status = "bracketed"
+citation = "Missale Romanum, editio typica, 1970, p. 454 n. 98"
+words = "ignatio … anastasia"
+
+[[uses.states.spans]]
+unit = "communio/praeceptis-salutaribus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 125"
+omits = "oremus"
+
+[[uses.states.spans]]
+unit = "communio/pater-noster"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 125"
+omits = "sacerdos secrete dicit amen"
+
+[[uses.states.spans]]
+unit = "communio/libera-nos"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 126"
+omits = "praeteritis praesentibus … omnibus sanctis"
+
+[[uses.states.spans]]
+unit = "communio/libera-nos"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 126"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "per eumdem dominum nostrum iesum christum filium tuum"
+
+[[uses.states.spans]]
+unit = "communio/libera-nos"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 126"
+omits = "qui tecum vivit et regnat in unitate spiritus sancti deus"
+
+[[uses.states.spans]]
+unit = "communio/libera-nos"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 126"
+omits = "per omnia saecula saeculorum ℟ amen"
+
+[[uses.states.spans]]
+unit = "communio/quia-tuum-est-regnum"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 472 n. 126"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_after = "communio/libera-nos"
+
+[[uses.states.spans]]
+unit = "communio/oratio-domine-qui-dixisti"
+status = "moved"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 127"
+stands_before = "communio/pax-domini"
+
+[[uses.states.spans]]
+unit = "communio/oratio-domine-qui-dixisti"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 127"
+omits = "secrete sequentes orationes"
+
+[[uses.states.spans]]
+unit = "communio/oratio-domine-qui-dixisti"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 127"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+after = "ne respicias peccata"
+replaces = "mea"
+
+[[uses.states.spans]]
+unit = "communio/oratio-domine-qui-dixisti"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 127"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "qui vivis et regnas deus per omnia saecula saeculorum"
+
+[[uses.states.spans]]
+unit = "communio/pax-domini"
+status = "kept"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 128"
+replaces = "signat ter super calicem dicens … vobiscum ✠"
+text = "dicens pax domini sit semper vobiscum"
+
+[[uses.states.spans]]
+unit = "communio/offerte-vobis-pacem"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 129"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_after = "communio/pax-domini"
+
+[[uses.states.spans]]
+unit = "communio/haec-commixtio"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 130"
+omits = "et consecratio"
+
+[[uses.states.spans]]
+unit = "communio/haec-commixtio"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 473 n. 130"
+omits = "amen"
+
+[[uses.states.spans]]
+unit = "communio/pax-tecum"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 473"
+
+[[uses.states.spans]]
+unit = "communio/oratio-domine-fili-dei-vivi"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 132"
+omits = "qui cum eodem deo patre … amen"
+
+[[uses.states.spans]]
+unit = "communio/oratio-perceptio-corporis"
+status = "kept"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 132"
+after = "perceptio corporis"
+text = "et sanguinis"
+
+[[uses.states.spans]]
+unit = "communio/oratio-perceptio-corporis"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 132"
+omits = "quod ego indignus sumere praesumo"
+
+[[uses.states.spans]]
+unit = "communio/oratio-perceptio-corporis"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 132"
+omits = "qui vivis et regnas cum deo patre … amen"
+
+[[uses.states.spans]]
+unit = "communio/panem-caelestem"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474"
+
+[[uses.states.spans]]
+unit = "communio/beati-qui-ad-cenam"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 133"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+stands_before = "communio/domine-non-sum-dignus"
+
+[[uses.states.spans]]
+unit = "communio/domine-non-sum-dignus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 133"
+omits = "tribus vicibus"
+
+[[uses.states.spans]]
+unit = "communio/domine-non-sum-dignus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 133"
+omits = "ter"
+
+[[uses.states.spans]]
+unit = "communio/corpus-domini"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 134"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "corpus domini nostri … amen"
+
+[[uses.states.spans]]
+unit = "communio/quid-retribuam"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474"
+
+[[uses.states.spans]]
+unit = "communio/sanguis-domini"
+status = "withheld"
+citation = "Missale Romanum, editio typica, 1970, p. 474 n. 134"
+reason = "new wording of 1969 and 1970; the rights record excludes the 1970 edition"
+replaces = "sanguis domini nostri … amen"
+
+[[uses.states.spans]]
+unit = "communio/corpus-tuum-domine"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 474"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
+omits = "dicto post ultimam orationem"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
+omits = "[withheld]"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
+omits = "vel benedicamus domino"
+
+[[uses.states.spans]]
+unit = "conclusio/dimissio-cantus"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
+omits = "vii in feriis per annum benedicamus domino … gloria in excelsis deo benedicamus domino"
+
+[[uses.states.spans]]
+unit = "conclusio/oratio-placeat-tibi"
+status = "omitted"
+citation = "Missale Romanum, editio typica, 1970, p. 476 nn. 143-145"
+
+[[uses.states.spans]]
+unit = "communio/quod-ore-sumpsimus"
+status = "omitted"
+citation = "Notitiae 6 (1970) 193, n. 138 (109)"
+
+[[uses.states]]
+id = "1970"
+date = "1970-03-26"
+act = "latin-missal/celebrationis-eucharisticae-1970"
+parent = "1969-order"
+change = "The Missal of 1970 brings back the prayer said while the chalice is cleansed"
+detail = """
+The first complete Missal prints the Order of 1969 with five small changes. The Holy See listed them. One is a
+prayer: Quod ore sumpsimus, left out in 1969, is said again.
+"""
+shows = ["+quod ore sumpsimus"]
+not_drawn = [
+  "the Gospel is announced in other words",
+  "at every Mass the priest may sing the parts of the Eucharistic Prayer that are sung at a concelebrated Mass",
+  "the insertions of Easter in Communicantes and Hanc igitur last until the Second Sunday of Easter",
+  "the priest turns to the people at Pax Domini",
+]
+
+[[uses.states.spans]]
+unit = "communio/quod-ore-sumpsimus"
+status = "kept"
+citation = "Notitiae 6 (1970) 193, n. 138 (109)"
+stands_after = "communio/sanguis-domini"
+text = "Quod ore sumpsimus, Domine, pura mente capiamus, et de munere temporali fiat nobis remedium sempiternum."
+
+[[uses.no_commit]]
+act = "latin-missal/dominicae-resurrectionis-1951"
+reason = "Psalm 42, the confession and the Last Gospel are left out at the Mass of the Easter Vigil only."
+
+[[uses.no_commit]]
+act = "latin-missal/maxima-redemptionis-1955"
+reason = "The Vigil's omissions become permanent. The ordinary Order of Mass is not changed."
+
+[[uses.no_commit]]
+act = "latin-missal/editio-typica-1962"
+reason = "This book prints the Order as the acts of 1955 and 1960 left it. Its Order was not read for this ref."
+
+[[uses.no_commit]]
+act = "latin-missal/quo-actuosius-1964"
+
+[[uses.no_commit]]
+act = "latin-missal/ordo-missae-1965"
+reason = "This booklet prints the Order as the instruction of 1964 changed it. It was not read, so its text is not shown."
+
+[[uses.no_commit]]
+act = "latin-missal/paternas-vices-2013"
+reason = "Saint Joseph is added to Eucharistic Prayers II, III and IV. Their words are withheld here, so the addition cannot be shown."
+
+[[uses]]
+id = "dominican"
+title = "The Dominican Mass"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass and the Canon in printed Missals of the Order of Preachers, 1484 to 1604. Of the book of
+1550 only the Canon has been read. No record yet shows that any one of these books was set from another.
+"""
+
+[[uses.states]]
+id = "1484"
+date = "1484"
+act = "latin-missal/praedicatorum-venetiis-1484"
+date_role = "printed"
+texts = [{ id = "dominican-1484-ordo-missae", section_from = "native-path" }]
+change = "Nicolaus de Frankfordia prints a Dominican Missal at Venice"
+
+[[uses.states.cues]]
+unit = "praefatio/sanctus"
+after = "sanctus sanctus sanctus"
+
+[[uses.states.cues]]
+unit = "communio/libera-nos"
+after = "perturbatione securi"
+prints = "Per."
+before = "per omnia saecula"
+
+[[uses.states.cues]]
+unit = "communio/haec-commixtio"
+after = "salutaris per eumdem"
+
+[[uses.states.cues]]
+unit = "communio/oratio-domine-fili-dei-vivi"
+after = "spiritus sancti deus per"
+
+[[uses.states.cues]]
+unit = "conclusio/oratio-placeat-tibi"
+after = "propitiabile qui"
+
+[[uses.states]]
+id = "1550"
+date = "1550"
+act = "latin-missal/praedicatorum-venetiis-1550"
+bounded = true
+texts = ["dominican-1550-canon"]
+change = "The heirs of Giunta print the Dominican Missal at Venice; only its Canon is read here"
+
+[[uses.states]]
+id = "1553"
+date = "1553"
+act = "latin-missal/praedicatorum-salamanca-1553"
+texts = ["dominican-1553-canon", { id = "dominican-1553-ordo-missae", section_from = "native-path" }]
+change = "The reform of the chapter of Salamanca is printed at Venice; sacrosanctum corpus stands for sacrum corpus, and et perducant is gone"
+shows = ["-sacrum", "+sacrosanctum", "-et perducant"]
+
+[[uses.states]]
+id = "1603"
+date = "1603-02-17"
+act = "latin-missal/praedicatorum-xavierre-1603"
+texts = ["dominican-1603-canon", { id = "dominican-1603-ordo-missae", section_from = "native-path" }]
+change = "Master General Xavierre's Missal prints inhaerere for obedire, ends Placeat with Per Christum Dominum nostrum, and marks the bows of the head"
+shows = ["-obedire", "+inhaerere", "+christum dominum nostrum", "+inclinatur caput", "-et dedit", "+deditque"]
+
+[[uses.states]]
+id = "1604"
+date = "1604"
+act = "latin-missal/praedicatorum-xavierre-1604"
+texts = ["dominican-1604-canon", { id = "dominican-1604-ordo-missae", section_from = "native-path" }]
+change = "The Missal is issued again; one prayer now says ab omnibus for a cunctis"
+shows = ["-a cunctis", "+ab omnibus"]
+
+[[uses]]
+id = "roman-milan"
+title = "The Roman Missal printed at Milan in 1474"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass of the Roman Missal printed at Milan in 1474, with its Canon. It is read from the pages of
+Robert Lippe's edition of 1899, so its words are his reading: he wrote out the contractions without a mark.
+No source seen says that the book of 1570 was set from it.
+"""
+
+[[uses.states]]
+id = "1474"
+date = "1474"
+act = "latin-missal/romanum-mediolani-1474"
+date_role = "printed"
+texts = [{ id = "roman-1474-ordo-missae", section_from = "native-path" }]
+change = "A Missal of the Roman curia is printed at Milan"
+detail = """
+The book prints only the first words of Psalm 42 and of the Lavabo, and orders the rest. For the Lavabo it adds
+"with Gloria Patri". For Psalm 42 it does not say so. The confession and the blessing are ordered without their words.
+"""
+
+[[uses.states.cues]]
+unit = "praeparatio/psalmus-iudica-me"
+after = "iudica me deus"
+prints = "totum"
+ends_with = "salutare vultus mei et deus meus"
+words_of = "roman/1570"
+
+[[uses.states.cues]]
+unit = "offertorium/psalmus-lavabo"
+after = "lavabo inter innocentes manus meas"
+ends_with = "benedicam te domine"
+words_of = "roman/1570"
+
+[[uses.states.cues]]
+unit = "communio/oratio-perceptio-corporis"
+after = "et regnas cum deo patre"
+words_of = "roman/1570"
+
+[[uses.states.cues]]
+unit = "communio/corpus-tuum-domine"
+after = "refecerunt sacramenta qui vivis"
+ends_with = "saecula saeculorum amen"
+words_of = "roman/1570"
+
+[[uses]]
+id = "krakow"
+title = "The Mass of the diocese of Kraków"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass in the Missals of Kraków of 1484 and of August 1532. The book of 1484 prints one offertory, the
+old one of the diocese. The book of 1532 prints two: one "more Romane ecclesie", and then the old one. The first is
+set beside the Roman offertory, and the units of the old one end in "more-antiquo" in both states. The Gloria and
+the Creed are left out: the pages of 1484 that were read do not hold them, and a comparison would show them as added.
+The prefaces of 1484 are registered but left out here, because those of 1532 have not been read.
+"""
+# No parent is given: the editions between 1484 and 1532 have not been read, and no source seen says which was the copy.
+
+[[uses.states]]
+id = "1484"
+date = "1484-11-10"
+date_role = "printed"            # the colophon names an order of Bishop Jan Rzeszowski; no act stands in latin-missal-acts-v1.toml for it yet
+change = "The first printed Missal of Kraków, corrected and printed by order of Bishop Jan Rzeszowski"
+
+texts = [{ id = "krakow-1484-ordo-missae", section_from = "native-path", slots = { "offertorium/iube-domine-more-antiquo" = ["offertorium/iube-domine"], "offertorium/oratio-veni-sanctificator-more-antiquo" = ["offertorium/oratio-veni-sanctificator"], "offertorium/quid-retribuam-more-antiquo" = ["offertorium/quid-retribuam"], "offertorium/oratio-suscipe-sancta-trinitas-more-antiquo" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/veni-sancte-spiritus-more-antiquo" = ["offertorium/veni-sancte-spiritus"], "offertorium/sanctifica-quaesumus-more-antiquo" = ["offertorium/sanctifica-quaesumus"], "offertorium/oratio-in-spiritu-humilitatis-more-antiquo" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/orate-fratres-more-antiquo" = ["offertorium/orate-fratres"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/communicatio" = ["communio/communicatio"], "communio/corpus-et-sanguis" = ["communio/corpus-et-sanguis"], "communio/corpus-tuum-domine" = ["communio/corpus-tuum-domine"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"] } }]
+
+# The book cuts these endings short. No cue is given for them, because the words that it leaves out are not the same in the other books:
+#   offertorium/veni-sancte-spiritus: "cor." is cut short in print and the rest is not printed.
+#   communio/libera-nos: the ending is a chain of short forms, "Per eundem do
+#   communio/agnus-dei: the second and the third time the words are cut short.
+#   communio/oratio-domine-qui-dixisti: at the end: the ending is cut short.
+#   communio/oratio-domine-fili-dei-vivi: at the end: the ending is cut short.
+#   communio/panem-caelestem: "laudans invocabo do
+#   conclusio/oratio-placeat-tibi: at the end: the ending is cut short, "Qui vivis et reg
+
+[[uses.states]]
+id = "1532"
+date = "1532"
+date_role = "printed"            # no act stands in latin-missal-acts-v1.toml for this book
+change = "The corrected Missal of Kraków prints a Roman offertory and then the old one of the diocese"
+
+texts = [{ id = "krakow-1532-ordo-missae", section_from = "native-path", slots = { "offertorium/oratio-suscipe-sancte-pater" = ["offertorium/oratio-suscipe-sancte-pater-more-romano"], "offertorium/oratio-deus-qui-humanae-substantiae" = ["offertorium/oratio-deus-qui-humanae-substantiae-more-romano"], "offertorium/oratio-offerimus-tibi-calicem" = ["offertorium/oratio-offerimus-tibi-calicem-more-romano"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis-more-romano"], "offertorium/oratio-veni-sanctificator" = ["offertorium/oratio-veni-sanctificator-more-romano"], "offertorium/oratio-per-intercessionem" = ["offertorium/oratio-per-intercessionem-more-romano"], "offertorium/oratio-incensum-istud" = ["offertorium/oratio-incensum-istud-more-romano"], "offertorium/psalmus-dirigatur" = ["offertorium/psalmus-dirigatur-more-romano"], "offertorium/oratio-accendat-in-nobis" = ["offertorium/oratio-accendat-in-nobis-more-romano"], "offertorium/psalmus-lavabo" = ["offertorium/psalmus-lavabo-more-romano"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas-more-romano"], "offertorium/orate-fratres" = ["offertorium/orate-fratres-more-romano"], "offertorium/suscipiat-dominus" = ["offertorium/suscipiat-dominus-more-romano"], "offertorium/rubrica-secretae" = ["offertorium/rubrica-secretae-more-romano"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/rubrica-sanctus" = ["praefatio/rubrica-sanctus-more-romano"], "offertorium/oratio-veni-sanctificator-more-antiquo" = ["offertorium/oratio-veni-sanctificator"], "offertorium/oratio-suscipe-sancta-trinitas-more-antiquo" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/veni-sancte-spiritus-more-antiquo" = ["offertorium/veni-sancte-spiritus"], "offertorium/sanctifica-quaesumus-more-antiquo" = ["offertorium/sanctifica-quaesumus"], "offertorium/oratio-in-spiritu-humilitatis-more-antiquo" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/orate-fratres-more-antiquo" = ["offertorium/orate-fratres"], "offertorium/rubrica-secretae-more-antiquo" = ["offertorium/rubrica-secretae"], "praefatio/sanctus" = ["praefatio/sanctus"], "praefatio/rubrica-lotio-manuum" = ["praefatio/rubrica-lotio-manuum"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/oratio-perceptio-corporis" = ["communio/oratio-perceptio-corporis"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/sanguis-domini" = ["communio/sanguis-domini"], "communio/corpus-tuum-domine" = ["communio/corpus-tuum-domine"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "praefatio/dialogus-praefationis-more-romano" = ["praefatio/dialogus-praefationis-more-romano"] } }]
+
+[[uses.states.cues]]
+unit = "offertorium/psalmus-lavabo"
+after = "et nunc et semper"
+words_of = "roman/1570"
+
+[[uses]]
+id = "mainz"
+title = "The Canon printed at Mainz about 1458"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon Missae printed by Johann Fust and Peter Schöffer at Mainz about 1458, with the Order of Mass from the
+Gloria. It was printed by itself, so that it could be bound into a Missal, and it names no diocese. It is read from
+nine of its twelve leaves. The three lost leaves held the Sanctus and the Canon from Te igitur to Hanc igitur.
+The Gloria and the Creed are left out here: the book prints no other prayers before the Offertory, and a comparison
+would show those of the other books as added.
+"""
+
+[[uses.states]]
+id = "1458"
+date = "1458"
+date_label = "about 1458"
+date_role = "printed"            # no act; the book has no date, and Wallau (1904) places it between August 1457 and August 1459
+bounded = true
+lost_units = ["praefatio/sanctus", "canon/te-igitur", "canon/memento-vivorum", "canon/communicantes", "canon/hanc-igitur"]
+change = "Fust and Schöffer print the Canon at Mainz"
+detail = """
+The words "Hic erigat se" before "et osculetur altare" are scraped in this copy. They are given in marks from the
+Oxford copy, so the comparison form leaves them out.
+"""
+texts = [{ id = "mainz-1458-canon-missae", section_from = "native-path", slots = { "offertorium/acceptum-sit" = ["offertorium/acceptum-sit"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/sanctifica-quaesumus" = ["offertorium/sanctifica-quaesumus"], "offertorium/oblatum-tibi-calicem" = ["offertorium/oblatum-tibi-calicem"], "offertorium/oratio-veni-sanctificator" = ["offertorium/oratio-veni-sanctificator"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/orate-fratres" = ["offertorium/orate-fratres"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/oratio-perceptio-corporis" = ["communio/oratio-perceptio-corporis"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/sanguis-domini" = ["communio/sanguis-domini"], "communio/corpus-tuum-domine" = ["communio/corpus-tuum-domine"], "communio/verbum-caro" = ["communio/verbum-caro"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/lutum-fecit" = ["communio/lutum-fecit"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"] } }]
+
+[[uses]]
+id = "cistercian"
+title = "The Cistercian Mass"
+sections = ["offertory", "canon", "canon-of-the-season", "communion"]
+section = "canon"
+layout_from = "roman"
+about = """
+The offertory, the Canon and the Our Father in the Cistercian Missals of 1606 and 1657, before and
+after the Order took over the Roman ceremonies. No record yet shows that the later book was set
+from the earlier.
+"""
+
+[[uses.states]]
+id = "1606"
+date = "1606"
+act = "latin-missal/cisterciense-capitulum-1606"
+change = "The Chapters of 1601 and 1605 adopt Roman conformity in the Canon"
+
+[[uses.states.texts]]
+id = "cistercian-1606-offertory"
+
+[uses.states.texts.slots]
+"offertory/opening-rubric" = ["opening-rubric"]
+"offertory/suscipe-sancta-trinitas" = ["suscipe-trinitas"]
+"offertory/in-spiritu-humilitatis" = ["in-spiritu-rubric", "in-spiritu-humilitatis"]
+"offertory/orate-fratres" = ["orate-rubric", "orate-invitation", "dominus-response"]
+
+[[uses.states.texts]]
+id = "cistercian-1606-canon"
+
+[uses.states.texts.slots]
+"canon/heading" = ["heading"]
+"canon/te-igitur" = ["te-igitur"]
+"canon/memento-vivorum" = ["memento-vivorum"]
+"canon/communicantes" = ["communicantes-opening", "communicantes-continuation"]
+"canon/hanc-igitur" = ["hanc-igitur"]
+"canon/quam-oblationem" = ["quam-oblationem"]
+"canon/qui-pridie" = ["qui-pridie", "hoc-est-enim"]
+"canon/simili-modo" = ["simili-modo", "hic-est-enim", "haec-quotiescumque"]
+"canon/unde-et-memores" = ["unde-et-memores"]
+"canon/supra-quae" = ["supra-quae"]
+"canon/supplices" = ["supplices"]
+"canon/memento-defunctorum" = ["memento-defunctorum", "ipsis-domine"]
+"canon/nobis-quoque" = ["nobis-quoque", "intra-quorum"]
+"canon/per-quem" = ["per-quem"]
+"canon/per-ipsum" = ["per-ipsum", "omnis-honor"]
+"canon/concluding-response" = ["per-omnia-amen"]
+"canon-of-the-season/communicantes-nativity" = ["communicantes-nativity-rubric", "communicantes-nativity"]
+"canon-of-the-season/communicantes-epiphany" = ["communicantes-epiphany-rubric", "communicantes-epiphany"]
+"canon-of-the-season/communicantes-easter" = ["communicantes-easter-rubric", "communicantes-easter"]
+"canon-of-the-season/communicantes-ascension" = ["communicantes-ascension-rubric", "communicantes-ascension"]
+"canon-of-the-season/communicantes-pentecost" = ["communicantes-pentecost-rubric", "communicantes-pentecost"]
+"canon-of-the-season/hanc-igitur-easter-and-pentecost" = ["hanc-igitur-easter-pentecost-rubric", "hanc-igitur-easter-pentecost"]
+
+[[uses.states.texts]]
+id = "cistercian-1606-post-canon"
+
+[uses.states.texts.slots]
+"communion/praeceptis-salutaribus" = ["oremus-post-canon", "praeceptis-salutaribus"]
+"communion/pater-noster" = ["pater-noster", "et-ne-nos-inducas", "sed-libera-nos-response", "pater-noster-amen"]
+
+[[uses.states]]
+id = "1657"
+date = "1657"
+act = "latin-missal/cisterciense-vaussin-1655"
+date_role = "printed"
+change = "The Roman offertory and the Roman rubrics enter the Cistercian Mass"
+shows = ["+ego indignus famulus tuus offero", "+veni sanctificator omnipotens aeterne deus", "+genuflexus adorat"]
+
+[[uses.states.texts]]
+id = "cistercian-1657-offertory"
+
+[uses.states.texts.slots]
+"offertory/opening-rubric" = ["opening-dialogue-rubric"]
+"offertory/suscipe-sancte-pater" = ["suscipe-sancte-pater"]
+"offertory/deus-qui-humanae" = ["host-deposition-water-rubric", "deus-qui-humanae"]
+"offertory/offerimus-tibi" = ["chalice-offering-rubric", "offerimus-tibi"]
+"offertory/in-spiritu-humilitatis" = ["in-spiritu-rubric", "in-spiritu-humilitatis"]
+"offertory/veni-sanctificator" = ["veni-sanctificator-rubric", "veni-sanctificator"]
+"offertory/blessing-of-incense" = ["incense-blessing-rubric", "per-intercessionem"]
+"offertory/incensing-of-the-gifts" = ["oblata-incensing-rubric", "incensum-istud"]
+"offertory/incensing-of-the-altar" = ["altar-incensing-rubric", "dirigatur-domine", "thurible-return-rubric", "accendat-in-nobis"]
+"offertory/lavabo" = ["lavabo-rubric", "lavabo-doxology"]
+"offertory/suscipe-sancta-trinitas" = ["suscipe-trinitas-rubric", "suscipe-trinitas"]
+"offertory/orate-fratres" = ["orate-rubric", "orate-response"]
+"offertory/secret-and-preface-rubric" = ["secreta-preface-transition-rubric"]
+
+[[uses.states.texts]]
+id = "cistercian-1657-canon"
+
+[uses.states.texts.slots]
+"canon/heading" = ["main-body-heading"]
+"canon/opening-rubric" = ["main-opening-rubric"]
+"canon/te-igitur" = ["main-te-igitur"]
+"canon/memento-vivorum" = ["main-commemoratio-pro-viuis-heading", "main-memento-viuorum"]
+"canon/communicantes" = ["main-infra-actionem-heading", "main-communicantes"]
+"canon/hanc-igitur" = ["main-hanc-igitur-rubric", "main-hanc-igitur"]
+"canon/quam-oblationem" = ["main-quam-oblationem"]
+"canon/qui-pridie" = ["main-qui-pridie", "main-hostia-consecrationis-rubric", "main-hoc-est-corpus-meum", "main-hostia-post-consecrationem-rubric"]
+"canon/simili-modo" = ["main-simili-modo", "main-calix-consecrationis-rubric", "main-hic-est-calix", "main-calix-depositio-rubric", "main-haec-quotiescumque", "main-calix-post-consecrationem-rubric"]
+"canon/unde-et-memores" = ["main-unde-et-memores"]
+"canon/supra-quae" = ["main-supra-quae-rubric", "main-supra-quae"]
+"canon/supplices" = ["main-supplices-rubric", "main-supplices-te-rogamus"]
+"canon/memento-defunctorum" = ["main-memento-defunctorum-heading", "main-memento-defunctorum"]
+"canon/nobis-quoque" = ["main-nobis-quoque-rubric", "main-nobis-quoque-peccatoribus"]
+"canon/per-quem" = ["main-per-quem-haec-omnia"]
+"canon/per-ipsum" = ["main-per-ipsum-doxology"]
+"canon/concluding-response" = ["main-per-omnia-amen"]
+"canon-of-the-season/communicantes-nativity" = ["prefatory-nativity-infra-actionem", "prefatory-nativity-communicantes", "prefatory-nativity-usage"]
+"canon-of-the-season/communicantes-epiphany" = ["prefatory-epiphany-infra-actionem", "prefatory-epiphany-communicantes", "prefatory-epiphany-usage"]
+"canon-of-the-season/communicantes-easter" = ["prefatory-easter-infra-actionem", "prefatory-easter-communicantes"]
+"canon-of-the-season/communicantes-ascension" = ["prefatory-ascension-infra-actionem", "prefatory-ascension-communicantes", "prefatory-ascension-usage"]
+"canon-of-the-season/communicantes-pentecost" = ["prefatory-pentecost-infra-actionem", "prefatory-pentecost-communicantes"]
+"canon-of-the-season/hanc-igitur-easter-and-pentecost" = ["prefatory-easter-sequitur", "prefatory-easter-hanc-igitur", "prefatory-easter-usage"]
+"canon-of-the-season/hanc-igitur-pentecost" = ["prefatory-pentecost-sequitur", "prefatory-pentecost-hanc-igitur", "prefatory-pentecost-usage"]
+
+[[uses.states.texts]]
+id = "cistercian-1657-pater-noster"
+
+[uses.states.texts.slots]
+"communion/praeceptis-salutaribus" = ["pater-first-introduction"]
+"communion/pater-noster" = ["pater-first-prayer-response", "pater-first-amen"]
+
+[[uses]]
+id = "mozarabic"
+title = "The Mozarabic Mass"
+section = "ordo-missae"
+sections = ["ordo-missae", "blessing-of-bread"]
+about = """
+The core of the Order of Mass, as printed for the first Sunday of Advent, and the blessing of bread:
+Toledo 1500, Rome 1755 and Rome 1804.
+"""
+
+[[uses.states]]
+id = "1500"
+date = "1500-01-09"
+act = "latin-missal/mozarabicum-cisneros-1500"
+texts = ["mozarabic-1500-ordo-missae", { id = "mozarabic-1500-benedictio-panis", section = "blessing-of-bread" }]
+change = "Cardinal Cisneros prints the Mozarabic Missal at Toledo"
+
+[[uses.states]]
+id = "1755"
+date = "1755"
+act = "latin-missal/mozarabicum-lesley-1755"
+parent = "1500"
+texts = ["mozarabic-1755-ordo-missae", { id = "mozarabic-1755-benedictio-panis", section = "blessing-of-bread" }]
+change = "Lesley prints the Toledo Missal again at Rome, with a few words changed"
+shows = ["-meremur", "+mereamur"]
+
+[[uses.states]]
+id = "1804"
+date = "1804"
+act = "latin-missal/mozarabicum-lorenzana-1804"
+texts = ["mozarabic-1804-ordo-missae", { id = "mozarabic-1804-benedictio-panis", section = "blessing-of-bread" }]
+change = "Lorenzana's edition says confitemur in the Creed and moves the figure of the Fraction"
+shows = ["-confiteor", "+confitemur", "~ordo-missae/fractio-figura"]
+
+[[uses]]
+id = "armenian"
+title = "The Armenian Liturgy"
+section = "anaphora"
+about = """
+The anaphora of the Badarak in three Catholic printings: Rome 1642, Rome 1677 and Venice 1823.
+"""
+
+[[uses.states]]
+id = "1642"
+date = "1642"
+act = "eastern-liturgies/armenian-rome-ordo-1642"
+texts = ["armenian-1642-badarak-anaphora"]
+change = "Propaganda Fide prints the Armenian Order of Mass at Rome"
+
+[[uses.states]]
+id = "1677"
+date = "1677"
+act = "eastern-liturgies/armenian-rome-lyturgia-1677"
+texts = ["armenian-1677-badarak-anaphora"]
+change = "Rome prints the Lyturgia Armena"
+
+[[uses.states]]
+id = "1823"
+date = "1823"
+act = "eastern-liturgies/armenian-venice-1823"
+parent = "1677"
+texts = ["armenian-1823-badarak-anaphora"]
+change = "The Mekhitarists of Venice follow Rome 1677 and print more of the Sanctus"
+shows = ["+զօրութեանց լի են երկինք եւ երկիր"]
+
+[[uses]]
+id = "ruthenian"
+title = "The Church Slavonic Liturgy of Saint John Chrysostom, Ruthenian books"
+sections = ["gospel", "ektene", "great-entrance", "creed", "anaphora", "communion"]
+section = "anaphora"
+about = """
+Five parts of the Liturgy in the books of Vilnius 1617, Lviv 1929 and Lviv 1930. Many editions stand
+between the first two, so a change shown at 1929 may be much older. The book of Vilnius 1692 already
+has the Filioque and the pope, but its leaves with those words are torn; what is whole in it is
+compared in `ruthenian-vilnius-1692`. No record yet shows that one of these books was set from another.
+"""
+
+[[uses.not_followed]]
+unit = "communion/commixture"
+reason = "its leaf in the copy of 1617 has lost words; compared for 1929 and 1930 in `ruthenian-lviv`"
+
+[[uses.not_followed]]
+unit = "communion/invitation-to-the-people"
+reason = "its leaf is not in the scan of 1617; compared for 1929 and 1930 in `ruthenian-lviv`"
+
+[[uses.not_followed]]
+unit = "communion/communion-of-the-people"
+reason = "its leaf is not in the scan of 1617; compared for 1929 and 1930 in `ruthenian-lviv`"
+
+[[uses.states]]
+id = "1617"
+date = "1617"
+act = "eastern-liturgies/ruthenian-vilnius-1617"
+date_role = "printed"
+change = "Vilnius prints the Creed without the Filioque, names no pope and pours hot water into the chalice"
+texts = [{ id = "byzantine-slavonic-1617-chrysostom", section_from = "native-path" }]
+
+[[uses.states]]
+id = "1929"
+date = "1929"
+act = "eastern-liturgies/ruthenian-lviv-1929"
+change = "Against the book of 1617, the Filioque and the pope are in and the hot water is out"
+shows = ["+и сына исходѧщаго", "+папѣ римстѣмъ", "-теплота вѣры исполнь дꙋха свѧтаго"]
+texts = [{ id = "byzantine-slavonic-1929-chrysostom", section_from = "native-path" }]
+
+[[uses.states]]
+id = "1930"
+date = "1930"
+printed_under = "eastern-liturgies/ruthenian-rome-conference-1929"
+change = "The book the bishops blessed drops the Third Hour troparion and “you Orthodox Christians” at the Great Entrance"
+shows = ["-господи иже пресвѧтаго твоего дꙋха въ третій часъ", "-васъ православныхъ христіанъ"]
+texts = [{ id = "byzantine-slavonic-1930-chrysostom", section_from = "native-path" }]
+
+[[uses]]
+id = "ruthenian-vilnius-1692"
+title = "The Church Slavonic Liturgy of Saint John Chrysostom: the prayers that are whole in the copy of 1692"
+sections = ["anaphora", "communion"]
+section = "anaphora"
+layout_from = "ruthenian"
+about = """
+Eleven prayers of the anaphora and the communion in Vilnius 1617, Vilnius 1692, Lviv 1929 and Lviv
+1930. They were chosen because their leaves are undamaged in the copy of 1692 that was read, not
+because they changed most. The Creed, the epiclesis and the words over the bread are not among them.
+"""
+
+[[uses.states]]
+id = "1617"
+date = "1617"
+act = "eastern-liturgies/ruthenian-vilnius-1617"
+date_role = "printed"
+change = "Eleven prayers as Vilnius printed them in 1617"
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1617-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"anaphora/dialogue" = ["anaphora/dialogue"]
+"anaphora/sanctus" = ["anaphora/sanctus"]
+"anaphora/institution-cup" = ["anaphora/institution-cup"]
+"anaphora/commemoration-saints" = ["anaphora/commemoration-saints"]
+"anaphora/intercession-episcopate" = ["anaphora/intercession-episcopate"]
+"anaphora/intercession-world" = ["anaphora/intercession-world"]
+"anaphora/intercession-city" = ["anaphora/intercession-city"]
+"anaphora/closing-ekphonesis" = ["anaphora/closing-ekphonesis"]
+"communion/fraction" = ["communion/fraction"]
+"communion/priest-receives-the-body" = ["communion/priest-receives-the-body"]
+"communion/prayers-before-communion" = ["communion/prayers-before-communion"]
+
+[[uses.states]]
+id = "1692"
+date = "1692"
+act = "eastern-liturgies/ruthenian-vilnius-1692"
+change = "The rubrics call Christ's words “the words that hallow” and order a deep bow after the bread"
+shows = ["+словеса освѧщающаѧ кровь христовꙋ", "+низко покланѧетсѧ свѧтомꙋ тѣлꙋ христовꙋ"]
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1692-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"anaphora/dialogue" = ["anaphora/dialogue"]
+"anaphora/sanctus" = ["anaphora/sanctus"]
+"anaphora/institution-cup" = ["anaphora/institution-cup"]
+"anaphora/commemoration-saints" = ["anaphora/commemoration-saints"]
+"anaphora/intercession-episcopate" = ["anaphora/intercession-episcopate"]
+"anaphora/intercession-world" = ["anaphora/intercession-world"]
+"anaphora/intercession-city" = ["anaphora/intercession-city"]
+"anaphora/closing-ekphonesis" = ["anaphora/closing-ekphonesis"]
+"communion/fraction" = ["communion/fraction"]
+"communion/priest-receives-the-body" = ["communion/priest-receives-the-body"]
+"communion/prayers-before-communion" = ["communion/prayers-before-communion"]
+
+[[uses.states]]
+id = "1929"
+date = "1929"
+act = "eastern-liturgies/ruthenian-lviv-1929"
+change = "The king is no longer named, and the priest adds a second “I believe, Lord”, on the true Body and Blood"
+shows = ["-короли нашемъ", "+вѣрꙋю господи и исповѣдꙋю ꙗко сіе еже пріемлю"]
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1929-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"anaphora/dialogue" = ["anaphora/dialogue"]
+"anaphora/sanctus" = ["anaphora/sanctus"]
+"anaphora/institution-cup" = ["anaphora/institution-cup"]
+"anaphora/commemoration-saints" = ["anaphora/commemoration-saints"]
+"anaphora/intercession-episcopate" = ["anaphora/intercession-episcopate"]
+"anaphora/intercession-world" = ["anaphora/intercession-world"]
+"anaphora/intercession-city" = ["anaphora/intercession-city"]
+"anaphora/closing-ekphonesis" = ["anaphora/closing-ekphonesis"]
+"communion/fraction" = ["communion/fraction"]
+"communion/priest-receives-the-body" = ["communion/priest-receives-the-body"]
+"communion/prayers-before-communion" = ["communion/prayers-before-communion"]
+
+[[uses.states]]
+id = "1930"
+date = "1930"
+printed_under = "eastern-liturgies/ruthenian-rome-conference-1929"
+change = "The book the bishops blessed keeps these prayers and changes a few words and endings"
+shows = ["+мирно жителство или"]
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1930-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"anaphora/dialogue" = ["anaphora/dialogue"]
+"anaphora/sanctus" = ["anaphora/sanctus"]
+"anaphora/institution-cup" = ["anaphora/institution-cup"]
+"anaphora/commemoration-saints" = ["anaphora/commemoration-saints"]
+"anaphora/intercession-episcopate" = ["anaphora/intercession-episcopate"]
+"anaphora/intercession-world" = ["anaphora/intercession-world"]
+"anaphora/intercession-city" = ["anaphora/intercession-city"]
+"anaphora/closing-ekphonesis" = ["anaphora/closing-ekphonesis"]
+"communion/fraction" = ["communion/fraction"]
+"communion/priest-receives-the-body" = ["communion/priest-receives-the-body"]
+"communion/prayers-before-communion" = ["communion/prayers-before-communion"]
+
+[[uses]]
+id = "ruthenian-lviv"
+title = "The Church Slavonic Liturgy of Saint John Chrysostom: Gospel and communion in the two Lviv books"
+sections = ["gospel", "communion"]
+section = "communion"
+about = """
+The announcement of the Gospel, the placing of the particle in the chalice and the communion of the
+people in the Lviv books of 1929 and 1930. These leaves are damaged or missing in the older books.
+"""
+
+[[uses.states]]
+id = "1929"
+date = "1929"
+act = "eastern-liturgies/ruthenian-lviv-1929"
+change = "Lviv greets the people with “Peace to all” before the Gospel"
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1929-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"gospel/announcement-of-the-gospel" = ["gospel/announcement-of-the-gospel"]
+"communion/commixture" = ["communion/commixture"]
+"communion/invitation-to-the-people" = ["communion/invitation-to-the-people"]
+"communion/communion-of-the-people" = ["communion/communion-of-the-people"]
+
+[[uses.states]]
+id = "1930"
+date = "1930"
+printed_under = "eastern-liturgies/ruthenian-rome-conference-1929"
+change = "The greeting “Peace to all” before the Gospel is left out"
+shows = ["-миръ всѣмъ"]
+
+[[uses.states.texts]]
+id = "byzantine-slavonic-1930-chrysostom"
+section_from = "native-path"
+
+[uses.states.texts.slots]
+"gospel/announcement-of-the-gospel" = ["gospel/announcement-of-the-gospel"]
+"communion/commixture" = ["communion/commixture"]
+"communion/invitation-to-the-people" = ["communion/invitation-to-the-people"]
+"communion/communion-of-the-people" = ["communion/communion-of-the-people"]
+
+[[uses]]
+id = "byzantine-greek"
+title = "The Greek Liturgy of Saint John Chrysostom"
+section = "anaphora"
+about = """
+The anaphora of Saint John Chrysostom in the Barberini manuscript, as Brightman printed it, and in the
+Roman editions of 1738, 1754 and 1873.
+"""
+
+[[uses.states]]
+id = "barberini-336"
+date = "0800"
+date_label = "8th century"
+texts = ["byzantine-barberini-336-brightman-1896-chrysostom-anaphora"]
+change = "The anaphora of Saint John Chrysostom in the Barberini manuscript"
+
+[[uses.states]]
+id = "1738"
+date = "1738-04"
+act = "eastern-liturgies/greek-rome-1738"
+texts = ["byzantine-1738-chrysostom-anaphora"]
+change = "Propaganda Fide prints the Greek Liturgies at Rome"
+
+[[uses.states]]
+id = "1754"
+date = "1754"
+act = "eastern-liturgies/greek-rome-1754"
+texts = ["byzantine-1754-chrysostom-anaphora"]
+change = "The revised Euchologion leaves out one petition for the dead"
+shows = ["-καὶ ἀνάπαυσον αὐτοὺς"]
+
+[[uses.states]]
+id = "1873"
+date = "1873"
+act = "eastern-liturgies/greek-rome-1873"
+texts = ["byzantine-1873-chrysostom-anaphora"]
+change = "The Euchologion prints the choir's responses in the anaphora"
+shows = ["+χορός ἔχομεν πρὸς τὸν Κύριον"]
+
+[[uses]]
+id = "syriac"
+title = "The West Syriac Liturgy of Saint James"
+section = "anaphora"
+about = """
+The core of the anaphora of Saint James in the Syriac Catholic Missals of Rome 1843 and Sharfeh 1922.
+"""
+
+[[uses.states]]
+id = "1843"
+date = "1843"
+act = "eastern-liturgies/syriac-catholic-rome-missale-1843"
+date_role = "printed"
+texts = ["syriac-1843-anaphora"]
+change = "Rome prints the first Syriac Catholic Missal"
+
+[[uses.states]]
+id = "1922"
+date = "1922-12-08"
+act = "eastern-liturgies/syriac-catholic-rahmani-missale-1922"
+parent = "1843"
+texts = ["syriac-1922-anaphora"]
+change = "Patriarch Rahmani revises the anaphora: Christ comes to judge the living and the dead"
+shows = ["+ܕܬܕܘܢ ܚܝܐ ܘܡܝܬܐ"]
+
+[[uses]]
+id = "syriac-deacon"
+title = "The West Syriac Liturgy: the deacon's book"
+section = "deacon"
+about = """
+The deacon's and people's parts in the books of Mosul 1881 and Sharfeh 1905.
+"""
+
+[[uses.states]]
+id = "1881"
+date = "1881"
+act = "eastern-liturgies/syriac-catholic-mosul-service-1881"
+date_role = "printed"
+texts = ["syriac-1881-diaconicon-qurbono"]
+change = "The Dominicans of Mosul print the deacon's book"
+
+[[uses.states]]
+id = "1905"
+date = "1905"
+act = "eastern-liturgies/syriac-catholic-sharfeh-diaconicon-1905"
+texts = ["syriac-1905-diaconicon-qurbono"]
+change = "The patriarchal press at Sharfeh prints a deacon's book"
+
+[[uses]]
+id = "chaldean"
+title = "The Chaldean Liturgy of Addai and Mari"
+section = "anaphora"
+about = """
+The anaphora of the Apostles Addai and Mari in the Missals of Rome 1767 and Mosul 1901.
+"""
+
+[[uses.states]]
+id = "1767"
+date = "1767"
+act = "eastern-liturgies/chaldean-propaganda-1767"
+texts = ["chaldean-1767-addai-mari"]
+change = "Rome prints the first Chaldean Missal"
+
+[[uses.states]]
+id = "1901"
+date = "1901-10-22"
+act = "eastern-liturgies/chaldean-mosul-1901"
+texts = ["chaldean-1901-addai-mari"]
+change = "The Mosul Missal sets the Institution narrative after the Sanctus"
+shows = ["~anaphora/institution-narrative"]
+
+[[uses]]
+id = "maronite"
+title = "The Maronite Liturgy"
+section = "anaphora"
+about = """
+The words of institution and the epiclesis in the anaphora of the Twelve Apostles: Rome 1594 and
+Beirut 1908.
+"""
+
+[[uses.states]]
+id = "1594"
+date = "1594"
+act = "eastern-liturgies/maronite-medici-missale-1594"
+texts = ["maronite-1594-anaphora"]
+change = "The Medici Press prints the first Maronite Missal"
+
+[[uses.states]]
+id = "1908"
+date = "1908"
+texts = ["maronite-1908-anaphora"]
+change = "The Beirut Missal adds 'and hallowed' to the words over the bread and the chalice"
+shows = ["+ܘܩܕܫ"]
+
+# Single witnesses. They are set beside another use and claim no descent.
+
+[[uses]]
+id = "syro-malabar"
+title = "The Syro-Malabar Liturgy"
+section = "anaphora"
+layout_from = "chaldean"
+about = """
+The anaphora of Addai and Mari in the Puttenpalli Missal.
+"""
+
+[[uses.states]]
+id = "1906"
+date = "1906"
+act = "eastern-liturgies/malabar-puttenpalli-1906"
+date_role = "printed"
+texts = ["syro-malabar-1906-addai-mari"]
+change = "Puttenpalli prints the Syro-Malabar Mass"
+
+[[uses]]
+id = "gregorian"
+title = "The Canon of the Gregorian Sacramentary"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon in Wilson's edition of the Sacramentary sent to Charlemagne.
+"""
+
+[[uses.states]]
+id = "hadrianum"
+date = "0900"
+date_label = "9th century"
+texts = ["gregorian-wilson-1915-canon-missae"]
+change = "The Canon of the Gregorian Sacramentary, as Wilson printed it"
+
+[[uses]]
+id = "paris"
+title = "The Canon at Paris"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon in the Paris Missal of 1481.
+"""
+
+[[uses.states]]
+id = "1481"
+date = "1481"
+texts = ["paris-1481-canon-missae"]
+change = "The Paris Missal is printed"
+
+[[uses]]
+id = "tarazona"
+title = "The Canon at Tarazona"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon in the Tarazona Missal of 1500.
+"""
+
+[[uses.states]]
+id = "1500"
+date = "1500"
+texts = ["tarazona-1500-canon-missae"]
+change = "The Tarazona Missal is printed at Pamplona"
+
+[[uses]]
+id = "liege"
+title = "The Canon at Liège"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon in the Liège Missal of 1499.
+"""
+
+[[uses.states]]
+id = "1499"
+date = "1499"
+texts = ["liege-1499-canon-missae"]
+change = "The Liège Missal is printed at Paris"
+
+[[uses]]
+id = "bremen"
+title = "The Canon at Bremen"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon in the Bremen Missal of 1511.
+"""
+
+[[uses.states]]
+id = "1511"
+date = "1511"
+texts = ["bremen-1511-canon-missae"]
+change = "The Bremen Missal is printed at Strasbourg"
+
+[[uses]]
+id = "gilbertine"
+title = "The Gilbertine Canon"
+section = "canon"
+layout_from = "roman"
+about = """
+The Canon of the Order of Sempringham in Woolley's edition.
+"""
+
+[[uses.states]]
+id = "woolley"
+date = "1200"
+date_label = "about 1175 to 1200"
+texts = ["gilbertine-woolley-1921-canon-missae"]
+change = "The Canon of the Gilbertine books, as Woolley printed it"
+
+# The books of Milan, England and Burchard (archive 0034). None has a parent: no source says from which book it was set.
+
+[[uses]]
+id = "ambrosian"
+title = "The Mass of Milan, from the old manuscripts to 1902"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass in the books of Milan: the old manuscripts as Antonio Ceriani printed them in 1913, and the Missals
+of 1640, 1712 and 1902. The words of 1902 are those of the edition of 1913. Page 204 of the Missal of 1640 is
+missing in the scan, so five prayers after the words over the cup are left out of its comparisons. The first printed Missal, of 1475, was
+read too, but is not shown here yet. The editions of 1594 and 1609 were not read, and the Missal of 1751 is not registered here. The prefaces and the
+Masses for certain days are registered but left out here. No book says from which edition it was set, so none is shown as the child of another.
+"""
+
+[[uses.states]]
+id = "biasca"
+date = "0955"
+date_label = "9th or 10th century"
+change = "The oldest Order of Mass of Milan read here, from the Sacramentary of Biasca"
+detail = """
+The Canon prays for the bishop, the emperor and "our kings with their wives and children". It does not name the pope.
+The priest has no private prayers at the offering or before communion. The words are those of Ceriani's edition of 1913;
+what he took from other manuscripts is left out.
+"""
+texts = [{ id = "ambrosian-biasca-ordo-missae", section_from = "native-path", slots = { "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/kyrie-post-gloriam" = ["praeparatio/kyrie-post-gloriam"], "praeparatio/rubrica-missa-canonica" = ["praeparatio/rubrica-missa-canonica"], "praeparatio/super-populum" = ["praeparatio/super-populum"], "evangelium/super-sindonem" = ["evangelium/super-sindonem"], "evangelium/credo" = ["evangelium/credo"], "offertorium/super-oblata" = ["offertorium/super-oblata"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/mandans-quoque" = ["canon/mandans-quoque"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-et-communicatio" = ["communio/pax-et-communicatio"], "communio/offerte-vobis-pacem" = ["communio/offerte-vobis-pacem"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"] } }]
+
+[[uses.states]]
+id = "1640"
+date = "1640"
+date_role = "printed"
+bounded = true
+lost_units = ["canon/mandans-quoque", "canon/unde-et-memores", "canon/supra-quae", "canon/supplices", "canon/memento-defunctorum"]
+change = "The priest shows the host to the people, and Ambrose and nine other saints are no longer named in the Canon"
+detail = """
+The Mass now has its whole beginning in print, with a confession that names Ambrose. The many offering prayers of 1475 shrink to
+four. The Canon prays for the pope, and for "our King and Duke". Barnabas and Catherine join its second list of saints. The
+"Agnus Dei" stands before communion, but only in Masses for the dead. Some of this is older than 1640. Pierre Le Brun found the pope in the
+Canon of 1499 and the short list of saints in that of 1609. The edition of 1913 finds "our King and Duke" first in 1560.
+"""
+shows = ["+Papa nostro", "+Rege Duce", "-Ambrosii", "+adorandam"]
+texts = [{ id = "ambrosian-1640-ordo-missae", section_from = "native-path", slots = { "praeparatio/titulus" = ["praeparatio/titulus"], "praeparatio/in-nomine-patris" = ["praeparatio/in-nomine-patris"], "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/rubrica-confessio" = ["praeparatio/rubrica-confessio"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/misereatur-tui" = ["praeparatio/misereatur-tui"], "praeparatio/rubrica-confiteor-ministrorum" = ["praeparatio/rubrica-confiteor-ministrorum"], "praeparatio/misereatur-vestri" = ["praeparatio/misereatur-vestri"], "praeparatio/indulgentiam" = ["praeparatio/indulgentiam"], "praeparatio/adiutorium-nostrum" = ["praeparatio/adiutorium-nostrum"], "praeparatio/sit-nomen-domini" = ["praeparatio/sit-nomen-domini"], "praeparatio/rogo-te-altissime" = ["praeparatio/rogo-te-altissime"], "praeparatio/oratio-oramus-te" = ["praeparatio/oratio-oramus-te"], "praeparatio/oratio-ab-illo-benedicaris" = ["praeparatio/oratio-ab-illo-benedicaris"], "praeparatio/rubrica-introitus" = ["praeparatio/rubrica-introitus"], "praeparatio/dominus-vobiscum-ante-gloriam" = ["praeparatio/dominus-vobiscum-ante-gloriam"], "praeparatio/rubrica-gloria" = ["praeparatio/rubrica-gloria"], "praeparatio/dominus-vobiscum-ante-gloriam-cum-cantu" = ["praeparatio/dominus-vobiscum-ante-gloriam-cum-cantu"], "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/kyrie-post-gloriam" = ["praeparatio/kyrie-post-gloriam"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/benedictio-ad-lectionem" = ["praeparatio/benedictio-ad-lectionem"], "praeparatio/benedictio-ad-epistolam" = ["praeparatio/benedictio-ad-epistolam"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/munda-cor-meum" = ["evangelium/munda-cor-meum"], "evangelium/rubrica-evangelium-pronuntiandum" = ["evangelium/rubrica-evangelium-pronuntiandum"], "evangelium/iube-domne-benedicere" = ["evangelium/iube-domne-benedicere"], "evangelium/rubrica-evangelium-lectum" = ["evangelium/rubrica-evangelium-lectum"], "evangelium/per-evangelica-dicta" = ["evangelium/per-evangelica-dicta"], "evangelium/rubrica-de-rubricis-generalibus" = ["evangelium/rubrica-de-rubricis-generalibus"], "evangelium/kyrie-post-evangelium" = ["evangelium/kyrie-post-evangelium"], "evangelium/antiphona-post-evangelium" = ["evangelium/antiphona-post-evangelium"], "evangelium/pacem-habete" = ["evangelium/pacem-habete"], "evangelium/super-sindonem" = ["evangelium/super-sindonem"], "offertorium/titulus-offertorii" = ["offertorium/titulus-offertorii"], "offertorium/suscipe-hunc-panem" = ["offertorium/suscipe-hunc-panem"], "offertorium/de-latere-christi" = ["offertorium/de-latere-christi"], "offertorium/suscipe-hunc-calicem" = ["offertorium/suscipe-hunc-calicem"], "offertorium/omnipotens-sempiterne-deus-placabilis" = ["offertorium/omnipotens-sempiterne-deus-placabilis"], "offertorium/et-suscipe-pro-ecclesia" = ["offertorium/et-suscipe-pro-ecclesia"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/et-suscipe-pro-emundatione" = ["offertorium/et-suscipe-pro-emundatione"], "offertorium/benedictio-dei-omnipotentis" = ["offertorium/benedictio-dei-omnipotentis"], "offertorium/oratio-per-intercessionem" = ["offertorium/oratio-per-intercessionem"], "offertorium/oratio-incensum-istud" = ["offertorium/oratio-incensum-istud"], "offertorium/psalmus-dirigatur" = ["offertorium/psalmus-dirigatur"], "offertorium/ecce-odor-sanctorum" = ["offertorium/ecce-odor-sanctorum"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "evangelium/titulus-symboli" = ["evangelium/titulus-symboli"], "evangelium/rubrica-credo" = ["evangelium/rubrica-credo"], "evangelium/credo" = ["evangelium/credo"], "offertorium/super-oblata" = ["offertorium/super-oblata"], "praefatio/titulus-praefationum" = ["praefatio/titulus-praefationum"], "praefatio/rubrica-praefatio" = ["praefatio/rubrica-praefatio"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/titulus-canonis" = ["canon/titulus-canonis"], "canon/opening-rubric" = ["canon/opening-rubric"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/lotio-digitorum" = ["canon/lotio-digitorum"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/corpus-tuum-frangitur" = ["communio/corpus-tuum-frangitur"], "communio/sanguis-tuus-sit-nobis" = ["communio/sanguis-tuus-sit-nobis"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/rubrica-confractorium" = ["communio/rubrica-confractorium"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-et-communicatio" = ["communio/pax-et-communicatio"], "communio/offerte-vobis-pacem" = ["communio/offerte-vobis-pacem"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/rubrica-ante-orationes" = ["communio/rubrica-ante-orationes"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/praesta-quaeso" = ["communio/praesta-quaeso"], "communio/rubrica-communio-populi" = ["communio/rubrica-communio-populi"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/confirma-hoc" = ["communio/confirma-hoc"], "communio/rubrica-transitorium" = ["communio/rubrica-transitorium"], "conclusio/dimissio" = ["conclusio/dimissio"], "conclusio/dimissio-defunctorum" = ["conclusio/dimissio-defunctorum"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "conclusio/benedictio-finalis" = ["conclusio/benedictio-finalis"], "conclusio/rubrica-ultimum-evangelium" = ["conclusio/rubrica-ultimum-evangelium"], "conclusio/ultimum-evangelium" = ["conclusio/ultimum-evangelium"] } }]
+[[uses.states.cues]]
+unit = "praeparatio/benedictio-ad-lectionem"
+after = "Apostolica lectio"
+prints = "etc."
+
+[[uses.states]]
+id = "1712"
+date = "1712"
+date_role = "printed"
+change = "No prayer changes, but the priest now makes a cross on the altar before each kiss"
+detail = """
+These are changes since the Missal of 1640. A comparison with an older book also shows what had changed before that year.
+The priest bows "deeply" where he bowed "a little" before. At the Preface he raises his hands to the breast, with the palms facing each other.
+"""
+shows = ["+facit crucis signum in medio Altaris illudque", "+ita ut una palma alteram respiciat"]
+texts = [{ id = "ambrosian-1712-ordo-missae", section_from = "native-path", slots = { "praeparatio/titulus" = ["praeparatio/titulus"], "praeparatio/in-nomine-patris" = ["praeparatio/in-nomine-patris"], "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/rubrica-confessio" = ["praeparatio/rubrica-confessio"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/misereatur-tui" = ["praeparatio/misereatur-tui"], "praeparatio/rubrica-confiteor-ministrorum" = ["praeparatio/rubrica-confiteor-ministrorum"], "praeparatio/misereatur-vestri" = ["praeparatio/misereatur-vestri"], "praeparatio/indulgentiam" = ["praeparatio/indulgentiam"], "praeparatio/adiutorium-nostrum" = ["praeparatio/adiutorium-nostrum"], "praeparatio/sit-nomen-domini" = ["praeparatio/sit-nomen-domini"], "praeparatio/rogo-te-altissime" = ["praeparatio/rogo-te-altissime"], "praeparatio/oratio-oramus-te" = ["praeparatio/oratio-oramus-te"], "praeparatio/oratio-ab-illo-benedicaris" = ["praeparatio/oratio-ab-illo-benedicaris"], "praeparatio/rubrica-introitus" = ["praeparatio/rubrica-introitus"], "praeparatio/dominus-vobiscum-ante-gloriam" = ["praeparatio/dominus-vobiscum-ante-gloriam"], "praeparatio/rubrica-gloria" = ["praeparatio/rubrica-gloria"], "praeparatio/dominus-vobiscum-ante-gloriam-cum-cantu" = ["praeparatio/dominus-vobiscum-ante-gloriam-cum-cantu"], "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/kyrie-post-gloriam" = ["praeparatio/kyrie-post-gloriam"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/benedictio-ad-lectionem" = ["praeparatio/benedictio-ad-lectionem"], "praeparatio/benedictio-ad-epistolam" = ["praeparatio/benedictio-ad-epistolam"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/munda-cor-meum" = ["evangelium/munda-cor-meum"], "evangelium/rubrica-evangelium-pronuntiandum" = ["evangelium/rubrica-evangelium-pronuntiandum"], "evangelium/iube-domne-benedicere" = ["evangelium/iube-domne-benedicere"], "evangelium/rubrica-evangelium-lectum" = ["evangelium/rubrica-evangelium-lectum"], "evangelium/per-evangelica-dicta" = ["evangelium/per-evangelica-dicta"], "evangelium/rubrica-de-rubricis-generalibus" = ["evangelium/rubrica-de-rubricis-generalibus"], "evangelium/kyrie-post-evangelium" = ["evangelium/kyrie-post-evangelium"], "evangelium/antiphona-post-evangelium" = ["evangelium/antiphona-post-evangelium"], "evangelium/pacem-habete" = ["evangelium/pacem-habete"], "evangelium/super-sindonem" = ["evangelium/super-sindonem"], "offertorium/titulus-offertorii" = ["offertorium/titulus-offertorii"], "offertorium/suscipe-hunc-panem" = ["offertorium/suscipe-hunc-panem"], "offertorium/de-latere-christi" = ["offertorium/de-latere-christi"], "offertorium/suscipe-hunc-calicem" = ["offertorium/suscipe-hunc-calicem"], "offertorium/omnipotens-sempiterne-deus-placabilis" = ["offertorium/omnipotens-sempiterne-deus-placabilis"], "offertorium/et-suscipe-pro-ecclesia" = ["offertorium/et-suscipe-pro-ecclesia"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/et-suscipe-pro-emundatione" = ["offertorium/et-suscipe-pro-emundatione"], "offertorium/benedictio-dei-omnipotentis" = ["offertorium/benedictio-dei-omnipotentis"], "offertorium/oratio-per-intercessionem" = ["offertorium/oratio-per-intercessionem"], "offertorium/oratio-incensum-istud" = ["offertorium/oratio-incensum-istud"], "offertorium/psalmus-dirigatur" = ["offertorium/psalmus-dirigatur"], "offertorium/ecce-odor-sanctorum" = ["offertorium/ecce-odor-sanctorum"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "evangelium/titulus-symboli" = ["evangelium/titulus-symboli"], "evangelium/rubrica-credo" = ["evangelium/rubrica-credo"], "evangelium/credo" = ["evangelium/credo"], "offertorium/super-oblata" = ["offertorium/super-oblata"], "praefatio/titulus-praefationum" = ["praefatio/titulus-praefationum"], "praefatio/rubrica-praefatio" = ["praefatio/rubrica-praefatio"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/titulus-canonis" = ["canon/titulus-canonis"], "canon/opening-rubric" = ["canon/opening-rubric"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/lotio-digitorum" = ["canon/lotio-digitorum"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/mandans-quoque" = ["canon/mandans-quoque"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/corpus-tuum-frangitur" = ["communio/corpus-tuum-frangitur"], "communio/sanguis-tuus-sit-nobis" = ["communio/sanguis-tuus-sit-nobis"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/rubrica-confractorium" = ["communio/rubrica-confractorium"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-et-communicatio" = ["communio/pax-et-communicatio"], "communio/offerte-vobis-pacem" = ["communio/offerte-vobis-pacem"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/rubrica-ante-orationes" = ["communio/rubrica-ante-orationes"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/praesta-quaeso" = ["communio/praesta-quaeso"], "communio/rubrica-communio-populi" = ["communio/rubrica-communio-populi"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/confirma-hoc" = ["communio/confirma-hoc"], "communio/rubrica-transitorium" = ["communio/rubrica-transitorium"], "conclusio/dimissio" = ["conclusio/dimissio"], "conclusio/dimissio-defunctorum" = ["conclusio/dimissio-defunctorum"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "conclusio/benedictio-finalis" = ["conclusio/benedictio-finalis"], "conclusio/rubrica-ultimum-evangelium" = ["conclusio/rubrica-ultimum-evangelium"], "conclusio/ultimum-evangelium" = ["conclusio/ultimum-evangelium"] } }]
+
+[[uses.states]]
+id = "1902"
+date = "1902"
+date_role = "printed"
+change = "The emperor and \"our King and Duke\" leave the Canon"
+detail = """
+Only the pope and the bishop are named. In one offering prayer "may I" becomes "may we". The directions grow longer: most of that was
+already so in 1751, as the edition of 1913 shows. The old names of the saints did not come back.
+"""
+shows = ["-Rege Duce nostro", "-merear", "+mereamur", "+pollice dextero"]
+texts = [{ id = "ambrosian-1902-ordo-missae", section_from = "native-path", slots = { "praeparatio/in-nomine-patris" = ["praeparatio/in-nomine-patris"], "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/rubrica-confessio" = ["praeparatio/rubrica-confessio"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/misereatur-tui" = ["praeparatio/misereatur-tui"], "praeparatio/rubrica-confiteor-ministrorum" = ["praeparatio/rubrica-confiteor-ministrorum"], "praeparatio/misereatur-vestri" = ["praeparatio/misereatur-vestri"], "praeparatio/indulgentiam" = ["praeparatio/indulgentiam"], "praeparatio/adiutorium-nostrum" = ["praeparatio/adiutorium-nostrum"], "praeparatio/sit-nomen-domini" = ["praeparatio/sit-nomen-domini"], "praeparatio/rogo-te-altissime" = ["praeparatio/rogo-te-altissime"], "praeparatio/oratio-oramus-te" = ["praeparatio/oratio-oramus-te"], "praeparatio/oratio-ab-illo-benedicaris" = ["praeparatio/oratio-ab-illo-benedicaris"], "praeparatio/rubrica-introitus" = ["praeparatio/rubrica-introitus"], "praeparatio/dominus-vobiscum-ante-gloriam" = ["praeparatio/dominus-vobiscum-ante-gloriam"], "praeparatio/rubrica-gloria" = ["praeparatio/rubrica-gloria"], "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/kyrie-post-gloriam" = ["praeparatio/kyrie-post-gloriam"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/benedictio-ad-lectionem" = ["praeparatio/benedictio-ad-lectionem"], "praeparatio/benedictio-ad-epistolam" = ["praeparatio/benedictio-ad-epistolam"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/munda-cor-meum" = ["evangelium/munda-cor-meum"], "evangelium/rubrica-evangelium-pronuntiandum" = ["evangelium/rubrica-evangelium-pronuntiandum"], "evangelium/iube-domne-benedicere" = ["evangelium/iube-domne-benedicere"], "evangelium/rubrica-evangelium-lectum" = ["evangelium/rubrica-evangelium-lectum"], "evangelium/per-evangelica-dicta" = ["evangelium/per-evangelica-dicta"], "evangelium/rubrica-de-rubricis-generalibus" = ["evangelium/rubrica-de-rubricis-generalibus"], "evangelium/kyrie-post-evangelium" = ["evangelium/kyrie-post-evangelium"], "evangelium/antiphona-post-evangelium" = ["evangelium/antiphona-post-evangelium"], "evangelium/pacem-habete" = ["evangelium/pacem-habete"], "evangelium/super-sindonem" = ["evangelium/super-sindonem"], "offertorium/titulus-offertorii" = ["offertorium/titulus-offertorii"], "offertorium/suscipe-hunc-panem" = ["offertorium/suscipe-hunc-panem"], "offertorium/de-latere-christi" = ["offertorium/de-latere-christi"], "offertorium/suscipe-hunc-calicem" = ["offertorium/suscipe-hunc-calicem"], "offertorium/omnipotens-sempiterne-deus-placabilis" = ["offertorium/omnipotens-sempiterne-deus-placabilis"], "offertorium/et-suscipe-pro-ecclesia" = ["offertorium/et-suscipe-pro-ecclesia"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/et-suscipe-pro-emundatione" = ["offertorium/et-suscipe-pro-emundatione"], "offertorium/benedictio-dei-omnipotentis" = ["offertorium/benedictio-dei-omnipotentis"], "offertorium/oratio-per-intercessionem" = ["offertorium/oratio-per-intercessionem"], "offertorium/oratio-incensum-istud" = ["offertorium/oratio-incensum-istud"], "offertorium/psalmus-dirigatur" = ["offertorium/psalmus-dirigatur"], "offertorium/ecce-odor-sanctorum" = ["offertorium/ecce-odor-sanctorum"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "evangelium/titulus-symboli" = ["evangelium/titulus-symboli"], "evangelium/rubrica-credo" = ["evangelium/rubrica-credo"], "evangelium/credo" = ["evangelium/credo"], "offertorium/super-oblata" = ["offertorium/super-oblata"], "praefatio/titulus-praefationum" = ["praefatio/titulus-praefationum"], "praefatio/rubrica-praefatio" = ["praefatio/rubrica-praefatio"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/titulus-canonis" = ["canon/titulus-canonis"], "canon/opening-rubric" = ["canon/opening-rubric"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/lotio-digitorum" = ["canon/lotio-digitorum"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/mandans-quoque" = ["canon/mandans-quoque"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/corpus-tuum-frangitur" = ["communio/corpus-tuum-frangitur"], "communio/sanguis-tuus-sit-nobis" = ["communio/sanguis-tuus-sit-nobis"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/rubrica-confractorium" = ["communio/rubrica-confractorium"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-et-communicatio" = ["communio/pax-et-communicatio"], "communio/offerte-vobis-pacem" = ["communio/offerte-vobis-pacem"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/rubrica-ante-orationes" = ["communio/rubrica-ante-orationes"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/praesta-quaeso" = ["communio/praesta-quaeso"], "communio/rubrica-communio-populi" = ["communio/rubrica-communio-populi"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/confirma-hoc" = ["communio/confirma-hoc"], "communio/rubrica-transitorium" = ["communio/rubrica-transitorium"], "conclusio/dimissio" = ["conclusio/dimissio"], "conclusio/dimissio-defunctorum" = ["conclusio/dimissio-defunctorum"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "conclusio/benedictio-finalis" = ["conclusio/benedictio-finalis"], "conclusio/rubrica-ultimum-evangelium" = ["conclusio/rubrica-ultimum-evangelium"], "conclusio/ultimum-evangelium" = ["conclusio/ultimum-evangelium"] } }]
+
+[[uses]]
+id = "sarum"
+title = "The Mass of Salisbury (Sarum) in the thirteenth century"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass of Salisbury in one manuscript of the thirteenth century, as J. Wickham Legg printed it in 1916.
+The manuscript gives only the first words of the opening psalm, which are written out here from the Roman Missal of 1570.
+The confession, the verses after it and a few other texts are also cut short. Their words are not known from this book, so they are left out, and a comparison shows them as if only the other book had them.
+"""
+
+[[uses.states]]
+id = "crawford"
+date = "1299"
+date_label = "13th century"
+change = "The Mass of Salisbury in a manuscript of the thirteenth century"
+detail = """
+The priest begins with the hymn "Veni Creator" and gives the kiss of peace before he goes up to the altar. One prayer offers the bread
+and the cup together. The Canon names the king after the pope and the bishop.
+"""
+texts = [{ id = "sarum-crawford-ordo-missae", section_from = "native-path", slots = { "praeparatio/veni-creator" = ["praeparatio/veni-creator"], "praeparatio/deus-cui-omne-cor-patet" = ["praeparatio/deus-cui-omne-cor-patet"], "praeparatio/psalmus-iudica-me" = ["praeparatio/psalmus-iudica-me"], "praeparatio/kyrie-et-preces" = ["praeparatio/kyrie-et-preces"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/rubrica-ante-incoationem-missae" = ["praeparatio/rubrica-ante-incoationem-missae"], "praeparatio/versiculi-deus-tu-conversus" = ["praeparatio/versiculi-deus-tu-conversus"], "praeparatio/habete-pacis-osculum" = ["praeparatio/habete-pacis-osculum"], "praeparatio/oratio-aufer-a-nobis" = ["praeparatio/oratio-aufer-a-nobis"], "praeparatio/ante-conspectum-divinae-maiestatis" = ["praeparatio/ante-conspectum-divinae-maiestatis"], "praeparatio/incensum-ab-ipso-sanctificetur" = ["praeparatio/incensum-ab-ipso-sanctificetur"], "evangelium/iube-domne-benedicere" = ["evangelium/iube-domne-benedicere"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/suscipe-sancta-trinitas-altera" = ["offertorium/suscipe-sancta-trinitas-altera"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/veni-sancte-spiritus" = ["offertorium/veni-sancte-spiritus"], "offertorium/orate-fratres" = ["offertorium/orate-fratres"], "offertorium/sancti-spiritus-gratia" = ["offertorium/sancti-spiritus-gratia"], "offertorium/orate-fratres-pro-defunctis" = ["offertorium/orate-fratres-pro-defunctis"], "offertorium/requiem-aeternam-responsio" = ["offertorium/requiem-aeternam-responsio"], "offertorium/rubrica-secretae" = ["offertorium/rubrica-secretae"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/et-ideo-cum-angelis" = ["praefatio/et-ideo-cum-angelis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/opening-rubric" = ["canon/opening-rubric"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/habete-vinculum-pacis" = ["communio/habete-vinculum-pacis"], "communio/deus-pater-fons-et-origo" = ["communio/deus-pater-fons-et-origo"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/agimus-tibi-deo-patri" = ["communio/agimus-tibi-deo-patri"], "communio/corporis-et-sanguinis-tui" = ["communio/corporis-et-sanguinis-tui"], "communio/ave-sanctissima-caro" = ["communio/ave-sanctissima-caro"], "communio/ave-caelestis-potus" = ["communio/ave-caelestis-potus"], "communio/gratias-tibi-ago" = ["communio/gratias-tibi-ago"], "communio/haec-nos-communio" = ["communio/haec-nos-communio"], "communio/benedicta-a-filio-tuo" = ["communio/benedicta-a-filio-tuo"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "conclusio/in-nomine-patris-in-fine" = ["conclusio/in-nomine-patris-in-fine"] } }]
+[[uses.states.cues]]
+unit = "praeparatio/psalmus-iudica-me"
+after = "Iudica me Deus et discerne"
+words_of = "roman/1570"
+[[uses.states.cues]]
+unit = "praeparatio/veni-creator"
+after = "Veni creator spiritus"
+[[uses.states.cues]]
+unit = "praeparatio/kyrie-et-preces"
+after = "Pater noster"
+[[uses.states.cues]]
+unit = "praeparatio/versiculus-confitemini"
+after = "Confitemini domino quod bonus"
+[[uses.states.cues]]
+unit = "praeparatio/confiteor"
+after = "Confiteor deo celi"
+[[uses.states.cues]]
+unit = "praeparatio/versiculi-deus-tu-conversus"
+after = "Deus tu conversus"
+[[uses.states.cues]]
+unit = "offertorium/requiem-aeternam-responsio"
+after = "Quam olim"
+
+[[uses]]
+id = "york"
+title = "The Mass of York"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass of York as W. G. Henderson printed it in 1874 from books printed about 1509 to 1533. His edition does
+not say which printing has each word. Directions that he took from a manuscript are left out here.
+"""
+
+[[uses.states]]
+id = "printed"
+date = "1533"
+date_label = "printed about 1509 to 1533"
+date_role = "printed"
+change = "The Mass of York as it was printed in the last years before the Reformation"
+detail = """
+The priest asks for prayer from "brothers and sisters", and the choir answers with a psalm. The Canon names the king after the pope and the bishop.
+Henderson took the prayers from the printed books. Which printing has each word is not known.
+"""
+texts = [{ id = "york-printed-ordo-missae", section_from = "native-path", slots = { "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/psalmus-iudica-me" = ["praeparatio/psalmus-iudica-me"], "praeparatio/kyrie-et-preces" = ["praeparatio/kyrie-et-preces"], "praeparatio/actiones-nostras" = ["praeparatio/actiones-nostras"], "praeparatio/aures-tuae-pietatis" = ["praeparatio/aures-tuae-pietatis"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/misereatur-vestri" = ["praeparatio/misereatur-vestri"], "praeparatio/indulgentiam" = ["praeparatio/indulgentiam"], "praeparatio/versiculi-deus-tu-conversus" = ["praeparatio/versiculi-deus-tu-conversus"], "praeparatio/oratio-aufer-a-nobis" = ["praeparatio/oratio-aufer-a-nobis"], "praeparatio/rubrica-introitus" = ["praeparatio/rubrica-introitus"], "praeparatio/gloria-intonationes" = ["praeparatio/gloria-intonationes"], "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/rubrica-numerus-collectarum" = ["praeparatio/rubrica-numerus-collectarum"], "praeparatio/rubrica-conclusiones-orationum" = ["praeparatio/rubrica-conclusiones-orationum"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/dominus-aperiat-tibi-os" = ["evangelium/dominus-aperiat-tibi-os"], "evangelium/da-mihi-domine-sermonem" = ["evangelium/da-mihi-domine-sermonem"], "evangelium/benedictus-qui-venit-post-evangelium" = ["evangelium/benedictus-qui-venit-post-evangelium"], "evangelium/credo" = ["evangelium/credo"], "evangelium/rubrica-credo" = ["evangelium/rubrica-credo"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/acceptum-sit" = ["offertorium/acceptum-sit"], "offertorium/psalmus-lavabo" = ["offertorium/psalmus-lavabo"], "offertorium/rubrica-veni-creator" = ["offertorium/rubrica-veni-creator"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/sit-signatum" = ["offertorium/sit-signatum"], "offertorium/orate-fratres" = ["offertorium/orate-fratres"], "offertorium/exaudiat-te-dominus" = ["offertorium/exaudiat-te-dominus"], "offertorium/rubrica-secretae" = ["offertorium/rubrica-secretae"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/habete-vinculum-pacis" = ["communio/habete-vinculum-pacis"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/oratio-perceptio-corporis" = ["communio/oratio-perceptio-corporis"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/sanguis-domini" = ["communio/sanguis-domini"], "communio/corpus-et-sanguis" = ["communio/corpus-et-sanguis"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/haec-nos-communio" = ["communio/haec-nos-communio"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"] } }]
+[[uses.states.cues]]
+unit = "praeparatio/psalmus-iudica-me"
+after = "Iudica me Deus et discerne"
+prints = "cum Gloria Patri et Filio"
+words_of = "roman/1570"
+[[uses.states.cues]]
+unit = "praeparatio/kyrie-et-preces"
+after = "Pater noster"
+[[uses.states.cues]]
+unit = "offertorium/exaudiat-te-dominus"
+after = "Exaudiat te Dominus in die tribulationis"
+
+[[uses]]
+id = "hereford"
+title = "The Mass of Hereford"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass of Hereford in the Missal printed in 1502, as W. G. Henderson printed it in 1874. Directions that he took
+from the manuscript of Whitchurch are left out here. The book only names the confession, so it is not compared.
+"""
+
+[[uses.states]]
+id = "1502"
+date = "1502-09-01"
+date_role = "printed"
+change = "The Mass of Hereford in the Missal printed in 1502"
+detail = """
+The priest offers bread and cup together with one prayer. The Canon names the king after the pope and the bishop. After "Orate fratres" no answer is printed.
+"""
+texts = [{ id = "hereford-1502-ordo-missae", section_from = "native-path", slots = { "praeparatio/rubrica-conclusiones-orationum" = ["praeparatio/rubrica-conclusiones-orationum"], "praeparatio/rubrica-ingressus" = ["praeparatio/rubrica-ingressus"], "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/psalmus-iudica-me" = ["praeparatio/psalmus-iudica-me"], "praeparatio/kyrie-et-preces" = ["praeparatio/kyrie-et-preces"], "praeparatio/actiones-nostras" = ["praeparatio/actiones-nostras"], "praeparatio/versiculus-confitemini" = ["praeparatio/versiculus-confitemini"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/versiculi-deus-tu-conversus" = ["praeparatio/versiculi-deus-tu-conversus"], "praeparatio/oratio-aufer-a-nobis" = ["praeparatio/oratio-aufer-a-nobis"], "praeparatio/adiutorium-nostrum" = ["praeparatio/adiutorium-nostrum"], "praeparatio/kyrie" = ["praeparatio/kyrie"], "praeparatio/gloria-intonationes" = ["praeparatio/gloria-intonationes"], "praeparatio/gloria-de-beata-virgine" = ["praeparatio/gloria-de-beata-virgine"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/rubrica-evangelium-sollemne" = ["evangelium/rubrica-evangelium-sollemne"], "evangelium/credo" = ["evangelium/credo"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/rubrica-veni-creator" = ["offertorium/rubrica-veni-creator"], "offertorium/ure-igni" = ["offertorium/ure-igni"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/oratio-veni-sanctificator" = ["offertorium/oratio-veni-sanctificator"], "offertorium/orate-fratres" = ["offertorium/orate-fratres"], "offertorium/orate-fratres-pro-defunctis" = ["offertorium/orate-fratres-pro-defunctis"], "offertorium/rubrica-secretae" = ["offertorium/rubrica-secretae"], "praefatio/rubrica-praefatio" = ["praefatio/rubrica-praefatio"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/et-ideo-cum-angelis" = ["praefatio/et-ideo-cum-angelis"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/rubrica-agnus-dei" = ["communio/rubrica-agnus-dei"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/habete-vinculum-pacis" = ["communio/habete-vinculum-pacis"], "communio/rubrica-pax-defunctorum" = ["communio/rubrica-pax-defunctorum"], "communio/domine-sancte-pater" = ["communio/domine-sancte-pater"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/deus-pater-fons-et-origo" = ["communio/deus-pater-fons-et-origo"], "communio/agimus-tibi-deo-patri" = ["communio/agimus-tibi-deo-patri"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/sanguis-domini" = ["communio/sanguis-domini"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/haec-nos-communio" = ["communio/haec-nos-communio"], "communio/corpus-tuum-domine" = ["communio/corpus-tuum-domine"], "communio/lavabo-post-communionem" = ["communio/lavabo-post-communionem"], "conclusio/dimissio" = ["conclusio/dimissio"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "praefatio/praefatio-communis-sine-notis" = ["praefatio/praefatio-communis-sine-notis"], "praefatio/sanctus" = ["praefatio/sanctus"], "praefatio/adoramus-te-christe" = ["praefatio/adoramus-te-christe"], "praefatio/rubrica-osculum-libri" = ["praefatio/rubrica-osculum-libri"], "conclusio/dimissio-cantus" = ["conclusio/dimissio-cantus"], "communio/rubrica-preces-pro-pace" = ["communio/rubrica-preces-pro-pace"], "communio/preces-pro-rege-et-pace" = ["communio/preces-pro-rege-et-pace"], "communio/orationes-pro-rege-et-pace" = ["communio/orationes-pro-rege-et-pace"] } }]
+[[uses.states.cues]]
+unit = "praeparatio/psalmus-iudica-me"
+after = "Iudica me Deus et discerne"
+prints = "cum Gloria Patri"
+words_of = "roman/1570"
+[[uses.states.cues]]
+unit = "praeparatio/kyrie-et-preces"
+after = "Pater noster"
+[[uses.states.cues]]
+unit = "praeparatio/confiteor"
+after = "Confiteor"
+
+[[uses]]
+id = "burchard"
+title = "John Burchard’s Order of Mass, Rome 1502"
+sections = ["praeparatio", "evangelium", "offertorium", "oblatio", "praefatio", "canon", "communio", "conclusio"]
+section = "canon"
+layout_from = "roman"
+about = """
+The Order of Mass that John Burchard, papal master of ceremonies, had printed at Rome in 1502, in the reprint of
+J. Wickham Legg of 1904. It is a guide for priests with the prayers written out, and not a Missal. It was no act of a
+pope, so it stands by itself beside the Missal of 1570. No source seen says that the Missal was set from it.
+"""
+
+[[uses.states]]
+id = "1502"
+date = "1502-08-29"
+date_role = "printed"
+change = "Burchard writes down for priests what to say and do at Mass"
+detail = """
+Of the prayers that stand both here and in the Missal of 1570, forty are the same word for word and twenty-six have some changed words.
+Among the changes, "Orate fratres" speaks to "God almighty" here and to "God the Father almighty" in 1570. The two counts leave out spelling, crosses and slips of type.
+Burchard describes a priest with one server. He names no deacon and no incense in the Mass itself.
+"""
+texts = [{ id = "burchard-1502-ordo-missae", section_from = "native-path", slots = { "praeparatio/rubrica-ingressus" = ["praeparatio/rubrica-ingressus"], "praeparatio/in-nomine-patris" = ["praeparatio/in-nomine-patris"], "praeparatio/antiphona-introibo" = ["praeparatio/antiphona-introibo"], "praeparatio/rubrica-interessentes" = ["praeparatio/rubrica-interessentes"], "praeparatio/psalmus-iudica-me" = ["praeparatio/psalmus-iudica-me"], "praeparatio/antiphona-introibo-repetita" = ["praeparatio/antiphona-introibo-repetita"], "praeparatio/adiutorium-nostrum" = ["praeparatio/adiutorium-nostrum"], "praeparatio/confiteor" = ["praeparatio/confiteor"], "praeparatio/confiteor-coram-praelato" = ["praeparatio/confiteor-coram-praelato"], "praeparatio/misereatur-tui" = ["praeparatio/misereatur-tui"], "praeparatio/confiteor-ministri" = ["praeparatio/confiteor-ministri"], "praeparatio/misereatur-vestri" = ["praeparatio/misereatur-vestri"], "praeparatio/indulgentiam" = ["praeparatio/indulgentiam"], "praeparatio/versiculi-deus-tu-conversus" = ["praeparatio/versiculi-deus-tu-conversus"], "praeparatio/oratio-aufer-a-nobis" = ["praeparatio/oratio-aufer-a-nobis"], "praeparatio/rubrica-intelligibili-voce" = ["praeparatio/rubrica-intelligibili-voce"], "praeparatio/rubrica-ascendit-ad-altare" = ["praeparatio/rubrica-ascendit-ad-altare"], "praeparatio/oratio-oramus-te" = ["praeparatio/oratio-oramus-te"], "praeparatio/rubrica-osculum-altaris" = ["praeparatio/rubrica-osculum-altaris"], "praeparatio/rubrica-introitus" = ["praeparatio/rubrica-introitus"], "praeparatio/kyrie" = ["praeparatio/kyrie"], "praeparatio/rubrica-gloria" = ["praeparatio/rubrica-gloria"], "praeparatio/gloria" = ["praeparatio/gloria"], "praeparatio/rubrica-gloria-de-beata-virgine" = ["praeparatio/rubrica-gloria-de-beata-virgine"], "praeparatio/rubrica-gloria-dicenda" = ["praeparatio/rubrica-gloria-dicenda"], "praeparatio/rubrica-prophetia" = ["praeparatio/rubrica-prophetia"], "praeparatio/dominus-vobiscum-ad-collectam" = ["praeparatio/dominus-vobiscum-ad-collectam"], "praeparatio/rubrica-oratio-diei" = ["praeparatio/rubrica-oratio-diei"], "praeparatio/rubrica-altare-versum-ad-populum" = ["praeparatio/rubrica-altare-versum-ad-populum"], "praeparatio/rubrica-numerus-collectarum" = ["praeparatio/rubrica-numerus-collectarum"], "praeparatio/rubrica-lectiones" = ["praeparatio/rubrica-lectiones"], "evangelium/rubrica-missale-pro-evangelio" = ["evangelium/rubrica-missale-pro-evangelio"], "evangelium/munda-cor-meum" = ["evangelium/munda-cor-meum"], "evangelium/iube-domne-benedicere" = ["evangelium/iube-domne-benedicere"], "evangelium/rubrica-evangelium-sine-ministris" = ["evangelium/rubrica-evangelium-sine-ministris"], "evangelium/rubrica-osculum-evangelii" = ["evangelium/rubrica-osculum-evangelii"], "evangelium/credo" = ["evangelium/credo"], "evangelium/rubrica-credo" = ["evangelium/rubrica-credo"], "offertorium/dominus-vobiscum-ad-offertorium" = ["offertorium/dominus-vobiscum-ad-offertorium"], "offertorium/rubrica-offertorium" = ["offertorium/rubrica-offertorium"], "offertorium/rubrica-oblatio-populi" = ["offertorium/rubrica-oblatio-populi"], "offertorium/oratio-suscipe-sancte-pater" = ["offertorium/oratio-suscipe-sancte-pater"], "offertorium/oratio-deus-qui-humanae-substantiae" = ["offertorium/oratio-deus-qui-humanae-substantiae"], "offertorium/rubrica-aqua-defunctorum" = ["offertorium/rubrica-aqua-defunctorum"], "offertorium/oratio-offerimus-tibi-calicem" = ["offertorium/oratio-offerimus-tibi-calicem"], "offertorium/oratio-in-spiritu-humilitatis" = ["offertorium/oratio-in-spiritu-humilitatis"], "offertorium/oratio-veni-sanctificator" = ["offertorium/oratio-veni-sanctificator"], "offertorium/psalmus-lavabo" = ["offertorium/psalmus-lavabo"], "offertorium/oratio-suscipe-sancta-trinitas" = ["offertorium/oratio-suscipe-sancta-trinitas"], "offertorium/orate-fratres" = ["offertorium/orate-fratres"], "offertorium/suscipiat-dominus" = ["offertorium/suscipiat-dominus"], "offertorium/suscipiat-a-celebrante" = ["offertorium/suscipiat-a-celebrante"], "offertorium/rubrica-secretae" = ["offertorium/rubrica-secretae"], "praefatio/rubrica-praefatio" = ["praefatio/rubrica-praefatio"], "praefatio/dialogus-praefationis" = ["praefatio/dialogus-praefationis"], "praefatio/praefatio-communis" = ["praefatio/praefatio-communis"], "praefatio/sanctus" = ["praefatio/sanctus"], "canon/te-igitur" = ["canon/te-igitur"], "canon/memento-vivorum" = ["canon/memento-vivorum"], "canon/communicantes" = ["canon/communicantes"], "canon/rubrica-intorticium" = ["canon/rubrica-intorticium"], "canon/hanc-igitur" = ["canon/hanc-igitur"], "canon/quam-oblationem" = ["canon/quam-oblationem"], "canon/qui-pridie" = ["canon/qui-pridie"], "canon/simili-modo" = ["canon/simili-modo"], "canon/unde-et-memores" = ["canon/unde-et-memores"], "canon/supra-quae" = ["canon/supra-quae"], "canon/supplices" = ["canon/supplices"], "canon/memento-defunctorum" = ["canon/memento-defunctorum"], "canon/nobis-quoque" = ["canon/nobis-quoque"], "canon/per-quem" = ["canon/per-quem"], "canon/per-ipsum" = ["canon/per-ipsum"], "canon/concluding-response" = ["canon/concluding-response"], "communio/praeceptis-salutaribus" = ["communio/praeceptis-salutaribus"], "communio/pater-noster" = ["communio/pater-noster"], "communio/libera-nos" = ["communio/libera-nos"], "communio/pax-domini" = ["communio/pax-domini"], "communio/haec-commixtio" = ["communio/haec-commixtio"], "communio/agnus-dei" = ["communio/agnus-dei"], "communio/oratio-domine-qui-dixisti" = ["communio/oratio-domine-qui-dixisti"], "communio/pax-tecum" = ["communio/pax-tecum"], "communio/rubrica-pax-defunctorum" = ["communio/rubrica-pax-defunctorum"], "communio/agnus-dei-defunctorum" = ["communio/agnus-dei-defunctorum"], "communio/oratio-domine-fili-dei-vivi" = ["communio/oratio-domine-fili-dei-vivi"], "communio/oratio-perceptio-corporis" = ["communio/oratio-perceptio-corporis"], "communio/panem-caelestem" = ["communio/panem-caelestem"], "communio/domine-non-sum-dignus" = ["communio/domine-non-sum-dignus"], "communio/corpus-domini" = ["communio/corpus-domini"], "communio/quid-retribuam" = ["communio/quid-retribuam"], "communio/sanguis-domini" = ["communio/sanguis-domini"], "communio/quod-ore-sumpsimus" = ["communio/quod-ore-sumpsimus"], "communio/rubrica-communio-populi" = ["communio/rubrica-communio-populi"], "communio/corpus-tuum-domine" = ["communio/corpus-tuum-domine"], "communio/rubrica-ablutio-et-communio" = ["communio/rubrica-ablutio-et-communio"], "communio/dominus-vobiscum-ad-postcommunionem" = ["communio/dominus-vobiscum-ad-postcommunionem"], "communio/rubrica-postcommunio" = ["communio/rubrica-postcommunio"], "conclusio/dominus-vobiscum-ad-dimissionem" = ["conclusio/dominus-vobiscum-ad-dimissionem"], "conclusio/dimissio" = ["conclusio/dimissio"], "conclusio/oratio-super-populum" = ["conclusio/oratio-super-populum"], "conclusio/dimissio-defunctorum" = ["conclusio/dimissio-defunctorum"], "conclusio/oratio-placeat-tibi" = ["conclusio/oratio-placeat-tibi"], "conclusio/benedictio-finalis" = ["conclusio/benedictio-finalis"], "conclusio/rubrica-benedictio-coram-praelato" = ["conclusio/rubrica-benedictio-coram-praelato"], "conclusio/dominus-vobiscum-ad-ultimum-evangelium" = ["conclusio/dominus-vobiscum-ad-ultimum-evangelium"], "conclusio/ultimum-evangelium" = ["conclusio/ultimum-evangelium"], "conclusio/rubrica-recessus" = ["conclusio/rubrica-recessus"] } }]
+
+[[comparisons]]
+left = "gregorian/hadrianum"
+right = "roman/1570"
+
+[[comparisons]]
+left = "paris/1481"
+right = "roman/1570"
+
+[[comparisons]]
+left = "liege/1499"
+right = "roman/1570"
+
+[[comparisons]]
+left = "tarazona/1500"
+right = "roman/1570"
+
+[[comparisons]]
+left = "bremen/1511"
+right = "roman/1570"
+
+[[comparisons]]
+left = "gilbertine/woolley"
+right = "roman/1570"
+
+[[comparisons]]
+left = "roman/1570"
+right = "dominican/1550"
+
+[[comparisons]]
+left = "roman/1604"
+right = "dominican/1604"
+
+[[comparisons]]
+left = "roman/1604"
+right = "cistercian/1606"
+
+[[comparisons]]
+left = "roman/1634"
+right = "cistercian/1657"
+
+[[comparisons]]
+left = "chaldean/1901"
+right = "syro-malabar/1906"
+
+[[comparisons]]
+left = "roman-milan/1474"
+right = "roman/1570"
+
+[[comparisons]]
+left = "roman-milan/1474"
+right = "krakow/1532"
+
+[[comparisons]]
+left = "mainz/1458"
+right = "roman-milan/1474"
+
+[[comparisons]]
+left = "mainz/1458"
+right = "roman/1570"
+
+[[comparisons]]
+left = "mainz/1458"
+right = "krakow/1484"
+
+[[comparisons]]
+left = "roman-milan/1474"
+right = "krakow/1484"
+
+[[comparisons]]
+left = "krakow/1484"
+right = "roman/1570"
+
+# Milan, England and Burchard beside their neighbours. A difference between two uses is not a change in time.
+[[comparisons]]
+left = "ambrosian/1902"
+right = "roman/1570"
+
+[[comparisons]]
+left = "sarum/crawford"
+right = "york/printed"
+
+[[comparisons]]
+left = "york/printed"
+right = "hereford/1502"
+
+[[comparisons]]
+left = "sarum/crawford"
+right = "roman/1570"
+
+[[comparisons]]
+left = "burchard/1502"
+right = "roman/1570"

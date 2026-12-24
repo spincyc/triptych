@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-reading-b10fab00"
+edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The identified 1712 printed text is public domain in the United States by expiration of its publication term. The Bayerische Staatsbibliothek digital images are supplied under No Copyright - Non-Commercial Use Only 1.0, https://rightsstatements.org/vocab/NoC-NC/1.0/ ; this is a rights statement, not a Creative Commons license. Noncommercial copying and redistribution retain that condition and attribution: München, Bayerische Staatsbibliothek, Res/2 Liturg. 182, bsb10869665. These source images and their derivative are excluded from Triptych’s CC BY 4.0 license. No unrestricted image reuse is asserted; the image condition is distinct from the public-domain historical Latin."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/10869665bsb"
+provenance = "Bounded 115-unit reading of the Order of Mass with the prefaces and the Canon in the Ambrosian Missal of Cardinal Giuseppe Archinto (Milan 1712). Two AI readers read the page images, each without sight of the other’s reading; the two readings were compared word by word and every place where they differed was looked at again on the enlarged image. The review receipt is src/sources/inventories/eucharistic-books/support/ambrosian-1712-ordo-missae-review.json. No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "b10fab00240787cbc791b2dd530fb7ebd5038438327dfbc2bc3acff4662d4f45"
+byte_size = 31761
+path = "src/sources/works/archdiocese-of-milan/missale-ambrosianum/editions/milan-de-sirturis-1712/artifacts/ordo-reading-b10fab00/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordo-pages-bcbcc9f6"
+transformation = "Render the 115-unit reading into 309 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as reading, direction or heading."

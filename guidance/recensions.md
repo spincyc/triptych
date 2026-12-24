@@ -305,8 +305,9 @@ What can be measured about the distance itself is narrower and comes from
 | `reslotted` | 8 |
 | `renamed` | 3 |
 | `moved` | 3 |
-| `replaced` | 2 |
-| Departures recorded at the 1962 edition against that state | 4 (1 `added`, 3 `unrecorded`) |
+| `replaced` | 3 |
+| `added` | 1 |
+| Departures recorded at the act of 1959 against that state | 2 `replaced` |
 
 **Twenty of thirty-eight modelled units — 53 % — do not survive the reform.**
 
@@ -412,9 +413,9 @@ exists to prevent. The mechanical ambiguity is closed: `stands_before` is a
 nonempty unique list of act ids, and the primary departure and every `also` row
 may carry an optional `act`, each resolved against the same act inventory. That
 row field names the act-history station or attribution record for the claim. It
-does not turn an `unrecorded` difference into a proved causal instrument:
-`editio-typica-1962` may be the station at which a difference is inventoried
-while the basis still says that no promulgating act was found. An unset `act`
+does not turn an `unrecorded` difference into a proved causal instrument: a later
+book may be the station at which a difference is inventoried while the basis still
+says that no promulgating act was found. An unset `act`
 is the honest representation when no station has been established.
 
 There are also at least two states here worth carrying and not one. The state
@@ -516,8 +517,7 @@ whose row count and whose output count moved together would not be a projection.
 
 The six rows carry six further kinds under `also`, so **twelve departure claims
 in six rows** — three `moved`, one `renamed`, one `added` and one `absent` as
-primaries, and two `reslotted`, two `renamed`, one `replaced` and one
-`unrecorded` beneath them.
+primaries, and two `reslotted`, two `renamed` and two `replaced` beneath them.
 
 ### 9.4 The direction, verified rather than assumed
 

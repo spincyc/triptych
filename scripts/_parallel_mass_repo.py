@@ -10,6 +10,10 @@ Builds `spincyc/acta-missalis` as a single bare Git repository combining:
     THIRD_PARTY.md.
   - `acts/latin-missal/*`, `acts/eastern-liturgies/*`, & `acts/roman-holy-week/*`
     (+ compatibility aliases `typica`, `exempt-uses`) and `act/<slice>/<act-id>` tags.
+  - `mass/<use>`: the text of the Mass, one commit for each act that changed its
+    words, rubrics or order, and nothing else in the diff (`_act_history_mass`);
+    `mass/<use>/<state>` tags each state. `main` is `mass/roman` instead of the
+    act DAG if `PUBLISHED_ACT_BRANCHES` names another branch for that DAG.
   - `version/<id>` & `witness/<id>` tags for checked native-book constituents,
     preserving every independently verified `eucharistic-text-parentage` DAG.
   - `lineage/<chain-id>` tips for every verified multi-commit lineage chain.
@@ -37,6 +41,7 @@ import subprocess
 import sys
 import tempfile
 
+import _act_history_mass as mass_history
 import _eucharistic_history as eucharistic_history
 import _eucharistic_stages as eucharistic_stages
 import _eucharistic_texts as eucharistic_texts
@@ -437,7 +442,10 @@ def _render_main_readme(
     diff_pairs: list[dict],
     act_tool,
     skipped_text_sets: list[dict] | None = None,
+    mass_plan: mass_history.Plan | None = None,
 ) -> bytes:
+    act_main = eucharistic_history.PUBLISHED_ACT_BRANCHES["latin-missal"] if mass_plan is not None else "main"
+    mass_main = act_main != "main"
     taxonomy = catalogue_payload.get("tradition_taxonomy") or {}
     stage_history = catalogue_payload.get("stage_history") or {}
     traditions = stage_history.get("traditions", [])
@@ -493,6 +501,7 @@ def _render_main_readme(
         "> record of work is `spincyc/triptych`, where non-rewrite history discipline applies",
         "> undiminished.",
         "",
+        *(mass_plan.guide(main=mass_main) if mass_plan is not None else []),
         "## At a Glance",
         "",
         f"- **Mapped Liturgical Traditions:** {len(traditions)} across {len(taxonomy.get('rite_families', []))} rite families and {len(taxonomy.get('regions', []))} geographic regions",
@@ -500,7 +509,7 @@ def _render_main_readme(
         f"- **Checked Original-Language Native Editions:** {len(versions_info)} (`version/*`, `witness/*`, and `{ATLAS_BRANCH}:editions/`)",
         f"- **Evidence-Backed Multi-Commit Lineage Chains:** {len(lineage_branches)} (`lineage/*`)",
         f"- **Bounded Reconstructions & Text Sets:** {len(reconstructions_info)} (`reconstruction/*`)",
-        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`main`, "
+        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`{act_main}`, "
         + ", ".join(f"`acts/{sid}/*`" for sid, _, _, _ in act_slices)
         + ")",
         f"- **Bounded Witness Comparisons:** {len(catalogue_payload.get('comparisons', []))} (`{ATLAS_BRANCH}:atlas/comparisons.json`)",
@@ -553,7 +562,8 @@ def _render_main_readme(
             side_note = f" + {side_count} interim/sibling `typica--*` branch stations" if side_count > 0 else ""
             main_act_summary = (
                 f"Promulgated Roman Missal act-history DAG ({len(main_reachable)} individual promulgation commits "
-                f"on `main`, {main_dates[0][:4]}–{main_dates[-1][:4]}{side_note}; exact alias `acts/latin-missal/typica`)"
+                f"on `{act_main}`, {main_dates[0][:4]}–{main_dates[-1][:4]}{side_note}"
+                + ("; exact alias `acts/latin-missal/typica`)" if not mass_main else ")")
             )
         elif lm_typica:
             lm_dates = sorted(str(a["date"]) for a in lm_typica)
@@ -603,7 +613,13 @@ def _render_main_readme(
         "",
         "| Ref / Path | Contents |",
         "| --- | --- |",
-        f"| `main` (default `HEAD`) | {main_act_summary}, carrying this guide (`README.md`), `LICENSE`, and `THIRD_PARTY.md` identically on every commit so diffs stay purely liturgical |",
+        *([f"| `main` (default `HEAD`) | {main_act_summary}, carrying this guide (`README.md`), `LICENSE`, and `THIRD_PARTY.md` identically on every commit so diffs stay purely liturgical |"]
+          if not mass_main else [
+              "| `main` (default `HEAD`) | The text of the Roman Mass from 1570: one commit for each act that changed it. The same commits as `mass/roman` |",
+              f"| `acts/latin-missal/typica` | {main_act_summary} |",
+          ]),
+        *(["| `mass/<use>` & `mass/<use>/<state>` (tags) | The text of the Mass in each use, one commit for each state that changed it, in one comparison form: a line that differs is a word, a rubric or a place that differs |"]
+          if mass_plan is not None else []),
         f"| [`{ATLAS_BRANCH}`]({REPO_URL}/tree/{ATLAS_BRANCH}) | Chronological stage atlas (`atlas/`) and browseable checked original-language texts (`editions/<rite-family>/<id>/`) |",
         f"| `acts/latin-missal/<line>` | {lm_slice_desc} |",
     ]
@@ -700,10 +716,10 @@ def _render_main_readme(
         "# Walk verified multi-commit lineage chains:",
         *(f"git log --stat -p lineage/{cid}" for cid in sorted(lineage_branches)),
         "",
-        "# Inspect promulgated Roman Missal history on `main`, divergence with `usus-antiquior`, and 1955 Holy Week rename detection:",
-        "git log --oneline --graph main acts/latin-missal/usus-antiquior",
+        f"# Inspect promulgated Roman Missal history on `{act_main}`, divergence with `usus-antiquior`, and 1955 Holy Week rename detection:",
+        f"git log --oneline --graph {act_main} acts/latin-missal/usus-antiquior",
         "git show -M act/latin-missal/maxima-redemptionis-1955",
-        "git merge-base main acts/latin-missal/usus-antiquior",
+        f"git merge-base {act_main} acts/latin-missal/usus-antiquior",
         "```",
         "",
     ])
@@ -882,6 +898,21 @@ def _stream_commit(
     stream.extend(b"\n")
 
 
+def _all_blobs(repo: Path) -> dict[str, bytes]:
+    """Every blob in one `cat-file` process instead of one process each."""
+    listed = _git(repo, "cat-file", "--batch-all-objects", "--batch-check=%(objecttype) %(objectname)").decode().splitlines()
+    wanted = [line.split()[1] for line in listed if line.startswith("blob ")]
+    raw = _git(repo, "cat-file", "--batch", input=("\n".join(wanted) + "\n").encode()) if wanted else b""
+    blobs: dict[str, bytes] = {}
+    at = 0
+    while at < len(raw):
+        end = raw.index(b"\n", at)
+        oid, _, size = raw[at:end].decode().split()
+        blobs[oid] = raw[end + 1:end + 1 + int(size)]
+        at = end + 2 + int(size)
+    return blobs
+
+
 def _scan_staged_repository(
     repo: Path,
     allowed_text_hashes: set[str],
@@ -914,14 +945,20 @@ def _scan_staged_repository(
                 raise PublishRepoError(f"branch {ref} is missing required root file {required}")
 
     # 2. Inspect EVERY distinct (blob_oid, path, ref_kind) across all commits.
-    checked_blobs: dict[str, bytes] = {}
+    checked_blobs = _all_blobs(repo)
+    subjects = dict(
+        line.split(" ", 1) for line in _git(repo, "log", "--all", "--format=%H %s").decode("utf-8", errors="replace").splitlines()
+        if " " in line
+    )
+    # `mass/*` text is proved against its own plan by `mass_history.scan`.
+    mass_commits = set(_git(
+        repo, "rev-list", "--ignore-missing", "--glob=refs/heads/mass/", "--glob=refs/tags/mass/"
+    ).decode("utf-8").split()) if any(ref.startswith("refs/heads/mass/") for ref in ref_map) else set()
     text_blobs_checked = 0
     act_unit_blobs_checked = 0
     withheld_banners_verified = 0
 
     def read_blob(oid: str) -> bytes:
-        if oid not in checked_blobs:
-            checked_blobs[oid] = _git(repo, "cat-file", "blob", oid)
         return checked_blobs[oid]
 
     seen_commits: set[str] = set()
@@ -930,9 +967,10 @@ def _scan_staged_repository(
         if not commit_oid or commit_oid in seen_commits:
             continue
         seen_commits.add(commit_oid)
-        subject = _git(repo, "show", "-s", "--format=%s", commit_oid).decode("utf-8", errors="replace").strip()
+        subject = subjects.get(commit_oid, "").strip()
         is_act_commit = not (
-            subject.startswith("Atlas:")
+            commit_oid in mass_commits
+            or subject.startswith("Atlas:")
             or "[witness]" in subject
             or "[reconstruction]" in subject
         )
@@ -1022,12 +1060,13 @@ def verify_gc_and_commit_graph(repo: Path) -> dict:
                     f"date-order traversal out of chronological order on {refname}: "
                     f"{earlier_subj!r} ({earlier_ts}) precedes {later_subj!r} ({later_ts})"
                 )
-        first_date = parsed[0][1].split("  ", 1)[0]
-        last_date = parsed[-1][1].split("  ", 1)[0]
+        first_date, last_date = (re.split(r"  |: ", row[1], maxsplit=1)[0] for row in (parsed[0], parsed[-1]))
         return f"verified ({first_date} .. {last_date}, {len(parsed)} commits)"
 
     refs = _git(repo, "for-each-ref", "--format=%(refname)").decode("utf-8").splitlines()
     main_date_order_check = _check_date_order("refs/heads/main")
+    if "refs/heads/acts/latin-missal/typica" in refs:
+        _check_date_order("refs/heads/acts/latin-missal/typica")
     date_order_check = "skipped"
     if "refs/heads/acts/roman-holy-week/typica" in refs:
         subjects = _git(
@@ -1242,6 +1281,16 @@ def _build_into_stage(
             "parents": parent_ids,
         })
 
+    # How the Mass itself changed: planned from the same verified payloads.
+    mass_plan: mass_history.Plan | None = None
+    if (root / mass_history.INVENTORY).is_file():
+        mass_plan = mass_history.make_plan(
+            root,
+            payloads={row["id"]: payload for row, payload, _, _ in versions},
+            receipts={(row["id"], one["version_id"]): one["path"] for row, _, _, found in versions for one in found},
+        )
+        third_party_bytes += mass_plan.notices  # the act commits may carry the same text
+
     unified_readme_bytes = _render_main_readme(
         catalogue_payload=catalogue_payload,
         git_repo=git_repo,
@@ -1251,7 +1300,12 @@ def _build_into_stage(
         diff_pairs=[],
         act_tool=act_tool,
         skipped_text_sets=skipped_text_sets,
+        mass_plan=mass_plan,
     )
+    # The site and this emitter read one constant, so their links cannot disagree.
+    mass_main = mass_plan is not None and eucharistic_history.PUBLISHED_ACT_BRANCHES["latin-missal"] != "main"
+    if mass_main:
+        mass_plan.land(unified_readme_bytes)
 
     # Pass 1 fast-import: emit `main` (promulgated Roman Missal DAG), all act slices,
     # reconstructions, version branches, lineage chains, and tags.
@@ -1278,6 +1332,8 @@ def _build_into_stage(
         )
         act_marks: dict[str, int] = {}
         act_ts: dict[str, int] = {}
+        # The checked text of the Mass goes with the act that made it, where the inventory says so.
+        mass_text = mass_plan.on_acts(slice_id, {one: list(acts[one].get("parents", [])) for one in order}) if mass_plan else {}
 
         for act_id in order:
             act = acts[act_id]
@@ -1293,7 +1349,7 @@ def _build_into_stage(
             # Keep unified scholar's README byte-identical on every commit of `main`
             # so individual missal promulgations show zero README diff noise.
             if "README.md" in raw_tree:
-                if slice_id == main_slice_id and act["line"] == main_line_id:
+                if not mass_main and slice_id == main_slice_id and act["line"] == main_line_id:
                     raw_tree["README.md"] = unified_readme_bytes.decode("utf-8")
                 else:
                     root_line = lines_map[act["line"]]
@@ -1303,11 +1359,16 @@ def _build_into_stage(
             }
             tree_bytes["LICENSE"] = license_bytes
             tree_bytes["THIRD_PARTY.md"] = third_party_bytes
+            text_files, text_notes = mass_text.get(act_id, ({}, []))
+            if tree_bytes.keys() & text_files.keys():
+                raise PublishRepoError(f"{act_id}: Mass text would overwrite {sorted(tree_bytes.keys() & text_files.keys())}")
+            tree_bytes |= text_files
 
             mark = next_mark
             next_mark += 1
             act_marks[act_id] = mark
-            msg = _published_act_commit_message(act, kinds_used[act_id], acts, slice_id, act_tool).encode("utf-8")
+            msg = _published_act_commit_message(act, kinds_used[act_id], acts, slice_id, act_tool)
+            msg = (msg + "".join(f"{note}\n" for note in text_notes)).encode("utf-8")
             _stream_commit(
                 stream,
                 ref=f"refs/tags/act/{slice_id}/{act_id}",
@@ -1330,7 +1391,7 @@ def _build_into_stage(
                 act_branches_created.append(f"acts/{slice_id}/{ref_suffix}")
 
         # Point default branch `refs/heads/main` directly at the promulgated Roman Missal DAG tip.
-        if slice_id == main_slice_id and main_line_id in branch_tips:
+        if not mass_main and slice_id == main_slice_id and main_line_id in branch_tips:
             main_tip_act_id = branch_tips[main_line_id]
             stream.extend(f"reset refs/heads/main\nfrom :{act_marks[main_tip_act_id]}\n\n".encode("utf-8"))
 
@@ -1491,6 +1552,13 @@ def _build_into_stage(
         if tip in version_marks:
             stream.extend(f"reset refs/heads/lineage/{chain_id}\nfrom :{version_marks[tip]}\n\n".encode("utf-8"))
 
+    # --- 3d. How the Mass changed: `mass/*`, and `main` as the Roman text ---
+    if mass_plan is not None:
+        next_mark, latest = mass_plan.emit(
+            stream, next_mark, stream_commit=_stream_commit, epoch=chronological_epoch,
+            main="refs/heads/main" if mass_main else None)
+        max_ts = max(max_ts, latest)
+
     stream.extend(b"done\n")
     _git(stage, "fast-import", "--quiet", "--date-format=raw", input=bytes(stream))
 
@@ -1602,7 +1670,10 @@ def _build_into_stage(
             "comparisons": len(catalogue_payload.get("comparisons", [])),
             "relationships": len(catalogue_payload.get("relationships", [])),
             "diff_pairs": len(diff_pairs),
+            "mass_branches": len(mass_plan.branches) if mass_plan else 0,
+            "mass_states": len(mass_plan.tags) if mass_plan else 0,
         },
+        "mass_text": mass_history.summary(mass_plan) if mass_plan else None,
         "git_repository": git_repo,
         "skipped_text_sets": skipped_text_sets,
         "versions": sorted(versions_info, key=lambda item: item["id"]),
@@ -1651,6 +1722,8 @@ def _build_into_stage(
     # 5. Mandatory integrity and zero-leak verification BEFORE installing.
     _git(stage, "fsck", "--strict")
     leak_scan = _scan_staged_repository(stage, allowed_text_hashes, act_tool)
+    if mass_plan is not None:
+        leak_scan["mass_text"] = mass_history.scan(stage, mass_plan, _git)
 
     # Collect final ref counts and SHAs.
     final_head, final_refs_text = _repo_ref_snapshot(stage)
@@ -1681,6 +1754,7 @@ def _build_into_stage(
         "version_branches": len(versions_info),
         "witness_tags": len(versions_info),
         "lineage_branches": sorted(lineage_branches.keys()),
+        "mass_branches": sorted(mass_plan.branches) if mass_plan else [],
         "reconstruction_branches": len(reconstructions_info),
         "skipped_text_sets": skipped_text_sets,
         "editions_on_atlas": len(editions_trees),

@@ -1,0 +1,2800 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "ambrosian-1902-ordo-missae",
+  "title": "Ambrosian Missal of 1902, read in the edition of A. Ratti and M. Magistretti (Milan 1913): the Order of Mass with the prefaces and the Canon",
+  "scope": "The Order of Mass with the prefaces and the Canon in the Ambrosian Missal of 1902, as A. Ratti and M. Magistretti printed it in 1913 in the column \"Edit. Typica\": pp. 233-248 of the edition of 1913, right column, from the title \"Ordinarium Missae\", p. 233 to the last Gospel, p. 248. It has 114 units, with prayers and directions on separate lines. The Canon is part of this book, between the Preface and the introduction to the Lord’s Prayer. The Missal of 1902 itself was not seen. The text is that of the right column of the edition of 1913, which has misprints of its own; they are kept and noted. The left column gives the book of 1751 and is not read here. Where a page prints only first words, or cuts an ending short, only those words are given (1 unit). Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber",
+  "stage_ids": [
+    "ambrosian-1902"
+  ],
+  "catalogue_witness_ids": [
+    "western:ambrosian-1751-1902"
+  ],
+  "components": [
+    "ordinary",
+    "anaphoras",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The left column, with the book of 1751",
+    "The Mass of Holy Thursday with its own Canon, pp. 216-223",
+    "The editors’ notes, line numbers and running numbers, and the heading that stands over both columns",
+    "All other parts of the edition of 1913"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Published 1902; read here in the edition of 1913",
+    "start_year": 1902,
+    "end_year": 1902,
+    "evidence": [
+      {
+        "source_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.title-page",
+        "locus": "Title page: Missale Ambrosianum duplex (proprium de tempore) editt. Puteobonellianae et typicae (1751-1902) cum critico commentario continuo ex manuscriptis schedis Ant. M. Ceriani ediderunt A. Ratti ... M. Magistretti ... Mediolani, typis R. Ghirlanda, A.D. MCMXIII."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/ambrosian-1902-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/ambrosian-1902-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "milan-1902-edition-1913-pages",
+      "edition_id": "edition.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex",
+      "artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "scope_pages": [
+        [
+          2,
+          17
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile",
+          "locus": "Page file pp. 2-17: every registered unit is read from its first to its last word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.in-nomine-patris",
+      "slot": "in-nomine-patris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "in-nomine-patris"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-in-nomine-patris",
+      "text_sha256": "2fb243fc1120eb259d6f0d5ef3c2f08b1ea6076fd7236beb2277609627162988",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.antiphona-introibo",
+      "slot": "antiphona-introibo",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "antiphona-introibo"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-antiphona-introibo",
+      "text_sha256": "5a5fe7249636b66348f88c397db95b782559b11e1aa11cbe6786b13b9832f389",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-versiculus-confitemini",
+      "text_sha256": "b6633c1156ad5f3c0fa39ce51cc4f9330d3aef1e0c69193ce70a51906f503b6f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confessio",
+      "slot": "rubrica-confessio",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confessio"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rubrica-confessio",
+      "text_sha256": "4cab5f20b3059b643f36c8d0826850461a9196188004cd8c5f45cb29415e9278",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-confiteor",
+      "text_sha256": "913f1c065626f324592ca09bf4a691e7b0e0bef67b1e094ced44744545698a90",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-tui",
+      "slot": "misereatur-tui",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-tui"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-misereatur-tui",
+      "text_sha256": "9cc25642c225f0415d543ed01f512011eee97458c0d4ace1f4f7615df271e48f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-confiteor-ministrorum",
+      "slot": "rubrica-confiteor-ministrorum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-confiteor-ministrorum"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rubrica-confiteor-ministrorum",
+      "text_sha256": "16c5b9eb79e75eb9b654a0c22ac898f9452584bb6ac447d1ee44df69121afeb2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-misereatur-vestri",
+      "text_sha256": "f60b95e47f32362dabf44539a4ebc03c645fe27c2e7027f65aca6f1f6718fb85",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-indulgentiam",
+      "text_sha256": "679d45f30145d2768dccc9658551395c7d26b089116c0bcb990140ca3ecfe680",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-adiutorium-nostrum",
+      "text_sha256": "96eb97efb884f7c5cd29d5f88a3a7c3bf878f6d762f94e144f28413d327caf0f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.sit-nomen-domini",
+      "slot": "sit-nomen-domini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "sit-nomen-domini"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-sit-nomen-domini",
+      "text_sha256": "2b3c199ad8d401d5fcdf52a9269ddebda66b4a44b7eaf3c80319dd3c663e48a2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rogo-te-altissime",
+      "slot": "rogo-te-altissime",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rogo-te-altissime"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rogo-te-altissime",
+      "text_sha256": "7d64eeffa6bb88f54674eb0584a89e112315a4d26f6eb76c5306d50940a776c6",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.oramus-te",
+      "slot": "oratio-oramus-te",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-oramus-te"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-oratio-oramus-te",
+      "text_sha256": "b8c7c23e234448bb6f57f3902d14e86ae589a958e65605b2312ccadd8cd2fc52",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.incensum-ab-illo-benedicaris",
+      "slot": "oratio-ab-illo-benedicaris",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-ab-illo-benedicaris"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-oratio-ab-illo-benedicaris",
+      "text_sha256": "6d6d287aee25801506a3a7f6b99cff23f419a6570cde7cab82b1eb3180633915",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rubrica-introitus",
+      "text_sha256": "fd8af3bdab6f52c2bdb27656cd6febf34af9075c5402b9574fc8321ab8eff2c9",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ante-gloriam",
+      "slot": "dominus-vobiscum-ante-gloriam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ante-gloriam"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-dominus-vobiscum-ante-gloriam",
+      "text_sha256": "751e39300adaaa4744ce586c2f2499440ce457b6b8b5b5db0a711bad00c14a00",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-gloria",
+      "slot": "rubrica-gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-gloria"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rubrica-gloria",
+      "text_sha256": "d69dbeef588640ae65caae0400e40f3e9a46d1ad7acaecfdce850cd433f6b7c0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-gloria",
+      "text_sha256": "97952481d284b197de0f613ecf5df45263d70ea85519ef6a152cd3c577d564a7",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.kyrie-post-gloriam",
+      "slot": "kyrie-post-gloriam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "kyrie-post-gloriam"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-kyrie-post-gloriam",
+      "text_sha256": "b2bb68f017e9a549b95684761ac4c80ad8ac1a1286712b3068946f633187f8ac",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.dominus-vobiscum-ad-collectam",
+      "slot": "dominus-vobiscum-ad-collectam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "dominus-vobiscum-ad-collectam"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-dominus-vobiscum-ad-collectam",
+      "text_sha256": "52c95ba1d7d97c432caf3a10f44fc17be63060bef8eeeb931e227c11da870256",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.benedictio-ad-lectionem",
+      "slot": "benedictio-ad-lectionem",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "benedictio-ad-lectionem"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-benedictio-ad-lectionem",
+      "text_sha256": "fe48199852f9d03caa0f8d9d74790552cb4ddd948b58912e483c5790fb46cb98",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.benedictio-ad-epistolam",
+      "slot": "benedictio-ad-epistolam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "benedictio-ad-epistolam"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-benedictio-ad-epistolam",
+      "text_sha256": "62c21a6229fdfdcefb62216b4331ca181f53c9080a43c25baeb42585067127f6",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-lectiones",
+      "slot": "rubrica-lectiones",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-lectiones"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praeparatio-rubrica-lectiones",
+      "text_sha256": "f02d4bd9e7a8bac136ce32a7c3b7bbdb89ae18c98c5632982daa57636228bb5d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.munda-cor-meum",
+      "slot": "munda-cor-meum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "munda-cor-meum"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-munda-cor-meum",
+      "text_sha256": "0ec651f4c01a237bbe97d953510b82c761b2717b1c204e383643c06c06163852",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-pronuntiandum",
+      "slot": "rubrica-evangelium-pronuntiandum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-pronuntiandum"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-rubrica-evangelium-pronuntiandum",
+      "text_sha256": "ea7e24146e2fb826d44c67e913d9a46cd1ed7206af1cce889912b6d12b4eea07",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.iube-domne",
+      "slot": "iube-domne-benedicere",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "iube-domne-benedicere"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-iube-domne-benedicere",
+      "text_sha256": "3fa47308f20a70a9078625fc61d092158a070a73d9922faef65f58c158009012",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-evangelium-lectum",
+      "slot": "rubrica-evangelium-lectum",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-evangelium-lectum"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-rubrica-evangelium-lectum",
+      "text_sha256": "5aed988c7e7df41fe9e5ba134fc376f3b27375784b3ff18bca88cf61dcb68ac8",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.per-evangelica-dicta",
+      "slot": "per-evangelica-dicta",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "per-evangelica-dicta"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-per-evangelica-dicta",
+      "text_sha256": "6adf8f575b6777f93c42de48648e71c3d1aeb4e10e7eed2829e4e301f298994e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-de-rubricis-generalibus",
+      "slot": "rubrica-de-rubricis-generalibus",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-de-rubricis-generalibus"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-rubrica-de-rubricis-generalibus",
+      "text_sha256": "49fcf1ea0edb013cee30958b08e1c82428e74a4c49e1e2d8cb6dc8a9487d9fbe",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.kyrie-post-evangelium",
+      "slot": "kyrie-post-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "kyrie-post-evangelium"
+      ],
+      "source_order": 30,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-kyrie-post-evangelium",
+      "text_sha256": "0497df62ef4809b1172b99ef1f6926658fdd6c3693ff617b9a67d6a32289108a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.antiphona-post-evangelium",
+      "slot": "antiphona-post-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "antiphona-post-evangelium"
+      ],
+      "source_order": 31,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-antiphona-post-evangelium",
+      "text_sha256": "d3143b03148776464457183ce7e66a702b2c38047c2db9020f62c0dfd873516e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.pacem-habete",
+      "slot": "pacem-habete",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "pacem-habete"
+      ],
+      "source_order": 32,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-pacem-habete",
+      "text_sha256": "4ecd0ad164b0c3ff72db2ece2717b4317fddc7896f43b07e24537c17247f1031",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.super-sindonem",
+      "slot": "super-sindonem",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "super-sindonem"
+      ],
+      "source_order": 33,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-super-sindonem",
+      "text_sha256": "95b201c712a207aed847e6697652ab1f4673d0477d32df1cadaa86aab9e292f5",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.titulus-offertorii",
+      "slot": "titulus-offertorii",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "titulus-offertorii"
+      ],
+      "source_order": 34,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-titulus-offertorii",
+      "text_sha256": "9c2569a7bbb66df97bbc4aacdca363cd0ecc7b2cb124cbd7dc1e725c2d0f4006",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-hunc-panem",
+      "slot": "suscipe-hunc-panem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipe-hunc-panem"
+      ],
+      "source_order": 35,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-suscipe-hunc-panem",
+      "text_sha256": "86f464cff6048fc4118535daa714bf1d70379b69364e1a50655c47587bd0bf9d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.de-latere-christi",
+      "slot": "de-latere-christi",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "de-latere-christi"
+      ],
+      "source_order": 36,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-de-latere-christi",
+      "text_sha256": "97b881439894efa34886c2552f415b9fa3b5e1f38441909af46ca684b2dc2032",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-hunc-calicem",
+      "slot": "suscipe-hunc-calicem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "suscipe-hunc-calicem"
+      ],
+      "source_order": 37,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-suscipe-hunc-calicem",
+      "text_sha256": "43cc86c42bb4e6df84ebb9190e17d99ed254fa934bc6a545f458297fbddee480",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.omnipotens-sempiterne-deus-placabilis",
+      "slot": "omnipotens-sempiterne-deus-placabilis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "omnipotens-sempiterne-deus-placabilis"
+      ],
+      "source_order": 38,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-omnipotens-sempiterne-deus-placabilis",
+      "text_sha256": "7d5f840dd51ffcf873d1f549fe3649b2ca1d5bf42c6d42560b975bea717d3b5d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.et-suscipe-pro-ecclesia",
+      "slot": "et-suscipe-pro-ecclesia",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "et-suscipe-pro-ecclesia"
+      ],
+      "source_order": 39,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-et-suscipe-pro-ecclesia",
+      "text_sha256": "4cfe1cc3bdaee85f37c31af23506b2c52f960330c916ee495039157c48ebe09c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 40,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "c74d0abc5dd909f7affa295e7644130196bd309e6c20cd698d40b0a3dc137b47",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.et-suscipe-pro-emundatione",
+      "slot": "et-suscipe-pro-emundatione",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "et-suscipe-pro-emundatione"
+      ],
+      "source_order": 41,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-et-suscipe-pro-emundatione",
+      "text_sha256": "9b884e2e8fc8636c5fcbf9aadef86016f00fa586b9014c10d959a0a206f72406",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.benedictio-dei-omnipotentis",
+      "slot": "benedictio-dei-omnipotentis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "benedictio-dei-omnipotentis"
+      ],
+      "source_order": 42,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-benedictio-dei-omnipotentis",
+      "text_sha256": "038447201b2c9f7199ce2a2f421063051ced46038ee05f402a285b33f9f2b5c1",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.per-intercessionem",
+      "slot": "oratio-per-intercessionem",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-per-intercessionem"
+      ],
+      "source_order": 43,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-oratio-per-intercessionem",
+      "text_sha256": "e71731ff03554066d4b3fd4625801d5cfcbd548c4a9326ce08c52c9d89f135d5",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.incensum-istud",
+      "slot": "oratio-incensum-istud",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-incensum-istud"
+      ],
+      "source_order": 44,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-oratio-incensum-istud",
+      "text_sha256": "b1ecbbbdecd77d829f3dde9fd2b5a1f5606f847cc505bc583a3a6c7ba066108c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.dirigatur-domine",
+      "slot": "psalmus-dirigatur",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "psalmus-dirigatur"
+      ],
+      "source_order": 45,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          6,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-psalmus-dirigatur",
+      "text_sha256": "ac949615c85eb9f93951c62b936d63d6e830ca50ac99e6f7825e858bd24c69c0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.ecce-odor-sanctorum",
+      "slot": "ecce-odor-sanctorum",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "ecce-odor-sanctorum"
+      ],
+      "source_order": 46,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-ecce-odor-sanctorum",
+      "text_sha256": "934b5ebfd456b215356505e28975aa8572874485a257bb40e8cdccdf48802589",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.rubrica-offertorium",
+      "slot": "rubrica-offertorium",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "rubrica-offertorium"
+      ],
+      "source_order": 47,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-rubrica-offertorium",
+      "text_sha256": "67216aca5e300f2e6ca6cb241e3a0957dbaafdab9a08171b25a556d0a756481c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.titulus-symboli",
+      "slot": "titulus-symboli",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "titulus-symboli"
+      ],
+      "source_order": 48,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-titulus-symboli",
+      "text_sha256": "89b8e9b8009ba2e90ab43672e009245e50e2f927c8769dd1357e39efb1ae8110",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.rubrica-credo",
+      "slot": "rubrica-credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "rubrica-credo"
+      ],
+      "source_order": 49,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-rubrica-credo",
+      "text_sha256": "66b9a3c97dad8dcebbb68901cb2975a8743e1466d41eac8989ec15f6aafcb5a9",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 50,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-evangelium-credo",
+      "text_sha256": "70c9c44ee78977e94df33a7592e745d1159d1d63280e2d0f8f40c39bcc717b40",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.offertorium.super-oblata",
+      "slot": "super-oblata",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "super-oblata"
+      ],
+      "source_order": 51,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-offertorium-super-oblata",
+      "text_sha256": "2277ac3bdc787bf68ec3722b572922f45c1aa8167a2f2e71f7e07f7f8bf23496",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.titulus-praefationum",
+      "slot": "titulus-praefationum",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "titulus-praefationum"
+      ],
+      "source_order": 52,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-titulus-praefationum",
+      "text_sha256": "17b80fab72429993bbdfe26073f56cbf3bf93bf5a07fd7430f4d8bca81c26c2a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.rubrica-praefatio",
+      "slot": "rubrica-praefatio",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "rubrica-praefatio"
+      ],
+      "source_order": 53,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-rubrica-praefatio",
+      "text_sha256": "d28963c59fbf455ab43e864ae06e65c021ed4b530a446ae74a70f715718783e3",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 54,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-dialogus-praefationis",
+      "text_sha256": "fa613dfaf134aaf08b93b374e577c34555248f168b96a52a3cb88ce951fb9c4e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.praefatio-communis",
+      "slot": "praefatio-communis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "praefatio-communis"
+      ],
+      "source_order": 55,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-praefatio-communis",
+      "text_sha256": "b0f123e0a5ade21c8981ed6217d4d4ac7c6f06d187c753d4f07649bf53bdb33d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 56,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-sanctus",
+      "text_sha256": "44fda52c6ff24c5e99b3dd9669edcb7d4802bdbc969fd2f0ed4262b22ca33b5d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefatio.clausulae-praefationum",
+      "slot": "clausulae-praefationum",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "clausulae-praefationum"
+      ],
+      "source_order": 57,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefatio-clausulae-praefationum",
+      "text_sha256": "bce67c4a80feef3f895b589db4a6a5388b1ac5ace2e0b407af58c13047d2673f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.titulus-canonis",
+      "slot": "titulus-canonis",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "titulus-canonis"
+      ],
+      "source_order": 58,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-titulus-canonis",
+      "text_sha256": "5503a3d838cacc0eefae438996082733b84aae078cf33d8592d74d6119d459f0",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.opening-rubric",
+      "slot": "opening-rubric",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "opening-rubric"
+      ],
+      "source_order": 59,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-opening-rubric",
+      "text_sha256": "8845e8800d05f80c8dfccdebea25e00321b2125a3d3d93d05b62629cfa7318cd",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.te-igitur",
+      "slot": "te-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "te-igitur"
+      ],
+      "source_order": 60,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-te-igitur",
+      "text_sha256": "8373744c3b95f9c4334b04edc1fbfb863f71eba3db19b8b5a6c177a761afe52c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.memento-vivorum",
+      "slot": "memento-vivorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-vivorum"
+      ],
+      "source_order": 61,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-memento-vivorum",
+      "text_sha256": "04ae5b2779c1d55657d793c04ef9a6c0df09cc2d976df62830075ddf29b905f6",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.titulus-propria-infra-canonem",
+      "slot": "titulus-propria-infra-canonem",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "titulus-propria-infra-canonem"
+      ],
+      "source_order": 62,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-titulus-propria-infra-canonem",
+      "text_sha256": "f2ef664b5c3bf5f69ede84c0a9dd3d95b585136169612dec7fc7bee45f591fd5",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-nativitatis",
+      "slot": "communicantes-nativitatis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-nativitatis"
+      ],
+      "source_order": 63,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-communicantes-nativitatis",
+      "text_sha256": "da00df4939c20ab49752314b01688f09589cd8fd9ea0ae8b7b01b8115d463ffc",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-epiphaniae",
+      "slot": "communicantes-epiphaniae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-epiphaniae"
+      ],
+      "source_order": 64,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          9,
+          9
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-communicantes-epiphaniae",
+      "text_sha256": "29bed00e7c5e39310168de32f1fb288dd1e00a18605d2cbf7c728b18a277e2c5",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-paschae",
+      "slot": "communicantes-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-paschae"
+      ],
+      "source_order": 65,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-communicantes-paschae",
+      "text_sha256": "048b53b9abb726444ba4a5856951f9c57ae050c1f8b89419fbea05e854460e8c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-paschae",
+      "slot": "hanc-igitur-paschae",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-paschae"
+      ],
+      "source_order": 66,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-hanc-igitur-paschae",
+      "text_sha256": "f2f1429c76c3118e7e0c6cac219ca6878b00d3736dcd2a022de05713c534a78f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-ascensionis",
+      "slot": "communicantes-ascensionis",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-ascensionis"
+      ],
+      "source_order": 67,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-communicantes-ascensionis",
+      "text_sha256": "249eaf95b97124b312d4e6b86b95f3b76a371281411a17cc1175e488ff13b3ab",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.communicantes-pentecostes",
+      "slot": "communicantes-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "communicantes-pentecostes"
+      ],
+      "source_order": 68,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-communicantes-pentecostes",
+      "text_sha256": "629dd1de59a333169899d3b72c0ab70f0c1f82199f1d902eddeea0befb800ca1",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.praefationes.hanc-igitur-pentecostes",
+      "slot": "hanc-igitur-pentecostes",
+      "native_path": [
+        "ordo-missae",
+        "praefationes",
+        "hanc-igitur-pentecostes"
+      ],
+      "source_order": 69,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          10
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-praefationes-hanc-igitur-pentecostes",
+      "text_sha256": "afb9c58ac8854a8d06a42670ad830626a4f34083990d428763b8dd51f7903fcf",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.communicantes",
+      "slot": "communicantes",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "communicantes"
+      ],
+      "source_order": 70,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          10,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-communicantes",
+      "text_sha256": "cb82f13f915203419ba85f259e88efcfad3deeaf476f939f7915cbb378e9db4a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.hanc-igitur",
+      "slot": "hanc-igitur",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "hanc-igitur"
+      ],
+      "source_order": 71,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-hanc-igitur",
+      "text_sha256": "96f90a7eb37a8f3e3ecd8ea93cf633b8cab2462b92cf63e0363e5c52a2cadf4a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.quam-oblationem",
+      "slot": "quam-oblationem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "quam-oblationem"
+      ],
+      "source_order": 72,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-quam-oblationem",
+      "text_sha256": "f85efe2439aed35ab2c15f451ede1c597faa59748b8cdc088fea87e7c78249af",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.lotio-digitorum",
+      "slot": "lotio-digitorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "lotio-digitorum"
+      ],
+      "source_order": 73,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-lotio-digitorum",
+      "text_sha256": "9e01900eb0c54457694b476b952c8ec7f712cf1777116c625f00df273a5cd0ea",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.qui-pridie",
+      "slot": "qui-pridie",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "qui-pridie"
+      ],
+      "source_order": 74,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-qui-pridie",
+      "text_sha256": "3622740687cc402c2909aa04361a28f6787f5ea6a54323d5454ad301a4231014",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.simili-modo",
+      "slot": "simili-modo",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "simili-modo"
+      ],
+      "source_order": 75,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          11,
+          12
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-simili-modo",
+      "text_sha256": "434135e638a6809580e93bee0cacf52f41e23163035bcb7302fc1dd24db1fd27",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.mandans-quoque",
+      "slot": "mandans-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "mandans-quoque"
+      ],
+      "source_order": 76,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-mandans-quoque",
+      "text_sha256": "e052be970a926baae32b254f15e8a9d9dfaee4884c8e961ca6ba6b3992d6518e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.unde-et-memores",
+      "slot": "unde-et-memores",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "unde-et-memores"
+      ],
+      "source_order": 77,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-unde-et-memores",
+      "text_sha256": "df05def3480adc63d794e8075b1269e8f3a5e7db6426cf51c346ae56bb71c7f1",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.supra-quae",
+      "slot": "supra-quae",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supra-quae"
+      ],
+      "source_order": 78,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          12,
+          12
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-supra-quae",
+      "text_sha256": "a8627aa7d2de5d0f98bd8ff317f24e8b8ac4f3ecae71de1644328e02e8c44a68",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.supplices",
+      "slot": "supplices",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "supplices"
+      ],
+      "source_order": 79,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          12,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-supplices",
+      "text_sha256": "f72b737df483115019042198f806b9b3112105d72452634baad066ad9d6962bd",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.memento-defunctorum",
+      "slot": "memento-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "memento-defunctorum"
+      ],
+      "source_order": 80,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-memento-defunctorum",
+      "text_sha256": "c40bc30988557d941f23b536f1b6dab75d5f2e3a9a1238ddd166383b26ec0ef4",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.nobis-quoque",
+      "slot": "nobis-quoque",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "nobis-quoque"
+      ],
+      "source_order": 81,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-nobis-quoque",
+      "text_sha256": "1557dbc6d87c4fb5b0b848e82eea0ce0752c6fe3984e0352f3d581b4fa01e560",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.per-quem",
+      "slot": "per-quem",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-quem"
+      ],
+      "source_order": 82,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-per-quem",
+      "text_sha256": "05e24050174baaa4064c2131f198c2022127ca3565c17e01371780d08f1f7a80",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.per-ipsum",
+      "slot": "per-ipsum",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "per-ipsum"
+      ],
+      "source_order": 83,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-per-ipsum",
+      "text_sha256": "42e0b8913e80f2f6be6048da6e5827e4e3e2e8700738ab38804ebf65a2af5b8f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.canon.concluding-response",
+      "slot": "concluding-response",
+      "native_path": [
+        "ordo-missae",
+        "canon",
+        "concluding-response"
+      ],
+      "source_order": 84,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          13,
+          13
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-canon-concluding-response",
+      "text_sha256": "2b485cc9187790d66dcc785dfc5773345be7e009462c2b4cce19367bb337551a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-tuum-frangitur",
+      "slot": "corpus-tuum-frangitur",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-tuum-frangitur"
+      ],
+      "source_order": 85,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-corpus-tuum-frangitur",
+      "text_sha256": "98958408c1027a60e5218261090b547b73ac9a2edbc9c120979af980abaf8f97",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.sanguis-tuus-sit-nobis",
+      "slot": "sanguis-tuus-sit-nobis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "sanguis-tuus-sit-nobis"
+      ],
+      "source_order": 86,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-sanguis-tuus-sit-nobis",
+      "text_sha256": "de5ca847d7068d2763d4eaf2e323222c651b72d19d9c0fe09be499d4d9f1c054",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 87,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-haec-commixtio",
+      "text_sha256": "c2774edef7572f4fa74829ec879e248dc040f8ac40db5d63e7787869293805ee",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-confractorium",
+      "slot": "rubrica-confractorium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-confractorium"
+      ],
+      "source_order": 88,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-rubrica-confractorium",
+      "text_sha256": "90863fe2ca19c9614f6bad7f5d8f4717b87e95642b3bf05b9c33828014879efb",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 89,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-praeceptis-salutaribus",
+      "text_sha256": "e8a96aa02c35bfb2f83fb1ab805fd96e18b0acf8a1fc2586a7686db32396135f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 90,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-pater-noster",
+      "text_sha256": "7befd5091e6edc2e33acaac6eaf4bca7488a650d00a97d9949fa021ba573797d",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 91,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-libera-nos",
+      "text_sha256": "15723f2540a16cfec7f3f1a8b4a65d8e3f106c96ff261d597f1916651c25444a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.pax-et-communicatio",
+      "slot": "pax-et-communicatio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-et-communicatio"
+      ],
+      "source_order": 92,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-pax-et-communicatio",
+      "text_sha256": "3c0cda28472d1ac2dd211b51ea3dbc1de461470a400cdf7dae2b46dc3e1c2442",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.offerte-vobis-pacem",
+      "slot": "offerte-vobis-pacem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "offerte-vobis-pacem"
+      ],
+      "source_order": 93,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          14,
+          14
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-offerte-vobis-pacem",
+      "text_sha256": "2d8a0148f8aafb2350db172d98e276d4f9043f24337a1e06759c91b104b7561e",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei-defunctorum",
+      "slot": "agnus-dei-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei-defunctorum"
+      ],
+      "source_order": 94,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-agnus-dei-defunctorum",
+      "text_sha256": "adb452a1c0859f1f7905717417d30bef6ed19e2a053ac116107b0bb35f3370ef",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-ante-orationes",
+      "slot": "rubrica-ante-orationes",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-ante-orationes"
+      ],
+      "source_order": 95,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-rubrica-ante-orationes",
+      "text_sha256": "bd2fc18a278e3f764c03b0c33faeff5dd60877ea7dfeb90d59c0f2a6acf7685b",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.domine-qui-dixisti",
+      "slot": "oratio-domine-qui-dixisti",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-qui-dixisti"
+      ],
+      "source_order": 96,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-oratio-domine-qui-dixisti",
+      "text_sha256": "47fc94527948296ff07c669c62e73d4962a0c5be4349a4f7598911461666771c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.pax-tecum",
+      "slot": "pax-tecum",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-tecum"
+      ],
+      "source_order": 97,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-pax-tecum",
+      "text_sha256": "800888fc8f868e9dc8ba43eae0e93f6930d714ab6e75ea2649d4027528d8f071",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.domine-sancte-pater",
+      "slot": "domine-sancte-pater",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-sancte-pater"
+      ],
+      "source_order": 98,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-domine-sancte-pater",
+      "text_sha256": "55b5b48c27db61ab46cfbfc6c41026d416c76f0d63db78432e06ae7e1f865f15",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 99,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "9a8ba3b44efff7f692423ca7ae30852fb095672443225dd841923b90c3fbe8a4",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.domine-non-sum-dignus",
+      "slot": "domine-non-sum-dignus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "domine-non-sum-dignus"
+      ],
+      "source_order": 100,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          15
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-domine-non-sum-dignus",
+      "text_sha256": "d2049bfb61f4a8080a27172a0ba07f225f47a848cbb7c01827038db6ec47e813",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.panem-caelestem",
+      "slot": "panem-caelestem",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "panem-caelestem"
+      ],
+      "source_order": 101,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          15,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-panem-caelestem",
+      "text_sha256": "034503ccd77d9ab469ca2c5f612953645365a1a7861b16e9377bde8796428d43",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-domini",
+      "slot": "corpus-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-domini"
+      ],
+      "source_order": 102,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-corpus-domini",
+      "text_sha256": "aaad9e866d4d9db580ee01c6c0ac8b0755c9fc3319bbdb9795254294aabf3b3a",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.quid-retribuam",
+      "slot": "quid-retribuam",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quid-retribuam"
+      ],
+      "source_order": 103,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-quid-retribuam",
+      "text_sha256": "1e939fc5a3dc080fe60e594224a8a2256d85d2d757ea7a3adc06b052750c8065",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.praesta-quaeso",
+      "slot": "praesta-quaeso",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praesta-quaeso"
+      ],
+      "source_order": 104,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-praesta-quaeso",
+      "text_sha256": "6a34ad41fd6039349c07f8695a6e48d942363061b554b537379d2e599e6391b2",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-communio-populi",
+      "slot": "rubrica-communio-populi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-communio-populi"
+      ],
+      "source_order": 105,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-rubrica-communio-populi",
+      "text_sha256": "0001290d1a5cf53b3d4ed64efc7a5e4c85051750655a28fe24dd259d67f6396c",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 106,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-quod-ore-sumpsimus",
+      "text_sha256": "00128ec2d52a2c36471c07159880b98efe12ff271170c9379f1e4cf377c3a32f",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.confirma-hoc",
+      "slot": "confirma-hoc",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "confirma-hoc"
+      ],
+      "source_order": 107,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-confirma-hoc",
+      "text_sha256": "a319f0c06f32b12fd799feef3162d5f7bbbe9ceb0eb5f75bef02ab044c1bd0a7",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-transitorium",
+      "slot": "rubrica-transitorium",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-transitorium"
+      ],
+      "source_order": 108,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-communio-rubrica-transitorium",
+      "text_sha256": "fe8dec9a31e3fb5cef571c6919d28e2f29aa84b62aa3e1d0bd97d18dbc0fe744",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio",
+      "slot": "dimissio",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio"
+      ],
+      "source_order": 109,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          16
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-dimissio",
+      "text_sha256": "ef0cad07508dc8e8c7cd8152436937ae2836d62aec10566f308c71a884ff9676",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.dimissio-defunctorum",
+      "slot": "dimissio-defunctorum",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-defunctorum"
+      ],
+      "source_order": 110,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          16,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-dimissio-defunctorum",
+      "text_sha256": "809f14d216dcb60ea106c04a8ec0763e5895f99ce93009e8cbba2ffdc59b2b37",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 111,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-oratio-placeat-tibi",
+      "text_sha256": "237b75534b82e9d8f13b7af6e6aaa6a4d1c57c219ccef33b6ef742f6f292b554",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.benedictio",
+      "slot": "benedictio-finalis",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "benedictio-finalis"
+      ],
+      "source_order": 112,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-benedictio-finalis",
+      "text_sha256": "a4c64fec5dcb13abbdf0f03802ccd6b1a616644e5ca1a873d40b7eb9dfdab747",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.rubrica-ultimum-evangelium",
+      "slot": "rubrica-ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "rubrica-ultimum-evangelium"
+      ],
+      "source_order": 113,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-rubrica-ultimum-evangelium",
+      "text_sha256": "514c21899b174c308f95a2631841961bc5d81d5da7e50e238a42e60f8f654a64",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    },
+    {
+      "unit_id": "ordo.conclusio.ultimum-evangelium",
+      "slot": "ultimum-evangelium",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "ultimum-evangelium"
+      ],
+      "source_order": 114,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "milan-1902-edition-1913-pages",
+      "witness_pages": [
+        [
+          17,
+          17
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-conclusio-ultimum-evangelium",
+      "text_sha256": "e96e97311b078c67aeb058a39279d6e388896318a2113a3008d59fa720a9ab14",
+      "verified_against_artifact_id": "artifact.archdiocese-of-milan.missale-ambrosianum.milan-ghirlanda-1913-duplex.ordo-1902-facsimile-10d01421",
+      "verified_against_artifact_sha256": "10d014219186321e6ed4698e7bddc3472198642e76d751c2970d0fae0fb617af"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "preeminence-2026-12-24",
+  "title": "Cold review, research and independent checks of the missal timeline, 23 and 24 December 2026",
+  "lane": "preeminence-2026-12-23",
+  "side": "both",
+  "checked_on": "2026-12-24",
+  "target_inventory": "src/sources/inventories/mass-parts-v1.toml; src/sources/inventories/eucharistic-stages/*.json; src/sources/inventories/eucharistic-connections-v1.json; src/sources/inventories/eucharistic-book-relationships-v1.toml",
+  "coverage_rows": [],
+  "uses": [],
+  "searches": [
+    "Each lane records its own searches in the `inspection` and `limitations` of its sources."
+  ],
+  "versions": [],
+  "acquisitions": [],
+  "semantics": "Receipt for the independent checks of the sentences that the timeline shows. The checkers were AI models that had not written the sentences; no person has read them. Agreement of a sentence with its record does not show that the record is complete.",
+  "review_files": {
+    "storage": "untracked workspace scratch, pinned here by SHA-256",
+    "row_check_report_sha256": "a92a0171785ae6879662c3ad8936fbb51b5a654d385e933df3e095053f0468f3",
+    "row_check_findings_sha256": "84dfac1b228579ceb3b4cc24b5a4771757b4c99d843e51a9b61015ae2d07a641",
+    "row_check_2_report_sha256": "00d2cddfc19aa9fefb07187eb10b8597768860bad5c00e28189ed245b82de401",
+    "row_check_2_findings_sha256": "f8e36a742bd5873a35a3d6b872c79f898ae1b0a701c3487be55b2a5689729e96",
+    "row_check_3_report_sha256": "17d039962c57e116394c42c521b3a3ea9a4700e4aae7bc629366943fdd0fb8e0",
+    "row_check_3_findings_sha256": "70bb9c934c9c547f0dbcbc83f042fe5928664cd586f7693e29cfe1ad2528aceb",
+    "row_check_4_report_sha256": "a0630d94c40a9f943637e916f905f37ce8a119516c649ec93a8e05474a414520",
+    "row_check_4_findings_sha256": "305b996b67161d8cdc5150755bfda2f803c17a5d7de62fc09d31d3958404a3b7",
+    "row_check_5_report_sha256": "7964300dd0d7cb75efd87f32ce6938cb005f93616891597b68123ea392281d33",
+    "row_check_5_findings_sha256": "8c1cdd6e180fc4f4e2a8743e151648f3912270e71bd25b129293b1568b9f9dc4",
+    "row_check_6_report_sha256": "c2ae3ee10dc6483ec3b5a1ebfad0e8b2f26f6f4bdac13c99186a6a44d24ef3d1",
+    "row_check_6_findings_sha256": "18a1b8338318f4a56b53c8bc39bd735507a52459476a1dfa431127b75008145e",
+    "row_check_7_report_sha256": "19c530e4570d7084a02a8b266d143c4014bc08dd3efdd201059b5a1522e3cfce",
+    "row_check_7_findings_sha256": "1dfbf363e9c31af2a7a65a32973b2d67df46fdf32191bfd7851eca28ea7a2ec0",
+    "history_doc_report_sha256": "0ca9113171c39259c7fd7dc575e2853fc96bc1968664513103cff797691727b3",
+    "history_doc_edits_sha256": "6a8154cceec17f87d2c3ef1313cbce8281ca3c2b90a3b4d457f338b3cbf1c67d"
+  },
+  "integration_status": "integrated-after-independent-checks",
+  "report": "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"
+}

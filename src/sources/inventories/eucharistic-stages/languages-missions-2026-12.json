@@ -1,0 +1,4779 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-stages",
+  "dossier_id": "languages-missions",
+  "title": "The language of the Mass and its local forms",
+  "traditions": [
+    {
+      "id": "languages-missions:language",
+      "label": "The language of the Mass",
+      "family": "Roman",
+      "scope": "Which languages popes, councils and bishops allowed or forbade at the Roman Mass, for the priest, for the people and in books, from 868 to 2017.",
+      "coverage_note": "Built from letters, laws and studies, not from Mass books. The Slavonic Mass of the Croats, and the Eastern Churches, have their own pages."
+    },
+    {
+      "id": "languages-missions:country-prayers",
+      "label": "Eucharistic Prayers first made for one country",
+      "family": "Roman",
+      "scope": "The prayer of the Swiss synod of 1974 and its later spread.",
+      "coverage_note": "Brazil has its own record. Prayers for the Philippines and for other countries were not studied."
+    },
+    {
+      "id": "languages-missions:amazon",
+      "label": "The proposal of a rite for the Amazon",
+      "family": "Roman",
+      "scope": "What the synod of 2019 and the pope’s answer of 2020 say about the Mass.",
+      "coverage_note": "No approved text was found."
+    }
+  ],
+  "sources": [
+    {
+      "id": "languages-missions:mgh-epp-6",
+      "title": "Monumenta Germaniae Historica, Epistolae VI (1925)",
+      "url": "https://www.dmgh.de/mgh_epp_6/index.htm#page/763/mode/1up",
+      "kind": "critical-edition",
+      "inspection": "Pages 763–764 read on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The editors print the letter among those that are false or doubtful and list the scholars on both sides."
+    },
+    {
+      "id": "languages-missions:mgh-epp-7",
+      "title": "Monumenta Germaniae Historica, Epistolae VII (1928)",
+      "url": "https://www.dmgh.de/mgh_epp_7/index.htm#page/224/mode/1up",
+      "kind": "critical-edition",
+      "inspection": "Pages 160–161, 222–224, 352–355 and 357–358 read on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The letter of 873 or 874 with the older ban is lost; John VIII mentions it in 879."
+    },
+    {
+      "id": "languages-missions:stantchev-2018",
+      "title": "Krassimir Stantchev, Papal Consecration of Slavic Books in 868: Facts and Hypotheses (2018), abstract",
+      "url": "https://iris.uniroma3.it/handle/11590/343882",
+      "kind": "scholarship",
+      "inspection": "The English abstract was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The article itself, in Bulgarian, was not read."
+    },
+    {
+      "id": "languages-missions:racki-documenta",
+      "title": "Franjo Rački, Documenta historiae chroaticae periodum antiquam illustrantia (Zagreb 1877)",
+      "url": "https://archive.org/details/documentahistori00raki",
+      "kind": "critical-edition",
+      "inspection": "Pages 188–197 and 204–206 read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Rački himself notes that the acts of Split were reworked later. He dates the first council to 924; newer writers say 925."
+    },
+    {
+      "id": "languages-missions:jelic-fontes",
+      "title": "Luka Jelić, Fontes historici liturgiae glagolito-romanae a XIII ad XIX saeculum (1906)",
+      "url": "https://archive.org/details/fonteshistoricil00jeliuoft",
+      "kind": "critical-edition",
+      "inspection": "Thirteenth century, pages 9–10, read on the page images; nineteenth century, pages 84–85, in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The papal registers themselves were not seen."
+    },
+    {
+      "id": "languages-missions:kraft-soic-2016",
+      "title": "Vanda Kraft Soić, Otpis Inocenta IV. senjskom biskupu (1248.) pod patronatom sv. Jeronima I, Croatica Christiana Periodica 77 (2016), 1–23",
+      "url": "https://hrcak.srce.hr/file/242852",
+      "kind": "scholarship",
+      "inspection": "The parts on the two letters of Innocent IV were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "In Croatian."
+    },
+    {
+      "id": "languages-missions:badurina-2016",
+      "title": "Vesna Badurina Stipčević, The Croatian Glagolitic Bible: The State of the Research, Studi Slavistici 13 (2016), 283–297",
+      "url": "https://doi.org/10.13128/Studi_Slavis-20435",
+      "kind": "scholarship",
+      "inspection": "The pages on the Missals and their readings were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "She counts manuscripts and printed books together."
+    },
+    {
+      "id": "languages-missions:hit-novak",
+      "title": "University of Zagreb, They Wrote in Glagolitic Script: Prince Novak’s Missal",
+      "url": "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/prince-novaks-missal/",
+      "kind": "institutional-catalogue",
+      "inspection": "The whole page was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A short account for visitors."
+    },
+    {
+      "id": "languages-missions:hit-1483",
+      "title": "University of Zagreb, They Wrote in Glagolitic Script: Missale Romanum Glagoliticum",
+      "url": "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/missale-romanum-glagoliticum/",
+      "kind": "institutional-catalogue",
+      "inspection": "The text on the printed Missal was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A short account for visitors."
+    },
+    {
+      "id": "languages-missions:sinica-1",
+      "title": "Anastasius van den Wyngaert, Sinica Franciscana I (1929)",
+      "url": "https://archive.org/details/wyngaertsinicafranciscana1",
+      "kind": "critical-edition",
+      "inspection": "Page 350 (letter of 8 January 1305) and page CVI were read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The letter does not name the language of the king."
+    },
+    {
+      "id": "languages-missions:lucca-2016",
+      "title": "Paolo Lucca, La traduzione armena del breviario domenicano (Venezia 1714), in Armenia, Caucaso e Asia Centrale: Ricerche 2016",
+      "url": "https://doi.org/10.14277/6969-093-8/EUR-6-5",
+      "kind": "scholarship",
+      "inspection": "Pages 137 and 142–144 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "In Italian. The Armenian books were not seen."
+    },
+    {
+      "id": "languages-missions:loenertz-1939",
+      "title": "Raymond Loenertz, Les dominicains byzantins Théodore et André Chrysobergès, Archivum Fratrum Praedicatorum 9 (1939)",
+      "url": "https://heyjoe.fbk.eu/index.php/afp/article/download/13743/13741/13747",
+      "kind": "scholarship",
+      "inspection": "Pages 7 and 16 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "He cites the bull from the Bullarium of the order, vol. II, p. 370; that page was not found."
+    },
+    {
+      "id": "languages-missions:notitiae-2011-vernacular",
+      "title": "Anthony Ward, The Western Experience of the Vernacular before the Second Vatican Council, Notitiae 47 (2011), 548–569",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf",
+      "kind": "official-retrospective",
+      "inspection": "The whole article was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It reports most acts from other books. It appeared in the journal of the Congregation for Divine Worship, but is an article, not an act."
+    },
+    {
+      "id": "languages-missions:trent-1859",
+      "title": "Canones et decreta sacrosancti oecumenici Concilii Tridentini (1859)",
+      "url": "https://archive.org/details/canonesetdecreta0000scon",
+      "kind": "primary-act",
+      "inspection": "Session XXII, pages 126–127, read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The debates that led to the text were not read."
+    },
+    {
+      "id": "languages-missions:gueranger-2",
+      "title": "Prosper Guéranger, Institutions liturgiques II (1841)",
+      "url": "https://archive.org/details/institutionslitu021970gu",
+      "kind": "scholarship",
+      "inspection": "Pages 54–57 and 235 were read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Guéranger was an open enemy of translations. He gives the pope’s letter in French and Bossuet’s words from the printed letters."
+    },
+    {
+      "id": "languages-missions:auctorem-fidei-1794-bull",
+      "title": "Pius VI, Auctorem fidei (28 August 1794), printing of 1794",
+      "url": "https://archive.org/details/bub_gb_OF38YA4JxaAC",
+      "kind": "primary-act",
+      "inspection": "Proposition 33 was read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The acts of the synod of Pistoia itself were not read."
+    },
+    {
+      "id": "languages-missions:ritus-ordinationum-1892",
+      "title": "Ritus ordinationum (New York 1892), with the reply of the Congregation of Rites of 4 August 1877",
+      "url": "https://archive.org/details/ritusordinationu00cath",
+      "kind": "primary-act",
+      "inspection": "The reply was read in Latin and English in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The question came from New York; it was not found in the official collection of decrees."
+    },
+    {
+      "id": "languages-missions:tra-le-sollecitudini",
+      "title": "Pius X, Tra le sollecitudini (22 November 1903), Italian",
+      "url": "https://www.vatican.va/content/pius-x/it/motu_proprio/documents/hf_p-x_motu-proprio_19031122_sollecitudini.html",
+      "kind": "primary-act",
+      "inspection": "Number 7 was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "How far it was obeyed is not shown by the text."
+    },
+    {
+      "id": "languages-missions:aas-1909-slavonic",
+      "title": "Decree on the use of Slavonic, 18 December 1906, Acta Apostolicae Sedis 1 (1909), 577–580",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf",
+      "kind": "primary-act",
+      "inspection": "The whole decree was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The list of churches that it asks for was not found."
+    },
+    {
+      "id": "languages-missions:jonova-2024",
+      "title": "Jitka Jonová, on Church Slavonic and Czech in the Catholic liturgy in the 1920s, Slavica Slovaca 59 (2024), 56–64",
+      "url": "https://www.sav.sk/journals/uploads/05210959jonova.pdf",
+      "kind": "scholarship",
+      "inspection": "The pages on the permission of 21 May 1920 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "In Czech. She reports the decree from the Vatican archives; it was not printed in the official gazette."
+    },
+    {
+      "id": "languages-missions:mthz-1957",
+      "title": "Münchener Theologische Zeitschrift 8 (1957), 228–229",
+      "url": "https://mthz.ub.uni-muenchen.de/MThZ/article/download/1957H3S228-229/956/1422",
+      "kind": "scholarship",
+      "inspection": "Both pages were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A book review. It prints one Latin sentence of the reply of 1943."
+    },
+    {
+      "id": "languages-missions:mediator-dei",
+      "title": "Pius XII, Mediator Dei (20 November 1947), English",
+      "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_20111947_mediator-dei.html",
+      "kind": "primary-act",
+      "inspection": "Number 60 was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "English version of the Holy See."
+    },
+    {
+      "id": "languages-missions:sc-1963",
+      "title": "Second Vatican Council, Sacrosanctum Concilium (4 December 1963)",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
+      "kind": "primary-act",
+      "inspection": "Articles 36 and 54 were read in English, and article 54 also in Latin.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The Council gives principles; the steps were settled later."
+    },
+    {
+      "id": "languages-missions:aas-56",
+      "title": "Acta Apostolicae Sedis 56 (1964): Inter Oecumenici, articles 57–59",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-56-1964-ocr.pdf",
+      "kind": "primary-act",
+      "inspection": "Articles 48 and 57–59 (p. 891) and the date of entry into force were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Each conference of bishops decided for its own country."
+    },
+    {
+      "id": "languages-missions:paul-vi-1965",
+      "title": "Paul VI, homily in the parish of Ognissanti, Rome, 7 March 1965, Italian",
+      "url": "https://www.vatican.va/content/paul-vi/it/homilies/1965/documents/hf_p-vi_hom_19650307.html",
+      "kind": "primary-act",
+      "inspection": "The whole homily was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It does not list the parts that were said in Italian."
+    },
+    {
+      "id": "languages-missions:aas-59",
+      "title": "Acta Apostolicae Sedis 59 (1967): Tres abhinc annos, article 28",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-59-1967-ocr.pdf",
+      "kind": "primary-act",
+      "inspection": "Article 28 and the closing lines (p. 448) were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Each conference of bishops decided for its own country."
+    },
+    {
+      "id": "languages-missions:icel-1996",
+      "title": "ICEL’s Translation of the Roman Canon, Adoremus, July 1996",
+      "url": "https://adoremus.org/1996/07/icels-translation-of-the-roman-canon/",
+      "kind": "scholarship",
+      "inspection": "The whole article was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Written by critics of the translation."
+    },
+    {
+      "id": "languages-missions:aas-63",
+      "title": "Acta Apostolicae Sedis 63 (1971): notice of 14 June 1971, 712–715",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-63-1971-ocr.pdf",
+      "kind": "primary-act",
+      "inspection": "Numbers 1–4 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It leaves the decision to each conference of bishops."
+    },
+    {
+      "id": "languages-missions:liturgiam-authenticam",
+      "title": "Liturgiam authenticam (28 March 2001), English",
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20010507_liturgiam-authenticam_en.html",
+      "kind": "primary-act",
+      "inspection": "Numbers 20, 56, 57, 80, 131 and 132 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "English version of the Holy See."
+    },
+    {
+      "id": "languages-missions:ep-english-2011",
+      "title": "Felix Just, Eucharistic Prayer for Various Needs in the English of 2011 and in the older English",
+      "url": "https://1981.catholic-resources.org/ChurchDocs/RM3-EPV1-4.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "This page and the page with the older English (https://www.catholic-resources.org/ChurchDocs/EPV1-4.htm) were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A teacher’s copy of the texts, not the altar book."
+    },
+    {
+      "id": "languages-missions:vatican-radio-2011",
+      "title": "Vatican Radio, New English Roman Missal from 1st Sunday of Advent (26 November 2011)",
+      "url": "https://www.archivioradiovaticana.va/storico/2011/11/26/new_english_roman_missal_from_1st_sunday_of_advent/in2-541304",
+      "kind": "official-retrospective",
+      "inspection": "The whole notice was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It speaks mainly of India and names the whole English-speaking world."
+    },
+    {
+      "id": "languages-missions:benedict-zollitsch-2012",
+      "title": "Benedict XVI, letter to Archbishop Robert Zollitsch, 14 April 2012, German",
+      "url": "https://www.vatican.va/content/benedict-xvi/de/letters/2012/documents/hf_ben-xvi_let_20120414_zollitsch.html",
+      "kind": "primary-act",
+      "inspection": "The whole letter was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Whether and when the German books followed is outside this source."
+    },
+    {
+      "id": "languages-missions:magnum-principium",
+      "title": "Francis, Magnum principium (3 September 2017), English",
+      "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html",
+      "kind": "primary-act",
+      "inspection": "The whole text was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "English version of the Holy See."
+    },
+    {
+      "id": "languages-missions:mexico-1555-1565",
+      "title": "Concilios provinciales primero, y segundo … de México (Mexico City 1769)",
+      "url": "https://archive.org/details/conciliosprovinc00cath",
+      "kind": "primary-act",
+      "inspection": "First council, chapter 66, pp. 140–141 (p. 141 on the page image); second council, chapter 14, p. 196, in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "Printed two centuries after the councils. How far they were obeyed is not shown."
+    },
+    {
+      "id": "languages-missions:lima-1583",
+      "title": "Concilium Limense celebratum anno 1583 (printing of 1590–1591)",
+      "url": "https://archive.org/details/ARes61418",
+      "kind": "primary-act",
+      "inspection": "Action IV, chapter 11, folios 78v–79r, read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "How far it was obeyed is not shown."
+    },
+    {
+      "id": "languages-missions:guadalupe-1754",
+      "title": "Colección de obras y opusculos pertenecientes a la milagrosa aparición … de Guadalupe (1785)",
+      "url": "https://archive.org/details/coleccindeobrasy00unkn",
+      "kind": "primary-act",
+      "inspection": "Pages 14–15 and 35–39 were read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A later printing of the pope’s letter of 1754."
+    },
+    {
+      "id": "languages-missions:india-1969",
+      "title": "Notitiae 5 (1969), 365–366: letter of 25 April 1969 on adaptations for India",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-048-1969.pdf",
+      "kind": "primary-act",
+      "inspection": "All twelve points were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The points are permissions. Each bishop decided whether to use them."
+    },
+    {
+      "id": "languages-missions:india-1973",
+      "title": "Notitiae 9 (1973), 75–77: the Indian bishops’ meeting of April 1972",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-09-%281973%29/Notitiae-080-1973.pdf",
+      "kind": "official-retrospective",
+      "inspection": "The three pages were read on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The text of the Indian prayer was not seen."
+    },
+    {
+      "id": "languages-missions:notitiae-1991",
+      "title": "Notitiae 27 (1991), 374–376 and 388–389: Eucharistic Prayers and the decree of 6 August 1991",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1990/notitiae-27-(1991)/Notitiae-301-1991.pdf",
+      "kind": "primary-act",
+      "inspection": "The five pages were read on the page images.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The Swiss texts of 1974 were not seen."
+    },
+    {
+      "id": "languages-missions:zaire-1988",
+      "title": "Notitiae 24 (1988), 454–465: the Roman Missal for the dioceses of Zaire",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-24-%281988%29/Notitiae-264-1988.pdf",
+      "kind": "primary-act",
+      "inspection": "The introduction to the Order of Mass, pp. 458–464, was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "What parishes in fact did is not shown."
+    },
+    {
+      "id": "languages-missions:francis-congo-2020",
+      "title": "Francis, video message on the Congolese form of the Mass, 1 December 2020, English",
+      "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2020/documents/papa-francesco_20201201_videomessaggio-volume-lev.html",
+      "kind": "primary-act",
+      "inspection": "The whole message was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It looks back on the Mass of 1 December 2019; the homily of that day was not opened."
+    },
+    {
+      "id": "languages-missions:amazon-synod-2019",
+      "title": "Synod for the Amazon, final document (26 October 2019), English",
+      "url": "https://www.vatican.va/roman_curia/synod/documents/rc_synod_doc_20191026_sinodo-amazzonia_en.html",
+      "kind": "primary-act",
+      "inspection": "Numbers 116–119 were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A synod advises; it does not make law."
+    },
+    {
+      "id": "languages-missions:querida-amazonia",
+      "title": "Francis, Querida Amazonia (2 February 2020), English",
+      "url": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20200202_querida-amazonia.html",
+      "kind": "primary-act",
+      "inspection": "Number 82 and its notes were read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It neither grants nor refuses a rite."
+    },
+    {
+      "id": "languages-missions:acbc-2024",
+      "title": "Australian Catholic Bishops Conference, media release of 7 May 2024",
+      "url": "https://s3.ap-southeast-2.amazonaws.com/acbcwebsite/Articles/Media%20Releases/2024-05-07%20Bishops%20approve%20Mass%20of%20the%20Land%20of%20the%20Holy%20Spirit.pdf",
+      "kind": "primary-act",
+      "inspection": "The whole release was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The text of the Mass was not seen. No answer from Rome was found."
+    },
+    {
+      "id": "languages-missions:cem-2024",
+      "title": "Mexican Bishops’ Conference, note of 22 November 2024 on the approved adaptations, English",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/pdf/EXPLANATORY-NOTE-ON-APPROVED-LITURGICAL-ADAPTATIONS-CEM.pdf",
+      "kind": "primary-act",
+      "inspection": "The whole note was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It explains the approval; the decree was not read here."
+    },
+    {
+      "id": "languages-missions:cdf-1981",
+      "title": "Congregation for the Doctrine of the Faith, declaration of 1 April 1981, English",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19810401_chiesa-episcopaliana_en.html",
+      "kind": "primary-act",
+      "inspection": "The whole text was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It says nothing about prayers or books."
+    },
+    {
+      "id": "languages-missions:bdw-1999",
+      "title": "Book of Divine Worship, draft of November 1999, with the decrees of 13 February 1987",
+      "url": "https://archive.org/details/book-of-divine-worship-1999",
+      "kind": "primary-act",
+      "inspection": "Pages 7–10 (letters, note and decree) were read in the text of the scan.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The texts approved in 1987 were not compared with the draft of 1999."
+    },
+    {
+      "id": "languages-missions:bdw-2003",
+      "title": "The Book of Divine Worship (Newman House Press, 2003)",
+      "url": "https://web.archive.org/web/20131224210106/http://church.atonementonline.com/wp-content/uploads/Book-Of-Divine-Worship.pdf",
+      "kind": "primary-book",
+      "inspection": "Title, thanks and contents were read (PDF pp. 1–6).",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The two orders of Mass were not compared line by line."
+    },
+    {
+      "id": "languages-missions:ac-2009",
+      "title": "Benedict XVI, Anglicanorum coetibus (4 November 2009), English",
+      "url": "https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html",
+      "kind": "primary-act",
+      "inspection": "Article III was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "It gives the right to have books, not the books."
+    },
+    {
+      "id": "languages-missions:icn-2013",
+      "title": "Independent Catholic News, London: Ordinariate liturgy introduced (October 2013)",
+      "url": "https://www.indcatholicnews.com/news/23392",
+      "kind": "scholarship",
+      "inspection": "The whole report was read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A press report. The decree that approved the text was not seen."
+    }
+  ],
+  "stages": [
+    {
+      "id": "languages-missions:hadrian-868",
+      "tradition_id": "languages-missions:language",
+      "label": "A letter under the name of Hadrian II",
+      "date_label": "868–869, if it is real",
+      "start_year": 868,
+      "end_year": 869,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic in Moravia.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Rostislav, Svatopluk and Kocel in the Life of Methodius, chapter 8",
+      "summary": "A letter ascribed to Pope Hadrian II allows Mass in Slavonic and wants the Epistle and the Gospel read first in Latin, then in Slavonic. It survives only in the Slavonic Life of Methodius.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-6",
+          "locus": "pp. 763–764, no. 43",
+          "claim": "Prints the letter among the false or doubtful ones, dates it 868–869 and lists the scholars for and against."
+        },
+        {
+          "source_id": "languages-missions:stantchev-2018",
+          "locus": "abstract",
+          "claim": "Holds that the letter was composed by the writer of the Life and is not the paraphrase of a real document."
+        }
+      ],
+      "limitations": "Whether the letter is real is disputed. Dümmler, Lapôtre and Jagić defended it; Ginzel, Goetz, Friedrich and Brückner rejected it, and Stantchev does so today.",
+      "reception": "Methodius worked in Moravia until 885."
+    },
+    {
+      "id": "languages-missions:john-viii-879",
+      "tradition_id": "languages-missions:language",
+      "label": "John VIII forbids Mass in Slavonic",
+      "date_label": "June or July 879",
+      "start_year": 879,
+      "end_year": 879,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic in Moravia.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Methodius, no. 201",
+      "summary": "John VIII hears that Methodius sings Mass in Slavonic. He recalls an earlier ban and allows only Latin or Greek at Mass. Preaching in Slavonic is allowed.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 161, no. 201",
+          "claim": "“in barbara, hoc est in Sclavina lingua”; he had already forbidden it through Paul of Ancona; only Latin or Greek."
+        }
+      ],
+      "limitations": "The earlier letter, of 873 or 874, is lost.",
+      "reception": "Reversed a year later."
+    },
+    {
+      "id": "languages-missions:john-viii-880",
+      "tradition_id": "languages-missions:language",
+      "label": "John VIII allows Mass in Slavonic",
+      "date_label": "June 880",
+      "start_year": 880,
+      "end_year": 880,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic in Moravia.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Svatopluk, no. 255",
+      "summary": "John VIII finds nothing against the faith in Mass in Slavonic. The Gospel is to be read first in Latin, then in Slavonic. The prince may have Mass in Latin if he prefers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 224, no. 255",
+          "claim": "God made the three chief languages and “ipse creavit et alias omnes ad laudem et gloriam suam”; the Gospel first in Latin, then in Slavonic “in auribus populi Latina verba non intellegentis”."
+        }
+      ],
+      "limitations": "The letter shows what the pope allowed, not how widely it was done.",
+      "reception": "Withdrawn by Stephen V in 885."
+    },
+    {
+      "id": "languages-missions:stephen-v-885",
+      "tradition_id": "languages-missions:language",
+      "label": "Stephen V forbids Mass in Slavonic",
+      "date_label": "885",
+      "start_year": 885,
+      "end_year": 885,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic in Moravia.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Svatopluk, no. 1, and orders for his envoys",
+      "summary": "Stephen V forbids Mass in Slavonic on pain of exclusion from the Church. The Epistle and the Gospel may be explained in Slavonic to simple people.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 357, no. 1",
+          "claim": "“nullo modo deinceps a quolibet praesumatur”, with an anathema; an exception for explaining the Gospel and the Epistle."
+        },
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 353, fragment 33, chapter 12",
+          "claim": "The orders for the envoys repeat the ban and praise preaching in Slavonic."
+        }
+      ],
+      "limitations": "He says that Methodius had sworn to keep the ban; John VIII’s letter of 880 says the opposite of a ban.",
+      "reception": "The pupils of Methodius carried Slavonic worship to other lands; that story is not told here."
+    },
+    {
+      "id": "languages-missions:split-925",
+      "tradition_id": "languages-missions:language",
+      "label": "Split and John X against Slavonic",
+      "date_label": "about 925",
+      "start_year": 924,
+      "end_year": 925,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic on the coast of Dalmatia.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letters of John X and canon 10 of the council of Split",
+      "summary": "John X asks that the sacrifice be offered in Latin and not in another language. The council lets no bishop promote a man who knows only Slavonic; such a priest may say Mass only if priests are lacking and the pope agrees.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "pp. 188–190",
+          "claim": "John X: “in latina scilicet lingua non autem in extranea”."
+        },
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "p. 192, canon 10",
+          "claim": "The rule on priests who use Slavonic, with its exception."
+        },
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "pp. 194 and 197",
+          "claim": "The acts were reworked later, and some held them to be false."
+        }
+      ],
+      "limitations": "The acts are known only in a later form.",
+      "reception": "Slavonic Mass went on in Dalmatia, as the synod of about 1060 shows."
+    },
+    {
+      "id": "languages-missions:split-1060",
+      "tradition_id": "languages-missions:language",
+      "label": "A synod at Split allows only Latin and Greek",
+      "date_label": "1059–1060",
+      "start_year": 1059,
+      "end_year": 1060,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass in Slavonic on the coast of Dalmatia.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Thomas of Split, as printed by Rački",
+      "summary": "Under the pope’s envoy Mainard a synod forbids Mass in Slavonic and allows only Latin and Greek.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "pp. 204–206",
+          "claim": "“nisi tantum in latina et graeca”; the pope confirms it; churches of the Slavs are closed about 1063."
+        }
+      ],
+      "limitations": "Our witness, Thomas the Archdeacon of Split, wrote in the thirteenth century and disliked the Slavonic Mass.",
+      "reception": "Rome allowed the Slavonic Mass to the bishop of Senj in 1248."
+    },
+    {
+      "id": "languages-missions:ongut-1305",
+      "tradition_id": "languages-missions:language",
+      "label": "A Latin Mass in a language of Central Asia",
+      "date_label": "8 January 1305 (date of the letter)",
+      "start_year": 1305,
+      "end_year": 1305,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Roman Mass at the court of King George of the Öngüt.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter of John of Montecorvino, 8 January 1305",
+      "summary": "The Franciscan John of Montecorvino writes that while King George lived, Mass was said in the king’s church by the Latin rite, but in the letters and language of that people. The Canon and the prefaces were said so too.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:sinica-1",
+          "locus": "p. 350",
+          "claim": "“secundum ritum latinum in lictera et lingua illa, tam verba canonis quam prefationis”."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 550",
+          "claim": "Names the language as Öngüt Turkish and thinks that John did it on his own initiative."
+        }
+      ],
+      "limitations": "The letter does not name the language, and the text of the Mass is lost. The letter looks back to the king’s lifetime; the years are not given.",
+      "reception": "At Beijing John used Latin."
+    },
+    {
+      "id": "languages-missions:armenian-op-1337",
+      "tradition_id": "languages-missions:language",
+      "label": "The Dominican Missal in Armenian",
+      "date_label": "by 1337; printed 1728",
+      "start_year": 1337,
+      "end_year": 1337,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Dominican form of the Latin Mass among Armenian friars.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Work at Qrna (K’ṙnay), known from later copies",
+      "summary": "Armenian friars and Bishop Bartholomew put the Dominican Missal and Breviary into Armenian. The friars used them in handwritten copies; the Missal was printed at Rome in 1728.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:lucca-2016",
+          "locus": "pp. 137 and 142–144",
+          "claim": "The Missal and Breviary were finished by 1337; copies circulated for nearly four centuries."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "pp. 550 and 555",
+          "claim": "Names Bartholomew; Clement XI approved the printing on 7 September 1713; the Missal came out at Rome in 1728."
+        }
+      ],
+      "limitations": "The Armenian text was not compared with a Latin book.",
+      "reception": "Used by the Dominicans of Armenia."
+    },
+    {
+      "id": "languages-missions:greek-op-1398",
+      "tradition_id": "languages-missions:language",
+      "label": "The Dominican Mass in Greek",
+      "date_label": "25 February 1398",
+      "start_year": 1398,
+      "end_year": 1398,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "One friar of Constantinople.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bull of Boniface IX for Maximus Chrysoberges",
+      "summary": "Boniface IX lets the Dominican Maximus Chrysoberges say Mass in Greek by the Dominican rite. Manuel Chrysoloras put the prayers of the Missal into Greek about the same time.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:loenertz-1939",
+          "locus": "pp. 7 and 16",
+          "claim": "Dates the leave to 25 February 1398 and names the translator."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 550",
+          "claim": "Leave given in 1398 and again in 1406."
+        }
+      ],
+      "limitations": "The bull itself was not read.",
+      "reception": "Nothing shows how long it was used."
+    },
+    {
+      "id": "languages-missions:trent-1562",
+      "tradition_id": "languages-missions:language",
+      "label": "Trent on the language of the Mass",
+      "date_label": "17 September 1562",
+      "start_year": 1562,
+      "end_year": 1562,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The Mass of the Latin Church; the old rites of each Church are to be kept.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Session XXII, chapter 8 and canon 9",
+      "summary": "The council does not think it useful that Mass be said everywhere in the common tongue. Priests are to explain the Mass often. The council condemns those who say that it must be in the common tongue only.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:trent-1859",
+          "locus": "p. 126, chapter 8",
+          "claim": "“non tamen expedire visum est Patribus, ut vulgari passim lingua celebraretur”; priests are to explain something of what is read, often, above all on Sundays and feasts."
+        },
+        {
+          "source_id": "languages-missions:trent-1859",
+          "locus": "p. 127, canon 9",
+          "claim": "Condemns the claim “lingua tantum vulgari missam celebrari debere”."
+        }
+      ],
+      "limitations": "The council calls it not useful; it does not say that it is wrong.",
+      "reception": "Read later as a ban."
+    },
+    {
+      "id": "languages-missions:voisin-ban-1661",
+      "tradition_id": "languages-missions:language",
+      "label": "Alexander VII forbids a French Missal",
+      "date_label": "12 January 1661",
+      "start_year": 1661,
+      "end_year": 1661,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Books for lay people.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter of Alexander VII against the Missal of Joseph de Voisin",
+      "summary": "The pope condemns a Missal in Latin and French that Joseph de Voisin had printed in 1660. No one may print, read or keep it, on pain of exclusion from the Church; copies are to be burnt.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:gueranger-2",
+          "locus": "pp. 54–56",
+          "claim": "Tells of the book of 1660 in five volumes and gives the pope’s letter in French."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 554",
+          "claim": "Quotes the Latin of Ad aures nostras and says that the ban made work harder for missionaries too."
+        }
+      ],
+      "limitations": "The ban was aimed at one book. Its words were wide, and people read it as a ban on every translation.",
+      "reception": "The bishops of France had condemned the book first; the ban was little heeded in France."
+    },
+    {
+      "id": "languages-missions:french-mass-1685",
+      "tradition_id": "languages-missions:language",
+      "label": "The Mass in French for new Catholics",
+      "date_label": "after 1685",
+      "start_year": 1685,
+      "end_year": 1685,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Books for lay people in France.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bossuet, in a letter quoted by Guéranger",
+      "summary": "After 1685 thousands of copies of the Mass in French were given to people who had just become Catholics.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:gueranger-2",
+          "locus": "pp. 57 and 235",
+          "claim": "Bossuet: “On n’a eu, en France, aucun égard à ce Bref”; thousands of copies of the Mass in French were spread; the Canon was among them."
+        }
+      ],
+      "limitations": "The number is Bossuet’s. The letter looks back; no exact year is given.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:georgia-1757",
+      "tradition_id": "languages-missions:language",
+      "label": "Two languages for the readings in Georgia",
+      "date_label": "1757",
+      "start_year": 1757,
+      "end_year": 1757,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Sung Mass in the mission of Georgia.",
+      "components": [
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decision of the Holy Office, as reported in 2011",
+      "summary": "The priest may sing the Epistle and the Gospel in Latin and then in Georgian or Armenian. In 1784 the same was allowed for the collect.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 556",
+          "claim": "Reports the decision of 1757, its conditions and the extension of 1784."
+        }
+      ],
+      "limitations": "The decision itself was not read.",
+      "reception": "Rome later gave the same leave to many countries."
+    },
+    {
+      "id": "languages-missions:auctorem-fidei-1794",
+      "tradition_id": "languages-missions:language",
+      "label": "Pius VI condemns the synod of Pistoia",
+      "date_label": "28 August 1794",
+      "start_year": 1794,
+      "end_year": 1794,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Wishes for the liturgy in the common tongue.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Auctorem fidei, proposition 33",
+      "summary": "The pope condemns the wish of the synod of Pistoia for simpler rites, the common tongue and prayers said aloud. He calls it rash and an insult to the Church.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:auctorem-fidei-1794-bull",
+          "locus": "proposition 33",
+          "claim": "“eam vulgari lingua exponendo, elata voce proferendo”: condemned as rash, offensive to pious ears and insulting to the Church."
+        }
+      ],
+      "limitations": "Whether Mass was in fact said in Italian at Pistoia was not found.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:holy-land-1827",
+      "tradition_id": "languages-missions:language",
+      "label": "Two languages for the readings in the Holy Land",
+      "date_label": "1827",
+      "start_year": 1827,
+      "end_year": 1827,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The Franciscans of the Holy Land.",
+      "components": [
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decision of Propaganda under Leo XII, as reported in 2011",
+      "summary": "Rome confirms an old custom of the friars: the Epistle and the Gospel are read in Latin, then in Arabic.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 557",
+          "claim": "“immemorial usage”, confirmed in 1827."
+        }
+      ],
+      "limitations": "The decision itself was not read. How old the custom was is not known.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:translations-1877",
+      "tradition_id": "languages-missions:language",
+      "label": "Bishops decide about translations",
+      "date_label": "4 August 1877",
+      "start_year": 1877,
+      "end_year": 1877,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Prayer books for lay people.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Reply of the Congregation of Rites to New York",
+      "summary": "Asked whether a prayer book may print a translation of the Order of Mass, and of the Canon above all, beside the Latin, Rome answers that this is for the bishops to judge.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:ritus-ordinationum-1892",
+          "locus": "front leaves, Latin and English",
+          "claim": "The question from New York and the reply of 4 August 1877."
+        }
+      ],
+      "limitations": "The reply answers one question; its effect elsewhere was not studied.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:index-1897",
+      "tradition_id": "languages-missions:language",
+      "label": "The French Missal leaves the list of forbidden books",
+      "date_label": "1897",
+      "start_year": 1897,
+      "end_year": 1897,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Books for lay people.",
+      "components": [
+        "ordinary",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Index of Leo XIII, as reported in 2011",
+      "summary": "The Missal of Voisin is no longer in the list of forbidden books. With that the ban of 1661 came to an end in practice.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 559",
+          "claim": "The ban “had been widely relaxed or disregarded” and ended when the book left the list in 1897."
+        }
+      ],
+      "limitations": "The list itself was not checked.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:pius-x-1903",
+      "tradition_id": "languages-missions:language",
+      "label": "Pius X on singing in the common tongue",
+      "date_label": "22 November 1903",
+      "start_year": 1903,
+      "end_year": 1903,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Sung Mass everywhere.",
+      "components": [
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Tra le sollecitudini, number 7",
+      "summary": "At solemn worship nothing may be sung in the common tongue, least of all the parts of the Mass.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:tra-le-sollecitudini",
+          "locus": "number 7",
+          "claim": "“È quindi proibito nelle solenni funzioni liturgiche di cantare in volgare qualsivoglia cosa”."
+        }
+      ],
+      "limitations": "The rule is for sung Mass; at a said Mass hymns were common.",
+      "reception": "Germany kept its custom."
+    },
+    {
+      "id": "languages-missions:czech-1920",
+      "tradition_id": "languages-missions:language",
+      "label": "Czech readings at sung Mass",
+      "date_label": "21 May 1920",
+      "start_year": 1920,
+      "end_year": 1920,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Bohemia and Moravia.",
+      "components": [
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decree of the Congregation of Rites, as reported in 2024",
+      "summary": "At sung Mass the Epistle and the Gospel may be repeated in the language of the people after the Latin.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:jonova-2024",
+          "locus": "p. 60",
+          "claim": "Lists the points allowed on 21 May 1920."
+        }
+      ],
+      "limitations": "The decree was not printed in the official gazette; the study reports it from the archives.",
+      "reception": "A new Church that used Czech had been founded in January 1920; Rome wanted to keep people from leaving."
+    },
+    {
+      "id": "languages-missions:schott-1939",
+      "tradition_id": "languages-missions:language",
+      "label": "A Missal for the people in 1,650,000 copies",
+      "date_label": "by 1939",
+      "start_year": 1939,
+      "end_year": 1939,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Books for lay people in German.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Anselm Schott’s Missal, as reported in 2011",
+      "summary": "The Latin and German Missal of Anselm Schott had sold 1,650,000 copies by 1939.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 559",
+          "claim": "Gives the figure and says that the Secretary of State praised the book in 1926."
+        }
+      ],
+      "limitations": "Copies sold are not the same as people who followed the Mass in it.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:german-sung-mass-1943",
+      "tradition_id": "languages-missions:language",
+      "label": "Rome tolerates the German sung Mass",
+      "date_label": "24 December 1943",
+      "start_year": 1943,
+      "end_year": 1943,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Parishes in Germany.",
+      "components": [
+        "ordinary",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Reply of the Secretariat of State to Cardinal Bertram",
+      "summary": "A sung Mass at which the people sing in German may go on. The reply says that it has flourished in Germany for several centuries.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mthz-1957",
+          "locus": "p. 229",
+          "claim": "The German custom, some centuries old, may be tolerated: “benignissime toleretur”."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 563",
+          "claim": "The custom was widespread since at least the eighteenth century; in 1955 the Holy Office set limits to it."
+        }
+      ],
+      "limitations": "Only one sentence of the reply was read.",
+      "reception": "Limited in 1955: not at a bishop’s Mass, and the changing chants stay in Latin."
+    },
+    {
+      "id": "languages-missions:mediator-dei-1947",
+      "tradition_id": "languages-missions:language",
+      "label": "Pius XII on the mother tongue",
+      "date_label": "20 November 1947",
+      "start_year": 1947,
+      "end_year": 1947,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The whole Latin Church.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mediator Dei, number 60",
+      "summary": "The mother tongue can be of much use to the people in several rites. Only the Holy See may allow it.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mediator-dei",
+          "locus": "number 60",
+          "claim": "Says both things."
+        }
+      ],
+      "limitations": "It speaks of rites in general. The books that followed were for baptism, marriage and burial, not for the Mass.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:france-1956",
+      "tradition_id": "languages-missions:language",
+      "label": "Two languages for the readings in France",
+      "date_label": "17 October 1956",
+      "start_year": 1956,
+      "end_year": 1956,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Sundays and holy days in France.",
+      "components": [
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decision of the Holy Office, as reported in 2011",
+      "summary": "At any Mass on Sundays and holy days the Epistle and the Gospel may be read in Latin and then in the language of the people. Germany received the same in 1959.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "pp. 566–567",
+          "claim": "Reports the decisions for France (1956) and Germany (1959)."
+        }
+      ],
+      "limitations": "The decision itself was not read.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:council-1963",
+      "tradition_id": "languages-missions:language",
+      "label": "The Second Vatican Council on language",
+      "date_label": "4 December 1963",
+      "start_year": 1963,
+      "end_year": 1963,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The whole Latin Church.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "lectionary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Sacrosanctum Concilium, articles 36 and 54",
+      "summary": "Latin is to be kept, but the mother tongue may be given more room. The bishops of a country decide whether and how far; Rome confirms.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:sc-1963",
+          "locus": "articles 36 and 54",
+          "claim": "Gives the principle, names the readings first and leaves the decision to the bishops, confirmed by Rome."
+        }
+      ],
+      "limitations": "The Council did not order that all of the Mass be in the mother tongue.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:new-form-1965",
+      "tradition_id": "languages-missions:language",
+      "label": "The first Sunday of the new form",
+      "date_label": "7 March 1965",
+      "start_year": 1965,
+      "end_year": 1965,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Parishes, for Masses with the people.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Paul VI at the parish of Ognissanti in Rome",
+      "summary": "The rules of 1964 come into force. Paul VI celebrates in a parish of Rome and says that from now on one is to pray and understand.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:paul-vi-1965",
+          "locus": "whole text",
+          "claim": "Says that “la nuova forma della Liturgia” begins on this day in all parishes."
+        },
+        {
+          "source_id": "languages-missions:aas-56",
+          "locus": "closing lines of the instruction",
+          "claim": "In force from 7 March 1965."
+        }
+      ],
+      "limitations": "Bishops chose the day and the parts for their own countries; some began earlier or later.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:canon-vernacular-1967",
+      "tradition_id": "languages-missions:language",
+      "label": "The Canon in the language of the people",
+      "date_label": "4 May 1967; in force 29 June 1967",
+      "start_year": 1967,
+      "end_year": 1967,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Masses with the people, where the bishops decide so.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Tres abhinc annos, article 28",
+      "summary": "A conference of bishops may allow the language of the people in the Canon too.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-59",
+          "locus": "p. 448, article 28",
+          "claim": "Lists the Canon first among the parts."
+        },
+        {
+          "source_id": "languages-missions:icel-1996",
+          "locus": "whole text",
+          "claim": "The English Canon of 1967 was the first official text of the commission for English; it caused a dispute."
+        }
+      ],
+      "limitations": "Each country began on its own day.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:every-part-1971",
+      "tradition_id": "languages-missions:language",
+      "label": "Every part of the Mass",
+      "date_label": "14 June 1971",
+      "start_year": 1971,
+      "end_year": 1971,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Masses with the people.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Notice of the Congregation for Divine Worship, number 4",
+      "summary": "Conferences of bishops may allow the language of the people in any part of the Mass. Bishops should consider keeping some Masses in Latin.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-63",
+          "locus": "p. 714, number 4",
+          "claim": "Gives the right “in quavis Missae parte” and asks bishops about Masses in Latin, above all sung ones."
+        }
+      ],
+      "limitations": "It allows and does not order.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:close-translation-2001",
+      "tradition_id": "languages-missions:language",
+      "label": "New rules for translators",
+      "date_label": "28 March 2001; in force 25 April 2001",
+      "start_year": 2001,
+      "end_year": 2001,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "All translations of the Roman books.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Liturgiam authenticam",
+      "summary": "Translations are to follow the Latin exactly and in full. Rome’s approval is required and is no mere formality.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:liturgiam-authenticam",
+          "locus": "number 20",
+          "claim": "Nothing is to be left out or added; “without paraphrases or glosses”."
+        },
+        {
+          "source_id": "languages-missions:liturgiam-authenticam",
+          "locus": "number 80",
+          "claim": "The approval is an act of government and may bring changes to the text."
+        }
+      ],
+      "limitations": "Older translations stayed in use until they were revised.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:english-2011",
+      "tradition_id": "languages-missions:language",
+      "label": "New words in English",
+      "date_label": "27 November 2011",
+      "start_year": 2011,
+      "end_year": 2011,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The English-speaking countries.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "The English of the third edition of the Missal",
+      "summary": "A new English translation comes into use on the first Sunday of Advent.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:vatican-radio-2011",
+          "locus": "whole text",
+          "claim": "In use from the first Sunday of Advent 2011."
+        },
+        {
+          "source_id": "languages-missions:ep-english-2011",
+          "locus": "opening dialogue on both pages",
+          "claim": "Older English: “And also with you.” New English: “And with your spirit.”"
+        }
+      ],
+      "limitations": "The two answers were read in a teacher’s copy. Some countries began to use parts of the text earlier in 2011.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:for-many-2012",
+      "tradition_id": "languages-missions:language",
+      "label": "“For many” in German",
+      "date_label": "14 April 2012",
+      "start_year": 2012,
+      "end_year": 2012,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The German-speaking countries.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Benedict XVI to Archbishop Zollitsch",
+      "summary": "The pope explains why the words over the cup should say “for many” and not “for all”.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:benedict-zollitsch-2012",
+          "locus": "whole text",
+          "claim": "Explains the wish of the Holy See and the danger that the German-speaking countries would differ."
+        }
+      ],
+      "limitations": "The letter does not itself change a book.",
+      "reception": "Whether the German Missal followed was not checked."
+    },
+    {
+      "id": "languages-missions:translations-2017",
+      "tradition_id": "languages-missions:language",
+      "label": "Bishops answer for translations",
+      "date_label": "3 September 2017; in force 1 October 2017",
+      "start_year": 2017,
+      "end_year": 2017,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "All translations of the Roman books.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Magnum principium",
+      "summary": "The bishops of a country are to prepare faithful translations and approve them; Rome confirms them. Changes in the rite itself need a closer review by Rome.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:magnum-principium",
+          "locus": "new text of canon 838, §§ 2 and 3",
+          "claim": "Separates the review of changes in the rite from the confirmation of translations."
+        }
+      ],
+      "limitations": "How the two kinds of review work in practice is not in this text.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:innocent-1248",
+      "tradition_id": "slavonic-roman",
+      "label": "Innocent IV and the bishop of Senj",
+      "date_label": "29 March 1248",
+      "start_year": 1248,
+      "end_year": 1248,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The diocese of Senj, where the custom was already kept.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Philip, bishop of Senj",
+      "summary": "The pope lets the bishop celebrate with the Slavonic letters, only where this is the custom, and only if the meaning does not suffer.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "thirteenth century, no. 3, p. 9",
+          "claim": "“in illis dumtaxat partibus, ubi de consuetudine observantur premissa”; the clergy say that they have the letters from Saint Jerome."
+        },
+        {
+          "source_id": "languages-missions:kraft-soic-2016",
+          "locus": "whole study",
+          "claim": "Treats the letter as the legal ground of the Slavonic Mass, and notes the view that it only confirmed a custom."
+        }
+      ],
+      "limitations": "The link with Saint Jerome is what the clergy of the place believed. The letters are far younger than Jerome.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:innocent-1252",
+      "tradition_id": "slavonic-roman",
+      "label": "Innocent IV and the monks of Omišalj",
+      "date_label": "26 January 1252",
+      "start_year": 1252,
+      "end_year": 1252,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The Benedictines of Saint Nicholas at Omišalj on Krk.",
+      "components": [
+        "ordinary",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letter to Fructuosus, bishop of Krk",
+      "summary": "Monks who are Slavs and cannot learn Latin letters ask to keep the Roman rite in Slavonic, as they had always done. The pope leaves it to their bishop.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "thirteenth century, no. 5, p. 10",
+          "claim": "“in litteris sclauicis secundum ritum ecclesie Romane”; the bishop may do what he finds good."
+        }
+      ],
+      "limitations": "The bishop’s answer is not known.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:novak-1368",
+      "tradition_id": "slavonic-roman",
+      "label": "The Missal of Prince Novak",
+      "date_label": "1368",
+      "start_year": 1368,
+      "end_year": 1368,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "A handwritten Missal of the Croats.",
+      "components": [
+        "ordinary",
+        "propers",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vienna, Austrian National Library, Cod. slav. 8",
+      "summary": "Prince Novak wrote this Missal for the church where he was to be buried. It has 271 leaves of parchment.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:hit-novak",
+          "locus": "whole page",
+          "claim": "Gives the date, the size and the present home, and calls it most likely the main model of the printed Missal of 1483."
+        },
+        {
+          "source_id": "languages-missions:badurina-2016",
+          "locus": "pp. 284–286",
+          "claim": "Counts more than twenty Missals, handwritten and printed; their readings follow the Latin Bible, with older Greek layers."
+        }
+      ],
+      "limitations": "It is not the oldest. A Vatican copy was long dated to 1317–1322; newer studies put it about 1371.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:montenegro-1887",
+      "tradition_id": "slavonic-roman",
+      "label": "Leo XIII and the Latin Catholics of Bar",
+      "date_label": "31 March and 5 April 1887",
+      "start_year": 1887,
+      "end_year": 1887,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The archdiocese of Bar in Montenegro.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Letters after the treaty with Montenegro",
+      "summary": "Leo XIII restores the old right to the Slavonic Mass in the archdiocese of Bar. It may be printed in Cyrillic letters.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "nineteenth century, no. 99, pp. 84–85",
+          "claim": "Gives the letter of 5 April 1887 with both permissions."
+        }
+      ],
+      "limitations": "How far it was used is not shown.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:bohemia-1920",
+      "tradition_id": "slavonic-roman",
+      "label": "The Slavonic Mass in Bohemia and Moravia",
+      "date_label": "21 May 1920",
+      "start_year": 1920,
+      "end_year": 1920,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Named churches of Bohemia and Moravia.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Decree of the Congregation of Rites, as reported in 2024",
+      "summary": "A sung Mass in Old Slavonic is allowed on the feasts of five patrons of the land, in named churches such as Velehrad and Sázava.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:jonova-2024",
+          "locus": "p. 60",
+          "claim": "Lists the feasts and the churches; the books must be Glagolitic and approved by Rome."
+        }
+      ],
+      "limitations": "Reported from the archives. A bishop complained soon after that priests went beyond it.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:mexico-1555",
+      "tradition_id": "global-mission-new-spain-roman",
+      "label": "The first council of Mexico",
+      "date_label": "1555",
+      "start_year": 1555,
+      "end_year": 1555,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The church province of Mexico.",
+      "components": [
+        "ordinary",
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Chapter 66",
+      "summary": "The bishops find far too many Indian singers and players of shawms, flutes, viols and trumpets. Trumpets are to be silent in church, viols are to go, and each village is to have an organ. In villages without a priest the people may not hold a “dry Mass”.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mexico-1555-1565",
+          "locus": "first council, chapter 66, pp. 140–141",
+          "claim": "Gives the rules on instruments, singers and the “Misa en seco”."
+        }
+      ],
+      "limitations": "The council speaks of the divine offices, which include the Mass. How far it was obeyed is not shown.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:mexico-1565",
+      "tradition_id": "global-mission-new-spain-roman",
+      "label": "The second council of Mexico",
+      "date_label": "1565",
+      "start_year": 1565,
+      "end_year": 1565,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The church province of Mexico.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Chapter 14",
+      "summary": "All churches of the province are to follow the new Missals and Breviaries of Seville until those promised at Trent arrive. Mexico City had followed Seville from the start.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:mexico-1555-1565",
+          "locus": "second council, chapter 14, p. 196",
+          "claim": "“conforme á los Misales nuevos, y Breviarios de la dicha Iglesia de Sevilla, hasta tanto, que venga el Breviario, y Misal”."
+        }
+      ],
+      "limitations": "It does not say which printing of the Seville Missal was meant.",
+      "reception": "Replaced after 1570 by the Missal of Pius V."
+    },
+    {
+      "id": "languages-missions:india-1972",
+      "tradition_id": "global-mission-india-adaptations",
+      "label": "A vote on an Indian Eucharistic Prayer",
+      "date_label": "April to July 1972",
+      "start_year": 1972,
+      "end_year": 1972,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Catholic bishops of India.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Report on the meeting of the Indian bishops, April 1972",
+      "summary": "Sixty of the 81 bishops present vote for a Eucharistic Prayer written for India. Rome answers that two thirds of all the bishops are needed, and that the text should first have been sent for study.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:india-1973",
+          "locus": "pp. 75–77 and note 1",
+          "claim": "Gives the vote and the letters of Rome of 30 May and 24 July 1972."
+        }
+      ],
+      "limitations": "The prayer itself was not seen. A letter of 14 June 1975 that forbids its use was read only in a reprint by its opponents.",
+      "reception": "Not approved in any act found here."
+    },
+    {
+      "id": "languages-missions:swiss-synod-1974",
+      "tradition_id": "languages-missions:country-prayers",
+      "label": "The prayer of the Swiss synod",
+      "date_label": "1974",
+      "start_year": 1974,
+      "end_year": 1974,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The synod of the Swiss dioceses; later many countries.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Eucharistic Prayer in German, French and Italian",
+      "summary": "A new Eucharistic Prayer is approved for the synod of the Swiss dioceses. Rome then lets many other countries use it.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-1991",
+          "locus": "p. 388",
+          "claim": "“pro Synodo Helvetiae anno 1974 approbati”; granted to various nations at their request."
+        },
+        {
+          "source_id": "languages-missions:notitiae-1991",
+          "locus": "p. 375",
+          "claim": "Granted to a great number of countries, and in some of them it became an everyday prayer, against its first purpose."
+        }
+      ],
+      "limitations": "The texts of 1974 were not seen.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:amazon-2019",
+      "tradition_id": "languages-missions:amazon",
+      "label": "A synod asks for a study of an Amazonian rite",
+      "date_label": "26 October 2019",
+      "start_year": 2019,
+      "end_year": 2020,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The Catholics of the Amazon.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Final document, numbers 116–119, and Querida Amazonia, number 82",
+      "summary": "The bishops ask for a commission to study a rite for the peoples of the Amazon. In 2020 Pope Francis writes that their songs, dances and signs can enter the liturgy, and does not mention a rite in that place.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:amazon-synod-2019",
+          "locus": "number 119",
+          "claim": "Asks for a commission to study and discuss a rite."
+        },
+        {
+          "source_id": "languages-missions:querida-amazonia",
+          "locus": "number 82",
+          "claim": "Speaks of native song, dance, gestures and symbols."
+        }
+      ],
+      "limitations": "A search in December 2026 found reports of work on a text, but no approval.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:congo-rome-2019",
+      "tradition_id": "zaire-roman-adaptation",
+      "label": "The Congolese form in Saint Peter’s",
+      "date_label": "1 December 2019",
+      "start_year": 2019,
+      "end_year": 2019,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "One Mass at Rome with the Congolese community.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pope Francis, message of 1 December 2020",
+      "summary": "Pope Francis presides at a Mass in the Congolese form in Saint Peter’s Basilica.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:francis-congo-2020",
+          "locus": "whole text",
+          "claim": "Recalls the Mass of one year earlier and calls it the only rite of the Latin Church adapted to a culture and approved after the Council."
+        }
+      ],
+      "limitations": "The homily of the day was not opened.",
+      "reception": "Not looked into: how far this was followed in the parishes is not told here."
+    },
+    {
+      "id": "languages-missions:ordinariate-use-2013",
+      "tradition_id": "ordinariate-divine-worship",
+      "label": "An Order of Mass for the ordinariate in England",
+      "date_label": "10 October 2013",
+      "start_year": 2013,
+      "end_year": 2013,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The ordinariate of England and Wales.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "First public Mass at Warwick Street, London",
+      "summary": "A new Order of Mass is used in public. It joins prayers of the Book of Common Prayer to the Roman Canon.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "languages-missions:icn-2013",
+          "locus": "whole text",
+          "claim": "Describes the Mass, names the prayers and says that a working party set up by Rome had made the text."
+        }
+      ],
+      "limitations": "The decree of approval and the booklet were not seen.",
+      "reception": "Replaced by the Missal of 2015."
+    }
+  ],
+  "transitions": [
+    {
+      "id": "languages-missions:latin-to-hadrian",
+      "from_stage": "roman-origins:ambrosiaster-370",
+      "to_stage": "languages-missions:hadrian-868",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "At Rome the Mass was in Latin. The question of another language comes up when Slavs in Moravia ask for the faith.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "At Rome the prayer of the Mass is quoted in Latin about 370.",
+          "after": "A letter ascribed to Hadrian II allows the Mass in Slavonic.",
+          "locus_before": "not compared here",
+          "locus_after": "no. 43, pp. 763–764",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-6",
+              "locus": "pp. 763–764, no. 43",
+              "claim": "Prints the letter as false or doubtful."
+            },
+            {
+              "source_id": "languages-missions:stantchev-2018",
+              "locus": "abstract",
+              "claim": "Takes it for the work of the writer of the Life."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "No rule on two languages for the readings is known in this record.",
+          "after": "The Epistle and the Gospel are read in Latin first, then in Slavonic.",
+          "locus_before": "not compared here",
+          "locus_after": "p. 764",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-6",
+              "locus": "p. 764, no. 43",
+              "claim": "Gives this order."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-6",
+          "locus": "pp. 763–764, no. 43",
+          "claim": "Prints the letter as false or doubtful."
+        },
+        {
+          "source_id": "languages-missions:stantchev-2018",
+          "locus": "abstract",
+          "claim": "Takes it for the work of the writer of the Life."
+        },
+        {
+          "source_id": "languages-missions:mgh-epp-6",
+          "locus": "p. 764, no. 43",
+          "claim": "Gives this order."
+        }
+      ],
+      "limitations": "Five centuries lie between the two records. The letter may not be real.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:hadrian-to-879",
+      "from_stage": "languages-missions:hadrian-868",
+      "to_stage": "languages-missions:john-viii-879",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "John VIII speaks of an older ban of his own and not of a leave by Hadrian.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A letter ascribed to Hadrian II allows the Mass in Slavonic.",
+          "after": "Only Latin or Greek may be used at Mass; preaching in Slavonic is allowed.",
+          "locus_before": "no. 43, pp. 763–764",
+          "locus_after": "no. 201, p. 161",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-7",
+              "locus": "p. 161, no. 201",
+              "claim": "Repeats the ban of 873 or 874."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 161, no. 201",
+          "claim": "Repeats the ban of 873 or 874."
+        }
+      ],
+      "limitations": "That John does not mention Hadrian’s letter is one reason why scholars doubt it.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:879-to-880",
+      "from_stage": "languages-missions:john-viii-879",
+      "to_stage": "languages-missions:john-viii-880",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The same pope gives the leave that he had refused.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Mass may be sung only in Latin or Greek.",
+          "after": "Nothing against the faith stands in the way of Mass in Slavonic.",
+          "locus_before": "no. 201, p. 161",
+          "locus_after": "no. 255, p. 224",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-7",
+              "locus": "p. 224, no. 255",
+              "claim": "Gives the leave and its reason."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The letter of 879 gives no rule on the readings.",
+          "after": "For greater honour the Gospel is read first in Latin, then in Slavonic for those who do not understand Latin.",
+          "locus_before": "no. 201, p. 161",
+          "locus_after": "no. 255, p. 224",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-7",
+              "locus": "p. 224, no. 255",
+              "claim": "Gives the order of the two languages."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 224, no. 255",
+          "claim": "Gives the leave and its reason."
+        },
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 224, no. 255",
+          "claim": "Gives the order of the two languages."
+        }
+      ],
+      "limitations": "Methodius had been at Rome between the two letters; what was said there is not recorded here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:880-to-885",
+      "from_stage": "languages-missions:john-viii-880",
+      "to_stage": "languages-missions:stephen-v-885",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Stephen V takes the leave back.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Mass and the readings may be in Slavonic.",
+          "after": "Mass in Slavonic is forbidden, on pain of exclusion from the Church. The readings may be explained in Slavonic.",
+          "locus_before": "no. 255, p. 224",
+          "locus_after": "no. 1, p. 357; fragment 33, p. 353",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mgh-epp-7",
+              "locus": "p. 357, no. 1",
+              "claim": "Gives the ban and the exception."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mgh-epp-7",
+          "locus": "p. 357, no. 1",
+          "claim": "Gives the ban and the exception."
+        }
+      ],
+      "limitations": "Stephen says that Methodius had promised to stop. This does not agree with the letter of 880.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:885-to-split",
+      "from_stage": "languages-missions:stephen-v-885",
+      "to_stage": "languages-missions:split-925",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The question moves from Moravia to the coast of Dalmatia.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Stephen V forbids Mass in Slavonic in Moravia.",
+          "after": "A bishop may let a priest say Mass in Slavonic only if priests are lacking and the pope agrees.",
+          "locus_before": "no. 1, p. 357",
+          "locus_after": "canon 10, p. 192",
+          "evidence": [
+            {
+              "source_id": "languages-missions:racki-documenta",
+              "locus": "p. 192, canon 10",
+              "claim": "Gives the rule."
+            },
+            {
+              "source_id": "languages-missions:racki-documenta",
+              "locus": "pp. 194 and 197",
+              "claim": "The acts were reworked later."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "p. 192, canon 10",
+          "claim": "Gives the rule."
+        },
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "pp. 194 and 197",
+          "claim": "The acts were reworked later."
+        }
+      ],
+      "limitations": "Moravia and Dalmatia are different countries. The acts of Split are not known in their first form.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:split-to-1060",
+      "from_stage": "languages-missions:split-925",
+      "to_stage": "languages-missions:split-1060",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A second council at Split is stricter.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Mass in Slavonic is allowed when priests are lacking and the pope agrees.",
+          "after": "Only Latin and Greek may be used at Mass.",
+          "locus_before": "canon 10, p. 192",
+          "locus_after": "p. 204",
+          "evidence": [
+            {
+              "source_id": "languages-missions:racki-documenta",
+              "locus": "pp. 204–206",
+              "claim": "Gives the rule after Thomas of Split."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:racki-documenta",
+          "locus": "pp. 204–206",
+          "claim": "Gives the rule after Thomas of Split."
+        }
+      ],
+      "limitations": "The witness wrote about two hundred years later.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1060-to-ongut",
+      "from_stage": "languages-missions:split-1060",
+      "to_stage": "languages-missions:ongut-1305",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Far to the east a friar tells of a Latin Mass in the language of the people.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "In Dalmatia only Latin and Greek may be used at Mass.",
+          "after": "In the church of King George the whole Latin Mass, with the Canon and the prefaces, is said in the language of his people.",
+          "locus_before": "p. 204",
+          "locus_after": "p. 350",
+          "evidence": [
+            {
+              "source_id": "languages-missions:sinica-1",
+              "locus": "p. 350",
+              "claim": "John’s own words."
+            },
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 550",
+              "claim": "Calls the language Öngüt Turkish."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:sinica-1",
+          "locus": "p. 350",
+          "claim": "John’s own words."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 550",
+          "claim": "Calls the language Öngüt Turkish."
+        }
+      ],
+      "limitations": "Nothing links the two events but the question of language.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:ongut-to-armenian",
+      "from_stage": "languages-missions:ongut-1305",
+      "to_stage": "languages-missions:armenian-op-1337",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Armenian friars put the Dominican Mass into their own language.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A Franciscan tells of a Latin Mass in the language of Central Asia.",
+          "after": "The Dominican Missal exists in Armenian by 1337. It is copied by hand for nearly four hundred years and printed at Rome in 1728.",
+          "locus_before": "p. 350",
+          "locus_after": "pp. 142–144",
+          "evidence": [
+            {
+              "source_id": "languages-missions:lucca-2016",
+              "locus": "pp. 137 and 142–144",
+              "claim": "Dates the work and its long life in handwriting."
+            },
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 555",
+              "claim": "Gives the printing of 1728."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:lucca-2016",
+          "locus": "pp. 137 and 142–144",
+          "claim": "Dates the work and its long life in handwriting."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 555",
+          "claim": "Gives the printing of 1728."
+        }
+      ],
+      "limitations": "The two missions are not linked.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:armenian-to-greek",
+      "from_stage": "languages-missions:armenian-op-1337",
+      "to_stage": "languages-missions:greek-op-1398",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "A second language for the Dominican Mass.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Dominican Missal exists in Armenian.",
+          "after": "A Dominican of Constantinople may say the Dominican Mass in Greek.",
+          "locus_before": "pp. 142–144",
+          "locus_after": "pp. 7 and 16",
+          "evidence": [
+            {
+              "source_id": "languages-missions:loenertz-1939",
+              "locus": "pp. 7 and 16",
+              "claim": "Gives the date and the names."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:loenertz-1939",
+          "locus": "pp. 7 and 16",
+          "claim": "Gives the date and the names."
+        }
+      ],
+      "limitations": "The leave was for one friar. The Greek text was not seen.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:greek-to-trent",
+      "from_stage": "languages-missions:greek-op-1398",
+      "to_stage": "languages-missions:trent-1562",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Council of Trent speaks on language for the whole Church.",
+      "components": [
+        "ordinary",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Popes answer single requests for another language.",
+          "after": "The council does not think it useful to say Mass everywhere in the common tongue, and condemns the claim that it must be so.",
+          "locus_before": "pp. 7 and 16",
+          "locus_after": "chapter 8 and canon 9, pp. 126–127",
+          "evidence": [
+            {
+              "source_id": "languages-missions:trent-1859",
+              "locus": "pp. 126–127",
+              "claim": "Gives both statements."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "No general order to explain the Mass is known in this record.",
+          "after": "Priests are to explain part of what is read at Mass, often, above all on Sundays and feasts.",
+          "locus_before": "pp. 7 and 16",
+          "locus_after": "chapter 8, p. 126",
+          "evidence": [
+            {
+              "source_id": "languages-missions:trent-1859",
+              "locus": "p. 126, chapter 8",
+              "claim": "Gives the order."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:trent-1859",
+          "locus": "pp. 126–127",
+          "claim": "Gives both statements."
+        },
+        {
+          "source_id": "languages-missions:trent-1859",
+          "locus": "p. 126, chapter 8",
+          "claim": "Gives the order."
+        }
+      ],
+      "limitations": "The council left the old rites of each Church as they were.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:trent-to-china-1615",
+      "from_stage": "languages-missions:trent-1562",
+      "to_stage": "global-mission-regional-2026-11:china-faculty-1615",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "An exception for China.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Trent does not think it useful to say Mass everywhere in the common tongue.",
+          "after": "The Missal may be put into Chinese, in the language of the learned and not in the common one.",
+          "locus_before": "chapter 8, p. 126",
+          "locus_after": "p. 552",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 552",
+              "claim": "“in linguam Sinarum, non tamen vulgarem sed eruditam”; Holy Office 26 March 1615, letter of Paul V 27 June 1615."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 552",
+          "claim": "“in linguam Sinarum, non tamen vulgarem sed eruditam”; Holy Office 26 March 1615, letter of Paul V 27 June 1615."
+        }
+      ],
+      "limitations": "The two acts of 1615 were read only as quoted in the article.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:china-1615-to-1670",
+      "from_stage": "global-mission-regional-2026-11:china-faculty-1615",
+      "to_stage": "global-mission-regional-2026-11:china-buglio-1670",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The permission bears a book, but no use that Rome accepts.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Missal may be put into the Chinese of the learned.",
+          "after": "The Missal is printed in Chinese at Beijing in 1670. Rome does not renew the permission in 1680 and rejects all use of Chinese in 1755.",
+          "locus_before": "p. 552",
+          "locus_after": "p. 553",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 553",
+              "claim": "Gives the printing, the refusal of 1680 and the end in 1755."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 553",
+          "claim": "Gives the printing, the refusal of 1680 and the end in 1755."
+        }
+      ],
+      "limitations": "Whether any priest said Mass from the book of 1670 was not found. In 1755 Rome rebuked a missionary at Beijing who had let Mass be celebrated in Chinese; the ruling names no book.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:trent-to-1661",
+      "from_stage": "languages-missions:trent-1562",
+      "to_stage": "languages-missions:voisin-ban-1661",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The question passes from the altar to books for the people.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Trent asks priests to explain the Mass and says nothing of translations for lay readers.",
+          "after": "A French Missal for lay people is forbidden; copies are to be burnt.",
+          "locus_before": "chapter 8, p. 126",
+          "locus_after": "pp. 54–56",
+          "evidence": [
+            {
+              "source_id": "languages-missions:gueranger-2",
+              "locus": "pp. 54–56",
+              "claim": "Tells of the book and gives the pope’s letter."
+            },
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 554",
+              "claim": "Quotes the Latin."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:gueranger-2",
+          "locus": "pp. 54–56",
+          "claim": "Tells of the book and gives the pope’s letter."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 554",
+          "claim": "Quotes the Latin."
+        }
+      ],
+      "limitations": "The ban names one book.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1661-to-1685",
+      "from_stage": "languages-missions:voisin-ban-1661",
+      "to_stage": "languages-missions:french-mass-1685",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "France does not keep the ban.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A French Missal for lay people is forbidden.",
+          "after": "Thousands of copies of the Mass in French are given to former Protestants.",
+          "locus_before": "pp. 54–56",
+          "locus_after": "pp. 57 and 235",
+          "evidence": [
+            {
+              "source_id": "languages-missions:gueranger-2",
+              "locus": "pp. 57 and 235",
+              "claim": "Quotes Bossuet."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:gueranger-2",
+          "locus": "pp. 57 and 235",
+          "claim": "Quotes Bossuet."
+        }
+      ],
+      "limitations": "Bossuet’s letter was read only in Guéranger’s quotation.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:880-to-georgia",
+      "from_stage": "languages-missions:john-viii-880",
+      "to_stage": "languages-missions:georgia-1757",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Two languages for the readings appear again.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "lectionary",
+          "before": "In Moravia the Gospel is read in Latin, then in Slavonic.",
+          "after": "In Georgia the priest may sing the Epistle and the Gospel in Latin, then in Georgian or Armenian.",
+          "locus_before": "no. 255, p. 224",
+          "locus_after": "p. 556",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 556",
+              "claim": "Reports the decision of 1757."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 556",
+          "claim": "Reports the decision of 1757."
+        }
+      ],
+      "limitations": "The two rules look alike. Nothing shows that the second was taken from the first.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1685-to-pistoia",
+      "from_stage": "languages-missions:french-mass-1685",
+      "to_stage": "languages-missions:auctorem-fidei-1794",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A synod in Tuscany asks for more, and the pope condemns it.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "In France the Mass is widely read in French translation.",
+          "after": "The wish to have the liturgy in the common tongue and said aloud is condemned.",
+          "locus_before": "pp. 57 and 235",
+          "locus_after": "proposition 33",
+          "evidence": [
+            {
+              "source_id": "languages-missions:auctorem-fidei-1794-bull",
+              "locus": "proposition 33",
+              "claim": "Gives the wish and the judgment."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:auctorem-fidei-1794-bull",
+          "locus": "proposition 33",
+          "claim": "Gives the wish and the judgment."
+        }
+      ],
+      "limitations": "The judgment is on the wish and its reasons. It is not a new law on books.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:georgia-to-holy-land",
+      "from_stage": "languages-missions:georgia-1757",
+      "to_stage": "languages-missions:holy-land-1827",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The same custom in the Holy Land.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "lectionary",
+          "before": "In Georgia the readings are sung in two languages.",
+          "after": "In the Holy Land the friars read the Epistle and the Gospel in Latin, then in Arabic.",
+          "locus_before": "p. 556",
+          "locus_after": "p. 557",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 557",
+              "claim": "Reports the confirmation of 1827."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 557",
+          "claim": "Reports the confirmation of 1827."
+        }
+      ],
+      "limitations": "The custom in the Holy Land is older than its confirmation; how old is not known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:pistoia-to-1877",
+      "from_stage": "languages-missions:auctorem-fidei-1794",
+      "to_stage": "languages-missions:translations-1877",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Rome leaves translations for the people to the bishops.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The ban on translations of 1661 has not been withdrawn.",
+          "after": "A prayer book may print the Mass, with the Canon, in the language of the people beside the Latin, if the bishop approves the book.",
+          "locus_before": "pp. 54–56",
+          "locus_after": "front leaves",
+          "evidence": [
+            {
+              "source_id": "languages-missions:ritus-ordinationum-1892",
+              "locus": "front leaves",
+              "claim": "Gives question and answer."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:ritus-ordinationum-1892",
+          "locus": "front leaves",
+          "claim": "Gives question and answer."
+        }
+      ],
+      "limitations": "The answer went to New York.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1877-to-1897",
+      "from_stage": "languages-missions:translations-1877",
+      "to_stage": "languages-missions:index-1897",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The old ban ends without a word.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Bishops judge translations; the French Missal of 1660 is on the list of forbidden books.",
+          "after": "The French Missal is no longer on the list.",
+          "locus_before": "front leaves",
+          "locus_after": "p. 559",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 559",
+              "claim": "Says that this ended the ban in practice."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 559",
+          "claim": "Says that this ended the ban in practice."
+        }
+      ],
+      "limitations": "The lists were not compared here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1897-to-1903",
+      "from_stage": "languages-missions:index-1897",
+      "to_stage": "languages-missions:pius-x-1903",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "People may read the Mass in their language, but not sing it.",
+      "components": [
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "Bishops may approve books with the Mass in the language of the people.",
+          "after": "At a sung Mass nothing may be sung in the language of the people.",
+          "locus_before": "p. 559",
+          "locus_after": "number 7",
+          "evidence": [
+            {
+              "source_id": "languages-missions:tra-le-sollecitudini",
+              "locus": "number 7",
+              "claim": "Gives the rule."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:tra-le-sollecitudini",
+          "locus": "number 7",
+          "claim": "Gives the rule."
+        }
+      ],
+      "limitations": "Older rulings had said the same.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1903-to-1920",
+      "from_stage": "languages-missions:holy-land-1827",
+      "to_stage": "languages-missions:czech-1920",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Readings in two languages reach the Czechs.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "lectionary",
+          "before": "In the Holy Land the readings are read in Latin and Arabic.",
+          "after": "In Bohemia and Moravia the Epistle and the Gospel may be repeated in the language of the people at a sung Mass.",
+          "locus_before": "p. 557",
+          "locus_after": "p. 60",
+          "evidence": [
+            {
+              "source_id": "languages-missions:jonova-2024",
+              "locus": "p. 60",
+              "claim": "Lists this as one of the points."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:jonova-2024",
+          "locus": "p. 60",
+          "claim": "Lists this as one of the points."
+        }
+      ],
+      "limitations": "The study reports the decree from the archives.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1897-to-schott",
+      "from_stage": "languages-missions:index-1897",
+      "to_stage": "languages-missions:schott-1939",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Missals for the people spread.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The ban on translations has ended in practice.",
+          "after": "A Missal for the people in Latin and German has sold 1,650,000 copies by 1939.",
+          "locus_before": "p. 559",
+          "locus_after": "p. 559",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 559",
+              "claim": "Gives the figure."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 559",
+          "claim": "Gives the figure."
+        }
+      ],
+      "limitations": "The figure is taken from older books.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1903-to-1943",
+      "from_stage": "languages-missions:pius-x-1903",
+      "to_stage": "languages-missions:german-sung-mass-1943",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Rome lets an old German custom stand.",
+      "components": [
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "Nothing may be sung in the language of the people at a sung Mass.",
+          "after": "In Germany the people may sing in German at a sung Mass, where this is an old custom.",
+          "locus_before": "number 7",
+          "locus_after": "p. 229",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mthz-1957",
+              "locus": "p. 229",
+              "claim": "Quotes the reply."
+            },
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 563",
+              "claim": "Tells of the custom and of the limits of 1955."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mthz-1957",
+          "locus": "p. 229",
+          "claim": "Quotes the reply."
+        },
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 563",
+          "claim": "Tells of the custom and of the limits of 1955."
+        }
+      ],
+      "limitations": "One sentence of the reply was read.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1943-to-1947",
+      "from_stage": "languages-missions:german-sung-mass-1943",
+      "to_stage": "languages-missions:mediator-dei-1947",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Pius XII sees a use for the mother tongue and keeps the decision at Rome.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Rome answers the bishops of one country.",
+          "after": "The mother tongue can help the people in several rites, but only the Holy See may allow it.",
+          "locus_before": "p. 229",
+          "locus_after": "number 60",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mediator-dei",
+              "locus": "number 60",
+              "claim": "Says so."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mediator-dei",
+          "locus": "number 60",
+          "claim": "Says so."
+        }
+      ],
+      "limitations": "It speaks of rites in general, not of the Mass alone.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:china-1670-to-1949",
+      "from_stage": "global-mission-regional-2026-11:china-buglio-1670",
+      "to_stage": "global-mission-regional-2026-11:china-indult-1949",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "A second permission for China is reported.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Rome rejects all use of Chinese in 1755.",
+          "after": "A Missal in the Chinese of the learned is allowed, with the Canon in Latin.",
+          "locus_before": "p. 553",
+          "locus_after": "p. 561",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "p. 561",
+              "claim": "Reports the decision of the Holy Office of 12 April 1949."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "p. 561",
+          "claim": "Reports the decision of the Holy Office of 12 April 1949."
+        }
+      ],
+      "limitations": "The text of 1949 and any use of it were not found.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1920-to-1956",
+      "from_stage": "languages-missions:czech-1920",
+      "to_stage": "languages-missions:france-1956",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Readings in two languages reach France.",
+      "components": [
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "lectionary",
+          "before": "Czechs may hear the readings a second time in their language at sung Mass.",
+          "after": "In France the Epistle and the Gospel may be read in Latin and then in the language of the people, at every Mass on Sundays and holy days.",
+          "locus_before": "p. 60",
+          "locus_after": "p. 566",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-2011-vernacular",
+              "locus": "pp. 566–567",
+              "claim": "Reports the decision."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-2011-vernacular",
+          "locus": "pp. 566–567",
+          "claim": "Reports the decision."
+        }
+      ],
+      "limitations": "Paris and Carcassonne had received a smaller permission before.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1947-to-1963",
+      "from_stage": "languages-missions:mediator-dei-1947",
+      "to_stage": "languages-missions:council-1963",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The decision passes to the bishops of each country.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Only the Holy See may allow the mother tongue.",
+          "after": "The bishops of a country decide whether and how far to use it; Rome confirms their decision.",
+          "locus_before": "number 60",
+          "locus_after": "article 36",
+          "evidence": [
+            {
+              "source_id": "languages-missions:sc-1963",
+              "locus": "article 36",
+              "claim": "Gives the rule."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:sc-1963",
+          "locus": "article 36",
+          "claim": "Gives the rule."
+        }
+      ],
+      "limitations": "Rome kept the last word.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1963-to-1964",
+      "from_stage": "languages-missions:council-1963",
+      "to_stage": "roman-stages-1964-inter-oecumenici",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The first list of parts.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Council names no fixed list of the people’s parts.",
+          "after": "The bishops may allow the language of the people in the Kyrie, Gloria, Creed, Sanctus and Agnus Dei, in the answers, in the Our Father and at communion.",
+          "locus_before": "article 54",
+          "locus_after": "article 57, p. 891",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-56",
+              "locus": "p. 891, article 57",
+              "claim": "Gives the list."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Council does not speak of the Canon here.",
+          "after": "What the priest alone says or sings, the Canon among it, stays in Latin unless Rome itself allows more.",
+          "locus_before": "article 54",
+          "locus_after": "article 58, p. 891",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-56",
+              "locus": "p. 891, article 58",
+              "claim": "Keeps this decision for the Holy See."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "Latin first, then the language of the people, in the countries that had asked.",
+          "after": "The bishops may allow the Epistle and the Gospel in the language of the people.",
+          "locus_before": "article 54",
+          "locus_after": "article 57, p. 891",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-56",
+              "locus": "p. 891, article 57",
+              "claim": "Names the readings first."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-56",
+          "locus": "p. 891, article 57",
+          "claim": "Gives the list."
+        },
+        {
+          "source_id": "languages-missions:aas-56",
+          "locus": "p. 891, article 58",
+          "claim": "Keeps this decision for the Holy See."
+        },
+        {
+          "source_id": "languages-missions:aas-56",
+          "locus": "p. 891, article 57",
+          "claim": "Names the readings first."
+        }
+      ],
+      "limitations": "What was allowed in each country is not told here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1964-to-1965",
+      "from_stage": "roman-stages-1964-inter-oecumenici",
+      "to_stage": "languages-missions:new-form-1965",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The rules come into force.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The rules are published in September 1964.",
+          "after": "On 7 March 1965 they come into force. The pope says in a parish of Rome that people are now to pray and understand.",
+          "locus_before": "p. 891",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:paul-vi-1965",
+              "locus": "whole text",
+              "claim": "Speaks of the day and of its basic rule."
+            },
+            {
+              "source_id": "languages-missions:aas-56",
+              "locus": "closing lines of the instruction",
+              "claim": "Gives the day."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:paul-vi-1965",
+          "locus": "whole text",
+          "claim": "Speaks of the day and of its basic rule."
+        },
+        {
+          "source_id": "languages-missions:aas-56",
+          "locus": "closing lines of the instruction",
+          "claim": "Gives the day."
+        }
+      ],
+      "limitations": "Countries could begin on other days.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1965-to-1967",
+      "from_stage": "languages-missions:new-form-1965",
+      "to_stage": "languages-missions:canon-vernacular-1967",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Canon follows.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The Canon is in Latin.",
+          "after": "A conference of bishops may allow the Canon in the language of the people.",
+          "locus_before": "article 58, p. 891",
+          "locus_after": "article 28, p. 448",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-59",
+              "locus": "p. 448, article 28",
+              "claim": "Gives the right."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Prayer books had many English versions of the Canon.",
+          "after": "The commission of the English-speaking bishops issues one official English text of the Canon. Critics find it too free.",
+          "locus_before": "whole text",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:icel-1996",
+              "locus": "whole text",
+              "claim": "Tells of the text of 1967 and of the dispute."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-59",
+          "locus": "p. 448, article 28",
+          "claim": "Gives the right."
+        },
+        {
+          "source_id": "languages-missions:icel-1996",
+          "locus": "whole text",
+          "claim": "Tells of the text of 1967 and of the dispute."
+        }
+      ],
+      "limitations": "The article on the English text is by its critics.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1967-to-1971",
+      "from_stage": "languages-missions:canon-vernacular-1967",
+      "to_stage": "languages-missions:every-part-1971",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "No part is left out.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Canon and the people’s parts may be in the language of the people.",
+          "after": "Every part of the Mass may be. Bishops should think of keeping some Masses in Latin, above all sung ones.",
+          "locus_before": "article 28, p. 448",
+          "locus_after": "number 4, p. 714",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-63",
+              "locus": "p. 714, number 4",
+              "claim": "Gives the right and the request."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-63",
+          "locus": "p. 714, number 4",
+          "claim": "Gives the right and the request."
+        }
+      ],
+      "limitations": "It allows and does not order.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1971-to-2001",
+      "from_stage": "languages-missions:every-part-1971",
+      "to_stage": "languages-missions:close-translation-2001",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Rome tightens the rules for translators.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Translations made after the Council were often free.",
+          "after": "Translations are to give the whole of the Latin, exactly, with nothing added or left out.",
+          "locus_before": "number 4, p. 714",
+          "locus_after": "number 20",
+          "evidence": [
+            {
+              "source_id": "languages-missions:liturgiam-authenticam",
+              "locus": "number 20",
+              "claim": "Gives the rule."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Bishops approve translations and Rome confirms them.",
+          "after": "Rome’s approval is no mere formality; Rome may change the text.",
+          "locus_before": "article 36",
+          "locus_after": "number 80",
+          "evidence": [
+            {
+              "source_id": "languages-missions:liturgiam-authenticam",
+              "locus": "number 80",
+              "claim": "Says so."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:liturgiam-authenticam",
+          "locus": "number 20",
+          "claim": "Gives the rule."
+        },
+        {
+          "source_id": "languages-missions:liturgiam-authenticam",
+          "locus": "number 80",
+          "claim": "Says so."
+        }
+      ],
+      "limitations": "Older translations stayed in force until revised.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2001-to-2011",
+      "from_stage": "languages-missions:close-translation-2001",
+      "to_stage": "languages-missions:english-2011",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "English follows the new rules.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The people answer: “And also with you.”",
+          "after": "The people answer: “And with your spirit.”",
+          "locus_before": "older English, opening dialogue",
+          "locus_after": "English of 2011, opening dialogue",
+          "evidence": [
+            {
+              "source_id": "languages-missions:ep-english-2011",
+              "locus": "opening dialogue on both pages",
+              "claim": "Shows both answers."
+            },
+            {
+              "source_id": "languages-missions:liturgiam-authenticam",
+              "locus": "number 56",
+              "claim": "Asks for a literal rendering of “Et cum spiritu tuo”."
+            },
+            {
+              "source_id": "languages-missions:vatican-radio-2011",
+              "locus": "whole text",
+              "claim": "Gives the first Sunday of Advent 2011."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:ep-english-2011",
+          "locus": "opening dialogue on both pages",
+          "claim": "Shows both answers."
+        },
+        {
+          "source_id": "languages-missions:liturgiam-authenticam",
+          "locus": "number 56",
+          "claim": "Asks for a literal rendering of “Et cum spiritu tuo”."
+        },
+        {
+          "source_id": "languages-missions:vatican-radio-2011",
+          "locus": "whole text",
+          "claim": "Gives the first Sunday of Advent 2011."
+        }
+      ],
+      "limitations": "One answer stands for many changes.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2011-to-2012",
+      "from_stage": "languages-missions:english-2011",
+      "to_stage": "languages-missions:for-many-2012",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The words over the cup in German.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "German books have “für alle”, for all.",
+          "after": "The pope explains why it should be “für viele”, for many, as in the Latin.",
+          "locus_before": "as told in the letter",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:benedict-zollitsch-2012",
+              "locus": "whole text",
+              "claim": "Gives the reasons."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:benedict-zollitsch-2012",
+          "locus": "whole text",
+          "claim": "Gives the reasons."
+        }
+      ],
+      "limitations": "A letter, not a book.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2001-to-2017",
+      "from_stage": "languages-missions:close-translation-2001",
+      "to_stage": "languages-missions:translations-2017",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The bishops’ part in translations grows again.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Rome’s approval may change a translation.",
+          "after": "Bishops prepare and approve faithful translations, and Rome confirms them. Changes in the rite itself need a closer review.",
+          "locus_before": "number 80",
+          "locus_after": "new canon 838, §§ 2–3",
+          "evidence": [
+            {
+              "source_id": "languages-missions:magnum-principium",
+              "locus": "new canon 838, §§ 2 and 3",
+              "claim": "Gives the rule."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:magnum-principium",
+          "locus": "new canon 838, §§ 2 and 3",
+          "claim": "Gives the rule."
+        }
+      ],
+      "limitations": "What “confirm” means in single cases is settled outside this text.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:split-to-1248",
+      "from_stage": "languages-missions:split-1060",
+      "to_stage": "languages-missions:innocent-1248",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Two centuries after the ban a pope allows what custom has kept.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A synod under the pope’s envoy allows only Latin and Greek.",
+          "after": "The bishop of Senj may celebrate with Slavonic letters where this is the custom.",
+          "locus_before": "p. 204",
+          "locus_after": "no. 3, p. 9",
+          "evidence": [
+            {
+              "source_id": "languages-missions:jelic-fontes",
+              "locus": "no. 3, p. 9",
+              "claim": "Gives the pope’s letter."
+            },
+            {
+              "source_id": "languages-missions:kraft-soic-2016",
+              "locus": "whole study",
+              "claim": "Weighs whether it gave a right or confirmed a custom."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "no. 3, p. 9",
+          "claim": "Gives the pope’s letter."
+        },
+        {
+          "source_id": "languages-missions:kraft-soic-2016",
+          "locus": "whole study",
+          "claim": "Weighs whether it gave a right or confirmed a custom."
+        }
+      ],
+      "limitations": "What happened to the Slavonic Mass between the two dates is hardly known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1248-to-1252",
+      "from_stage": "languages-missions:innocent-1248",
+      "to_stage": "languages-missions:innocent-1252",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A second letter, for monks.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "A leave for the bishop of Senj.",
+          "after": "The bishop of Krk may let the monks of Omišalj keep the Roman rite in Slavonic.",
+          "locus_before": "no. 3, p. 9",
+          "locus_after": "no. 5, p. 10",
+          "evidence": [
+            {
+              "source_id": "languages-missions:jelic-fontes",
+              "locus": "no. 5, p. 10",
+              "claim": "Gives the request and the answer."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "no. 5, p. 10",
+          "claim": "Gives the request and the answer."
+        }
+      ],
+      "limitations": "The bishop’s decision is not known.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1252-to-novak",
+      "from_stage": "languages-missions:innocent-1252",
+      "to_stage": "languages-missions:novak-1368",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The first dated handwritten Missal in this record.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The pope’s letters show the custom but no book.",
+          "after": "Prince Novak writes a Missal in 1368. More than twenty Slavonic Missals, handwritten and printed, are known.",
+          "locus_before": "no. 5, p. 10",
+          "locus_after": "whole page",
+          "evidence": [
+            {
+              "source_id": "languages-missions:hit-novak",
+              "locus": "whole page",
+              "claim": "Gives the date."
+            },
+            {
+              "source_id": "languages-missions:badurina-2016",
+              "locus": "p. 285",
+              "claim": "Gives the number."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:hit-novak",
+          "locus": "whole page",
+          "claim": "Gives the date."
+        },
+        {
+          "source_id": "languages-missions:badurina-2016",
+          "locus": "p. 285",
+          "claim": "Gives the number."
+        }
+      ],
+      "limitations": "Other manuscripts may be a little older or younger.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:novak-to-1483",
+      "from_stage": "languages-missions:novak-1368",
+      "to_stage": "slavonic-roman:1483-editio-princeps",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "From handwriting to print.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Missals are copied by hand.",
+          "after": "The Missal is printed. It was finished on 22 February 1483. Eleven copies are left, and the place of printing is not known.",
+          "locus_before": "whole page",
+          "locus_after": "whole page",
+          "evidence": [
+            {
+              "source_id": "languages-missions:hit-1483",
+              "locus": "whole page",
+              "claim": "Gives the day, the copies and the doubt about the place."
+            },
+            {
+              "source_id": "languages-missions:hit-novak",
+              "locus": "whole page",
+              "claim": "Thinks that Novak’s Missal was most likely the main model."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:hit-1483",
+          "locus": "whole page",
+          "claim": "Gives the day, the copies and the doubt about the place."
+        },
+        {
+          "source_id": "languages-missions:hit-novak",
+          "locus": "whole page",
+          "claim": "Thinks that Novak’s Missal was most likely the main model."
+        }
+      ],
+      "limitations": "That Novak’s Missal was the model is called likely, not certain.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1741-to-montenegro",
+      "from_stage": "slavonic-roman:1741",
+      "to_stage": "languages-missions:montenegro-1887",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Leo XIII brings an old right back.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Slavonic Missal is printed at Rome in Glagolitic letters.",
+          "after": "Latin Catholics in the archdiocese of Bar may use the Slavonic Mass again, also in Cyrillic letters.",
+          "locus_before": "not compared here",
+          "locus_after": "no. 99, pp. 84–85",
+          "evidence": [
+            {
+              "source_id": "languages-missions:jelic-fontes",
+              "locus": "nineteenth century, no. 99, pp. 84–85",
+              "claim": "Gives the letter."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:jelic-fontes",
+          "locus": "nineteenth century, no. 99, pp. 84–85",
+          "claim": "Gives the letter."
+        }
+      ],
+      "limitations": "How far it was used is not shown.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:montenegro-to-1906",
+      "from_stage": "languages-missions:montenegro-1887",
+      "to_stage": "slavonic-roman:1906-1909-de-usu-linguae-slavonicae",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Pius X draws a narrow line.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Leo XIII widens the use of the Slavonic Mass.",
+          "after": "Only churches that have used Slavonic without a break since 1868 may keep it. A priest may not take it to another church.",
+          "locus_before": "no. 99, pp. 84–85",
+          "locus_after": "pp. 577–580",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-1909-slavonic",
+              "locus": "p. 578, first order and article I",
+              "claim": "Gives both rules."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "No rule on the people’s answers is known in this record.",
+          "after": "In those churches the people, too, answer and sing in Old Slavonic only, not in Croatian.",
+          "locus_before": "no. 99, pp. 84–85",
+          "locus_after": "p. 579, article IV",
+          "evidence": [
+            {
+              "source_id": "languages-missions:aas-1909-slavonic",
+              "locus": "p. 579, article IV",
+              "claim": "Gives the rule."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:aas-1909-slavonic",
+          "locus": "p. 578, first order and article I",
+          "claim": "Gives both rules."
+        },
+        {
+          "source_id": "languages-missions:aas-1909-slavonic",
+          "locus": "p. 579, article IV",
+          "claim": "Gives the rule."
+        }
+      ],
+      "limitations": "The list of churches was not found.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1906-to-bohemia",
+      "from_stage": "slavonic-roman:1906-1909-de-usu-linguae-slavonicae",
+      "to_stage": "languages-missions:bohemia-1920",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Slavonic Mass in Czech lands.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Slavonic Mass is a right of certain churches in Croatia, Dalmatia and Istria.",
+          "after": "In Bohemia and Moravia a sung Mass in Old Slavonic is allowed in named churches, on five feasts of patrons of the land.",
+          "locus_before": "pp. 577–580",
+          "locus_after": "p. 60",
+          "evidence": [
+            {
+              "source_id": "languages-missions:jonova-2024",
+              "locus": "p. 60",
+              "claim": "Lists the feasts and the churches."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:jonova-2024",
+          "locus": "p. 60",
+          "claim": "Lists the feasts and the churches."
+        }
+      ],
+      "limitations": "Reported from the archives.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:rome-to-mexico-1555",
+      "from_stage": "roman-stages-1474",
+      "to_stage": "languages-missions:mexico-1555",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Mass comes to Mexico, and its bishops meet to give it rules.",
+      "components": [
+        "ordinary",
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "The printed Roman Missal of 1474 gives no rule on instruments of this kind.",
+          "after": "Trumpets are no longer to sound in church at divine worship. Shawms and flutes stay only in the main village, viols are to go, and every village is to have an organ.",
+          "locus_before": "not found in that book",
+          "locus_after": "chapter 66, pp. 140–141",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mexico-1555-1565",
+              "locus": "first council, chapter 66, pp. 140–141",
+              "claim": "Gives the rules and the reason: the great number of players and singers."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In some villages without a priest Indians have held a “dry Mass”.",
+          "after": "This is forbidden. They may only say Christian teaching together.",
+          "locus_before": "as told in chapter 66",
+          "locus_after": "chapter 66, p. 141",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mexico-1555-1565",
+              "locus": "first council, chapter 66, p. 141",
+              "claim": "“ni la Misa en seco, como en algunas partes, segun somos informados, se ha hecho”."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mexico-1555-1565",
+          "locus": "first council, chapter 66, pp. 140–141",
+          "claim": "Gives the rules and the reason: the great number of players and singers."
+        },
+        {
+          "source_id": "languages-missions:mexico-1555-1565",
+          "locus": "first council, chapter 66, p. 141",
+          "claim": "“ni la Misa en seco, como en algunas partes, segun somos informados, se ha hecho”."
+        }
+      ],
+      "limitations": "The Missal of 1474 is only the nearest earlier record. Mexico City followed the use of Seville.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1555-to-1565",
+      "from_stage": "languages-missions:mexico-1555",
+      "to_stage": "languages-missions:mexico-1565",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "One book for the whole province.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "No common Missal is ordered in the chapter read.",
+          "after": "Every church is to follow the new Missals of Seville until the Missal promised at Trent arrives.",
+          "locus_before": "chapter 66",
+          "locus_after": "chapter 14, p. 196",
+          "evidence": [
+            {
+              "source_id": "languages-missions:mexico-1555-1565",
+              "locus": "second council, chapter 14, p. 196",
+              "claim": "Gives the rule and says that Mexico City had done so from its foundation."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:mexico-1555-1565",
+          "locus": "second council, chapter 14, p. 196",
+          "claim": "Gives the rule and says that Mexico City had done so from its foundation."
+        }
+      ],
+      "limitations": "Which printing of the Seville Missal was meant is not said.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1570-to-lima-1583",
+      "from_stage": "roman-stages-1570",
+      "to_stage": "global-mission-regional-2026-11:lima-council-1583-enactment",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The council of Lima on the new Missal.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The Missal of 1570 is printed at Rome.",
+          "after": "Nothing may be added to the pope’s Missal, taken out of it or changed.",
+          "locus_before": "not compared here",
+          "locus_after": "action IV, chapter 11, fol. 78v",
+          "evidence": [
+            {
+              "source_id": "languages-missions:lima-1583",
+              "locus": "fol. 78v",
+              "claim": "“nihil addatur, aut detrahatur, aut immutetur”."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "At some Masses the kiss of peace was carried to lay people.",
+          "after": "At Mass the peace may not be given to a lay man with the paten, nor carried to any woman by a minister in holy orders.",
+          "locus_before": "as told in chapter 11",
+          "locus_after": "action IV, chapter 11, fol. 79r",
+          "evidence": [
+            {
+              "source_id": "languages-missions:lima-1583",
+              "locus": "fol. 79r",
+              "claim": "Gives both bans."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:lima-1583",
+          "locus": "fol. 78v",
+          "claim": "“nihil addatur, aut detrahatur, aut immutetur”."
+        },
+        {
+          "source_id": "languages-missions:lima-1583",
+          "locus": "fol. 79r",
+          "claim": "Gives both bans."
+        }
+      ],
+      "limitations": "That the peace was carried so before is drawn from the ban itself.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1585-to-guadalupe",
+      "from_stage": "global-mission-regional-2026-11:mexico-council-1585",
+      "to_stage": "global-mission-regional-2026-11:mexico-guadalupe-1754",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A Mexican feast with its own Mass.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The council of 1585 orders the Roman Missal for the province.",
+          "after": "Our Lady of Guadalupe has a feast of the highest rank on 12 December, with a Mass of its own.",
+          "locus_before": "not compared here",
+          "locus_after": "pp. 14–15 and 35–39",
+          "evidence": [
+            {
+              "source_id": "languages-missions:guadalupe-1754",
+              "locus": "pp. 15 and 35–39",
+              "claim": "Gives the rank, the day and the Mass; the Alleluia has “Flores apparuerunt in Terra nostra”."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:guadalupe-1754",
+          "locus": "pp. 15 and 35–39",
+          "claim": "Gives the rank, the day and the Mass; the Alleluia has “Flores apparuerunt in Terra nostra”."
+        }
+      ],
+      "limitations": "Older Mexican books for the feast were not compared.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1969-to-india",
+      "from_stage": "roman-stages-1969-ordo",
+      "to_stage": "global-mission-regional-2026-11:india-twelve-points-1969",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Twelve permissions for India.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "People and priest may sit on the floor and take off their shoes. A deep bow with joined hands may replace bending the knee.",
+          "locus_before": "not compared here",
+          "locus_after": "points 1 and 2, p. 365",
+          "evidence": [
+            {
+              "source_id": "languages-missions:india-1969",
+              "locus": "p. 365, points 1–2",
+              "claim": "Gives the permissions."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The peace may be given with the Indian greeting of joined hands, or by placing one’s hands between those of the other person.",
+          "locus_before": "not compared here",
+          "locus_after": "point 5, p. 365",
+          "evidence": [
+            {
+              "source_id": "languages-missions:india-1969",
+              "locus": "p. 365, point 5",
+              "claim": "Gives both forms."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "Oil lamps may replace candles. At the offering and at the end of the great prayer flowers, incense and light may be waved in a circle, the Indian sign of honour called arati.",
+          "locus_before": "not compared here",
+          "locus_after": "points 9 and 12, p. 366",
+          "evidence": [
+            {
+              "source_id": "languages-missions:india-1969",
+              "locus": "p. 366, points 9 and 12",
+              "claim": "Gives the permissions."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:india-1969",
+          "locus": "p. 365, points 1–2",
+          "claim": "Gives the permissions."
+        },
+        {
+          "source_id": "languages-missions:india-1969",
+          "locus": "p. 365, point 5",
+          "claim": "Gives both forms."
+        },
+        {
+          "source_id": "languages-missions:india-1969",
+          "locus": "p. 366, points 9 and 12",
+          "claim": "Gives the permissions."
+        }
+      ],
+      "limitations": "Each bishop could choose. How many parishes used them is not told.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:india-1969-to-1972",
+      "from_stage": "global-mission-regional-2026-11:india-twelve-points-1969",
+      "to_stage": "languages-missions:india-1972",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A prayer of India’s own is not approved.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The twelve points of 1969 give no new Eucharistic Prayer.",
+          "after": "Of 81 bishops present 60 vote for a new Eucharistic Prayer for India. Rome says that two thirds of all the bishops are needed, and that the text has not been sent to it for study.",
+          "locus_before": "not compared here",
+          "locus_after": "pp. 76–77 and note 1",
+          "evidence": [
+            {
+              "source_id": "languages-missions:india-1973",
+              "locus": "pp. 76–77 and note 1",
+              "claim": "Gives the vote, two letters of Rome (30 May and 24 July 1972) and the missing step."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:india-1973",
+          "locus": "pp. 76–77 and note 1",
+          "claim": "Gives the vote, two letters of Rome (30 May and 24 July 1972) and the missing step."
+        }
+      ],
+      "limitations": "A first letter from Rome had counted only the bishops present. A letter of 14 June 1975 that forbids the use of the prayer was read only in a reprint by its opponents.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1970-to-swiss",
+      "from_stage": "roman-stages-1969-1970",
+      "to_stage": "languages-missions:swiss-synod-1974",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A prayer for one synod.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The Missal of 1970 has four Eucharistic Prayers.",
+          "after": "A further prayer is approved for the synod of the Swiss dioceses. Later many countries receive it at their own request.",
+          "locus_before": "not compared here",
+          "locus_after": "pp. 375 and 388",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-1991",
+              "locus": "pp. 375 and 388",
+              "claim": "Tells of the approval in 1974 and of the spread."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-1991",
+          "locus": "pp. 375 and 388",
+          "claim": "Tells of the approval in 1974 and of the spread."
+        }
+      ],
+      "limitations": "The Swiss texts were not seen.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:swiss-to-1991",
+      "from_stage": "languages-missions:swiss-synod-1974",
+      "to_stage": "western-collations-2026-12:ep-various-needs-1991",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The prayer gets one Latin text.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The German, French and Italian texts differ from one another from the start.",
+          "after": "Rome issues one Latin text. Every new translation must follow it.",
+          "locus_before": "p. 389",
+          "locus_after": "p. 389",
+          "evidence": [
+            {
+              "source_id": "languages-missions:notitiae-1991",
+              "locus": "p. 389",
+              "claim": "Gives the reason and the rule; 6 August 1991."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:notitiae-1991",
+          "locus": "p. 389",
+          "claim": "Gives the reason and the rule; 6 August 1991."
+        }
+      ],
+      "limitations": "The versions were not compared here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:broome-1973-to-2024",
+      "from_stage": "global-mission-regional-2026-11:broome-bidyadanga-1973",
+      "to_stage": "global-mission-regional-2026-11:broome-2024",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "From trial to approval by the bishops of Australia.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The bishop of Broome allows the Mass on trial in May 1973.",
+          "after": "The bishops of Australia approve the Mass for the diocese of Broome on 7 May 2024 and send it to Rome.",
+          "locus_before": "p. 1",
+          "locus_after": "p. 1",
+          "evidence": [
+            {
+              "source_id": "languages-missions:acbc-2024",
+              "locus": "pp. 1–2",
+              "claim": "Tells the story: five Aboriginal languages, sung, in weekly use in distant communities."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:acbc-2024",
+          "locus": "pp. 1–2",
+          "claim": "Tells the story: five Aboriginal languages, sung, in weekly use in distant communities."
+        }
+      ],
+      "limitations": "The text was not seen. No answer from Rome was found.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2002-to-chiapas",
+      "from_stage": "roman-stages-2002",
+      "to_stage": "global-mission-regional-2026-11:chiapas-2024",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Three permissions for five peoples of Chiapas.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The earlier record says nothing of this point.",
+          "after": "When the priest asks, a respected member of the community, the “principal”, may invite the people to pray aloud, each in their own words.",
+          "locus_before": "not compared here",
+          "locus_after": "sections 2a and 2c",
+          "evidence": [
+            {
+              "source_id": "languages-missions:cem-2024",
+              "locus": "section 2, a and c",
+              "claim": "Describes the task and its limits."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The bishop may name people of the community to bring the incense in their traditional way.",
+          "locus_before": "not compared here",
+          "locus_after": "section 2b",
+          "evidence": [
+            {
+              "source_id": "languages-missions:cem-2024",
+              "locus": "section 2, b",
+              "claim": "Describes the ministry."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "After communion the people may sway gently to music as they give thanks. The bishops add that this is not a ritual dance.",
+          "locus_before": "not compared here",
+          "locus_after": "section 2c",
+          "evidence": [
+            {
+              "source_id": "languages-missions:cem-2024",
+              "locus": "sections 2c and 3",
+              "claim": "Gives the moment and the limit."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:cem-2024",
+          "locus": "section 2, a and c",
+          "claim": "Describes the task and its limits."
+        },
+        {
+          "source_id": "languages-missions:cem-2024",
+          "locus": "section 2, b",
+          "claim": "Describes the ministry."
+        },
+        {
+          "source_id": "languages-missions:cem-2024",
+          "locus": "sections 2c and 3",
+          "claim": "Gives the moment and the limit."
+        }
+      ],
+      "limitations": "All three are optional and are for the Tseltal, Tsotsil, Chol, Tojolabal and Zoque only.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2002-to-amazon",
+      "from_stage": "roman-stages-2002",
+      "to_stage": "languages-missions:amazon-2019",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A request, not yet a book.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Roman Missal is used in the Amazon.",
+          "after": "A synod asks for a commission to study a rite for the Amazon. The Missal stays in use.",
+          "locus_before": "not compared here",
+          "locus_after": "numbers 116–119",
+          "evidence": [
+            {
+              "source_id": "languages-missions:amazon-synod-2019",
+              "locus": "number 119",
+              "claim": "Gives the request."
+            },
+            {
+              "source_id": "languages-missions:querida-amazonia",
+              "locus": "number 82",
+              "claim": "Speaks of native song, dance and signs."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:amazon-synod-2019",
+          "locus": "number 119",
+          "claim": "Gives the request."
+        },
+        {
+          "source_id": "languages-missions:querida-amazonia",
+          "locus": "number 82",
+          "claim": "Speaks of native song, dance and signs."
+        }
+      ],
+      "limitations": "A search in December 2026 found no approved text.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1970-to-zaire-1988-more",
+      "from_stage": "roman-stages-1969-1970",
+      "to_stage": "regional-variants:zaire1988",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "More of what is different in the Mass of Zaire.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The Gospel book is shown to the people and carried in procession with candles and incense. The people greet it standing and then sit to listen.",
+          "locus_before": "not compared here",
+          "locus_after": "numbers 12, 23 and 24, pp. 460 and 463",
+          "evidence": [
+            {
+              "source_id": "languages-missions:zaire-1988",
+              "locus": "pp. 460 and 463, numbers 12, 23 and 24",
+              "claim": "Gives the procession and the postures."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The people move in rhythm in their places. During the Gloria the ministers dance around the altar with incense.",
+          "locus_before": "not compared here",
+          "locus_after": "numbers 9, 28 and 29, pp. 460 and 463",
+          "evidence": [
+            {
+              "source_id": "languages-missions:zaire-1988",
+              "locus": "pp. 460 and 463, numbers 9, 28 and 29",
+              "claim": "Gives the moments."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The earlier record says nothing of this point.",
+          "after": "People carry the gifts to the altar in the rhythm of the song and say where they come from and what they are for.",
+          "locus_before": "not compared here",
+          "locus_after": "number 17, pp. 461–462",
+          "evidence": [
+            {
+              "source_id": "languages-missions:zaire-1988",
+              "locus": "pp. 461–462, number 17",
+              "claim": "Describes it."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The priest may stretch out his arms in the shape of a V and touch the altar with his forehead, on all four sides.",
+          "locus_before": "not compared here",
+          "locus_after": "numbers 6 and 30, pp. 459 and 464",
+          "evidence": [
+            {
+              "source_id": "languages-missions:zaire-1988",
+              "locus": "pp. 459 and 464, numbers 6 and 30",
+              "claim": "Describes it."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The earlier record says nothing of this point.",
+          "after": "The people join in with short calls, and a gong may sound at the words of institution.",
+          "locus_before": "not compared here",
+          "locus_after": "numbers 18 and 34, pp. 462 and 464",
+          "evidence": [
+            {
+              "source_id": "languages-missions:zaire-1988",
+              "locus": "pp. 462 and 464, numbers 18 and 34",
+              "claim": "Gives both."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:zaire-1988",
+          "locus": "pp. 460 and 463, numbers 12, 23 and 24",
+          "claim": "Gives the procession and the postures."
+        },
+        {
+          "source_id": "languages-missions:zaire-1988",
+          "locus": "pp. 460 and 463, numbers 9, 28 and 29",
+          "claim": "Gives the moments."
+        },
+        {
+          "source_id": "languages-missions:zaire-1988",
+          "locus": "pp. 461–462, number 17",
+          "claim": "Describes it."
+        },
+        {
+          "source_id": "languages-missions:zaire-1988",
+          "locus": "pp. 459 and 464, numbers 6 and 30",
+          "claim": "Describes it."
+        },
+        {
+          "source_id": "languages-missions:zaire-1988",
+          "locus": "pp. 462 and 464, numbers 18 and 34",
+          "claim": "Gives both."
+        }
+      ],
+      "limitations": "These are the rules of the book. What parishes did is not shown.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:zaire-1988-to-2019",
+      "from_stage": "regional-variants:zaire1988",
+      "to_stage": "languages-missions:congo-rome-2019",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Congolese form at Rome.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The Mass is for the dioceses of Zaire.",
+          "after": "Pope Francis celebrates it in Saint Peter’s with the Congolese community on 1 December 2019.",
+          "locus_before": "not compared here",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:francis-congo-2020",
+              "locus": "whole text",
+              "claim": "Recalls the Mass."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:francis-congo-2020",
+          "locus": "whole text",
+          "claim": "Recalls the Mass."
+        }
+      ],
+      "limitations": "One Mass, not a new permission for other countries.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1970-to-pastoral-provision",
+      "from_stage": "roman-stages-1969-1970",
+      "to_stage": "global-mission-regional-2026-11:pastoral-provision-1980",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "A home for former Episcopalians.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Anglicans who become Catholics take the Roman Mass as it is.",
+          "after": "Former Episcopalians in the United States may keep a common life with some elements of their own heritage. The text does not yet speak of the Mass.",
+          "locus_before": "not compared here",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:cdf-1981",
+              "locus": "whole text",
+              "claim": "Tells of the decision of June 1980."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:cdf-1981",
+          "locus": "whole text",
+          "claim": "Tells of the decision of June 1980."
+        }
+      ],
+      "limitations": "The decision of June 1980 was read only as told in 1981.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:pastoral-provision-to-1987",
+      "from_stage": "global-mission-regional-2026-11:pastoral-provision-1980",
+      "to_stage": "global-mission-regional-2026-11:bdw-1987-interim",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Rome approves a book for these parishes.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "No book of their own is named.",
+          "after": "The Book of Divine Worship is approved for the time being. Rome adds that this is not a rite of its own.",
+          "locus_before": "whole text",
+          "locus_after": "draft of 1999, pp. 8 and 10",
+          "evidence": [
+            {
+              "source_id": "languages-missions:bdw-1999",
+              "locus": "pp. 8 and 10",
+              "claim": "Gives the decree of 13 February 1987 and the note."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:bdw-1999",
+          "locus": "pp. 8 and 10",
+          "claim": "Gives the decree of 13 February 1987 and the note."
+        }
+      ],
+      "limitations": "The text approved in 1987 was not compared with later ones.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1987-to-2003",
+      "from_stage": "global-mission-regional-2026-11:bdw-1987-interim",
+      "to_stage": "global-mission-regional-2026-11:bdw-2003",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The book is printed.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The texts are approved for the time being.",
+          "after": "The printed book has two orders of Mass, one in traditional and one in present-day English.",
+          "locus_before": "draft of 1999, p. 10",
+          "locus_after": "PDF pp. 1–6",
+          "evidence": [
+            {
+              "source_id": "languages-missions:bdw-2003",
+              "locus": "PDF pp. 1–6, contents",
+              "claim": "Lists The Holy Eucharist: Rite One and Rite Two, and names the Books of Common Prayer of 1928 and 1979 as sources."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:bdw-2003",
+          "locus": "PDF pp. 1–6, contents",
+          "claim": "Lists The Holy Eucharist: Rite One and Rite Two, and names the Books of Common Prayer of 1928 and 1979 as sources."
+        }
+      ],
+      "limitations": "The texts were not compared line by line.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:1987-to-2009",
+      "from_stage": "global-mission-regional-2026-11:pastoral-provision-1980",
+      "to_stage": "global-mission-regional-2026-11:anglicanorum-coetibus-2009",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "From parishes in one country to dioceses of a new kind.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The permission is for parishes in the United States.",
+          "after": "Former Anglicans in any country may form an ordinariate, much like a diocese, and use books from their own tradition that Rome has approved.",
+          "locus_before": "whole text",
+          "locus_after": "article III",
+          "evidence": [
+            {
+              "source_id": "languages-missions:ac-2009",
+              "locus": "article III",
+              "claim": "Gives the right; the Roman form stays open to them."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:ac-2009",
+          "locus": "article III",
+          "claim": "Gives the right; the Roman form stays open to them."
+        }
+      ],
+      "limitations": "The books came later.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "languages-missions:2009-to-2013",
+      "from_stage": "global-mission-regional-2026-11:anglicanorum-coetibus-2009",
+      "to_stage": "languages-missions:ordinariate-use-2013",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The first Order of Mass for an ordinariate.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The right to have books is given, but no book yet.",
+          "after": "An Order of Mass is used in public at London on 10 October 2013. It begins with a prayer that Anglicans know by heart, “Almighty God, unto whom all hearts are open”, and has the Roman Canon.",
+          "locus_before": "article III",
+          "locus_after": "whole text",
+          "evidence": [
+            {
+              "source_id": "languages-missions:icn-2013",
+              "locus": "whole text",
+              "claim": "Describes the Mass."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "languages-missions:icn-2013",
+          "locus": "whole text",
+          "claim": "Describes the Mass."
+        }
+      ],
+      "limitations": "Known here from a press report. The record of a Roman approval in 2013 stays unconfirmed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "languages-missions:gap-kiev-folia",
+      "tradition_id": "languages-missions:language",
+      "period": "9th–11th century",
+      "missing": "No manuscript of the Mass that Methodius sang has been read here. The Kyiv leaves and the Glagolitic leaves of Vienna are known only from studies.",
+      "next_source": "Pantelić, Slovo 35 (1985), and an edition of the Kyiv leaves.",
+      "consequence": "The page tells what popes allowed and forbade, not what the Mass looked like."
+    },
+    {
+      "id": "languages-missions:gap-china-use",
+      "tradition_id": "languages-missions:language",
+      "period": "1615–1755",
+      "missing": "The ruling of 7 January 1755 shows that Mass was celebrated in Chinese on great feasts at Beijing. It is not known whether the priest or only the singers used Chinese, or whether the Missal of 1670 was used.",
+      "next_source": "Bontinck, La lutte autour de la liturgie chinoise (1962); letters of the Jesuits at Beijing.",
+      "consequence": "The page says that Rome rebuked a missionary at Beijing for Mass in Chinese, and that the use of the book of 1670 is not proved."
+    },
+    {
+      "id": "languages-missions:gap-china-1949-text",
+      "tradition_id": "global-mission-china-roman",
+      "period": "1949",
+      "missing": "The text of the permission of 12 April 1949, and any altar book made under it.",
+      "next_source": "Archive of the Holy Office; Chinese mission journals of 1949–1950.",
+      "consequence": "The row rests on a later report."
+    },
+    {
+      "id": "languages-missions:gap-geez-albanian",
+      "tradition_id": "languages-missions:language",
+      "period": "16th century",
+      "missing": "The Latin Mass in Ge’ez, and the Mass texts in the Albanian book of Gjon Buzuku (1555).",
+      "next_source": "The Ge’ez printing of 1549 at Rome; an edition of Buzuku.",
+      "consequence": "No row was written for either."
+    },
+    {
+      "id": "languages-missions:gap-refusals",
+      "tradition_id": "languages-missions:language",
+      "period": "1615–1900",
+      "missing": "Other missions asked and were refused or partly heard: Persia 1624, Georgia 1631, North America.",
+      "next_source": "Archive of Propaganda; the article of 2011, pp. 551–557.",
+      "consequence": "The page shows single answers, not all of them."
+    },
+    {
+      "id": "languages-missions:gap-rituals-1947-1950",
+      "tradition_id": "languages-missions:language",
+      "period": "1935–1950",
+      "missing": "The books of Vienna, France and Germany in the language of the people are for baptism, marriage and burial. They are not Mass books, so they have no row.",
+      "next_source": "The article of 2011, pp. 559–562.",
+      "consequence": "A reader may miss them; the row of 1947 speaks of rites in general."
+    },
+    {
+      "id": "languages-missions:gap-knox-1975",
+      "tradition_id": "global-mission-india-adaptations",
+      "period": "1975",
+      "missing": "The letter of Cardinal Knox of 14 June 1975 was read only in a reprint by opponents of the Indian prayer.",
+      "next_source": "The archive of the Indian bishops, or the official journal.",
+      "consequence": "No row was written for the ban."
+    },
+    {
+      "id": "languages-missions:gap-philippines",
+      "tradition_id": "global-mission-philippines-adaptations",
+      "period": "1975–1980",
+      "missing": "No source on the Mass of the Filipino people was opened that shows a Roman answer.",
+      "next_source": "The archive of the Philippine bishops.",
+      "consequence": "No row was written."
+    },
+    {
+      "id": "languages-missions:gap-broome-rome",
+      "tradition_id": "global-mission-broome-australia",
+      "period": "2024–2026",
+      "missing": "The answer of Rome to the approval of 7 May 2024.",
+      "next_source": "The Australian bishops’ notices; the journal of the Roman office for worship.",
+      "consequence": "The row says that no answer was found."
+    },
+    {
+      "id": "languages-missions:gap-amazon-text",
+      "tradition_id": "languages-missions:amazon",
+      "period": "2019–2026",
+      "missing": "An official text of an Amazonian rite, or an act that allows its trial.",
+      "next_source": "The church conference of the Amazon (CEAMA).",
+      "consequence": "The page gives the request only."
+    },
+    {
+      "id": "languages-missions:gap-ordinariate-2013-decree",
+      "tradition_id": "ordinariate-divine-worship",
+      "period": "2013",
+      "missing": "The Roman decree that approved the Order of Mass of 2013, and the booklet itself.",
+      "next_source": "The ordinariates; the archive of the Roman office for doctrine.",
+      "consequence": "The row rests on a press report of the first Mass."
+    }
+  ]
+}

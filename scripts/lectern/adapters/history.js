@@ -216,12 +216,12 @@ module.exports = function history(realm) {
 
     const card = (stage) => ({ // PORT: history.js:2911-2929 readingCard
       key: model.stageKeys[stage.id], id: stage.id, label: stage.label, date: stage.date_label + ' · ' + stage.date_kind,
-      meta: stage.status + ' · Parts: ' + stage.components.map(words).join(', ') + ' · Text: ' + words(stage.text_coverage),
+      meta: M.say(stage.status) + ' · ' + M.partsLine(stage, words) + (M.isChurchEvent(stage) ? '' : ' · ' + M.say(stage.text_coverage)),
       scope: stage.scope, status: stage.status,
       // the changes that arrive at it, documented ones unless leads are asked for (history.js:2920-2927)
       changes: history.transitions.filter((t) => t.to_stage === stage.id && (current.leads || t.status === 'documented'))
-        .map((t) => ({ id: t.id, line: model.transitionKeys[t.id] + ' · ' + words(t.kind) + ' · ' + t.summary,
-          evidence: words(t.evidence_level) + ' · ' + t.status + ' · parentage ' + t.historical_parentage })),
+        .map((t) => ({ id: t.id, line: model.transitionKeys[t.id] + ' · ' + M.say(t.kind) + ' · ' + t.summary,
+          evidence: M.say(t.evidence_level) + ' · ' + M.say(t.status) })),
     });
     // page: history.js:3017-3024 — a continuation outside the view says where it goes.
     const outside = (end, stage, key) => {
@@ -283,19 +283,19 @@ module.exports = function history(realm) {
     const from = byStage.get(transition.from_stage), to = byStage.get(transition.to_stage);
     return {
       id: transition.id, key: keys.transitionKeys[transition.id],
-      heading: keys.transitionKeys[transition.id] + ' · ' + words(transition.kind),
-      kind: words(transition.kind), summary: transition.summary,
-      meta: words(transition.evidence_level) + ' · ' + transition.status + ' · historical parentage: ' + transition.historical_parentage,
+      heading: keys.transitionKeys[transition.id] + ' · ' + M.say(transition.kind),
+      kind: M.say(transition.kind), summary: transition.summary,
+      meta: M.say(transition.evidence_level) + ' · ' + M.say(transition.status) + ' · ' + M.say(transition.historical_parentage),
       style: M.stageStyle(transition.evidence_level, transition.status),
       from: { id: from.id, key: keys.stageKeys[from.id], label: from.date_label + ' · ' + from.label },
       to: { id: to.id, key: keys.stageKeys[to.id], label: to.date_label + ' · ' + to.label },
       changes: (transition.changes || []).map((change) => ({
         component: words(change.component),
-        before: 'Before: ' + change.before, before_locus: 'Before locus: ' + change.locus_before,
-        after: 'After: ' + change.after, after_locus: 'After locus: ' + change.locus_after,
+        before: 'Before: ' + change.before, before_locus: 'Where: ' + change.locus_before,
+        after: 'After: ' + change.after, after_locus: 'Where: ' + change.locus_after,
         evidence: citations(change.evidence),
       })),
-      no_changes: transition.changes.length ? '' : 'No component-level before/after collation is recorded for this transition.',
+      no_changes: transition.changes.length ? '' : 'We have not recorded what changed between these two books.',
       limitations: transition.limitations,
       evidence: citations(transition.evidence),
       comparisons: (transition.comparison_ids || []).map((id) => (data.comparisons || []).find((c) => c.id === id)).filter(Boolean)
@@ -306,11 +306,11 @@ module.exports = function history(realm) {
   function stage(id) { // PORT: history.js:2861-2908 showDetail
     const { history, keys, byStage, byEntry } = loaded();
     const s = byStage.get(id);
-    if (!s) return { missing: 'This stage is not in the current record: ' + id }; // page: history.js:2862
+    if (!s) return { missing: 'We have no book with this address: ' + id }; // page: history.js:2862
     let native = [], routing = '';
     try {
       native = P.nativeTextBindings(s).map((binding, index) => ({
-        index, label: binding === s ? 'Read available source text' : 'Read available source text: ' + binding.title,
+        index, label: binding === s ? 'Read the text' : 'Read the text: ' + binding.title,
       }));
     } catch (error) {
       routing = 'The available source text has invalid routing metadata and cannot be opened.'; // page: history.js:2878
@@ -319,13 +319,13 @@ module.exports = function history(realm) {
     return {
       id: s.id, key: keys.stageKeys[s.id], heading: keys.stageKeys[s.id] + ' · ' + s.label, label: s.label,
       tradition: tradition ? tradition.label : s.tradition_id, status: s.status,
-      date: s.date_label + ' · ' + s.date_kind + ' · ' + s.status,
-      bounds: s.start_year === null ? 'No year is positioned for this state.'
-        : 'Date bounds: ' + s.start_year + '–' + s.end_year + '. These date this attestation; they are not a period of validity.',
-      coverage: 'Text coverage: ' + words(s.text_coverage) + '. This is independent of historical evidence.',
+      date: M.compactDateLine(s) + ' · ' + M.say(s.status),
+      bounds: s.start_year === null ? 'No year is known.'
+        : (s.start_year === s.end_year ? String(s.start_year) : 'Between ' + s.start_year + ' and ' + s.end_year) + '. This dates the book or act; it does not say how long it was used.',
+      coverage: 'Its words: ' + M.say(s.text_coverage) + '.',
       native, routing,
-      summary: s.summary, scope: 'Scope: ' + s.scope, parts: 'Parts represented: ' + s.components.map(words).join(', '),
-      witness: 'Identified witness: ' + s.witness_label, reception: 'Community reception: ' + s.reception,
+      summary: s.summary, scope: 'What it covers: ' + s.scope, parts: M.isChurchEvent(s) ? M.partsLine(s) : 'Parts of the Mass: ' + s.components.map(words).join(', '),
+      witness: 'Book or document: ' + s.witness_label, reception: 'Who used it: ' + s.reception,
       limitations: s.limitations, evidence: citations(s.evidence),
       witnesses: s.witness_ids.map((w) => {
         const row = byEntry.get(w);
@@ -353,7 +353,7 @@ module.exports = function history(realm) {
   function native(stageId, index) { // PORT: history.js:2869-2879 and renderNativeText 2488-2525
     const { byStage } = loaded();
     const s = byStage.get(stageId);
-    if (!s) return { error: 'This stage is not in the current record: ' + stageId };
+    if (!s) return { error: 'We have no book with this address: ' + stageId };
     let bindings;
     try { bindings = P.nativeTextBindings(s); } catch (error) {
       return { error: 'The available source text has invalid routing metadata and cannot be opened.' }; // page: history.js:2878
@@ -373,10 +373,10 @@ module.exports = function history(realm) {
     return {
       title: payload.title,
       stage: s.label,
-      extent: 'Complete declared ' + payload.scope.extent_kind + ': ' + payload.counts.units + ' source unit' +
-        (payload.counts.units === 1 ? '' : 's') + '. Whole-book text coverage: ' + (payload.scope.whole_book_complete ? 'complete.' : 'partial.'),
+      extent: 'Given here in full, in ' + payload.counts.units + (payload.counts.units === 1 ? ' passage. ' : ' passages. ') +
+        (payload.scope.whole_book_complete ? 'This is the whole book.' : 'This is only part of the book.'),
       scope: payload.scope.description,
-      excluded_heading: payload.scope.omitted_book_divisions.length ? 'Excluded book divisions:' : '',
+      excluded_heading: payload.scope.omitted_book_divisions.length ? 'Parts of the book not given here:' : '',
       excluded: payload.scope.omitted_book_divisions,
       units: payload.units.map((unit) => {
         const edition = sources.get(unit.text_edition_id);

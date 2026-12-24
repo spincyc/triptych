@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "dominican-1553-ordo-missae",
+  "title": "Dominican Missal, Venice 1553: the Order of Mass outside the Canon",
+  "scope": "The Order of Mass outside the Canon in the Missal printed at Venice, Giunta, 1553: ff. 82v-83v, 87v-88r, 90r-90v and the leaf after f. 90 (numbered 92), from the heading before the confession, f. 82v col. 1 to the notated dismissals on the verso of the leaf numbered 92. It has 29 units, with prayers and directions on separate lines. The Canon of this printing is the separate checked book dominican-1553-canon. It stands between unit ordo.praefatio.sanctus and unit ordo.communio.per-omnia and is not repeated here. One copy. In it a printed slip on f. 83r and on the leaf numbered 92 gives a second heading for semiduplex feasts, and \"duplicibus, et\" in the first heading is struck out by hand; the printed words under the strokes and the words of the slip are both given. The recto after f. 90 is numbered 92, and no leaf 91 stands between. Neither the whole Missal nor chant pitches are claimed.",
+  "transcribed_by": "AI source transcriber (western-texts lane, 2026-12-23): two separate readings of the page images",
+  "stage_ids": [
+    "latin-uses:dominican-1553"
+  ],
+  "catalogue_witness_ids": [
+    "western:dominican-1553-venice-giunta"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The strict Canon, from Te igitur to omnis honor et gloria (separate checked book dominican-1553-canon)",
+    "The prefaces themselves and the repetitions of the preface dialogue; the dialogue is read once, before the common preface",
+    "The second printing of Per omnia secula, Oremus and Pater noster under \"Cantus ferialis\"; its heading is kept as a unit",
+    "All propers, calendar, lectionary and other matter outside these pages",
+    "Handwriting, running heads, folio numbers, signatures, catchwords, woodcuts and chant pitches"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1553 Venice publication",
+    "start_year": 1553,
+    "end_year": 1553,
+    "evidence": [
+      {
+        "source_id": "passage.order-of-preachers.missale.1553-venice-giunta.title",
+        "locus": "Title page; BSB canvas 5: Venetiis apud Iuntas, MDLIII"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/dominican-1553-ordo-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/dominican-1553-ordo-missae-review.json",
+  "witnesses": [
+    {
+      "id": "venice-1553-ordo-pages",
+      "edition_id": "edition.order-of-preachers.missale.1553-venice-giunta",
+      "artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "scope_pages": [
+        [
+          1,
+          9
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile",
+          "locus": "Page file pp. 1-9: every registered unit bound to this copy is read from its first to its last printed word on these pages"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ordo.praeparatio.versiculus-confitemini",
+      "slot": "versiculus-confitemini",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "versiculus-confitemini"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-versiculus-confitemini",
+      "text_sha256": "1d0a1a23058055eefb733b6b835fb4926053f1fa411b20d1bca8af9b5edc87d0",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.confiteor",
+      "slot": "confiteor",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "confiteor"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-confiteor",
+      "text_sha256": "5ed3e6d1a6add496b41b71ed853f30d3d29f9d4cab9c4c6b21d96d297bcd4a49",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.misereatur-vestri",
+      "slot": "misereatur-vestri",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "misereatur-vestri"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-misereatur-vestri",
+      "text_sha256": "5414213470bd0dc61d813db115e7909060c5bd448bffb99ec15c4e5f40ced079",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.indulgentiam",
+      "slot": "indulgentiam",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "indulgentiam"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-indulgentiam",
+      "text_sha256": "d600374456518c4d3b85b77c9af003bdf725ee2e5b13b3e944c086657bb9a14d",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.adiutorium-nostrum",
+      "slot": "adiutorium-nostrum",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "adiutorium-nostrum"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-adiutorium-nostrum",
+      "text_sha256": "a3424ae40b19708006948c5f37b15a80006395b0539040f67bc7faedf3eb7532",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.aufer-a-nobis",
+      "slot": "oratio-aufer-a-nobis",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "oratio-aufer-a-nobis"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-oratio-aufer-a-nobis",
+      "text_sha256": "2626818e7b7252e4b0027219db2b22e344fdf5b2c343ea3495f241c5a08798c7",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.rubrica-introitus",
+      "slot": "rubrica-introitus",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "rubrica-introitus"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-rubrica-introitus",
+      "text_sha256": "68b44c2a2ad43aba05f552798f6a781099180950ddbfbc113563f5d6f2a495fd",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria-intonationes",
+      "slot": "gloria-intonationes",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria-intonationes"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-gloria-intonationes",
+      "text_sha256": "cf9e73f85cd2bee8ea774ad0b82b80decd875ab27f1a5761cf58863702e0df1e",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praeparatio.gloria",
+      "slot": "gloria",
+      "native_path": [
+        "ordo-missae",
+        "praeparatio",
+        "gloria"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praeparatio-gloria",
+      "text_sha256": "3824d46a50784bcc01bd48d86d6b7fc86a4c64cb0bb63cb3abdbadd6155335fb",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.evangelium.credo",
+      "slot": "credo",
+      "native_path": [
+        "ordo-missae",
+        "evangelium",
+        "credo"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-evangelium-credo",
+      "text_sha256": "cbdac779ec997e9914d9041cee3b3d7a27b02f89673cc3d0834bf8e33dd2d1ee",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.offertorium.calicem-salutaris",
+      "slot": "calicem-salutaris",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "calicem-salutaris"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-offertorium-calicem-salutaris",
+      "text_sha256": "11db665b6d683b8a2f2de465ebf15e1f6dbccdfdd785d0ab913e0bf9fc447568",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.offertorium.suscipe-sancta-trinitas",
+      "slot": "oratio-suscipe-sancta-trinitas",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-suscipe-sancta-trinitas"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-offertorium-oratio-suscipe-sancta-trinitas",
+      "text_sha256": "86a37c130b73245123e33890990785d44f85c56107afe4989c2d4ec2c6cc9816",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.offertorium.in-spiritu-humilitatis",
+      "slot": "oratio-in-spiritu-humilitatis",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "oratio-in-spiritu-humilitatis"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-offertorium-oratio-in-spiritu-humilitatis",
+      "text_sha256": "1656fc992fa473ed46b270a5b170af4c398b30f8c05334657714a1f3e10c4c33",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.offertorium.orate-fratres",
+      "slot": "orate-fratres",
+      "native_path": [
+        "ordo-missae",
+        "offertorium",
+        "orate-fratres"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-offertorium-orate-fratres",
+      "text_sha256": "d77f27e22588f6c55a58d9134083d54889d69d146e9c95c115d3bfb2f0abdca9",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praefatio.dialogus",
+      "slot": "dialogus-praefationis",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "dialogus-praefationis"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praefatio-dialogus-praefationis",
+      "text_sha256": "ccbe9ec75bfe3de6f857e2ad12477e3e46ad8f9df2844ff4136457dfa055f725",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.praefatio.sanctus",
+      "slot": "sanctus",
+      "native_path": [
+        "ordo-missae",
+        "praefatio",
+        "sanctus"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-praefatio-sanctus",
+      "text_sha256": "c9d5e097b7be0a3d8d152e1362ac20a6433a15e38772b1359b28e693b0fbea05",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.per-omnia",
+      "slot": "per-omnia",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "per-omnia"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-per-omnia",
+      "text_sha256": "7205ab43fab8a8f0fadc5364cb9bf9313e9839611f475b99fa831b8f9c5d5a92",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.praeceptis-salutaribus",
+      "slot": "praeceptis-salutaribus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "praeceptis-salutaribus"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-praeceptis-salutaribus",
+      "text_sha256": "f15ccd78bc0bf65fc35183c0940a83476dea948835b2d1acf6a6890ca9cc3b18",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.pater-noster",
+      "slot": "pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pater-noster"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-pater-noster",
+      "text_sha256": "c6f2f546fb4ab60323042e9df9c02b1b9eba97082ea4b854c84b7f171e6da0f3",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.rubrica-cantus-ferialis",
+      "slot": "rubrica-cantus-ferialis-pater-noster",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "rubrica-cantus-ferialis-pater-noster"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-rubrica-cantus-ferialis-pater-noster",
+      "text_sha256": "a43f906e6d36f1bcdb0d6d487b22063d8ffddd7b44d230cd7417f39f3814cd52",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.libera-nos",
+      "slot": "libera-nos",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "libera-nos"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          7,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-libera-nos",
+      "text_sha256": "35b565aed1e5e8a9e7b56840a07bcfdc61206eddb2f2c6beb208b3eddd0fb4ea",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.pax-domini",
+      "slot": "pax-domini",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "pax-domini"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-pax-domini",
+      "text_sha256": "b5f1220ca61f85c70290b1880ba8473782dc2168b9ddf2e0f4f4e703786ea0a3",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.agnus-dei",
+      "slot": "agnus-dei",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "agnus-dei"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-agnus-dei",
+      "text_sha256": "8d849ccc53571a1417b436ae954b8068efe7aaa84002a57e481c05637342d381",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.haec-commixtio",
+      "slot": "haec-commixtio",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "haec-commixtio"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-haec-commixtio",
+      "text_sha256": "6eb730b14defbace015b75edccb3a3870c87301eda8037925ab7ade3fe37a7b7",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.domine-fili-dei-vivi",
+      "slot": "oratio-domine-fili-dei-vivi",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "oratio-domine-fili-dei-vivi"
+      ],
+      "source_order": 25,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-oratio-domine-fili-dei-vivi",
+      "text_sha256": "a4a8e74761663a0239524f6652f7676d1189169f6521518f002847d59b90e6d1",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.corpus-et-sanguis",
+      "slot": "corpus-et-sanguis",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "corpus-et-sanguis"
+      ],
+      "source_order": 26,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-corpus-et-sanguis",
+      "text_sha256": "564d8bfcad77a69b194dc276ca37ef3cf389eae76d932d1848a3443460fc5c8e",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.communio.quod-ore-sumpsimus",
+      "slot": "quod-ore-sumpsimus",
+      "native_path": [
+        "ordo-missae",
+        "communio",
+        "quod-ore-sumpsimus"
+      ],
+      "source_order": 27,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-communio-quod-ore-sumpsimus",
+      "text_sha256": "ce2c8f633ce7dfe755fde126051edf22f105874bf10b0fa6ecf89437202740d2",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.conclusio.placeat-tibi",
+      "slot": "oratio-placeat-tibi",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "oratio-placeat-tibi"
+      ],
+      "source_order": 28,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          8
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-conclusio-oratio-placeat-tibi",
+      "text_sha256": "994fb8516f08fab5509e4e3749bc1fd8bdaa2e4e05f6ee1d20764e286fd01b65",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    },
+    {
+      "unit_id": "ordo.conclusio.ite-missa-est-cantus",
+      "slot": "dimissio-cantus",
+      "native_path": [
+        "ordo-missae",
+        "conclusio",
+        "dimissio-cantus"
+      ],
+      "source_order": 29,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "venice-1553-ordo-pages",
+      "witness_pages": [
+        [
+          8,
+          9
+        ]
+      ],
+      "passage_id": "passage.order-of-preachers.missale.1553-venice-giunta.ordo-conclusio-dimissio-cantus",
+      "text_sha256": "8090e94244ab8f26fca4a9143424cd20d8605e4a487f7985317568e9c32cd499",
+      "verified_against_artifact_id": "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b",
+      "verified_against_artifact_sha256": "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+    }
+  ]
+}

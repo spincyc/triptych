@@ -425,7 +425,7 @@ stands_before:
   basis: The source record establishes this difference at that station.
   also:
   - departure: unrecorded
-    act: editio-typica-1962
+    act: a-later-act
     basis: The later station inventories the difference but no causal act was found.
 ```
 

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-reading-18e04db8"
+edition_id = "edition.johannes-burchard.ordo-missae.1904-london-legg"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "J. Wickham Legg’s edition (London 1904), with the text of 1502 that it prints, is public domain in the United States by expiration of its publication term. The Internet Archive item tractsonmass00leggrich, contributed by the University of California Libraries, is marked NOT_IN_COPYRIGHT. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/tractsonmass00leggrich"
+provenance = "Bounded 132-unit reading of the Order of Mass with the Canon in John Burchard’s \"Ordo Missae\" printed at Rome by Johann Besicken, 29 August 1502, as J. Wickham Legg printed it in 1904. Two AI readers read the page images, each without sight of the other’s reading; the two readings were compared word by word and every place where they differed was looked at again on the enlarged image. The review receipt is src/sources/inventories/eucharistic-books/support/burchard-1502-ordo-missae-review.json. No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "18e04db8c7f41069ba4a081681400507ff52b825f1ff3240c527f02993008135"
+byte_size = 100252
+path = "src/sources/works/johannes-burchard/ordo-missae/editions/1904-london-legg/artifacts/ordo-reading-18e04db8/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.johannes-burchard.ordo-missae.1904-london-legg.ordo-pages-cc6d9faa"
+transformation = "Render the 132-unit reading into 538 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. Side headings stand on lines of their own before the text that they introduce. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as reading, direction or heading."

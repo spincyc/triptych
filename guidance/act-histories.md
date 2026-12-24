@@ -44,7 +44,7 @@ in the document that asked it.
 | generator | `tools/act-history` (`check`, `graph`, `structure`, `plate`, `commonality`, `emit`) |
 | generated repository | `build/act-history/roman-holy-week`, untracked |
 | corpus read | seven Internet Archive OCR text layers at `~/git/lt-hist` |
-| size | 12 acts, 2 lines, 9 witnesses, 4 masses, 38 base units, 42 departures |
+| size | 13 acts, 2 lines, 9 witnesses, 4 masses, 39 base units, 44 departures |
 
 The generated repository is a build artifact, like a PDF. Regenerating it
 rewrites every hash and that is expected. The record is the source encoding.
@@ -470,13 +470,13 @@ All seven of `recensions.md` §3 were exercised [verified]:
 
 | kind | count | hardest instance |
 | --- | ---: | --- |
-| `absent` | 20 | eight of twelve prophecies suppressed |
+| `absent` | 22 | eight of twelve prophecies suppressed |
 | `added` | 1 | the numbered titles over the solemn prayers |
 | `moved` | 3 | the Vigil from Saturday morning to midnight |
 | `renamed` | 5 | *Feria VI in Parasceve* → *in Passione et Morte Domini* |
-| `replaced` | 2 | Isaiah 4,1-6 → 4,2-6, verse 1 dropped |
+| `replaced` | 5 | Isaiah 4,1-6 → 4,2-6, verse 1 dropped |
 | `reslotted` | 8 | *Spiritum nobis* — the case this whole apparatus exists for |
-| `unrecorded` | 3 | the Good Friday prayer for the Jews |
+| `unrecorded` | 0, once 3 | the Good Friday prayer for the Jews, until its acts were found (§7.3) |
 
 **`reslotted` needed to be split from `replaced`.** The Isaiah lesson both moves
 and changes, and it is recorded as two rows because they are two different
@@ -640,20 +640,25 @@ different acts, and the encoding keeps them apart.
 > of `act_citation = "not-found"` cannot see that "not found" meant "not in
 > these seven text layers".
 
-### 7.3 A famous change has no instrument, and therefore no station
+### 7.3 A famous change had no instrument, until one was found
 
 Between the pre-1955 witnesses and the 1962 witness, the Good Friday prayer for
 the Jews changes in three ways: *Oremus et pro perfidis Judaeis* becomes *Oremus
 et pro Iudaeis*; *qui etiam judaicam perfidiam a tua misericordia non repellis*
 becomes *qui Iudaeos etiam a tua misericordia non repellis*; and the rubric
 forbidding the kneeling is gone, replaced by *Oremus. Flectamus genua. Levate.*
-A whole-file search of the 1962 scan for `perfid` returns nothing [verified].
 
-The change is commonly attributed to John XXIII in 1959. **No instrument for it
-was found in this corpus, so no station carries it**, and all three units are
-recorded `unrecorded` — removed from the liturgy at that point, with a marker
-saying the state is not established. The rule bit hard on a change everyone
-knows, and that is the rule working.
+At first no instrument was found, so the three units stood as `unrecorded` at the
+book of 1962, removed from the liturgy with a marker saying the state is not
+established. On 2026-12-23 two studies settled it. The kneeling and the titles
+of the prayers came with the Holy Week of 1955; the two words went in 1959, at
+Rome for 27 March and for the whole Church by a letter of the Congregation of
+Rites in May. The rows now stand at `maxima-redemptionis-1955` and at the new act
+`pro-iudaeis-1959`, and each says what was not read. In the wider file the prayer
+is followed on to the new wordings of 1965, 1970 and 2008, whose words are withheld.
+**An act with nothing after it changes no later book**: for a day the act of 1959
+stood loose beside the line of 1955–1962, and the book of 1962 kept `perfidis`. **A gap that is named can be
+filled; a guess would have put all three at the wrong act.**
 
 ### 7.4 The encoding the brief asked for cannot be derived from these scans
 
@@ -784,19 +789,20 @@ match what follows, because a report that quietly grows to fit a later finding
 stops being evidence of what was known when.
 
 The wider slice is `src/sources/inventories/latin-missal-acts-v1.toml`. It
-**extends** the Holy Week file rather than copying it, and adds fifty-nine
-stations on seventeen lines: the Tridentine acts that stand before Quo primum,
+**extends** the Holy Week file rather than copying it, and brings the two to 219
+stations on twenty lines: the Tridentine acts that stand before Quo primum,
 the Roman line down to the emended reprint of 2008, the acts governing which
-missal may be used, the Ordinary of the Mass as base units, and fifteen lines
-for the uses and the order rites.
+missal may be used, the whole Order of Mass and Roman Canon as base units with
+what each act changed in them, and the lines for the uses and the order rites.
 
 | | |
 | --- | --- |
-| stations | 59 — 33 promulgated, 26 printed |
-| lines | 17, of which 15 begin at a root |
-| edges | act-states-it 23, use-continuity 12, line-order 8, book-states-it 2 |
-| witnesses | 41 |
-| base units | 53 — the 38 of Holy Week and 16 of the Ordo Missae, less one |
+| stations | 219 — 152 promulgated, 67 printed |
+| lines | 20, with 25 roots |
+| edges | 195 — line-order 95, act-states-it 41, use-continuity 35, attributed 16, book-states-it 8 |
+| witnesses | 133 |
+| base units | 123 — 39 of Holy Week and 84 of the Order of Mass and Canon |
+| departures | 174 — 44 of Holy Week and 130 of the later file |
 | repositories searched | Internet Archive, Bavarian State Library; Gallica unreachable |
 
 ## 11. The rule is amended, and the amendment is narrow
@@ -864,7 +870,7 @@ strength:
 | `line-order` | two **acts** stand on one line in this order and nothing in either names the other |
 
 **Where descent is unknown the station is a root, and many roots is the honest
-shape.** Fifteen of the seventeen lines begin at one. A single trunk joining the
+shape.** The twenty lines have twenty-five of them. A single trunk joining the
 pre-Tridentine printings would read better and would be a fabrication.
 
 Two edges are worth reading as specimens. `quo-primum-1570` **is no longer a
@@ -1090,9 +1096,9 @@ Rule 2 grammar fall out rather than be drawn: a fork is the one place a line
 touches another line's station, an interchange is a station two edges of one
 line arrive at — a documented reception, and `check` refuses one that cites
 nothing — and every other crossing on the plate is two lines that meet nowhere.
-`latin-missal` has 59 stations on 17 lines, 45 edges, 15 roots, 17 termini, two
-forks, one interchange and five lines that are a single station and nothing
-more. [verified]
+`latin-missal` has 219 stations on 20 lines, 195 edges, 25 roots, 35 termini, two
+forks, one interchange and one line that is a single station and nothing
+more. [verified 2026-12-24]
 
 ### The one choice §9 said must be made explicitly
 
@@ -1229,7 +1235,7 @@ does — which is §9's status disclaimer, discharged by naming the three.
 ### One more restatement, found while landing this
 
 This document's own "What was built" table, at the top, carries a hand-typed
-`size` row — *12 acts, 2 lines, N witnesses…* — beside a `check` that computes
+`size` row — *13 acts, 2 lines, N witnesses…* — beside a `check` that computes
 exactly those numbers, with nothing comparing the two. A concurrent lane added a
 witness and the row went stale the moment it landed; it has been corrected here,
 **by hand, which is the defect repeating rather than being fixed.** It is the
@@ -1529,6 +1535,13 @@ reported separately. The validator requires a checked native-book binding for
 `complete`, as specified below; an unbound claim is refused. The binding must
 coordinate the literal text, identified witness and independently reviewed
 complete extent. A complete constituent retains partial whole-book coverage.
+
+A state names the parts of the Mass it bears on: `ordinary`, `anaphoras`,
+`propers`, `rubrics`, `calendar`, `lectionary`, `chant`. An act of Church
+government that changes none of them, such as a union, a new eparchy or a
+bishop's appointment, has the single component `governance` instead. It stands
+alone, and no before/after claim may carry it, so the founding of a Church is
+never counted as a change to its Mass.
 
 Revision, recension branch, reception and witness succession are distinct
 transition kinds. Documented revisions and recension branches require concrete

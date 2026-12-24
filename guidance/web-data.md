@@ -1518,6 +1518,31 @@ static-hosting limits:
     `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
     `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
     `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
+    The source files behind the comparisons stand once, in
+    `comparison-inputs.json.gz`: `files` has one row for each file, and `sets`
+    gives the rows of a comparison as `[first, end)` runs. A comparison names its
+    set in `input_set`; `tools/act-history compare` still prints the whole list.
+    The pages about the parts of the Mass read `mass-parts.json.gz` with
+    `mass-parts/*.json.gz` (one per use), `mass-churches.json.gz`,
+    `mass-texts.json.gz` with `mass-texts/*.json.gz` (one per shelf of books), and
+    `mass-links.json.gz`. `scripts/_mass_parts.py` joins them, last, from the
+    records above and `mass-parts-v1.toml`, which only classifies those records;
+    `index.json` names each as `mass_*_path`. `groups` orders the list of pages;
+    within a group they stand by title. `churches` names the Churches in communion
+    with Rome and the event that shows which Mass each has today. A story (`[[stories]]`) is a list of
+    rows and is told in their own sentences, so a claim is written once. A theme
+    (`[[themes]]`, one file each in `mass-themes/*.json.gz`) gathers one part of
+    the Mass from every use by year, also in the sentences of the rows; every part
+    belongs to one theme, and `also` adds single rows from other parts. A
+    family (`families` in `eucharistic-connections-v1.json`) says for each book and
+    each place whether it has the wording of the base, another one, or cannot be
+    read. The kind `first` marks the oldest record of a practice, `added` a
+    change that a source or two compared books show. In the compared books a
+    line that directs the priest is named in `[[directions]]` and never counted as a
+    word of the prayer; a shelf whose books do not set directions apart says so
+    (`directions_run_on`). A section that a state carries from the book before it was
+    not read in that book, and nothing is said of it. Words supplied where a book
+    prints a cue or a leaf is torn are listed in `supplied` and named on the page.
   - `propers`: 128-bucket `structure/propers/mass-packs/<cal>/<000..127>.json.gz`
     plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
     and `search/<cal>.json.gz`.

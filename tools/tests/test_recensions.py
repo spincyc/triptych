@@ -1021,10 +1021,11 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(rows["blessing-of-palms"]["act"], maxima)
         self.assertNotIn("act", rows["chrism-mass"])
         self.assertEqual(rows["mass-of-the-lords-supper"]["act"], maxima)
-        self.assertEqual(rows["good-friday"]["act"], "editio-typica-1962")
+        self.assertEqual(rows["good-friday"]["act"], "pro-iudaeis-1959")
+        self.assertIn(maxima, rows["good-friday"]["basis"])
         self.assertEqual(
             [(row["departure"], row.get("act")) for row in rows["good-friday"]["also"]],
-            [("moved", maxima), ("renamed", maxima), ("unrecorded", "editio-typica-1962")],
+            [("moved", maxima), ("renamed", maxima)],
         )
         self.assertEqual(rows["easter-vigil"]["act"], maxima)
 

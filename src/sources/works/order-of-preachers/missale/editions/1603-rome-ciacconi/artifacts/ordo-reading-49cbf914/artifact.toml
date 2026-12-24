@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1603-rome-ciacconi.ordo-reading-49cbf914"
+edition_id = "edition.order-of-preachers.missale.1603-rome-ciacconi"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Faithful bounded reading transcription of original Latin from the identified 1603 printing, whose United States publication term has expired. No modern translation, critical reconstruction or wording from another edition is imported. The historical wording is separate from the provider’s image-specific No Copyright - Non-Commercial Use Only 1.0 condition and attribution to München, Bayerische Staatsbibliothek, Res/2 Liturg. 234, bsb10164238. Third-party historical text is excluded from Triptych’s CC BY 4.0 license. Scholarly availability does not authorize contemporary liturgical use."
+rights_jurisdiction = "United States"
+source_url = "https://www.digitale-sammlungen.de/en/view/bsb10164238"
+provenance = "Bounded 30-unit reading of the Order of Mass outside the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read again, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/dominican-1603-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "49cbf914f316ccfdd1583e940af3a5b5fd5faa928da7e774036d8953417bde0a"
+byte_size = 7911
+path = "src/sources/works/order-of-preachers/missale/editions/1603-rome-ciacconi/artifacts/ordo-reading-49cbf914/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.order-of-preachers.missale.1603-rome-ciacconi.ordo-pages-575498b9"
+transformation = "Render the 30-unit reading into 101 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as direction or reading."

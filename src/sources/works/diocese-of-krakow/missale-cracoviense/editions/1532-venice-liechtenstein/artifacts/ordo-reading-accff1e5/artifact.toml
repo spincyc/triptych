@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-reading-accff1e5"
+edition_id = "edition.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Venice 1532 printing is public domain in the United States by expiration of its publication term. The Lower Silesian Digital Library (Dolnośląska Biblioteka Cyfrowa), object 8143, marks its scan of the copy of the Zakład Narodowy im. Ossolińskich, XVI.F.4100, \"Domena publiczna (Public domain)\", open to all without restriction; the Internet Archive item dbc.wroc.pl.pl-wrzno--xvi-4100 repeats that mark. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/dbc.wroc.pl.pl-wrzno--xvi-4100"
+provenance = "Bounded 63-unit reading of the Order of Mass with the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read again, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/krakow-1532-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "accff1e5b5109c7ad3cfea94dc119e18ff658a58c3454e5184d62412809a1b11"
+byte_size = 22663
+path = "src/sources/works/diocese-of-krakow/missale-cracoviense/editions/1532-venice-liechtenstein/artifacts/ordo-reading-accff1e5/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.diocese-of-krakow.missale-cracoviense.1532-venice-liechtenstein.ordo-pages-61561aea"
+transformation = "Render the 63-unit reading into 219 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. The stroke used as a pause is given as a comma. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as direction or reading."

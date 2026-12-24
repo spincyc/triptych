@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-reading-7f424ccc"
+edition_id = "edition.catholic-church.missale-romanum.vatican-urbanian-1635"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rome 1635 Typographia Vaticana printing is public domain in the United States by publication date (first published abroad before the pre-1931 line derived for 2026). The page images are Google's public full-view digitization of an original copy (Google Books XNC4a07qPqQC), faithful mechanical reproductions that add no original authorship (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191 (S.D.N.Y. 1999)); no Google front-matter text is included in the retained bytes. Mechanical extraction, resampling and a faithful bounded reading transcription add no separately claimed rights. Excluded from the Triptych CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+source_url = "https://books.google.com/books?id=XNC4a07qPqQC"
+provenance = "Bounded 83-unit reading of the Order of Mass outside the Canon, read twice from the page images by an AI transcriber on 2026-12-23 and then read a third time, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/roman-1635-ordo-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "7f424cccf7d34fbf5ae71138a999f94eb5873dadcd1e8bc43438c735e99d1b85"
+byte_size = 22608
+path = "src/sources/works/catholic-church/missale-romanum/editions/vatican-urbanian-1635/artifacts/ordo-reading-7f424ccc/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.ordo-pages-6884b73e"
+transformation = "Render the 83-unit reading into 264 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, a red rubric, or a display title. Letter forms follow the Rome 1604 Canon reading so that the states can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept (Psal., evang. S. Io.); accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Running heads, page numbers, signatures, catchwords, plates and chant pitches are excluded. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as heading, red-rubric or reading."

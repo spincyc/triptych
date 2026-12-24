@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-facsimile-30d8287b"
+edition_id = "edition.order-of-preachers.missale.1553-venice-giunta"
+artifact_type = "facsimile-pdf-derivative"
+media_type = "application/pdf"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The identified 1553 printed text is public domain in the United States by expiration of its publication term. The Bayerische Staatsbibliothek digital images are supplied under No Copyright - Non-Commercial Use Only 1.0, https://rightsstatements.org/vocab/NoC-NC/1.0/ ; this is a rights statement, not a Creative Commons license. Noncommercial copying and redistribution retain that condition and attribution: München, Bayerische Staatsbibliothek, Res/2 Liturg. 232, bsb10869682. These source images and their derivative are excluded from Triptych’s CC BY 4.0 license. No unrestricted image reuse is asserted; the image condition is distinct from the public-domain historical Latin."
+rights_jurisdiction = "United States"
+source_url = "https://www.digitale-sammlungen.de/en/view/bsb10869682"
+provenance = "9 complete page images from the exact retained page-image package. PDF 1 = BSB canvas 206 (f. 82v), sha256 d6f54c2b2c6c9191b7ccc5222944f2abd6f76523e49f374821ba27ddb705a9a1; PDF 2 = BSB canvas 207 (f. 83r), sha256 75c3844afeaa041f27699ec79c6ee24e1b664224504b4cd23efe15dc2ea28076; PDF 3 = BSB canvas 208 (f. 83v), sha256 40e46ccd9191e5557e5a253a26191e088e7bbd1b43dc4d1d904fa1f79bcef875; PDF 4 = BSB canvas 216 (f. 87v), sha256 e70e59598d2e0ba2b391d0b5c5cbd62423d0e9d3225ac26cea3ab6b06009bf12; PDF 5 = BSB canvas 217 (f. 88r), sha256 399bdf81e2e376e140f9e02766443d874d48e4c138f47e385f4171fd18cee4b4; PDF 6 = BSB canvas 221 (f. 90r), sha256 fb2750fdaae55dd3af87cdc92ec3023bfa3c79d3f9fbc76d152b72a7a80be5c7; PDF 7 = BSB canvas 222 (f. 90v), sha256 032f658d8e160d60fb9d26aa3908521798bc18cc86da2584a458794c419b1d77; PDF 8 = BSB canvas 223 (recto of the leaf numbered 92), sha256 ccd21e3801e939ac7a17d2d4fe0e7d56c741d6d2167763e6d9651fb762291265; PDF 9 = BSB canvas 224 (verso of the leaf numbered 92), sha256 12ccd243e9181fa75d23f74b2c180132283ef2dc384dbbf4803ed74f1a75917c."
+retrieved = "2026-12-23"
+sha256 = "30d8287b55a9dd7057968f78949bbb2f15490b149da2141a2896799e7b451d75"
+byte_size = 5510154
+path = "src/sources/works/order-of-preachers/missale/editions/1553-venice-giunta/artifacts/ordo-facsimile-30d8287b/ordo-pages.pdf"
+indexable = false
+page_count = 9
+derived_from = "artifact.order-of-preachers.missale.1553-venice-giunta.ordo-pages-6a48a9b0"
+transformation = "ImageMagick decoded each exact package member, reduced it to at most 2000 pixels on the long side where it was larger, stripped metadata and wrote it as a quality-85 JPEG; a deterministic writer put one JPEG on each PDF page in package order. Colour is kept, because red and black ink distinguish directions from spoken words. JPEG is lossy; the provider's page files remain in the parent package. No crop, page omission, OCR or editorial text."

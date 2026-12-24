@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-reading-e158c099"
+edition_id = "edition.catholic-church.canon-missae.1458-mainz-fust-schoeffer"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Canon Missae printed at Mainz about 1458 is public domain in the United States by expiration of its publication term. The Internet Archive item ldpd_in00034280288_000, contributed by Columbia University Libraries, states no licence or restriction for the scan. Credit: Columbia University, Rare Book and Manuscript Library. These are plain page images; faithful reading of the historical Latin adds no separately claimed rights. Excluded from Triptych’s CC BY 4.0 license. Users remain responsible for the law outside the United States."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/ldpd_in00034280288_000"
+provenance = "Bounded 42-unit reading of the parts of the Order of Mass and of the Canon on these leaves, read twice from the page images by an AI transcriber on 2026-12-23 and then read again, page by page, by a different AI reader who wrote that reading down before opening this text. The two were compared word by word (review receipt src/sources/inventories/eucharistic-books/support/mainz-1458-canon-missae-review.json). No human reader has checked it."
+retrieved = "2026-12-23"
+sha256 = "e158c099377b3e8961e746730f08ba93d32dd51dc4ddf07a0caca6fbe5558911"
+byte_size = 11837
+path = "src/sources/works/catholic-church/canon-missae/editions/1458-mainz-fust-schoeffer/artifacts/ordo-reading-e158c099/ordo-reading.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.catholic-church.canon-missae.1458-mainz-fust-schoeffer.ordo-pages-6d524e88"
+transformation = "Render the 42-unit reading into 100 sequential UTF-8 LF lines. One LF line for each printed segment: a prayer or spoken text, or a direction. Letter forms follow the registered Roman readings of 1570 to 1635 so that the books can be compared word for word: long s becomes s; ae and oe ligatures and the tailed e become ae and oe, plain e is kept (celestem, secula); u and v are regularized by sound and j becomes i (final ij as ii); the ampersand and the Tironian sign become et; nasal bars and contractions are expanded, but words cut short with a stop are kept; accents are omitted; display initials are merged; line-end divisions are joined. Spelling, capitals and punctuation are otherwise as printed; a misprint is kept and noted. Printed crosses are U+2720 at their place; V. and R. stand for the versicle and response signs. Where the book prints only the first words of a text, only those words are given. Running heads, page numbers, signatures, catchwords, plates, handwriting and chant pitches are excluded. The stroke used as a pause is given as a comma or as a full stop, by its place. Letters in ⟨ ⟩ are scraped or rubbed in this copy; they are given from what is left of them and from the Oxford copy in the reproduction of 1904. A normalized reading, not a glyph-diplomatic edition. The native extent record classifies every physical line as direction or reading."
