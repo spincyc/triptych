@@ -226,7 +226,7 @@ class SourceFixture(unittest.TestCase):
 class SourceWorkflowTests(unittest.TestCase):
     def test_source_route_finishes_after_independent_source_and_web_reviews(self):
         fixture = EngineFixture(self, source_mode=True)
-        self.assertEqual(fixture.workflow["version"], 25)
+        self.assertEqual(fixture.workflow["version"], 26)
         self.assertNotIn("visual-review", fixture.stages)
         fixture.drive_to("artifact-gates")
         fixture.advance()
@@ -247,15 +247,30 @@ class SourceWorkflowTests(unittest.TestCase):
         self.assertEqual(fixture.visited.count("study-review"), 2)
         self.assertEqual(fixture.visited.count("homily-review"), 2)
 
-    def test_a_record_the_projection_refuses_goes_back_to_research(self):
-        # The projection is first built here, after the text is accepted. What
-        # it refuses is a source record, so its owner is research, not prose.
+    def test_a_refused_projection_returns_one_stage_and_keeps_accepted_reviews(self):
+        # The projection reads the whole library, so what it refuses may have
+        # nothing to do with this guide. It must not reopen accepted reviews.
         fixture = EngineFixture(self, source_mode=True)
         fixture.drive_to("artifact-gates")
         (fixture.root / "artifact-check-fails").write_text("source-projection-strict")
         fixture.advance()
-        self.assertEqual(fixture.state()["current_stage"], "research")
+        self.assertEqual(fixture.state()["current_stage"], "build-artifacts")
         (fixture.root / "artifact-check-fails").unlink()
+        fixture.drive_to("ACCEPTED")
+        self.assertEqual(fixture.visited.count("build-artifacts"), 2)
+        for reviewer in ("research-review", "study-review", "synthesis-review", "homily-review"):
+            self.assertEqual(fixture.visited.count(reviewer), 1, reviewer)
+
+    def test_a_projection_repair_that_changes_sealed_evidence_still_reopens_research(self):
+        fixture = EngineFixture(self, source_mode=True)
+        fixture.drive_to("artifact-gates")
+        (fixture.root / "artifact-check-fails").write_text("source-projection-strict")
+        fixture.advance()
+        fixture.inputs["research-review"].write_text("Evidence changed to satisfy the projection.\n")
+        (fixture.root / "artifact-check-fails").unlink()
+        fixture.drive_to("artifact-gates")
+        fixture.advance()
+        self.assertEqual(fixture.state()["current_stage"], "research")
         fixture.drive_to("ACCEPTED")
         self.assertEqual(fixture.visited.count("research-review"), 2)
 

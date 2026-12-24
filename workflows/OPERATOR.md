@@ -16,7 +16,7 @@ preserves the established first four pages for the concise companion when
 printed, while its remaining argument and the expansive study follow their
 distinct roles. Read
 `guidance/liturgy/propers-three-documents.md` for the owning standard. The
-`proper-study` workflow is at version 24. Its current path publishes source
+`proper-study` workflow is at version 26. Its current path publishes source
 and reader editions; optional print rendering is separate. The version
 paragraphs below retain the contracts of earlier runs.
 
@@ -47,7 +47,7 @@ same-edition owner. All Souls requires one complete adopted expansion; mixed or
 partial shapes fail closed. Other postconciliar families require an explicit
 registry resolver rather than a grammar-only pass.
 
-### Current source and reader path: version 25
+### Current source and reader path: version 26
 
 Version 24 runs nothing that covers the repository until the study, its concise
 companion and its homily have all passed cold review. Before then every check
@@ -70,6 +70,17 @@ it. A v23 run cannot continue under v24; finish it on its own branch.
 Version 25 only corrects the installer's wording: the browser data comes from
 the Make targets that replaced `tools/browser-products`. No stage, check or
 route differs from version 24, and a v24 run finishes on its own branch.
+
+Version 26 changes where a refused strict projection goes. The projection reads
+every record in the library, so what it refuses is often outside the guide: a
+Git-ignored source file this checkout lacks, or another guide's record. Versions
+24 and 25 sent every refusal to `research`, which reopened all four accepted
+reviews. It now returns to `build-artifacts`, one stage back, whose worker finds
+the cause, and the gate runs again. The reviewed-inputs check at the same gate is
+unchanged: a repair that alters evidence the reviews sealed still goes to
+`research`. A v24 or v25 run keeps its old route, so its operator should run
+`tools/tpt source-reader structure --strict` before advancing `artifact-gates`,
+and advance only when it exits 0.
 
 Version 23 narrows `research-review` and `web-review` seals to
 `proper-study-v6` (leaf-local evidence, cited chronology sources, admitted
