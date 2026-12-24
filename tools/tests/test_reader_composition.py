@@ -25,6 +25,7 @@ CHROME = os.environ.get("TRIPTYCH_CHROME") or shutil.which("chromium") or shutil
 
 FULL_CLAIM = "Set from the Bible · the Missal’s own wording may differ"
 NOTICE = "Published on a qualified basis (publication policy priority 6). Not adjudicated."
+OWN = "Original English study translation by Triptych contributors."
 EDITION = "Clementine Vulgate (Latin) — vulgate numbering · Gallican psalter"
 RECASTS = (("Gradual", "Psalm 25:1-3", "Ps 24:1-3 in this edition's Vulgate numbering"),
            ("Offertory", "Psalm 85:8", "Ps 84:8 in this edition's Vulgate numbering"))
@@ -70,6 +71,7 @@ def page(mode: str) -> str:
         f'<p class="unit-claim" data-unit-claim="bible-reconstruction" data-unit-bible="Douay-Rheims (Challoner)">'
         f'{FULL_CLAIM}</p><p class="passage" lang="en">To thee, O Lord.</p>'
         f'<p class="composed-note" id="notice" data-publication-basis="qualified-public-domain">{NOTICE}</p>'
+        f'<p class="composed-note" id="own" data-publication-basis="project-created">{OWN}</p>'
         f'<p class="composed-note" id="grant" data-publication-basis="licensed">{GRANT}</p></section>',
         *(f'<section class="proper"><h3 class="proper-name">{name}<span class="proper-ref">{ref}'
           f'<span class="citation-numbering">Hebrew numbering</span></span></h3>'
@@ -112,7 +114,8 @@ addEventListener('load', () => {
     marks: all('[data-claim-mark]', n => n.title),
     basis: all('.scripture-basis', n => [n.textContent, seen(n)]),
     headings: all('.ordinary-element > .proper-name', n => [n.textContent, n.dataset.incipit || null, seen(n)]),
-    notice: all('#notice', n => [n.textContent, n.closest('details').open, n.closest('details').parentNode.className]),
+    notice: all('#notice', n => [n.textContent, !!n.closest('details, [data-copy="skip"]'), seen(n)]),
+    own: all('#own', n => [n.textContent, n.closest('details').open, n.closest('details').parentNode.className]),
     summary: all('.publication-note > summary', n => n.textContent),
     grant: all('#grant', n => [n.textContent, !!n.closest('details'), seen(n)]),
     capitals: all('.opening-capitals', n => n.textContent),
@@ -171,7 +174,8 @@ class ReaderComposition(unittest.TestCase):
         self.assertTrue(all(self.study["relation"]))
         self.assertEqual(self.study["basis"], [])
         self.assertTrue(self.study["claim"][0][2])
-        self.assertTrue(self.study["notice"][0][1])
+        self.assertTrue(self.study["notice"][0][2])
+        self.assertTrue(self.study["own"][0][1])
         self.assertTrue(all(seen for _name, _mark, seen in self.study["headings"]))
 
     def test_scripture_claim_is_said_once_and_kept_at_the_unit(self) -> None:
@@ -195,9 +199,11 @@ class ReaderComposition(unittest.TestCase):
         self.assertEqual(self.study["editions"], [])
         self.assertTrue(all(seen for _text, seen, _display in self.study["numbering"]))
 
-    def test_rights_notice_stays_beside_its_words_behind_one_press(self) -> None:
-        self.assertEqual(self.missal["notice"], [[NOTICE, False, "proper"]])
-        self.assertEqual(self.missal["summary"], ["About the rights in this text"])
+    def test_only_our_own_not_approved_line_is_folded(self) -> None:
+        self.assertEqual(self.missal["own"], [[OWN, False, "proper"]])
+        self.assertEqual(self.missal["summary"], ["Our own wording, not approved for Mass"])
+        # holy-see-twenty-year-term-rights-v1.toml asks for this one open at the point of use.
+        self.assertEqual(self.missal["notice"], [[NOTICE, False, True]])
         # A notice a rightsholder requires is never folded.
         self.assertEqual(self.missal["grant"], [[GRANT, False, True]])
 

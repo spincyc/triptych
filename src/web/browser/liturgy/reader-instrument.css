@@ -429,10 +429,10 @@ body:has(.reader-instrument) > .site-footer,
   }
   /* Hide routine per-element bibliographic clutter in Read & Missal unless toggled ON.
      The head of the page says it once (composeSources). A notice a rightsholder requires
-     (.ordinary-grant, .translation-notice) and a stated absence (.unit-absence) always
-     remain visible. This project's own account of its publication basis stays beside the
-     words behind one press (details.publication-note), and the Scripture claim is said
-     once at the head and marked at each unit. */
+     (.ordinary-grant, .translation-notice), the notice of a text on a qualified basis and a
+     stated absence (.unit-absence) always remain visible. Our own "not approved" line stays
+     beside the words behind one press (details.publication-note), and the Scripture claim
+     is said once at the head and marked at each unit. */
   .reader-instrument:is([data-reader-mode="read"],[data-reader-mode="missal"]):has(.reader-inline-sources input:not(:checked))
     :is(.ordinary-reading-source, .latin-source-credit, .translation-credit, .translation-wording, .source-note, .printed-cue-note, .ordinary-locus,
       .printed-page-note, .commemoration-conclusion-note, .conclusion-execution-qualification,

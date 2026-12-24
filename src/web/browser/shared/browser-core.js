@@ -5282,12 +5282,10 @@ window.Triptych = (function () {
   const PAGE_FURNITURE = '.visually-hidden, .composed-label, .speaker-tag, .cue-mark, ' +
     '.ordinary-locus, .proper-ref, .verse-num, .vr-mark, .text-side-label, .inline-rubric';
 
-  // Bases whose notice is this project's own account of why it may print the
-  // words. An acknowledgement a rightsholder requires is never on this list: it
-  // stays open beside the text.
-  const PROJECT_NOTICE_BASES = new Set([
-    'qualified-public-domain', 'qualified-nonoriginal-adaptation', 'project-created'
-  ]);
+  // A text on a qualified basis carries its notice open beside it: the record
+  // that admits it (holy-see-twenty-year-term-rights-v1.toml, [admission.notices])
+  // asks for that. Only our own "not approved" line is folded.
+  const QUALIFIED_NOTICE = /\bqualified basis\b/;
 
   /**
    * What a witness is, in words a reader uses. The record's own terms stay on
@@ -5795,12 +5793,8 @@ window.Triptych = (function () {
     });
     foldSourceNotes(root);
     root.querySelectorAll('[data-publication-basis]').forEach(function (note) {
-      const basis = note.getAttribute('data-publication-basis');
-      if (!PROJECT_NOTICE_BASES.has(basis)) return;
-      // The words of the notice are the rights record's own; only its heading is ours.
-      foldNote(note, 'publication-note', basis === 'project-created'
-        ? (SPANISH ? 'Traducción propia' : 'Our own wording, not approved for Mass')
-        : (SPANISH ? 'Derechos de este texto' : 'About the rights in this text'), !reading);
+      if (note.getAttribute('data-publication-basis') !== 'project-created' || QUALIFIED_NOTICE.test(note.textContent)) return;
+      foldNote(note, 'publication-note', SPANISH ? 'Traducción propia' : 'Our own wording, not approved for Mass', !reading);
     });
     // A note that the Missal prints no such text here warns before the words.
     // Any other note follows them, and names the witness when it changes.
