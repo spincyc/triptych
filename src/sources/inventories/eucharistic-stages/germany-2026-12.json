@@ -292,6 +292,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A summary; the decrees were not seen."
+    },
+    {
+      "id": "germany-2026-12:constant-1923",
+      "title": "G. Constant, Concession à l’Allemagne de la communion sous les deux espèces, vol. I (Paris 1923)",
+      "url": "https://archive.org/details/concessionlallem0001gcon",
+      "kind": "scholarship",
+      "inspection": "Read in the text layer: pp. 682–683, 687, 707, 715, 725–727 and 730–731.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "The acts were read as he prints or reports them. Read in the text layer of the scan, which has reading errors."
+    },
+    {
+      "id": "germany-2026-12:notitiae-35",
+      "title": "Notitiae 3 (1967), no. 35: decrees for Switzerland",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-03-%281967%29/Notitiae-035-1967.pdf",
+      "kind": "official-retrospective",
+      "inspection": "P. 382 read.",
+      "checked_on": "2026-12-23",
+      "status": "inspected",
+      "limitations": "A list of decrees; the decree itself is not printed there."
     }
   ],
   "stages": [
@@ -570,7 +590,7 @@
       ],
       "witness_ids": [],
       "witness_label": "A letter printed in Concilia Germaniae, vol. VII",
-      "summary": "The pope refuses the cup. The permission of 1564 lasted only a few years.",
+      "summary": "The pope refuses the cup. The permission of 1564 ended in Bavaria in 1571, in Austria from 1584 and in Hungary in 1604.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -584,7 +604,7 @@
           "claim": "Says that Pius V and Gregory XIII took the permission back."
         }
       ],
-      "limitations": "The act by which Pius V took back the permission in general was not opened.",
+      "limitations": "The acts that ended the permission were read only as Constant reports them.",
       "reception": "Gregory XIII again took the permission back."
     },
     {
@@ -1497,7 +1517,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Told by Bäumker",
-      "summary": "From 1783 the people sing German songs from one book at every Mass.",
+      "summary": "From 1783 the people sing German songs from one book at Mass in every church without a choir.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1645,7 +1665,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Quoted by Bäumker",
-      "summary": "The priest sings in Latin; the people sing German songs.",
+      "summary": "An order for the parish of Meschede: the priest sings in Latin, the people sing German songs.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1654,7 +1674,7 @@
           "claim": "Prints the order."
         }
       ],
-      "limitations": "Known for single districts only.",
+      "limitations": "Known for single parishes and districts only. In 1799 three of 24 parish priests of the district said that German song had been brought in.",
       "reception": "Another district followed in 1799."
     },
     {
@@ -2567,7 +2587,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "The pope refuses the cup. The permission of 1564 lasted only a few years.",
+      "summary": "The pope refuses the cup. The permission of 1564 ended in Bavaria in 1571, in Austria from 1584 and in Hungary in 1604.",
       "components": [
         "rubrics"
       ],
@@ -2588,6 +2608,11 @@
               "source_id": "germany-2026-12:hartzheim-6",
               "locus": "VI, p. XX (scan leaf 27)",
               "claim": "Says that Pius V and Gregory XIII took the permission back."
+            },
+            {
+              "source_id": "germany-2026-12:constant-1923",
+              "locus": "pp. 682–687, 715, 725–727 and 730–731",
+              "claim": "Tells when the permission ended in each land."
             }
           ]
         }
@@ -2602,9 +2627,14 @@
           "source_id": "germany-2026-12:hartzheim-6",
           "locus": "VI, p. XX (scan leaf 27)",
           "claim": "Says that Pius V and Gregory XIII took the permission back."
+        },
+        {
+          "source_id": "germany-2026-12:constant-1923",
+          "locus": "pp. 682–687, 715, 725–727 and 730–731",
+          "claim": "Tells when the permission ended in each land."
         }
       ],
-      "limitations": "The act by which Pius V took back the permission in general was not opened.",
+      "limitations": "The acts that ended the permission were read only as Constant reports them.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -3487,15 +3517,20 @@
       "changes": [
         {
           "component": "ordinary",
-          "before": "In 1965 Rome confirms single parts, such as the Preface.",
+          "before": "In 1965 Rome confirms single parts, such as the Preface. In 1967 Switzerland may use the vernacular in the Canon.",
           "after": "Decree of 10 December 1974, Prot. 2330/74.",
-          "locus_before": "Notitiae 1, p. 383",
+          "locus_before": "Notitiae 1, p. 383; Notitiae 3, p. 382",
           "locus_after": "Notitiae 11, p. 107",
           "evidence": [
             {
               "source_id": "germany-2026-12:notitiae-104",
               "locus": "p. 107",
               "claim": "Lists the decree and the title."
+            },
+            {
+              "source_id": "germany-2026-12:notitiae-35",
+              "locus": "p. 382",
+              "claim": "Lists the decree of 18 September 1967 (Prot. A 510/67) for Switzerland."
             }
           ]
         }
@@ -3505,6 +3540,11 @@
           "source_id": "germany-2026-12:notitiae-104",
           "locus": "p. 107",
           "claim": "Lists the decree and the title."
+        },
+        {
+          "source_id": "germany-2026-12:notitiae-35",
+          "locus": "p. 382",
+          "claim": "Lists the decree of 18 September 1967 (Prot. A 510/67) for Switzerland."
         }
       ],
       "limitations": "The book was not opened and no words of it are given.",
@@ -4373,7 +4413,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "From 1783 the people sing German songs from one book at every Mass.",
+      "summary": "From 1783 the people sing German songs from one book at Mass in every church without a choir.",
       "components": [
         "chant"
       ],
@@ -4381,7 +4421,7 @@
         {
           "component": "chant",
           "before": "In 1561 the people sing German songs of many kinds, and no one has ordered them.",
-          "after": "From the start of 1783 only songs from “Der heilige Gesang” are sung at all Masses.",
+          "after": "From the start of 1783 only songs from “Der heilige Gesang” are sung at Mass where no regular choir is kept.",
           "locus_before": "Bäumker IV, p. 399",
           "locus_after": "Bäumker IV, pp. 399–400",
           "evidence": [
@@ -4711,7 +4751,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The priest sings in Latin; the people sing German songs.",
+      "summary": "An order for the parish of Meschede: the priest sings in Latin, the people sing German songs.",
       "components": [
         "rubrics"
       ],
@@ -4738,7 +4778,7 @@
           "claim": "Prints the order."
         }
       ],
-      "limitations": "Known for single districts only.",
+      "limitations": "Known for single parishes and districts only. In 1799 three of 24 parish priests of the district said that German song had been brought in.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
