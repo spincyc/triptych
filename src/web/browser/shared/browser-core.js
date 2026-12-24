@@ -2473,6 +2473,11 @@ window.Triptych = (function () {
     return new URLSearchParams({edition: witness.edition_id, passage: witness.passage_id}).toString();
   }
 
+  /** The forms this book has of a Mass; one it lacks is named only where a link opens it. */
+  function bookForms(mass, open) {
+    return (mass && mass.forms || []).filter(function (form) { return !form.absent_from_book || form.id === open; });
+  }
+
   /** A source link belongs to the exact selected form, even on a calendar with several rites that day. */
   function missalWitnessLinks(mass, formId) {
     if (!mass) return [];
@@ -4509,6 +4514,13 @@ window.Triptych = (function () {
     // rubric about them where no day is known.
     const unsaid = held.unsaid || {};
     if (unsaid.proper) proper = unsaid.proper;
+    // On a dated page the year is known, and its reading stands as any other.
+    const yearly = held.dated && held.cycle && !proper.text && !(proper.citations || []).length &&
+      cycleKeysOf(proper).indexOf(held.cycle) >= 0 && cycleOf(proper, held.cycle);
+    if (yearly) {
+      proper = Object.assign({}, proper, yearly,
+        { source: yearly.source || proper.source, coverage: yearly.coverage || proper.coverage, cycles: null, weekday_cycles: null });
+    }
     const numbering = held.numbering || null;
     const level = held.heading || 'h3';
     const under = 'h' + Math.min(6, Number(String(level).slice(1) || 3) + 1);
@@ -5451,12 +5463,11 @@ window.Triptych = (function () {
     const mode = shell && shell.getAttribute('data-reader-mode');
     const reading = mode === 'read' || mode === 'missal';
     composeLabels(root);
-    // The form of the Mass is named where it begins, not at every part.
-    let form = '';
-    root.querySelectorAll('.proper-form').forEach(function (name) {
-      name.toggleAttribute('data-said-above', name.textContent === form);
-      form = name.textContent;
-    });
+    // One form of the Mass is named under its title, not at every part.
+    const forms = Array.from(root.querySelectorAll('.proper-name > .proper-form'));
+    if (new Set(forms.map(function (name) { return name.textContent; })).size === 1) {
+      forms.forEach(function (name) { name.remove(); });
+    }
     composeIncipits(root);
     composeOpenNames(root);
     if (reading) composeSources(root);
@@ -5709,6 +5720,7 @@ window.Triptych = (function () {
     safeHref: safeHref,
     pointTo: pointTo,
     absenceSentence: absenceSentence,
+    bookForms: bookForms,
     orationFor: orationFor,
     versicled: versicled,
     ordinaryText: ordinaryText,

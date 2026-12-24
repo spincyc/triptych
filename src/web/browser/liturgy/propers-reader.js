@@ -784,10 +784,10 @@
     if (!section) return false;
     replaceReading(section);
     const named = T.showTitle(title, mass);
-    typeLine.textContent = 'Source-appointed form required';
+    typeLine.textContent = 'More than one form';
     metaLine.textContent = 'Propers · ' +
       (runtime.normalized.state.requestedMode === 'missal' ? 'Missal' : 'Read') +
-      ' · choice unresolved';
+      ' · choose a form';
     const recension = recensionContext(runtime.structure, mass);
     setSourceContext(recensionLines(recension));
     coverageNotice.textContent = [
@@ -888,11 +888,10 @@
     if (januaryChooser) fragment.prepend(januaryChooser);
     Choices.attachMemorialPrayers({T: T, root: fragment, mass: mass,
       structure: runtime.structure, state: state, bible: bible, fragments: held, load: load, bibles: runtime.bibles});
-    Shell.attachSourcePathChoices({ T: T, root: fragment, result: result,
-      state: state, navigate: navigate,
-      adapt: function (request) {
-        return Adapters.adaptPropers({ request: request, structure: runtime.structure,
-          ordinary: runtime.ordinary });
+    const properOf = function (event) { return mass.propers[sourceIndex(event)]; };
+    Shell.attachOtherReadings({ T: T, root: fragment, result: result, state: state, navigate: navigate, properOf: properOf,
+      renderMember: function (event, heading) {
+        return ProperEvents.renderProperMaterial(event, properOf(event), bible, held, state, heading, event);
       }
     });
     if (state.requestedMode === 'study') Study.attach({ result: result,
@@ -1015,7 +1014,7 @@
         const request = Object.assign({}, current, { languages: languages });
         delete request.comparison;
         if (request.requestedMode === 'compare') request.requestedMode = 'read';
-        const probe = Adapters.adaptPropersReading({ request: request, structure: structure, ordinary: runtime.ordinary });
+        const probe = Adapters.adaptPropersPage({ request: request, structure: structure, ordinary: runtime.ordinary });
         report = T.summarizeCoverage(T.selectedCoverageUnits(probe, structure));
       } catch (_error) {
         return { deterministic: null, choices: [], held: [] };
@@ -1040,7 +1039,7 @@
     if (!massFormSelect) return;
     massFormSelect.replaceChildren();
     massFormField.hidden = true;
-    const forms = mass && mass.forms || [];
+    const forms = T.bookForms(mass, selected);
     const state = runtime.normalized && runtime.normalized.state;
     if (runtime.outcome !== 'ready' || runtime.compareView ||
         state && state.requestedMode === 'compare' || forms.length < 2 ||
@@ -1475,7 +1474,7 @@
 
       let result;
       try {
-        result = Adapters.adaptPropersReading({
+        result = Adapters.adaptPropersPage({
           request: normalized.state,
           structure: prepared.structure,
           ordinary: prepared.ordinary

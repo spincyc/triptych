@@ -862,7 +862,7 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-faint);
   font: 0.76rem/1.48 var(--instrument-sans);
 }
-.reader-instrument .reader-document details:not(.day-reading-selector):not(.candidate-choice) > summary {
+.reader-instrument .reader-document details:not(.day-reading-selector):not(.candidate-choice):not(.other-text) > summary {
   color: var(--instrument-soft);
   font: 500 0.76rem/1.4 var(--instrument-sans);
   cursor: pointer;
@@ -883,7 +883,6 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument .reader-document .day-reasoning > summary,
 .reader-instrument .reader-document .edition-transcription-notes > summary,
 .reader-instrument .reader-document .candidate-other-readings > summary,
-.reader-instrument .proper-choice-settings > summary,
 .reader-instrument .memorial-prayer-source > summary {
   display: inline-flex;
   align-items: center;
@@ -1147,37 +1146,6 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-inline-control > summary { min-height: 44px; }
 }
 
-.reader-instrument .source-path-choice {
-  margin: 0 0 1.25rem;
-  padding: 0.55rem 0.85rem;
-  border: 1px solid var(--instrument-line);
-  border-radius: 0.25rem;
-  background: var(--instrument-band);
-}
-.reader-instrument .source-path-choice .source-path-note {
-  margin: 0 0 0.45rem;
-  font-size: 0.78rem;
-  line-height: 1.45;
-}
-.reader-instrument .source-path-choice .ordinary-choice legend {
-  float: none;
-  display: block;
-  width: 100%;
-  margin: 0 0 0.3rem;
-  padding: 0;
-}
-.reader-instrument .source-path-choice .ordinary-choice-options {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0.1rem;
-}
-.reader-instrument .source-path-choice .ordinary-choice-option {
-  min-height: 1.75rem;
-}
-@media (pointer: coarse) {
-  .reader-instrument .source-path-choice .ordinary-choice-option { min-height: 44px; }
-}
-.reader-instrument .source-path-choice .ordinary-choice,
 .reader-instrument .proper-choice .ordinary-choice,
 .reader-instrument .reader-inline-control .ordinary-choice {
   margin: 0;
@@ -1188,9 +1156,9 @@ body:has(.reader-instrument) > .site-footer,
   background: transparent;
 }
 
-.reader-instrument .reader-document .proper-choice:not(.is-settled) {
+.reader-instrument .reader-document :is(.proper-choice:not(.is-settled), .source-path-choice) {
   max-width: var(--instrument-measure);
-  margin: 1.8rem 0 2rem;
+  margin: 1.8rem 0 2rem var(--instrument-gutter);
 }
 .reader-instrument .reader-document .proper-choice-title {
   margin: 0 0 0.3rem;
@@ -1211,34 +1179,68 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument .reader-document .proper-unplaced-after-frame + .proper-unplaced-after-frame .proper-unplaced-note {
   display: none;
 }
-.reader-instrument .proper-choice-settings {
-  margin: 0.35rem 0 0.75rem;
-}
 .reader-instrument .reader-document .proper-choice-options { display: grid; gap: 1.1rem; }
-.reader-instrument .reader-document .proper-choice-option {
-  min-width: 0;
-  padding: 0.8rem 0 0;
-  border: 0;
-  border-top: 1px solid var(--instrument-line);
+.reader-instrument .reader-document .proper-choice-option { min-width: 0; }
+/* One of several texts is no less a text: only its closed companions step back. */
+.reader-instrument .reader-document .other-text {
+  max-width: var(--instrument-measure);
+  margin: 0 0 1.35rem var(--instrument-gutter);
 }
-.reader-instrument .reader-document .proper-choice-option[aria-current="true"],
-.reader-instrument .reader-document .is-settled > .proper-choice-option {
-  padding: 0;
-  border: 0;
+.reader-instrument .reader-document .proper-choice .other-text,
+.reader-instrument .reader-document .other-text .other-text { margin-left: 0; }
+.reader-instrument .reader-document .is-settled > .other-text { margin-left: var(--instrument-gutter); }
+.reader-instrument .reader-document :is(.proper, .proper-choice-option) + .other-text { margin-top: -0.9rem; }
+.reader-instrument .reader-document .other-text > summary {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.2rem 0;
+  color: var(--instrument-accent);
+  font: 1rem/1.45 var(--instrument-serif);
+  cursor: pointer;
+  list-style: none;
 }
+.reader-instrument .reader-document .other-text > summary::-webkit-details-marker { display: none; }
+.reader-instrument .reader-document .other-text > summary::before {
+  content: "+";
+  content: "+" / "";
+  flex: none;
+  width: 0.7em;
+  font: 1rem/1 var(--instrument-sans);
+}
+.reader-instrument .reader-document .other-text[open] > summary::before { content: "\2212"; content: "\2212" / ""; }
+.reader-instrument .reader-document .other-text[open] {
+  padding-left: 1rem;
+  border-left: 2px solid var(--instrument-line);
+}
+.reader-instrument .reader-document .other-text .proper { margin: 0.9rem 0 1rem; }
+.reader-instrument .other-text-action {
+  min-height: 2rem;
+  padding: 0.2rem 0;
+  border: 0;
+  background: none;
+  color: var(--instrument-accent);
+  font: 500 0.8rem/1.4 var(--instrument-sans);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+@media (pointer: coarse) {
+  .reader-instrument .reader-document .other-text > summary,
+  .reader-instrument .other-text-action { min-height: 44px; align-items: center; }
+}
+.reader-instrument .reader-day-notes { margin: 0.9rem 0 0; font: 1rem/1.5 var(--instrument-serif); }
+.reader-instrument .reader-day-notes[hidden] { display: none; }
+.reader-instrument .reader-day-notes > p { max-width: 60ch; margin: 0 0 0.5rem; }
 .reader-instrument .reader-document .proper-choice-option-title {
   margin: 0 0 0.75rem;
   color: var(--instrument-accent);
   font: 600 0.76rem/1.4 var(--instrument-sans);
   letter-spacing: 0.035em;
 }
-.reader-instrument .reader-document details.proper-choice-option > summary {
-  min-height: 2.75rem;
-  cursor: pointer;
-}
-.reader-instrument .reader-document .proper-choice:not(.is-settled) .proper-choice-member.proper {
+.reader-instrument .reader-document :is(.proper-choice:not(.is-settled), .source-path-choice) .proper {
   max-width: none;
-  margin: 1.35rem 0 0;
+  margin: 0;
 }
 
 .reader-instrument .reader-document .proper-unplaced {
@@ -1265,6 +1267,7 @@ body:has(.reader-instrument) > .site-footer,
 .reader-form-title { display: grid; gap: 0.06rem; }
 .reader-form-original { color: var(--instrument-soft); font: italic 0.86em/1.35 var(--instrument-serif); }
 
+@media screen { .reader-instrument .proper-form-summary { display: none; } }
 .reader-instrument .candidate-choice,
 .reader-instrument .proper-form-choice {
   max-width: 42rem;
@@ -1333,6 +1336,7 @@ body:has(.reader-instrument) > .site-footer,
   color: var(--instrument-ink);
   font: 600 1.15rem/1.25 var(--instrument-serif);
 }
+.reader-instrument .candidate-choice-before { margin: 0.7rem 0 0; color: var(--instrument-soft); font: 0.8rem/1.4 var(--instrument-sans); }
 .reader-instrument .weekday-oration-choice .candidate-choice-form {
   display: flex;
   flex-wrap: wrap;
@@ -1579,7 +1583,7 @@ body:has(.reader-instrument) > .site-footer,
 }
 .reader-instrument[data-reader-mode="read"] .reader-document .proper { max-width: none; margin-left: 0; }
 .reader-instrument[data-reader-mode="read"] .reader-document .proper-name { margin-left: 0; padding-left: 0; }
-.reader-instrument[data-reader-mode="read"] .reader-document .proper-choice { max-width: none; margin-left: 0; }
+.reader-instrument[data-reader-mode="read"] .reader-document :is(.proper-choice, .source-path-choice, .other-text) { max-width: none; margin-left: 0; }
 
 /* The identity remains, but continuous ritual action begins promptly. */
 .reader-instrument[data-reader-mode="missal"] .reader-identity { padding-top: clamp(1.25rem, 2.4vw, 1.75rem); padding-bottom: 0.75rem; }
@@ -2038,7 +2042,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-brand > span:last-child { display: none; }
   .reader-instrument .reader-document { padding-inline: max(1.25rem, var(--reader-safe-left)) max(1.25rem, var(--reader-safe-right)); }
   .reader-instrument .reader-document .proper { margin-bottom: 2.75rem; }
-  .reader-instrument .reader-document .proper-choice { margin-left: 0; }
+  .reader-instrument .reader-document :is(.proper-choice, .source-path-choice, .other-text) { margin-left: 0; }
   .reader-instrument .surface-fields,
   .reader-instrument .mode-options,
   .reader-instrument .mode-options button,
@@ -2186,6 +2190,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-document .citation-ref { break-after: avoid; }
   .reader-instrument .reader-document .unit-claim { break-after: avoid; }
   .reader-instrument .day-step-controls { display: none !important; }
+  .reader-instrument .other-text-action { display: none; }
   .reader-instrument details:not([open]):not(.reader-coverage, .publication-note, .source-note, .scripture-basis-more, .text-note[data-names-witness]) { display: none; }
   /* Links to other sites are closed on screen and dead on paper; the editions
      and the coverage notice beside them are printed. */
@@ -2226,7 +2231,7 @@ body:has(.reader-instrument) > .site-footer,
   /* Give the source account more room than on screen, without overly long lines. */
   .reader-instrument .reader-document .composed-note,
   .reader-instrument .reader-document .element-apparatus { max-width: 90ch; }
-  .reader-instrument .reader-document .proper-choice { max-width: none; margin: 0 0 0.3in; padding-left: 0.12in; }
+  .reader-instrument .reader-document :is(.proper-choice:not(.is-settled), .source-path-choice, .is-settled > .other-text) { max-width: none; margin: 0 0 0.3in; padding-left: 0; }
   .reader-instrument .reader-document .proper-choice-option { break-before: avoid; }
   .reader-instrument .reader-document .ordinary-frame > .ordinary-element { display: block; }
   .reader-instrument .reader-document .ordinary-frame > .ordinary-element { max-width: none; }

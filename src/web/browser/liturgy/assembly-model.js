@@ -2655,7 +2655,8 @@
             required: true,
             among: ranked.choice.map((one) => {
               const key = candidateFormularyKey(one);
-              return { id: key, key: key, candidateId: one.id, name: one.name };
+              return { id: key, key: key, candidateId: one.id, name: one.name,
+                ...(one.basis.constitutes_the_day ? {underlying: true} : {}) };
             }),
             locus: choiceLocus(ranked.choice),
             what: 'one optional memorial may be kept, or all may be omitted in favor of the underlying day'

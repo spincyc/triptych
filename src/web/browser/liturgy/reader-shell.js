@@ -379,8 +379,8 @@
     renderProperChoice: function (input) {
       return root.TriptychSourceChoiceControls.renderProperChoice(input);
     },
-    attachSourcePathChoices: function (input) {
-      return root.TriptychSourceChoiceControls.attachSourcePathChoices(input);
+    attachOtherReadings: function (input) {
+      return root.TriptychSourceChoiceControls.attachOtherReadings(input);
     },
     properChoiceRemovals: function (state, updates, removals) {
       return root.TriptychSourceChoiceControls.properChoiceRemovals(state, updates, removals);

@@ -259,7 +259,7 @@ try {
     ['Ash Wednesday', '#date=2026-02-18&missal=roman-1962&mass=ash-wednesday'],
     ['longer Ember Saturday', '#date=2026-12-19&missal=roman-1962&mass=advent-ember-saturday&form=longer'],
     ['postconciliar Proper alternatives', '#date=2026-05-24&missal=postconciliar&mass=pentecost&form=day'],
-    ['all territorial branches', '#date=2026-01-04&missal=postconciliar&eucharistic-prayer=ep-ii']
+    ['the regional branch shown', '#date=2026-01-04&missal=postconciliar&eucharistic-prayer=ep-ii']
   ];
   for (const [name, identity] of fixtures) {
     const state = identity + '&bible=douay-rheims&orations=la&ordinary-lang=en';

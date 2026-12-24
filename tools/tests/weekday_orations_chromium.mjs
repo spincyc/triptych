@@ -271,7 +271,7 @@ try {
     row.text.includes('target wording remains uncollated') && row.text.includes('1879')));
   checks++;
 
-  row = await visit(cdp, base, DAY, route({date:'2026-06-04'}));
+  row = await visit(cdp, base, DAY, route({date:'2026-06-04','corpus-christi':'sunday'}));
   await evaluate(cdp, `(() => {const select=document.querySelector('[name=oration-mass]');
     select.value='ot-2';select.dispatchEvent(new Event('change',{bubbles:true}));select.form.requestSubmit();})()`);
   await waitFor(cdp, 'dayReaderDebug.ready && dayReaderDebug.state?.orationMass === "ot-2"', 'territorial prayers');

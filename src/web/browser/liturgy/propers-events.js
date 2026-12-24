@@ -23,14 +23,14 @@
     if (!choice) return null;
     const section = T.el('section', 'candidate-entry proper-form-choice');
     section.appendChild(T.titleNode('h2', mass));
-    section.appendChild(T.el('p', 'cycle-choice-note', choice.reason ||
-      'Several source-appointed forms are held. Choose one explicitly.'));
+    section.appendChild(T.el('p', 'cycle-choice-note', 'This Mass has more than one form. Choose the one to read.'));
     const controls = T.el('div', 'cycle-choice-controls');
     controls.setAttribute('role', 'group');
-    controls.setAttribute('aria-label', 'Choose a source-appointed form');
+    controls.setAttribute('aria-label', 'Forms of this Mass');
     const labels = [];
     (choice.options || []).forEach(function (option) {
       const sourceForm = (mass.forms || []).find(function (row) { return row.id === option.id; });
+      if (sourceForm && sourceForm.absent_from_book) return;
       const label = sourceForm ? window.TriptychSourceChoiceControls.dayFormLabel(sourceForm) : T.titleCase(option.id);
       labels.push(label);
       const button = T.el('button');
@@ -42,8 +42,8 @@
       });
       controls.appendChild(button);
     });
-    section.appendChild(T.el('p', 'proper-form-summary', 'Available forms: ' + labels.join('; ') + '.'));
-    section.appendChild(controls);
+    // Paper has no buttons, and names the forms in a line.
+    section.append(controls, T.el('p', 'proper-form-summary', labels.join('; ') + '.'));
     return section;
   }
 
@@ -121,7 +121,7 @@
       translationWitness: state.languages.translationWitness || null,
       heading: heading || 'h2', cycle: selectedCycle,
       conclusionExecution: event.conclusionExecution || null, sourceLocalActorOffer: event.sourceLocalActorOffer || null,
-      frameNote: event.seat && event.seat.frameNote,
+      frameNote: event.seat && event.seat.frameNote, partName: event.heading || null,
       lessonPreparation: event.seat && event.seat.lessonPreparation,
       unsaid: event.unsaid || null,
       orationGroups: event.orationGroups || null, orationContext: event.orationContext || null, eventId: event.id, structure: runtime.structure
@@ -369,6 +369,7 @@
     return Object.freeze({
       renderFormChoice: renderFormChoice,
       renderEvent: renderEvent,
+      renderProperMaterial: renderProperMaterial,
       renderProperChoiceEvent: renderProperChoiceEvent,
       typedUnplacedSeat: T.typedUnplacedSeat,
       properChoiceLabel: T.properChoiceLabel,

@@ -46,6 +46,10 @@ class Element {
     assert(at >= 0); this.children.splice(at, 0, node); node.parentElement = this; return node;
   }
   before(node) { this.parentElement.insertBefore(node, this); }
+  after(node) {
+    const row = this.parentElement.children;
+    this.parentElement.insertBefore(node, row[row.indexOf(this) + 1] || null);
+  }
   closest(selector) {
     for (let node = this; node; node = node.parentElement)
       if (selector === '[data-option-group]' && node.dataset.optionGroup) return node;
@@ -65,6 +69,8 @@ class Element {
 }
 function descendants(node) { return node.children.flatMap((child) => [child, ...descendants(child)]); }
 const radios = (node) => descendants(node).filter((child) => child.tagName === 'INPUT');
+const options = (node) => descendants(node).filter((child) => child.dataset.properChoiceOption);
+const button = (node, words) => descendants(node).find((child) => child.tagName === 'BUTTON' && child.textContent === words);
 const members = (node) => descendants(node).filter((child) => child.dataset.properChoiceMemberEvent);
 function environment() {
   const rendered = [];
@@ -180,26 +186,25 @@ function dayView(state, wanted = 'common-acclamation', prefix = '') {
   return {...env, node, event, result, structure, navigation};
 }
 
-test('Propers renders native unselected radios and every unchanged source body', () => {
+test('texts the source joins as equals all stand open, and none is taken for the reader', () => {
   const view = propersView(request());
-  const fields = descendants(view.node).filter((node) => node.tagName === 'FIELDSET');
-  assert.equal(fields.length, 1);
-  assert.equal(fields[0].children[0].tagName, 'LEGEND');
-  assert.match(fields[0].className, /\bordinary-choice\b/);
-  const inputs = radios(view.node);
-  assert.deepEqual(inputs.map((input) => input.value), ['regular', 'tract', 'paschal']);
-  assert(inputs.every((input) => input.type === 'radio' && !input.checked && !input.disabled));
-  assert.equal(new Set(inputs.map((input) => input.name)).size, 1);
-  assert(inputs.every((input) => input.parentElement.tagName === 'LABEL'));
-  assert(inputs.every((input) => input.tabIndex === undefined && !input.listeners.keydown));
+  assert.equal(radios(view.node).length, 0);
+  assert.equal(view.node.dataset.choiceState, 'required');
+  assert.equal(view.node.dataset.choiceSelection, undefined);
+  assert.equal(view.node.children[0].textContent, 'One of these is used.');
+  assert.deepEqual(options(view.node).map((node) => [node.tagName, node.dataset.properChoiceOption, node.dataset.choiceStatus]),
+    ['regular', 'tract', 'paschal'].map((id) => ['SECTION', id, 'available']));
+  assert.deepEqual(options(view.node).map((node) => node.children[0].textContent),
+    ['Outside Lent and Eastertide', 'After Septuagesima', 'Eastertide']);
   assert.equal(members(view.node).length, 4);
   assert.deepEqual(view.rendered.map((row) => row.proper),
     [4, 5, 6, 7].map((index) => view.structure.masses[0].propers[index]));
-  assert(view.rendered.every((row) => row.options.heading === 'h4'));
+  // The name in brackets is said by the title above it.
+  assert.deepEqual(view.rendered.map((row) => row.options.partName || row.proper.name), ['Alleluia', 'Tract', 'Alleluia', 'Alleluia']);
+  assert(view.rendered.every((row) => row.options.heading === 'h2'));
   assert.equal(view.node.dataset.semanticEventId, acclamation);
   assert.equal(view.node.tabIndex, -1);
-  assert.equal(view.node.attributes['aria-labelledby'], view.node.children[0].id);
-  inputs[0].dispatch('change');
+  assert.equal(view.node.attributes['aria-label'], view.T.properChoiceLabel(view.event));
   assert.equal(view.navigation.length, 0);
   Object.assign(view.context, {reading: {querySelectorAll: () => [view.node]}});
   ['eventLocation', 'focusCommittedResult'].forEach((name) =>
@@ -207,12 +212,11 @@ test('Propers renders native unselected radios and every unchanged source body',
   view.context.focusCommittedResult('event', {kind: 'event', id: acclamation});
   assert.equal(view.node.focused.preventScroll, true);
 });
-test('independent radio groups accumulate selections and migrate the legacy scalar', () => {
+test('choices at separate places accumulate and migrate the legacy scalar', () => {
   const state = request(); state.alternative = {id: gospel + '/additional'};
   const before = JSON.stringify(state);
   const view = propersView(state);
-  const paschal = radios(view.node).find((input) => input.value === 'paschal');
-  paschal.checked = true; paschal.dispatch('change');
+  button(options(view.node).find((node) => node.dataset.properChoiceOption === 'paschal'), 'Show only this one').dispatch('click');
   assert.equal(view.navigation.length, 1);
   const [updates, removals, intent] = view.navigation[0];
   const choices = JSON.parse(updates['proper-choices']);
@@ -222,25 +226,26 @@ test('independent radio groups accumulate selections and migrate the legacy scal
   assert.equal(JSON.stringify(state), before);
   const next = {...request(), properChoices: choices};
   const second = propersView(next, 'gospel-reading');
-  const principal = radios(second.node).find((input) => input.value === 'principal');
-  principal.checked = true; principal.dispatch('change');
+  const principal = descendants(second.node).find((node) => node.tagName === 'DETAILS' &&
+    node.dataset.properChoiceOption === 'principal');
+  button(principal, 'Show this in its place').dispatch('click');
   const changed = JSON.parse(second.navigation[0][0]['proper-choices']);
   assert.deepEqual(changed, {[gospel]: 'principal', [acclamation]: 'paschal'});
-  assert.notEqual(radios(view.node)[0].name, principal.name);
   assert.equal(eventOf(A.adaptPropers({request: {...request(), properChoices: changed}, structure: fixture()}),
     'common-acclamation').selection.option, 'paschal');
 });
-test('a chosen text stands alone in Read and leads the others in Study', () => {
+test('a chosen text stands as any other, and what may be read instead follows it closed', () => {
   const state = request(); state.properChoices = {[acclamation]: 'paschal'};
-  const shown = (view) => descendants(view.node).filter((node) => node.dataset.properChoiceOption);
-  const read = propersView(state);
-  assert.deepEqual(shown(read).map((node) => node.dataset.properChoiceOption), ['paschal']);
-  assert.equal(shown(read)[0].attributes['aria-current'], 'true');
-  assert.deepEqual(radios(read.node).filter((input) => input.checked).map((input) => input.value), ['paschal']);
-  const study = propersView({...state, requestedMode: 'study'});
-  assert.deepEqual(shown(study).map((node) => node.dataset.properChoiceOption), ['paschal', 'regular', 'tract']);
-  assert(shown(study).slice(1).every((node) => node.tagName === 'DETAILS' && node.children[0].tagName === 'SUMMARY'));
-  assert.equal(new Set(members(study.node).map((node) => node.dataset.properChoiceMemberEvent)).size, 4);
+  for (const requestedMode of ['read', 'study']) {
+    const view = propersView({...state, requestedMode});
+    assert.match(view.node.className, /\bis-settled\b/);
+    assert.equal(radios(view.node).length, 0);
+    assert.deepEqual(options(view.node).map((node) => [node.tagName, node.dataset.properChoiceOption, node.dataset.choiceStatus]),
+      [['DIV', 'paschal', 'selected'], ['DETAILS', 'regular', 'not-selected'], ['DETAILS', 'tract', 'not-selected']]);
+    assert.deepEqual(options(view.node).slice(1).map((node) => [node.children[0].tagName, node.children[0].textContent, Boolean(node.open)]),
+      [['SUMMARY', 'Or: Outside Lent and Eastertide', false], ['SUMMARY', 'Or: After Septuagesima', false]]);
+    assert.equal(new Set(members(view.node).map((node) => node.dataset.properChoiceMemberEvent)).size, 4);
+  }
 });
 test('a text the day settles stands plain, and Study folds the others', () => {
   for (const extra of [{}, {properChoices: {[acclamation]: 'paschal'}}]) {
@@ -248,25 +253,25 @@ test('a text the day settles stands plain, and Study folds the others', () => {
     assert.match(view.node.className, /\bis-settled\b/);
     assert.equal(radios(view.node).length, 0);
     assert.equal(members(view.node).length, 2);
-    assert.deepEqual(view.node.children.map((node) => node.dataset.properChoiceOption), ['paschal']);
+    assert.deepEqual(options(view.node).map((node) => node.dataset.properChoiceOption), ['paschal']);
     assert(view.rendered.every((row) => row.options.heading === 'h2'));
     const study = dayView({...request('day'), ...extra, requestedMode: 'study'});
     const [own, others] = study.node.children;
     assert.equal(members(own).length, 2);
     assert.equal(others.tagName, 'DETAILS');
-    assert.deepEqual(others.children.slice(2).map((node) => node.dataset.properChoiceOption), ['regular', 'tract']);
+    assert.equal(others.children[0].textContent, 'Not used on this day');
+    assert.deepEqual(options(others).map((node) => node.dataset.properChoiceOption), ['regular', 'tract']);
     assert.equal(new Set(members(study.node).map((node) => node.dataset.properChoiceMemberEvent)).size, 4);
   }
 });
 test('Day choice preserves prefixed group location and the existing result-focus path', () => {
   const view = dayView(request('day'), 'gospel-reading', 'territory/contract/');
-  const input = radios(view.node).find((radio) => radio.value === 'additional');
-  input.checked = true; input.dispatch('change');
+  button(options(view.node).find((node) => node.dataset.properChoiceOption === 'additional'), 'Show only this one').dispatch('click');
   const target = 'territory/contract/' + gospel;
   assert.deepEqual(view.navigation[0][2], {location: {kind: 'event', id: target},
     focus: {kind: 'proper-choice-result', event: target}});
   assert.equal(view.node.dataset.semanticLocation, target);
-  assert(view.rendered.every((row) => row.options.heading === 'h4'));
+  assert(view.rendered.every((row) => row.options.heading === 'h2'));
   const restored = [];
   Object.assign(view.context, {reading: view.node.parentElement || {
     querySelectorAll: (selector) => selector.startsWith('.order-fold') ? [] : [view.node],
@@ -425,7 +430,7 @@ test('changing the appointed prayer retires a witness only when its last text is
 test('dedicated CommonJS controls retain browser DOM, legacy migration, and disabled Day negatives', () => {
   const commonJS = require(path.join(uiModuleRoot, 'source-choice-controls.js'));
   assert.deepEqual(Object.keys(commonJS).sort(), [
-    'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachPartialReading', 'attachSourcePathChoices',
+    'adaptProperChoiceRequest', 'attachMemorialPrayers', 'attachOtherReadings', 'attachPartialReading', 'attachSourcePathChoices',
     'compactWitnessOptionLabel', 'createDayDateControls', 'createDayIdentityBar',
     'createPropersOrdinaryControls', 'dayChoiceOptions', 'dayChoiceSection', 'dayFormLabel', 'dayFormTitle',
     'dayReadingSelector', 'dayWitnessLinks', 'definitionList',
@@ -458,7 +463,7 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
     try {
       commonJS.renderProperChoice({T: view.T, event: view.event, selected: view.event.selection.option,
         wrapper, titleId: view.node.children[0].id, heading: 'h2', optionHeading: 'h3',
-        label: view.node.children[0].textContent, state,
+        label: view.T.properChoiceLabel(view.event), state,
         location: {kind: 'event', id: view.event.id}, focus: 'event',
         navigate: (...args) => calls.push(clone(args)), adapt: (next) => entrance === 'day'
           ? A.adaptDay({request: next, structure: view.structure, derived: derived()})
@@ -469,13 +474,9 @@ test('dedicated CommonJS controls retain browser DOM, legacy migration, and disa
           return view.T.renderProper(proper, {}, {}, {heading: 'h4'});
         }});
       assert.deepEqual(snapshot(wrapper), snapshot(view.node));
-      for (const input of radios(wrapper).filter((input) => input.disabled)) {
-        input.checked = true; input.dispatch('change');
-      }
       assert.equal(calls.length, 0);
       if (entrance === 'propers') { // the date settles the same choice in Day
-        const paschal = radios(wrapper).find((input) => input.value === 'paschal');
-        paschal.checked = true; paschal.dispatch('change');
+        button(options(wrapper).find((node) => node.dataset.properChoiceOption === 'paschal'), 'Show only this one').dispatch('click');
         assert.equal(calls.length, 1);
         assert.deepEqual(JSON.parse(calls[0][0]['proper-choices']), {[gospel]: 'additional', [acclamation]: 'paschal'});
         assert.deepEqual(calls[0][1], ['alternative', '_candidate-alternative']);
@@ -542,7 +543,7 @@ function sourcePathView(options = {}) {
       if (previous === undefined) delete globalThis.document;
       else globalThis.document = previous;
     }
-  } else env.Shell.attachSourcePathChoices(input);
+  } else env.context.TriptychSourceChoiceControls.attachSourcePathChoices(input);
   const wrapper = descendants(node).find((row) => row.dataset.sourcePathChoice);
   const controls = descendants(wrapper).find((row) => row.tagName === 'FIELDSET');
   return {...env, node, wrapper, controls, relation, state, result, probes, navigation,
@@ -559,7 +560,7 @@ test('one cross-seat path control preserves normal event inventory, bodies, inde
   Object.assign(view.context, {reading: view.node});
   vm.runInContext(exactFunction(propersSource, 'renderedSemanticInventory'), view.context);
   assert.deepEqual(clone(view.context.renderedSemanticInventory(view.eventIds.map((id) => ({id})), view.node)), view.eventIds);
-  assert.equal(radios(view.independent.node).filter((input) => !input.disabled).length, 2);
+  assert.equal(options(view.independent.node).length, 2);
   const basis = view.wrapper.children[1];
   assert.match(basis.className, /source-path-note/);
   assert.equal(basis.tagName, 'DETAILS');
@@ -569,8 +570,8 @@ test('one cross-seat path control preserves normal event inventory, bodies, inde
   assert(radios(view.wrapper).every((radio) => radio.type === 'radio' && radio.parentElement.tagName === 'LABEL' && !radio.listeners.keydown));
   assert.equal(new Set(radios(view.wrapper).map((radio) => radio.name)).size, 1);
   assert.equal(radios(view.wrapper).filter((radio) => radio.checked).length, 1);
-  assert.match(exactFunction(daySource, 'buildResultDocument'), /Shell.attachSourcePathChoices/);
-  assert.match(exactFunction(propersSource, 'renderResult'), /Shell.attachSourcePathChoices/);
+  assert.match(exactFunction(daySource, 'buildResultDocument'), /Shell.attachOtherReadings/);
+  assert.match(exactFunction(propersSource, 'renderResult'), /Shell.attachOtherReadings/);
   }
 });
 test('source path selection replaces the whole tuple atomically, migrates scalar and preserves independent Gospel', () => {
@@ -645,7 +646,7 @@ test('source path URL copy preserves relation plus tuple without claiming calend
   const selected = clone(view.result); selected.sourcePathChoices[0].selection = {state: 'selected', option: 'common'};
   const root = new Element('div');
   const body = new Element('section'); body.dataset.semanticEventId = firstEvent; root.appendChild(body);
-  view.Shell.attachSourcePathChoices({T: view.T, root, result: selected, state: view.state,
+  view.context.TriptychSourceChoiceControls.attachSourcePathChoices({T: view.T, root, result: selected, state: view.state,
     navigate: () => {}, adapt: () => selected});
   const words = descendants(root.children[0]).map((node) => node.textContent);
   assert(words.includes('Readings for any year')); assert.doesNotMatch(words.join('\n'), /Year A|A.only|calendar.*A/i);
@@ -671,7 +672,7 @@ if (actualSourceFixture) test('canonical Lent III source paths bridge adapters t
       const body = new Element('section'); body.dataset.semanticEventId = event.id; node.appendChild(body);
     }
     const raw = JSON.stringify(structure);
-    env.Shell.attachSourcePathChoices({T: env.T, root: node, result: unresolved, state, adapt,
+    env.context.TriptychSourceChoiceControls.attachSourcePathChoices({T: env.T, root: node, result: unresolved, state, adapt,
       navigate: (...args) => navigation.push(clone(args))});
     const wrapper = descendants(node).find((row) => row.dataset.sourcePathChoice === id);
     const selectedId = 'optional-material-a-gospel-longer';
@@ -702,7 +703,7 @@ if (actualSourceFixture) test('canonical Lent III source paths bridge adapters t
     }
     const rendered = env.rendered.slice(-5);
     assert(rendered.every((row) => row.options.cycle === 'A'));
-    env.Shell.attachSourcePathChoices({T: env.T, root: selectedRoot, result, state: {...state, properChoices: choices}, adapt, navigate: () => {}});
+    env.context.TriptychSourceChoiceControls.attachSourcePathChoices({T: env.T, root: selectedRoot, result, state: {...state, properChoices: choices}, adapt, navigate: () => {}});
     assert.deepEqual(selectedRoot.querySelectorAll('[data-semantic-event-id]').map((row) => row.dataset.semanticEventId), selectedEvents.map((event) => event.id));
     assert.equal(JSON.stringify(selectedEvents.map((event) => ({id: event.id, selected: event.selected, sourceHooks: event.sourceHooks}))), qualification);
     assert.equal(JSON.stringify(structure), raw);

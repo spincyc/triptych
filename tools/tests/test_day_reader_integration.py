@@ -298,20 +298,18 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("Open this selection in the current Day reader", source)
         self.assertIn("window.dayReaderDebug.legacy = normalized.legacy", source)
 
-    def test_read_shows_held_branches_and_compare_requires_explicit_territory(self) -> None:
+    def test_read_shows_one_branch_and_compare_requires_explicit_territory(self) -> None:
         source = text(DAY_JS)
         for token in (
-            "Adapters.dayBranchRequest(normalized.state, branch, assembled.derived.options)",
-            "for (let branchIndex = 0; branchIndex < assembled.derived.options.length; branchIndex += 1)",
-            "branch.dataset.territorialBranch = row.branch.option",
-            "runtime.branches = rendered.map(function (row)",
-            "runtime.branch = multiple ? null : rendered[0].branch",
-            "T.showTitle(title, multiple\n      ? 'Regional Observances'",
-            "territory: row.branch.option",
+            "runtime.branch = Adapters.regionalBranch(normalized.state, assembled.derived.options)",
+            "Adapters.dayPageRequest(normalized.state, branch, derived.options)",
+            "runtime.branches = [{ branch: branch, result: result, prefix: prefix }]",
+            "T.showTitle(title, resultHeading(row, assembled.structure))",
         ):
             self.assertIn(token, source)
+        self.assertNotIn("Regional Observances", source)
         self.assertNotIn("territorial-choice", source)
-        self.assertIn("All held territorial branches are shown; no locality is inferred.", text(HTML))
+        self.assertIn("the place is never guessed.", text(HTML))
 
         day_keys = text(STATE_JS).split("const DAY_KEYS", 1)[1].split("]);", 1)[0]
         self.assertIn("'territory'", day_keys)
@@ -478,7 +476,7 @@ const readProduct = file => require(require('path').join(root, 'tools/tests/_pro
 
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const root=process.argv[1],source=fs.readFileSync(process.argv[2],'utf8');
-const begin=source.indexOf('  function resultHeading('),end=source.indexOf('  function commitResultDocuments(',begin);
+const begin=source.indexOf('  function resultHeading('),end=source.indexOf('  function commitResultDocument(',begin);
 assert(begin>=0&&end>begin,'readable-course heading owner is present');
 const heading=eval('('+source.slice(begin,end).trim()+')');
 const read=relative=>readProduct(relative);

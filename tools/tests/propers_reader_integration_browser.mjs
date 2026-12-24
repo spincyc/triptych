@@ -599,7 +599,7 @@ function assertBibleClaims(rows, label) {
       assert.ok(row.kinds.every(kind => kind === row.expectedKind), label + ' ' + JSON.stringify(row));
       assert.ok(row.text.every(text => row.expectedKind === 'bible-text'
         ? /^Bible text · .+ · not the Missal’s wording$/.test(text)
-        : text === 'Bible reconstruction · Missal wording not established'),
+        : text === 'Set from the Bible · the Missal’s own wording may differ'),
         label + ' ' + JSON.stringify(row));
     } else {
       assert.equal(row.claims, 0, label + ' claim on a unit not typed as reconstruction: ' + row.id);
@@ -718,7 +718,7 @@ async function copiedProper(cdp, name) {
   })()`);
 }
 
-const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Bible reconstruction/;
+const HIDDEN_LABELS = /Verse \d|Versicle\.|Response\.|Rubric:|Composed text|Missal text|Bible text|Set from the Bible/;
 
 function assertCopied(row, label) {
   assert.ok(row && row.copied === true, label + ' copy command: ' + JSON.stringify(row));
@@ -1017,7 +1017,7 @@ async function assertions(cdp, base) {
     ['First Mass at night Ad primam Missam in nocte', 'Second Mass at dawn Ad secundam Missam in aurora',
       'Third Mass in the day Ad tertiam Missam in die']);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
-    assert.match(await evaluate(cdp, `document.querySelector('.proper-form-summary').textContent`),
+    assert.match(await evaluate(cdp, `document.querySelector('.proper-form-summary').innerText`),
       /Ad primam Missam in nocte.*Ad secundam Missam in aurora.*Ad tertiam Missam in die/);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
     await click(cdp, '.proper-form-choice button');
@@ -1147,10 +1147,10 @@ async function assertions(cdp, base) {
   await check('cycle branches keep typed absences isolated and held translations reachable', async () => {
     const cases = [
       [STATES.cycleAUntranslated, 'rights-restricted',
-        /English translation unavailable for this cycle: not publishable here \(its use is rights restricted\)\. The Latin original is shown\./,
+        /The English text may not be published here\. The Latin original is shown\./,
         'A Latin sibling sentinel', 'C Latin safe sibling'],
       [STATES.cycleCUntranslated, 'unavailable',
-        /English translation unavailable for this cycle: [a-z ]+\. The Latin original is shown\./,
+        /Not translated here yet\. The Latin original is shown\./,
         'C Latin safe sibling', 'A Latin sibling sentinel']
     ];
     for (const [state, unavailable, notice, present, absent] of cases) {
@@ -1321,13 +1321,14 @@ async function assertions(cdp, base) {
             .map(row => [row.dataset.properChoiceOption, row.dataset.choiceStatus]),
           members: [...document.querySelectorAll('.proper-choice-member')]
             .map(row => row.dataset.properChoiceMemberEvent),
-          note: document.querySelector('.proper-choice-note')?.textContent || ''
+          note: document.querySelector('.proper-choice > .rite-direction')?.textContent || '',
+          readings: [...document.querySelectorAll('[data-source-path-option]')].map(row => row.dataset.sourcePathOption)
         }
       };
     })()`);
     const expectedIds = [
       'proper-choice/postconciliar/pentecost/day/entrance-antiphon',
-      ...[17, 18, 19, 21, 22, 24, 25, 26].map(index =>
+      ...[17, 18, 19, 20, 21, 22, 23, 24, 25, 26].map(index =>
         'proper/postconciliar/pentecost/' + String(index).padStart(3, '0'))
     ];
     assert.equal(value.outcome, 'ready');
@@ -1345,18 +1346,16 @@ async function assertions(cdp, base) {
       ]
     });
     assert.deepEqual(value.unresolved, [
-      { id: 'proper-choice/postconciliar/pentecost/day/pentecost-day-readings',
-        options: ['common', 'year-b-optional', 'year-c-optional'] },
       { id: value.choice.id, options: ['spiritus-domini', 'caritas-dei'] }
     ]);
     assert.deepEqual(value.domChoice, {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      note: 'One of these is used.'
+      note: 'One of these is used.',
+      // The principal readings stand; the optional ones wait at their place.
+      readings: ['year-b-optional', 'year-c-optional']
     });
-    assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/020'));
-    assert.ok(!value.semanticIds.includes('proper/postconciliar/pentecost/023'));
     assert.ok(value.semanticIds.indexOf('proper/postconciliar/pentecost/021') <
       value.semanticIds.indexOf('proper/postconciliar/pentecost/022'));
 
@@ -2281,7 +2280,7 @@ async function assertions(cdp, base) {
     const selectedNotes = await evaluate(cdp,
       `[...document.querySelectorAll('.composed-note')].map(node => node.textContent)`);
     assert.equal(selectedNotes.filter(text =>
-      /No English text is available from the selected witness for this Proper/.test(text)).length, 8);
+      /The chosen book does not have this text in English/.test(text)).length, 8);
     assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
     assert.match((await snapshot(cdp)).notice, /from the selected witness/);
   });
@@ -2293,7 +2292,7 @@ async function assertions(cdp, base) {
     assert.ok(value.semantic.coverage.some(row =>
       row.state === 'unavailable' && row.scope === 'proper-translation:en'));
     assert.ok(value.texts.some(row =>
-      /English translation unavailable: (?:not resolved|not yet sourced|not publishable here|not present in this witness|not part of this rite or branch)/.test(row)));
+      /Not translated here yet\.|(?:The English text may not be published|This text is not part of this Mass|The chosen book does not have this text)/.test(row)));
     await click(cdp, '[data-reader-action="browse"]');
     const form = await browseSnapshot(cdp);
     assert.equal(form.witnessHidden, true); assert.equal(form.witnessDisplay, 'none');

@@ -1275,37 +1275,28 @@ async function runAssertions(cdp, base) {
     }
   });
 
-  await check('production Day renders every real Epiphany territorial branch without inference', async () => {
+  await check('production Day opens one Mass of a regional Epiphany and names the other', async () => {
     for (const [width, height] of [[1440, 900], [393, 852]]) {
       await viewport(cdp, width, height);
       await productionFresh(cdp, productionUrl(base, 'day', STATES.territorialEpiphany), 'day');
       const value = await evaluate(cdp, `(() => {
-        const branches = [...document.querySelectorAll('.territorial-branch')];
         const locations = [...document.querySelectorAll('[data-semantic-location]')]
           .map(node => node.dataset.semanticLocation);
         const ids = [...document.querySelectorAll('[id]')].map(node => node.id);
         return {
-          outcome: dayReaderDebug.outcome,
           title: document.querySelector('#celebration-title').textContent.trim(),
-          branches: branches.map(node => node.dataset.territorialBranch),
-          headings: branches.map(node => node.querySelector('.territorial-branch-heading h2').textContent.trim()),
-          properCounts: branches.map(node => node.querySelectorAll('.proper').length),
-          unresolvedChoices: branches.map(node =>
-            node.querySelectorAll('[data-unresolved-choice]').length),
-          semanticBranches: dayReaderDebug.semantic.map(row => row.territory),
+          formulary: dayReaderDebug.semantic.resolved.formulary,
+          note: document.querySelector('.reader-day-notes')?.textContent || '',
+          propers: document.querySelectorAll('#reader-document .proper').length,
           uniqueLocations: new Set(locations).size === locations.length,
           uniqueIds: new Set(ids).size === ids.length,
           overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
         };
       })()`);
-      assert.equal(value.outcome, 'unresolved');
-      assert.match(value.title, /Regional Observances$/);
-      assert.deepEqual(value.branches, ['epiphany-january-6', 'epiphany-transferred-to-sunday']);
-      assert.deepEqual(value.semanticBranches, value.branches);
-      assert.equal(new Set(value.headings).size, 2);
-      value.properCounts.forEach((count, index) =>
-        assert.ok(count > 0 || value.unresolvedChoices[index] > 0));
-      assert.ok(value.unresolvedChoices.some(count => count > 0));
+      assert.doesNotMatch(value.title, /Regional Observances/);
+      assert.equal(value.formulary, 'second-sunday-after-nativity');
+      assert.match(value.note, /keeps the Epiphany on 6 January, its day in the general calendar\. Where it is kept on Sunday/);
+      assert.ok(value.propers > 0);
       assert.equal(value.uniqueLocations, true);
       assert.equal(value.uniqueIds, true);
       assert.ok(value.overflow <= 1);
@@ -1563,7 +1554,7 @@ export function ritualFlowRows() {
         expectedCurrent: 'proper/roman-1962/advent-1/010', revealLocus: true });
     add(`day-why-${width}x${height}.png`, 'day', 'romanWhy', width, height, { reasoning: true });
     add(`day-territorial-${width}x${height}.png`, 'day', 'territorialEpiphany', width, height,
-      { scrollSelector: width === 393 ? 'section.territorial-branch:nth-of-type(2)' : null });
+      { scrollSelector: null });
     add(`day-details-${width}x${height}.png`, 'day', 'romanMissal', width, height, { action: 'details' });
     add(`propers-details-${width}x${height}.png`, 'propers', 'propers', width, height, { action: 'details' });
   }
@@ -1718,7 +1709,7 @@ async function captureMatrix(cdp, base, directory) {
     ['12-day-territorial-why-1440x900.png', 'day', 'territorialEpiphanyWhy', 1440, 900,
       { reasoning: true }],
     ['13-day-territorial-second-branch-393x852.png', 'day', 'territorialEpiphany', 393, 852,
-      { scrollSelector: 'section.territorial-branch:nth-of-type(2)' }]
+      { scrollSelector: '#reader-document .proper:nth-of-type(2)' }]
   ];
   for (const [file, entrance, state, width, height, extras] of compatibilityCases) {
     evidence.push(await captureOne(cdp, base, compatibilityDirectory, {

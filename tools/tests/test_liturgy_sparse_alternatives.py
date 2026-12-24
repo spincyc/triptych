@@ -228,10 +228,13 @@ if (input.op === 'actual-days') {
   // 2026-11-13: the missal-reader branch (2927f34b6e) exports the explicit
   // weekday prayer-source projection that tools/mass-today also consumes.
   // 2026-11-30: 5b40cd1db0 adds the Day reader's branch request and the
-  // reading entrances of the Day and Propers adapters.
+  // reading entrances of the Day and Propers adapters. 2026-12-24 adds the
+  // pages' own: one regional branch, the weekday under optional memorials, and
+  // the source's principal reading with the others beside it.
   assert.deepEqual(Object.keys(A), ['properEventId', 'weekdayOrationRows', 'browseState',
-    'selectOrdinaryTranslation', 'validationContext', 'dayBranchRequest', 'adaptDay',
-    'adaptDayReading', 'adaptPropers', 'adaptPropersReading', 'adaptCli']);
+    'selectOrdinaryTranslation', 'validationContext', 'dayBranchRequest', 'dayPageRequest',
+    'regionalBranch', 'underlyingDay', 'observances', 'adaptDay', 'adaptDayReading', 'adaptPropers',
+    'adaptPropersReading', 'adaptDayPage', 'adaptPropersPage', 'adaptCli']);
 } else throw new Error('unknown regression operation');
 assert.equal(JSON.stringify({structure, rubrics, bibles}), original);
 process.stdout.write(JSON.stringify({ok: true}));

@@ -346,8 +346,10 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             self.assertIn(token, source)
         self.assertIn("ProperEvents.renderFormChoice(result, mass)", source)
         for token in (
-            "sourceForm && sourceForm.name",
-            "'Available forms: ' + labels.join('; ') + '.'",
+            "window.TriptychSourceChoiceControls.dayFormLabel(sourceForm)",
+            "'This Mass has more than one form. Choose the one to read.'",
+            "sourceForm && sourceForm.absent_from_book",
+            "'proper-form-summary', labels.join('; ') + '.'",
         ):
             self.assertIn(token, text(EVENTS_JS))
         for page in (HTML, INDEX_HTML):
@@ -513,7 +515,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             self.assertEqual(text(page).count("data-reader-locus"), 3)
         source = text(JS)
         self.assertIn("section.dataset.readerLocusMajor = 'Propers'", source)
-        self.assertIn("section.dataset.readerLocusUnit = event.editionSlotLabel", source)
+        self.assertIn("section.dataset.readerLocusUnit = T.massPartName(event.heading || event.editionSlotLabel", source)
         self.assertNotIn("IntersectionObserver", source)
 
     def test_candidate_sizes_are_bounded_and_shell_is_not_copied(self) -> None:

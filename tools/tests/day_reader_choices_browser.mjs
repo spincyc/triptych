@@ -464,49 +464,16 @@ async function testCalendarChoices(cdp, base) {
   assert.equal((await snapshot(cdp)).eventCount, 0);
 
   await navigate(cdp, base, state({ date: '2027-01-03', mass: 'epiphany', form: 'vigil' }));
-  const territorial = await evaluate(cdp, `({
-    sides: dayReaderDebug.semantic.map(row => [row.territory, row.document?.resolved?.formulary,
-      row.document?.resolved?.form || 'main']),
-    failures: document.querySelectorAll('.candidate-failure').length
-  })`);
-  assert.deepEqual(territorial.sides, [
-    ['epiphany-january-6', 'second-sunday-after-nativity', 'main'],
-    ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
-  ]);
-  assert.equal(territorial.failures, 0);
+  const regional = () => evaluate(cdp, `[dayReaderDebug.semantic.resolved.formulary, dayReaderDebug.semantic.resolved.form || 'main']`);
+  assert.deepEqual(await regional(), ['epiphany', 'vigil']);
+  assert.equal(await evaluate(cdp, "document.querySelectorAll('.candidate-failure').length"), 0);
   assert.equal(await evaluate(cdp, "document.querySelectorAll('#reader-document .day-reading-selector').length"), 0);
-  const branchOption = '[data-territorial-branch="epiphany-transferred-to-sunday"]';
   await click(cdp, '.ws-formulary-chip');
-  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[data-form="vigil"]').textContent`),
+  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover [data-form="vigil"]').textContent`),
     /preceding evening/);
-  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-form="day"]`);
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.form === 'day'`,
-    'regional form switch');
-  assert.equal(await evaluate(cdp, `document.activeElement.closest('[data-territorial-branch]')?.dataset.territorialBranch`),
-    'epiphany-transferred-to-sunday');
-  assert.equal(await evaluate(cdp, 'dayReaderDebug.semantic[0].document.resolved.formulary'),
-    'second-sunday-after-nativity');
-  // The Date dialog has no single-branch Mass fields in this state.
-  await click(cdp, '[data-reader-action="date"]');
-  const beforeApply = await evaluate(cdp, 'dayReaderDebug.renders');
-  await click(cdp, '#date-form .surface-apply');
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.renders > ${beforeApply}`, 'regional Date Apply');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('mass')"), 'epiphany');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('form')"), 'day');
-  await click(cdp, '.ws-formulary-chip');
-  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-mass="most-holy-name-jesus"]`);
-  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.formulary === 'most-holy-name-jesus'`,
-    'open displaced formulary from its territorial result');
-  await click(cdp, '.ws-formulary-chip');
-  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[aria-current]').textContent`), /Displaced/);
-  await click(cdp, '.ws-formulary-chip');
-  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).has('form')"), false);
-  const displaced = await evaluate(cdp, `[...document.querySelectorAll('.territorial-branch-heading')]
-    .map(node => [node.querySelector('h2').textContent, node.querySelector('.entry-meta')?.textContent])`);
-  assert.deepEqual(displaced, [
-    ['The Most Holy Name of Jesus', 'Displaced'], ['The Most Holy Name of Jesus', 'Displaced']
-  ]);
-
+  await click(cdp, '#workspace-formulary-popover [data-form="day"]');
+  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === 'day'`, 'regional form switch');
+  assert.deepEqual(await regional(), ['epiphany', 'day']);
 
   await navigate(cdp, base, state({ date: '2028-04-07', missal: 'roman-1962' }));
   const passionFriday = await snapshot(cdp);
@@ -1002,7 +969,7 @@ async function testTranslationWitnesses(cdp, base) {
   const selectedNotes = await evaluate(cdp,
     `[...document.querySelectorAll('.composed-note')].map(node => node.textContent)`);
   assert.equal(selectedNotes.filter(text =>
-    /No English text is available from the selected witness for this Proper/.test(text)).length, 8);
+    /The chosen book does not have this text in English/.test(text)).length, 8);
   assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
   assert.match(selected.coverageNotice, /1\/9 uses available from the selected witness/);
 
