@@ -632,7 +632,7 @@ def moved_structure(structure: dict, old: str, new: str) -> dict | None:
     A witness changes the spelling, accents and points of an inherited text, so
     the places counted in the old text no longer fit. The words are the same and
     in the same order; each place is therefore found again by its word. Where
-    that cannot be done exactly, nothing is carried over.
+    that cannot be done exactly, there is no answer.
     """
     if structure.get("text_sha256") != hashlib.sha256(old.encode("utf-8")).hexdigest():
         return structure  # already wrong for the inherited text: leave it for the check to refuse
@@ -676,8 +676,10 @@ def apply(document: dict, rows: list[dict], *, copied: bool = False) -> dict:
             moved = moved_structure(structure, owner["text"], row["text"])
             if moved:
                 owner["text_structure"] = moved
-            else:
+            elif not structure.get("actions"):
                 del owner["text_structure"]
+            # A rubric that finds no place stays unmoved, and the check refuses
+            # the text: without its mark it would read as words to be said.
         owner["text"] = row["text"]
         owner["_target_witness_context"] = dict(row["context"])
     return result
