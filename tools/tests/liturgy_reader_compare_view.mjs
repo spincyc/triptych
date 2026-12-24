@@ -102,9 +102,32 @@ test('Day presents calendar differences before slot pairs and separates absent e
   // One name on both sides says by itself that the celebration is the same.
   assert.doesNotMatch(textOf(result.fragment.children[1]), /calendars keep/);
   assert.match(textOf(result.fragment), /The Latin wording of this collect has not been confirmed yet, so none is shown\./);
-  assert.match(textOf(result.fragment), /The Mass of this day in the Postconciliar has no gradual\./);
+  assert.match(textOf(result.fragment), /Nothing from the Postconciliar is set beside this here\./);
   assert.equal(rendered.length, 2, 'only held cells reach the production text renderer');
   assert.ok(rendered.every((one) => one.options.orations === 'la'));
+});
+
+test('an empty side says no more than its record shows', () => {
+  const said = (change) => {
+    const one = input();
+    change(one, one.view.units[1], one.sides[1]);
+    return textOf(View.render(one).fragment.children.filter((node) => node.className === 'compare-unit')[1].children[1].children[1]);
+  };
+  assert.match(said((one, unit) => { unit.sides[1].known = true; }), /The Mass of this day in the Postconciliar has no gradual\./);
+  assert.match(said((one, unit, side) => {
+    Object.assign(unit, {key: 'part', label: 'First Blessing Prayer', semanticSlot: null, relation: 'printed-name-only'});
+    side.before = 'Blessing and Imposition of Ashes';
+  }), /In the Postconciliar a separate service stands before the Mass: Blessing and Imposition of Ashes\./);
+  const weekday = (slot) => said((one, unit, side) => { unit.semanticSlot = slot; side.prayersToChoose = true; });
+  assert.match(weekday('prayer-after-communion'), /prints no prayers for this weekday\. They are taken from another Mass/);
+  assert.match(weekday('offertory-chant'), /Nothing from the Postconciliar is set beside this here\./);
+});
+
+test('a place is named in the words the reader is asked with', () => {
+  const one = input();
+  one.view.anchor.territorialContext = 'epiphany-january-6';
+  one.place = 'Where the Epiphany is kept on 6 January';
+  assert.match(textOf(View.render(one).fragment), /opened at this day, where the Epiphany is kept on 6 January\./);
 });
 
 test('one celebration under two names is said to be one', () => {

@@ -37,6 +37,16 @@
     [/^Collect$/, 'collect'], [/^Prayer over the Offerings$/, 'prayer-over-offerings'],
     [/^Prayer after Communion$/, 'prayer-after-communion']
   ]);
+  // What a Mass may be without. A record that lacks another part is only not whole.
+  const MAY_LACK = Object.freeze(['gradual', 'responsorial-psalm', 'reading-2', 'offertory-chant', 'prayer-over-people']);
+  // One part that two books print under two names, and the name it has here.
+  const SAME_PARTS = Object.freeze({
+    'Easter Proclamation (Exsultet)': 'Exsultet', 'Exsultet (Praeconium paschale)': 'Exsultet',
+    'Blessing of the Fire': 'Blessing of the Fire', 'Blessing of the New Fire': 'Blessing of the Fire',
+    'Blessing of Baptismal Water': 'Blessing of Baptismal Water',
+    'Blessing of the Baptismal Water': 'Blessing of Baptismal Water',
+    'Showing of the Holy Cross': 'Showing of the Cross', 'Showing of the Cross': 'Showing of the Cross'
+  });
 
   function fail(message) { throw new Error('reader comparison: ' + message); }
 
@@ -95,7 +105,7 @@
     const name = String(event.heading || event.editionSlotLabel || '');
     const known = slot && slot.state === 'mapped' && slot.identity && slot.identity.id;
     const named = DAY_PLACES.find(function (row) { return row[0].test(name); });
-    return { event: choice || event, name: name,
+    return { event: choice || event, name: name, same: SAME_PARTS[name] || name,
       place: DAY_ORDER.indexOf(known) >= 0 ? known : named ? named[1] : null };
   }
 
@@ -131,12 +141,12 @@
 
   /**
    * Set two days beside each other. A part keeps the row of the same slot on the
-   * other side, or of the same printed name where no slot is known; one that has
-   * no such neighbour has a row of its own, at its place in its own Mass.
+   * other side, or of the same part by its printed name where no slot is known; one
+   * that has no such neighbour has a row of its own, at its place in its own Mass.
    */
   function pairDayParts(left, right) {
     function meets(one, other) {
-      return one.place || other.place ? one.place === other.place : Boolean(one.name) && one.name === other.name;
+      return one.place || other.place ? one.place === other.place : Boolean(one.same) && one.same === other.same;
     }
     function rank(part) { return DAY_ORDER.indexOf(part.place); }
     const plain = [left, right].every(function (parts) {
@@ -176,6 +186,23 @@
       else { rows.push([null, right[j]]); j += 1; }
     }
     return rows;
+  }
+
+  /**
+   * Whether the record of a Mass can show that it lacks a part: it is whole, with
+   * its readings, and no part of it has a name whose place is not known.
+   */
+  function recordsEveryPart(side, parts) {
+    const record = side.result.coverage.find(function (row) { return /^formulary:/.test(row.scope); });
+    return Boolean(record) && parts.every(function (part) { return part.place; }) &&
+      ['reading-1', 'gospel'].every(function (place) {
+        return parts.some(function (part) { return part.place === place; });
+      }) &&
+      (record.completeness === 'complete' || (record.reasons || []).length > 0 &&
+        record.reasons.every(function (reason) {
+          // A part that is named, though its text is not held or not chosen, is recorded.
+          return reason.kind === 'unresolved-choice' || reason.kind === 'text-not-held' && Boolean(reason.claims);
+        }));
   }
 
   /** Whether an open choice stands inside the Mass, where its own part shows it, or was left by a Mass the reader chose. */
@@ -430,6 +457,7 @@
     }) : SLOT_ORDER;
     function dayUnits() {
       const parts = sides.map(dayParts);
+      const whole = sides.map(function (side, index) { return recordsEveryPart(side, parts[index]); });
       const times = new Map();
       return pairDayParts(parts[0], parts[1]).map(function (row) {
         const held = row.filter(Boolean);
@@ -441,15 +469,17 @@
           semanticSlot: place, relation: place ? 'functional-slot-only' : 'printed-name-only',
           // An anchor on the page, not an identity of the text.
           key: place ? place + (nth > 1 ? '/' + nth : '') : held[0].event.id,
-          label: names.length === 1 && names[0] || null,
+          label: names.length === 1 && names[0] || !place && held[0].same || null,
           sides: sides.map(function (side, index) {
             const other = row[1 - index];
             const one = cell(side, row[index] && row[index].event);
             if (row[index] && row[index].others) one.others = row[index].others;
             // A repeated part, or one said at another moment, is not missing here.
-            if (!row[index] && parts[index].some(function (part) {
-              return other.place ? part.place === other.place : part.name === other.name && !part.place;
-            })) one.elsewhere = true;
+            const moved = !row[index] && parts[index].find(function (part) {
+              return other.place ? part.place === other.place : part.same === other.same && !part.place;
+            });
+            if (moved) { one.elsewhere = true; one.name = moved.name; }
+            else if (!row[index] && whole[index] && MAY_LACK.indexOf(place) >= 0) one.known = true;
             return one;
           })
         };

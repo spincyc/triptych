@@ -31,6 +31,7 @@ PLACE = ROOT / LITURGY / "reader-place.js"
 NAMES = {"advent-1": "First Sunday of Advent", "advent-2": "Second Sunday of Advent",
          "advent-3": "Third Sunday of Advent", "feria": "a feria of Advent",
          "nativity": "The Nativity"}
+LUCY = "S. Luciae V. et M."
 PARTS = ("Entrance Antiphon", "Collect", "Prayer over the Offerings", "Communion Antiphon",
          "Prayer after Communion")
 
@@ -54,10 +55,13 @@ def mass(key: str) -> dict:
 
 def structure(calendar: str) -> dict:
     return {"schema": "triptych-propers-structure/v1", "calendar": calendar, "edition": calendar,
-            "numbering": "hebrew", "translations": [], "masses": [mass(key) for key in NAMES]}
+            "numbering": "hebrew", "translations": [], "masses": [mass(key) for key in NAMES] + (
+                [{**mass("feria"), "key": "lucy", "name": LUCY, "registry": "lucy",
+                  "titles": {"la": "Sanctae Luciae Virginis et Martyris"}}] if calendar == "roman-1962" else [])}
 
 
 # Sundays of the fixture's Advent have their own Mass; every other day is a feria.
+# On 14 December the older book alone leaves two Masses open.
 DERIVE = """
 ;(function (root) {
   const held = root.MassAssembly;
@@ -68,13 +72,18 @@ DERIVE = """
     const key = days[input.date] || 'feria';
     const row = {id: key, key: key, name: names[key], label: names[key], state: 'said',
       why: 'the fixture appoints it', formulary: {kind: 'own', key: key, name: names[key]}};
+    const two = input.date === '2026-12-14' && input.rubrics.calendar === 'roman-1962' &&
+      [['feria', names.feria], ['lucy', %s]].map(([id, name]) => ({id, key: id, name, label: name,
+        state: 'option', why: 'the fixture allows it', formulary: {kind: 'own', key: id, name}}));
     return {date: input.date, weekday: held.weekdayOf(input.date), calendar: input.rubrics.calendar,
       edition: input.rubrics.calendar, advisory: '', season: 'advent', week: 1, liturgicalYear: null,
-      options: [{option: null, settled: true, unsettled: [], winner: row, candidates: [row],
-        readable: [row], losers: [], orations: {}, ceilings: {}, season: 'advent'}]};
+      options: [{option: null, settled: !two, unsettled: [],
+        choice: two ? {id: 'two', what: 'the fixture leaves two Masses free', among: two} : null,
+        winner: two ? null : row, candidates: two || [row],
+        readable: two || [row], losers: [], orations: {}, ceilings: {}, season: 'advent'}]};
   }}));
 }(globalThis));
-""" % json.dumps(NAMES)
+""" % (json.dumps(NAMES), json.dumps(LUCY))
 
 
 def published(page: str) -> str:
@@ -378,6 +387,16 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         # The Mass of one day is no choice for the next.
         self.assertNotRegex(seen["next"]["hash"], "peer-mass|peer-form|&mass=")
         self.assertEqual(seen["next"]["outcome"], "ready")
+
+    def test_compare_names_the_masses_of_the_second_book_by_its_own_titles(self):
+        seen = play([
+            *opening(DAY + "#date=2026-12-14&missal=postconciliar&mode=compare&compare=recension"
+                     "&peer-missal=roman-1962&territory=universal", "open"),
+            act("document.querySelector('.compare-choices').innerText", "asked"),
+        ])
+        self.assertEqual(seen["open"]["outcome"], "unresolved")
+        self.assertIn("Sanctae Luciae Virginis et Martyris", seen["asked"])
+        self.assertNotIn(LUCY, seen["asked"])
 
     def test_an_unpublished_year_is_said_in_plain_words(self):
         seen = play(opening(DAY + "#date=2015-05-05&missal=postconciliar", "refused"))["refused"]

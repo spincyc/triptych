@@ -200,6 +200,37 @@ test('a part with no known slot has a row of its own, beside its namesake where 
   assert.ok(both[0].sides.every((cell) => cell.event));
 });
 
+test('one part under two names has one row', () => {
+  const input = dayInput(fixture('day-2026-11-22'));
+  ['Easter Proclamation (Exsultet)', 'Exsultet (Praeconium paschale)'].forEach((name, index) => {
+    const events = input.sides[index].result.events;
+    events.unshift(Object.assign(clone(events[0]), { id: 'proper/' + index + '/exsultet', editionSlotLabel: name,
+      heading: null, semanticSlot: { state: 'edition-local-unmapped' } }));
+  });
+  const row = Comparison.compare(input).units[0];
+  assert.equal(row.label, 'Exsultet');
+  assert.deepEqual(row.sides.map((cell) => cell.event.editionSlotLabel),
+    ['Easter Proclamation (Exsultet)', 'Exsultet (Praeconium paschale)']);
+});
+
+test('only a whole record with no part of unknown place shows that a Mass lacks a part', () => {
+  const input = dayInput(fixture('day-2026-11-22'));
+  const result = input.sides[1].result;
+  const gradual = () => Comparison.compare(input).units.find((unit) => unit.semanticSlot === 'gradual').sides[1];
+  result.coverage = [{ scope: 'formulary:mass', completeness: 'complete', reasons: [] }];
+  assert.equal(gradual().known, true);
+  result.events.push(Object.assign(clone(result.events[0]), { id: 'proper/unknown', editionSlotLabel: 'Unknown part',
+    heading: null, semanticSlot: { state: 'edition-local-unmapped' } }));
+  assert.equal(gradual().known, undefined);
+  result.events.pop();
+  result.coverage = [{ scope: 'formulary:mass', completeness: 'partial', reasons: [{ kind: 'partial-recension' }] }];
+  assert.equal(gradual().known, undefined);
+  // Every Mass has a Collect, so its absence says only that the record is not whole.
+  result.coverage = [{ scope: 'formulary:mass', completeness: 'complete', reasons: [] }];
+  result.events = result.events.filter((event) => event.semanticSlot.identity.id !== 'collect');
+  assert.equal(Comparison.compare(input).units.find((unit) => unit.semanticSlot === 'collect').sides[1].known, undefined);
+});
+
 test('a part said twice in one Mass is not called missing beside its second place', () => {
   const input = dayInput(fixture('day-2026-11-22'));
   const events = input.sides[0].result.events;

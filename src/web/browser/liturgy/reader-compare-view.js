@@ -35,15 +35,25 @@
     'unresolved': function (what) { return what + ' has not been confirmed yet, so none is shown.'; }
   });
 
+  // On some weekdays these come from another Mass, which the reader has to choose.
+  const CHOSEN_ELSEWHERE = Object.freeze(['entrance-antiphon', 'collect', 'prayer-over-offerings',
+    'communion-antiphon', 'prayer-after-communion']);
+
   /** Why this side shows no text for this part of the Mass, in one sentence. */
   function silence(T, cell, side, unit, day) {
     // A printed name keeps its capitals; the reader's own word for a slot is common.
     const part = unit.printed ? unit.label : unit.label.charAt(0).toLowerCase() + unit.label.slice(1);
     const book = side.shortLabel || side.label || side.id;
     if (cell.status === 'no-event-in-selected-formulary') {
-      if (cell.elsewhere) return 'Nothing stands here in the ' + book + '. Its ' + part + ' has another place in this Mass.';
-      return day ? 'The Mass of this day in the ' + book + ' has no ' + part + '.'
-        : 'This Mass has no ' + part + ' on this side (' + book + ').';
+      if (cell.elsewhere) return 'Nothing stands here in the ' + book + '. Its ' + (cell.name || part) + ' has another place in this Mass.';
+      if (!day) return 'This Mass has no ' + part + ' on this side (' + book + ').';
+      if (side.prayersToChoose && CHOSEN_ELSEWHERE.indexOf(unit.slot) >= 0) {
+        return 'The ' + book + ' prints no prayers for this weekday. They are taken from another Mass, ' +
+          'which can be chosen when this day is read in that missal alone.';
+      }
+      if (cell.known) return 'The Mass of this day in the ' + book + ' has no ' + part + '.';
+      if (!unit.slot && side.before) return 'In the ' + book + ' a separate service stands before the Mass: ' + side.before + '.';
+      return 'Nothing from the ' + book + ' is set beside this here.';
     }
     if (cell.status === 'choice-required') {
       return 'The Missal offers a choice of ' + part + ' here, and none has been made. ' +
@@ -140,7 +150,8 @@
                   typeof citation.reason !== 'string' || !citation.reason);
             }))) fail('Bible comparison needs precise per-citation resolution evidence');
         return Object.assign(cell.bibleCitations ? { bibleCitations: cell.bibleCitations } : {},
-          cell.elsewhere ? { elsewhere: true } : {}, cell.others ? { others: cell.others } : {},
+          cell.elsewhere ? { elsewhere: true, name: cell.name } : {}, cell.known ? { known: true } : {},
+          cell.others ? { others: cell.others } : {},
           { id: cell.id, status: cell.status, event: cell.event });
       });
       return {
@@ -302,7 +313,8 @@
         ? 'The same prayers of this Mass in two translations. Where the translations differ, the Latin behind them may still be the same.'
         : (projected.entrance === 'day' ? 'Both missals are opened at this day' +
           (projected.anchor.territorialContext === 'universal' ? ', in the calendar kept throughout the Church. '
-            : ', as kept in ' + humanSlug(projected.anchor.territorialContext) + '. ') : '') +
+            : ', ' + (input.place ? input.place.charAt(0).toLowerCase() + input.place.slice(1)
+              : 'as kept in ' + humanSlug(projected.anchor.territorialContext)) + '. ') : '') +
           'Texts that share a place in the Mass need not have the same words, and one need not come from the other.'));
     if (projected.entrance !== 'day') {
       const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name && T.titleText(sides[0].mass);
