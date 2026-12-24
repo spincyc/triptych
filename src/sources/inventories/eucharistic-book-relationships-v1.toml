@@ -2962,6 +2962,46 @@ inspection_status = "inspected"
 inspection = "The conspectus of the book was read: its rubrics and the opening words of its prayers, in the transcription of the USUARIUM project (licence CC BY-NC 4.0). For the saints’ days the transcription covers December and January only."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "eastern-councils-declercq1949"
+title = "C. de Clercq, Histoire des conciles XI/1: Conciles des Orientaux catholiques, 1575–1849, Paris 1949"
+url = "https://archive.org/details/histoiredesconci111hefele"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 102–117, 142–144, 159–190, 242–247, 403–409 and 433–437."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-councils-declercq1952"
+title = "C. de Clercq, Histoire des conciles XI/2: Conciles des Orientaux catholiques, 1850–1949, Paris 1952"
+url = "https://archive.org/details/histoiredesconci112hefele"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 881–939."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-councils-mansi46"
+title = "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 46, Paris 1911"
+url = "https://archive.org/details/sacrorumconcilio0046joan"
+inspection_status = "inspected"
+inspection = "Read in the text layer: cols. 331–336, 451–454 and 733–740; cols. 737–738 on the page image."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-councils-mansi35"
+title = "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 35, Paris 1902"
+url = "https://archive.org/details/sacrorumconcilio0035joan"
+inspection_status = "inspected"
+inspection = "Read in the text layer: cols. 1490–1495; cols. 1493–1494 on the page image."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "eastern-councils-mansi38"
+title = "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 38, Paris 1907"
+url = "https://archive.org/details/collectioconcili0038ioan"
+inspection_status = "inspected"
+inspection = "Read in the text layer in part: about cols. 104–108."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4825,6 +4865,78 @@ basis = "The opening words in the USUARIUM transcription."
 limitations = "Opening words only."
 evidence = [
   { source_id = "spain-portugal-valencia-1492-book", locus = "pp. 250–251 of the scan" },
+]
+
+[[entities]]
+id = "eastern-councils-zamosc-1720"
+kind = "textual-tradition"
+label = "Synod of Zamość, 1720"
+scope = "The rules of the Ruthenian synod for Mass and the sacraments."
+family = "Byzantine"
+basis = "The Latin acts, printed at Rome in 1724, were read in part."
+limitations = "A set of rules for the Mass, not a service book."
+evidence = [
+  { source_id = "eastern-councils-mansi35", locus = "cols. 1490–1495" },
+]
+
+[[entities]]
+id = "eastern-councils-demandatam-1743"
+kind = "textual-tradition"
+label = "Letter Demandatam of Benedict XIV, 1743"
+scope = "The pope’s rules for the Liturgy of the Melkites."
+family = "Byzantine"
+basis = "Read in Latin."
+limitations = "A letter with rules, not a service book."
+evidence = [
+  { source_id = "eastern-councils-mansi46", locus = "cols. 331–336" },
+]
+
+[[entities]]
+id = "eastern-councils-melkite-1751"
+kind = "textual-tradition"
+label = "Melkite synod of 1751"
+scope = "The rules of the synod at the monastery of Saint Saviour."
+family = "Byzantine"
+basis = "Read in a Latin translation."
+limitations = "A set of rules for the Mass, not a service book."
+evidence = [
+  { source_id = "eastern-councils-mansi46", locus = "cols. 451–454" },
+]
+
+[[entities]]
+id = "eastern-councils-qarqafa-1806"
+kind = "textual-tradition"
+label = "Council of Qarqafa, 1806"
+scope = "The canons of the Melkite council on Communion and Mass."
+family = "Byzantine"
+basis = "Read in an Italian translation."
+limitations = "A set of rules for the Mass, not a service book. Rome condemned the council in 1835."
+evidence = [
+  { source_id = "eastern-councils-mansi46", locus = "cols. 733–740" },
+]
+
+[[entities]]
+id = "eastern-councils-lviv-1689"
+kind = "textual-tradition"
+label = "Armenian synod of Lviv, 1689"
+scope = "The rules of the synod for Mass and Communion."
+family = "Armenian"
+basis = "Known from de Clercq’s summary."
+limitations = "A set of rules for the Mass, not a service book. The acts were not opened."
+evidence = [
+  { source_id = "eastern-councils-declercq1949", locus = "pp. 102–117" },
+]
+
+[[entities]]
+id = "eastern-councils-rome-1911"
+kind = "textual-tradition"
+label = "Armenian council at Rome, 1911"
+scope = "The canons of the council on Mass and Communion."
+family = "Armenian"
+basis = "Known from de Clercq’s summary."
+limitations = "A set of rules for the Mass, not a service book. The acts were not opened."
+evidence = [
+  { source_id = "eastern-councils-declercq1952", locus = "pp. 881–939" },
 ]
 
 [[relationships]]
@@ -8088,6 +8200,77 @@ limitations = "A shared text does not show who had it first, or how it travelled
 evidence = [
   { source_id = "spain-portugal-tarragona-1499-book", locus = "pp. 335–336 of the scan" },
   { source_id = "spain-portugal-valencia-1492-book", locus = "pp. 250–251 of the scan" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-councils-zamosc-to-melkite-1751"
+kind = "borrowing"
+label = "The Melkite synod of 1751 may have used the Ruthenian synod of 1720"
+from = "eucharistic-books:entity:eastern-councils-zamosc-1720"
+to = "eucharistic-books:entity:eastern-councils-melkite-1751"
+certainty = "attributed"
+scope = "Short rules, among them the ban on worshipping the gifts when they are carried to the altar."
+basis = "De Clercq thinks it possible that the Roman print of 1724 had reached Lebanon. Both synods give the same rule for the procession with the gifts."
+limitations = "Only a possibility, in his own words. The reasons that the two texts give are not in the same words."
+evidence = [
+  { source_id = "eastern-councils-declercq1949", locus = "pp. 142–144 and 433–437" },
+  { source_id = "eastern-councils-mansi46", locus = "cols. 452–453" },
+  { source_id = "eastern-councils-mansi35", locus = "col. 1494" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-councils-zamosc-to-lebanon-1736"
+kind = "borrowing"
+label = "The Maronite synod of 1736 repeats Ruthenian rules on the reserved Sacrament"
+from = "eucharistic-books:entity:eastern-councils-zamosc-1720"
+to = "eucharistic-books:entity:eastern-thin-lebanon-1736"
+certainty = "attributed"
+scope = "How the consecrated bread is kept for the sick, how often it is renewed, and the lamp before it."
+basis = "De Clercq says that the synod of Mount Lebanon takes over all these rules but one."
+limitations = "His judgement. The two Latin texts were not compared here, and nothing is said about the rest of the rules on Mass."
+evidence = [
+  { source_id = "eastern-councils-declercq1949", locus = "p. 436" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-councils-demandatam-to-qarqafa"
+kind = "borrowing"
+label = "The council of Qarqafa copies Benedict XIV without naming him"
+from = "eucharistic-books:entity:eastern-councils-demandatam-1743"
+to = "eucharistic-books:entity:eastern-councils-qarqafa-1806"
+certainty = "sourced"
+scope = "The rule for several priests who celebrate one Mass together."
+basis = "The editors of Mansi note that canon 10 writes out the pope’s letter again and does not mention his name."
+limitations = "It holds for this canon. Other canons of 1806 go their own way, and Rome condemned the council."
+evidence = [
+  { source_id = "eastern-councils-mansi46", locus = "cols. 334 and 737 with n. 3" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "eastern-councils-lviv-1689-to-rome-1911"
+kind = "borrowing"
+label = "The Armenian council of 1911 uses words of 1689 for the opposite rule"
+from = "eucharistic-books:entity:eastern-councils-lviv-1689"
+to = "eucharistic-books:entity:eastern-councils-rome-1911"
+certainty = "attributed"
+scope = "Communion of the people."
+basis = "De Clercq notes that the council takes up phrases of the synod of Lviv. In 1689 the people received bread and wine; in 1911 they receive only the bread."
+limitations = "His observation. The two Latin texts were not compared here."
+evidence = [
+  { source_id = "eastern-councils-declercq1952", locus = "p. 905 n. 1" },
+  { source_id = "eastern-councils-declercq1949", locus = "pp. 106–107" },
 ]
 comparison_ids = []
 git_ancestry = false
