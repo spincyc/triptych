@@ -2594,6 +2594,30 @@ inspection_status = "inspected"
 inspection = "The preface and pp. 7–10, 36–38, 48 and 52 were read. It prints the rites from a processional of the fifteenth century and compares the printed missals."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-bannister-notes"
+title = "H. M. Bannister, Missale Gothicum, vol. II, Notes and Indices (Henry Bradshaw Society 54, 1919)"
+url = "https://archive.org/details/missalegothicumg01cath"
+inspection_status = "inspected"
+inspection = "P. 110, on the last Mass, was read."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-bobbio-1920"
+title = "E. A. Lowe, The Bobbio Missal, vol. II, Text (Henry Bradshaw Society 58, 1920)"
+url = "https://archive.org/details/bobbiomissalgall0058cath"
+inspection_status = "inspected"
+inspection = "Pp. 9–13, the daily Mass with the Canon, were read. Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-warner-1915"
+title = "G. F. Warner, The Stowe Missal, vol. II (Henry Bradshaw Society 32, 1915)"
+url = "https://archive.org/details/publications32henruoft"
+inspection_status = "inspected"
+inspection = "The order of Mass and the Canon (pp. 3–18) and the Irish tract on the Mass (pp. 40–42) were read with the notes on the scribes. Read in the scan’s text layer, which has reading errors."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -3879,6 +3903,18 @@ basis = "Read in the college diary."
 limitations = "One college."
 evidence = [
   { source_id = "england-north-douai-diaries", locus = "p. 118" },
+]
+
+[[entities]]
+id = "hg-spanish-mass-quotations-793"
+label = "Spanish Mass prayers quoted by Elipandus of Toledo"
+kind = "textual-tradition"
+family = "Hispanic / Mozarabic"
+scope = "The lines from Spanish Masses that Elipandus, archbishop of Toledo, quotes in his letter to Alcuin, dated 793 by Férotin."
+basis = "Read in Férotin’s introduction of 1912, which prints the quotations and the matching places in the manuscripts."
+limitations = "Quotations made for an argument, and not a Mass book."
+evidence = [
+  { source_id = "rel-ferotin-1912", locus = "pp. XXX–XXXI" },
 ]
 
 [[relationships]]
@@ -6400,6 +6436,60 @@ basis = "The synod decides for the Roman Missal, on one condition."
 limitations = "The bishops say that Rome had not ordered it."
 evidence = [
   { source_id = "england-north-peterffy-2", locus = "pp. 300–301 and 308" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "hg-roman-daily-prayer-gothicum-bobbio"
+kind = "shared-text"
+label = "The same prayer opens the “Roman daily Mass” in two books of Gaul"
+from = "western:missale-gothicum-reg317"
+to = "western:bobbio-bnf13246"
+certainty = "sourced"
+scope = "The prayer “Deus qui culpa offenderis” in the daily Mass with a Roman name."
+basis = "Both books have the prayer in a Mass called “Romensis cotidiana”. In the Missale Gothicum it is the last text before the book breaks off."
+limitations = "It does not show that one book was copied from the other, nor that the prayer in this form came from Rome. Neale and Forbes think that it was made up of two Roman prayers."
+evidence = [
+  { source_id = "rel-neale-forbes-1855", locus = "p. 150" },
+  { source_id = "rel-bobbio-1920", locus = "p. 9" },
+  { source_id = "rel-bannister-notes", locus = "p. 110" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "hg-roman-daily-prayer-bobbio-stowe"
+kind = "shared-text"
+label = "The “Roman” prayer is also in the Irish book"
+from = "western:bobbio-bnf13246"
+to = "western:stowe-ria-dii3"
+certainty = "sourced"
+scope = "The same prayer, near the start of the Mass."
+basis = "The Stowe Missal has it under the title “Prayers of the Mass of the Roman Church” and calls it “the first prayer of Peter”."
+limitations = "The title shows what a scribe believed. It does not prove that the prayer came from Rome or from Saint Peter, nor which book had it first."
+evidence = [
+  { source_id = "rel-bobbio-1920", locus = "p. 9" },
+  { source_id = "rel-warner-1915", locus = "p. 5, note 3" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "hg-spanish-quotations-toledo353"
+kind = "shared-text"
+label = "Prayers quoted in a quarrel of 793 are found in an old book of Toledo"
+from = "eucharistic-books:entity:hg-spanish-mass-quotations-793"
+to = "western:mozarabic-mh-20198"
+certainty = "sourced"
+scope = "Five of the lines quoted by Elipandus."
+basis = "Férotin finds them in the manuscript Toledo 35.3, some word for word and some with small differences (his cols. 237, 271, 279, 280 and 322)."
+limitations = "It shows that these prayers are older than 793, although the book was copied later. It does not show that Elipandus used this book. In the most disputed line he and the book do not have the same words."
+evidence = [
+  { source_id = "rel-ferotin-1912", locus = "pp. XXX–XXXI" },
 ]
 comparison_ids = []
 git_ancestry = false

@@ -471,6 +471,29 @@
       ],
       "certainty": "Certain: each source names the Roman Missal.",
       "what_would_change_our_mind": "An older order for one of the three churches."
+    },
+    {
+      "id": "chain-roman-daily-mass",
+      "title": "A “Roman” prayer in three books of the north",
+      "one_sentence": "The prayer “God, whom guilt offends and penance appeases” stands under a Roman title in a book from Burgundy, in one found at Bobbio, and in one from Ireland.",
+      "links": [
+        "hg-roman-daily-prayer-gothicum-bobbio",
+        "hg-roman-daily-prayer-bobbio-stowe"
+      ],
+      "certainty": "The prayer and its titles are read in all three books. How it travelled is not known.",
+      "what_would_change_our_mind": "An older Roman book with the prayer in exactly this form would show that the title is right.",
+      "note": "A Roman name in a heading is a scribe’s word. It is not proof of where a prayer was made."
+    },
+    {
+      "id": "chain-spanish-prayers-793",
+      "title": "A quarrel shows how old some Spanish prayers are",
+      "one_sentence": "In 793 the archbishop of Toledo quoted lines from his Mass prayers in a quarrel about Christ; five of them stand in a book of Toledo that was copied later.",
+      "links": [
+        "hg-spanish-quotations-toledo353"
+      ],
+      "certainty": "The quotations and the book were compared by Férotin in 1912, not again here.",
+      "what_would_change_our_mind": "A proof that the letter was changed later to agree with the book.",
+      "note": "The quarrel is told in the row of 794 on the page of Spain."
     }
   ],
   "parallels": [
@@ -2006,6 +2029,75 @@
           "english": "Three books go on: “but only say the word and my soul shall be healed.” Aquileia takes its ending from the prophet Jeremiah: “save me and I shall be saved, for you are my praise.”"
         }
       ]
+    },
+    {
+      "id": "par-roman-daily-mass",
+      "title": "“Deus qui culpa offenderis” in three books",
+      "relationship_ids": [
+        "hg-roman-daily-prayer-gothicum-bobbio",
+        "hg-roman-daily-prayer-bobbio-stowe"
+      ],
+      "witnesses": [
+        {
+          "key": "gothicum",
+          "label": "Missale Gothicum, about 700",
+          "language": "la",
+          "locus": "Neale and Forbes, p. 150",
+          "source_id": "rel-neale-forbes-1855",
+          "read_from": "page text of the scan"
+        },
+        {
+          "key": "bobbio",
+          "label": "Bobbio Missal, eighth century",
+          "language": "la",
+          "locus": "Lowe, p. 9",
+          "source_id": "rel-bobbio-1920",
+          "read_from": "page text of the scan"
+        },
+        {
+          "key": "stowe",
+          "label": "Stowe Missal, about 800",
+          "language": "la",
+          "locus": "Warner, p. 5",
+          "source_id": "rel-warner-1915",
+          "read_from": "page text of the scan"
+        }
+      ],
+      "rows": [
+        {
+          "text": {
+            "gothicum": "Missa Cotidiana Romensis",
+            "bobbio": "Missa Romensis cotidiana",
+            "stowe": "Orationes et prices misae aeclesiae romane … oratio prima petri"
+          },
+          "english": "Daily Roman Mass; in the Irish book: Prayers of the Mass of the Roman Church, first prayer of Peter."
+        },
+        {
+          "text": {
+            "gothicum": "Deus, qui culpa offenderis, poenitentia placaris",
+            "bobbio": "Deus qui culpam offenderis penetenciam placaris",
+            "stowe": "Deus qui culpa offenderis penitentia placaris"
+          },
+          "english": "God, whom guilt offends and penance appeases,"
+        },
+        {
+          "text": {
+            "gothicum": "afflictorum gemitus respice",
+            "bobbio": "afflictorum gemitus respice",
+            "stowe": "adflictorum gemitus respice"
+          },
+          "english": "look upon the groans of the afflicted,"
+        },
+        {
+          "text": {
+            "gothicum": "et mala quae juste inrogas, misericorditer averte",
+            "bobbio": "et mala que iuste inrogas misericorditer auerte",
+            "stowe": "et mala quae iustae inrogas missericorditer auerte"
+          },
+          "english": "and in mercy turn away the evils that you justly send."
+        }
+      ],
+      "note": "The three texts differ only in spelling and endings. Neale and Forbes print two other Roman prayers that each have a part of this one."
     }
   ],
   "families": [

@@ -8688,10 +8688,50 @@ id = "mozarabic"
 title = "Mozarabic"
 called = "the Mozarabic Mass"
 group = "Other Latin rites"
-about = "The old Spanish Mass of Toledo, from the first printing of 1500 to the book of today."
+about = "The old Spanish Mass, from the first councils about the year 400 to the book of today."
 open = "1804.bread"
-traditions = ["hispanic-tradition-b-print", "hispano-mozarabic-critical"]
+traditions = ["hispanic-tradition-b-print", "hispano-mozarabic-critical", "hispanic-gallican:spain", "hispanic-tradition-a", "hispanic-manuscripts-unassigned"]
 texts = "mozarabic"
+
+[[uses.parts]]
+id = "greeting"
+name = "Greeting"
+group = "Opening"
+
+[[uses.parts]]
+id = "gloria"
+name = "Gloria and hymns"
+group = "Opening"
+
+[[uses.parts]]
+id = "song-of-three"
+name = "Song of the three young men"
+group = "Word"
+
+[[uses.parts]]
+id = "gospel"
+name = "Gospel"
+group = "Word"
+
+[[uses.parts]]
+id = "gifts"
+name = "Bread and wine"
+group = "Offering"
+
+[[uses.parts]]
+id = "names"
+name = "Names of the living and the dead"
+group = "Offering"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+group = "Offering"
+
+[[uses.parts]]
+id = "preface"
+name = "Preface"
+group = "Eucharistic Prayer"
 
 [[uses.parts]]
 id = "invocation"
@@ -8757,12 +8797,27 @@ units = [
 ]
 
 [[uses.parts]]
+id = "blessing"
+name = "Blessing before Communion"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
+
+[[uses.parts]]
 id = "bread"
 name = "Blessing of bread"
 original = "Benedictio panis"
 lang = "la"
 group = "Conclusion"
 units = ["blessing-of-bread/*"]
+
+[[uses.parts]]
+id = "order"
+name = "Which Mass is used, and where"
+group = "The whole book"
 
 [[uses.parts]]
 id = "prayers"
@@ -8801,6 +8856,7 @@ use = "mozarabic"
 id = "1500"
 title = "Cardinal Cisneros prints the Missal"
 acts = ["latin-missal/mozarabicum-cisneros-1500"]
+stages = ["hispano-mozarabic-1500"]
 texts = ["mozarabic/1500"]
 
 # ---- Mozarabic, 1755
@@ -8929,6 +8985,712 @@ says = "The three days keep the different forms of both traditions, over two yea
 pin = "ad8b2277b843"
 transition = "hispano-mozarabic-1804-to-critical"
 change = 5
+
+# ---- Mozarabic, 400
+
+[[events]]
+use = "mozarabic"
+id = "400"
+title = "Bishops meet at Toledo"
+stages = ["hispanic-gallican:toledo-400"]
+
+# ---- Mozarabic, 517
+
+[[events]]
+use = "mozarabic"
+id = "517"
+title = "One order for the province of Tarragona"
+stages = ["hispanic-gallican:girona-517"]
+
+# ---- Mozarabic, 546
+
+[[events]]
+use = "mozarabic"
+id = "546"
+title = "A council at Valencia moves the leave-taking of the learners"
+stages = ["hispanic-gallican:valencia-546"]
+
+# ---- Mozarabic, 561
+
+[[events]]
+use = "mozarabic"
+id = "561"
+title = "Braga keeps the order sent from Rome"
+stages = ["hispanic-gallican:braga-561"]
+
+# ---- Mozarabic, 589
+
+[[events]]
+use = "mozarabic"
+id = "589"
+title = "The people say the Creed"
+stages = ["hispanic-gallican:toledo-589"]
+
+# ---- Mozarabic, 633
+
+[[events]]
+use = "mozarabic"
+id = "633"
+title = "One order of Mass for all Spain"
+stages = ["hispanic-gallican:toledo-633"]
+
+# ---- Mozarabic, 636
+
+[[events]]
+use = "mozarabic"
+id = "636"
+title = "Isidore of Seville explains the Mass"
+stages = ["hispanic-gallican:isidore"]
+
+# ---- Mozarabic, 656
+
+[[events]]
+use = "mozarabic"
+id = "656"
+title = "One day for the feast of the Lord’s mother"
+stages = ["hispanic-gallican:toledo-656"]
+
+# ---- Mozarabic, 666
+
+[[events]]
+use = "mozarabic"
+id = "666"
+title = "The names of givers are read at Mass"
+stages = ["hispanic-gallican:merida-666"]
+
+# ---- Mozarabic, 675
+
+[[events]]
+use = "mozarabic"
+id = "675"
+title = "Braga forbids milk, grapes and dipped bread"
+stages = ["hispanic-gallican:braga-675"]
+
+# ---- Mozarabic, 681
+
+[[events]]
+use = "mozarabic"
+id = "681"
+title = "The priest must receive at every Mass he says"
+stages = ["hispanic-gallican:toledo-681"]
+
+# ---- Mozarabic, 690
+
+[[events]]
+use = "mozarabic"
+id = "690"
+title = "Julian of Toledo mends the book of Masses"
+stages = ["hispanic-gallican:julian-690"]
+
+# ---- Mozarabic, 693
+
+[[events]]
+use = "mozarabic"
+id = "693"
+title = "Rules for the altar bread"
+stages = ["hispanic-gallican:toledo-693"]
+
+# ---- Mozarabic, 794
+
+[[events]]
+use = "mozarabic"
+id = "794"
+title = "A quarrel over one word in the Spanish prayers"
+stages = ["hispanic-gallican:quarrel-794"]
+
+# ---- Mozarabic, 1000
+
+[[events]]
+use = "mozarabic"
+id = "1000"
+title = "What the old handwritten books show"
+stages = ["hispanic-gallican:manuscripts"]
+
+# ---- Mozarabic, 1067
+
+[[events]]
+use = "mozarabic"
+id = "1067"
+title = "Three bishops take the Spanish books to Rome"
+stages = ["hispanic-gallican:rome-1067"]
+
+# ---- Mozarabic, 1071
+
+[[events]]
+use = "mozarabic"
+id = "1071"
+title = "Aragon takes the Roman order"
+stages = ["hispanic-gallican:aragon-1071"]
+
+# ---- Mozarabic, 1074
+
+[[events]]
+use = "mozarabic"
+id = "1074"
+title = "Pope Gregory VII writes to the Spanish kings"
+stages = ["hispanic-gallican:gregory-1074"]
+
+# ---- Mozarabic, 1080
+
+[[events]]
+use = "mozarabic"
+id = "1080"
+title = "Castile and León take the Roman Mass; Toledo keeps the old one"
+stages = ["hispano-mozarabic-burgos-toledo-1080-1085"]
+
+# ---- Mozarabic, 1285
+
+[[events]]
+use = "mozarabic"
+id = "1285"
+title = "The old parishes of Toledo are given new books"
+stages = ["hispanic-gallican:training-1285"]
+
+# ---- Mozarabic, 1436
+
+[[events]]
+use = "mozarabic"
+id = "1436"
+title = "A house of priests to keep the old Mass"
+stages = ["hispanic-gallican:aniago-1436"]
+
+# ---- Mozarabic, 1508
+
+[[events]]
+use = "mozarabic"
+id = "1508"
+title = "A chapel for the old Mass in Toledo Cathedral"
+stages = ["hispano-mozarabic-capilla-1508"]
+
+# ---- Mozarabic, 1851
+
+[[events]]
+use = "mozarabic"
+id = "1851"
+title = "Two old parishes are left at Toledo"
+stages = ["hispanic-gallican:concordat-1851"]
+
+[[changes]]
+use = "mozarabic"
+part = "readings"
+state = "first"
+says = "A letter of an apostle and the Gospel are read. A man who has done public penance may become a reader, but he may not read either of these."
+pin = "f69d9ee37878"
+transition = "hispanic-gallican:elvira-to-toledo-400"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "first"
+says = "Whoever takes the bread of Communion from the priest must eat it. Keeping it uneaten counts as a grave wrong against holy things."
+pin = "f4218817766d"
+transition = "hispanic-gallican:elvira-to-toledo-400"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "Every church in the province of Tarragona must follow its chief church in the order of Mass, in the singing and in the way of serving."
+pin = "b2b94d4a3dd8"
+transition = "hispanic-gallican:toledo-400-to-girona"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "gospel"
+state = "rubric"
+says = "The Gospel must be read right after the apostle’s letter, before the gifts are brought. So people not yet baptized, penitents and visitors can hear it and the sermon."
+pin = "ec8e826fc2e6"
+transition = "hispanic-gallican:toledo-400-to-valencia"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "In Galicia, the north-west of Spain, all are to say Mass by the order that Rome had once sent in writing to Bishop Profuturus of Braga."
+pin = "4b5d6dcf8143"
+transition = "hispanic-gallican:girona-to-braga"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "readings"
+state = "rubric"
+says = "On feast days all churches of Galicia are to have the same readings at Mass."
+pin = "58190f923fa8"
+transition = "hispanic-gallican:girona-to-braga"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "greeting"
+state = "rubric"
+says = "Bishops and priests must greet the people with the same words, “The Lord be with you”. The bishops say that all the East has kept this since the apostles."
+pin = "09705988e218"
+transition = "hispanic-gallican:girona-to-braga"
+change = 2
+
+[[changes]]
+use = "mozarabic"
+part = "chant"
+state = "rubric"
+says = "Only psalms and words of the Bible may be sung in church. Songs written by poets are forbidden."
+pin = "36c0db191747"
+transition = "hispanic-gallican:girona-to-braga"
+change = 3
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "rubric"
+says = "Lay men and women may not go up to the altar for Communion. Only the clergy may."
+pin = "186711805a5a"
+transition = "hispanic-gallican:girona-to-braga"
+change = 4
+
+[[changes]]
+use = "mozarabic"
+part = "creed"
+state = "added"
+says = "The people now say the Creed aloud, just before the Our Father. King Reccared asked for it. The bishops say that it follows the churches of the East."
+pin = "4adeba98c994"
+transition = "hispanic-gallican:braga-to-toledo-589"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "There is to be one way of saying Mass in all Spain and in the part of Gaul under the same king. The bishops fear that differences will look like a split in the Church."
+pin = "bd2df46f7dea"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "gloria"
+state = "rubric"
+says = "Some rejected all hymns written by human beings. The bishops answer that the angels’ song, the Gloria, also goes on in human words, and they allow hymns."
+pin = "4c3f44048db2"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "song-of-three"
+state = "rubric"
+says = "The song of the three young men in the fire, from the Book of Daniel, must be sung at every Mass. Some priests had left it out on Sundays and martyrs’ feasts."
+pin = "bb39d59a4498"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 2
+
+[[changes]]
+use = "mozarabic"
+part = "gospel"
+state = "moved"
+says = "The song of praise now comes after the Gospel. In some churches it had been sung before it, after the apostle’s letter."
+pin = "63058c9fda12"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 3
+
+[[changes]]
+use = "mozarabic"
+part = "readings"
+state = "rubric"
+says = "The Book of Revelation must be read at Mass from Easter to Pentecost. Many had refused to accept it as part of the Bible."
+pin = "826af3e7fec4"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 4
+
+[[changes]]
+use = "mozarabic"
+part = "chant"
+state = "rubric"
+says = "“Alleluia” is not sung in Lent, nor on the first of January."
+pin = "15466f5bd13f"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 5
+
+[[changes]]
+use = "mozarabic"
+part = "blessing"
+state = "moved"
+says = "The priest now blesses the people after the Our Father and before Communion. Some priests had given Communion first and the blessing afterwards."
+pin = "e6ac5f1f5a57"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 6
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "rubric"
+says = "Each group has its own place for Communion: priest and deacon at the altar, the other clergy in the choir, the people outside the choir."
+pin = "20559deb77fc"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 7
+
+[[changes]]
+use = "mozarabic"
+part = "holyweek"
+state = "rubric"
+says = "On the night before Easter every church must bless the lamp and the great candle. The rule is meant above all for the churches of southern Gaul, which had not done so."
+pin = "76bc924c95b3"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 8
+
+[[changes]]
+use = "mozarabic"
+part = "pater"
+state = "rubric"
+says = "Priests must say the Our Father every day, in public worship or in private prayer. Some had said it only on Sundays."
+pin = "dbdd2faa7b6a"
+transition = "hispanic-gallican:toledo-589-to-633"
+change = 9
+
+[[changes]]
+use = "mozarabic"
+part = "prayers"
+state = "first"
+says = "Isidore counts seven prayers: a call to the people, a plea to God, one for givers and the dead, one for the peace, the preface, one over the gifts, and the Our Father."
+pin = "32c4b2824727"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "names"
+state = "first"
+says = "The third prayer is for the people who bring gifts and for the faithful dead, that they may be forgiven."
+pin = "3fee059325d4"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "peace"
+state = "first"
+says = "The kiss of peace comes before the preface. People should be at peace with one another before they share in the Body and Blood of Christ."
+pin = "f0079d6c1e6b"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 2
+
+[[changes]]
+use = "mozarabic"
+part = "preface"
+state = "first"
+says = "The preface calls earth and heaven to praise God together, and it ends with the song “Hosanna in the highest”."
+pin = "94837052370b"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 3
+
+[[changes]]
+use = "mozarabic"
+part = "post-pridie"
+state = "first"
+says = "After “Hosanna” comes a prayer over the gifts, made holy by the Holy Spirit, that they may become Christ’s Body and Blood. Isidore does not say which words follow which."
+pin = "b36a50d991b1"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 4
+
+[[changes]]
+use = "mozarabic"
+part = "gifts"
+state = "first"
+says = "Songs are sung while the gifts are offered."
+pin = "f28e3188f88e"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 5
+
+[[changes]]
+use = "mozarabic"
+part = "chant"
+state = "first"
+says = "In Spain “Alleluia” is sung all year except on fast days and in Lent. Isidore calls this an old Spanish custom."
+pin = "85e91306e5ba"
+transition = "hispanic-gallican:toledo-589-to-isidore"
+change = 6
+
+[[changes]]
+use = "mozarabic"
+part = "feasts"
+state = "moved"
+says = "The feast of the Lord’s mother is fixed on 18 December, a week before Christmas. Churches had kept it on different days, and the day of the angel’s message often fell in Lent."
+pin = "f6f10dfa0741"
+transition = "hispanic-gallican:toledo-633-to-656"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "names"
+state = "rubric"
+says = "In each church the names of those who built it or gave to it are read before the altar at Mass: the living by themselves, the dead with the other faithful dead."
+pin = "b8ad37f897cc"
+transition = "hispanic-gallican:isidore-to-merida"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "gifts"
+state = "rubric"
+says = "Some priests had offered milk instead of wine, or given people grapes. Only bread, and wine mixed with water, may be used."
+pin = "88835b53880a"
+transition = "hispanic-gallican:toledo-633-to-braga-675"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "rubric"
+says = "Bread dipped in wine may no longer be given to the people to complete their Communion. At the Last Supper, the bishops say, Christ gave the bread and the cup separately."
+pin = "105c1f20238c"
+transition = "hispanic-gallican:toledo-633-to-braga-675"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "rubric"
+says = "A priest who says more than one Mass in a day must receive Communion at each of them. Some had waited until the last one."
+pin = "e8658dc6b882"
+transition = "hispanic-gallican:toledo-633-to-681"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "prayers"
+state = "reworded"
+says = "Archbishop Julian of Toledo makes a book of Masses for the whole year. He mends old prayers spoiled by age, finishes others and writes new ones."
+pin = "cbcd70e14b03"
+transition = "hispanic-gallican:toledo-633-to-julian"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "gifts"
+state = "rubric"
+says = "The altar bread must be whole, white, small and made for the purpose. Some priests had cut a round piece from a loaf baked for their own table."
+pin = "23f599c1499c"
+transition = "hispanic-gallican:braga-675-to-toledo-693"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "prayers"
+state = "first"
+says = "Spanish bishops quote their Mass prayers to show that Christ as man can be called God’s “adopted” Son. The bishops of the Frankish kingdom reject the prayers too."
+pin = "fe683999d65f"
+transition = "hispanic-gallican:julian-to-794"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "prayers"
+state = "first"
+says = "Nearly every prayer changes with the day or the saint, even inside the Eucharistic Prayer. A Mass usually has nine prayers of its own."
+pin = "71436c505188"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "names"
+state = "first"
+says = "Someone reads out saints, the pope, bishops and clergy, those who brought gifts, and the dead. The prayer that follows often speaks of this list."
+pin = "0fab0d7ccc40"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "institution"
+state = "first"
+says = "Christ’s words at the Last Supper are the only part that stays the same at every Mass. The priest says them quietly, and the old books seldom write them down."
+pin = "31d08bd60e91"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 2
+
+[[changes]]
+use = "mozarabic"
+part = "post-pridie"
+state = "first"
+says = "This prayer often asks God to send the Holy Spirit on the gifts. Many other Masses do not ask for this."
+pin = "ab7f962cafcc"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 3
+
+[[changes]]
+use = "mozarabic"
+part = "fraction"
+state = "first"
+says = "The priest breaks the bread into seven parts while the choir sings."
+pin = "b007f8945fe4"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 4
+
+[[changes]]
+use = "mozarabic"
+part = "creed"
+state = "rubric"
+says = "The Creed is said on Sundays and feasts, after the bread is broken and just before the Our Father. The council of 589 had ordered this place."
+pin = "96e155428fe9"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 5
+
+[[changes]]
+use = "mozarabic"
+part = "blessing"
+state = "first"
+says = "The blessing before Communion has three parts, and the people answer “Amen” to each. Before it the deacon calls: “Bow down for the blessing.”"
+pin = "31584823f518"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 6
+
+[[changes]]
+use = "mozarabic"
+part = "communion"
+state = "first"
+says = "All receive both the bread and the cup, while the choir sings “Taste and see that the Lord is good”."
+pin = "7cf4011a43aa"
+transition = "hispanic-gallican:isidore-to-manuscripts"
+change = 7
+
+[[changes]]
+use = "mozarabic"
+part = "institution"
+state = "rubric"
+says = "A note in a Spanish book says that a priest sent by a Pope John in the tenth century asked for one change only: these words should be said as at Rome. Historians treat the note with care."
+pin = "2515fc5a4100"
+transition = "hispanic-gallican:manuscripts-to-rome"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "Three bishops carry four service books to Rome. The same note says that the pope and a council found them free of error and forbade anyone to change them."
+pin = "8851bd1290a1"
+transition = "hispanic-gallican:manuscripts-to-rome"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "replaced"
+says = "The monastery of San Juan de la Peña in Aragon takes the Roman order on 22 March 1071. Old annals say that the early prayers of that day were still Spanish and the noon prayer was Roman."
+pin = "8ebb274061cd"
+transition = "hispanic-gallican:rome-to-aragon"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "Pope Gregory VII asks the Spanish kings to keep the order of Rome, “not that of Toledo or any other church”. He says that Spain once had it and lost it through heretics and invaders."
+pin = "0da7eb0e03ac"
+transition = "hispanic-gallican:aragon-to-gregory"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "replaced"
+says = "The kingdom of Castile and León takes the Roman Mass about 1080, under King Alfonso VI. The acts of the council at Burgos that dealt with it are lost."
+pin = "0370905714c5"
+transition = "hispanic-gallican:gregory-to-castile"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "Toledo comes under the same king in 1085, and there the old Mass lives on in six churches. No document tells why it was allowed."
+pin = "63023c32d1e2"
+transition = "hispanic-gallican:gregory-to-castile"
+change = 1
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "first"
+says = "A chronicle of Burgos says that two knights fought over the two Masses on Palm Sunday 1077, and the man of Castile won. The tale that both books were put in a fire was told by a writer of the thirteenth century."
+pin = "aed1d22bd7f2"
+transition = "hispanic-gallican:gregory-to-castile"
+change = 2
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "In some of Toledo’s old parishes young clergy hardly learned the old Mass any more. Archbishop Gonzalo García Gudiel orders proper teaching, and new books are copied by hand."
+pin = "4a038dbe37d4"
+transition = "hispanic-gallican:castile-to-1285"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "By now even the old parishes of Toledo mostly use the Roman Mass and keep their own for certain days. A bishop founds a house of eight clerics at Aniago to save the old Mass; it lasts five years."
+pin = "fa34b2750bdd"
+transition = "hispanic-gallican:1285-to-1436"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "institution"
+state = "replaced"
+says = "The printed book gives the old Spanish form. A slip pasted into a copy says that it stands there so that the old form is not forgotten, and that today the Church’s usual words are to be said. The Roman words follow."
+pin = "473c42268618"
+transition = "hispanic-gallican:manuscripts-to-1500"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "private"
+state = "added"
+says = "The printed book puts a confession of sins before the entrance chant, as in the Roman Mass, and adds other prayers. The “Salve Regina” to Mary stands at the end."
+pin = "60625deafcf0"
+transition = "hispanic-gallican:1436-to-1500"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "Cardinal Cisneros gives the old Mass a chapel in Toledo Cathedral with thirteen priests. Pope Julius II confirms it in 1508. Chapels at Salamanca and Valladolid later follow the example."
+pin = "36f0bf803c9b"
+transition = "hispanic-gallican:1436-to-chapel"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "removed"
+says = "A treaty between Spain and the pope leaves only two of Toledo’s old parishes, San Marcos and Santa Justa. The others become chapels of these two."
+pin = "52b53d98cd26"
+transition = "hispanic-gallican:chapel-to-1851"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "rubric"
+says = "The renewed book, printed in 1991, may be used in any place in Spain where devotion or interest in history asks for it."
+pin = "4e08779fda9f"
+transition = "hispanic-gallican:1851-to-1994"
+change = 0
+
+[[changes]]
+use = "mozarabic"
+part = "order"
+state = "first"
+says = "On Ascension Day, 28 May 1992, John Paul II says Mass in this rite in Saint Peter’s. It is the first time that a pope does so."
+pin = "03c8a23a8ec8"
+transition = "hispanic-gallican:1851-to-1994"
+change = 1
 
 # ============================================================================
 # Dominican
@@ -13385,6 +14147,902 @@ transition = "england-north:st-mark-ends"
 change = 0
 
 # ============================================================================
+# Gaul
+# ============================================================================
+
+[[uses]]
+id = "gaul"
+title = "Gaul"
+called = "the old Mass of Gaul"
+group = "Other Latin rites"
+about = "The Mass in what is now France before the Roman books took its place, from the councils after 500 to about 840."
+open = "720.blessing"
+traditions = ["hispanic-gallican:gaul", "early-western-gallicanum", "early-western-bobbio"]
+
+[[uses.parts]]
+id = "entrance"
+name = "Entrance chant and greeting"
+original = "Antiphona ad praelegendum"
+lang = "la"
+group = "Opening"
+
+[[uses.parts]]
+id = "holy-god"
+name = "Song “Holy”"
+original = "Aius"
+lang = "la"
+group = "Opening"
+
+[[uses.parts]]
+id = "kyrie"
+name = "Lord, have mercy"
+original = "Kyrie eleison"
+lang = "grc"
+group = "Opening"
+
+[[uses.parts]]
+id = "benedictus"
+name = "Song of Zechariah"
+original = "Prophetia"
+lang = "la"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+original = "Lectiones"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "song-of-three"
+name = "Song of the three young men"
+original = "Hymnus trium puerorum"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "gospel"
+name = "Gospel"
+original = "Evangelium"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "sermon"
+name = "Sermon"
+original = "Homilia"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "litany"
+name = "Prayers for the people"
+original = "Preces"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "gifts"
+name = "Bringing of the gifts"
+original = "Sonus"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "names"
+name = "Names of the living and the dead"
+original = "Nomina"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "peace"
+name = "Kiss of peace"
+original = "Pax"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "preface"
+name = "Preface"
+original = "Contestatio"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "sanctus"
+name = "Holy, holy, holy"
+original = "Sanctus"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer after the “Holy, holy, holy”"
+original = "Post sanctus, Post secreta"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "fraction"
+name = "Breaking of the bread"
+original = "Confractio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "pater"
+name = "Our Father"
+original = "Oratio dominica"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "blessing"
+name = "Blessing before Communion"
+original = "Benedictio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+original = "Trecanum"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "order"
+name = "Which Mass is used, and where"
+group = "The whole book"
+
+[[uses.parts]]
+id = "prayers"
+name = "Prayers of the day"
+group = "The whole book"
+
+[[uses.parts]]
+id = "chant"
+name = "Chant"
+original = "Cantus"
+lang = "la"
+group = "The whole book"
+
+# ---- Gaul, 511
+
+[[events]]
+use = "gaul"
+id = "511"
+title = "A council at Orléans"
+stages = ["hispanic-gallican:orleans-511"]
+
+# ---- Gaul, 529
+
+[[events]]
+use = "gaul"
+id = "529"
+title = "Bishops of the south take up customs of Rome"
+stages = ["hispanic-gallican:vaison-529"]
+
+# ---- Gaul, 538
+
+[[events]]
+use = "gaul"
+id = "538"
+title = "A second rule at Orléans"
+stages = ["hispanic-gallican:orleans-538"]
+
+# ---- Gaul, 567
+
+[[events]]
+use = "gaul"
+id = "567"
+title = "A council at Tours"
+stages = ["hispanic-gallican:tours-567"]
+
+# ---- Gaul, 585
+
+[[events]]
+use = "gaul"
+id = "585"
+title = "A council at Mâcon"
+stages = ["hispanic-gallican:macon-585"]
+
+# ---- Gaul, 590
+
+[[events]]
+use = "gaul"
+id = "590"
+title = "A synod at Auxerre, between 573 and 603"
+stages = ["hispanic-gallican:auxerre-573"]
+
+# ---- Gaul, 594
+
+[[events]]
+use = "gaul"
+id = "594"
+title = "Gregory of Tours tells what he saw"
+stages = ["hispanic-gallican:gregory-tours"]
+
+# ---- Gaul, 650
+
+[[events]]
+use = "gaul"
+id = "650"
+title = "The oldest Mass prayers of Gaul that survive"
+stages = ["early-western-round2-mone-masses"]
+
+# ---- Gaul, 700
+
+[[events]]
+use = "gaul"
+id = "700"
+title = "A Mass book from Burgundy"
+stages = ["early-western-round2-missale-gothicum"]
+
+# ---- Gaul, 720
+
+[[events]]
+use = "gaul"
+id = "720"
+title = "Two letters explain the old Mass step by step"
+stages = ["hispanic-gallican:letters"]
+
+# ---- Gaul, 750
+
+[[events]]
+use = "gaul"
+id = "750"
+title = "The Roman Canon in a book from Gaul"
+stages = ["early-western-round2-bobbio"]
+
+# ---- Gaul, 789
+
+[[events]]
+use = "gaul"
+id = "789"
+title = "Charlemagne’s law for the clergy"
+stages = ["hispanic-gallican:law-789"]
+
+# ---- Gaul, 840
+
+[[events]]
+use = "gaul"
+id = "840"
+title = "A scholar looks back"
+stages = ["hispanic-gallican:walafrid"]
+
+[[changes]]
+use = "gaul"
+part = "blessing"
+state = "rubric"
+says = "People may not leave before the Mass is complete. Where there is a bishop they receive his blessing. Five years earlier the council of Agde had asked the same for Sundays."
+pin = "fe0e0ccec4ab"
+transition = "hispanic-gallican:agde-to-orleans"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "kyrie"
+state = "added"
+says = "“Kyrie eleison” (“Lord, have mercy”) is to be sung at Mass, and at morning and evening prayer. The bishops say that Rome, Italy and the East do so already."
+pin = "dab84608b7dd"
+transition = "hispanic-gallican:orleans-to-vaison"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "sanctus"
+state = "rubric"
+says = "“Holy, holy, holy” is to be sung at every Mass, also at early Masses, in Lent and at Masses for the dead."
+pin = "ab1b6fca3709"
+transition = "hispanic-gallican:orleans-to-vaison"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "sermon"
+state = "rubric"
+says = "Priests may preach in village churches and not only in towns. If the priest is ill, a deacon reads a sermon by one of the Church Fathers."
+pin = "88d90d40e105"
+transition = "hispanic-gallican:orleans-to-vaison"
+change = 2
+
+[[changes]]
+use = "gaul"
+part = "names"
+state = "added"
+says = "The name of the pope is to be read out in the churches."
+pin = "ae58c6a06e41"
+transition = "hispanic-gallican:orleans-to-vaison"
+change = 3
+
+[[changes]]
+use = "gaul"
+part = "blessing"
+state = "rubric"
+says = "No lay person may leave before the Our Father. If a bishop is there, people also wait for his blessing."
+pin = "9018789d38ad"
+transition = "hispanic-gallican:orleans-511-to-538"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "communion"
+state = "first"
+says = "Lay men and women come right up to the altar to receive Communion. The bishops call this the custom. During the Mass they stay behind the screen."
+pin = "c04abbd47177"
+transition = "hispanic-gallican:orleans-538-to-tours"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "gifts"
+state = "rubric"
+says = "Every Sunday all men and women are to bring bread and wine to the altar. The bishops complain that in some places nobody brings anything."
+pin = "11c670c38b3b"
+transition = "hispanic-gallican:tours-to-macon"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "communion"
+state = "first"
+says = "Consecrated bread that is left over is sprinkled with wine and given to innocent children on Wednesday or Friday. They must not have eaten before."
+pin = "d54f28edd2e5"
+transition = "hispanic-gallican:tours-to-macon"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "communion"
+state = "rubric"
+says = "Women may not take the consecrated bread in the bare hand. Each must bring a cloth when she receives, or wait until another Sunday."
+pin = "283752a6a5b7"
+transition = "hispanic-gallican:macon-to-auxerre"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "gifts"
+state = "rubric"
+says = "Only wine mixed with water may be offered. Drinks sweetened with honey are forbidden at the altar."
+pin = "6d3a6bd70911"
+transition = "hispanic-gallican:macon-to-auxerre"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "readings"
+state = "first"
+says = "On a martyr’s feast the story of his death is read at Mass together with the other readings."
+pin = "7df1a5abfbe3"
+transition = "hispanic-gallican:macon-to-gregory"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "gifts"
+state = "first"
+says = "A deacon brings in a vessel shaped like a tower that holds “the mystery of the Lord’s body”, and it is set on the altar."
+pin = "2f7ce260d174"
+transition = "hispanic-gallican:macon-to-gregory"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "preface"
+state = "first"
+says = "On a saint’s day the preface tells of the saint’s wonders. Gregory sings one about Martin of Tours, and then the people sing “Holy, holy, holy”."
+pin = "c87189356919"
+transition = "hispanic-gallican:macon-to-gregory"
+change = 2
+
+[[changes]]
+use = "gaul"
+part = "pater"
+state = "first"
+says = "The Our Father is sung aloud by those at Mass. In one story a dead man joins in from his tomb with the words “Deliver us from evil”."
+pin = "7b200a70fc00"
+transition = "hispanic-gallican:macon-to-gregory"
+change = 3
+
+[[changes]]
+use = "gaul"
+part = "prayers"
+state = "first"
+says = "Parts of eleven Masses survive only because their pages were scraped and used again before 760. One Mass is wholly in verse, which no other old Mass book known then had."
+pin = "6f5aa16a377b"
+transition = "hispanic-gallican:gregory-to-mone"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "preface"
+state = "first"
+says = "Each Mass offers the priest two prefaces to choose from."
+pin = "03fd4555940a"
+transition = "hispanic-gallican:gregory-to-mone"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "canon"
+state = "first"
+says = "The Eucharistic Prayer has no single fixed text. The prayers before and after Christ’s words change with the day. Of his words the book gives only the opening, “Who, on the day before”."
+pin = "daf35ba00cce"
+transition = "hispanic-gallican:gregory-to-gothicum"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "names"
+state = "first"
+says = "After the names are read a prayer asks God to receive the gifts for the living and the dead."
+pin = "35f7f9d17a77"
+transition = "hispanic-gallican:gregory-to-gothicum"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "peace"
+state = "first"
+says = "The kiss of peace comes before the preface. One prayer asks that the joining of lips may become a joining of hearts."
+pin = "11cef27dfc2d"
+transition = "hispanic-gallican:gregory-to-gothicum"
+change = 2
+
+[[changes]]
+use = "gaul"
+part = "order"
+state = "first"
+says = "The last Mass in the book is called the “Roman daily Mass”, and there the book breaks off. So a scribe about 700 already set a Mass with a Roman name beside those of Gaul."
+pin = "b44480cddad9"
+transition = "hispanic-gallican:gregory-to-gothicum"
+change = 3
+
+[[changes]]
+use = "gaul"
+part = "entrance"
+state = "first"
+says = "The clergy sing a chant while the priest comes in. A deacon calls for silence, and the priest greets the people: “The Lord be with you always.”"
+pin = "f3b45e16b861"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "holy-god"
+state = "first"
+says = "A song that begins with the Greek word for “holy” is sung in Greek and in Latin before the readings. It is sung again before the Gospel."
+pin = "8caee7da0ede"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "kyrie"
+state = "first"
+says = "Three boys sing “Kyrie eleison” with one voice."
+pin = "172400a78bab"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 2
+
+[[changes]]
+use = "gaul"
+part = "benedictus"
+state = "first"
+says = "The song of Zechariah from Luke’s Gospel, “Blessed be the Lord”, is sung in two choirs. In Lent it is left out."
+pin = "95611184b9ef"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 3
+
+[[changes]]
+use = "gaul"
+part = "readings"
+state = "first"
+says = "There are three readings: a prophet, an apostle and the Gospel. In Easter time Acts and Revelation are read, and on saints’ feasts the stories of their lives."
+pin = "884f22553337"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 4
+
+[[changes]]
+use = "gaul"
+part = "song-of-three"
+state = "first"
+says = "After the readings the song of the three young men in the fire is sung, from the Book of Daniel. Then boys sing a psalm with a refrain."
+pin = "65b70840777f"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 5
+
+[[changes]]
+use = "gaul"
+part = "gospel"
+state = "first"
+says = "The Gospel book is carried in procession with seven lights. The clergy call out “Glory to you, Lord”."
+pin = "10107d7e9e87"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 6
+
+[[changes]]
+use = "gaul"
+part = "sermon"
+state = "first"
+says = "The sermon should be neither so rough that it hurts the learned nor so fine that country people cannot follow it."
+pin = "185f60e1161c"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 7
+
+[[changes]]
+use = "gaul"
+part = "litany"
+state = "first"
+says = "Deacons pray aloud for the people while the priests lie before God and plead for the people’s sins. Then those not yet baptized leave."
+pin = "cec736e2c860"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 8
+
+[[changes]]
+use = "gaul"
+part = "gifts"
+state = "first"
+says = "A chant called “the Sound” is sung as the gifts are brought in: bread in a vessel shaped like a tower, wine mixed with water in a cup."
+pin = "cd25621936a8"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 9
+
+[[changes]]
+use = "gaul"
+part = "names"
+state = "first"
+says = "The names of the dead are read at the moment when the cloth is lifted from the gifts."
+pin = "701c4e63874d"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 10
+
+[[changes]]
+use = "gaul"
+part = "fraction"
+state = "first"
+says = "While the priest breaks the bread the clergy sing. The writer adds a story: people once seemed to see an angel cut up a shining child at this moment."
+pin = "14c497edefde"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 12
+
+[[changes]]
+use = "gaul"
+part = "blessing"
+state = "first"
+says = "The blessing comes before Communion. A bishop gives a long one, a priest a short one: “Peace, faith and love, and the sharing of the Lord’s Body and Blood be with you always.”"
+pin = "54ee5ad3aff4"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 13
+
+[[changes]]
+use = "gaul"
+part = "communion"
+state = "first"
+says = "At Communion a chant called “Trecanum” is sung as a sign of faith in the Trinity."
+pin = "862eaad523e8"
+transition = "hispanic-gallican:gregory-to-letters"
+change = 14
+
+[[changes]]
+use = "gaul"
+part = "canon"
+state = "replaced"
+says = "This book gives one fixed Eucharistic Prayer, the Roman Canon, in its daily Mass. Its list of saints adds Martin of Tours and Hilary of Poitiers."
+pin = "1c4a2f4cfb32"
+transition = "hispanic-gallican:gothicum-to-bobbio"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "chant"
+state = "replaced"
+says = "All clergy must learn Roman chant. The law says that King Pippin, Charlemagne’s father, had “taken away” the chant of Gaul for the sake of unity with Rome."
+pin = "763bee253562"
+transition = "hispanic-gallican:letters-to-789"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "peace"
+state = "moved"
+says = "The kiss of peace is to be given after the consecration. In the old Mass of Gaul it came before the preface. The law names a pope’s letter of 416 as its reason."
+pin = "9b21fc3c601f"
+transition = "hispanic-gallican:letters-to-789"
+change = 1
+
+[[changes]]
+use = "gaul"
+part = "names"
+state = "moved"
+says = "Names may no longer be read out before the priest’s prayer. In the old Mass of Gaul they were read before the Eucharistic Prayer began."
+pin = "c42ff7de2cde"
+transition = "hispanic-gallican:letters-to-789"
+change = 2
+
+[[changes]]
+use = "gaul"
+part = "order"
+state = "replaced"
+says = "By now Roman books with additions made in the Frankish kingdom have taken the place of the old ones. King Pippin’s order is lost. Recent study doubts that all churches were ever forced into one form."
+pin = "488e4299bbe4"
+transition = "hispanic-gallican:789-to-walafrid"
+change = 0
+
+[[changes]]
+use = "gaul"
+part = "prayers"
+state = "first"
+says = "Walafrid Strabo, a scholar and abbot, writes that the churches of Gaul once used prayers of their own, and that many have them even now."
+pin = "2d4929704901"
+transition = "hispanic-gallican:789-to-walafrid"
+change = 1
+
+# ============================================================================
+# Ireland
+# ============================================================================
+
+[[uses]]
+id = "ireland"
+title = "Ireland"
+called = "the old Irish Mass"
+group = "Other Latin rites"
+about = "The Mass in Ireland and in Irish monasteries abroad, known above all from one small book of about the year 800."
+open = "800.canon"
+traditions = ["hispanic-gallican:ireland", "early-western-stowe", "early-western-insular-controls"]
+
+[[uses.parts]]
+id = "saints"
+name = "Prayer to the saints"
+original = "Letania"
+lang = "la"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+original = "Lectiones"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "litany"
+name = "Prayer for everyone"
+original = "Deprecatio sancti Martini"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "creed"
+name = "Creed"
+original = "Symbolum"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "gifts"
+name = "Uncovering of the chalice"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "Eucharistic Prayer"
+original = "Canon"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "names"
+name = "Names of the living and the dead"
+original = "Nomina"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "fraction"
+name = "Breaking of the bread"
+original = "Fractio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "order"
+name = "Which Mass is used, and where"
+group = "The whole book"
+
+[[uses.parts]]
+id = "prayers"
+name = "Prayers of the day"
+group = "The whole book"
+
+# ---- Ireland, 627
+
+[[events]]
+use = "ireland"
+id = "627"
+title = "Too many prayers?"
+stages = ["hispanic-gallican:columbanus-626"]
+
+# ---- Ireland, 697
+
+[[events]]
+use = "ireland"
+id = "697"
+title = "Stories from the island of Iona"
+stages = ["hispanic-gallican:adomnan"]
+
+# ---- Ireland, 800
+
+[[events]]
+use = "ireland"
+id = "800"
+title = "The Stowe Missal is written"
+stages = ["early-western-round2-stowe"]
+
+# ---- Ireland, 830
+
+[[events]]
+use = "ireland"
+id = "830"
+title = "A second scribe changes the book"
+stages = ["hispanic-gallican:moel-caich"]
+
+# ---- Ireland, 1110
+
+[[events]]
+use = "ireland"
+id = "1110"
+title = "A bishop asks for one Roman order"
+stages = ["hispanic-gallican:gille"]
+
+# ---- Ireland, 1125
+
+[[events]]
+use = "ireland"
+id = "1125"
+title = "An Irish Missal of the Roman kind"
+stages = ["early-western-round2-corpus282"]
+
+[[changes]]
+use = "ireland"
+part = "prayers"
+state = "first"
+says = "A monk tells a meeting of bishops at Mâcon that the followers of the Irish abbot Columbanus say more prayers at Mass than others do. Their abbot answers that much prayer is good for every church."
+pin = "6d793d5326c3"
+transition = "hispanic-gallican:gaul-to-columbanus"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "fraction"
+state = "first"
+says = "At Iona two priests break the consecrated bread together. A bishop breaks it alone, as a sign of his rank."
+pin = "fb44c3e9a328"
+transition = "hispanic-gallican:columbanus-to-adomnan"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "names"
+state = "first"
+says = "A prayer sung in the service names Saint Martin of Tours. When a friend of Columba dies, a bishop, Columba has his name sung there too."
+pin = "fc88a0ddd28c"
+transition = "hispanic-gallican:columbanus-to-adomnan"
+change = 1
+
+[[changes]]
+use = "ireland"
+part = "saints"
+state = "first"
+says = "The book opens with a list of saints whose prayers are asked for. It stands before the Gloria."
+pin = "5e05749fbd83"
+transition = "hispanic-gallican:adomnan-to-stowe"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "readings"
+state = "first"
+says = "The daily Mass has two readings: Paul on the Lord’s Supper and Jesus on the bread of life. The older Mass of Gaul had three."
+pin = "a83c1e11ae5e"
+transition = "hispanic-gallican:adomnan-to-stowe"
+change = 1
+
+[[changes]]
+use = "ireland"
+part = "litany"
+state = "first"
+says = "Between the two readings a prayer for everyone is said, with a petition for each need. The book names Saint Martin in its title."
+pin = "d84721ef2c8e"
+transition = "hispanic-gallican:adomnan-to-stowe"
+change = 2
+
+[[changes]]
+use = "ireland"
+part = "canon"
+state = "first"
+says = "The Eucharistic Prayer is the Roman Canon, a fixed text. Already the first scribe copied it, so the change to Rome’s prayer is older than this book."
+pin = "8244ec09188a"
+transition = "hispanic-gallican:adomnan-to-stowe"
+change = 3
+
+[[changes]]
+use = "ireland"
+part = "names"
+state = "first"
+says = "For the dead, the Canon has a long list of names: people of the Old Testament, apostles, monks of the Egyptian desert, Patrick and many Irish saints."
+pin = "858e5b63e0b9"
+transition = "hispanic-gallican:adomnan-to-stowe"
+change = 4
+
+[[changes]]
+use = "ireland"
+part = "fraction"
+state = "replaced"
+says = "The second scribe rubs out the old text and writes a chant for the breaking of the bread: “They knew the Lord, alleluia, in the breaking of the bread.” It comes before the Our Father."
+pin = "8ab71f7f4054"
+transition = "hispanic-gallican:stowe-to-moel-caich"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "canon"
+state = "added"
+says = "A long list of needs is put into the Canon where the living are prayed for: good weather, good harvests, peace, the safety of kings, the return of prisoners, and more."
+pin = "946796e70507"
+transition = "hispanic-gallican:stowe-to-moel-caich"
+change = 1
+
+[[changes]]
+use = "ireland"
+part = "gifts"
+state = "added"
+says = "Notes in Irish tell the priest when to uncover the chalice: half of it at one prayer, all of it later."
+pin = "dd4fccf0fa9c"
+transition = "hispanic-gallican:stowe-to-moel-caich"
+change = 2
+
+[[changes]]
+use = "ireland"
+part = "creed"
+state = "reworded"
+says = "Someone has written “and from the Son” between the lines of the Creed. Who wrote it, and when, is not certain."
+pin = "ea1a626bae45"
+transition = "hispanic-gallican:stowe-to-moel-caich"
+change = 3
+
+[[changes]]
+use = "ireland"
+part = "order"
+state = "rubric"
+says = "Bishop Gille of Limerick tells the clergy of Ireland that “different and schismatic orders” mislead nearly the whole land. He writes a book so that they give way to one Roman order."
+pin = "c41e63e94579"
+transition = "hispanic-gallican:moel-caich-to-gille"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "canon"
+state = "first"
+says = "An Irish Mass book of the twelfth century has only the Roman Canon, without the added needs and the long list of Irish names that the Stowe Missal has."
+pin = "c1519d135045"
+transition = "hispanic-gallican:moel-caich-to-corpus"
+change = 0
+
+[[changes]]
+use = "ireland"
+part = "prayers"
+state = "first"
+says = "The rest of this book is mostly Roman too. Some of it agrees with English books, and some prayers seem to come from Ireland itself."
+pin = "80a9bd54d7df"
+transition = "hispanic-gallican:moel-caich-to-corpus"
+change = 1
+
+# ============================================================================
 # Congo (Zaire)
 # ============================================================================
 
@@ -13622,6 +15280,11 @@ why = "The same change is told once, at the act that is named for it."
 transition = "ambrosian-1475-to-1640-veronica"
 change = 0
 why = "The same change is told once, at the act that is named for it."
+
+[[set_aside]]
+transition = "hispanic-gallican:gregory-to-letters"
+change = 11
+why = "Nothing changed: the prayers of the Missale Gothicum already have the kiss of peace at this place, and that row tells it."
 
 [[uses]]
 id = "ordinariates"
@@ -16655,6 +18318,7 @@ certainty = "Both places are told by writers of the time. When it moved is not k
 steps = [
   { at = "roman/150.rubrics" },
   { at = "roman/416.communion" },
+  { at = "gaul/789.peace" },
   { at = "roman/1969.communion", says = "All may be invited" },
 ]
 
@@ -16855,4 +18519,57 @@ steps = [
   { at = "england/lanfranc.holyweek" },
   { at = "england/hereford-rouen.holyweek" },
   { at = "england/new-ordinal.holyweek" },
+]
+
+[[stories]]
+id = "old-spanish-mass"
+title = "The old Spanish Mass is nearly lost and comes back"
+one_sentence = "Kings and popes replaced it in the eleventh century, a few churches of Toledo kept it, and since 1992 it may be used again in other places in Spain."
+certainty = "Each step has its own source. Why the churches of Toledo were allowed to keep it is not known."
+steps = [
+  { at = "mozarabic/1071.order" },
+  { at = "mozarabic/1074.order" },
+  { at = "mozarabic/1080.order", says = "The kingdom of Castile" },
+  { at = "mozarabic/1080.order", says = "Toledo comes under" },
+  { at = "mozarabic/1285.order" },
+  { at = "mozarabic/1436.order" },
+  { at = "mozarabic/1508.order" },
+  { at = "mozarabic/1851.order" },
+  { at = "mozarabic/1994.order", says = "The renewed book" },
+]
+
+[[stories]]
+id = "creed-in-the-west"
+title = "The Creed comes into the Mass of the West"
+one_sentence = "The people of Spain said it from 589, churches in Gaul and Germany sang it by about 840, and Rome followed in 1014."
+certainty = "Each date has a witness of its own time. That Gaul took the custom from Spain is the view of scholars; no old writer read here says so."
+steps = [
+  { at = "mozarabic/589.creed" },
+  { at = "roman/810.creed" },
+  { at = "roman/840.creed" },
+  { at = "roman/1014.creed" },
+]
+
+[[stories]]
+id = "who-comes-to-the-altar"
+title = "Who may come to the altar for Communion?"
+one_sentence = "In 561 bishops in north-west Spain kept lay people away from the altar at Communion, while in 567 bishops in Gaul called it the custom that they come right up to it."
+certainty = "The rules are read in the councils themselves. How each church kept them is not known."
+steps = [
+  { at = "mozarabic/561.communion" },
+  { at = "gaul/567.communion" },
+  { at = "mozarabic/633.communion" },
+]
+
+[[stories]]
+id = "roman-canon-goes-north"
+title = "The Roman Canon goes north"
+one_sentence = "Around 700 a book from Burgundy has a different Eucharistic Prayer for each Mass; soon afterwards books from Gaul and Ireland have the one fixed prayer of Rome."
+certainty = "Each step is read from a surviving book. The books do not come from one another, and other churches may have changed earlier or later."
+steps = [
+  { at = "gaul/700.canon" },
+  { at = "gaul/750.canon" },
+  { at = "ireland/800.canon" },
+  { at = "ireland/830.canon" },
+  { at = "ireland/1125.canon" },
 ]
