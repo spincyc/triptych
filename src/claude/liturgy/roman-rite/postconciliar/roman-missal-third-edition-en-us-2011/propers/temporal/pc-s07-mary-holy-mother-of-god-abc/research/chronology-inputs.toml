@@ -1,0 +1,113 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+calendar = "postconciliar"
+formula = "PC-S07-ABC"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon-a"
+name = "Entrance Antiphon (first form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "No printed locator; the words adapt two lines of Sedulius, Carmen paschale II.63-64, a fifth-century poem, not Scripture."
+
+[[elements]]
+key = "entrance-antiphon-b"
+name = "Entrance Antiphon (alternative form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Isa 9:2, 6", citation = "Isa 9:2, 6", system = "vulgate", kind = "identified-basis" },
+  { ref = "Cf. Lk 1:33", citation = "Lk 1:33", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed oration with no printed scriptural locator; its 'author of life' echoes Acts 3:15, which is not appointed."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Num 6:22-27", citation = "Num 6:22-27", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Ps 67:2-3, 5, 6, 8", citation = "Ps 67:2-3, 5, 6, 8", system = "hebrew", kind = "appointed" },
+  { ref = "Ps 67:2a", citation = "Ps 67:2a", system = "hebrew", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Gal 4:4-7", citation = "Gal 4:4-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Gospel Acclamation"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Heb 1:1-2", citation = "Heb 1:1-2", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Lk 2:16-21", citation = "Lk 2:16-21", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed oration with no printed scriptural locator."
+
+[[elements]]
+key = "preface"
+name = "Preface"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed Preface with no printed scriptural locator."
+
+[[elements]]
+key = "communicantes"
+name = "Communicantes (with the Roman Canon)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed insert of the Roman Canon with no printed scriptural locator."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Heb 13:8", citation = "Heb 13:8", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed oration with no printed scriptural locator."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Solemn Blessing (optional)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed blessing with no printed scriptural locator."

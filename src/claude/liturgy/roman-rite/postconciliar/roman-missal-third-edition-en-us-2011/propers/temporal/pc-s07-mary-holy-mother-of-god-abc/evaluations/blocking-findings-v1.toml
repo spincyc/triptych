@@ -1,0 +1,348 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+provider = "claude"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 24
+observation_count = 10
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 2
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 5
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 7
+observation_count = 1
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c3a7f3ae92330242"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 88-95, the paragraph beginning 'In a little while we will say the Our Father together'"
+problem = "This is the longest paragraph (145 words) and asks one hearing to hold too many steps: the invitation to the Our Father, the consecration, Athanasius on the body taken from Mary, the cross, the risen body on the altar, the Father feeding his children, the manger as a feeding place, Cyril's fodder, and the table as manger. The last image is also left without its reason. Cyril says that Christ 'found man reduced to the level of the beasts: therefore is He placed like fodder in a manger', and that those who now approach his table 'find no longer fodder, but the bread from heaven'. Both studies keep the reason and the contrast (sections/20-made-of-a-woman.tex lines 188-190; sections/concise/10-commentary.tex lines 297-299). The speech drops both, so a listener hears that Christ was laid there like the animals' fodder and that our table is that manger, and is not told why. The step from there to 'The Gospel also tells us what Mary did' is then abrupt."
+required_result = "Give the paragraph fewer steps and restore Cyril's reason, or leave the manger image out. For example, end one paragraph at 'in Communion the Father will give it to his children as their food', and begin another: 'A manger is where animals are fed. Saint Cyril says that we had sunk to living like animals, and so Christ was laid where their fodder is put. Now when we come to his table we come to that manger, and we no longer find fodder there. We find \"the bread from heaven.\"' If the image goes, take its entry out of the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 79-80 ('The second reading goes on, ``Because you are sons, God hath sent the Spirit of his Son into your hearts'''); sections/homily/90-note.tex, 'Abba, Father' and 'Texts quoted'"
+problem = "The assembly will have heard this verse with another connection. The accepted study says so at sections/05-appointed-texts.tex, Second Reading: the Douay-Rheims makes our being sons the reason why the Spirit is sent, while 'the text heard at Mass makes the Spirit the proof of it, and has ``our hearts'' for ``your hearts'''. The speech tells its hearers when 'made' stands for 'born', but here it reports as what 'the second reading' says a clause they did not hear in that sense, and gives no notice. Neither does the note. No conclusion rests on 'because', and Jerome's remark that follows is itself an argument from the Spirit to our being sons, so the wording heard at Mass would serve the paragraph better."
+required_result = "Quote only the clause on which the two agree (but for 'your' and 'our'), or say the difference. For example: 'Paul goes on to say how we can know that we are God's children. God, he says, ``hath sent the Spirit of his Son into your hearts, crying: Abba, Father.''' Add the difference at Gal 4:6 to the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 72-77, the paragraph beginning 'You were adopted when you were baptized'; sections/homily/90-note.tex, 'Baptism'"
+problem = "Here the speech answers the question it asked in its second paragraph, and it gives Cyril's conclusion without the comparison that makes it an answer. His sentence is: 'as in old time he that was circumcised, was reckoned among the people of God by that seal, so also he that is baptized ... is enrolled into God's adopted family.' The speech has already explained that circumcision was the sign of the covenant for Abraham's family, so the listener is ready for this, and it is the most direct reason in the sources why people not born into Israel may ask for Israel's blessing. As it stands Cyril supplies a bare verdict, and the step from 'he made you his son or his daughter' to 'So you may ask for the blessing that he gave to Israel' rests on the homily's own parallel of the two callings of the name. The note quotes the same half-sentence."
+required_result = "State both halves of Cyril's comparison in the preacher's words. For example: 'A boy who was circumcised was counted among the people of God. In the same way, Saint Cyril says, whoever is baptized is enrolled in the family that God adopts.' Add the first half to the note's entry."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-004"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 33-39, from 'God had commanded this for every boy' to 'this child is the one who saves them'"
+problem = "The speech explains circumcision only as the sign of the covenant, and then gives Bernard's difficulty, that it 'seems to belong to people who need to be saved'. A listener has been told nothing that connects the two, so the puzzle on which the paragraph turns is asserted and not felt. Both studies supply the link: circumcision also had to do with sin, and Ambrose, Bede and Aquinas call it a cleansing or a remedy (sections/30-his-name-was-called-jesus.tex, 'A remedy for one who was not sick')."
+required_result = "Put one short sentence before Bernard's question, for example: 'The Fathers also saw in it a cleansing from sin, and this child had no sin.' Name the source in the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-005"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 59-60, 88-90, 107-109 and 112-113"
+problem = "Four small places will not come across cleanly aloud. (1) 'Augustine explains how the birth of the Son leads to our adoption. He is God's only Son': by ear, 'He' is Augustine. (2) 'the words that invite us to say it will tell us, as Jerome does, that we dare to' ends on a hanging 'to', and gives the prayer and Jerome one verb. (3) 'In today's prayer over the gifts we speak to God as the one who ...' runs to forty words, and the prayer's name in the Missal in use, and everywhere else in this leaf, is the Prayer over the Offerings. (4) 'It may be done with the long blessing for a new year, or with the few words that you know by heart' has the preacher announce that he does not know which blessing will follow; it reads as a rubric."
+required_result = "(1) 'Jesus is God's only Son, and as God he has no brothers.' (2) For example: 'In a little while we will say the Our Father together. Before we begin, we will hear that we dare to say it.' (3) Break the sentence in two and say 'prayer over the offerings'. (4) For example: 'At the end of this Mass you will be blessed. Whether the blessing is long or short, the name of the Father, and of the Son, and of the Holy Spirit will be called upon you.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-006"
+severity = "advisory"
+location = "sections/homily/90-note.tex, 'Where each part comes from' (opening paragraph), and References, last entry"
+problem = "The opening paragraph says that the title Mother of God and the body taken from Mary come from the first interpretation, but the manger and the table (Cyril, sermon I) come from it too and are not listed. The last reference, 'Cornelius a Lapide, commentary on Luke 2:19, Latin text', names neither the work nor an edition, though every other entry does; the two studies print the same entry."
+required_result = "Add the manger and the table to what is credited to the first interpretation, and give Lapide's work by title with the edition or publisher of the text that was read."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-20"
+severity = "advisory"
+location = "research/interpretations.md, Reading 1, 'From the body that was offered' (lines 102-110)"
+problem = "The record says that Gabriel 'did not say \"what is born in thee\" ... \"but of thee\"'. Athanasius says that the angel spoke 'not merely \"what is born in thee,\" lest the body should be thought to be extraneously induced upon her, but \"of thee\"' (Letter 59, 5, printed p. 572). Binding 116 quotes 'not merely' correctly. Without it Athanasius is made to deny a phrase that he only calls insufficient."
+required_result = "Report the sentence as Athanasius has it: Gabriel said not merely 'what is born in thee', lest the body be thought to have come to her from outside, 'but \"of thee\"'. Keep 'not merely' in any study or homily sentence drawn from it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-21"
+severity = "advisory"
+location = "research/scope.md section 5.1; echoed in research/interpretations.md, Reading 1, 'What the witnesses infer' (lines 165-172)"
+problem = "The account of who explains which word gives Aquinas only the argument from 'factum' and ends 'Jerome and Augustine say why \"woman\"; Augustine and Aquinas say why \"made\"'. In the same lecture Aquinas also explains 'woman': against Ebion, 'mulier, in sacra Scriptura, designat etiam sexum naturalem', from Gn 3:12, where Eve is so called while still a virgin. He also argues from 'ex', against Valentinus, whose Christ passed through her 'sicut per fistulam seu canale': 'Haec enim praepositio, ex, causam materialem designat'. Binding 41 records the first. So Aquinas holds Jerome's two arguments and Chrysostom's as well as his own, and the record understates the agreement."
+required_result = "In section 5.1 add that Aquinas also takes 'mulier' as the name of the sex (Gn 3:12) and 'ex' as the material cause, against the pipe of Valentinus, and correct the closing distribution. Bring the inference paragraph of Reading 1 into line, so that a study does not set Aquinas apart from Jerome, Augustine and Chrysostom on these words."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-22"
+severity = "advisory"
+location = "research/scope.md section 3, rows 'Second reading' and 'Entrance antiphon (b)'"
+problem = "The matrix records from Aquinas's lecture on Gal 4 only his citation of Heb 1:1. In the same bound lecture he also cites Is 9:6, 'parvulus natus est nobis', at the words 'factum ex muliere', with Phil 2:7: 'Parvum se fecit non dimittendo magnitudinem, sed assumendo parvitatem'. He therefore joins an appointed verse of antiphon (b) to the appointed Epistle on the words of Reading 1. The row for antiphon (b) names Ambrose, Bede, Bernard and Aquinas (ST) for other links, and not this one."
+required_result = "Record the link in both rows, with its locus (Super Gal. 4 lect. 2). If Reading 1's table uses it for the Entrance antiphon, mark it as documented reception."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-23"
+severity = "advisory"
+location = "research/scope.md section 3, Gospel row (Bede, Hom. I.11); research/interpretations.md, Reading 3, 'Baptism and adoption' and 'Limits'"
+problem = "The record says only that Bede's homily for the Circumcision joins Lk 2:21 to Gal 4:4-5. Bede in fact quotes the two verses whole as the Apostle's commendation of the day's gifts and expounds 'factum ex muliere', 'factum sub lege' and the adoption in turn. God sent his Son to help those who were under the Law and to bring them from servitude 'in adoptionem filiorum', which is by grace (PL 94 optical text, lines 3441-3468). Reading 3 rests the meeting of v. 21 with adoption on Cyril and must add that he does not cite Paul for it. Bede is a Father who makes that link on the Gospel's own verse, with Paul's words, and Reading 3 does not say so."
+required_result = "State in the Gospel row that Bede carries Gal 4:4-5 through to adoption by grace, and cite him in Reading 3 beside Cyril, with the limit that the text is optical and uncorrected. The joining with Mary's motherhood of the faithful remains the editor's."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-24"
+severity = "advisory"
+location = "research/scope.md section 9, 'Rights'"
+problem = "The list reads as the rights statement for the sources used, but it leaves out several bound editions, two of them quoted in the readings: Payne Smith's 1859 English of Cyril and O'Sullivan's 1866 English of Bellarmine. Also absent are the ANF Irenaeus, Huemer 1885, Sigerson 1922, Wilson 1915, the SBL Greek New Testament and the Hebrew and Greek psalm texts. Their source records do state their rights. The records leave the Sedulius web and scan artifacts 'unresolved', and the list does not say so."
+required_result = "Add the missing editions with the status their records give, or say that the list is partial and that the source records control. State that the Sedulius files are recorded as unresolved."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-25"
+severity = "advisory"
+location = "research/scope.md section 3, row 'Entrance antiphon (b)', last column"
+problem = "Cyril, In Isaiam 1.5.18, is held in Greek and English with a Catena edge at Is 9:1-2, and so reaches the appointed verse 9:2. The edge says that he shows from Matthew and John who the light is. It is neither bound nor named. The list of unread passages has only 'Jerome and Cyril on the verses between', which does not cover it."
+required_result = "Read the section and add it to the row, or name it among the passages held and not read on Is 9:2."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-20"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex ll. 106-107"
+problem = "The study says that the Missal 'takes notice of the civil new year in one place only, the title of the solemn blessing'. That is not so. The blessing's own first part asks for protection through the whole year (2002 Missal, 'per totum annum'), as the study itself says at sections/05 l. 248, sections/00 l. 87 and sections/20 ll. 147-149. The Missal also has a whole Mass 'Initio anni civilis' (Masses for Various Needs, no. 25), which sections/85 ll. 58-59 lists as excluded on this day. It is a side remark and no argument rests on it."
+required_result = "Limit the sentence to this Mass and to the blessing as a whole. For example: 'In the texts of this Mass only the solemn blessing takes notice of the civil new year. Its title is for the beginning of the year, and its first part asks for protection through all of it.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-21"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex ll. 14-21; compare sections/30-his-name-was-called-jesus.tex ll. 125-126"
+problem = "Only half of Praenotanda 123 is reported. The number says that a title is chosen to point out the chief theme of the reading and, where necessary, so that the connection between the readings of the same Mass may appear from the titles themselves ('et, ubi necessarium est, nexus inter lectiones eiusdem Missae ex ipsis titulis appareat'). research/context.md records both purposes. The study notices that nomen stands in the first title and the third, and the second interpretation joins Numbers to Luke partly on that ground, but the reader is not told that showing such connections is one of the things the titles are for."
+required_result = "Give both purposes. For example: 'The Ordo also sets a short title over each reading, to point out its chief subject and, where it is needed, to show how the readings of one Mass are connected (Praenotanda 123).' Keep the statement that the Ordo does not say which reading serves which subject, and do not claim that it explains the word nomen in these two titles."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-22"
+severity = "advisory"
+location = "sections/90-apparatus.tex l. 112; sections/40-mary-kept-all-these-words.tex l. 87"
+problem = "Bede's homily for the Circumcision is cited as Homilies on the Gospels I.11 in 'the Migne printing (PL 94)'. In Migne it is Homily X of the first book; Migne's Homily XI is for the Theophany. The binding in research/source-bindings.toml records this ('Migne's Hom. X'), but the References do not, so a reader who opens the edition named at the number given finds the wrong homily. The passage itself is quoted correctly."
+required_result = "Give the edition's own number in the References entry, for example 'I.11 (Homily 10 of the first book in Migne), for the Circumcision'. The short citation in the body may stay as it is."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-23"
+severity = "advisory"
+location = "sections/20-made-of-a-woman.tex ll. 124-125"
+problem = "After quoting Cyril's 'the Immanuel, Who is Life', the study says that the Collect 'also calls him by this name'. The Collect does not call him Life; it calls him the author of life (auctorem vitae), as the end of the same sentence shows."
+required_result = "Say what the Collect says. For example: 'The Collect comes close to this name when it says that through Mary we received ``the author of life''.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-24"
+severity = "advisory"
+location = "sections/50-comparison.tex ll. 33-34"
+problem = "'If the child's flesh were only apparent, his circumcision would be apparent too, and Aquinas puts that at the head of his reasons for it.' Aquinas's first reason (Summa theologiae III.37.1) is that Christ was circumcised to show the truth of his human flesh. He argues from the circumcision to the flesh. The conditional from the flesh to the circumcision is the study's own way of showing that the second interpretation needs the first, and 'puts that' hands it to him. sections/30 l. 57 reports him correctly."
+required_result = "Keep the two apart. For example: 'The second interpretation needs the first. Only a child with real flesh can really be circumcised, and the first reason that Aquinas gives for the circumcision is that it showed Christ's flesh to be real.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-25"
+severity = "advisory"
+location = "sections/30-his-name-was-called-jesus.tex ll. 41-46 and 54-55"
+problem = "In the subsection 'A remedy for one who was not sick' authors are strung together in one-line verdicts: Cyril and Aquinas on Abraham's stock, 'For Ambrose it signifies', 'Bede says that God gave through it', 'Aquinas too calls it', and then 'Cyril also takes', 'For Ambrose it foretells'. The reader gets names faster than the thought that joins them, which is why a remedy for sin is strange in this child. The fault is confined to this one subsection, where Bede's own reasoning (ll. 48-54) is well explained."
+required_result = "Let the question carry the paragraph and use fewer names, keeping each statement with its author. For ll. 41-46, for example: 'Circumcision was a sign of belonging, and Cyril and Aquinas both say that Christ received it to show that he was of Abraham's stock. But it also had to do with sin. Bede says that before Christ came God used it to take away the sin of Adam, as he now uses baptism. Why then was it done to this child, who, as Ambrose says, is the very child that Isaiah foretold?' For ll. 52-55, for example: 'The Sabbath is the seventh day, and Christ rose on the day after it, so Bede and Cyril both connect the day of circumcision with the day of his rising. At the end of time, Bede adds, we shall rise as if on an eighth day ourselves, and then, says Ambrose, all guilt will be cleansed.' Keep the citations now given."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-26"
+severity = "advisory"
+location = "sections/00-opening.tex l. 81 (table, Communion Antiphon)"
+problem = "The description of the Communion Antiphon, 'Jesus Christ is the same yesterday, today and for ever', is word for word the antiphon of the approved English Missal, apart from one comma (compared with the text of the day's Mass as printed at catholicculture.org, read 24 December 2026). The study says at sections/05 ll. 8-9 that the approved English is not reproduced, and at sections/90 ll. 16-20 that the wording proclaimed at Mass is not used. The sentence is a short verse of Scripture and little hangs on it, but the study's own statement is not true of this cell."
+required_result = "Describe the verse in other words, or quote the Douay-Rheims. For example: 'Jesus Christ does not change: what he was yesterday he is today, and he will be so for ever.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, lines 78-80 (the Preface)"
+problem = "The sentence 'She conceived his only Son by the overshadowing of the Holy Spirit, and, with the glory of her virginity remaining, she poured out on the world the eternal light, Jesus Christ' follows the Latin of the Preface clause by clause, in the Latin order, down to its absolute phrase. The concise appendix (90-apparatus.tex, lines 20-21) tells the reader that the descriptions of the Preface 'are not translations', and the postconciliar profile asks that the project supply no rendering of its own. It is advisory because it is one sentence, it does not reproduce the approved English, and the accepted study describes the Preface almost as closely (sections/05-appointed-texts.tex, lines 202-204)."
+required_result = "The Preface is described and not rendered. For example: 'The Preface praises God for the motherhood of Mary ever-Virgin. It recalls that she conceived by the Holy Spirit and remained a virgin, and it calls the Son whom she gave to the world the eternal light.' This keeps what the commentary later uses: the overshadowing can stay where 10-commentary.tex, lines 48-49, cites it."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex, lines 27-28 (Authors and connections)"
+problem = "The appendix limits the manuscript qualification to what is quoted from Cyril's third sermon 'about God's adopted family'. The study's appendix (sections/90-apparatus.tex, lines 31-33) also names Abraham's stock. In Payne Smith's edition the paragraphs between his notes 23 and 25 are the ones missing from the older printed text, and they hold both of those points and the statement that the rite was done away when baptism, which it had signified, came in. The concise commentary uses all three: 10-commentary.tex, lines 144-145 (Christ circumcised to show that he belonged to Abraham's family) and lines 171-173 (circumcision has given way to baptism; the adopted family). A reader is told that only the last of them rests on the manuscript passage."
+required_result = "The qualification covers every use the concise study makes of that passage. For example: 'What is taken from Cyril's third sermon about Abraham's family, about circumcision giving way to baptism, and about God's adopted family comes from a manuscript passage that his translator judged to belong there.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 149-150"
+problem = "'In Made of a Woman it is done because his flesh is real. That is the first of the seven reasons that Aquinas gives.' Aquinas's first reason is that Christ was circumcised to show the truth of his human flesh (ut ostendat veritatem carnis humanae, Summa III.37.1). The concise sentence turns the purpose, showing, into a cause, being real. The study has it right: 'The first is to show \"the truth of human flesh\"' (sections/30-his-name-was-called-jesus.tex, line 57)."
+required_result = "The reason is given as Aquinas gives it. For example: 'In Made of a Woman it is done to show that his flesh is real. That is the first of the seven reasons that Aquinas gives.' The next sentence, on Athanasius and the signs of a true birth, then follows naturally."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 25-27"
+problem = "'Aquinas rejects the same picture for the same reason that Jerome gives: \"of\" names the matter from which a thing is made.' Jerome, on Galatians 4:4, says that Paul wrote 'of a woman' so that Christ may be believed to have been born not through her but of her. He says nothing about matter. That the preposition signifies the material cause is Aquinas's own explanation (On Galatians, chapter 4, lecture 2: Haec enim praepositio, ex, causam materialem designat). Both argue from the same word, but the reason after the colon belongs to Aquinas alone."
+required_result = "The shared word and Aquinas's own reason are kept apart. For example: 'Aquinas rejects the same picture, and like Jerome he argues from the word \"of\". It names, he says, the matter from which a thing is made.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, line 160"
+problem = "'What could such a child gain from the rite? Nothing, says Bede, because he had no sin to be cleansed.' The question is answered in the next breath, which guidance/editorial.md rules out ('Let emphasis come from content'). This is an isolated instance. The commentary's other questions in its own voice (lines 36, 65, 82, 147, 206, 258 and 277) arise from the text or from an objection, and the paragraph goes on to work them out."
+required_result = "The point is stated directly. For example: 'Bede says that the child had no sin to be cleansed and gained nothing from the rite for himself. He was circumcised to teach in himself that our old nature must be made new ...'"
+
+[[observations]]
+stage = "homily-review"
+location = "sections/90-apparatus.tex line 126 and sections/concise/90-apparatus.tex line 77"
+note = "The entry for Cornelius a Lapide on Luke 2:19 in both accepted studies has the same gap as HOM-006: no title and no edition."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/homily/10-homily.tex lines 46-48, and sections/homily/90-note.tex, 'Who obeyed'"
+note = "The note calls the sentence on the cross and the Resurrection the homily's own, which is true and cautious. Cyril's third sermon, on this same verse, does join them: 'His death, therefore, was for our sakes, as were also His resurrection and His circumcision.' If the paragraph is reopened, that sentence would tie the clause on the Resurrection, which now stands a little apart, to the circumcision; it is not used in the studies."
+
+[[observations]]
+stage = "research-review"
+location = "src/sources/commentary/fragment-loci/Is.yaml, the new edge for Gregory of Nazianzus, Or. 38.2"
+note = "The edge records Is 9:6 and Heb 13:8. The section also has the verse of the light, as scope section 3 says ('The people that sat in the darkness of ignorance, let it see the Great Light'). An additional extent at Is 9:2 would let a later search find it."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md section 5.8 and section 6"
+note = "Lapide on Heb 13:8 credits Theodoret's division of 'yesterday and today' from 'for ever' to Gregory of Nazianzus. The record rightly says that Gregory does not divide the words in Or. 38.2, and it lists Or. 30.21 as seen and not read. That may be the place Lapide means, so nothing should be said of Gregory's view beyond Or. 38.2 until it is read."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md section 3, Second reading row, Lapide on Gal 4:4"
+note = "Lapide reports there that Augustine, in De Trinitate, read 'natum ex muliere'. The record does not mention it. It bears on Augustine's argument from 'factum' only if the study says that he always read that word."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md section 6, title search"
+note = "My count of held passage records that overlap an appointed verse was 394, against the 395 recorded. The hits were the same, so nothing depends on the difference."
+
+[[observations]]
+stage = "research-review"
+location = "src/sources/calendars/postconciliar/propers.yaml; src/sources/commentary/fragment-loci/Num.yaml"
+note = "The two known shared-record faults (this Mass misstated in the calendar; Num 6:22-27 missing from the edge for Theodoret's Question 11) remain for the maintainer. The leaf states both facts correctly from its own witnesses."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-his-name-was-called-jesus.tex ll. 35-36"
+note = "'Cyril's sermon adds' follows directly on the Alleluia verse and could be heard as if Cyril were commenting on that verse; the statement itself (the Legislator subject to his own decrees) is his, in sermon III on Luke 2:21."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/concise/10-commentary.tex, whole file"
+note = "Counted without markup, the commentary runs to about 5,090 words and the whole companion to about 8,240. The three-document guidance plans for roughly 3,200-4,500 words of integrated reasoning in 10-12 pages. Nine other Claude concise studies in this edition run from about 6,200 to 8,900 words in all, and one that is longer than this (the Twenty-Sixth Sunday) is recorded at 12 pages. Only the deferred print can show whether this one fits."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/concise/04-themes.tex, lines 57 and 62-64"
+note = "The themes pages use the Fathers sparingly: one point of Chrysostom's, and a pointer to Aquinas's argument on 'made'. The texts are clear without more, and the three closing questions lead into the commentary. Accepted companions differ here; the Fourth Sunday of Advent is as sparing, and the Third Sunday is fuller."
