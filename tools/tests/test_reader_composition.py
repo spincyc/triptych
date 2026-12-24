@@ -77,6 +77,10 @@ def page(mode: str) -> str:
           f'<p class="citation-ref citation-ref-recast-only">{recast}</p><p class="passage" lang="la">Ad te.</p>'
           f'</div></section></div></section>' for name, ref, recast in RECASTS),
     ])
+    reading += "".join(
+        f'<section class="proper"><h3 class="proper-name">{part}<span class="{kind}">{name}</span></h3></section>'
+        for part, kind, name in (("Collect", "proper-form", "Mass at Dawn"), ("Secret", "proper-form", "Mass at Dawn"),
+                                 ("Last Gospel", "proper-form proper-owner", "A Sunday")))
     sheets = "".join(f'<link rel="stylesheet" href="{(BROWSER / name).as_uri()}">' for name in (
         "shared/browser-core.css", "liturgy/reader-instrument.css", "liturgy/reader-share-print.css"))
     return (f'<!doctype html><html lang="en"><meta charset="utf-8">{sheets}<body>'
@@ -110,6 +114,7 @@ addEventListener('load', () => {
     capitals: all('.opening-capitals', n => n.textContent),
     crosses: all('.cross-mark', n => n.textContent),
     texts: all('.composed', n => n.textContent),
+    forms: all('.proper-form', n => n.parentNode.textContent),
   };
   const pre = document.createElement('pre'); pre.id = 'result';
   pre.textContent = JSON.stringify(out); document.body.appendChild(pre);
@@ -141,6 +146,9 @@ class ReaderComposition(unittest.TestCase):
     def test_running_twice_changes_nothing(self) -> None:
         self.assertTrue(self.missal["stable"])
         self.assertTrue(self.study["stable"])
+
+    def test_a_borrowed_part_keeps_the_name_of_its_owner(self) -> None:
+        self.assertEqual(self.missal["forms"], ["Last GospelA Sunday"])
 
     def test_each_label_stays_and_shows_only_where_the_witness_changes(self) -> None:
         labels = self.missal["labels"]

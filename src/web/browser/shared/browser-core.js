@@ -4633,7 +4633,7 @@ window.Triptych = (function () {
     if (held.orations === 'es' && label && name !== label) heading.lang = 'es';
     // "Vigil Mass", "Mass at Dawn" — the form this proper belongs to, where a
     // day carries more than one.
-    if (held.partOf) heading.appendChild(titleNode('span', held.partOf, 'proper-form', true));
+    if (held.partOf) heading.appendChild(titleNode('span', held.partOf, 'proper-form proper-owner', true));
     else if (proper.form) heading.appendChild(el('span', 'proper-form', proper.form));
 
     // The reference belongs beside the name, not on a line of its own: one
@@ -5568,7 +5568,8 @@ window.Triptych = (function () {
     const reading = mode === 'read' || mode === 'missal';
     composeLabels(root);
     // One form of the Mass is named under its title, not at every part.
-    const forms = Array.from(root.querySelectorAll('.proper-name > .proper-form'));
+    // The Mass a part is borrowed from is no such form and keeps its name.
+    const forms = Array.from(root.querySelectorAll('.proper-name > .proper-form:not(.proper-owner)'));
     if (new Set(forms.map(function (name) { return name.textContent; })).size === 1) {
       forms.forEach(function (name) { name.remove(); });
     }
