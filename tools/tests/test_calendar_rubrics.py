@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from _calendars import (  # noqa: E402
+    CHOSEN_KINDS,
     COMPANION_SCHEMAS,
     INDEX_OWNED,
     MASS_INDEX_SCHEMA,
@@ -291,7 +292,8 @@ class LayerTests(unittest.TestCase):
         `calendar-rubrics.load_masses`, which is the only other place that
         knows. The postconciliar weekday orations are excluded with them, as
         `load_masses` excludes them: each is the prayer source of a week's
-        weekdays, read by the day that takes it, not a celebration kept.
+        weekdays, read by the day that takes it, not a celebration kept. The
+        Masses a reader chooses (for the dead, votive, occasional) have no day.
         """
         import yaml
 
@@ -300,7 +302,7 @@ class LayerTests(unittest.TestCase):
             keys = {
                 mass["key"]
                 for section, body in (source.get("sections") or {}).items()
-                if str((body or {}).get("kind") or section) not in ("common", "weekday-orations")
+                if str((body or {}).get("kind") or section) not in ("common", "weekday-orations", *CHOSEN_KINDS)
                 for mass in (body or {}).get("masses") or []
                 if isinstance(mass, dict) and mass.get("key")
             }

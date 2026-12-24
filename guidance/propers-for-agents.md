@@ -30,12 +30,21 @@ Header keys, all required: `schema`, `calendar`, `edition`, `series`, `ordering`
 
 `sections` is the **single canonical mass list**. A top-level `masses` key is
 rejected. Each section carries `kind` ∈ {`seasonal`, `christological`, `marian`,
-`sanctoral`, `common`}, a `label`, and `masses`.
+`sanctoral`, `common`, `requiem`, `votive`, `occasional-prayers`}, a `label`,
+and `masses`.
 
 `common` is the *Commune Sanctorum*: formularies no day owns, reached only by
 `takes_from`. A mass in a `common` section carries **neither** `season` nor
 `date` — it is placed by use, not by the year — and every mass in every other
 section still carries exactly one of the two.
+
+`requiem`, `votive` and `occasional-prayers` hold what a reader chooses and no
+day appoints: Masses for the dead, the Nuptial Mass and the votive Masses, and
+the *Orationes diversae*. Such a Mass also carries **neither** `season` nor
+`date`, and no day may show it by itself. Give each one its own key, without
+`forms`. A set of prayers said in another Mass takes that Mass with `takes_from`
+and states its own three prayers. A rite that is not a Mass, such as the
+Absolution, says so with `ordinary_frame: {applicability: none, basis}`.
 
 A mass requires `key`, `name`, `registry`. `registry` is always a **quoted
 string** — `'01'`, never `01`. It may carry `date`, `rank`, `season`, `kind`,

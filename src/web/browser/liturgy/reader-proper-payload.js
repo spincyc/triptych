@@ -317,6 +317,9 @@
     return warm(input.load, row.read_payload.catalog);
   }
 
+  const HINTED_TYPES = ['seasonal', 'christological', 'marian', 'sanctoral',
+    'requiem', 'votive', 'occasional-prayers'];
+
   function warmPropers(load, rawHash) {
     const params = new URLSearchParams(String(rawHash || '').replace(/^#/, ''));
     const keys = Array.from(params.keys());
@@ -325,7 +328,7 @@
       'cycle', 'alternative', 'translation-witness', 'location'
     ]);
     if (params.get('missal') !== 'roman-1962' ||
-        !['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
+        !HINTED_TYPES.includes(params.get('type')) ||
         !ID.test(params.get('mass') || '') ||
         (params.has('mode') && params.get('mode') !== 'read') ||
         keys.some(function (key) { return !allowed.has(key); }) ||
@@ -367,7 +370,7 @@
         'structure/calendar/' + missal + '/' + date.slice(0, 4) + '.json');
     } else {
       const mass = params.get('mass') || '';
-      if (!['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
+      if (!HINTED_TYPES.includes(params.get('type')) ||
           mass.length > 128 || !ID.test(mass)) return [];
       paths.push('structure/propers/mass-packs/' + missal + '/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
     }

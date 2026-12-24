@@ -1,0 +1,95 @@
+"""Masses for the dead, votive Masses and occasional prayers are chosen, never appointed."""
+from __future__ import annotations
+
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
+import json
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT / "scripts"), str(Path(__file__).resolve().parent)]
+import _calendars as C
+from _product_data import browser_data_root
+
+CALENDARS = ROOT / "src/sources/calendars"
+NAMES = ("roman-1962", "roman-pre-1955")
+
+
+def tool(name):
+    loader = SourceFileLoader("_chosen_" + name.replace("-", "_"), str(ROOT / "tools" / name))
+    module = module_from_spec(spec_from_loader(loader.name, loader))
+    sys.modules[loader.name] = module
+    loader.exec_module(module)
+    return module
+
+
+def chosen(name):
+    document = C.load_document(CALENDARS, name, effective=True)
+    return {
+        mass["key"]: mass
+        for section, body in document["sections"].items() if section in C.CHOSEN_KINDS
+        for mass in body["masses"]
+    }
+
+
+class ChosenMassTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.checker = tool("check-calendar-masses")
+        cls.masses = {name: chosen(name) for name in NAMES}
+
+    def problems(self, kind, **fields):
+        found: list[str] = []
+        mass = {"key": "a-chosen-mass", "name": "Missa electa", "registry": "1",
+                "propers": [{"name": "Gospel", "refs": ["John 11:21-27"]}], **fields}
+        self.checker.check_entry(mass, 0, found, section_kind=kind, calendar="roman-1962")
+        return [problem for problem in found if "season" in problem or "date" in problem]
+
+    def test_checker_accepts_a_chosen_mass_without_a_day(self):
+        for kind in C.CHOSEN_KINDS:
+            with self.subTest(kind=kind):
+                self.assertEqual(self.problems(kind), [])
+
+    def test_checker_refuses_a_day_on_a_chosen_mass(self):
+        for kind in C.CHOSEN_KINDS:
+            for fields in ({"season": "advent"}, {"date": "11-02", "rank": "III classis"}):
+                with self.subTest(kind=kind, fields=fields):
+                    self.assertTrue(any("no day appoints this Mass" in p for p in self.problems(kind, **fields)))
+
+    def test_every_chosen_mass_stands_alone(self):
+        for name, masses in self.masses.items():
+            self.assertTrue(masses)
+            for key, mass in masses.items():
+                with self.subTest(calendar=name, mass=key):
+                    self.assertFalse({"season", "date", "forms"} & set(mass))
+
+    def test_day_and_rubric_tables_never_read_them(self):
+        days, rubrics = tool("calendar-days"), tool("calendar-rubrics")
+        for name, masses in self.masses.items():
+            with self.subTest(calendar=name):
+                self.assertFalse(set(masses) & set(rubrics.load_masses(CALENDARS, name)))
+                self.assertFalse(set(masses) & set(days.load_calendar(CALENDARS, name)["masses"]))
+
+    def test_no_day_is_given_one(self):
+        for name, masses in self.masses.items():
+            folder = browser_data_root(ROOT) / "structure/calendar" / name
+            files = sorted(folder.glob("*.json"))
+            self.assertTrue(files, folder)
+            for path in files:
+                text = path.read_text(encoding="utf-8")
+                with self.subTest(file=path.name):
+                    self.assertEqual([key for key in masses if json.dumps(key) in text], [])
+
+    def test_the_absolution_is_not_a_mass_with_missing_parts(self):
+        for name, masses in self.masses.items():
+            rites = {key: mass for key, mass in masses.items() if key.startswith("absolution-")}
+            self.assertTrue(rites)
+            for key, mass in rites.items():
+                with self.subTest(calendar=name, mass=key):
+                    self.assertEqual(mass["ordinary_frame"]["applicability"], "none")
+
+
+if __name__ == "__main__":
+    unittest.main()

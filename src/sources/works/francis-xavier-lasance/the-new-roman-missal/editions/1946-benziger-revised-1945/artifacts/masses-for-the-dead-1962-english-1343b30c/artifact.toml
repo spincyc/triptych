@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.masses-for-the-dead-1962-english-1343b30c"
+edition_id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only the English on ordinary numbered pages of the 1946 printing of the Lasance/Walsh 1945 revised edition, outside the inserts 1298a-n and 1302a-d, under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."
+derived_from = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+transformation = "Join line wraps and line-end hyphens. Set large initials and small capitals as plain letters. Render the versicle and response signs as V. and R. Keep the words, capitals and pointing of the page, except where a ledger row names a corrected misprint."
+provenance = "55 English texts read in full on the page images. A second reader, who did not see this transcription, transcribed twelve of the 1962 texts from the page images, and every word agreed. The same reader compared all 66 inherited prayers with both older printings."
+retrieved = "2026-12-23"
+sha256 = "1343b30c792a82151efdf1c3f1275d1b0c64c87c13f6358acd8e4af599f3bb45"
+byte_size = 17464
+path = "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/masses-for-the-dead-1962-english-1343b30c/text.tsv"
+encoding = "utf-8"
+indexable = true

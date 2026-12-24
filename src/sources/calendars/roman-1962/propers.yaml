@@ -3,10 +3,10 @@ schema: triptych-calendar-masses/v1
 # src/sources/inventories/missal-designators-v1.toml; do not restate it here.
 calendar: roman-1962
 series: deterministic fixed-date feast masses
-ordering: sections in christological, common, marian, sanctoral, seasonal order;
-  dated masses in civil date order within their kind, seasonal masses in
-  liturgical-year order, and the Commons in the order the Commune Sanctorum
-  prints them
+ordering: sections in christological, common, marian, requiem, sanctoral, seasonal
+  order; dated masses in civil date order within their kind, seasonal masses in
+  liturgical-year order, the Commons in the order the Commune Sanctorum prints
+  them, and the Masses for the dead in the order of the Missae defunctorum
 registry: guidance/liturgy/roman-1962-propers.md (calendar-spine filtered by kind)
 psalm_numbering: vulgate
 proper_appointment_facts:
@@ -73632,3 +73632,1528 @@ sections:
             state: selected
             option: c1-singular
         citation: Commune unius aut plurium Summorum Pontificum
+  requiem:
+    kind: requiem
+    label: Missae defunctorum
+    masses:
+    - key: requiem-burial
+      name: In die obitus seu depositionis defuncti
+      registry: 1962-M-requiem-burial
+      notes: >-
+        Missae defunctorum, printed pp. [116]-[118], artifact PDF pp. 924-926, nos.
+        5088-5101, read on the page images of the CMAA facsimile. The heading gives this
+        Mass to the dead who are not priests: the funeral Mass, Masses on the day of
+        death, Masses after news of a death, the last burial, and the third, seventh and
+        thirtieth day with their own prayers (requiem-third-seventh-thirtieth). The
+        Sequence is headed (de praecepto in Missa exsequiali). When the body is present
+        the Absolution follows the funeral Mass (absolution-body-present), and the last
+        Gospel is left out. No day appoints this Mass; the reader chooses it.
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 926 / printed p. [118], Praefatio defunctorum"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [116], artifact PDF p. 924, no. 5088; the words of the first All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Introit
+      - name: Collect
+        incipit: "Deus, cui proprium est misereri semper"
+        source: composed
+        notes: >-
+          Printed p. [116], artifact PDF p. 924, no. 5089.
+        text: |
+          Deus, cui proprium est misereri semper et parcere, te supplices exoramus pro
+          anima famuli tui N. (famulae tuae N.), quam hodie de hoc saeculo migrare
+          jussisti: ut non tradas eam in manus inimici, neque obliviscaris in finem, sed
+          jubeas eam a sanctis Angelis suscipi et ad patriam paradisi perduci; ut, quia
+          in te speravit et credidit, non poenas inferni sustineat, sed gaudia aeterna
+          possideat. Per Dominum.
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: 1 Thessalonians
+          ranges:
+          - begin: {chapter: 4, verse: 13}
+            end: {chapter: 4, verse: 18}
+          ref: 1 Thessalonians 4:13-18
+        notes: >-
+          Printed pp. [116]-[117], artifact PDF pp. 924-925, no. 5091, printed reference 1
+          Thess. 4, 13-18.
+      - name: Gradual
+        notes: >-
+          Printed p. [117], artifact PDF p. 925, no. 5092; the words of the first All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Gradual
+      - name: Tract
+        notes: >-
+          Printed p. [117], artifact PDF p. 925, no. 5093; the words of the first All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Tract
+      - name: Sequence
+        notes: >-
+          Printed p. [117], artifact PDF p. 925, no. 5094; the words of the first All
+          Souls Mass, printed out again here, with (de praecepto in Missa exsequiali)
+          under the heading.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Sequence
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 11, verse: 21}
+            end: {chapter: 11, verse: 27}
+          ref: John 11:21-27
+        notes: >-
+          Printed pp. [117]-[118], artifact PDF pp. 925-926, no. 5095, printed reference
+          Io. 11, 21-27.
+      - name: Offertory
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5096; the words of the first All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Offertory
+      - name: Secret
+        incipit: "Propitiare, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5097.
+        text: |
+          Propitiare, quaesumus, Domine, animae famuli tui N. (famulae tuae N.), pro qua
+          hostiam laudis tibi immolamus, majestatem tuam suppliciter deprecantes: ut,
+          per haec piae placationis officia, pervenire mereatur ad requiem sempiternam.
+          Per Dominum.
+      - name: Communion
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5099; the words of the first All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Communion
+      - name: Postcommunion
+        incipit: "Praesta, quaesumus, omnipotens Deus, ut anima"
+        source: composed
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5100.
+        text: |
+          Praesta, quaesumus, omnipotens Deus, ut anima famuli tui N. (famulae tuae N.),
+          quae hodie de hoc saeculo migravit, his sacrificiis purgata et a peccatis
+          expedita, indulgentiam pariter et requiem capiat sempiternam. Per Dominum.
+    - key: requiem-third-seventh-thirtieth
+      name: "In die tertio, septimo et trigesimo"
+      registry: 1962-M-requiem-third-seventh-thirtieth
+      notes: >-
+        The Mass of the day of death or burial with three prayers of its own, printed
+        beside that Mass's prayers on pp. [116] and [118], artifact PDF pp. 924 and 926,
+        and read on the page images of the CMAA facsimile. The rubric under the heading
+        reads in die III, VII et XXX, adhibitis tamen orationibus propriis. The Absolution
+        may follow it (absolution-body-absent).
+      takes_from:
+        mass: requiem-burial
+        citation: "in die III, VII et XXX, adhibitis tamen orationibus propriis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 926 / printed p. [118], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Quaesumus, Domine, ut animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [116], artifact PDF p. 924, no. 5090.
+        text: |
+          Quaesumus, Domine, ut animae famuli tui N. (famulae tuae N.), cujus
+          depositionis diem tertium (vel septimum vel trigesimum) commemoramus,
+          Sanctorum atque electorum tuorum largiri digneris consortium: et rorem
+          misericordiae tuae perennem infundas. Per Dominum.
+      - name: Secret
+        incipit: "Munera, quaesumus, Domine, quae tibi pro"
+        source: composed
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5098.
+        text: |
+          Munera, quaesumus, Domine, quae tibi pro anima famuli tui N. (famulae tuae N.)
+          offerimus, placatus intende: ut, remediis purgata caelestibus, in tua pietate
+          requiescat. Per Dominum.
+      - name: Postcommunion
+        incipit: "Suscipe, Domine, preces nostras pro anima"
+        source: composed
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5101.
+        text: |
+          Suscipe, Domine, preces nostras pro anima famuli tui N. (famulae tuae N.): ut,
+          si quae ei maculae de terrenis contagiis adhaeserunt, remissionis tuae
+          misericordia deleantur. Per Dominum.
+    - key: requiem-anniversary
+      name: In anniversario defuncti
+      registry: 1962-M-requiem-anniversary
+      notes: >-
+        In anniversario defunctorum qui non sint sacerdotes, printed pp. [118]-[120],
+        artifact PDF pp. 926-928, nos. 5102-5114, read on the page images of the CMAA
+        facsimile, with the prayers for one person. The prayers for several are in
+        requiem-anniversary-several. The lesson, Gospel and chants are those of the second
+        All Souls Mass. The Absolution may follow it (absolution-body-absent).
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 928 / printed p. [120], Praefatio defunctorum"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5102; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Introit
+      - name: Collect
+        incipit: "Deus, indulgentiarum Domine: da animae famuli"
+        source: composed
+        notes: >-
+          Printed p. [118], artifact PDF p. 926, no. 5103.
+        text: |
+          Deus, indulgentiarum Domine: da animae famuli tui N. (famulae tuae N.), cujus
+          anniversarium depositionis diem commemoramus, refrigerii sedem, quietis
+          beatitudinem et luminis claritatem. Per Dominum.
+      - name: Lesson
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5105; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Lesson
+      - name: Gradual
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5106; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Gradual
+      - name: Tract
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5107; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Tract
+      - name: Sequence
+        notes: >-
+          The rubric sends the reader to the Sequence of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Sequence
+      - name: Gospel
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5108; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Gospel
+      - name: Offertory
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5109; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Offertory
+      - name: Secret
+        incipit: "Propitiare, Domine, supplicationibus nostris, pro anima"
+        source: composed
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5110.
+        text: |
+          Propitiare, Domine, supplicationibus nostris, pro anima famuli tui N. (famulae
+          tuae N.), cujus hodie annua dies agitur: pro qua tibi offerimus sacrificium
+          laudis; ut eam Sanctorum tuorum consortio sociare digneris. Per Dominum
+          nostrum.
+      - name: Communion
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5112; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Communion
+      - name: Postcommunion
+        incipit: "Praesta, quaesumus, Domine: ut anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5113.
+        text: |
+          Praesta, quaesumus, Domine: ut anima famuli tui N. (famulae tuae N.), cujus
+          anniversarium depositionis diem commemoramus; his purgata sacrificiis,
+          indulgentiam pariter et requiem capiat sempiternam. Per Dominum nostrum Jesum
+          Christum, Filium tuum: Qui tecum vivit et regnat in unitate.
+    - key: requiem-anniversary-several
+      name: In anniversario plurium defunctorum
+      registry: 1962-M-requiem-anniversary-several
+      notes: >-
+        The Mass In anniversario defunctorum qui non sint sacerdotes with the prayers for
+        several persons, artifact PDF pp. 926-928, nos. 5104, 5111 and 5114. Those prayers
+        are word for word the prayers of the second All Souls Mass, so this entry points
+        to them. The Absolution may follow it (absolution-body-absent).
+      takes_from:
+        mass: requiem-anniversary
+        citation: "In anniversario defunctorum: pro pluribus"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 928 / printed p. [120], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [119], artifact PDF p. 927, no. 5104; the words of the second All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5111; the words of the second All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Secret
+      - name: Postcommunion
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5114; the words of the second All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Second Mass (Ad secundam Missam)
+          proper: Postcommunion
+    - key: requiem-daily
+      name: In Missis cotidianis defunctorum
+      registry: 1962-M-requiem-daily
+      notes: >-
+        Printed pp. [120]-[121], artifact PDF pp. 928-929, nos. 5115-5124, read on the
+        page images of the CMAA facsimile. The rubric says that a Mass offered for certain
+        persons takes the fitting prayer from the various prayers for the dead (the
+        entries after this one), and that a Mass for the dead in general, or for persons
+        not known, takes the prayer printed here. The chants are those of every All Souls
+        Mass, the lesson and Gospel those of the third, the prayers those of the first.
+        The Absolution may follow it (absolution-body-absent).
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Introit
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5115; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Introit
+      - name: Collect
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5116; the words of the first All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Collect
+      - name: Lesson
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5117; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Lesson
+      - name: Gradual
+        notes: >-
+          Printed p. [120], artifact PDF p. 928, no. 5118; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Gradual
+      - name: Tract
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5119; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Tract
+      - name: Sequence
+        notes: >-
+          The Sequence of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Sequence
+      - name: Gospel
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5120; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Gospel
+      - name: Offertory
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5121; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Offertory
+      - name: Secret
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5122; the words of the first All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Secret
+      - name: Communion
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5123; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Communion
+      - name: Postcommunion
+        notes: >-
+          Printed p. [121], artifact PDF p. 929, no. 5124; the words of the first All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Postcommunion
+    - key: requiem-pope
+      name: Pro defuncto Summo Pontifice
+      registry: 1962-M-requiem-pope
+      notes: >-
+        Orationes diversae pro defunctis, no. 1, nos. 5125-5127 in the margin, artifact
+        PDF p. 930, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. In first-, second- and third-class Masses and
+        at the burial, the first All Souls Mass is said with these prayers (rubric,
+        artifact PDF p. 924).
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter summos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5125.
+        text: |
+          Deus, qui inter summos Sacerdotes famulum tuum N. ineffabili tua dispositione
+          connumerari voluisti: praesta, quaesumus; ut, qui unigeniti Filii tui vices in
+          terris gerebat, sanctorum tuorum Pontificum consortio perpetuo aggregetur. Per
+          eundem Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5126.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N., Summi Pontificis, quas
+          offerimus, hostias: ut, cui in hoc saeculo pontificale donasti meritum, in
+          caelesti regno Sanctorum tuorum jubeas jungi consortio. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5127.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N., Summi Pontificis,
+          misericordiae tuae implorata clementia: ut ejus, in quo speravit et credidit,
+          aeternum capiat, te miserante, consortium. Per Dominum.
+    - key: requiem-bishops-priests
+      name: Pro defunctis episcopis et sacerdotibus
+      registry: 1962-M-requiem-bishops-priests
+      notes: >-
+        Orationes diversae pro defunctis, no. 2, nos. 5128-5130 in the margin, artifact
+        PDF p. 930, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulos"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5128.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulos tuos pontificali seu
+          sacerdotali fecisti dignitate vigere: praesta, quaesumus; ut eorum quoque
+          perpetuo aggregentur consortio. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro animabus famulorum"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5129.
+        text: |
+          Suscipe, Domine, quaesumus, pro animabus famulorum tuorum Pontificum seu
+          Sacerdotum, quas offerimus, hostias: ut, quibus in hoc saeculo pontificale seu
+          sacerdotale donasti meritum, in caelesti regno Sanctorum tuorum jubeas jungi
+          consortio. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animabus famulorum tuorum"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5130.
+        text: |
+          Prosit, quaesumus, Domine, animabus famulorum tuorum Pontificum seu Sacerdotum
+          misericordiae tuae implorata clementia: ut ejus, in quo speraverunt et
+          crediderunt, aeternum capiant, te miserante, consortium. Per Dominum nostrum.
+    - key: requiem-cardinal
+      name: Pro cardinali
+      registry: 1962-M-requiem-cardinal
+      notes: >-
+        Orationes diversae pro defunctis, no. 3, nos. 5131-5133 in the margin, artifact
+        PDF pp. 930-931, read on the page images of the CMAA facsimile. The three prayers
+        are said in the daily Mass for the dead. In first-, second- and third-class Masses
+        and at the burial, the first All Souls Mass is said with these prayers (rubric,
+        artifact PDF p. 924).
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5131.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulum tuum N., Episcopum (vel
+          Presbyterum vel Diaconum) Cardinalem, pontificali fecisti dignitate vigere:
+          praesta, quaesumus; ut eorum quoque perpetuo aggregetur consortio. Per
+          Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [122], artifact PDF p. 930, no. 5132.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N., Episcopi (vel Presbyteri
+          vel Diaconi) Cardinalis, quas offerimus, hostias: ut, cui in hoc saeculo
+          pontificale donasti meritum, in caelesti regno Sanctorum tuorum jubeas jungi
+          consortio. Per Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5133.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N., Episcopi (vel Presbyteri vel
+          Diaconi) Cardinalis, misericordiae tuae implorata clementia: ut ejus, in quo
+          speravit et credidit, aeternum capiat, te miserante, consortium. Per Dominum.
+    - key: requiem-bishop
+      name: Pro defuncto episcopo
+      registry: 1962-M-requiem-bishop
+      notes: >-
+        Orationes diversae pro defunctis, no. 4, nos. 5134-5136 in the margin, artifact
+        PDF p. 931, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. In first-, second- and third-class Masses and
+        at the burial, the first All Souls Mass is said with these prayers (rubric,
+        artifact PDF p. 924). For other prayers see requiem-bishop-other.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5134.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulum tuum N. pontificali fecisti
+          dignitate vigere: praesta, quaesumus; ut eorum quoque perpetuo aggregetur
+          consortio. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5135.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N. Pontificis, quas
+          offerimus, hostias: ut, cui in hoc saeculo pontificale donasti meritum, in
+          caelesti regno Sanctorum tuorum jubeas jungi consortio. Per Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5136.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N. Pontificis misericordiae tuae
+          implorata clementia: ut ejus, in quo speravit et credidit, aeternum capiat, te
+          miserante, consortium. Per Dominum.
+    - key: requiem-bishops
+      name: "Pro defuncto episcopo: pro pluribus"
+      registry: 1962-M-requiem-bishops
+      notes: >-
+        Orationes diversae pro defunctis, no. 4, nos. 5137-5139 in the margin, artifact
+        PDF p. 931, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulos"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5137.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulos tuos N. et N. pontificali
+          fecisti dignitate vigere: praesta, quaesumus; ut eorum quoque perpetuo
+          aggregentur consortio. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro animabus famulorum"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5138.
+        text: |
+          Suscipe, Domine, quaesumus, pro animabus famulorum tuorum N. et N. Pontificum,
+          quas offerimus, hostias: ut, quibus in hoc saeculo pontificale donasti
+          meritum, in caelesti regno Sanctorum tuorum jubeas jungi consortio. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animabus famulorum tuorum"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5139.
+        text: |
+          Prosit, quaesumus, Domine, animabus famulorum tuorum N. et N. Pontificum
+          misericordiae tuae implorata clementia: ut ejus, in quo speraverunt et
+          crediderunt, aeternum capiant, te miserante, consortium. Per Dominum nostrum.
+    - key: requiem-bishop-other
+      name: Altera pro defuncto episcopo
+      registry: 1962-M-requiem-bishop-other
+      notes: >-
+        Orationes diversae pro defunctis, no. 5, nos. 5140-5142 in the margin, artifact
+        PDF p. 931, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Da nobis, Domine, ut animam famuli"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5140.
+        text: |
+          Da nobis, Domine, ut animam famuli tui N. Episcopi, quam de hujus saeculi
+          eduxisti laborioso certamine, Sanctorum tuorum tribuas esse consortem. Per
+          Dominum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animae"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5141.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animae famuli tui N. Episcopi haec prosit
+          oblatio: quam immolando, totius mundi tribuisti relaxari delicta. Per Dominum.
+      - name: Postcommunion
+        incipit: "His sacrificiis, quaesumus, omnipotens Deus, purgata"
+        source: composed
+        notes: >-
+          Printed p. [123], artifact PDF p. 931, no. 5142.
+        text: |
+          His sacrificiis, quaesumus, omnipotens Deus, purgata anima famuli tui N.
+          Episcopi, ad indulgentiam et refrigerium sempiternum pervenire mereatur. Per
+          Dominum.
+    - key: requiem-bishops-other
+      name: "Altera pro defuncto episcopo: pro pluribus"
+      registry: 1962-M-requiem-bishops-other
+      notes: >-
+        Orationes diversae pro defunctis, no. 5, nos. 5143-5145 in the margin, artifact
+        PDF p. 932, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Da nobis, Domine, ut animas famulorum"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5143.
+        text: |
+          Da nobis, Domine, ut animas famulorum tuorum N. et N. Pontificum, quas de
+          hujus saeculi eduxisti laborioso certamine, Sanctorum tuorum tribuas esse
+          consortes. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animabus"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5144.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animabus famulorum tuorum N. et N.
+          Pontificum haec prosit oblatio: quam immolando, totius mundi tribuisti
+          relaxari delicta. Per Dominum.
+      - name: Postcommunion
+        incipit: "His sacrificiis, quaesumus, omnipotens Deus, purgatae"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5145.
+        text: |
+          His sacrificiis, quaesumus, omnipotens Deus, purgatae animae famulorum tuorum
+          N. et N. Pontificum, ad indulgentiam et refrigerium sempiternum pervenire
+          mereantur. Per Dominum nostrum.
+    - key: requiem-priest
+      name: Pro defuncto sacerdote
+      registry: 1962-M-requiem-priest
+      notes: >-
+        Orationes diversae pro defunctis, no. 6, nos. 5146-5148 in the margin, artifact
+        PDF p. 932, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. In first-, second- and third-class Masses and
+        at the burial, the first All Souls Mass is said with these prayers (rubric,
+        artifact PDF p. 924). For other prayers see requiem-priest-other.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5146.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulum tuum N. sacerdotali fecisti
+          dignitate vigere: praesta, quaesumus; ut eorum quoque perpetuo aggregetur
+          consortio. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5147.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N. Sacerdotis, quas
+          offerimus, hostias: ut, cui in hoc saeculo sacerdotale donasti meritum, in
+          caelesti regno Sanctorum tuorum jubeas jungi consortio. Per Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5148.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N. Sacerdotis misericordiae tuae
+          implorata clementia: ut ejus, in quo speravit et credidit, aeternum capiat, te
+          miserante, consortium. Per Dominum.
+    - key: requiem-priests
+      name: "Pro defuncto sacerdote: pro pluribus"
+      registry: 1962-M-requiem-priests
+      notes: >-
+        Orationes diversae pro defunctis, no. 6, nos. 5149-5151 in the margin, artifact
+        PDF p. 932, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulos"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5149.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulos tuos N. et N. sacerdotali
+          fecisti dignitate vigere: praesta, quaesumus; ut eorum quoque perpetuo
+          aggregentur consortio. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro animabus famulorum"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5150.
+        text: |
+          Suscipe, Domine, quaesumus, pro animabus famulorum tuorum N. et N. Sacerdotum,
+          quas offerimus, hostias: ut, quibus in hoc saeculo sacerdotale donasti
+          meritum, in caelesti regno Sanctorum tuorum jubeas jungi consortio. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animabus famulorum tuorum"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5151.
+        text: |
+          Prosit, quaesumus, Domine, animabus famulorum tuorum N. et N. Sacerdotum
+          misericordiae tuae implorata clementia: ut ejus, in quo speraverunt et
+          crediderunt, aeternum capiant, te miserante, consortium. Per Dominum nostrum.
+    - key: requiem-priest-other
+      name: Altera pro defuncto sacerdote
+      registry: 1962-M-requiem-priest-other
+      notes: >-
+        Orationes diversae pro defunctis, no. 7, nos. 5152-5154 in the margin, artifact
+        PDF pp. 932-933, read on the page images of the CMAA facsimile. The three prayers
+        are said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Praesta, quaesumus, Domine: ut anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5152.
+        text: |
+          Praesta, quaesumus, Domine: ut anima famuli tui N. Sacerdotis, quem, in hoc
+          saeculo commorantem, sacris muneribus decorasti; in caelesti sede gloriosa
+          semper exsultet. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Printed p. [124], artifact PDF p. 932, no. 5153.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N. Sacerdotis, quas
+          offerimus, hostias: ut, cui sacerdotale donasti meritum, dones et praemium.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Praesta, quaesumus, omnipotens Deus: ut animam"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5154.
+        text: |
+          Praesta, quaesumus, omnipotens Deus: ut animam famuli tui N. Sacerdotis in
+          congregatione justorum aeternae beatitudinis jubeas esse consortem. Per
+          Dominum.
+    - key: requiem-priests-other
+      name: "Altera pro defuncto sacerdote: pro pluribus"
+      registry: 1962-M-requiem-priests-other
+      notes: >-
+        Orationes diversae pro defunctis, no. 7, nos. 5155-5157 in the margin, artifact
+        PDF p. 933, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Praesta, quaesumus, Domine: ut animae famulorum"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5155.
+        text: |
+          Praesta, quaesumus, Domine: ut animae famulorum tuorum N. et N. Sacerdotum,
+          quos, in hoc saeculo commorantes, sacris muneribus decorasti; in caelesti sede
+          gloriosae semper exsultent. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro animabus famulorum"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5156.
+        text: |
+          Suscipe, Domine, quaesumus, pro animabus famulorum tuorum N. et N. Sacerdotum,
+          quas offerimus, hostias: ut, quibus sacerdotale donasti meritum, dones et
+          praemium. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Praesta, quaesumus, omnipotens Deus: ut animas"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5157.
+        text: |
+          Praesta, quaesumus, omnipotens Deus: ut animas famulorum tuorum N. et N.
+          Sacerdotum in congregatione justorum aeternae beatitudinis jubeas esse
+          consortes. Per Dominum.
+    - key: requiem-man
+      name: Pro uno defuncto
+      registry: 1962-M-requiem-man
+      notes: >-
+        Orationes diversae pro defunctis, no. 8, nos. 5158-5160 in the margin, artifact
+        PDF p. 933, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Inclina, Domine, aurem tuam ad preces"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5158.
+        text: |
+          Inclina, Domine, aurem tuam ad preces nostras, quibus misericordiam tuam
+          supplices deprecamur: ut animam famuli tui N., quam de hoc saeculo migrare
+          jussisti; in pacis ac lucis regione constituas, et Sanctorum tuorum jubeas
+          esse consortem. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animae"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5159.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animae famuli tui N. haec prosit oblatio:
+          quam immolando, totius mundi tribuisti relaxari delicta. Per Dominum nostrum.
+      - name: Postcommunion
+        incipit: "Absolve, quaesumus, Domine, animam famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5160.
+        text: |
+          Absolve, quaesumus, Domine, animam famuli tui N. ab omni vinculo delictorum:
+          ut in resurrectionis gloria inter Sanctos et electos tuos resuscitatus
+          respiret. Per Dominum.
+    - key: requiem-several-named
+      name: "Pro uno defuncto: pro pluribus"
+      registry: 1962-M-requiem-several-named
+      notes: >-
+        Orationes diversae pro defunctis, no. 8, nos. 5161-5163 in the margin, artifact
+        PDF p. 933, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. The heading allows these for men and women
+        together (etiam sexus diversi). For one man and one woman whose names are not
+        known, the book puts famuli et famulae tuae.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Inclina, Domine, aurem tuam ad preces"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5161.
+        text: |
+          Inclina, Domine, aurem tuam ad preces nostras, quibus misericordiam tuam
+          supplices deprecamur: ut animas famulorum tuorum N. et N., quas de hoc saeculo
+          migrare jussisti; in pacis ac lucis regione constituas, et Sanctorum tuorum
+          jubeas esse consortes. Per Dominum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animabus"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5162.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animabus famulorum tuorum N. et N. haec
+          prosit oblatio: quam immolando, totius mundi tribuisti relaxari delicta. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Absolve, quaesumus, Domine, animas famulorum tuorum"
+        source: composed
+        notes: >-
+          Printed p. [125], artifact PDF p. 933, no. 5163.
+        text: |
+          Absolve, quaesumus, Domine, animas famulorum tuorum N. et N. ab omni vinculo
+          delictorum: ut in resurrectionis gloria inter Sanctos et electos tuos
+          resuscitati respirent. Per Dominum nostrum.
+    - key: requiem-woman
+      name: Pro una defuncta
+      registry: 1962-M-requiem-woman
+      notes: >-
+        Orationes diversae pro defunctis, no. 9, nos. 5164-5166 in the margin, artifact
+        PDF p. 934, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Quaesumus, Domine, pro tua pietate miserere"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5164.
+        text: |
+          Quaesumus, Domine, pro tua pietate miserere animae famulae tuae N.: et a
+          contagiis mortalitatis exutam, in aeternae salvationis partem restitue. Per
+          Dominum.
+      - name: Secret
+        incipit: "His sacrificiis, quaesumus, Domine, anima famulae"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5165.
+        text: |
+          His sacrificiis, quaesumus, Domine, anima famulae tuae N. a peccatis omnibus
+          exuatur, sine quibus a culpa nemo liber exstitit: ut, per haec piae
+          placationis officia, perpetuam misericordiam consequatur. Per Dominum.
+      - name: Postcommunion
+        incipit: "Inveniat, quaesumus, Domine, anima famulae tuae"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5166.
+        text: |
+          Inveniat, quaesumus, Domine, anima famulae tuae N. lucis aeternae consortium:
+          cujus perpetuae misericordiae consecuta est sacramentum. Per Dominum nostrum.
+    - key: requiem-women
+      name: "Pro una defuncta: pro pluribus"
+      registry: 1962-M-requiem-women
+      notes: >-
+        Orationes diversae pro defunctis, no. 9, nos. 5167-5169 in the margin, artifact
+        PDF p. 934, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Quaesumus, Domine, pro tua pietate miserere"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5167.
+        text: |
+          Quaesumus, Domine, pro tua pietate miserere animabus famularum tuarum N. et
+          N.: et a contagiis mortalitatis exutas, in aeternae salvationis partem
+          restitue. Per Dominum.
+      - name: Secret
+        incipit: "His sacrificiis, quaesumus, Domine, animae famularum"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5168.
+        text: |
+          His sacrificiis, quaesumus, Domine, animae famularum tuarum N. et N. a
+          peccatis omnibus exuantur, sine quibus a culpa nemo liber exstitit: ut, per
+          haec piae placationis officia, perpetuam misericordiam consequantur. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Inveniant, quaesumus, Domine, animae famularum tuarum"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5169.
+        text: |
+          Inveniant, quaesumus, Domine, animae famularum tuarum N. et N. lucis aeternae
+          consortium: cujus perpetuae misericordiae consecutae sunt sacramentum. Per
+          Dominum.
+    - key: requiem-parents
+      name: Pro patre et matre
+      registry: 1962-M-requiem-parents
+      notes: >-
+        Orationes diversae pro defunctis, no. 10, nos. 5170-5172 in the margin, artifact
+        PDF p. 934, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. The words in brackets are for the parents of
+        several persons.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui nos patrem et matrem"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5170.
+        text: |
+          Deus, qui nos patrem et matrem honorare praecepisti: miserere clementer
+          animabus patris et matris meae (parentum nostrorum), eorumque peccata dimitte;
+          meque (nosque) eos in aeternae claritatis gaudio fac videre. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe sacrificium, Domine, quod tibi pro"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5171.
+        text: |
+          Suscipe sacrificium, Domine, quod tibi pro animabus patris et matris meae
+          (parentum nostrorum) offero: eisque gaudium sempiternum in regione vivorum
+          concede; meque (nosque) cum illis felicitati Sanctorum conjunge. Per Dominum
+          nostrum.
+      - name: Postcommunion
+        incipit: "Caelestis participatio sacramenti, quaesumus, Domine, animabus"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5172.
+        text: |
+          Caelestis participatio sacramenti, quaesumus, Domine, animabus patris et
+          matris meae (parentum nostrorum) requiem et lucem obtineat perpetuam: meque
+          (nosque) cum illis gratia tua coronet aeterna. Per Dominum nostrum.
+    - key: requiem-father
+      name: Pro patre tantum
+      registry: 1962-M-requiem-father
+      notes: >-
+        Orationes diversae pro defunctis, no. 11, nos. 5173-5175 in the margin, artifact
+        PDF pp. 934-935, read on the page images of the CMAA facsimile. The three prayers
+        are said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui nos patrem et matrem"
+        source: composed
+        notes: >-
+          Printed p. [126], artifact PDF p. 934, no. 5173.
+        text: |
+          Deus, qui nos patrem et matrem honorare praecepisti: miserere clementer animae
+          patris mei (nostri), ejusque peccata dimitte; meque (nosque) eum in aeternae
+          claritatis gaudio fac videre. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe sacrificium, Domine, quod tibi pro"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5174.
+        text: |
+          Suscipe sacrificium, Domine, quod tibi pro anima patris mei (nostri) offero:
+          eique gaudium sempiternum in regione vivorum concede; meque (nosque) cum illo
+          felicitati Sanctorum conjunge. Per Dominum nostrum Jesum Christum, Filium
+          tuum: Qui tecum vivit et regnat in unitate.
+      - name: Postcommunion
+        incipit: "Caelestis participatio sacramenti, quaesumus, Domine, animae"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5175.
+        text: |
+          Caelestis participatio sacramenti, quaesumus, Domine, animae patris mei
+          (nostri) requiem et lucem obtineat perpetuam: meque (nosque) cum illo gratia
+          tua coronet aeterna. Per Dominum nostrum Jesum Christum, Filium tuum: Qui
+          tecum vivit et regnat in unitate.
+    - key: requiem-mother
+      name: Pro matre tantum
+      registry: 1962-M-requiem-mother
+      notes: >-
+        Orationes diversae pro defunctis, no. 12, nos. 5176-5178 in the margin, artifact
+        PDF p. 935, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui nos patrem et matrem"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5176.
+        text: |
+          Deus, qui nos patrem et matrem honorare praecepisti: miserere clementer animae
+          matris meae (nostrae), ejusque peccata dimitte; meque (nosque) eam in aeternae
+          claritatis gaudio fac videre. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe sacrificium, Domine, quod tibi pro"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5177.
+        text: |
+          Suscipe sacrificium, Domine, quod tibi pro anima matris meae (nostrae) offero:
+          eique gaudium sempiternum in regione vivorum concede; meque (nosque) cum illa
+          felicitati Sanctorum conjunge. Per Dominum.
+      - name: Postcommunion
+        incipit: "Caelestis participatio sacramenti, quaesumus, Domine, animae"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5178.
+        text: |
+          Caelestis participatio sacramenti, quaesumus, Domine, animae matris meae
+          (nostrae) requiem et lucem obtineat perpetuam: meque (nosque) cum illa gratia
+          tua coronet aeterna. Per Dominum.
+    - key: requiem-brethren
+      name: "Pro defunctis fratribus, propinquis et benefactoribus"
+      registry: 1962-M-requiem-brethren
+      notes: >-
+        Orationes diversae pro defunctis, no. 13, nos. 5179-5181 in the margin, artifact
+        PDF p. 935, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead. They are word for word the prayers of the
+        third All Souls Mass, so this entry points to them.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5179; the words of the third All
+          Souls Mass, printed out again here. Only the concluding formula is printed at
+          another length here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Collect
+      - name: Secret
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5180; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Secret
+      - name: Postcommunion
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5181; the words of the third All
+          Souls Mass, printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Postcommunion
+    - key: requiem-cemetery
+      name: Pro his qui in coemeterio requiescunt
+      registry: 1962-M-requiem-cemetery
+      notes: >-
+        Orationes diversae pro defunctis, no. 14, nos. 5182-5184 in the margin, artifact
+        PDF pp. 935-936, read on the page images of the CMAA facsimile. The three prayers
+        are said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, cujus miseratione animae fidelium requiescunt"
+        source: composed
+        notes: >-
+          Printed p. [127], artifact PDF p. 935, no. 5182.
+        text: |
+          Deus, cujus miseratione animae fidelium requiescunt: famulis et famulabus
+          tuis, et omnibus hic et ubique in Christo quiescentibus, da propitius veniam
+          peccatorum; ut, a cunctis reatibus absoluti, tecum sine fine laetentur. Per
+          eundem Dominum.
+      - name: Secret
+        incipit: "Pro animabus famulorum famularumque tuarum, et"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5183.
+        text: |
+          Pro animabus famulorum famularumque tuarum, et omnium catholicorum hic et
+          ubique in Christo dormientium, hostiam, Domine, suscipe benignus oblatam: ut
+          hoc sacrificio singulari, vinculis horrendae mortis exuti, vitam mereantur
+          aeternam. Per eundem Dominum.
+      - name: Postcommunion
+        incipit: "Deus, fidelium lumen animarum, adesto supplicationibus"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5184.
+        text: |
+          Deus, fidelium lumen animarum, adesto supplicationibus nostris: et da famulis
+          et famulabus tuis, quorum corpora hic et ubique in Christo requiescunt,
+          refrigerii sedem, quietis beatitudinem et luminis claritatem. Per eundem
+          Dominum.
+    - key: requiem-several
+      name: Pro pluribus defunctis
+      registry: 1962-M-requiem-several
+      notes: >-
+        Orationes diversae pro defunctis, no. 15, nos. 5185-5187 in the margin, artifact
+        PDF p. 936, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Deus, cui proprium est misereri semper"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5185.
+        text: |
+          Deus, cui proprium est misereri semper et parcere: propitiare animabus
+          famulorum famularumque tuarum, et omnia eorum peccata dimitte; ut,
+          mortalitatis vinculis absolutae, transire mereantur ad vitam. Per Dominum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animabus"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5186.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animabus famulorum famularumque tuarum haec
+          prosit oblatio: quam immolando, totius mundi tribuisti relaxari delicta. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Deus, cui soli competit medicinam praestare"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5187.
+        text: |
+          Deus, cui soli competit medicinam praestare post mortem: praesta, quaesumus;
+          ut animae famulorum famularumque tuarum, terrenis exutae contagiis, in tuae
+          redemptionis parte numerentur: Qui vivis et regnas cum Deo Patre in unitate.
+    - key: requiem-several-other
+      name: Item pro pluribus defunctis
+      registry: 1962-M-requiem-several-other
+      notes: >-
+        Orationes diversae pro defunctis, no. 16, nos. 5188-5190 in the margin, artifact
+        PDF p. 936, read on the page images of the CMAA facsimile. The three prayers are
+        said in the daily Mass for the dead.
+      takes_from:
+        mass: requiem-daily
+        citation: "Si Missa applicetur pro certis defunctis, dicitur oratio conveniens, ut infra inter orationes diversas pro defunctis"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Missale Romanum 1962, registered CMAA facsimile, artifact p. 929 / printed p. [121], Praefatio defunctorum"}
+      propers:
+      - name: Collect
+        incipit: "Animabus, quaesumus, Domine, famulorum famularumque tuarum"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5188.
+        text: |
+          Animabus, quaesumus, Domine, famulorum famularumque tuarum misericordiam
+          concede perpetuam: ut eis proficiat in aeternum, quod in te speraverunt et
+          crediderunt. Per Dominum nostrum.
+      - name: Secret
+        incipit: "His, Domine, quaesumus, placatus intende muneribus"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5189.
+        text: |
+          His, Domine, quaesumus, placatus intende muneribus: et, quod ad laudem tui
+          nominis supplicantes offerimus, ad indulgentiam proficiat defunctorum. Per
+          Dominum.
+      - name: Postcommunion
+        incipit: "Supplices, Domine, pro animabus famulorum famularumque"
+        source: composed
+        notes: >-
+          Printed p. [128], artifact PDF p. 936, no. 5190.
+        text: |
+          Supplices, Domine, pro animabus famulorum famularumque tuarum preces
+          effundimus: obsecrantes; ut, quidquid conversatione contraxerunt humana,
+          clementer indulgeas, et eas in tuorum sede laetantium constituas redemptorum.
+          Per Dominum.
+    - key: absolution-body-present
+      name: Ordo absolutionis in exsequiis praesente defuncti corpore
+      registry: 1962-M-absolution-body-present
+      notes: >-
+        Printed pp. [129]-[135], artifact PDF pp. 937-943, headed Ordo absolutionis in
+        exsequiis praesente defuncti corpore, ex Rituali Romano, and read on the page
+        images of the CMAA facsimile. It follows the funeral Mass (requiem-burial), whose
+        last Gospel is left out. The rubrics are not transcribed.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          This is the rite that follows the Mass for the dead, not a Mass. It has no Order
+          of Mass around it, and no Mass part is missing from it.
+      propers:
+      - name: Prayer at the Bier
+        incipit: Non intres in judicium cum servo
+        source: composed
+        notes: >-
+          Printed p. [129], artifact PDF p. 937, no. 5191. The rubric forbids any change
+          of number or gender, even for several persons or for a woman.
+        text: |
+          Non intres in judicium cum servo tuo, Domine, quia nullus apud te
+          justificabitur homo, nisi per te omnium peccatorum ei tribuatur remissio. Non
+          ergo eum, quaesumus, tua judicialis sententia premat, quem tibi vera
+          supplicatio fidei christianae commendat: sed, gratia tua illi succurrente,
+          mereatur evadere judicium ultionis, qui, dum viveret, insignitus est signaculo
+          sanctae Trinitatis: Qui vivis et regnas in saecula saeculorum. ℟. Amen.
+      - name: Responsory
+        incipit: "Libera me, Domine, * de morte"
+        source: composed
+        notes: >-
+          Printed pp. [129]-[131], artifact PDF pp. 937-939, no. 5192. After the last
+          verse the responsory is repeated as far as Tremens.
+        text: |
+          Libera me, Domine, * de morte aeterna, in die illa tremenda: * Quando caeli
+          movendi sunt et terra: † Dum veneris judicare saeculum per ignem. ℣. Tremens
+          factus sum ego, et timeo, dum discussio venerit, atque ventura ira. * Quando
+          caeli movendi sunt et terra. ℣. Dies illa, dies irae, calamitatis et miseriae,
+          dies magna et amara valde. † Dum veneris judicare saeculum per ignem. ℣.
+          Requiem aeternam dona eis, Domine: et lux perpetua luceat eis.
+      - name: "Kyrie, Our Father and Versicles"
+        incipit: "Kyrie, eleison"
+        source: composed
+        notes: >-
+          Printed pp. [131]-[132], artifact PDF pp. 939-940. The Our Father goes on in
+          silence while the priest sprinkles and incenses the body.
+        text: |
+          Kyrie, eleison. Christe, eleison. Kyrie, eleison.
+          Pater noster.
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+          ℣. A porta inferi. ℟. Erue, Domine, animam ejus (animas eorum).
+          ℣. Requiescat (Requiescant) in pace. ℟. Amen.
+          ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat.
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+      - name: Prayer of Absolution
+        incipit: "Deus, cui proprium est misereri semper"
+        source: composed
+        notes: >-
+          Printed p. [132], artifact PDF p. 940, no. 5193. For a priest or bishop the book
+          puts pro anima famuli tui N. Sacerdotis vel Episcopi, quam.
+        text: |
+          Deus, cui proprium est misereri semper et parcere, te supplices exoramus pro
+          anima famuli tui N. (famulae tuae N.), quam hodie de hoc saeculo migrare
+          jussisti: ut non tradas eam in manus inimici, neque obliviscaris in finem, sed
+          jubeas eam a sanctis Angelis suscipi et ad patriam paradisi perduci; ut, quia
+          in te speravit et credidit, non poenas inferni sustineat, sed gaudia aeterna
+          possideat. Per Christum Dominum nostrum. ℟. Amen.
+      - name: Antiphon to the Grave
+        incipit: In paradisum deducant te Angeli
+        source: composed
+        notes: >-
+          Printed pp. [132]-[133], artifact PDF pp. 940-941, no. 5194.
+        text: |
+          In paradisum * deducant te Angeli: in tuo adventu suscipiant te Martyres, et
+          perducant te in civitatem sanctam Jerusalem. Chorus Angelorum te suscipiat, et
+          cum Lazaro quondam paupere aeternam habeas requiem.
+      - name: Antiphon of the Canticle
+        incipit: Ego sum resurrectio et vita
+        source: composed
+        notes: >-
+          Printed p. [133], artifact PDF p. 941, no. 5195. It is repeated at the entrance
+          of the cemetery.
+        text: |
+          Ego sum * resurrectio et vita: qui credit in me, etiam si mortuus fuerit,
+          vivet: et omnis, qui vivit et credit in me, non morietur in aeternum.
+      - name: Benedictus
+        incipit: "Benedictus Dominus, Deus Israel"
+        source: scripture
+        verses:
+        - book: Luke
+          ranges:
+          - begin: {chapter: 1, verse: 68}
+            end: {chapter: 1, verse: 79}
+          ref: Luke 1:68-79
+        notes: >-
+          Printed pp. [133]-[134], artifact PDF pp. 941-942, no. 5196, Canticum Zachariae.
+          The book prints the canticle in the words of the 1945 Latin psalter, which are
+          not transcribed here, and ends it with Requiem aeternam dona ei, Domine: et lux
+          perpetua luceat ei. If the way is long, the psalm De profundis and others from
+          the Office of the Dead are added.
+      - name: Blessing of the Grave
+        incipit: "Deus, cujus miseratione animae fidelium requiescunt"
+        source: composed
+        notes: >-
+          Printed p. [134], artifact PDF p. 942, no. 5197. It is left out when the grave
+          is already blessed. For a grave that serves one person only the book puts et
+          cujus corpus hic sepelitur, animam ejus … laetetur.
+        text: |
+          Deus, cujus miseratione animae fidelium requiescunt, hunc tumulum bene✠dicere
+          dignare, eique Angelum tuum sanctum deputa custodem: et quorum quarumque
+          corpora hic sepeliuntur, animas eorum ab omnibus absolve vinculis delictorum;
+          ut in te semper cum Sanctis tuis sine fine laetentur. Per Christum Dominum
+          nostrum. ℟. Amen.
+      - name: Versicles at the Grave
+        incipit: "Kyrie, eleison"
+        source: composed
+        notes: >-
+          Printed p. [134], artifact PDF p. 942. During the Our Father the priest
+          sprinkles the body.
+        text: |
+          Kyrie, eleison. Christe, eleison. Kyrie, eleison.
+          Pater noster.
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+          ℣. A porta inferi. ℟. Erue, Domine, animam ejus.
+          ℣. Requiescat in pace. ℟. Amen.
+          ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat.
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+      - name: Prayer at the Grave
+        incipit: "Fac, quaesumus, Domine, hanc cum servo"
+        source: composed
+        notes: >-
+          Printed p. [135], artifact PDF p. 943, no. 5198.
+        text: |
+          Fac, quaesumus, Domine, hanc cum servo tuo defuncto (ancilla tua defuncta)
+          misericordiam, ut factorum suorum in poenis non recipiat vicem, qui (quae)
+          tuam in votis tenuit voluntatem: ut, sicut hic eum (eam) vera fides junxit
+          fidelium turmis; ita illic eum (eam) tua miseratio societ angelicis choris.
+          Per Christum Dominum nostrum. ℟. Amen.
+      - name: Final Versicles
+        incipit: "Requiem aeternam dona ei, Domine"
+        source: composed
+        notes: >-
+          Printed p. [135], artifact PDF p. 943.
+        text: |
+          ℣. Requiem aeternam dona ei, Domine. ℟. Et lux perpetua luceat ei.
+          ℣. Requiescat in pace. ℟. Amen.
+          ℣. Anima ejus et animae omnium fidelium defunctorum per misericordiam Dei
+          requiescant in pace. ℟. Amen.
+    - key: absolution-body-absent
+      name: Ordo absolutionis in exsequiis absente defuncti corpore
+      registry: 1962-M-absolution-body-absent
+      notes: >-
+        Printed pp. [135]-[136], artifact PDF pp. 943-944, headed Ordo absolutionis in
+        exsequiis absente defuncti corpore, ex Rituali Romano, and read on the page images
+        of the CMAA facsimile. It serves on the third, seventh and thirtieth day, on the
+        anniversary and on other days. When it follows a Mass at once, that Mass leaves
+        out the last Gospel. The prayer Non intres is not said. The rubrics are not
+        transcribed.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          This is the rite that follows the Mass for the dead, not a Mass. It has no Order
+          of Mass around it, and no Mass part is missing from it.
+      propers:
+      - name: Responsory
+        incipit: "Libera me, Domine, * de morte"
+        notes: >-
+          The rubric on printed p. [135], artifact PDF p. 943, sends the reader to p.
+          [129].
+        takes_from:
+          mass: absolution-body-present
+          proper: Responsory
+      - name: "Kyrie, Our Father and Versicles"
+        incipit: "Kyrie, eleison"
+        source: composed
+        notes: >-
+          Printed p. [136], artifact PDF p. 944.
+        text: |
+          Kyrie, eleison. Christe, eleison. Kyrie, eleison.
+          Pater noster.
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+          ℣. A porta inferi. ℟. Erue, Domine, animam ejus (animas eorum vel earum).
+          ℣. Requiescat (Requiescant) in pace. ℟. Amen.
+          ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat.
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+      - name: Prayer of Absolution
+        incipit: "Absolve, quaesumus, Domine, animam famuli tui"
+        source: composed
+        notes: >-
+          Printed p. [136], artifact PDF p. 944, no. 5199. The celebrant may instead say
+          the prayer said in the Mass, or another fitting one, with the short conclusion.
+          A priest or bishop is named with his rank.
+        text: |
+          Absolve, quaesumus, Domine, animam famuli tui N. (famulae tuae N., vel animas
+          famulorum tuorum N. et N., vel animas famularum tuarum N. et N., vel animas
+          famulorum famularumque tuarum) ab omni vinculo delictorum: ut, in
+          resurrectionis gloria, inter Sanctos et electos tuos resuscitatus(-a) respiret
+          (resuscitati vel resuscitatae respirent). Per Christum Dominum nostrum. ℟.
+          Amen.
+      - name: Final Versicles
+        incipit: "Requiem aeternam dona ei, Domine"
+        source: composed
+        notes: >-
+          Printed p. [136], artifact PDF p. 944, the last versicle no. 5200. That versicle
+          is left out when the Absolution was for all the faithful departed.
+        text: |
+          ℣. Requiem aeternam dona ei (eis), Domine. ℟. Et lux perpetua luceat ei (eis).
+          ℣. Requiescat (Requiescant) in pace. ℟. Amen.
+          ℣. Anima ejus (Animae eorum vel earum) et animae omnium fidelium defunctorum
+          per misericordiam Dei requiescant in pace. ℟. Amen.

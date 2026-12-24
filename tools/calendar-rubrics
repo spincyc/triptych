@@ -316,7 +316,7 @@ def load_masses(root: Path, name: str, weekday_formularies: dict | None = None) 
             if weekday_formularies is not None:
                 weekday_formularies.update((row["key"], row) for row in body["masses"])
             continue
-        if kind == COMMON_KIND:
+        if kind == COMMON_KIND or kind in _calendars.CHOSEN_KINDS:
             continue
         for mass in (body or {}).get("masses") or []:
             if not isinstance(mass, dict) or not mass.get("key"):

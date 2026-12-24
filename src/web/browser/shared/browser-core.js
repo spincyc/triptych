@@ -2627,13 +2627,15 @@ window.Triptych = (function () {
 
   function riteReadingNote(mass, form, disposition) {
     const section = el('section', 'missal-frame-limitation candidate-limitation');
+    // The Absolution and the occasional prayers belong to no day and are no Mass.
+    const prayersOnly = ['requiem', 'votive', 'occasional-prayers'].includes(mass && mass.kind);
     section.appendChild(el('h2', null, disposition.applicability === 'none'
-      ? 'Liturgy of the day' : 'Propers of this Mass'));
+      ? (prayersOnly ? 'Prayers only' : 'Liturgy of the day') : 'Propers of this Mass'));
     const opening = riteOpeningLink(mass, form);
     if (opening) section.appendChild(opening);
     const basis = el('details', 'composed-note missal-frame-basis');
     basis.appendChild(el('summary', null, disposition.applicability === 'none'
-      ? 'About this ceremony' : 'Why only the Propers appear here'));
+      ? (prayersOnly ? 'About these prayers' : 'About this ceremony') : 'Why only the Propers appear here'));
     basis.appendChild(el('p', null, disposition.basis));
     section.appendChild(basis);
     return section;

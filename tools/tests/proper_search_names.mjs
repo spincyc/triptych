@@ -56,6 +56,8 @@ const masses = [
   { key: 's1', name: 'First', kind: 'sanctoral', season: null, date: '03-07' },
   { key: 'c', name: 'Commune Virginum', kind: 'common', season: null },
   { key: 'v', name: 'A votive Mass', kind: 'votive', season: null },
+  { key: 'q', name: 'In die obitus', kind: 'requiem', season: null },
+  { key: 'o', name: 'Pro pace', kind: 'occasional-prayers', season: null },
   { key: 'w', name: 'Orations', kind: 'weekday-orations', season: 'ordinary-time' },
 ];
 const groups = search.seasonalIndex(masses);
@@ -65,7 +67,10 @@ const held = (id) => groups.find((group) => group.id === id).sections
   .map((section) => [section.label, section.entries.map((mass) => mass.key)]);
 assert.deepEqual(held('saints'), [['March', ['s1', 's2']], ['December', ['n']]]);
 assert.deepEqual(held('christmas'), [[null, ['n']]], 'Christmas also points to the dated feast');
-assert.deepEqual(held('other'), [[null, ['v']]]);
+assert.equal(groups.find((group) => group.id === 'other').label, 'Requiem, wedding and votive Masses');
+assert.deepEqual(held('other'), [
+  ['Masses for the dead', ['q']], ['Wedding and votive Masses', ['v']], ['Occasional prayers', ['o']],
+]);
 for (const mass of masses) {
   assert.ok(groups.some((group) => group.sections.some((section) => section.entries.includes(mass))), mass.key);
 }

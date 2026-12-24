@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead.masses-for-the-dead-f715e32f"
+edition_id = "edition.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-masses-for-the-dead"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "The words of these texts stand in the registered public-domain printings named in projected_from, except where the Latin provenance ledger names a difference (17 U.S.C. 103(b)). Triptych releases its editorial transcription under CC BY 4.0."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-23"
+sha256 = "f715e32f9a67f67289bddcc9ac4c0af0d2da1d27d86fa3a912fcc045d907ee0b"
+byte_size = 19373
+path = "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-12-23-masses-for-the-dead/artifacts/masses-for-the-dead-f715e32f/latin.txt"
+encoding = "utf-8"
+indexable = true
+projected_from = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a", "artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.internet-archive-pdf-b21a0f45", "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"]
+provenance = "85 texts read in full on the page images of the 1962 facsimile and of the public-domain printing that the Latin provenance ledger names for each."
+transformation = "join printed line wraps; remove stress accents; expand printed ae/oe ligatures to ae/oe; normalise consonantal i to the calendar's j orthography; carry the target's conclusion at its printed length. Texts are divided by one empty line."

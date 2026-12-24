@@ -98,6 +98,10 @@ INDEX_OWNED = ("edition", "edition_short")
 # pointer ("Missa Statuit, de Communi unius Martyris I loco [4]"), which is the
 # evidence that the reference is the book's and not the reader's.
 TAKES_FROM = "takes_from"
+# Sections a reader chooses from and no day appoints: Masses for the dead, votive
+# Masses and the Orationes diversae. Like a Common their entries have neither a
+# season nor a date; unlike a Common they are complete in themselves.
+CHOSEN_KINDS = ("requiem", "votive", "occasional-prayers")
 COMMON_SETS = "common_sets"
 REFERENCE_FIELDS = ("mass", "form", "proper", "citation", "note", "latin_ending", COMMON_SETS, "appointment_overrides")
 # A proper that takes its text from elsewhere holds no text of its own. Naming

@@ -349,6 +349,8 @@
     ['after-pentecost', 'After Pentecost', ['after-pentecost', 'resumed-sundays']],
     ['ordinary-time', 'Ordinary Time', ['ordinary-time', 'solemnities-of-the-lord']]
   ];
+  // Masses no day appoints, by the kind of their section.
+  const CHOSEN = [['requiem', 'Masses for the dead'], ['votive', 'Wedding and votive Masses'], ['occasional-prayers', 'Occasional prayers']];
   const WEEKDAY = /\bweekday\b|\b(?:mon|tues|wednes|thurs|fri|satur)day\b|\bferia\b/i;
 
   function seasonalIndex(masses) {
@@ -393,7 +395,11 @@
       }) };
     }) });
     groups.push({ id: 'commons', label: 'Commons', sections: [{ label: null, entries: held.common }] });
-    groups.push({ id: 'other', label: 'Votive and other Masses', sections: [{ label: null, entries: held.other }] });
+    groups.push({ id: 'other', label: 'Requiem, wedding and votive Masses', sections: CHOSEN.map(function (one) {
+      return { label: one[1], entries: held.other.filter(function (mass) { return mass.kind === one[0]; }) };
+    }).concat({ label: null, entries: held.other.filter(function (mass) {
+      return !CHOSEN.some(function (one) { return one[0] === mass.kind; });
+    }) }) });
     return groups.map(function (group) {
       const sections = group.sections.filter(function (section) { return section.entries.length; });
       return Object.assign(group, { sections: sections, count: sections.reduce(function (sum, section) {

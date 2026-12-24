@@ -42,10 +42,13 @@
     alternative: '_candidate-alternative',
     translationWitness: '_candidate-translation-witness'
   });
-  const KIND_SEQUENCE = ['seasonal', 'christological', 'marian', 'sanctoral'];
+  const KIND_SEQUENCE = ['seasonal', 'christological', 'marian', 'sanctoral',
+    'requiem', 'votive', 'occasional-prayers'];
   const KIND_LABELS = {
     seasonal: 'Seasonal', christological: 'Christological',
-    marian: 'Marian', sanctoral: 'Sanctoral', 'weekday-orations': 'Weekday prayer formularies'
+    marian: 'Marian', sanctoral: 'Sanctoral', requiem: 'Masses for the dead',
+    votive: 'Wedding and votive Masses', 'occasional-prayers': 'Occasional prayers',
+    'weekday-orations': 'Weekday prayer formularies'
   };
   const MODE_LABELS = { read: 'Read', missal: 'Missal', study: 'Study', compare: 'Compare' };
   const MONTHS = [

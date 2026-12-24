@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from _calendars import (
     APPOINTED_ACROSS,
+    CHOSEN_KINDS,
     COMMON_SETS,
     DEPARTURE_OVERLAYS,
     OVERLAY_FIELDS,
@@ -2215,6 +2216,9 @@ def check_entry(
                 prayer_names != ["Collect", "Prayer over the Offerings", "Prayer after Communion"] or
                 (entry.get("ordinary_frame") or {}).get("applicability") != "none"):
             problems.append(f"{where}: weekday prayer formulary must contain only its three ordinary-time orations")
+    elif section_kind in CHOSEN_KINDS:
+        if has_season or has_date:
+            problems.append(f"{where}: no day appoints this Mass, so it carries neither a season nor a date")
     elif section_kind == COMMON_KIND:
         # A Common is a formulary, not a day. It is placed by use.
         if has_season or has_date:
@@ -2282,7 +2286,7 @@ def check_entry(
                 problems.append(
                     f"{where}: partial Common requires separately identified forms"
                 )
-            elif section_kind != COMMON_KIND and has_season == has_date:
+            elif section_kind not in (COMMON_KIND, *CHOSEN_KINDS) and has_season == has_date:
                 problems.append(
                     f"{where}: partial {TEXT_STATUS} requires a dated or seasonal mass"
                 )
@@ -2809,9 +2813,9 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
                 f"{where} carries unknown field(s) {', '.join(unknown)}"
             )
         kind = section.get("kind")
-        if kind not in (*KINDS, COMMON_KIND, WEEKDAY_ORATIONS_KIND):
+        if kind not in (*KINDS, COMMON_KIND, *CHOSEN_KINDS, WEEKDAY_ORATIONS_KIND):
             problems.append(
-                f"{where}.kind must be one of {(*KINDS, COMMON_KIND, WEEKDAY_ORATIONS_KIND)}, got {kind!r}"
+                f"{where}.kind must be one of {(*KINDS, COMMON_KIND, *CHOSEN_KINDS, WEEKDAY_ORATIONS_KIND)}, got {kind!r}"
             )
         elif isinstance(section_name, str) and section_name != kind:
             problems.append(

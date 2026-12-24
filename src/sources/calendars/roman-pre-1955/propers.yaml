@@ -1583,6 +1583,17 @@ recension_coverage:
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
     - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
+  - id: attested-masses-for-the-dead
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-proper-target-attestations-masses-for-the-dead-v1.toml
+    basis: >-
+      Two readers read each of the 66 inherited prayers in full on the page images of both
+      printings. The second reader worked from typed texts with nine altered words, and
+      reported all nine.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: bonn-holy-week-scripture
     domains: [propers]
     grade: page-image-collated
@@ -2412,6 +2423,52 @@ attested_appointments:
     preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), artifact p. 1024, printed [58]; raw text page line 56; expected-target row roman-pre-1955:body:common-popes:preface-referral:1"}
 # The Ordinary frame this recension withholds from inherited Lenten ferias
 # (2026-11-13). scripts/_calendars.py owns the mechanism (WITHHELD_FRAMES).
+  requiem-burial:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1092, printed p. [126], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-burial:preface-referral:1"}
+  requiem-third-seventh-thirtieth:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1092, printed p. [126], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-burial:preface-referral:1"}
+  requiem-anniversary:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1094, printed p. [128], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-anniversary:preface-referral:1"}
+  requiem-pope:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-bishop:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-bishops:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-bishop-other:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-bishops-other:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-priest:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-priests:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-priest-other:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-priests-other:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-man:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-several-named:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-woman:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-women:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-parents:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-father:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-mother:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-brethren:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-cemetery:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-several:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+  requiem-several-other:
+    preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
 withheld_frames:
   basis: >-
     The 1962 edition independently places the Lenten prayer over the people
@@ -8845,3 +8902,474 @@ sections:
         Bonn universal Kalendarium (PDF 36) give this day its own feast on 31 December, a
         double. The 1962 edition reduced it to a commemoration. The formulary is carried
         from that edition and keeps its attribution.
+  requiem:
+    kind: requiem
+    label: Missae defunctorum
+    masses:
+    - key: requiem-anniversary
+      name: In Anniversario Defunctorum
+      departure: renamed
+      basis: >-
+        Bonn PDF 1093 and Tours 1922 PDF 1009 print one Mass under this title for one
+        person or for several. Each prayer gives both forms.
+
+    - key: requiem-anniversary-several
+      name: In anniversario plurium defunctorum
+      registry: 1962-M-requiem-anniversary-several
+      kind: requiem
+      departure: absent
+      basis: >-
+        Bonn PDF 1093-1095 and Tours 1922 PDF 1009-1012 print the prayers for one person
+        and for several together, in the one Mass that requiem-anniversary holds.
+
+    - key: requiem-daily
+      name: In Missis quotidianis Defunctorum
+      registry: 1920-M-requiem-daily
+      kind: requiem
+      departure: replaced
+      basis: >-
+        Bonn PDF 1095-1097 (printed pp. [129]-[131]) and Tours 1922 PDF 1012-1014 print
+        three Collects, three Secrets and three Postcommunions in this Mass: for bishops
+        and priests, for brethren, relations and benefactors, and for all the faithful
+        departed. The 1962 edition prints one of each.
+      notes: >-
+        When the Mass is for certain persons, the prayer for them is said first, in the
+        place of the one for bishops and priests; the entries for particular persons show
+        it so. The rubric says the Sequence may be left out in low Masses.
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+      propers:
+      - name: Introit
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095; the words of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Introit
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulos"
+        source: composed
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095, under Pro defunctis Episcopis seu
+          Sacerdotibus.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulos tuos pontificali seu
+          sacerdotali fecisti dignitate vigere: praesta, quaesumus; ut eorum quoque
+          perpetuo aggregentur consortio. Per Dominum.
+      - name: "Collect (Pro defunctis fratribus, propinquis et benefactoribus)"
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Collect
+      - name: Collect (Pro omnibus fidelibus defunctis)
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Collect
+      - name: Lesson
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095, Apoc. 14, 13; the lesson of the third All
+          Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Lesson
+      - name: Gradual
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095; the words of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Gradual
+      - name: Tract
+        notes: >-
+          Bonn, printed p. [129], PDF p. 1095; the words of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Tract
+      - name: Sequence
+        notes: >-
+          Bonn, PDF p. 1096; it may be left out in low Masses.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Sequence
+      - name: Gospel
+        notes: >-
+          Bonn, PDF p. 1096, Joann. 6, 51-55; the Gospel of the third All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Gospel
+      - name: Offertory
+        notes: >-
+          Bonn, PDF p. 1096; the words of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Offertory
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro animabus famulorum"
+        source: composed
+        notes: >-
+          Bonn, printed p. [130], PDF p. 1096, under Pro defunctis Episcopis seu
+          Sacerdotibus.
+        text: |
+          Suscipe, Domine, quaesumus, pro animabus famulorum tuorum Pontificum seu
+          Sacerdotum, quas offerimus, hostias: ut, quibus in hoc saeculo pontificale seu
+          sacerdotale donasti meritum, in caelesti regno Sanctorum tuorum jubeas jungi
+          consortio. Per Dominum nostrum.
+      - name: "Secret (Pro defunctis fratribus, propinquis et benefactoribus)"
+        notes: >-
+          Bonn, printed p. [130], PDF p. 1096; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Secret
+      - name: Secret (Pro omnibus fidelibus defunctis)
+        notes: >-
+          Bonn, printed p. [130], PDF p. 1096; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Secret
+      - name: Communion
+        notes: >-
+          Bonn, printed p. [131], PDF p. 1097; the words of the first All Souls Mass.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Communion
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animabus famulorum tuorum"
+        source: composed
+        notes: >-
+          Bonn, printed p. [131], PDF p. 1097, under Pro defunctis Episcopis seu
+          Sacerdotibus.
+        text: |
+          Prosit, quaesumus, Domine, animabus famulorum tuorum Pontificum seu Sacerdotum
+          misericordiae tuae implorata clementia: ut ejus, in quo speraverunt et
+          crediderunt, aeternum capiant, te miserante, consortium. Per Dominum nostrum.
+      - name: "Postcommunion (Pro defunctis fratribus, propinquis et benefactoribus)"
+        notes: >-
+          Bonn, printed p. [131], PDF p. 1097; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: Third Mass (Ad tertiam Missam)
+          proper: Postcommunion
+      - name: Postcommunion (Pro omnibus fidelibus defunctis)
+        notes: >-
+          Bonn, printed p. [131], PDF p. 1097; the words of the All Souls Mass named,
+          printed out again here.
+        takes_from:
+          mass: commemoratione-omnium-fidelium-defunctorum
+          form: First Mass (Ad primam Missam)
+          proper: Postcommunion
+
+    - key: requiem-bishops-priests
+      name: Pro defunctis episcopis et sacerdotibus
+      registry: 1962-M-requiem-bishops-priests
+      kind: requiem
+      departure: absent
+      basis: >-
+        Bonn PDF 1095-1097 and Tours 1922 PDF 1012-1014 print these prayers only in the
+        daily Mass, where they come first. The sets for particular persons do not include
+        them.
+
+    - key: requiem-cardinal
+      name: Pro defuncto Episcopo Cardinali vel Presbytero Cardinali episcopali dignitate aucto
+      registry: 1920-M-requiem-cardinal
+      kind: requiem
+      departure: replaced
+      basis: >-
+        Bonn PDF 1098-1099 (nos. 3-5) and Tours 1922 PDF 1016-1017 have three sets of
+        prayers for a cardinal, by the order he was in. This one is for a Cardinal Bishop,
+        and for a Cardinal Priest who was made a bishop. The 1962 edition has one set.
+      takes_from:
+        mass: requiem-daily
+        citation: "Bonn PDF 1097-1106 and Tours PDF 1015-1021, Orationes diversae pro defunctis, no. 3"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Bonn, printed p. [132], PDF p. 1098, no. 3.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulum tuum N., Episcopum
+          (Presbyterum) Cardinalem, pontificali fecisti dignitate vigere: praesta,
+          quaesumus; ut eorum quoque perpetuo aggregetur consortio. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 3.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N., Episcopi (Presbyteri)
+          Cardinalis, quas offerimus, hostias: ut, cui in hoc saeculo pontificale
+          donasti meritum, in caelesti regno Sanctorum tuorum jubeas jungi consortio.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 3.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N., Episcopi (Presbyteri)
+          Cardinalis, misericordiae tuae implorata clementia: ut ejus, in quo speravit
+          et credidit, aeternum capiat, te miserante, consortium. Per Dominum.
+
+    - key: requiem-cardinal-priest
+      name: Pro defuncto Presbytero Cardinali episcopali dignitate non aucto
+      registry: 1920-M-requiem-cardinal-priest
+      kind: requiem
+      departure: added
+      basis: >-
+        Bonn PDF 1099 (no. 4) and Tours 1922 PDF 1016 have these prayers for a Cardinal
+        Priest who was not a bishop, and for a Cardinal Deacon who was a priest.
+      takes_from:
+        mass: requiem-daily
+        citation: "Bonn PDF 1097-1106 and Tours PDF 1015-1021, Orationes diversae pro defunctis, no. 4"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+      propers:
+      - name: Collect
+        incipit: "Deus, qui inter apostolicos Sacerdotes famulum"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 4.
+        text: |
+          Deus, qui inter apostolicos Sacerdotes famulum tuum N., Presbyterum (Diaconum)
+          Cardinalem, sacerdotali fecisti dignitate vigere: praesta, quaesumus; ut eorum
+          quoque perpetuo aggregetur consortio. Per Dominum.
+      - name: Secret
+        incipit: "Suscipe, Domine, quaesumus, pro anima famuli"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 4.
+        text: |
+          Suscipe, Domine, quaesumus, pro anima famuli tui N., Presbyteri (Diaconi)
+          Cardinalis, quas offerimus, hostias: ut, cui in hoc saeculo sacerdotale
+          donasti meritum, in caelesti regno Sanctorum tuorum jubeas jungi consortio.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Prosit, quaesumus, Domine, animae famuli tui"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 4.
+        text: |
+          Prosit, quaesumus, Domine, animae famuli tui N., Presbyteri (Diaconi)
+          Cardinalis, misericordiae tuae implorata clementia: ut ejus, in quo speravit
+          et credidit, aeternum capiat, te miserante, consortium. Per Dominum.
+
+    - key: requiem-cardinal-deacon
+      name: Pro defuncto Diacono Cardinali in ordine presbyteratus non constituto
+      registry: 1920-M-requiem-cardinal-deacon
+      kind: requiem
+      departure: added
+      basis: >-
+        Bonn PDF 1099-1100 (no. 5) and Tours 1922 PDF 1016-1017 have these prayers for a
+        Cardinal Deacon who was not a priest.
+      takes_from:
+        mass: requiem-daily
+        citation: "Bonn PDF 1097-1106 and Tours PDF 1015-1021, Orationes diversae pro defunctis, no. 5"
+      ordinary_appointments:
+        preface: {option: defunctis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Missae defunctorum, artifact p. 1097, printed p. [131], Praefatio Defunctorum; expected-target row roman-pre-1955:body:dead-daily:preface-referral:1"}
+      propers:
+      - name: Collect
+        incipit: "Inclina, Domine, aurem tuam ad preces"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 5.
+        text: |
+          Inclina, Domine, aurem tuam ad preces nostras, quibus misericordiam tuam
+          supplices deprecamur: ut animam famuli tui N., Diaconi Cardinalis, quam de hoc
+          saeculo migrare jussisti, in pacis ac lucis regione constituas, et Sanctorum
+          tuorum jubeas esse consortem. Per Dominum nostrum.
+      - name: Secret
+        incipit: "Annue nobis, quaesumus, Domine, ut animae"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 5.
+        text: |
+          Annue nobis, quaesumus, Domine, ut animae famuli tui N., Diaconi Cardinalis,
+          haec prosit oblatio: quam immolando, totius mundi tribuisti relaxari delicta.
+          Per Dominum.
+      - name: Postcommunion
+        incipit: "Absolve, quaesumus, Domine, animam famuli tui"
+        source: composed
+        notes: >-
+          Bonn, printed p. [133], PDF p. 1099, no. 5.
+        text: |
+          Absolve, quaesumus, Domine, animam famuli tui N., Diaconi Cardinalis, ab omni
+          vinculo delictorum: ut in resurrectionis gloria inter Sanctos et electos tuos
+          resuscitatus respiret. Per Dominum.
+
+    - key: absolution-body-present
+      name: Ordo absolutionis in exsequiis praesente defuncti corpore
+      registry: 1962-M-absolution-body-present
+      kind: requiem
+      departure: absent
+      basis: >-
+        Bonn PDF 1106-1110 and Tours 1922 PDF 1022-1026 print one Absolution
+        (absolution-over-the-bier). They do not print the way to the grave, the blessing
+        of the grave or the prayers there.
+
+    - key: absolution-body-absent
+      name: Ordo absolutionis in exsequiis absente defuncti corpore
+      registry: 1962-M-absolution-body-absent
+      kind: requiem
+      departure: absent
+      basis: >-
+        Bonn PDF 1106-1110 and Tours 1922 PDF 1022-1026 print one Absolution
+        (absolution-over-the-bier), with rubrics for the body present or absent.
+
+    - key: absolution-over-the-bier
+      name: Absolutio super tumulum
+      registry: 1920-M-absolution-over-the-bier
+      kind: requiem
+      departure: added
+      basis: >-
+        Bonn PDF 1106-1110 (printed pp. [140]-[144]) and Tours 1922 PDF 1022-1026 print
+        one Absolution after the Mass, with rubrics for the body present or absent. The
+        1962 edition has two rites instead, and takes the burial at the grave from the
+        Ritual.
+      notes: >-
+        It follows a Mass for the dead. The prayer Non intres is left out when the body is
+        not present. The antiphon Si iniquitates, the psalm De profundis and what follows
+        them are left out when the Absolution was for all the dead. The rubrics are not
+        transcribed.
+      ordinary_frame:
+        applicability: none
+        basis: >-
+          This is the rite that follows the Mass for the dead, not a Mass. It has no Order
+          of Mass around it, and no Mass part is missing from it.
+      propers:
+      - name: Prayer at the Bier
+        incipit: Non intres in judicium cum servo
+        source: composed
+        notes: >-
+          Bonn, printed p. [140], PDF p. 1106. It is left out when the body is not
+          present. Number and gender are never changed.
+        text: |
+          Non intres in judicium cum servo tuo, Domine, quia nullus apud te
+          justificabitur homo, nisi per te omnium peccatorum ei tribuatur remissio. Non
+          ergo eum, quaesumus, tua judicialis sententia premat, quem tibi vera
+          supplicatio fidei christianae commendat: sed, gratia tua illi succurrente,
+          mereatur evadere judicium ultionis, qui, dum viveret, insignitus est signaculo
+          sanctae Trinitatis: Qui vivis et regnas in saecula saeculorum. ℟. Amen.
+      - name: Responsory
+        incipit: "Libera me, Domine, * de morte"
+        source: composed
+        notes: >-
+          Bonn, printed pp. [140]-[141], PDF pp. 1106-1107. After the last verse the
+          responsory is repeated.
+        text: |
+          Libera me, Domine, * de morte aeterna, in die illa tremenda: † Quando caeli
+          movendi sunt et terra: ‡ Dum veneris judicare saeculum per ignem. ℣. Tremens
+          factus sum ego, et timeo, dum discussio venerit, atque ventura ira. † Quando
+          caeli movendi sunt et terra. ℣. Dies illa, dies irae, calamitatis et miseriae,
+          dies magna et amara valde. ‡ Dum veneris judicare saeculum per ignem. ℣.
+          Requiem aeternam dona eis, Domine: et lux perpetua luceat eis.
+      - name: "Kyrie, Our Father and Versicles"
+        incipit: "Kyrie, eleison"
+        source: composed
+        notes: >-
+          Bonn, printed pp. [141]-[142], PDF pp. 1107-1108. The plural is printed under
+          the singular.
+        text: |
+          Kyrie, eleison. Christe, eleison. Kyrie, eleison.
+          Pater noster.
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+          ℣. A porta inferi. ℟. Erue, Domine, animam ejus (animas eorum).
+          ℣. Requiescat (Requiescant) in pace. ℟. Amen.
+          ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat.
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+      - name: Prayer of Absolution
+        incipit: "Absolve, quaesumus, Domine, animam famuli tui"
+        source: composed
+        notes: >-
+          Bonn, printed pp. [142]-[143], PDF pp. 1108-1109. The celebrant may instead say
+          the prayer said in the Mass, or another fitting one.
+        text: |
+          Absolve, quaesumus, Domine, animam famuli tui N. (famulae tuae N., vel animas
+          famulorum tuorum N. et N.) ab omni vinculo delictorum: ut in resurrectionis
+          gloria inter Sanctos et electos tuos resuscitatus respiret (resuscitata
+          respiret, vel resuscitati respirent). Per Christum Dominum nostrum. ℟. Amen.
+      - name: Prayer of Absolution (Praesente defuncti cadavere)
+        incipit: "Deus, cui proprium est misereri semper"
+        source: composed
+        notes: >-
+          Bonn, printed p. [143], PDF p. 1109. It is said in the place of the prayer
+          before it when the body is present.
+        text: |
+          Deus, cui proprium est misereri semper et parcere, te supplices exoramus pro
+          anima famuli tui N. (famulae tuae N.), quam hodie de hoc saeculo migrare
+          jussisti: ut non tradas eam in manus inimici, neque obliviscaris in finem, sed
+          jubeas eam a sanctis Angelis suscipi et ad patriam paradisi perduci; ut, quia
+          in te speravit et credidit, non poenas inferni sustineat, sed gaudia aeterna
+          possideat. Per Christum Dominum nostrum. ℟. Amen.
+      - name: Final Versicles
+        incipit: "Requiem aeternam dona ei, Domine"
+        source: composed
+        notes: >-
+          Bonn, printed p. [143], PDF p. 1109.
+        text: |
+          ℣. Requiem aeternam dona ei (eis), Domine. ℟. Et lux perpetua luceat ei (eis).
+          ℣. Requiescat (Requiescant) in pace. ℟. Amen.
+          ℣. Anima ejus (Animae eorum) et animae omnium fidelium defunctorum per
+          misericordiam Dei requiescant in pace. ℟. Amen.
+      - name: De profundis
+        incipit: "De profundis clamavi ad te, Domine"
+        source: scripture
+        verses:
+        - book: Psalm
+          ranges:
+          - begin: {chapter: 129, verse: 1}
+            end: {chapter: 129, verse: 8}
+          ref: Psalm 129:1-8
+        notes: >-
+          Bonn, printed p. [143], PDF p. 1109. The psalm is said on the way to the
+          sacristy with the antiphon Si iniquitates.
+      - name: Versicles in the Sacristy
+        incipit: "Kyrie, eleison"
+        source: composed
+        notes: >-
+          Bonn, printed p. [143], PDF p. 1109.
+        text: |
+          Kyrie, eleison. Christe, eleison. Kyrie, eleison.
+          Pater noster.
+          ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+          ℣. A porta inferi. ℟. Erue, Domine, animas eorum.
+          ℣. Requiescant in pace. ℟. Amen.
+          ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat.
+          ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+      - name: Prayer in the Sacristy
+        incipit: "Fidelium, Deus, omnium Conditor et Redemptor"
+        source: composed
+        notes: >-
+          Bonn, printed p. [144], PDF p. 1110.
+        text: |
+          Fidelium, Deus, omnium Conditor et Redemptor: animabus famulorum famularumque
+          tuarum remissionem cunctorum tribue peccatorum; ut indulgentiam, quam semper
+          optaverunt, piis supplicationibus consequantur: Qui vivis et regnas in saecula
+          saeculorum. ℟. Amen.
+      - name: Closing Versicles
+        incipit: "Requiem aeternam dona eis, Domine"
+        source: composed
+        notes: >-
+          Bonn, printed p. [144], PDF p. 1110.
+        text: |
+          ℣. Requiem aeternam dona eis, Domine. ℟. Et lux perpetua luceat eis.
+          ℣. Requiescant in pace. ℟. Amen.
