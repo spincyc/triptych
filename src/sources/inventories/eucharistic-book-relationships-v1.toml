@@ -2778,6 +2778,38 @@ inspection_status = "inspected"
 inspection = "The page of the Creed, part II p. 86, was read earlier on the page image; see the stage source alexandrian-stages-tuki1736. It was not opened again for this link."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "rel-angers-1489-book"
+title = "Missale Andegavense (Missal of Angers), about 1489"
+url = "https://archive.org/details/OEXV598RES"
+inspection_status = "inspected"
+inspection = "Read on the page images of the copy at the Bibliothèque Sainte-Geneviève, Paris. Order of Mass and Canon, images 264–280."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-evenou-2009"
+title = "Jean Évenou, Le Missel de Paris dans son évolution historique, Sacris Erudiri 48 (2009)"
+url = "https://archive.org/details/sacris-erudiri"
+inspection_status = "inspected"
+inspection = "Read pp. 507 and 516–532."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-fontaine-1980"
+title = "Gaston Fontaine, Présentation des missels diocésains français du XVIIe au XIXe siècle, La Maison-Dieu 141 (1980), pp. 97–166"
+url = "https://www.ressources-liturgiques.fr/liturgie/formation-et-regulation-liturgiques/livres-liturgiques/le-missel-romain/histoire-du-missel/missel-lmd-141-presentation-des-missels-diocesains.pdf"
+inspection_status = "inspected"
+inspection = "Read in full. It describes 82 Missals and gives parts of the bishops’ letters in French."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "rel-poitiers-1498-book"
+title = "Missale insignis ecclesie Pictavensis (Missal of Poitiers), 1498"
+url = "https://archive.org/details/OEXV163"
+inspection_status = "inspected"
+inspection = "Read on the page images of the copy at the Bibliothèque Sainte-Geneviève, Paris. Canon to the end of Mass, images 272–277."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -4209,6 +4241,198 @@ basis = "Read in the printed Latin acts."
 limitations = "A set of rules for the Mass, not a service book."
 evidence = [
   { source_id = "eastern-thin-cairo-acts", locus = "pp. 50–53, 88–91, 100–101 and 105–108" },
+]
+
+[[entities]]
+id = "france-paris-books-dioceses"
+label = "French dioceses with the Missal of Paris"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The dioceses that printed the Paris Missal of 1738 under their own name."
+basis = "Counted by Évenou: at least fifty-five."
+limitations = "The dioceses are not listed one by one here."
+evidence = [
+  { source_id = "rel-evenou-2009", locus = "p. 519" },
+]
+
+[[entities]]
+id = "france-auxerre-1738"
+label = "The Missal of Auxerre, 1738"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The Missal of Bishop Caylus."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 118–119" },
+]
+
+[[entities]]
+id = "france-chalons-1748"
+label = "The Missal of Châlons, 1748"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The bishop’s letter in the Missal of Châlons-sur-Marne."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 125" },
+]
+
+[[entities]]
+id = "france-cahors-1760"
+label = "The Missal of Cahors, 1760"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Its preface for the Annunciation."
+basis = "Named by Évenou."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-evenou-2009", locus = "p. 516, note" },
+]
+
+[[entities]]
+id = "france-poitiers-1767"
+label = "The Missal of Poitiers, 1767"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The titles of its Masses and the bishop’s letter."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 138" },
+]
+
+[[entities]]
+id = "france-laon-1773"
+label = "The Missal of Laon, 1773"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The titles of its Masses."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 141" },
+]
+
+[[entities]]
+id = "france-orleans-1774"
+label = "The Missal of Orléans, 1774"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The bishop’s letter of 10 April 1773."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 143–144" },
+]
+
+[[entities]]
+id = "france-reims-1770"
+label = "The Missal of Reims, 1770"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The titles of its Masses."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 139 and 143" },
+]
+
+[[entities]]
+id = "france-toulouse-1773"
+label = "The Missal of Toulouse, 1773 and 1774"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The titles of its Masses and its readings."
+basis = "Described by Fontaine."
+limitations = "The printings of 1773 and 1774 were not compared."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 141–143" },
+]
+
+[[entities]]
+id = "france-toulouse-neighbours"
+label = "The Missals of Montauban, Saint-Papoul, Alet and Lombez, 1773–1778"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Four small dioceses of the province of Toulouse."
+basis = "Each is described by Fontaine."
+limitations = "None of the four books was read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 143–146" },
+]
+
+[[entities]]
+id = "france-rouen-1728"
+label = "The Missal of Rouen, 1728"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The new Missal of Rouen."
+basis = "Described by Fontaine."
+limitations = "The book itself was not read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 110–111" },
+]
+
+[[entities]]
+id = "france-avranches-use"
+label = "The Mass at Avranches under Bishop Le Blanc"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The diocese of Avranches, 1720 to 1746."
+basis = "Named by Fontaine."
+limitations = "No book of Avranches was read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 111" },
+]
+
+[[entities]]
+id = "france-toul-1750"
+label = "The Missal of Toul, 1750"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "The new Missal of Toul."
+basis = "Described by Fontaine."
+limitations = "Only parts of the book were read for older records."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 128–129" },
+]
+
+[[entities]]
+id = "france-nancy-saint-die"
+label = "The Mass at Nancy and Saint-Dié before the Roman Missal"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Two dioceses cut out of the old diocese of Toul."
+basis = "Named by Fontaine."
+limitations = "No book of theirs from this time was read."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 129" },
+]
+
+[[entities]]
+id = "france-angers-1489"
+label = "The Missal of Angers, about 1489"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Its note on the kiss of peace at Mass for the dead."
+basis = "Read on the page."
+limitations = "The year is the library’s."
+evidence = [
+  { source_id = "rel-angers-1489-book", locus = "image 279" },
+]
+
+[[entities]]
+id = "france-poitiers-1498"
+label = "The Missal of Poitiers, 1498"
+kind = "textual-tradition"
+family = "western-sacramentary-context"
+scope = "Its note on the kiss of peace at Mass for the dead."
+basis = "Read on the page."
+limitations = "Only the Canon and the end of the Mass were read."
+evidence = [
+  { source_id = "rel-poitiers-1498-book", locus = "image 277" },
 ]
 
 [[relationships]]
@@ -7019,6 +7243,178 @@ basis = "The same words stand in the Mass of the Syrian Orthodox and, in Syriac 
 limitations = "By which books they came is not known."
 evidence = [
   { source_id = "eastern-thin-malankara-english2023", locus = "p. 18" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-paris-to-dioceses"
+kind = "reception"
+label = "The Missal of Paris goes into the dioceses"
+from = "western:paris-1738"
+to = "eucharistic-books:entity:france-paris-books-dioceses"
+certainty = "sourced"
+scope = "The whole Missal, with local feasts added."
+basis = "Évenou counts at least fifty-five dioceses that printed it under their own name."
+limitations = "He gives a number and no full list; the books were not compared here. A diocese could change single Masses."
+evidence = [
+  { source_id = "rel-evenou-2009", locus = "p. 519" },
+  { source_id = "rel-fontaine-1980", locus = "p. 99" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-reims-to-toulouse"
+kind = "borrowing"
+label = "Toulouse takes the titles of its Masses from Reims"
+from = "eucharistic-books:entity:france-reims-1770"
+to = "eucharistic-books:entity:france-toulouse-1773"
+certainty = "sourced"
+scope = "The short title beside each Mass that says what it teaches."
+basis = "Fontaine compared the books and says so."
+limitations = "It does not show that prayers or readings came from Reims."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 143" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-toulouse-to-neighbours"
+kind = "reception"
+label = "Four neighbours follow the Missal of Toulouse"
+from = "eucharistic-books:entity:france-toulouse-1773"
+to = "eucharistic-books:entity:france-toulouse-neighbours"
+certainty = "sourced"
+scope = "Titles of the Masses, readings and bishops’ letters."
+basis = "Montauban copies the letter word for word and most of the readings. Saint-Papoul prints nearly the same Missal. Alet and Lombez have the titles."
+limitations = "How much each of the four changed differs, and was not counted."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "pp. 143–146" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-poitiers-to-laon"
+kind = "borrowing"
+label = "Laon takes the titles of its Masses from Poitiers"
+from = "eucharistic-books:entity:france-poitiers-1767"
+to = "eucharistic-books:entity:france-laon-1773"
+certainty = "sourced"
+scope = "The list of titles."
+basis = "Fontaine says that they are taken over just as they are."
+limitations = "It does not show that the new prayers of Poitiers were taken too."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 141" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-poitiers-to-orleans"
+kind = "borrowing"
+label = "The bishop of Orléans repeats the letter of Poitiers"
+from = "eucharistic-books:entity:france-poitiers-1767"
+to = "eucharistic-books:entity:france-orleans-1774"
+certainty = "sourced"
+scope = "The bishop’s letter at the front of the Missal."
+basis = "Fontaine finds several passages almost word for word."
+limitations = "The letter is not the Mass. Whether the Missal follows Poitiers as well was not checked."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 144" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-auxerre-to-chalons"
+kind = "borrowing"
+label = "Châlons follows the letter of Auxerre"
+from = "eucharistic-books:entity:france-auxerre-1738"
+to = "eucharistic-books:entity:france-chalons-1748"
+certainty = "sourced"
+scope = "The bishop’s letter at the front of the Missal."
+basis = "Fontaine finds the two letters very close."
+limitations = "Du Lac says that Châlons took over the Missal of Auxerre only in part."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 125" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-auxerre-to-cahors"
+kind = "borrowing"
+label = "A preface for the Annunciation goes from Auxerre to Cahors"
+from = "eucharistic-books:entity:france-auxerre-1738"
+to = "eucharistic-books:entity:france-cahors-1760"
+certainty = "sourced"
+scope = "One preface."
+basis = "Évenou follows the text from Auxerre to Cahors, with small changes, and later to Paris."
+limitations = "The Latin of the three books was not compared here."
+evidence = [
+  { source_id = "rel-evenou-2009", locus = "p. 516, note" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-rouen-to-avranches"
+kind = "reception"
+label = "Avranches lets in the Missal of Rouen"
+from = "eucharistic-books:entity:france-rouen-1728"
+to = "eucharistic-books:entity:france-avranches-use"
+certainty = "sourced"
+scope = "The use of the Missal in the diocese."
+basis = "Fontaine says that Bishop Le Blanc admitted it."
+limitations = "Several churches of Avranches went on with the Roman Missal."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 111" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-toul-to-nancy"
+kind = "reception"
+label = "Nancy and Saint-Dié inherit the Missal of Toul"
+from = "eucharistic-books:entity:france-toul-1750"
+to = "eucharistic-books:entity:france-nancy-saint-die"
+certainty = "sourced"
+scope = "The Missal in use until the Roman one came."
+basis = "The old diocese of Toul was closed in 1801; the new ones took over its books."
+limitations = "It does not show which sequences in the Nancy supplement of 1957 come from Toul."
+evidence = [
+  { source_id = "rel-fontaine-1980", locus = "p. 129" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "france-angers-poitiers-peace"
+kind = "shared-text"
+label = "Why nobody gives the peace at Mass for the dead"
+from = "eucharistic-books:entity:france-angers-1489"
+to = "eucharistic-books:entity:france-poitiers-1498"
+certainty = "unresolved"
+scope = "One note in the directions."
+basis = "Both Missals give the same reason, in nearly the same words: the dead rest in the Lord."
+limitations = "Which had it first is not known. Both may have it from an older handbook."
+evidence = [
+  { source_id = "rel-angers-1489-book", locus = "image 279" },
+  { source_id = "rel-poitiers-1498-book", locus = "image 277" },
 ]
 comparison_ids = []
 git_ancestry = false

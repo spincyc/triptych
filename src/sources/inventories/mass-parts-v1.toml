@@ -86,7 +86,7 @@ label = "Words changed"
 
 [[states]]
 id = "rubric"
-label = "Gesture or rule changed"
+label = "Gesture or rule"
 
 [[states]]
 id = "unchanged"
@@ -16304,7 +16304,7 @@ change = 0
 use = "paris"
 part = "book"
 state = "removed"
-says = "Orléans, the last diocese to keep the Paris breviary, gives it up. What became of its Missal we have not found."
+says = "Orléans, the last diocese to keep the Paris breviary, gives it up. Its own Missal gives way to the Roman one at Advent 1875."
 pin = "b579700046ad"
 transition = "sources-of-1970:paris-books-end-step"
 change = 0
@@ -16966,6 +16966,1409 @@ state = "replaced"
 says = "Saint Mark’s becomes the cathedral of Venice on 19 October, and its own rite ends."
 pin = "59f8f8fc3390"
 transition = "england-north:st-mark-ends"
+change = 0
+
+# ============================================================================
+# The dioceses of France
+# ============================================================================
+
+[[uses]]
+id = "france"
+title = "The dioceses of France"
+called = "the Mass of the French dioceses"
+group = "Dioceses and countries"
+about = "For centuries nearly every French diocese had a Missal of its own. After 1570 some took the Roman one. In the eighteenth century most had new Missals again, many of them after that of Paris. Between 1839 and 1875 they went over to Rome."
+open = "1736.canon"
+traditions = ["france-2026-12:dioceses", "france-2026-12:coutances", "france-2026-12:orleans", "france-2026-12:poitiers", "french-dioceses-b-batch4:meaux", "french-dioceses-b-batch4:nimes", "french-dioceses-b-batch4:rennes", "french-dioceses-b-batch4:saint-papoul", "french-dioceses-b-batch4:sees", "french-dioceses-b-batch4:soissons", "french-dioceses-b-batch4:toulouse", "french-dioceses-b-batch4:tours", "french-dioceses-b-batch4:troyes", "french-dioceses-b-batch4:vienne", "french-local-round2-bourges", "french-local-round2-langres", "french-local-round2-reims", "french-local-round2-rouen", "french-local-round2-sens", "historic-amiens-use", "historic-angers-use", "historic-autun-use", "historic-auxerre-use", "historic-besancon-use", "historic-bordeaux-use", "historic-toul-use"]
+
+[[uses.parts]]
+id = "opening"
+name = "Prayers at the foot of the altar"
+group = "Opening"
+
+[[uses.parts]]
+id = "gloria"
+name = "Kyrie and Gloria"
+group = "Opening"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+original = "Lectiones"
+lang = "la"
+group = "Word"
+
+[[uses.parts]]
+id = "gifts"
+name = "What the people bring"
+group = "Offering"
+
+[[uses.parts]]
+id = "offertory"
+name = "Prayers over the bread and wine"
+original = "Offertorium"
+lang = "la"
+group = "Offering"
+
+[[uses.parts]]
+id = "canon"
+name = "The Canon"
+original = "Canon missae"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "raising"
+name = "Raising the host and the cup"
+original = "Elevatio"
+lang = "la"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "peace"
+name = "Prayers for peace and the kiss of peace"
+original = "Pax"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+original = "Communio"
+lang = "la"
+group = "Communion"
+
+[[uses.parts]]
+id = "end"
+name = "Blessing and last Gospel"
+group = "Conclusion"
+
+[[uses.parts]]
+id = "texts"
+name = "Prayers and songs of the day"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts and their Masses"
+group = "The whole book"
+
+[[uses.parts]]
+id = "rubrics"
+name = "Rules for the priest"
+original = "Rubricae"
+lang = "la"
+group = "The whole book"
+
+[[uses.parts]]
+id = "book"
+name = "The altar book"
+group = "The whole book"
+
+# ---- The dioceses of France, 1489
+
+[[events]]
+use = "france"
+id = "1489"
+title = "An early Missal of Angers"
+stages = ["france-2026-12:angers-1489"]
+
+# ---- The dioceses of France, 1489-troyes
+
+[[events]]
+use = "france"
+id = "1489-troyes"
+title = "An early Missal of Troyes"
+stages = ["france-2026-12:troyes-1489"]
+
+# ---- The dioceses of France, 1490
+
+[[events]]
+use = "france"
+id = "1490"
+title = "The Missal of Toulouse"
+stages = ["french-dioceses-b-batch4:toulouse-1490"]
+
+# ---- The dioceses of France, 1493
+
+[[events]]
+use = "france"
+id = "1493"
+title = "The Missal of Autun"
+stages = ["french-dioceses-a-batch4:autun-1493"]
+
+# ---- The dioceses of France, 1495
+
+[[events]]
+use = "france"
+id = "1495"
+title = "The Missal of Rouen"
+stages = ["french-local-round2-rouen:book"]
+
+# ---- The dioceses of France, 1500
+
+[[events]]
+use = "france"
+id = "1500"
+title = "The Missal of Sées"
+stages = ["french-dioceses-b-batch4:sees-1500"]
+
+# ---- The dioceses of France, 1511
+
+[[events]]
+use = "france"
+id = "1511"
+title = "The Missal of Nîmes"
+stages = ["french-dioceses-b-batch4:nimes-1511"]
+
+# ---- The dioceses of France, 1519
+
+[[events]]
+use = "france"
+id = "1519"
+title = "The Missal of Orléans"
+stages = ["france-2026-12:orleans-1519"]
+
+# ---- The dioceses of France, 1524
+
+[[events]]
+use = "france"
+id = "1524"
+title = "The Missal of Coutances"
+stages = ["france-2026-12:coutances-1524"]
+
+# ---- The dioceses of France, 1532
+
+[[events]]
+use = "france"
+id = "1532"
+title = "The Missal of Auxerre"
+stages = ["france-2026-12:auxerre-1532"]
+
+# ---- The dioceses of France, 1580
+
+[[events]]
+use = "france"
+id = "1580"
+title = "The high court of Paris and the king’s name"
+stages = ["france-2026-12:parlement-1580"]
+
+# ---- The dioceses of France, 1581
+
+[[events]]
+use = "france"
+id = "1581"
+title = "The council of Rouen"
+stages = ["france-2026-12:rouen-1581"]
+
+# ---- The dioceses of France, 1583
+
+[[events]]
+use = "france"
+id = "1583"
+title = "The council of Bordeaux"
+stages = ["france-2026-12:bordeaux-1583"]
+
+# ---- The dioceses of France, 1583-reims
+
+[[events]]
+use = "france"
+id = "1583-reims"
+title = "The council of Reims"
+stages = ["france-2026-12:reims-1583"]
+
+# ---- The dioceses of France, 1583-tours
+
+[[events]]
+use = "france"
+id = "1583-tours"
+title = "The council of Tours"
+stages = ["france-2026-12:tours-1583"]
+
+# ---- The dioceses of France, 1584
+
+[[events]]
+use = "france"
+id = "1584"
+title = "The council of Bourges"
+stages = ["france-2026-12:bourges-1584"]
+
+# ---- The dioceses of France, 1585
+
+[[events]]
+use = "france"
+id = "1585"
+title = "The council of Aix"
+stages = ["france-2026-12:aix-1585"]
+
+# ---- The dioceses of France, 1696
+
+[[events]]
+use = "france"
+id = "1696"
+title = "A new Missal of Orléans"
+stages = ["france-2026-12:orleans-1696"]
+
+# ---- The dioceses of France, 1698
+
+[[events]]
+use = "france"
+id = "1698"
+title = "The bishop of Sées forbids the loud Canon"
+stages = ["france-2026-12:sees-1698"]
+
+# ---- The dioceses of France, 1709
+
+[[events]]
+use = "france"
+id = "1709"
+title = "The new Missal of Meaux"
+stages = ["french-dioceses-b-batch4:meaux-1709"]
+
+# ---- The dioceses of France, 1710
+
+[[events]]
+use = "france"
+id = "1710"
+title = "The Missal of Meaux is corrected"
+stages = ["france-2026-12:meaux-1710"]
+
+# ---- The dioceses of France, 1715
+
+[[events]]
+use = "france"
+id = "1715"
+title = "A new Missal of Sens"
+stages = ["france-2026-12:sens-1715"]
+
+# ---- The dioceses of France, 1718
+
+[[events]]
+use = "france"
+id = "1718"
+title = "A traveller at Auxerre"
+stages = ["france-2026-12:auxerre-1718"]
+
+# ---- The dioceses of France, 1718-sens
+
+[[events]]
+use = "france"
+id = "1718-sens"
+title = "A traveller at Sens"
+stages = ["france-2026-12:sens-1718"]
+
+# ---- The dioceses of France, 1718-tours
+
+[[events]]
+use = "france"
+id = "1718-tours"
+title = "A traveller at Tours"
+stages = ["france-2026-12:tours-1718"]
+
+# ---- The dioceses of France, 1736
+
+[[events]]
+use = "france"
+id = "1736"
+title = "The new Missal of Troyes"
+stages = ["french-dioceses-b-batch4:troyes-1736"]
+
+# ---- The dioceses of France, 1737
+
+[[events]]
+use = "france"
+id = "1737"
+title = "Archbishop Languet forbids the Missal of Troyes"
+stages = ["france-2026-12:sens-1737"]
+
+# ---- The dioceses of France, 1738
+
+[[events]]
+use = "france"
+id = "1738"
+title = "Troyes takes back part of its Missal"
+stages = ["france-2026-12:troyes-1738"]
+
+# ---- The dioceses of France, 1738-auxerre
+
+[[events]]
+use = "france"
+id = "1738-auxerre"
+title = "A new Missal of Auxerre"
+stages = ["france-2026-12:auxerre-1737"]
+
+# ---- The dioceses of France, 1738-paris
+
+[[events]]
+use = "france"
+id = "1738-paris"
+title = "Many dioceses take the Missal of Paris"
+stages = ["france-2026-12:paris-missal-count"]
+
+# ---- The dioceses of France, 1745
+
+[[events]]
+use = "france"
+id = "1745"
+title = "A Missal of Soissons again"
+stages = ["french-dioceses-b-batch4:soissons-1745"]
+
+# ---- The dioceses of France, 1750
+
+[[events]]
+use = "france"
+id = "1750"
+title = "A new Missal of Toul"
+stages = ["western-originals-batch3:toul-1750"]
+
+# ---- The dioceses of France, 1752
+
+[[events]]
+use = "france"
+id = "1752"
+title = "A new Missal of Amiens"
+stages = ["french-dioceses-a-batch4:amiens-1752"]
+
+# ---- The dioceses of France, 1766
+
+[[events]]
+use = "france"
+id = "1766"
+title = "A new Missal of Besançon"
+stages = ["france-2026-12:besancon-1766"]
+
+# ---- The dioceses of France, 1767
+
+[[events]]
+use = "france"
+id = "1767"
+title = "A new Missal of Poitiers"
+stages = ["france-2026-12:poitiers-1767"]
+
+# ---- The dioceses of France, 1774
+
+[[events]]
+use = "france"
+id = "1774"
+title = "A new Missal of Toulouse"
+stages = ["french-dioceses-b-batch4:toulouse-1774"]
+
+# ---- The dioceses of France, 1774-orleans
+
+[[events]]
+use = "france"
+id = "1774-orleans"
+title = "A new Missal of Orléans"
+stages = ["france-2026-12:orleans-1774"]
+
+# ---- The dioceses of France, 1774-papoul
+
+[[events]]
+use = "france"
+id = "1774-papoul"
+title = "Saint-Papoul follows Toulouse"
+stages = ["french-dioceses-b-batch4:saint-papoul-1774"]
+
+# ---- The dioceses of France, 1782
+
+[[events]]
+use = "france"
+id = "1782"
+title = "One Missal for the province of Vienne"
+stages = ["french-dioceses-b-batch4:vienne-1782"]
+
+# ---- The dioceses of France, 1789
+
+[[events]]
+use = "france"
+id = "1789"
+title = "The prefaces of Paris have spread"
+stages = ["france-2026-12:paris-prefaces-1789"]
+
+# ---- The dioceses of France, 1802
+
+[[events]]
+use = "france"
+id = "1802"
+title = "The law asks for one liturgy"
+stages = ["france-2026-12:law-1802"]
+
+# ---- The dioceses of France, 1802-feasts
+
+[[events]]
+use = "france"
+id = "1802-feasts"
+title = "Fewer holy days"
+stages = ["france-2026-12:feasts-1802"]
+
+# ---- The dioceses of France, 1802-montpellier
+
+[[events]]
+use = "france"
+id = "1802-montpellier"
+title = "Five calendars in one diocese"
+stages = ["france-2026-12:montpellier-1802"]
+
+# ---- The dioceses of France, 1831
+
+[[events]]
+use = "france"
+id = "1831"
+title = "A new Missal of Nîmes"
+stages = ["france-2026-12:nimes-1831"]
+
+# ---- The dioceses of France, 1832
+
+[[events]]
+use = "france"
+id = "1832"
+title = "One Missal for Versailles"
+stages = ["france-2026-12:versailles-1832"]
+
+# ---- The dioceses of France, 1836
+
+[[events]]
+use = "france"
+id = "1836"
+title = "Who uses which Missal in 1836"
+stages = ["france-2026-12:count-1836"]
+
+# ---- The dioceses of France, 1839
+
+[[events]]
+use = "france"
+id = "1839"
+title = "Langres takes the Roman Missal"
+stages = ["france-2026-12:langres-1839"]
+
+# ---- The dioceses of France, 1842
+
+[[events]]
+use = "france"
+id = "1842"
+title = "Pope Gregory XVI answers"
+stages = ["france-2026-12:gregory-1842"]
+
+# ---- The dioceses of France, 1846
+
+[[events]]
+use = "france"
+id = "1846"
+title = "The bishop of Orléans against Guéranger"
+stages = ["france-2026-12:orleans-1846"]
+
+# ---- The dioceses of France, 1847
+
+[[events]]
+use = "france"
+id = "1847"
+title = "Troyes takes the Roman Missal"
+stages = ["france-2026-12:troyes-1847"]
+
+# ---- The dioceses of France, 1848
+
+[[events]]
+use = "france"
+id = "1848"
+title = "Rennes takes the Roman Missal"
+stages = ["france-2026-12:rennes-1848"]
+
+# ---- The dioceses of France, 1850
+
+[[events]]
+use = "france"
+id = "1850"
+title = "Regional councils ask for the Roman Missal"
+stages = ["france-2026-12:councils-1850"]
+
+# ---- The dioceses of France, 1853
+
+[[events]]
+use = "france"
+id = "1853"
+title = "Pope Pius IX is glad"
+stages = ["france-2026-12:pius-1853"]
+
+# ---- The dioceses of France, 1854
+
+[[events]]
+use = "france"
+id = "1854"
+title = "Orléans promises to change"
+stages = ["france-2026-12:orleans-1854"]
+
+# ---- The dioceses of France, 1857
+
+[[events]]
+use = "france"
+id = "1857"
+title = "Soissons keeps some old customs"
+stages = ["france-2026-12:soissons-1857"]
+
+# ---- The dioceses of France, 1862
+
+[[events]]
+use = "france"
+id = "1862"
+title = "Thirteen dioceses are left"
+stages = ["france-2026-12:count-1862"]
+
+# ---- The dioceses of France, 1874
+
+[[events]]
+use = "france"
+id = "1874"
+title = "Besançon takes the Roman Missal"
+stages = ["france-2026-12:besancon-1874"]
+
+# ---- The dioceses of France, 1875
+
+[[events]]
+use = "france"
+id = "1875"
+title = "Orléans takes the Roman Missal"
+stages = ["france-2026-12:orleans-1875"]
+
+# ---- The dioceses of France, 1949
+
+[[events]]
+use = "france"
+id = "1949"
+title = "Prefaces of Strasbourg"
+stages = ["france-2026-12:strasbourg-1949"]
+
+# ---- The dioceses of France, 1957
+
+[[events]]
+use = "france"
+id = "1957"
+title = "Sequences of Nancy"
+stages = ["france-2026-12:nancy-1957"]
+
+# ---- The dioceses of France, 1962
+
+[[events]]
+use = "france"
+id = "1962"
+title = "A supplement for all of France"
+stages = ["france-2026-12:france-1962"]
+
+# ---- The dioceses of France, 1970
+
+[[events]]
+use = "france"
+id = "1970"
+title = "Today"
+stages = ["france-2026-12:today"]
+
+[[changes]]
+use = "france"
+part = "gloria"
+state = "first"
+says = "On feasts of Mary the Gloria has added words in her honour. Missals of Nîmes, Coutances and other dioceses have them too."
+pin = "acb191e3c53a"
+transition = "france-2026-12:micrologus-to-angers"
+change = 0
+
+[[changes]]
+use = "france"
+part = "peace"
+state = "first"
+says = "At Mass for the dead nobody is given the kiss of peace. The Missal of Angers says why: the dead rest in the Lord and have no need of it. That of Poitiers has the same note."
+pin = "178117647e50"
+transition = "france-2026-12:micrologus-to-angers"
+change = 1
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "The Order of Mass closes with a prayer to the Trinity, “Placeat”. The Missal of Angers prints no blessing and no Gospel after it."
+pin = "3c36a66caa66"
+transition = "france-2026-12:micrologus-to-angers"
+change = 2
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "first"
+says = "The Canon, the great prayer of the Mass, prays for the pope, the bishop and the king. Early Missals of Rouen, Sées, Orléans and Poitiers do the same."
+pin = "3d308d7f0baa"
+transition = "france-2026-12:micrologus-to-troyes"
+change = 0
+
+[[changes]]
+use = "france"
+part = "peace"
+state = "first"
+says = "After the Our Father the Missal of Troyes adds a “memorial for peace”: two psalms, a verse asking God to save the king, and four prayers."
+pin = "23516b3f01e1"
+transition = "france-2026-12:micrologus-to-troyes"
+change = 1
+
+[[changes]]
+use = "france"
+part = "peace"
+state = "first"
+says = "The priest at Troyes takes the peace from the consecrated host and passes it on with the words: “Have the bond of peace and love.”"
+pin = "11b9edb0f162"
+transition = "france-2026-12:micrologus-to-troyes"
+change = 2
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "After Mass at Troyes the priest blesses bread for the people. The beginning of John’s Gospel, “In the beginning was the Word”, is read over the bread."
+pin = "cb468b315d87"
+transition = "france-2026-12:micrologus-to-troyes"
+change = 3
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "first"
+says = "In the old Missal of Toulouse every Wednesday and Friday has an Epistle and a Gospel of its own. Many old French Missals had this; the Roman Missal does not."
+pin = "36b6f2c9dad2"
+transition = "france-2026-12:roman-1474-to-toulouse"
+change = 0
+
+[[changes]]
+use = "france"
+part = "raising"
+state = "first"
+says = "On Good Friday the priest at Toulouse lifts the host during the Our Father: up at the words “as in heaven”, down at “on earth”. A historian of the city calls this its own custom."
+pin = "8a1c83fc6e20"
+transition = "france-2026-12:roman-1474-to-toulouse"
+change = 1
+
+[[changes]]
+use = "france"
+part = "gifts"
+state = "first"
+says = "When people bring their gifts to the altar, the priest at Autun tells each of them: “You will receive a hundredfold and possess eternal life.” The words come from the Gospel."
+pin = "5e951ef173e1"
+transition = "france-2026-12:micrologus-to-autun"
+change = 0
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "first"
+says = "Before he receives, the priest may say “Lord, I am not worthy”. The Missal of Rouen notes that only some do so, “out of devotion”."
+pin = "f6ad6296825e"
+transition = "france-2026-12:micrologus-to-rouen"
+change = 0
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "Rouen closes the Mass with a blessing in words of its own: “May the divine majesty and the one Godhead bless us.” No last Gospel follows."
+pin = "10b1e6ab887d"
+transition = "france-2026-12:micrologus-to-rouen"
+change = 1
+
+[[changes]]
+use = "france"
+part = "raising"
+state = "first"
+says = "After the words over the bread, the Missal of Sées tells the priest to kneel and adore the body of Christ, and only then to lift it up."
+pin = "20d710d9a9d9"
+transition = "france-2026-12:micrologus-to-sees"
+change = 0
+
+[[changes]]
+use = "france"
+part = "offertory"
+state = "first"
+says = "The priest at Nîmes offers the bread with one prayer and the cup with another. Many northern French Missals have a single prayer for both."
+pin = "213f6e3e7295"
+transition = "france-2026-12:micrologus-to-nimes"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "first"
+says = "The Canon of Nîmes prays for the pope and the bishop but not for the king, whom many other French Missals of the time name."
+pin = "095e5a0164dd"
+transition = "france-2026-12:micrologus-to-nimes"
+change = 1
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "first"
+says = "When he asks God’s angel to carry the gifts to heaven, the priest at Orléans crosses his hands. A guide to the Roman Mass from the late eleventh century only has him bow."
+pin = "78a2a66a9ecf"
+transition = "france-2026-12:micrologus-to-orleans"
+change = 0
+
+[[changes]]
+use = "france"
+part = "opening"
+state = "first"
+says = "At the foot of the altar the priest confesses his sins. In the Missal of Coutances the people answer him and then make the same confession themselves."
+pin = "5b334b3e5f32"
+transition = "france-2026-12:micrologus-to-coutances"
+change = 0
+
+[[changes]]
+use = "france"
+part = "offertory"
+state = "first"
+says = "At Coutances the priest offers bread and cup together with one prayer to the Trinity. The Missal has another wording of it for Masses for the dead."
+pin = "7bb0aaa2e431"
+transition = "france-2026-12:micrologus-to-coutances"
+change = 1
+
+[[changes]]
+use = "france"
+part = "offertory"
+state = "first"
+says = "The priest at Coutances turns and says: “Pray, brothers and sisters.” The reply is marked as the answer of the people."
+pin = "10d15df432a5"
+transition = "france-2026-12:micrologus-to-coutances"
+change = 2
+
+[[changes]]
+use = "france"
+part = "peace"
+state = "first"
+says = "The priest at Coutances kisses the host and the cup, and passes the kiss on with the words: “Peace to you, brother, and to the holy Church of God.”"
+pin = "5bbd7b4223ce"
+transition = "france-2026-12:micrologus-to-coutances"
+change = 3
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "Near the end the priest at Coutances says Saint Paul’s wish: “The grace of our Lord Jesus Christ … be with us all.” No other blessing and no last Gospel are printed."
+pin = "8c6ef82a8dee"
+transition = "france-2026-12:micrologus-to-coutances"
+change = 4
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "While he takes off his vestments the priest at Auxerre says to himself the texts of a Mass of Mary and the beginning of John’s Gospel. The people hear neither."
+pin = "7037960a61e4"
+transition = "france-2026-12:micrologus-to-auxerre"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "added"
+says = "The high court of Paris forbids printing the Roman Missal unless the Canon names the king. Guéranger saw in this the origin of the custom; Missals of Troyes and Rouen already had it before 1500."
+pin = "8bf04d4ba441"
+transition = "france-2026-12:roman-to-parlement"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "The bishops of Normandy decide to print their own Missals again, after the custom of each diocese but by the rules of Pope Pius V."
+pin = "5f518e61b9ce"
+transition = "france-2026-12:rouen-book-to-council"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The province of Bordeaux gives up its own Missals for the Roman one by Advent 1583. The reason is practical: old copies are few, and correcting them would take too long."
+pin = "50e9743ea454"
+transition = "france-2026-12:roman-to-bordeaux"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "In the province of Reims two canons of each cathedral must look through the Missal, which is then corrected after the Roman one and printed at the diocese’s cost."
+pin = "026812fb27b9"
+transition = "france-2026-12:reims-book-to-council"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "After the council of Tours the dioceses go two ways. Tours, Le Mans and Angers correct their own Missals. Brittany takes the Roman one and adds only its own saints."
+pin = "1d10712afd47"
+transition = "france-2026-12:tours-book-to-council"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "In central France Bourges and Limoges correct their own books. Saint-Flour, Cahors, Rodez and Castres take those of Rome and print their own saints separately."
+pin = "4fe84575b86a"
+transition = "france-2026-12:bourges-book-to-council"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The bishops of Provence order the Roman Missal in every church by 1 January 1586, under pain of excommunication. New books of their own would cost too much."
+pin = "155438dc50f5"
+transition = "france-2026-12:roman-to-aix"
+change = 0
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "added"
+says = "Orléans brings back an old custom lost for about a hundred years: Wednesday and Friday have readings of their own. In a year almost the whole New Testament is read."
+pin = "c9b64f6c936d"
+transition = "france-2026-12:orleans-1519-to-1696"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "rubric"
+says = "Some priests of Sées say the Canon, the great prayer of the Mass, aloud. The bishop forbids it, on pain of suspension: at a low Mass only the priest himself may hear the words."
+pin = "0bd02c6dbe99"
+transition = "france-2026-12:sees-1500-to-1698"
+change = 0
+
+[[changes]]
+use = "france"
+part = "opening"
+state = "removed"
+says = "“Give thanks to the Lord, for he is good”: most French Missals had this verse before the confession. The new Missal of Meaux leaves it out, as those of Paris, Sens and Lyon also do."
+pin = "d19c8b339133"
+transition = "france-2026-12:coutances-to-meaux"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "added"
+says = "The new Missal of Meaux prints “Amen” after the words over the bread and the cup, with a red sign for an answer by the deacon, the server or any of the faithful. To answer, they would have to hear the prayer."
+pin = "548e06846e57"
+transition = "france-2026-12:roman-to-meaux"
+change = 0
+
+[[changes]]
+use = "france"
+part = "gifts"
+state = "moved"
+says = "People again bring their gifts before the priest offers bread and wine, not after. Lebrun, writing soon after, says that Paris, Meaux and Sens brought this order back."
+pin = "9083269d0fe6"
+transition = "france-2026-12:roman-to-meaux"
+change = 1
+
+[[changes]]
+use = "france"
+part = "raising"
+state = "rubric"
+says = "At the end of the Canon the priest at Meaux holds up the cup and the host until the people have answered “Amen”. Lebrun calls this an old custom brought back."
+pin = "af89daa067cd"
+transition = "france-2026-12:roman-to-meaux"
+change = 2
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "removed"
+says = "The bishop of Meaux says that the man who read the proofs put the new “Amens” into the Missal without telling him. They must be taken out of every copy."
+pin = "5d8b9aeda359"
+transition = "france-2026-12:meaux-1709-to-1710"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "rubric"
+says = "A note in the Missal of Meaux had explained “in a low voice” as “without singing”. The bishop strikes it out: the Canon must be said so that the people cannot hear it."
+pin = "dc8b358cfb6d"
+transition = "france-2026-12:meaux-1709-to-1710"
+change = 1
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "first"
+says = "Sens keeps its own readings for Wednesday and Friday. The archbishop says that the diocese has never stopped using them, and gives up only those of other weekdays."
+pin = "35cb4240168d"
+transition = "france-2026-12:roman-to-sens-1715"
+change = 0
+
+[[changes]]
+use = "france"
+part = "peace"
+state = "first"
+says = "After the Our Father at Auxerre the choir sings a psalm, while the priest kneels and prays for peace and for the king. Sens does the same with two psalms."
+pin = "808f3e4e695a"
+transition = "france-2026-12:auxerre-1532-to-1718"
+change = 0
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "At High Mass in Auxerre the priest gives no blessing at the end and does not read the last Gospel, the beginning of John, at the altar."
+pin = "b0862b08e7e8"
+transition = "france-2026-12:auxerre-1532-to-1718"
+change = 1
+
+[[changes]]
+use = "france"
+part = "gloria"
+state = "first"
+says = "On great feasts at Sens verses are sung between the words “Kyrie” and “eleison”. The traveller finds this also at Lyon and Soissons; elsewhere such verses have been dropped."
+pin = "69911b8b2182"
+transition = "france-2026-12:micrologus-to-sens-1718"
+change = 0
+
+[[changes]]
+use = "france"
+part = "offertory"
+state = "first"
+says = "At Sens the deacon holds up the cup with the priest, and both say the prayer over it together."
+pin = "b27071ca37cc"
+transition = "france-2026-12:micrologus-to-sens-1718"
+change = 1
+
+[[changes]]
+use = "france"
+part = "end"
+state = "first"
+says = "A priest at Sens ends High Mass without a blessing. Only the archbishop, when he is there, blesses the people."
+pin = "8d3a67e93949"
+transition = "france-2026-12:micrologus-to-sens-1718"
+change = 2
+
+[[changes]]
+use = "france"
+part = "raising"
+state = "first"
+says = "When the priest at Tours lifts the host and the cup there is no bell, no incense and no song. The song sung at this moment in Paris had been asked for by King Louis XII."
+pin = "48dd4265b7a9"
+transition = "france-2026-12:micrologus-to-tours-1718"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "rubric"
+says = "The Canon is to be said “in a lower voice”. Critics say that this lets the people hear it, against the rule of Rome."
+pin = "edb4914870ac"
+transition = "france-2026-12:troyes-1696-to-1736"
+change = 0
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "removed"
+says = "When the people receive Communion during Mass, the confession before it and “Lord, I am not worthy” are left out."
+pin = "f121416a86fb"
+transition = "france-2026-12:troyes-1696-to-1736"
+change = 1
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "Every song of the Mass now comes from the Bible. Old songs with other words are gone. This stayed when other points of the Missal were taken back."
+pin = "12033a8d89c5"
+transition = "france-2026-12:troyes-1696-to-1736"
+change = 2
+
+[[changes]]
+use = "france"
+part = "rubrics"
+state = "rubric"
+says = "The Missal of Troyes wishes that only cup, plate and host stand on the altar, and no cross or candlesticks. When other points were taken back in 1738, this one stayed."
+pin = "caff2ee9010a"
+transition = "france-2026-12:troyes-1696-to-1736"
+change = 3
+
+[[changes]]
+use = "france"
+part = "rubrics"
+state = "rubric"
+says = "At a sung Mass the priest need no longer read for himself what others sing or read aloud."
+pin = "26d2cf383d35"
+transition = "france-2026-12:troyes-1696-to-1736"
+change = 4
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Archbishop Languet of Sens suspends any priest under him who uses the new Missal of Troyes. He sees in it the ideas of the Jansenists, a strict party that the pope had condemned."
+pin = "b0d0b043830a"
+transition = "france-2026-12:troyes-to-languet"
+change = 0
+
+[[changes]]
+use = "france"
+part = "canon"
+state = "rubric"
+says = "The bishop of Troyes explains that “in a lower voice” means silently. No priest may say the Canon or the prayer over the gifts so that people hear it."
+pin = "9e3878cb70b7"
+transition = "france-2026-12:troyes-1736-to-1738"
+change = 0
+
+[[changes]]
+use = "france"
+part = "communion"
+state = "added"
+says = "The confession and the prayers after it come back before the people’s Communion, also when it is given during Mass."
+pin = "d50d7ed1d59f"
+transition = "france-2026-12:troyes-1736-to-1738"
+change = 1
+
+[[changes]]
+use = "france"
+part = "rubrics"
+state = "rubric"
+says = "At a sung Mass the priest at Troyes must again read for himself, in a low voice, all that the choir and the ministers sing."
+pin = "38485c48839c"
+transition = "france-2026-12:troyes-1736-to-1738"
+change = 2
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "In the new Missal of Auxerre every part of a Mass, from the first song to the last prayer, is chosen to fit the Gospel of the day. Many dioceses follow this plan after 1750."
+pin = "e3799c03f38a"
+transition = "france-2026-12:roman-to-auxerre-1737"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "added"
+says = "Auxerre writes a preface, the song of thanks before the Canon, for the Annunciation. Cahors takes it over in 1760 with small changes, and Paris prints it later."
+pin = "8f52fce2f5e5"
+transition = "france-2026-12:roman-to-auxerre-1737"
+change = 1
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "added"
+says = "By 1789 eighty-nine dioceses had taken over the new prefaces of Paris, among them those for Advent, Holy Thursday, All Saints and the dead. The number comes from a study of 2009."
+pin = "919fdc29c12b"
+transition = "france-2026-12:paris-to-prefaces"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "At least fifty-five dioceses print the Paris Missal of 1738 under their own name. At least twenty-one others write their own on the same plan. The numbers come from a study of 2009."
+pin = "5e839ca20b58"
+transition = "france-2026-12:paris-to-dioceses"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "Hardly any copy of the old Missal of Soissons was left, and the churches used the Roman one. The bishop now prints a Missal of Soissons again."
+pin = "f3a011cbfb51"
+transition = "france-2026-12:soissons-1687-to-1745"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "In the new Missal of Toul only the Canon stays as in the Roman Missal. The first song of each Mass gives a theme, and the rest follows it. Nancy and Saint-Dié used it later."
+pin = "53487fe5c1e1"
+transition = "france-2026-12:roman-to-toul"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "removed"
+says = "The bishop of Amiens drops many Sunday prayers about the power of God’s grace. He feared that people would hear in them the teaching of the Jansenists."
+pin = "3ee330ad0caa"
+transition = "france-2026-12:amiens-1614-to-1752"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "At Besançon all parts of a Mass now teach one thing, taken from the Gospel: to leave one vice or to practise one virtue."
+pin = "a7dd910c61fb"
+transition = "france-2026-12:besancon-1485-to-1766"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "Poitiers prints a list with one theme for every Sunday, and chooses readings and songs to fit it. Laon takes over the list in 1773."
+pin = "a4b41ebb4202"
+transition = "france-2026-12:roman-to-poitiers-1767"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "Most prayers of the day at Poitiers are newly written by one priest, Jacob. They seldom go back to older prayers."
+pin = "624b47fabe47"
+transition = "france-2026-12:roman-to-poitiers-1767"
+change = 1
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "Orléans gets a new Missal. In his letter the bishop repeats, almost word for word, what the bishop of Poitiers had written for his own Missal of 1767."
+pin = "d3e635e8115a"
+transition = "france-2026-12:poitiers-to-orleans"
+change = 0
+
+[[changes]]
+use = "france"
+part = "readings"
+state = "added"
+says = "At Toulouse three weekdays, not two, now have a Gospel of their own. If it cannot be read at Mass, the priest may read it afterwards."
+pin = "90a98078a93b"
+transition = "france-2026-12:toulouse-1490-to-1774"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "added"
+says = "The Missal of Toulouse prints beside each Mass what it wants to teach. It takes these titles from the Missal of Reims of 1770."
+pin = "a39b7d1efe81"
+transition = "france-2026-12:toulouse-1490-to-1774"
+change = 1
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The small diocese of Saint-Papoul prints the Missal of Toulouse, almost unchanged, under its own name. Montauban, Alet and Lombez also follow Toulouse."
+pin = "ccd25dab7cb9"
+transition = "france-2026-12:toulouse-to-saint-papoul"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The archbishop of Vienne gives one Missal to all the dioceses of his province. Grenoble, Valence, Die and Viviers agree to use it."
+pin = "00527422d19b"
+transition = "france-2026-12:vienne-1519-to-1782"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "After the Revolution a law of Napoleon’s government demands one liturgy for all France. Nothing came of it: no such book was ever made."
+pin = "328ccc22aa2a"
+transition = "france-2026-12:roman-to-law-1802"
+change = 0
+
+[[changes]]
+use = "france"
+part = "feasts"
+state = "moved"
+says = "Only Christmas, Ascension, Assumption and All Saints stay holy days on their own date. Epiphany, Corpus Christi, Peter and Paul and the patron saint are kept on Sunday."
+pin = "e69d4b09d34b"
+transition = "france-2026-12:roman-to-feasts-1802"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "first"
+says = "The new diocese of Montpellier is made of five old ones. One part keeps the Paris books, another the Roman, another those of Narbonne. Until 1854 the bishop prints five calendars a year."
+pin = "583197da9022"
+transition = "france-2026-12:law-to-montpellier"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "replaced"
+says = "The new diocese of Nîmes gets a Missal written by its vicar general. The Gospel gives each Mass one theme; Roman Epistles that do not fit it are replaced."
+pin = "13fa17902d94"
+transition = "france-2026-12:nimes-1511-to-1831"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The new diocese of Versailles had seven liturgies. Its bishop makes one Missal for all, mostly after those of Paris and Lyon. He writes some of the texts himself."
+pin = "7052c628617e"
+transition = "france-2026-12:law-to-versailles"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "first"
+says = "In 1836 twelve French cathedrals use the Roman Missal and sixty-seven do not. Among the twelve are Bordeaux, Marseille and Strasbourg."
+pin = "6055124aa179"
+transition = "france-2026-12:dioceses-to-1836"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "Bishop Parisis of Langres orders the Roman Missal for his whole diocese. His parishes came from five old dioceses, and people wondered at the different ways of praying."
+pin = "52968ddb007b"
+transition = "france-2026-12:langres-1520-to-1839"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Pope Gregory XVI is asked about the French Missals. He calls it hard to uproot a custom of long standing, fears quarrels, and gives no order."
+pin = "e9615386e9c6"
+transition = "france-2026-12:count-to-gregory"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Bishop Fayet of Orléans writes against Abbot Guéranger, who calls for the Roman books. Priests who follow the books of their own bishop, he says, are as Catholic as all others."
+pin = "acc10a9a5b3d"
+transition = "france-2026-12:orleans-1774-to-1846"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "Troyes gives up its Missal of 1736 for the Roman one. Pope Pius IX has praised the bishop for preparing the change, and the canons ask that it begin on 29 June."
+pin = "4d7b30a4028a"
+transition = "france-2026-12:troyes-1736-to-1847"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "The whole diocese of Rennes takes the Roman Missal. Seventeen years earlier it had taken that of Paris, as its cathedral had done in 1786."
+pin = "6b798dc1c712"
+transition = "france-2026-12:rennes-1588-to-1848"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Six regional councils of bishops, among them Avignon, Bordeaux and Aix, order the Roman Missal in their dioceses. The council of Paris only wishes for it; others say nothing."
+pin = "4f71417f3b49"
+transition = "france-2026-12:gregory-to-councils"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Pope Pius IX writes to the bishops of France. He is glad that many dioceses have gone back to the Roman books. He sets no date for the others."
+pin = "04530412bd6e"
+transition = "france-2026-12:councils-to-pius"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "rubric"
+says = "Bishop Dupanloup of Orléans tells his priests that the Roman Missal will come and that they should buy no more books of Orléans. He sets no day. Twenty-one years pass."
+pin = "fd5e60c80fce"
+transition = "france-2026-12:orleans-1846-to-1854"
+change = 0
+
+[[changes]]
+use = "france"
+part = "rubrics"
+state = "rubric"
+says = "Every priest of Soissons must follow the Roman ceremonies from Easter 1857. A few old customs of the diocese may stay, with leave from Rome."
+pin = "28d7ee805150"
+transition = "france-2026-12:soissons-1745-to-1857"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "first"
+says = "At the beginning of 1862 thirteen dioceses have not yet gone over to the Roman Missal, among them Paris, Lyon, Chartres, Orléans and Besançon."
+pin = "bce118b49a3e"
+transition = "france-2026-12:councils-to-1862"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "Besançon is one of the very last dioceses to take the Roman Missal. A priest who had pressed for it years before had been sent away."
+pin = "6f1c2085d949"
+transition = "france-2026-12:besancon-1766-to-1874"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "From Advent 1875 Orléans must use the Roman Missal. A critic of the bishop wrote in 1876 that the diocese had won “the last place” on the list. No later one was found."
+pin = "62f3afe8b541"
+transition = "france-2026-12:orleans-1854-to-1875"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "first"
+says = "The diocese of Strasbourg uses the Roman Missal with prefaces of its own: for the dedication of a church, for patron saints, and for Saint Arbogast and other bishops of Alsace."
+pin = "a792dd8fb164"
+transition = "france-2026-12:roman-to-strasbourg"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "first"
+says = "Nancy has long poems of its own, called sequences, to be sung before the Gospel on eighteen feasts. The priest may leave them out."
+pin = "18637727fce0"
+transition = "france-2026-12:toul-1750-to-nancy"
+change = 0
+
+[[changes]]
+use = "france"
+part = "texts"
+state = "added"
+says = "Prefaces from the old French Missals come into a supplement to the Roman Missal for all of France. That of Paris for the dead had been in the Roman Missal since 1919."
+pin = "6386af48e72b"
+transition = "france-2026-12:prefaces-to-1962"
+change = 0
+
+[[changes]]
+use = "france"
+part = "book"
+state = "replaced"
+says = "French dioceses use the Roman Missal in French. Each may have a supplement with Masses for its own saints; Nantes, Marseille, Saint-Dié and Paris have printed one."
+pin = "0cbe0e97a3a4"
+transition = "france-2026-12:france-1962-to-today"
 change = 0
 
 # ============================================================================
@@ -21410,7 +22813,7 @@ parts = ["book", "order", "mass", "liturgy", "who", "where"]
 id = "feasts"
 title = "Feasts and the calendar"
 about = "Feasts that come, move and go, and the prayers of the day."
-parts = ["feasts", "calendar", "collect", "prayers", "muenster/season"]
+parts = ["feasts", "calendar", "collect", "prayers", "muenster/season", "france/texts"]
 
 [[themes]]
 id = "holy-week"
@@ -22023,4 +23426,66 @@ theme = "consecration"
 steps = [
   { at = "roman/1502.canon", says = "On ships" },
   { at = "local-forms/1555.people", says = "In some villages" },
+]
+
+[[stories]]
+id = "amen-in-red"
+title = "May the people hear the Canon?"
+one_sentence = "In 1709 a printed “Amen” at Meaux set off a quarrel, for the people can only answer what they hear; three bishops forbade the loud Canon."
+certainty = "The mandates of Sées, Meaux and Troyes were read in the books that print them. The Missals of Meaux and Troyes were not seen. How many priests said the Canon aloud is not known; Lebrun says that their number grew daily."
+steps = [
+  { at = "france/1698.canon" },
+  { at = "france/1709.canon" },
+  { at = "france/1710.canon", says = "The bishop of Meaux says that the man" },
+  { at = "france/1710.canon", says = "A note in the Missal of Meaux" },
+  { at = "france/1736.canon" },
+  { at = "france/1737.book" },
+  { at = "france/1738.canon" },
+]
+
+[[stories]]
+id = "france-to-rome-and-back"
+title = "France and the Roman Missal, there and back"
+one_sentence = "After 1570 some dioceses took the Roman Missal and others corrected their own; most had new Missals in the eighteenth century, and between 1839 and 1875 they went over to Rome."
+certainty = "The decrees and lists were read in later books, most of them by friends of the return to Rome. A study of 2009 gives the numbers for the Paris Missal. That Orléans was the last is said by a writer of 1876; no later diocese was found."
+steps = [
+  { at = "france/1581.book" },
+  { at = "france/1583.book" },
+  { at = "france/1585.book" },
+  { at = "france/1738-paris.book" },
+  { at = "france/1802.book" },
+  { at = "france/1836.book" },
+  { at = "france/1839.book" },
+  { at = "france/1842.book" },
+  { at = "france/1850.book" },
+  { at = "france/1862.book" },
+  { at = "france/1874.book" },
+  { at = "france/1875.book" },
+]
+
+[[stories]]
+id = "weekday-readings-france"
+title = "Wednesday and Friday have their own readings"
+one_sentence = "Old French Missals gave Wednesdays and Fridays an Epistle and a Gospel of their own; dioceses that took the Roman Missal lost them, and the new Missals brought them back."
+certainty = "Fontaine shows the return in most of the new Missals. The readings of 1490 are described by Salvan. The lists of readings were not compared with one another."
+steps = [
+  { at = "france/1490.readings" },
+  { at = "paris/1685.readings", says = "Wednesdays and Fridays have" },
+  { at = "france/1696.readings" },
+  { at = "france/1715.readings" },
+  { at = "france/1774.readings" },
+]
+
+[[stories]]
+id = "one-mass-one-lesson"
+title = "One Mass, one lesson"
+one_sentence = "From about 1738 the new French Missals choose readings, songs and prayers so that each Mass teaches one thing."
+certainty = "The bishops say so in their letters, which Fontaine prints in part. How far each Missal carried the plan out was not checked."
+steps = [
+  { at = "france/1738-auxerre.texts", says = "In the new Missal of Auxerre" },
+  { at = "france/1750.texts" },
+  { at = "france/1766.texts" },
+  { at = "france/1767.texts", says = "Poitiers prints a list" },
+  { at = "france/1774.texts" },
+  { at = "france/1831.texts" },
 ]
