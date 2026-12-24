@@ -3146,6 +3146,54 @@ inspection_status = "inspected"
 inspection = "The Latin text was read whole."
 checked_on = "2026-12-23"
 
+[[sources]]
+id = "byzantine-small-swainson1884"
+title = "C. A. Swainson, The Greek Liturgies chiefly from Original Authorities, Cambridge 1884"
+url = "https://archive.org/details/greekliturgies00swai"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. v–vi and 100–143."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "byzantine-small-goar1647"
+title = "Jacques Goar, Εὐχολόγιον sive Rituale Graecorum, Paris 1647"
+url = "https://iiif.onb.ac.at/presentation/ABO/Z222431800/manifest"
+inspection_status = "inspected"
+inspection = "Read on the page images: pp. 60–62, 69 and 76–82."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "byzantine-small-venice1745"
+title = "Εὐχολόγιον, Nikolaos Saros, Venice 1745"
+url = "https://iiif.onb.ac.at/presentation/ABO/Z157660106/manifest"
+inspection_status = "inspected"
+inspection = "Read on the page images: pp. 24–53."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "byzantine-small-rome1754"
+title = "Εὐχολόγιον, Propaganda Press, Rome 1754"
+url = "https://iiif.onb.ac.at/presentation/ABO/Z157749701/manifest"
+inspection_status = "inspected"
+inspection = "Read on the page images: the preface and pp. 23–62."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "byzantine-small-dobos2020"
+title = "A. Dobos, “Historical Specimens of the Hungarian Liturgy”, in: The Light of Thy Countenance, Debrecen 2020"
+url = "https://real.mtak.hu/123090/1/dobos_orcad_agol_2.pdf"
+inspection_status = "inspected"
+inspection = "Read in full in English, in the text of the PDF."
+checked_on = "2026-12-23"
+
+[[sources]]
+id = "byzantine-small-declercq1952"
+title = "C. de Clercq, Histoire des conciles XI/2: Conciles des Orientaux catholiques, 1850–1949, Paris 1952"
+url = "https://archive.org/details/histoiredesconci112hefele"
+inspection_status = "inspected"
+inspection = "Read in the text layer: pp. 950–960 and 969–978."
+checked_on = "2026-12-23"
+
 [[entities]]
 id = "pre-tridentine-roman-curial-tradition"
 kind = "textual-tradition"
@@ -5238,6 +5286,78 @@ basis = "No. VII of the letter Trans Oceanum."
 limitations = "The leave was for thirty years."
 evidence = [
   { source_id = "missions-trans-oceanum", locus = "no. VII" },
+]
+
+[[entities]]
+id = "byzantine-small-venice-1745"
+kind = "textual-tradition"
+label = "The Greek service book of Nikolaos Saros, Venice 1745"
+scope = "The Liturgy of Saint John Chrysostom in a Venetian book for Greek churches."
+family = "Byzantine"
+basis = "Read on the page images."
+limitations = "One edition out of many; most of its buyers were Orthodox."
+evidence = [
+  { source_id = "byzantine-small-venice1745", locus = "pp. 24–53" },
+]
+
+[[entities]]
+id = "byzantine-small-goar-1647"
+kind = "textual-tradition"
+label = "Goar’s edition of the Greek service book, Paris 1647"
+scope = "The Liturgy of Saint John Chrysostom in a scholar’s edition."
+family = "Byzantine"
+basis = "Read on the page images at some places."
+limitations = "Not an altar book. He says that he follows a Venetian book of 1638."
+evidence = [
+  { source_id = "byzantine-small-goar1647", locus = "pp. 60–62, 69 and 76–82" },
+]
+
+[[entities]]
+id = "byzantine-small-moscow-1658"
+kind = "textual-tradition"
+label = "The Moscow priest’s book of 1658"
+scope = "The fifth edition of the book of Patriarch Nikon."
+family = "Byzantine"
+basis = "Known from the study of András Dobos."
+limitations = "The book was not opened."
+evidence = [
+  { source_id = "byzantine-small-dobos2020", locus = "p. 392" },
+]
+
+[[entities]]
+id = "byzantine-small-kritsfalusi-1795"
+kind = "textual-tradition"
+label = "The Hungarian Liturgy of György Kritsfalusi, 1795"
+scope = "The first full Hungarian text of the Liturgy of Saint John Chrysostom."
+family = "Byzantine"
+basis = "Known from the study of András Dobos."
+limitations = "The manuscript was not opened."
+evidence = [
+  { source_id = "byzantine-small-dobos2020", locus = "p. 392" },
+]
+
+[[entities]]
+id = "byzantine-small-petrograd-1917"
+kind = "textual-tradition"
+label = "Synod of the Russian Catholics, 1917"
+scope = "Sixty-eight canons, some of them on the Liturgy."
+family = "Byzantine"
+basis = "Known from de Clercq’s summary."
+limitations = "A set of rules, not a service book. The acts were not opened."
+evidence = [
+  { source_id = "byzantine-small-declercq1952", locus = "pp. 950–954" },
+]
+
+[[entities]]
+id = "byzantine-small-lviv-exarchs-1940"
+kind = "textual-tradition"
+label = "Council of the four exarchs, Lviv 1940"
+scope = "A hundred canons, some of them on the Liturgy."
+family = "Byzantine"
+basis = "Known from de Clercq’s summary."
+limitations = "A set of rules, not a service book. The acts were not opened."
+evidence = [
+  { source_id = "byzantine-small-declercq1952", locus = "pp. 969–976" },
 ]
 
 [[relationships]]
@@ -8817,6 +8937,76 @@ basis = "The letter of 1897 names that of Benedict XIV of 26 August 1748 as its 
 limitations = "What was in use in America between the two is not shown."
 evidence = [
   { source_id = "missions-trans-oceanum", locus = "no. VII" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "byzantine-small-1526-to-goar"
+kind = "shared-text"
+label = "Goar’s text still agrees with the first printed Greek Liturgy"
+from = "eucharistic-books:entity:eastern-origins-doucas-1526"
+to = "eucharistic-books:entity:byzantine-small-goar-1647"
+certainty = "sourced"
+scope = "Places in the preparation, the litany after the Gospel, the words of Christ, the hot water and the naming of the living."
+basis = "At the places read the book of 1526 and Goar’s book of 1647 say the same."
+limitations = "Only these places were compared. That Goar used the book of 1526 is not shown."
+evidence = [
+  { source_id = "byzantine-small-swainson1884", locus = "pp. 105–107, 118, 129, 133 and 137" },
+  { source_id = "byzantine-small-goar1647", locus = "pp. 60–62, 69 and 76–82" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "byzantine-small-venice-1745-to-rome-1754"
+kind = "shared-text"
+label = "The Roman Greek book of 1754 has the order of the Venetian books of its day"
+from = "eucharistic-books:entity:byzantine-small-venice-1745"
+to = "eastern:byz-greek-1754"
+certainty = "attributed"
+scope = "The preparation, the entrance with the gifts and Communion in the Liturgy of Saint John Chrysostom."
+basis = "At the places where the Venetian book of 1745 differs from the books of 1526 and 1647, the Roman book of 1754 mostly goes with the Venetian one."
+limitations = "Two books are alike; that Rome worked from this very edition is not shown. In the words of Christ and in the prayers for the dead the Roman book goes its own way."
+evidence = [
+  { source_id = "byzantine-small-venice1745", locus = "pp. 24–52" },
+  { source_id = "byzantine-small-rome1754", locus = "pp. 23–62" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "byzantine-small-moscow-1658-to-kritsfalusi"
+kind = "reception"
+label = "The first Hungarian Liturgy follows a book from Moscow"
+from = "eucharistic-books:entity:byzantine-small-moscow-1658"
+to = "eucharistic-books:entity:byzantine-small-kritsfalusi-1795"
+certainty = "attributed"
+scope = "The whole Liturgy of Saint John Chrysostom."
+basis = "Dobos finds the hot water, three Easter hymns after Communion and an answer of the people that point to the Moscow edition of 1658."
+limitations = "His judgement from the contents; the translator does not name his model."
+evidence = [
+  { source_id = "byzantine-small-dobos2020", locus = "p. 392" },
+]
+comparison_ids = []
+git_ancestry = false
+text_inheritance = false
+
+[[relationships]]
+id = "byzantine-small-petrograd-1917-to-lviv-1940"
+kind = "borrowing"
+label = "The council of 1940 takes over the Russian statutes of 1917"
+from = "eucharistic-books:entity:byzantine-small-petrograd-1917"
+to = "eucharistic-books:entity:byzantine-small-lviv-exarchs-1940"
+certainty = "sourced"
+scope = "Rules on the rite, on Latin customs, on Communion and on the singing of the people."
+basis = "Canon 39 of 1940 approves the statutes of 1917 and holds them up as a model. De Clercq shows canon by canon which ones are repeated."
+limitations = "Known from de Clercq’s summary, not from the acts."
+evidence = [
+  { source_id = "byzantine-small-declercq1952", locus = "pp. 969–975" },
 ]
 comparison_ids = []
 git_ancestry = false

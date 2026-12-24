@@ -4332,9 +4332,9 @@ id = "greek"
 title = "Greek, printed at Rome"
 called = "the Divine Liturgy in the Greek books of Rome"
 group = "Byzantine"
-about = "The Liturgy of Saint John Chrysostom in Greek: how it grew at Constantinople, the oldest manuscript we have read, and the books printed at Rome."
+about = "The Liturgy of Saint John Chrysostom in Greek: how it grew at Constantinople, the oldest manuscript we have read, a book printed at Venice, and the books printed at Rome."
 open = "1873.saints"
-traditions = ["byzantine-roman-greek", "eastern-local-round2:roman-greek", "greek-italo-local-reception:athens", "byzantine-depth-2026-12:patristic-byzantine", "byzantine-greek-manuscript-witnesses"]
+traditions = ["byzantine-roman-greek", "eastern-local-round2:roman-greek", "greek-italo-local-reception:athens", "byzantine-depth-2026-12:patristic-byzantine", "byzantine-greek-manuscript-witnesses", "byzantine-small-2026-12:venice-greek"]
 texts = "byzantine-greek"
 
 [[uses.parts]]
@@ -4463,6 +4463,7 @@ id = "1754"
 title = "The revised Euchologion"
 acts = ["eastern-liturgies/greek-rome-1754"]
 texts = ["byzantine-greek/1754"]
+stages = ["byzantine-stages:greek1754"]
 
 # ---- Greek, printed at Rome, 1873
 
@@ -4848,6 +4849,210 @@ state = "added"
 says = "The rule book of Philotheos is printed with the Liturgies."
 pin = "0050bbee751b"
 transition = "eastern-origins-2026-12:byz-philotheos-to-print"
+change = 0
+
+# ---- Greek, printed at Rome, 1745
+
+[[events]]
+use = "greek"
+id = "1745"
+title = "A Greek book from Venice"
+stages = ["byzantine-small-2026-12:greek-venice-1745"]
+
+# ---- Greek, printed at Rome, 1756
+
+[[events]]
+use = "greek"
+id = "1756"
+title = "Benedict XIV explains the new book"
+stages = ["byzantine-depth-2026-12:greek-ex-quo-primum-1756"]
+
+# ---- Greek, printed at Rome, 1947
+
+[[events]]
+use = "greek"
+id = "1947"
+title = "How the Greek Catholics celebrate"
+stages = ["byzantine-small-2026-12:greek-use-1947"]
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "moved"
+says = "The small piece of bread for the Mother of God lies to the right of the Lamb, the large piece, with a psalm verse: “The queen stood at your right”. In the Roman book of 1526 it lies to the left. When Greek books changed this is not known."
+pin = "04ad646b9e14"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "added"
+says = "Nine small pieces of bread now stand for the saints, in three rows. The book of 1526 has one piece for all of them."
+pin = "7eee42376da1"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "added"
+says = "Before the holy doors and the icons priest and deacon now say a set of prayers, among them “Open to us the door of mercy”. In 1526 they bowed three times and said one prayer."
+pin = "db178d9da56b"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 2
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "added"
+says = "The deacon too sets out small pieces of bread for the living and the dead whom he wishes to remember. The book of 1526 speaks only of the priest."
+pin = "b4c35cb88d7a"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 3
+
+[[changes]]
+use = "greek"
+part = "readings"
+state = "removed"
+says = "The litany after the Gospel no longer has a petition for the rulers and their victory. Other prayers for the rulers stay in the book."
+pin = "0c38ec45f7bf"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 4
+
+[[changes]]
+use = "greek"
+part = "entrances"
+state = "replaced"
+says = "When they come in with the gifts, deacon and priest wish each other: “May the Lord God remember your priesthood in his kingdom”. In 1526 the words here are “Blessed is he who comes in the name of the Lord”."
+pin = "8fb34c2ec8e8"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 5
+
+[[changes]]
+use = "greek"
+part = "institution"
+state = "removed"
+says = "The book of 1526 tells the priest to lift his right hand and bless the bread and the cup at the words of Christ. This book leaves that out. It says only that the deacon points to them with his stole."
+pin = "3db7d5675708"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 6
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "reworded"
+says = "The deacon pours into the chalice as much hot water as is enough, in the form of a cross. In 1526 he poured it three times."
+pin = "faf418067a2e"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 7
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "removed"
+says = "The priest drinks three times from the chalice without a word. In 1526 he said: “In the name of the Father” at the first sip, “and of the Son” at the second, “and of the Holy Spirit” at the third."
+pin = "aa29a67d030c"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 8
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "reworded"
+says = "The people are called to Communion with the words “With fear of God, faith and love draw near”. The book of 1526 does not have the word “faith”; a manuscript of the 11th century has it."
+pin = "1cffdac2e6b5"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 9
+
+[[changes]]
+use = "greek"
+part = "communion"
+state = "moved"
+says = "The priest now says his thanksgiving before the people are called to the chalice. In 1526 he said it after they had been called and blessed."
+pin = "ce20da5d5a8d"
+transition = "byzantine-small-2026-12:greek-1526-to-venice-1745"
+change = 10
+
+[[changes]]
+use = "greek"
+part = "institution"
+state = "added"
+says = "The words of Christ stand in capital letters, and the choir’s “Amen” is printed after them. The Venetian book of 1745 has neither."
+pin = "cc3c66beb78b"
+transition = "byzantine-small-2026-12:greek-venice-1745-to-rome-1754"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "departed"
+state = "added"
+says = "The book prints words for naming the living and the dead inside the great prayer. The Venetian book of 1745 leaves them out; the Roman book of 1526 had them."
+pin = "ddf07f7b3877"
+transition = "byzantine-small-2026-12:greek-venice-1745-to-rome-1754"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "rubric"
+says = "A note is set beside the deacon’s naming of patriarch, metropolitan or bishop: he is named only if he is in communion with the Church of Old Rome."
+pin = "9ce8f6cf62ab"
+transition = "byzantine-small-2026-12:greek-venice-1745-to-rome-1754"
+change = 2
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "rubric"
+says = "The preface tells the priest to name the pope of Rome first. The prayers themselves do not name him."
+pin = "8de1d1c0a431"
+transition = "byzantine-small-2026-12:greek-venice-1745-to-rome-1754"
+change = 3
+
+[[changes]]
+use = "greek"
+part = "living"
+state = "rubric"
+says = "Benedict XIV explains why the prayers of the Greek book do not name the pope. In 1746 his advisers chose another way: the preface tells the priest to name him first, and a note in the margin points to it."
+pin = "db3d6d8e191b"
+transition = "byzantine-small-2026-12:greek-1754-explained-1756"
+change = 0
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "rubric"
+says = "The prayers for the ruler and his army stay in the Liturgy, but they are not to be said at the preparation of the gifts."
+pin = "2128a5a7ad39"
+transition = "byzantine-small-2026-12:greek-1754-explained-1756"
+change = 1
+
+[[changes]]
+use = "greek"
+part = "preparation"
+state = "rubric"
+says = "Some wanted the deacon’s own pieces of bread struck out of the book, as an addition of the separated Greeks. Rome decides to change nothing."
+pin = "062af612a2bb"
+transition = "byzantine-small-2026-12:greek-1754-explained-1756"
+change = 2
+
+[[changes]]
+use = "greek"
+part = "entrances"
+state = "rubric"
+says = "The people bow and kneel when the bread and wine are carried in, and some take them for the Body and Blood of Christ. Rome changes nothing in the rite; the priests are to teach that the gifts are not yet consecrated."
+pin = "5ac2d6ac8513"
+transition = "byzantine-small-2026-12:greek-1754-explained-1756"
+change = 3
+
+[[changes]]
+use = "greek"
+part = "directions"
+state = "first"
+says = "The Catholics of the Byzantine rite in Greece and Turkey follow the custom of Constantinople, in church Greek, and add nothing from the Latin rite. So a handbook of 1947 says."
+pin = "20514714bce3"
+transition = "byzantine-small-2026-12:greek-1873-to-use-1947"
 change = 0
 
 # ============================================================================
@@ -5846,8 +6051,33 @@ name = "Language and translation"
 group = "The whole book"
 
 [[uses.parts]]
+id = "songs"
+name = "Singing of the people"
+group = "The whole book"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions to the clergy"
+group = "The whole book"
+
+[[uses.parts]]
+id = "preparation"
+name = "Preparation of the gifts"
+group = "Before the Liturgy"
+
+[[uses.parts]]
+id = "readings"
+name = "Readings"
+group = "Word and offering"
+
+[[uses.parts]]
 id = "ruler"
 name = "Prayers for the king and the country"
+group = "Word and offering"
+
+[[uses.parts]]
+id = "naming"
+name = "Naming of the bishop"
 group = "Word and offering"
 
 [[uses.parts]]
@@ -5859,6 +6089,11 @@ group = "Word and offering"
 id = "anaphora"
 name = "Anaphora"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
 
 [[uses.parts]]
 id = "feasts"
@@ -6072,6 +6307,267 @@ pin = "5d72d8ec8a9e"
 transition = "eastern-local-2026-12:hungarian-1920-to-council-1965"
 change = 1
 
+# ---- Hungarian, 1550
+
+[[events]]
+use = "hungarian"
+id = "1550"
+title = "A handwritten book from the old eparchy"
+stages = ["byzantine-small-2026-12:mukachevo-euchologion-16c"]
+
+# ---- Hungarian, 1748
+
+[[events]]
+use = "hungarian"
+id = "1748"
+title = "A Latin bishop finds fault"
+stages = ["byzantine-small-2026-12:mukachevo-visit-1748"]
+
+# ---- Hungarian, 1798
+
+[[events]]
+use = "hungarian"
+id = "1798"
+title = "The people are to learn to sing"
+stages = ["byzantine-small-2026-12:mukachevo-circular-1798"]
+
+# ---- Hungarian, 1843
+
+[[events]]
+use = "hungarian"
+id = "1843"
+title = "Bishop Popovics writes to his priests"
+stages = ["byzantine-small-2026-12:mukachevo-popovics-1843"]
+
+# ---- Hungarian, 1922
+
+[[events]]
+use = "hungarian"
+id = "1922"
+title = "A cardinal proposes Church Slavonic"
+stages = ["byzantine-small-2026-12:hungarian-slavonic-proposal"]
+
+# ---- Hungarian, 1924
+
+[[events]]
+use = "hungarian"
+id = "1924"
+title = "Slavonic around Miskolc"
+stages = ["byzantine-small-2026-12:hungarian-miskolc-1924"]
+
+# ---- Hungarian, 1925
+
+[[events]]
+use = "hungarian"
+id = "1925"
+title = "A Hungarian Gospel book for the altar"
+stages = ["byzantine-small-2026-12:hungarian-gospel-1925"]
+
+# ---- Hungarian, 1954
+
+[[events]]
+use = "hungarian"
+id = "1954"
+title = "An order and a hymn book"
+stages = ["eastern-expansion-2026-11:hungarian-dudas-rubrics-1954", "byzantine-small-2026-12:hungarian-hymnbook-1954"]
+
+# ---- Hungarian, 2017
+
+[[events]]
+use = "hungarian"
+id = "2017"
+title = "New Gospel texts on trial"
+stages = ["byzantine-small-2026-12:hungarian-gospel-2017"]
+
+[[changes]]
+use = "hungarian"
+part = "preparation"
+state = "first"
+says = "A handwritten book from the region of Mukachevo follows the rule book of Patriarch Philotheos in its older form: the remembrances begin with the Holy Cross, and the deacon may set out pieces of bread after the priest. At this time the region was still Orthodox."
+pin = "03456c91f4b5"
+transition = "byzantine-small-2026-12:philotheos-to-mukachevo-book"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "anaphora"
+state = "first"
+says = "The hymn of the third hour stands before the calling down of the Spirit. The printed Slavonic books of the same family do not have it there."
+pin = "9f49e8e8ca62"
+transition = "byzantine-small-2026-12:philotheos-to-mukachevo-book"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "communion"
+state = "first"
+says = "The priests pour a few drops of hot water into the chalice with the words “The fervour of faith, full of the Holy Spirit”. The Latin bishop of Eger is puzzled by it."
+pin = "04cc324d7529"
+transition = "byzantine-small-2026-12:mukachevo-to-visit-1748"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "communion"
+state = "rubric"
+says = "Babies receive Communion, chiefly in the county of Szatmár. The Latin bishop forbids it. His written rules for the Greek Catholics are never published, because Empress Maria Theresa stops them."
+pin = "d56fbd661b77"
+transition = "byzantine-small-2026-12:mukachevo-to-visit-1748"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "naming"
+state = "first"
+says = "The priests do not name the Latin bishop of Eger in the Liturgy. He counts it as a fault, since Rome had confirmed in 1718 that they stood under him."
+pin = "e9a88825a2a1"
+transition = "byzantine-small-2026-12:mukachevo-to-visit-1748"
+change = 2
+
+[[changes]]
+use = "hungarian"
+part = "communion"
+state = "first"
+says = "The first Hungarian text has the hot water in the chalice, and three Easter hymns that the priest says silently after Communion. The hymns point to a book from Moscow, and the hot water rules out a Catholic one, says the study used here."
+pin = "8840e51ce9f0"
+transition = "byzantine-small-2026-12:primer-1770-to-kritsfalusi-1795"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "songs"
+state = "rubric"
+says = "Bishop András Bacsinszky orders priests and cantors to teach the people to sing together, the young of school age first. The papers of the time do not bear out the idea that the people had always sung, says the study used here."
+pin = "065a951ac3d5"
+transition = "byzantine-small-2026-12:synod-1773-to-circular-1798"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "readings"
+state = "rubric"
+says = "Bishop Vazul Popovics allows the priest to read the Gospel in Hungarian, and no other part of the Liturgy. Singing in Hungarian is not forbidden."
+pin = "a18e8f624bc5"
+transition = "byzantine-small-2026-12:circular-1798-to-popovics"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "directions"
+state = "rubric"
+says = "Bishop Popovics urges his priests to celebrate the Liturgy every day. A study sees Latin influence in this and says that the priests took it to heart."
+pin = "071f1b6c8e7a"
+transition = "byzantine-small-2026-12:circular-1798-to-popovics"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "songs"
+state = "added"
+says = "This is the first Hungarian collection made so that the people can sing the Liturgy. The prayer book of 1825 was meant chiefly for private use. A Slavonic book of the same kind comes out only later, in 1864 or 1866."
+pin = "0a1a76481edf"
+transition = "byzantine-small-2026-12:prayerbook-1825-to-roskovics-singing"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "readings"
+state = "added"
+says = "The Epistles and Gospels of Sundays and feasts are printed in Hungarian in 1882, “for school and private use”; they are read in church all the same. The text comes from a Catholic Bible translated from the Latin."
+pin = "108955a29e68"
+transition = "byzantine-small-2026-12:roskovics-1862-to-books-1882"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "directions"
+state = "first"
+says = "The priest’s book of 1882 has texts for a Liturgy offered for a special intention. This thought came from Latin theology; an Orthodox book of Kyiv was the first to print such texts, in 1639."
+pin = "d8b2e4272b08"
+transition = "byzantine-small-2026-12:roskovics-1862-to-books-1882"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "directions"
+state = "first"
+says = "Priests who hold to Slavonic complain that parishes with Hungarian “mutilate” the Liturgy: they leave out litanies and put in Catholic hymns."
+pin = "0eaade3e0998"
+transition = "byzantine-small-2026-12:roskovics-1862-to-books-1882"
+change = 2
+
+[[changes]]
+use = "hungarian"
+part = "directions"
+state = "rubric"
+says = "The duty to use Greek is to begin only after three years, so that the priests can learn it. Until then they may go on in Church Slavonic or Romanian, but not in Hungarian."
+pin = "439e05ae0b84"
+transition = "byzantine-small-2026-12:ban-1896-to-greek-1912"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "anaphora"
+state = "replaced"
+says = "In the end Rome’s order has one result only: the priests say the anaphora, or a part of it, in Greek."
+pin = "4bf7db249c41"
+transition = "byzantine-small-2026-12:ban-1896-to-greek-1912"
+change = 1
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "rubric"
+says = "Greek has not taken root. Cardinal Marini proposes that the pope prescribe Church Slavonic instead. Hungary’s bishops and government object, and nothing comes of it."
+pin = "67a9d3cba8a0"
+transition = "byzantine-small-2026-12:greek-1912-to-slavonic-proposal"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "language"
+state = "first"
+says = "In the new district of Miskolc most places still pray in Church Slavonic. Later some parishes ask for Hungarian; Archbishop Antal Papp holds to Slavonic."
+pin = "db16edd7e977"
+transition = "byzantine-small-2026-12:greek-1912-to-miskolc-1924"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "readings"
+state = "added"
+says = "A Hungarian Gospel book for the altar is printed at Nyíregyháza, and every parish must help to pay for it. A bishop of Mukachevo had answered an earlier request that only Rome could allow such a book."
+pin = "a86a13c95c55"
+transition = "byzantine-small-2026-12:liturgikon-1920-to-gospel-1925"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "directions"
+state = "rubric"
+says = "Bishop Miklós Dudás has the order of the Liturgy written down as it is in use. He wants to stop further cuts; it is not a reform, says the study used here."
+pin = "dc1575f613bf"
+transition = "byzantine-small-2026-12:extract-1949-to-order-1954"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "songs"
+state = "added"
+says = "The new hymn book keeps the old texts. New are only a few prayers taken from the Roman rite and an office for the feast of the Immaculate Conception."
+pin = "db2fb8d9b3e3"
+transition = "byzantine-small-2026-12:liturgikon-1920-to-hymnbook-1954"
+change = 0
+
+[[changes]]
+use = "hungarian"
+part = "readings"
+state = "rubric"
+says = "Rome approves new Hungarian Gospel texts on trial. They slowly take the place of the book of 1925, whose language had long been out of date."
+pin = "cb6ac94fe2b1"
+transition = "byzantine-small-2026-12:gospel-1925-to-2017"
+change = 0
+
 # ============================================================================
 # Slovak
 # ============================================================================
@@ -6081,13 +6577,18 @@ id = "slovak"
 title = "Slovak"
 called = "the Divine Liturgy of the Slovak Greek Catholics"
 group = "Byzantine"
-about = "The Liturgy of the Greek Catholics of Slovakia, in Slovak and in Church Slavonic. A much shortened book of 1986 gave way in 1998 to a full and exact translation."
+about = "The Liturgy of the Greek Catholics of Slovakia, in Slovak and in Church Slavonic. A booklet of 1933 was the first to give the people the Slovak text. A much shortened altar book of 1986 gave way in 1998 to a full and exact translation."
 open = "1986.anaphora"
 traditions = ["byzantine-depth-2026-12:slovak-presov"]
 
 [[uses.parts]]
 id = "language"
 name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "Singing of the people"
 group = "The whole book"
 
 [[uses.parts]]
@@ -6129,6 +6630,11 @@ group = "Communion"
 [[uses.parts]]
 id = "directions"
 name = "Directions to the clergy"
+group = "The whole book"
+
+[[uses.parts]]
+id = "feasts"
+name = "Feasts"
 group = "The whole book"
 
 # ---- Slovak, 1773
@@ -6307,6 +6813,178 @@ says = "From 1 October 2022 new directions replace those of 1997. The prayers st
 pin = "346e4478f75e"
 transition = "eastern-local-2026-12:slovak-1998-to-rules-2022"
 change = 0
+
+# ---- Slovak, 1927
+
+[[events]]
+use = "slovak"
+id = "1927"
+title = "A synod at Prešov"
+stages = ["byzantine-small-2026-12:slovak-presov-synod-1927"]
+
+# ---- Slovak, 1933
+
+[[events]]
+use = "slovak"
+id = "1933"
+title = "The Liturgy is printed in Slovak for the people"
+stages = ["byzantine-small-2026-12:slovak-spisak-1933"]
+
+# ---- Slovak, 1942
+
+[[events]]
+use = "slovak"
+id = "1942"
+title = "A Slovak prayer book with hymns"
+stages = ["byzantine-small-2026-12:slovak-chvalme-boha-1942"]
+
+# ---- Slovak, 1969
+
+[[events]]
+use = "slovak"
+id = "1969"
+title = "Fewer feasts of obligation"
+stages = ["byzantine-small-2026-12:slovak-feasts-1969"]
+
+# ---- Slovak, 1971
+
+[[events]]
+use = "slovak"
+id = "1971"
+title = "How to receive Communion"
+stages = ["byzantine-small-2026-12:slovak-circular-1971"]
+
+# ---- Slovak, 1972
+
+[[events]]
+use = "slovak"
+id = "1972"
+title = "A handbook describes the Liturgy"
+stages = ["byzantine-small-2026-12:slovak-handbook-1972"]
+
+# ---- Slovak, 2006
+
+[[events]]
+use = "slovak"
+id = "2006"
+title = "A Czech text is approved"
+stages = ["byzantine-small-2026-12:czech-chrysostom-2006"]
+
+# ---- Slovak, 2025
+
+[[events]]
+use = "slovak"
+id = "2025"
+title = "Feasts of Latin origin"
+stages = ["byzantine-small-2026-12:slovak-calendar-2025"]
+
+[[changes]]
+use = "slovak"
+part = "readings"
+state = "rubric"
+says = "The synod of Prešov orders the parish clergy never to leave out the sermon on Sundays and feasts."
+pin = "cf84ec0c04d0"
+transition = "byzantine-small-2026-12:synod-1773-to-presov-1927"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "language"
+state = "first"
+says = "The first Slovak translation of the Liturgy is printed, by Pavol Spišák, parish priest of Vernár. It is a booklet for the people, not an altar book, and has the Church Slavonic text beside it."
+pin = "9e422829be7b"
+transition = "byzantine-small-2026-12:synod-1773-to-spisak-1933"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "language"
+state = "rubric"
+says = "Bishop Pavel Gojdič approves a prayer book with the Liturgy in Slovak. A study calls it the first Slovak translation approved by the Church. It is a book for the people, not for the altar."
+pin = "902824c9a1c7"
+transition = "byzantine-small-2026-12:spisak-1933-to-chvalme-1942"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "songs"
+state = "added"
+says = "The prayer book has an appendix of Slovak hymns; the booklet of 1933 had none. Slovak Greek Catholics took many hymns from Roman Catholic hymn books. Village churches still sing some of them during Communion."
+pin = "20deda00f6e4"
+transition = "byzantine-small-2026-12:spisak-1933-to-chvalme-1942"
+change = 1
+
+[[changes]]
+use = "slovak"
+part = "feasts"
+state = "rubric"
+says = "After a Roman decree of 1969 twelve feasts are days on which people must go to the Liturgy. On all other feasts it is only recommended."
+pin = "e820c1be5488"
+transition = "byzantine-small-2026-12:synod-1773-to-feasts-1969"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "communion"
+state = "rubric"
+says = "Priests are to teach the people how to receive: lift the head, open the mouth, and neither close it nor move until they feel the Communion in the mouth. So it is worthy, quick and clean, says the handbook."
+pin = "d681ea2f6816"
+transition = "byzantine-small-2026-12:presov-1927-to-circular-1971"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "directions"
+state = "first"
+says = "A handbook says that after the Second Vatican Council the altar should be a plain wooden table, and that the priest celebrates facing the people. The wall of icons still belongs to the church."
+pin = "cd06d0db1a9a"
+transition = "byzantine-small-2026-12:circular-1971-to-handbook-1972"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "readings"
+state = "first"
+says = "The priest always reads the Gospel at the ambo, turned to the people."
+pin = "6383cc5a66f7"
+transition = "byzantine-small-2026-12:circular-1971-to-handbook-1972"
+change = 1
+
+[[changes]]
+use = "slovak"
+part = "creed"
+state = "first"
+says = "The priest lifts the large veil above his head at the Creed and holds it there until the Creed ends."
+pin = "5bd445aaa421"
+transition = "byzantine-small-2026-12:circular-1971-to-handbook-1972"
+change = 2
+
+[[changes]]
+use = "slovak"
+part = "language"
+state = "rubric"
+says = "Rome approves a renewed Czech text of the Liturgy for the Greek Catholics of the Czech Republic."
+pin = "2b287e971c16"
+transition = "byzantine-small-2026-12:slovak-1997-to-czech-2006"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "feasts"
+state = "moved"
+says = "The bishops move the feast of Christ the King back to the last Sunday of October. On the Roman date of 1969, in November, it often fell on the feast of the Entry of Mary into the Temple."
+pin = "d8bbd8073bf6"
+transition = "byzantine-small-2026-12:feasts-1969-to-calendar-2025"
+change = 0
+
+[[changes]]
+use = "slovak"
+part = "feasts"
+state = "first"
+says = "Two other feasts of Latin origin stand in the calendar: the worship of the Body and Blood of Christ, and the Sacred Heart under the name “Jesus Christ, lover of mankind”."
+pin = "8e9ef256a12a"
+transition = "byzantine-small-2026-12:feasts-1969-to-calendar-2025"
+change = 1
 
 # ============================================================================
 # Ruthenian in America
@@ -6551,13 +7229,18 @@ id = "krizevci"
 title = "Croatia and Serbia"
 called = "the Divine Liturgy of the Greek Catholics of Križevci"
 group = "Byzantine"
-about = "The Liturgy of the Greek Catholics of Croatia, Slovenia and Serbia, in Church Slavonic, Croatian and Slovene. The Ruthenians of Serbia have had their own diocese since 2018; we have found no record of the books they use."
+about = "The Liturgy of the Greek Catholics of Croatia, Slovenia and Serbia, in Church Slavonic, Croatian and Slovene. The Ruthenians of Serbia have had their own diocese since 2018. They pray in their own written language, says a study of 2024; we have found no record of the books they use."
 open = "2022.antiphons"
 traditions = ["eastern-expansion-2026-11:croatia-serbia-krizevci"]
 
 [[uses.parts]]
 id = "language"
 name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "songs"
+name = "Singing of the people"
 group = "The whole book"
 
 [[uses.parts]]
@@ -6681,6 +7364,57 @@ state = "added"
 says = "The antiphons for Sundays, feasts and weekdays are printed in full. The book of 1965 had cut some and left out those of Sunday."
 pin = "cb99221515b8"
 transition = "eastern-expansion-2026-11:krizevci-slovenian1965-to-2022"
+change = 0
+
+# ---- Croatia and Serbia, 1781
+
+[[events]]
+use = "krizevci"
+id = "1781"
+title = "Parishes without cantors"
+stages = ["byzantine-small-2026-12:krizevci-missions-1781"]
+
+# ---- Croatia and Serbia, 1947
+
+[[events]]
+use = "krizevci"
+id = "1947"
+title = "How the diocese celebrates"
+stages = ["byzantine-small-2026-12:krizevci-use-1947"]
+
+# ---- Croatia and Serbia, 2024
+
+[[events]]
+use = "krizevci"
+id = "2024"
+title = "The language of Vojvodina"
+stages = ["byzantine-small-2026-12:krizevci-vojvodina-2024"]
+
+[[changes]]
+use = "krizevci"
+part = "songs"
+state = "first"
+says = "New parishes in the border district of Varaždin have no cantors, so the Liturgy cannot be sung in the solemn form the people know. The bishop asks for cantors; an official commission puts it off."
+pin = "4c8f2e37a81f"
+transition = "byzantine-small-2026-12:synod-1773-to-krizevci-1781"
+change = 0
+
+[[changes]]
+use = "krizevci"
+part = "language"
+state = "first"
+says = "All the peoples of the diocese share one language in the Liturgy, Church Slavonic. The rite, on the whole, is kept very pure. So a handbook of 1947 says."
+pin = "0dfcbf08e723"
+transition = "byzantine-small-2026-12:krizevci-1933-to-1947"
+change = 0
+
+[[changes]]
+use = "krizevci"
+part = "language"
+state = "first"
+says = "The Greek Catholics of Vojvodina pray in their own written language in church, says a Slovak study of 2024. It grew out of a dialect of eastern Slovakia and has been written since 1923. When it came into the Liturgy the study does not say."
+pin = "d8b3e3c132fa"
+transition = "byzantine-small-2026-12:krizevci-1970-to-vojvodina-2024"
 change = 0
 
 # ============================================================================
@@ -6951,6 +7685,11 @@ name = "Language and translation"
 group = "The whole book"
 
 [[uses.parts]]
+id = "songs"
+name = "Singing of the people"
+group = "The whole book"
+
+[[uses.parts]]
 id = "preparation"
 name = "Preparation of the gifts"
 original = "Proskomedia"
@@ -6965,6 +7704,11 @@ group = "Word and offering"
 id = "anaphora"
 name = "Anaphora"
 group = "Eucharistic Prayer"
+
+[[uses.parts]]
+id = "communion"
+name = "Communion"
+group = "Communion"
 
 [[uses.parts]]
 id = "feasts"
@@ -7071,6 +7815,164 @@ pin = "853d481aa95f"
 transition = "eastern-local-2026-12:russian-slavonic-to-russian-2013"
 change = 0
 
+# ---- Russian, 1906
+
+[[events]]
+use = "russian"
+id = "1906"
+title = "A Catholic church at Saint Petersburg"
+stages = ["byzantine-small-2026-12:russian-petersburg-1906"]
+
+# ---- Russian, 1930
+
+[[events]]
+use = "russian"
+id = "1930"
+title = "Russian priests meet at Rome"
+stages = ["byzantine-small-2026-12:russian-assembly-1930"]
+
+# ---- Russian, council-1940
+
+[[events]]
+use = "russian"
+id = "council-1940"
+title = "Four exarchs meet at Lviv"
+stages = ["byzantine-small-2026-12:russian-exarchs-1940"]
+
+# ---- Russian, 1947
+
+[[events]]
+use = "russian"
+id = "1947"
+title = "How Russian Catholics celebrate"
+stages = ["byzantine-small-2026-12:russian-use-1947"]
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "first"
+says = "A group of Russian Catholics opens a church at Saint Petersburg and gives up nothing of its Russian customs. After seven years the government closes it."
+pin = "f6c5383f0d04"
+transition = "byzantine-small-2026-12:russian-books-to-petersburg-1906"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "rubric"
+says = "The synod accepts none of the customs that other united Churches took from the Latins, unless Rome expressly decides otherwise."
+pin = "db23d70e51e0"
+transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "feasts"
+state = "rubric"
+says = "The people may go on honouring the saints long loved in Russia, but these saints get no feast in the Liturgy until Rome has decided. All saints of the Catholic Church are accepted, Saint Josaphat by name."
+pin = "5442f9a6da88"
+transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
+change = 1
+
+[[changes]]
+use = "russian"
+part = "communion"
+state = "rubric"
+says = "A child is to receive Baptism, Confirmation and Communion together."
+pin = "954a742f57a2"
+transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
+change = 2
+
+[[changes]]
+use = "russian"
+part = "communion"
+state = "rubric"
+says = "Eastern Catholics may receive Communion in Latin churches, and Latins in Eastern ones."
+pin = "2492e0eaa6c6"
+transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
+change = 3
+
+[[changes]]
+use = "russian"
+part = "songs"
+state = "rubric"
+says = "The priests are to train the people to take an active part in the services and in the singing."
+pin = "4fe4c9bf0fed"
+transition = "byzantine-small-2026-12:petersburg-1906-to-petrograd-1917"
+change = 4
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "rubric"
+says = "Russian priests meeting at Rome resolve that every change of the services towards the Latin rite is to be rejected. In private prayer Latin devotions remain allowed."
+pin = "3b40f1f8e5ec"
+transition = "byzantine-small-2026-12:petrograd-1917-to-assembly-1930"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "songs"
+state = "rubric"
+says = "Every church is to have a choir and, if possible, a deacon of its own."
+pin = "0238d4a90bdd"
+transition = "byzantine-small-2026-12:petrograd-1917-to-assembly-1930"
+change = 1
+
+[[changes]]
+use = "russian"
+part = "communion"
+state = "rubric"
+says = "The people are to be urged to receive Communion in each of the four fasts of the year, or at least in Great Lent."
+pin = "cf7381451660"
+transition = "byzantine-small-2026-12:petrograd-1917-to-assembly-1930"
+change = 2
+
+[[changes]]
+use = "russian"
+part = "pope"
+state = "rubric"
+says = "A parish that joins Rome may keep all its rites. But the pope must be named where the Holy Synod or the Orthodox patriarch was named before."
+pin = "1fb90eff4255"
+transition = "byzantine-small-2026-12:assembly-1930-to-exarchs-1940"
+change = 0
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "rubric"
+says = "The books of the Russian Holy Synod and local customs may stay in use. Old Believers may keep their books from before the reform of Patriarch Nikon."
+pin = "d02f98a350f2"
+transition = "byzantine-small-2026-12:assembly-1930-to-exarchs-1940"
+change = 1
+
+[[changes]]
+use = "russian"
+part = "feasts"
+state = "rubric"
+says = "No feasts of Latin saints are to be brought into public worship for now. Pictures of saints long honoured by the Orthodox may stay in churches that join Rome."
+pin = "65f54764fbc3"
+transition = "byzantine-small-2026-12:assembly-1930-to-exarchs-1940"
+change = 2
+
+[[changes]]
+use = "russian"
+part = "songs"
+state = "rubric"
+says = "The people are to be taught to sing the answers in the services."
+pin = "489bab6b6b2a"
+transition = "byzantine-small-2026-12:assembly-1930-to-exarchs-1940"
+change = 3
+
+[[changes]]
+use = "russian"
+part = "directions"
+state = "first"
+says = "The Russian Catholics keep strictly to the books of the Russian Holy Synod and take care not to mix rites. So a handbook of 1947 says."
+pin = "2ec1c20b8e16"
+transition = "byzantine-small-2026-12:vulgata-1942-to-use-1947"
+change = 0
+
 # ============================================================================
 # Bulgarian
 # ============================================================================
@@ -7080,13 +7982,18 @@ id = "bulgarian"
 title = "Bulgarian"
 called = "the Divine Liturgy of the Bulgarian Greek Catholics"
 group = "Byzantine"
-about = "The Liturgy of the Greek Catholics of Bulgaria. At the end of 1860 they asked to join Rome and to keep their language and their Liturgy; the pope gave them a bishop in 1861. We do not know when they began to pray in modern Bulgarian, or who allowed it."
+about = "The Liturgy of the Greek Catholics of Bulgaria. At the end of 1860 they asked to join Rome and to keep their language and their Liturgy; the pope gave them a bishop in 1861. From 1907 a prayer book gave the people the Liturgy in Bulgarian beside the Church Slavonic. We do not know when the priests began to pray in modern Bulgarian, or who allowed it."
 open = "1985.language"
 traditions = ["eastern-local-round2:bulgarian"]
 
 [[uses.parts]]
 id = "language"
 name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "directions"
+name = "Directions to the clergy"
 group = "The whole book"
 
 # ---- Bulgarian, 1912
@@ -7121,6 +8028,57 @@ state = "replaced"
 says = "A full book for the priest is printed in Bulgarian. It has the Liturgies of Saint John Chrysostom and Saint Basil, and that of the Presanctified for Lent."
 pin = "11ca6ddf5f0f"
 transition = "eastern-thin-2026-12:bg-1912-to-1985"
+change = 0
+
+# ---- Bulgarian, 1862
+
+[[events]]
+use = "bulgarian"
+id = "1862"
+title = "The Slavonic Liturgy at Constantinople"
+stages = ["byzantine-small-2026-12:bulgarian-galata-1862"]
+
+# ---- Bulgarian, 1907
+
+[[events]]
+use = "bulgarian"
+id = "1907"
+title = "A prayer book in Bulgarian"
+stages = ["byzantine-small-2026-12:bulgarian-prayerbook-1907"]
+
+# ---- Bulgarian, 1947
+
+[[events]]
+use = "bulgarian"
+id = "1947"
+title = "How the Bulgarian Catholics celebrate"
+stages = ["byzantine-small-2026-12:bulgarian-use-1947"]
+
+[[changes]]
+use = "bulgarian"
+part = "language"
+state = "first"
+says = "In the united church of Galata at Constantinople the Liturgy is in Church Slavonic. Austria has sent service books. The Latin priest who leads the Bulgarians will not change to their rite; a Polish priest does and serves the church."
+pin = "f01e59e697f8"
+transition = "byzantine-small-2026-12:request-1860-to-galata-1862"
+change = 0
+
+[[changes]]
+use = "bulgarian"
+part = "language"
+state = "added"
+says = "A prayer book gives the people the Liturgy in Bulgarian beside the Church Slavonic. The reviewer calls it the first of its kind for Bulgarian Catholics."
+pin = "bf3071a98186"
+transition = "byzantine-small-2026-12:galata-1862-to-prayerbook-1907"
+change = 0
+
+[[changes]]
+use = "bulgarian"
+part = "directions"
+state = "first"
+says = "The Bulgarian Catholics avoid innovations and still keep the old Julian calendar. They sing adapted Greek melodies or Russian music for several voices. So a handbook of 1947 says."
+pin = "9e4a7baea777"
+transition = "byzantine-small-2026-12:slavonic-1912-to-use-1947"
 change = 0
 
 # ============================================================================
@@ -7222,6 +8180,23 @@ state = "added"
 transition = "eastern-thin-2026-12:al-greek-to-booklet"
 change = 0
 
+# ---- Albanian, 1628
+
+[[events]]
+use = "albanian"
+id = "1628"
+title = "Catholics on the coast of Himara"
+stages = ["byzantine-small-2026-12:albanian-himara-1628"]
+
+[[changes]]
+use = "albanian"
+part = "liturgy"
+state = "first"
+says = "On the coast of Himara there are Catholics who keep the Byzantine rite. Basilian monks from Sicily serve them for a time. The mission breaks down in 1765."
+pin = "fb3fad9813b7"
+transition = "byzantine-small-2026-12:clement-creed-to-himara"
+change = 0
+
 # ============================================================================
 # Belarusian
 # ============================================================================
@@ -7270,6 +8245,131 @@ says = "The Liturgy is said in Belarusian, not in Church Slavonic. The priest, w
 pin = "e80169d9c2d2"
 transition = "eastern-thin-2026-12:by-suprasl-to-1990"
 change = 1
+
+# ---- Belarusian, 1940
+
+[[events]]
+use = "belarusian"
+id = "1940"
+title = "A rule on Belarusian"
+stages = ["byzantine-small-2026-12:belarusian-exarchate-1940"]
+
+# ---- Belarusian, 1945
+
+[[events]]
+use = "belarusian"
+id = "1945"
+title = "No parishes"
+stages = ["byzantine-small-2026-12:belarusian-dispersed-1945"]
+
+[[changes]]
+use = "belarusian"
+part = "language"
+state = "rubric"
+says = "A council of the four exarchs for the lands under Soviet rule decides: a parish that prays in Belarusian may keep it when it joins Rome."
+pin = "c457d512eb38"
+transition = "byzantine-small-2026-12:suprasl-to-exarchate-1940"
+change = 0
+
+[[changes]]
+use = "belarusian"
+part = "liturgy"
+state = "removed"
+says = "From 1945 to 1990 there is no Greek Catholic parish in Belarus. The faithful are scattered; now and then a secret priest from Ukraine comes to them."
+pin = "cc372a3e9190"
+transition = "byzantine-small-2026-12:exarchate-1940-to-dispersed-1945"
+change = 0
+
+# ============================================================================
+# Georgian
+# ============================================================================
+
+[[uses]]
+id = "georgian"
+title = "Georgian"
+called = "the Divine Liturgy of the Georgian Catholics of the Byzantine rite"
+group = "Byzantine"
+about = "A small group of Catholics in Georgia prayed the Byzantine Liturgy in their own language until 1848. Later a community of Georgian priests at Constantinople kept a part of it. They never were a Church of their own, and we have not found one of their books."
+open = "1848.liturgy"
+traditions = ["eastern-expansion-2026-11:georgian-byzantine"]
+
+[[uses.parts]]
+id = "language"
+name = "Language and translation"
+group = "The whole book"
+
+[[uses.parts]]
+id = "liturgy"
+name = "Which Liturgy, and where"
+group = "The whole book"
+
+# ---- Georgian, 1848
+
+[[events]]
+use = "georgian"
+id = "1848"
+title = "The Byzantine rite is forbidden"
+stages = ["byzantine-small-2026-12:georgian-latin-1848"]
+
+# ---- Georgian, 1861
+
+[[events]]
+use = "georgian"
+id = "1861"
+title = "Georgian priests at Constantinople"
+stages = ["byzantine-small-2026-12:georgian-congregation-1861"]
+
+# ---- Georgian, 1914
+
+[[events]]
+use = "georgian"
+id = "1914"
+title = "The priests say the Latin Mass"
+stages = ["byzantine-small-2026-12:georgian-1914"]
+
+# ---- Georgian, 1947
+
+[[events]]
+use = "georgian"
+id = "1947"
+title = "A few hundred people"
+stages = ["byzantine-small-2026-12:georgian-1947"]
+
+[[changes]]
+use = "georgian"
+part = "liturgy"
+state = "removed"
+says = "Some Georgian Catholics had kept the Byzantine Liturgy in Georgian. Under an agreement of the pope and the tsar they come under a Latin bishop. The Byzantine rite is forbidden to Catholics there, and they must go to Latin churches."
+pin = "da49038053d1"
+transition = "byzantine-small-2026-12:georgian-rite-forbidden-1848"
+change = 0
+
+[[changes]]
+use = "georgian"
+part = "liturgy"
+state = "first"
+says = "Georgian priests at Constantinople celebrate in the Latin, the Armenian or the Georgian form of the Byzantine rite, according to the people they serve. Father Peter Carischiaranti founded their community in 1861."
+pin = "d5867a85fd7e"
+transition = "byzantine-small-2026-12:georgian-1848-to-congregation"
+change = 0
+
+[[changes]]
+use = "georgian"
+part = "liturgy"
+state = "replaced"
+says = "All the Georgian priests at Constantinople but one old man now say the Latin Mass. In everything else they keep the Georgian form of the Byzantine rite. The question is still open at Rome."
+pin = "2832e0dac77b"
+transition = "byzantine-small-2026-12:georgian-congregation-to-1914"
+change = 0
+
+[[changes]]
+use = "georgian"
+part = "language"
+state = "first"
+says = "A few hundred Catholics of the Byzantine rite have the Liturgy in Georgian, says a handbook of 1947. In 1914 another writer knew of only four families."
+pin = "a8b6c9a465ee"
+transition = "byzantine-small-2026-12:georgian-1914-to-1947"
+change = 0
 
 [[set_aside]]
 transition = "romanian-blaj:1807-to-1870-latinizing-revision"
@@ -31936,7 +33036,7 @@ today = "In Bulgarian, from an altar book of 1985. Later books are listed in cat
 name = "Greek Catholic Church of Croatia and Serbia"
 group = "Byzantine"
 at = "krizevci/2018"
-today = "In Croatian since 2018, in Slovene since 2022, and in Church Slavonic. For Serbia we have found no record."
+today = "In Croatian since 2018, in Slovene since 2022, and in Church Slavonic. The Ruthenians of Serbia use their own written language, says a study of 2024; we have found no record of their book."
 
 [[churches]]
 name = "Greek Byzantine Catholic Church"
@@ -33198,6 +34298,23 @@ relationship = "eastern-councils-lviv-1689-to-rome-1911"
 parts = ["armenian/communion"]
 
 # Direction lines in the books of Milan, England and Burchard (archive 0034)
+
+[[connections]]
+relationship = "byzantine-small-1526-to-goar"
+parts = ["greek/preparation", "greek/communion"]
+
+[[connections]]
+relationship = "byzantine-small-venice-1745-to-rome-1754"
+parts = ["greek/preparation", "greek/entrances", "greek/communion"]
+
+[[connections]]
+relationship = "byzantine-small-moscow-1658-to-kritsfalusi"
+parts = ["hungarian/language", "hungarian/communion"]
+
+[[connections]]
+relationship = "byzantine-small-petrograd-1917-to-lviv-1940"
+parts = ["russian/directions", "russian/songs"]
+
 [[directions]]
 book = "ambrosian-biasca-ordo-missae"
 
@@ -35713,14 +36830,16 @@ steps = [
 [[stories]]
 id = "hungarian-language"
 title = "How the Hungarian language came into the Byzantine Liturgy"
-one_sentence = "A teacher made the first full Hungarian text in 1795; Rome forbade the language a century later and asked for Greek in 1912; in 1965 a bishop sang the Liturgy in Hungarian in Saint Peter’s."
+one_sentence = "A teacher made the first full Hungarian text in 1795; Rome forbade the language a century later, asked for Greek in 1912 and thought of Church Slavonic about 1922; in 1965 a bishop sang the Liturgy in Hungarian in Saint Peter’s."
 certainty = "Each step has its own source. We found no Roman decree that approves the Hungarian book."
 steps = [
   { at = "hungarian/1795.language" },
+  { at = "hungarian/1843.readings" },
   { at = "hungarian/1882.language" },
   { at = "hungarian/1896.language" },
   { at = "hungarian/1912.language" },
   { at = "hungarian/1920.anaphora" },
+  { at = "hungarian/1922.language" },
   { at = "hungarian/1965.language" },
 ]
 
@@ -35788,12 +36907,14 @@ steps = [
 [[stories]]
 id = "east-language"
 title = "The Eastern Churches change their language too"
-one_sentence = "The first full Hungarian Liturgy was written in 1795, and only in 1965 did a bishop sing it in Saint Peter’s; English, Ukrainian, Slovak, and Blin in Eritrea came into use after that, and in 2024 the Ukrainians agreed on one new text."
+one_sentence = "The first full Hungarian Liturgy was written in 1795, and only in 1965 did a bishop sing it in Saint Peter’s; people had the Liturgy in Bulgarian in 1907 and in Slovak in 1933; English, Ukrainian, a Slovak altar book, and Blin in Eritrea came after that, and in 2024 the Ukrainians agreed on one new text."
 certainty = "Each step has its own source on the page of its Church. The Churches decided one by one."
 steps = [
   { at = "hungarian/1795.language" },
   { at = "hungarian/1896.language" },
+  { at = "bulgarian/1907.language" },
   { at = "hungarian/1912.language" },
+  { at = "slovak/1933.language" },
   { at = "hungarian/1965.language" },
   { at = "pittsburgh/1965.language" },
   { at = "ruthenian/1965.language" },
@@ -36014,7 +37135,9 @@ steps = [
   { at = "coptic/cairo.bread" },
   { at = "coptic/cairo.communion" },
   { at = "armenian/1911.directions", says = "Everywhere the priest" },
+  { at = "russian/1917.directions", says = "The synod accepts" },
   { at = "geez/1937.directions" },
+  { at = "hungarian/1954.songs" },
   { at = "pittsburgh/2007.directions", says = "The people are no longer" },
 ]
 
@@ -36075,6 +37198,7 @@ steps = [
   { at = "ruthenian/1692.entrances", says = "The pope is named" },
   { at = "romanian/1700.naming" },
   { at = "melkite/saifi.naming" },
+  { at = "greek/1754.living", says = "The preface tells" },
   { at = "italo-albanian/1742.names" },
   { at = "romanian/1756.naming" },
   { at = "pittsburgh/1773.pope" },
@@ -36084,6 +37208,7 @@ steps = [
   { at = "syriac/1881.naming" },
   { at = "coptic/cairo.naming" },
   { at = "malankara/1930.naming" },
+  { at = "russian/council-1940.pope" },
   { at = "russian/1940.pope" },
   { at = "greek/1950.living" },
 ]
@@ -36500,14 +37625,17 @@ steps = [
 id = "hot-water-east"
 title = "Hot water in the chalice goes out and comes back"
 one_sentence = "Greeks pour a little hot water into the consecrated wine; Catholic books and bishops gave it up from the 1690s, Rome defended it among the Melkites, and by 1942 it was back in the Ruthenian book."
-certainty = "Each step has its own source. Rome judged differently from Church to Church: it told the Melkites to keep the hot water and approved a Ruthenian synod that forbade it."
+certainty = "Each step has its own source. Rome judged differently from Church to Church: it told the Melkites to keep the hot water and approved a Ruthenian synod that forbade it. The Greek book printed at Rome in 1754 kept it, and Hungarian parishes had it in 1748."
 steps = [
   { at = "ruthenian/1692.communion", says = "Hot water is no longer" },
   { at = "melkite/saifi.communion", says = "Euthymios Saifi" },
   { at = "ruthenian/zamosc.communion", says = "Bread with yeast" },
   { at = "melkite/1743.communion" },
+  { at = "greek/1745.communion", says = "The deacon pours" },
+  { at = "hungarian/1748.communion", says = "The priests pour" },
   { at = "maronite/1736.communion", says = "The bread is made" },
   { at = "melkite/1790.communion", says = "Hot water is poured" },
+  { at = "hungarian/1795.communion" },
   { at = "melkite/1806.communion" },
   { at = "melkite/1849.communion", says = "No priest" },
   { at = "ruthenian/1942.communion", says = "Hot water is blessed" },
@@ -36516,7 +37644,7 @@ steps = [
 [[stories]]
 id = "people-receive-east"
 title = "How the people receive, council by council"
-one_sentence = "Babies lose Communion in one Eastern Catholic Church after another, and Maronites and Armenians lose the cup; the Melkites keep both bread and wine."
+one_sentence = "Babies lose Communion in one Eastern Catholic Church after another, and Maronites and Armenians lose the cup; the Melkites keep both bread and wine, and Russian Catholics in 1917 want babies to receive at their Baptism."
 certainty = "The rules are known from the acts or from a historian’s account of them. The Ruthenian bishops themselves wrote that the East had always given Communion to babies. How fast people obeyed is mostly not told."
 steps = [
   { at = "maronite/1580.communion" },
@@ -36525,11 +37653,14 @@ steps = [
   { at = "armenian/1689.communion", says = "At the Armenian Mass" },
   { at = "ruthenian/zamosc.communion", says = "Babies and small" },
   { at = "maronite/1736.communion", says = "Lay people receive" },
+  { at = "hungarian/1748.communion", says = "Babies receive" },
   { at = "melkite/1790.communion", says = "Priests may not" },
   { at = "armenian/chalcedon.communion" },
   { at = "armenian/1911.communion" },
   { at = "melkite/1909.communion", says = "Babies may not" },
   { at = "melkite/1909.communion", says = "People who dislike" },
+  { at = "russian/1917.communion", says = "A child is" },
+  { at = "slovak/1971.communion" },
 ]
 
 [[stories]]
@@ -36843,4 +37974,62 @@ steps = [
   { at = "france/1524.offertory", says = "The priest at Coutances" },
   { at = "italy/1527.offering", says = "The priest turns" },
   { at = "trier/1608.pray" },
+]
+
+[[stories]]
+id = "people-learn-to-sing"
+title = "The people learn to sing the Liturgy"
+one_sentence = "In 1781 new parishes in Croatia had no cantors; from 1798 bishops and synods of Byzantine Catholics wanted the whole people to sing, and hymn books gave them the texts."
+certainty = "The orders show what bishops wanted, not how the people sang. A study of 2020 finds no support for the idea that everyone had always sung in the old eparchy of Mukachevo."
+steps = [
+  { at = "krizevci/1781.songs" },
+  { at = "hungarian/1798.songs" },
+  { at = "hungarian/1862.songs" },
+  { at = "russian/1917.songs" },
+  { at = "russian/council-1940.songs" },
+  { at = "slovak/1942.songs" },
+  { at = "hungarian/1954.songs" },
+]
+
+[[stories]]
+id = "bow-before-consecration"
+title = "May people bow to bread that is not yet consecrated?"
+one_sentence = "Ruthenian bishops in 1720 and Melkite bishops in 1751 forbade people to worship the bread and wine as they are carried to the altar; Benedict XIV told the Greeks in 1756 to leave the custom and teach what it means."
+certainty = "The two synods are known from their acts and the letter of 1756 from an English translation. None of them tells whether people obeyed."
+steps = [
+  { at = "ruthenian/zamosc.entrances" },
+  { at = "melkite/1751.entrances" },
+  { at = "greek/1756.entrances" },
+]
+
+[[stories]]
+id = "peoples-book-first"
+title = "The people get their own language first"
+one_sentence = "The Gospels in Hungarian and the Liturgy in Bulgarian and Slovak were printed for the people decades before the altar books recorded here."
+certainty = "Each book is known from a study, a review or a catalogue. Earlier altar books may have existed that we do not know. In Hungary the book “for school and private use” was read in church as well."
+steps = [
+  { at = "hungarian/1882.readings", says = "The Epistles and Gospels" },
+  { at = "bulgarian/1907.language" },
+  { at = "hungarian/1925.readings" },
+  { at = "slovak/1933.language", says = "The first Slovak" },
+  { at = "slovak/1942.language" },
+  { at = "bulgarian/1985.language" },
+  { at = "slovak/1986.language" },
+]
+
+[[stories]]
+id = "small-pieces-of-bread"
+title = "Small pieces of bread beside the Lamb"
+one_sentence = "Around the Lamb, the large piece of bread, small pieces came to lie for Mary, the saints, the living and the dead; books put them in different places and numbers."
+certainty = "The steps are single books and rules. When between 1526 and 1745 the Greek books changed is not known."
+steps = [
+  { at = "greek/lamb.preparation" },
+  { at = "ruthenian/slavonic-12c.preparation" },
+  { at = "ruthenian/slavonic-13c.preparation" },
+  { at = "greek/1342.preparation" },
+  { at = "hungarian/1550.preparation" },
+  { at = "greek/1745.preparation", says = "The small piece" },
+  { at = "greek/1745.preparation", says = "Nine small" },
+  { at = "greek/1745.preparation", says = "The deacon too" },
+  { at = "greek/1756.preparation", says = "Some wanted" },
 ]
