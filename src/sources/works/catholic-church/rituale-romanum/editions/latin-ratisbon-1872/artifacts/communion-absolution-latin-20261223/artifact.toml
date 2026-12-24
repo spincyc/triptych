@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.communion-absolution-latin-20261223"
+edition_id = "edition.catholic-church.rituale-romanum.latin-ratisbon-1872"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Only Latin printed in the 1872 Pustet Rituale Romanum is transcribed (public domain in the United States by publication date). Faithful transcription adds no authorship and is excluded from Triptych CC BY 4.0."
+provenance = "Read on 2026-12-23 on the page image of the registered 1872 PDF (sha256 b21a0f4517b64ab876310c1f3fa994eb5f776b6aba190f0070bba46b7b912299), artifact PDF page 89. A separate agent transcribed the same passages from the page images without seeing this text, and the words agree. Receipt: workflows/reviews/mass-occasional-parts-second-reading-2026-12-23/receipt.json. No person has reviewed the text."
+retrieved = "2026-12-23"
+sha256 = "f04967fcc671d0ec6243ac4009177a311733545bc89526004a979b57ef6517d7"
+byte_size = 515
+path = "src/sources/works/catholic-church/rituale-romanum/editions/latin-ratisbon-1872/artifacts/communion-absolution-latin-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.catholic-church.rituale-romanum.latin-ratisbon-1872.internet-archive-pdf-b21a0f45"
+transformation = "Join physical wraps and line-end hyphens, and set initials in normal capitals. Keep the printed words, accents, ligatures, pointing and response signs. The red cross, printed in the form of a dagger, is given as ✠."
+notes = "The two prayers that the 1922 Missal gives only by their first words where it orders the Communion of the faithful."

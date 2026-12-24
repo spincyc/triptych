@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+edition_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Latin printed in a hand missal of 1925. 1925 is an edition-identification inference; the 20 January 1927 accession stamp independently bounds publication before 1931, so the printed words are public domain in the United States."
+provenance = "Read on 2026-12-23 on the page images of the registered PDF (sha256 28c9046c5acfa19297ab9aeaa14ac4f8d8fcffab1307b51215b94fa4ca6172a2), artifact PDF pages 39, 111 and 112. The Latin was read twice, the second time on 600 dpi enlargements. A separate agent transcribed the same passages from the page images without seeing this text, and the words agree. Receipt: workflows/reviews/mass-occasional-parts-second-reading-2026-12-23/receipt.json. No person has reviewed the text."
+retrieved = "2026-12-23"
+sha256 = "532edbd8aa6cccbf4fb04b5818c6e29123aeb9e3b6b355f64497772cdc303f66"
+byte_size = 2231
+path = "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers/editions/saint-andre-lohmann-1925/artifacts/prayers-after-low-mass-la-20261223/text.tsv"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+transformation = "Join physical wraps and line-end hyphens, and close the space before exclamation marks, colons and semicolons. Keep the printed words, accents, ae and oe spellings, pointing, dash and the versicle and response signs. Cut rows only at printed divisions."
+notes = "The prayers after Low Mass, which the Missal does not print. No official printing of them has been compared."

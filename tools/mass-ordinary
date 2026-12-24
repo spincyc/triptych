@@ -539,7 +539,19 @@ CONDITION_FIELDS = {
     # a declared default, resolved once in `ordinary-seating.js`.
     "appointed": {"kind", "variable", "options", "basis"},
     "unappointed": {"kind", "variable", "basis"},
+    # A part that belongs to an occasion at some Masses and is no part of the
+    # rest. No date establishes the occasion: a Sunday does not say which Mass
+    # is the principal one, or whether anybody comes to Communion. The day page
+    # therefore leaves these parts out, and the undated page states when each is
+    # used.
+    "occasional": {"kind", "occasion", "basis"},
 }
+CONDITION_OCCASIONS = (
+    "sunday-sprinkling",
+    "sunday-sprinkling-in-paschal-time",
+    "communion-of-the-faithful",
+    "prayers-after-low-mass",
+)
 # `or_unappointed = true` also shows an `appointed` element when nothing
 # appoints the variable: the Sanctus printed after the common Preface stands on
 # a day whose Preface is not established, because whatever Preface is said the
@@ -1422,6 +1434,12 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
                         f"{name}: element {key} appointed options must be a nonempty "
                         f"duplicate-free subset of {variable}'s declared options"
                     )
+        elif kind == "occasional":
+            if condition["occasion"] not in CONDITION_OCCASIONS:
+                raise SourceError(
+                    f"{name}: element {key} names occasion {condition['occasion']!r}; "
+                    f"one of {', '.join(CONDITION_OCCASIONS)} is required"
+                )
         elif kind == "include-when-proper-rite":
             rite = condition["rite"]
             if not isinstance(rite, str) or not APPOINTMENT_OPTION_RE.fullmatch(rite):
@@ -2626,7 +2644,8 @@ def artifact_inserted(
     conditioned on an appointment, so it can never stand on a day it does not
     describe.  One case needs none: a rubric with its own text from a source
     row, whose `every_mass_basis` says where the Missal prints it for every
-    Mass.  An inserted element is one of three things: a text-free stand-in naming both
+    Mass.  A part with its own text and an `occasional` condition states its
+    occasion instead.  An inserted element is one of three things: a text-free stand-in naming both
     absences; a second occurrence of a row (`text_of`, optionally cut
     `through` a printed junction); or a text from another declared witness
     (`latin`/`english` blocks, resolved by `side_text` under that witness's
@@ -2684,6 +2703,7 @@ def artifact_inserted(
                       one["predicates"] in (["1962-requiem"], ["pre-1955-requiem"]) for one in conditions)
         outside_requiem = any(one["kind"] == "include-when-any" and one["predicates"] in (
             ["1962-ordinary-outside-requiem"], ["pre-1955-outside-requiem"]) for one in conditions)
+        occasional = any(one["kind"] == "occasional" for one in conditions)
         every_mass = entry.get("every_mass_basis")
         if "every_mass_basis" in entry and (
                 kind != "rubric" or not own_text or conditions
@@ -2692,12 +2712,13 @@ def artifact_inserted(
                 f"{name}: inserted {key} declares every_mass_basis; only a rubric with "
                 "its own source text, no condition and a stated basis stands in every Mass"
             )
-        if not (every_mass or appointed or (proper_rite_cue or outside_requiem) and own_text
+        if not (every_mass or appointed
+                or (proper_rite_cue or outside_requiem or occasional) and own_text
                 or requiem and (own_text or text_of)):
             raise SourceError(
                 f"{name}: inserted {key} carries no appointment condition; a text-free "
                 "stand-in must be tied to an appointment, and a proper-rite cue "
-                "must carry its own source text"
+                "or an occasional part must carry its own source text"
             )
         if "english_alternatives" in entry and not own_text:
             scoped_english_blocks(entry, section["key"] + "/" + key, name)
@@ -4136,7 +4157,9 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
     The inventory's `[undated]` table puts each recorded condition into words.
     Nothing conditional may be left unsaid: a part with no statement, a seat
     with no label, and a statement for a part whose use nothing records are
-    all refused. An inventory without the table is not offered undated.
+    all refused. An occasion's rule may give a short `folded` label: its parts
+    then stand closed under that label. An inventory without the table is not
+    offered undated.
     """
     table = source.get("undated")
     if table is None:
@@ -4171,9 +4194,11 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
     if len(named) != len(listed) or named - set(conditions):
         raise SourceError(f"{where} rules name an unknown or repeated element")
     for rule in table.get("rules") or []:
-        selector = {"predicate", "rite", "elements"} & set(rule)
-        if len(selector) != 1 or set(rule) - selector - {"text", "encloses", "basis", "unfolded"}:
-            raise SourceError(f"{where} rule must name one predicate, rite or list of elements")
+        selector = {"predicate", "rite", "occasion", "elements"} & set(rule)
+        if len(selector) != 1 or set(rule) - selector - {"text", "encloses", "basis", "unfolded", "folded"}:
+            raise SourceError(f"{where} rule must name one predicate, rite, occasion or list of elements")
+        if "folded" in rule and "occasion" not in rule:
+            raise SourceError(f"{where} rule may fold only an occasion")
         text = words(rule.get("text"), "rule")
         if "elements" in rule:
             keys = rule["elements"]
@@ -4186,9 +4211,12 @@ def undated_table(source: dict, sections: list[dict], slots: list[dict],
                 unfolded.update(keys)
             group(text, keys)
             continue
-        wanted = {rule.get("predicate"), rule.get("rite"), rule.get("encloses")} - {None}
-        group(text, [key for key, rows in conditions.items() if key not in named and any(
-            wanted & {row.get("rite"), *(row.get("predicates") or [])} for row in rows)])
+        wanted = {rule.get("predicate"), rule.get("rite"), rule.get("occasion"), rule.get("encloses")} - {None}
+        keys = [key for key, rows in conditions.items() if key not in named and any(
+            wanted & {row.get("rite"), row.get("occasion"), *(row.get("predicates") or [])} for row in rows)]
+        group(text, keys)
+        if "folded" in rule:
+            group(words(rule["folded"], "folded label"), keys, folded=True)
 
     chosen = table.get("choices") or {}
     if set(chosen) != set(appointments):

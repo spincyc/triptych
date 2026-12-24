@@ -97,8 +97,10 @@ class DayMissalIntegrationTests(unittest.TestCase):
         # 2026-10-19 (C3): the Holy Spirit Preface's opening and the
         # Communicantes continuation are two more 1962 elements.
         # 2026-12-23: seven more rows of the 1861 book are excluded, and four
-        # rubrics that only the Missal prints are shown.
-        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (6, 202, 11))
+        # rubrics that only the Missal prints are shown. The sprinkling and the
+        # prayers after Low Mass are two more sections; with the Communion of
+        # the faithful they add 29 elements.
+        self.assertEqual((len(roman["sections"]), roman_elements, len(roman["slots"])), (8, 231, 11))
         self.assertEqual(len(roman["exclusions"]), 19)
         self.assertEqual(
             {row["state"] for row in roman["exclusions"]},

@@ -597,6 +597,10 @@
         if ((condition.options || []).includes(selected[condition.group])) {
           return { show: false, unresolved: null };
         }
+      } else if (condition.kind === 'occasional') {
+        // No date says that the occasion arises: the principal Sunday Mass, a
+        // Communion of the faithful or a Low Mass. Leave the part out quietly.
+        return { show: false, unresolved: null };
       } else {
         // Unknown applicability is never permission to print the element.
         unresolved = unresolved || condition;

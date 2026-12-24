@@ -80,6 +80,9 @@ additional_texts, from a Mame 1922 artifact and a qualified-basis Triptych \
 transcription of the 1962 typical edition; the Preface headings' English is \
 replaced, by exact hash, with a Triptych study translation of that 1962 Latin, \
 and the replaced 1861 rows stay in their artifact.
+Three groups of parts are stated in this file itself, each with its own
+witnesses and an occasion: the sprinkling before Mass on Sundays, the Communion
+of the faithful, and the prayers after Low Mass. None is a part of every Mass.
 """
 
 slots_derived_from = """
@@ -114,6 +117,7 @@ this repository and is recorded as an open item in the calendar's own \
 """
 
 not_decided_here = [
+  "Which Mass on a Sunday has the sprinkling, whether any of the faithful receive Communion, and which Low Masses end with the prayers ordered by Leo XIII. No date establishes them. The day page leaves these parts out, and the Order of Mass page says when each is used.",
   "What the 1962 typical edition prints. This is an 1861 witness to the same rite, not a transcription of the 1962 altar book, and the two are collated element by element only where an element's own provenance says so: since 2026-10-19 (C2 gap G19) that is the Latin of every element the 1962 Pentecost Missal mode exercises, except the 1861's own Gloria heading and the Dominus vobiscum before the Postcommunion, which the 1962 Ordo prints at no place of its own.",
   "Which Preface, Communicantes or Hanc igitur a given formulary takes. The formulary's own printed direction is the mass index's `ordinary_appointments`; this file declares only what the frame shows for each appointed option, the dated spans and defaults the book's own Canon headings state (`[[appointments]]`), and a typed stand-in where nothing establishes the appointment.",
   "General ceremonial execution beyond the separately declared source findings. Historical rubrics retain their own edition's authority. The inserted ferial prayer-over-the-people cues have explicit 1962 placement and actor findings at Ritus XI.2-3; their older wording witnesses do not supply those rules.",
@@ -207,8 +211,8 @@ id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-
 lang = "en"
 label = "The New Roman Missal in Latin and English, by F. X. Lasance and F. A. Walsh (New York: Benziger Brothers), revised edition of 1945, 1946 printing"
 rights = "public-domain"
-caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies page-image-verified ordinary-page historical English (printed pp. 84, 95, 769, 775, 778, 793, 809-810, 813-814, 816-817, outside excluded lettered inserts) under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
-artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en"]
+caution = "A publisher's hand missal, not an approved liturgical translation and never an altar book; nothing here may be used for recitation. Supplies page-image-verified ordinary-page historical English (printed pp. 84, 95, 753-755, 769, 775, 778, 793, 809-810, 813-814, 816-817, outside excluded lettered inserts) under the United States nonrenewal finding in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml."
+artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-corrections-en-20261223", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.coldrev-1962-ordinary-lasance-en", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"]
 
 [[witnesses]]
 id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
@@ -225,7 +229,7 @@ lang = "la"
 label = "Missale Romanum, editio quarta juxta typicam (Tours: Alfred Mame, 1922), Gospel-adjacent prayers, proper Canon, historical Joseph and Dead Prefaces, final blessing Latin, and the Missal's own headings and rubrics of the Ordo Missae and Canon"
 rights = "public-domain"
 caution = "Checked Gospel-adjacent prayer bodies and Accendat from a 1922 altar missal, retained in that printing's own spelling and pointing. This is an antecedent witness, not the 1962 typical edition, and the reader is never a book to celebrate from. Its Ordo Missae and Canon headings and rubrics are the Missal's own words at the places this frame names, each word-exact with the 1962 typical edition; where the 1861 English beside one is the lay book's paraphrase, the element says that the Latin is not its source. The Munda cor meum priest cue is limited to the source's express reuse at Mass without deacon and subdeacon; its fully printed solemn-Mass occurrence belongs to the deacon. Cummiskey's English source and actor assignments remain separate. The complete historical Joseph body retains unselected alternatives under March 19 applicability only; the final blessing retains its own priest formula and unassigned response cue."
-artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"]
+artifacts = ["artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.oratio-super-populum-cues-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-joseph-historical-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"]
 
 [[witnesses]]
 id = "edition.triptych.english-completion-20261029-ordinary-joseph.study-english-20261029"
@@ -258,25 +262,25 @@ lang = "en"
 label = "Triptych study English of 1962 rubrics and of the May 1 Preface of Saint Joseph (23 December 2026)"
 rights = "project-created"
 caution = "AI-authored study English. The rubrics are translated from public-domain Latin. The Preface is the historical Lasance/Walsh English with one word changed. Not approved liturgical English and not for recitation; no human review is claimed."
-artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.offertory-rubrics-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.joseph-preface-may1-study-en"]
+artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.rubrics-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.offertory-rubrics-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.joseph-preface-may1-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"]
 
 [[witnesses]]
 id = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
 lang = "en"
-label = "Triptych study English of the 1962 rubrics before the Introit and for the Host (23 December 2026)"
+label = "Triptych study English of 1962 rubrics (23 December 2026)"
 rights = "project-created"
 acknowledgement = "Original study translation by Triptych of a Holy See text published here on a qualified basis (publication policy priority 6; confidence medium-low): its Vatican term had, on this project's reading, expired before the 1996 U.S. restoration date. Not adjudicated; U.S. copyright only; not an approved liturgical translation."
-caution = "AI-authored study translation of two 1962 rubrics, whose Latin is published on a qualified basis. Not approved liturgical English and not for recitation; no human review is claimed."
-artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.introit-rubric-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.host-rubric-study-en"]
+caution = "AI-authored study translation of 1962 rubrics, whose Latin is published on a qualified basis. Not approved liturgical English and not for recitation; no human review is claimed."
+artifacts = ["artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.introit-rubric-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.host-rubric-study-en", "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"]
 
 [[witnesses]]
 id = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
 lang = "la"
-label = "Missale Romanum, editio typica 1962 (Typis Polyglottis Vaticanis): Ordo Missae rubrics of the 1960-1962 revision and the Preface headings, transcribed by Triptych and published on a qualified basis"
+label = "Missale Romanum, editio typica 1962 (Typis Polyglottis Vaticanis): rubrics of the 1960-1962 revision and the Preface headings, transcribed by Triptych and published on a qualified basis"
 rights = "qualified-public-domain"
 acknowledgement = "Published on a qualified basis (publication policy priority 6; confidence medium-low): a Holy See text first published in Vatican City in 1931-1975 that lapsed into the U.S. public domain for want of a formality, and whose twenty-year Vatican term under Italian Law 633/1941 arts. 11 and 29, as applied by Vatican Law XII of 1960, had on this project's reading expired before the 1 January 1996 U.S. restoration date (17 U.S.C. 104A). Not adjudicated; U.S. copyright only; implies no ecclesiastical approval or permission."
 caution = "Published on a qualified basis, never as plain public domain: the notice printed with these words says why. Transcribed from page images of the 1962 typical edition (the registered CMAA facsimile, whose scan bytes remain rights-unresolved and are not reproduced). Rubrics and headings only: the 1962 book's own directions at the places named, never a text for recitation. Where the facing English is the 1861 lay missal's, it is not a translation of these words, and the element says so."
-artifacts = ["artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.ordinary-1962-rubrics-latin-20261114", "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.host-rubric-latin-20261223"]
+artifacts = ["artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.ordinary-1962-rubrics-latin-20261114", "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.host-rubric-latin-20261223", "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"]
 
 [[witnesses]]
 id = "edition.triptych.roman-1962-ordinary-preface-rubrics-study-english-20261114.study-english-20261114"
@@ -287,6 +291,14 @@ acknowledgement = "Original study translation by Triptych of a Holy See text pub
 caution = "New AI-authored study translation of the 1962 typical edition's Preface headings and their rubrics, whose Latin is published on a qualified basis. Not historical or approved liturgical English and not for recitation; no human review is claimed. Latin cue words the rubric quotes from a Preface are left in Latin."
 artifacts = ["artifact.triptych.roman-1962-ordinary-preface-rubrics-study-english-20261114.study-english-20261114.preface-rubrics-study-en"]
 
+[[witnesses]]
+id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+lang = "la"
+label = "Daily Missal with Vespers, Lefebvre (Saint-Andre/Lohmann, 1925): Latin of the prayers after Low Mass"
+rights = "public-domain"
+caution = "A lay hand missal, never an altar book. It supplies the Latin of the prayers after Low Mass only, which the Missal does not print. No official printing of them has been compared."
+artifacts = ["artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"]
+
 # ---------------------------------------------------------------- absences
 
 [[witnesses]]
@@ -294,8 +306,8 @@ id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925
 lang = "en"
 label = "The Daily Missal with Vespers, Lefebvre; early Saint-Andre/Lohmann English expression identified before 1931"
 rights = "public-domain"
-caution = "Checked historical English of two proper Communicantes heads, not approved 1962 English or a book for celebration. No local P/R actor cue is asserted. This historical witness supplies no Joseph-bearing continuation; a separately attributed Triptych study translation is joined where explicitly named."
-artifacts = ["artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.proper-communicantes-heads-en-20261026-72e750ab"]
+caution = "Checked historical English of two proper Communicantes heads, of the Antiphon Vidi aquam, of the Communion of the faithful and of the prayers after Low Mass; not approved 1962 English or a book for celebration. No local P/R actor cue is asserted. This historical witness supplies no Joseph-bearing continuation; a separately attributed Triptych study translation is joined where explicitly named."
+artifacts = ["artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.proper-communicantes-heads-en-20261026-72e750ab", "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"]
 
 [[absences]]
 key = "no-facing-latin"
@@ -517,6 +529,409 @@ to = -3
 locus = "Maundy Thursday has two Masses. The Chrism Mass's own rubric 12 ('Communicantes, et quae sequuntur usque ad Consecrationem, dicuntur ut in Canone Missae, nihil addendo vel immutando', printed p. 153, artifact PDF p. 234, read on the page image on 2026-11-14) appoints the common forms through that formulary's ordinary_appointments in src/sources/calendars/roman-1962/propers.yaml, which a formulary's own direction does before any span. The Mass of the Lord's Supper prints its own Communicantes and Hanc igitur (artifact PDF p. 239, printed p. 158, nn. 916-917) and its generic frame is withheld. This span therefore leaves only a Maundy Thursday Mass with no direction of its own unappointed, rather than giving it the common form."
 
 # ---------------------------------------------------------------- sections
+
+# The sprinkling before Mass on Sundays. The Missal prints it apart from the
+# Ordo Missae, and no date decides whether a Mass has it.
+[[sections]]
+key = "aspersio"
+name = "Sprinkling with Holy Water"
+
+[[sections.elements]]
+key = "heading-extra-tempus-paschale"
+kind = "heading"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-heading-extra-tempus-paschale"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-heading-extra-tempus-paschale"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-heading-extra-tempus-paschale; printed p. [232], PDF p. 1040. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-aspersio"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-rubrica-aspersio"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-rubrica-aspersio"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-rubrica-aspersio; printed p. [232], PDF p. 1040. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.elements]]
+key = "asperges-me"
+kind = "prayer"
+latin_incipit = "Asperges me, Domine"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"
+element = "aspersio-asperges-me"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LASANCE 1945 REVISION, 1946 PRINTING; NOT AN APPROVED TRANSLATION. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-asperges-me; printed pp. 753 and 754, PDF pp. 763 and 764. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-asperges-me"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-asperges-me; printed p. 150*, PDF p. 1028. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-repetitur-asperges"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "aspersio-rubrica-repetitur-asperges"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-rubrica-repetitur-asperges"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-rubrica-repetitur-asperges; printed p. 150*, PDF p. 1028. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-tempore-passionis"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-rubrica-tempore-passionis"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-rubrica-tempore-passionis"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-rubrica-tempore-passionis; printed p. [232], PDF p. 1040. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-finita-antiphona"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "aspersio-rubrica-finita-antiphona"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-rubrica-finita-antiphona"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-rubrica-finita-antiphona; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "ostende-nobis"
+kind = "dialogue"
+latin_incipit = "Ostende nobis, Domine"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"
+elements = ["aspersio-ostende-nobis", "aspersio-domine-exaudi"]
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LASANCE 1945 REVISION, 1946 PRINTING; NOT AN APPROVED TRANSLATION. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-ostende-nobis; passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-domine-exaudi; printed p. 754, PDF p. 764. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+elements = ["aspersio-ostende-nobis-extra-tempus-paschale", "aspersio-domine-exaudi"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-ostende-nobis-extra-tempus-paschale; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-domine-exaudi; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. The bracketed alleluia of the 1922 printing is left out: the 1962 Missal prints this form without it, for use outside Paschal time. This join has had no independent review."
+
+[[sections.elements]]
+key = "exaudi-nos"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Exaudi nos, Domine sancte"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling", basis = "Missale Romanum 1962, Ordo ad faciendam et aspergendam aquam benedictam, printed pp. [231]-[233], artifact PDF pp. 1039-1041, for Sundays. That it comes before High Mass: Lasance 1945 revision, 1946 printing, printed p. 753, PDF p. 763; Lefebvre 1925, printed p. 28, PDF p. 62." }]
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"
+element = "aspersio-exaudi-nos"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LASANCE 1945 REVISION, 1946 PRINTING; NOT AN APPROVED TRANSLATION. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-exaudi-nos; printed p. 754, PDF p. 764. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-exaudi-nos"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-exaudi-nos; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "heading-tempore-paschali"
+kind = "heading"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-heading-tempore-paschali"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-heading-tempore-paschali"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-heading-tempore-paschali; printed p. [233], PDF p. 1041. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-tempore-paschali"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-rubrica-tempore-paschali"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-rubrica-tempore-paschali"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-rubrica-tempore-paschali; printed p. [233], PDF p. 1041. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.elements]]
+key = "vidi-aquam"
+kind = "prayer"
+latin_incipit = "Vidi aquam egredientem"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "aspersio-vidi-aquam"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-aspersio-vidi-aquam; printed p. 28, PDF p. 62. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-vidi-aquam"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-vidi-aquam; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-repetitur-vidi-aquam"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "aspersio-rubrica-repetitur-vidi-aquam"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-rubrica-repetitur-vidi-aquam"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-rubrica-repetitur-vidi-aquam; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-finita-antiphona-tempore-paschali"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "aspersio-rubrica-finita-antiphona"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-rubrica-finita-antiphona"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-rubrica-finita-antiphona; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "ostende-nobis-tempore-paschali"
+kind = "dialogue"
+latin_incipit = "Ostende nobis, Domine"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"
+element = "aspersio-ostende-nobis-tempore-paschali"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LASANCE 1945 REVISION, 1946 PRINTING; NOT AN APPROVED TRANSLATION. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-ostende-nobis-tempore-paschali; printed p. 755, PDF p. 765. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+elements = ["aspersio-ostende-nobis", "aspersio-domine-exaudi"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-ostende-nobis; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-domine-exaudi; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. The 1922 printing marks the two alleluias with T. P. (in Paschal time); the 1962 Missal prints them without a mark in its Paschal form. This join has had no independent review."
+
+[[sections.elements]]
+key = "exaudi-nos-tempore-paschali"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Exaudi nos, Domine sancte"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223"
+element = "aspersio-exaudi-nos"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LASANCE 1945 REVISION, 1946 PRINTING; NOT AN APPROVED TRANSLATION. passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sprinkling-en-20261223-aspersio-exaudi-nos; printed p. 754, PDF p. 764. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "aspersio-exaudi-nos"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam; printed pp. [232]-[233], artifact PDF pp. 1040-1041"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-aspersio-exaudi-nos; printed p. 151*, PDF p. 1029. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.elements]]
+key = "rubrica-dominica-resurrectionis"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "sunday-sprinkling-in-paschal-time", basis = "The same Ordo, printed p. [233], artifact PDF p. 1041: 'A dominica Paschæ usque ad Pentecosten inclusive, loco ant. Aspérges me'." }]
+
+[sections.elements.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "aspersio-rubrica-dominica-resurrectionis"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.elements.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "aspersio-rubrica-dominica-resurrectionis"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-aspersio-rubrica-dominica-resurrectionis; printed p. [233], PDF p. 1041. The 1922 printing words it differently. This join has had no independent review."
+
 
 [[sections]]
 key = "praeparatio"
@@ -5849,6 +6264,194 @@ relation = "own"
 reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
 note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book's version carries an asterisk of its own page layout."
 
+# The Communion of the faithful, from the Ritus servandus. The Ordo Missae
+# leaves its place in the rubric above and prints none of it.
+[[sections.inserted]]
+key = "communio-fidelium-rubrica-initium"
+after = "rubrica-ablutio-prima"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "communio-fidelium-rubrica-initium"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.inserted.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "communio-fidelium-rubrica-initium"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-communio-fidelium-rubrica-initium; printed pp. LXII and LXII-LXIII, PDF pp. 64 and 64-65. The 1922 printing words it differently. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-ecce-agnus-dei"
+after = "rubrica-ablutio-prima"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Ecce Agnus Dei"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "communio-fidelium-ecce-agnus-dei"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-communio-fidelium-ecce-agnus-dei; printed p. 72, PDF p. 106. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "communio-fidelium-ecce-agnus-dei"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communio-fidelium; Ritus servandus X.6, printed p. LXIII, artifact PDF p. 65"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-communio-fidelium-ecce-agnus-dei; printed p. lxxiv, PDF p. 84. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-rubrica-domine"
+after = "rubrica-ablutio-prima"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "communio-fidelium-rubrica-domine"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "communio-fidelium-rubrica-domine"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communio-fidelium; Ritus servandus X.6, printed p. LXIII, artifact PDF p. 65"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-communio-fidelium-rubrica-domine; printed p. lxxiv, PDF p. 84. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-domine-non-sum-dignus"
+after = "rubrica-ablutio-prima"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Domine, non sum dignus"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "communio-fidelium-domine-non-sum-dignus"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-communio-fidelium-domine-non-sum-dignus; printed p. 72, PDF p. 106. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "communio-fidelium-domine-non-sum-dignus"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communio-fidelium; Ritus servandus X.6, printed p. LXIII, artifact PDF p. 65"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-communio-fidelium-domine-non-sum-dignus; printed p. lxxiv, PDF p. 84. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-rubrica-distributio"
+after = "rubrica-ablutio-prima"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223.occasional-parts-study-en"
+element = "communio-fidelium-rubrica-distributio"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "communio-fidelium-rubrica-distributio"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communio-fidelium; Ritus servandus X.6, printed p. LXIII, artifact PDF p. 65"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-communio-fidelium-rubrica-distributio; printed p. lxxiv, PDF p. 84. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-corpus-domini"
+after = "rubrica-ablutio-prima"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Corpus Domini nostri Jesu Christi"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "communio-fidelium-corpus-domini"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-communio-fidelium-corpus-domini; printed p. 72, PDF p. 106. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223"
+element = "communio-fidelium-corpus-domini"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communio-fidelium; Ritus servandus X.6, printed p. LXIII, artifact PDF p. 65"
+target_wording = "word-exact"
+note = "ANTECEDENT WORDING, COLLATED WORD-EXACT. passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.occasional-parts-latin-20261223-communio-fidelium-corpus-domini; printed p. lxxiv, PDF p. 84. Every word agrees with the 1962 page; only spelling, accents, capitals and pointing differ. This join has had no independent review."
+
+[[sections.inserted]]
+key = "communio-fidelium-rubrica-reditus"
+after = "rubrica-ablutio-prima"
+kind = "rubric"
+conditions = [{ kind = "occasional", occasion = "communion-of-the-faithful", basis = "Missale Romanum 1962, Ritus servandus X.6-7, printed pp. LXII-LXIII, artifact PDF pp. 64-65: 'Si qui sunt communicandi in Missa'; Rubricae generales n. 503, printed p. XXXIV, artifact PDF p. 32: 'omissis confessione et absolutione'." }]
+
+[sections.inserted.english]
+witness = "edition.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified"
+artifact = "artifact.triptych.roman-1962-ordinary-study-english-20261223.study-english-20261223-qualified.occasional-parts-study-en"
+element = "communio-fidelium-rubrica-reditus"
+column = "english"
+relation = "own"
+reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
+note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1925 and 1945 missals print no translation of it."
+
+[sections.inserted.latin]
+witness = "edition.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14"
+artifact = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223"
+element = "communio-fidelium-rubrica-reditus"
+column = "latin"
+relation = "own"
+reading_note = "The 1962 Missal's own rubric (1960-1962 wording), published on a qualified basis."
+note = "passage.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.occasional-parts-rubrics-latin-20261223-communio-fidelium-rubrica-reditus; printed p. LXIII, PDF p. 65. The 1922 printing words it differently. This join has had no independent review."
+
+
+
 
 
 
@@ -7372,6 +7975,35 @@ what = "No independently approved historical study source has been selected for 
 
 [spanish_absences]
 spanish-study-unavailable = [
+  "aspersio/heading-extra-tempus-paschale",
+  "aspersio/rubrica-aspersio",
+  "aspersio/asperges-me",
+  "aspersio/rubrica-repetitur-asperges",
+  "aspersio/rubrica-tempore-passionis",
+  "aspersio/rubrica-finita-antiphona",
+  "aspersio/ostende-nobis",
+  "aspersio/exaudi-nos",
+  "aspersio/heading-tempore-paschali",
+  "aspersio/rubrica-tempore-paschali",
+  "aspersio/vidi-aquam",
+  "aspersio/rubrica-repetitur-vidi-aquam",
+  "aspersio/rubrica-finita-antiphona-tempore-paschali",
+  "aspersio/ostende-nobis-tempore-paschali",
+  "aspersio/exaudi-nos-tempore-paschali",
+  "aspersio/rubrica-dominica-resurrectionis",
+  "communio/communio-fidelium-rubrica-initium",
+  "communio/communio-fidelium-ecce-agnus-dei",
+  "communio/communio-fidelium-rubrica-domine",
+  "communio/communio-fidelium-domine-non-sum-dignus",
+  "communio/communio-fidelium-rubrica-distributio",
+  "communio/communio-fidelium-corpus-domini",
+  "communio/communio-fidelium-rubrica-reditus",
+  "preces-post-missam/ave-maria",
+  "preces-post-missam/salve-regina",
+  "preces-post-missam/ora-pro-nobis",
+  "preces-post-missam/deus-refugium",
+  "preces-post-missam/sancte-michael",
+  "preces-post-missam/cor-jesu",
   "praeparatio/rubrica-sacerdos-ad-pedes-altaris",
   "praeparatio/rubrica-benedictio-incensi-et-introitus",
   "oblatio/rubrica-munda-cor-meum",
@@ -7599,6 +8231,165 @@ artifacts = ["artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta
 "praefatio/praefatio-de-sancta-cruce" = { element = "praefatio-exaltation-cross", basis_sha256 = "db6ba5fad53f173f44cfd5611a3053fa34d7053ac5aefeba562b95748720f986", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), pp. 204–205." }
 "praefatio/praefatio-defunctis" = { element = "praefatio-dead-i", basis_sha256 = "b32911858a6d869a395d3b4c681a8017f4ae283b4726113bf657dab8e5f09717", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), p. 313." }
 
+# The prayers that Leo XIII ordered after Low Mass. They are not in the Missal.
+[[sections]]
+key = "preces-post-missam"
+name = "Prayers after Low Mass"
+
+[[sections.elements]]
+key = "ave-maria"
+kind = "prayer"
+name = "Three times — Ave Maria"
+latin_incipit = "Ave Maria"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-ave-maria"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-ave-maria; printed p. 5, PDF p. 39. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-ave-maria"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-ave-maria; printed p. 5, PDF p. 39. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+[[sections.elements]]
+key = "salve-regina"
+kind = "prayer"
+latin_incipit = "Salve Regina"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-salve-regina"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-salve-regina; printed pp. 77 and 78, PDF pp. 111 and 112. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-salve-regina"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-salve-regina; printed pp. 77 and 78, PDF pp. 111 and 112. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+[[sections.elements]]
+key = "ora-pro-nobis"
+kind = "dialogue"
+latin_incipit = "Ora pro nobis, sancta Dei Genitrix"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-ora-pro-nobis"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-ora-pro-nobis; printed p. 78, PDF p. 112. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-ora-pro-nobis"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-ora-pro-nobis; printed p. 78, PDF p. 112. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+[[sections.elements]]
+key = "deus-refugium"
+kind = "prayer"
+speaker = "priest"
+latin_incipit = "Deus refugium nostrum"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-deus-refugium"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-deus-refugium; printed p. 78, PDF p. 112. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-deus-refugium"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-deus-refugium; printed p. 78, PDF p. 112. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+[[sections.elements]]
+key = "sancte-michael"
+kind = "prayer"
+latin_incipit = "Sancte Michael Archangele"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-sancte-michael"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-sancte-michael; printed p. 78, PDF p. 112. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-sancte-michael"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-sancte-michael; printed p. 78, PDF p. 112. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+[[sections.elements]]
+key = "cor-jesu"
+kind = "dialogue"
+name = "Three times — Cor Jesu sacratissimum"
+latin_incipit = "Cor Jesu sacratissimum"
+conditions = [{ kind = "occasional", occasion = "prayers-after-low-mass", basis = "Not in the Missal. Sacred Congregation of Rites, 6 January 1884, at the end of every Mass celebrated without chant (Acta Sanctae Sedis 16, pp. 239-240); 20 August 1884, said by the priest and people in turn (vol. 17); 11 September 1903, still to be said (vol. 36, p. 184); the invocation of the Sacred Heart three times, 17 June 1904 (vol. 36, p. 750; vol. 37, pp. 125-126); exceptions, 20 June 1913 (Acta Apostolicae Sedis 5, p. 317). Further exceptions, 9 March 1960 (Acta Apostolicae Sedis 52, p. 360, read in the Vatican's re-set PDF, not a facsimile)." }]
+
+[sections.elements.english]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223"
+element = "preces-cor-jesu"
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+note = "HISTORICAL ENGLISH OF A LAY HAND MISSAL, LEFEBVRE 1925; NOT AN APPROVED TRANSLATION. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.occasional-parts-en-20261223-preces-cor-jesu; printed p. 78, PDF p. 112. Uncollated with the Latin of the Missal. This join has had no independent review."
+
+[sections.elements.latin]
+witness = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223"
+element = "preces-cor-jesu"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Not in the Missal. Latin as printed in the Lefebvre hand missal of 1925."
+note = "HISTORICAL LATIN, UNCOLLATED. passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.prayers-after-low-mass-la-20261223-preces-cor-jesu; printed p. 78, PDF p. 112. The Missal does not print these prayers, and no official printing of them has been compared. This join has had no independent review."
+
+
 # ------------------------------------------------------- read without a date
 #
 # The Order of Mass page has no date, so it decides none of this book's
@@ -7670,6 +8461,27 @@ text = "Left out in Masses of the Dead, and at the solemn Mass of the Lord’s S
 [[undated.rules]]
 predicate = "1962-last-gospel-of-john"
 text = "This Gospel is not read at the third Mass of Christmas, on Palm Sunday, at the Chrism Mass, at the solemn Mass of the Lord’s Supper or at the Easter Vigil. In Masses of the Dead it depends on whether the absolution follows."
+
+# Parts of some Masses only. The rule's basis stands on each part. A `folded`
+# label closes them, because the Missal prints them outside the Order of Mass.
+[[undated.rules]]
+occasion = "sunday-sprinkling"
+encloses = "sunday-sprinkling-in-paschal-time"
+folded = "Only on Sundays, before High Mass"
+text = "The priest sprinkles the altar, the ministers and the people with holy water before Mass on Sundays. The Missal prints this apart from the Order of Mass. That it comes before High Mass is what two hand missals say, Lefebvre (1925) and Lasance (1945)."
+
+[[undated.rules]]
+occasion = "sunday-sprinkling-in-paschal-time"
+text = "From Easter Sunday to Pentecost Sunday, instead of Asperges me."
+
+[[undated.rules]]
+occasion = "communion-of-the-faithful"
+text = "Only when some of the faithful receive Communion at this Mass. The 1962 rubrics leave out the Confiteor and the absolution that came before it."
+
+[[undated.rules]]
+occasion = "prayers-after-low-mass"
+folded = "Only after Low Mass. Not in the Missal."
+text = "Leo XIII ordered these prayers in 1884. The priest and the people say them kneeling after Low Mass, the Hail Mary three times. The invocation of the Sacred Heart, also said three times, was added in 1904 as a wish, not a strict duty. From 1913 the prayers could be left out when a Low Mass was somewhat solemn, or when another service followed at once. From 1960 they could also be left out at a wedding, a first or general Communion, a confirmation, an ordination or a religious profession; when there is a homily; and at a dialogue Mass on Sundays and feasts."
 
 # Each option in the words of the Missal's own heading over that Preface, or of
 # its dated span; an option with neither says only that the Mass appoints it.

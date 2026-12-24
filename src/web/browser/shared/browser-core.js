@@ -1818,6 +1818,7 @@ window.Triptych = (function () {
     'Prayer over the Offerings': 'Oración sobre las ofrendas', 'Communion Antiphon': 'Antífona de comunión',
     'Prayer after Communion': 'Oración después de la comunión', 'Prayer over the People': 'Oración sobre el pueblo',
     'Oratio super populum': 'Oración sobre el pueblo', 'Oratio': 'Oración',
+    'Sprinkling with Holy Water': 'Aspersión con agua bendita', 'Prayers after Low Mass': 'Oraciones después de la misa rezada',
     'The Priest at the Foot of the Altar': 'El sacerdote al pie del altar',
     'The Lessons and the Offertory': 'Las lecturas y el ofertorio', 'The Prefaces': 'Los prefacios',
     'The Canon of the Mass': 'Canon de la misa', 'The Communion': 'La comunión',

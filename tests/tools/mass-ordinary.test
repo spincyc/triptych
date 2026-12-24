@@ -44,10 +44,11 @@ trap 'rm -rf "$sandbox"' EXIT INT TERM
 # heads and Accendat Latin. Each retains its own witness; the original frame,
 # exclusions, source text and separate Joseph continuation gap stay exact.
 # 2026-12-23: re-pinned from the built data. Seven more 1861 rows are excluded
-# and five rubrics that only the Missal prints are shown (202).
+# and five rubrics that only the Missal prints are shown (202). The sprinkling,
+# the Communion of the faithful and the prayers after Low Mass add 29 (231).
 summary="$(run_tool check --calendar roman-1962 | head -1)"
 case "$summary" in
-*"Roman Missal, 1962 typical edition: 6 sections, 202 elements, 18 witnesses, 0 variants, 11 slots; en 199 held/3 missing, la 193 held/9 missing, es 172 held/30 missing; relations en antecedent/collated 2, en antecedent/uncollated 176, en own/not-applicable 22, es antecedent/uncollated 172, la antecedent/collated 174, la antecedent/uncollated 2, la own/not-applicable 17; 19 target-recension exclusions"*) ;;
+*"Roman Missal, 1962 typical edition: 8 sections, 231 elements, 19 witnesses, 0 variants, 11 slots; en 228 held/3 missing, la 222 held/9 missing, es 172 held/59 missing; relations en antecedent/collated 2, en antecedent/uncollated 191, en own/not-applicable 36, es antecedent/uncollated 172, la antecedent/collated 189, la antecedent/uncollated 8, la own/not-applicable 25; 19 target-recension exclusions"*) ;;
 *)
 	echo "unexpected summary line: $summary" >&2
 	exit 1
@@ -183,7 +184,7 @@ for path in files:
         # (Preface opening, Communicantes continuation) and the held Pentecost
         # Communicantes head and Hanc igitur.
         # 2026-12-23: 201, with seven more exclusions and four Missal rubrics.
-        assert len(elements) == 202, len(elements)
+        assert len(elements) == 231, len(elements)
         languages = {one["lang"]: one for one in payload["languages"]}
         assert (languages["en"]["held"], languages["en"]["missing"]) == (194, 7), languages
         assert (languages["la"]["held"], languages["la"]["missing"]) == (192, 9), languages
@@ -309,8 +310,10 @@ for path in files:
         # 2026-12-23: seven rows that only point to pages of the 1861 book are
         # excluded, and five rubrics that only the Missal prints are shown (208).
         # Three texts of its own rubrics follow: Jube Domine benedicere, and the
-        # Agnus Dei and the greeting of Masses of the Dead (211).
-        assert len(elements) == 211, len(elements)
+        # Agnus Dei and the greeting of Masses of the Dead (211). The parts of
+        # some Masses only (sprinkling, Communion of the faithful, prayers after
+        # Low Mass) add 29 (240).
+        assert len(elements) == 240, len(elements)
         assert [one["key"] for one in payload["exclusions"]] == [
             "conclusio/rubrica-communio", "oblatio/nota-incarnationis",
             "oblatio/rubrica-evangelium-proprium", "oblatio/rubrica-offertorium",
@@ -757,7 +760,7 @@ coverage = {
 structures = pathlib.Path(sys.argv[2])
 old = coverage["roman-1962"]
 pre = coverage["roman-pre-1955"]
-# Counts as in the structure pins above (202 and 211 elements).
+# Counts as in the structure pins above (231 and 240 elements).
 expected = {
     "conclusio/et-famulos",
     "conclusio/oratio-et-famulos-heading",
@@ -779,7 +782,7 @@ expected = {
     "praefatio/rubrica-nota-nominis",
     "praefatio/rubrica-nota-obeli",
 }
-assert old["elements"] == 202, old
+assert old["elements"] == 231, old
 assert {row["key"] for row in old["exclusions"]} == expected, old["exclusions"]
 assert all(row["state"] == "not-in-target-recension" for row in old["exclusions"])
 assert old["exclusions"] == json.loads(
@@ -787,12 +790,12 @@ assert old["exclusions"] == json.loads(
 )["exclusions"]
 languages = {row["lang"]: row for row in old["language_coverage"]}
 assert languages["en"] == {
-    "lang": "en", "elements": 202, "held": 199, "missing": 3, "absent": 3,
+    "lang": "en", "elements": 231, "held": 228, "missing": 3, "absent": 3,
 }, languages
 assert languages["la"] == {
-    "lang": "la", "elements": 202, "held": 193, "missing": 9, "absent": 9,
+    "lang": "la", "elements": 231, "held": 222, "missing": 9, "absent": 9,
 }, languages
-assert pre["elements"] == 211 and len(pre["exclusions"]) == 7, pre
+assert pre["elements"] == 240 and len(pre["exclusions"]) == 7, pre
 assert coverage["postconciliar"]["exclusions"] == [], coverage["postconciliar"]
 PY
 
@@ -849,7 +852,7 @@ esac
 # through to the English one, which reported the postconciliar Latin restricted:
 # a real reason, for the other text. Since the 1861 printing's
 # facing column was transcribed. As of 2026-12-23 the pre-1955 projection
-# carries Latin for 198 of 211 elements and the 1962 projection for 193 of 202.
+# carries Latin for 227 of 240 elements and the 1962 projection for 222 of 231.
 # The nine left in 1962 are six rows of the lay book's own apparatus and three
 # typed appointment absences.
 latin="$(run_tool show --calendar roman-1962 --lang la)"
