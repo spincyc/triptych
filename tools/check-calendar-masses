@@ -2104,11 +2104,10 @@ def normalized_proper_body(text: str) -> str:
 
 def latin_words(text: str) -> list[str]:
     """The words of a Latin text without accents, pointing and i/j, u/v."""
-    folded = text.casefold().translate(str.maketrans({"æ": "ae", "œ": "oe", "j": "i", "v": "u"}))
-    plain = unicodedata.normalize("NFD", folded)
-    return re.findall(
-        "[a-z]+", "".join(c for c in plain if not unicodedata.combining(c))
-    )
+    parts = unicodedata.normalize("NFD", text.casefold())
+    plain = "".join(c for c in parts if not unicodedata.combining(c))
+    letters = str.maketrans({"æ": "ae", "œ": "oe", "j": "i", "v": "u"})
+    return re.findall("[a-z]+", plain.translate(letters))
 
 
 def check_recorded_opening(where: str, proper: dict, problems: list[str]) -> None:
