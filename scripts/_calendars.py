@@ -2131,7 +2131,9 @@ def _without_taken(mass: dict, service: str, names: list[str]) -> dict:
     held = [proper.get("name") for proper in mass.get("propers") or []]
     if any(held.count(name) != 1 for name in names):
         raise ValueError(f"{service}: precedes.takes names a part {mass.get('key')} does not hold once")
-    return dict(mass, propers=[proper for proper in mass["propers"] if proper.get("name") not in names])
+    # The base's headings part the rite from the Mass; the service states its own.
+    return dict({field: value for field, value in mass.items() if field != PART_TITLES},
+                propers=[proper for proper in mass["propers"] if proper.get("name") not in names])
 
 
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:

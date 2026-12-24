@@ -951,7 +951,7 @@ class TrackedRecensionTest(unittest.TestCase):
         headed = {
             "roman-pre-1955": {"blessing-of-palms": 2, "mass-of-the-lords-supper": 3, "good-friday": 3, "easter-vigil": 6,
                                "vigil-of-pentecost-rites": 3, "blessing-of-candles": 2, "blessing-of-ashes": 1},
-            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3},
+            "roman-1962": {"good-friday": 4, "easter-vigil": 8, "blessing-of-candles": 3, "ash-wednesday": 3},
         }
         for calendar, expected in headed.items():
             masses = _calendars.mass_index(_calendars.load_document(self.root, calendar))
@@ -973,12 +973,13 @@ class TrackedRecensionTest(unittest.TestCase):
             with self.subTest(name), self.assertRaisesRegex(ValueError, "part_titles"):
                 _calendars.part_titles({**mass, "part_titles": rows})
 
-    def test_a_rite_takes_its_chants_out_of_the_inherited_mass(self):
-        """The 1962 calendar holds the ash chants in the Mass; the older book states them in the rite."""
+    def test_a_rite_takes_its_parts_out_of_the_inherited_mass(self):
+        """The 1962 calendar holds the ashes in the Mass; the older book states them as a rite of their own."""
         taken = [
-            "Antiphon at the Blessing of Ashes", "First Antiphon at the Imposition of Ashes",
+            "Antiphon at the Blessing of Ashes", "First Blessing Prayer", "Second Blessing Prayer",
+            "Third Blessing Prayer", "Fourth Blessing Prayer", "First Antiphon at the Imposition of Ashes",
             "Second Antiphon at the Imposition of Ashes", "Responsory at the Imposition of Ashes",
-            "Formula at the Imposition of Ashes",
+            "Formula at the Imposition of Ashes", "Prayer after the Imposition of Ashes",
         ]
         older = _calendars.mass_index(_calendars.load_document(self.root, "roman-pre-1955"))
         later = _calendars.mass_index(_calendars.load_document(self.root, "roman-1962"))
@@ -987,7 +988,8 @@ class TrackedRecensionTest(unittest.TestCase):
             return [proper["name"] for proper in masses[key]["propers"]]
 
         self.assertEqual(names(later, "ash-wednesday"), taken + names(older, "ash-wednesday"))
-        self.assertEqual([name for name in names(older, "blessing-of-ashes") if name in taken], taken)
+        self.assertEqual(names(older, "blessing-of-ashes"), taken)
+        self.assertNotIn("part_titles", older["ash-wednesday"])
 
         service = {"key": "ashes", "propers": [{"name": "A"}, {"name": "B"}],
                    "precedes": {"mass": "day", "label": "x", "basis": "x", "takes": ["A"]}}

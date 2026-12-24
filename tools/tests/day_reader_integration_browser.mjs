@@ -2217,18 +2217,18 @@ async function runAssertions(cdp, base) {
       };
     })()`);
     assert.equal(ash.outcome, 'unresolved');
-    assert.deepEqual(ash.ids, Array.from({ length: 5 }, (_row, index) =>
+    assert.deepEqual(ash.ids, Array.from({ length: 10 }, (_row, index) =>
       'proper/roman-1962/ash-wednesday/' + String(index + 1).padStart(3, '0')));
     assert.ok(ash.seats.every(row => row && row.placement === 'unseated' &&
       row.region === 'before-frame' && row.id ===
         'unplaced/roman-1962/ash-wednesday/main/blessing-and-imposition-of-ashes' &&
       row.basis.trim().length > 0));
-    assert.equal(ash.notes.length, 5);
+    assert.equal(ash.notes.length, 10);
     assert.ok(ash.notes.every(row => /before the ordinary Mass frame.*no Ordinary seat is invented/i.test(row)));
     assert.ok(ash.ordinary > 0);
     assert.equal(ash.frame, undefined);
     assert.equal(ash.limitation, '');
-    assert.equal(ash.domIds[5], 'ordinary-section/praeparatio');
+    assert.equal(ash.domIds[10], 'ordinary-section/praeparatio');
     assert.deepEqual(ash.domIds,
       await evaluate(cdp, 'dayReaderDebug.semantic.events.map(row => row.id)'));
   });
